@@ -20,10 +20,11 @@ readingTime: 7
 curation: 'incubating'
 curationReason: 'thin'
 translatedFrom: 'People/許芳宜.md'
-sourceCommitSha: '630afb2b66'
-sourceContentHash: 'sha256:a31b5339a894147e'
-sourceBodyHash: 'sha256:e2e71f85bef4ed48'
-translatedAt: '2026-11-27T02:03:22.764582+00:00'
+sourceCommitSha: '758c26050b'
+sourceContentHash: 'sha256:33ff623fe49e8196'
+sourceBodyHash: 'sha256:59845f20a1234a84'
+translatedAt: '2026-12-26T05:30:08.838533+00:00'
+patchedBy: 'ollama:gemma4:26b'
 ---
 
 # Fang-Yi Hsu: Yilan 1971, vom Principal der Graham Company zum Key-Visual-Tänzer des Golden Horse Film Festival 2024
@@ -38,15 +39,15 @@ Nach dem Abschluss beschloss sie, nach New York zu gehen, verdiente sich in den 
 
 In späteren Interviews bezeichnete Fang-Yi Hsu diese Zeit wiederholt als notwendigen Prozess, um „zu erkennen, was man selbst kann“. Die Jahre mit Gelegenheitsjobs und Vorsprechen verschafften ihr noch vor ihrem festen Engagement bei der Graham Company eine klare Einschätzung ihrer körperlichen Fähigkeiten und ihrer Marktposition.
 
-## 1995 Eintritt in die Company, 1999 Principal
+## 1995 Beitritt zur Kompanie, 1999 Solistin
 
-1995 bestand Fang-Yi Hsu das Vorsprechen und trat der Martha Graham Dance Company bei. [^1] Nicht 1995 wurde sie sofort Principal: Sie begann als Company-Mitglied und wurde 1999 zur Principal Dancer befördert. [^1]
+Im Jahr 1995 bestand Fang-Yi Hsu die Auditions und trat der Martha Graham Dance Company bei. [^1] Sie wurde nicht bereits 1995 zur Solistin ernannt: Sie begann als Ensemblemitglied und stieg erst im Jahr 1999 zur Solistin auf. [^1]
 
-Das Vorsprechen der Graham Company ist selbst die erste Hürde: Tänzerinnen und Tänzer aus aller Welt konkurrieren um diese Plätze. Als Fang-Yi Hsu das Vorsprechen bestand, war sie eine der wenigen asiatischen Tänzerinnen, die in den 1990er Jahren in diese Institution eintraten. In der New Yorker Modern-Dance-Szene durchbrach ihre Präsenz ein unausgesprochenes geografisches Vorurteil: Hochwertiges körperliches Sprachtraining findet nicht nur in Europa und Amerika statt.
+Die Auditions der Graham Dance Company stellten bereits die erste Hürde dar: Tänzer aus der ganzen Welt kämpften um diese Positionen. Als Fang-Yi Hsu die Auditions bestand, gehörte sie zu den wenigen asiatischen Tänzern der 1990er Jahre, denen der Zugang zu diesem Tempel gelang. In der New Yorker Modern-Dance-Szene durchbrach ihre Präsenz ein ungeschriebenes geografisches Vorurteil: Dass hochkarätiges Training der Körpersprache nicht nur in Europa und den USA stattfindet.
 
-Während ihrer Company-Zeit interpretierte sie Graham-Klassiker wie _Diversion of Angels_ („Engels Umleitung“) und _Night Journey_ („Nachtfahrt“) und wurde von der New Yorker Tanzkritik gelobt. 2005 nannte die _New York Times_ sie „eine der auffälligsten Tänzerinnen“ (genaue Formulierung der Rezension steht noch zur Verifizierung aus). [^1]
+Während ihrer Zeit in der Kompanie interpretierte sie Graham-Klassiker wie 《Diversion of Angels》 und 《Night Journey“, was von der New Yorker Tanzkritik gelobt wurde. [^1]
 
-Der Kern der Graham-Technik ist „Contraction and Release“ (Kontraktion und Release), eine Bewegungssprache mit der Wirbelsäule als zentraler Achse, die emotionale Spannung durch Verlagerung des Körperschwerpunkts ausdrückt. Dass Fang-Yi Hsu in diesem System vom Company-Mitglied zur Principal aufstieg, zeigt, dass sie mit dem Graham-Vokabular ihre eigene Geschichte erzählen kann – die technische Beherrschung ist die Eintrittskarte, dies aber ist der Maßstab für eine Principal.
+Der Kern der Graham-Technik ist „Contraction and Release“ (Kontraktion und Entspannung), eine Bewegungssprache mit der Wirbelsäule als zentraler Achse, die betont, dass emotionale Spannung durch die Verlagerung des Körperschwerpunkts ausgedrückt wird. Dass Fang-Yi Hsu sich innerhalb dieses Systems vom Ensemblemitglied zur Solistin hocharbeitete, bedeutet, dass sie in der Lage war, ihre eigene Geschichte mit dem Vokabular von Graham zu erzählen; die technische Beherrschung war zwar die Eintrittskarte, aber erst das künstlerische Ausdrucksvermögen war der Maßstab für eine Solistin.
 
 ## Gründung von LAFA: Rückkehr nach Taiwan, Tanzpädagogik und interdisziplinäre Experimente
 

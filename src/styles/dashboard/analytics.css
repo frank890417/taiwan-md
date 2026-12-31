@@ -447,3 +447,73 @@ a.ga-page-row-link:hover .ga-page-name {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
+
+/* GA raw / bots-taken-out toggle (2026-12-31, analytics.js #analytics-suspected-automation) */
+.ga-view-panel {
+  background: var(--surface-glass);
+  border: 1px solid rgba(0, 0, 0, 0.06);
+  border-radius: 12px;
+  padding: 0.8rem 1rem;
+  font-size: 0.85rem;
+  color: #475569;
+}
+.ga-view-panel[data-view='excluding'] {
+  border-color: rgba(99, 102, 241, 0.35);
+}
+.ga-view-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.6rem;
+}
+.ga-view-badge {
+  font-weight: 700;
+  font-size: 0.75rem;
+  padding: 0.15rem 0.55rem;
+  border-radius: 999px;
+  background: #e2e8f0;
+  color: #334155;
+}
+.ga-view-panel[data-view='excluding'] .ga-view-badge {
+  background: #e0e7ff;
+  color: #3730a3;
+}
+.ga-view-toggle {
+  font: inherit;
+  font-size: 0.8rem;
+  padding: 0.3rem 0.8rem;
+  border-radius: 8px;
+  border: 1px solid #6366f1;
+  background: #fff;
+  color: #4338ca;
+  cursor: pointer;
+}
+.ga-view-toggle:hover,
+.ga-view-toggle:focus-visible {
+  background: #eef2ff;
+}
+.ga-view-status {
+  margin: 0.5rem 0 0;
+  line-height: 1.5;
+}
+.ga-view-definition {
+  margin-top: 0.4rem;
+}
+.ga-view-definition summary {
+  cursor: pointer;
+  color: #64748b;
+}
+.ga-view-definition p {
+  margin: 0.4rem 0 0.2rem;
+}
+.ga-view-definition ul {
+  margin: 0;
+  padding-left: 1.2rem;
+}
+.ga-view-definition li {
+  margin: 0.3rem 0;
+}
+.ga-view-definition code {
+  font-size: 0.75rem;
+  word-break: break-all;
+}

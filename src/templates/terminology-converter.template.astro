@@ -1,0 +1,1291 @@
+---
+import Layout from '../layouts/Layout.astro';
+import RegionIcon from '../components/terminology/RegionIcon.astro';
+import { getLangFromUrl } from '../i18n/utils';
+import '../styles/terminology-tools.css';
+import openccUrl from 'opencc-js?url';
+import { readdir, readFile } from 'fs/promises';
+import { resolve, join } from 'path';
+import { parse as parseYaml } from 'yaml';
+import { createRequire } from 'module';
+
+// ── Build-time: s2t + t2s converters for both directions ──────────────────────
+// to.tw is character-variant only (TWVariants — 裡/裏 etc.), not phrase-aware,
+// so 「视频」→「視頻」 (chars only). Phrase substitution would silently
+// replace 「视频」→「影片」 directly, killing detection — so we deliberately
+// stick to to.tw (not to.twp).
+let s2tConverter: ((text: string) => string) | null = null;
+let t2sConverter: ((text: string) => string) | null = null;
+try {
+  const require = createRequire(import.meta.url);
+  const OpenCC = require('opencc-js');
+  s2tConverter = OpenCC.Converter({ from: 'cn', to: 'tw' });
+  t2sConverter = OpenCC.Converter({ from: 'tw', to: 'cn' });
+} catch {
+  console.warn(
+    '[converter.astro] opencc-js not available, china values may not match simplified input',
+  );
+}
+
+function toTraditional(text: string): string {
+  if (!s2tConverter) return text;
+  try {
+    return s2tConverter(text);
+  } catch {
+    return text;
+  }
+}
+
+function toSimplified(text: string): string {
+  if (!t2sConverter) return text;
+  try {
+    return t2sConverter(text);
+  } catch {
+    return text;
+  }
+}
+
+/**
+ * Extract the primary source term from a china value that may contain
+ * slash-separated variants or parenthetical annotations.
+ * This mirrors the logic in scripts/tools/terminology-clean.py.
+ */
+function cleanChinaSource(raw: string): string {
+  if (!raw || raw.startsWith('N/A') || raw.startsWith('（無')) return raw;
+  let s = raw;
+  // Remove parenthetical annotations like （簡）（中國）（舊）etc.
+  s = s.replace(/（[^）]*）/g, '');
+  s = s.replace(/\([^)]*\)/g, '');
+  // Take first variant if slash-separated
+  if (s.includes('/')) {
+    s = s.split('/')[0];
+  }
+  return s.trim();
+}
+
+// ── Build-time: generate conversion rules from YAML files ─────────────────────
+interface TermEntry {
+  id: string;
+  category?: string;
+  subcategory?: string;
+  fork_type?: string;
+  /** false = 不進轉換器規則（同詞不同語感類，盲目取代會改壞正確的台灣文字）。
+   *  預設 undefined 等同 true，2,400 條既有條目行為不變。 */
+  auto_convert?: boolean;
+  display: {
+    taiwan: string;
+    china?: string;
+    hongkong?: string;
+  };
+  usage?: {
+    example?: string;
+    note?: string;
+    exceptions?: string;
+  };
+  notes?: string;
+  sources?: string[];
+}
+
+interface ConversionRule {
+  source: string;
+  target: string;
+  forkType: string;
+  category: string;
+  id: string;
+  /** Per-term scope qualifier from usage.note / usage.exceptions (issue #1286:
+   *  e.g. 陰陽怪氣 — only the VERB usage is a China-internet usage; the
+   *  adjective is MoE-dictionary standard Mandarin). Rendered under the
+   *  suggestion row so the tool never over-claims the whole word. */
+  note?: string;
+}
+
+const termDir = resolve(process.cwd(), 'data/terminology');
+const files = await readdir(termDir);
+const rules: ConversionRule[] = [];
+// Track seen sources to avoid duplicates
+const seenSources = new Set<string>();
+
+for (const file of files) {
+  if (!file.endsWith('.yaml') || file.startsWith('_')) continue;
+  const raw = await readFile(join(termDir, file), 'utf-8');
+  try {
+    const d = parseYaml(raw) as TermEntry;
+    // 2026-08-22: opt out of find-and-replace for pairs where the china-side
+    // word is ALSO legitimate Taiwanese usage in another sense. Blind
+    // replacement corrupts correct text — 挺胸 → 蠻胸, 力挺 → 力蠻,
+    // 網路流量 → 網路點閱率, 值得肯定 → 值得一定. The per-term page still
+    // renders (it explains the 語感 difference); only the converter skips it.
+    // Set `auto_convert: false` on such entries — see _template.yaml.
+    if (d?.auto_convert === false) continue;
+    // Support both display.{china,taiwan} and top-level {china,taiwan} formats
+    const chinaVal = d?.display?.china || (d as any)?.china;
+    const taiwanVal = d?.display?.taiwan || (d as any)?.taiwan;
+    if (d && chinaVal && taiwanVal && chinaVal !== taiwanVal) {
+      const forkType = d.fork_type || (d as any)?.type || '';
+      const category = d.category || '';
+      const id = d.id || file.replace('.yaml', '');
+      const chinaRaw = chinaVal;
+
+      // 目標值也要去掉括號註解，理由跟來源值一樣，但漏了更久（2026-08-28 補）。
+      // `網紅.yaml` 的 taiwan 寫「網紅（已通用；早期說「部落客」「網路名人」）」，
+      // 那串括號是給讀詞條頁的人看的說明，不是要塞進使用者文字裡的字 ——
+      // 但轉換器不清目標值，所以貼一段含「網紅」的文章進來，出來會變成
+      // 「網紅（已通用；早期說「部落客」「網路名人」）」。全站 17 條規則是這個形狀。
+      //
+      // 斜線不動：「存檔 / 儲存」「主管 / 長官 / 領袖 / 領導」是刻意並陳的多個選項，
+      // 那是建議不是註解，砍掉會弄丟資訊。
+      const target = String(taiwanVal)
+        .replace(/（[^）]*）/g, '')
+        .replace(/\([^)]*\)/g, '')
+        // 註解拿掉之後會在斜線旁邊留下缺口：「社畜（日源）/ 上班族」變成
+        // 「社畜/ 上班族」。並陳的選項之間統一補回一個空格。
+        .replace(/\s*\/\s*/g, ' / ')
+        .replace(/\s+/g, ' ')
+        .trim();
+
+      // 目標值本身就是「沒有對應詞」的說明句時，沒有東西可以換過去。
+      // 不擋的話，「偷感」會被換成「無公認對應」這五個字。
+      if (/^無(公認|固定|單詞|直接)?對應/.test(target)) continue;
+      if (!target) continue;
+
+      // Per-term scope qualifier (issue #1286). usage.note takes precedence,
+      // usage.exceptions is the widespread legacy field (~190 entries).
+      // Placeholder「無」means "no exception" — treat as absent.
+      const usageNoteRaw = String(d?.usage?.note || d?.usage?.exceptions || '')
+        .split('\n')
+        .join(' ')
+        .trim();
+      const note =
+        usageNoteRaw && usageNoteRaw !== '無' ? usageNoteRaw : undefined;
+
+      // Step 1: Clean the raw china value (strip annotations, take first slash variant)
+      const chinaCleaned = cleanChinaSource(chinaRaw);
+
+      // Skip if value is N/A, （無直接對應）, or cleaned result equals taiwan
+      if (!chinaCleaned || chinaCleaned === target) continue;
+      if (chinaCleaned.startsWith('N/A') || chinaCleaned.startsWith('（無'))
+        continue;
+
+      // Step 2: Normalize to traditional + derive simplified form so we
+      // detect both regardless of input shape and regardless of whether
+      // the frontend OpenCC has finished loading.
+      // YAML files are stored in traditional Chinese, so chinaCleaned ===
+      // chinaTraditional in practice — we cannot rely on cleaned !== trad
+      // to gate the simp rule. Instead actively generate simp via t2s.
+      const chinaTraditional = toTraditional(chinaCleaned);
+      const chinaSimplified = toSimplified(chinaTraditional);
+
+      // Add rule for the traditional form (primary matching source)
+      if (!seenSources.has(chinaTraditional) && chinaTraditional !== target) {
+        rules.push({
+          source: chinaTraditional,
+          target,
+          forkType,
+          category,
+          id,
+          note, // undefined is dropped by JSON.stringify — no payload cost
+        });
+        seenSources.add(chinaTraditional);
+      }
+
+      // Add simplified-form fallback rule. Critical for when frontend OpenCC
+      // hasn't loaded yet (CDN slow / mobile / strict CSP) — without this,
+      // simplified input can never match the traditional yaml source.
+      if (
+        chinaSimplified !== chinaTraditional &&
+        !seenSources.has(chinaSimplified) &&
+        chinaSimplified !== target
+      ) {
+        rules.push({
+          source: chinaSimplified,
+          target,
+          forkType,
+          category,
+          id: id + '_simp',
+          note,
+        });
+        seenSources.add(chinaSimplified);
+      }
+
+      // Also keep the original cleaned form if it differs from both
+      // (handles yaml entries that already mix forms)
+      if (
+        chinaCleaned !== chinaTraditional &&
+        chinaCleaned !== chinaSimplified &&
+        !seenSources.has(chinaCleaned) &&
+        chinaCleaned !== target
+      ) {
+        rules.push({
+          source: chinaCleaned,
+          target,
+          forkType,
+          category,
+          id: id + '_orig',
+          note,
+        });
+        seenSources.add(chinaCleaned);
+      }
+    }
+  } catch {
+    // skip malformed
+  }
+}
+
+// Sort by source length descending (longer matches first to avoid partial replacement)
+rules.sort((a, b) => b.source.length - a.source.length);
+
+// ── Reverse direction (TW → CN) ruleset ────────────────────────────────────
+// Swap source/target. Note: 一個台灣用語可能對應多個中國變體（slash），
+// 反向時用 cleaned china value（已取 first variant）作為 target，避免使用者
+// 看到「滑鼠 → 鼠標 / 滑鼠標」這類混亂。OpenCC frontend 反向用 tw → cn
+// 所以這裡的 source 用 traditional taiwan term（已是繁體），target 也保留繁體
+// （讀者習慣，且 OpenCC 在 frontend 會把整段中國用語版本套 t2s 轉簡體 if needed）
+const reverseRules: ConversionRule[] = [];
+const seenReverseSources = new Set<string>();
+// 防 yaml data bug：若某個 taiwan term 字串等於另一條 rule 的 china term
+// （暗示 yaml 的 display.taiwan / display.china 欄位被顛倒寫，例如
+// 軟件.yaml: taiwan='軟件' china='解除安裝' 是顛倒的），跳過。
+// 這在 forward rules 不會 surface（因為長度排序 + used array），
+// 但 reverse rules 會把錯誤直接暴露給使用者。
+const forwardSources = new Set(rules.map((r) => r.source));
+for (const r of rules) {
+  // Skip the simplified-fallback rules (id ends with _simp) — they have
+  // simplified source which would generate dup entries in reverse mode
+  if (r.id.endsWith('_simp')) continue;
+  if (!r.target || !r.source) continue;
+  if (seenReverseSources.has(r.target)) continue; // avoid TW→CN dup
+  // 跳過 yaml field-swap bug 條目（target 跟某 forward rule 的 source 衝突）
+  if (forwardSources.has(r.target)) continue;
+  reverseRules.push({
+    source: r.target, // TW term
+    target: r.source, // CN term (traditional form)
+    forkType: r.forkType,
+    category: r.category,
+    id: r.id,
+    // note deliberately NOT carried: it qualifies the CN term's scope
+    // (「僅動詞用法屬中國網路用語」), which reads as nonsense under a
+    // TW→CN suggestion row.
+  });
+  seenReverseSources.add(r.target);
+}
+reverseRules.sort((a, b) => b.source.length - a.source.length);
+
+const rulesJSON = JSON.stringify(rules);
+const reverseRulesJSON = JSON.stringify(reverseRules);
+const lang = getLangFromUrl(Astro.url);
+// 這頁只有 zh-TW 與 en 兩個路由；中文只給中文頁
+const en = lang !== 'zh-TW';
+const prefix = en ? '/en' : '';
+const title = en ? 'Taiwan Terminology Converter' : '台灣用語轉換器';
+const description = en
+  ? 'Compare Taiwan and China Mandarin usage. Paste Chinese text, review the highlighted replacements, and copy the result.'
+  : `免費線上台灣用語轉換工具。「視頻」→「影片」、「軟件」→「軟體」、「打車」→「叫計程車」——${rules.length} 條轉換規則涵蓋科技、生活、醫療、校園等分類，附台灣化指數分析。同步處理字形、詞彙、語感的完整對應。`;
+const copy = en
+  ? {
+      taiwan: 'Taiwan',
+      china: 'China',
+      rules: 'conversion rules',
+      forward: 'Turn China Mandarin terms into the words used in Taiwan.',
+      reverse: 'Compare Taiwan Mandarin with the words used in China.',
+      input: 'Paste Chinese text here…',
+      empty: 'Converted text appears here. Replacements are highlighted.',
+      loading: 'Loading character conversion…',
+      ready: 'Character conversion applied with OpenCC.',
+      unavailable:
+        'Character conversion is unavailable. Term replacement still works.',
+      noMatches: 'No matching terms in the library',
+      matches: 'Unique matches',
+      termPage: 'Read about this term',
+      yaml: 'View YAML source',
+      copy: 'Copy result',
+      copied: 'Copied',
+      copyError: 'Copy failed',
+    }
+  : {
+      taiwan: '台灣',
+      china: '中國',
+      rules: '條轉換規則',
+      forward: '把中國用語換成台灣說法，對照字形與詞彙差異。',
+      reverse: '把台灣用語換成中國說法，對照字形與詞彙差異。',
+      input: '在這裡貼入文字…',
+      empty: '轉換結果會顯示在這裡。替換的詞會醒目標示。',
+      loading: '正在載入字形轉換模組…',
+      ready: '已套用 OpenCC 字形轉換。',
+      unavailable: '字形轉換暫時無法使用，仍可替換用語。',
+      noMatches: '詞庫未找到符合的用語',
+      matches: '找到的不同用語',
+      termPage: '查看詞條',
+      yaml: '查看 YAML 原始碼',
+      copy: '複製結果',
+      copied: '已複製',
+      copyError: '複製失敗',
+    };
+const examples = [
+  ['tech', en ? 'Technology' : '科技'],
+  ['life', en ? 'Everyday life' : '生活'],
+  ['news', en ? 'News' : '新聞'],
+  ['medical', en ? 'Health' : '醫療'],
+  ['school', en ? 'School' : '校園'],
+  ['social', en ? 'Social media' : '社群'],
+  ['gaming', en ? 'Games' : '遊戲'],
+  ['office', en ? 'Work' : '職場'],
+];
+---
+
+<Layout
+  lang={lang}
+  title={en ? title : '台灣用語轉換器：中國用語一鍵轉台灣說法'}
+  description={description}
+  readerSettings={true}
+>
+  <div class="term-tool converter-page">
+    <header class="term-tool-hero">
+      <div class="term-tool-wrap">
+        <a class="term-tool-back" href={`${prefix}/terminology/`}
+          >← {en ? 'Terminology Preservation Project' : '用語保存計畫'}</a
+        >
+        <h1>{title}</h1>
+        <p id="header-tagline">{copy.forward}</p>
+      </div>
+    </header>
+    <div class="term-tool-wrap conv-workspace">
+      <section class="term-tool-card conv-editor" aria-label={title}>
+        <div class="conv-toolbar">
+          <div
+            id="direction-toggle"
+            class="conv-directions"
+            role="group"
+            aria-label={en ? 'Conversion direction' : '轉換方向'}
+          >
+            <button type="button" data-dir="cn2tw" aria-pressed="true">
+              <RegionIcon region="cn" />{copy.china}<span aria-hidden="true"
+                >→</span
+              ><RegionIcon region="tw" />{copy.taiwan}
+            </button>
+            <button type="button" data-dir="tw2cn" aria-pressed="false">
+              <RegionIcon region="tw" />{copy.taiwan}<span aria-hidden="true"
+                >→</span
+              ><RegionIcon region="cn" />{copy.china}
+            </button>
+          </div>
+          <div class="conv-run">
+            <span id="rule-count-display"
+              ><strong>{rules.length}</strong> {copy.rules}</span
+            >
+            <button id="btn-convert" type="button"
+              >{en ? 'Convert' : '轉換'}</button
+            >
+          </div>
+        </div>
+        <div class="conv-examples">
+          <span>{en ? 'Try a sample' : '試試範例'}</span>
+          {
+            examples.map(([key, label]) => (
+              <button type="button" data-example={key}>
+                {label}
+              </button>
+            ))
+          }
+        </div>
+        <div class="conv-panes">
+          <div class="conv-pane">
+            <div class="conv-pane-head">
+              <label for="input-text"
+                >{en ? 'Input text' : '輸入文字'}
+                <span id="input-region">{copy.china}</span></label
+              >
+              <button id="btn-clear" type="button"
+                >{en ? 'Clear' : '清除'}</button
+              >
+            </div>
+            <div class="conv-input">
+              <div id="input-highlight" aria-hidden="true"></div>
+              <textarea
+                id="input-text"
+                placeholder={copy.input}
+                spellcheck="false"></textarea>
+            </div>
+          </div>
+          <div class="conv-pane">
+            <div class="conv-pane-head">
+              <h2>
+                {en ? 'Result' : '轉換結果'}
+                <span id="output-region">{copy.taiwan}</span>
+              </h2>
+              <button id="btn-copy" type="button" disabled>{copy.copy}</button>
+            </div>
+            <div id="output-text" tabindex="0" aria-live="polite">
+              <span class="output-placeholder">{copy.empty}</span>
+            </div>
+          </div>
+        </div>
+        <div class="conv-actions">
+          <a href={`${prefix}/fork-graph/`}
+            >{en ? 'Explore the language fork tree' : '探索語言分支樹'} →</a
+          >
+        </div>
+      </section>
+      <section id="analysis" class="term-tool-card conv-analysis" hidden>
+        <h2 id="analysis-title"></h2>
+        <p id="opencc-status" class="opencc-status-row" hidden></p>
+        <div id="must-change" hidden>
+          <h3>{en ? 'Types A and B' : 'A、B 類用語'}</h3>
+          <ul id="must-list" class="change-list"></ul>
+        </div>
+        <div id="suggest-change" hidden>
+          <h3>{en ? 'Other types' : '其他類型'}</h3>
+          <ul id="suggest-list" class="change-list"></ul>
+        </div>
+        <p id="index-row">
+          <strong>{en ? 'Taiwan usage score' : '台灣化指數'}</strong>
+          <span id="index-before"></span> → <span id="index-after"></span>
+        </p>
+      </section>
+    </div>
+  </div>
+
+  <script define:vars={{ rulesJSON, reverseRulesJSON, copy, prefix, openccUrl }}
+  >
+    // ── Parse rules injected from build time ────────────────────────────────
+    const RULES_CN2TW = JSON.parse(rulesJSON);
+    const RULES_TW2CN = JSON.parse(reverseRulesJSON);
+    const GITHUB_BASE =
+      'https://github.com/frank890417/taiwan-md/blob/main/data/terminology/';
+    // Per-term page (built in parallel at /terminology/{id})
+    const TERM_PAGE_BASE = `${prefix}/terminology/`;
+
+    // ── GA4 interaction instrumentation ──────────────────────────────────────
+    // gtag is bootstrapped site-wide in Layout.astro. The typeof guard keeps an
+    // ad-blocked / missing gtag from ever throwing into the user flow.
+    function track(name, params) {
+      try {
+        if (typeof gtag === 'function') {
+          gtag('event', name, params || {});
+        }
+      } catch {
+        /* analytics must never break the tool */
+      }
+    }
+    // Dedupe term_lookup across the whole page-session — we only care which
+    // distinct terms a visitor looks up, not how many times.
+    const loggedTermIds = new Set();
+    // Signature of the last conversion we emitted converter_convert /
+    // converter_term_lookup for, so debounced + explicit paths don't double-fire
+    // the same input+direction.
+    let lastTrackedSignature = '';
+
+    // Emit converter_convert (+ per-term lookups) for a finished conversion.
+    // Guarded so the same input+direction is only logged once, regardless of
+    // whether it arrives via debounce, 🔄 button, or copy.
+    function trackConversion(input, matches) {
+      if (!matches || matches.length === 0) return;
+      const signature = direction + '\x00' + input;
+      if (signature === lastTrackedSignature) return;
+      lastTrackedSignature = signature;
+
+      track('converter_convert', {
+        direction,
+        match_count: matches.length,
+        char_count: input.length,
+      });
+
+      // converter_term_lookup — once per distinct term per page-session,
+      // capped at 15 distinct *new* terms per single conversion.
+      let firedThisConversion = 0;
+      for (const m of matches) {
+        if (firedThisConversion >= 15) break;
+        if (loggedTermIds.has(m.id)) continue;
+        loggedTermIds.add(m.id);
+        firedThisConversion++;
+        track('converter_term_lookup', {
+          term_id: m.id,
+          fork_type: m.forkType || '',
+          category: m.category || '',
+          direction,
+        });
+      }
+    }
+
+    // ── Direction state (persisted via URL ?dir= + localStorage) ─────────────
+    let direction = 'cn2tw'; // 'cn2tw' | 'tw2cn'
+    function readInitialDirection() {
+      try {
+        const params = new URLSearchParams(window.location.search);
+        const fromUrl = params.get('dir');
+        if (fromUrl === 'cn2tw' || fromUrl === 'tw2cn') return fromUrl;
+        const fromStorage = localStorage.getItem('terminology-dir');
+        if (fromStorage === 'cn2tw' || fromStorage === 'tw2cn')
+          return fromStorage;
+      } catch {
+        /* ignore storage / URL errors */
+      }
+      return 'cn2tw';
+    }
+    direction = readInitialDirection();
+
+    function getRules() {
+      return direction === 'cn2tw' ? RULES_CN2TW : RULES_TW2CN;
+    }
+
+    // ── OpenCC setup (双方向) ─────────────────────────────────────────────────
+    // cn2tw: 简→繁 (用 ConverterFactory + cn → tw locale)
+    // tw2cn: 繁→简 (用 ConverterFactory + tw → cn locale)
+    // 動態 init 兩個 converter；切換 direction 時 swap activeOpenccConverter
+    let openccCn2Tw = null;
+    let openccTw2Cn = null;
+    let openccStatus = 'loading'; // 'loading' | 'ready' | 'failed'
+
+    function getActiveOpenCC() {
+      return direction === 'cn2tw' ? openccCn2Tw : openccTw2Cn;
+    }
+
+    async function initOpenCC() {
+      try {
+        const OpenCC = await import(openccUrl);
+        openccCn2Tw = OpenCC.Converter({ from: 'cn', to: 'tw' });
+        openccTw2Cn = OpenCC.Converter({ from: 'tw', to: 'cn' });
+        openccStatus = 'ready';
+      } catch {
+        openccStatus = 'failed';
+      }
+    }
+    const openccReady = initOpenCC();
+
+    // ── DOM refs ────────────────────────────────────────────────────────────
+    const inputEl = document.getElementById('input-text');
+    const outputEl = document.getElementById('output-text');
+    const btnConvert = document.getElementById('btn-convert');
+    const btnClear = document.getElementById('btn-clear');
+    const btnCopy = document.getElementById('btn-copy');
+    const analysisEl = document.getElementById('analysis');
+    const analysisTitleEl = document.getElementById('analysis-title');
+    const openccStatusEl = document.getElementById('opencc-status');
+    const mustSection = document.getElementById('must-change');
+    const mustList = document.getElementById('must-list');
+    const suggestSection = document.getElementById('suggest-change');
+    const suggestList = document.getElementById('suggest-list');
+    const indexBefore = document.getElementById('index-before');
+    const indexAfter = document.getElementById('index-after');
+    const indexRow = document.getElementById('index-row');
+
+    // ── Example texts ─────────────────────────────────────────────────────────
+    // cn2tw 範例：以中國用語為主（含簡體與中國式詞彙）
+    const EXAMPLES_CN2TW = {
+      tech: `最近在学习编程，发现这个软件的视频教程非常实用，信息量很大。用户可以通过下载客户端来使用云存储功能，支持多种操作系统。程序员们在论坛上分享了很多关于人工智能和机器学习的干货内容，楼主还贴心地整理了一份默认配置的排查攻略。如果遇到网络问题，可以尝试刷新缓存或者重启路由器。有个大佬在评论区说他用硬盘做了个集成方案，性价比超高，帧率提升明显。`,
+      life: `周末去了一家超级棒的网红餐厅打卡，排了半小时队。点了好几个硬菜，还有用破壁机做的猕猴桃奶昔，味道很赞。服务员小姐姐态度很好，上菜速度很快。吃完饭打车回家，堵车堵了二十分钟，在路上刷手机看了会儿短视频，一个博主分享减肥健身攻略，质量很高。回到小区后去便利店买了酸奶和方便面当宵夜，顺便用洗发水的优惠券囤了几瓶。闺蜜发消息说明天约下午茶，立马答应了。`,
+      news: `据报道，该项目总投资达到数十亿元人民币，将在未来三年内建设完成。相关部门通过多个渠道表示，这一举措将有效提升城市基础设施水平，惠及数百万群众。多位专家在接受采访时指出，该政策的出台对于促进经济高质量发展具有重要意义，底层逻辑很清晰。志愿者团队也在积极配合推进工作，国企方面已开始对接落实。与此同时，有关方面估计配套措施将在本月底前全面到位。`,
+      medical: `早上好，去医院做了个体检，医生说血压偏高需要注意饮食。挂号排队等了半小时，做了个B超和验血，还贴了个创口贴。护士小姐姐很温柔，说打针一点都不疼，果然没什么感觉。开了几盒处方药，去药房取了药就回家了。回来路上买了杯酸奶补充下。现在每天都在用手机上的健康软件记录运动数据和血压信息，反馈给医生看诊时参考。得了忧郁症的朋友也推荐我多运动。`,
+      school: `新学期开始了，教授布置了一个关于人工智能的项目作业，估计要花两三周才能完成。同学们在网上搜索资料，下载了很多学术论文和视频教程。学校的宽带网络很快，在线看课程完全不卡。学霸室友已经开始刷题复习了，他的绩点一直是年级第一。我这个学渣只能抱佛脚。图书馆太内卷了，连座位都要抢。晚上回宿舍叫了外卖，用手机充值了饭卡。`,
+      social: `今天在社交媒体上发了条帖子，没想到阅读量破万了，颜值高的照片就是自带流量。好多网友在评论区互动讨论，有人艾特我说内容很走心。闺蜜转发到朋友圈，我也收到了很多点赞和关注。有个粉丝说"YYDS"，还有人说"绝绝子"。晚上开了个直播跟粉丝聊天，网络信号很好完全不卡顿。有个喷子在弹幕里阴阳怪气，直接拉黑屏蔽了。`,
+      gaming: `最新的这款游戏画质太赞了，高清模式下帧率稳定在60帧，触控屏操作也很丝滑。下载了最新的补丁包更新后，服务器延迟明显降低了。和队友开了语音聊天组队打排位赛，操作手感比上个版本流畅多了。有个萌新在鱼塘局里被炸鱼的大佬虐得很惨，白给了好几次。游戏内置的社交系统很方便，可以直接发消息给好友，不过微交易的性价比一般。`,
+      office: `新来的项目经理安排了一个视频会议，讨论软件开发的进度。我们需要更新数据库，优化用户界面的交互设计。设计师用鼠标在触控屏上操作，调整了对话框和下拉菜单的样式。文档已经上传到云端硬盘，大家可以在线协作编辑。领导说这个方案很靠谱，底气很足。同事通过渠道反馈了客户的需求，我们立马开始排查问题。下班后打车回家，堵车估计要半小时。`,
+    };
+
+    // tw2cn 範例：以台灣用語為主（給跨海溝通 / 中國朋友看的反向情境）
+    const EXAMPLES_TW2CN = {
+      tech: `最近在學寫程式，發現這個軟體的影片教學非常實用，資訊量很大。使用者可以透過下載客戶端來使用雲端儲存功能，支援多種作業系統。工程師們在論壇上分享了很多關於人工智慧和機器學習的乾貨內容，樓主還貼心地整理了一份預設設定的排查指南。如果遇到網路問題，可以試試重新整理快取或者重開路由器。有個大大在留言區說他用硬碟做了個整合方案，CP 值超高，影格率提升明顯。`,
+      life: `週末去了一家超級棒的網紅餐廳打卡，排了半小時隊。點了好幾道硬菜，還有用破壁機做的奇異果奶昔，味道很讚。服務生小姐姐態度很好，上菜速度很快。吃完飯叫計程車回家，塞車塞了二十分鐘，在路上滑手機看了會兒短影音，一個部落客分享減肥健身指南，品質很高。回到社區後去便利商店買了優格和泡麵當宵夜，順便用洗髮精的折價券囤了幾瓶。閨蜜發訊息說明天約下午茶，馬上答應了。`,
+      news: `據報導，該專案總投資達到數十億元新臺幣，將在未來三年內建設完成。相關部門透過多個管道表示，這一舉措將有效提升城市基礎設施水準，惠及數百萬民眾。多位專家在接受採訪時指出，該政策的出臺對於促進經濟高品質發展具有重要意義，底層邏輯很清晰。志工團隊也在積極配合推進工作，國營事業方面已開始對接落實。與此同時，有關方面估計配套措施將在本月底前全面到位。`,
+      medical: `早安，去醫院做了個體檢，醫生說血壓偏高需要注意飲食。掛號排隊等了半小時，做了個超音波和驗血，還貼了個 OK 繃。護士小姐姐很溫柔，說打針一點都不痛，果然沒什麼感覺。開了幾盒處方藥，去藥局取了藥就回家了。回來路上買了杯優格補充一下。現在每天都在用手機上的健康軟體記錄運動數據和血壓資訊，回饋給醫生看診時參考。得了憂鬱症的朋友也推薦我多運動。`,
+      school: `新學期開始了，教授指派了一個關於人工智慧的專題作業，估計要花兩三週才能完成。同學們在網路上搜尋資料，下載了很多學術論文和影片教學。學校的寬頻網路很快，線上看課程完全不卡。學霸室友已經開始刷題複習了，他的 GPA 一直是年級第一。我這個學渣只能抱佛腳。圖書館太捲了，連座位都要搶。晚上回宿舍叫了外送，用手機儲值了飯卡。`,
+      social: `今天在社群媒體上發了一篇貼文，沒想到瀏覽量破萬了，顏值高的照片就是自帶流量。好多網友在留言區互動討論，有人 tag 我說內容很走心。閨蜜轉發到動態，我也收到了很多按讚和追蹤。有個粉絲說「神到爆」，還有人說「絕絕子」。晚上開了個直播跟粉絲聊天，網路訊號很好完全不卡頓。有個酸民在留言裡陰陽怪氣，直接封鎖了。`,
+      gaming: `最新的這款遊戲畫質太讚了，高畫質模式下影格率穩定在 60 fps，觸控螢幕操作也很滑順。下載了最新的更新檔之後，伺服器延遲明顯降低了。和隊友開了語音聊天組隊打排名賽，操作手感比上個版本流暢多了。有個新手在鳥蛋局裡被炸鳥的大大虐得很慘，送頭好幾次。遊戲內建的社交系統很方便，可以直接發訊息給好友，不過小額付費的 CP 值普通。`,
+      office: `新來的專案經理安排了一個視訊會議，討論軟體開發的進度。我們需要更新資料庫，優化使用者介面的互動設計。設計師用滑鼠在觸控螢幕上操作，調整了對話框和下拉選單的樣式。文件已經上傳到雲端硬碟，大家可以線上協作編輯。主管說這個方案很靠譜，很有把握。同事透過管道回饋了客戶的需求，我們馬上開始排查問題。下班後叫計程車回家，塞車估計要半小時。`,
+    };
+
+    function getExamples() {
+      return direction === 'cn2tw' ? EXAMPLES_CN2TW : EXAMPLES_TW2CN;
+    }
+
+    // ── Core convert function ───────────────────────────────────────────────
+    function convertText(input) {
+      if (!input.trim()) return { html: '', matches: [] };
+
+      const matches = [];
+      let text = input;
+      const RULES = getRules();
+      const activeOpencc = getActiveOpenCC();
+
+      // Step 1: Apply OpenCC 字形 conversion FIRST (cn2tw: 简→繁；tw2cn: 繁→简)
+      // 然後再做 terminology 替換。
+      // cn2tw mode: source 是繁體 → input 簡體要先轉繁體才能比對
+      // tw2cn mode: source 是繁體（台灣用語） → input 已是繁體，OpenCC 可選
+      //   但如果使用者貼的是簡體 input，先 OpenCC 轉繁體仍能比對台灣詞
+      //   然後再對輸出整段做繁→簡轉換（後處理）
+      if (direction === 'cn2tw' && activeOpencc) {
+        text = activeOpencc(text);
+      }
+      // tw2cn mode 字形轉換留到 Step 4 整段轉，先用繁體比對 source
+
+      // Step 2: Find all match positions FIRST (before any replacement)
+      // This gives us accurate character positions for the source highlight overlay
+      const allRegions = []; // { start, end, ruleIdx }
+      const used = new Array(text.length).fill(false);
+      const matchedRules = []; // { rule, count }
+
+      for (let ri = 0; ri < RULES.length; ri++) {
+        const rule = RULES[ri];
+        if (!text.includes(rule.source)) continue;
+        let count = 0;
+        let idx = 0;
+        while ((idx = text.indexOf(rule.source, idx)) !== -1) {
+          let overlap = false;
+          for (let i = idx; i < idx + rule.source.length; i++) {
+            if (used[i]) {
+              overlap = true;
+              break;
+            }
+          }
+          if (!overlap) {
+            allRegions.push({
+              start: idx,
+              end: idx + rule.source.length,
+              ruleIdx: ri,
+            });
+            for (let i = idx; i < idx + rule.source.length; i++) used[i] = true;
+            count++;
+          }
+          idx += rule.source.length;
+        }
+        if (count > 0) {
+          matches.push({ ...rule, count });
+          matchedRules.push({ rule, count });
+        }
+      }
+
+      // Step 3: Apply replacements using marker system
+      const placeholders = [];
+      let markerIdx = 0;
+
+      for (const { rule } of matchedRules) {
+        const marker = `\x00${markerIdx}\x00`;
+        const escapedSource = rule.source.replace(
+          /[.*+?^${}()|[\]\\]/g,
+          '\\$&',
+        );
+        text = text.replace(new RegExp(escapedSource, 'g'), marker);
+        placeholders.push({ marker, target: rule.target });
+        markerIdx++;
+      }
+
+      // Escape HTML in the modified text
+      let escaped = text
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/\n/g, '<br>');
+
+      // Replace markers with highlighted spans
+      // For multi-option targets (e.g. "高手 / 大大"), show only the first
+      // option in the text body and put the full list in a tooltip
+      for (const { marker, target } of placeholders) {
+        const parts = target.split(/\s*\/\s*/);
+        const primary = escHtml(parts[0]);
+        let html;
+        if (parts.length > 1) {
+          const tooltip = escHtml(target);
+          html = `<mark class="replaced-word has-alts" title="${tooltip}">${primary}</mark>`;
+        } else {
+          html = `<mark class="replaced-word">${primary}</mark>`;
+        }
+        escaped = escaped.split(marker).join(html);
+      }
+
+      // Step 4: tw2cn mode — apply 繁→簡 to text segments outside marks AFTER replacement
+      // We avoid converting the <mark> attributes/HTML structure.
+      if (direction === 'tw2cn' && activeOpencc) {
+        escaped = escaped.replace(/(<[^>]+>)|([^<]+)/g, (match, tag, txt) => {
+          if (tag) return tag;
+          return activeOpencc(txt);
+        });
+      }
+
+      // Sort regions for sourceHtml building
+      allRegions.sort((a, b) => a.start - b.start);
+
+      return { html: escaped, matches, sourceRegions: allRegions };
+    }
+
+    // ── Build source highlight HTML using pre-computed regions ───────────────
+    // Regions are character positions in the OpenCC-converted text.
+    // Since cn→tw is 1:1 char mapping, same positions work on the original input.
+    function buildSourceHtml(input, sourceRegions) {
+      if (!input || sourceRegions.length === 0) return '';
+
+      let html = '';
+      let pos = 0;
+      for (const r of sourceRegions) {
+        html += escHtml(input.substring(pos, r.start));
+        html += `<mark class="source-word">${escHtml(input.substring(r.start, r.end))}</mark>`;
+        pos = r.end;
+      }
+      html += escHtml(input.substring(pos));
+      html = html.replace(/\n/g, '<br>');
+      return html;
+    }
+
+    // ── Compute Taiwan-ization index ────────────────────────────────────────
+    function computeIndex(input, matches) {
+      if (!input.trim()) return { before: 100, after: 100 };
+      const totalChars = input.replace(/\s/g, '').length || 1;
+      let chinaChars = 0;
+      for (const m of matches) {
+        chinaChars += m.source.length * m.count;
+      }
+      const before = Math.round(
+        Math.max(0, ((totalChars - chinaChars) / totalChars) * 100),
+      );
+      return { before, after: 100 };
+    }
+
+    // ── Render OpenCC status ────────────────────────────────────────────────
+    function renderOpenCCStatus() {
+      const ready = Boolean(getActiveOpenCC());
+      openccStatusEl.hidden = openccStatus === 'loading';
+      openccStatusEl.className = `opencc-status-row ${ready ? 'opencc-ready' : 'opencc-failed'}`;
+      openccStatusEl.textContent = ready ? copy.ready : copy.unavailable;
+    }
+
+    // ── Render analysis report ──────────────────────────────────────────────
+    function renderAnalysis(matches) {
+      if (matches.length === 0) {
+        // Still show analysis box if OpenCC info is relevant
+        const showForOpenCC =
+          openccStatus === 'ready' || openccStatus === 'failed';
+        if (!showForOpenCC) {
+          analysisEl.hidden = true;
+          return;
+        }
+        analysisEl.hidden = false;
+        analysisTitleEl.textContent = copy.noMatches;
+        renderOpenCCStatus();
+        mustSection.hidden = true;
+        suggestSection.hidden = true;
+        return;
+      }
+
+      analysisEl.hidden = false;
+      analysisTitleEl.textContent = `${copy.matches} · ${matches.length}`;
+      renderOpenCCStatus();
+
+      const mustMatches = matches.filter(
+        (m) => m.forkType === 'A' || m.forkType === 'B',
+      );
+      const suggestMatches = matches.filter(
+        (m) => m.forkType !== 'A' && m.forkType !== 'B',
+      );
+
+      // Must-change
+      if (mustMatches.length > 0) {
+        mustSection.hidden = false;
+        mustList.innerHTML = mustMatches.map(changeRow).join('');
+      } else {
+        mustSection.hidden = true;
+      }
+
+      // Suggest
+      if (suggestMatches.length > 0) {
+        suggestSection.hidden = false;
+        suggestList.innerHTML = suggestMatches.map(changeRow).join('');
+      } else {
+        suggestSection.hidden = true;
+      }
+    }
+
+    // Render a single analysis row. 📖 links to the per-term 詞源頁
+    // (/terminology/{id}, built in parallel); 🔗 keeps the GitHub YAML source.
+    // The _simp / _orig fallback rules carry a suffixed id — strip it so the
+    // 詞源頁 link points at the real term page.
+    function termPageId(id) {
+      return id.replace(/_(?:simp|orig)$/, '');
+    }
+    function changeRow(m) {
+      return `
+          <li class="change-item">
+            <span class="change-source">${escHtml(m.source)}</span>
+            <span class="change-arrow">→</span>
+            <span class="change-target">${escHtml(m.target)}</span>
+            ${m.count > 1 ? `<span class="change-count">×${m.count}</span>` : ''}
+            <a href="${TERM_PAGE_BASE}${encodeURIComponent(termPageId(m.id))}" class="term-link" title="${copy.termPage}">${window.twmdIcon('book', copy.termPage)}</a>
+            <a href="${GITHUB_BASE}${encodeURIComponent(termPageId(m.id))}.yaml" target="_blank" rel="noopener" class="github-link" title="${copy.yaml}" aria-label="${copy.yaml}">🔗</a>
+            ${m.note ? `<span class="change-note">${window.twmdIcon('alert')} ${escHtml(m.note)}</span>` : ''}
+          </li>
+        `;
+    }
+
+    function escHtml(s) {
+      return s
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;');
+    }
+
+    // ── Main run ────────────────────────────────────────────────────────────
+    // Last conversion's matches — referenced by the copy handler for match_count.
+    let lastMatches = [];
+    const inputHighlightEl = document.getElementById('input-highlight');
+
+    // run() is called on every keystroke (debounced for analytics) and on
+    // explicit actions. `trackNow` controls whether THIS invocation emits
+    // converter_convert / converter_term_lookup. Keystrokes pass false (the
+    // debounce timer fires a tracked run later); 🔄 button passes true.
+    let runVersion = 0;
+    async function run(trackNow = false) {
+      const version = ++runVersion;
+      const input = inputEl.value;
+      if (!input.trim()) {
+        outputEl.innerHTML = `<span class="output-placeholder">${copy.empty}</span>`;
+        inputHighlightEl.innerHTML = '';
+        analysisEl.hidden = true;
+        btnCopy.disabled = true;
+        lastMatches = [];
+        return;
+      }
+
+      // Wait for OpenCC to finish loading (or fail). The simp fallback
+      // rules baked at build-time make detection mostly work without OpenCC,
+      // but waiting ensures character-variant input still gets normalized.
+      if (openccStatus === 'loading') {
+        outputEl.innerHTML = `<span class="output-placeholder">${copy.loading}</span>`;
+        btnCopy.disabled = true;
+        await openccReady;
+        if (version !== runVersion) return;
+      }
+
+      const { html, matches, sourceRegions } = convertText(input);
+      outputEl.innerHTML = html;
+      btnCopy.disabled = false;
+
+      // Highlight matched china terms in the input overlay
+      inputHighlightEl.innerHTML = buildSourceHtml(input, sourceRegions);
+
+      // Render analysis. The 台灣化指數 (before→after, low→100) only means something
+      // for cn2tw: converting China→Taiwan usage raises Taiwan-ness to 100%. In
+      // tw2cn we're converting *away* from Taiwan usage, so a rising green score is
+      // backwards — hide the index there rather than show a misleading 100% (fix
+      // 2026-07-10; the row is a comparison view in reverse mode, not a score).
+      const { before, after } = computeIndex(input, matches);
+      renderAnalysis(matches);
+      if (indexRow) indexRow.hidden = direction !== 'cn2tw' || !matches.length;
+      if (matches.length > 0) {
+        indexBefore.textContent = `${before}%`;
+        indexAfter.textContent = `${after}%`;
+      }
+
+      // Remember for the copy handler's match_count.
+      lastMatches = matches;
+
+      // Fire conversion analytics only when this is a tracked run (debounced
+      // settle / explicit 🔄 button / example click), never on raw keystrokes.
+      if (trackNow) {
+        trackConversion(input, matches);
+      }
+    }
+
+    // Debounced tracked run — fires ~1200ms after the user stops typing so we
+    // log one converter_convert per settled input, not one per keystroke.
+    let trackDebounceTimer = null;
+    const TRACK_DEBOUNCE_MS = 1200;
+    function scheduleTrackedRun() {
+      if (trackDebounceTimer) clearTimeout(trackDebounceTimer);
+      trackDebounceTimer = setTimeout(() => {
+        trackDebounceTimer = null;
+        // Re-run with tracking on; trackConversion's signature guard prevents
+        // a duplicate event if the input is unchanged since the last fire.
+        run(true);
+      }, TRACK_DEBOUNCE_MS);
+    }
+
+    // ── Event listeners ─────────────────────────────────────────────────────
+    // Keystroke: live (untracked) preview + schedule a debounced tracked run so
+    // analytics fire ~1.2s after the user stops typing, not every keystroke.
+    inputEl.addEventListener('input', () => {
+      run(false);
+      scheduleTrackedRun();
+    });
+    // Explicit 🔄 convert: track immediately (cancel any pending debounce first
+    // so the settle timer can't re-fire the same signature afterwards).
+    btnConvert.addEventListener('click', () => {
+      if (trackDebounceTimer) {
+        clearTimeout(trackDebounceTimer);
+        trackDebounceTimer = null;
+      }
+      run(true);
+    });
+
+    // Sync scroll between textarea and highlight overlay
+    inputEl.addEventListener('scroll', () => {
+      inputHighlightEl.scrollTop = inputEl.scrollTop;
+      inputHighlightEl.scrollLeft = inputEl.scrollLeft;
+    });
+
+    // Example buttons (use active direction's examples)
+    document.querySelectorAll('[data-example]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const key = btn.dataset.example;
+        // converter_example_click — immediate, on the click itself.
+        track('converter_example_click', { category: key, direction });
+        const examples = getExamples();
+        if (examples[key]) {
+          inputEl.value = examples[key];
+          // Loading an example is an explicit action → track the resulting
+          // conversion immediately (cancel any pending keystroke debounce).
+          if (trackDebounceTimer) {
+            clearTimeout(trackDebounceTimer);
+            trackDebounceTimer = null;
+          }
+          run(true);
+        }
+      });
+    });
+
+    // ── Direction toggle ────────────────────────────────────────────────────
+    const headerTagline = document.getElementById('header-tagline');
+    const ruleCountDisplay = document.getElementById('rule-count-display');
+    const dirButtons = document.querySelectorAll('[data-dir]');
+
+    function applyDirection(newDir) {
+      direction = newDir;
+      try {
+        localStorage.setItem('terminology-dir', newDir);
+        const url = new URL(window.location.href);
+        url.searchParams.set('dir', newDir);
+        window.history.replaceState({}, '', url.toString());
+      } catch {
+        /* ignore */
+      }
+
+      // Update toggle aria-selected
+      dirButtons.forEach((b) => {
+        const sel = b.dataset.dir === newDir;
+        b.setAttribute('aria-pressed', String(sel));
+      });
+
+      // Update tagline
+      if (headerTagline) {
+        headerTagline.textContent =
+          newDir === 'cn2tw' ? copy.forward : copy.reverse;
+      }
+      const forward = newDir === 'cn2tw';
+      document.getElementById('input-region').textContent = forward
+        ? copy.china
+        : copy.taiwan;
+      document.getElementById('output-region').textContent = forward
+        ? copy.taiwan
+        : copy.china;
+      inputEl.placeholder = copy.input;
+      inputEl.lang = forward ? 'zh-CN' : 'zh-TW';
+      outputEl.lang = forward ? 'zh-TW' : 'zh-CN';
+      if (ruleCountDisplay) {
+        ruleCountDisplay.innerHTML = `<strong>${getRules().length}</strong> ${copy.rules}`;
+      }
+
+      // Re-run convert with new direction
+      run();
+    }
+
+    dirButtons.forEach((b) => {
+      b.addEventListener('click', () => {
+        const to = b.dataset.dir;
+        // converter_direction_toggle — ONLY on real user clicks, never on the
+        // init-time applyDirection() call below. Emitted here, not inside
+        // applyDirection, so the init sync stays silent.
+        track('converter_direction_toggle', { to });
+        applyDirection(to);
+      });
+    });
+
+    // Initial direction state — sync UI to whatever readInitialDirection picked.
+    // This intentionally does NOT emit converter_direction_toggle (the event is
+    // attached to the click handler above, not to applyDirection itself).
+    applyDirection(direction);
+
+    btnClear.addEventListener('click', () => {
+      inputEl.value = '';
+      run();
+      inputEl.focus();
+    });
+
+    btnCopy.addEventListener('click', async () => {
+      try {
+        // Copy plain text (strip HTML tags)
+        const plain = outputEl.innerText;
+        await navigator.clipboard.writeText(plain);
+        // Copy is an explicit "I'm using this result" signal — flush the
+        // conversion analytics too (signature guard dedupes if already logged).
+        trackConversion(inputEl.value, lastMatches);
+        // converter_copy — on successful clipboard write only.
+        track('converter_copy', {
+          direction,
+          match_count: lastMatches.length,
+        });
+        btnCopy.textContent = copy.copied;
+        setTimeout(() => {
+          btnCopy.textContent = copy.copy;
+        }, 1800);
+      } catch {
+        btnCopy.textContent = copy.copyError;
+        setTimeout(() => {
+          btnCopy.textContent = copy.copy;
+        }, 1800);
+      }
+    });
+  </script>
+
+  <!-- ── WebApplication JSON-LD ─────────────────────────────────────── -->
+  <script
+    type="application/ld+json"
+    set:html={JSON.stringify(
+      {
+        '@context': 'https://schema.org',
+        '@type': 'WebApplication',
+        name: title,
+        alternateName: 'Taiwan Terminology Converter',
+        description: `免費線上工具，一鍵把中國用語轉成台灣在地說法。${rules.length} 條轉換規則，涵蓋科技、生活、醫療、校園等分類。`,
+        url: `https://taiwan.md${prefix}/terminology/converter/`,
+        applicationCategory: 'LanguageTool',
+        operatingSystem: 'Web',
+        offers: {
+          '@type': 'Offer',
+          price: '0',
+          priceCurrency: 'TWD',
+        },
+        inLanguage: lang,
+        creator: {
+          '@type': 'Organization',
+          name: 'Taiwan.md',
+          url: 'https://taiwan.md',
+        },
+        featureList: [
+          `${rules.length} 條中國→台灣用語轉換規則`,
+          '科技、生活、醫療、校園等多分類',
+          '台灣化指數分析報告',
+          '簡體中文自動轉正體中文',
+          '開源、免費、無需註冊',
+        ],
+      },
+      null,
+      2,
+    )}
+  />
+
+  {
+    en ? (
+      <section
+        class="term-tool-wrap conv-faq"
+        aria-labelledby="conv-faq-heading"
+      >
+        <>
+          <h2 id="conv-faq-heading">Frequently asked questions</h2>
+          <details open>
+            <>
+              <summary>
+                How is this different from Simplified and Traditional Chinese
+                conversion?
+              </summary>
+              <p>
+                Character conversion changes how a word is written. This tool
+                also highlights vocabulary differences, such as{' '}
+                <span lang="zh-CN">视频</span> becoming{' '}
+                <span lang="zh-TW">影片</span>. Browse the{' '}
+                <a href="/en/terminology/">terminology library</a> for usage and
+                sources.
+              </p>
+            </>
+          </details>
+        </>
+      </section>
+    ) : (
+      <>
+        <script
+          type="application/ld+json"
+          set:html={JSON.stringify(
+            {
+              '@context': 'https://schema.org',
+              '@type': 'FAQPage',
+              mainEntity: [
+                {
+                  '@type': 'Question',
+                  name: '台灣用語轉換器和繁簡轉換有什麼不同？',
+                  acceptedAnswer: {
+                    '@type': 'Answer',
+                    text: '繁簡轉換只處理字形（简→繁），但「視頻」轉成繁體還是「視頻」。台灣用語轉換器處理的是詞彙層級的差異：「視頻」→「影片」、「軟件」→「軟體」、「打車」→「叫計程車」。兩者解決不同層次的問題，本工具同時內建簡繁轉換。',
+                  },
+                },
+                {
+                  '@type': 'Question',
+                  name: '為什麼同樣是中文，中國和台灣的用語不一樣？',
+                  acceptedAnswer: {
+                    '@type': 'Answer',
+                    text: `1949 年後台灣與中國分治，語言各自演化了 70 多年。科技詞彙差異最大（在不同翻譯傳統下獨立發展），日常用語也有不少差異。Taiwan.md 整理了超過 ${rules.length} 條對照規則，分為 A（完全不同）到 F（新創詞）六種分支類型。`,
+                  },
+                },
+                {
+                  '@type': 'Question',
+                  name: '「視頻」在台灣叫什麼？「軟件」在台灣怎麼說？',
+                  acceptedAnswer: {
+                    '@type': 'Answer',
+                    text: '「視頻」在台灣叫「影片」或「影音」。「軟件」在台灣叫「軟體」。其他常見例子：「網絡」→「網路」、「硬盤」→「硬碟」、「鼠標」→「滑鼠」、「優盤」→「隨身碟」。這些屬於 A 類（完全不同）的用語差異。完整對照表請見用語詞庫。',
+                  },
+                },
+              ],
+            },
+            null,
+            2,
+          )}
+        />
+
+        <section class="term-tool-wrap conv-faq">
+          <h2>常見問題</h2>
+          <details open>
+            <summary>台灣用語轉換器和繁簡轉換有什麼不同？</summary>
+            <p>
+              繁簡轉換只處理字形（简→繁），但「視頻」轉成繁體還是「視頻」。台灣用語轉換器處理的是
+              <strong>詞彙層級</strong>
+              的差異：「視頻」→「影片」、「軟件」→「軟體」、「打車」→「叫計程車」。兩者解決不同層次的問題，本工具同時內建簡繁轉換。
+            </p>
+          </details>
+          <details>
+            <summary>為什麼同樣是中文，中國和台灣的用語不一樣？</summary>
+            <p>
+              1949 年後台灣與中國分治，語言各自演化了 70
+              多年。科技詞彙差異最大（在不同翻譯傳統下獨立發展），日常用語也有不少差異。Taiwan.md
+              整理了超過 {rules.length} 條對照規則，分為 A（完全不同）到
+              F（新創詞）六種分支類型。
+            </p>
+          </details>
+          <details>
+            <summary>「視頻」在台灣叫什麼？「軟件」在台灣怎麼說？</summary>
+            <p>
+              「視頻」在台灣叫「影片」或「影音」。「軟件」在台灣叫「軟體」。其他常見例子：「網絡」→「網路」、「硬盤」→「硬碟」、「鼠標」→「滑鼠」、「優盤」→「隨身碟」。這些屬於
+              A 類（完全不同）的用語差異。完整對照表請見
+              <a href="/terminology">用語詞庫</a>。
+            </p>
+          </details>
+        </section>
+      </>
+    )
+  }
+</Layout>
+
+<style is:global>
+  /* ── JS-injected marks (rendered via innerHTML from the converter
+     script — :global() is required because Astro's scoped class
+     hashing cannot reach them) ─────────────────────────────────── */
+  .converter-page mark.source-word {
+    background: #ffe066;
+    color: transparent;
+    border-radius: 0;
+    padding: 0;
+    margin: 0;
+    font-weight: inherit;
+    font-size: inherit;
+    line-height: inherit;
+    letter-spacing: inherit;
+  }
+  /* JS-injected marks in the result output pane */
+  .converter-page mark.replaced-word {
+    background: #fff0a0;
+    color: #1a1a2e;
+    border-radius: 3px;
+    padding: 0 2px;
+    font-weight: 600;
+  }
+  .converter-page mark.replaced-word.has-alts {
+    cursor: help;
+    border-bottom: 1px dashed #b8860b;
+    position: relative;
+  }
+  /* ── Analysis change list (rows injected by JS) ──────────────── */
+  .converter-page .change-list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 0.35rem;
+  }
+  .converter-page .change-item {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-size: 0.93rem;
+    padding: 0.3rem 0.5rem;
+    border-radius: 6px;
+    background: #fafafa;
+    flex-wrap: wrap;
+  }
+  .converter-page .change-source {
+    font-weight: 700;
+    color: #c0392b;
+    background: #fdecea;
+    padding: 1px 6px;
+    border-radius: 4px;
+  }
+  .converter-page .change-arrow {
+    color: #888;
+  }
+  .converter-page .change-target {
+    font-weight: 700;
+    color: #27ae60;
+    background: #eafaf1;
+    padding: 1px 6px;
+    border-radius: 4px;
+  }
+  .converter-page .change-count {
+    font-size: 0.78rem;
+    color: #888;
+  }
+  /* Per-term scope qualifier (issue #1286) — full-width second line inside the
+     flex-wrap .change-item, so「陰陽怪氣 → 怪裡怪氣」can say「僅動詞用法」. */
+  .converter-page .change-note {
+    flex-basis: 100%;
+    font-size: 0.8rem;
+    line-height: 1.6;
+    color: #8a6d1a;
+  }
+  .converter-page .term-link {
+    margin-left: auto;
+    text-decoration: none;
+    font-size: 0.85rem;
+    opacity: 0.6;
+    transition: opacity 0.15s;
+  }
+  .converter-page .term-link:hover {
+    opacity: 1;
+  }
+  /* 🔗 sits right after 📖, so it doesn't take the margin-left:auto push */
+  .converter-page .term-link + .github-link {
+    margin-left: 0;
+  }
+  .converter-page .github-link {
+    margin-left: auto;
+    text-decoration: none;
+    font-size: 0.85rem;
+    opacity: 0.6;
+    transition: opacity 0.15s;
+  }
+  .converter-page .github-link:hover {
+    opacity: 1;
+  }
+
+  /* ── OpenCC status row ─────────────────────────────────────────── */
+  .converter-page .opencc-status-row {
+    font-size: 0.88rem;
+    font-weight: 600;
+    padding: 0.4rem 0.75rem;
+    border-radius: 6px;
+    margin-bottom: 0.25rem;
+  }
+  .converter-page .opencc-ready {
+    background: #eafaf1;
+    color: #1e8449;
+    border: 1px solid #a9dfbf;
+  }
+  .converter-page .opencc-failed {
+    background: #fef9e7;
+    color: #9a7d0a;
+    border: 1px solid #f9e79f;
+  }
+</style>

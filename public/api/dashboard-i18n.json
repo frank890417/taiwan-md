@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-21T22:04:37Z",
-  "max_total": 2529,
+  "generated": "2026-12-30T22:05:54Z",
+  "max_total": 2543,
   "modules": [
     {
       "name": "home",
@@ -17,14 +17,15 @@
         "hi": 230,
         "ar": 230,
         "ru": 230,
-        "de": 230
+        "de": 230,
+        "th": 230
       }
     },
     {
       "name": "about",
       "langs": {
-        "zh-TW": 345,
-        "en": 345,
+        "zh-TW": 346,
+        "en": 346,
         "ja": 286,
         "ko": 286,
         "es": 280,
@@ -35,25 +36,27 @@
         "hi": 280,
         "ar": 280,
         "ru": 280,
-        "de": 286
+        "de": 286,
+        "th": 0
       }
     },
     {
       "name": "contribute",
       "langs": {
-        "zh-TW": 354,
-        "en": 354,
-        "ja": 354,
-        "ko": 354,
-        "es": 355,
-        "fr": 354,
-        "vi": 354,
-        "id": 354,
-        "pt": 354,
-        "hi": 354,
-        "ar": 354,
-        "ru": 354,
-        "de": 354
+        "zh-TW": 367,
+        "en": 367,
+        "ja": 367,
+        "ko": 367,
+        "es": 368,
+        "fr": 367,
+        "vi": 367,
+        "id": 367,
+        "pt": 367,
+        "hi": 367,
+        "ar": 367,
+        "ru": 367,
+        "de": 367,
+        "th": 0
       }
     },
     {
@@ -71,7 +74,8 @@
         "hi": 13,
         "ar": 13,
         "ru": 13,
-        "de": 13
+        "de": 13,
+        "th": 13
       }
     },
     {
@@ -89,7 +93,8 @@
         "hi": 171,
         "ar": 171,
         "ru": 171,
-        "de": 171
+        "de": 171,
+        "th": 3
       }
     },
     {
@@ -107,7 +112,8 @@
         "hi": 341,
         "ar": 341,
         "ru": 341,
-        "de": 351
+        "de": 351,
+        "th": 0
       }
     },
     {
@@ -125,7 +131,8 @@
         "hi": 361,
         "ar": 361,
         "ru": 361,
-        "de": 361
+        "de": 361,
+        "th": 0
       }
     },
     {
@@ -143,7 +150,8 @@
         "hi": 455,
         "ar": 455,
         "ru": 455,
-        "de": 455
+        "de": 455,
+        "th": 0
       }
     },
     {
@@ -161,7 +169,8 @@
         "hi": 34,
         "ar": 34,
         "ru": 34,
-        "de": 34
+        "de": 34,
+        "th": 0
       }
     },
     {
@@ -179,7 +188,8 @@
         "hi": 29,
         "ar": 29,
         "ru": 29,
-        "de": 29
+        "de": 29,
+        "th": 29
       }
     },
     {
@@ -197,7 +207,8 @@
         "hi": 59,
         "ar": 59,
         "ru": 59,
-        "de": 59
+        "de": 59,
+        "th": 0
       }
     },
     {
@@ -215,23 +226,25 @@
         "hi": 127,
         "ar": 127,
         "ru": 127,
-        "de": 127
+        "de": 127,
+        "th": 0
       }
     }
   ],
   "lang_totals": {
-    "zh-TW": { "keys": 2529, "coverage_pct": 100.0 },
-    "en": { "keys": 2529, "coverage_pct": 100.0 },
-    "ja": { "keys": 2461, "coverage_pct": 97.31 },
-    "ko": { "keys": 2461, "coverage_pct": 97.31 },
-    "es": { "keys": 2455, "coverage_pct": 97.07 },
-    "fr": { "keys": 2454, "coverage_pct": 97.03 },
-    "vi": { "keys": 2454, "coverage_pct": 97.03 },
-    "id": { "keys": 2454, "coverage_pct": 97.03 },
-    "pt": { "keys": 2454, "coverage_pct": 97.03 },
-    "hi": { "keys": 2454, "coverage_pct": 97.03 },
-    "ar": { "keys": 2454, "coverage_pct": 97.03 },
-    "ru": { "keys": 2454, "coverage_pct": 97.03 },
-    "de": { "keys": 2470, "coverage_pct": 97.67 }
+    "zh-TW": { "keys": 2543, "coverage_pct": 100.0 },
+    "en": { "keys": 2543, "coverage_pct": 100.0 },
+    "ja": { "keys": 2474, "coverage_pct": 97.29 },
+    "ko": { "keys": 2474, "coverage_pct": 97.29 },
+    "es": { "keys": 2468, "coverage_pct": 97.05 },
+    "fr": { "keys": 2467, "coverage_pct": 97.01 },
+    "vi": { "keys": 2467, "coverage_pct": 97.01 },
+    "id": { "keys": 2467, "coverage_pct": 97.01 },
+    "pt": { "keys": 2467, "coverage_pct": 97.01 },
+    "hi": { "keys": 2467, "coverage_pct": 97.01 },
+    "ar": { "keys": 2467, "coverage_pct": 97.01 },
+    "ru": { "keys": 2467, "coverage_pct": 97.01 },
+    "de": { "keys": 2483, "coverage_pct": 97.64 },
+    "th": { "keys": 275, "coverage_pct": 10.81 }
   }
 }

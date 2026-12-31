@@ -1,10 +1,8 @@
 ---
 title: 'Pendidikan di Pedesaan Taiwan: Yang Dibutuhkan Anak-anak Bukan Kisah Inspiratif, Melainkan Seluruh Sistem Dukungan yang Tak Terputus'
 description: "Pendidikan di pedesaan bukan sekadar masalah 'sekolah di pegunungan lebih jauh'. Mulai dari mobilitas guru, pengajaran lintas usia, transportasi dan akomodasi, hingga dukungan keluarga, koneksi komunitas, serta imajinasi tunggal masyarakat tentang kesuksesan; kesulitan sebenarnya adalah ketika seorang anak meninggalkan ruang kelas, seluruh sistem pendukung sering kali terlepas lapis demi lapis."
-date: '2026-04-09'
-author: 'Taiwan.md'
+date: 2026-04-09
 category: 'Society'
-subcategory: '教育'
 tags:
   [
     'Pendidikan Pedesaan',
@@ -15,17 +13,19 @@ tags:
     'Wilayah Terpencil',
     'Keadilan Pendidikan',
   ]
-readingTime: '13'
-lastVerified: '2026-04-09'
-lastHumanReview: 'false'
+subcategory: '教育'
+author: 'Taiwan.md'
 featured: false
+lastVerified: 2026-04-09
+lastHumanReview: false
+readingTime: 13
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Society/台灣偏鄉教育.md'
-sourceCommitSha: 'be13f045'
-sourceContentHash: 'sha256:1277fc2755a587fc'
-sourceBodyHash: 'sha256:64665163579f4d98'
-translatedAt: '2026-07-24T12:35:28+08:00'
+sourceCommitSha: '60650584a3'
+sourceContentHash: 'sha256:9efc7e52f088f86e'
+sourceBodyHash: 'sha256:f38b408a45c59f2b'
+translatedAt: '2026-12-22T18:37:13.315488+00:00'
 ---
 
 > **Ringkasan 30 Detik:** Taiwan menunjukkan performa yang kuat dalam tes kemampuan akademik internasional, namun TFT menunjukkan bahwa anak-anak dengan kondisi sosial-ekonomi yang lebih lemah mungkin tertinggal hingga enam tahun dibandingkan teman sebaya mereka yang beruntung [^1]. Statistik dari Kementerian Pendidikan untuk tahun ajaran 2018-2019 menunjukkan terdapat 1.177 sekolah di wilayah terpencil di bawah tingkat menengah atas dengan total 117.488 siswa, dengan rata-rata hanya 13,8 orang per kelas—hampir setengah dari rata-rata nasional [^2]. Masalah pendidikan pedesaan tidak pernah sekadar "sekolah berada di gunung": ia mencakup masalah tenaga pengajar, transportasi, akomodasi, dukungan keluarga, koneksi komunitas, serta bagaimana masyarakat secara keseluruhan mendefinisikan kesuksesan.
@@ -36,17 +36,17 @@ Cerita semacam ini sangat mudah diceritakan sebagai versi inspiratif: selama ada
 
 Jika harus merangkum perspektif yang diberikan oleh TFT dalam satu kalimat, mungkin akan seperti ini: Pendidikan pedesaan bukanlah menangani "siswa bermasalah", melainkan menghadapi siswa yang dikelilingi oleh berbagai masalah. Kamera hanya tertuju pada anak tersebut, sehingga gambaran keseluruhan dari situasi tidak pernah terlihat jelas.
 
-## Bukan di Gunung, Melainkan di Dalam Sistem
+## Bukan di Pegunungan, Melainkan di Dalam Sistem
 
-Saat masyarakat Taiwan berbicara tentang pendidikan, mereka sering kali langsung memikirkan nilai, tingkat kelulusan, SMA unggulan, kelas tambahan, atau tatanan kompetisi yang sudah akrab dalam [Sistem Pendidikan dan Budaya Kelulusan (zh only — sistem pendidikan dan budaya kelulusan)]. Tatanan ini bukan tanpa hasil. Laporan penjelasan negara PISA 2022 dari OECD menunjukkan bahwa performa matematika, sains, dan membaca siswa Taiwan berada di atas rata-rata OECD, dan siswa secara umum merasakan kesediaan guru untuk memberikan bantuan tambahan [^4]. Masalahnya adalah nilai rata-rata sangat efektif dalam menyembupi celah yang ada.
+Masyarakat Taiwan bicara soal pendidikan, sering kali terpikir dulu ke nilai, angka naik kelas, SMA bintang, bimbingan belajar, atau [sistem pendidikan dan budaya naik kelas](/id/society/education-system-and-admissions-culture/) dengan tatanan kompetisi yang familiar. Tatanan itu bukan tanpa hasil. Catatan negara PISA 2022 OECD menunjukkan performa matematika, sains, dan membaca siswa Taiwan semuanya di atas rata-rata OECD, siswa juga secara umum merasa guru bersedia memberikan bantuan tambahan[^4]. Putaran 2025 kira-kira setara, sains peringkat 4, membaca peringkat 3, matematika peringkat 4[^12]. Masalahnya, rata-rata pandai menutupi retakan: tahun 2025 yang sama, siswa dengan kondisi sosial-ekonomi terbaik dan terburuk masing-masing seperempat, rata-rata sains berbeda 91 poin[^13].
 
-Narasi publik dari TFT mengungkapkan celah tersebut dengan sangat lugas: anak-anak dengan kondisi sosial-ekonomi yang lebih lemah dapat tertinggal hingga enam tahun dibandingkan dengan anak-anak sebaya mereka di lingkungan yang lebih menguntungkan [^1]. Ini bukan sekadar "beberapa kota kecil yang lebih sulit", melainkan hubungan yang masih sangat erat antara hasil pendidikan dan latar belakang asal seseorang.
+Narasi publik TFT mengungkap retakan itu dengan jujur: anak-anak dengan kondisi sosial-ekonomi lebih lemah, dibandingkan anak-anak seusia dengan lingkungan lebih menguntungkan, performa belajar bisa tertinggal hingga enam tahun[^1]. Ini bukan sekadar "suatu kota/desa tertentu lebih sulit", melainkan hasil pendidikan dan kondisi kelahiran tetap terikat erat.
 
-"Peraturan Pengembangan Pendidikan Sekolah di Wilayah Terpencil" yang diterbitkan pada tahun 2017 sebenarnya telah mengakui bahwa masalah sekolah pedesaan tidak pernah hanya soal jarak geografis. Definisi hukum untuk "sekolah di wilayah terpencil" memasukkan transportasi, budaya, fungsi kehidupan, lingkungan digital, serta kondisi sosial-ekonomi ke dalam satu kesatuan [^5]. Dengan kata lain, negara sendiri tahu bahwa pendidikan pedesaan tidak sesederhana "gunung yang lebih tinggi atau jalan yang lebih jauh", melainkan sebuah kombinasi kondisi hidup yang lengkap.
+Peraturan Pengembangan Pendidikan Sekolah di Wilayah Terpencil yang diumumkan tahun 2017 sebenarnya sudah mengakui, masalah sekolah terpencil tidak pernah hanya soal jarak geografis. Definisi hukum atas "sekolah di wilayah terpencil" memasukkan transportasi, budaya, fungsi kehidupan, lingkungan digital, dan kondisi sosial-ekonomi semuanya[^5]. Dengan kata lain, negara sendiri pun tahu, pendidikan di daerah terpencil bukan semata "gunung lebih tinggi, jalan lebih jauh", melainkan sebuah kombinasi kondisi kehidupan yang utuh.
 
-Departemen Statistik Kementerian Pendidikan juga memberikan gambaran yang jelas dalam pesan singkat untuk tahun ajaran 107: terdapat 1.177 sekolah di wilayah terpencil di bawah tingkat menengah atas dengan total siswa 117.488 orang. Di antaranya, siswa dari suku asli (Indigenous) mencakup 17,5%, jauh lebih tinggi daripada rata-rata nasional. Rata-rata setiap kelas di sekolah pedesaan adalah 13,8 orang, sementara rata-rata nasional adalah 26,4 orang; untuk sekolah dasar di pedesaan bahkan lebih rendah hingga 10,6 orang [^2]. Kelas yang kecil tidak selalu berarti dirawat dengan lebih baik. Seringkali, hal itu hanya menandakan hilangnya populasi, tekanan operasional pada sekolah kecil, kesulitan melengkapi mata pelajaran, serta guru yang harus memikul lebih banyak peran sendirian.
+Pusat Statistik Kementerian Pendidikan dalam buletin tahun ajaran 107 juga memberikan gambaran yang jelas: sekolah wilayah terpencil tingkat menengah atas ke bawah ada 1.177 buah, total siswa 117.488 orang. Di antaranya siswa orang asli 17,5%, jauh di atas rata-rata nasional. Rata-rata sekolah terpencil 13,8 siswa per kelas, rata-rata nasional 26,4 orang; sekolah dasar terpencil bahkan lebih rendah ke 10,6 orang[^2]. Kelas kecil tidak berarti pasti perawatan lebih baik. Sering kali hanya berarti kehilangan penduduk, tekanan pengelolaan sekolah kecil, mata pelajaran sulit dilengkapi, dan guru harus memikul lebih banyak peran sendirian.
 
-> Hal tersulit dalam pendidikan pedesaan bukan karena sekolah dibangun terlalu jauh; melainkan sulitnya sistem pendukung pertumbuhan seorang anak yang sering kali terlepas lapis demi lapis setelah mereka meninggalkan ruang kelas.
+> Yang paling sulit dalam pendidikan daerah terpencil, bukan karena sekolah dibangun lebih jauh; sulitnya di sistem yang mendukung seorang anak tumbuh dewasa, yang sering kali lapis demi lapis longgar setelah keluar dari ruang kelas.
 
 ## Tiga Lapisan Tekanan di Luar Ruang Kelas
 
@@ -106,24 +106,28 @@ Jika Taiwan masih membicarakan pendidikan pedesaran sebagai "mengirim semangat k
 
 ## Referensi
 
-[^1]: [Perspektif TFT | Teach4Taiwan](https://www.teach4taiwan.org/challenge/thinkings/) — Kerangka analisis ketimpangan pendidikan yang disusun secara publik oleh TFT, mengajukan kesenjangan pembelajaran enam tahun, definisi 3A, dan konteks konsentris anak/sekolah/komunitas/masyarakat.
+[^1]: [Perspektif TFT | TFT Mengajar untuk Taiwan](https://www.teach4taiwan.org/challenge/thinkings/) — TFT secara terbuka menyusun kerangka analisis ketidaksetaraan pendidikan, mengemukakan kesenjangan belajar enam tahun, definisi 3A, dan konteks konsentris anak/sekolah/komunitas/masyarakat.
 
-[^2]: [Berita Statistik Pendidikan No. 115: Gambaran Umum Sekolah di Wilayah Terpencil di Bawah Tingkat Menengah Atas Tahun Ajaran 107](https://stats.moe.gov.tw/files/brief/107%E5%AD%B8%E5%B9%B4%E9%AB%98%E7%B4%9A%E4%B8%AD%E7%AD%89%E4%BB%A5%E4%B8%8B%E5%81%8F%E9%81%A0%E5%9C%B0%E5%8D%80%E5%AD%B8%E6%A0%A1%E6%A6%82%E6%B3%81.pdf) — Ringkasan statistik sekolah di wilayah terpencil yang diterbitkan oleh Departemen Statistik Kementerian Pendidikan, mencakup jumlah sekolah, jumlah siswa, proporsi siswa asli, skala kelas, dan rasio guru-murid.
+[^2]: [Buletin Statistik Pendidikan 《Nomor 115》: Gambaran Umum Sekolah Daerah Terpencil Tingkat Menengah Atas dan Di Bawahnya Tahun Ajaran 107](https://stats.moe.gov.tw/files/brief/107%E5%AD%B8%E5%B9%B4%E9%AB%98%E7%B4%9A%E4%B8%AD%E7%AD%89%E4%BB%A5%E4%B8%8B%E5%81%8F%E9%81%A0%E5%9C%B0%E5%8D%80%E5%AD%B8%E6%A0%A1%E6%A6%82%E6%B3%81.pdf) — Buletin statistik sekolah daerah terpencil yang diterbitkan oleh Bagian Statistik Kementerian Pendidikan, mencatat jumlah sekolah, jumlah siswa, proporsi siswa orang asli, ukuran kelas, dan rasio siswa-guru serta data dasar lainnya.
 
-[^3]: [Womanism: Pidato Kelulusan Universitas Chengden oleh Liu An-ting "Untuk apa kamu menggunakan keberuntungan?"](https://womany.net/read/article/10943) — Memuat teks lengkap pidato kelulusan tahun 2016 di Universitas Chengden, juga mencatat kisah A-Wei dan bagaimana Liu An-ting memahami titik awal ketimpangan pendidikan.
+[^3]: [Women's Talk: Pidato Wisuda Liu An-ting di NCKU "Apa yang Kau Lakukan dengan Keberuntunganmu?"](https://womany.net/read/article/10943) — Muat teks lengkap pidato wisuda Universitas Cheng Kung 2016, juga mencatat kisah A-wei dan bagaimana Liu An-ting memahami titik awal ketidaksetaraan pendidikan.
 
-[^4]: [PISA 2022 Results (Volume I and II) - Country Notes: Chinese Taipei | OECD](https://www.oecd.org/en/publications/pisa-2022-results-volume-i-and-ii-country-notes_ed6fbcc5-en/chinese-taipei_ebda1f30-en.html) — Catatan negara yang diterbitkan oleh OECD untuk Taiwan, menyediakan data perbandingan internasional mengenai performa siswa, rasa memiliki, dan dukungan guru.
+[^4]: [Hasil PISA 2022 (Jilid I dan II) - Catatan Negara: Chinese Taipei | OECD](https://www.oecd.org/en/publications/pisa-2022-results-volume-i-and-ii-country-notes_ed6fbcc5-en/chinese-taipei_ebda1f30-en.html) — Catatan negara Taiwan yang diterbitkan OECD, menyediakan data perbandingan internasional tentang prestasi siswa Taiwan, rasa memiliki, dan dukungan guru.
 
-[^5]: [Peraturan Pengembangan Pendidikan Sekolah di Wilayah Terpencil](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=H0070073) — Teks lengkap peraturan yang tercantum dalam basis data regulasi nasional, menetapkan definisi hukum untuk sekolah pedesaan dan desain sistem terkait.
+[^5]: [Undang-Undang Pengembangan Pendidikan Sekolah Daerah Terpencil](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=H0070073) — Teks lengkap undang-undang yang tercatat di Basis Data Peraturan Nasional, menetapkan definisi hukum sekolah terpencil dan kekurangan sumber daya pendidikan serta desain sistem terkait.
 
-[^6]: [Perspektif TFT | Teach4Taiwan](https://www.teach4taiwan.org/challenge/thinkings/) — TFT menjelaskan tiga aspek Access, Achievement, dan Aspiration di situs web publik, serta prinsip memahami ketimpangan pendidikan dalam berbagai lapisan.
+[^6]: [Perspektif TFT | TFT Mengajar untuk Taiwan](https://www.teach4taiwan.org/challenge/thinkings/) — TFT melalui situs web resmi menjelaskan tiga dimensi Access, Achievement, Aspiration, serta prinsip pemahaman multi-lapis tentang ketidaksetaraan pendidikan.
 
-[^17]: [Peraturan Pengembangan Pendidikan Sekolah di Wilayah Terpencil](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=H0070073) — Pasal 5, 7, 11, 12, dan 18 menangani kondisi struktural seperti retensi guru, pengangkatan khusus, penggabungan kelas lintas usia, transportasi, dan akomodasi di sekolah pedesaan.
+[^7]: [Undang-Undang Pengembangan Pendidikan Sekolah Daerah Terpencil](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=H0070073) — Pasal 5, 7, 11, 12, 18 undang-undang mengatur retensi guru, pengangkatan khusus dan pengganti, kelas campuran usia, transportasi dan akomodasi, serta kondisi struktural lainnya untuk sekolah terpencil.
 
-[^8]: [Peraturan Pengembangan Pendidikan Sekolah di Wilayah Terpencil](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=H0070073) — Pasal 13, 16, dan 17 mengharuskan sekolah pedesaran menggabungkan orang tua, komunitas, organisasi nirlaba, dan perguruan tinggi untuk menyediakan bimbingan, pengajaran remedial, dan dukungan pembelajaran yang beragam.
+[^8]: [Undang-Undang Pengembangan Pendidikan Sekolah Daerah Terpencil](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=H0070073) — Pasal 13, 16, 17 undang-undang mewajibkan sekolah terpencil bekerjasama dengan orang tua, komunitas, organisasi nirlaba, dan perguruan tinggi, untuk menyediakan bimbingan, pengajaran remedial, dan dukungan belajar beragam.
 
-[^9]: [Proyek TFT, Gunakan Pekerjaan Ini agar Anda dan Anak-anak Menjadi Lebih Baik | Teach4Taiwan](https://www.teach4taiwan.org/recruitment/) — Halaman rekrutmen resmi TFT, menjelaskan inti proyek seperti pengajaran penuh waktu selama dua tahun, kolaborasi lokal, dan desain pelatihan.
+[^9]: [Program TFT, Dengan Pekerjaan Ini, Jadikan Dirimu dan Anak-anak Menjadi Dewasa yang Lebih Baik | TFT Mengajar untuk Taiwan](https://www.teach4taiwan.org/recruitment/) — Halaman rekrutmen resmi TFT, menjelaskan inti program: mengajar penuh waktu dua tahun, kolaborasi lokal, dan desain pelatihan.
 
-[^10]: [Menjadi Mitra Korporat / Yayasan | Teach4Taiwan](https://www.teach4taiwan.org/about/sponsor_partner/) — Halaman yang menjelaskan pengaruh organisasi dan model kerja sama, merangkum data terbaru mengenai jumlah anak yang didampingi dan anggota proyek.
+[^10]: [Menjadi Mitra Perusahaan / Yayasan | TFT Mengajar untuk Taiwan](https://www.teach4taiwan.org/about/sponsor_partner/) — Halaman yang menjelaskan dampak organisasi dan model kolaborasi TFT ke publik, merangkum data terbaru tentang jumlah anak yang didampingi dan skala anggota program secara kumulatif.
 
-[^11]: [NPOst Pusat Pertukaran Publik: Saran untuk TFT](https://npost.tw/archives/6898) — Kritik sistematis dan peringatan terhadap TFT pada tahun 2014, mencakup durasi pelatihan, perbedaan budaya, motivasi, dan aspek akuntabilitas.
+[^11]: [NPOst Stasiun Pertukaran Kemasyarakatan: Saran untuk TFT](https://npost.tw/archives/6898) — Kritik sistematis dan peringatan untuk TFT pada 2014, mencakup aspek durasi pelatihan, perbedaan budaya, motivasi, dan akuntabilitas.
+
+[^12]: [Penilaian Kapasitas Siswa Internasional PISA: Performa Membaca Taiwan Meraih Peringkat 3 Terbaik](https://news.pts.org.tw/article/826113) — PTS News, 2026-09-08; PISA 2025 Taiwan: Sains 540 poin peringkat 4, Membaca 508 poin peringkat 3, Matematika 546 poin peringkat 4, total 91 negara dan ekonomi yang berpartisipasi.
+
+[^13]: [Hasil PISA 2025 (Jilid I) — Catatan Negara: Chinese Taipei](https://www.oecd.org/en/publications/pisa-2025-results-volume-i-country-notes_2d4ff9ea-en/chinese-taipei_84f6c873-en.html) — Laporan negara Taiwan yang diterbitkan OECD September 2026: rata-rata tiga mata pelajaran hampir sama dengan 2022; kesenjangan sains antara 25% siswa teratas dan terbawah secara sosial-ekonomi adalah 91 poin, rata-rata OECD 85 poin.

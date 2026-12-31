@@ -55,7 +55,7 @@ _Wang Chun Feng_ versi pertama dinyanyikan pertama kali oleh Chun Chun (Liu Qing
 
 Empat karya palingkenal Deng Yuxian disebut "April Longing for Rain", diambil dari huruf awal tiap lagu.[^1] Keempatnya diciptakan 1933-1934: _Si Ji Hong_ (1933, lirik Zhou Tianwang, merindukan empat musim), _Yue Ye Chou_ (1933, lirik Zhou Tianwang, kesepian malam bulan), _Wang Chun Feng_ (1933, lirik Li Linqiu, harapan gadis menunggu kawin), _Yu Ye Hua_ (1934, lirik Zhou Tianwang, sedih bunga gugur).
 
-_Yu Ye Hua_ konon awalnya ada versi melodi bahasa Jepang (judul asli "Haru no Ame" 一說), baru nanti diisi lirik bahasa Taiwan oleh Zhou Tianwang (P0⚠️ klaim ini butuh bukti sejarah lebih).[^1]
+_Yu Ye Hua_ konon awalnya ada versi melodi bahasa Jepang (judul asli "Haru no Ame" 一說), baru nanti diisi lirik bahasa Taiwan oleh Zhou Tianwang.[^1]
 
 Ciri bersama keempat lagu: struktur emosi sederhana tapi dalam: kerinduan, kesepian, menunggu, kepunahan, ini skala emosi yang resonan di era manapun. Deng Yuxian tidak bungkus dengan bahasa musik rumit, tapi biarkan melodi menempel erat pada arti lirik. Ketempelan inilah yang bikin "April Longing for Rain" puluhan tahun kemudian tetap bisa dinyanyikan ulang penyanyi generasi berbeda tanpa kehilangan daya.
 

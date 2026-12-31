@@ -267,6 +267,10 @@ function makeChangeTester(A, B, groups, ignore = new Set()) {
     } else if (dep.startsWith('@nonempty-md:')) {
       const d = dep.slice('@nonempty-md:'.length);
       r = mdKids(A, d) !== mdKids(B, d);
+    } else if (dep === '@build-date') {
+      // 建置當天的日期（build-deps.ts recordBuildDate）：每輪都當作變了、只重產記到它的頁。
+      // 落到下面的 unknown 會讓整輪判成全站重建。
+      r = true;
     } else if (dep.startsWith('@')) {
       r = 'unknown';
     } else {

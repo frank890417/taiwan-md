@@ -87,7 +87,7 @@ Após o 228, o terror não cessou.
 
 Nos primeiros cinco anos da década de 1950, 4.000 a 5.000 pessoas foram executadas em Taiwan, e mais de 8.000 condenadas a penas de 10 anos a prisão perpétua. As vítimas tinham idades entre 17 e 84 anos; _benshengren_ representavam cerca de 60%, _waishengren_ (continentais) cerca de 40% — a proporção de continentais entre as vítimas é mais alta, pois eles compunham apenas 15% da população total na época. (Fonte: verbete "Período do Terror Branco em Taiwan" na Wikipédia, citando estatísticas da "Fundação de Indenização por Julgamentos Improcedentes de Rebelião e Espionagem durante o Período de Lei Marcial")[^2]
 
-Pesquisa do fórum "Pense em Taiwan" aponta que Chiang Kai-shek desempenhou o papel de "juiz supremo" nos julgamentos políticos[^15] — os órgãos de inteligência submetiam os casos, e frequentemente era ele quem decidia vida ou morte. Por meio das "Disposições Temporárias" de 1948, congelou a Constituição, e com a "Lei Marcial", o "Estatuto de Punição da Rebelião" e o "Estatuto de Expurgo de Espiões Comunistas durante o Período de Supressão da Rebelião" como armas, erigiu uma arquitetura de governo do terror em nome do "anticomunismo".
+— os órgãos de inteligência submetiam os casos, e frequentemente era ele quem decidia vida ou morte. Por meio das "Disposições Temporárias" de 1948, congelou a Constituição, e com a "Lei Marcial", o "Estatuto de Punição da Rebelião" e o "Estatuto de Expurgo de Espiões Comunistas durante o Período de Supressão da Rebelião" como armas, erigiu uma arquitetura de governo do terror em nome do "anticomunismo".
 
 Os dois últimos prisioneiros políticos da década de 1950 condenados à prisão perpétua, Lin Shu-yang e Li Chin-mu, após cumprirem mais de 34 anos e 6 meses de cárcere, só foram libertados em 1984.[^11]
 
@@ -258,4 +258,3 @@ Suas estátuas estão sendo removidas. Mas as estradas que deixou, as escolas qu
 
 [^14]: [Como o passado autoritário de Taiwan molda sua política de segurança hoje](https://thediplomat.com/2024/11/how-taiwans-authoritarian-past-shapes-its-security-politics-today/) — (The Diplomat, 2024)
 
-[^15]: Fonte a complementar (link original do fórum "Pense em Taiwan")

@@ -2,6 +2,11 @@
 title: 'PTT 批踢踢：台灣最頑固的公共廣場'
 description: '從宿舍長出的公共廣場，杜奕瑾 1995 年在男八舍用一台 486 電腦架起 PTT，三十年學生自治、非營利、不賣廣告，累積超過 150 萬註冊帳號與兩萬個看板，推噓記名制比 Reddit 的投票機制更早，2014 年成為太陽花學運的資訊與動員中心。「鄉民」「帶風向」滲進台灣日常語言，記者拿它當選題來源。2018 年因假帳號涉入假新聞暫停新帳號審核，等於關上年輕世代的大門；Threads 崛起後，「看風向」的第一反應已然易位。'
 date: 2026-03-21
+image: '/article-images/technology/ptt-taichung-service-desk-sunflower-2014.webp'
+imageCredit: '中岑 范姜 / Wikimedia Commons（裁切）'
+imageLicense: 'CC BY-SA 2.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:2014臺灣太陽花學運期間的批踢踢臺中鄉民服務台_Taichung_Service_Desk_of_BBS_Ptt.cc_during_the_Sunflower_Movement_of_TAIWAN.jpg'
+imageAlt: '2014 年太陽花學運期間，帳篷上掛著手寫「Ptt.cc 臺中鄉民服務台」黃色看板'
 category: 'Technology'
 tags: ['PTT', 'BBS', '網路文化', '鄉民', '數位民主', '社群媒體']
 subcategory: '社群與數位文化'
@@ -33,7 +38,10 @@ curation: incubating
 
 ## 推、噓、→：一套獨特的評價系統
 
-PTT 最具辨識度的設計是「推噓文」系統。每個使用者可以對文章做三種回應：「推」（正面，顯示為紅色）、「噓」（負面，顯示為藍色）、「→」（中性，灰色箭頭）。推噓會直接顯示在文章下方，形成即時的群眾評價。
+PTT 最具辨識度的設計是「推噓文」系統。每個使用者可以對文章做三種回應：「推」（正面，顯示為白色）、「噓」（負面，顯示為紅色）、「→」（中性，紅色箭頭）[^9][^10]。推噓會直接顯示在文章下方，形成即時的群眾評價。
+
+![PTT 黑底文字畫面，一整排推文依序列出「推」或箭頭、帳號、留言與時間](/article-images/technology/ptt-push-comments-example-2012.webp)
+_PTT 推文畫面，網友排隊接力留下同一句型。Photo: [Pingveno.huang / Wikimedia Commons](https://commons.wikimedia.org/wiki/File:PTT「推齊」.png), Public domain_
 
 這套系統是中文 BBS 最早的實作之一，比 Reddit 的 upvote/downvote 更早出現。跟 Reddit 不同的是，PTT 的推噓帶有 ID，你噓了什麼所有人看得到，噓錯了會被「反噓」。這種記名制讓推噓本身變成另一層討論空間——有時候推文比本文精采。
 
@@ -114,3 +122,7 @@ PTT 真正不可取代的，是它三十年累積的討論資料庫。想查五�
 [^7]: [PTT 批踢踢實業坊官方網站](https://www.ptt.cc/) — PTT官方站點，累積數萬個看板與三十年文章資料庫
 
 [^8]: [Taiwan AI Labs](https://ailabs.tw/) — 杜奕瑾2017年離開微軟回台後創立的AI研究機構官方網站
+
+[^9]: [紅的明顯 — ptt 鄉民百科（痞客邦）](https://pttpedia.pixnet.net/blog/post/13586555) — 說明推噓文系統中「推文是白色，噓文是紅色」
+
+[^10]: [pttbbs 原始碼 comments.c — GitHub](https://github.com/ptt/pttbbs/blob/master/mbbsd/comments.c) — PTT 站方公開的程式碼，「經典醒目」樣式把「推」設為亮白色、「→」設為亮紅色

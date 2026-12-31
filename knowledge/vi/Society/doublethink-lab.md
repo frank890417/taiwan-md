@@ -29,9 +29,9 @@ rationale:
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Society/台灣民主實驗室.md'
-sourceCommitSha: 'cc8c43d5f9'
-sourceContentHash: 'sha256:6ceb4537a3a1b038'
-sourceBodyHash: 'sha256:1552e5d243b14d6d'
+sourceCommitSha: 'ae70739905'
+sourceContentHash: 'sha256:547ad9feeefb694d'
+sourceBodyHash: 'sha256:7db61cc2c6aad963'
 translatedAt: '2026-12-07T09:14:04.118842+00:00'
 ---
 
@@ -205,7 +205,7 @@ Năm 2019, Ngô Minh Hiên (Wu Ming-hsuan) đã sử dụng ba loại nhãn dán
 - [Thẩm Bá Dương](/vi/people/puma-shen): Tiểu sử của Chủ tịch Hội đồng quản trị sáng lập DTL, cùng thời gian công bố và số lượng quốc gia được bao phủ trong các phiên bản của China Index
 - [Chiến tranh nhận thức](/vi/society/cognitive-warfare-against-taiwan): Bối cảnh tổng thể mà Đài Loan đang đối mặt với chiến tranh nhận thức, và sự phân công công việc của các tổ chức kiểm chứng dân sự
 - [TikTok](/vi/society/tiktok-in-taiwan): Phân tích sâu hơn về người dùng TikTok từ cuộc khảo sát năm 2025 của DTL
-- [Tôi là người OO](/vi/society/i-am-from): Các thủ đoạn của các trang fanpage nước ngoài khi giả mạo danh tính địa phương
+- [Tôi là người OO](/vi/society/i-am-from): Cách các fanpage tự xưng là người địa phương đóng gói nội dung không rõ nguồn gốc và dòng tiền bằng giọng điệu của người đồng hương
 
 ## Tài liệu tham khảo
 

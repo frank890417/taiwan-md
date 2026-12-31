@@ -46,6 +46,7 @@ export const brandEs = {
     'brand.ch.graphics': 'Elementos gráficos',
     'brand.ch.categories': 'Azulejos temáticos',
     'brand.ch.layout': 'Maquetación y tono',
+    'brand.ch.sources': 'Niveles de fuente y puntuación de fuentes',
     'brand.ch.apps': 'Aplicaciones',
     'brand.ch.use': 'Normas de uso',
     'brand.ch.downloads': 'Descargas',
@@ -650,6 +651,53 @@ export const brandEs = {
       'Una pareja de búhos pescadores leonados necesita seis kilómetros de arroyo para sobrevivir.',
     'brand.layout.voice.no.2':
       'Seguimos mejorando para construir un ecosistema de conocimiento mejor.',
+
+    // ── 來源等級與專業引用分（/brand/#sources，2026-12-31）──
+    'brand.sources.lede':
+      'Cada cita lleva un nivel y cada artículo una puntuación de fuentes. El nivel se marca a la vez con color, símbolo y texto, para que siga siendo legible si falta uno de los tres.',
+    'brand.sources.grades.title': 'Cuatro niveles',
+    'brand.sources.grades.desc':
+      'Una misma familia de verdes, de oscuro a claro, para que las personas con daltonismo distingan los niveles por la luminosidad. El texto siempre va en tinta y cumple WCAG AA. Las definiciones siguen la tabla de SOURCES.md.',
+    'brand.sources.col.sample': 'Muestra',
+    'brand.sources.col.glyph': 'Símbolo',
+    'brand.sources.col.color': 'Color (claro / oscuro)',
+    'brand.sources.col.def': 'Definición',
+    'brand.sources.glyph.h': 'Tres barras llenas',
+    'brand.sources.glyph.m': 'Dos barras llenas',
+    'brand.sources.glyph.l': 'Una barra llena',
+    'brand.sources.glyph.u': 'Tres barras vacías, contorno discontinuo',
+    'brand.sources.unrated.title':
+      'En qué se diferencia Sin clasificar de Baja',
+    'brand.sources.unrated.desc':
+      'Baja es un juicio ya hecho: blogs personales, reproducciones y sitios sin responsable visible. Sin clasificar significa que la tabla aún no incluye ese sitio. Por ahora pesa como Baja, pero la página no debe etiquetarlo como Baja; por eso usa barras vacías y contorno discontinuo en lugar de una barra llena.',
+    'brand.sources.score.title': 'Puntuación de fuentes',
+    'brand.sources.score.desc':
+      'El recuadro de resumen destaca la puntuación; la barra de al lado muestra la composición, y «Cómo se clasifican las fuentes» se despliega en una fila por nivel. Las reglas de cálculo y las advertencias van al final en letra pequeña.',
+    'brand.sources.score.color':
+      'La puntuación siempre va en tinta y no cambia de color por tramos. Resume una composición, y el rojo, ámbar y verde se leerían como un veredicto. Para saber de dónde sale el número, mira la barra.',
+    'brand.sources.use.title': 'Uso',
+    'brand.sources.use.1':
+      'Lista de referencias: una etiqueta con contorno al inicio de cada nota.',
+    'brand.sources.use.2':
+      'Recuadro de resumen: cifras sin contorno junto a la barra; etiquetas con contorno en la leyenda.',
+    'brand.sources.use.3':
+      'Tarjeta flotante de la nota: la etiqueta pasa a la primera línea de la tarjeta y el título de la fuente queda entero.',
+    'brand.sources.use.code.before':
+      'Los tres usos llaman al mismo componente, ',
+    'brand.sources.use.code.after': '; nunca escribas la etiqueta a mano.',
+    'brand.sources.dont.title': 'No hagas esto',
+    'brand.sources.dont.color.title': 'Solo color',
+    'brand.sources.dont.color.desc':
+      'Sin símbolo ni texto, quien tiene daltonismo no distingue los niveles.',
+    'brand.sources.dont.traffic.title': 'Puntuación en semáforo',
+    'brand.sources.dont.traffic.desc':
+      'La puntuación resume una composición; colorearla se lee como un veredicto.',
+    'brand.sources.dont.bare.title': 'Texto suelto pegado al título',
+    'brand.sources.dont.bare.desc':
+      'Renderiza el nivel con el componente para que la tarjeta flotante pueda moverlo.',
+    'brand.sources.dont.alarm.title': 'Baja o Sin clasificar como alerta',
+    'brand.sources.dont.alarm.desc':
+      'Baja es un tipo de fuente y Sin clasificar aún no está evaluada; ninguna de las dos significa que el artículo esté mal.',
 
     // ── 10 Applications ──────────────────────────────────────────
     'brand.apps.lede':

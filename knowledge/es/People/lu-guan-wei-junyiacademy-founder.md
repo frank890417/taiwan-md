@@ -30,10 +30,10 @@ relatedDiary: ['2026-06-14-013210-呂冠緯-evolve']
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'People/呂冠緯.md'
-sourceCommitSha: 'd6420fe005'
-sourceContentHash: 'sha256:31321e2281658622'
-sourceBodyHash: 'sha256:5b5dbb7b472ae1b0'
-translatedAt: '2026-12-05T07:40:50.819479+00:00'
+sourceCommitSha: 'bceedfc739'
+sourceContentHash: 'sha256:ed9f49c19bed81ec'
+sourceBodyHash: 'sha256:36b071d60b539e4c'
+translatedAt: '2026-12-22T16:10:17.672723+00:00'
 ---
 
 # Lü Kuan-wei: Obtuvo el título de médico pero no usó la bata blanca; apostó por algo más difícil de demostrar que salvar vidas
@@ -144,28 +144,30 @@ Pero hay que tener cuidado con la frase «aprendizaje adaptativo con IA» inflad
 
 En otras palabras, la IA en Junyi es una herramienta útil, pero el letrero de «aprendizaje adaptativo» grita más fuerte en el marketing de lo que la tecnología puede lograr. Esta distinción honesta es importante porque conecta directamente con la contradicción más dura de todo el texto.
 
-## Lo que la tecnología ayuda más, es precisamente a lo que le sobra
+## Lo que la tecnología más ayuda es, precisamente, a quienes menos lo necesitan
 
-La tesis en la que Lü Kuan-wei apostó es: la plataforma de autoestudio en línea puede eliminar la brecha educativa.
+La apuesta de Lü Kuan-wei es esta: mediante una plataforma de autoaprendizaje en línea, se puede cerrar la brecha educativa.
 
-Pero la evidencia académica global apunta casi unánimemente en dirección contraria. El investigador de tecnología educativa Justin Reich, en _Failure to Disrupt_ (La tecnología por sí sola no puede revolucionar la educación), argumenta repetidamente: los recursos de aprendizaje en línea gratuitos a menudo son mejor utilizados por quienes ya tienen recursos[^23]. El investigador de educación Mark Burns lo dijo más claramente en 2023: el efecto real de la educación en línea a menudo es «the educationally rich getting richer while the educationally poor get poorer» (los ricos en educación se enriquecen mientras los pobres en educación empobrecen)[^24]. Esto es lo que la comunidad educativa llama «efecto Mateo»: para usar bien las herramientas de autoestudio en línea, necesitas equipo, red estable, autodisciplina y padres que vigilen; y estos son precisamente lo que les falta a los niños en situación de pobreza. Un estudio en los Países Bajos durante la pandemia encontró que los niños de familias con bajo nivel educativo sufrieron pérdidas de aprendizaje un 60% mayores que otros niños[^25]. La tasa de finalización de los cursos masivos abiertos en línea (MOOC) ha estado históricamente por debajo del 13%, y los que finalizan se dividen a lo largo de líneas socioeconómicas y geográficas[^26].
+Sin embargo, la evidencia académica mundial apunta casi unánimemente en la dirección opuesta. El investigador de tecnología educativa Justin Reich, en su libro 《Failure to Disrupt》 (La tecnología por sí sola no puede transformar la educación), argumenta repetidamente que los recursos de aprendizaje en línea gratuitos suelen ser aprovechados mejor por quienes ya poseen recursos[^23]. El investigador educativo Mark Burns lo expresó de forma más directa en 2023: el efecto real de la educación en línea suele ser «the educationally rich getting richer while the educationally poor get poorer» (los educativamente ricos se hacen más ricos mientras que los educativamente pobres se hacen más pobres)[^24]. Este es el llamado «efecto Mateo» en el ámbito educativo: para aprovechar bien las herramientas de autoaprendizaje en línea, necesitas dispositivos, una conexión a internet estable, autodisciplina y padres que supervisen; y esto es precisamente lo que más les falta a los niños en situación de vulnerabilidad. Un estudio realizado en los Países Bajos durante la pandemia reveló que los niños de familias con menor nivel educativo sufrieron una pérdida de aprendizaje aproximadamente un 60 % mayor que otros niños[^25]. Además, las tasas de finalización de los cursos masivos abiertos en línea (MOOC) han sido históricamente inferiores al 13 %, y quienes los completan muestran una clara división según su nivel socioeconómico y ubicación geográfica[^26].
 
-> ⚠️ **Punto de controversia**: La crítica de la comentarista de tecnología educativa Audrey Watters es más afilada: cree que el punto de venta de «gratuito» es en sí mismo una trampa: cuando un recurso se declara abierto a todos gratuitamente, en realidad amplía la brecha entre quienes ya tienen la capacidad de usarlo y los demás[^27]. La Organización de las Naciones Unidas para la Educación, la Ciencia y la Cultura (UNESCO) incluso utilizó en 2023 el término «Ed-Tech Tragedy» (Tragedia de la tecnología educativa) para describir las consecuencias de la digitalización apresurada durante la pandemia[^28]. Estas voces no están dirigidas contra Junyi en particular, pero son el viento estructural en contra que las plataformas como Junyi deben cargar por naturaleza.
+> ⚠️ **Punto de controversia**: La crítica de la analista de tecnología educativa Audrey Watters es aún más incisiva: sostiene que el argumento de lo «gratuito» es, en sí mismo, una trampa. Cuando un recurso afirma ser gratuito para todos, en realidad suele ampliar la brecha entre quienes ya tienen la capacidad de utilizarlo y quienes no[^27]. Incluso la UNESCO utilizó en 2023 el término «Ed-Tech Tragedy» (la tragedia de la tecnología educativa) para describir las consecuencias de la digitalización apresurada durante la pandemia[^28]. Estas voces no se dirigen contra una plataforma específica, sino que representan el viento en contra estructural que las plataformas de educación uniforme deben enfrentar por naturaleza.
 
-Los números de Taiwán apoyan que este viento en contra es real. Según la evaluación internacional PISA 2022 de capacidad estudiantil, la diferencia en las calificaciones de matemáticas entre estudiantes urbanos y rurales en Taiwán fue de 54 puntos, equivalente aproximadamente a 2,7 años de escolaridad; la diferencia en lectura fue de 49 puntos y en ciencias de 44 puntos[^29].
+Las cifras de Taiwán también confirman que este viento en contra es real. Según los resultados del Programa para la Evaluación Internacional de Alumnos (PISA) de 2022, existe una diferencia de 54 puntos en matemáticas entre los estudiantes urbanos y rurales de Taiwán, lo que equivale aproximadamente a un desfase de 2,7 años escolares; además, la diferencia es de 49 puntos en lectura y de 44 puntos en ciencias[^29].
 
 ```tw-bars
 *Matemáticas | 54 | ≈2,7 años escolares
 Lectura | 49 |
 Ciencias | 44 |
-Fuente: PISA 2022 (OCDE), diferencia de calificaciones en tres materias entre estudiantes urbanos y rurales en Taiwán (puntos)
+Fuente: PISA 2022 (OECD), brecha de rendimiento entre estudiantes urbanos y rurales en Taiwán (puntos)
 ```
 
-Sin embargo, hay un punto de inflexión a menudo ignorado aquí. Académicos como Huang Min-hsiung de la Academia Sinica señalan que la brecha de aprendizaje en Taiwán no solo ocurre entre «urbano contra rural» o «escuela contra escuela»; la brecha más profunda se esconde dentro de la misma escuela, e incluso dentro de la misma clase; y la mayoría de los estudiantes con bajo rendimiento se concentran en áreas urbanas y townships, no en las zonas rurales más remotas[^30]. Este hallazgo hace complejo el conveniente etiqueta de «brecha urbano-rural»: la brecha es real, pero su forma es más fragmentada y difícil de llenar uniformemente con una plataforma que la de «urbano vs. rural».
+Los datos de PISA 2025, publicados en septiembre de 2026, también muestran la influencia del entorno familiar: la diferencia media en ciencias entre el cuarto superior y el cuarto inferior de los estudiantes con mejores y peores condiciones socioeconómicas en Taiwán fue de 91 puntos, una cifra cercana a la media de la OCDE de 85 puntos; además, esta brecha no se ha reducido desde 2015 hasta 2025[^52].
 
-El viento en contra más concreto está registrado en el escenario rural por The Reporter. Durante la suspensión de clases por la pandemia, en la Escuela Secundaria Sanmin de Yuli, de 112 estudiantes, 29 tuvieron que pedir prestado un computador a la escuela: casi una cuarta parte de los niños no tenían equipos disponibles en casa[^31]. La sucursal de reubicación de la Escuela Primaria Wanan solo tenía ADSL de 2M, que no podía reproducir videos en línea; los estudiantes tenían que caminar al centro comunitario para conectarse a la red[^32]. La profesora Wang Yi-xi de la Escuela Primaria y Secundaria Alishan dijo una palabra que calma: «El otro tercio son viejos amigos que no se pueden fijar; todos estamos persiguiendo a ese tercio»[^33]. Liu An-ting, fundadora de Teach For Taiwan (TFT), también dijo que en estas regiones, los desafíos causados por la suspensión total de clases probablemente solo el 10% pueden responderse con respuestas relativamente simples, «el otro 90% de los problemas aún no tienen respuesta»[^34].
+Sin embargo, hay un giro que suele pasarse por alto. Académicos como Huang Min-hsiung, del Academia Sinica, señalan que la brecha de aprendizaje en Taiwán no solo ocurre entre «lo urbano y lo rural» o «una escuela frente a otra», sino que la brecha más profunda se esconde dentro de la misma escuela o incluso dentro de la misma clase. Además, la mayoría de los estudiantes con bajo rendimiento se concentran en zonas urbanas y pueblos, no en las áreas rurales más remotas[^30]. Este hallazgo complica la etiqueta conveniente de «brecha urbano-rural»: la brecha es real, pero su forma es más fragmentada y difícil de cubrir mediante una plataforma que trate a todos por igual.
 
-Por bueno que sea una plataforma, primero necesita computadoras, una red lo suficientemente rápida y alguien que la acompañe para usarla. El efecto Mateo aquí es concreto: son los 29 computadoras prestadas de Yuli, la red lenta de Wanan, ese «tercio que no se puede fijar» de la boca de Wang Yi-xi. Lo que Lü Kuan-wei apostó va en contra de este viento.
+El viento en contra más tangible se encuentra en los relatos recogidos en las zonas rurales. Durante el cierre de escuelas por la pandemia, en la escuela secundaria San Min de Yuli, 29 de los 112 estudiantes tuvieron que pedir computadoras prestadas a la escuela: casi una cuarta parte de los niños no tenía dispositivos disponibles en casa[^31]. La sucursal de la escuela primaria Wan'an solo contaba con un ADSL de 2M, insuficiente para reproducir vídeos en línea, lo que obligaba a los estudiantes a desplazarse hasta el centro comunitario para poder conectarse[^32]. Wang Yi-chien, profesora de la escuela primaria y secundaria de Alishan, pronunció una frase que invita a la reflexión: «El otro tercio son aquellos amigos constantes a los que no logramos llegar; estamos persiguiendo a ese tercio»[^33]. Liu An-ting, fundadora de Taiwan Fund for Children and Families (TFT), también afirmó que en estas regiones, de los desafíos causados por el cierre total de las escuelas, solo un 10 % puede responderse con soluciones relativamente sencillas; «el otro 90 % de los problemas aún no tienen respuesta»[^34].
+
+Por muy buena que sea una plataforma, primero debe haber computadoras, internet lo suficientemente rápido y alguien que acompañe el proceso. El efecto Mateo es aquí muy concreto: son las 29 computadoras prestadas en Yuli, es la conexión insuficiente en Wan'an y es ese tercio de alumnos «imposibles de alcanzar» de los que habla Wang Yi-chien. Lo que Lü Kuan-wei apuesta es precisamente ir contra este viento.
 
 <div
   class="video-embed"
@@ -173,7 +175,7 @@ Por bueno que sea una plataforma, primero necesita computadoras, una red lo sufi
 >
   <iframe
     src="https://www.youtube.com/embed/neveYWSctgE"
-    title="Lü Kuan-wei: REMOTE TAIWAN | Conferencia Anual de IA Educativa 2030 de la Plataforma de Educación Uniforme (Junyi)"
+    title="呂冠緯：REMOTE TAIWAN｜均一教育平台 2030 教育 AI 年會"
     style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;"
     loading="lazy"
     allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
@@ -181,7 +183,7 @@ Por bueno que sea una plataforma, primero necesita computadoras, una red lo sufi
   ></iframe>
 </div>
 
-_Canal oficial de la Plataforma de Educación Uniforme (Junyi): Lü Kuan-wei en la conferencia «Remote Taiwan» de la Conferencia Anual de IA Educativa 2030, hablando precisamente de este viento en contra rural y de su argumento de que las zonas rurales no necesitan compasión, sino ser vistas._
+_Canal oficial de Junyi Education Platform: Lü Kuan-wei en su charla «Remote Taiwan» durante la Conferencia de IA Educativa 2030, donde aborda precisamente este viento en contra en las zonas rurales y sostiene que lo que estas regiones necesitan no es compasión, sino ser vistas._
 
 ## Cómo enfrentó ese viento: y la pared que admitió honestamente
 
@@ -257,104 +259,106 @@ Este artículo utiliza 3 imágenes con licencia pública y 3 videos oficiales de
 
 ## Referencias
 
-[^1]: [Lü Kuan-wei: A los nuevos estudiantes de la Facultad de Medicina de la Universidad Nacional de Taiwán](https://kuanweilu.blogspot.com/2015/09/NewNTUMEDers.html) — Blog de Lü Kuan-wei de 2015, auto-relato «completé la formación médica de siete años, aprobé el título de médico general, pero no ingresé a la formación de residente», es la fuente primaria más directa de «no usar la bata blanca».
+[^1]: [Lu Kuan-wei: Para los nuevos estudiantes de Medicina de la NTU](https://kuanweilu.blogspot.com/2015/09/NewNTUMEDers.html) — Blog de Lu Kuan-wei de 2015; él mismo relata que tras "completar siete años de formación médica y aprobar el examen de licencia para médicos de medicina general, no ingresó en la formación de médico residente". Es la fuente primaria directa de la frase "no llevar la bata blanca".
 
-[^2]: [Perfil de Fang Hsin-chou: Dar oportunidades a los jóvenes](https://official.junyiacademy.org/blog/chance-to-youth/) — Sitio web oficial de Junyi escrito por Lü Kuan-wei, registra la línea de tiempo de su práctica en la sucursal de Yunlin de la Universidad Nacional de Taiwán como estudiante de séptimo año, inspirado por Khan Academy, y su unión a Chengzhi después de retirarse.
+[^2]: [Perfil de Fang Hsin-chou: Dar oportunidades a los jóvenes](https://official.junyiacademy.org/blog/chance-to-youth/) — Escrito por Lu Kuan-wei para el sitio web oficial de Junyi; registra su cronología desde sus prácticas en la sucursal de NTU en Yunlin durante su séptimo año, su inspiración por Khan Academy y su incorporación a Cheng-Chih tras el servicio militar.
 
-[^3]: [Family del Futuro: Lü Kuan-wei que toma el bastón](https://futureparenting.cwgv.com.tw/family/content/index/28863) — Entrevista de _Vision Taiwan Family_, los periodistas relatan a Lü Kuan-wei encontrando a una paciente niña de crianza intergeneracional en la sucursal de Yunlin, preguntándose si podría ser él mismo hoy si estuviera en su situación.
+[^3]: [Future Family: Lu Kuan-wei asume una gran responsabilidad](https://futureparenting.cwgv.com.tw/family/content/index/28863) — Entrevista de Vision Forum Future Family; la periodista relata cómo Lu Kuan-wei, en la sucursal de Yunlin, conoció a una paciente criada por sus abuelos y se preguntó si, de estar en su lugar, podría haber llegado a ser quien es hoy.
 
-[^4]: [Lü Kuan-wei: Por qué abandoné la medicina por la educación](https://raylu.medium.com/我為何棄醫從教-86711e0d3300) — Auto-relato en Medium de Lü Kuan-wei, registrando la悟ación de la sala de cuidados paliativos «lo que más importa a las personas antes de morir son las relaciones y los deseos inconclusos» en texto literal.
+[^4]: [Lu Kuan-wei: Por qué dejé la medicina para dedicarme a la enseñanza](https://raylu.medium.com/我為何棄醫從教-86711e0d3300) — Relato personal en Medium de Lu Kuan-wei; registra las palabras textuales sobre su comprensión en una unidad de cuidados paliativos de que "lo que más le importa a una persona antes de partir son sus relaciones y sus deseos no cumplidos".
 
-[^5]: [Lü Kuan-wei: Por qué abandoné la medicina por la educación](https://raylu.medium.com/我為何棄醫從教-86711e0d3300) — Mismo auto-relato, registrando la observación de los centros de tutoría «solo podemos servir a quienes pueden pagar las altas tarifas».
+[^5]: [Lu Kuan-wei: Por qué dejé la medicina para dedicarme a la enseñanza](https://raylu.medium.com/我為何棄醫從教-86711e0d3300) — Mismo relato; registra su observación de que las academias de refuerzo "solo pueden servir a quienes pueden pagar altas cuotas de tutoría".
 
-[^6]: [Discurso de graduación de Junyi 2022](https://official.junyiacademy.org/blog/3mforgraduation/) — Discurso de Lü Kuan-wei a los graduados, «los médicos necesitan salvar a las personas una por una... más temprano, más masivo», texto literal, reemplazando la cita antigua sin fuente.
+[^6]: [Discurso de graduación Junyi 2022](https://official.junyiacademy.org/blog/3mforgraduation/) — Palabras de Lu Kuan-wei a los graduados; texto original de "un médico necesita salvar a una persona, luego a otra... de forma más temprana y en mayor cantidad", sustituyendo citas de versiones anteriores sin fuente verificable.
 
-[^7]: [Lü Kuan-wei: Por qué abandoné la medicina por la educación](https://raylu.medium.com/我為何棄醫從教-86711e0d3300) — Mismo auto-relato, registrando su punto de corte «si me dedico a la educación durante tres años sin resultados, vuelvo al hospital».
+[^7]: [Lu Kuan-wei: Por qué dejé la medicina para dedicarme a la enseñanza](https://raylu.medium.com/我為何棄醫從教-86711e0d3300) — Mismo relato; registra el límite de tiempo que se impuso a sí mismo: "si después de tres años dedicados a la educación no hay resultados, volveré al hospital".
 
-[^8]: [Lü Kuan-wei: Por qué abandoné la medicina por la educación](https://raylu.medium.com/我為何棄醫從教-86711e0d3300) — Mismo auto-relato, registrando su diálogo con sus padres, prometiendo «me mantendré a mí mismo, no les seré una carga».
+[^8]: [Lu Kuan-wei: Por qué dejé la medicina para dedicarme a la enseñanza](https://raylu.medium.com/我為何棄醫從教-86711e0d3300) — Mismo relato; registra las palabras textuales de su conversación con sus padres, prometiendo que "se mantendrá a sí mismo y no será una carga para ellos".
 
-[^9]: [Perfil de Fang Hsin-chou: Dar oportunidades a los jóvenes](https://official.junyiacademy.org/blog/chance-to-youth/) — Sitio web oficial de Junyi registra que Lü Kuan-wei se unió a la Fundación de Educación Chengzhi como profesor de proyecto en julio de 2013 después de su retiro.
+[^9]: [Perfil de Fang Hsin-chou: Dar oportunidades a los jóvenes](https://official.junyiacademy.org/blog/chance-to-youth/) — El sitio web oficial de Junyi registra que Lu Kuan-wei se incorporó a la Fundación Educativa Cheng-Chih como profesor de proyectos en julio de 2013, tras finalizar su servicio militar.
 
-[^10]: [Perfil de Fang Hsin-chou: Dar oportunidades a los jóvenes](https://official.junyiacademy.org/blog/chance-to-youth/) — Sitio web oficial de Junyi escrito por Lü Kuan-wei, registra la llamada telefónica antes de la cirugía de cáncer de pulmón de Fang Hsin-chou en 2013 «por favor continúa... al menos diez años, ¿sí? Confío en ti», texto literal.
+[^10]: [Perfil de Fang Hsin-chou: Dar oportunidades a los jóvenes](https://official.junyiacademy.org/blog/chance-to-youth/) — Escrito por Lu Kuan-wei para el sitio web oficial de Junyi; registra las palabras textuales de aquella llamada antes de la cirugía de cáncer de pulmón de Fang Hsin-chou en 2013: "por favor, continúa... al menos diez años, ¿está bien? Confío en ti".
 
-[^11]: [Artículo de homenaje a Fang Hsin-chou](https://official.junyiacademy.org/blog/xin-zhou-fang/) — Sitio web oficial de Junyi homenajeando a Fang Hsin-chou, registrando su encargo «hazlo bien en Junyi durante 10 años, porque solo en 10 años hay oportunidad de un cambio educativo».
+[^11]: [Texto conmemorativo de Fang Hsin-chou](https://official.junyiacademy.org/blog/xin-zhou-fang/) — Sitio web oficial de Junyi en memoria de Fang Hsin-chou; registra su encargo: "hazlo bien en Junyi durante 10 años, porque solo tras 10 años habrá oportunidad de un cambio educativo".
 
-[^12]: [Perfil de Fang Hsin-chou: Dar oportunidades a los jóvenes](https://official.junyiacademy.org/blog/chance-to-youth/) — Mismo artículo, registrando la respuesta de Lü Kuan-wei a la confianza de Fang Hsin-chou «resulta que... y un joven con potencial de desarrollo», texto literal.
+[^12]: [Perfil de Fang Hsin-chou: Dar oportunidades a los jóvenes](https://official.junyiacademy.org/blog/chance-to-youth/) — Mismo artículo; registra la respuesta textual de Lu Kuan-wei ante la confianza de Fang Hsin-chou: "resulta que... es un joven con potencial de desarrollo".
 
-[^13]: [Preguntas frecuentes de Junyi](https://official.junyiacademy.org/about/faqs/) — Explicación oficial de Junyi de la independencia de la Fundación Chengzhi el 1 de enero de 2018 para crear la «Fundación de Educación de la Plataforma Junyi», con Lü Kuan-wei como presidente del consejo de administración y director ejecutivo.
+[^13]: [Preguntas frecuentes (FAQ) de Junyi](https://official.junyiacademy.org/about/faqs/) — Explicación oficial de Junyi sobre la evolución organizacional desde el 1 de enero de 2018, cuando se fundó independientemente de la Fundación Cheng-Chih como la "Fundación Educativa Plataforma Junyi", con Lu Kuan-wei como presidente y director ejecutivo.
 
-[^14]: [Entrevista de Junyi 2018 de director ejecutivo a presidente del consejo de administración](https://official.junyiacademy.org/blog/kuan_wei_interview_2018/) — Entrevista en el sitio web oficial de Junyi, registrando la心境 de Lü Kuan-wei después de asumir como presidente del consejo de administración «legalmente debo asumir la responsabilidad, la sensación es completamente diferente».
+[^14]: [Entrevista de Junyi 2018: De Director Ejecutivo a Presidente](https://official.junyiacademy.org/blog/kuan_wei_interview_2018/) — Entrevista en el sitio web oficial de Junyi; registra el estado mental textual de Lu Kuan-wei tras asumir la presidencia: "legalmente soy responsable, y el sentimiento es completamente distinto".
 
-[^15]: [Wikipedia: Plataforma de Educación Uniforme (Junyi)](https://zh.wikipedia.org/zh-tw/均一教育平台) — Registra que «Junyi» proviene de «equidad, excelencia», el origen del nombre prestado de la escuela primaria y secundaria Junyi de Taitung de Yen Chang-shou (debe cruzarse con fuentes primarias).
+[^15]: [Wikipedia: Plataforma Educativa Junyi](https://zh.wikipedia.org/zh-tw/均一教育平台) — Incluye el origen del nombre "Junyi", derivado de "igualdad y excelencia" (均等、一流), tomado prestado de la Escuela Primaria y Secundaria Junyi en Taitung (requiere verificación cruzada con fuentes primarias).
 
-[^16]: [Wikipedia: Plataforma de Educación Uniforme (Junyi)](https://zh.wikipedia.org/zh-tw/均一教育平台) — Registra el lanzamiento de Junyi en octubre de 2012, comenzando con la traducción de más de mil videos de Khan Academy.
+[^16]: [Wikipedia: Plataforma Educativa Junyi](https://zh.wikipedia.org/zh-tw/均一教育平台) — Incluye la historia temprana de Junyi, que se lanzó en octubre de 2012 comenzando con la traducción de más de mil videos de Khan Academy.
 
-[^17]: [junyiacademy/perseus (GitHub)](https://github.com/junyiacademy/perseus) — Repositorio de código fuente donde Junyi hizo un fork del sistema de problemas Perseus de Khan Academy, confirmando la integración técnica de la licencia abierta CC BY-NC-SA en lugar de un acuerdo exclusivo.
+[^17]: [junyiacademy/perseus (GitHub)](https://github.com/junyiacademy/perseus) — Repositorio de código fuente donde Junyi realizó un fork del sistema de problemas Perseus de Khan Academy en GitHub; esto evidencia una integración técnica bajo licencia abierta CC BY-NC-SA en lugar de un acuerdo de exclusividad.
 
-[^18]: [Wikipedia: Plataforma de Educación Uniforme (Junyi)](https://zh.wikipedia.org/zh-tw/均一教育平台) — Registra que desde 2014 Junyi comenzó a producir contenido propio alineado con el plan de estudios de Taiwán, y que Lü Kuan-wei se reunió con el fundador de Khan Academy, Sal Khan.
+[^18]: [Wikipedia: Plataforma Educativa Junyi](https://zh.wikipedia.org/zh-tw/均一教育平台) — Incluye registros desde 2014 sobre la creación de contenido propio alineado con el currículo de Taiwán y la visita de Lu Kuan-wei al fundador de Khan Academy, Sal Khan.
 
-[^19]: [Informe de Impacto Anual 2024 de Junyi](https://official.junyiacademy.org/2024-annual-report/) — Informe verificado por KPMG, números SSOT: 5.289.000 registrados acumulados, 271.000 activos mensuales, 29.162 videos, 121.539 problemas.
+[^19]: [Informe de Impacto Anual Junyi 2024](https://official.junyiacademy.org/2024-annual-report/) — Informe anual auditado por KPMG; datos SSOT (fuente única de verdad): 5,289,000 usuarios registrados acumulados, 271,000 usuarios activos mensuales, 29,162 videos y 121,539 ejercicios.
 
-[^20]: [Informe de Impacto Anual 2024 de Junyi](https://official.junyiacademy.org/2024-annual-report/) — Auto-definición de Junyi como «la plataforma de aprendizaje digital K12 gratuita más grande de Taiwán», pero sin reconocimiento de tercera parte, por lo que debe marcarse como «autodefinición».
+[^20]: [Informe de Impacto Anual Junyi 2024](https://official.junyiacademy.org/2024-annual-report/) — Junyi se autodefine como "la mayor plataforma digital de aprendizaje K-12 gratuita de Taiwán"; sin embargo, al no haber una certificación de terceros, debe marcarse como "autodefinición".
 
-[^21]: [Caso técnico de Junyi de iKala](https://ikala.cloud/cases/junyi) — Registra que el diagnóstico inteligente de Junyi se basa en la nube de Google, usando procesamiento de lenguaje natural para recomendación; la sustancia técnica es LLM generando problemas + árbol de conocimiento basado en reglas, no el modelo de seguimiento de conocimiento académico.
+[^21]: [iKala: Caso de estudio técnico de la Plataforma Educativa Junyi](https://ikala.cloud/cases/junyi) — Registra que el diagnóstico inteligente de Junyi se construye sobre Google Cloud y utiliza procesamiento de lenguaje natural para recomendaciones; técnicamente consiste en generación de preguntas mediante LLM + árboles de conocimiento basados en reglas, no es un modelo de seguimiento de conocimientos académico.
 
-[^22]: [Historia de uso de Jutor por estudiantes de Junyi](https://official.junyiacademy.org/blog/jutor-story/) — Sitio web oficial de Junyi registra el texto literal de la experiencia de Zhiqing, estudiante de escuela preparatoria de primera opción, usando Jutor para practicar oralidad.
+[^22]: [Historias de uso estudiantil de Junyi Jutor](https://official.junyiacademy.org/blog/jutor-story/) — El sitio web oficial de Junyi incluye el testimonio textual de Zhi-qing, una estudiante que ingresó en la preparatoria de su primera opción, sobre el uso de Jutor para practicar expresión oral.
 
-[^23]: [Justin Reich _Failure to Disrupt_ (Educación Digital de Stanford)](https://digitaleducation.stanford.edu/book-series/2023/justin-reich-failure-disrupt-why-technology-alone-cant-transform-education) — Obra representativa donde el investigador de tecnología educativa argumenta que la tecnología por sí sola no puede revolucionar la educación y que los recursos gratuitos son mejor utilizados por quienes tienen recursos.
+[^23]: [Justin Reich, "Failure to Disrupt" (Educación Digital en Stanford)](https://digitaleducation.stanford.edu/book-series/2023/justin-reich-failure-disrupt-why-technology-alone-cant-transform-education) — Obra representativa de este académico en tecnología educativa que argumenta que la tecnología por sí sola no puede transformar la educación y cómo los recursos gratuitos suelen ser mejor aprovechados por quienes ya tienen recursos.
 
-[^24]: [How the Other Half Learns Online (UKFIET, Burns 2023)](https://www.ukfiet.org/2023/how-the-other-half-learns-online-educations-equity-issues/) — Mark Burns habla de la equidad en la educación en línea, proponiendo el efecto Mateo de «los ricos en educación se enriquecen mientras los pobres en educación empobrecen».
+[^24]: [How the Other Half Learns Online (UKFIET, Burns 2023)](https://www.ukfiet.org/2023/how-the-other-half-learns-online-educations-equity-issues/) — Mark Burns analiza el problema de la equidad en la educación en línea, proponiendo el efecto Mateo: "en educación, los ricos se hacen más ricos y los pobres más pobres".
 
-[^25]: [Estudio de brecha de pérdida de aprendizaje en Países Bajos (arXiv 2509.22136)](https://arxiv.org/pdf/2509.22136) — Estudio académico indica que durante la pandemia, los niños de familias con bajo nivel educativo sufrieron un 60% más de pérdida de aprendizaje.
+[^25]: [Estudio sobre la brecha de pérdida de aprendizaje en los Países Bajos (arXiv 2509.22136)](https://arxiv.org/pdf/2509.22136) — Investigación académica que indica que, durante la pandemia, la pérdida de aprendizaje de los niños de familias con menor nivel educativo fue aproximadamente un 60% mayor.
 
-[^26]: [¿La educación en línea amplifica la desigualdad? (ScienceDirect)](https://www.sciencedirect.com/science/article/abs/pii/S1043951X24001937) — Artículo académico que examina el efecto de amplificación de la desigualdad en la educación en línea, incluyendo evidencia de que la tasa de finalización de MOOC es inferior al 13% y se divide a lo largo de líneas socioeconómicas y geográficas.
+[^26]: [¿Amplifica la educación en línea la desigualdad? (ScienceDirect)](https://www.sciencedirect.com/science/article/abs/pii/S1043951X24001937) — Artículo académico que examina el efecto de amplificación de la desigualdad en la educación en línea, incluyendo evidencia de tasas de finalización de MOOC inferiores al 13% y una división socioeconómica y geográfica.
 
-[^27]: [Audrey Watters: The Inequalities of Online Education](http://hackeducation.com/2015/04/08/inequalities) — Comentarista de tecnología educativa argumenta que los recursos «gratuitos» a menudo amplían la brecha entre quienes ya tienen la capacidad de usarlos y los demás.
+[^27]: [Audrey Watters: Las desigualdades de la educación en línea](http://hackeducation.com/2015/04/08/inequalities) — Crítica de tecnología educativa que argumenta que los recursos "gratuitos" a menudo amplían la brecha entre los usuarios con capacidades previas y los demás.
 
-[^28]: [UNESCO: Ed-Tech Tragedy](https://www.unesco.org/en/digital-education/ed-tech-tragedy) — UNESCO utiliza «Tragedia de la tecnología educativa» para revisar las consecuencias de la digitalización apresurada durante la pandemia.
+[^28]: [UNESCO: La tragedia de la tecnología educativa](https://www.unesco.org/en/digital-education/ed-tech-tragedy) — La UNESCO examina las consecuencias de la digitalización apresurada durante la pandemia bajo el concepto de "la tragedia de la tecnología educativa".
 
-[^29]: [Media Xinhuanet: Brecha urbano-rural de Taiwán en PISA 2022](https://www.cmmedia.com.tw/home/articles/43949) — Cita datos de PISA 2022 de OCDE, diferencia de 54 puntos en matemáticas (aprox. 2,7 años escolares), 49 en lectura, 44 en ciencias entre estudiantes urbanos y rurales en Taiwán.
+[^29]: [Xin Media: Brecha urbano-rural en PISA 2022 en Taiwán](https://www.cmmedia.com.tw/home/articles/43949) — Cita datos de OECD PISA 2022; los estudiantes de zonas urbanas y rurales en Taiwán presentan una diferencia de 54 puntos en matemáticas (aprox. 2.7 años escolares), 49 en lectura y 44 en ciencias.
 
-[^30]: [Ciencia Panmática: Huang Min-hsiung habla de la brecha de aprendizaje](https://pansci.asia/archives/123763) — Investigación de Huang Min-hsiung de Academia Sinica indica que la brecha de aprendizaje en Taiwán se esconde más profundamente dentro de las escuelas e incluso de las clases; la mayoría de los estudiantes con bajo rendimiento se concentran en áreas urbanas y townships, no en zonas rurales.
+[^30]: [Pan-Science: Huang Min-hsiung habla sobre la brecha de aprendizaje](https://pansci.asia/archives/123763) — La investigación de Huang Min-hsiung del Academia Sinica señala el matiz de que la brecha de aprendizaje en Taiwán está más profundamente arraigada dentro de las escuelas e incluso dentro de las clases, y que la mayoría de los estudiantes con bajo rendimiento se concentran en áreas urbanas en lugar de zonas rurales.
 
-[^31]: [The Reporter: Desigualdad de oportunidades educativas bajo la pandemia](https://www.twreporter.org/a/covid-19-education-opportunity-inequality) — Escenario rural de The Reporter, registra que de 112 estudiantes en la Escuela Secundaria Sanmin de Yuli, 29 tuvieron que pedir prestado un computador, brecha de equipo digital.
+[^31]: [The Reporter: Desigualdad de oportunidades educativas durante la pandemia](https://www.twreporter.org/a/covid-19-education-opportunity-inequality) — Reportaje desde zonas rurales; registra que de 112 estudiantes de la Escuela Secundaria San-Min en Yuli, 29 necesitaban pedir prestadas computadoras debido a la brecha de equipos digitales.
 
-[^32]: [The Reporter: Desigualdad de oportunidades educativas bajo la pandemia](https://www.twreporter.org/a/covid-19-education-opportunity-inequality) — Mismo artículo, registra que la sucursal de reubicación de la Escuela Primaria Wanan solo tenía ADSL de 2M, los estudiantes tenían que caminar al centro comunitario para conectarse.
+[^32]: [The Reporter: Desigualdad de oportunidades educativas durante la pandemia](https://www.twreporter.org/a/covid-19-education-opportunity-inequality) — Mismo artículo; registra que la sucursal Zhen-xing de la Escuela Primaria Wan-an solo contaba con 2M ADSL, obligando a los estudiantes a ir al centro comunitario para conectarse a internet.
 
-[^33]: [The Reporter: Desigualdad de oportunidades educativas bajo la pandemia](https://www.twreporter.org/a/covid-19-education-opportunity-inequality) — Mismo artículo, registra el texto literal de la profesora Wang Yi-xi de la Escuela Primaria y Secundaria Alishan «el otro tercio son viejos amigos que no se pueden fijar; todos estamos persiguiendo a ese tercio».
+[^33]: [The Reporter: Desigualdad de oportunidades educativas durante la pandemia](https://www.twreporter.org/a/covid-19-education-opportunity-inequality) — Mismo artículo; incluye las palabras textuales de Wang Yi-qian, profesora de escuelas primarias y secundarias de Alishan: "el otro tercio son viejos amigos que no podemos ver con regularidad; todos estamos persiguiendo a ese tercio".
 
-[^34]: [The Reporter: Desigualdad de oportunidades educativas bajo la pandemia](https://www.twreporter.org/a/covid-19-education-opportunity-inequality) — Mismo artículo, registra el texto literal de Liu An-ting, fundadora de Teach For Taiwan, «el otro 90% de los problemas aún no tienen respuesta».
+[^34]: [The Reporter: Desigualdad de oportunidades educativas durante la pandemia](https://www.twreporter.org/a/covid-19-education-opportunity-inequality) — Mismo artículo; incluye las palabras textuales de Liu An-ting, fundadora de Teach for Taiwan: "el 90% restante de los problemas aún no tienen respuesta".
 
-[^35]: [Informe de Impacto Anual 2024 de Junyi](https://official.junyiacademy.org/2024-annual-report/) — Registra que la «ayuda al aprendizaje» de Junyi es guiada por profesores, la ubicación de zonas rurales en aulas «ni montaña ni ciudad», y otros mecanismos anti-efecto Mateo.
+[^35]: [Informe de Impacto Anual Junyi 2024](https://official.junyiacademy.org/2024-annual-report/) — Registra mecanismos contra el efecto Mateo, como que "el apoyo al aprendizaje es guiado por el profesor" y la posición de Junyi en aulas de zonas rurales "no montañosas ni urbanas".
 
-[^36]: [Plataforma de Beneficio Público: Plan de Cultivo de Semillas en Zonas Rurales](https://www.thealliance.org.tw/service/275) — Registra el cultivo de profesores semilla en zonas rurales (265, 80% indígenas) y la capacitación de profesores para tutoría de pobreza (80% nunca habían usado plataformas digitales antes).
+[^36]: [Plataforma de Beneficencia: Proyecto de Cultivo de Semillas en Zonas Rurales](https://www.thealliance.org.tw/service/275) — Registra el cultivo de maestros semilla en zonas rurales (265 personas, 80% indígenas) y la formación de tutores para estudiantes desfavorecidos (87% no habían usado plataformas digitales anteriormente).
 
-[^37]: [Informe de Impacto Anual 2024 de Junyi](https://official.junyiacademy.org/2024-annual-report/) — Auto-evaluación de la eficacia de la ayuda al aprendizaje de Junyi: grupo de uso 27% vs. no uso 23%, ni montaña ni ciudad 32% vs. 25% (seguimiento de más de 6.000 estudiantes).
+[^37]: [Informe de Impacto Anual Junyi 2024](https://official.junyiacademy.org/2024-annual-report/) — Autoevaluación de la eficacia del apoyo al aprendizaje de Junyi: tasa de aprobación del grupo con apoyo del 27% vs. 23% sin apoyo; zonas no montañosas/no urbanas 32% vs. 25% (seguimiento de más de 6,000 estudiantes).
 
-[^38]: [Informe de Impacto Anual 2024 de Junyi](https://official.junyiacademy.org/2024-annual-report/) — El informe no proporciona estudios de eficacia de ECA o revisión por pares independientes, ni publica tasas de retención/abandono de zonas rurales (hallazgo negativo, confirmado tras 34 búsquedas que no encontraron estudios independientes públicos).
+[^38]: [Informe de Impacto Anual Junyi 2024](https://official.junyiacademy.org/2024-annual-report/) — El informe anual no proporciona estudios de eficacia mediante RCT independientes de terceros o revisión por pares, ni publica las tasas de retención/pérdida en zonas rurales (hallazgo negativo; confirmado tras 34 búsquedas que no hay estudios independientes publicados).
 
-[^39]: [Resultados de Eficacia de Khan Academy (2024)](https://blog.khanacademy.org/khan-academy-efficacy-results-november-2024/) — Khan Academy publica resultados de ECA de escala de 11.000 personas en Toronto y 5.500 en la India, como contraste para la «ausencia de ECA» de Junyi.
+[^39]: [Khan Academy Efficacy Results (2024)](https://blog.khanacademy.org/khan-academy-efficacy-results-november-2024/) — Khan Academy publicó resultados de eficacia mediante RCT a escala de 11,000 personas en Toronto y 5,500 en India, que sirven como contraste para la "ausencia de RCT" en Junyi.
 
-[^40]: [Advocate: Las herramientas digitales no equivalen a la transformación digital](https://ubrand.udn.com/ubrand/story/11817/5996382) — Reporte de _Advocate_ en _United Daily News_, registra el texto literal de Lü Kuan-wei en 2021 «el uso de herramientas digitales no equivale a la llegada de una transformación digital».
+[^40]: [Advocates: Las herramientas digitales no equivalen a la transformación digital](https://ubrand.udn.com/ubrand/story/11817/5996382) — Reportaje de United Daily News Advocates; incluye las palabras textuales de Lu Kuan-wei en 2021: "el uso de herramientas digitales no equivale a la llegada de la transformación digital".
 
-[^41]: [Media Xinhuanet: Problema de equidad de «una tableta por cada estudiante»](https://www.cmmedia.com.tw/home/articles/43949) — Cita a Lü Kuan-wei hablando de la diferencia de guía en el uso de tabletas entre familias de alto y bajo estatus socioeconómico, la visión de que «una tableta por cada estudiante debe ir acompañada de un profesor por cada estudiante».
+[^41]: [Xin Media: El problema de equidad del uso generalizado de tablets](https://www.cmmedia.com.tw/home/articles/43949) — Cita el argumento de Lu Kuan-wei sobre las diferencias en la orientación del uso de tablets entre familias de distintos niveles socioeconómicos, y su visión de que "el uso de tablets por parte de los estudiantes debe ir acompañado de profesores".
 
-[^42]: [Lü Kuan-wei: Junyi tambaleándose en el camino de la diversidad e inclusión (Medium)](https://raylu.medium.com/在融合多元的路上跌跌撞撞的均一-21abbed48cc9) — Lü Kuan-wei habla de la visión 2.0 de Junyi, admitiendo «todavía no tengo todas las respuestas».
+[^42]: [Lu Kuan-wei: Junyi tropezando en el camino hacia la integración de la diversidad (Medium)](https://raylu.medium.com/在融合多元的路上跌跌撞撞的均一-21abbed48cc9) — Lu Kuan-wei habla sobre la visión de Junyi 2.0, admitiendo honestamente que "aún no tengo todas las respuestas".
 
-[^43]: [Preguntas frecuentes de Junyi](https://official.junyiacademy.org/about/faqs/) — Explicación oficial de Junyi de la razón de no competir por licitaciones gubernamentales en el «principio de tres no», registrando literalmente «para poder cumplir bien el papel de supervisión».
+[^43]: [Preguntas frecuentes (FAQ) de Junyi](https://official.junyiacademy.org/about/faqs/) — Explicación oficial de Junyi sobre el motivo por el cual, dentro de sus "tres principios de no hacer", no compiten en licitaciones gubernamentales; incluye textualmente: "para poder desempeñar bien el papel de supervisión".
 
-[^44]: [Informe de Impacto Anual 2024 de Junyi](https://official.junyiacademy.org/2024-annual-report/) — Datos financieros SSOT: ingresos totales de 2024 de aproximadamente 96,92 millones, donaciones representan 98,87%, ayuda gubernamental 0, verificado por KPMG.
+[^44]: [Informe de Impacto Anual Junyi 2024](https://official.junyiacademy.org/2024-annual-report/) — Datos financieros SSOT: ingresos totales de 2024 de aproximadamente NT$96.92 millones, las donaciones representan el 98.87%, subsidios gubernamentales 0; auditado por KPMG.
 
-[^45]: [Informe de Impacto Anual 2024 de Junyi](https://official.junyiacademy.org/2024-annual-report/) — Registra a los principales donantes Google, TSMC, ASML, DBS, y la donación de 2019 de Google.org de aproximadamente un millón de dólares, el primer caso en Taiwán.
+[^45]: [Informe de Impacto Anual Junyi 2024](https://official.junyiacademy.org/2024-annual-report/) — Registra a los principales donantes: Google, TSMC, ASML y DBS, así como la primera donación en Taiwán de aproximadamente un millón de dólares estadounidenses realizada por Google.org en 2019.
 
-[^46]: [Artículo de homenaje a Fang Hsin-chou](https://official.junyiacademy.org/blog/xin-zhou-fang/) — Registra que Fang Hsin-chou aportó fondos anuales antes de la independencia de Junyi, y el capital de operación del primer año después de la independencia; actualmente es «socio fundador».
+[^46]: [Texto conmemorativo de Fang Hsin-chou](https://official.junyiacademy.org/blog/xin-zhou-fang/) — Registra las aportaciones anuales de Fang Hsin-chou antes de la independencia de Junyi y el capital operativo del primer año tras su independencia; actualmente es "socio fundador".
 
-[^47]: [Junyi: Foro de Educación de la Universidad Nacional Chengchi habla de IA](https://official.junyiacademy.org/blog/junyi_nccu_ai/) — Registra los datos literales de la baja natalidad de Lü Kuan-wei «el año pasado, solo hubo 107.000 recién nacidos en todo el país; en febrero de este año, solo hubo más de 6.000».
+[^47]: [Junyi: Discusión sobre IA en el Foro Educativo de NCCU](https://official.junyiacademy.org/blog/junyi_nccu_ai/) — Incluye los datos textuales de Lu Kuan-wei sobre la baja natalidad: "el año pasado en todo Taiwán solo hubo 107,000 nacimientos; este febrero solo hubo poco más de 6,000".
 
-[^48]: [Junyi: Foro de Educación de la Universidad Nacional Chengchi habla de IA](https://official.junyiacademy.org/blog/junyi_nccu_ai/) — Mismo artículo, registra el texto literal de la propuesta de Lü Kuan-wei «los problemas de la educación intelectual, realmente el 90% se pueden delegar a la IA».
+[^48]: [Junyi: Discusión sobre IA en el Foro Educativo de NCCU](https://official.junyiacademy.org/blog/junyi_nccu_ai/) — Mismo artículo; incluye la afirmación textual de Lu Kuan-wei: "el noventa por ciento de los problemas de la educación intelectual realmente pueden delegarse a la IA".
 
-[^49]: [Junyi: Foro de Educación de la Universidad Nacional Chengchi habla de IA](https://official.junyiacademy.org/blog/junyi_nccu_ai/) — Mismo artículo, registra el texto literal «Taiwán ya no tiene tiempo para esperar... porque la educación es lo que tiene el efecto de interés compuesto más largo».
+[^49]: [Junyi: Discusión sobre IA en el Foro Educativo de NCCU](https://official.junyiacademy.org/blog/junyi_nccu_ai/) — Mismo artículo; incluye las palabras textuales: "Taiwán ya no tiene tiempo para esperar... porque lo que tiene el efecto compuesto más largo es la educación".
 
-[^50]: [Human Rights Watch: Students Not Products (2022)](https://www.hrw.org/report/2022/05/25/how-dare-they-peep-my-private-life/childrens-rights-violations-governments) — Human Rights Watch examina la recopilación de datos de niños en productos de tecnología educativa de varios países, señalando que el sitio web de Junyi tiene rastreadores de Google Analytics y DoubleClick.
+[^50]: [Human Rights Watch: Students Not Products (2022)](https://www.hrw.org/report/2022/05/25/how-dare-they-peep-my-private-life/childrens-rights-violations-governments) — Human Rights Watch examina la recopilación de datos de niños en tecnología educativa en varios países, señalando que el sitio web de Junyi contiene rastreadores de Google Analytics y DoubleClick.
 
-[^51]: [Plataforma de Beneficio Público: Plan de Cultivo de Semillas en Zonas Rurales](https://www.thealliance.org.tw/service/275) — Registra que niños indígenas Bunun en la aldea Banan de Namaxia, Kaohsiung, usaron Jutor de Junyi para practicar inglés, y pudieron contar en inglés las historias tradicionales de su aldea a un grupo de visitantes internacionales.
+[^51]: [Plataforma de Beneficencia: Proyecto de Cultivo de Semillas en Zonas Rurales](https://www.thealliance.org.tw/service/275) — Registra cómo los niños de la tribu Bunun en Nanubafan, Kaohsiung, usan Jutor para practicar inglés y pueden contar las historias tradicionales de su tribu en inglés a delegaciones internacionales.
+
+[^52]: [PISA 2025 Results (Volume I) — Country Notes: Chinese Taipei](https://www.oecd.org/en/publications/pisa-2025-results-volume-i-country-notes_2d4ff9ea-en/chinese-taipei_84f6c873-en.html) — Informe nacional de Taiwán publicado por la OECD en septiembre de 2026: los estudiantes en el 25% inferior y superior del nivel socioeconómico presentan una diferencia de 91 puntos en ciencias (promedio de la OECD es 85); la brecha se mantuvo estable entre 2015 y 2025, mientras que el promedio de la brecha de la OECD se redujo en el mismo periodo.

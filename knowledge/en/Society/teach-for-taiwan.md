@@ -21,10 +21,10 @@ lastVerified: 2026-04-08
 lastHumanReview: true
 readingTime: 12
 translatedFrom: 'Society/為台灣而教TFT.md'
-sourceCommitSha: '4b6d28c54'
-sourceContentHash: 'sha256:d24206673c791f9a'
-sourceBodyHash: 'sha256:2ed9c66e6cdd44d6'
-translatedAt: '2026-05-09T14:29:43Z'
+sourceCommitSha: '60650584a3'
+sourceContentHash: 'sha256:d6b1f1e0cfa232da'
+sourceBodyHash: 'sha256:1a41300d52188e05'
+translatedAt: '2026-12-22T18:17:31.001422+00:00'
 ---
 
 > **30-second overview:** Taiwan's PISA scores rank among the world's best, but disadvantaged students fall as much as six academic years behind their peers. In 2014, 24-year-old Princeton graduate Liu An-ting founded Teach For Taiwan (TFT) with NT$2,000, sending top university graduates to teach in remote elementary schools for two years. Eleven years on, more than 400 TFT teachers have entered 85 schools across nine counties and cities, accompanying over 7,000 children. Eighty percent of alumni remain in the field of education. But the questions have never stopped: Is six weeks of training enough? Do urban elites understand indigenous communities? Is this a systemic solution, or just another well-meaning cultural intrusion?
@@ -37,19 +37,19 @@ At the time she was 26, and had already spent two years in Taiwan's most impover
 
 The word "luck" in her mouth was not a figure of speech. She was saying: the mere fact that you can sit here and listen to a speech is itself the product of an unfair arrangement. What do you plan to do about that unfairness?
 
-## A Six-Year Gap: The Number Taiwan's Education System Most Resists Facing
+## A Six-Year Gap: The Numbers Taiwan's Education System Least Wants to Face
 
-Taiwan's education performance is among the best in the world. In PISA assessments, Taiwanese students have long ranked in the global top ten in mathematics and science. But if the camera shifts away from the average and points at the gap between the highest and lowest scores — Taiwan was once ranked first in the world for that spread.[^2]
+Taiwan's educational performance ranks among the best in the world. In PISA assessments, Taiwanese students' mathematics scores have ranked in the global top five across seven assessments from 2006 to 2025, and science ranked 4th in 2025[^21]. However, if you shift the lens away from the averages and focus on the gap between the highest and lowest scores—Taiwan was once number one in the world[^2].
 
-The numbers are as follows: students from the most disadvantaged socioeconomic backgrounds fall as many as six years behind students from advantaged families.[^3] The probability of a student in Taipei entering a university is 3.32 times that of a student from a remote area.[^4] There are 814 elementary schools classified as "remote" across Taiwan, serving nearly 100,000 students, who represent 5.3% of the national student population.[^5]
+The numbers are as follows: children from the most disadvantaged socioeconomic backgrounds lag behind children from advantaged families by up to six years in academic performance[^3]. The probability of a student in Taipei getting into university is 3.32 times higher than that of a student in a remote area[^4]. There are 814 elementary schools across Taiwan classified as "remote," housing nearly 100,000 students, which accounts for 5.3% of the nation's total student population[^5].
 
-The average class size at remote schools is 14.4 students — half the national average. The student-to-teacher ratio appears better on the surface (6:1 vs. the national 11.17:1), but this number conceals the real problem: it is not that there are too many teachers, but that students are leaving. Among the teachers who do stay, substitute and contract teachers make up 19.8% (compared to a national average of 14.1%).[^5]
+The average class size in remote schools is 14.4 students, only half the national average. The teacher-to-student ratio appears better on the surface (6:1 vs. the national 11.17:1), but this figure masks the real problem: it is not that there are too many teachers, but that students are disappearing. Among the teachers who remain, substitute and contract teachers account for 19.8% (compared to the national average of 14.1%)[^5].
 
-Average years a teacher stays at a remote school: 4.5.[^6]
+Average years of teacher retention in remote schools: 4.5 years[^6].
 
-> "Many remote schools post job openings and nobody applies." Not because salaries are low — teacher pay is uniform nationwide. It is because young teachers do not want to spend some of the best years of their lives in a place with no convenience stores, intermittent mobile signal, and after school hours just one outsider left in the whole village.
+> "Many remote schools post teacher vacancies, but absolutely no one applies." It is not because the salaries are low—teacher salaries are standardized nationwide. It is because young teachers do not want to spend the best years of their lives in a place with no convenience stores, intermittent mobile signals, and where you are the only outsider left in the entire village after school.
 
-This is the question TFT set out to answer: if the best teachers won't go to remote areas, how can the children there ever climb out?
+This is the question TFT attempts to answer: if the best teachers do not go to remote areas, how can children in those areas change their fates?
 
 ## The Princeton Graduate's NT$2,000
 
@@ -146,42 +146,44 @@ The fluorescent lights in some remote school classrooms flicker. The mountains o
 
 ## References
 
-[^1]: [Womany: Liu An-ting's NCKU commencement address — "What will you do with your luck?"](https://womany.net/read/article/10943) — The full text of the 2016 NCKU commencement address, including the story of A-Wei and the full context of the "luck" thesis.
+[^1]: [Woman's Magazine: An Ting Liu's Commencement Speech at National Cheng Kung University—"What Do You Do With Luck?"](https://womany.net/read/article/10943) — Contains the full text of the 2016 National Cheng Kung University graduation speech, including A-Wei's story and the complete context regarding the theme of "luck."
 
-[^2]: [UDN: PISA 2022 Taiwan score analysis](https://udn.com/news/story/6885/7620793) — Variation between schools declined from 42% in PISA 2012 to 38% in 2022; historical changes in the gap between high and low scorers.
+[^2]: [udn news: PISA 2022 Taiwan Performance Analysis](https://udn.com/news/story/6885/7620793) — PISA inter-school variation dropped from 42% in 2012 to 38% in 2022, showing historical changes in the gap between high and low-performing groups.
 
-[^3]: [TFT Official: The Challenges We See](https://www.teach4taiwan.org/challenge/thinkings/) — TFT's systemic analysis of educational inequality in Taiwan, the 3A framework definition, and the key figure of disadvantaged students falling six years behind.
+[^3]: [TFT Official: The Challenges We See](https://www.teach4taiwan.org/challenge/thinkings/) — TFT's systemic analysis of educational inequality in Taiwan, the definition of the 3A framework, and key data regarding disadvantaged students falling six years behind.
 
-[^4]: [HundrED: Teach for Taiwan](https://hundred.org/en/innovations/teach-for-taiwan) — International assessment of the TFT model by Finnish education innovation organization, including the 2018 Ministry of Education recognition of practicum certification, and the 3.32-fold Taipei university entry rate disparity.
+[^4]: [HundrED: Teach for Taiwan](https://hundred.org/en/innovations/teach-for-taiwan) — International evaluation of the TFT model by a Finnish educational innovation organization, including its recognition by the Ministry of Education for teacher training internships in 2018 and the 3.32x gap in Taipei's school enrollment rates.
 
-[^5]: [Ministry of Education Statistics Division: Remote School Statistics](https://stats.moe.gov.tw/files/brief/) — Government primary data: 814 remote elementary schools, 99,461 students (5.31%), average class size 14.4, substitute teacher ratio 19.8%.
+[^5]: [Ministry of Education Statistics Office: Statistics on Schools in Remote Areas](https://stats.moe.gov.tw/files/brief/) — Primary government data: 814 remote elementary schools, 99,461 students (5.31%), average class size of 14.4, and a substitute teacher ratio of 19.8%.
 
-[^6]: [Zhi Shan Foundation: Report on the Difficulties of Remote Teachers](https://www.zhi-shan.org/article/12/3440) — Average years teachers stay at remote schools: 4.5; proportion of teachers under 30: 13.5% (national: 9.4%).
+[^6]: [The Tzu Chi Foundation: Report on the Dilemmas of Rural Teachers](https://www.zhi-shan.org/article/12/3440) — Teacher retention in remote schools is 4.5 years; the proportion of teachers under age 30 is 13.5% (compared to 9.4% nationwide).
 
-[^7]: [Wikipedia: Liu An-ting](https://zh.wikipedia.org/zh-tw/劉安婷) — Biographical data, educational background, Princeton thesis prize, family background (Linye Foundation), cross-verified across multiple sources.
+[^7]: [Wikipedia: An Ting Liu](https://zh.wikipedia.org/zh-tw/劉安婷) — Biographical data, education, Princeton thesis award, and family background (Lin Yeh Sheng Foundation), cross-verified through multiple sources.
 
-[^8]: [Social Enterprise Insights: Liu An-ting — From Ghana to Taiwan](https://www.seinsights.asia/article/1848) — International volunteer experiences during Princeton (Ghana, Haiti, American prison, Geneva, Paris, Cambodia).
+[^8]: [Make IT Happen: An Ting Liu—From Ghana to Taiwan](https://www.seinsights.asia/article/1848) — Four years of international volunteer experience at Princeton (Ghana, Haiti, US prisons, Geneva, Paris, Cambodia).
 
-[^9]: [TFT Official: About Us](https://www.teach4taiwan.org/about/) — Founding history, origins at the 2013 social enterprise camp, the first cohort of nine entering eight schools in 2014, legal registration history.
+[^9]: [TFT Official: About Us](https://www.teach4taiwan.org/about/) — Founding history, the origins of the social enterprise camp in 2013, the first cohort of nine members entering eight schools in 2014, and legal registration history.
 
-[^10]: [Wikipedia: Teach For All](https://en.wikipedia.org/wiki/Teach_For_All) — The global network of the Teach For America model, now spanning 62+ countries, with TFT as the Taiwan affiliate.
+[^10]: [Wikipedia: Teach For All](https://en.wikipedia.org/wiki/Teach_For_All) — A global network based on the Teach For America model, currently covering over 62 countries; TFT is the Taiwan branch.
 
-[^11]: [Taiwan Panorama: TFT Remote Education Report](https://www.taiwan-panorama.com/en-us/Articles/Details?Guid=4460c37f-237f-4895-a213-4df718fd2d96) — Government-published journal, including the Zhengmin Elementary example, Wu Chia-hui's ThereforEd, the Pingtung English grandparent story, and the NT$2,000 start.
+[^11]: [Taiwan Guanghua Magazine: Report on TFT Rural Education](https://www.taiwan-panorama.com/en-us/Articles/Details?Guid=4460c37f-237f-4895-a213-4df718fd2d96) — Government publication including examples of remote elementary schools, Chia-Hui Wu's ThereforEd, a story about English-speaking grandparents in Pingtung, and starting with NT$2,000.
 
-[^12]: [TFT Official: Recruitment Information](https://www.teach4taiwan.org/recruitment/) — Two-year full-time teaching, NT$40,000/month, 500+ hours training, six-week intensive training.
+[^12]: [TFT Official: Recruitment Information](https://www.teach4taiwan.org/recruitment/) — Two years of full-time teaching, monthly salary of NT$40,000, 500+ hours of training, and six weeks of intensive training.
 
-[^13]: [CommonWealth Magazine: TFT Sixth Cohort Recruitment Data](https://www.cw.com.tw/article/5096675) — 694 applicants, 63 admitted, 49 placed; three-stage selection process.
+[^13]: [CommonWealth Magazine: TFT 6th Cohort Recruitment Data](https://www.cw.com.tw/article/5096675) — 694 applicants, 63 admitted, 49 onboarded; a three-stage screening process.
 
-[^14]: [TFT Official: Impact](https://www.teach4taiwan.org/impact/) — Latest cumulative figures: 400+ teachers, 7,000+ students, 85 schools, 9 counties and cities, 40%+ coverage in Hengchun, 80%+ alumni remaining in the education sector.
+[^14]: [TFT Official: Impact](https://www.teach4taiwan.org/impact/) — Latest cumulative data: 400+ teachers, 7,000+ students, 85 schools, 9 cities/counties, 40%+ coverage in Hengchun, and 80%+ alumni remaining in the education sector.
 
-[^15]: [Cheers: Liu An-ting's TEDx Reflection](https://www.cheers.com.tw/article/article.action?id=5076408) — Liu An-ting describes the unintended effects of her TED talk, and reflects on the media framing a systemic movement as a hero story.
+[^15]: [Cheers: Reflections on An Ting Liu's TEDx](https://www.cheers.com.tw/article/article.action?id=5076408) — An Ting Liu's self-reflection on the unintended effects of her TED talk and how the media framed a systemic movement as a hero story.
 
-[^16]: [Cheers: "Don't Believe in Me as an Individual"](https://www.cheers.com.tw/article/article.action?id=5086065) — Liu An-ting interview, verbatim: "What has influence is not me personally, but the beliefs I hold."
+[^16]: [Cheers: Do Not Believe in Me Personally](https://www.cheers.com.tw/article/article.action?id=5086065) — Direct quote from An Ting Liu's interview: "It is not me personally who has influence, but the beliefs I hold."
 
-[^17]: [NPOst: Advice for TFT](https://npost.tw/archives/6898) — The most systematic external critique from 2014: insufficient training, absence of integrated social welfare, cultural invasion concerns, motivational questions, accountability gaps. Includes socioeconomic data on remote students.
+[^17]: [NPOst: Suggestions for TFT](https://npost.tw/archives/6898) — The most systemic external criticism from 2014: insufficient training, lack of social welfare integration, concerns regarding cultural invasion, questioning of motivation, and accountability gaps. Includes socioeconomic data of rural students.
 
-[^18]: [PTT studyteacher board: Discussion on TFT teacher qualifications](https://www.ptt.cc/bbs/studyteacher/M.1524054875.A.209.html) — Grassroots teacher concerns about TFT entering schools as substitute teachers; reflects the tension between the regular teacher certification system and alternative pathways.
+[^18]: [PTT studyteacher Board: Discussion on TFT Teacher Qualifications](https://www.ptt.cc/bbs/studyteacher/M.1524054875.A.209.html) — Questions from grassroots teachers regarding TFT entering schools as substitute teachers, reflecting the tension between formal teacher training and alternative pathways.
 
-[^19]: [Laws & Regulations Database of the ROC: Act for Development of Remote Area Schools](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=H0070073) — Passed 2017, 24 articles. Allows up to 1/3 contract teachers, specially appointed teacher system, 6-year minimum service period.
+[^19]: [National Law Database: Regulations for the Development of Education in Remote Areas](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=H0070073) — Passed in 2017, full text of 24 articles. Allows for 1/3 contract teachers, a specialized teacher system, and a minimum service period of 6 years.
 
-[^20]: [CommonParenting: The Education Wedding of Liu An-ting and Lu Guan-wei](https://www.parenting.com.tw/article/5076324) — January 2018 wedding report; the TFT × Junyi educational reform partnership.
+[^20]: [Parenting Magazine: The Education Industry Wedding of An Ting Liu and Kuan-Wei Lu](https://www.parenting.com.tw/article/5076324) — Report on the January 2018 wedding; partnership between TFT and Junyi Education Reform.
+
+[^21]: [PISA 2025 Press Conference Presentation — Taiwan PISA National Research Center](https://pr.ntnu.edu.tw/archive/file/PISA%2025%E8%A8%98%E8%80%85%E6%9C%83%E7%B0%A1%E5%A0%B1.pdf) — National Taiwan Normal University, September 2026; pages 16 and 20 list Taiwan's historical rankings: Mathematics since 2006 was sequentially 1, 5, 4, 4, 5, 3, 4; Science was 4, 12, 13, 4, 10, 4, 4.

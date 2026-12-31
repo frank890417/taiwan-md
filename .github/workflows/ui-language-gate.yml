@@ -45,6 +45,10 @@ on:
       - 'scripts/tools/check-ui-terminology.py'
       - 'scripts/tools/lib/tw-variant-chars.mjs'
       - 'docs/editorial/TERMINOLOGY.md'
+      - 'src/pages/**'
+      - 'data/page-i18n/**'
+      - 'scripts/tools/check-page-routes-i18n.mjs'
+      - 'scripts/tools/page-i18n.mjs'
       - '.github/workflows/ui-language-gate.yml'
   push:
     branches: [main]
@@ -60,6 +64,10 @@ on:
       - 'scripts/tools/check-ui-terminology.py'
       - 'scripts/tools/lib/tw-variant-chars.mjs'
       - 'docs/editorial/TERMINOLOGY.md'
+      - 'src/pages/**'
+      - 'data/page-i18n/**'
+      - 'scripts/tools/check-page-routes-i18n.mjs'
+      - 'scripts/tools/page-i18n.mjs'
 
 jobs:
   ui-language-gate:
@@ -74,6 +82,7 @@ jobs:
             src
             scripts
             docs/editorial
+            data/page-i18n
 
       - uses: actions/setup-node@v4
         with:
@@ -96,3 +105,12 @@ jobs:
       # 不在這裡重複維護詞表。
       - name: Check UI string terminology (Taiwan usage, WARN-only)
         run: python3 scripts/tools/check-ui-terminology.py
+
+      # 新頁面少語言就擋：src/pages/foo.astro 一定要有十二個 src/pages/{lang}/foo.astro。
+      # 只看檔案，不用建置。只該有中文的頁面寫在腳本的 ZH_ONLY 名單並附理由。
+      - name: Every page exists in all languages
+        run: node scripts/tools/check-page-routes-i18n.mjs
+
+      # 專題與工具頁的譯文疊層：待補句數只准變少，數字／連結／混中文一律擋。
+      - name: Page translations do not regress
+        run: node scripts/tools/page-i18n.mjs check --ratchet

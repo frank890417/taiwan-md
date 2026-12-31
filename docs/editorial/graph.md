@@ -3,9 +3,9 @@ title: 'graph.md — Taiwan.md 視覺化編輯指南'
 description: '文章內視覺化的 DNA 層 canonical：何時用哪種圖、怎麼做才好、模組語法、AI 可讀性、多語、視覺化檢查清單。'
 type: 'editorial-canonical'
 status: 'canonical'
-current_version: 'v3.4'
-last_updated: 2026-12-02
-last_session: '2026-12-02-090033-pulse-embed（v3.4：+tw-map 外部互動地圖，點擊才載入）'
+current_version: 'v3.5'
+last_updated: 2026-12-30
+last_session: '2026-12-30 perspectives-sources（v3.5：多元觀點區塊可帶任意出處）'
 sister_docs:
   - 'EDITORIAL.md'
   - 'RESEARCH.md'
@@ -148,7 +148,7 @@ line1 大數字（含 `→` 視為 before→after）；line2 說明；line3 來�
 ```
 ````
 
-line1 `左標題 | 右標題`；其餘 `左 | 右`。**何時用**：兩種制度/立場/前後的逐點對照。
+兩欄使用對比卡。第一列填欄名，其餘各列用 `|` 分欄。三欄以上使用可橫向捲動的表格，保留每一欄。**何時用**：逐點比較制度、立場或前後變化。
 
 **`tw-bars` 比例條** — 水平比例條（比較/排名，自動依數值縮放）：
 
@@ -403,6 +403,73 @@ line1 `角標 | 欄1 | 欄2…`；其餘 `列標 | v1 | v2…`。**何時用**�
 
 **何時用**：正文在講「東西分布在哪裡、怎麼移動」，而且已有人把那份資料做成可以自己逛的地圖（風場、地熱井、鐵道與捷運時刻表回放、航班與船舶）。**何時不用**：要比較率值（用 `tw-tiles`／`tw-bars`，數字才進得了 DOM）；地圖承載了正文沒寫的關鍵事實（違反 §一「關鍵數值也寫進 prose」）。**紀律**：標題裡的空間斷言（「集中在哪裡」「有幾個」）要對得上地圖背後的資料，不憑印象寫——2026-12-02 首批五篇有兩篇的初稿標題被資料推翻（地熱井集中在宜蘭不是大屯山；36 處都是潛力場址不是已建風場、21 處在彰化外海）。驗法：讀 Pulse 該圖層的 CDN JSON（`/static-rpc/<rpc>.json`）數座標。計入 §九 單篇模組上限。設計報告：[reports/design-mini-taiwan-pulse-modules-2026-12-02.md](../../reports/design-mini-taiwan-pulse-modules-2026-12-02.md)。
 
+### 🗣️ 多元觀點區塊（frontmatter `perspectives`，不算 §四 模組數）
+
+正文結束、延伸閱讀之前的「各方怎麼說」區塊。它寫在 frontmatter，不是 ` ```tw-* ` 圍欄，所以不計入上面的模組數，也不受 §九 單篇模組上限管。元件在 `src/components/Perspectives.astro`，判斷邏輯在 `src/utils/perspectives.mjs`（測試 `tests/perspectives.test.mjs`）。
+
+**何時用**：爭議篇需要讓讀者看到各方原話，例如政策爭議、對立議題、認知戰敘事索引；或孢子收回來、值得留在文章裡的讀者留言。**何時不用**：文章的論點本身。論證要寫進正文、配腳註（EDITORIAL 那條「反向解釋編進主敘事，不要變成補丁式的平衡報導」照樣適用），這個區塊只放「誰、在哪裡、說了什麼」。
+
+**不做假平衡**。每一條都要讓讀者分得出兩件事：
+
+1. **誰說的**：`author` 寫說話的人或機構，`role` 寫身分（「主管機關」「在野黨立委」「受訪漁民」）。
+2. **是紀錄還是看法**：`kind` 標性質。`factcheck`（事實查核）、`official`（官方說法）、`research`（研究資料）畫成實心標籤，代表有出處可以回頭查的紀錄；`stance`（立場主張）、`firsthand`（當事人說法）、`reader`（讀者留言）畫成虛線框，代表一方的看法或經歷。
+
+並排放在一起不代表各方證據一樣充分，頁尾會自動寫出這一句。寫的人要守的是：某個說法已有查核結論時，那條立場旁邊就放那份查核，讓讀者自己看到兩者的差別。查核結論不拿來跟立場互相抵銷，也不為了湊雙方各一條去找一個沒有根據的反方。這是 MANIFESTO §13「立體地愛」的同一條線：把每個聲音蒐集齊、說清楚來源，衝突留著讓讀者看見。
+
+**frontmatter 範例**（照抄改內容；〈〉是要換掉的地方）：
+
+```yaml
+perspectivesMeta:
+  title: '〈這件事，各方怎麼說〉' # 選填，不寫時各方並陳用「這件事，各方怎麼說」
+  intro: '〈一句話交代這組觀點在回應什麼說法〉' # 選填
+  sourceName: '〈整組出處，例如某場公聽會逐字稿〉' # 選填
+  url: 'https://〈整組出處網址〉' # 選填
+  date: '〈YYYY-MM-DD〉' # 選填
+perspectives:
+  - author: '〈查核機構名稱〉'
+    kind: 'factcheck'
+    text: '〈查核結論原文或忠實摘要〉'
+    sourceName: '〈查核報告標題〉'
+    url: 'https://〈報告網址〉'
+    date: '〈YYYY-MM-DD〉'
+  - author: '〈機關名稱〉'
+    role: '〈主管機關〉'
+    kind: 'official'
+    text: '〈官方說明〉'
+    sourceName: '〈新聞稿標題〉'
+    url: 'https://〈新聞稿網址〉'
+    date: '〈YYYY-MM-DD〉'
+  - author: '〈人名〉'
+    role: '〈身分〉'
+    kind: 'stance'
+    text: '〈他的主張，引號內要是原話〉'
+    sourceName: '〈出處，例如某節目／某篇投書〉'
+    date: '〈YYYY-MM-DD〉'
+```
+
+**欄位**：
+
+| 欄位                                                   | 必填 | 說明                                                                                                    |
+| ------------------------------------------------------ | ---- | ------------------------------------------------------------------------------------------------------- |
+| `author`                                               | ✅   | 說話的人或機構                                                                                          |
+| `text`                                                 | ✅   | 原話或忠實摘要，多行用 `\|-`                                                                            |
+| `kind`                                                 |      | `factcheck`／`official`／`research`／`stance`／`firsthand`／`reader`，打錯字建置會失敗（schema 是列舉） |
+| `role`                                                 |      | 身分，接在名字後面                                                                                      |
+| `sourceName`                                           |      | 出處名稱，有 `url` 時變成連結，沒 `url` 只顯示文字                                                      |
+| `url`                                                  |      | 只收 `http(s)://` 開頭的完整網址，其他寫法不做成連結。只有網址沒有 `sourceName` 時顯示網域              |
+| `date`                                                 |      | 加引號寫 `'YYYY-MM-DD'`                                                                                 |
+| `dimension`                                            |      | 自由小標籤（舊欄位，照舊可用）                                                                          |
+| `source`                                               |      | **舊欄位，不顯示**：草東沒有派對那篇拿它記內部編輯紀錄。要顯示的出處一律寫 `sourceName`                 |
+| `perspectivesMeta.title／intro／sourceName／url／date` |      | 整組的標題、開頭說明、整組出處                                                                          |
+
+**畫面怎麼選**：每條都只有 `author`／`text`／`dimension`、也沒有 `perspectivesMeta` 時，照 2026-04 的舊樣子畫（「這篇文章在不同人心中的形狀」＋那行「觀點來源：Threads 留言，2026-04-13」），既有四篇就是這樣。帶了新欄位後：全是讀者留言（`kind` 空白或 `reader`）沿用社群標題與頁尾。只要有一條是其他性質，標題換成「這件事，各方怎麼說」，頁尾換成區分紀錄與看法的說明。
+
+**三個要注意的地方**：
+
+- **區塊插在「延伸閱讀」標題前**。文章要有 `## 延伸閱讀`（或 `**延伸閱讀**` 段落），沒有的話區塊不會出現。
+- **譯文**：`perspectives`、`perspectivesMeta` 是照抄欄位，翻譯引擎原樣複製、不翻（`tests/test_perspectives_passthrough.py` 釘住）。已知缺口：譯文頁的延伸閱讀標題帶 id，切分點對不上，觀點區塊目前在譯文頁不會出現（2026-04 起就如此，這次沒有動它）。
+- **事實查核照走**：`text` 裡的數字、引語一樣要對得上 `url` 指的原文，走 FACTCHECK-PIPELINE。偽造引語的風險（MANIFESTO §10 第 4 類）在這個區塊特別高，因為它整塊都是引語。
+
 ---
 
 ## 五、多語（三層分離，babel 不碰幾何）
@@ -501,6 +568,7 @@ v3.0 補上第四層：**renderer UI 字串也分語言**——來源 caption �
 
 ---
 
+_v3.5 | 2026-12-30 perspectives-sources — §四 加「多元觀點區塊」一節（frontmatter `perspectives`，不計入模組數）：每條可帶 `sourceName`／`url`／`date`／`role`／`kind`，整組可帶 `perspectivesMeta`；`kind` 把事實查核、官方說法、研究資料（紀錄）跟立場主張、當事人說法、讀者留言（看法）分開標。觸發是國防韌性專題的對立議題與認知戰敘事兩篇要並陳多方，原元件把出處寫死成一次 Threads 留言。舊四篇畫面不變（改前改後截圖逐像素比對）。_
 _v3.1 | 2026-08-19 — 模組 19→20（+`tw-article` 文內嵌入卡）。哲宇 directive：「在文章中外嵌 taiwan.md 文章的模組（使用共用元件，屬於 graph.md 的一種元件）」，觸發是〈比國家還大的演算藝術〉提到鎢供應鏈／黃魚鴞／紀懷新那幾段。實作三層：renderer（`article-render.ts` 吐帶 data-attr 的 placeholder + fallback 純連結）→ `utils/article-embeds.ts`（切 HTML、用譯文 `translatedFrom` 反查十二語）→ `components/ArticleProse.astro`（在 `.prose` 內逐段 set:html／逐卡 `<ArticleCard density="embed">`）。ArticleCard 新增 `embed` 密度（detailed 的精實版：小縮圖左置、手機不堆疊、全 tokens 不進 dark-polish、logical properties）。§二 型錄 +「站內延伸」一列。_
 _v3.2 | 2026-10-21 yitong — §九 加精選文上限：`featured: true` tw-\* ≤ 8、全篇媒體 ≤ 20，一般文章仍 ≤ 4。哲宇原話「圖表模組也是可以到8個」。_
 _v3.4 | 2026-12-02 pulse-embed — 模組 20→21（+`tw-map` 外部互動地圖）。哲宇 directive：「深度研究 mini taiwan pulse 有哪些可以內嵌到我們網站裡面的模組跟東西，並升級 viz 模組」＋「也找幾篇文章嘗試嵌入」。三條路比較（移植元件違反 §六／資料層重畫卡在 FR24、AIS、ODbL 授權／iframe 點擊才載入），定案第三條；§一、§六.5 補 iframe 的例外條件，§二 型錄 +「空間脈絡」一列。首批嵌入五篇（Pulse、台灣交通系統、台灣捷運發展史、台灣離岸風電、台灣溫泉與地熱）＋型錄頁。renderer `parseMapView()`、`ArticleProse.astro` 點擊載入 script、viz-health F 段、契約測試 `tests/article-map.test.mjs`。_

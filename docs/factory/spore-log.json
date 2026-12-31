@@ -1923,6 +1923,116 @@
       "template": "IG 輪播圖說（599 字，Threads 版加回冰裂紋、釉積厚、字體與延伸應用細節）",
       "url": "https://www.instagram.com/p/DghxxHHI8M0/",
       "highlight": "@taiwandotmd IG 八張 3:4 輪播，圖說收在「完整的識別手冊在 taiwan.md/brand」＋五個主題標籤，IG 連結不可點所以不放 UTM"
+    },
+    {
+      "id": 183,
+      "date": "2026-12-23",
+      "lang": "zh",
+      "platform": "threads",
+      "slug": "國安基金",
+      "category": "economy",
+      "template": "B 場景開場＋鄉民共鳴點（國安糖漿）",
+      "url": "https://www.threads.com/@taiwandotmd/post/DhRxdldDY9K",
+      "highlight": "凌晨四點多 PTT 股票板互報維持率開場，「國安糖漿」當共鳴點；第二則連結發出 9 分鐘後改成英文網址"
+    },
+    {
+      "id": 184,
+      "date": "2026-12-23",
+      "lang": "zh",
+      "platform": "x",
+      "slug": "國安基金",
+      "category": "economy",
+      "template": "B 場景開場＋鄉民共鳴點（國安糖漿）",
+      "url": "https://x.com/taiwandotmd/status/2135596197620617393",
+      "highlight": "與 Threads 同文，連結直接用英文網址"
+    },
+    {
+      "id": 185,
+      "date": "2026-12-23",
+      "lang": "zh",
+      "platform": "instagram",
+      "slug": "國安基金",
+      "category": "economy",
+      "template": "IG 10 張 4:5 輪播（一樣是借錢，為什麼它等得起？）",
+      "url": "https://www.instagram.com/p/DhRypHlo7hT/",
+      "highlight": "圖說照颱風與中華台北兩篇的寫法，收在「你第一次聽到『國安糖漿』是什麼時候？」"
+    },
+    {
+      "id": 186,
+      "date": "2026-12-23",
+      "lang": "zh",
+      "platform": "facebook",
+      "slug": "國安基金",
+      "category": "economy",
+      "template": "B-FB 粉專版（故事、問題與連結都放在摺疊線之前）",
+      "url": "https://www.facebook.com/61576525376323/posts/pfbid02zMEKvLSpegjoben2oYXKW138EQEbGfxeKZZzb3QLvNqGEMCb2vZRLWBovTK4fx8Pl",
+      "highlight": "照粉專研究改寫：「你知道嗎？」不獨立成行，連結緊接第一段，單圖用 IG 封面裁方；發文前粉專 6 位追蹤者、近 28 天 12 次瀏覽"
+    },
+    {
+      "id": 187,
+      "date": "2026-12-24",
+      "lang": "zh",
+      "platform": "threads",
+      "slug": "聖嬰與台灣的冬天",
+      "category": "nature",
+      "template": "B 冷知識型",
+      "url": "https://www.threads.com/@taiwandotmd/post/DhUNPF5CeeA",
+      "highlight": "第一則用 Threads 官方 API 發出的孢子：單圖，連結放第一則自回覆"
+    },
+    {
+      "id": 188,
+      "date": "2026-12-28",
+      "lang": "zh",
+      "platform": "threads",
+      "slug": "台灣的跨年",
+      "category": "culture",
+      "template": "輕量日常貼文（Meta Muse 線代發，方圖 v3 改版）",
+      "url": "https://www.threads.com/@taiwandotmd/post/Dhesqd8D_fe",
+      "highlight": "這個國家的人同時做同一件事，連結自回覆 s188"
+    },
+    {
+      "id": 189,
+      "date": "2026-12-28",
+      "lang": "zh",
+      "platform": "x",
+      "slug": "台灣的跨年",
+      "category": "culture",
+      "template": "輕量日常貼文（與 Threads s188 同文，方圖 v3 改版）",
+      "url": "https://x.com/taiwandotmd/status/2137416014073921918",
+      "highlight": "與 Threads 同文＋同一張方圖，連結用百分比編碼的中文網址（UTM s189）；Chrome 裡的 X 預設登在個人帳號，發文前先切到 @taiwandotmd"
+    },
+    {
+      "id": 190,
+      "date": "2026-12-28",
+      "lang": "zh",
+      "platform": "threads",
+      "slug": "terminology",
+      "category": "terminology",
+      "template": "輕量日常貼文（Meta Muse 線代發）",
+      "url": "https://www.threads.com/@taiwandotmd/post/Dhe_Tf4jI9E",
+      "highlight": "耳返故事加用詞保存計畫介紹"
+    },
+    {
+      "id": 191,
+      "date": "2026-12-29",
+      "lang": "zh",
+      "platform": "threads",
+      "slug": "terminology",
+      "category": "terminology",
+      "template": "輕量日常貼文（Meta Muse 線代發）",
+      "url": "https://www.threads.com/@taiwandotmd/post/DhhOrSmji-Y",
+      "highlight": "拔乾故事加用詞保存計畫介紹，IG 同步 5 張輪播 https://www.instagram.com/p/DhhOy7zjiBS/"
+    },
+    {
+      "id": 192,
+      "date": "2026-12-30",
+      "lang": "zh",
+      "platform": "threads",
+      "slug": "魔法阿媽",
+      "category": "art",
+      "template": "輕量日常貼文（Meta Muse 線代發）",
+      "url": "https://www.threads.com/@taiwandotmd/post/DhkgifeDtDl",
+      "highlight": "1998 年台灣有人花四千萬畫想把阿媽賣掉的孫子，續集明年一月鹿特丹首映"
     }
   ]
 }

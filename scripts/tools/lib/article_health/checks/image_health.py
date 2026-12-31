@@ -130,6 +130,8 @@ _RE_IMAGE_SOURCES_H2 = re.compile(
     r"|(?i:[^\n]*(?:источники?|кредиты?)[^\n]*(?:изображени[йя]|фотографи[йя]|фото|видео))"
     # ar ── مصادر／حقوق … الصور／الصور الفوتوغرافية
     r"|[^\n]*(?:مصادر|حقوق)[^\n]*(?:الصور|صورة|الفيديو)"
+    # th（provisional，尚無語料）── แหล่งที่มา／เครดิต … ภาพ／รูป（write-agent-brief canonical：แหล่งที่มาของภาพ）
+    r"|[^\n]*(?:แหล่งที่มา|เครดิต)[^\n]*(?:ภาพ|รูป)"
     # de ── Bildquellen／Bildnachweis／Fotonachweis／Medienquellen（複合詞，
     # 不像羅曼語系拆成兩個字，所以不能套上面 sources+images 的兩段式樣式）
     #
@@ -214,8 +216,49 @@ def _parse_severity(value: Any, fallback: Severity) -> Severity:
         return fallback
 
 
+# 依出現順序辨認片段。範例裡的開頭符不能跟正文的結尾符配成一則註釋，
+# 真註釋裡的反引號也不能跟外面的反引號合成程式碼。
+_RE_COMMENT_OR_LITERAL = re.compile(
+    r"\\[\\<`]"
+    r"|^ {0,3}(?P<fence>(?P<mark>`|~)(?P=mark){2,})[^\n]*\n"
+    r".*?(?:^ {0,3}(?P=fence)(?P=mark)*[ \t]*(?=\n|\Z)|\Z)"
+    r"|(?<!`)(?P<ticks>`+)(?!`)(?:[^\n]|\n(?![ \t]*\n))*?(?<!`)(?P=ticks)(?!`)"
+    r"|(?P<comment><!--.*?-->)",
+    re.M | re.S,
+)
+
+
+def _mask_html_comments(body: str) -> tuple[str, list["re.Match"]]:
+    """HTML 註釋不會渲染，裡面的 `![…](…)` 不是圖片，不該被量。
+    把註釋換成等長空白（保留換行），行號照舊；回傳遮好的 body 與註釋清單。
+    誕生：2026-12-31 四支投稿把待放圖改成註釋，註釋裡的圖片語法照樣被報「圖片檔不存在」hard。"""
+    if "<!--" not in body:
+        return body, []
+    comments = []
+
+    def mask(match: re.Match) -> str:
+        if match.group("comment") is None:
+            return match.group(0)
+        comments.append(match)
+        return "".join(c if c == "\n" else " " for c in match.group(0))
+
+    return _RE_COMMENT_OR_LITERAL.sub(mask, body), comments
+
+
 def check(target: FileTarget, config: dict[str, Any]) -> Iterator[Violation]:
-    body = target.body
+    body, html_comments = _mask_html_comments(target.body)
+    for cm in html_comments:
+        if _RE_INLINE_IMAGE.search(cm.group(0)):
+            yield Violation(
+                check=CHECK_NAME,
+                severity=Severity.WARN,
+                message=(
+                    "HTML 註釋裡有待放的圖片語法（不會顯示，也不計入圖片數）。"
+                    "圖到位就改回圖片；不放就整段刪掉"
+                ),
+                line=target.body.count("\n", 0, cm.start()) + 1,
+                editorial_ref=EDITORIAL_REF,
+            )
     repo_root = Path.cwd()
     public_root = repo_root / "public"
     options = config or {}
@@ -392,7 +435,7 @@ def check(target: FileTarget, config: dict[str, Any]) -> Iterator[Violation]:
             check=CHECK_NAME,
             severity=_parse_severity(options.get("cover_required_severity"), Severity.WARN),
             message=(
-                "沒有封面圖（frontmatter image）——卡片退成分類色塊、文章頂退成分類預設圖"
+                "未設定封面圖（frontmatter image）——卡片退成分類色塊，文章頁不會自動補上封面"
                 + (f"；已記 imageNote：{str(note)[:40]}" if note else "")
             ),
             fix_suggestion=(

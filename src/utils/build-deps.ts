@@ -57,6 +57,8 @@ interface Ledger {
   patched: boolean;
   /** astro.config.mjs（另一個模組實例）靠它取帳，不必 import 本檔。 */
   snapshot: () => Record<string, unknown>;
+  /** 給不能 import 本檔的模組（overlay.ts 會進瀏覽器打包）記一筆 repo 相對路徑。 */
+  note: (dep: string) => void;
 }
 
 const G = globalThis as unknown as { __twmdDeps?: Ledger };
@@ -74,6 +76,7 @@ function ledger(): Ledger {
       root: m ? m[1] : cwd,
       patched: false,
       snapshot: snapshotLedger,
+      note,
     };
   }
   return G.__twmdDeps;
@@ -209,6 +212,15 @@ export function recordSubdirsDep(dir: string): void {
 export function recordInput(name: string): void {
   if (!DEPS_ENABLED) return;
   note(name.startsWith('@') ? name : `@${name}`);
+}
+
+/**
+ * 這一頁的內容跟「建置當天的日期」有關（已過／下一站、倒數天數、今年年份）。
+ * 日期不是檔案，不記就會被判成「輸入沒變」而沿用昨天的 HTML。
+ * `@build-date` 是驗證工具不認得的虛擬輸入，一律視為「可能變了」→ 每輪重產。
+ */
+export function recordBuildDate(): void {
+  recordInput('build-date');
 }
 
 /** 這一頁用了某個模組層快取群組（群組的檔案清單在輸出裡展開）。 */

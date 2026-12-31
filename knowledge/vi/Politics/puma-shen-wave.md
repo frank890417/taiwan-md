@@ -23,17 +23,17 @@ curation: 'incubating'
 lastVerified: 2026-12-13
 lastHumanReview: false
 translatedFrom: 'Politics/洋流.md'
-sourceCommitSha: '3b4352ab85'
-sourceContentHash: 'sha256:33da7345fe861dcc'
-sourceBodyHash: 'sha256:dfe49c6553080825'
-translatedAt: '2026-12-16T00:30:59.428745+00:00'
+sourceCommitSha: '98c236336e'
+sourceContentHash: 'sha256:807175f209ad4178'
+sourceBodyHash: 'sha256:c6e143892d440427'
+translatedAt: '2026-12-27T14:00:21+00:00'
 ---
 
 > **Tóm tắt trong 30 giây:** "Dòng chảy" (洋流 - Yangliu) là thương hiệu tranh cử do những người ủng hộ ứng cử viên Đảng Dân tiến Thẩm Bá Dương (Shen Boyang) tự đặt ra trong cuộc bầu cử Thị trưởng Đài Bắc năm 2026. Khi được Đảng Dân tiến triệu tập vào tháng 5, các cuộc thăm dò cho thấy ông bị tụt hậu xa so với đối thủ; tuy nhiên, sau các hoạt động vận động tại chợ đêm Ninh Hạ vào tháng 8 và chợ đêm Công Quán vào tháng 9, "Dòng chảy" đã trở nên cực kỳ nổi tiếng trên Threads. Những người ủng hộ tự gọi mình là những "giọt nước nhỏ", mang theo dải băng, vật phẩm lưu niệm và chổi quét xe lên đường phố để tạo sức nóng trên mạng xã hội. Vào ngày 28 tháng 11, ông giành được 664.586 phiếu bầu (tương đương 45,69%), là số phiếu cao thứ hai trong lịch sử tranh cử Thị trưởng Đài Bắc của Đảng Dân tiến, nhưng vẫn thua Khương Vạn An (Chiang Wan-an) – người tái đắc cử – với khoảng cách 117.079 phiếu. Câu hỏi mà "Dòng chảy" để lại là: Làm thế nào để quy đổi giữa sức nóng trên mạng xã hội, chính sách và phiếu bầu thực tế?
 
 Vào tối ngày 18 tháng 8 năm 2026, Thẩm Bá Dương đã đến chợ đêm Ninh Hạ để vận động tranh cử. Hình ảnh những người ủng hộ giơ cao các tài liệu tuyên truyền tự chế mang tên "Dòng chảy" đã xuất hiện trên mặt báo, và khoảnh khắc này được coi là điểm khởi đầu cho sự bùng nổ thực sự của thuật ngữ này. [^5] Theo dữ liệu từ QSearch do Đài Phát thanh Trung ương trích dẫn, sau thời điểm đó, lượng bài viết đề cập đến "Dòng chảy" trên Threads đã tăng trưởng khoảng 60 lần. Một tháng sau, khi ông vận động tại chợ đêm Công Quán, sức nóng này lại tăng thêm khoảng 6 lần nữa. [^1]
 
-Bài viết này phân tích hiện tượng mang tên "Dòng chảy": cách mà những người ủng hộ, các nền tảng mạng xã hội, đội ngũ tranh cử và đối thủ đã cùng nhau định hình nên nó, cũng như lý do tại sao nó có thể đẩy sức nóng truyền thông lên cao nhưng lại không giành chiến thắng trong cuộc bầu cử. Về các nghiên cứu tội phạm học của cá nhân Thẩm Bá Dương, Học viện Gấu Đen (Black Bear Academy) và việc bị Trung Quốc lập hồ sơ điều tra, vui lòng xem bài viết chuyên sâu về [Thẩm Bá Dương](/vi/people/puma-shen) trên trang web; về số liệu kiểm phiếu và phân tích theo các khu hành chính, vui lòng xem [Bầu cử Thị trưởng Đài Bắc 2026](/politics/2026 台北市長選舉).
+Bài viết này phân tích hiện tượng mang tên "Dòng chảy": cách mà những người ủng hộ, các nền tảng mạng xã hội, đội ngũ tranh cử và đối thủ đã cùng nhau định hình nên nó, cũng như lý do tại sao nó có thể đẩy sức nóng truyền thông lên cao nhưng lại không giành chiến thắng trong cuộc bầu cử. Về các nghiên cứu tội phạm học của cá nhân Thẩm Bá Dương, Học viện Gấu Đen (Black Bear Academy) và việc bị Trung Quốc lập hồ sơ điều tra, vui lòng xem bài viết chuyên sâu về [Thẩm Bá Dương](/vi/people/puma-shen) trên trang web; về số liệu kiểm phiếu và phân tích theo các khu hành chính, vui lòng xem [Bầu cử Thị trưởng Đài Bắc 2026](/vi/politics/2026-taipei-mayoral-election/).
 
 ## Một đề cử bị đánh giá thấp, ban đầu bị gọi là "Dòng hải lưu"
 
@@ -162,7 +162,7 @@ Một ứng cử viên từng bị đánh giá thấp, nhờ vào các khu chợ
 
 - [Thẩm Bá Dương](/vi/people/puma-shen) — Bài viết chuyên sâu về nhân vật: Tội phạm học, Học viện Gấu Đen (Black Bear Academy), việc bị Trung Quốc lập án điều tra và việc tranh cử năm 2026
 - [Tưởng Vạn An](/vi/people/chiang-wan-an) — Thị trưởng Đài Bắc tái đắc cử năm 2026
-- [Bầu cử Thị trưởng Đài Bắc 2026](/politics/2026 台北市長選舉) — Dữ liệu kiểm phiếu của Ủy ban Bầu cử Trung ương, các khu hành chính và tỷ lệ cử tri đi bỏ phiếu
+- [Bầu cử Thị trưởng Đài Bắc 2026](/vi/politics/2026-taipei-mayoral-election/) — Dữ liệu kiểm phiếu của Ủy ban Bầu cử Trung ương, các khu hành chính và tỷ lệ cử tri đi bỏ phiếu
 - [Bầu cử Tổng hợp 2026](/vi/politics/2026-local-elections-taiwan) — Bản đồ toàn quốc của cuộc bầu cử diễn ra cùng ngày
 - [Hàn Lưu](/vi/politics/han-kuo-yu-wave) — Làn sóng chính trị được hình thành bởi những người ủng hộ Hàn Quốc Du vào năm 2018
 - [Vận động tranh cử](/vi/politics/taiwan-campaign-rallies) — Văn hóa vận động tranh cử tại Đài Loan

@@ -21,10 +21,29 @@ concurrency:
   # 群組名沿用 GitHub Pages 時代的 "pages"：改名的那一次，舊群組裡還在跑的部署
   # 不會被取消，較舊的 commit 可能比較晚部署完、蓋掉新的。名字只是標籤，不必改。
   group: "pages"
-  cancel-in-progress: true
+  # 2026-12-31 改成 false：一次部署約 10 分鐘，推送間隔常比這短，設 true 時每次新推送
+  # 都取消正在跑的部署，09:49 之後連續七次全被取消、正式站停在舊版兩個多小時。
+  # false 讓正在跑的部署完成。佇列順序跟 commit 順序可以不同，重跑也會拿舊 commit，
+  # 所以取得這組鎖後先由 revision 查 main，過期版不進建置。
+  cancel-in-progress: false
 
 jobs:
+  revision:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    outputs:
+      deploy: ${{ steps.revision.outputs.deploy }}
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          fetch-depth: 0
+          filter: blob:none
+          sparse-checkout: scripts/ci
+      - id: revision
+        run: bash scripts/ci/deploy-revision.sh
   build:
+    needs: revision
+    if: needs.revision.outputs.deploy == 'true'
     # 2026-05-04: ubuntu-latest → ubuntu-24.04-arm. Free for public repos
     # (4 vCPU / 16 GB), and arm64 is reported 1.3-1.7× faster on Node + Sharp
     # workloads. Playwright Chromium binary supports linux/arm64 since 1.40.
@@ -63,6 +82,8 @@ jobs:
       OG_ENGINE: satori
     steps:
       - name: Checkout
+        # 2026-12-25 run 51757450668 在這一步停住 34 分鐘不動；平常一兩分鐘完成。
+        timeout-minutes: 10
         uses: actions/checkout@v5
         with:
           fetch-depth: 0
@@ -135,9 +156,9 @@ jobs:
           path: |
             public/og-images
             .cache/article-og-fonts
-          key: og-images-${{ env.OG_ENGINE }}-${{ hashFiles('scripts/core/generate-article-og.mjs', 'scripts/core/generate-og-images.mjs', 'public/favicon.png') }}-${{ github.run_id }}
+          key: og-images-${{ env.OG_ENGINE }}-${{ hashFiles('scripts/core/generate-article-og.mjs', 'scripts/core/lib/og-versions.mjs', 'scripts/core/generate-og-images.mjs', 'public/favicon.png') }}-${{ github.run_id }}
           restore-keys: |
-            og-images-${{ env.OG_ENGINE }}-${{ hashFiles('scripts/core/generate-article-og.mjs', 'scripts/core/generate-og-images.mjs', 'public/favicon.png') }}-
+            og-images-${{ env.OG_ENGINE }}-${{ hashFiles('scripts/core/generate-article-og.mjs', 'scripts/core/lib/og-versions.mjs', 'scripts/core/generate-og-images.mjs', 'public/favicon.png') }}-
             og-images-${{ env.OG_ENGINE }}-
 
       # ── Tier 1-1: Playwright chromium binary cache ─────────────────────
@@ -239,7 +260,7 @@ jobs:
           path: |
             public/og-images
             .cache/article-og-fonts
-          key: og-images-${{ env.OG_ENGINE }}-${{ hashFiles('scripts/core/generate-article-og.mjs', 'scripts/core/generate-og-images.mjs', 'public/favicon.png') }}-${{ github.run_id }}
+          key: og-images-${{ env.OG_ENGINE }}-${{ hashFiles('scripts/core/generate-article-og.mjs', 'scripts/core/lib/og-versions.mjs', 'scripts/core/generate-og-images.mjs', 'public/favicon.png') }}-${{ github.run_id }}
 
       # ── 用語頁分享預覽圖（2026-12-14，reports/research/2026-12/term-og-image.md）──
       # 約 2,300 個 /terminology/{id}/ 各一張 1200×630 的 8-bit PNG（約 18KB）。
@@ -396,6 +417,8 @@ jobs:
   # 快取）照舊；Cloudflare 部署會先等 validate 的結果（deploy-cloudflare-gated.sh），
   # validate 紅就不部署。
   validate:
+    needs: revision
+    if: needs.revision.outputs.deploy == 'true'
     runs-on: ubuntu-24.04-arm
     timeout-minutes: 30
     steps:

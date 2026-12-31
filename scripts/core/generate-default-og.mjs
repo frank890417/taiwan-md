@@ -11,7 +11,7 @@
 //
 // 這支做的事：
 //   用首頁深色版的花磚牆（docs/brand/tile/hero-wall.mjs 切的 hero-wall.webp，已含逐排淡入）
-//   疊在首頁同一條漸層（#0e2018 → #1a3c34）上，13 個語言各畫一張 1200×630：
+//   疊在首頁同一條漸層（#0e2018 → #1a3c34）上，每個啟用中的語言各畫一張 1200×630：
 //   標準字、首頁標語、一句說明、三個活數字（文章、語言、寫作者）。
 //
 //   數字跟首頁「三個活數字」同一套定義（src/components/home/home-data.ts）：
@@ -22,7 +22,7 @@
 //
 //   分享圖會被社群平台快取好幾天，所以數字無條件捨去到整數級距再加「+」：
 //   文章捨到百位（1208 → 1,200+）、寫作者捨到十位（82 → 80+），語言數照實。
-//   捨去後的值沒變就不重畫，git 裡這 13 張圖大約每長一百篇才換一次。
+//   捨去後的值沒變就不重畫，git 裡這組圖大約每長一百篇才換一次。
 //   資料檔缺席那一格就不畫，不放備援數字（首頁 home-data.ts 同一條規矩）。
 //
 //   文字全部讀站上現成的 i18n（home.hero.subtitle、home.hero.description、home.live.*），
@@ -40,7 +40,7 @@
 //   node scripts/core/generate-default-og.mjs            數字或模板有變才重畫
 //   node scripts/core/generate-default-og.mjs --force    全部重畫
 //   node scripts/core/generate-default-og.mjs --only=zh-TW,ar   只畫這幾個語言（不更新 manifest）
-//   輸出：public/images/og/{lang}.jpg（13 張）＋ manifest.json；
+//   輸出：public/images/og/{lang}.jpg（一語一張）＋ manifest.json；
 //         en 那張同時覆寫 public/images/taiwan-social.jpg（站外熱連結、feed、JSON-LD 還指著它）。
 //   SEO.astro 讀 public/images/og/{lang}.jpg；誰在跑它：scripts/tools/refresh-data.sh Step 10c。
 //   需要 Playwright 的 Chromium 與網路（Google Fonts）。
@@ -157,6 +157,7 @@ const SERIF = {
   ru: "'Noto Serif'",
   hi: "'Noto Serif Devanagari'",
   ar: "'Noto Naskh Arabic'",
+  th: "'Noto Serif Thai'",
 };
 const SANS = {
   'zh-TW': "'Noto Sans TC'",
@@ -164,6 +165,7 @@ const SANS = {
   ko: "'Noto Sans KR'",
   hi: "'Noto Sans Devanagari'",
   ar: "'Noto Sans Arabic'",
+  th: "'Noto Sans Thai'",
 };
 const serifOf = (l) => SERIF[l] || "'Newsreader'";
 const sansOf = (l) => SANS[l] || "'Noto Sans'";
@@ -175,12 +177,14 @@ const FAMILY_QUERY = {
   "'Noto Serif'": 'Noto+Serif:wght@500',
   "'Noto Serif Devanagari'": 'Noto+Serif+Devanagari:wght@500',
   "'Noto Naskh Arabic'": 'Noto+Naskh+Arabic:wght@500',
+  "'Noto Serif Thai'": 'Noto+Serif+Thai:wght@500',
   "'Noto Sans TC'": 'Noto+Sans+TC:wght@400;500',
   "'Noto Sans JP'": 'Noto+Sans+JP:wght@400;500',
   "'Noto Sans KR'": 'Noto+Sans+KR:wght@400;500',
   "'Noto Sans'": 'Noto+Sans:wght@400;500',
   "'Noto Sans Devanagari'": 'Noto+Sans+Devanagari:wght@400;500',
   "'Noto Sans Arabic'": 'Noto+Sans+Arabic:wght@400;500',
+  "'Noto Sans Thai'": 'Noto+Sans+Thai:wght@400;500',
 };
 
 function textsFor(lang) {
@@ -248,8 +252,13 @@ function html(lang, t, { hideText = false } = {}) {
   const fams = [...new Set(["'Newsreader'", serif, sans])]
     .map((f) => `family=${FAMILY_QUERY[f]}`)
     .join('&');
-  // 阿拉伯文、天城文字母要連寫，不能加字距
-  const track = lang === 'ar' || lang === 'hi' ? '0' : '0.04em';
+  // 阿拉伯文、天城文字母要連寫，不能加字距；泰文的母音與聲調疊在字母上，也不加。
+  // 看文字本身是哪種書寫系統，不列語言清單
+  const track = t.items.some((it) =>
+    /[\p{Script=Arabic}\p{Script=Devanagari}\p{Script=Thai}]/u.test(it.label),
+  )
+    ? '0'
+    : '0.04em';
   return `<!doctype html><html lang="${lang}" dir="${dir}"><head><meta charset="utf-8">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?${fams}&display=block">

@@ -86,9 +86,9 @@ L'avenir de la souveraineté des connaissances taïwanaises réside peut-être n
 **Lectures complémentaires :**
 
 - Ministère de la Culture — L'organisme gouvernemental qui a dirigé le projet
-- [Wikipédia](維基百科) — Le paradigme d'encyclopédie collaboratif Web 2.0 à cette époque
+- [Wikipédia](/fr/technology/wikipedia-in-taiwan/) — Le paradigme d'encyclopédie collaboratif Web 2.0 à cette époque
 - [PanScience](/fr/society/pansci) — Cas comparatif des communautés scientifiques amateurs et des plateformes de connaissances, montrant comment les connaissances sont transformées dans l'économie des plateformes (articles, cours, vidéos, services aux créateurs)
-- [Base de données culturelle nationale](國家文化記憶庫) — La plateforme successorale qui a reçu les entrées du projet
+- [Base de données culturelle nationale](/fr/technology/national-cultural-memory-bank/) — La plateforme successorale qui a reçu les entrées du projet
 
 ---
 

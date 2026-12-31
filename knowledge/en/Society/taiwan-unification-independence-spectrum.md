@@ -224,6 +224,6 @@ What will the next version look like? Does Taiwan's sovereignty debate require a
 - [Tsai Ing-wen](/en/people/tsai-ing-wen) — Proposer of the "Republic of China (Taiwan)" working concept, a representative sub-spectrum of the China-centric Nationalism faction.
 - [Lai Ching-te](/en/people/lai-ching-te) — The executor of contemporary China-centric Nationalism discourse regarding "non-subordination to cross-strait relations," the main actor in the May 20 three-name statement.
 - [Taiwan Elections and Party Politics](/en/history/taiwan-elections-and-party-politics) — A broader context of how unification preferences reshape the blue-green political lines through elections.
-- [Taiwan Democratic Transition](/history/taiwan-democratic-transition) — The historical background for the birth of the sovereignty spectrum: from one-party dictatorship to competitive elections.
-- [Cross-Strait Crisis and Development of Cross-Strait Relations](/history/cross-strait-crisis-and-development-of-cross-strait-relations) — The long trajectory of the sovereignty spectrum under continuous external pressure.
+- [Taiwan Democratic Transition](/en/history/taiwan-democratization/) — The historical background for the birth of the sovereignty spectrum: from one-party dictatorship to competitive elections.
+- [Cross-Strait Crisis and Development of Cross-Strait Relations](/en/history/taiwan-strait-crises-and-cross-strait-relations/) — The long trajectory of the sovereignty spectrum under continuous external pressure.
 - [Invisible Nation](/en/art/invisible-nation) — The context in which Tsai Ing-wen stated, "Taiwan was inherently an independent nation," in this documentary.

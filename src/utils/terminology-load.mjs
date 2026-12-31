@@ -19,7 +19,12 @@ import { join } from 'node:path';
 import { parse as parseYaml } from 'yaml';
 
 /** /terminology/ 底下的保留路徑，詞條 id 不能蓋掉它們。 */
-export const RESERVED_TERM_IDS = new Set(['converter', 'index', 'quiz']);
+export const RESERVED_TERM_IDS = new Set([
+  'converter',
+  'extension',
+  'index',
+  'quiz',
+]);
 
 /** 中國說法清洗：去全形／半形括號註解，有 / 取第一個。 */
 export function cleanChina(raw) {
@@ -45,22 +50,28 @@ const flat = (s) =>
     .split('\n')
     .join(' ')
     .trim();
+/**
+ * 補充欄依空行分段，句子結束處的換行也算一段；段內折行接回去（兩側都是中日韓字就不留空白）。字一個不少。
+ * notes 那格維持單行（flat），結構化資料與嵌入小卡讀它。
+ */
+const CJK = '[\\u3000-\\u303f\\u4e00-\\u9fff\\uff00-\\uffef]';
+const CJK_BREAK = new RegExp(`(${CJK})\\s*\\n\\s*(?=${CJK})`, 'g');
+const blocks = (s) =>
+  String(s ?? '')
+    .split(/\n\s*\n|(?<=[。！？：])[ \t]*\n/)
+    .map((b) =>
+      b
+        .trim()
+        .replace(CJK_BREAK, '$1')
+        .replace(/\s*\n\s*/g, ' '),
+    )
+    .filter(Boolean);
 const str = (s) => (s == null ? '' : String(s)).trim();
 
-/**
- * @param {string} termDir data/terminology 的絕對路徑
- * @returns {Promise<Array<{
- *   id: string, file: string, taiwan: string, chinaClean: string, chinaRaw: string,
- *   hongkong: string, english: string, category: string, subcategory: string,
- *   forkKey: string, origin: string, taiwanPath: string, chinaPath: string,
- *   forkPoint: string, forkCause: string, usageExample: string, usageNote: string,
- *   notes: string, sources: string[], updated: string
- * }>>}
- */
-export async function loadTerminology(termDir) {
+/** 總覽收錄每個有台灣說法的詞檔，包含沒有獨立頁與 id 相同的列。 */
+export async function loadTerminologyOverview(termDir) {
   const files = (await readdir(termDir)).sort();
   const entries = [];
-  const seen = new Set();
   for (const file of files) {
     if (!file.endsWith('.yaml') || file.startsWith('_')) continue;
     let d = null;
@@ -71,6 +82,30 @@ export async function loadTerminology(termDir) {
     }
     if (!d) continue;
 
+    const taiwan = flat(d.display?.taiwan ?? d.taiwan);
+    if (!taiwan) continue;
+    const china = flat(d.display?.china ?? d.china);
+    // 不 trim：連到詞條頁時沿用原始 slug。
+    const id = String(d.id || file.replace(/\.yaml$/, ''));
+    entries.push({ file, id, taiwan, china, data: d });
+  }
+  return entries;
+}
+
+/**
+ * @param {string} termDir data/terminology 的絕對路徑
+ * @returns {Promise<Array<{
+ *   id: string, file: string, taiwan: string, chinaClean: string, chinaRaw: string,
+ *   hongkong: string, english: string, category: string, subcategory: string,
+ *   forkKey: string, origin: string, taiwanPath: string, chinaPath: string,
+ *   forkPoint: string, forkCause: string, usageExample: string, usageNote: string,
+ *   notes: string, notesBlocks: string[], sources: string[], updated: string
+ * }>>}
+ */
+export async function loadTerminology(termDir) {
+  const entries = [];
+  const seen = new Set();
+  for (const { file, data: d, id } of await loadTerminologyOverview(termDir)) {
     const taiwan = str(d.display?.taiwan ?? d.taiwan);
     const chinaRaw = str(d.display?.china ?? d.china);
     if (!taiwan || !chinaRaw || chinaRaw === taiwan) continue;
@@ -78,8 +113,6 @@ export async function loadTerminology(termDir) {
     if (!chinaClean || chinaClean === taiwan) continue;
     if (chinaClean.startsWith('N/A') || chinaClean.startsWith('（無')) continue;
 
-    // 不 trim：跟詞條頁原本的 slug 規則逐字一致（轉換器的 📖 連結依賴它）
-    const id = String(d.id || file.replace(/\.yaml$/, ''));
     if (RESERVED_TERM_IDS.has(id) || seen.has(id)) continue;
     seen.add(id);
 
@@ -102,6 +135,7 @@ export async function loadTerminology(termDir) {
       usageExample: flat(d.usage?.example),
       usageNote: flat(d.usage?.note || d.usage?.exceptions),
       notes: flat(d.notes),
+      notesBlocks: blocks(d.notes),
       sources: (d.sources ?? []).filter(Boolean).map((s) => String(s)),
       updated: str(d.updated ?? d.added),
     });

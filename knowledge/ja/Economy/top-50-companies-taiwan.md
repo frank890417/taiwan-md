@@ -29,10 +29,11 @@ imageSource: 'https://commons.wikimedia.org/wiki/File:Tsmc_factory_hsinchu.JPG'
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Economy/台灣前50大企業.md'
-sourceCommitSha: 'be13f0452'
-sourceContentHash: 'sha256:b21ff410091f29bf'
-sourceBodyHash: 'sha256:eaa4c51c74a2903f'
-translatedAt: '2026-11-18T19:25:06.286262+00:00'
+sourceCommitSha: '269105f165'
+sourceContentHash: 'sha256:4def8bcd64aa70f8'
+sourceBodyHash: 'sha256:99c33f5484aedc06'
+translatedAt: '2026-12-26T01:46:34.607795+00:00'
+patchedBy: 'ollama:gemma4:26b'
 ---
 
 > **30 秒概覽：** 2026 年 5 月 19 日盤後，台積電市值 57.18 兆元，一家公司占了台灣加權指數 31.51%、占台股總市值約四成、占全球晶圓代工七成一。它後面的 49 個位子，由 12 家金控、11 家半導體、6 家電子代工和 5 家傳產老兵分掉。所謂電金傳產三足鼎立，實際上由電子業一條腿撐起半個身體；AI 浪潮 2024 年起把廣達、緯創、緯穎、鴻勁從中段班拉上來，又疊高了集中度。閱讀 50 大這張表，等於閱讀一張台灣經濟的身體結構圖：脊椎在哪、單點故障在哪、隱藏在表外的內臟在哪。
@@ -44,33 +45,33 @@ translatedAt: '2026-11-18T19:25:06.286262+00:00'
 > **📝 キュレーター・ノート**
 > 上位 50 社の表を読むことは、一枚の地図を読むことに等しいです。上から下へ読み進めると、半導体、電子機器受託製造、金融、伝統産業、通信がそれぞれ何席を占めているかが見えます。それは台湾という島の産業骨格を映しています。読者はこの骨格から三つのことを読み取れます。脊椎はどれか、弱点はどこか、心臓は規則正しく拍動しているかどうかです。
 
-## 一枚の地図が一国を映し出す
+## 一枚の地図に国家を釘付けする
 
-2026 年 5 月 19 日終値ベースのランキングは以下のとおりです[^4]：第 1 位 TSMC（台湾積体電路製造）時価総額 NT$57.18 兆（[2330](/ja/economy/tsmc)）、第 2 位 メディアテック（聯發科） NT$5.06 兆（2454）、第 3 位 デルタ電子（台達電） NT$4.97 兆（[2308](/ja/economy/delta-electronics-taiwan-power-giant)）、第 4 位 ホンハイ精密工業（鴻海） NT$3.43 兆（[2317](/ja/economy/foxconn-precision-industry)）、第 5 位 ASE ホールディングス（日月光投控） NT$2.11 兆（3711）。この上位 5 社だけで時価総額は NT$7.2 兆に達し、台湾株式市場の総時価総額の半分を超えています。
+2026年5月19日の取引終了後のランキングは、以下の通りです[^4]。第1位はTSMC（台積電）で時価総額 NT$57.18兆（[2330](/ja/economy/tsmc)）、第2位はMediaTek（聯發科）でNT$5.06兆（2454）、第3位はDelta Electronics（台達電）でNT$4.97兆（[2308](/ja/economy/delta-electronics-taiwan-power-giant)）、第4位はHon Hai Precision Industry（鴻海）でNT$3.43兆（[2317](/ja/economy/foxconn-precision-industry)）、第5位はASE Technology Holding（日月光投控）でNT$2.11兆（3711）となっています。これら上位5社だけで時価総額は約NT$72.75兆に達し、台湾株式市場全体の時価総額の半分を超えています。
 
-第 6 位から第 30 位までを見ると、さらに 3 つの層が浮かび上がります。半導体陣営には UMC（聯電、[2303](/ja/economy/united-microelectronics-corporation)）、創意電子（3443）、ウィンボンド（華邦電、2344）、南亜科技（南亞科、2408）、チップモス（致茂、2360）。金融陣営には富邦金融（富邦金、[2881](/ja/economy/taiwan-enterprise-fubon-financial)）、国泰金融（國泰金、[2882](/ja/economy/taiwan-enterprise-cathay-financial)）、中信金融、元大金融、兆豊金融、台新新光金融、玉山金融（[2884](/ja/economy/esun-financial-holding-digital-banking-pioneer)）。電子受託製造と AI 周辺にはクアンタコンピュータ（廣達、[2382](/ja/economy/taiwanese-companies-quanta-computer)）、ウィストロン（智邦、2345）、ウィウィン（緯穎、6669）、インベンテック（奇鋐、3017）、鴻勁（7769）、欣興（3037）、台光電（2383）、ヤゲオ（國巨、2327）。伝統産業と通信からは中華電信（中華電、2412）、南亜プラスチック（南亞、[1303](/ja/economy/formosa-plastics-group)）だけがトップ 30 に食い込んでいます[^5]。
+第6位から第30位にかけては、さらに3つの層が見て取れます。半導体陣営には、United Microelectronics（聯電／[2303](/ja/economy/united-microelectronics-corporation)）、MediaTek（創意／3443）、Winbond（華邦電／2344）、Nanya Technology（南亞科／2408）、Chihitek（致茂／2360）が名を連ねています。金融陣営には、Fubon Financial（富邦金／[2881](/ja/economy/taiwan-enterprise-fubon-financial)）、Cathay Financial（國泰金／[2882](/ja/economy/taiwan-enterprise-cathay-financial)）、CTBC Financial（中信金）、Yuanta Financial（元大金）、Chang Chun Financial（兆豐金）、Taishin Shin Kong Financial（台新新光金）、E.SUN Financial（玉山金／[2884](/ja/economy/esun-financial-holding-digital-banking-pioneer)）があります。電子受託製造およびAI周辺機器には、Quanta Computer（廣達／[2382](/ja/economy/taiwanese-companies-quanta-computer)）、Advantech（智邦／2345）、Wiwynn（緯穎／6669）、AVC（奇鋐／3017）、Hong Jing（鴻勁／7769）、Unimicron（欣興／3037）、EMC（台光電／2383）、KYEC（國巨／2327）が並びます。伝統産業と通信分野では、Chunghwa Telecom（中華電／2412）とNan Ya Plastics（南亞／[1303](/ja/economy/formosa-plastics-group)）の2社のみがトップ30に食い込んでいます[^5]。
 
-31 位から 50 位はさらに混戦です。中国鋼鉄（中鋼、[2002](/ja/economy/taiwan-companies-china-steel)）、台塑化学（台塑化、6505）、エバーグリーン海運（長榮海運、[2603](/ja/economy/evergreen-marine)）、統一企業（統一、[1216](/ja/economy/taiwan-enterprise-uni-president)）といった 1970〜80 年代の経済奇跡を支えた老舗が後方を守ります。ウィストロン（緯創、[3231](/ja/economy/wistron-global-manufacturing-transformation-pioneer)）、エイスース（華碩、[2357](/ja/economy/asus-computer)）、ライトオン（光寶科）、アドバンテック（研華、2395）、グローバル・ユニチップ（世芯-KY、3661）ら電子メーカーと金融持株が席を入れ替わり、時価総額はすべて NT$4,000〜5,000 億の帯域にあり、1 パーセント差で順位が変わります[^6]。
+第31位から第50位はさらに混戦しています。China Steel（中鋼／[2002](/ja/economy/taiwan-companies-china-steel)）、Formosa Plastics（台塑化／6505）、Evergreen Marine（長榮海運／[2603](/ja/economy/evergreen-marine)）、Uni-President（統一／[1216](/ja/economy/taiwan-enterprise-uni-president)）といった、1970〜80年代の経済奇跡を支えた老舗企業が後半に位置しています。Wistron（緯創／[3231](/ja/economy/wistron-global-manufacturing-transformation-pioneer)）、ASUS（華碩／[2357](/ja/economy/asus-computer)）、Lite-On（光寶科）、Advantech（研華／2395）、Alchip（世芯-KY／3661）といった電子メーカーと金融ホールディングスが順位を入れ替えており、時価総額はすべてNT$4,000億〜5,000億の範囲内にあり、わずか1パーセントの差で順位が変動します[^6]。
 
-![台北 101 大樓外觀，台灣證券交易所總部設於這座 508 公尺高的地標建築內，是台股 50 大公司開盤鐘聲響起的所在地](/article-images/economy/taipei-101-twse-2023.webp)
+![台北101の外観。台湾証券取引所の本部は、この高さ508メートルのランドマークビル内に置かれており、台湾株のトップ50社が開場を告げる鐘を鳴らす場所である](/article-images/economy/taipei-101-twse-2023.webp)
 
-_台北信義区 101 大楼。台湾証券取引所の本部はこの 508 メートルのランドマーク内に置かれ、台股の毎日の開場ベルはここで鳴らされます。Photo: Anas1712, 2023-05-11. [CC BY 4.0 via Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Taipei_101_20230511_114624.jpg)._
+_台北信義区の101ビル。台湾証券取引所の本部は、この高さ508メートルのランドマーク内にあり、台湾株の毎日の開場ベルはここから鳴り響く。Photo: Anas1712, 2023-05-11. [CC BY 4.0 via Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Taipei_101_20230511_114624.jpg)._
 
-上位 50 社を業種で切り分けると（元大台湾 50 と元大高配当の 2 本の ETF を除く）：
+トップ50社を産業別に分類（元大台湾50および元大高股息の2つのETFを除く）：
 
-| 業種分類                                                   | 銘柄数         | 構成比 |
-| ---------------------------------------------------------- | -------------- | ------ |
-| 半導体（ファウンドリ／IC 設計／後工程／メモリ／装置）      | 11 銘柄        | 23%    |
-| 金融（金融持株）                                           | 12 銘柄        | 25%    |
-| 電子受託製造（AI サーバー、ブランド PC 含む）              | 6 銘柄         | 13%    |
-| PCB／ABF 基板／放熱                                        | 5 銘柄         | 10%    |
-| 伝統産業（石油化学／鉄鋼／海運／食品）                     | 5 銘柄         | 10%    |
-| 通信（電気通信）                                           | 3 銘柄         | 6%     |
-| ネットワーク通信／産業用コンピュータ／受動部品／光学／検査 | 7 銘柄         | 15%    |
-| その他（自動車販売）                                       | 1 銘柄（境界） | 2%     |
+| 産業カテゴリー                                     | 席数        | 比率 |
+| :------------------------------------------------- | :---------- | :--- |
+| 半導体（ファウンドリ／IC設計／封測／メモリ／装置） | 11席        | 23%  |
+| 金融（金融ホールディングス）                       | 12席        | 25%  |
+| 電子受託製造（AIサーバー、ブランドPCを含む）       | 6席         | 13%  |
+| PCB / ABF基板 / 放熱対策                           | 5席         | 10%  |
+| 伝統産業（石油化学／鉄鋼／海運／食品）             | 5席         | 10%  |
+| 通信（電気通信）                                   | 3席         | 6%   |
+| ネットワーク機器／産業用PC／受動部品／光学／テスト | 7席         | 15%  |
+| その他（自動車ディーラー）                         | 1席（境界） | 2%   |
 
-> **💡 ご存知ですか**
-> 投資界では長年「電子・金融・伝統産業」という語呂で台股の三つ巴を語ってきました。しかし 2026 年の上位 50 社を並べると、電子と半導体を合わせて 36% の席を占め、金融が 25%、伝統産業は 10% まで縮んでいます。三つ巴の実態は、片足（電子＋半導体）が半身を支え、もう片足（金融）が 4 分の 1 を支え、残りの足指で伝統産業・通信・受動部品をかろうじて支えている状態です。
+> **💡 知っていましたか？**
+> 投資界では長年、「電子・金融・伝統産業」という合言葉で台湾株の三足鼎立（さんそくていりつ）が語られてきました。しかし、2026年のトップ50社を詳しく見てみると、電子と半導体ですでに36%の席を占め、金融が25%、伝統産業は10%まで押し下げられています。三足鼎立の実態とは、一本の脚が体の半分を支え、もう一本の脚（金融）が4分の1を支え、残りの足指を伝統産業、通信、受動部品が分け合っているような状態なのです。
 
 ## 護国神山の二つの面
 

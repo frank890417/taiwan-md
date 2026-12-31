@@ -29,10 +29,11 @@ imageSource: 'https://commons.wikimedia.org/wiki/File:Tsmc_factory_hsinchu.JPG'
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Economy/台灣前50大企業.md'
-sourceCommitSha: 'be13f0452'
-sourceContentHash: 'sha256:b21ff410091f29bf'
-sourceBodyHash: 'sha256:eaa4c51c74a2903f'
-translatedAt: '2026-11-18T19:52:46.663101+00:00'
+sourceCommitSha: '269105f165'
+sourceContentHash: 'sha256:4def8bcd64aa70f8'
+sourceBodyHash: 'sha256:99c33f5484aedc06'
+translatedAt: '2026-12-25T13:43:40.045360+00:00'
+patchedBy: 'ollama:gemma4:26b'
 ---
 
 > **30-Second Overview:** After trading on May 19, 2026, TSMC's market capitalization reached NT$57.18 trillion. This single company accounts for 31.51% of the Taiwan Weighted Index, approximately 40% of the total Taiwan stock market capitalization, and 71% of the global foundry market. The remaining 49 positions are divided among 12 financial holding companies, 11 semiconductor firms, 6 electronic contract manufacturers, and 5 traditional industry veterans. While there is a so-called "tripartite stability" between electronics, finance, and traditional industries, in reality, the entire body is propped up by a single leg: the electronics industry. Since 2024, the AI wave has propelled companies like Quanta, Wistron, Wiwynn, and Hongjing from the middle tier to the top, further increasing market concentration. Reading this Top 50 table is equivalent to reading an anatomical map of Taiwan's economy: where the spine lies, where the single points of failure are, and where the internal organs hidden outside the table reside.
@@ -44,33 +45,33 @@ The names on that map are almost a microcosm of Taiwan's Top 50 corporate rankin
 > **📝 Curator's Note**
 > Reading this Top 50 table is like reading a map. As you read from top to bottom, the number of seats held by semiconductors, electronic contract manufacturing, finance, traditional industries, and telecommunications reflects the industrial skeleton of this island of Taiwan. Readers can discern three things from this skeleton: which bone is the spine, where the soft underbelly lies, and whether the heart beats with regularity.
 
-## Pinning a Nation onto a Map
+## One Map Pins a Nation in Place
 
-The after-hours rankings on May 19, 2026, look like this[^4]: first place is TSMC with a market capitalization of NT$57.18 trillion ([2330](/en/economy/tsmc)); second is MediaTek at NT$5.06 trillion (2454); third is Delta Electronics at NT$4.97 trillion ([2308](/en/economy/delta-electronics-taiwan-power-giant)); fourth is Hon Hai at NT$3.43 trillion ([2317](/en/economy/foxconn-precision-industry)); and fifth is ASE Technology Holding at NT$2.11 trillion (3711). These five companies alone have a combined market cap of NT$7.2 trillion, accounting for more than half of the total Taiwan stock market capitalization.
+The after-hours rankings on May 19, 2026, look like this[^4]: first place is TSMC with a market capitalization of NT$57.18 trillion ([2330](/en/economy/tsmc)); second is MediaTek at NT$5.06 trillion (2454); third is Delta Electronics at NT$4.97 trillion ([2308](/en/economy/delta-electronics-taiwan-power-giant)); fourth is Hon Hai at NT$3.43 trillion ([2317](/en/economy/foxconn-precision-industry)); and fifth is ASE Technology Holding at NT$2.11 trillion (3711). These five companies alone have a combined market capitalization of approximately NT$72.75 trillion, exceeding half of the total market value of the Taiwan Stock Exchange.
 
-From sixth to thirtieth place, three distinct layers can be observed. The semiconductor camp includes UMC ([2303](/en/economy/united-microelectronics-corporation)), MediaTek (3443), Winbond (2344), Nanya Technology (2408), and Chicilon (2360). The financial camp includes Fubon Financial ([2881](/en/economy/taiwan-enterprise-fubon-financial)), Cathay Financial ([2882](/en/economy/taiwan-enterprise-cathay-financial)), CTBC Financial, Yuanta Financial, Mega Financial, Taishin Shin Kong Financial, and E.SUN Financial ([2884](/en/economy/esun-financial-holding-digital-banking-pioneer)). The electronic manufacturing and AI peripherals group includes Quanta ([2382](/en/economy/taiwanese-companies-quanta-computer)), Accton (2345), Wiwynn (6669), Auras (3017), Hong Jing (7769), Unimicron (3037), Formosa Microelectronic (2383), and Yageo (2327). Traditional industries and telecommunications are left with only Chunghwa Telecom (2412) and Formosa Plastics ([1303](/en/economy/formosa-plastics-group)) squeezing into the top thirty[^5].
+From sixth to thirtieth place, three distinct layers emerge. The semiconductor camp includes UMC ([2303](/en/economy/united-microelectronics-corporation)), Alchip (3443), Winbond (2344), Nanya Technology (2408), and Chih Macro Control (2360). The financial camp includes Fubon Financial ([2881](/en/economy/taiwan-enterprise-fubon-financial)), Cathay Financial ([2882](/en/economy/taiwan-enterprise-cathay-financial)), CTBC Financial, Yuanta Financial, Mega Financial, Taishin Shin Kong Financial, and E.SUN Financial ([2884](/en/economy/esun-financial-holding-digital-banking-pioneer)). The electronics manufacturing and AI peripherals group includes Quanta ([2382](/en/economy/taiwanese-companies-quanta-computer)), Wiwynn (2345), Wiwynn (6669), Auras (3017), Hong Jing (7769), Unimicron (3037), EMC (2383), and Yageo (2327). Traditional industries and telecommunications are left with only Chunghwa Telecom (2412) and Nan Ya Plastics ([1303](/en/economy/formosa-plastics-group)) squeezing into the top thirty[^5].
 
-The positions from 31st to 50th are even more crowded. Old veterans that sustained the economic miracle of the 1970s and 80s, such as China Steel ([2002](/en/economy/taiwan-companies-china-steel)), Formosa Plastics Group (6505), Evergreen Marine ([2603](/en/economy/evergreen-marine)), and Uni-President ([1216](/en/economy/taiwan-enterprise-uni-president)), hold onto the latter part of the list. Electronic manufacturers and financial holdings like Wistron ([3231](/en/economy/wistron-global-manufacturing-transformation-pioneer)), ASUS ([2357](/en/economy/asus-computer)), Lite-On, Advantech (2395), and Alchip (3661) rotate through these positions; their market caps all sit in the NT$400–500 billion range, with rankings shifting by just a single percentage point[^6].
+The positions from 31st to 50th are even more crowded. Veterans that sustained the economic miracle of the 1970s and 80s, such as China Steel ([2002](/en/economy/taiwan-companies-china-steel)), Formosa Plastics ([6505]), Evergreen Marine ([2603](/en/economy/evergreen-marine)), and Uni-President ([1216](/en/economy/taiwan-enterprise-uni-president)), hold the latter part of the list. A group consisting of Wistron ([3231](/en/economy/wistron-global-manufacturing-transformation-pioneer)), ASUS ([2357](/en/economy/asus-computer)), Lite-On, Advantech (2395), and Alchip-KY (3661)—comprising electronics manufacturers and financial holdings—rotate through these positions, with market capitalizations all in the NT$400–500 billion range, swapping places by as little as a single percentage point[^6].
 
-![Exterior of Taipei 101. The headquarters of the Taiwan Stock Exchange is located within this 508-meter-tall landmark, where the opening bell for Taiwan's top 50 companies is rung.](/article-images/economy/taipei-101-twse-2023.webp)
+![Exterior of Taipei 101; the headquarters of the Taiwan Stock Exchange is located within this 508-meter-tall landmark, where the opening bell for Taiwan's top 50 companies is rung](/article-images/economy/taipei-101-twse-2023.webp)
 
-_Taipei Xinyi District, Taipei 101. The headquarters of the Taiwan Stock Exchange is located within this 508-meter-tall landmark; the daily opening bell for the Taiwan stock market is struck here. Photo: Anas1712, 2023-05-11. [CC BY 4.0 via Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Taipei_101_20230511_114624.jpg)._
+_Taipei 101 in Xinyi District. The headquarters of the Taiwan Stock Exchange is located within this 508-meter-tall landmark, where the daily opening bell for the Taiwan stock market is struck. Photo: Anas1712, 2023-05-11. [CC BY 4.0 via Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Taipei_101_20230511_114624.jpg)._
 
-Slicing the Top 50 by industry (excluding the Yuanta Taiwan 50 and Yuanta High Dividend ETFs):
+Slicing the top 50 by industry (excluding the Yuanta Taiwan 50 and Yuanta High Dividend ETFs):
 
 | Industry Category                                          | Seats               | Share |
 | ---------------------------------------------------------- | ------------------- | ----- |
 | Semiconductors (Foundry/IC Design/OSAT/Memory/Equipment)   | 11 seats            | 23%   |
 | Finance (Financial Holdings)                               | 12 seats            | 25%   |
-| Electronic Manufacturing (incl. AI Servers, Brand PCs)     | 6 seats             | 13%   |
+| Electronics Manufacturing (incl. AI Servers, Brand PCs)    | 6 seats             | 13%   |
 | PCB / ABF Substrate / Thermal Management                   | 5 seats             | 10%   |
 | Traditional Industries (Petrochemical/Steel/Shipping/Food) | 5 seats             | 10%   |
 | Communications (Telecommunications)                        | 3 seats             | 6%    |
 | Networking/Industrial PC/Passive Components/Optics/Testing | 7 seats             | 15%   |
-| Others (Auto Dealership)                                   | 1 seat (borderline) | 2%    |
+| Others (Auto Dealerships)                                  | 1 seat (borderline) | 2%    |
 
 > **💡 Did You Know?**
-> The investment community has long used the mnemonic "Electronics, Finance, and Traditional Industries" to describe the three-legged tripod of the Taiwan stock market. However, looking at the Top 50 in 2026, Electronics and Semiconductors already account for 36% of the seats, Finance takes 25%, and Traditional Industries have been squeezed down to 10%. This "tripod" is actually one leg supporting half the body, another leg (Finance) supporting a quarter, while the remaining toes are divided among traditional industries, communications, and passive components.
+> The investment community has long used the mnemonic "Electronics, Finance, and Traditional Industries" to describe the three-legged tripod of the Taiwan stock market. However, looking at the top 50 in 2026, Electronics and Semiconductors already account for 36% of the seats, Finance takes 25%, and Traditional Industries have been squeezed down to 10%. This "tripod" is actually one leg supporting half the body, another leg (Finance) supporting a quarter, while the remaining toes are divided among traditional industries, communications, and passive components.
 
 ## The Two Sides of the "Protector Mountain"
 

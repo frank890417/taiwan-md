@@ -9,6 +9,8 @@
  * v1.0 | 2026-04-20
  */
 import fs from 'node:fs';
+import LocalizeSlot from './LocalizeSlot.astro';
+import { getLangFromUrl } from '../i18n/utils';
 import path from 'node:path';
 
 const DATA_PATH = path.join(
@@ -79,132 +81,137 @@ const monthEntries = Object.entries(data.by_month).sort(([a], [b]) =>
   a.localeCompare(b),
 );
 const maxMonthAmount = monthEntries.reduce((m, [, v]) => Math.max(m, v), 1);
+
+// 介面字寫中文，其他語言頁由 LocalizeSlot 換；名字與留言是支持者寫的，照原文。
+const lang = getLangFromUrl(Astro.url);
 ---
 
-<section class="supporter-timeline">
-  <header class="supporter-timeline-header">
-    <h3 class="supporter-timeline-title">💚 贊助時間軸</h3>
-    <p class="supporter-timeline-subtitle">
-      {formatTwd(data.totals.total_received_twd)} · {
-        data.totals.transaction_count
-      }
-      筆交易 · {data.totals.supporter_count} 位支持者
-      {
-        data.totals.monthly_subscriptions > 0 && (
-          <span class="supporter-monthly-hint">
-            （其中 {data.totals.monthly_subscriptions} 筆每月定額 ♻︎）
-          </span>
-        )
-      }
-    </p>
-  </header>
+<LocalizeSlot lang={lang}>
+  <section class="supporter-timeline">
+    <header class="supporter-timeline-header">
+      <h3 class="supporter-timeline-title">💚 贊助時間軸</h3>
+      <p class="supporter-timeline-subtitle">
+        {formatTwd(data.totals.total_received_twd)} · {
+          data.totals.transaction_count
+        }
+        筆交易 · {data.totals.supporter_count} 位支持者
+        {
+          data.totals.monthly_subscriptions > 0 && (
+            <span class="supporter-monthly-hint">
+              （其中 {data.totals.monthly_subscriptions} 筆每月定額 ♻︎）
+            </span>
+          )
+        }
+      </p>
+    </header>
 
-  {
-    data.timeline.length === 0 ? (
-      <p class="supporter-timeline-empty">尚未收到公開的贊助資料。</p>
-    ) : (
-      <>
-        <div class="supporter-stats-row">
-          <div class="supporter-stat">
-            <span class="supporter-stat-num">
-              {formatTwd(data.totals.total_received_twd)}
-            </span>
-            <span class="supporter-stat-label">累計收到</span>
+    {
+      data.timeline.length === 0 ? (
+        <p class="supporter-timeline-empty">尚未收到公開的贊助資料。</p>
+      ) : (
+        <>
+          <div class="supporter-stats-row">
+            <div class="supporter-stat">
+              <span class="supporter-stat-num">
+                {formatTwd(data.totals.total_received_twd)}
+              </span>
+              <span class="supporter-stat-label">累計收到</span>
+            </div>
+            <div class="supporter-stat">
+              <span class="supporter-stat-num">
+                {data.totals.transaction_count}
+              </span>
+              <span class="supporter-stat-label">交易筆數</span>
+            </div>
+            <div class="supporter-stat">
+              <span class="supporter-stat-num">
+                {data.totals.monthly_subscriptions}
+              </span>
+              <span class="supporter-stat-label">每月定額</span>
+            </div>
+            <div class="supporter-stat">
+              <span class="supporter-stat-num">{data.totals.one_time}</span>
+              <span class="supporter-stat-label">一次性</span>
+            </div>
           </div>
-          <div class="supporter-stat">
-            <span class="supporter-stat-num">
-              {data.totals.transaction_count}
-            </span>
-            <span class="supporter-stat-label">交易筆數</span>
-          </div>
-          <div class="supporter-stat">
-            <span class="supporter-stat-num">
-              {data.totals.monthly_subscriptions}
-            </span>
-            <span class="supporter-stat-label">每月定額</span>
-          </div>
-          <div class="supporter-stat">
-            <span class="supporter-stat-num">{data.totals.one_time}</span>
-            <span class="supporter-stat-label">一次性</span>
-          </div>
-        </div>
 
-        {monthEntries.length > 1 && (
-          <div class="supporter-months">
-            <p class="supporter-section-label">每月收款</p>
-            <ul class="supporter-month-bars" role="list">
-              {monthEntries.map(([ym, amount]) => (
-                <li class="supporter-month-row">
-                  <span class="supporter-month-label">{ym}</span>
+          {monthEntries.length > 1 && (
+            <div class="supporter-months">
+              <p class="supporter-section-label">每月收款</p>
+              <ul class="supporter-month-bars" role="list">
+                {monthEntries.map(([ym, amount]) => (
+                  <li class="supporter-month-row">
+                    <span class="supporter-month-label">{ym}</span>
+                    <span
+                      class="supporter-month-bar"
+                      style={`--pct: ${(amount / maxMonthAmount) * 100}%;`}
+                    >
+                      <span class="supporter-month-bar-fill" />
+                    </span>
+                    <span class="supporter-month-amount">
+                      {formatTwd(amount)}
+                    </span>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          )}
+
+          <div class="supporter-tx-list-wrap">
+            <p class="supporter-section-label">每筆交易（新 → 舊）</p>
+            <ul class="supporter-tx-list" role="list">
+              {timelineDesc.map((t) => (
+                <li class="supporter-tx">
+                  <span class="supporter-tx-date">{t.date}</span>
                   <span
-                    class="supporter-month-bar"
-                    style={`--pct: ${(amount / maxMonthAmount) * 100}%;`}
+                    class="supporter-tx-bar"
+                    style={`--pct: ${(t.amount / maxAmount) * 100}%;`}
+                    data-type={t.type}
                   >
-                    <span class="supporter-month-bar-fill" />
+                    <span class="supporter-tx-bar-fill" />
                   </span>
-                  <span class="supporter-month-amount">
-                    {formatTwd(amount)}
+                  <span class="supporter-tx-amount">
+                    {formatTwd(t.amount)}
+                    {t.type === 'monthly' ? (
+                      <span class="supporter-tx-type" title="每月定額">
+                        ♻︎
+                      </span>
+                    ) : null}
+                    {t.anonymous ? (
+                      <span class="supporter-tx-anon" title="匿名支持者">
+                        ·匿名
+                      </span>
+                    ) : null}
+                  </span>
+                  <span class="supporter-tx-running">
+                    累計 {formatTwd(t.running_total)}
                   </span>
                 </li>
               ))}
             </ul>
           </div>
-        )}
+        </>
+      )
+    }
 
-        <div class="supporter-tx-list-wrap">
-          <p class="supporter-section-label">每筆交易（新 → 舊）</p>
-          <ul class="supporter-tx-list" role="list">
-            {timelineDesc.map((t) => (
-              <li class="supporter-tx">
-                <span class="supporter-tx-date">{t.date}</span>
-                <span
-                  class="supporter-tx-bar"
-                  style={`--pct: ${(t.amount / maxAmount) * 100}%;`}
-                  data-type={t.type}
-                >
-                  <span class="supporter-tx-bar-fill" />
-                </span>
-                <span class="supporter-tx-amount">
-                  {formatTwd(t.amount)}
-                  {t.type === 'monthly' ? (
-                    <span class="supporter-tx-type" title="每月定額">
-                      ♻︎
-                    </span>
-                  ) : null}
-                  {t.anonymous ? (
-                    <span class="supporter-tx-anon" title="匿名支持者">
-                      ·匿名
-                    </span>
-                  ) : null}
-                </span>
-                <span class="supporter-tx-running">
-                  累計 {formatTwd(t.running_total)}
-                </span>
-              </li>
-            ))}
-          </ul>
-        </div>
-      </>
-    )
-  }
-
-  {
-    /* 透明度語境的低調贊助入口：看著這張時間軸的人就是在考慮支持的人。
+    {
+      /* 透明度語境的低調贊助入口：看著這張時間軸的人就是在考慮支持的人。
       中性一句話，不賣慘（啟維原則，reports/support-cta-signature-design-2026-07-16.md） */
-  }
-  <p class="supporter-cta-line">
-    這些數字全部公開。想加入的話：
-    <a
-      href="https://portaly.cc/taiwanmd/support?utm_source=taiwan.md&utm_medium=dashboard_supporters&utm_campaign=support"
-      target="_blank"
-      rel="noopener noreferrer"
-      data-ga-section="dashboard_supporters"
-      data-ga-label="sponsor"
-    >
-      到 Portaly 贊助維護 →
-    </a>
-  </p>
-</section>
+    }
+    <p class="supporter-cta-line">
+      這些數字全部公開。想加入的話：
+      <a
+        href="https://portaly.cc/taiwanmd/support?utm_source=taiwan.md&utm_medium=dashboard_supporters&utm_campaign=support"
+        target="_blank"
+        rel="noopener noreferrer"
+        data-ga-section="dashboard_supporters"
+        data-ga-label="sponsor"
+      >
+        到 Portaly 贊助維護 →
+      </a>
+    </p>
+  </section>
+</LocalizeSlot>
 
 <style>
   .supporter-timeline {

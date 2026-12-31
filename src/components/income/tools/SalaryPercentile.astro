@@ -10,6 +10,9 @@
  * 延伸連結目前連到 /companies/（行業薪資與公司）。
  * TODO：產業專題上線後，改連它的產業頁。
  */
+import IncomeHelp from '../IncomeHelp.astro';
+import { useTopicsT } from '../../../i18n/topics';
+import IncomeNumberField from '../IncomeNumberField.astro';
 import type { Lang } from '../../../config/languages';
 import { useIncomeT, incomeLocale, pickIncome } from '../../../i18n/income';
 import { localizePath } from '../../../utils/topics/registry-core';
@@ -30,6 +33,7 @@ export interface Props {
 const { lang, variant = 'inline' } = Astro.props;
 const t = useIncomeT(lang);
 const loc = incomeLocale(lang);
+const reading = useTopicsT(lang)('tool.section.reading');
 const K = 'income.percentile.';
 
 type Raw = {
@@ -113,18 +117,16 @@ const companiesHref = localizePath('/companies/', lang);
   <form class="inc-form" novalidate>
     <fieldset class="inc-fieldset">
       <legend class="inc-legend">{t(K + 'legend.you')}</legend>
-      <label class="inc-field">
-        <span>{t(K + 'field.salary')}</span>
-        <input
-          type="number"
-          name="salary"
-          inputmode="numeric"
-          min="0"
-          step="10000"
-          value={DEFAULT_SALARY}
-        />
-        <span class="inc-hint">{t(K + 'field.salary.hint')}</span>
-      </label>
+      <IncomeNumberField
+        label={t(K + 'field.salary')}
+        name="salary"
+        inputmode="numeric"
+        min="0"
+        step="10000"
+        value={DEFAULT_SALARY}
+      >
+        {t(K + 'field.salary.hint')}
+      </IncomeNumberField>
     </fieldset>
     <fieldset class="inc-fieldset">
       <legend class="inc-legend">{t(K + 'legend.compare')}</legend>
@@ -175,7 +177,15 @@ const companiesHref = localizePath('/companies/', lang);
 
     <figure class="inc-pct-figure">
       <div data-svg="scale" set:html={svg} />
-      <figcaption class="inc-note">{t(K + 'scale.caption')}</figcaption>
+      <figcaption class="inc-note inc-help-heading">
+        {t(K + 'scale.caption')}
+        <IncomeHelp label={reading}>
+          <p class="inc-note">{t(K + 'row.quartile.hint')}</p>
+          <p class="inc-note">{t(K + 'note.interp')}</p>
+          <p class="inc-note">{t(K + 'note.scope')}</p>
+          <p class="inc-note">{t(K + 'note.update')}</p>
+        </IncomeHelp>
+      </figcaption>
     </figure>
 
     <dl class="inc-kv">
@@ -208,11 +218,6 @@ const companiesHref = localizePath('/companies/', lang);
         ))
       }
     </dl>
-    <p class="inc-note">{t(K + 'row.quartile.hint')}</p>
-
-    <p class="inc-note">{t(K + 'note.interp')}</p>
-    <p class="inc-note">{t(K + 'note.scope')}</p>
-    <p class="inc-note">{t(K + 'note.update')}</p>
 
     <p class="inc-note inc-pct-more">
       <a href={companiesHref}><strong>{t(K + 'link.companies')}</strong></a>

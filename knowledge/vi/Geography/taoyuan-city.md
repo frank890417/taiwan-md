@@ -121,7 +121,7 @@ Nước ở vùng đất Đào Viên chưa bao giờ phân bố đồng đều.
 Vào ngày 14 tháng 6 năm 1964, Phó Tổng thống Trần Thành đã chủ trì lễ khánh thành Hồ chứa Thạch Môn [^16]. Với **độ cao đập là 133,1 mét và tổng dung tích trữ nước là 309.120.000 mét khối**, nơi đây được gọi là "**hồ chứa lớn nhất khu vực Đông Á**" [^16]. Chi phí xây dựng "**khoảng 3,2 tỷ Đài tệ, trong đó bao gồm sự tài trợ 1,9 tỷ Đài tệ từ viện trợ Mỹ**" [^16]. Với thời gian chuẩn bị từ năm 1954 và 8 năm thi công, hơn 7.500 người đã được huy động. Hồ chứa Thạch Môn nằm ở ranh giới giữa khu Long Đàm của Thành phố Đào Viên với các khu Đại Khê và Phục Hưng. Kênh lớn Thạch Môn hoàn thành vào tháng 6 năm 1964, tưới tiêu cho 22.000 hecta đất nông nghiệp.
 
 ![Hồ chứa Thạch Môn, nằm ở ranh giới giữa khu Long Đàm của Thành phố Đào Viên với các khu Đại Khê và Phục Hưng. Phó Tổng thống Trần Thành chủ trì lễ khánh thành vào ngày 14/06/1964, độ cao đập là 133,1 mét, tổng dung tích trữ nước 309,1 triệu mét khối, là hồ chứa lớn nhất khu vực Đông Á lúc bấy giờ.](https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Shihmen_Reservoir_%280275%29.JPG/1280px-Shihmen_Reservoir_%280275%29.JPG)
-_Hồ chứa Thạch Môn. Ảnh: Người đóng góp Wikimedia Commons, [CC BY-SA via Wikimedia](https://commons.wikimedia.org/wiki/File:Shihmen_Reservoir_(0275).\_
+_Hồ chứa Thạch Môn. Ảnh: Người đóng góp Wikimedia Commons, [CC BY-SA via Wikimedia](<https://commons.wikimedia.org/wiki/File:Shihmen_Reservoir_(0275).JPG>)._
 
 Trước khi có hồ chứa, vùng đất Đào Viên dựa vào các ao hồ (bìtáng).
 

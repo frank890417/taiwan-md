@@ -1,0 +1,21 @@
+---
+import type { HTMLAttributes } from 'astro/types';
+import IncomeHelp from './IncomeHelp.astro';
+import { pageUid } from '../../utils/page-uid';
+
+interface Props extends HTMLAttributes<'input'> {
+  label: string;
+}
+
+const { label, ...input } = Astro.props;
+const id = pageUid(Astro, 'inc-field-');
+const hintId = `${id}-hint`;
+---
+
+<div class="inc-field">
+  <div class="inc-help-heading">
+    <label for={id}>{label}</label>
+    <IncomeHelp label={label} id={hintId}><slot /></IncomeHelp>
+  </div>
+  <input type="number" {...input} id={id} aria-describedby={hintId} />
+</div>

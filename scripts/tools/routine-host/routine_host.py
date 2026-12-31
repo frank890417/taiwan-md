@@ -62,6 +62,7 @@ from pathlib import Path
 
 SCRIPT = Path(__file__).resolve()
 REPO = SCRIPT.parents[3]
+OPUS_MODEL = "claude-opus-5-5"
 ROUTINE_MD = REPO / "docs" / "semiont" / "ROUTINE.md"
 HOSTS_JSON = REPO / "docs" / "semiont" / "routine-hosts.json"
 PROMPTS_DIR = REPO / "docs" / "semiont" / "routine-prompts"
@@ -125,9 +126,10 @@ def parse_ssot():
             cm = re.fullmatch(r"`([-\d*/, ]+)`", c)
             if cm and len(cm.group(1).split()) == 5 and not cron:
                 cron = cm.group(1).strip()
-            mm = re.match(r"(Opus|Sonnet|Haiku|Fable)\b", c)
+            # 舊表的 Opus 別名也固定版本，避免 CLI 升級後跟著換模型。
+            mm = re.match(rf"({OPUS_MODEL}|Opus|Sonnet|Haiku|Fable)\b", c)
             if mm and not model:
-                model = mm.group(1).lower()
+                model = OPUS_MODEL if mm.group(1) == "Opus" else mm.group(1).lower()
         row = " ".join(cells)
         tasks[m.group(1)] = {"cron": cron, "model": model, "paused": "⏸️" in row, "title": cells[1]}
     return tasks

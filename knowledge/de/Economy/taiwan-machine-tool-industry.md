@@ -1,7 +1,11 @@
 ---
 title: 'Taiwans Werkzeugmaschinenindustrie'
-description: 'Im etwa 60 Kilometer langen „Goldenen Längstal“ am Dadu-Berg in Taichung haben sich 1.500 Präzisionsmaschinenhersteller und Zehntausende Zulieferer angesiedelt – die weltweit höchste Wertschöpfung pro Fläche in der Präzisionsmaschinenbranche. 1954 gründete Taichung Precision Machinery mit Reisschalenmaschinen; 1998 sanierte das Unternehmen nach 6,7 Milliarden New Taiwan Dollar Schulden und löste sich 2013 auf. Die YC Group wurde durch Übernahmen zum drittgrößten Werkzeugmaschinenhersteller der Welt. Laut einem Bericht des Wirtschaftsministeriums 2024 fiel Taiwans Werkzeugmaschinenexport vom 5. auf den 7. Platz weltweit; die TMTS 2026 steht unter dem Motto „KI-gestützte nachhaltige Fertigung“, während die Branche weiterhin mit der Yen-Abwertung und der Billigkonkurrenz aus China konfrontiert ist.'
+description: 'Das etwa 60 Kilometer lange „Goldene Tal“ am Dadu-Berg in Taichung beherbergt 1.500 Präzisionsmaschinenhersteller und zehntausende Zulieferer und ist der weltweit produktivste Standort für Präzisionsmaschinen pro Flächeneinheit. Das Unternehmen Taichung Machinery begann 1954 mit Reisschälern, durchlief 1998 eine Umstrukturierung aufgrund von Schulden in Höhe von NT$6,7 Milliarden und schaffte den Turnaround im Jahr 2013; die Youjia-Gruppe wurde durch Akquisitionen zum drittgrößten Werkzeugmaschinenhersteller der Welt. Ein Bericht des Wirtschaftsministeriums aus dem Jahr 2024 zeigt, dass Taiwans Exporte von Werkzeugmaschinen vom fünften auf den siebten Platz weltweit gefallen sind. Während die TMTS 2026 das Thema KI-gestützte nachhaltige Fertigung in den Fokus rückt, sieht sich die Branche weiterhin mit der Abwertung des japanischen Yen und dem Preiswettbewerb aus China konfrontiert.'
 date: 2026-04-11
+image: '/article-images/economy/taipei-machine-tool-show-2017-victor-taichung-booth.webp'
+imageCredit: '總統府 / Wikimedia Commons'
+imageLicense: 'CC BY 2.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:03.11_%E7%B8%BD%E7%B5%B1%E5%87%BA%E5%B8%AD%E3%80%8C2017%E5%8F%B0%E5%8C%97%E5%9C%8B%E9%9A%9B%E5%B7%A5%E5%85%B7%E6%A9%9F%E5%B1%95%E8%A6%BD%E6%9C%83%E3%80%8D%EF%BC%8C%E4%B8%A6%E8%81%BD%E5%8F%96%E5%BB%A0%E5%95%86%E7%8F%BE%E5%A0%B4%E8%A7%A3%E8%AA%AA_(32987219170).jpg'
 category: 'Economy'
 tags:
   [
@@ -9,12 +13,12 @@ tags:
     'Präzisionsmaschinen',
     'Dadu-Berg',
     'Taichung',
-    'Fertigungsindustrie',
+    'Verarbeitendes Gewerbe',
     'TMTS',
     'Industriecluster',
     '2026',
   ]
-subcategory: '傳統產業'
+subcategory: '經濟發展'
 author: 'Taiwan.md'
 difficulty: 'intermediate'
 readingTime: 13
@@ -24,35 +28,39 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Economy/台灣機械工具產業.md'
-sourceCommitSha: 'd828e6e640'
-sourceContentHash: 'sha256:74fc634acab51c40'
-sourceBodyHash: 'sha256:f5ecba58cc661bc1'
-translatedAt: '2026-12-17T03:04:36.045848+00:00'
+sourceCommitSha: '99d02966f2'
+sourceContentHash: 'sha256:30460e475513eb73'
+sourceBodyHash: 'sha256:4744ccba919f17de'
+translatedAt: '2026-12-31T14:46:50.479955+00:00'
+patchedBy: 'ollama:gemma4:26b'
 ---
 
 # Die taiwanesische Maschinenwerkzeugindustrie
 
-## Der Schreiner aus Changhua und die Eisdachfabrik von 1954
+## Ein Zimmermann aus Hemei, Changhua: Die Wellblechhütte von 1954
 
-Um Taiwans Werkzeugmaschinenindustrie zu verstehen, beginnt man mit einer Person namens **Huang Qihuang** (黃奇煌).
+Um die taiwanesische Werkzeugmaschinenindustrie zu verstehen, muss man mit einem Mann namens **Huang Chi-huang** beginnen.
 
-Huang Qihuang stammte aus einer Schreinerfamilie in Changhua und Hemei. Er war während der japanischen Kolonialherrschaft Auszubildender, und nach dem Krieg gründete er mit seinem Geschäftspartner Li Dongsheng (李道東) eine kleine Fabrik in einem Eisdachhaus in Taichung. Zunächst produzierten sie Reiskleiner Maschinen – landwirtschaftliche Geräte zur Reiskleidung. 1954 registrierten sie die Fabrik offiziell als **Taichung Präzisionsmaschinenfabrik Co., Ltd.**.[^1]
+Huang Chi-huang stammte aus einer Familie von Zimmerleuten in Hemei, Changhua. Während der japanischen Kolonialzeit arbeitete er als Lehrling, und nach dem Krieg eröffnete er gemeinsam mit seinem Partner Li Dao-dong eine kleine Fabrik in einer Wellblechhütte in Taichung. Ursprünglich stellten sie Reismaschinen her – landwirtschaftliche Geräte zum Entspelzen von Reis. Im Jahr 1954 registrierten sie das Unternehmen offiziell als **Taichung Precision Machinery Co., Ltd.** [^1]
 
-Von der Schreinerarbeit zur Reiskleidung zur Werkzeugmaschine war dieser Weg nicht geplant, sondern **Schritt für Schritt durch Nachfrage gezwungen**. Als die Reiskleidungsmaschinen gut funktionierten, fragten die Bauern, ob sie komplexere Geräte herstellen könnten. Sie lernten Gießen, Drehen, Schleifen und begannen, Kühenköpfe zu produzieren – eine der einfachsten Metallbearbeitungsmaschinen. Als die Kühenköpfe verkauft wurden, begannen Fabriken, CNC-Drehmaschinen und Standbohrmaschinen auf Anfrage zu fertigen.
+Der Weg vom Zimmermann über die Reismaschine hin zur Werkzeugmaschine war nicht geplant, sondern wurde **Schritt für Schritt durch den Marktbedarf erzwungen**. Nachdem sie die Reismaschinen perfektioniert hatten, begannen die Bauern zu fragen, ob sie auch komplexere Geräte herstellen könnten. Sie lernten Gießen, Drehen und Schleifen und begannen mit der Produktion von Schwalbenschwanz-Abbindemaschinen (Plattierfräsen) – einer grundlegenden Metallbearbeitungsmaschine. Da sich diese Maschinen gut verkauften, kamen Fabriken auf sie zu, um maßgeschneiderte CNC-Drehmaschinen und vertikale Bearbeitungszentren zu bestellen.
 
-In den 1990er Jahren war Taichung Präzisionsmaschinen bereits als „die führende Marke der chinesischsprachigen Welt im Bereich der Präzisionsmaschinen“ bekannt, und ihre Produkte wurden weltweit exportiert.
+![An der Tür einer Maschine klebt eine Anleitung für ein Mehrachsensdrehzentrum; im linken Vordergrund steht eine Person seitlich und betrachtet es.](/article-images/economy/taipei-machine-tool-show-2017-turning-center.webp)
+_Die damalige Präsidentin Tsai Ing-wen besichtigt auf der Taipei International Machine Tool Show 2017 ein Mehrachsensdrehzentrum, aufgenommen am 11. März 2017. Foto: [Präsidentschaft / Wikimedia Commons](<https://commons.wikimedia.org/wiki/File:03.11%5F%E7%B8%BD%E7%B5%B1%E5%87%BA%E5%B8%AD%E3%80%8C2017%E5%8F%B0%E5%8C%97%E5%9C%8B%E9%9A%9B%E5%B7%A5%E5%85%B7%E6%A9%9F%E5%B1%95%E8%A6%BD%E6%9C%83%E3%80%8D%EF%BC%8C%E4%B8%A6%E8%81%BD%E5%8F%96%E5%BB%A0%E5%95%86%E7%8F%BE%E5%A0%B4%E8%A7%A3%E8%AA%AA%5F(32526896024).jpg>), CC BY 2.0_
 
-Dann kam der asiatische Finanzkrise im Jahr 1998.
+In den 1990er Jahren war Taichung Precision bereits die „führende Marke für Präzisionsmaschinen im chinesischsprachigen Raum“, mit Produkten, die weltweit exportiert wurden.
 
-Der Aktienkurs von Taichung Präzisionsmaschinen fiel von **120 Yuanen** auf „Eiweißwasser-Maultaschen-Aktien“ (Kurs unter 10 Yuanen). Das Unternehmen verschuldete sich um **67 Millionen Yuanen** und ging in eine Sanierung. Der Gründer, seine Familie, Tausende von Arbeitnehmern und die gesamte Lieferantenkette der mittleren Präzisionsmaschinenindustrie wurden von dieser Krise in eine dunkle Phase gezogen, in der niemand wusste, ob sie überhaupt überleben würden.[^2]
+Dann kam 1998 die Asienkrise.
 
-Sie überlebten 15 Jahre.
+Der Aktienkurs von Taichung Precision brach von **NT$120 auf „Ei-Dumpling-Aktien“** (ein Begriff für Aktien unter NT$10) ein. Das Unternehmen war mit **NT$6,7 Milliarden** verschuldet und ging in die Restrukturierung. Die Gründerfamilie, tausende Mitarbeiter und die gesamte Präzisionsmaschinen-Lieferkette in Zentraltaiwan wurden von diesem Sturm in eine dunkle Ära gerissen, deren Ende niemand absehen konnte. [^2]
 
-Im Jahr 2013 verhielt das Taichunger Bezirksgericht fest, dass **Taichung Präzisionsmaschinen seine Sanierung erfolgreich abgeschlossen hatte**, fünf Jahre schneller als ursprünglich geplant. 2019 baute Taichung Präzisionsmaschinen ein **35 Millionen Yuanen**-Gebäude als globales Hauptsitzgebäude im Innovationspark für Präzisionsmaschinen der National Science and Technology Park (Central Taiwan Science Park), modernes Design, energieeffizient und mit künstlerischer Atmosphäre. Die zweite Generation der Huangs und das Sanierungsteam brachten das Unternehmen in 21 Jahren zurück auf eine höhere Ebene.
+Es dauerte 15 Jahre.
 
-Diese Geschichte ist kein Erfolgsmythos, sondern ein Bild der taiwanesischen Maschinenwerkzeugindustrie: **Es gab nie einen stabilen Zustand, aber das Unternehmen starb nie wirklich.**
+Im Jahr 2013 entschied das Bezirksgericht Taichung, dass die **Restrukturierung von Taichung Precision erfolgreich abgeschlossen** sei – fünf Jahre früher als ursprünglich geplant. Im Jahr 2019 errichtete Taichung Precision im Central Taiwan Science Park (Colocation Precision Machinery Technology Innovation Park) ein globales Hauptquartier im Wert von **NT$3,5 Milliarden**, das durch modernes Design, grüne Energiekonzepte und eine künstlerische Atmosphäre besticht. Die zweite Generation der Familie Huang hat zusammen mit dem Restrukturierungsteam 21 Jahre lang gebraucht, um ein Unternehmen, das fast verschwunden wäre, wieder auf eine höhere Ebene zu führen.
 
-> **30-Sekunden-Überblick**: Taiwan ist der siebtgrößte Exporteur von Werkzeugmaschinen weltweit (2024 von Platz 5 auf Platz 7 abgerutscht), mit einer globalen Industrie, die sich in einem 60 Kilometer langen Cluster entlang der „Goldenen Schlucht“ von Dadu Mountain in Taichung und Umgebung konzentriert. Innerhalb dieses Clusters befinden sich 1.500 Präzisionsmaschinenhersteller und zehntausende Lieferanten, was die dichteste Werkzeugmaschinenindustrie pro Flächeneinheit weltweit darstellt. Zu den wichtigsten Unternehmen zählen die FFG Group (der drittgrößte Werkzeugmaschinenhersteller weltweit, hinter DMG Mori aus Deutschland und Japan und Yamazaki Mazak), Taichung Präzisionsmaschinen (1954 gegründet, 1998 mit 67 Millionen Schulden in Sanierung, 2013 aus der Sanierung ausgestiegen) und Dongtai Präzisionsmaschinen (2011 initiierte die M-Team-Allianz). Die Taiwan International Machine Tool Show (TMTS) findet vom 25. bis 28. März 2026 im Taichung Internationalen Kongresszentrum statt, mit dem Thema „KI-gestützte nachhaltige Fertigung“, über 4.500 Messeständen und 750 Ausstellern. Die aktuellen strukturellen Herausforderungen der Branche sind der Yen-Wechselkurs, die chinesische Preisstrategie (Bearbeitungszentrum $40.000 vs. Taiwan $110.000) sowie der Druck, von reinen Fertigungsdienstleistungen zu intelligenten Fertigungslösungen zu wechseln.
+Dies ist kein klassisches Motivationsdrama, sondern ein Mikrokosmos der taiwanesischen Werkzeugmaschinenindustrie: **Sie war nie stabil, aber sie ist auch nie wirklich gestorben.**
+
+> **30-Sekunden-Überblick**: Taiwan ist der weltweit siebtgrößte Exporteur von Werkzeugmaschinen (fiel 2024 vom 5. auf den 7. Platz). Die globale Industrie konzentriert sich im 60 Kilometer langen Cluster des „Goldenen Tals“ am Dadu Mountain in Taichung, bestehend aus 1.500 Präzisionsmaschinenherstellern und zehntausenden Zulieferern – dies ist der weltweit produktivste Industriestandort pro Flächeneinheit. Zu den Kernunternehmen gehören die Yuya Group (der weltweit drittgrößte Werkzeugmaschinenhersteller, nach DMG MORI aus Deutschland/Japan und dem japanischen Yamazaki), Taichung Precision (gegründet 1954, Restrukturierung der NT$6,7 Milliarden Schulden 1998, Abschluss der Restrukturierung 2013) und Tungtai Precision (Initiator des M-Team-Bündnisses im Jahr 2011). Die TMTS Taiwan International Machine Tool Show findet vom 25. bis 28. März 2026 im Taichung International Exhibition Center unter dem Thema „AI-powered Sustainable Manufacturing“ statt, mit über 4.500 Ständen und 750 Ausstellern. Die aktuellen strukturellen Herausforderungen der Branche sind die Abwertung des japanischen Yen, die Preisstrategie Chinas (Bearbeitungszentrum: 40.000 USD vs. Taiwan: 110.000 USD) sowie der Transformationsdruck vom reinen OEM-Fertigungsmodell hin zur intelligenten Fertigung.
 
 ## Goldene Schlucht: 60 Kilometer lang, höchste Dichte weltweit
 

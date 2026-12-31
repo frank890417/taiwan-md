@@ -13,8 +13,8 @@ featured: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: People/卓榮泰.md
-sourceCommitSha: 'be13f045'
-sourceContentHash: 'sha256:1274f9fb56a6cca0'
+sourceCommitSha: '38650c24'
+sourceContentHash: 'sha256:e24bf61e1e0559e1'
 sourceBodyHash: 'sha256:98226e940e464d18'
 translatedAt: 2026-05-03T23:14:05+08:00
 difficulty: 'intermediate'
@@ -242,7 +242,7 @@ And the blue-white majority in the Legislative Yuan did not actually move a no-c
 
 [^12]: [Premier Guarantees Taiwan's Minimum Wage to Exceed NT$30,000 Next Year — Focus Taiwan](https://focustaiwan.tw/society/202604290022) — CNA English edition Focus Taiwan report from April 29, 2026, documenting Cho Jung-tai's pledge at the Ministry of Labor Model Workers Awards ceremony: "I can guarantee to everyone that [the monthly minimum wage] will exceed NT$30,000 next year" (Chinese-language media TVBS and United Daily News simultaneously reported it as "我可以保證，明年最低工資一定超過 3 萬元"), along with an explanation of the statutory mechanism of the Minimum Wage Review Committee.
 
-[^13]: [President Lai Announces NT$1.25 Trillion in Special Defense Spending — Taiwan Today](https://taiwantoday.tw/Politics/Top-News/278281/President-Lai-announces-NT$1.25-trillion-in-special-defense-spending) — Taiwan Today official government English-language media report from November 2025, documenting President Lai Ching-te's personal announcement of the NT$1.25 trillion (approximately US$40 billion) eight-year "Special Procurement Act for Strengthened Defense Resilience and Asymmetric Capabilities," projected to bring Taiwan's defense spending to 3.3% of GDP in 2026.
+[^13]: [President Lai Announces NT$1.25 Trillion in Special Defense Spending — Taiwan Today](https://taiwantoday.tw/Politics/Top-News/278281/President-Lai-announces-NT$1.25-trillion-in-special-defense-spending) — Taiwan Today official government English-language media report from November 2025, documenting President Lai Ching-te's personal announcement of the NT$1.25 trillion (approximately US$40 billion) eight-year "Special Procurement Act for Strengthened Defense Resilience and Asymmetric Capabilities," projected to bring Taiwan's defense spending to 3.3% of GDP in 2026 ([archived](https://github.com/frank890417/taiwan-md/blob/main/reports/taiwantoday-archive/278281/content.json)).
 
 [^14]: [Blue-White Alliance Leverages Majority to Block NT$1.25 Trillion Defense Special Act for Fourth Time — CNA](https://www.cna.com.tw/news/aipl/202512230177.aspx) — CNA report from December 23, 2025, documenting the Legislative Yuan Procedure Committee, with blue-white legislators leveraging their majority, blocking the NT$1.25 trillion defense special budget from being placed on the agenda for the fourth time; including KMT Legislator Lo Chih-chiang's verbatim quote "The one truly blocking the bill is President Lai Ching-te… President Lai himself is blocking the arms procurement" and DPP Legislator Wang I-chuan's verbatim response "The KMT says it wants to strengthen the Republic of China's defense, but in reality it dares not schedule the bill — it's laughable."
 

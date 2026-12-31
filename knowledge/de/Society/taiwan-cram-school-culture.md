@@ -19,45 +19,51 @@ author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-04-23
 lastHumanReview: false
+image: '/article-images/society/nanyang-street-taipei-2008.webp'
+imageCredit: 'Tianmu peter / Wikimedia Commons'
+imageLicense: 'CC BY 3.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:%E5%8F%B0%E5%8C%97%E5%B8%82%E5%8D%97%E9%99%BD%E8%A1%97%5F20080223.jpg'
 readingTime: 10
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Society/台灣補習班文化.md'
-sourceCommitSha: 'be13f045'
-sourceContentHash: 'sha256:31c0d75fa23d229b'
-sourceBodyHash: 'sha256:2b22c43058efac00'
-translatedAt: '2026-09-11T12:47:23+08:00'
+sourceCommitSha: '54ede84f3f'
+sourceContentHash: 'sha256:e18106fa61e52a70'
+sourceBodyHash: 'sha256:31082ee65a7dbf8d'
+translatedAt: '2026-12-26T17:44:22.670679+00:00'
+patchedBy: 'ollama:gemma4:26b'
 ---
 
 > **30-Sekunden-Überblick:** In Taiwan gibt es mehr als 18.000 Nachhilfeklassen, mehr als alle Supermärkte zusammen. In dreißig Jahren Bildungsreform hat sich die Anzahl der Nachhilfeklassen dreifach erhöht. Der 1981 in Taipeh-Nanjing-Straße versammelte Jubel der 100.000 Wiederholungsschüler ist vorbei – doch die Nachhilfebedürfnisse sind nicht verschwunden, sie sind nur von der „heiligen Stätte der Wiederholung“ auf die Gassen jedes Stadtviertels verteilt, von Highschool-Schülern bis hinab auf fünfte Grundschüler. Eine taiwanesische Familie verbringt im Durchschnitt 1,7 Millionen Taiwan-Dollar (ca. 50.000 Euro) für Nachhilfeklassen von der Grundschule bis zum Abschluss. Die Rechnung hinter dieser Ausgabe geht weit über Bildung hinaus und enthüllt, dass ein gesellschaftliches Ideal von „Gerechtigkeit“ an Prüfungsnoten gebunden ist.
 
 ---
 
-## Eine Straße, die 100.000 Jugendliche beherbergte
+## Eine Straße, die hunderttausend Jugendjahre beherbergte
 
-1981 drängten sich auf Nanjing-Straße nahe dem Taipeher Hauptbahnhof – einer Straße von weniger als 500 Metern Länge – 48 Klassen für Universitätswiederholungsschüler. Zhang Haoqian, Generalsekretär des Taipeher Nachhilfeverbandes, erinnert sich: „Damals kam eine Klasse nach der anderen, und die Schüler konnten sich auch vergleichen.“[^1]
+1981 drängten sich auf der Nanyang Street neben dem [Bahnhof Taipei](/de/history/taipei-main-station/), einer Straße von weniger als fünfhundert Metern Länge, 48 Wiederholerklassen für die Universitätsaufnahmeprüfung. Chang Hao-ran, Generalsekretär der Nachhilfeverbandes der Stadt Taipeh, erinnert sich: „Damals folgten sie unmittelbar aufeinander, sodass die Schüler auch vergleichen konnten.“[^1]
 
-Mehr als 100.000 Schüler nahmen teil. Bei einer Gesamtbevölkerung Taiwans von unter 20 Millionen bedeutete dies: Einer von jeweils 200 Taiwanesen befand sich in Nanjing-Straße auf Wiederholung. Sie kamen mit dem Zug aus allen Teilen Taiwans zum Taipeher Hauptbahnhof, drehten sich rechts aus und eilten zur Nanjing-Straße, wo sie Nachhilfeklassen suchten, Mietwohnungen mieteten und Lernbücher kauften. Die ganze Straße war von Dönerläden, Buchvermietungen und Fotokopierläden geprägt – alle geschäftlichen Aktivitäten drehten sich um ein Ziel: Nächstes Jahr an einer guten Uni vorbeikommen.
+Die Anzahl der Schüler überstieg hunderttausend. Vor dem Hintergrund einer damaligen Gesamtbevölkerung Taiwans von weniger als 20 Millionen bedeutete dies, dass jede zweihundertste Person in Taiwan gerade auf der Nanyang Street für die Prüfung lernte. Sie kamen mit dem Zug aus ganz Taiwan zum Bahnhof Taipei, verließen den Bahnhof, bogen rechts ab und stürmten direkt auf die Nanyang Street zu, um Nachhilfeschulen zu suchen, Zimmer zu mieten oder Referenzbücher zu kaufen. Die gesamte Straße war voller Imbissstände für Bento-Boxen, Leihbuchläden und Fotokopierläden; alle geschäftlichen Aktivitäten drehten sich um ein einziges Ziel: nächstes Jahr eine gute Universität zu erreichen.
 
-Warum gerade Nanjing-Straße? In den 1960er Jahren waren die bekanntesten Wiederholungslehrkräfte in Taipeh. Studenten aus der südlichen und mittleren Insel mussten nach Norden ziehen. Nanjing-Straße lag nahe am Hauptbahnhof, die Mietpreise waren günstiger als im luxuriösen Beitou-Viertel, und die Nachhilfelehrer konnten ganze Apartments mieten und in Klassenräume umbauen. Ein Klassenraum fasste hunderte Menschen, der Meister stand auf dem Podium mit einem Mikrofon, und Kreidestaub flog bis in die hinterste Reihe. Ohne Klimaanlage im Sommer, Fenster weit offen, und die Geräusche der Nachbarn vermischten sich mit dem Unterricht.
+Warum ausgerechnet die Nanyang Street? In den 1960er Jahren befanden sich die berühmten Lehrer für Wiederholerkurse alle in Taipeh, weshalb Prüfungsteilnehmer aus dem Zentrum und dem Süden Taiwans nach Norden reisen mussten. Die Nanyang Street lag in der Nähe des Bahnhofs Taipei, und die Mieten waren günstiger als im Distrikt Da'an, was es den Nachhilfeschulen ermöglichte, ganze Apartmentgebäude in Klassenzimmer umzuwandeln. In ein Klassenzimmer wurden hunderte Menschen gepfercht; die berühmten Lehrer standen auf dem Podium mit einem Mikrofon in der Hand, während der Kreidestaub bis in die letzte Reihe wirbelte. Im Sommer ohne Klimaanlage waren alle Fenster weit geöffnet, und die Stimmen der Unterrichtsstunden aus den benachbarten Klassen vermischten sich zu einem einzigen Lärm.
 
-Das war mehr als eine Lernatmosphäre – das war ein Schlachtfeld. Doch innerhalb des Prüfungssystems gab es dafür mindestens eine Regel, die alle akzeptierten: Die Punktzahl entscheidet über alles.
+Dies ging längst über die Definition eines Lernumfelds hinaus – es war ein Schlachtfeld. Doch unter dem System der landesweiten Aufnahmeprüfung gab es auf diesem Schlachtfeld zumindest eine Regel, der alle zustimmten: Die Punktzahl entschied über alles.
 
----
+## Die landesweite Aufnahmeprüfung ist verschwunden, doch die Nachhilfeschulen florieren
 
-## Das Prüfungssystem verschwand – die Nachhilfeklassen blühten auf
+Im Jahr 2002 ging die landesweite Aufnahmeprüfung für Universitäten offiziell zu Ende und wurde durch diverse Zulassungsverfahren ersetzt. Das ursprüngliche Ziel der Bildungsreform war es, das Prinzip „ein Test entscheidet über das ganze Leben“ zu durchbrechen und den Druck auf die Schüler zu verringern.
 
-2002 trat das neue Eignungstest-System offiziell in Kraft und ersetzte das einheitliche Prüfungssystem durch ein vielfältigeres Zulassungsverfahren. Die Bildungsreform wollte das Prinzip „Ein Test entscheidet über das ganze Leben“ brechen und den Druck auf die Schüler verringern.
+![Das gelbe Schild des Digital Learning Centers an der Außenwand im zweiten Stock eines Gebäudes in Keelung; an den Fenstern kleben Werbeanzeigen für High-School- und TOEFL-Kurse](/article-images/society/knowledge-bank-keelung-branch-2024.webp)
+_Das Digital Learning Center Keelung in der Yiyi Road, Keelung, mit einem Schild, auf dem Forschung, Beamtenprüfungen und Staatsunternehmen stehen; an den Fenstern kleben Anzeigen für digitale Lernmaterialien für die High School. Foto: [Solomon203 / Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Keelung%5FBranch,%5FTaiwan%5FKnowledge%5FBank%5F20240518.jpg), CC BY-SA 4.0_
 
-Das Ergebnis war jedoch folgendes: Vor 2002 gab es in ganz Taiwan etwa 6.000 Nachhilfeklassen. Im Jahr 2017 waren es 18.492 – ein Anstieg um das Dreifache.[^2] Davon waren 11.045 Klassen für Literatur- und Wissenschaftsfächer, was einem Anstieg um 2,7-fache gegenüber 2003 entspricht. Die gesamte Nachhilfebranche erwirtschaftete jährlich etwa 15 Milliarden Taiwan-Dollar (ca. 450 Millionen Euro).[^3]
+Das Ergebnis sah so aus: Vor 2002 gab es in ganz Taiwan etwa 6.000 Nachhilfeschulen. Bis zum Jahr 2017 schwoll diese Zahl auf 18.492 an, was einem Wachstum um das Dreifache entspricht[^2]. Davon entfallen 11.045 auf Nachhilfeschulen für Geistes- und Naturwissenschaften, was einer Steigerung um das 2,7-Fache gegenüber dem Jahr 2003 entspricht. Der gesamte Bildungssektor hat einen jährlichen Produktionswert von etwa NT$ 150 Milliarden[^3].
 
-Was bedeutet 18.000 Klassen? In ganz Taiwan gibt es etwa 12.000 Supermärkte. Die Nachhilfeklassen sind um 50 % mehr zahlreich.
+Was bedeuten 18.000 Einrichtungen? In ganz Taiwan gibt es insgesamt etwa 12.000 Convenience Stores. Die Anzahl der Nachhilfeschulen übersteigt die der Convenience Stores somit um 50 %.
 
-Der siebte „Jahrbuch der Republik China“ erwähnt in seinem Kapitel über Nachhilfebildung die Entwicklung und Geschichte des Nachhilfesystems und zeigt das offizielle Bild dieser riesigen Branche außerhalb des regulären Bildungssystems.[^12] Warum hat die Bildungsreform stattdessen mehr Nachhilfeklassen geschaffen? Weil die Regeln komplexer wurden.
+Die siebte Ausgabe des 《Republik China Education Yearbook》 dokumentiert im Kapitel „Nachhilfeunterricht“ die institutionelle Entwicklung von Nachhilfe- und Weiterbildungsmaßnahmen und zeigt das offizielle Gesicht dieser riesigen Branche außerhalb des regulären Bildungssystems[^12]. Warum hat die Bildungsreform stattdessen zu noch mehr Nachhilfeschulen geführt? Weil die Regeln komplexer geworden sind.
 
-In der Ära der einheitlichen Prüfungen gab es nur ein Spiel: Hohe Noten erreichen. Die Eltern wussten, was sie nachholen mussten, wie lange und wie intensiv. Nach der Einführung des vielfältigen Zulassungssystems entstanden: Abiturtests, spezielle Eignungsprüfungen, Empfehlungen für exzellente Schulen, persönliche Bewerbungen, Lernfortschrittsdokumente – jedes Verfahren hatte seine eigene Bewertungsmethode und Strategie. Die Ängste der Eltern verlagen sich: Von „Angst, schlechte Noten zu bekommen“ zu „Angst, die Regeln nicht zu verstehen“.
+In der Ära der landesweiten Aufnahmeprüfung gab es nur eine einzige Spielregel: Hohe Punktzahlen erzielen. Eltern wussten genau, was sie nachhilfeartig unterstützen mussten, wie lange und bis zu welchem Grad dies ausreichte. Nach der Einführung der diversen Zulassungsverfahren gibt es nun den GSAT (General Scholastic Ability Test), den AST (Advanced Subjects Test), das „Star Program“ (Empfehlungen durch hervorragende Leistungen), die individuelle Bewerbung und das Portfolio des Lernprozesses – jeder Kanal hat unterschiedliche Bewertungsmethoden und verschiedene Vorbereitungsstrategien. Die Angst der Eltern hat eine neue Form angenommen: Von der „Angst, die Prüfung nicht zu bestehen“ hin zur „Angst, die Regeln nicht zu verstehen“.
 
-Wenn man die Regeln nicht versteht, zahlt man jemand anderen, der sie versteht – das ist die geschäftliche Logik der Nachhilfeklassen.
+Wenn man die Regeln nicht versteht, bezahlt man andere dafür, sie zu verstehen – das ist die Geschäftslogik, hinter der Existenz von Nachhilfeschulen.
 
 ---
 
@@ -77,19 +83,17 @@ Die Forschung des Academica Sinica ergab außerdem eine scheinbare Kontradiktion
 
 ---
 
-## Die Ökonomie der Super-Lehrkräfte: Verdienen mit Kreide, die 100.000 Dollar im Jahr kosten
+## Die Ökonomie der Star-Lehrer: Kreidezeichner mit Millionen-Dollar-Gehältern
 
-Die taiwanesische Nachhilfebranche hat eine einzigartige Berufsgruppe hervorgebracht: die Super-Lehrkraft.
+Die taiwanesische Nachhilfebranche hat einst eine einzigartige berufliche Spezies hervorgebracht: die „Star-Lehrer“ (Buxiao Mingshi).
 
-1996 schrieb Chen Shumei, Journalistin bei „Taiwan Light“, einen Artikel mit dem Titel „Als der Glanz verblassen ist – Porträts der Nachhilfelehrer“, der das skurrile Phänomen und seine Kosten dokumentierte. Eine junge Mathematiklehrerin mit nur zwei Jahren Erfahrung verdiente fast drei Millionen Taiwan-Dollar (ca. 90.000 Euro) im Jahr; eine andere Englischlehrerin verdiente eine Million US-Dollar jährlich. Sie trugen Markenklamotten, wohnten in Villen und verdienten genauso viel wie Ärzte und Anwälte.[^7]
+1996 schrieb Chen Shu-mei, eine Journalistin des Magazins _Taiwan Guanghua_, den Artikel „Wenn der Glanz verblasst – Biografien von Star-Lehrern der Nachhilfeschulen“, in dem sie die Absurdität und den Preis dieser Gruppe dokumentierte. Ein Mathematik-Star-Lehrer, der erst seit zwei Jahren tätig war, erzielte ein Jahreseinkommen von fast 3 Millionen NT$; ein anderer Englisch-Star-Lehrer verdiente eine Million US-Dollar pro Jahr. Sie trugen Markenkleidung, lebten in Luxusvillen und ihr Einkommen stand auf einer Stufe mit dem von Ärzten und Anwälten.[^7]
 
-Doch sozialer Status ist eine andere Sache. Ein erfahrener Brancheninsider selbst ironisch: „Unser sozialer Status ist wahrscheinlich nur höher als bei Hochzeitskellnern – beide sind nur da, wenn jemand sie braucht.“ Als eine berühmte Nachhilfelehrerin ein Büro in einem Geschäftshaus mieten wollte, wurde sie vom Verwaltungsausschuss abgelehnt.[^7]
+Der soziale Status hingegen war eine andere Angelegenheit. Ein erfahrener Akteur der Nachhillebranche spottete selbst: „Der soziale Status liegt wahrscheinlich nur knapp über dem von Prostituierten; beide haben dieselbe Eigenschaft: Man denkt erst an sie, wenn man sie braucht.“ Ein bekannter Lehrer wollte ein Büro in einem Geschäftsgebäude kaufen, wurde jedoch vom Wohnungseigentümerverband des Gebäudes abgelehnt.[^7]
 
-Die Kosten sind real. Diese Super-Lehrkräfte unterrichten 40 Stunden pro Woche und in den Schulferien füllten sie ihre Tage mit sechs bis acht Stunden Unterricht. Eine junge Mathematiklehrerin erkrankte an verschiedenen Entzündungen durch stundenlanges Stehen und weigerte sich eine Krankenhausbehandlung, um zurück in den Klassenraum zu kehren. Eine Mathematiklehrerin, die seit den 1970er Jahren unterrichtet hatte und zwei Jahrzehnte lang in der Nachhilfebranche aktiv war, wurde im mittleren Alter buddhistisch und spendete ihr gesamtes Einkommen – schließlich starb sie auf dem Unterrichtspult, im Blut hustend, im Alter von 60 Jahren.[^7]
+Auch der Preis, den sie zahlten, war real. Die Star-Lehrer unterrichteten wöchentlich vierzig Stunden; in den Sommer- und Winterferien waren ihre Tage oft mit sechs bis acht Stunden Unterricht gefüllt. Ein junger Mathematiklehrer litt aufgrund des zu langen Stehens an verschiedenen Entzündungen, weigerte sich jedoch, im Krankenhaus behandelt zu werden, um zum Unterricht zu eilen. Ein Mathematik-Star-Lehrer, der seit den 1970er Jahren unterrichtete und über zwanzig Jahre lang die Nachhilfebranche dominierte, wandte sich im mittleren Alter dem Buddhismus zu, ernährte sich vegetarisch und spendete sein Einkommen; schließlich starb er im Alter von sechzig Jahren beim Ausspucken von Blut während einer Vorlesung.[^7]
 
-In den 2010er Jahren traten die Super-Lehrkräfte aus dem Klassenraum auf den Fernsehbildschirm. Lu Jie wurde durch ein YouTube-Video berühmt, in dem er über das Tian’anmen-Massaker vom 4. Juni 1989 sprach, und wandte sich später zum Wissenschafts-Content-Ersteller.[^8] Die Affäre zwischen Gao Guohua und Chen Zixuan wurde von den Medien breit aufgedeckt, und Internetnutzer nannten sie ironisch „Leben in der Nachhilfebranche“.[^9] Die Gerüchte um die Super-Lehrkräfte übertroffen ihre Unterrichtsinhalte und wurden zu den Themen, die die Öffentlichkeit am meisten interessierten.
-
----
+In den 2010er Jahren wechselten die Star-Lehrer vom Podium in das Fernsehbildschirm. [Lu Jie](/de/people/lu-chieh-history-teacher/) wurde durch ein auf YouTube hochgeladenes Unterrichtsvideo über den Tian’anmen-Vorfall von 1989 zum Internetstar und wandelte sich später zu einem Creator für historisches Wissen.[^8] Die Affäre zwischen Gao Guohua und Chen Zixuan wurde in den Medien ausführlich berichtet, woraufhin Netznutzer sie scherzhaft als „Leben im Nachhilfesystem“ bezeichneten.[^9] Der Klatsch um die Star-Lehrer ersetzte ihr Unterrichten und wurde zu einem Inhalt, der das breite Publikum stärker interessierte.
 
 ## Osteuropäische Gemeinschaft: Nachhilfe als strukturelles Phänomen
 
@@ -105,19 +109,20 @@ Die Bildungsreform versprach, den Druck zu verringern – doch sie hat nie eine 
 
 ---
 
-## Die letzte Stunde auf Nanjing-Straße
+## Die letzte Unterrichtsstunde in der Nanyang Street
 
-2023 blieben auf Nanjing-Straße nur noch drei Klassen für Universitätswiederholungsschüler mit etwa 2.500 Studenten.[^1] Die meisten Geschäfte im Erdgeschoss sind nun Selbstbedienungscafés und Street-Food-Stände, während der zweite Stock von Friseuren dominiert wird.
+Im Jahr 2023 gab es in der Nanyang Street nur noch drei Vorbereitungsklassen für die Wiederholung der Universitätsaufnahmeprüfung mit etwa 2.500 Schülern[^1]. Die Ladenlokale im Erdgeschoss wurden größtenteils in Bubble-Tea-Läden und Imbissstände umgewandelt, während sich im zweiten Stock Friseursalons befinden.
 
-Der Grund für das Verschwinden der Wiederholungsschüler ist einfach: Die Aufnahmequote für Universitäten ist nahezu 100 %, und mit den Möglichkeiten, Fächer zu wechseln oder zu transferieren, braucht niemand mehr sein junges Leben auf Wiederholung zu setzen. Auch die Änderungen in den Bauregeln haben dazu geführt, dass die alten japanischen Häuser auf Nanjing-Straße nicht mehr als Nachhilfeklassen registriert werden können – einige Unternehmen verlegt wurden in benachbarte Straßen.[^1]
+![Straßenansicht der Nanyang Street in Taipeh; auf der linken Seite parken zahlreiche Motorräder, auf der rechten Seite hängen vertikale Schilder an den Gebäuden](/article-images/society/nanyang-street-north-view-2016.webp)
+_Blick von der Xiangyang-Straße nach Norden auf die Nanyang Street, aufgenommen am 22. Juli 2016. Photo: [Xuan Sheng / Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Nanyang%5FStreet%5FNorth%5FView%5F20160722.jpg), CC0_
 
-Doch die Nachhilfeklassen verschwinden nicht – sie verteilen sich von der zentralisierten Schlacht auf Nanjing-Straße in die Gassen jedes Stadtviertels. Von 48 Klassen wurden 18.000. Vom Schlachtfeld der Highschool-Wiederholungsschüler wurde es zur Routine der fünften Grundschulklasse.
+Der Grund für das Verschwinden der Wiederholungsprüflinge ist simpel: Die Zulassungsquoten an den Universitäten liegen nahe bei hundert Prozent, und da die Wege für Fachrichtungs- oder Universitätswechsel offenstehen, müssen die Jugendlichen ihre Jugend nicht mehr auf eine erneute Prüfung setzen. Zudem erschweren Änderungen in den Bauvorschriften es, die alten Häuser aus der japanischen Kolonialzeit in der Nanyang Street offiziell als Nachhilfeschulen zu registrieren, weshalb einige Bildungsanbieter in benachbarte Straßenzüge abgewandert sind[^1].
 
-Die Geschichte von Nanjing-Straße ist auf der Oberfläche eine Geschichte vom Aufstieg und Niedergang einer Straße. Darunter verbirgt sich die Rechnung einer Gesellschaft, die in den letzten dreißig Jahren ihre Bildungsängste abgerechnet hat – nur hat sich die Art der Zahlung von „auf einer Straße gepresst“ zu „auf die monatlichen Ausgaben jedes Haushalts“ geändert.
+Doch die Nachhilfeschulen sind nicht verschwunden. Sie haben sich von der konzentrierten Kampfzone der Nanyang Street in die Gassen jeder einzelnen Gemeinde in ganz Taiwan verteilt. Von 48 Einrichtungen sind es nun 18.000 geworden. Aus dem Schlachtfeld für Highschool-Absolventen, die eine zweite Chance suchen, ist der Alltag für Fünftklässler geworden.
 
-Internationale Umfragen zeigen, dass taiwanesische Eltern im Durchschnitt eine beträchtliche Gesamtausgabe für Bildung von der Grundschule bis zum Abschluss verzeichnen, wovon ein großer Teil auf Nachhilfeklassen entfällt.[^2] Ob dieses Geld das zukünftige Glück der Kinder oder das emotionale Wohlbefinden der Eltern kauft, ist eine Frage, die in den letzten dreißig Jahren niemand beantworten konnte.
+Die Geschichte der Nanyang Street ist oberflächlich betrachtet der Aufstieg und Fall einer einzelnen Straße. Darunter verbirgt sich jedoch die Rechnung einer Gesellschaft für ihre Bildungsangst über drei Jahrzehnte hinweg – nur hat sich die Art der Bezahlung von „das Drängeln auf einer einzigen Straße“ zu „verteilten monatlichen Ausgaben in jedem Haushalt“ gewandelt.
 
----
+Internationale Untersuchungen zeigen, dass die durchschnittlichen Gesamtausgaben taiwanischer Eltern für die Bildung von der Grundschule bis zur Universität beträchtlich sind, wobei Nachhilfengebühren einen erheblichen Anteil ausmachen[^2]. Ob dieses Geld tatsächlich die Zukunft der Kinder oder lediglich das Sicherheitsgefühl der Eltern kauft, darauf konnte in den letzten dreißig Jahren niemand eine definitive Antwort geben.
 
 ## Quellenangaben
 

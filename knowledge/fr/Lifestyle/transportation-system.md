@@ -1,12 +1,12 @@
 ---
-title: "Le système de transport de Taïwan : comment une île s'est compressée en 90 minutes"
-description: "En 1946, Taïwan passe du jour au lendemain de la conduite à gauche à la conduite à droite. La chaîne centrale traverse l'île du nord au sud sur 273 km, coupant ses 36 000 km² en deux moitiés est-ouest. Soixante ans plus tard, le TGV compresse 394 km en 90 minutes, le tunnel de Xueshan réduit le trajet Taipei-Yilan de 2 heures à 40 minutes. Dix ans plus tard, 14 millions de scooters encombrent chaque carrefour. L'histoire des transports de cette île, c'est l'histoire de son identité."
+title: "Le système de transport à Taïwan : comment une île s'est compressée en 90 minutes"
+description: "En 1946, du jour au lendemain, Taïwan est passée de la conduite à gauche à la conduite à droite. La chaîne de montagnes Centrale traverse l'île du nord au sud, divisant ses 36 000 km² en deux parties est et ouest. Soixante ans plus tard, le train à grande vitesse (HSR) a réduit les 394 km à un trajet de 90 minutes, tandis que le tunnel de Xueshan a transformé les 2 heures de route vers Yilan en seulement 40 minutes. Dix ans plus tard, 14 millions de scooters encombraient chaque intersection. L'histoire des transports de cette île est l'histoire de son identité."
 date: 2026-04-26
 category: 'Lifestyle'
 tags:
   [
     'transport',
-    'TGV',
+    'HSR',
     'métro',
     'scooter',
     'YouBike',
@@ -42,10 +42,10 @@ datasets:
     why: '文中「2023 年死亡超過 3,000 人」是全國數字，這是同一條曲線的單一直轄市 24 年序列'
     verified: 2026-06-10
 translatedFrom: 'Lifestyle/台灣交通系統.md'
-sourceCommitSha: '43e4f0bd21'
-sourceContentHash: 'sha256:4d9178ed213c2c69'
-sourceBodyHash: 'sha256:6af5218200c9be2b'
-translatedAt: '2026-12-03T20:05:14+08:00'
+sourceCommitSha: '7112a42174'
+sourceContentHash: 'sha256:9d80f7c305c5c614'
+sourceBodyHash: 'sha256:747cb56177e76717'
+translatedAt: '2026-12-23T16:12:52.001972+00:00'
 ---
 
 # Le système de transport de Taïwan : comment une île s'est compressée en 90 minutes
@@ -58,28 +58,28 @@ La veille, l'île roulait encore à gauche : l'héritage de cinquante ans de dom
 
 Ce renversement en miroir est le moment le plus brutal de l'histoire des transports à Taïwan. C'est aussi une métaphore : le système de transport de cette île n'a jamais poussé lentement, il a été remodelé encore et encore par des décisions successives.
 
-## La chaîne centrale : le mur qui coupe l'île en deux
+## La chaîne de montagnes centrale : le mur qui coupe l'île en deux
 
-Pour comprendre les transports à Taïwan, il faut d'abord comprendre la forme de l'île.
+Pour comprendre les transports à Taïwan, il faut d'abord comprendre la forme de cette île.
 
-Longue de 394 km, large de 144 km, superficie de 36 193 km². La chaîne centrale traverse le nord-sud sur environ 273 km, avec une altitude moyenne supérieure à 2 000 m, coupant l'île en deux moitiés radicalement différentes[^21]. À l'ouest, une plaine côtière sous les 100 m d'altitude, de Keelung à Kaohsiung, plate tout du long, qui concentre 90 % de la population, cinq des six municipalités spéciales, et toutes les usines de pointe de TSMC. À l'est, les comtés de Hualien et Taitung, moins de 600 000 habitants à eux deux, reliés au reste du pays par une seule ligne de chemin de fer (ligne du Nord / ligne du Sud) et une seule route (la Suhua / la Sud).
+L'île principale mesure 394 km de long, 144 km de large et couvre une superficie de 35 808 km²[^21]. La chaîne de montagnes centrale (_Zhongyang Shanmai_), qui s'étend de Su'ao au nord jusqu'à Eluanbi au sud sur une distance linéaire d'environ 320 km, coupe l'île en deux moitiés totalement distinctes[^29]. L'ouest est un corridor de plaines situé à moins de 100 mètres d'altitude, s'étendant de Keelung à Kaohsiung ; il concentre 90 % de la population taïwanaise, cinq des six grandes métropoles et toutes les usines de pointe de TSMC. L'est est composé des deux comtés de Hualien et de Taitung, dont la population totale est inférieure à 600 000 habitants, et qui dépendent d'une ligne de chemin de fer (la ligne de contour nord ou sud) et d'une route (la Suhua ou la route de contour sud) pour maintenir le contact avec l'extérieur.
 
-![Bouche du tunnel de Xueshan sur l'autoroute nationale n°5, un véhicule s'engage dans le tunnel, bâtiment de gestion rayé rouge-blanc au bord de l'entrée](/article-images/lifestyle/hsuehshan-tunnel-portal-2008.webp)
+![Entrée du tunnel de Xueshan sur la Route Nationale 5, une voiture s'engageant dans le tunnel, à côté de l'entrée se trouvent des bâtiments administratifs rouges et blancs et un versant montagneux](/article-images/lifestyle/hsuehshan-tunnel-portal-2008.webp)
 
-_La bouche du tunnel de Xueshan en 2008, deux ans après sa mise en service. 12,9 km sous la montagne, transformant le trajet Taipei-Yilan de franchissement de col en traversée de montagne. Photo: pacificmorningpost. [CC BY 2.0 via Wikimedia Commons](https://commons.wikimedia.org/wiki/File:June_25,_2008_Hsuehshan_Tunnel.jpg)._
+_L'entrée du tunnel de Xueshan en 2008, deux ans après sa mise en service. Ses 12,9 km à travers le cœur de la montagne ont transformé le trajet entre Taipei et Yilan, passant d'un contournement montagneux à un passage direct sous la montagne. Photo : pacificmorningpost. [CC BY 2.0 via Wikimedia Commons](https://commons.wikimedia.org/wiki/File:June_25,_2008_Hsuehshan_Tunnel.jpg)._
 
-Ce mur géographique a dicté la priorité de tous les grands projets de transport. Avant l'ouverture du tunnel de Xueshan en 2006, Taipei-Yilan exigeait de contourner par la route du Nord-Yilan ou de prendre le train de la ligne du Nord, près de 2 heures de route. Le tunnel de Xueshan, 12,9 km, alors deuxième plus long tunnel routier d'Asie, ramène ce tronçon à 40 minutes[^22]. En 2020, l'ouverture complète de la Suhua améliorée redresse et tunnelise le périlleux littoral entre Su'ao et Chongde, passant de 2,5 heures à 1 heure, mais déclenche une controverse environnementale : quel prix naturel pour la commodité du transport, aucun consensus[^23].
+Ce mur géographique dicte les priorités de toutes les grandes infrastructures de transport. Avant l'ouverture du tunnel de Xueshan en 2006, le trajet entre Taipei et Yilan nécessitait de contourner par l'autoroute Bei-Yi ou d'emprunter la ligne de chemin de fer de contour nord, ce qui prenait près de 2 heures. Le tunnel de Xueshan, long de 12,9 km, était à l'époque le deuxième plus long tunnel routier d'Asie, et il a réduit ce temps de trajet à 40 minutes[^22]. En 2020, la mise en service complète du projet de modernisation de la route Suhua (_Suhua Gaige_) a permis de rectifier les tronçons côtiers périlleux entre Su'ao et Chongde grâce à des tunnels et des lignes plus directes, faisant passer le trajet de 2,5 heures à 1 heure. Cependant, cela a également déclenché une controverse environnementale : il n'existe aucun consensus sur le prix naturel que l'on doit accepter pour gagner en commodité de transport[^23].
 
 ```tw-slope
-Tunnel de Xueshan (2006) et Suhua améliorée (2020), chacun réduisant le temps de trajet de plus de 60 % (minutes)
+Tunnel de Xueshan (2006) et modernisation de la Suhua (2020), réduisant chacun le temps de trajet de plus de 60 % (en minutes)
 Avant ouverture | Après ouverture
 Taipei → Yilan | 120 | 40
 Su'ao → Chongde | 150 | 60
-Source : données du tunnel de Xueshan sur l'autoroute nationale n°5, projet d'amélioration de la provinciale n°9 Suhua (compilation Wikipédia)
+Source : Données sur le tunnel de Xueshan (Route Nationale 5) et les travaux de la route Suhua (Route 9) (synthèse d'articles Wikipédia)
 ```
 
-> **📝 Note du curateur**
-> La chaîne centrale est le « paramètre non négociable » des infrastructures de transport à Taïwan. Chaque tunnel transversal multiplie les coûts et allonge les délais de plus de dix ans. C'est pourquoi le TGV suit le couloir occidental (plaine), pourquoi la vitesse nord-sud dépasse largement l'est-ouest, pourquoi Hualien-Taitung n'ont toujours pas d'autoroute. La géographie a imposé la dépendance aux itinéraires.
+> **📝 Note du conservateur**
+> La chaîne de montagnes centrale est le « paramètre non négociable » des infrastructures de transport à Taïwan. Chaque projet de tunnel traversant la montagne multiplie les coûts de construction et prolonge les délais de plus de dix ans. C'est pourquoi le TGV emprunte le corridor ouest (plaine), pourquoi la vitesse entre le nord et le sud est bien supérieure à celle entre l'est et l'ouest, et pourquoi il n'y a toujours pas d'autoroute vers Hualien et Taitung. La géographie détermine la dépendance au sentier (_path dependency_).
 
 ## Le TGV : un pari politique en choisissant le Japon
 
@@ -246,58 +246,60 @@ Les 5 images CC / domaine public de cet article sont mises en cache dans `public
 
 ## Références
 
-[^1]: [Left- and right-hand traffic — Wikipedia](https://en.wikipedia.org/wiki/Left-_and_right-hand_traffic) — Le 8 juin 1946, Taïwan passe de la conduite à gauche à la conduite à droite, alignement sur la règle du gouvernement nationaliste
+[^1]: [Left- and right-hand traffic — Wikipedia](https://en.wikipedia.org/wiki/Left-_and_right-hand_traffic) — Le 8 juin 1946, Taïwan est passé de la conduite à gauche à la conduite à droite pour s'aligner sur les réglementations unifiées du gouvernement national.
 
-[^2]: [Taiwan High Speed Rail — Wikipedia](https://zh.wikipedia.org/wiki/%E5%8F%B0%E7%81%A3%E9%AB%98%E9%90%B5) — Processus de décision de 2000 : bascule du système TGV européen vers le Shinkansen japonais
+[^2]: [Taiwan High Speed Rail — Wikipédia](https://zh.wikipedia.org/wiki/%E5%8F%B0%E7%81%A3%E9%AB%98%E9%90%B5) — Processus de décision en l'an 2000 pour choisir le système japonais Shinkansen plutôt que le système européen TGV.
 
-[^3]: [Economic Daily News : Fréquentation du TGV explosive, dépasse le pic d'avant pandémie](https://money.udn.com/money/story/8888/7723056) — 2024 : 78,25 millions de voyages annuels, moyenne journalière 214 000
+[^3]: [Economic Daily : Le volume de passagers du HSR explose, dépassant les sommets pré-pandémie](https://money.udn.com/money/story/8888/7723056) — 78,25 millions de trajets en 2024, soit une moyenne quotidienne de 214 000 personnes.
 
-[^4]: [Site officiel Taiwan High Speed Rail : Informations corporate](https://www.thsrc.com.tw/corp/9571df11-8524-4935-8a46-0d5a72e6bc7c) — Cumul approchant 1 milliard de voyageurs (au début 2026)
+[^4]: [Site officiel de Taiwan High Speed Rail : Informations sur l'entreprise](https://www.thsrc.com.tw/corp/9571df11-8524-4935-8a46-0d5a72e6bc7c) — Nombre cumulé de passagers proche de 1 milliard (jusqu'au début de 2026).
 
-[^5]: [Taipei Metro — Wikipedia](https://zh.wikipedia.org/zh-tw/%E8%87%BA%E5%8C%97%E6%8D%B7%E9%81%8B) — 28 mars 1996, ouverture de la ligne Muzha (premier tronçon)
+[^5]: [Métro de Taipei — Wikipédia](https://zh.wikipedia.org/zh-tw/%E8%87%BA%E5%8C%97%E6%8D%B7%E9%81%8B) — Mise en service de la ligne Wushang le 28 mars 1996.
 
-[^6]: [Site officiel Taipei Rapid Transit Corporation](https://www.metro.taipei/) — 117 stations, 131,1 km, fréquentation journalière moyenne > 2 millions
+[^6]: [Site officiel de la Taipei Rapid Transit Corporation](https://www.metro.taipei/) — 117 stations, 131,1 km, plus de 2 millions de passagers par jour en moyenne.
 
-[^7]: L'interdiction de boire et manger dans le métro de Taipei s'applique depuis l'ouverture en 1996, amende de 1 500 à 7 500 NT$. Consensus social durable à Taïwan
+[^7]: L'interdiction de manger et boire dans le métro de Taipei est appliquée depuis sa mise en service en 1996 ; les contrevenants sont passibles d'une amende de NT$1 500 à NT$7 500. Il s'agit d'un consensus social de longue date à Taïwan.
 
-[^8]: [Kaohsiung Light Rail — Wikipedia](https://zh.wikipedia.org/wiki/%E9%AB%98%E9%9B%84%E8%BC%95%E8%BB%8C) — Aperçu du tracé et de l'exploitation du tramway circulaire
+[^8]: [Kaohsiung Light Rail — Wikipédia](https://zh.wikipedia.org/wiki/%E9%AB%98%E9%9B%84%E8%BC%95%E8%BB%8C) — Ligne de tramway circulaire et aperçu de l'exploitation.
 
-[^9]: Immatriculations de scooters à Taïwan ~ 14 millions, ~ 678 pour 1 000 hab. Source : statistiques du Bureau des routes, Ministère des Transports
+[^9]: Le nombre d'immatriculations de scooters à Taïwan est d'environ 14 millions, soit environ 678 pour 1 000 habitants. Source : Statistiques du Bureau des autoroutes du ministère des Transports.
 
-[^10]: « Scooter waterfall » (cascade de scooters) : appellation courante par touristes étrangers et réseaux sociaux pour les masses de scooters aux carrefours taïwanais, vidéos très diffusées sur YouTube
+[^10]: La « cascade de scooters » (scooter waterfall) est une expression courante utilisée par les touristes étrangers et sur les réseaux sociaux pour décrire les groupes de scooters aux intersections taïwanaises ; des vidéos associées circulent largement sur YouTube.
 
-[^11]: [Legalese Taiwan : Dossier droit à la route des scooters — Briser la loi martiale des scooters ?](https://opinion.udn.com/opinion/story/10043/6442871) — Analyse du contexte historique et des débats de réforme sur les restrictions aux scooters
+[^11]: [Legal Plain Language : Dossier spécial sur le droit de circulation des scooters — Briser l'état de siège des scooters ?](https://opinion.udn.com/opinion/story/10043/6442871) — Analyse du contexte historique et des débats sur les réformes des restrictions de circulation pour les scooters à Taïwan.
 
-[^12]: Environ 3 000 morts sur les routes à Taïwan en 2023, niveau élevé parmi les pays développés. Les accidents en scooter en constituent la majeure partie. Chiffres précis à vérifier sur le portail de la sécurité routière du Ministère des Transports
+[^12]: En 2023, le nombre de décès dus aux accidents de la route à Taïwan était d'environ 3 000, un niveau relativement élevé parmi les pays développés. Les accidents de scooter en constituent la majeure partie. Les chiffres précis doivent se référer au site de consultation des informations sur la sécurité routière du ministère des Transports.
 
-[^13]: [Site officiel Gogoro](https://www.gogoro.com/) — Explication du système d'échange de batteries et informations sur le déploiement des GoStation
+[^13]: [Site officiel de Gogoro](https://www.gogoro.com/) — Explications sur le système d'échange de batteries et informations sur le déploiement des GoStation.
 
-[^14]: [Gogoro Investor Relations : Horace Luke](https://investor.gogoro.com/management/horace-luke) — Parcours de Horace Luke : Nike → Microsoft Xbox → HTC Chief Innovation Officer → fondation Gogoro en 2011
+[^14]: [Gogoro Investor Relations: Horace Luke](https://investor.gogoro.com/management/horace-luke) — Parcours de Horace Luke : Nike → Microsoft Xbox → Directeur de l'innovation chez HTC → Fondateur de Gogoro en 2011.
 
-[^15]: Nombre de GoStation Gogoro > 2 500 fin 2025. Source : données officielles Gogoro
+[^15]: Le nombre de stations d'échange de batteries Gogoro GoStation dépassait 2 500 au début de 2025. Source : Données officielles de Gogoro.
 
-[^16]: [Gogoro — Wikipedia](https://en.wikipedia.org/wiki/Gogoro) — Avril 2022, introduction au Nasdaq USA, première licorne taïwanaise cotée aux États-Unis
+[^16]: [Gogoro — Wikipédia](https://en.wikipedia.org/wiki/Gogoro) — Cotée au Nasdaq aux États-Unis en avril 2022, elle est la première licorne taïwanaise à être entrée en bourse américaine.
 
-[^17]: Part de marché du scooter électrique à Taïwan ~ 10 % (estimation 2024), pertes persistantes de Gogoro selon rapports financiers publics
+[^17]: La part de marché des scooters électriques à Taïwan est d'environ 10 % (estimation 2024) ; les pertes continues de Gogoro font partie de ses informations financières publiques.
 
-[^18]: [Site officiel YouBike](https://www.youbike.com.tw/) — Présentation du système et informations stations : voir contenu du lien original
+[^18]: [Site officiel de YouBike](https://www.youbike.com.tw/) — Présentation du système et informations sur les stations : voir le contenu du lien original.
 
-[^19]: [Résultats d'exploitation YouBike](https://www.youbike.com.tw/region/taipei/operation/) — Stations à Taipei ~ 1 745 au 3/2026
+[^19]: [Résultats d'exploitation de YouBike](https://www.youbike.com.tw/region/taipei/operation/) — Nombre de stations à Taipei environ 1 745 jusqu'en mars 2026.
 
-[^20]: [EasyCard — Wikipedia](https://zh.wikipedia.org/wiki/%E6%82%A0%E9%81%8A%E5%8D%A1) — Lancée en 2002, intègre métro, bus, convenience stores et paiements multiples
+[^20]: [EasyCard — Wikipédia](https://zh.wikipedia.org/wiki/%E6%82%A0%E9%81%8A%E5%8D%A1) — Lancée en 2002, elle intègre divers paiements pour le métro, les bus, les supérettes, etc.
 
-[^21]: [Taiwan — Wikipedia](https://zh.wikipedia.org/wiki/%E8%87%BA%E7%81%A3) — Données géographiques de base : chaîne centrale ~ 273 km, superficie 36 193 km², largeur est-ouest ~ 144 km
+[^21]: [Geography of Taiwan — Wikipedia](https://en.wikipedia.org/wiki/Geography_of_Taiwan) — L'île principale de Taïwan mesure 394 km de long, 144 km de large et a une superficie de 35 808 km².
 
-[^22]: [Xueshan Tunnel — Wikipedia](https://zh.wikipedia.org/wiki/%E9%9B%AA%E5%B1%B1%E9%9A%A7%E9%81%93) — 12,9 km, ouverture 2006, ouvrage clé de l'autoroute nationale n°5 (Vegetable Creek), réduit Taipei-Yilan de ~2 h à 40 min
+[^22]: [Tunnel de Xueshan — Wikipédia](https://zh.wikipedia.org/wiki/%E9%9B%AA%E5%B1%B1%E9%9A%A7%E9%81%93) — Long de 12,9 km et ouvert en 2006, c'est l'ouvrage central de l'autoroute nationale n°5 (Jiang Weishui), réduisant le temps de trajet entre Taipei et Yilan d'environ 2 heures à 40 minutes.
 
-[^23]: [Suhua Improvement — Wikipedia](https://zh.wikipedia.org/wiki/%E5%8F%B0%E9%84%A89%E7%B7%9A%E8%98%87%E8%8A%B1%E5%85%AC%E8%B7%AF%E5%B1%B1%E5%8D%80%E8%B7%AF%E5%BB%8A%E6%94%B9%E5%96%84%E8%A8%88%E7%95%AB) — Ouverture complète 2020, Su'ao-Chongde de 2,5 h à 1 h, controverses environnementales incluses
+[^23]: [Route Suhua — Wikipédia](https://zh.wikipedia.org/wiki/%E5%8F%B0%E9%84%A89%E7%B7%9A%E8%98%87%E8%8A%B1%E5%85%AC%E8%B7%AF%E5%B1%B1%E5%8D%80%E8%B7%AF%E5%BB%8A%E6%94%B9%E5%96%84%E8%A8%88%E7%95%AB) — Ouverte dans son intégralité en 2020, elle a réduit le temps de trajet entre Suao et Chongde de 2,5 heures à 1 heure ; inclut les controverses environnementales liées aux travaux.
 
-[^24]: [Taoyuan International Airport — Wikipedia](https://zh.wikipedia.org/wiki/%E8%87%BA%E7%81%A3%E6%A1%83%E5%9C%92%E5%9C%8B%E9%9A%9B%E6%A9%9F%E5%A0%B4) — 2024 : ~ 44 millions de passagers, premier aéroport international de Taïwan
+[^24]: [Aéroport international de Taoyuan — Wikipédia](https://zh.wikipedia.org/wiki/%E8%87%BA%E7%81%A3%E6%A1%83%E5%9C%92%E5%9C%8B%E9%9A%9B%E6%A9%9F%E5%A0%B4) — Le volume de passagers était d'environ 44 millions en 2024, ce qui en fait le plus grand aéroport international de Taïwan.
 
-[^25]: [Taoyuan International Airport Terminal 3 — Wikipedia](https://zh.wikipedia.org/wiki/%E8%87%BA%E7%81%A3%E6%A1%83%E5%9C%92%E5%9C%8B%E9%9A%9B%E6%A9%9F%E5%A0%B4%E7%AC%AC%E4%B8%89%E8%88%AA%E5%BB%88) — Avancement travaux et capacité portée à 82 millions après achèvement total
+[^25]: [Terminal 3 de l'aéroport international de Taoyuan — Wikipédia](https://zh.wikipedia.org/wiki/%E8%87%BA%E7%81%A3%E6%A1%83%E5%9C%92%E5%9C%8B%E9%9A%9B%E6%A9%9F%E5%A0%B4%E7%AC%AC%E4%B8%89%E8%88%AA%E5%BB%88) — Comprend l'avancement des travaux et la planification pour augmenter la capacité de l'aéroport à 82 millions de passagers après achèvement complet.
 
-[^26]: [Port of Kaohsiung — Wikipedia](https://zh.wikipedia.org/wiki/%E9%AB%98%E9%9B%84%E6%B8%AF) — Historique : 3ᵉ port mondial conteneurs dans les années 1980-2000
+[^26]: [Port de Kaohsiung — Wikipédia](https://zh.wikipedia.org/wiki/%E9%AB%98%E9%9B%84%E6%B8%AF) — Inclut le récit historique de sa période entre 1980 et 2000, où il était le troisième plus grand port à conteneurs au monde.
 
-[^27]: [Lloyd's List Top 100 Container Ports 2024](https://lloydslist.com/) — Classement mondial ports conteneurs, 2024 : Kaohsiung 18ᵉ, ~ 9,43 millions EVP (classement annuel officiel pour référence)
+[^27]: [Lloyd's List Top 100 Container Ports 2024](https://lloydslist.com/) — Classement mondial des ports à conteneurs ; en 2024, le port de Kaohsiung occupait la 18e place avec un volume annuel d'environ 9,43 millions d'EVP (le classement annuel précis dépend des annonces officielles).
 
-[^28]: [Port of Keelung — Wikipedia](https://zh.wikipedia.org/wiki/%E5%9F%BA%E9%9A%86%E6%B8%AF) — Stratégie de reconversion en port de croisières et record 2024 de 100+ paquebots internationaux
+[^28]: [Port de Keelung — Wikipédia](https://zh.wikipedia.org/wiki/%E5%9F%BA%E9%9A%86%E6%B8%AF) — Inclut la stratégie de transformation en port de croisière et les records d'accostage de navires de croisière internationaux en 2024.
+
+[^29]: [Chaîne de montagnes Centrale — Wikipédia](https://zh.wikipedia.org/zh-tw/%E4%B8%AD%E5%A4%AE%E5%B1%B1%E8%84%88) — Étendue de la chaîne de montagnes et distance linéaire nord-sud d'environ 320 km.

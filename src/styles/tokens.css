@@ -388,3 +388,17 @@
   --reader-size-scale: 1.25;
   font-size: 147.5%; /* 118 × 1.25 */
 }
+
+:root:lang(th) {
+  --font-reading:
+    'Noto Sans Thai', Thonburi, 'Leelawadee UI', system-ui, sans-serif;
+  --font-interface: var(--font-reading);
+  --font-title: var(--font-reading);
+  --font-quote: var(--font-reading);
+}
+
+:root:lang(th) :is(h1, h2, h3, button, input),
+.lang-dropdown-item:lang(th) {
+  line-height: 1.6;
+  letter-spacing: normal;
+}

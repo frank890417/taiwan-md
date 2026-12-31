@@ -47,6 +47,7 @@ export const brandKo = {
     'brand.ch.graphics': '그래픽 요소',
     'brand.ch.categories': '주제 타일',
     'brand.ch.layout': '레이아웃과 어조',
+    'brand.ch.sources': '출처 등급과 출처 점수',
     'brand.ch.apps': '활용',
     'brand.ch.use': '사용 규정',
     'brand.ch.downloads': '다운로드',
@@ -628,6 +629,51 @@ export const brandKo = {
       '황갈색물고기올빼미 한 쌍이 살아가려면 6킬로미터의 계류가 필요하다.',
     'brand.layout.voice.no.2':
       '더 나은 지식 생태계를 만들기 위해 끊임없이 발전하고 있습니다.',
+
+    // ── 來源等級與專業引用分（/brand/#sources，2026-12-31）──
+    'brand.sources.lede':
+      '인용마다 등급을, 기사마다 출처 점수를 매깁니다. 등급은 색·기호·글자 세 가지로 함께 표시해 하나가 빠져도 알아볼 수 있게 합니다.',
+    'brand.sources.grades.title': '네 가지 등급',
+    'brand.sources.grades.desc':
+      '같은 초록 계열을 진한 순서로 써서 색각 이상이 있어도 명암으로 구분할 수 있습니다. 글자는 항상 먹색이며 WCAG AA 대비를 통과합니다. 정의는 SOURCES.md 등급표를 따릅니다.',
+    'brand.sources.col.sample': '견본',
+    'brand.sources.col.glyph': '기호',
+    'brand.sources.col.color': '색상(라이트 / 다크)',
+    'brand.sources.col.def': '정의',
+    'brand.sources.glyph.h': '막대 3개 모두 채움',
+    'brand.sources.glyph.m': '막대 2개 채움',
+    'brand.sources.glyph.l': '막대 1개 채움',
+    'brand.sources.glyph.u': '막대 3개 모두 빈 테두리, 바깥 테두리는 점선',
+    'brand.sources.unrated.title': '미분류와 낮음의 차이',
+    'brand.sources.unrated.desc':
+      '낮음은 이미 판정된 등급으로 개인 블로그, 퍼온 글, 책임 주체를 알 수 없는 사이트가 해당합니다. 미분류는 등급표에 아직 그 사이트가 없다는 뜻입니다. 당분간 낮음과 같은 가중치로 계산하지만 화면에서 낮음으로 표시하면 안 되므로, 빈 막대와 점선으로 막대 1개를 채운 낮음과 구분합니다.',
+    'brand.sources.score.title': '출처 점수',
+    'brand.sources.score.desc':
+      "요약 상자는 점수를 가장 크게 보여 주고, 옆의 비율 막대로 구성을 보여 줍니다. '등급 보는 법'을 펼치면 등급마다 한 줄씩 나옵니다. 계산 규칙과 단서는 마지막에 작은 글자로 둡니다.",
+    'brand.sources.score.color':
+      '점수는 항상 먹색이며 구간에 따라 색을 바꾸지 않습니다. 점수는 구성의 요약이라 빨강·노랑·초록으로 칠하면 좋고 나쁨의 판정처럼 읽힙니다. 점수의 근거는 비율 막대로 보여 줍니다.',
+    'brand.sources.use.title': '사용법',
+    'brand.sources.use.1':
+      '참고 자료 목록: 각 각주 맨 앞에 테두리 있는 태그 하나.',
+    'brand.sources.use.2':
+      '요약 상자: 비율 막대 옆에는 테두리 없는 건수, 등급 설명에는 테두리 있는 태그.',
+    'brand.sources.use.3':
+      '각주 호버 카드: 태그를 카드 맨 윗줄로 옮겨 출처 제목이 잘리지 않게 합니다.',
+    'brand.sources.use.code.before': '세 곳 모두 같은 컴포넌트 ',
+    'brand.sources.use.code.after': '를 호출하며 태그를 손으로 쓰지 않습니다.',
+    'brand.sources.dont.title': '이렇게 쓰지 마세요',
+    'brand.sources.dont.color.title': '색으로만 표시',
+    'brand.sources.dont.color.desc':
+      '기호와 글자를 빼면 색각 이상이 있는 독자는 등급을 구분하지 못합니다.',
+    'brand.sources.dont.traffic.title': '점수를 신호등 색으로',
+    'brand.sources.dont.traffic.desc':
+      '점수는 구성의 요약이라, 색을 칠하면 판정처럼 읽힙니다.',
+    'brand.sources.dont.bare.title': '제목 앞에 맨 글자',
+    'brand.sources.dont.bare.desc':
+      '등급은 컴포넌트로 렌더링해야 호버 카드가 옮길 수 있습니다.',
+    'brand.sources.dont.alarm.title': '낮음이나 미분류를 경고로 표시',
+    'brand.sources.dont.alarm.desc':
+      '낮음은 출처의 종류이고 미분류는 아직 판정 전이라, 둘 다 기사가 틀렸다는 뜻이 아닙니다.',
 
     // ── 10 Applications ──────────────────────────────────────────
     'brand.apps.lede':

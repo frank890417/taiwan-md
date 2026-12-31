@@ -10,9 +10,9 @@ featured: false
 lastVerified: 2026-08-21
 lastHumanReview: false
 image: '/article-images/people/ozone-taoyuan-youth-month-2024.webp'
-imageCredit: '桃園市政府新聞聯繫科 / Wikimedia Commons'
+imageCredit: '桃園市政府（著作權人）／桃園市政府新聞聯繫科（作者）'
 imageLicense: 'Attribution'
-imageSource: 'https://commons.wikimedia.org/wiki/File:Taiwan.nch.ntnu.apo-hsu.2005-10a.altonthompson.jpg'
+imageSource: 'https://commons.wikimedia.org/wiki/File:Ozone%402024%E6%A1%83%E5%9C%92%E9%9D%92%E5%B9%B4%E6%9C%88.jpg'
 readingTime: 6
 rationale:
   why_this_hook: '以早餐店舞步、房間 Demo 與不插電演出串起林佳辰從團體成員到個人創作者的轉向。'
@@ -166,7 +166,7 @@ _画像説明：Fred Hsuが撮影した台北国家劇場で、Wikimedia Commons
 
 [^9]: [MTV音楽チャンネル：林佳辰初の個人ファンコンサート大成功](https://www.mtv.com.tw/news/newsdetail/13750) — 2026年8月の公演後の報道であり、二回の完売、アコースティック公演、ガールズダンス、Ozoneメンバーのゲスト出演、兵役時代の記憶、そして手紙による結末を記録しています。
 
-[^10]: [Wikimedia Commons：台北国家音楽堂公演写真](https://commons.wikimedia.org/wiki/File:Taiwan.nch.ntnu.apo-hsu.2005-10a.altonthompson.jpg) — Alton Thompsonが撮影した2005年の台北国家音楽堂の公演写真で、ページにはCC BY-SA 3.0とCC BY 2.5のライセンスが明記されており、本文では台湾の現場パフォーマンス文化の視覚的文脈としてのみ使用されています。
+[^10]: [Wikimedia Commons：2024年桃園青年月で公演するOzone](https://commons.wikimedia.org/wiki/File:Ozone%402024%E6%A1%83%E5%9C%92%E9%9D%92%E5%B9%B4%E6%9C%88.jpg) — ファイルページの作者は桃園市政府新聞聯繫科で、利用時は著作権者として桃園市政府を表示する必要があります。公演については[桃園市政府のプレスリリース](https://news.tycg.gov.tw/News_Content.aspx?n=5016&s=1258044)。
 
 [^11]: [Wikipedia：Ozone（台湾グループ）](https://zh.wikipedia.org/zh-tw/Ozone_%28%E5%8F%B0%E7%81%A3%E5%9C%98%E9%AB%94%29) — この項目はOzoneの番組の出所、メンバー、および2022年9月13日の正式デビュー時期を整理したものであり、本文ではグループの基本情報を照合するためにのみ使用され、人物の見解の源泉としては利用されていません。
 

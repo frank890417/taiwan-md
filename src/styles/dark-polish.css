@@ -120,13 +120,37 @@
    例外清單第三項 `fn-card`（2026-08-28 腳註來源卡）：這條給的是 6% 白的
    **半透明**底，貼在頁面上的卡沒問題，但腳註卡是浮在正文之上的懸浮層——
    半透明會讓底下的文字直接透出來，讀者看到兩層字疊在一起。它自己在
-   FootnoteCard.astro 裡定義了不透明的深色面。 */
+   FootnoteCard.astro 裡定義了不透明的深色面。
+
+   底色另外排除兩種（2026-12-26），框線照舊：
+   - `.hub-card`：主題頁 header 那張紙卡鋪在花磚牆上，半透明會讓花磚直接
+     透上來、把字吃掉。它自己用不透明的 --color-surface。
+   - 卡片「裡面」的零件（article-card-title、tf-card-desc 這類 `card-*`）：
+     卡片本身已經有底，零件再各鋪一層，每段文字後面就多一塊灰色方框。
+     例外：縮圖佔位（thumbwrap／rowthumb／thumb-ph）自己寫死淺色底，
+     要靠這條壓暗，所以留在規則裡。查證狀態標籤有自己的深色規則（見下方）。
+   用 :where() 包起來，權重跟原本一樣，不影響後面各頁的覆寫。 */
 :root[data-theme='dark']
   [class*='card']:not([class*='category-card']):not(
     [class*='supporter-card']
   ):not([class*='fn-card']) {
-  background-color: color-mix(in srgb, var(--color-ink) 6%, transparent);
   border-color: var(--color-border);
+}
+:root[data-theme='dark']
+  [class*='card']:not([class*='category-card']):not(
+    [class*='supporter-card']
+  ):not([class*='fn-card']):not(
+    :where(
+      .hub-card,
+      [class*='card']
+        [class*='card-']:not(
+          .article-card-thumbwrap,
+          .article-card-rowthumb,
+          .article-card-thumb-ph
+        )
+    )
+  ) {
+  background-color: color-mix(in srgb, var(--color-ink) 6%, transparent);
 }
 
 /* TableOfContents / sidebar containers */
@@ -979,30 +1003,33 @@
 /* 查證狀態 pill (.article-card-stage，2026-08-18) — 沿用 §curation 深色面
  * 同一套 color-mix(accent) 配方（見上方 .curation-notice / .curation-badge
  * dark 規則），accent 在 dark token 是臺灣青 #45c2ab（2026-12-02 前是淺藍 #60a5fa），跟 --color-ink 的近白
- * 前景在深色底上對比遠高於 4.5:1。standard 態沒有語意色，退到中性 surface。 */
-:root[data-theme='dark'] .explore-page .article-card-stage.is-incubating,
-:root[data-theme='dark'] .latest-page .article-card-stage.is-incubating,
-:root[data-theme='dark'] .timeline-page .article-card-stage.is-incubating,
-:root[data-theme='dark'] .category-page .article-card-stage.is-incubating {
+ * 前景在深色底上對比遠高於 4.5:1。standard 態沒有語意色，退到中性 surface。
+ * 2026-12-26：原本只認 explore / latest / timeline / category 四個頁面外殼，文章頁
+ * 底部兩排推薦卡與內嵌卡漏掉，字還是深綠 #1a3c34 落在深色卡上。拿掉頁面外殼，
+ * 全站同一套；:where() 壓低權重，首頁、時間軸、旅遊頁自己的配色照舊優先。 */
+:root:where([data-theme='dark']) .article-card-stage.is-incubating {
   border-color: color-mix(in srgb, var(--color-accent) 40%, transparent);
   background: color-mix(in srgb, var(--color-accent) 14%, transparent);
   color: var(--color-ink);
 }
-:root[data-theme='dark'] .explore-page .article-card-stage.is-verified,
-:root[data-theme='dark'] .latest-page .article-card-stage.is-verified,
-:root[data-theme='dark'] .timeline-page .article-card-stage.is-verified,
-:root[data-theme='dark'] .category-page .article-card-stage.is-verified {
+:root:where([data-theme='dark']) .article-card-stage.is-verified {
   border-color: color-mix(in srgb, var(--color-accent) 55%, transparent);
   background: color-mix(in srgb, var(--color-accent) 20%, transparent);
   color: var(--color-ink);
 }
-:root[data-theme='dark'] .explore-page .article-card-stage.is-standard,
-:root[data-theme='dark'] .latest-page .article-card-stage.is-standard,
-:root[data-theme='dark'] .timeline-page .article-card-stage.is-standard,
-:root[data-theme='dark'] .category-page .article-card-stage.is-standard {
+:root:where([data-theme='dark']) .article-card-stage.is-standard {
   border-color: var(--color-border);
   background: color-mix(in srgb, var(--color-ink) 6%, transparent);
   color: var(--color-ink-soft);
+}
+/* 分類標籤、「閱讀全文」與「查看全部」（2026-12-26）：分類色是為亮底調的深色，深色
+ * 模式往字色靠才看得清楚，配方同首頁 TopicIndex 的 --topic-dark。--card-cat 由
+ * ArticleCard 寫在行內；首頁展廳那兩種卡自己用 filter 提亮，不重複處理。 */
+:root[data-theme='dark']
+  .article-card:not(.hall-entry-pick, .book-note-pick)
+  :is(.article-card-badge, .article-card-pill, .article-card-cta),
+:root[data-theme='dark'] .related-view-all {
+  --card-cat-ink: color-mix(in srgb, var(--card-cat) 45%, var(--color-ink));
 }
 /* Thumb placeholder bg (#f8fafc / #e8efec) + foot divider (#f1f5f9). */
 :root[data-theme='dark']
@@ -1124,7 +1151,7 @@
  *
  * Each page opts into readerSettings and carries a wrapper class
  * (.about-page, .contribute-page, .changelog-page, .resources-page,
- * .term-page, .term-detail-page, .converter-page, .error-page,
+ * .term-detail-page, .converter-page, .error-page,
  * .projects-page). These templates predate color tokens and use a mix
  * of scoped-class hex + Tailwind arbitrary values. Every rule below is
  * scoped to its page wrapper + gated on data-theme=dark, so light mode
@@ -1250,11 +1277,30 @@
   color: var(--color-ink-soft);
 }
 /* Sponsors tier cards (white bg / #e2e8f0 border / #334155 / #64748b).
- * tier-name accent colors kept (semantic). */
+ * tier-name keeps its accent hue, lifted toward ink: the light-mode hex
+ * measured 2.47–3.69:1 on the dark page (dark-contrast-scan, 2026-12-28). */
 :root[data-theme='dark'] .about-page .tier,
 :root[data-theme='dark'] .about-page .sponsor-cta {
   background: color-mix(in srgb, var(--color-ink) 6%, transparent);
   border-color: var(--color-border);
+}
+:root[data-theme='dark'] .about-page .tier-name.curation {
+  color: color-mix(in srgb, #7c3aed 45%, var(--color-ink));
+}
+:root[data-theme='dark'] .about-page .tier-name.gold,
+:root[data-theme='dark'] .about-page .tier-name.core {
+  color: color-mix(in srgb, #b45309 45%, var(--color-ink));
+}
+:root[data-theme='dark'] .about-page .tier-name.silver,
+:root[data-theme='dark'] .about-page .tier-name.professional {
+  color: color-mix(in srgb, #64748b 45%, var(--color-ink));
+}
+:root[data-theme='dark'] .about-page .tier-name.bronze,
+:root[data-theme='dark'] .about-page .tier-name.community-tier {
+  color: color-mix(in srgb, #92400e 45%, var(--color-ink));
+}
+:root[data-theme='dark'] .about-page .tier-name.community {
+  color: color-mix(in srgb, #15803d 45%, var(--color-ink));
 }
 :root[data-theme='dark'] .about-page .sponsors-desc,
 :root[data-theme='dark'] .about-page .tier-desc,
@@ -1396,6 +1442,79 @@
 /* Support social-proof strong (#0f172a → ink). */
 :root[data-theme='dark'] .support-social-proof strong {
   color: var(--color-ink);
+}
+
+/* ── CONTRIBUTE pass 2 (#2823) ─────────────────────────────────────
+ * Reader report: in dark mode many prompts/contents on /contribute/
+ * were unreadable. Measured on the live page (WCAG contrast): the copy-
+ * paste prompt <code> blocks sat at 1.06–1.34 (dark green / indigo /
+ * plum text kept from light mode), and several headings our pass-1
+ * rules already targeted still lost to the template's Astro-scoped
+ * selectors (same specificity, loaded later). Every rule below is
+ * prefixed with `body` so it wins that tie without !important. */
+:root[data-theme='dark'] body .contribute-page code,
+:root[data-theme='dark'] body .token-donation code {
+  color: var(--color-ink);
+}
+:root[data-theme='dark'] body .contribute-page .ai-prompt,
+:root[data-theme='dark'] body .contribute-page .how-card code,
+:root[data-theme='dark'] body .token-donation .prompt-box {
+  background: color-mix(in srgb, var(--color-ink) 8%, transparent);
+}
+:root[data-theme='dark'] body .contribute-page .path-btn.secondary,
+:root[data-theme='dark'] body .token-donation .path-btn.secondary {
+  color: var(--color-ink);
+  background: color-mix(in srgb, var(--color-ink) 8%, transparent);
+  border-color: var(--color-border);
+}
+:root[data-theme='dark'] body .contribute-page .guide-link {
+  color: #9fd4a8;
+  border-bottom-color: #4a7c59;
+}
+:root[data-theme='dark'] body .contribute-page .guide-content h4 {
+  color: #9fd4a8;
+}
+:root[data-theme='dark'] body .contribute-page .guide-warning {
+  color: #fca5a5;
+  background: rgba(220, 38, 38, 0.14);
+}
+:root[data-theme='dark'] body .contribute-page .guide-content strong {
+  color: inherit;
+}
+:root[data-theme='dark'] body .contribute-page .semiont-concept summary,
+:root[data-theme='dark'] body .contribute-page .semiont-subdesc {
+  color: #a5b4fc;
+}
+:root[data-theme='dark'] body .contribute-page .organism-dashboard-link {
+  color: var(--color-ink-soft);
+}
+:root[data-theme='dark'] body .token-donation h2,
+:root[data-theme='dark'] body .token-donation h3,
+:root[data-theme='dark'] body .support-section h2,
+:root[data-theme='dark'] body .support-section h3 {
+  color: var(--color-ink);
+}
+:root[data-theme='dark'] body .support-section p,
+:root[data-theme='dark'] body .support-section .support-note {
+  color: var(--color-ink-soft);
+}
+:root[data-theme='dark'] body .support-section a:not(.support-cta) {
+  color: #9fd4a8;
+}
+:root[data-theme='dark'] body .support-section .support-cta {
+  background: #4a7c59;
+  color: #ffffff;
+}
+:root[data-theme='dark']
+  body
+  .contribute-page
+  .path-card.semiont
+  .ai-prompt
+  code {
+  color: var(--color-ink);
+}
+:root[data-theme='dark'] body .contribute-page .semiont-concept a {
+  color: #a5b4fc;
 }
 
 /* ── CHANGELOG (.changelog-page) ─────────────────────────────────── */
@@ -1603,127 +1722,7 @@
   border-color: color-mix(in srgb, var(--color-accent) 30%, transparent);
 }
 
-/* ── TERMINOLOGY INDEX (.term-page) ──────────────────────────────── */
-/* main bg-[#f8f8f8] → body bg. PageHero + footer are #1a1a2e (dark,
- * kept). Filter bar + cards need flipping. */
-:root[data-theme='dark'] .term-page[class*='bg-[#f8f8f8]'] {
-  background-color: var(--color-bg);
-}
-/* Sticky filter bar (bg-white + #e5e5e5 border). */
-:root[data-theme='dark'] .term-page > div[class~='bg-white'] {
-  background-color: var(--color-bg);
-  border-bottom-color: var(--color-border);
-}
-:root[data-theme='dark'] .term-page [class*='border-[#e5e5e5]'] {
-  border-color: var(--color-border);
-}
-/* Filter + subcat buttons (white bg / #444 / #666). Active stays
- * #1a1a2e / per-fork-color (JS-toggled). */
-:root[data-theme='dark'] .term-page .filter-btn,
-:root[data-theme='dark'] .term-page .subcat-btn {
-  background: var(--color-surface);
-  border-color: var(--color-border);
-  color: var(--color-ink-soft);
-}
-:root[data-theme='dark'] .term-page .filter-btn.active,
-:root[data-theme='dark'] .term-page .subcat-btn.active {
-  color: #fff;
-}
-/* Search input + result count. */
-:root[data-theme='dark'] .term-page #term-search {
-  background: var(--color-surface);
-  border-color: var(--color-border);
-  color: var(--color-ink);
-}
-/* Term cards (white bg / #eee border / #1a1a2e word / grey china/hk). */
-:root[data-theme='dark'] .term-page .term-card {
-  background: color-mix(in srgb, var(--color-ink) 6%, transparent);
-  border-color: var(--color-border);
-}
-:root[data-theme='dark'] .term-page .term-card:hover,
-:root[data-theme='dark'] .term-page .term-card:focus {
-  border-color: color-mix(in srgb, var(--color-accent) 40%, transparent);
-}
-:root[data-theme='dark'] .term-page .taiwan-word {
-  color: var(--color-ink);
-}
-:root[data-theme='dark'] .term-page .card-notes-short,
-:root[data-theme='dark'] .term-page .expand-section p {
-  color: var(--color-ink-soft);
-}
-/* 外語版才有（2026-12-05 #2172）：詞義行（#333）是外語讀者唯一讀得懂的那一行，
- * 不能跟著卡片底色一起消失；「中文原文」標籤原本是淺黃底深黃字，暗色下改半透明。 */
-:root[data-theme='dark'] .term-page .card-gloss {
-  color: var(--color-ink);
-}
-:root[data-theme='dark'] .term-page .zh-orig {
-  background: color-mix(in srgb, #f0c75e 16%, transparent);
-  color: #f0c75e;
-}
-:root[data-theme='dark'] .term-page .fork-tree-btn {
-  border-color: var(--color-border);
-}
-:root[data-theme='dark'] .term-page .fork-tree-btn:hover {
-  background: color-mix(in srgb, var(--color-accent) 12%, transparent);
-}
-:root[data-theme='dark'] .term-page .expand-content,
-:root[data-theme='dark'] .term-page .expand-english {
-  border-top-color: var(--color-border);
-}
-:root[data-theme='dark'] .term-page .expand-toggle:hover {
-  color: var(--color-ink);
-}
-:root[data-theme='dark'] .term-page a.taiwan-word-link:hover {
-  color: var(--color-accent);
-}
-/* Fork-tree popup modal (bg-white / #1a1a2e title / #555 body). */
-:root[data-theme='dark'] .term-page #fork-popup > div[class~='bg-white'] {
-  background: var(--color-surface);
-}
-:root[data-theme='dark'] .term-page #fork-popup [class*='text-[#1a1a2e]'] {
-  color: var(--color-ink);
-}
-:root[data-theme='dark'] .term-page #fork-popup [class*='text-[#555]'],
-:root[data-theme='dark'] .term-page #fork-popup [class*='text-[#333]'] {
-  color: var(--color-ink-soft);
-}
-:root[data-theme='dark'] .term-page .fork-popup-close {
-  background: color-mix(in srgb, var(--color-ink) 10%, transparent);
-  color: var(--color-ink);
-}
-
-/* ── TERMINOLOGY DETAIL (.term-detail-page) ──────────────────────── */
-/* main bg-[#f8f8f8] → body bg. PageHero #1a1a2e + CTA #1a1a2e stay. */
-:root[data-theme='dark'] .term-detail-page[class*='bg-[#f8f8f8]'] {
-  background-color: var(--color-bg);
-}
-/* White content cards (mapping / etymology / faq / related / usage). */
-:root[data-theme='dark'] .term-detail-page [class~='bg-white'] {
-  background-color: color-mix(in srgb, var(--color-ink) 6%, transparent);
-}
-/* Borders (#e5e5e5 / #eee). */
-:root[data-theme='dark'] .term-detail-page [class*='border-[#e5e5e5]'],
-:root[data-theme='dark'] .term-detail-page [class*='border-[#eee]'] {
-  border-color: var(--color-border);
-}
-/* Ink text (#1a1a2e headings/words, #333 lead, #444 body). */
-:root[data-theme='dark'] .term-detail-page [class*='text-[#1a1a2e]'],
-:root[data-theme='dark'] .term-detail-page [class*='text-[#333]'],
-:root[data-theme='dark'] .term-detail-page [class*='text-[#444]'] {
-  color: var(--color-ink);
-}
-/* Muted text (#555 / #64748b / #94a3b8 / #cbd5e1). */
-:root[data-theme='dark'] .term-detail-page [class*='text-[#555]'],
-:root[data-theme='dark'] .term-detail-page [class*='text-[#666]'],
-:root[data-theme='dark'] .term-detail-page [class*='text-[#64748b]'],
-:root[data-theme='dark'] .term-detail-page [class*='text-[#94a3b8]'] {
-  color: var(--color-ink-soft);
-}
-:root[data-theme='dark'] .term-detail-page [class*='text-[#cbd5e1]'] {
-  color: var(--color-border);
-}
-/* #27ae60 green (台灣用語 label) reads on dark; leave. Usage blockquote
- * left rail stays green. */
+/* 詞條頁（.term-detail-page）2026-12-25、總覽頁（.ti-page）2026-12-26 起顏色全讀 tokens.css，深色自動切換，這裡不用補。 */
 
 /* ── TERMINOLOGY CONVERTER (.converter-page) ─────────────────────── */
 /* Outer bg-[#f8f8f8] → body bg. PageHero #1a1a2e stays. */
@@ -2649,6 +2648,8 @@
 :root[data-theme='dark'] .prose a.footnote-ref:target {
   background: color-mix(in srgb, var(--color-accent) 16%, transparent);
 }
+
+/* 專業引用分統計框與來源等級小標：深色值寫在 components/cite-grade/cite-grade.css 的 --cg-* 變數 */
 
 /* ── §curation — 查證狀態分層（2026-08-04）────────────────────────────
  * Light 樣式 inline 在 article.template.astro（Tailwind arbitrary values，

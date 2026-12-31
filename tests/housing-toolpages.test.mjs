@@ -94,7 +94,7 @@ function keyPaths(v, prefix = '') {
   return [prefix];
 }
 
-test('zh-TW 與 en 的文案鍵集合一致，其他語言回 en', () => {
+test('zh-TW 與 en 的文案鍵集合一致，其他語言同一組鍵', () => {
   const zh = housingToolPages('zh-TW');
   const en = housingToolPages('en');
   assert.deepEqual(keyPaths(zh).sort(), keyPaths(en).sort());
@@ -111,7 +111,12 @@ test('zh-TW 與 en 的文案鍵集合一致，其他語言回 en', () => {
     'ru',
     'de',
   ]) {
-    assert.equal(housingToolPages(lang), en, `${lang} 應回 en`);
+    // 其他語言走譯文疊層，沒有譯文的句子回 en
+    assert.deepEqual(
+      keyPaths(housingToolPages(lang)).sort(),
+      keyPaths(en).sort(),
+      lang,
+    );
   }
 });
 

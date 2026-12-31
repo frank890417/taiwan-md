@@ -1,0 +1,301 @@
+/* 中英旅遊手冊。行寬跟著視窗走，寬到能並讀時讓章首獨立成欄。 */
+.travel-page.tv-guide {
+  --space-page-x: clamp(16px, 3.2vw, 128px);
+  --tv-frame: calc(100% - 2 * var(--space-page-x));
+  --tv-toc-w: clamp(185px, 16vw, 380px);
+  --tv-toc-gap: 2.5vw;
+  --tw-feature-max: 100%;
+  --guide-size: clamp(1rem, 0.85rem + 0.25vw, 1.35rem);
+}
+body:has(.tv-guide) #main-header {
+  background: var(--id-paper);
+}
+.tv-guide .tv-front {
+  display: grid;
+  margin: 0 var(--space-page-x);
+  border-bottom: 1px solid var(--tv-line-strong);
+}
+.tv-guide .tv-front figure {
+  margin: 0;
+  grid-row: 1;
+  display: grid;
+  grid-template-rows: 1fr auto;
+  min-width: 0;
+}
+.tv-guide .tv-front figure img {
+  width: 100%;
+  height: 100%;
+  min-height: 0;
+  max-height: none;
+  object-fit: cover;
+  border-radius: 0;
+}
+.tv-guide .tv-front figcaption {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  column-gap: 0.6em;
+  font-size: clamp(0.7rem, 0.7vw, 0.93rem);
+  color: var(--tv-ink-2);
+  padding: 0.6em 0;
+}
+.tv-guide .tv-front figcaption a {
+  color: inherit;
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+.tv-guide .tv-intro {
+  min-width: 0;
+  align-self: center;
+  padding-block: 1rem 1.5rem;
+}
+.tv-guide .tv-front .tv-atlas {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.7em;
+  font-weight: 650;
+  color: var(--tv-brand-strong);
+  font-size: var(--guide-size);
+}
+.tv-guide .tv-atlas img {
+  border-radius: 0;
+  width: 2.5em;
+  height: 2.5em;
+}
+.tv-guide .tv-front h1 {
+  margin: 0.35em 0 0.25em;
+  color: var(--tv-ink);
+  font: 800 clamp(2.15rem, 9vw, 4rem)/1.08 var(--tv-font-title);
+  letter-spacing: -0.035em;
+  text-wrap: balance;
+}
+.tv-guide .tv-intro > p {
+  font: 400 clamp(1rem, 1.35vw, 1.65rem)/1.65 var(--tv-font-title);
+  max-width: 56ch;
+  text-wrap: pretty;
+  margin: 0;
+  color: var(--tv-ink-2);
+}
+.tv-guide .tv-intro nav {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0 1em;
+  margin: 1.2em 0;
+  font-size: var(--guide-size);
+}
+.tv-guide .tv-intro nav a {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.4em;
+  border-block-end: 1px solid var(--tv-line-strong);
+  min-height: 48px;
+  padding: 0.75em 0;
+  color: var(--tv-ink);
+  font-weight: 650;
+  line-height: 1.3;
+}
+.tv-guide .tv-intro nav span {
+  color: var(--tv-brand-strong);
+}
+.tv-guide .tv-intro nav a:hover,
+.tv-guide .tv-atlas:hover {
+  color: var(--tv-brand-strong);
+  text-decoration: underline;
+  text-underline-offset: 0.25em;
+}
+.travel-page.tv-guide .tv-intro .bp-wrap {
+  margin: 0;
+  padding: 0;
+  max-width: none;
+}
+.tv-guide .tv-intro .tv-stamp {
+  font-size: clamp(0.78rem, 0.8vw, 1.1rem);
+}
+@media (max-width: 899px) {
+  .tv-guide .tv-front figure {
+    margin-inline: calc(-1 * var(--space-page-x));
+    grid-template-rows: clamp(150px, 46vw, 340px) auto;
+  }
+  .tv-guide .tv-front figcaption {
+    padding-inline: var(--space-page-x);
+  }
+  .tv-guide .tv-intro nav {
+    margin-block: 0.65rem;
+  }
+  .tv-guide .tv-front .tv-intro {
+    padding-top: 0.5rem;
+  }
+}
+@media (min-width: 900px) {
+  .tv-guide .tv-front {
+    grid-template-columns: 42fr 55fr;
+    gap: 4vw;
+    padding-block: clamp(1.25rem, 2.2vw, 4rem) 1rem;
+  }
+  .tv-guide .tv-front figure {
+    grid-column: 2;
+    grid-template-rows: minmax(0, 1fr) auto;
+  }
+  .tv-guide .tv-front figure img {
+    height: 0;
+    min-height: 100%;
+  }
+  .tv-guide .tv-intro {
+    padding-block: 1.2vw 2.5vw;
+  }
+  .tv-guide .tv-front h1 {
+    font-size: clamp(3rem, 5.5vw, 10rem);
+  }
+  .tv-guide:lang(en) .tv-front h1 {
+    font-size: clamp(3rem, 4.85vw, 9rem);
+  }
+}
+.tv-guide .tv-main,
+.tv-guide .tv-toc-list {
+  counter-reset: stop;
+}
+.tv-guide .tv-sec,
+.tv-guide .tv-toc-item {
+  counter-increment: stop;
+}
+.tv-guide .tv-sec-title::before,
+.tv-guide .tv-toc-item a::before {
+  content: counter(stop, decimal-leading-zero);
+  font: 500 0.8em/1 var(--tv-font-num);
+  color: var(--tv-brand-strong);
+}
+.tv-guide .tv-sec-title::before {
+  display: block;
+  font-size: 1rem;
+  letter-spacing: 0.08em;
+  margin-bottom: 0.6rem;
+}
+.travel-page.tv-guide .tv-toc a.tv-toc-link {
+  min-height: 44px;
+  font-size: var(--guide-size);
+  gap: 0.75em;
+}
+.travel-page.tv-guide .tv-toc a[aria-current] {
+  background: var(--tv-brand-soft);
+  color: var(--tv-brand-strong);
+}
+.tv-guide .tv-toc-list {
+  padding: 0;
+}
+.tv-guide .tv-toc-label {
+  font-size: var(--guide-size);
+}
+.tv-guide .tv-sec-body {
+  min-width: 0;
+  font-size: var(--guide-size);
+}
+.tv-guide .tv-sec .tv-sec-head {
+  display: block;
+}
+.tv-guide .tv-sec-head .tv-open-sub {
+  margin-top: 0.65rem;
+}
+.tv-guide .tv-sec .tv-open-sub {
+  font-size: var(--guide-size);
+  max-width: 48ch;
+}
+.tv-guide .tv-sec .tv-sec-title {
+  font-size: clamp(1.7rem, 2.5vw, 3.6rem);
+  text-wrap: balance;
+}
+.tv-guide .tv-first p {
+  font: bold clamp(1.25rem, 1.8vw, 2rem)/1.45 var(--tv-font-title);
+  color: var(--tv-brand-strong);
+}
+.tv-guide .tv-sec .tv-opening p {
+  font-size: clamp(1.05rem, 1.28vw, 1.6rem);
+  max-width: 48ch;
+}
+.tv-guide .tv-sec .tv-open-credit {
+  font-size: clamp(0.75rem, 0.75vw, 1rem);
+}
+.travel-page.tv-guide .tv-sec {
+  padding-block: clamp(1.5rem, 2.5vw, 4rem);
+  /* 全站已讓出導覽列高度，窄螢幕只需再讓出目錄。 */
+  scroll-margin-top: 0;
+}
+@media (max-width: 1023px) {
+  .travel-page.tv-guide .tv-sec {
+    scroll-margin-top: 3rem;
+  }
+  .travel-page.tv-guide .tv-toc a.tv-toc-link {
+    font-size: 0.9rem;
+    gap: 0.45em;
+  }
+  .tv-guide .tv-toc {
+    background: var(--tv-paper);
+  }
+}
+@media (min-width: 720px) {
+  .tv-guide .tv-sec .tv-open,
+  .tv-guide .tv-sec .tv-open.is-flip {
+    --tv-open-h: clamp(160px, 16vw, 284px);
+    grid-template-columns: var(--tv-open-h) minmax(0, 1fr) 36%;
+    grid-template-areas: 'tile panel photo';
+  }
+  .tv-guide .tv-sec .tv-open.no-tile,
+  .tv-guide .tv-sec .tv-open.no-tile.is-flip {
+    grid-template-columns: 1fr 50%;
+    grid-template-areas: 'panel photo';
+  }
+  .tv-guide .tv-sec .tv-open-panel {
+    height: auto;
+    min-height: var(--tv-open-h);
+    padding: 1em 1.5vw;
+  }
+  .tv-guide .tv-sec .tv-open.no-tile .tv-open-panel {
+    padding-inline-start: 0;
+  }
+  .tv-guide .tv-sec .tv-open-sub {
+    line-height: 1.45;
+  }
+}
+@media (min-width: 1750px) {
+  .tv-guide .tv-main .tv-sec {
+    display: grid;
+    grid-template-columns: minmax(0, 32fr) minmax(0, 68fr);
+    gap: 3vw;
+    align-items: start;
+    border-top: 1px solid var(--tv-line);
+  }
+  .travel-page.tv-guide .tv-main .tv-sec header.tv-open {
+    grid-template-columns: 1fr;
+    grid-template-areas: 'photo' 'panel';
+    margin: 0;
+  }
+  .tv-guide .tv-main .tv-sec .tv-open {
+    position: relative;
+  }
+  .tv-guide .tv-main .tv-open .tv-open-tile {
+    position: absolute;
+    grid-area: auto;
+    top: 0;
+    left: 0;
+    width: 4.5vw;
+    height: 4.5vw;
+  }
+  .tv-guide .tv-main .tv-sec .tv-open-panel {
+    min-height: 0;
+    padding: 1.4rem 0 0;
+    border: 0;
+  }
+  .tv-guide .tv-main .tv-open-img {
+    height: 14vw;
+  }
+  .tv-guide .tv-main .tv-sec .tv-sec-title {
+    font-size: 2.2vw;
+  }
+  @media (min-height: 900px) {
+    .tv-guide .tv-main .tv-sec .tv-open,
+    .tv-guide .tv-main .tv-sec-head {
+      position: sticky;
+      top: calc(var(--header-h, 57px) + 2rem);
+    }
+  }
+}

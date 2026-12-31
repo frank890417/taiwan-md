@@ -391,6 +391,8 @@ def cmd_assemble(zh_path: str, en_path: str):
             tags_list = trans_fields["tags"]
             tags_str = ", ".join(f"'{t}'" for t in tags_list)
             new_fm_lines.append(f"tags: [{tags_str}]")
+        elif key == "shortTitle":
+            continue  # 列表用短標題不抄中文值，列表退回翻好的 title
         else:
             new_fm_lines.append(line)
 

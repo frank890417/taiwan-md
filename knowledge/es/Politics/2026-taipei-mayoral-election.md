@@ -109,7 +109,7 @@ La tercera advertencia es la participación. El 72,14 % es la más alta de las �
 - [Chiang Wan-an](/es/people/chiang-wan-an) — El alcalde reelecto y su lista de gestión municipal durante cuatro años
 - [Shen Po-yang](/es/people/puma-shen) — Académico que investiga la guerra cognitiva de China; un 45,69 % en su primera elección local
 - [Corriente oceánica (Yangliu)](/es/politics/puma-shen-wave) — El fenómeno electoral de los partidarios de Shen Po-yang: de ser una burla a convertirse en una marca, y la brecha entre el ruido mediático y los votos
-- [Elecciones locales 2026](/politics/2026 九合一選舉) — El panorama completo de estas elecciones locales
+- [Elecciones locales 2026](/es/politics/2026-local-elections-taiwan/) — El panorama completo de estas elecciones locales
 
 ## Referencias
 

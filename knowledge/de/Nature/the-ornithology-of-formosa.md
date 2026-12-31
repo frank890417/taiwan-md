@@ -23,10 +23,10 @@ featured: false
 lastVerified: 2026-04-24
 lastHumanReview: true
 translatedFrom: 'Nature/福爾摩沙鳥類學.md'
-sourceCommitSha: '1955c074c9'
-sourceContentHash: 'sha256:d1293bcf641ce299'
+sourceCommitSha: 'fffa96c4b1'
+sourceContentHash: 'sha256:50e5dbe981fddf85'
 sourceBodyHash: 'sha256:44c9000276437d2c'
-translatedAt: '2026-12-05T05:39:10.174676+00:00'
+translatedAt: '2026-12-26T16:35:19.749141+00:00'
 ---
 
 > **30-Sekunden-Überblick:** April 1862 wurde ein blauer Hühnerbalg vom Jäger vom Berg ins Tamsui gebracht.
@@ -161,11 +161,11 @@ Diese Vögel lebten tausende Jahre in Formosa. 1863 war das erste Jahr, in dem s
 
 ## Weiter lesen
 
-- **→ [Robert Swinhoe](/zh-tw/people/史溫侯)** — Biografie des Hauptdarstellers, einschließlich seiner gesamten diplomatischen Karriere und anderen naturwissenschaftlichen Forschungen in Taiwan.
-- **→ [Insel Taiwans Naturkunde](/zh-tw/nature/台灣島嶼博物學)** — Ein weiterer, breiterer Rahmen: Wallace Linie, südliche Migrationsroute, baumgestrukturierte DNA-Interdisziplinäre Perspektiven.
-- **→ [Krieg des Opium-Krieg](/zh-tw/history/清法戰爭)** — Eine andere Begegnung Formosa mit dem Westen zur gleichen Zeit, 22 Jahre getrennt.
-- **→ [Li Xianti](/zh-tw/people/李仙得)** — Ein anderer Westler, der die Geschichte Formosa veränderte, 1867 in der Behandlung des Lu-Fa-Schiffes.
-- **→ [Schwarzkittelsee](/zh-tw/nature/黑冠麻鷺)** — Die Schwarzkittel, die Swinhoe 1865 in Tamsui gesammelt hat, ist eines der Einträge in dieser Liste; was damals als selten galt, ist heute zur alltäglichen Szenerie in Taipeher Schulen und Parks geworden — eine dramatische Fortsetzung.
+- **→ [Robert Swinhoe](/de/people/robert-swinhoe-naturalist/)** — Biografie des Hauptdarstellers, einschließlich seiner gesamten diplomatischen Karriere und anderen naturwissenschaftlichen Forschungen in Taiwan.
+- **→ [Insel Taiwans Naturkunde](/de/nature/taiwan-island-natural-history/)** — Ein weiterer, breiterer Rahmen: Wallace Linie, südliche Migrationsroute, baumgestrukturierte DNA-Interdisziplinäre Perspektiven.
+- **→ [Chinesisch-Französischer Krieg](/de/history/sino-french-war-in-taiwan/)** — Eine andere Begegnung Formosa mit dem Westen zur gleichen Zeit, 22 Jahre getrennt.
+- **→ [Li Xianti](/de/people/charles-le-gendre/)** — Ein anderer Westler, der die Geschichte Formosa veränderte, 1867 in der Behandlung des Lu-Fa-Schiffes.
+- **→ [_Gorsachius melanolophus_](/de/nature/malayan-night-heron/)** — Das Nationale Museum für Naturwissenschaften führt den Erstnachweis in Taiwan auf ein im Juni 1865 in Kaohsiung gefundenes Exemplar zurück. Swinhoe veröffentlichte den Nachweis 1866 in der Zeitschrift _Ibis_[^26]. Der damals als selten geltende Vogel ist heute in Taipehs Parks und auf dem Campusgelände häufig anzutreffen.
 - **→ [Schwalbenschwalbe](/de/nature/tawny-fish-owl)** — Eine Art, die Swinhoe 1863 in seiner Liste nicht erwähnte; Taiwans größter Uhu wurde erst 1916 von Hattori Takayuki entdeckt — ein Vertreter der Arten, die erst spät in die Wissenschaft aufgenommen wurden.
 
 ---
@@ -225,3 +225,5 @@ Die Sekundärquellen stammen aus Fa-Ti Fan: _British Naturalists in Qing China_,
 [^24]: [Kulturelle Bedeutung von Sisil — Umweltinformationszentrum](https://e-info.org.tw/node/236611) — Die Streifen-Buntmäuschen heißt in der atayalischen Sprache Gaga **Sisil**, und war vor der Jagd ein heiliger Vogel, dessen Gesang als Omen diente. In der sedzachischen Sprache hieß es ebenfalls Sisil. In der Tsou-Sprache hieß es Oazomu. In der Bunun-Sprache hatte es noch einen anderen Namen. Alle diese Namen existierten tausende von Jahren vor dem wissenschaftlichen lateinischen Namen. Siehe auch [Amt für indigene Völker — Mythologie und Legenden](https://www.apc.gov.tw/portal/kids/tale/atayal_txt.htm).
 
 [^25]: [Swinohos Selbstbeschreibung der Vogelliste — Taiwan Panorama](https://www.taiwan-panorama.com/zh/Articles/Details?Guid=c6fa9d92-4c13-4e9e-bd57-3bd138d9e48a) — Swinhoe beschrieb seine Vogelliste selbst als „a very fine list of the avifauna of this hitherto unknown island“ („eine sehr schöne Liste der Vögel dieser noch unbekannten Insel“). Dieser Satz erscheint in der Taiwan Panorama-Beschreibung seiner Arbeit. Im Text wird der englische Originalzitat beibehalten, aber klar als Selbstbeschreibung und nicht als Drittanbieter-Kommentar gekennzeichnet.
+
+[^26]: [Nationales Museum für Naturwissenschaften — Artnachweis](https://www.nmns.edu.tw/ch/research/specimen/featured/Collection-000530/) — Robert Swinhoe, _Ibis_ (1866), pp. 122–123.

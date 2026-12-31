@@ -1,0 +1,32 @@
+id: 唇泥
+category: daily
+subcategory: 美妝
+fork_type: C
+auto_convert: false
+display:
+  taiwan: 霧面唇釉 / 慕斯唇彩（近似，非等同）
+  china: 唇泥
+english: matte mousse lip tint
+etymology:
+  origin: 中國彩妝品牌 2020 年後以唇泥為品類名打爆款，品牌自稱開創唇泥品類，這是品牌行銷敘事，要標明是品牌說法。
+  taiwan_path: 台灣沒有被取代的原有詞，近似說法是霧面唇釉、慕斯唇彩，但唇泥質地較厚、遮蓋力較強，不是完全等同。
+  china_path: 中國品牌爆款後，韓系與國際品牌在台灣通路跟著用，台灣品牌也直接採用空氣唇泥為產品名。
+  fork_point: '~2020s'
+  fork_cause: 中國品牌行銷造出的品類名擴散，台灣已採用，屬於新品類借詞。
+usage:
+  example: 想要霧面妝感，可以選慕斯質地的唇彩。
+  note: 標爭議。唇泥是行銷造詞、不是法規品類，台灣品牌與通路已正式採用。對應欄是近似說法，不能寫等同。
+  taiwan_formal: false
+  taiwan_casual: true
+status: shifting
+notes: |
+  觀察詞：2026-12-29 Taiwan.md 拔乾篇 Threads 留言有人列唇泥。
+  誠信標註：定位為中國品牌行銷造出的品類名、台灣已採用，不是台灣本來說某詞被換掉。首創是品牌自稱，不當客觀事實寫死。
+  反方意見：新品類需要新名字，台灣品牌都用了，標支語意義不大。詞庫收的是品類名的來路，不是要禁止誰講話。
+sources:
+  - https://www.threads.net/t/Dhhg_GSGq_y（2026-12-29 拔乾篇留言列唇泥）
+  - https://www.beautytop100.com/sites/276.html（中國品牌唇泥品類敘事，品牌自稱）
+  - https://www.watsons.com.tw/heme-heme-空氣唇泥-01-lilac-haze-3.5g/p/BP_332744（台灣品牌已用空氣唇泥）
+  - https://joelin.cc/p/9665（台灣分析：唇泥是行銷造詞，近霧面慕斯唇彩）
+added: '2026-12-29'
+updated: '2026-12-30'

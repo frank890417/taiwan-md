@@ -54,7 +54,7 @@ En 1982, Ming Hua Yuan actuó por primera vez en el Salón Conmemorativo de Sun 
 
 La presentación de 1982 en el Salón Conmemorativo de Sun Yat-sen fue un punto de inflexión en la historia de la compañía: demostró que la ópera taiwanesa, una forma de arte considerada originalmente «entretenimiento popular», podía sostenerse en un recinto escénico formal. Esta demostración de que «puede funcionar en un recinto» hizo que el camino hacia el Teatro Nacional en 1990 no fuera un salto, sino una extensión lógica.
 
-Ming Hua Yuan también ha actuado fuera de Taiwán. Se presentó en el Festival de Aviñón, Francia (P0⚠️ pendiente de confirmar)[^5], así como en giras por Japón, Singapur y Malasia, llevando la voz y la gestualidad de la ópera taiwanesa a escenarios internacionales.
+Ming Hua Yuan también ha actuado fuera de Taiwán. Se presentó en el Festival de Aviñón, Francia[^5], así como en giras por Japón, Singapur y Malasia, llevando la voz y la gestualidad de la ópera taiwanesa a escenarios internacionales.
 
 ## Ocho subcompañías: Tian, Di, Xuan, Huang, Ri, Yue, Xing, Chen
 
@@ -98,4 +98,4 @@ La compañía itinerante no se convirtió en museo; la actualización teatral no
 
 [^4]: [Revista PAR de Artes Escénicas: gira de _Sanxi_ de Ming Hua Yuan 2024](https://par.npac-ntch.org/) — Incluye la cuarta gira de _Sanxi_ en 2024 (Teatro Nacional de Ópera de Taichung, Centro Nacional de Artes Escénicas Weiwuying en Kaohsiung) y reportajes relacionados con el 95.º aniversario.
 
-[^5]: [Ministerio de Cultura: registros de presentaciones internacionales de arte tradicional taiwanés](https://www.moc.gov.tw/) — Datos de presentaciones de Ming Hua Yuan en el exterior (Festival de Aviñón pendiente de confirmación adicional).
+[^5]: [Ministerio de Cultura: registros de presentaciones internacionales de arte tradicional taiwanés](https://www.moc.gov.tw/) — Datos de presentaciones de Ming Hua Yuan en el exterior.

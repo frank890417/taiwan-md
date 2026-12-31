@@ -96,7 +96,7 @@ O número mais surpreendente da Delta não é a receita, mas sua contribuição 
 
 **O ponto chave é que a Delta transformou a sustentabilidade de um slogan em um modelo de negócios.**
 
-Em março de 2021, a Delta anunciou sua adesão ao RE100, comprometendo-se a usar 100% de energia renovável em seus locais globais até 2030. Esta foi a primeira empresa no setor de manufatura de alta tecnologia de Taiwan a fazer tal compromisso[^14] (a TSMC aderiu em 2020, sendo a quinta empresa de Taiwan[^15]). A precificação interna do carbono começou ainda mais cedo: inicialmente com um "preço fantasma" não cobrado em 2014, e a partir de 2021, cobra-se efetivamente NT$300 por tonelada para as unidades de negócios; houve uma redução de emissões de carbono de 13,5% no ano seguinte à implementação, e uma redução adicional de 39% em 2023[^16].
+Em março de 2021, a Delta anunciou sua adesão ao RE100, comprometendo-se a usar 100% de energia renovável em seus locais globais até 2030. Esta foi a primeira empresa no setor de manufatura de alta tecnologia de Taiwan a fazer tal compromisso[^14] (a TSMC aderiu em 2020, sendo a quinta empresa de Taiwan[^15]). A precificação interna do carbono começou ainda mais cedo: inicialmente com um "preço fantasma" não cobrado em 2014, e a partir de 2021, cobra-se efetivamente US$300 por tonelada para as unidades de negócios; em 2022, o primeiro ano completo, as emissões diretas e indiretas ficaram 13,5% abaixo do nível de 2021, e em 2023 ficaram 39% abaixo do nível de 2021[^16][^21].
 
 > **📊 Fonte de Dados**
 > De acordo com a _CSR@Tianxia_, os custos de carbono recolhidos também foram investidos pela Delta em energias renováveis.
@@ -189,7 +189,7 @@ Em um mundo que exige mais eficiência, mais verde e mais inteligente, a Delta E
 
 [^15]: [TSMC adere ao RE100 - Greenpeace](https://www.greenpeace.org/taiwan/press/19690/) — A TSMC aderiu formalmente ao RE100 em 27 de julho de 2020, sendo a quinta empresa de Taiwan a participar.
 
-[^16]: [Sustentabilidade da Delta Chang-chou Long: Precificação Interna do Carbono Acelera o RE100 - CSR@Tianxia](https://csr.cw.com.tw/article/44044) — Introduziu preço fantasma em 2014, e cobra efetivamente NT$300 por tonelada a partir de 2021; redução de emissões de carbono de 13,5% no ano seguinte à implementação, e uma redução adicional de 39% em 2023; uma subsidiária solicitou mais de US$20 milhões para projetos de redução de carbono, com as emissões caindo 38% no ano seguinte.
+[^16]: [Sustentabilidade da Delta Chang-chou Long: Precificação Interna do Carbono Acelera o RE100 - CSR@Tianxia](https://csr.cw.com.tw/article/44044) — Introduziu preço fantasma em 2014, e cobra efetivamente US$300 por tonelada a partir de 2021; uma subsidiária solicitou mais de US$20 milhões para projetos de redução de carbono, com as emissões caindo 38% no ano seguinte.
 
 [^17]: [Texas Instruments colabora com Delta - Tech News](https://technews.tw/2021/09/23/texas-instruments-joins-hands-with-delta-to-attack-the-third-generation-semiconductor-market/) — A Energy Innovation estima que cada 1% de melhoria na eficiência pode economizar 1 Megawatt por data center.
 
@@ -198,6 +198,8 @@ Em um mundo que exige mais eficiência, mais verde e mais inteligente, a Delta E
 [^19]: [Local da Copa do Mundo de Kaohsiung - Central News Agency](https://www.cna.com.tw/news/ahel/202607145002.aspx) — Projetado por Toyo Ito, com 8.844 painéis solares no telhado, sendo o maior sistema fotovoltaico de um único edifício do mundo na época.
 
 [^20]: [Sucessão de Cheng-ping - Jinjiuquan](https://www.businesstoday.com.tw/article/category/80394/post/201207050008/) — Em 2012, Chengbruce se aposentou na assembleia de acionistas; Hai Ying-jun assumiu como CEO e Cheng-ping como diretor executivo; Cheng-ping começou como supervisor de linha de base em uma fábrica na China após obter seu diploma em administração nos EUA aos 27 anos.
+
+[^21]: [Relatório da Delta Electronics sobre precificação interna do carbono](https://filecenter.deltaww.com/about/download/esg/%E5%8F%B0%E9%81%94%E5%85%A7%E9%83%A8%E7%A2%B3%E5%AE%9A%E5%83%B9%E5%A0%B1%E5%91%8A%E6%9B%B8.pdf) — Emissões diretas e indiretas (baseadas no mercado) 13,5% menores em 2022 e 39,0% menores em 2023, ambas em relação a 2021
 
 ### Referências Adicionais
 

@@ -324,7 +324,7 @@ OPENTIXのインタビューで、病院実習からフリーランスのクリ�
 
 [^5]: [金曲新人?te壞特 — 今周刊](https://www.businesstoday.com.tw/article/category/183034/post/202108250003/) — 休学した年、「朝はカフェでドリンクを作り、午後はケーキショップでケーキを切り、夜はスタジオでお弁当の使い走り」という3つのアルバイトの原話。
 
-[^6]: [医学部9年の金曲新人 — 中時新聞網 2021-08-25](https://www.chinatimes.com/newspapers/20210825000564-260112) — ⚠️ リンクは現在403（chinatimes anti-bot）。
+[^6]: [医学部9年の金曲新人 — 中時新聞網 2021-08-25](https://www.chinatimes.com/newspapers/20210825000564-260112)
 
 [^7]: [帽子をつけて、本物の拍手を手に入れた — 壞特?te 専インタビュー — BIOS monthly](https://www.biosmonthly.com/article/10301) — 2019年6月28日に華風数位ChynaHouseと YouTubeで初シングル〈Cazzo〉を発表。休学前の息苦しさについて「ふと思ったんです、このままでいくと目を覚ましたら30歳だって」という原話。
 

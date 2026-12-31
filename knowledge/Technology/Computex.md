@@ -238,7 +238,7 @@ _2026 年 COMPUTEX 南港展覽館的華碩展區。Photo: Taiwan Presidential O
 
 展期最後一天他又寫：「It’s getting harder and harder to find examples of earnest whimsy among booth after sprawling booth of Vera Rubin NVL72 racks and their supporting infrastructure.」（在一個接一個擺滿 Vera Rubin NVL72 機櫃的大攤位之間，越來越難找到認真好玩的東西。）他跟技嘉的員工聊起，從他上次來 COMPUTEX 到現在將近十年，這個展和整個產業變了多少[^23]。PC Gamer 的標題則說，這屆展覽讓人看清 PC 電競硬體已經跨出了遊戲的範圍[^57]。攤位上的貨換成機櫃，買主找到要的東西，逛展的玩家少了驚喜，兩種感受都是真的。
 
-離開前，Kampman 在日記結尾寫：「Farewell, Computex, and I hope to be back in Taiwan soon.」（再會了 COMPUTEX，希望很快能回到台灣。）[^23] 外國編輯收拾行李回家，攤位後面的台灣廠本來就住在這裡。明年的日期已經公告，2027 年 6 月 1 日到 4 日，場地是南港展覽館一、二館、世貿一館和台北國際會議中心，還要新增一個「資料中心與能源基礎設施區」[^58]。
+離開前，Kampman 在日記結尾寫：「Farewell, Computex, and I hope to be back in Taiwan soon.」（再會了 COMPUTEX，希望很快能回到台灣。）[^23] 外國編輯收拾行李回家，攤位後面的台灣廠本來就住在這裡。明年的日期已經公告，2027 年 6 月 1 日到 4 日，場地是南港展覽館一、二館、世貿一館和台北國際會議中心，還要新增一個「資料中心與能源基礎設施區」[^58]。世貿一館這回整館開放參展，AI 機器人和科技體驗展區也會接著辦[^60]。
 
 6 月 1 日那面背板上，高科技廠商的名字和肉粽店、豬腳店印在同一面牆。台下的父母聽著兒子說回到家，隔天開門的展館裡，攤位後面的台灣廠不需要回來，他們一直都在。2027 年 6 月，世界會再來台北找他們一次。
 
@@ -387,3 +387,5 @@ _2026 年 COMPUTEX 南港展覽館的華碩展區。Photo: Taiwan Presidential O
 [^58]: [中央社訊息平台：COMPUTEX 2027 招商新聞稿](https://www.cna.com.tw/postwrite/chi/444817) — 外貿協會與台北市電腦公會 2026 年 9 月 21 日發布，宣布 COMPUTEX 2027 將於 6 月 1 日至 4 日在南港展覽館 1、2 館、世貿一館與台北國際會議中心舉行，並以「海內外專業人士」稱 2026 年的 111,312 位到場者。
 
 [^59]: [維基百科：宏碁](https://zh.wikipedia.org/zh-tw/%E5%AE%8F%E7%A2%81) — 宏碁公司條目，記載宏碁 1976 年 8 月 1 日成立、創辦人為施振榮，以及公司在台灣個人電腦產業中的發展沿革與現任經營團隊。
+
+[^60]: [中央社：COMPUTEX 2027 明年 6/1 登場 聚焦實體 AI 應用](https://www.cna.com.tw/news/afe/202609220199.aspx) — 2026 年 9 月 22 日報導，外貿協會宣布 2027 年開放台北世貿一館全館參展，並持續深化 AI 機器人與科技體驗展區。

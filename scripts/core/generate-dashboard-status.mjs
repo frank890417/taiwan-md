@@ -151,7 +151,11 @@ function slugVariantsFor(taskSlug) {
   return SLUG_ALIASES[taskSlug] || [taskSlug];
 }
 
-const MEMORY_FILE_RE = /^(\d{4}-\d{2}-\d{2})-(\d{6})-(twmd-.+)\.md$/;
+// handle 偶爾漏寫 twmd- 前綴（2026-12-27 `news-lens-weekly`，準時跑完卻被標
+// degraded；同一天 observer-presence.py 修過同一種漂移）。漏前綴的補上再收：
+// 下游只用排程表裡的 slug 精確查表，補完對不上排程表的（heartbeat、manual…）
+// 不會被任何 routine 讀到。selftest 仍只數本來就帶前綴的檔。
+const MEMORY_FILE_RE = /^(\d{4}-\d{2}-\d{2})-(\d{6})-(.+)\.md$/;
 
 function collectMemoryFires() {
   const files = readdirSync(MEMORY_DIR);
@@ -162,10 +166,12 @@ function collectMemoryFires() {
   for (const f of files) {
     const m = MEMORY_FILE_RE.exec(f);
     if (!m) continue;
-    const [, date, time, slug] = m;
+    const [, date, time, handle] = m;
+    const prefixed = handle.startsWith('twmd-');
+    const slug = prefixed ? handle : `twmd-${handle}`;
     if (!bySlug.has(slug)) bySlug.set(slug, []);
     bySlug.get(slug).push({ date, time });
-    if (date >= cutoff30d) totalMatched30d++;
+    if (prefixed && date >= cutoff30d) totalMatched30d++;
   }
   if (totalMatched30d === 0) {
     console.warn(

@@ -9,6 +9,7 @@
  * 每個事實渲染成一條規則列（無 meta）。
  * 欄標題由人寫，歸欄要跟該條 claim 的字面一致。一欄裡沒有任何可渲染事實就整欄略過。
  */
+import { tx } from '../../../i18n/overlay.ts';
 import { esc, type TravelWidget } from '../render-core';
 
 const TONES = new Set(['ok', 'warn', 'no', 'neutral']);
@@ -51,7 +52,7 @@ const widget: TravelWidget = {
             `<span class="tv-rule-dot" aria-hidden="true"></span>` +
             `<span class="tv-rule-text">${esc(ctx.pick(f.claim))}` +
             `<sup class="tv-ref"><a href="${esc(f.sourceUrl)}" target="_blank" rel="noopener" title="${esc(src)}" aria-label="${esc(src)}"></a></sup></span>` +
-            `<span class="tv-fact-stale" hidden>${ctx.zh ? '可能已變動' : 'May have changed'}</span></li>`,
+            `<span class="tv-fact-stale" hidden>${ctx.zh ? '可能已變動' : tx('May have changed', ctx.lang, '可能已變動')}</span></li>`,
         );
       }
       if (!lis.length) continue;

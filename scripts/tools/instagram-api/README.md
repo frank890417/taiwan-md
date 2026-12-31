@@ -49,10 +49,10 @@ Meta 有三種 IG API 接法。我們只管自己的帳號，走 **Instagram API
 
 ### 4. 存進鑰匙圈
 
-在這台電腦的終端機跑（輸入時畫面不顯示字元）：
+在 taiwan-md 資料夾的終端機跑（輸入時畫面不顯示字元）。macOS 存進鑰匙圈，Linux 存成只有自己讀得到的檔案：
 
 ```bash
-python3 /Users/cheyuwu/Projects/taiwan-md/.claude/worktrees/ci-content-cache-7b1cc6/scripts/tools/instagram-api/ig-read.py setup
+python3 scripts/tools/instagram-api/ig-read.py setup
 ```
 
 或用這一行（`-w` 放最後，它會跳提示讓你貼）：

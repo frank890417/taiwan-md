@@ -25,10 +25,11 @@ rationale:
   where_it_hedges: '歷次公投的票數與投票率採維基百科彙整表（該表逐案標明來源為中選會），2026 年第 22 案的成案經過採遠見與壹蘋新聞對中選會審議結果的報導，投票結果採中選會 12 月 4 日新聞稿，開票時間的估計是主委在記者會的預估，不是保證。'
   whos_pushing_back: '主張公投門檻應再降低、讓多數民意更容易成案的一方，以及主張公投容易被動員與假訊息帶走、門檻不該放太寬的一方。'
 translatedFrom: 'Politics/台灣公投制度.md'
-sourceCommitSha: '857b5cae79'
-sourceContentHash: 'sha256:544dab997033189a'
-sourceBodyHash: 'sha256:85d978c739b4b76a'
-translatedAt: '2026-12-16T04:39:41.242596+00:00'
+sourceCommitSha: '129f9fe0f7'
+sourceContentHash: 'sha256:6b1ac79288a716d5'
+sourceBodyHash: 'sha256:9a4cf950e5266c22'
+translatedAt: '2026-12-30T21:12:03.462150+00:00'
+patchedBy: 'ollama:gemma4:26b'
 ---
 
 # Taiwan's Referendum System: Written into the Constitution in 1947, but Took 56 Years to Get a Law
@@ -101,20 +102,20 @@ Thus, we arrived at the situation in 2026: on the day of the local elections on 
 
 On December 4, the CEC commission reviewed the voting results. The number of eligible voters for Proposal No. 22 was 20,003,835; there were 7,434,677 votes in favor and 4,557,768 votes against. Since affirmative votes exceeded negative votes and accounted for 37.17% of the total number of eligible voters—exceeding the one-quarter threshold (5,000,959 votes)—the CEC announced that it had passed. [^11]
 
-## Why This Timeline is Worth Remembering
+## Why This Line is Worth Remembering
 
-When looking at every debate laid bare, Taiwan's referendum system is truly weighing only three things.
+When examining every debate, the Taiwan referendum system is truly weighing only three things.
 
-On one side of the scale is the threshold: the problem with those six cases in 2004 and 2008 was that the threshold was too strict—voters were mobilized, but they couldn't pass; after changing to the one-quarter system in 2017, the problem shifted to the other side, where low turnout combined with high approval could still result in failure, as seen in Proposal No. 21 in 2025. On the second side is electoral capacity: the year of ten simultaneous proposals pushed polling station capacity to its limit, leading to the 2019 decoupling; after decoupling, the intensity of referendum discussions was questioned, leading to the 2025 reintegration. The third side is "whose opinion gets onto that ballot," which depends on whether signatures must be paper-based and whether absentee voting is permitted—and both of these are still waiting for implementing legislation. [^6]
+On one side of the scale is the threshold: the problem with the six cases in 2004 and 2008 was that the threshold was too strict—voter mobilization succeeded, but they could not pass; after switching to the one-quarter system in 2017, the problem shifted to the other side, where low turnout combined with a high affirmative ratio can still result in failure, as seen with Proposal No. 21 in 2025. On the other side is electoral capacity: the year with ten cases on the same day pushed polling station capacity to its limit, leading to the decoupling of referendums in 2019; however, after decoupling, the level of public discussion regarding referendums was questioned, leading to the re-coupling in 2025. The third side is "whose opinions make it onto that ballot," which depends on whether signatures require paper forms and whether absentee voting is permitted—both of which are still awaiting laws regarding their implementation methods. [^6]
 
-None of these three things are purely technical issues; each has been recalculated on the political stage. And the traces left by the system are easy to identify: which year the law was amended, which article was changed, what the turnout was, and whether the threshold was one-quarter or one-half. Arranging these numbers by year reveals the process of how this island is learning to use direct democracy while simultaneously adjusting its own container.
+None of these three matters are purely technical issues; every single one has been recalculated on the political stage. The traces left by the system are easy to identify: which year the law was amended, which article was changed, what the turnout was, and whether the threshold was one-quarter or one-half. Arranging these figures by year reveals the process of how this island is learning to use direct democracy while simultaneously adjusting its own container.
 
 **Further Reading**:
 
-- [CEC System](/en/politics/central-election-commission) — The agency that manages the entire path of a referendum from proposal and signatures to voting.
-- [History of Voting Thresholds](/en/politics/voting-rights-threshold-history) — The line determining who is eligible to enter a polling station, which has also been amended repeatedly.
-- [2026 Nine-in-One Elections](/politics/2026 九合一選舉) — The other half of the vote on November 28.
-- [Discussions on Taiwan and Nuclear Energy](/en/society/taiwan-nuclear-debate) — Regarding Proposal No. 22 itself: the debate over Nuclear Plant No. 3 is being reviewed stage by stage, and the condition of "social consensus" was placed into the same day's referendum.
+- [CEC System](/en/politics/central-election-commission) — The agency that manages the entire path of a referendum proposal, from submission and signature collection to voting
+- [History of Voting Thresholds](/en/politics/voting-rights-threshold-history) — The line determining who is eligible to walk into a polling station has also been amended continuously
+- [2026 Nine-in-One Elections](/en/politics/2026-local-elections-taiwan/) — The other half of the ballot on November 28
+- [Discussions on Taiwan and Nuclear Energy](/en/society/taiwan-nuclear-debate) — Regarding Proposal No. 22 itself: the restart of Nuclear Plant No. 3 is being reviewed stage by stage, and the condition of "social consensus" has been placed into the same day's referendum voting
 
 ## References
 

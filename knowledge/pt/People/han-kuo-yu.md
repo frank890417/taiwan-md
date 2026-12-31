@@ -111,7 +111,7 @@ Pior ainda foi o desempenho de Han Kuo-yu nas eleições presidenciais. Votaçã
 - Han Kuo-yu / Chang Shan-cheng: **5.522.119 votos** (38,61%)
 - Song Chu-yu / Yu Hsiang: 1.050.600 votos (4,26%)
 
-**Han Kuo-yu perdeu por uma margem de 2,65 milhões de votos**. Essa margem de votos é a terceira maior na história das eleições presidenciais diretas de Taiwan, ficando atrás apenas da de 2008, quando Ma Ying-jeou venceu Hsieh Chang-ting por 2,21 milhões de votos, e a de 2016, quando Tsai Ing-wen venceu Chu Li-lun por 3,08 milhões de votos.
+**Han Kuo-yu perdeu por uma margem de 2,65 milhões de votos**. Essa margem de votos é a terceira maior na história das eleições presidenciais diretas de Taiwan, ficando atrás apenas da de 1996, quando Lee Teng-hui venceu Peng Ming-min por 3,54 milhões de votos, e a de 2016, quando Tsai Ing-wen venceu Chu Li-lun por 3,08 milhões de votos.[^10]
 
 O mito do Fenômeno Han de 2018, 13 meses depois, em janeiro de 2020, tornou-se a destruição do Fenômeno Han.
 
@@ -206,3 +206,5 @@ A verdade pode estar em algum lugar entre as duas. E o próprio Han Kuo-yu pode 
 [^8]: [Caso de destituição de Han Kuo-yu - Wikipedia](https://zh.wikipedia.org/zh-tw/%E9%9F%93%E5%9C%8B%E7%91%9C%E7%BD%B7%E5%85%8D%E6%A1%88) — A Wikipedia registra completamente o processo legal do caso de destituição Han, a velocidade da petição (originalmente estimada em quatro meses, reduzida para dois meses para atingir a meta), a taxa de participação de 42% e os detalhes da apuração por distrito administrativo.
 
 [^9]: [Han Kuo-yu - Wikipedia](https://zh.wikipedia.org/zh-tw/%E9%9F%93%E5%9C%8B%E7%91%9C) — A Wikipedia registra o contexto da decisão de Chu Li-lun em novembro de 2023 de anunciar Han Kuo-yu como o primeiro nome do KMT na lista de legisladores uninominais proporcional de 2024, e o processo de posse de Han Kuo-yu como presidente da 11ª Legislatura do Legislativo Yuan com 54 votos em 1º de fevereiro de 2024.
+
+[^10]: [1996 presidential election, all Taiwan - NSYSU](https://ips.nsysu.edu.tw/en/explore/election/president/1996) — Central Election Commission data: Lee Teng-hui 5,813,699, Peng Ming-min 2,274,586; [2016](https://ips.nsysu.edu.tw/en/explore/election/president/2016): Tsai Ing-wen 6,894,744, Eric Chu 3,813,365

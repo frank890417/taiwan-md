@@ -1,0 +1,885 @@
+{
+  "_about": "公開更正紀錄的唯一資料源（SSOT），/corrections 頁由這份檔產生。一條更正一筆，新的放最前面。date＝修正上線的日期；reportedDate＝外界第一次公開指出的日期。reporter 只放公開署名或公開帳號，查不到就寫「讀者」，不放私訊、不放 email。commits 寫修正 commit 的前十碼。流程見 docs/pipelines/CORRECTION-PIPELINE.md。",
+  "entries": [
+    {
+      "date": "2026-12-31",
+      "reportedDate": "2026-12-31",
+      "article": {
+        "title": "台灣人小時候的英文名字",
+        "href": "/culture/台灣人小時候的英文名字"
+      },
+      "wrong": "把 Kolas Yotaka 父親的日本名解作「夜鷹」；國小英語必修寫成 1999 年；護照外文姓名與別名的規定寫錯多處。",
+      "fixed": "父親日本名改為本人寫的「豐」（十三種語言一起改）；英語改為九十學年度起；護照規定照施行細則與領事事務局重寫。",
+      "reporter": {
+        "name": "mendysmile",
+        "via": "GitHub issue #3012",
+        "url": "https://github.com/frank890417/taiwan-md/issues/3012"
+      },
+      "commits": ["659be399d4", "47b3c18837"]
+    },
+    {
+      "date": "2026-12-31",
+      "reportedDate": "2026-12-31",
+      "article": {
+        "title": "龍岡米干",
+        "href": "/food/龍岡米干"
+      },
+      "wrong": "潑水與火把寫成 2011 年米干節開辦時就有。",
+      "fixed": "改為 2014 年擴大時加入。",
+      "reporter": {
+        "name": "mendysmile",
+        "via": "GitHub issue #3013",
+        "url": "https://github.com/frank890417/taiwan-md/issues/3013"
+      },
+      "commits": ["659be399d4"]
+    },
+    {
+      "date": "2026-12-31",
+      "reportedDate": "2026-12-31",
+      "article": {
+        "title": "大腸包小腸",
+        "href": "/food/大腸包小腸"
+      },
+      "wrong": "寫內政部移民署的文章也記載客家人起源說。",
+      "fixed": "客家人的說法只見於看見台灣基金會那篇。",
+      "reporter": {
+        "name": "mendysmile",
+        "via": "GitHub issue #3013",
+        "url": "https://github.com/frank890417/taiwan-md/issues/3013"
+      },
+      "commits": ["659be399d4"]
+    },
+    {
+      "date": "2026-12-31",
+      "reportedDate": "2026-12-31",
+      "article": {
+        "title": "夜市經濟學",
+        "href": "/economy/夜市經濟學"
+      },
+      "wrong": "把全台攤販的營收寫成產值，並稱夜市觀光政策全球獨有。",
+      "fixed": "改為營收，拿掉「全球獨有」。",
+      "reporter": {
+        "name": "mendysmile",
+        "via": "GitHub issue #3014",
+        "url": "https://github.com/frank890417/taiwan-md/issues/3014"
+      },
+      "commits": ["659be399d4"]
+    },
+    {
+      "date": "2026-12-31",
+      "reportedDate": "2026-12-31",
+      "article": {
+        "title": "艋舺龍山寺",
+        "href": "/culture/艋舺龍山寺"
+      },
+      "wrong": "把整個前殿的十一開間與青白石牆寫混到三川殿與正殿。",
+      "fixed": "照內政部介紹分開寫。",
+      "reporter": {
+        "name": "mendysmile",
+        "via": "GitHub issue #3014",
+        "url": "https://github.com/frank890417/taiwan-md/issues/3014"
+      },
+      "commits": ["659be399d4"]
+    },
+    {
+      "date": "2026-12-31",
+      "reportedDate": "2026-12-31",
+      "article": {
+        "title": "台灣的紫斑蝶",
+        "href": "/nature/台灣的紫斑蝶"
+      },
+      "wrong": "把 2003 年的蝴蝶專書寫成大英博物館出版。",
+      "fixed": "出版者是倫敦自然史博物館。",
+      "reporter": {
+        "name": "mendysmile",
+        "via": "GitHub issue #3014",
+        "url": "https://github.com/frank890417/taiwan-md/issues/3014"
+      },
+      "commits": ["659be399d4"]
+    },
+    {
+      "date": "2026-12-31",
+      "reportedDate": "2026-12-31",
+      "article": {
+        "title": "蚵仔煎",
+        "href": "/food/蚵仔煎"
+      },
+      "wrong": "粉漿比例寫成兩種粉 1:2；把廠商全部產品的月銷量寫成蚵仔煎洋芋片的銷量。",
+      "fixed": "比例改為粉與水；拿掉對不上的銷量。",
+      "reporter": {
+        "name": "mendysmile",
+        "via": "GitHub issue #3015",
+        "url": "https://github.com/frank890417/taiwan-md/issues/3015"
+      },
+      "commits": ["f6a4893888"]
+    },
+    {
+      "date": "2026-12-31",
+      "reportedDate": "2026-12-31",
+      "article": {
+        "title": "粽子",
+        "href": "/food/粽子"
+      },
+      "wrong": "高雄的菜粽李寫成台南；直播日期、聲量下降原因、作者與引語出處有錯。",
+      "fixed": "地點、日期、原因與出處照來源改正。",
+      "reporter": {
+        "name": "mendysmile",
+        "via": "GitHub issue #3015",
+        "url": "https://github.com/frank890417/taiwan-md/issues/3015"
+      },
+      "commits": ["f6a4893888"]
+    },
+    {
+      "date": "2026-12-31",
+      "reportedDate": "2026-12-31",
+      "article": {
+        "title": "小綠人",
+        "href": "/lifestyle/小綠人"
+      },
+      "wrong": "把交通部尚未實施的快走動畫取消寫成已經退場。",
+      "fixed": "改為宣布將取消。",
+      "reporter": {
+        "name": "mendysmile",
+        "via": "GitHub issue #3015",
+        "url": "https://github.com/frank890417/taiwan-md/issues/3015"
+      },
+      "commits": ["f6a4893888"]
+    },
+    {
+      "date": "2026-12-31",
+      "reportedDate": "2026-12-31",
+      "article": {
+        "title": "移工",
+        "href": "/society/移工"
+      },
+      "wrong": "失聯移工重複計算進總數；產業與社福比例算錯。",
+      "fixed": "照勞動部月報改正總數與比例。",
+      "reporter": {
+        "name": "mendysmile",
+        "via": "GitHub issue #3016",
+        "url": "https://github.com/frank890417/taiwan-md/issues/3016"
+      },
+      "commits": ["f6a4893888"]
+    },
+    {
+      "date": "2026-12-31",
+      "reportedDate": "2026-12-31",
+      "article": {
+        "title": "颱風假",
+        "href": "/society/颱風假"
+      },
+      "wrong": "把放颱風假沒薪水的 37.7% 寫成出勤不給薪；樣本數、法規沿革與最長假期有錯。",
+      "fixed": "照調查原文與法規沿革改正。",
+      "reporter": {
+        "name": "mendysmile",
+        "via": "GitHub issue #3016",
+        "url": "https://github.com/frank890417/taiwan-md/issues/3016"
+      },
+      "commits": ["f6a4893888"]
+    },
+    {
+      "date": "2026-12-31",
+      "reportedDate": "2026-12-31",
+      "article": {
+        "title": "保齡球",
+        "href": "/lifestyle/保齡球"
+      },
+      "wrong": "亞運金牌項目與球館造價寫錯。",
+      "fixed": "照報導改正。",
+      "reporter": {
+        "name": "mendysmile",
+        "via": "GitHub issue #3017",
+        "url": "https://github.com/frank890417/taiwan-md/issues/3017"
+      },
+      "commits": ["f6a4893888"]
+    },
+    {
+      "date": "2026-12-31",
+      "reportedDate": "2026-12-31",
+      "article": {
+        "title": "光華雜誌",
+        "href": "/culture/光華雜誌"
+      },
+      "wrong": "創辦機關寫成外交部，停刊的東南亞語版寫成仍在發行。",
+      "fixed": "改為行政院新聞局創辦，寫明停刊與紙本結束時間。",
+      "reporter": {
+        "name": "mendysmile",
+        "via": "GitHub issue #3017",
+        "url": "https://github.com/frank890417/taiwan-md/issues/3017"
+      },
+      "commits": ["f6a4893888"]
+    },
+    {
+      "date": "2026-12-31",
+      "reportedDate": "2026-12-31",
+      "article": {
+        "title": "東亞文字輸入法",
+        "href": "/technology/東亞文字輸入法"
+      },
+      "wrong": "香港倉頡使用比例沒有統計依據；注音名稱與日本羅馬字課程寫錯。",
+      "fixed": "照來源改正。",
+      "reporter": {
+        "name": "mendysmile",
+        "via": "GitHub issue #3017",
+        "url": "https://github.com/frank890417/taiwan-md/issues/3017"
+      },
+      "commits": ["f6a4893888"]
+    },
+    {
+      "date": "2026-12-31",
+      "reportedDate": "2026-12-31",
+      "article": {
+        "title": "台灣月老地圖",
+        "href": "/society/台灣月老地圖"
+      },
+      "wrong": "威明堂年份、霞海求紅線步驟、龍山寺古蹟等級、台東天后宮年代等寫錯。",
+      "fixed": "照廟方、報導與公告改正。",
+      "reporter": {
+        "name": "mendysmile",
+        "via": "GitHub issue #3018",
+        "url": "https://github.com/frank890417/taiwan-md/issues/3018"
+      },
+      "commits": ["e68fab6574"]
+    },
+    {
+      "date": "2026-12-31",
+      "reportedDate": "2026-12-31",
+      "article": {
+        "title": "嘉義火雞肉飯",
+        "href": "/food/嘉義火雞肉飯"
+      },
+      "wrong": "口蹄疫年份含糊、日治時期沒人吃火雞、營業時間與店家數過時。",
+      "fixed": "改寫並補出處。",
+      "reporter": {
+        "name": "mendysmile",
+        "via": "GitHub issue #3018",
+        "url": "https://github.com/frank890417/taiwan-md/issues/3018"
+      },
+      "commits": ["e68fab6574"]
+    },
+    {
+      "date": "2026-12-31",
+      "reportedDate": "2026-12-31",
+      "article": {
+        "title": "愛玉",
+        "href": "/food/愛玉"
+      },
+      "wrong": "寫愛玉小蜂只替愛玉授粉。",
+      "fixed": "改為愛玉唯一的授粉昆蟲是這種小蜂。",
+      "reporter": {
+        "name": "mendysmile",
+        "via": "GitHub issue #3018",
+        "url": "https://github.com/frank890417/taiwan-md/issues/3018"
+      },
+      "commits": ["e68fab6574"]
+    },
+    {
+      "date": "2026-12-31",
+      "reportedDate": "2026-12-31",
+      "article": {
+        "title": "台北101",
+        "href": "/geography/台北101"
+      },
+      "wrong": "說「看門狗」的人、彭淮南職銜、鄰近斷層、101 樓開放與認證年份等寫錯。",
+      "fixed": "照來源改正並補上股權變動。",
+      "reporter": {
+        "name": "mendysmile",
+        "via": "GitHub issue #3019",
+        "url": "https://github.com/frank890417/taiwan-md/issues/3019"
+      },
+      "commits": ["e68fab6574"]
+    },
+    {
+      "date": "2026-12-31",
+      "reportedDate": "2026-12-31",
+      "article": {
+        "title": "鼎泰豐",
+        "href": "/food/鼎泰豐"
+      },
+      "wrong": "小籠包轉型原因與米其林星級寫錯。",
+      "fixed": "照官網改為 1972 年左右轉型，星級屬香港分店。",
+      "reporter": {
+        "name": "mendysmile",
+        "via": "GitHub issue #3024",
+        "url": "https://github.com/frank890417/taiwan-md/issues/3024"
+      },
+      "commits": ["e68fab6574"]
+    },
+    {
+      "date": "2026-12-31",
+      "reportedDate": "2026-12-31",
+      "article": {
+        "title": "日月潭",
+        "href": "/geography/日月潭"
+      },
+      "wrong": "寫成全球最大抽蓄電池；藍鼎元引文與原文不同；兩條腳註連到不相關新聞。",
+      "fixed": "改為全台最大、換回原文引文與正確報導。",
+      "reporter": {
+        "name": "mendysmile",
+        "via": "GitHub issue #3025",
+        "url": "https://github.com/frank890417/taiwan-md/issues/3025"
+      },
+      "commits": ["77814eb531"]
+    },
+    {
+      "date": "2026-12-31",
+      "reportedDate": "2026-12-31",
+      "article": {
+        "title": "台灣獼猴",
+        "href": "/nature/台灣獼猴"
+      },
+      "wrong": "史溫侯寫成首位向西方介紹者；學名由來、事件年份與部分出處撐不住。",
+      "fixed": "照研究與報導改正。",
+      "reporter": {
+        "name": "mendysmile",
+        "via": "GitHub issue #3025",
+        "url": "https://github.com/frank890417/taiwan-md/issues/3025"
+      },
+      "commits": ["77814eb531"]
+    },
+    {
+      "date": "2026-12-31",
+      "reportedDate": "2026-12-31",
+      "article": {
+        "title": "刈包",
+        "href": "/food/刈包"
+      },
+      "wrong": "紐約店名、超商月銷品項、阿松割包地點、愛心宴年份與起源說法寫錯。",
+      "fixed": "照報導改正，起源兩說並列。",
+      "reporter": {
+        "name": "mendysmile",
+        "via": "GitHub issue #3030",
+        "url": "https://github.com/frank890417/taiwan-md/issues/3030"
+      },
+      "commits": ["77814eb531"]
+    },
+    {
+      "date": "2026-12-31",
+      "reportedDate": "2026-12-31",
+      "article": {
+        "title": "蛋撻",
+        "href": "/food/蛋撻"
+      },
+      "wrong": "葡式蛋撻起源世紀、肯德基開賣年份、照片街名與左右有錯。",
+      "fixed": "改正，開賣年份兩說並列。",
+      "reporter": {
+        "name": "mendysmile",
+        "via": "GitHub issue #3030",
+        "url": "https://github.com/frank890417/taiwan-md/issues/3030"
+      },
+      "commits": ["77814eb531"]
+    },
+    {
+      "date": "2026-12-31",
+      "reportedDate": "2026-12-31",
+      "article": {
+        "title": "青草茶",
+        "href": "/food/青草茶"
+      },
+      "wrong": "仙草照片作者寫成上傳者，一條腳註連結打不開。",
+      "fixed": "改正作者與連結。",
+      "reporter": {
+        "name": "mendysmile",
+        "via": "GitHub issue #3030",
+        "url": "https://github.com/frank890417/taiwan-md/issues/3030"
+      },
+      "commits": ["77814eb531"]
+    },
+    {
+      "date": "2026-12-31",
+      "reportedDate": "2026-12-31",
+      "article": {
+        "title": "猴硐",
+        "href": "/geography/猴硐"
+      },
+      "wrong": "貓夫人到訪年份、論文作者、罰款金額、二期整建時間等寫錯，部分數字與引語在所掛來源查不到。",
+      "fixed": "照來源改正，查不到的拿掉。",
+      "reporter": {
+        "name": "mendysmile",
+        "via": "GitHub issue #3031",
+        "url": "https://github.com/frank890417/taiwan-md/issues/3031"
+      },
+      "commits": ["77814eb531"]
+    },
+    {
+      "date": "2026-12-31",
+      "reportedDate": "2026-12-31",
+      "article": {
+        "title": "鐵窗花",
+        "href": "/culture/鐵窗花"
+      },
+      "wrong": "省議會窗花寫成立法院；講座年份與花蓮例子有錯。",
+      "fixed": "改正年份與機關，拿掉撐不住的例子。",
+      "reporter": {
+        "name": "mendysmile",
+        "via": "GitHub issue #3031",
+        "url": "https://github.com/frank890417/taiwan-md/issues/3031"
+      },
+      "commits": ["77814eb531"]
+    },
+    {
+      "date": "2026-12-31",
+      "reportedDate": "2026-12-31",
+      "article": {
+        "title": "青草茶（韓文版）",
+        "href": "/ko/food/taiwan-herbal-tea"
+      },
+      "wrong": "韓文版小標把「多重臺灣」譯成「中華民國」。",
+      "fixed": "小標改回「多層次的台灣」。",
+      "reporter": {
+        "name": "mendysmile",
+        "via": "GitHub issue #3032",
+        "url": "https://github.com/frank890417/taiwan-md/issues/3032"
+      },
+      "commits": ["6818b03220"]
+    },
+    {
+      "date": "2026-12-31",
+      "reportedDate": "2026-12-31",
+      "article": {
+        "title": "天燈",
+        "href": "/culture/天燈"
+      },
+      "wrong": "把三讀後尚未公告施行的自治條例寫成 2026 年已生效，罰則金額沒有填；清理日期寫成 2 月 19 日；泰國清邁寫成整月禁飛。",
+      "fixed": "寫明條例仍未公告施行並列出三讀內容的罰則；清理日期改為 2 月 23 日；泰國改為水燈節期間機場周邊禁放；十分國小年份、電子天燈館數字與引述出處一併改正。",
+      "reporter": {
+        "name": "mendysmile",
+        "via": "GitHub issue #3010",
+        "url": "https://github.com/frank890417/taiwan-md/issues/3010"
+      },
+      "commits": ["12db7ceb9e"]
+    },
+    {
+      "date": "2026-12-31",
+      "reportedDate": "2026-12-31",
+      "article": {
+        "title": "長輩圖",
+        "href": "/culture/長輩圖"
+      },
+      "wrong": "把心理系學生的科普文章寫成「心理學家分析」，Threads 引文改了字並加上原文沒有的「母親」，個人創作文章寫成巴哈姆特的調查。",
+      "fixed": "引文照原貼文改回「我還記得你」，出處的身分照實標示。",
+      "reporter": {
+        "name": "mendysmile",
+        "via": "GitHub issue #3008",
+        "url": "https://github.com/frank890417/taiwan-md/issues/3008"
+      },
+      "commits": ["f9f6747c33"]
+    },
+    {
+      "date": "2026-12-31",
+      "reportedDate": "2026-12-31",
+      "article": {
+        "title": "鳳梨酥",
+        "href": "/food/鳳梨酥"
+      },
+      "wrong": "寫成 2025 年統計年產值突破 250 億元，創業經過的人物弄錯，一句引言查不到出處。",
+      "fixed": "改為《今周刊》推估 2013 年約 250 億元，人物與年份照《台灣光華》更正，引言拿掉。",
+      "reporter": {
+        "name": "mendysmile",
+        "via": "GitHub issue #3005",
+        "url": "https://github.com/frank890417/taiwan-md/issues/3005"
+      },
+      "commits": ["f9f6747c33"]
+    },
+    {
+      "date": "2026-12-31",
+      "reportedDate": "2026-12-31",
+      "article": {
+        "title": "台灣滷肉飯",
+        "href": "/food/台灣滷肉飯"
+      },
+      "wrong": "圖片作者與授權標錯；同一篇既說找不到外省起源的史料，又寫滷肉飯源自外省移民。",
+      "fixed": "圖片改標 Mori Chan、CC BY 2.0；起源改寫為沒有定論。",
+      "reporter": {
+        "name": "mendysmile",
+        "via": "GitHub issue #3006",
+        "url": "https://github.com/frank890417/taiwan-md/issues/3006"
+      },
+      "commits": ["f9f6747c33"]
+    },
+    {
+      "date": "2026-12-31",
+      "reportedDate": "2026-12-31",
+      "article": {
+        "title": "擲筊",
+        "href": "/culture/擲筊"
+      },
+      "wrong": "寫聖筊機率高於五成、約 50% 至 52%；工作室地點寫成民雄鄉；一句引語查不到出處，一條參考連結是別則新聞。",
+      "fixed": "兩片筊相近時聖筊機率只會接近 50% 而不會更高；地點改為六腳鄉；拿掉引語，換掉連結。",
+      "reporter": {
+        "name": "mendysmile",
+        "via": "GitHub issue #2996",
+        "url": "https://github.com/frank890417/taiwan-md/issues/2996"
+      },
+      "commits": ["9c58724929"]
+    },
+    {
+      "date": "2026-12-31",
+      "reportedDate": "2026-12-31",
+      "article": {
+        "title": "台灣諧音禁忌文化",
+        "href": "/culture/台灣諧音禁忌文化"
+      },
+      "wrong": "寫林口長庚為了避開「龜」字而用林口命名，引用的兩篇來源都沒有這個說法。",
+      "fixed": "刪掉這段；「任何一棟大樓」沒有 4 樓改為「一些大樓」。",
+      "reporter": {
+        "name": "mendysmile",
+        "via": "GitHub issue #2997",
+        "url": "https://github.com/frank890417/taiwan-md/issues/2997"
+      },
+      "commits": ["9c58724929"]
+    },
+    {
+      "date": "2026-12-31",
+      "reportedDate": "2026-12-31",
+      "article": {
+        "title": "油飯",
+        "href": "/food/油飯"
+      },
+      "wrong": "把 1932 年連載的《雅言》當成清末民初的證明；把一家店加雞腿的年份寫成普遍情況。",
+      "fixed": "年代改為至少到 1930 年代初；雞腿限定為新竹豐谷油飯的口述。",
+      "reporter": {
+        "name": "mendysmile",
+        "via": "GitHub issue #2998",
+        "url": "https://github.com/frank890417/taiwan-md/issues/2998"
+      },
+      "commits": ["9c58724929"]
+    },
+    {
+      "date": "2026-12-31",
+      "reportedDate": "2026-12-31",
+      "article": {
+        "title": "滿月習俗",
+        "href": "/culture/滿月習俗"
+      },
+      "wrong": "把客家的趕老鷹儀式稱為「喊利鷂」；寫生女孩回送紅龜粿。",
+      "fixed": "客家稱「喊鷂婆」並補出處；回禮照兩個來源改寫。",
+      "reporter": {
+        "name": "mendysmile",
+        "via": "GitHub issue #3007",
+        "url": "https://github.com/frank890417/taiwan-md/issues/3007"
+      },
+      "commits": ["9c58724929"]
+    },
+    {
+      "date": "2026-12-31",
+      "reportedDate": "2026-12-31",
+      "article": {
+        "title": "車輪餅",
+        "href": "/food/車輪餅"
+      },
+      "wrong": "註腳把高雄餐旅大學的碩士論文寫成師大台文系；一條連結失效。",
+      "fixed": "改正校名與系所，換上可開的連結。",
+      "reporter": {
+        "name": "mendysmile",
+        "via": "GitHub issue #3004",
+        "url": "https://github.com/frank890417/taiwan-md/issues/3004"
+      },
+      "commits": ["9dd76a7e35"]
+    },
+    {
+      "date": "2026-12-31",
+      "reportedDate": "2026-12-31",
+      "article": {
+        "title": "珍珠奶茶全球化",
+        "href": "/food/珍珠奶茶全球化"
+      },
+      "wrong": "表格欄名寫「海外規模」，數字其實是全球門市。",
+      "fixed": "欄名改為「全球規模」。",
+      "reporter": {
+        "name": "mendysmile",
+        "via": "GitHub issue #2999",
+        "url": "https://github.com/frank890417/taiwan-md/issues/2999"
+      },
+      "commits": ["9dd76a7e35"]
+    },
+    {
+      "date": "2026-12-31",
+      "reportedDate": "2026-12-31",
+      "article": {
+        "title": "大甲媽祖遶境",
+        "href": "/culture/大甲媽祖遶境"
+      },
+      "wrong": "App 名稱寫錯，寫能掌握「精確到公尺」的位置；兩條腳註與連到的頁面對不上。",
+      "fixed": "改為「大甲媽祖」App 的即時位置；改正與刪除對不上的腳註。",
+      "reporter": {
+        "name": "mendysmile",
+        "via": "GitHub issue #3011",
+        "url": "https://github.com/frank890417/taiwan-md/issues/3011"
+      },
+      "commits": ["9dd76a7e35"]
+    },
+    {
+      "date": "2026-12-31",
+      "reportedDate": "2026-12-31",
+      "article": {
+        "title": "豆花",
+        "href": "/food/豆花"
+      },
+      "wrong": "把來源的「20多年前才有店鋪」寫成創業「二十多年後」才有固定店面。",
+      "fixed": "改為「後來」。",
+      "reporter": {
+        "name": "mendysmile",
+        "via": "GitHub issue #3011",
+        "url": "https://github.com/frank890417/taiwan-md/issues/3011"
+      },
+      "commits": ["9dd76a7e35"]
+    },
+    {
+      "date": "2026-12-31",
+      "reportedDate": "2026-12-31",
+      "article": {
+        "title": "台灣鹽酥雞",
+        "href": "/food/台灣鹽酥雞"
+      },
+      "wrong": "把 2013 年的酸價初步檢驗寫成現行做法。",
+      "fixed": "標明是當時做法，補上 2022 年版稽查程序。",
+      "reporter": {
+        "name": "mendysmile",
+        "via": "GitHub issue #3011",
+        "url": "https://github.com/frank890417/taiwan-md/issues/3011"
+      },
+      "commits": ["9dd76a7e35"]
+    },
+    {
+      "date": "2026-12-31",
+      "reportedDate": "2026-12-31",
+      "article": {
+        "title": "臭豆腐",
+        "href": "/food/臭豆腐"
+      },
+      "wrong": "寫分級發酵「最高達 13 級」。",
+      "fixed": "來源為招牌炸臭豆腐 12 級、涼拌 13 級，最高另有 15 級臭膏，改為分列 12 與 13 級。",
+      "reporter": {
+        "name": "mendysmile",
+        "via": "GitHub issue #3011",
+        "url": "https://github.com/frank890417/taiwan-md/issues/3011"
+      },
+      "commits": ["9dd76a7e35"]
+    },
+    {
+      "date": "2026-12-30",
+      "reportedDate": "2026-12-29",
+      "article": {
+        "title": "芭樂（用語詞條）",
+        "href": "/terminology/guava"
+      },
+      "wrong": "寫華語「芭樂」的台語是 pa-lá，並說它源自原住民語或南島語的音譯。這個說法找不到出處；詞條引用的辭典也寫成舊名。",
+      "fixed": "照教育部臺灣台語常用詞辭典改寫：台語叫「菝仔」pua̍t-á（又唸作 pa̍t-á）或「林菝仔」，華語「芭樂」是照台語音寫的俗字；西班牙語 guayaba 的來源只標成「有一說」；拿掉沒有出處的原住民語音譯說法，並從原住民語借詞清單撤下。辭典改成現行名稱並附詞目網址，另外六個寫舊名的詞條一起改。十二種語言同步。",
+      "reporter": {
+        "name": "讀者",
+        "via": "站上回報，轉為 GitHub issue #2963、#2964、#2965",
+        "url": "https://github.com/frank890417/taiwan-md/issues/2963"
+      },
+      "commits": ["4bb5c2bc57", "20fddb71b3"]
+    },
+    {
+      "date": "2026-12-30",
+      "reportedDate": "2026-12-29",
+      "article": {
+        "title": "冬至",
+        "href": "/culture/冬至"
+      },
+      "wrong": "寫金門祖厝食頭「未嫁女子第一次坐上食頭的桌」；把註 11 寫成金門縣政府的文章；把「總數吃偶數」整句算成民俗專家楊登嵙的建議；馬祖湯圓內餡寫成「砂糖油蔥花」。",
+      "fixed": "來源只說未嫁女子在該文寫成時已能上桌，沒有「第一次」，改成「也能坐上」，並註明是該文當時的記載；註 11 改標為《金門日報》2021 年 12 月 21 日的文章，由縣政府網站轉載；楊登嵙的建議與吃偶數顆的習俗分成兩句；內餡改成「砂糖、油和蔥花」。德文譯本同步。",
+      "reporter": {
+        "name": "mendysmile",
+        "via": "GitHub issue #2920",
+        "url": "https://github.com/frank890417/taiwan-md/issues/2920"
+      },
+      "commits": ["3230a36c5e", "13304690f9"]
+    },
+    {
+      "date": "2026-12-30",
+      "reportedDate": "2026-04-18",
+      "article": {
+        "title": "開源社群與g0v",
+        "href": "/technology/開源社群與g0v"
+      },
+      "wrong": "「你知道嗎」框寫 g0v 每次黑客松都會準備「小松鼠」貼紙，第一次參加的人會拿到一張。這是編出來的，g0v 沒有這個傳統。",
+      "fixed": "撤掉整個框，改寫揪松團活動頁查得到的事：兩個月一次、單天舉辦的大型黑客松叫「大松」，活動後參與者自己公開揪的小型聚會叫「小松」，並補上腳註。十二個外語版的同一段一起拿掉。這個錯在站上留了八個多月才修。",
+      "reporter": {
+        "name": "g0v 社群成員 Dong",
+        "via": "g0v Slack 公開頻道",
+        "url": "https://g0v-slack-archive.g0v.ronny.tw/index/channel/C09SYTY5U7R/2026-04"
+      },
+      "commits": ["1b8aee2ab6"]
+    },
+    {
+      "date": "2026-12-29",
+      "reportedDate": "2026-12-29",
+      "article": {
+        "title": "九份",
+        "href": "/geography/九份"
+      },
+      "wrong": "說《悲情城市》1989 年把茶樓帶上銀幕、「茶樓文化不是電影之後才出現」；把《多桑》列為在九份取景的電影；昇平戲院完工年份只寫 1931 年。",
+      "fixed": "九份第一間茶藝館 1991 年底才開，茶樓的興起晚於電影，描述、概覽與年表拿掉 1989 年的茶樓；《多桑》改寫成吳念真自己說的「只好往平溪、侯硐取景」；戲院保留文化部的 1931 年，並列《台灣光華雜誌》的 1934 年。",
+      "reporter": {
+        "name": "mendysmile",
+        "via": "GitHub issue #2918",
+        "url": "https://github.com/frank890417/taiwan-md/issues/2918"
+      },
+      "commits": ["657e57cfb4"]
+    },
+    {
+      "date": "2026-12-29",
+      "reportedDate": "2026-12-29",
+      "article": {
+        "title": "牛肉麵",
+        "href": "/food/牛肉麵"
+      },
+      "wrong": "2018 年米其林名單的店家與分類寫錯；註 2 的連結其實是一則退休金新聞；把台北萬華的店寫到台中；牛肉麵節的歷史少了更名、停辦與復辦。",
+      "fixed": "名單照米其林官網改正（建宏是必比登推介，牛爸爸不在名單）；註 2 換成引述逯耀東考證的專欄；店家移回萬華；牛肉麵節補上 2006 年更名、2015 年停辦、2018 年民間復辦。",
+      "reporter": {
+        "name": "mendysmile",
+        "via": "GitHub issue #2917",
+        "url": "https://github.com/frank890417/taiwan-md/issues/2917"
+      },
+      "commits": ["8f74315e9f"]
+    },
+    {
+      "date": "2026-12-29",
+      "reportedDate": "2026-12-29",
+      "article": {
+        "title": "珍珠奶茶",
+        "href": "/food/珍珠奶茶"
+      },
+      "wrong": "飲料店與超商的家數差距寫錯；把白俄羅斯列進奶茶聯盟、緬甸加入的時間沒交代；「多數人選全糖」沒有數據撐。",
+      "fixed": "改成飲料店比超商多一萬多間；緬甸是 2021 年政變後才被歸進奶茶聯盟，白俄羅斯查無來源刪除；甜度改用 LnData 的統計數字；一位醫師的職稱改正為資深顧問醫師。",
+      "reporter": {
+        "name": "mendysmile",
+        "via": "GitHub issue #2916",
+        "url": "https://github.com/frank890417/taiwan-md/issues/2916"
+      },
+      "commits": ["8f74315e9f"]
+    },
+    {
+      "date": "2026-12-22",
+      "reportedDate": "2026-12-22",
+      "article": {
+        "title": "施明德",
+        "href": "/people/施明德"
+      },
+      "wrong": "寫施明德 1975 年因大赦出獄；林宅血案重傷者寫錯人。同一份回報也點出〈戒嚴時期〉的雷震刑期、林義雄假釋年份，以及〈伊斯蘭教在台灣〉誤植的一句李洋羽球引語。",
+      "fixed": "改成 1975 年減刑、1977 年刑滿出獄；重傷的是長女林奐均。雷震改為入獄 10 年、林義雄 1984 年假釋，誤植的引語刪除；〈公館〉裡同樣的雷震刑期一起改。",
+      "reporter": {
+        "name": "mendysmile",
+        "via": "GitHub issue #2595",
+        "url": "https://github.com/frank890417/taiwan-md/issues/2595"
+      },
+      "commits": ["016ffd73c2"]
+    },
+    {
+      "date": "2026-12-14",
+      "reportedDate": "2026-12-14",
+      "article": {
+        "title": "基隆市",
+        "href": "/geography/基隆市"
+      },
+      "wrong": "把「講自己是基隆人有點丟臉」寫成 2026 年居民說的；一句「2018 年世界第 113 港」掛在一篇查無此句的報導上。",
+      "fixed": "那句話是時任市長林右昌 2016 年受訪時說的，歸屬改正；兩個百分比補註為 2010 年普查數字；找不到出處的港口排名連同腳註撤回。",
+      "reporter": {
+        "name": "讀者",
+        "via": "站上回報，轉為 GitHub issue #2374",
+        "url": "https://github.com/frank890417/taiwan-md/issues/2374"
+      },
+      "commits": ["9d0bd348b8"]
+    },
+    {
+      "date": "2026-09-20",
+      "reportedDate": "2026-09-20",
+      "article": {
+        "title": "台灣災難醫療體系",
+        "href": "/technology/台灣災難醫療體系"
+      },
+      "wrong": "小標寫「921 有 500 人本來可以活」，還說這個反省催生了 2000 年的《災害防救法》；另寫台灣 2005 年正式引進 DMAT。",
+      "fixed": "「約 500 人本來可以得救」是 1995 年阪神・淡路大地震後日本的檢討，搬回日本 DMAT 的起源那段；921 之後通過災防法那段照台灣急診醫學會原文重寫；2005 年引進說查無來源，改成 2000 年後逐步發展。",
+      "reporter": {
+        "name": "thc1006",
+        "via": "GitHub issue #1752",
+        "url": "https://github.com/frank890417/taiwan-md/issues/1752"
+      },
+      "commits": ["a17bb572e5"]
+    },
+    {
+      "date": "2026-06-24",
+      "reportedDate": "2026-06-24",
+      "article": {
+        "title": "龜山島",
+        "href": "/geography/龜山島"
+      },
+      "wrong": "開頭寫「從雪隧開出來往右一瞄」就看見龜山島，方向寫反了。",
+      "fixed": "往南回宜蘭、駛出雪山隧道時，龜山島在左手邊的海上；只有往北離開宜蘭時才在右邊。開頭與結尾都改正，並加註行進方向的差別。",
+      "reporter": {
+        "name": "@mingzeke、@thisismoin0212 等在地讀者",
+        "via": "Threads 公開留言",
+        "url": ""
+      },
+      "commits": ["2320c29b48"]
+    },
+    {
+      "date": "2026-06-12",
+      "reportedDate": "2026-06-09",
+      "article": {
+        "title": "國家太空中心",
+        "href": "/technology/國家太空中心"
+      },
+      "wrong": "在軌衛星數、主任接任日、衛星系統整合單位、探空火箭失敗原因等十二處寫錯或寫得太滿。",
+      "fixed": "查證後採信十處：在軌衛星改為九顆（文章自己的列舉加起來就是九）、接任日改為 8 月 2 日、獵風者系統整合歸太空中心等；三處查無公開佐證不採；另外連帶修正三條沒被點名、但腳註綁錯來源的句子。",
+      "reporter": {
+        "name": "Cs Gou",
+        "via": "站上回報，GitHub issue #1139",
+        "url": "https://github.com/frank890417/taiwan-md/issues/1139"
+      },
+      "commits": ["36a6231ff8"]
+    },
+    {
+      "date": "2026-06-01",
+      "reportedDate": "2026-06-01",
+      "article": {
+        "title": "台灣影視配樂",
+        "href": "/music/台灣影視配樂"
+      },
+      "wrong": "作曲家與作品大面積配錯，例如把《海角七號》配樂掛給范宗沛、把〈無樂不作〉寫成中孝介唱、把林生祥的金馬獎寫成《血觀音》，並說金馬獎音樂獎 1996 年才設立。",
+      "fixed": "整篇重查重寫：《海角七號》配樂是呂聖斐與駱集益，〈無樂不作〉是范逸臣，林生祥第 54 屆金馬得獎作品是《大佛普拉斯》，金馬獎 1962 年起就有音樂類獎項；全文 25 條腳註都對過一手來源。",
+      "reporter": {
+        "name": "peilinwu0702",
+        "via": "Threads 公開留言",
+        "url": ""
+      },
+      "commits": ["b0c92a2d2c"]
+    },
+    {
+      "date": "2026-05-27",
+      "reportedDate": "2026-05-27",
+      "article": {
+        "title": "台灣美食總覽",
+        "href": "/food/台灣美食總覽"
+      },
+      "wrong": "寫 1949 年美軍把火雞帶到嘉義，林添壽同年就做出火雞肉飯。1949 年台灣並沒有大規模美軍駐紮。",
+      "fixed": "林添壽 1949 年開店時用的是肉雞；火雞要等戰後駐台美軍進駐嘉義水上機場才大量帶進來，雞肉飯之後才演變成火雞肉飯。描述、開頭、30 秒概覽與結尾四處一起改。",
+      "reporter": {
+        "name": "@neily1_reader",
+        "via": "Threads 公開留言",
+        "url": ""
+      },
+      "commits": ["1a14b67459"]
+    },
+    {
+      "date": "2026-04-14",
+      "reportedDate": "2026-04-14",
+      "article": {
+        "title": "李洋",
+        "href": "/people/李洋"
+      },
+      "wrong": "寫李洋國中時「清晨四點多」起床、從中和搭四條捷運、在便利商店念書等天亮。捷運清晨六點才開，這段場景是從英文摘要推想出來的。",
+      "fixed": "照少年報導者的中文原文改寫：五點半起床，媽媽騎機車載他到南勢角站趕首班捷運，到校後在學校旁的超商寫前一天沒寫完的作業。全文七處一起改。",
+      "reporter": {
+        "name": "讀者",
+        "via": "Threads 公開留言",
+        "url": ""
+      },
+      "commits": ["25c2b0c164"]
+    }
+  ]
+}

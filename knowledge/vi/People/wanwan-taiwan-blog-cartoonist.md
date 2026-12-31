@@ -28,11 +28,14 @@ evolveHistory:
   - date: 2026-11-04
     action: 'seo'
     reason: '照 ARTICLE-INBOX「彎彎 SEO 優化」條目。SC 28 天 7,059 曝光 108 點擊（1.53%），查詢「彎彎」4,627、「彎彎近況」428、「胡家瑋」252 曝光；title 把胡家瑋移到前段，description 第一句先講本名與圖文作家身分，帶 MSN、部落格、貼圖座標與現況，私人爭議不進 title／description'
+curation: 'incubating'
+curationReason: 'unverified'
 translatedFrom: 'People/彎彎.md'
-sourceCommitSha: '3b7782fae'
-sourceContentHash: 'sha256:6d7c4f0a7bc27360'
-sourceBodyHash: 'sha256:0ccf79c2a83c6e98'
-translatedAt: '2026-11-04T14:38:43.088743+00:00'
+sourceCommitSha: 'b353bb0d09'
+sourceContentHash: 'sha256:3463177ebe9fdca9'
+sourceBodyHash: 'sha256:d7c716083d44ab8d'
+translatedAt: '2026-12-27T03:47:00.896724+00:00'
+patchedBy: 'ollama:gemma4:26b'
 ---
 
 # Wan Wan: Nhân vật đầu trọc mà Hồ Gia Vị (Hu Jiawei) vẽ cho thế hệ MSN, và quyết định để nhân vật ấy "trở thành nhân vật lịch sử"
@@ -67,25 +70,25 @@ Cô vẽ không chỉ một biểu cảm. "Bận rộm, buồn ngủ, buồn, m�
 
 > 📝 **Ghi chú của người bao quản:** Ngày nay chúng ta có vô vàn sticker có thể thay thế bằng lời nói của mình, nên rất khó tưởng tượng "một ảnh đại diện" từng là một cơn khát cảm xúc hiếm có. Nhưng sự hiếm hoi chính là chìa khóa. Khi bạn chỉ có thể thay một cái mặt, kèm theo một câu nói, thì cái mặt đó phải cực kỳ chính xác để nói được tình trạng của bạn, điều này thay vì khiến cô tạo ra thứ tuyệt vời nhất: dùng nét vẽ đơn giản nhất, vẽ ra sự mệt mỏi phổ biến nhất. Cô không phải là "sticker nhiều trong cái so sánh được nhìn thấy phổ biến nhất", cô là người được một thế hệ chọn làm người đại diện cho "mặt duy nhất" đó trong giới hạn của "chỉ có thể có một mặt".
 
-## Lương 9,000 nghìn và sự mờ ảo ở công trường
+## Mức lương 9.000 NT$, và sự mông lung nơi công trường
 
-Người vẽ cái đầu nhỏ đó, vào lúc đó cũng đang mắc kẹt trong hoàn cảnh mà cô vẽ.
+Người đã vẽ nên nhân vật đầu trọc đó, vào thời điểm ấy, chính bản thân cũng đang mắc kẹt trong hoàn cảnh mà cô đã vẽ ra.
 
-Hồ Gia Vị, sinh năm 1981, học tại Trường Cao Đẳng Nghệ Thuật Phục Hưng Đài Bắc (ngành mỹ công). Khi tốt nghiệp, gia đình, bạn bè đều khuyên cô học tiếp, cô không, mà đi thẳng vào công việc. Công việc đầu tiên là trợ lý thiết kế, lương 9,000 nghìn. Con số này sau này hay được đem ra nói, vì sự chênh lệch quá lớn với tương lai của cô. Nhưng so với con số, cách cô mô tả cảnh tượng lúc đó còn ấm áp hơn: công việc đó đòi "phải lăn lộn ở công trường mỗi ngày, lúc còn phải chạy việc cho công nhân", những ngày đó cô "có cảm giác không thấy được con đường phía trước"[^3].
+Hồ Gia Vị (Hu Jiawei), sinh năm 1981, từng theo học khoa Mỹ thuật tại Trường Thương nghiệp Phục Hưng Đài Bắc. Khi tốt nghiệp, dù người thân và bạn bè đều khuyên cô nên tiếp tục học lên cao, nhưng cô đã không làm vậy mà trực tiếp bước chân vào thị trường lao động. Công việc đầu tiên của cô là trợ lý thiết kế với mức lương tháng 9.000 NT$. Con số này sau đó thường xuyên được nhắc lại vì sự chênh lệch quá lớn so với những gì cô đạt được về sau. Nhưng so với con số, bối cảnh mà cô mô tả lúc bấy giờ còn mang nhiều cảm xúc hơn: công việc đó đòi hỏi cô phải "lăn lộn trên các công trường mỗi ngày, đôi khi thậm chí còn phải chạy vặt cho công nhân", và những ngày tháng đó cô đã "sống trong sự mông lung vì không thấy được lối thoát cho chính mình"[^3].
 
-Sau khi thay qua vài công việc, cô làm việc ở một công ty game. Chính ở đây, cái đầu nhỏ được sinh ra. Cô nhớ lại điểm khởi đầu quá bình thường: "Lúc đó tôi làm ở công ty game, rất buồn, thời tiết lại rất nóng, tôi tự tạo ra một số hình ảnh nhỏ phù hợp với tâm trạng lúc đó rồi đăng lên MSN……ai ngờ nó lại được mọi người vô cùng yêu thích, bị rất nhiều người lấy để dùng."[^4]
+Sau khi chuyển qua vài công việc khác nhau, cô làm việc tại một công ty trò chơi. Chính tại nơi đây, nhân vật đầu trọc đã ra đời. Cô nhớ lại điểm khởi đầu hết sức bình thường đó: "Lúc ấy tôi đang làm việc tại một công ty game, cảm thấy rất buồn chán, thời tiết lại rất nóng, nên tôi tự sáng tác vài hình ảnh nhỏ phù hợp với tâm trạng lúc đó rồi đăng lên MSN... Không ngờ chúng lại bất ngờ được yêu thích và được rất nhiều người sử dụng."[^4]
 
-Còn lý do cô tạo tài khoản trên một trang web nhỏ vô danh, lại còn bất ngờ hơn: thuần tuý là để theo dõi một ngôi sao. Cô muốn xem của một tác giả web phổ biến là Chín Cây Kiếm (Cửu Ba Đao), những tác phẩm được đăng tải trên BBS trang web vô danh, "mới 'thử xem sao' chức năng blog của trang web vô danh"[^5]. Blog lúc đầu trống trơn, cô không biết đăng gì, liền bỏ những hình ảnh nhỏ MSN đã vẽ sẵn lên đó.
+Và lý do khiến cô đăng ký một tài khoản [Wumingsiaozhan](/vi/culture/wretch/) còn nằm ngoài dự đoán hơn: đơn thuần là để theo đuổi thần tượng. Người mà cô muốn xem là tác giả mạng Cửu Ba Đao (Jiubadao), người đang viết truyện dài kỳ trên hệ thống BBS của Wumingsiaozhan thời bấy giờ, "nên mới 'tiện thể dùng thử' chức năng blog của Wuming"[^5]. Ban đầu trang blog trống trơn, cô không biết phải đăng gì, nên đã đưa cả những hình ảnh nhỏ vẽ cho MSN lên đó.
 
-Như vậy, một con đường không ai dự báo được đã bắt đầu trải dài. Cô diễn tả con đường này sau này, trở thành chìa khóa để hiểu cô: "Vẽ tranh, đối với tôi, là một con đường thẳng."[^3] Câu này nghe có vẻ như một câu nói truyền cảm hứng, nhưng quay trở lại hoàn cảnh của cô, ý nghĩa thực sự khá đơn sơ: trong sự mờ ảo ở công trường, cô không có gì to tát về tương lai sáng đẹp, chỉ là trong tương lai mơ hồ, cô phát hiện ra chỉ có vẽ tranh là rõ ràng, và nó thuộc về cô.
+Thế là một con đường không ai ngờ tới đã mở ra như vậy. Cách cô tự mô tả về con đường này sau đó đã trở thành chìa khóa để thấu hiểu cô: "Đối với tôi, việc vẽ tranh là một con đường thẳng tắp."[^3] Câu nói này nghe có vẻ giống như một câu châm ngôn truyền cảm hứng, nhưng đặt vào hoàn cảnh của cô, ý nghĩa thực chất rất giản đơn: giữa sự mông lung nơi công trường, cô không hề có những toan tính về một tương lai tươi sáng, mà chỉ là trong một tương lai đầy mờ mịt, cô nhận ra rằng chỉ có việc vẽ tranh là rõ ràng nhất, và đó là điều thuộc về chính mình.
 
 ```tw-figure
-9,000 nghìn → Giá trị hàng chục triệu
-Trợ lý thiết kế với lương 9,000 nghìn, ở tuổi 26 đã được truyền thông mô tả là "có giá trị hàng chục triệu"
+9.000 NT$ → Giá trị hàng chục triệu
+Từ trợ lý thiết kế công trường với mức lương 9.000 NT$, ở tuổi 26 cô đã được truyền thông mô tả là "sở hữu giá trị hàng chục triệu"
 Tạp chí Viễn Kiến, 2007
 ```
 
-Cách gọi "giá trị hàng chục triệu" đó, xuất phát từ cuộc phỏng vấn của tạp chí Viễn Kiến (遠見) năm 2007. Lúc đó cô 26 tuổi, phóng viên mô tả cô "những bài công việc hoàn thành trong hai đến ba ngày, bằng lương một tháng của nhân viên văn phòng"[^3]. Phải nói rõ là, đây là quan sát và đánh giá của phóng viên, không phải lời tự nhận của cô; những gì lưu hành trên mạng như "giá trị tăng gấp ngàn lần" thực ra không tìm thấy bất cứ nguồn truyền thông nào, đó là độc giả lấy 9,000 tính toán ra. Nhưng dù con số chính xác là bao nhiêu, sự so sánh đó là thực: một cô gái từng phải chạy việc cho công nhân ở công trường, không thấy được lối thoát, vài năm sau trở thành cái tên quen thuộc nhất ở thế hệ đó.
+Cách nói "giá trị hàng chục triệu" đó xuất phát từ một bài phỏng vấn trên tạp chí 《Viễn Kiến》 vào năm 2007. Khi đó cô 26 tuổi, phóng viên mô tả rằng "những dự án cô hoàn thành trung bình trong hai đến ba ngày làm việc có giá trị tương đương với một tháng lương của nhân viên văn phòng"[^3]. Cần làm rõ rằng đây là quan sát và đánh giá của phóng viên chứ không phải do cô tự xưng; thông tin "giá trị tăng gấp nghìn lần" lan truyền trên mạng thực chất không tìm thấy bất kỳ nguồn báo chí nào, đó chỉ là phép tính của độc giả khi lấy 9.000 NT$ nhân lên. Nhưng dù con số chính xác là bao nhiêu, thì sự tương phản đó là có thật: một cô gái từng chạy vặt cho công nhân nơi công trường và không thấy lối thoát, vài năm sau đã trở thành cái tên quen thuộc nhất với thế hệ của mình.
 
 ## Tổ tiên: Blog đầu tiên ở Đài Loan vượt qua mười triệu lượt xem
 
@@ -120,28 +123,28 @@ Cô sau đó trở thành "người blogger Đài Loan đầu tiên quay quảng
 
 Và đưa con đường thương mại này vào thời đại tiếp theo, là sticker LINE. Ngày 24 tháng 12 năm 2013, đêm Giáng sinh, LINE Đài Loan bán sticker trả tiền của Cuốn Cuốn và một họa sĩ khác là cherng (Lạc Lai Thú — báo mạch) với giá nửa giá, cả hai là những tác giả tranh web được đăng tải sớm nhất ở cửa hàng sticker của Đài Loan[^15]. Ngày tháng này có ý nghĩa ký hiệu: khi cảm xúc văn phòng chuyển từ ảnh đại diện MSN, chuyển thành sticker LINE ở trong điện thoại, Cuốn Cuốn một lần nữa đứng tại cửa ngõ. Chỉ là lần này, bên cạnh cô còn một cái tên của thế hệ kế tiếp.
 
-## Từ MSN đến WEBTOON: Cô ấy đã trải qua mọi thế hệ nền tảng
+## Từ MSN đến WEBTOON: Cô ấy đã băng qua mọi thế hệ nền tảng
 
-Nếu trải phẳng hai mươi năm của Uyển Uyển ra để nhìn, sẽ phát hiện một điều ít nhà sáng tạo làm được: cô gần như đã đứng tại cổng vào của hầu như mọi nền tảng đồ họa văn bản của Đài Loan.
+Nếu trải dài hai mươi năm sự nghiệp của B彎彎 (Wan Wan) ra, ta sẽ thấy một điều mà hiếm có nhà sáng tạo nào làm được: cô gần như đã đứng tại cửa ngõ của mọi nền tảng hình ảnh và văn bản tại Đài Loan.
 
 ```tw-timeline
-2002 | MSN Ảnh đại diện | Trong kỷ nguyên chưa có sticker, Người hói đầu thay dân văn phòng bày tỏ thái độ
-2004 | Vô Danh Tiểu Trạm phá kỷ lục | Để theo dõi Giddens Ko (Cửu Bả Đao) «thử dùng cho vui» blog, bất ngờ thành tổ tiên đồ họa văn bản
-2013 | LINE Sticker cùng cherng ra mắt cùng ngày | Từ kỷ nguyên blog跨 bước vào kỷ nguyên cấp phép trả phí của phần mềm truyền thông di động
-2020 | Nhân vật nhẹ nhàng lui về hậu trường | «Uyển Uyển xưa đã chết», để nhân vật cùng mình trưởng thành
-Nguồn: Blog, xuất bản và báo cáo cấp phép nền tảng được trích dẫn trong bài (cột mốc một trăm triệu lượt xem, nam châm tiện lợi, đợt đầu LINE Sticker)[^6][^7][^10][^15]
+2002 | Ảnh đại diện MSN | Trong thời đại chưa có sticker, nhân vật đầu trọc thay mặt dân văn phòng bày tỏ thái độ
+2004 | Phá kỷ lục Wretch | "Tiện thể dùng thử" blog để theo dõi Cửu Ba Đao (Chi Jiu Ba Dao), vô tình trở thành thủy tổ của dòng tranh minh họa và blog
+2013 | Ra mắt sticker LINE cùng ngày với cherng | Bước từ thời đại blog sang thời đại bản quyền trả phí của các ứng dụng nhắn tin trên di động
+2020 | Nhân vật nhẹ nhàng rút lui | "Wan Wan của trước đây đã chết rồi", để nhân vật cùng lớn lên với chính mình
+Nguồn: Các báo cáo về blog, xuất bản và cấp phép nền tảng được trích dẫn trong bài này (cột mốc trăm triệu lượt xem, nam châm cửa hàng tiện lợi, đợt sticker LINE đầu tiên) [^6][^7][^10][^15]
 ```
 
-Sớm nhất là ảnh đại diện MSN (khoảng năm 2002), tiếp theo là thời hoàng kim blog của Vô Danh Tiểu Trạm và PIXNET (từ 2004), sau đó là sự trỗi dậy của fanpage Facebook, kỷ nguyên LINE Sticker trả phí, và sau đó là WEBTOON cuộn dọc, Instagram do thuật toán điều khiển. Nền tảng LINE WEBTOON gọi cô là «đại tiền bối giới đồ họa văn bản»[^16]. Năm 2014, Thương Mại Tuần Báo làm một bài «Uyển Uyển tạm biệt? Không biết là lỗi thời! 10 nhà minh họa mới nhất mạng bùng nổ»[^17], tiêu đề dùng «Uyển Uyển tạm biệt?» làm câu hỏi, dẫn dắt Duncan, Bái Bái Tiêu Tiêu, cherng và các tân tinh khác. Nói cách khác, khi truyền thông muốn giới thiệu «thế hệ mới» là ai, họ phải trước hết lấy Uyển Uyển làm gốc tọa độ. Cô chính là «trước đó».
+Khởi đầu là ảnh đại diện MSN (khoảng năm 2002), tiếp đến là thời kỳ hoàng kim của blog trên Wretch và [Pixnet](/vi/culture/pixnet/) (từ năm 2004), sau đó là sự trỗi dậy của Fanpage Facebook, thời đại trả phí của sticker LINE, và gần đây nhất là kỷ nguyên cuộn dọc và vận hành bởi thuật toán như WEBTOON và Instagram. Nền tảng LINE WEBTOON đã gọi cô là "tiền bối lớn trong giới hình ảnh và văn bản" [^16]. Năm 2014, tờ Business Weekly đã thực hiện một bài viết với tiêu đề 〈Wan Wan Bāibāi? Không biết thì sẽ lạc hậu mất! 10 họa sĩ minh họa mạng mới nổi nhất〉[^17], sử dụng cụm từ "Wan Wan Bāibāi?" như một câu hỏi để dẫn dắt đến những gương mặt mới nổi như Duncan, Bāibāi Jiūjiū, cherng. Nói cách khác, khi truyền thông muốn giới thiệu xem "thế hệ mới" là ai, họ phải lấy Wan Wan làm điểm tọa độ gốc. Cô chính là cái "trước đó".
 
-![LINE Sticker của Uyển Uyển «Tôi yêu công việc của tôi»](/article-images/people/wanwan-line-sticker.webp)
-_Từ ảnh đại diện MSN đến LINE Sticker, Người hói đầu đổi nền tảng, câu thoại vẫn là cùng một câu nói ngược: «Tôi yêu công việc của tôi»[^24]. — Fair use: tác phẩm của Uyển Uyển (LINE Sticker)_
+![Sticker LINE của Wan Wan "Em yêu công việc của em"](/article-images/people/wanwan-line-sticker.webp)
+_Từ ảnh đại diện MSN đến sticker LINE, nhân vật đầu trọc đã đổi nền tảng, nhưng câu thoại vẫn là một câu nói ngược đầy mỉa mai: "Em yêu công việc của em" [^24]. — Fair use: Tác phẩm của Wan Wan (Sticker LINE)_
 
-Đối với cuộc biến thiên nền tảng kéo dài hai mươi năm này, Uyển Uyển từng đưa ra một so sánh hay nhất mà tôi từng thấy. Cô so sánh sự khác biệt giữa kỷ nguyên blog và kỷ nguyên mạng xã hội: «Xưa blog giống như một thư viện, bạn xây xong, dọn dẹp sưu tập, tác phẩm của mình, mọi người sẽ như ong bướm đến xem tác phẩm của bạn. Bây giờ giống như phát tờ rơi, bạn phải phát từng tờ một, còn phải xem người ta có nhận không.»[^18] Cô tiếp tục nói: «Vì vậy tôi thấy nhà sáng tạo hiện tại dù cơ hội nhiều, nhưng cũng khổ hơn.»[^18]
+Đối với sự biến đổi nền tảng kéo dài suốt hai thập kỷ này, chính bản thân Wan Wan đã đưa ra một phép so sánh mà tôi thấy là hay nhất. Cô so sánh sự khác biệt giữa thời đại blog và thời đại mạng xã hội: "Trước đây blog giống như một thư viện, bạn xây dựng xong, sắp xếp bộ sưu tập và tác phẩm của mình thật ngăn nắp, mọi người sẽ tự tìm đến xem. Còn bây giờ giống như đi phát tờ rơi vậy, bạn phải phát từng tờ một, rồi còn phải xem mọi người có chịu nhận hay không." [^18] Cô nói tiếp: "Vì vậy tôi cảm thấy các nhà sáng tạo hiện nay tuy có nhiều cơ hội nhưng cũng vất vả hơn." [^18]
 
-So sánh này chuẩn xác vì cô đã đứng ở cả hai đầu. Cô đã xây cái «thư viện xây xong người tự đến» đó — đó là kỷ nguyên vàng của blog, là kỷ nguyên một trăm triệu lượt xem tự cuộn đến cửa. Cô cũng sống sót đến kỷ nguyên «phải phát tờ rơi từng tờ một» của thuật toán. Chỉ người trải qua hai kỷ nguyên mới nói được loại đối chiếu mang nhiệt độ cơ thể này.
+Phép so sánh này chính xác bởi vì cô đã đứng ở cả hai đầu. Cô đã từng xây dựng "thư viện" nơi mà "xây xong là người ta tự tìm đến" — đó là thời đại hoàng kim của blog, thời đại mà một trăm triệu lượt xem tự tìm đến cửa. Cô cũng đã sống sót qua kỷ nguyên thuật toán nơi "phải đi phát từng tờ rơi một". Chỉ một người băng qua hai thời đại mới có thể đưa ra sự đối chiếu đầy hơi thở cuộc sống như vậy.
 
-> 📝 **Ghi chú người bảo tàng**: Thuyết thường thấy hay đưa Uyển Uyển vào «nước mắt kỷ nguyên Vô Danh Tiểu Trạm»,彷彿 cô là một cái tên bị thời đại loại bỏ, lưu lại ở quá khứ. Nhưng khung tư duy này đã đảo ngược nhân quả. Cô không phải người bị困 ở một nền tảng nào đó,随 nó cùng chìm xuống; ngược lại, cô là những người hiếm hoi mỗi lần nền tảng đổi đời vẫn còn đứng tại cổng — MSN, Vô Danh, LINE, WEBTOON, không một lần vắng mặt. Điều thực sự khiến cô dần tách ra khỏi符号 «Uyển Uyển», chính là bản thân cô đổi giai đoạn: từ dân văn phòng hai mươi tuổi, biến thành một người mẹ. Nền tảng sẽ lỗi thời, nhưng quyết định cho nhân vật lui về hậu trường, là do con người chủ động đặt ra.
+> 📝 **Ghi chú của người giám tuyển**: Cách nói thông thường hay xếp Wan Wan vào nhóm "những giọt nước mắt của thời đại Wretch", cứ như thể cô là một cái tên bị thời đại đào thải và ở lại trong quá khứ. Nhưng khung tư duy này đã đảo ngược quan hệ nhân quả. Cô không phải là người bị mắc kẹt bởi một nền tảng nào đó rồi chìm nghỉm cùng nó; trái lại, cô là số ít những người vẫn đứng vững tại cửa ngõ mỗi khi các nền tảng thay đổi triều đại — từ MSN, Wretch, LINE đến WEBTOON, không hề vắng mặt. Điều thực sự khiến cô dần tách biệt khỏi biểu tượng "Wan Wan" chính là việc bản thân con người cô đã bước sang một giai đoạn mới: từ một nhân viên văn phòng ở tuổi đôi mươi trở thành một người mẹ. Nền tảng có thể lỗi thời, nhưng quyết định để nhân vật rút lui là do con người chủ động đưa ra.
 
 ## Nhân vật sẽ không bao giờ già, nhưng người vẽ nó sẽ
 

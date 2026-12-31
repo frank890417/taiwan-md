@@ -2176,6 +2176,14 @@ export const dashboardUI = {
     'dashboard.activity.empty': 'Keine aktuellen Aktivitäten',
     'dashboard.footer.generated': 'Daten erstellt am {time}',
   },
+  // Beta: only the strings dashboard scripts ship to the client; the rest
+  // falls back through ui.ts.
+  th: {
+    'dashboard.timestamp.updated': 'อัปเดตเมื่อ {time} ({rel})',
+    'dashboard.activity.empty': 'ยังไม่มีความเคลื่อนไหวล่าสุด',
+    'dashboard.footer.generated': 'สร้างข้อมูลเมื่อ {time}',
+  },
+
   'zh-TW': {
     // Meta
     'dashboard.meta.title': 'Dashboard — 數位生命體即時監測',

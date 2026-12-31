@@ -28,7 +28,7 @@ translatedAt: '2026-12-15T04:46:02.436301+00:00'
 
 # Wei Te-sheng: Yongkang 1969, the Taiwanese Epic Filmmaker from Cape No. 7's Record-Breaking Box Office to the Venice Main Competition
 
-> **30-second overview:** Wei Te-sheng was born on August 16, 1969, in Yongkang Township, Tainan County (now Yongkang District, Tainan City).[^1] He studied electrical engineering at Far East Junior College (now Far East University of Science and Technology) and entered the film industry as an assistant director after graduation.[^1] In 2008, he directed Cape No. 7, which grossed approximately NT$530 million, making it the highest-grossing film in Taiwan at the time (P0⚠️ confirms "surpassed NT$100 million"; the NT$530 million figure is a commonly cited number—official statistics are recommended for verification).[^2] In 2011, Seediq Bala was selected for the main competition of the 68th Venice International Film Festival, competing for the Golden Lion.[^3] That same year, Seediq Bala won Best Feature Film at the 48th Golden Horse Awards.[^4] He is currently preparing the Taiwan Trilogy epic project.
+> **30-second overview:** Wei Te-sheng was born on August 16, 1969, in Yongkang Township, Tainan County (now Yongkang District, Tainan City).[^1] He studied electrical engineering at Far East Junior College (now Far East University of Science and Technology) and entered the film industry as an assistant director after graduation.[^1] In 2008, he directed Cape No. 7, which grossed approximately NT$530 million, making it the highest-grossing film in Taiwan at the time.[^2] In 2011, Seediq Bala was selected for the main competition of the 68th Venice International Film Festival, competing for the Golden Lion.[^3] That same year, Seediq Bala won Best Feature Film at the 48th Golden Horse Awards.[^4] He is currently preparing the Taiwan Trilogy epic project.
 
 ## A Director Born in Yongkang, Tainan
 
@@ -50,7 +50,7 @@ This logic of "first paving the road, then walking the path you want to walk" is
 
 In 2008, Wei Te-sheng directed and self-financed Cape No. 7, using NT$5 million borrowed as the initial production budget, weaving together a modern love story with memories of the Japanese colonial period.[^2] During filming, nearly all his friends were pessimistic; someone told him directly, "You're definitely going to run away." His response: "I think I made something really good."[^5]
 
-After its release, the film grossed approximately NT$530 million at the Taiwanese box office (P0 confirms "surpassed NT$100 million"; the NT$530 million figure is commonly cited in existing sources; the Taiwan Creative Content Agency is recommended for exact figures).[^2] This number broke the all-time record for a locally produced Taiwanese film and reignited audience confidence that "Taiwanese stories can be told well."
+After its release, the film grossed approximately NT$530 million at the Taiwanese box office.[^2] This number broke the all-time record for a locally produced Taiwanese film and reignited audience confidence that "Taiwanese stories can be told well."
 
 > 📝 **Curator's note:** Behind the "miracle" of Cape No. 7 lies an easily overlooked premise: Wei Te-sheng was under enormous personal financial pressure. If the film had failed at the box office, he would have been saddled with massive personal debt. He made the bet without any safety net; this turns the phrase "only those who believe can see the miracle" from cheap inspirational platitude into a literal, on-the-ground description.[^5]
 

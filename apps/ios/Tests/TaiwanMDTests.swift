@@ -56,7 +56,8 @@ struct SearchEngineTests {
     @Test func singleCharacterSearchWorks() async {
         let r = await hits("茶", .zhTW)
         #expect(r.count > 20)
-        #expect(r.first?.snippet != nil)
+        // 標題命中時顯示摘要，正文命中的結果才應提供片段。
+        #expect(r.contains { $0.snippet?.contains("茶") == true })
     }
 
     @Test func titleScopeIsFastSubset() async {
@@ -125,5 +126,25 @@ struct DeepLinkTests {
         let m = await model()
         m.handle(url: WidgetSnapshot.articleURL(lang: "zh-TW", key: "Food/珍珠奶茶"))
         #expect(m.paths[.today]?.last == .article(ArticleRef(lang: .zhTW, key: "Food/珍珠奶茶")))
+    }
+}
+
+struct TerminologyTests {
+    @Test func bothWordingsFindTheSameBundledEntry() throws {
+        let index = try #require(TerminologyIndex.bundled)
+        let ear = try #require(index.search("耳返").first)
+        #expect(ear.id == index.search("監聽耳機").first?.id)
+        #expect(ear.id == index.search("  ＩＥＭ ").first?.id)
+        #expect(ear.origin.contains("舞台監聽系統"))
+        #expect(ear.note.contains("返送訊號與系統"))
+    }
+
+    @Test func includesTermsWithoutComparisonAndHandlesEmptyQueries() throws {
+        let index = try #require(TerminologyIndex.bundled)
+        let term = try #require(index.entries.first { $0.china.isEmpty })
+        #expect(index.search(term.taiwan).contains { $0.id == term.id })
+        #expect(index.search("   ").isEmpty)
+        #expect(index.search("zzqqxxw不存在的詞").isEmpty)
+        #expect(Set(index.entries.map(\.id)).count == index.entries.count)
     }
 }

@@ -126,19 +126,26 @@ Taiwan.md 現在有 1,100 多篇文章，同一種投稿情境會一直重複出
 
 見上方「🌱 你的文章 merge 之後」，新文章預設 🌱 進化中，一般文章無標示，🔎 已深度查證代表走完內部深度研究與逐項事實查證。從進化中升級不需要你做任何額外動作，這是維護流程逐篇處理的節奏。想加速，最有效的方式是自己補上可查證的一手來源，或參考下方第 9 條的素材共創模式。
 
+> 📏 **投稿新文章或大幅改寫前先看 [投稿標準](./docs/editorial/SUBMISSION-STANDARD.md)**：正文須引用至少 5 條有效腳註，涵蓋至少 5 個不同網站。2,000 個中文字、6 節、20 段、含封面 1 張圖和文風分數都只作提醒。可以無圖，有圖須附圖檔、出處和授權。
+
 ### 6. 新條目 frontmatter 必填欄位
 
-| 欄位                                    | 規則                                                                          |
-| --------------------------------------- | ----------------------------------------------------------------------------- |
-| `title` / `description`                 | 見上方第 4 條引用的 EDITORIAL 規格                                            |
-| `category` / `subcategory`              | About 以外的中文文章必填，見 [SUBCATEGORY.md](./docs/taxonomy/SUBCATEGORY.md) |
-| `author` / `difficulty` / `readingTime` | 必填，難度分級供讀者判斷閱讀時間                                              |
-| `featured`                              | 一律填 `false`，由維護者統一管理                                              |
-| `curation`                              | 不用手填，由維護流程在合併後加上                                              |
+| 欄位                                    | 規則                                                                                             |
+| --------------------------------------- | ------------------------------------------------------------------------------------------------ |
+| `title` / `description`                 | 見上方第 4 條引用的 EDITORIAL 規格                                                               |
+| `category` / `subcategory`              | About 以外的中文文章必填，見 [SUBCATEGORY.md](./docs/taxonomy/SUBCATEGORY.md)                    |
+| `author` / `difficulty` / `readingTime` | 必填，難度分級供讀者判斷閱讀時間                                                                 |
+| `featured`                              | 一律填 `false`，由維護者統一管理                                                                 |
+| `curation`                              | 不用手填，由維護流程在合併後加上                                                                 |
+| `shortTitle`                            | 選填。標題太長時給列表與卡片用的短標題（例：`賴清德`）；沒填就顯示 `title`，文章頁一律用 `title` |
 
 跑 `python3 scripts/tools/article-health.py <你的檔案> --profile=ci-deploy` 會告訴你缺了什麼。
 
-### 7. 圖片授權
+### 7. 封面圖片與授權
+
+文章標題區使用深色背景。未在 frontmatter 設定 `image` 時，頁面不會自動補上分類圖片。設定 `image` 後，封面會顯示在正文開頭。如果開頭已引用同一張圖，頁面只保留正文中的圖片。文章中段才出現的同圖仍會保留封面。
+
+設定封面時，請在 `image` 填入站內路徑（例如 `/article-images/food/example.webp`），並用 `imageAlt` 描述畫面、`imageCredit` 標明作者、`imageLicense` 註明授權、`imageSource` 附上原始來源網址。
 
 只能用你自己拍的照片，或 Creative Commons/Wikimedia Commons 這類明確授權的圖片，並在圖片下方標注來源與授權條款。不要用外部網域的圖片熱連結，請先下載存進 `public/article-images/`。AI 生成的圖片如果附了「File:...」這種來源連結，連結不一定正確，提交前請自己點開確認。
 
@@ -273,6 +280,12 @@ _本文採用三層閱讀深度設計，適合不同需求的讀者。歡迎貢�
 
 > 📋 **完整翻譯任務看板**：[TRANSLATION-BOARD.md](docs/community/TRANSLATION-BOARD.md)
 > 🤖 **AI 翻譯 Prompt**：[TRANSLATE_PROMPT.md](docs/prompts/TRANSLATE_PROMPT.md)
+
+#### 參與泰文翻譯（ไทย）
+
+[泰文版](https://taiwan.md/th/)分階段開放，歡迎翻譯新文章或校對現有譯文。請先讀[泰文翻譯指南](docs/editorial/per-language/TRANSLATION-th.md)。熟悉泰文的讀者可以從第 15 節的校對問題著手，也可以從[首批選文](reports/babel/th-p0-batch-2026-12-28.txt)挑一篇，先到 [#2593](https://github.com/frank890417/taiwan-md/issues/2593) 確認有沒有人在翻。
+
+譯稿放在 `knowledge/th/分類/英文短檔名.md`。請沿用英文版檔名，在檔頭用 `translatedFrom` 標明中文原文相對於 `knowledge/` 的路徑，並用 `sourceCommitSha` 記下核對的中文版本。可參考[泰文 LINE 條目](knowledge/th/Lifestyle/line-app-in-taiwan.md)。
 
 #### 最簡單的翻譯流程
 
@@ -435,7 +448,7 @@ bun run dev  # 或 npm run dev
 
 - [ ] **反直覺核心句**：文章有一個能讓讀者驚訝的核心觀點
 - [ ] **開場不塑膠**：前三句有具體事實，不用「X 不僅是 Y，更是 Z」等模板句式
-- [ ] **有來源**：至少 5 個可查證來源（含 URL），2+ 一手來源
+- [ ] **有來源**：正文引用至少 5 條附網址的腳註，分布於至少 5 個不同網站，含 2 個以上一手來源
 - [ ] **策展人聲音**：每 2-3 段有一句觀點或反思，不只是資料堆疊
 - [ ] **禁止 bullet list 灌水**：用敘事散文寫作，bullet list 僅用於真正的清單
 
@@ -540,14 +553,14 @@ Closes #123
 - 如果找不到 URL，說明該來源可能不夠可靠，請尋找替代來源
 - **讀完來源後用自己的話轉述**：新聞、雜誌、部落格的原句不要整段貼進正文；政府開放資料的文字可以照錄，但要註明出處
 
-列出所有引用的來源，格式：
+請把腳註掛在正文對應的句子後面。只列在參考資料裡的連結不計入投稿門檻。
 
 ```markdown
+這句話引用了官方統計。[^1]
+
 ## 參考資料
 
-- [來源名稱](https://url) — 簡要說明
-- [官方統計](https://url) — 機構，年份
-- [YouTube: 歌曲/表演名稱](https://youtube.com/watch?v=...) — 音樂/影像類引用
+[^1]: [官方統計](https://example.org/report) — 說明統計年份、機構與調查範圍
 ```
 ````
 

@@ -29,10 +29,10 @@ imageCredit: 'Nick-D / Wikimedia Commons'
 imageLicense: 'CC BY-SA 4.0'
 imageSource: 'https://commons.wikimedia.org/wiki/File:Exterior_of_Tainan_Confucius_Temple_in_November_2017.jpg'
 translatedFrom: 'History/東寧王國.md'
-sourceCommitSha: '5b88d3fb'
-sourceContentHash: 'sha256:1b5fb44c0c7cf6ec'
-sourceBodyHash: 'sha256:bccccfb9b28fc1c6'
-translatedAt: '2026-10-25T08:44:57+08:00'
+sourceCommitSha: 'c329256181'
+sourceContentHash: 'sha256:cf8c7237b9dcc33d'
+sourceBodyHash: 'sha256:774605b8563574f7'
+translatedAt: '2026-12-26T16:57:23.539556+00:00'
 ---
 
 # Vương quốc Đông Ninh: 21 năm của một triều đại đưa tên Đài Loan vào quốc hiệu
@@ -101,7 +101,9 @@ Năm 1673, loạn Tam Phiên bùng nổ, Trịnh Kinh hưởng ứng Cảnh Tinh
 
 Ngày 17 tháng 3 năm sau đó, Trịnh Kinh qua đời ở tuổi 40 do ngã khi đi săn. Trước khi lâm chung, ông ủy thác việc giám quốc cho Trịnh Khắc Ngạnh, nhưng các tông thân họ Trịnh cùng Phùng Tích Phạm và Lưu Quốc Hiên đã liên thủ phát động chính biến; Trịnh Khắc Ngạnh bị sát hại, và Trịnh Khắc Sảng khi đó mới 12 tuổi được đưa lên ngôi. [^1]
 
-Tháng 6 năm 1683, Thi Lang nhận lệnh của Khang Hy chinh phạt Đài Loan. Ngày 10 tháng 7, ông đánh tan thủy quân do Lưu Quốc Hiên chỉ huy tại vùng biển Bành Hồ, ngày 16 chiếm đóng Bành Hồ. [^1] Tháng 9, sau khi bàn bạc với các đại thần, Trịnh Khắc Sảng dâng biểu hàng; Ninh Tĩnh Vương Chu Thuật Quế đã tự sát trong trang phục nhà Minh. Ngày 8 tháng 10, Thi Lang vào Đài tiếp nhận sự đầu hàng, vương quốc Đông Ninh diệt vong. [^1]
+Tháng 7 năm 1683, quân Thanh do Thi Lang chỉ huy tấn công Bành Hồ và gặp thất bại trong trận đầu ngày 10 tháng 7. Ngày 16 tháng 7, quân Thanh đánh bại thủy quân của Lưu Quốc Hiên, sau đó kiểm soát Bành Hồ[^3].
+
+Khi biết Bành Hồ thất thủ, Ninh Tĩnh Vương Chu Thuật Quế tự vẫn. Tháng 9, Trịnh Khắc Sảng cử sứ giả dâng biểu xin hàng. Tháng 10, Thi Lang đến Đài Loan rồi tiếp nhận sự đầu hàng, khép lại chính quyền Đông Ninh[^4].
 
 Từ khi tiếp quản thành Zeelandia vào tháng 2 năm 1662 đến khi Trịnh Khắc Sảng hàng Thanh vào tháng 10 năm 1683 là tổng cộng 21 năm — đây cũng là cách tính thời gian mà Bảo tàng Lịch sử Quốc gia Đài Loan đang áp dụng. Sau đó, triều đình nhà Thanh đã cưỡng chế di dời các tông thất nhà Minh, hoàng tộc họ Trịnh cùng văn võ quan lại sang Trung Quốc đại lục; lăng mộ của Trịnh Thành Công và Trịnh Kinh tại Đài cũng đều bị di dời. [^1] Một chính quyền mang tên "Đông Ninh", cuối cùng đến cả nấm mồ cũng không để lại trên đảo.
 
@@ -116,3 +118,7 @@ Từ khi tiếp quản thành Zeelandia vào tháng 2 năm 1662 đến khi Trị
 [^1]: [Thời kỳ Minh Trịnh tại Đài Loan (Wikipedia)](https://zh.wikipedia.org/zh-tw/臺灣明鄭時期) — Cuộc tấn công Đài Loan năm 1661 và đổ bộ Lộc Nhĩ Môn, văn bản đầu hàng ngày 01-02-1662, hệ thống một phủ hai huyện và một phủ hai châu ba ty, chính sách quân nông và xung đột với người bản địa, phạm vi cai trị thực tế, lục quan và Đông Ninh Tổng chế, thương mại với Nhật Bản và Anh, Tây chinh 1673–1680, Trịnh Kinh qua đời và chính biến năm 1681, hải chiến Bành Hồ và hàng Thanh năm 1683, việc di dời mộ phần của triều đình nhà Thanh; mục này trích dẫn các sử liệu như 《Tiên Vương Thực Lục》, 《Hải Thượng Kiến Văn Lục》, 《Mân Hải Kỷ Yếu》, 《Đài Loan Ngoại Ký》.
 
 [^2]: [Trần Vĩnh Hoa (Minh Trịnh) (Wikipedia)](<https://zh.wikipedia.org/zh-tw/陳永華_(明鄭)>) — Sinh năm 1634, tự Phục Phủ, cha là Trần Đỉnh tuẫn quốc, được Vương Trung Hiếu tiến cử năm 1656, ủng hộ Trịnh Kinh và làm Tư Nghị Tham Quân, quản lý quốc chính năm 1664, chính sách khẩn hoang và đường muối, lập Văn Miếu và khoa cử năm 1666, chế độ Bảo giáp, Đông Ninh Tổng chế năm 1674, bị chèn ép từ chức và qua đời năm 1680, thụy hiệu Văn Chính.
+
+[^3]: [Nghiên cứu về niên đại các trận đánh ở Bành Hồ](https://penghu.info/08_PDF/20/07/7d092adfd927a602b2204cc2645a39cd.pdf#page=10) · [Cổng giáo dục — Kết quả trận Bành Hồ](https://market.cloud.edu.tw/resources/web/1660498) — Các nguồn phân biệt trận đầu ngày 10 tháng 7 với trận quyết định ngày 16 tháng 7, sau đó Bành Hồ thuộc quyền kiểm soát của quân Thanh.
+
+[^4]: [Thi Lang — Tĩnh hải kỷ sự, quyển hạ](https://www.shidianguji.com/zh/book/CADAL02080678/chapter/1l3j5zj3cs84a) · [Thạch Vạn Thọ — Nghiên cứu cuộc tranh luận về Đài Loan](https://ws.th.gov.tw/002/TH/tjpdf20241015/var/www/html/new_site/05publish/03publishquery/02journal/tj/401053407.pdf#page=3) — Các nguồn ghi lại cái chết của Ninh Tĩnh Vương sau khi Bành Hồ thất thủ, việc dâng biểu xin hàng, Thi Lang đến Đài Loan và tiếp nhận sự đầu hàng.

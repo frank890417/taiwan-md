@@ -36,10 +36,10 @@ sporeLinks:
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Art/臺灣漫遊錄.md'
-sourceCommitSha: 'b1a5fea00'
-sourceContentHash: 'sha256:d4818d717761979b'
-sourceBodyHash: 'sha256:45ca26bedda5e227'
-translatedAt: '2026-11-18T10:46:24.028840+00:00'
+sourceCommitSha: '2ec89e45c'
+sourceContentHash: 'sha256:8798d19701fba816'
+sourceBodyHash: 'sha256:c99f99e7d8ef6b61'
+translatedAt: '2026-12-24T07:59:01+00:00'
 ---
 
 ![Yang Shuang-zi, wearing a dark jacket and standing calmly beside the award trophy at the National Book Awards ceremony in New York on November 20, 2024](/article-images/art/taiwan-travelogue-yang-shuang-zi-nba-2024.webp)
@@ -75,15 +75,15 @@ On June 8, 2015, the two left the hospice ward and returned to their rental home
 
 Eleven account books in all, from 1999, when the sisters were 15, until the day before the younger sister died.
 
-> 📝 **Curator's note:** Many reports on the awards turned Yang Shuang-zi into an inspirational story of "transforming the pain of bereavement into literary achievement." But before _Taiwan Travelogue_ was published in 2020, Yang Jo-tzu herself said something far heavier in an interview with Openbook: "All the remaining years of my life were given to me by my younger sister."[^11] Every year she has lived since that day has been borrowed time.
+> 📝 **Curator's note:** Many reports on the awards turned Yang Shuang-zi into an inspirational story of "transforming the pain of bereavement into literary achievement." In a profile published in 2020, Openbook recorded a phrase Yang Jo-tzu often used: "All the remaining years of my life were given to me by my younger sister."[^11] Every year she has lived since that day has been borrowed time.
 
 ## A woman named "Chizuko Aoyama" does not exist, yet she wrote a book
 
-_Taiwan Travelogue_ was first published by SpringHill Publishing in March 2020. The cover byline was printed as follows:
+_Taiwan Travelogue_ was first published by SpringHill Publishing in March 2020.[^12] The cover byline was printed as follows:
 
 "**Written by Chizuko Aoyama / Translated by Yang Shuang-zi**"
 
-The book band also called it "a 'translated' novel." On the eve of publication, bookstore staff even classified it under "Japanese literature in translation." It was not until Yang Shuang-zi publicly admitted in a pre-publication interview that Chizuko Aoyama was fictional, and that the entire book had been written by Yang herself[^12].
+The book band also called it "a 'translated' novel." On the eve of publication, bookstore staff briefly classified it under "Japanese literature in translation." According to Openbook, Yang Shuang-zi explained on Facebook on March 30, 2020, that Chizuko Aoyama was fictional and that she had written the entire book herself. SpringHill Publishing confirmed this in a statement on April 10.[^11]
 
 The book has four layers of pseudonymous construction. The outermost layer is the author-translator byline on the cover. The second is the preface, signed by "Niibi Sagako," a fictional figure who had appeared in Yang Shuang-zi's other novels. The third is the 12-chapter main text, in which the fictional Japanese aristocratic woman writer Chizuko Aoyama recalls in the first person her 1938 journey to Taiwan for invited lectures, traveling along the north-south railway from Taipei and Taichung to Kaohsiung, accompanied by the Taiwanese woman interpreter Wang Chizuru. The fourth is the afterword, a "translator's note" attributed to "Yang Jo-hui," which imitates the tone of a translator researching the original author and lists fictional footnotes[^13].
 
@@ -124,9 +124,9 @@ Translator Lin King was born in New York City in December 1993 and holds both Ta
 
 Her principles of translation match the temperament of the book as a whole. She said: "For me, translation is a way of coming home." She also said: "In American publishing, accurate translation is impossible and unnecessary. What they seek is 'seamless' translation." What she pursued was the opposite: allowing readers to "feel" the presence of translation. On the Booker stage, she used a food metaphor to express this position: "I hope we can begin to think of translation not as 'fruit puree,' but as 'juicy fruit chunks,' and proudly label it on the packaging."[^25]
 
-In March 2024, Graywolf Press published the U.S. edition. On November 20, 2024, it won the 75th National Book Award for Translated Literature at the New York ceremony, becoming the first Taiwanese work to receive the award and the first book translated from Chinese into English to do so. Within a week of the award, 15,000 more copies were printed in Taiwan and 9,000 more in the United States[^26].
+On November 12, 2024, Graywolf Press published the U.S. edition.[^35] On November 20, 2024, it won the 75th National Book Award for Translated Literature at the New York ceremony, becoming the first Taiwanese work to receive the award and the first book translated from Chinese into English to do so. Within a week of the award, 15,000 more copies were printed in Taiwan and 9,000 more in the United States[^26].
 
-On December 19, 2024, President Lai Ching-te received Yang Shuang-zi and Lin King at the Presidential Office. Beginning that year, Lin King also went on to win the 2025 Baifang Schell Book Prize for Translation and the ALTA First Translation Prize. The Japanese translation by Kumiko Miyake won the 10th Japan Translation Grand Prize. In 2025, Yang Shuang-zi herself won the 44th Wu San-lien Award in literature[^27].
+On December 19, 2024, President Lai Ching-te received Yang Shuang-zi and Lin King at the Presidential Office. Beginning that year, Lin King also went on to win the 2025 Baifang Schell Book Prize for Translation and the ALTA First Translation Prize. Yuko Miura's Japanese translation won the 10th Japan Translation Grand Prize.[^36] In 2025, Yang Shuang-zi herself won the 44th Wu San-lien Award in literature[^27].
 
 In March 2026, And Other Stories published the U.K. edition. In April, the book was shortlisted for the Booker. On May 19, it received the prize at Tate Modern in London. After the Booker win, Chuang Jui-lin described the impact in an interview this way: "The award effect for _Taiwan Travelogue_ this time has already been stronger than when the writer Han Kang won the Nobel Prize in Literature." In the three days after the award, SpringHill reprinted the book three times, for a total of 70,000 copies; added to the 40,000 accumulated over the previous five years, the total print run in Taiwan reached 110,000. International rights had been sold in 24 countries, with physical editions already published in six: the United States, the United Kingdom, Australia, Japan, South Korea, and Finland[^28].
 
@@ -202,9 +202,9 @@ This article uses three Wikimedia Commons images licensed under CC BY-SA 4.0, al
 
 [^10]: [Mirror Media: Love of the Twins series](https://www.mirrormedia.mg/story/20170331pol011) — Details how the elder sister took over the accounting on the day her younger sister died, spending three days decoding the check marks, circles, triangles, and other symbols in the account books that only the younger sister had understood.
 
-[^11]: [Openbook: Profile - a novel that creates an author? Interview with Taiwan Travelogue author Yang Shuang-zi (2020)](https://www.openbook.org.tw/article/p-63419) — Yang Shuang-zi's pre-publication 2020 interview with Openbook, in which she said the later frequently quoted line: "All the remaining years of my life were given to me by my younger sister."
+[^11]: [Openbook: Profile - a novel that creates an author? Interview with Taiwan Travelogue author Yang Shuang-zi (2020)](https://www.openbook.org.tw/article/p-63419) — Published April 10, 2020. The profile records Yang's March 30 Facebook post about the fictional author and SpringHill's April 10 statement, and includes Yang's recollections of her sister.
 
-[^12]: [Wikipedia: Taiwan Travelogue](https://zh.wikipedia.org/zh-tw/%E8%87%BA%E7%81%A3%E6%BC%AB%E9%81%8A%E9%8C%84) — Details the March 2020 first edition from SpringHill Publishing, published under the byline "written by Chizuko Aoyama / translated by Yang Shuang-zi," and the pre-publication disclosure of its pseudotranslation structure.
+[^12]: [San Min Bookstore: Taiwan Travelogue](https://www.sanmin.com.tw/product/index/007659406) — Bibliographic record for the first SpringHill edition.
 
 [^13]: [Wikipedia: Taiwan Travelogue - pseudonymous structure of the afterword](https://zh.wikipedia.org/zh-tw/%E8%87%BA%E7%81%A3%E6%BC%AB%E9%81%8A%E9%8C%84) — Records the book's four-layer pseudonymous structure: the cover author-translator byline, a preface by the fictional figure Niibi Sagako, the 12-chapter main text, and a translator's afterword written in the name of "Yang Jo-hui."
 
@@ -249,3 +249,7 @@ This article uses three Wikimedia Commons images licensed under CC BY-SA 4.0, al
 [^33]: [The Reporter: Interview with Yang Shuang-zi](https://www.twreporter.org/a/interview-taiwan-travelogue-a-novel-writer-yang-shuang-zi) — Yang Shuang-zi explains in her own words the writing motive that emerged after the 2014 Sunflower Movement and her thinking on Taiwan-China relations: "The key question to answer was: what exactly is different between Taiwan and China?"
 
 [^34]: [U People: The twins' lives and writing poured into one person](https://topic.udn.com/event/2025_0310) — In a deep interview with _U People_ of _United Daily News_, Yang Shuang-zi mentions her regret that her younger sister did not live to see _Taiwan Travelogue_ win these awards: "If only this result had come a little earlier; perhaps my younger sister could have seen it."
+
+[^35]: [Graywolf Press: Fall 2024 Catalog](https://books-events.graywolfpress.org/fall-2024-catalog-0) — Lists November 12, 2024, as the U.S. publication date.
+
+[^36]: [Chuokoron-Shinsha: Taiwan Travelogue wins the 2026 International Booker Prize](https://prtimes.jp/main/html/rd/p/000000093.000065430.html) — The Japanese publisher's press release identifies Yuko Miura (三浦裕子) as the translator and records the 10th Japan Translation Grand Prize.

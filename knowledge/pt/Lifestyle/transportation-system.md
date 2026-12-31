@@ -1,20 +1,20 @@
 ---
-title: 'Sistema de transporte de Taiwan: como uma ilha se comprimiu em 90 minutos'
-description: 'Em 1946, Taiwan passou da noite para o dia da condução à esquerda para a direita. A Cordilheira Central atravessa a ilha de norte a sul por 273 km, cortando os 36.000 km² em duas metades. Sessenta anos depois, o trem de alta velocidade comprimiu 394 km em 90 minutos, e o túnel de Hsuehshan reduziu a viagem a Yilan de 2 horas para 40 minutos. Uma década depois, 14 milhões de motos entupiam cada cruzamento. A história do transporte desta ilha é a história da sua identidade.'
+title: 'Sistema de Transporte de Taiwan: Como uma ilha se comprimiu em 90 minutos'
+description: 'Em 1946, o Taiwan mudou do volante à esquerda para o volante à direita da noite para o dia. A Cordilheira Central atravessa a ilha de norte a sul, dividindo os 36.000 km² em duas metades, leste e oeste. Sessenta anos depois, o Trem de Alta Velocidade comprimiu 394 km em 90 minutos, e o Túnel de Xueshan reduziu a viagem para Yilan de 2 horas para apenas 40 minutos. Mais dez anos depois, 14 milhões de motocicletas lotavam cada cruzamento. A história do transporte desta ilha é a sua própria história de identidade.'
 date: 2026-04-26
 category: 'Lifestyle'
 tags:
   [
-    'transporte',
-    'trem de alta velocidade',
-    'metrô',
-    'motos',
+    'Transporte',
+    'Trem de Alta Velocidade',
+    'Metrô',
+    'Motocicleta',
     'YouBike',
     'Gogoro',
     'EasyCard',
-    'aviação',
-    'transporte marítimo',
-    'túnel de Hsuehshan',
+    'Aviação',
+    'Transporte Marítimo',
+    'Túnel de Xueshan',
   ]
 subcategory: '交通與移動'
 author: 'Taiwan.md Contributors'
@@ -42,10 +42,10 @@ datasets:
     why: '文中「2023 年死亡超過 3,000 人」是全國數字，這是同一條曲線的單一直轄市 24 年序列'
     verified: 2026-06-10
 translatedFrom: 'Lifestyle/台灣交通系統.md'
-sourceCommitSha: '43e4f0bd21'
-sourceContentHash: 'sha256:4d9178ed213c2c69'
-sourceBodyHash: 'sha256:6af5218200c9be2b'
-translatedAt: '2026-12-03T20:05:18+08:00'
+sourceCommitSha: '7112a42174'
+sourceContentHash: 'sha256:9d80f7c305c5c614'
+sourceBodyHash: 'sha256:747cb56177e76717'
+translatedAt: '2026-12-23T17:02:20.515481+00:00'
 ---
 
 # Sistema de transporte de Taiwan: como uma ilha se comprimiu em 90 minutos
@@ -58,28 +58,28 @@ No dia anterior, a ilha ainda circulava pela esquerda: regra deixada por cinquen
 
 Essa inversão espelhada é o momento mais brusco da história do transporte em Taiwan. Mas também é uma metáfora: o sistema de transporte desta ilha nunca cresceu devagar, foi remodelado uma decisão de cada vez.
 
-## A Cordilheira Central: o muro que corta a ilha em duas
+## Cordilheira Central: a muralha que divide a ilha ao meio
 
-Para entender o transporte de Taiwan, primeiro há que entender a forma da ilha.
+Para entender o transporte em Taiwan, é preciso primeiro entender o formato desta ilha.
 
-394 km de comprimento, 144 km de largura, 36.193 km² de área. A Cordilheira Central percorre cerca de 273 km no sentido norte-sul, com altitude média superior a 2.000 m, dividindo a ilha em duas metades completamente diferentes[^21]. A oeste, planície costeira abaixo de 100 m, de Keelung a Kaohsiung, terreno plano que abriga 90% da população, cinco das seis cidades especiais e todas as fábricas de processo avançado da TSMC. A leste, os condados de Hualien e Taitung, população somada inferior a 600 mil, ligados ao resto por uma ferrovia (Linha Norte / Linha Sul) e uma rodovia (Su-Hua / Sul-Link).
+A ilha possui 394 km de comprimento, 144 km de largura e uma área de 35.808 km²[^21]. A Cordilheira Central estende-se por cerca de 320 km em linha reta, partindo de Suao ao norte até Eluanbi ao sul, dividindo a ilha em duas metades completamente diferentes[^29]. O oeste é um corredor de planícies abaixo dos 100 metros de altitude, plano desde Keelung até Kaohsiung, que abriga 90% da população de Taiwan, cinco das seis grandes metrópoles e todas as fábricas de processos avançados da TSMC. O leste compreende os dois condados de Hualien e Taitung, com uma população combinada de menos de 600 mil habitantes, dependendo de uma linha ferroviária (Linha Norte/Linha Sul) e de uma rodovia (Suhua/Linha Sul) para manter a conexão com o exterior.
 
-![Entrada do túnel de Hsuehshan na Autoestrada Nacional 5, um veículo entrando no túnel, edifício de gestão listrado em vermelho e branco ao lado da entrada na encosta](/article-images/lifestyle/hsuehshan-tunnel-portal-2008.webp)
+![Entrada do Túnel de Hsuehshan na National Freeway 5; um carro entra no túnel, ao lado da entrada há um edifício administrativo em vermelho e branco e uma encosta montanhosa](/article-images/lifestyle/hsuehshan-tunnel-portal-2008.webp)
 
-_Entrada do túnel de Hsuehshan em 2008, dois anos após a inauguração. 12,9 km sob a montanha, transformando a rota Taipé-Yilan de contornar a serra em atravessá-la. Foto: pacificmorningpost. [CC BY 2.0 via Wikimedia Commons](https://commons.wikimedia.org/wiki/File:June_25,_2008_Hsuehshan_Tunnel.jpg)._
+_A entrada do Túnel de Hsuehshan em 2008, dois anos após a abertura ao tráfego. Com 12,9 km atravessando o interior da montanha, o trajeto de Taipé a Yilan deixou de ser uma travessia por cima da montanha para se tornar um percurso através dela. Photo: pacificmorningpost. [CC BY 2.0 via Wikimedia Commons](https://commons.wikimedia.org/wiki/File:June_25,_2008_Hsuehshan_Tunnel.jpg)._
 
-Essa barreira geológica ditou a prioridade de todos os grandes projetos de transporte. Antes da inauguração do túnel de Hsuehshan em 2006, Taipé a Yilan exigia contornar pela Rodovia Norte-Yilan ou pegar a Linha Norte, viagem de quase 2 horas. O túnel de 12,9 km — então o segundo mais longo da Ásia em rodovia — reduziu o trecho a 40 minutos[^22]. Em 2020, a abertura total da Su-Hua Melhorada retificou e tunelou o perigoso trecho costeiro entre Su'ao e Chongde, cortando de 2,5 horas para 1 hora, mas gerando controvérsia ambiental: qual o preço da natureza pela conveniência do transporte, sem consenso[^23].
+Esta barreira geográfica moldou as prioridades de todas as grandes construções de infraestrutura de transporte. Antes da abertura do Túnel de Hsuehshan em 2006, o trajeto de Taipé a Yilan exigia contornar pela rodovia Beiyi ou seguir pela linha ferroviária Norte, levando quase 2 horas. O Túnel de Hsuehshan, com seus 12,9 km de extensão, era na época o segundo maior túnel rodoviário da Ásia e reduziu esse tempo para 40 minutos[^22]. Em 2020, a conclusão total da Suhua Melhorada permitiu que o perigoso trecho costeiro entre Suao e Chongde fosse retificado com novos túneis, reduzindo o tempo de 2,5 horas para 1 hora; no entanto, isso também gerou controvérsias ambientais: não há consenso sobre quanto custo natural deve ser pago em nome da conveniência do transporte[^23].
 
 ```tw-slope
-Túnel de Hsuehshan (2006) e Su-Hua Melhorada (2020), cada um cortou o tempo de viagem em mais de 60% (minutos)
-Antes | Depois
+Túnel de Hsuehshan (2006) e Suhua Melhorada (2020), ambos reduzindo o tempo de viagem em mais de 60% (minutos)
+Antes da abertura | Após a abertura
 Taipé → Yilan | 120 | 40
-Su'ao → Chongde | 150 | 60
-Fonte: Dados de engenharia do Túnel de Hsuehshan na Autoestrada Nacional 5 e da Su-Hua Melhorada na Prov. 9 (compilados da Wikipédia)
+Suao → Chongde | 150 | 60
+Fonte: Dados das obras do Túnel de Hsuehshan (National Freeway 5) e da Suhua Melhorada (Rota 9) (compilado de artigos da Wikipédia)
 ```
 
-> **📝 Nota do curador**
-> A Cordilheira Central é o «parâmetro inegociável» do transporte em Taiwan. Cada túnel transversal multiplica custos e alonga prazos em mais de uma década. Por isso o trem de alta velocidade segue o corredor ocidental (planície), por isso a velocidade norte-sul supera em muito a leste-oeste, por isso Hualien-Taitung até hoje não tem autoestrada. A geografia determinou a dependência de rotas.
+> **📝 Nota do Curador**
+> A Cordilheira Central é o "parâmetro inegociável" das obras de transporte em Taiwan. A dificuldade técnica de cada túnel que atravessa a montanha faz com que os custos de construção dobrem e os prazos se estendam por mais de dez anos. Por isso, o trem de alta velocidade segue o corredor oeste (terreno plano); por isso, as velocidades norte-sul são muito superiores às leste-oeste; e por isso, Hualien e Taitung ainda não possuem uma rodovia expressa. A geografia determina a dependência de trajetória.
 
 ## Trem de alta velocidade: uma aposta política ao escolher o Japão
 
@@ -246,58 +246,60 @@ As 5 imagens CC / domínio público deste artigo estão em cache em `public/arti
 
 ## Referências
 
-[^1]: [Left- and right-hand traffic — Wikipedia](https://en.wikipedia.org/wiki/Left-_and_right-hand_traffic) — Em 8 de junho de 1946, Taiwan mudou da esquerda para a direita, alinhando-se à determinação do Governo Nacionalista
+[^1]: [Left- and right-hand traffic — Wikipedia](https://en.wikipedia.org/wiki/Left-_and_right-hand_traffic) — Em 8 de junho de 1946, Taiwan mudou da condução à esquerda para a condução à direita, em conformidade com as regulamentações unificadas do Governo Nacional.
 
-[^2]: [Taiwan High Speed Rail — Wikipedia](https://zh.wikipedia.org/wiki/%E5%8F%B0%E7%81%A3%E9%AB%98%E9%90%B5) — Processo decisório de 2000 que trocou o sistema europeu TGV pelo Shinkansen japonês
+[^2]: [Taiwan High Speed Rail — Wikipédia](https://zh.wikipedia.org/wiki/%E5%8F%B0%E7%81%A3%E9%AB%98%E9%90%B5) — O processo de decisão de mudar do sistema europeu TGV para o sistema japonês Shinkansen no ano 2000.
 
-[^3]: [Economic Daily News: Volume do trem de alta velocidade explode, supera pico pré-pandemia](https://money.udn.com/money/story/8888/7723056) — 2024: 78,25 milhões de passageiros no ano, média diária de 214 mil
+[^3]: [Economic Daily: Volume de passageiros do HSR explode, superando os picos pré-pandemia](https://money.udn.com/money/story/8888/7723056) — 78,25 milhões de viagens em todo o ano de 2024, com uma média diária de 214 mil pessoas.
 
-[^4]: [Site oficial da Taiwan High Speed Rail: Informações corporativas](https://www.thsrc.com.tw/corp/9571df11-8524-4935-8a46-0d5a72e6bc7c) — Passageiros acumulados beiram 1 bilhão (até início de 2026)
+[^4]: [Site Oficial da Taiwan High Speed Rail: Informações Corporativas](https://www.thsrc.com.tw/corp/9571df11-8524-4935-8a46-0d5a72e6bc7c) — Número acumulado de passageiros próximo a 1 bilhão (até o início de 2026).
 
-[^5]: [Taipei Metro — Wikipedia](https://zh.wikipedia.org/zh-tw/%E8%87%BA%E5%8C%97%E6%8D%B7%E9%81%8B) — Linha Muzha iniciou operação em 28 de março de 1996
+[^5]: [Metrô de Taipei — Wikipédia](https://zh.wikipedia.org/zh-tw/%E8%87%BA%E5%8C%97%E6%8D%B7%E9%81%8B) — A Linha Wuzhou foi inaugurada em 28 de março de 1996.
 
-[^6]: [Site oficial da Taipei Rapid Transit Corporation](https://www.metro.taipei/) — 117 estações, 131,1 km, média diária superior a 2 milhões de passageiros
+[^6]: [Site Oficial da Taipei Rapid Transit Corporation](https://www.metro.taipei/) — 117 estações, 131,1 km, com média diária de passageiros superior a 2 milhões.
 
-[^7]: Proibição de comer e beber no metrô de Taipé vigente desde a inauguração em 1996, multa de NT$1.500 a 7.500. Consenso social de longa data em Taiwan
+[^7]: As regulamentações que proíbem o consumo de alimentos e bebidas no metrô de Taipei estão em vigor desde a sua inauguração em 1996; infratores são multados entre NT$1.500 e NT$7.500. Trata-se de um consenso social de longo prazo em Taiwan.
 
-[^8]: [Kaohsiung Light Rail — Wikipedia](https://zh.wikipedia.org/wiki/%E9%AB%98%E9%9B%84%E8%BC%95%E8%BB%8C) — Visão geral da linha circular e operação
+[^8]: [Kaohsiung Light Rail — Wikipédia](https://zh.wikipedia.org/wiki/%E9%AB%98%E9%9B%84%E8%BC%95%E8%BB%8C) — Rota do VLT circular e panorama operacional.
 
-[^9]: Registro de motos em Taiwan ~14 milhões, ~678 por mil habitantes. Fonte: Estatísticas da Direção-Geral de Rodovias
+[^9]: O número de motocicletas registradas em Taiwan é de aproximadamente 14 milhões, cerca de 678 por mil habitantes. Fonte: Estatísticas da Administração de Rodovias do Ministério dos Transportes.
 
-[^10]: «Cachoeira de motos» (scooter waterfall) é termo comum entre turistas estrangeiros e mídias sociais para descrever os pelotões de motos nos cruzamentos de Taiwan; vídeos relacionados abundam no YouTube
+[^10]: 'Scooter waterfall' (cachoeira de scooters) é um termo comum usado por turistas estrangeiros e nas redes sociais para descrever o fluxo de motocicletas nos cruzamentos de Taiwan; vídeos relacionados são amplamente difundidos no YouTube.
 
-[^11]: [Legalese em linguagem simples: Especial sobre direito de via das motos — Fim da lei marcial das motos?](https://opinion.udn.com/opinion/story/10043/6442871) — Análise do contexto histórico e debate de reforma das restrições às motos em Taiwan
+[^11]: [Linguagem Jurídica Simples: Especial sobre Direitos de Via de Motocicletas — Quebrando a Lei Marcial das Motocicletas?](https://opinion.udn.com/opinion/story/10043/6442871) — Análise do contexto histórico e dos debates de reforma sobre as restrições aos direitos de via das motocicletas em Taiwan.
 
-[^12]: Mortes no trânsito em Taiwan ~3.000 em 2023, nível alto entre países desenvolvidos. Maioria em motos. Números exatos devem seguir o portal de segurança viária do Ministério dos Transportes
+[^12]: Em 2023, o número de mortes por acidentes de trânsito em Taiwan foi de aproximadamente 3.000, um nível considerado alto entre países desenvolvidos. Os acidentes de motocicleta representam a maioria. Para números específicos, consulte o Portal de Consulta de Informações de Segurança Viária do Ministério dos Transportes.
 
-[^13]: [Site oficial da Gogoro](https://www.gogoro.com/) — Explicação do sistema de troca de baterias e informações de implantação de GoStations
+[^13]: [Site Oficial da Gogoro](https://www.gogoro.com/) — Explicação do sistema de troca de baterias e informações sobre a implementação das GoStations.
 
-[^14]: [Gogoro Investor Relations: Horace Luke](https://investor.gogoro.com/management/horace-luke) — Trajetória de Luke Horace: Nike → Microsoft Xbox → HTC Chief Innovation Officer → fundou Gogoro em 2011
+[^14]: [Gogoro Investor Relations: Horace Luke](https://investor.gogoro.com/management/horace-luke) — Trajetória de Horace Luke: Nike → Microsoft Xbox → Diretor de Inovação da HTC → Fundador da Gogoro em 2011.
 
-[^15]: GoStations da Gogoro ultrapassam 2.500 unidades até 2025. Fonte: Dados oficiais da Gogoro
+[^15]: O número de estações de troca de baterias Gogoro GoStation ultrapassou 2.500 até 2025. Fonte: Dados oficiais da Gogoro.
 
-[^16]: [Gogoro — Wikipedia](https://en.wikipedia.org/wiki/Gogoro) — Abril de 2022, IPO na Nasdaq EUA, primeiro unicórnio taiwanês a abrir capital nos EUA
+[^16]: [Gogoro — Wikipédia](https://en.wikipedia.org/wiki/Gogoro) — Listada na Nasdaq nos EUA em abril de 2022, sendo a primeira startup unicórnio de Taiwan a abrir capital nos Estados Unidos.
 
-[^17]: Fatia de mercado de motos elétricas em Taiwan ~10% (estimativa 2024), prejuízos contínuos da Gogoro segundo demonstrações financeiras públicas
+[^17]: A participação de mercado de motocicletas elétricas em Taiwan é de aproximadamente 10% (estimativa de 2024); o prejuízo contínuo da Gogoro é uma informação constante em seus relatórios financeiros públicos.
 
-[^18]: [Site oficial da YouBike](https://www.youbike.com.tw/) — Apresentação do sistema e informações de estações: ver conteúdo do link original
+[^18]: [Site Oficial do YouBike](https://www.youbike.com.tw/) — Introdução ao sistema e informações sobre as estações: veja os detalhes no conteúdo do link original.
 
-[^19]: [Resultados operacionais da YouBike](https://www.youbike.com.tw/region/taipei/operation/) — Estações em Taipé ~1.745 até março de 2026
+[^19]: [Resultados Operacionais do YouBike](https://www.youbike.com.tw/region/taipei/operation/) — O número de estações na cidade de Taipei até março de 2026 era de aproximadamente 1.745.
 
-[^20]: [EasyCard — Wikipedia](https://zh.wikipedia.org/wiki/%E6%82%A0%E9%81%8A%E5%8D%A1) — Lançado em 2002, integra metrô, ônibus, lojas de conveniência e outros pagamentos
+[^20]: [EasyCard — Wikipédia](https://zh.wikipedia.org/wiki/%E6%82%A0%E9%81%8A%E5%8D%A1) — Lançada em 2002, integra pagamentos diversos para metrô, ônibus, lojas de conveniência, entre outros.
 
-[^21]: [Taiwan — Wikipedia](https://zh.wikipedia.org/wiki/%E8%87%BA%E7%81%A3) — Dados geográficos básicos: Cordilheira Central ~273 km, área 36.193 km², largura leste-oeste ~144 km
+[^21]: [Geography of Taiwan — Wikipedia](https://en.wikipedia.org/wiki/Geography_of_Taiwan) — A ilha principal de Taiwan tem 394 km de comprimento, 144 km de largura e uma área de 35.808 km².
 
-[^22]: [Túnel de Hsuehshan — Wikipedia](https://zh.wikipedia.org/wiki/%E9%9B%AA%E5%B1%B1%E9%9A%A7%E9%81%93) — 12,9 km, inaugurado em 2006, obra central da Autoestrada Nacional 5 (Chiang Wei-shui), reduziu Taipé-Yilan de ~2 h para 40 min
+[^22]: [Túnel de Xueshan — Wikipédia](https://zh.wikipedia.org/wiki/%E9%9B%AA%E5%B1%B1%E9%9A%A7%E9%81%93) — Com 12,9 km de extensão e inaugurado em 2006, é a obra central da Rodovia Nacional nº 5 (Jiang Weishui), reduzindo o tempo de viagem de Taipei a Yilan de cerca de 2 horas para 40 minutos.
 
-[^23]: [Su-Hua Melhorada — Wikipedia](https://zh.wikipedia.org/wiki/%E5%8F%B0%E9%84%A89%E7%B7%9A%E8%98%87%E8%8A%B1%E5%85%AC%E8%B7%AF%E5%B1%B1%E5%8D%80%E8%B7%AF%E5%BB%8A%E6%94%B9%E5%96%84%E8%A8%88%E7%95%AB) — Totalmente aberta em 2020, Su'ao a Chongde de 2,5 h para 1 h, inclui controvérsias ambientais da obra
+[^23]: [Suhua Highway Improvement Project — Wikipédia](https://zh.wikipedia.org/wiki/%E5%8F%B0%E9%84%A89%E7%B7%9A%E8%98%87%E8%8A%B1%E5%85%AC%E8%B7%AF%E5%B1%B1%E5%8D%80%E8%B7%AF%E5%BB%8A%E6%94%B9%E5%96%84%E8%A8%88%E7%95%AB) — Com a conclusão de todo o trecho em 2020, o tempo de viagem do trecho Suao ao trecho Chongde foi reduzido de 2,5 horas para 1 hora; inclui controvérsias ambientais relacionadas à engenharia.
 
-[^24]: [Taoyuan International Airport — Wikipedia](https://zh.wikipedia.org/wiki/%E8%87%BA%E7%81%A3%E6%A1%83%E5%9C%92%E5%9C%8B%E9%9A%9B%E6%A9%9F%E5%A0%B4) — 2024: ~44 milhões de passageiros, maior aeroporto internacional de Taiwan
+[^24]: [Aeroporto Internacional de Taoyuan — Wikipédia](https://zh.wikipedia.org/wiki/%E8%87%BA%E7%81%A3%E6%A1%83%E5%9C%92%E5%9C%8B%E9%9A%9B%E6%A9%9F%E5%A0%B4) — O volume de passageiros em 2024 foi de aproximadamente 44 milhões, sendo o maior aeroporto internacional de Taiwan.
 
-[^25]: [Terminal 3 do Aeroporto Internacional de Taoyuan — Wikipedia](https://zh.wikipedia.org/wiki/%E8%87%BA%E7%81%A3%E6%A1%83%E5%9C%92%E5%9C%8B%E9%9A%9B%E6%A9%9F%E5%A0%B4%E7%AC%AC%E4%B8%89%E8%88%AA%E5%BB%88) — Progresso da obra e planejamento de capacidade total de 82 milhões de passageiros/ano
+[^25]: [Terminal 3 do Aeroporto Internacional de Taoyuan — Wikipédia](https://zh.wikipedia.org/wiki/%E8%87%BA%E7%81%A3%E6%A1%83%E5%9C%92%E5%9C%8B%E9%9A%9B%E6%A9%9F%E5%A0%B4%E7%AC%AC%E4%B8%89%E8%88%AA%E5%BB%88) — Inclui o progresso da engenharia e o planejamento para aumentar a capacidade do aeroporto para 82 milhões de passageiros após a conclusão total.
 
-[^26]: [Porto de Kaohsiung — Wikipedia](https://zh.wikipedia.org/wiki/%E9%AB%98%E9%9B%84%E6%B8%AF) — Inclui narrativa histórica de 3º maior porto de contêineres do mundo nos anos 1980-2000
+[^26]: [Porto de Kaohsiung — Wikipédia](https://zh.wikipedia.org/wiki/%E9%AB%98%E9%9B%84%E6%B8%AF) — Inclui a narrativa histórica de ter sido o terceiro maior porto de contêineres do mundo entre as décadas de 1980 e 2000.
 
-[^27]: [Lloyd's List Top 100 Container Ports 2024](https://lloydslist.com/) — Ranking global de portos de contêineres, 2024: Kaohsiung em 18º, ~9,43 milhões de TEU (ranking anual oficial prevalece)
+[^27]: [Lloyd's List Top 100 Container Ports 2024](https://lloydslist.com/) — Ranking mundial de portos de contêineres; em 2024, o Porto de Kaohsiung ocupou a 18ª posição, com um volume anual de movimentação de aproximadamente 9,43 milhões de TEUs (o ranking anual específico deve ser consultado nos anúncios oficiais).
 
-[^28]: [Porto de Keelung — Wikipedia](https://zh.wikipedia.org/wiki/%E5%9F%BA%E9%9A%86%E6%B8%AF) — Inclui estratégia de hub de cruzeiros e registro de escalas internacionais em 2024
+[^28]: [Porto de Keelung — Wikipédia](https://zh.wikipedia.org/wiki/%E5%9F%BA%E9%9A%86%E6%B8%AF) — Inclui a estratégia de transformação em porto base para cruzeiros e os recordes de atracação de cruzeiros internacionais em 2024.
+
+[^29]: [Cordilheira Central — Wikipédia](https://zh.wikipedia.org/zh-tw/%E4%B8%AD%E5%A4%AE%E5%B1%B1%E8%84%88) — Extensão da cordilheira e distância linear norte-sul de aproximadamente 320 km.

@@ -30,10 +30,10 @@ relatedDiary: ['2026-06-14-013210-呂冠緯-evolve']
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'People/呂冠緯.md'
-sourceCommitSha: 'd6420fe005'
-sourceContentHash: 'sha256:31321e2281658622'
-sourceBodyHash: 'sha256:5b5dbb7b472ae1b0'
-translatedAt: '2026-12-05T09:01:21.916726+00:00'
+sourceCommitSha: 'bceedfc739'
+sourceContentHash: 'sha256:ed9f49c19bed81ec'
+sourceBodyHash: 'sha256:36b071d60b539e4c'
+translatedAt: '2026-12-22T16:16:47.571510+00:00'
 ---
 
 # Lữ Quán Vĩ: Đỗ tấn cấp bằng bác sĩ nhưng không mặc áo blouse trắng, anh đã cược trên một điều khó chứng minh hơn cả cứu người
@@ -144,28 +144,30 @@ Nhưng phải cẩn thận với cụm từ "tự học AI theo khả năng riê
 
 Nói cách khác, AI ở Junyi là một công cụ có ích, nhưng "tự học thích ứng" phần này, tiếp thị thét lên to hơn công nghệ có thể làm được. Phân biệt thành thực này rất quan trọng, vì nó trực tiếp liên kết đến mâu thuẫn cứng nhất của toàn bộ bài viết.
 
-## Công nghệ giúp đỡ được nhiều nhất, chính là những người không bao giờ thiếu
+## Công nghệ có thể giúp đỡ nhiều nhất, lại chính là nhóm người ít thiếu thốn nhất
 
-Cái mà Lữ Quán Vĩ cược vào là: sử dụng nền tảng tự học trực tuyến, có thể xóa tan khoảng cách giáo dục.
+Mệnh đề mà Lữ Quán Vĩ (Lu Guan-wei) đặt cược là: sử dụng nền tảng tự học trực tuyến có thể xóa nhòa khoảng cách giáo dục.
 
-Nhưng bằng chứng học thuật toàn cầu, hầu như lệch một chiều đến điều ngược lại. Nhà nghiên cứu công nghệ giáo dục Justin Reich trong cuốn sách "Failure to Disrupt" (Công nghệ không thể thay đổi giáo dục một mình) đã chứng minh nhiều lần: tài nguyên tự học trực tuyến miễn phí, thường được những người đã có tài nguyên dùng tốt hơn[^23]. Nhà nghiên cứu giáo dục Mark Burns nói rõ hơn năm 2023: hiệu quả thực tế của giáo dục trực tuyến thường là "những người giàu về giáo dục càng giàu hơn, những người nghèo về giáo dục càng nghèo hơn" (the educationally rich getting richer while the educationally poor get poorer)[^24]. Đây là cái mà ngành giáo dục nói đến "Tác dụng Matthew": để dùng tốt công cụ tự học trực tuyến, bạn cần trang thiết bị, internet ổn định, tự kỷ luật, và còn có bố mẹ ở bên cạnh chỉ đạo: và những cái này, chính là những gì trẻ em yếu kém thiếu nhất. Nghiên cứu ở Hà Lan trong giai đoạn đóng cửa do dịch bệnh phát hiện ra, trẻ em từ gia đình có trình độ giáo dục thấp, tổn thất học tập cao hơn khoảng sáu mươi phần trăm so với những trẻ khác[^25]. Hình thức học tập quy mô lớn (MOOC) suốt lâu dài có tỷ lệ hoàn thành khóa học thấp hơn 13%, và những người hoàn thành được phân chia dọc theo những đường kinh tế và địa lý[^26].
+Tuy nhiên, các bằng chứng học thuật trên toàn thế giới gần như đều chỉ ra một hướng ngược lại. Nhà nghiên cứu công nghệ giáo dục Justin Reich trong cuốn 《Failure to Disrupt》 (Công nghệ đơn độc không thể đảo ngược giáo dục) đã lập luận lặp đi lặp lại rằng: các nguồn tài nguyên học tập trực tuyến miễn phí thường được những người vốn đã có sẵn nguồn lực sử dụng hiệu quả hơn[^23]. Nhà nghiên cứu giáo dục Mark Burns vào năm 2023 còn nói thẳng thắn hơn: hiệu quả thực sự của giáo dục trực tuyến thường là "the educationally rich getting richer while the educationally poor get poorer" (người giàu về giáo dục càng giàu thêm, người nghèo về giáo dục càng nghèo đi)[^24]. Đây chính là "hiệu ứng Matthew" mà giới giáo dục vẫn hay nhắc tới: để sử dụng tốt các công cụ tự học trực tuyến, bạn cần có thiết bị, mạng internet ổn định, tính tự giác, và cả sự giám sát của phụ huynh; mà tất cả những thứ này lại chính là những gì trẻ em yếu thế thiếu thốn nhất. Một nghiên cứu tại Hà Lan trong thời kỳ đại dịch đã phát hiện ra rằng, trẻ em từ các gia đình có trình độ học vấn thấp có tổn thất về học tập cao hơn khoảng 60% so với các trẻ em khác[^25]. Tỷ lệ hoàn thành các khóa học trực tuyến đại trà (MOOC) cũng duy trì ở mức dưới 13% trong thời gian dài, và những người hoàn thành khóa học lại phân hóa theo các đường ranh giới về kinh tế - xã hội và địa lý[^26].
 
-> ⚠️ **Quan điểm gây tranh cãi**: Người bình luận công nghệ giáo dục Audrey Watters có phê bình cay nghiệt hơn — cô tin rằng "miễn phí" cái cơ cấu bán hàng chính nó là một cái bẫy: khi một tài nguyên tuyên bố mở cửa miễn phí cho mọi người, thực tế nó mở rộng thường là khoảng cách giữa những người đã có khả năng dùng nó và những người khác[^27]. Tổ chức UNESCO (2023) thậm chí còn dùng "Thảm kịch Công nghệ Giáo dục" (Ed-Tech Tragedy) để mô tả hậu quả của sự số hóa tăng cấp vội vàng trong giai đoạn đóng cửa do dịch bệnh[^28]. Những tiếng nói này không hướng vào riêng Junyi, nhưng chúng là gió ngược cấu trúc mà những nền tảng như Junyi tự sinh ra phải chịu.
+> ⚠️ **Quan điểm tranh luận**: Lời phê bình của nhà bình luận công nghệ giáo dục Audrey Watters còn sắc bén hơn — bà cho rằng chính điểm bán hàng "miễn phí" là một cái bẫy: khi một nguồn tài nguyên tuyên bố mở cửa miễn phí cho tất cả mọi người, thực tế thứ mà nó làm nới rộng thường là khoảng cách giữa những người đã có khả năng sử dụng nó và những người còn lại[^27]. Tổ chức Giáo dục, Khoa học và Văn hóa Liên Hợp Quốc (UNESCO) thậm chí đã dùng cụm từ "Ed-Tech Tragedy" (Bi kịch công nghệ giáo dục) để mô tả hậu quả của việc số hóa vội vã trong thời kỳ đại dịch[^28]. Những tiếng nói này không nhắm vào một cá nhân cụ thể, nhưng chúng là những cơn gió ngược mang tính cấu trúc mà các nền tảng kiểu này vốn dĩ phải gánh chịu.
 
-Những con số của Đài Loan cũng chỉ rõ gió ngược này là có thật. Theo Đánh giá Năng lực Học sinh Quốc tế PISA 2022, học sinh thành phố và nông thôn ở Đài Loan sai khác nhau 54 điểm toán, quy đổi khoảng 2,7 năm học; đọc hiểu sai khác 49 điểm, khoa học sai khác 44 điểm[^29].
+Các con số tại Đài Loan cũng ủng hộ việc cơn gió ngược này là có thật. Theo đánh giá năng lực học sinh quốc tế PISA năm 2022, điểm toán của học sinh thành thị và nông thôn tại Đài Loan chênh lệch nhau 54 điểm, tương đương với khoảng cách 2,7 năm học; môn đọc hiểu chênh 49 điểm và khoa học chênh 44 điểm[^29].
 
 ```tw-bars
-*Toán | 54 | ≈2,7 năm học
+Toán | 54 | ≈2.7 năm học
 Đọc hiểu | 49 |
 Khoa học | 44 |
-Nguồn: PISA 2022 (OECD), Sai khác Điểm ba Môn Học sinh Thành Thị Nông Thôn Đài Loan (Điểm)
+Nguồn: PISA 2022 (OECD), khoảng cách điểm số giữa học sinh thành thị và nông thôn Đài Loan (điểm)
 ```
 
-Nhưng ở đây có một sự chuyển biến thường bị bỏ qua. Các nhà học chỉ đạo của Học viện Trung Ương như Hoàng Mạnh Hùng chỉ rõ, khoảng cách học tập ở Đài Loan không chỉ xảy ra giữa "thành phố với nông thôn" "trường với trường" mà còn, khoảng cách sâu hơn thực tế ẩn nấp trong cùng một trường, thậm chí cùng một lớp học; và hầu hết học sinh có thành tích thấp, tập trung ở khu vực thành thị và thị trấn, không ở những vùng nông thôn sâu xa nhất[^30]. Phát hiện này khiến cách gọi thuận tiện "khoảng cách thành thị-nông thôn" trở nên phức tạp: khoảng cách là có thật, nhưng hình dáng của nó, bị phân chia hơn so với "thành phố vs nông thôn", hơn là khó dùng một nền tảng để bù đắp một cách công bằng.
+Kết quả PISA 2025 được công bố vào tháng 9 năm 2026 cũng cho thấy ảnh hưởng của bối cảnh gia đình: nhóm 1/4 học sinh có điều kiện kinh tế - xã hội tốt nhất và nhóm 1/4 kém nhất tại Đài Loan có điểm khoa học trung bình chênh lệch nhau tới 91 điểm, gần tương đương với mức trung bình 85 điểm của OECD, và khoảng cách này không hề thu hẹp từ năm 2015 đến năm 2025[^52].
 
-Gió ngược cụ thể nhất, ở hiện trường nông thôn được ghi nhận bởi người báo chí. Trong giai đoạn đóng cửa do dịch bệnh, Ngọc Lý của Trung học ba Dân, 112 học sinh có 29 học sinh phải mượn máy tính từ trường: gần một phần tư số trẻ em không có trang thiết bị có thể dùng ở nhà[^31]. Tiểu học Vạn An chi nhánh Xung Hung chỉ có 2M ADSL, không thể chạy video trực tuyến, học sinh phải đi bộ đến trung tâm hoạt động cộng đồng mới có thể kết nối[^32]. Giáo viên Trung học Nhỏ A Lý Sơn Vương Ất Tây nói một câu khiến mọi người im lặng: "Ba phần còn lại, là bạn cũ không thể liên lạc được, chúng tôi đang phải theo sau ba phần đó."[^33] Người sáng lập "Giảng dạy Vì Đài Loan" (TFT) Lưu An Hương cũng nói, ở những khu vực này, thách thức do đóng cửa toàn bộ gây ra có thể chỉ có khoảng một phần mười có thể được trả lời bằng một câu trả lời tương đối đơn giản, "chín phần còn lại của những câu hỏi vẫn chưa có câu trả lời"[^34].
+Tuy nhiên, có một bước ngoặt thường bị bỏ qua ở đây. Các học giả như Hoàng Mẫn Hùng (Huang Min-hsiung) thuộc Viện Nghiên cứu Trung ương (Academia Sinica) chỉ ra rằng, khoảng cách học tập tại Đài Loan không chỉ xảy ra giữa "thành thị với nông thôn" hay "trường học này với trường học khác", mà sự chênh lệch sâu sắc hơn thực chất nằm ngay bên trong cùng một ngôi trường, thậm chí là trong cùng một lớp học; và đa số học sinh có thành tích kém lại tập trung ở các đô thị và thị trấn, chứ không phải ở những vùng sâu vùng xa nhất[^30]. Phát hiện này khiến cái nhãn "khoảng cách thành thị - nông thôn" vốn tiện lợi trở nên phức tạp hơn: khoảng cách là có thật, nhưng hình thái của nó vụn vặt hơn và khó có thể dùng một nền tảng duy nhất để bù đắp một cách đồng nhất so với mô hình "đô thị vs vùng sâu vùng xa".
 
-Một nền tảng tốt như vậy, trước tiên phải có máy tính, phải có internet đủ nhanh, phải có người theo sát sử dụng. Tác dụng Matthew ở đây rất cụ thể: nó là 29 máy tính mượn được ở Ngọc Lý, nó là đường internet chạy không được ở Vạn An, nó là ba phần không kết nối được trong lời nói của Vương Ất Tây. Cái mà Lữ Quán Vĩ cược vào, là để chống lại gió này.
+Cơn gió ngược cụ thể nhất nằm ở những ghi chép thực tế tại các vùng nông thôn. Trong thời gian tạm dừng đến trường do đại dịch, tại trường Trung học cơ sở Tam Quốc (Sankuo), trong số 112 học sinh thì có 29 em phải mượn máy tính từ nhà trường: gần một phần tư trẻ em không có thiết bị khả dụng tại nhà[^31]. Phân hiệu Chấn Hưng của Tiểu học Vạn An chỉ có đường truyền ADSL 2M, không thể chạy nổi các video trực tuyến, khiến học sinh phải đi bộ đến trung tâm hoạt động cộng đồng mới có thể kết nối mạng[^32]. Cô giáo Vương Ất Thiến (Wang Yi-qian) tại trường liên cấp Lý Sơn (Alishan) từng nói một câu khiến người ta phải lặng đi: "Một phần ba còn lại là những người bạn cũ mà chúng tôi không thể gặp thường xuyên, và chúng tôi đều đang đuổi theo một phần ba đó."[^33] Nhà sáng lập Tổ chức Vì Đài Loan (TFT), Lưu An Đình (Liu An-ting) cũng chia sẻ rằng, tại những khu vực này, thách thức do việc tạm dừng học tập toàn diện chỉ có khoảng 10% là có thể giải quyết bằng những câu trả lời tương đối đơn giản, "90% vấn đề còn lại vẫn chưa có lời giải"[^34].
+
+Một nền tảng dù tốt đến đâu, trước tiên phải có máy tính, có mạng đủ nhanh và có người đồng hành khi sử dụng. Hiệu ứng Matthew ở đây hiện hữu rất cụ thể: đó là 29 chiếc máy tính mượn tạm ở Ngọc Lý (Yuli), là đường truyền mạng không chạy nổi ở Vạn An, là "một phần ba không thể gặp thường xuyên" trong lời của Vương Ất Thiến. Điều mà Lữ Quán Vĩ đang đặt cược chính là đi ngược lại cơn gió này.
 
 <div
   class="video-embed"
@@ -173,7 +175,7 @@ Một nền tảng tốt như vậy, trước tiên phải có máy tính, phả
 >
   <iframe
     src="https://www.youtube.com/embed/neveYWSctgE"
-    title="Lữ Quán Vĩ: REMOTE TAIWAN | Nền tảng Giáo dục Junyi 2030 Hội nghị AI Giáo dục"
+    title="Lữ Quán Vĩ: REMOTE TAIWAN｜Hội nghị thường niên AI Giáo dục 2030 của Nền tảng Giáo dục Junyi"
     style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;"
     loading="lazy"
     allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
@@ -181,7 +183,7 @@ Một nền tảng tốt như vậy, trước tiên phải có máy tính, phả
   ></iframe>
 </div>
 
-_Kênh YouTube chính thức của nền tảng giáo dục Junyi: Lữ Quán Vĩ tại Hội nghị AI Giáo dục 2030, bài giảng "Remote Taiwan", nói chuyện chính là gió ngược nông thôn này, và cách anh bảo vệ rằng nông thôn cần không phải là tấm lòng thương hại, mà là được nhìn thấy._
+_Kênh chính thức của Nền tảng Giáo dục Junyi: Bài diễn thuyết "Remote Taiwan" của Lữ Quán Vĩ tại Hội nghị thường niên AI Giáo dục 2030 nói về chính cơn gió ngược ở vùng nông thôn, và quan điểm của anh rằng điều vùng nông thôn cần không phải là sự thương hại, mà là được nhìn nhận._
 
 ## Anh đối phó như thế nào với gió đó: và cách anh thừa nhận thành thực cái bức tường đó
 
@@ -253,106 +255,108 @@ Bài viết này sử dụng 3 ảnh được cấp phép công khai và 3 video
 - [Lưu An Hương](/vi/people/liu-an-ting-teach-for-taiwan): Giảng dạy Vì Đài Loan (TFT), gửi người trẻ vào lớp học nông thôn trong hai năm
 - [Nhan Trường Thọ](/vi/people/stanley-yen): Từ cha đẻ du lịch chuyển hướng sang giáo dục vùng sâu, cái tên của Junyi là vay mượn từ anh
 
-## Tài Liệu Tham Khảo
+## Tài liệu tham khảo
 
-[^1]: [Lữ Quán Vĩ：Gửi đến sinh viên mới y khoa Đài Đại](https://kuanweilu.blogspot.com/2015/09/NewNTUMEDers.html) — Blog năm 2015 của Lữ Quán Vĩ, tự thuật "đã hoàn thành bảy năm đào tạo y khoa, đỗ tấn cấp bằng bác sĩ nội khoa, nhưng chưa bước vào đào tạo bác sĩ nội trú", là nguồn trực tiếp nhất của "không mặc áo blouse trắng".
+[^1]: [Lữ Quán Vĩ: Gửi tân sinh viên khoa Y Đại học Quốc gia Đài Loan](https://kuanweilu.blogspot.com/2015/09/NewNTUMEDers.html) — Blog năm 2015 của Lữ Quán Vĩ, tự thuật rằng "sau bảy năm đào tạo y khoa, đã thi đỗ chứng chỉ bác sĩ đa khoa nhưng lại không bước vào chương trình đào tạo bác sĩ nội trú", là nguồn trực tiếp nhất cho câu nói "không khoác lên mình chiếc áo blouse trắng".
 
-[^2]: [Phác thảo Phương Tân Châu：Trao cơ hội cho người trẻ](https://official.junyiacademy.org/blog/chance-to-youth/) — Trang web chính thức Junyi được viết bởi Lữ Quán Vĩ, ghi lại dòng thời gian thực tập của anh năm thứ bảy tại chi nhánh Vân Lâm của Bệnh viện Đài Đại, được truyền cảm hứng bởi Khan Academy, xuất ngũ sau và gia nhập Thành Thành.
+[^2]: [Chân dung Phương Tân Chu: Trao cơ hội cho người trẻ](https://official.junyiacademy.org/blog/chance-to-youth/) — Trang web chính thức của Junyi do Lữ Quán Vĩ viết, ghi lại dòng thời gian khi ông thực tập tại Chi nhánh Vân Lâm thuộc Đại học Quốc gia Đài Loan vào năm thứ bảy đại học, được truyền cảm hứng bởi Khan Academy và gia nhập Thành Trí sau khi xuất ngũ.
 
-[^3]: [Tương lai Gia Đình：Tiếp Lấy Gánh Nặng Của Lữ Quán Vĩ](https://futureparenting.cwgv.com.tw/family/content/index/28863) — Phỏng vấn tạp chí Tương Lai Gia Đình, người báo chí diễn giải lại câu hỏi của Lữ Quán Vĩ khi gặp bệnh nhân nữ được cha mẹ lớn nuôi tại chi nhánh Vân Lâm, tự hỏi nếu sinh ra trong hoàn cảnh đó có thể trở thành bản thân ngày hôm nay không.
+[^3]: [Tương lai Family: Lữ Quán Vĩ tiếp nhận trọng trách](https://futureparenting.cwgv.com.tw/family/content/index/28863) — Phỏng vấn chuyên sâu của Vision Forum Future Family, phóng viên thuật lại việc Lữ Quán Vĩ gặp gỡ bệnh nhân là trẻ em được ông bà nuôi dưỡng tại Chi nhánh Vân Lâm, và tự hỏi liệu nếu ở trong hoàn cảnh đó, mình có thể trở thành bản thân của ngày hôm nay hay không.
 
-[^4]: [Lữ Quán Vĩ：Tại sao tôi bỏ y để theo giáo dục](https://raylu.medium.com/我為何棄醫從教-86711e0d3300) — Tự thuật trên Medium của Lữ Quán Vĩ, ghi lại nguyên văn chính xác về trải nghiệm phòng chăm sóc cuối đời "mỗi người trước khi ra đi chỉ quan tâm đến quan hệ và mong muốn chưa hoàn thành".
+[^4]: [Lữ Quán Vĩ: Tại sao tôi từ bỏ ngành y để theo nghiệp giáo dục](https://raylu.medium.com/我為何棄醫從教-86711e0d3300) — Tự thuật trên Medium của Lữ Quán Vĩ, ghi lại nguyên văn những chiêm nghiệm tại phòng bệnh an ninh rằng "điều con người quan tâm nhất trước khi ra đi là các mối quan hệ và những nguyện vọng chưa thành".
 
-[^5]: [Lữ Quán Vĩ：Tại sao tôi bỏ y để theo giáo dục](https://raylu.medium.com/我為何棄醫從教-86711e0d3300) — Cùng bài tự thuật, ghi lại quan sát rằng trung tâm dạy thêm "chỉ có thể phục vụ những người có thể trả tiền dạy thêm cao".
+[^5]: [Lữ Quán Vĩ: Tại sao tôi từ bỏ ngành y để theo nghiệp giáo dục](https://raylu.medium.com/我為何棄醫從教-86711e0d3300) — Cùng bài tự thuật, ghi lại quan sát về việc các lớp luyện thi "chỉ có thể phục vụ những người có khả năng chi trả học phí cao".
 
-[^6]: [Lời chúc mừng Tốt nghiệp Junyi 2022](https://official.junyiacademy.org/blog/3mforgraduation/) — Lời chúc mừng của Lữ Quán Vĩ cho sinh viên tốt nghiệp, nguyên văn chính xác về "bác sĩ cần cứu từng người một⋯⋯sớm hơn, quy mô lớn hơn", thay thế lời trích dẫn phiên bản cũ không có nguồn.
+[^6]: [Lời chúc tại Lễ tốt nghiệp Junyi 2022](https://official.junyiacademy.org/blog/3mforgraduation/) — Lời chúc của Lữ Quán Vĩ dành cho các sinh viên tốt nghiệp, nguyên văn câu nói "Bác sĩ cần một người, cứu lấy từng người một... với quy mô sớm hơn và số lượng lớn hơn", thay thế cho những trích dẫn cũ không rõ nguồn gốc.
 
-[^7]: [Lữ Quán Vĩ：Tại sao tôi bỏ y để theo giáo dục](https://raylu.medium.com/我為何棄醫從教-86711e0d3300) — Cùng bài tự thuật, ghi lại anh đặt cho mình "thời hạn ba năm, nếu không có thành quả thì sẽ trở lại bệnh viện làm học viên của các bạn cùng khóa".
+[^7]: [Lữ Quán Vĩ: Tại sao tôi từ bỏ ngành y để theo nghiệp giáo dục](https://raylu.medium.com/我為何棄醫從教-86711e0d3300) — Cùng bài tự thuật, ghi lại thời hạn cắt lỗ mà ông đặt ra cho bản thân: "dấn thân vào giáo dục ba năm nếu không có thành tích thì sẽ quay lại bệnh viện".
 
-[^8]: [Lữ Quán Vĩ：Tại sao tôi bỏ y để theo giáo dục](https://raylu.medium.com/我為何棄醫從教-86711e0d3300) — Cùng bài tự thuật, ghi lại nguyên văn chính xác về sự đối thoại với bố mẹ "sẽ tự kiếm sống, không gây phiền cho họ".
+[^8]: [Lữ Quán Vĩ: Tại sao tôi từ bỏ ngành y để theo nghiệp giáo dục](https://raylu.medium.com/我為何棄醫從教-86711e0d3300) — Cùng bài tự thuật, ghi lại nguyên văn cuộc đối thoại với cha mẹ, cam kết rằng "sẽ tự nuôi sống bản thân và không làm phiền họ".
 
-[^9]: [Phác thảo Phương Tân Châu：Trao cơ hội cho người trẻ](https://official.junyiacademy.org/blog/chance-to-youth/) — Ghi lại rằng Lữ Quán Vĩ vào tháng 7 năm 2013 sau khi xuất ngũ chính thức gia nhập Quỹ Giáo dục Thành Thành với chức vụ giáo viên dự án.
+[^9]: [Chân dung Phương Tân Chu: Trao cơ hội cho người trẻ](https://official.junyiacademy.org/blog/chance-to-youth/) — Trang web chính thức của Junyi ghi lại việc Lữ Quán Vĩ gia nhập Quỹ Giáo dục Thành Trí với tư cách là giáo viên dự án sau khi xuất ngũ vào tháng 7 năm 2013.
 
-[^10]: [Phác thảo Phương Tân Châu：Trao cơ hội cho người trẻ](https://official.junyiacademy.org/blog/chance-to-youth/) — Trang web chính thức Junyi được viết bởi Lữ Quán Vĩ, ghi lại nguyên văn chính xác của cuộc điện thoại trước phẫu thuật của Phương Tân Châu "nếu lần này tôi không thể quay lại, bạn vui lòng tiếp tục công việc này, ít nhất mười năm, được không? Tôi tin tưởng bạn".
+[^10]: [Chân dung Phương Tân Chu: Trao cơ hội cho người trẻ](https://official.junyiacademy.org/blog/chance-to-youth/) — Trang web chính thức của Junyi do Lữ Quán Vĩ viết, ghi lại nguyên văn cuộc điện thoại trước ca phẫu thuật ung thư phổi của Phương Tân Chu vào năm 2013: "Xin hãy tiếp tục... ít nhất mười năm nữa, được không? Tôi tin bạn".
 
-[^11]: [Bài tưởng niệm Phương Tân Châu](https://official.junyiacademy.org/blog/xin-zhou-fang/) — Bài tưởng niệm Phương Tân Châu trên trang web chính thức Junyi, ghi lại phiên bản trực tiếp hơn của sự trao phó "làm tốt công việc ở Junyi 10 năm, vì 10 năm mới có cơ hội thay đổi giáo dục".
+[^11]: [Bài viết tưởng niệm Phương Tân Chu](https://official.junyiacademy.org/blog/xin-zhou-fang/) — Trang web chính thức của Junyi tưởng niệm Phương Tân Chu, ghi lại lời ủy thác của ông: "Hãy làm thật tốt tại Junyi trong 10 năm, vì phải mất 10 năm mới có cơ hội thay đổi giáo dục".
 
-[^12]: [Phác thảo Phương Tân Châu：Trao cơ hội cho người trẻ](https://official.junyiacademy.org/blog/chance-to-youth/) — Cùng bài viết, ghi lại phản ứng của Lữ Quán Vĩ về sự tin tưởng của Phương Tân Châu "nguyên văn chính xác là một người trẻ có tiềm năng phát triển, loại tin tưởng này gần như tôi chưa bao giờ gặp từ người lớn".
+[^12]: [Chân dung Phương Tân Chu: Trao cơ hội cho người trẻ](https://official.junyiacademy.org/blog/chance-to-youth/) — Cùng bài viết, ghi lại nguyên văn phản hồi của Lữ Quán Vĩ trước sự tin tưởng của Phương Tân Chu: "Hóa ra... là một người trẻ có tiềm năng phát triển".
 
-[^13]: [Junyi Câu Hỏi Thường Gặp](https://official.junyiacademy.org/about/faqs/) — Giải thích chính thức của Junyi về sự phát triển tổ chức: tháng 1 năm 2018 tách khỏi Quỹ Thành Thành, thành lập "Quỹ Giáo dục Nền tảng Junyi", Lữ Quán Vĩ kiêm Chủ tịch Hội đồng Quản trị và Giám đốc Điều hành.
+[^13]: [Câu hỏi thường gặp (FAQ) của Junyi](https://official.junyiacademy.org/about/faqs/) — Giải thích chính thức từ Junyi về quá trình hình thành tổ chức: tách ra từ Quỹ Thành Trí để thành lập độc lập "Quỹ Giáo dục Nền tảng Junyi" vào ngày 1 tháng 1 năm 2018, với Lữ Quán Vĩ giữ chức Chủ tịch kiêm Giám đốc điều hành.
 
-[^14]: [Phỏng vấn Từ Giám đốc Điều hành đến Chủ tịch Hội đồng Quản trị 2018 của Junyi](https://official.junyiacademy.org/blog/kuan_wei_interview_2018/) — Phỏng vấn trang web chính thức Junyi, ghi lại tâm trạng của Lữ Quán Vĩ sau khi trở thành Chủ tịch Hội đồng Quản trị "về mặt pháp luật phải chịu trách nhiệm, tâm trạng hoàn toàn khác".
+[^14]: [Phỏng vấn Junyi 2018: Từ Giám đốc điều hành đến Chủ tịch](https://official.junyiacademy.org/blog/kuan_wei_interview_2018/) — Phỏng vấn trên trang web chính thức của Junyi, ghi lại tâm trạng nguyên văn của Lữ Quán Vĩ sau khi tiếp nhận chức Chủ tịch: "Về mặt pháp lý phải chịu trách nhiệm, cảm giác hoàn toàn khác biệt".
 
-[^15]: [Wikipedia：Nền tảng Giáo dục Junyi](https://zh.wikipedia.org/zh-tw/均一教育平台) — Ghi lại "Junyi" lấy từ "công bằng, hạng nhất", tên được vay mượn từ Trường Junyi Trung Tiểu học của Nhan Trường Thọ ở Đài Đông (cần kiểm chứng lại bằng tài liệu gốc).
+[^15]: [Wikipedia: Nền tảng Giáo dục Junyi](https://zh.wikipedia.org/zh-tw/均一教育平台) — Ghi lại nguồn gốc tên gọi "Junyi" (Quân Nhất) lấy từ "Công bằng, Đẳng cấp", mượn tên từ Trường Trung học Junyi tại Đài Đông (cần đối chiếu với tài liệu gốc).
 
-[^16]: [Wikipedia：Nền tảng Giáo dục Junyi](https://zh.wikipedia.org/zh-tw/均一教育平台) — Ghi lại lịch sử đầu của Junyi: tháng 10 năm 2012 ra mắt, bắt đầu từ việc dịch hơn một ngàn video của Khan Academy.
+[^16]: [Wikipedia: Nền tảng Giáo dục Junyi](https://zh.wikipedia.org/zh-tw/均一教育平台) — Ghi lại lịch sử sơ khai của Junyi, bắt đầu trực tuyến vào tháng 10 năm 2012 bằng việc dịch hơn một nghìn video từ Khan Academy.
 
-[^17]: [junyiacademy/perseus (GitHub)](https://github.com/junyiacademy/perseus) — Kho mã nguồn của Junyi fork hệ thống bài tập Perseus của Khan Academy trên GitHub, chứng minh về mối liên hệ kỹ thuật dựa trên giấy phép công khai CC BY-NC-SA chứ không phải là hợp đồng độc quyền.
+[^17]: [junyiacademy/perseus (GitHub)](https://github.com/junyiacademy/perseus) — Kho lưu trữ mã nguồn mà Junyi fork hệ thống bài tập Perseus của Khan Academy trên GitHub, minh chứng cho việc kết hợp kỹ thuật theo giấy phép công khai CC BY-NC-SA thay vì một thỏa thuận độc quyền.
 
-[^18]: [Wikipedia：Nền tảng Giáo dục Junyi](https://zh.wikipedia.org/zh-tw/均一教育平台) — Ghi lại từ năm 2014 Junyi bắt đầu tự sản xuất nội dung phù hợp với chương trình giáo dục quốc gia Đài Loan, Lữ Quán Vĩ vào năm đó tham dự người sáng lập Khan Academy Sal Khan.
+[^18]: [Wikipedia: Nền tảng Giáo dục Junyi](https://zh.wikipedia.org/zh-tw/均一教育平台) — Ghi lại hồ sơ từ năm 2014, khi Junyi tự xây dựng nội dung bám sát chương trình giảng dạy của Đài Loan và việc Lữ Quán Vĩ đến thăm người sáng lập Khan Academy, Sal Khan.
 
-[^19]: [Báo cáo Tác động Hàng năm 2024 của Junyi](https://official.junyiacademy.org/2024-annual-report/) — Được KPMG An Hou Kiến Trúc Kế toán kiểm toán, số liệu SSOT: tích lũy đăng ký 5.289.000, hoạt động hàng tháng 271.000, video 29.162, bài tập thực hành 121.539.
+[^19]: [Báo cáo Tác động Thường niên 2024 của Junyi](https://official.junyiacademy.org/2024-annual-report/) — Báo cáo thường niên được kiểm toán bởi KPMG, số liệu SSOT: tích lũy 5.289.000 người đăng ký, 271.000 người dùng hoạt động hàng tháng, 29.162 video, 121.539 bài tập luyện tập.
 
-[^20]: [Báo cáo Tác động Hàng năm 2024 của Junyi](https://official.junyiacademy.org/2024-annual-report/) — Junyi tự định vị là "nền tảng tự học K12 miễn phí lớn nhất ở Đài Loan", nhưng không có công nhận của bất kỳ tổ chức bên thứ ba nào, vì vậy phải ghi rõ "tự xưng".
+[^20]: [Báo cáo Tác động Thường niên 2024 của Junyi](https://official.junyiacademy.org/2024-annual-report/) — Junyi tự định vị là "Nền tảng học tập kỹ thuật số K12 miễn phí lớn nhất Đài Loan", tuy nhiên do không có cơ quan bên thứ ba xác nhận nên cần ghi chú là "tự xưng".
 
-[^21]: [iKala：Trường Hợp Công Nghệ Nền tảng Giáo dục Junyi](https://ikala.cloud/cases/junyi) — Ghi lại chẩn đoán thông minh của Junyi xây dựng trên nền tảng đám mây Google, sử dụng xử lý ngôn ngữ tự nhiên để đề xuất, bản chất kỹ thuật là LLM tạo câu hỏi + cây kiến thức theo quy tắc, không phải mô hình Knowledge Tracing của học thuật.
+[^21]: [iKala: Trường hợp kỹ thuật của Nền tảng Giáo dục Junyi](https://ikala.cloud/cases/junyi) — Ghi lại việc chẩn đoán thông minh của Junyi được xây dựng trên Google Cloud, sử dụng xử lý ngôn ngữ tự nhiên để đề xuất; về mặt kỹ thuật thực chất là tạo câu hỏi bằng LLM kết hợp với cây tri thức dạng quy tắc, không phải mô hình theo dõi tri thức (knowledge tracing) trong học thuật.
 
-[^22]: [Câu chuyện Sinh viên Sử Dụng Jutor của Junyi](https://official.junyiacademy.org/blog/jutor-story/) — Trang web chính thức Junyi ghi lại nguyên văn chính xác về trải nghiệm sử dụng Jutor của sinh viên lớp 10 xuất sắc Chấn Tính.
+[^22]: [Câu chuyện sử dụng Jutor của học sinh Junyi](https://official.junyiacademy.org/blog/jutor-story/) — Trang web chính thức của Junyi ghi lại nguyên văn trải nghiệm luyện nói bằng Jutor của Chi Tình, một học sinh đỗ vào trường trung học nguyện vọng một.
 
-[^23]: [Justin Reich《Failure to Disrupt》 (Giáo dục Kỹ thuật số Stanford)](https://digitaleducation.stanford.edu/book-series/2023/justin-reich-failure-disrupt-why-technology-alone-cant-transform-education) — Tác phẩm đại diện của nhà nghiên cứu công nghệ giáo dục chứng minh rằng công nghệ một mình không thể chuyển đổi giáo dục, tài nguyên miễn phí được những người có tài nguyên dùng tốt hơn.
+[^23]: [Justin Reich, "Failure to Disrupt" (Giáo dục kỹ thuật số Stanford)](https://digitaleducation.stanford.edu/book-series/2023/justin-reich-failure-disrupt-why-technology-alone-cant-transform-education) — Tác phẩm tiêu biểu của học giả công nghệ giáo dục lập luận rằng công nghệ đơn thuần không thể đảo ngược giáo dục, và các nguồn tài nguyên miễn phí thường được những người có điều kiện sử dụng hiệu quả hơn.
 
-[^24]: [Làm Thế Nào Những Người Khác Học Trực Tuyến (UKFIET, Burns 2023)](https://www.ukfiet.org/2023/how-the-other-half-learns-online-educations-equity-issues/) — Burns bàn luận về vấn đề công bằng của giáo dục trực tuyến, đưa ra tác dụng Matthew "những người giàu về giáo dục càng giàu hơn, những người nghèo về giáo dục càng nghèo hơn".
+[^24]: [How the Other Half Learns Online (UKFIET, Burns 2023)](https://www.ukfiet.org/2023/how-the-other-half-learns-online-educations-equity-issues/) — Mark Burns bàn về vấn đề công bằng trong giáo dục trực tuyến, đưa ra hiệu ứng Matthew: "người giàu giáo dục càng giàu thêm, người nghèo giáo dục càng nghèo đi".
 
-[^25]: [Nghiên cứu Chênh Lệch Tổn Thất Học Tập Hà Lan (arXiv 2509.22136)](https://arxiv.org/pdf/2509.22136) — Nghiên cứu học thuật chỉ rõ trong giai đoạn đóng cửa do dịch bệnh, trẻ em từ gia đình có trình độ giáo dục thấp, tổn thất học tập cao hơn khoảng sáu mươi phần trăm.
+[^25]: [Nghiên cứu về khoảng cách tổn thất học tập tại Hà Lan (arXiv 2509.22136)](https://arxiv.org/pdf/2509.22136) — Nghiên cứu học thuật chỉ ra rằng trong thời kỳ đại dịch, tổn thất học tập của trẻ em từ các gia đình có trình độ học vấn thấp cao hơn khoảng 60%.
 
-[^26]: [Giáo dục Trực tuyến Có Mở Rộng Bất Bình Đẳng (ScienceDirect)](https://www.sciencedirect.com/science/article/abs/pii/S1043951X24001937) — Bài báo học thuật kiểm tra hiệu ứng mở rộng bất bình đẳng của giáo dục trực tuyến, chứa bằng chứng rằng tỷ lệ hoàn thành MOOC thấp hơn 13% và được phân chia dọc theo các dòng kinh tế và địa lý.
+[^26]: [Liệu giáo dục trực tuyến có làm trầm trọng thêm sự bất bình đẳng? (ScienceDirect)](https://www.sciencedirect.com/science/article/abs/pii/S1043951X24001937) — Bài báo khoa học xem xét hiệu ứng khuếch đại bất bình đẳng của giáo dục trực tuyến, bao gồm bằng chứng về tỷ lệ hoàn thành MOOC thấp hơn 13% và sự phân hóa theo kinh tế xã hội cũng như địa lý.
 
-[^27]: [Audrey Watters：Bất Bình Đẳng Giáo Dục Trực Tuyến](http://hackeducation.com/2015/04/08/inequalities) — Nhận xét của nhà bình luận công nghệ giáo dục rằng tài nguyên "miễn phí" thường mở rộng khoảng cách giữa những người đã có khả năng sử dụng và những người khác.
+[^27]: [Audrey Watters: Sự bất bình đẳng của giáo dục trực tuyến](http://hackeducation.com/2015/04/08/inequalities) — Nhà phê bình công nghệ giáo dục bàn về việc các nguồn tài nguyên "miễn phí" thường làm nới rộng khoảng cách giữa những người đã có năng lực và những người khác.
 
-[^28]: [UNESCO：Thảm Kịch Công Nghệ Giáo Dục](https://www.unesco.org/en/digital-education/ed-tech-tragedy) — Tổ chức UNESCO xem xét hậu quả của sự số hóa vội vàng tăng cấp trong giai đoạn đóng cửa do dịch bệnh.
+[^28]: [UNESCO: Bi kịch Công nghệ Giáo dục](https://www.unesco.org/en/digital-education/ed-tech-tragedy) — UNESCO xem xét hậu quả của việc số hóa vội vã trong thời kỳ đại dịch dưới tiêu đề "Bi kịch của công nghệ giáo dục".
 
-[^29]: [Cơ Chế Truyền Thông：Sai Khác Thành Phố Nông Thôn PISA 2022 Đài Loan](https://www.cmmedia.com.tw/home/articles/43949) — Trích dẫn dữ liệu OECD PISA 2022, học sinh thành phố và nông thôn Đài Loan sai khác 54 điểm toán (khoảng 2,7 năm học), 49 điểm đọc hiểu, 44 điểm khoa học.
+[^29]: [Xin Chuan Media: Khoảng cách thành thị - nông thôn tại PISA 2022](https://www.cmmedia.com.tw/home/articles/43949) — Trích dẫn dữ liệu OECD PISA 2022, học sinh thành thị và nông thôn tại Đài Loan có điểm Toán chênh lệch 54 điểm (khoảng 2,7 năm học), Đọc hiểu chênh lệch 49 điểm và Khoa học chênh lệch 44 điểm.
 
-[^30]: [Tạp chí Khoa Học Toàn Diện：Hoàng Mạnh Hùng Nói Về Sai Khác Học Tập](https://pansci.asia/archives/123763) — Nghiên cứu của Viện Trung Ương Hoàng Mạnh Hùng chỉ rõ sai khác học tập ở Đài Loan sâu hơn ẩn nấp trong trường học và thậm chí trong lớp học, đa số học sinh thành tích thấp tập trung ở khu vực thành thị và thị trấn chứ không phải ở nông thôn sâu xa.
+[^30]: [Pan Science: Hoàng Mẫn Hùng bàn về khoảng cách học tập](https://pansci.asia/archives/123763) — Nghiên cứu của Hoàng Mẫn Hùng thuộc Viện Nghiên cứu Trung ương chỉ ra sắc thái rằng khoảng cách học tập tại Đài Loan ẩn sâu trong trường học, thậm chí là trong lớp học; đa số học sinh có kết quả thấp tập trung ở các thị trấn đô thị thay vì vùng sâu vùng xa.
 
-[^31]: [Nhà Báo：Bất Bình Đẳng Cơ Hội Giáo Dục Dưới Dịch Bệnh](https://www.twreporter.org/a/covid-19-education-opportunity-inequality) — Hiện trường nông thôn của nhà báo, ghi lại rằng ở Trung học ba Dân ở thành phố Ngọc Lý, 112 học sinh, 29 học sinh cần mượn máy tính từ trường, sự chênh lệch trang thiết bị kỹ thuật số.
+[^31]: [The Reporter: Bất bình đẳng cơ hội giáo dục dưới đại dịch](https://www.twreporter.org/a/covid-19-education-opportunity-inequality) — Hiện trường tại vùng sâu vùng xa của The Reporter, ghi lại sự chênh lệch thiết bị kỹ thuật số khi trong số 112 học sinh Trường Trung học Tam Quốc tại Ngọc Lý, có 29 em cần phải mượn máy tính.
 
-[^32]: [Nhà Báo：Bất Bình Đẳng Cơ Hội Giáo Dục Dưới Dịch Bệnh](https://www.twreporter.org/a/covid-19-education-opportunity-inequality) — Cùng bài viết, ghi lại rằng Tiểu học Vạn An chi nhánh Xung Hung chỉ có 2M ADSL, học sinh phải đến trung tâm hoạt động cộng đồng mới có thể kết nối.
+[^32]: [The Reporter: Bất bình đẳng cơ hội giáo dục dưới đại dịch](https://www.twreporter.org/a/covid-19-education-opportunity-inequality) — Cùng bài viết, ghi lại việc phân hiệu Chấn Hưng của Tiểu học Vạn An chỉ có đường truyền 2M ADSL, học sinh phải đến trung tâm hoạt động cộng đồng mới có thể kết nối internet.
 
-[^33]: [Nhà Báo：Bất Bình Đẳng Cơ Hội Giáo Dục Dưới Dịch Bệnh](https://www.twreporter.org/a/covid-19-education-opportunity-inequality) — Cùng bài viết, ghi lại lời nói của giáo viên Trường Trung Tiểu Học A Lý Sơn Vương Ất Tây "ba phần còn lại, là bạn cũ không thể liên lạc được, chúng tôi đang theo sau ba phần đó".
+[^33]: [The Reporter: Bất bình đẳng cơ hội giáo dục dưới đại dịch](https://www.twreporter.org/a/covid-19-education-opportunity-inequality) — Cùng bài viết, trích dẫn nguyên văn lời của cô giáo Vương Ất Thiến tại trường Tiểu học Trung học Á Lý Sơn: "Một phần ba còn lại là những người bạn cũ không thể gặp mặt thường xuyên, chúng tôi đều đang theo đuổi một phần ba đó".
 
-[^34]: [Nhà Báo：Bất Bình Đẳng Cơ Hội Giáo Dục Dưới Dịch Bệnh](https://www.twreporter.org/a/covid-19-education-opportunity-inequality) — Cùng bài viết, ghi lại lời nói của người sáng lập "Giảng dạy Vì Đài Loan" Lưu An Hương "chín phần còn lại của những vấn đề vẫn chưa có câu trả lời".
+[^34]: [The Reporter: Bất bình đẳng cơ hội giáo dục dưới đại dịch](https://www.twreporter.org/a/covid-19-education-opportunity-inequality) — Cùng bài viết, trích dẫn nguyên văn lời của Lưu An Đình, người sáng lập tổ chức Teaching for Taiwan: "90% các vấn đề khác vẫn chưa có câu trả lời".
 
-[^35]: [Báo cáo Tác động Hàng năm 2024 của Junyi](https://official.junyiacademy.org/2024-annual-report/) — Ghi lại "hỗ trợ học tập là giáo viên đem theo dùng", định vị "không núi không thành phố" về những lớp học nơi nông thôn thực tế bị bỏ qua, và các cơ chế chống tác dụng Matthew khác.
+[^35]: [Báo cáo Tác động Thường niên 2024 của Junyi](https://official.junyiacademy.org/2024-annual-report/) — Ghi lại các cơ chế chống lại hiệu ứng Matthew của Junyi như: "hỗ trợ học tập là giáo viên dẫn dắt sử dụng" và định vị tại các lớp học "phi sơn phi thị" (không phải miền núi, không phải thành phố) ở vùng sâu vùng xa.
 
-[^36]: [Nền Tảng Công Khai：Kế Hoạch Nuôi Dạy Hạt Giống Nông Thôn](https://www.thealliance.org.tw/service/275) — Ghi lại nuôi dạy giáo viên hạt giống nông thôn (265 vị, tám mươi phần trăm là dân tộc nguyên sinh) và đào tạo lao động giáo viên hỗ trợ học tập yếu kém (87% chưa từng dùng nền tảng kỹ thuật số nào).
+[^36]: [Nền tảng Công ích: Dự án bồi dưỡng hạt giống vùng sâu vùng xa](https://www.thealliance.org.tw/service/275) — Ghi lại việc bồi dưỡng giáo viên hạt giống vùng sâu vùng xa (265 người, 80% là người bản địa) và đào tạo giáo viên phụ đạo cho nhóm yếu thế (87% trước đây chưa từng sử dụng nền tảng kỹ thuật số).
 
-[^37]: [Báo cáo Tác động Hàng năm 2024 của Junyi](https://official.junyiacademy.org/2024-annual-report/) — Tự đánh giá hiệu quả hỗ trợ học tập của Junyi: tỷ lệ qua nhóm sử dụng 27% vs không sử dụng 23%, "không núi không thành phố" 32% vs 25% (theo dõi hơn 6.000 học sinh).
+[^37]: [Báo cáo Tác động Thường niên 2024 của Junyi](https://official.junyiacademy.org/2024-annual-report/) — Junyi tự đánh giá hiệu quả hỗ trợ học tập: tỷ lệ vượt qua của nhóm có sử dụng là 27% so với 23% ở nhóm không sử dụng; khu vực phi sơn phi thị là 32% so với 25% (theo dõi hơn 6.000 học sinh).
 
-[^38]: [Báo cáo Tác động Hàng năm 2024 của Junyi](https://official.junyiacademy.org/2024-annual-report/) — Báo cáo hàng năm không cung cấp nghiên cứu hiệu quả RCT bên thứ ba độc lập hay được đồng viên thẩm định, cũng không công khai tỷ lệ giữ lại / thất thoát của nông thôn (phát hiện tiêu cực, được xác nhận qua 34 lần tìm kiếm không có nghiên cứu độc lập công khai).
+[^38]: [Báo cáo Tác động Thường niên 2024 của Junyi](https://official.junyiacademy.org/2024-annual-report/) — Báo cáo thường niên không cung cấp nghiên cứu hiệu quả RCT độc lập từ bên thứ ba hoặc đánh giá đồng đẳng, cũng không công khai tỷ lệ duy trì/tỷ lệ bỏ học tại vùng sâu vùng xa (phát hiện tiêu cực, đã xác nhận qua 34 lần tìm kiếm là không có nghiên cứu độc lập được công bố).
 
-[^39]: [Kết Quả Hiệu Quả Khan Academy (2024)](https://blog.khanacademy.org/khan-academy-efficacy-results-november-2024/) — Khan Academy công bố kết quả RCT quy mô 1.1 vạn người ở Tô Rô Nô, năm ngàn năm trăm người ở Ấn Độ, làm bối cảnh để so sánh "không có RCT" của Junyi.
+[^39]: [Kết quả hiệu quả của Khan Academy (2024)](https://blog.khanacademy.org/khan-academy-efficacy-results-november-2024/) — Khan Academy công bố kết quả RCT quy mô 11.000 người tại Toronto và 5.500 người tại Ấn Độ, dùng làm đối chứng cho việc Junyi "không có RCT".
 
-[^40]: [Lâu Đài Chủ Trương：Công Cụ Kỹ Thuật Số Không Bằng Chuyển Đổi Kỹ Thuật Số](https://ubrand.udn.com/ubrand/story/11817/5996382) — Báo chí Lâu Đài Chủ Trương Báo Nhật Báo, ghi lại nguyên văn chính xác năm 2021 của Lữ Quán Vĩ "sử dụng công cụ kỹ thuật số không bằng chuyển đổi kỹ thuật số sẽ xảy ra".
+[^40]: [Advocator: Công cụ kỹ thuật số không đồng nghĩa với chuyển đổi số](https://ubrand.udn.com/ubrand/story/11817/5996382) — Báo cáo của chuyên mục Advocator thuộc United Daily News, trích dẫn nguyên văn lời Lữ Quán Vĩ năm 2021: "Việc sử dụng các công cụ kỹ thuật số không đồng nghĩa với việc sự chuyển đổi số đã đến".
 
-[^41]: [Cơ Chế Truyền Thông：Vấn Đề Công Bằng Của Mỗi Sinh Viên Dùng Máy Tính Bảng](https://www.cmmedia.com.tw/home/articles/43949) — Trích dẫn quan điểm của Lữ Quán Vĩ về sự khác biệt trong việc sử dụng máy tính bảng của gia đình xã hội kinh tế cao và thấp, "mỗi sinh viên dùng máy tính bảng phải kèm theo mỗi sinh viên có giáo viên".
+[^41]: [Xin Chuan Media: Vấn đề công bằng khi học sinh sử dụng máy tính bảng](https://www.cmmedia.com.tw/home/articles/43949) — Trích dẫn quan điểm của Lữ Quán Vĩ về sự khác biệt trong việc hướng dẫn sử dụng máy tính bảng giữa các gia đình có điều kiện kinh tế xã hội cao và thấp, cùng quan điểm "học sinh dùng máy tính bảng phải đi kèm với việc học sinh có giáo viên".
 
-[^42]: [Lữ Quán Vĩ：Junyi Loạng Choạng Trên Đường Hòa Hợp Đa Dạng (Medium)](https://raylu.medium.com/在融合多元的路上跌跌撞撞的均一-21abbed48cc9) — Lữ Quán Vĩ nói về tầm nhìn tương lai Junyi 2.0, thẳng thừng "tôi vẫn chưa có tất cả những câu trả lời".
+[^42]: [Lữ Quán Vĩ: Junyi đang chập chững trên con đường hòa nhập đa dạng (Medium)](https://raylu.medium.com/在融合多元的路上跌跌撞撞的均一-21abbed48cc9) — Lữ Quán Vĩ nói về tầm nhìn Junyi 2.0, thẳng thắn thừa nhận "tôi vẫn chưa có tất cả các câu trả lời".
 
-[^43]: [Junyi Câu Hỏi Thường Gặp](https://official.junyiacademy.org/about/faqs/) — Giải thích chính thức của Junyi về lý do "ba nguyên tắc không" không cạnh tranh công quyết của chính phủ, nguyên văn chính xác ghi lại "mới có thể chơi tốt vai trò giám sát".
+[^43]: [Câu hỏi thường gặp (FAQ) của Junyi](https://official.junyiacademy.org/about/faqs/) — Giải thích chính thức từ Junyi về lý do không cạnh tranh đấu thầu dự án chính phủ trong "nguyên tắc ba không", trích dẫn nguyên văn: "để có thể đóng tốt vai trò giám sát".
 
-[^44]: [Báo cáo Tác động Hàng năm 2024 của Junyi](https://official.junyiacademy.org/2024-annual-report/) — Dữ liệu tài chính SSOT: tổng thu 2024 khoảng 96,92 triệu, quyên tặng chiếm 98,87%, chính phủ hỗ trợ 0, kiểm toán bởi KPMG.
+[^44]: [Báo cáo Tác động Thường niên 2024 của Junyi](https://official.junyiacademy.org/2024-annual-report/) — Dữ liệu tài chính SSOT: Tổng thu nhập năm 2024 khoảng NT$96.92 triệu, đóng góp từ quyên góp chiếm 98,87%, trợ cấp chính phủ là 0, đã được KPMG kiểm toán.
 
-[^45]: [Báo cáo Tác động Hàng năm 2024 của Junyi](https://official.junyiacademy.org/2024-annual-report/) — Ghi lại những nhà quyên tặng chính Google, TSMC, ASML, ngân hàng Tí Chân Hoa, và Google.org năm 2019 quyên tặng khoảng một triệu đô la, trường hợp đầu tiên ở Đài Loan.
+[^45]: [Báo cáo Tác động Thường niên 2024 của Junyi](https://official.junyiacademy.org/2024-annual-report/) — Ghi lại các nhà tài trợ chính gồm Google, TSMC, ASML, DBS, và khoản đóng góp đầu tiên tại Đài Loan trị giá khoảng một triệu USD từ Google.org vào năm 2019.
 
-[^46]: [Bài Tưởng Niệm Phương Tân Châu](https://official.junyiacademy.org/blog/xin-zhou-fang/) — Ghi lại Phương Tân Châu sau khi tách riêng trở thành "Người Sáng Lập Hợp Tác Viên" của Junyi, năm đầu tiên quỹ hoạt động cũng do anh cấp.
+[^46]: [Bài viết tưởng niệm Phương Tân Chu](https://official.junyiacademy.org/blog/xin-zhou-fang/) — Ghi lại việc Phương Tân Chu đã góp vốn hàng năm trước khi Junyi độc lập, và nguồn vốn vận hành năm đầu tiên sau khi độc lập; hiện ông là "đối tác sáng lập".
 
-[^47]: [Junyi：Diễn Đàn Giáo Dục Đại Học Chính Trị Đài Bắc Nói AI](https://official.junyiacademy.org/blog/junyi_nccu_ai/) — Ghi lại dữ liệu suy giảm dân số chính xác của Lữ Quán Vĩ "năm ngoái toàn Đài chỉ có 10 vạn 7 ngàn trẻ sơ sinh, tháng 2 năm nay chỉ có 6 ngàn mấy".
+[^47]: [Junyi: Thảo luận về AI tại Diễn đàn Giáo dục Chính Đại](https://official.junyiacademy.org/blog/junyi_nccu_ai/) — Trích dẫn dữ liệu nguyên văn của Lữ Quán Vĩ về tình trạng tỷ lệ sinh thấp: "Năm ngoái cả Đài Loan chỉ có 107.000 trẻ sơ sinh, tháng 2 năm nay chỉ có hơn 6.000 trẻ".
 
-[^48]: [Junyi：Diễn Đàn Giáo Dục Đại Học Chính Trị Đài Bắc Nói AI](https://official.junyiacademy.org/blog/junyi_nccu_ai/) — Cùng bài viết, ghi lại nguyên văn chính xác chủ trương của Lữ Quán Vĩ "chín mươi phần trăm các vấn đề về trí tuệ, thực sự có thể chuyển cho AI".
+[^48]: [Junyi: Thảo luận về AI tại Diễn đàn Giáo dục Chính Đại](https://official.junyiacademy.org/blog/junyi_nccu_ai/) — Cùng bài viết, trích dẫn nguyên văn chủ trương của Lữ Quán Vĩ: "Vấn đề về trí tuệ thực sự có thể giao phó 90% cho AI".
 
-[^49]: [Junyi：Diễn Đàn Giáo Dục Đại Học Chính Trị Đài Bắc Nói AI](https://official.junyiacademy.org/blog/junyi_nccu_ai/) — Cùng bài viết, ghi lại nguyên văn chính xác "Đài Loan đã không còn thời gian để đợi nữa⋯⋯vì hiệu ứng kép dài nhất, là giáo dục".
+[^49]: [Junyi: Thảo luận về AI tại Diễn đàn Giáo dục Chính Đại](https://official.junyiacademy.org/blog/junyi_nccu_ai/) — Cùng bài viết, trích dẫn nguyên văn: "Đài Loan đã không còn thời gian để chờ đợi nữa... bởi vì thứ có hiệu ứng lãi kép dài nhất chính là giáo dục".
 
-[^50]: [Những Người Theo Dõi Sản Phẩm Không Phải Là Người: Những Vi Phạm Quyền Trẻ Em (2022)](https://www.hrw.org/report/2022/05/25/how-dare-they-peep-my-private-life/childrens-rights-violations-governments) — Tổ chức Human Rights Watch xem xét sự thu thập dữ liệu trẻ em của công nghệ giáo dục các nước, chỉ rõ trang web Junyi chứa công cụ theo dõi Google Analytics và DoubleClick.
+[^50]: [Human Rights Watch: Học sinh không phải sản phẩm (2022)](https://www.hrw.org/report/2022/05/25/how-dare-they-peep-my-private-life/childrens-rights-violations-governments) — Human Rights Watch xem xét việc thu thập dữ liệu trẻ em trong công nghệ giáo dục tại các quốc gia, chỉ ra rằng trang web của Junyi có chứa trình theo dõi Google Analytics và DoubleClick.
 
-[^51]: [Nền Tảng Công Khai：Kế Hoạch Nuôi Dạy Hạt Giống Nông Thôn](https://www.thealliance.org.tw/service/275) — Ghi lại những trẻ em Bộ tộc Bố Nôn ở bộ lạc Ba Nàm Hoa ở Na Mà Tuyệt ở Cao Hùng sử dụng Jutor của Junyi để luyện tập nói tiếng Anh, có thể kể những câu chuyện truyền thống bộ lạc cho đoàn tham quan quốc tế.
+[^51]: [Nền tảng Công ích: Dự án bồi dưỡng hạt giống vùng sâu vùng xa](https://www.thealliance.org.tw/service/275) — Ghi lại việc trẻ em người Bunun tại bộ lạc Nanmasha Banan, Cao Hùng sử dụng Jutor để luyện tiếng Anh, có thể kể những câu chuyện truyền thống của bộ lạc bằng tiếng Anh cho các đoàn khách quốc tế.
+
+[^52]: [PISA 2025 Results (Volume I) — Country Notes: Chinese Taipei](https://www.oecd.org/en/publications/pisa-2025-results-volume-i-country-notes_2d4ff9ea-en/chinese-taipei_84f6c873-en.html) — Báo cáo quốc gia về Đài Bắc Trung Hoa do OECD công bố vào tháng 9 năm 2026: học sinh thuộc nhóm 25% có điều kiện kinh tế xã hội thấp nhất kém hơn nhóm cao nhất 91 điểm khoa học (trung bình OECD là 85 điểm); khoảng cách này duy trì ổn định từ năm 2015 đến 2025, trong khi khoảng cách trung bình của OECD đã thu hẹp trong cùng giai đoạn.

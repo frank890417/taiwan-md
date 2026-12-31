@@ -1,12 +1,31 @@
 id: 媽生
 category: daily
+subcategory: 美妝
 fork_type: E
+auto_convert: false
 display:
-  taiwan: 好膚質 / 好看
-  china: 媽生
+  taiwan: 天生好膚質 / 好膚質
+  china: 媽生（媽生好皮、媽生皮、媽生感）
 etymology:
-  origin: 形容肌膚光鮮亮麗，就像媽媽剛生下來的一樣。有時候可以說是「與生俱來」或「天生的」。
-notes: 來源：caris-events/invade (CC0)
+  origin: 中國美妝圈形容底妝像天生好皮膚、無粉感，說媽生好皮、媽生皮、媽生感，字面是媽媽生下來就這樣。
+  taiwan_path: 台灣原本說天生好膚質、好膚質、像沒上妝的原生膚質，媽生感依語境對自然妝感。
+  china_path: 小紅書彩妝師示範媽生好皮，台灣媒體轉載跟著用，行銷文案複製。天下投書把媽生好皮列為小紅書台詞進入台灣美妝討論的例子。
+  fork_point: '~2020s'
+  fork_cause: 中國美妝平台用語擴散，台灣原本用天生好膚質。
+usage:
+  example: 底妝薄薄一層就好，要的是天生好膚質的感覺。
+  note: 媽生感對應依語境選自然妝感或原生膚質，不能只對一個詞。
+  taiwan_formal: false
+  taiwan_casual: false
+status: shifting
+notes: |
+  增補：2026-12-29 Taiwan.md 拔乾篇 Threads 留言多人提媽生好皮、媽生皮、媽生感。既有詞條太薄，補變體與小紅書路徑。
+  誠信標註：嬰兒肌查不到能證明是台灣原生對應的美妝用例，不寫進對應欄，用天生好膚質較穩。
+  反方意見：媽生好皮四個字講完像天生、無粉感，傳播力強。詞庫收的是台灣原本怎麼說，不是要禁止誰講話。
 sources:
-  - https://github.com/caris-events/invade
+  - https://github.com/caris-events/invade（原條來源，CC0）
+  - https://www.threads.net/t/DhhQtuXio8o（2026-12-29 拔乾篇留言提媽生皮）
+  - https://woman.tvbs.com.tw/beauty/45369（台灣媒體明寫小紅書彩妝師示範媽生好皮）
+  - https://opinion.cw.com.tw/blog/profile/52/article/15292（天下投書：媽生好皮是小紅書台詞進台灣美妝）
 added: 2026-03-30
+updated: '2026-12-30'

@@ -62,7 +62,7 @@ O epicentro ficava em Jiji. A 9,2 km a oeste-sudoeste do Lago Sun Moon.
 
 > **✦** "**O terremoto forte é mais assustador que a guerra.**" (citado por um morador de Zhongliao no especial 921 da _Taiwan Panorama_[^6])
 
-A _The Reporter_ apurou depois o prejuízo total: "**Prejuízo do 921: cerca de 360 bilhões de NTD; governo alocou mais de 260 bilhões para reconstrução; doações civis somaram cerca de 34 bilhões.**"[^5] No terceiro dia após o desastre, repórteres entraram em Nantou: "**Passando pelo Nijiufeng pelado, vi a Escola Primária Yuying de Puli virada um amontoado, o Colégio Puli entulhado de suprimentos. No dia seguinte era o Festival da Lua; ao entardecer, a velha rua de Guoxing estava toda apagada, moradores vagavam sob beirais intactos, olhando o vazio.**"[^5]
+A _The Reporter_ apurou depois o prejuízo total: "**Os prejuízos do terremoto de 921 ficaram em pouco mais de NT$ 360 bilhões; o governo orçou pelo menos NT$ 260 bilhões para a reconstrução, e as doações privadas somaram cerca de NT$ 34 bilhões.**"[^5] No terceiro dia após o desastre, repórteres entraram em Nantou: "**Passando pelo Nijiufeng pelado, vi a Escola Primária Yuying de Puli virada um amontoado, o Colégio Puli entulhado de suprimentos. No dia seguinte era o Festival da Lua; ao entardecer, a velha rua de Guoxing estava toda apagada, moradores vagavam sob beirais intactos, olhando o vazio.**"[^5]
 
 O Festival da Lua caiu no quarto dia após o 921. A lua iluminou a cidade serrana sem eletricidade.
 
@@ -280,7 +280,7 @@ Termos de licença: [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.
 
 [^4]: [Histórico de Zhongxing Xincun — Conselho de Desenvolvimento Nacional, Escritório de Revitalização](https://www.ndc.gov.tw/Content_List.aspx?n=C8316DF82C3486C2) — Introdução oficial do Escritório de Revitalização de Zhongxing Xincun do CND. Registro completo: 1956 mudança, 1957 conclusão, 1998 provincialização, 2011 registro paisagem cultural, 2018 criação do escritório.
 
-[^5]: [20 anos do 921: Reconstrução e assuntos inacabados — The Reporter](https://www.twreporter.org/a/921-earthquake-20th-construction-and-unfinished-works) — Reportagem aprofundada 20 anos do 921. Texto original: "Prejuízo ~360 bi NTD, governo alocou 260+ bi, doações civis ~34 bi" + "3º dia pós-desastre... Nijiufeng pelado, Escola Yuying de Puli virada amontoado". Número alternativo de mortos 2.454 inclui óbitos posteriores.
+[^5]: [20 anos do 921: Reconstrução e assuntos inacabados — The Reporter](https://www.twreporter.org/a/921-earthquake-20th-construction-and-unfinished-works) — Reportagem aprofundada 20 anos do 921. Texto original: "Os prejuízos do terremoto de 921 ficaram em pouco mais de NT$ 360 bilhões; o governo orçou pelo menos NT$ 260 bilhões para a reconstrução, e as doações privadas somaram cerca de NT$ 34 bilhões" + "3º dia pós-desastre... Nijiufeng pelado, Escola Yuying de Puli virada amontoado". Número alternativo de mortos 2.454 inclui óbitos posteriores.
 
 [^6]: [Especial 921: Terremoto forte mais assustador que guerra — Taiwan Panorama](https://www.taiwan-panorama.com/Articles/Details?Guid=47d0c963-142e-47ea-a1f6-7f2e5bec78ea) — Reportagem de campo da _Taiwan Panorama_. Texto original: "Em Zhongliao, >90% edifícios danificados, vila 20–30 mil, 154 mortos, muitas famílias inteiras pereceram" + "Terremoto forte mais assustador que guerra" + "Mais de dois mil perderam a vida nos escombros" + "Em Nan'gang (Guoxing), Jiufener afundou até 100 m".
 

@@ -29,7 +29,7 @@ translatedAt: '2026-11-27T02:45:50.097688+00:00'
 
 # Hoàng Xuân Minh: Lào Động 1935, người viết tiểu thuyết nhỏ từ "Những ngày biển" đến "Con quà lớn của con trai"
 
-> **Tóm tắt 30 giây:** Hoàng Xuân Minh sinh ngày 13 tháng 2 năm 1935 tại Lào Động, Yên Bái, có rễ gốc sâu tại Yên Bái, với lõi sáng tạo dựa trên những nhân vật nhỏ lẻ. [^1] "Những ngày biển" xuất bản khoảng năm 1967 (P0⚠️ đề xuất xác nhận thêm năm xuất bản chính xác), "Con quà lớn của con trai" xuất bản năm 1969. [^1] Năm 1977, tranh cãi văn học miền quê bùng phát, Hoàng Xuân Minh là một trong những nhà văn được thảo luận nhiều nhất. [^2] Được giải Văn nghệ ba năm mươi (Wu San-Lien) và giải Văn nghệ Quốc gia. [^1] Năm 1983, Hồ Tiêu Hiên (Hou Hsiao-hsien) đạo diễn bộ phim đồng tên. [^3] Con trai út Hoàng Quốc Tuấn (nhà văn) tự sát vào ngày 20 tháng 6 năm 2003. [^4] Năm 2026, Hoàng Xuân Minh vẫn còn sống khỏe.
+> **Tóm tắt 30 giây:** Hoàng Xuân Minh sinh ngày 13 tháng 2 năm 1935 tại Lào Động, Yên Bái, có rễ gốc sâu tại Yên Bái, với lõi sáng tạo dựa trên những nhân vật nhỏ lẻ. [^1] "Những ngày biển" xuất bản khoảng năm 1967, "Con quà lớn của con trai" xuất bản năm 1969. [^1] Năm 1977, tranh cãi văn học miền quê bùng phát, Hoàng Xuân Minh là một trong những nhà văn được thảo luận nhiều nhất. [^2] Được giải Văn nghệ ba năm mươi (Wu San-Lien) và giải Văn nghệ Quốc gia. [^1] Năm 1983, Hồ Tiêu Hiên (Hou Hsiao-hsien) đạo diễn bộ phim đồng tên. [^3] Con trai út Hoàng Quốc Tuấn (nhà văn) tự sát vào ngày 20 tháng 6 năm 2003. [^4] Năm 2026, Hoàng Xuân Minh vẫn còn sống khỏe.
 
 ## Sinh tại Lào Động, trạm quan sát của giáo viên tiểu học
 

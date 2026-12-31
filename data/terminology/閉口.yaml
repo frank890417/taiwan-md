@@ -1,0 +1,32 @@
+id: 閉口
+category: daily
+subcategory: 美妝
+fork_type: C
+auto_convert: false
+display:
+  taiwan: 閉鎖性粉刺 / 白頭粉刺
+  china: 閉口（閉口粉刺）
+english: closed comedones
+etymology:
+  origin: 中國美妝護膚社群把 closed comedones 簡稱閉口，長閉口、去閉口，閉口粉刺是全稱。
+  taiwan_path: 台灣醫療端原本用閉鎖性粉刺、白頭粉刺、內包粉刺，單說閉口沒有對應簡稱，要講全稱。
+  china_path: 小紅書與美妝教學帶進台灣，現在台灣診所衛教已把閉口粉刺列為閉鎖性粉刺的俗稱之一，顯示已落地。
+  fork_point: '~2010s'
+  fork_cause: 中國美妝簡稱擴散，台灣原本用閉鎖性粉刺、白頭粉刺。
+usage:
+  example: 額頭一直長白頭粉刺，先把清潔和保濕顧好。
+  note: 閉口粉刺全稱在台灣已被當俗稱使用，不能寫台灣完全不用。單用閉口更偏中國美妝圈，台灣寫衛教用閉鎖性粉刺、白頭粉刺最準。
+  taiwan_formal: false
+  taiwan_casual: true
+status: shifting
+notes: |
+  觀察詞：2026-12-29 Taiwan.md 拔乾篇 Threads 留言有人列閉口，註明閉口粉刺。
+  誠信標註：依據是台灣醫療衛教與中國美妝用例對照。台灣已部分採用俗稱，狀態標 shifting。
+  反方意見：閉口兩個字短，搜產品心得方便。詞庫收的是台灣原本怎麼說，不是要禁止誰講話。
+sources:
+  - https://www.threads.net/t/Dhhg_GSGq_y（2026-12-29 拔乾篇留言列閉口）
+  - https://www.femh.org.tw/magazine/viewmag.aspx?ID=11746（台灣對照：白頭粉刺、閉鎖性粉刺）
+  - https://www.bohe.cn/article/view/0aruzndc9kme5oo.html（中國用例：闭口粉刺、顽固性闭口）
+  - https://www.muskin.com.tw/041625/（台灣診所已把閉口粉刺列為俗稱）
+added: '2026-12-29'
+updated: '2026-12-30'

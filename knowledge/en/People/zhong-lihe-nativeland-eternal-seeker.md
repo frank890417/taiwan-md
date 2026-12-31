@@ -99,7 +99,7 @@ From a Hakka farming family in Meinong, to drifting in the Northeast, back to th
 
 [^2]: [China Times: Father of Taiwan New Literature Lai He](https://www.chinatimes.com/realtimenews/20200519005648-260405) — Confirms "Father of Taiwan New Literature" title belongs to Lai He; Zhong Lihe usually called "Father of Taiwan Nativist Literature" (this title also contested).
 
-[^3]: [Zhong Lihe Cultural and Educational Foundation](http://www.jhong-li-ho.org.tw) — Zhong Lihe biography, literary spirit, and works data, including references to "I must finish writing my life, then die" (primary source awaits further verification).
+[^3]: [Zhong Lihe Cultural and Educational Foundation](http://www.jhong-li-ho.org.tw) — 
 
 [^4]: [National Museum of Taiwan Literature: Zhong Lihe Digital Archive](https://www.nmtl.gov.tw/) — Zhong Lihe works archive and biographical data, including creative dates and records related to _The Native Place_.
 

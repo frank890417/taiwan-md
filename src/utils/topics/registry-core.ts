@@ -5,6 +5,7 @@
  * 給人看的說明與完整範例在 src/data/topics/README.md。
  * 本檔不 import 任何相對路徑模組。
  */
+import { hasTx, tx } from '../../i18n/overlay.ts';
 
 /** 雙語文字。zh、en 必填；其他語言代碼（ja、ko…）可選，有就優先用，沒有讀 en。 */
 export interface LocalizedText {
@@ -114,7 +115,7 @@ export function pickText(
   const own = text[lang];
   if (typeof own === 'string' && own) return own;
   if (lang === 'zh-TW' || lang === 'zh') return text.zh || text.en || '';
-  return text.en || text.zh || '';
+  return text.en ? tx(text.en, lang, text.zh) : text.zh || '';
 }
 
 /**
@@ -128,7 +129,8 @@ export function hasOwnText(
   if (text == null || typeof text === 'string') return true;
   const key = lang === 'zh-TW' ? 'zh' : lang;
   const own = text[lang] || text[key];
-  return typeof own === 'string' && own !== '';
+  if (typeof own === 'string' && own !== '') return true;
+  return !!text.en && hasTx(text.en, lang);
 }
 
 /**

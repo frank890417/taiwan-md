@@ -23,7 +23,7 @@ lastVerified: 2026-12-13
 lastHumanReview: false
 image: '/article-images/people/peng-ming-min-book-signing-2017.webp'
 imageCredit: '臺中市政府新聞局 / Wikimedia Commons'
-imageLicense: 'Attribution'
+imageLicense: '政府網站資料開放宣告（需標示來源）'
 imageSource: 'https://commons.wikimedia.org/wiki/File:%E5%BD%AD%E6%98%8E%E6%95%8F%E5%87%BA%E5%B8%AD%E8%91%97%E4%BD%9C%E7%B0%BD%E6%9B%B8%E5%88%86%E4%BA%AB%E6%9C%83.jpg'
 curation: 'incubating'
 rationale:
@@ -32,10 +32,10 @@ rationale:
   where_it_hedges: '逃亡由誰策劃，宗像隆幸說是他策劃營救，自由時報社論寫由彭明敏本人策劃、多位外國友人與國際特赦組織協助，兩說並列。宣言正式名稱在不同版本間有差異（台灣自救運動宣言、台灣人民自救運動宣言），本文採後者。'
   whos_pushing_back: '把彭明敏寫成叛亂犯的軍法判決敘事、把他寫成台獨教父的運動紀念敘事，以及把他晚年公開信寫成派系操作的政黨敘事，三種說法都各自剪掉他作為國際法學者的一半。'
 translatedFrom: 'People/彭明敏.md'
-sourceCommitSha: '682ac0eca2'
-sourceContentHash: 'sha256:f998e826e36ec9dc'
-sourceBodyHash: 'sha256:aba637f2b1c36d4d'
-translatedAt: '2026-12-14T01:07:45+08:00'
+sourceCommitSha: '58692dd62e'
+sourceContentHash: 'sha256:27b10e17837a31bd'
+sourceBodyHash: 'sha256:7395a9cbba3df14e'
+translatedAt: '2026-12-30T16:01:39+08:00'
 ---
 
 > **Resumen en 30 segundos:** Peng Ming-min (1923–2022) nace en Dajia, en 1945 pierde el brazo izquierdo en un bombardeo estadounidense en Japón, en 1954 obtiene el doctorado en Derecho por la Universidad de París, a los 38 años dirige el Departamento de Ciencia Política de la Universidad Nacional de Taiwán y sirve como asesor de la delegación de la ONU. En 1964 redacta con sus estudiantes Hsieh Tsung-min y Wei Ting-chao la Declaración de Autosalvación del Pueblo Taiwanés, abogando por «un China, un Taiwán», es condenado a 8 años y luego indultado bajo arresto domiciliario. En 1970 huye a Suecia con un pasaporte falso, pasa a EE. UU., vive 22 años en el exilio, regresa en 1992, en 1996 representa al PDP en la primera elección presidencial directa, obtiene el 21,13 % de los votos. Fallece en 2022 a los 98 años. [^1][^2]
@@ -53,7 +53,7 @@ El 3 de enero de 1970, frente al mostrador de salida del aeropuerto de Songshan 
 Este fugitivo, menos de diez años antes, era asesor de la delegación de la República de China ante la ONU, una élite taiwanesa que el régimen del Kuomintang consideraba digna de cultivar. De asesor a criminal de sedición, y de una residencia bajo arresto domiciliario a Estocolmo, Peng Ming-min recorre esa distancia en seis años, y el punto de partida es una declaración que ni siquiera alcanzó a distribuirse.
 
 ![Peng Ming-min en una firma de libros, 2017](/article-images/people/peng-ming-min-book-signing-2017.webp)
-_ mayo de 2017, Peng Ming-min de 94 años asiste a una firma de libros. Foto: Oficina de Noticias del Gobierno Municipal de Taichung, Attribution, Wikimedia Commons_
+_ mayo de 2017, Peng Ming-min de 94 años asiste a una firma de libros. Foto: Oficina de Noticias del Gobierno Municipal de Taichung, Declaración de apertura de datos de sitios web gubernamentales, Wikimedia Commons_
 
 ## El barco en alta mar de Nagasaki, la manga vacía
 
@@ -150,7 +150,7 @@ Su bibliografía es también una línea de tiempo. _El sabor de la libertad_ se 
 
 ## Fuentes de las imágenes
 
-- Peng Ming-min en una firma de libros (2017): Oficina de Noticias del Gobierno Municipal de Taichung, Attribution, Wikimedia Commons, https://commons.wikimedia.org/wiki/File:%E5%BD%AD%E6%98%8E%E6%95%8F%E5%87%BA%E5%B8%AD%E8%91%97%E4%BD%9C%E7%B0%BD%E6%9B%B8%E5%88%86%E4%BA%AB%E6%9C%83.jpg
+- Peng Ming-min en una firma de libros (2017): Oficina de Noticias del Gobierno Municipal de Taichung, [Declaración de apertura de datos de sitios web gubernamentales](https://www.taichung.gov.tw/13599/post), Wikimedia Commons, https://commons.wikimedia.org/wiki/File:%E5%BD%AD%E6%98%8E%E6%95%8F%E5%87%BA%E5%B8%AD%E8%91%97%E4%BD%9C%E7%B0%BD%E6%9B%B8%E5%88%86%E4%BA%AB%E6%9C%83.jpg
 - Peng Ming-min con colegas de la NTU, 1954: autor desconocido, dominio público, Wikimedia Commons, https://commons.wikimedia.org/wiki/File:%E5%BD%AD%E6%98%8E%E6%95%8F(%E4%B8%AD)%E8%88%87%E5%8A%89%E6%85%B6%E7%91%9E(%E5%B7%A6%E4%B8%80)_Peng_Ming-min_(center)_with_colleagues_at_National_Taiwan_University_in_1954.jpg
 
 ## Referencias

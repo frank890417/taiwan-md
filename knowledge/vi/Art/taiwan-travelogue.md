@@ -36,10 +36,10 @@ sporeLinks:
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Art/臺灣漫遊錄.md'
-sourceCommitSha: 'b1a5fea00'
-sourceContentHash: 'sha256:d4818d717761979b'
-sourceBodyHash: 'sha256:45ca26bedda5e227'
-translatedAt: '2026-11-18T12:05:27.397014+00:00'
+sourceCommitSha: '2ec89e45c'
+sourceContentHash: 'sha256:8798d19701fba816'
+sourceBodyHash: 'sha256:c99f99e7d8ef6b61'
+translatedAt: '2026-12-24T08:17:13+00:00'
 ---
 
 ![Dương Tứ Tử tại lễ trao giải Giải thưởng Sách Quốc gia Mỹ lần thứ 75 ngày 20 tháng 11 năm 2024 tại New York, mặc áo khoác sẫm màu, đứng cạnh chiếc cúp vàng với biểu cảm bình tĩnh](/article-images/art/taiwan-travelogue-yang-shuang-zi-nba-2024.webp)
@@ -75,15 +75,15 @@ Ngày 8 tháng 6 năm 2015, hai người rời phòng chăm sóc giảm nhẹ v�
 
 Đúng 11 cuốn sổ tay, ghi từ năm 1999 khi chị em 15 tuổi cho đến ngày trước khi em gái mất.
 
-> 📝 **Ghi chú của nhà phê bình**: Rất nhiều bài báo về giải thưởng viết về Dương Tứ Tử dưới dạng "chuyện cảm động chuyển đổi nỗi đau mất mát thành thành tựu văn học". Nhưng bản thân Dương Nhạc Từ khi phỏng vấn với Openbook trước khi xuất bản _Tân Lục Mạn Du Đài Loan_ năm 2020 đã nói một câu nặng nề hơn: "Mọi năm còn lại trong đời tôi đều là do em gái cho tôi."[^11] Từ hôm đó, mỗi năm cô sống là thời gian mà cô vay mượn.
+> 📝 **Ghi chú của nhà phê bình**: Rất nhiều bài báo về giải thưởng viết về Dương Tứ Tử dưới dạng "chuyện cảm động chuyển đổi nỗi đau mất mát thành thành tựu văn học". Trong bài phỏng vấn đăng năm 2020, Openbook ghi lại câu Dương Nhạc Từ thường nói: “Quãng đời còn lại của tôi đều do em gái trao cho.”[^11] Từ ngày đó, cô xem mỗi năm mình sống thêm là thời gian vay mượn.
 
 ## Một phụ nữ tên "Thanh Sơn Thiên Hạc Tử" không tồn tại, nhưng cô ấy đã viết một cuốn sách
 
-_Tân Lục Mạn Du Đài Loan_ được xuất bản lần đầu vào tháng 3 năm 2020 bởi nhà xuất bản Xuân Sơn. Bìa sách được in như sau:
+_Tân Lục Mạn Du Đài Loan_ được xuất bản lần đầu vào tháng 3 năm 2020 bởi nhà xuất bản Xuân Sơn.[^12] Bìa sách được in như sau:
 
 "**Thanh Sơn Thiên Hạc Tử tác giả / Dương Tứ Tử dịch giả**"
 
-Dải quấn sách cũng ghi "một cuốn tiểu thuyết 'được dịch'". Trước khi xuất bản, một trong những nhân viên cửa hàng sách từng phân loại nó vào "Văn học Dịch thuật Nhật Bản". Cho đến khi Dương Tứ Tử trong một cuộc phỏng vấn trước khi xuất bản công khai thừa nhận: Thanh Sơn Thiên Hạc Tử là hư cấu, toàn bộ cuốn sách do chính cô viết[^12].
+Dải quấn sách cũng ghi "một cuốn tiểu thuyết 'được dịch'". Trước khi xuất bản, một trong những nhân viên cửa hàng sách từng phân loại nó vào "Văn học Dịch thuật Nhật Bản". Theo Openbook, ngày 30 tháng 3 năm 2020, Dương Tứ Tử giải thích trên Facebook rằng Thanh Sơn Thiên Hạc Tử là nhân vật hư cấu và cô tự viết toàn bộ cuốn sách. Nhà xuất bản Xuân Sơn xác nhận điều này trong thông cáo ngày 10 tháng 4.[^11]
 
 Cuốn sách này có bốn tầng cấu trúc giả dịch. Tầng ngoài cùng là tên tác giả và dịch giả trên bìa sách. Tầng thứ hai là lời mở đầu, được ký tên "Tân Nhật Tỏa Phong Tử", trong khi Tân Nhật Tỏa Phong Tử là một nhân vật hư cấu xuất hiện trong các tiểu thuyết khác của Dương Tứ Tử. Tầng thứ ba là 12 chương chính, được kể bởi tác giả hư cấu là một phụ nữ quý tộc người Nhật ở Nagasaki tên Thanh Sơn Thiên Hạc Tử sử dụng ngôi thứ nhất, hồi tưởng về chuyến đi năm 1938 khi cô được mời thuyết trình tại Đài Loan, đi dọc theo đường sắt dọc theo tuân từ Đài Bắc, Đài Trung đến Cao Hùng, do một phụ nữ phiên dịch người Đài Loan tên Vương Thiên Hạc đi kèm. Tầng thứ tư là lời kết, ký tên "Dương Nhạc Hui" viết "lời tựa của người dịch", mô phỏng lối trích dẫn của người dịch để điều tra từ gốc, liệt kê những chú thích hư cấu[^13].
 
@@ -124,9 +124,9 @@ Dịch giả Kim Lăng (Lin King) sinh ngày 6 tháng 12 năm 1993 ở Thành ph
 
 Nguyên tắc dịch của cô phù hợp với khí chất của toàn bộ cuốn sách. Cô nói: "Đối với tôi, dịch thuật là một cách quay trở về nhà." Cô cũng nói: "Trong ngành xuất bản Mỹ, bản dịch chính xác là không thể thực hiện được, và cũng không cần thiết. Họ theo đuổi bản dịch 'vô hình'." Cô theo đuổi điều ngược lại, để độc giả "cảm thấy" sự tồn tại của phần dịch. Trên bục giải Booker, cô dùng một phép so sánh về thực phẩm để diễn đạt lập trường này: "Tôi hy vọng chúng ta có thể bắt đầu coi bản dịch không chỉ là 'nước trái cây', mà là 'những hạt trái juicy', và tự hào ghi rõ trên bao bì."[^25]
 
-Tháng 3 năm 2024, nhà xuất bản Graywolf Press phát hành bản Mỹ. Ngày 20 tháng 11 năm 2024 tại New York, lễ trao giải nhận Giải thưởng Sách Quốc gia Mỹ lần thứ 75 hạng mục Văn học Dịch thuật, là tác phẩm Đài Loan đầu tiên giành giải này, cũng là cuốn sách đầu tiên dịch từ tiếng Hoa sang tiếng Anh giành giải này. Trong một tuần sau khi đạt giải, Đài Loan tái bản 15.000 bản, Mỹ tái bản 9.000 bản[^26].
+Ngày 12 tháng 11 năm 2024, nhà xuất bản Graywolf Press phát hành bản Mỹ.[^35] Ngày 20 tháng 11 năm 2024 tại New York, lễ trao giải nhận Giải thưởng Sách Quốc gia Mỹ lần thứ 75 hạng mục Văn học Dịch thuật, là tác phẩm Đài Loan đầu tiên giành giải này, cũng là cuốn sách đầu tiên dịch từ tiếng Hoa sang tiếng Anh giành giải này. Trong một tuần sau khi đạt giải, Đài Loan tái bản 15.000 bản, Mỹ tái bản 9.000 bản[^26].
 
-Ngày 19 tháng 12 năm 2024, Tổng thống Lại Thanh Đức tiếp kiến Dương Tứ Tử và Kim Lăng. Từ cùng năm đó, Kim Lăng cũng dần đạt được Giải thưởng Dịch thuật Văn học Baifang Schell năm 2025, ALTA First Translation Prize. Bản dịch tiếng Nhật của ba Điền Hưởng Cô Mỹ Tử đạt Giải thưởng Dịch thuật Nhật Bản lần thứ 10. Bản thân Dương Tứ Tử năm 2025 nhận Giải thưởng Ngô Tam Liên Văn học lần thứ 44[^27].
+Ngày 19 tháng 12 năm 2024, Tổng thống Lại Thanh Đức tiếp kiến Dương Tứ Tử và Kim Lăng. Từ cùng năm đó, Kim Lăng cũng dần đạt được Giải thưởng Dịch thuật Văn học Baifang Schell năm 2025, ALTA First Translation Prize. Bản dịch tiếng Nhật của Yuko Miura giành Giải thưởng Dịch thuật Nhật Bản lần thứ 10.[^36] Bản thân Dương Tứ Tử năm 2025 nhận Giải thưởng Ngô Tam Liên Văn học lần thứ 44[^27].
 
 Tháng 3 năm 2026, nhà xuất bản And Other Stories người Anh phát hành bản Anh. Tháng 4 được đưa vào danh sách rút gọn giải Booker. Ngày 19 tháng 5, tại Tate Modern Luân Đôn, nhận giải. Sau khi giải Booker, Trang Ruì Lâm trong cuộc phỏng vấn mô tả như sau: "Hiệu ứng giải thưởng của lần này cho _Tân Lục Mạn Du Đài Loan_ đã mạnh mẽ hơn cả khi nhà văn Hàn Giang nhận Giải thưởng Nobel Văn học." Ba ba bổ sung ba lần trong ba ngày sau khi nhận giải, tổng cộng 70.000 bản, cộng với 40.000 bản tích lũy trong 5 năm trước, tổng số bản in ở Đài Loan đạt 110.000 bản. Bản quyền quốc tế đã được bán ở 24 nước, trong đó Mỹ, Anh, Úc, Nhật, Hàn, Phần Lan sáu nước đã phát hành bản in[^28].
 
@@ -202,9 +202,9 @@ Bài viết sử dụng ba hình ảnh có giấy phép CC BY-SA 4.0 từ Wikime
 
 [^10]: [Tạp chí Gương: Loạt bài Tình yêu của kỳ sinh đôi](https://www.mirrormedia.mg/story/20170331pol011) — Chi tiết em gái mất đêm hôm đó, chị gái mở cuốn sổ tay đầu tiên, mất ba ngày để hiểu các ký hiệu dấu kiểm, dấu vòng tròn, hình tam giác mà chỉ em biết.
 
-[^11]: [Openbook Đọc báo: Nhân vật/Tạo ra một tác giả trong tiểu thuyết? Phỏng vấn tác giả "Tân Lục Mạn Du Đài Loan" Dương Tứ Tử (2020)](https://www.openbook.org.tw/article/p-63419) — Dương Tứ Tử phỏng vấn với Openbook trước khi xuất bản năm 2020, lời nói được trích dẫn lặp lại sau này: "Mọi năm còn lại trong đời tôi đều là do em gái cho tôi".
+[^11]: [Openbook: phỏng vấn Dương Tứ Tử](https://www.openbook.org.tw/article/p-63419) — Đăng ngày 10 tháng 4 năm 2020, ghi lại bài viết trên Facebook ngày 30 tháng 3, thông cáo của nhà xuất bản ngày 10 tháng 4 và lời tác giả kể về em gái.
 
-[^12]: [Wikipedia: Tân Lục Mạn Du Đài Loan](https://zh.wikipedia.org/zh-tw/%E8%87%BA%E7%81%A3%E6%BC%AB%E9%81%8A%E9%8C%84) — Xuất bản lần đầu tháng 3 năm 2020 bởi Xuân Sơn với tên "Thanh Sơn Thiên Hạc Tử tác / Dương Tứ Tử dịch", trước khi xuất bản công khai kết cấu giả dịch.
+[^12]: [Nhà sách San Min: Tân Lục Mạn Du Đài Loan](https://www.sanmin.com.tw/product/index/007659406) — Thông tin thư mục của ấn bản đầu tiên do Xuân Sơn xuất bản.
 
 [^13]: [Wikipedia: Tân Lục Mạn Du Đài Loan—Cấu trúc giả dịch của lời kết](https://zh.wikipedia.org/zh-tw/%E8%87%BA%E7%81%A3%E6%BC%AB%E9%81%8A%E9%8C%84) — Ghi chép bốn tầng cấu trúc giả dịch của toàn bộ cuốn sách (tên trên bìa sách / lời mở đầu của nhân vật hư cấu / 12 chương chính / lời kết ký tên người đã chết).
 
@@ -234,7 +234,7 @@ Bài viết sử dụng ba hình ảnh có giấy phép CC BY-SA 4.0 từ Wikime
 
 [^26]: [Openbook: Làm sao để "dịch" Đài Loan?—Ba chiều đối thoại](https://www.openbook.org.tw/article/p-70181) — Ghi chép phản ứng thị trường: một tuần sau khi nhận Giải thưởng Sách Quốc gia Mỹ, Đài Loan tái bản 15.000 bản, Mỹ tái bản 9.000 bản.
 
-[^27]: [Trang web chính thức Phủ Tổng thống: Tổng thống Lại Thanh Đức tiếp kiến Dương Tứ Tử và Kim Lăng](https://www.president.gov.tw/News/28973) — Thông cáo chính thức của Phủ Tổng thống ngày 19 tháng 12 năm 2024 ghi lại buổi tiếp kiến chính thức; bối cảnh Kim Lăng giành Giải thưởng Dịch thuật Văn học Baifang Schell và ALTA First Translation Prize cùng năm, bản dịch tiếng Nhật của ba Điền Hưởng Cô Mỹ Tử giành Giải thưởng Dịch thuật Nhật Bản lần thứ 10.
+[^27]: [Trang web chính thức Phủ Tổng thống: Tổng thống Lại Thanh Đức tiếp kiến Dương Tứ Tử và Kim Lăng](https://www.president.gov.tw/News/28973) — Thông cáo chính thức của Phủ Tổng thống ngày 19 tháng 12 năm 2024 ghi lại buổi tiếp kiến chính thức.
 
 [^28]: [Thông tấn xã Trung ương: "Tân Lục Mạn Du Đài Loan" bản quyền được bán ở 24 quốc gia, 6 quốc gia đã phát hành bản in](https://www.cna.com.tw/news/acul/202605235003.aspx) — Ghi chép chi tiết bản quyền quốc tế đã bán ở 24 nước tính đến tháng 5 năm 2026, trong đó Mỹ, Anh, Úc, Nhật, Hàn, Phần Lan sáu nước đã phát hành bản in.
 
@@ -249,3 +249,7 @@ Bài viết sử dụng ba hình ảnh có giấy phép CC BY-SA 4.0 từ Wikime
 [^33]: [Người Đưa Tin: Phỏng vấn Dương Tứ Tử](https://www.twreporter.org/a/interview-taiwan-travelogue-a-novel-writer-yang-shuang-zi) — Dương Tứ Tử tự thuật động lực viết sau 318: "Sau 318, tôi muốn dùng chữ viết để phản hồi mối quan hệ giữa Đài Loan với Trung Quốc, chìa khóa là trả lời: Đài Loan và Trung Quốc khác nhau ở điểm nào?"
 
 [^34]: [Nhân Vật Ưu: Cuộc sống kỳ sinh đôi và văn học tập trung vào một người](https://topic.udn.com/event/2025_0310) — Dương Tứ Tử trong phỏng vấn sâu Báo Liên Hợp, đề cập sự tiếc nuối rằng em gái không được thấy kết quả giải thưởng: "Giá như kết quả này xuất hiện sớm hơn một chút, em gái cũng có thể thấy được."
+
+[^35]: [Graywolf Press: danh mục sách mùa thu 2024](https://books-events.graywolfpress.org/fall-2024-catalog-0) — Ghi ngày phát hành bản Mỹ là 12 tháng 11 năm 2024.
+
+[^36]: [Chuokoron-Shinsha: Taiwan Travelogue đoạt giải International Booker 2026](https://prtimes.jp/main/html/rd/p/000000093.000065430.html) — Thông cáo ghi tên dịch giả tiếng Nhật Yuko Miura và Giải thưởng Dịch thuật Nhật Bản lần thứ 10.

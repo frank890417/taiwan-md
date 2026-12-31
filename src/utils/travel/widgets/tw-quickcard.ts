@@ -5,6 +5,7 @@
  * 「列印／存成 PDF」按鈕呼叫 window.print()；@media print 時整頁只印這張卡（樣式在 styles/travel/quickcard.css）。
  * 沒有 JS 時按鈕不顯示，卡片照樣完整。
  */
+import { txTree } from '../../../i18n/overlay.ts';
 import { esc, type TravelWidget } from '../render-core';
 import { rows } from '../widget-utils';
 
@@ -35,7 +36,7 @@ function monoNumbers(html: string): string {
 const widget: TravelWidget = {
   kind: 'tw-quickcard',
   render(body, ctx) {
-    const s = ctx.zh ? S.zh : S.en;
+    const s = ctx.zh ? S.zh : txTree(S.en, ctx.lang, S.zh);
     const groups: Array<{ label: string; ids: string[] }> = [];
     for (const [label, id] of rows(body)) {
       if (!label || !id || !ctx.isRenderable(ctx.byId[id])) continue;

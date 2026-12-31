@@ -12,9 +12,9 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'resources/official-websites.md'
-sourceCommitSha: 'be13f045'
-sourceContentHash: 'sha256:029227bd7721737f'
-sourceBodyHash: 'sha256:0c3be7e5f653ab89'
+sourceCommitSha: 'f8dc558b'
+sourceContentHash: 'sha256:5469cfab86bdf995'
+sourceBodyHash: 'sha256:ef419f18d710963e'
 translatedAt: '2026-09-19T11:59:04+08:00'
 ---
 
@@ -396,7 +396,7 @@ Sitio web de noticias en inglés de la Agencia Central de Noticias, perspectiva 
 
 Estación de radiodifusión externa, servicios multilingües
 
-### [Taiwan Today](https://www.taiwantoday.tw/) 🌐
+### [Taiwan Today](https://www.taiwantoday.tw/) ([archivado](https://web.archive.org/web/20261219141731/https://taiwantoday.tw/)) 🌐
 
 Plataforma de noticias oficiales de Taiwán, difusión de políticas
 

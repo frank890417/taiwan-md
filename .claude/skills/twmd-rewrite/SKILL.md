@@ -30,6 +30,7 @@ allowed-tools:
 2. `docs/editorial/EDITORIAL.md` 全檔＋ `docs/editorial/PROJECTION.md` 全檔＋ `docs/editorial/graph.md` §一–三、§九
 3. 兩篇範本：`knowledge/Nature/黃魚鴞.md`、`knowledge/Society/國宅與居住正義.md`
 4. pipeline 叫你讀的（RESEARCH.md / RESEARCH-TEMPLATE.md / CITATION-GUIDE.md）也完整讀
+5. 根目錄 `SOURCES.md`：第一次外部搜尋前讀，按文章分類列出指定來源，跟一般搜尋同時查、不分先後（Step 0.6.4、Step 1.1）；腳註定稿後跑 `python3 scripts/tools/citation-score.py {文章}` 查專業引用分（Step 3.6，量測不擋 commit）；印出未列網域的，照 SOURCES.md §四 4.1 補判進 `data/sources/registry.json`，或在研究稿記下原因。查單一網址用 `--url 網址 --title 腳註標題`，全站未列網域用 `--unlisted`
 
 ## 3. 嚴格照 pipeline 執行
 

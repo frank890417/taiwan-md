@@ -68,6 +68,7 @@ function fmtDate(iso: string): string | undefined {
               density="embed"
               href={`${prefix}/${c.article.category}/${encodeURIComponent(c.article.slug)}`}
               title={c.article.title}
+              shortTitle={c.article.shortTitle}
               description={c.note ?? trimSummary(c.article.description)}
               categoryLabel={cat?.name}
               categoryColor={cat?.color}

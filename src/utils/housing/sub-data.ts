@@ -2,6 +2,7 @@
  * sub-data.ts：/housing/history/、/housing/qingan/、/housing/positions/ 三個子頁讀資料檔的小工具。
  * 只在伺服端 build 時用。規則同 data.ts：頁面上的事實一律從 src/data/housing/*.json 讀出。
  */
+import { pickLoc, tx } from '../../i18n/overlay.ts';
 import { DATA, fmtPeriod, getSeries, getTable, grp, qinganSrc } from './data';
 import type { SourceRef } from './data';
 import { relatedList } from './related';
@@ -15,7 +16,7 @@ export const isZh = (lang: string): boolean => lang === 'zh-TW';
 export const loc = (
   o: { zh?: string; en?: string } | undefined,
   lang: string,
-) => (isZh(lang) ? o?.zh : o?.en) ?? o?.en ?? o?.zh ?? '';
+) => pickLoc(o, lang);
 
 // ── 發展歷程 ────────────────────────────────────────────────────────
 
@@ -137,7 +138,7 @@ export function hostAgency(url: string, lang: string): string {
     'www.mof.gov.tw': '財政部',
   };
   if (isZh(lang)) return zhMap[host] ?? host;
-  return EN_DATA.hosts[host] ?? host;
+  return tx(EN_DATA.hosts[host] ?? host, lang, zhMap[host]);
 }
 
 export interface TlSource {
@@ -178,7 +179,9 @@ export function qinganTlSource(entry: any, lang: string): TlSource | null {
 /** 青安時間線一筆的內文：中文用資料檔原文，英文用 EN_DATA 對照（以日期為鍵）。 */
 export function qinganTlText(entry: any, lang: string): string {
   if (isZh(lang)) return entry.event;
-  return EN_DATA.timeline[entry.date] ?? entry.event;
+  return EN_DATA.timeline[entry.date]
+    ? tx(EN_DATA.timeline[entry.date], lang, entry.event)
+    : entry.event;
 }
 
 /** 從「已核貸待撥款 12,923 件、1,257 億餘元」取出件數與金額；取不到回 null，呼叫端改顯示全文。 */

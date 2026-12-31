@@ -9,6 +9,7 @@
  * 檔案出現就自動載入，缺的鍵依序回退 en → zh-TW。對賬：scripts/tools/check-industry-i18n.mjs。
  * 數字、來源網址、幾何不住這裡（graph.md §五 三層分離），住 src/data/industry/*.json。
  */
+import { tx } from '../overlay.ts';
 import { zh } from './zh';
 import { en } from './en';
 import { flattenContent } from './flatten';
@@ -62,7 +63,7 @@ export function useIndustryT(lang: string) {
     for (const code of chain) {
       const v = dict[code]?.[key as string];
       if (v !== undefined && v !== '') {
-        s = v;
+        s = code === 'en' ? tx(v, lang, dict['zh-TW'][key as string]) : v;
         break;
       }
     }

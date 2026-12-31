@@ -30,17 +30,17 @@ rationale:
 readingTime: 10
 curation: 'incubating'
 translatedFrom: 'Food/茶葉蛋.md'
-sourceCommitSha: 'e974b4c9e'
-sourceContentHash: 'sha256:83d81cce2c438e4f'
-sourceBodyHash: 'sha256:dd4ad0be3d863dd2'
-translatedAt: '2026-09-22T17:40:44+08:00'
+sourceCommitSha: '37da4e01b'
+sourceContentHash: 'sha256:95f3c2000e51dce4'
+sourceBodyHash: 'sha256:9d1f5603ebd41620'
+translatedAt: '2026-12-25T05:29:41.423427+00:00'
 ---
 
 Telur Teh: Telur yang Retak, Bagaimana Ia Menjadi Aroma di Minimarket Taiwan
 
-> Ringkasan 30 Detik: Pada tahun 1987, 7-ELEVEN Taiwan mulai menjual telur teh; tiga tahun kemudian, mereka menambahkan _onigiri_ dan _kandōni_. Perusahaan induk Amerika mengharapkan toko di Taiwan menjual kopi, sandwich, dan hamburger, tetapi kopi hanya bertahan setahun, sementara telur teh yang retak dan direndam dalam kuah rebusan justru tetap ada. Ini bukan penemuan khas Taiwan, namun menjadi contoh konkret bagaimana Taiwan mengolah format minimarket asing menjadi rutinitas lokal. Dengan membaca ini, Anda akan melihat bagaimana sebuah telur dapat menghubungkan jajanan pinggir jalan, rantai pasokan toko, keamanan pangan, biaya harga, dan merek lokal.
+> Ringkasan 30 Detik: Pada tahun 1987, 7-ELEVEN Taiwan mulai menjual telur teh; pada tahun 1997, mereka menambahkan _onigiri_ dan _kandōni_. Perusahaan induk Amerika mengharapkan toko di Taiwan menjual kopi, sandwich, dan hamburger, tetapi kopi hanya bertahan setahun, sementara telur teh yang retak dan direndam dalam kuah rebusan justru tetap ada. Ini bukan penemuan khas Taiwan, namun menjadi contoh konkret bagaimana Taiwan mengolah format minimarket asing menjadi rutinitas lokal. Dengan membaca ini, Anda akan melihat bagaimana sebuah telur dapat menghubungkan jajanan pinggir jalan, rantai pasokan toko, keamanan pangan, biaya harga, dan merek lokal.
 
-Pada tahun 1987, 7-ELEVEN Taiwan mulai menjual telur teh. Tiga tahun kemudian, _onigiri_ dan _kandōni_ ditambahkan ke deretan makanan matang mereka. Pada saat itu, perusahaan induk Amerika berharap Taiwan menjual kopi, sandwich, dan hamburger; hasilnya, kopi hanya bertahan setahun, sementara telur teh yang retak dan direndam dalam kuah rebusan berwarna gelap justru tetap ada.[^1] [^2]
+Pada tahun 1987, 7-ELEVEN Taiwan mulai menjual telur teh. Pada tahun 1997, _onigiri_ dan _kandōni_ ditambahkan ke deretan makanan matang mereka. Saat telur teh mulai dijual, perusahaan induk Amerika berharap Taiwan menjual kopi, sandwich, dan hamburger; hasilnya, kopi hanya bertahan setahun, sementara telur teh yang retak dan direndam dalam kuah rebusan berwarna gelap justru tetap ada.[^1] [^2]
 
 Hari ini, ketika Anda memasuki minimarket di Taiwan, hal pertama yang mungkin Anda kenali bukanlah papan nama, melainkan uap panas dari panci makanan matang di sampingnya—campuran teh, kecap asin, dan bunga lawang. Telur teh bukanlah makanan ciptaan Taiwan; ia memiliki variasi dan versi lokal dalam lingkaran kuliner orang Tionghoa. Namun, Taiwan menempatkannya ke dalam ruang ritel yang awalnya berasal dari Amerika, mengubah telur yang perlu waktu untuk meresap menjadi sesuatu yang bisa diambil kapan saja sebagai rutinitas sehari-hari.
 
@@ -53,7 +53,7 @@ _Keterangan Gambar: Telur teh di panci makanan matang minimarket Taiwan. Foto ol
 
 Sarapan yang Tidak Terbayangkan oleh Amerika
 
-Misi awal 7-ELEVEN Taiwan bukanlah menciptakan makanan ringan baru, melainkan mengubah konvensi minimarket dari "tempat berbelanja" menjadi "tempat makan instan". Xu Chong-ren awalnya mencoba menjual kopi sesuai arahan perusahaan induk, tetapi kebiasaan makan, gaya hidup di luar rumah, dan konteks sarapan pengemudi truk Amerika saat itu berbeda dengan Taiwan. Kopi gagal menciptakan permintaan, sementara telur teh dibeli karena akrab, murah, dan hangat.[^1]
+Misi awal 7-ELEVEN Taiwan bukanlah menciptakan makanan ringan baru, melainkan mengubah konvensi minimarket dari "tempat berbelanja" menjadi "tempat makan instan". Xu Chong-ren lebih dahulu menjual telur teh, lalu mencoba menjual kopi atas permintaan pengawas dari Amerika Serikat, tetapi kebiasaan makan, gaya hidup di luar rumah, dan konteks sarapan pengemudi truk Amerika saat itu berbeda dengan Taiwan. Kopi gagal menciptakan permintaan, sementara telur teh dibeli karena akrab, murah, dan hangat.[^1]
 
 Proses pembuatan telur teh tampak sederhana: pertama-tama cangkang telur rebus diketuk hingga retak, lalu dimasukkan ke dalam kuah yang direndam dengan teh, kecap asin, alkohol, dan rempah-rempah untuk dimasak perlahan. Setiap toko mungkin menggunakan irisan aroma, teh Oolong, teh hitam, atau teh Pu'er; rasanya bisa cenderung manis, asin, atau beraroma bunga lawang dan kayu manis. Retakan memungkinkan warna dan rasa masuk ke putih telur, dan setiap butir telur memiliki pola yang tidak sepenuhnya sama.[^1] [^3]
 
@@ -79,7 +79,7 @@ Makanan matang curah memiliki karakteristik lain yang mudah diabaikan. Konsumen 
 
 "Lokalisasi" Sebuah Telur
 
-Xu Chong-ren kemudian merefleksikan bahwa 7-ELEVEN Taiwan tidak secara langsung meniru produk Amerika, melainkan mengamati apa yang benar-benar dibeli oleh orang Taiwan di toko. Mereka memperkenalkan _hot dog_ sandwich pada tahun 1990 dan menambahkan _onigiri_ serta _kandōni_ pada tahun 1997. Jalur ini membuat item makanan di toko secara bertahap mendekati kebiasaan makan yang berpusat pada nasi dan makanan panas Taiwan.[^1]
+Xu Chong-ren kemudian merefleksikan bahwa 7-ELEVEN Taiwan tidak secara langsung meniru produk Amerika, melainkan mengamati apa yang benar-benar dibeli oleh orang Taiwan di toko. Mereka memperkenalkan _hot dog_ “大亨堡” pada tahun 1990 dan menambahkan _onigiri_ serta _kandōni_ pada tahun 1997. Jalur ini membuat item makanan di toko secara bertahap mendekati kebiasaan makan yang berpusat pada nasi dan makanan panas Taiwan.[^1]
 
 [Gambar: Telur Teh Wikimedia Commons]
 
@@ -118,7 +118,7 @@ Dari segi keamanan pangan, makanan yang paling biasa pun tidak boleh hanya dijam
 
 [Gambar: Telur Teh Wikimedia Commons]
 
-_Keterangan Gambar: Tekstur yang dibentuk oleh retakan cangkang dan kuah rebusan saat telur teh dipotong. Foto oleh NeoBatfreak, Wikimedia Commons, CC BY-SA 4.0, lihat [Halaman File](https://commons.wikimedia.org/wiki/File:Marble_Tea_Eggs_(%E8%8C%B6%E8%91%89%E8%9B%8B).jpg).\_
+_Keterangan Gambar: Tekstur yang dibentuk oleh retakan cangkang dan kuah rebusan saat telur teh dipotong. Foto oleh NeoBatfreak, Wikimedia Commons, CC BY-SA 4.0, lihat [Halaman File](https://commons.wikimedia.org/wiki/File%3AMarble_Tea_Eggs_%28%E8%8C%B6%E8%91%89%E8%9B%8B%29.jpg).\_
 
 Pola pada kulit telur juga memiliki makna kedua. Awalnya itu adalah hasil dari rembesan kuah rebusan, kemudian menjadi daya pengenal produk. Konsumen dapat menentukan apakah itu telur teh hanya dari penampilan, tetapi mereka tidak bisa hanya mengandalkan pola untuk menentukan sumber, proses, atau keamanan. Retakan yang cantik adalah pintu masuk, bukan jawaban lengkap.
 
@@ -171,6 +171,6 @@ Referensi
 
 [^14]: [File:Telur Teh Toko FamilyMart Beijie 20190810.jpg](https://commons.wikimedia.org/wiki/File:Tea_eggs_of_FamilyMart_Beijie_Store_20190810.jpg) — Lihat materi tambahan dalam tautan asli
 
-[^15]: [File:Telur Teh Marmer (茶葉蛋).jpg](https://commons.wikimedia.org/wiki/File:Marble_Tea_Eggs_(%E8%8C%B6%E8%91%B6%E8%9B%8B) — .jpg) — Lihat materi tambahan dalam tautan asli
+[^15]: [File:Marble Tea Eggs (茶葉蛋).jpg](https://commons.wikimedia.org/wiki/File%3AMarble_Tea_Eggs_%28%E8%8C%B6%E8%91%89%E8%9B%8B%29.jpg) — NeoBatfreak, Wikimedia Commons, CC BY-SA 4.0.
 
 _Artikel ini adalah artikel kurasi Taiwan.md; semua narasi faktual diverifikasi berdasarkan sumber referensi, dan catatan kurator adalah pandangan editorial._

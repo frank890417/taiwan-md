@@ -24,10 +24,11 @@ imageCredit: '台灣人工智慧學校官方'
 imageLicense: 'Fair use editorial commentary on AIA founder portrait'
 imageSource: 'https://aiacademy.tw/swc/'
 translatedFrom: 'Technology/台灣人工智慧學校.md'
-sourceCommitSha: '072283df36'
-sourceContentHash: 'sha256:1921113ac2ad17ec'
-sourceBodyHash: 'sha256:bdeff04caa42531e'
-translatedAt: '2026-12-12T14:55:45.100898+00:00'
+sourceCommitSha: '10179c6a3a'
+sourceContentHash: 'sha256:b6f26bac64779f26'
+sourceBodyHash: 'sha256:67f72d10d39bdd7a'
+translatedAt: '2026-12-28T06:23:51.236825+00:00'
+patchedBy: 'ollama:gemma4:26b'
 ---
 
 # Taiwan AI School: The Unfinished Call to Ten Thousand AI Engineers
@@ -91,35 +92,35 @@ In 2017, at the Artificial Intelligence Conference, Director Liao Chun-chih publ
 
 From his statement late at night to the director's public announcement, about four years passed.
 
-## Five Years, NT$16 Billion, Versus NT$180 Million from Six Companies
+## NT$16 billion over five years, versus NT$180 million from six companies
 
-In August 2017, Minister of Science and Technology Chen Liang-chi announced the "AI Small Nation Grand Strategy" at a press conference, planning to invest approximately **NT$16 billion** over five years to cultivate AI talent [^13].
+In August 2017, Minister of Science and Technology Chen Liang-chi reported to the Executive Yuan on an AI research strategy driven by a "Small Nation Grand Strategy" mindset[^47]. The plan aimed to invest approximately **NT$16 billion** over five years to cultivate AI talent and build a research environment: NT$5 billion for constructing AI R&D platforms (mainframes), NT$5 billion for establishing an AI Innovation Research Center, NT$2 billion for a smart robotics innovation base, and NT$4 billion for the "Semiconductor Moonshot Project"[^13].
 
 This was the **government version** of Taiwan's national AI strategy.
 
-Concurrently, Chen Sheng-wei approached different entities with the proposal for the Taiwan AI School: he contacted TSMC (Taiwan Semiconductor Industry), Chemico, Wistron, Yili Electronics, MediaTek, and AUO [^6].
+During the same period, Chen Sheng-wei took the proposal for the Taiwan AI School in a different direction: he approached Formosa Plastics, Chimei, Inventec, Eagle Electric, MediaTek, and AUO[^6].
 
-The six companies each contributed NT$30 million.
+Six companies, each contributing NT$30 million.
 
-The total amount was **NT$180 million** [^6].
+Total amount: **NT$180 million**[^6].
 
 This was the **private sector version** of Taiwan's AI talent strategy.
 
-The tension between the two figures far exceeded the numbers themselves. The ratio of NT$180 million to NT$16 billion is one-ninth.
+The tension created by placing these two figures side-by-side far exceeds the numbers themselves. The ratio of 180 million to 16 billion is roughly one-ninety.
 
-However, the execution speed of the two strategies was vastly different. To know what the government version—the "AI Small Nation Grand Strategy"—accomplished over five years, one must refer back to government annual reports. The private sector version, AIA, started in January 2018 with its first cohort of 530 students [^3].
+However, the execution speed of the two strategies was vastly different. To see what the government's five-year "Small Nation Grand Strategy" actually accomplished, one would have to dig through government annual reports for specific cases. As for AIA, this private sector version, classes began on January 27, 2018, with an initial cohort of 530 students[^3].
 
-From announcement to commencement, **less than six months**.
+From announcement to the first day of school: **less than six months**.
 
 > 📝 **Curator's Note**
 >
-> This phenomenon can be read in two ways. The first: government incompetence leading to private sector self-rescue; the speed of Taiwan's industrial upgrading is always driven by anxiety. The second: Scholar Chen Sheng-wei spent four years thinking about this problem, starting from an issue late at night in 2013, so the fast start was not due to inherent private sector agility, but because he had thought long enough.
+> One phenomenon can be read in two ways. First: government dysfunction leads to private sector self-rescue; the speed of Taiwan's industrial upgrading has always been driven by anxiety. Second: this scholar, Chen Sheng-wei, had been thinking about that midnight problem since 2013 and only took action after four years of contemplation—so the rapid start wasn't due to innate agility, but because he had already thought about it long enough.
 >
-> Both readings are valid. But they only become complete when interwoven: institutional discontinuity is the backdrop, and the individual bearing the cost is the foreground.
+> Both interpretations hold weight. But they only become complete when intertwined: institutional gaps are the backdrop, while the cost of an individual stepping up is the foreground.
 
-After Chen Liang-chi's press conference concluded and the government proposal was printed, Chen Sheng-wei called the companies. The company executives asked him what level of commitment he needed to write, what contracts needed to be signed, and what returns they could expect. His terms were direct: **the school did not own the companies, nor did it own the students, nor did it own the data. The school was a foundation corporation, and students were free to move after graduation.**
+After Chen Liang-chi’s press conference ended and the government's proposal was printed, Chen Sheng-wei began calling companies. Corporate bosses asked him what level of commitment they needed to make, what kind of contracts they would sign, and what returns they could expect. His terms were blunt: **the companies would not own the school, they would not own the students, and they would not own the data. The school is a foundation legal entity, and students are free to move once they graduate.**
 
-The six companies agreed to these terms.
+The six companies signed on to these terms.
 
 ## The First Class at the Industrial Technology Research Institute (ITRI) Building 7
 
@@ -279,28 +280,28 @@ Cai Ming-shun was awarded the 18th "100 MVP Executive" by _Manager Magazine_ in 
 
 From 2018 to 2026, AIA spanned eight years. Chen Sheng-wei was only present for the first three.
 
-## The Class That Never Came to Be
+## The Class That Never Happened
 
-No one heard the full vision in that phone call on March 27, 2020.
+On March 27, 2020, no one listened to the full vision during that phone call.
 
-Two days later, Chen Sheng-wei fell. Thirteen days later, he passed away. The free universal programming course he wanted to create never materialized.
+Two days later, Chen Sheng-wei suffered a fall. Thirteen days later, he passed away. The free programming course for all citizens he had dreamed of opening was never realized.
 
-But by May 2024, AIA alumni had surpassed ten thousand. At Cai Ming-shun's press conference, there was no need to repeat the phrase Chen Sheng-wei always kept on his lips: "When the world sees Taiwan, let them think AI." Over the past six years, that sentence had already been written into the résumés of tens of thousands of engineers across Taiwan's tech industry.
+But by May 2024, the number of AIA alumni surpassed 10,000. At a press conference, Cai Ming-shun no longer needed to mention Chen Sheng-wei's favorite mantra: "To let the world see Taiwan, think of AI." Over the past six years, that sentence has been written into the resumes of tens of thousands of engineers across Taiwan's technology industry.
 
-AIA evolved from a 12-week, NT$48,000 full-time intensive bootcamp into a 3-day, 21-hour NT$17,000 LLM short course. From technology leaders to industry-wide adoption. From a single school to a talent pipeline.
+AIA evolved from a 12-week, NT$48,000 full-time intensive bootcamp to a 3-day, 21-hour, NT$17,000 LLM short course. It moved from training technology leaders to democratizing AI for the industry—from being just a school to becoming a talent production line.
 
-The "free universal programming course" Chen Sheng-wei wanted never came to be. But the other thing he wanted — "no one falls behind because they can't find AI talent" — was half achieved.
+The "free programming course for all citizens" that Chen Sheng-wei wanted was never made. But another thing he wanted—“that no one would fall behind because they couldn't find AI talent”—is halfway complete.
 
-That unfinished call left behind an unfulfilled aspiration, and ten thousand people who once sat in AIA classrooms.
+That unfinished phone call left behind an unfulfilled ambition, and ten thousand people who once sat in AIA classrooms.
 
 ---
 
 **Further Reading**:
 
-- [The Rise of the AI Island Nation: Taiwan's Artificial Intelligence Policy Framework](/en/technology/ai-development-in-taiwan) — A panoramic narrative of Taiwan's AI policy architecture, industrial layout, five strategic domains, and international cooperation
-- [Taiwan's Everyday AI](/en/technology/taiwan-ai-in-daily-life) — On-the-ground implementations of AI in Taiwan's convenience stores, hospitals, farms, classrooms, and other daily scenarios
-- [Semiconductor Industry](/en/technology/taiwan-semiconductor-industry) — How the AI engineers cultivated by AIA over eight years are reconnecting with the existing ICT ecosystem of the semiconductor powerhouse
-- [Why Taiwan Needs Its Own Knowledge Base](/en/about/why-taiwan-needs-its-own-knowledge-base) — Dean Cai Ming-shun notes that Taiwan's local data accounts for less than 0.1% of the internet; this piece quantifies that gap and discusses who should write the record
+- [Taiwan's AI Policy: The Instruments Arrive First, the Laws Eight Years Later](/en/technology/ai-development-in-taiwan) — From the government side: public computing power, talent goals for two phases of the AI Action Plan, and the Artificial Intelligence Basic Law expected to pass its third reading by the end of 2025.
+- [AI Daily Life in Taiwan](/en/technology/taiwan-ai-in-daily-life) — The practical implementation of AI in everyday scenarios such as convenience stores, hospitals, farmlands, and classrooms in Taiwan.
+- [The Semiconductor Industry](/en/technology/taiwan-semiconductor-industry) — How the AI engineers nurtured by AIA over eight years are plugging back into the existing ICT ecosystem of a semiconductor powerhouse.
+- [Why Taiwan Needs Its Own Knowledge Base](/en/about/why-taiwan-needs-its-own-knowledge-base) — Registrar Cai Ming-shun stated that local Taiwanese data accounts for less than 0.1% of the online world; this article quantifies that gap and discusses who should document the versions.
 
 ## Image Sources
 
@@ -314,78 +315,80 @@ This article uses three publicly licensed images, all cached in `public/article-
 
 ## References
 
-[^1]: [Wikipedia: Chen Sheng-wei](https://zh.wikipedia.org/zh-tw/陳昇瑋) — A composite profile containing basic facts such as birth in 1976, academic and professional history, and date of passing on April 11, 2020.
+[^1]: [Wikipedia: Chen Sheng-wei](https://zh.wikipedia.org/zh-tw/陳昇瑋) — An integrated biographical entry serving as a starting point for basic facts, including birth year 1976, education and career history, and date of death 2020-04-11.
 
-[^2]: [CNA: CEO of Taiwan AI School, Chen Sheng-wei, has passed away](https://www.cna.com.tw/news/firstnews/202004135005.aspx) — A obituary report from Central News Agency dated April 13, 2020, detailing the passing (falling down in a wheelchair, fainting while driving home, and dying).
+[^2]: [CNA: Taiwan AI Academy CEO Chen Sheng-wei Passes Away](https://www.cna.com.tw/news/firstnews/202004135005.aspx) — Obituary report by Central News Agency on April 13, 2020, containing details of his passing (falling from inline skates, losing consciousness while driving home, and being hospitalized before passing away).
 
-[^3]: [iThome: Taiwan AI School Opens Today; First Cohort of 530 Students Attends Four-Month Intensive Training](https://www.ithome.com.tw/news/120906) — A report from iThome dated January 27, 2018, detailing the opening ceremony, the enrollment of 530 students, and the structure of the first class.
+[^3]: [iThome: Taiwan AI Academy Opens Today; First Batch of 530 Students Attend Intensive Four-Month Training](https://www.ithome.com.tw/news/120906) — iThome report from January 27, 2018, containing details of the opening ceremony, the 530 admitted students, and the structure of the first cohort.
 
-[^4]: [AIA: First Cohort Prospectus for Technology Leader Training Class](https://aiacademy.tw/admission-tech-tp1/) — The official enrollment page of Taiwan AI School, detailing courses such as tuition NT$48,000, 12 weeks full-time, and a written entrance exam covering 5 subjects.
+[^4]: [AIA: Technical Leader Training Program - First Cohort Recruitment Brochure](https://aiacademy.tw/admission-tech-tp1/) — Official recruitment page for Taiwan AI Academy, containing course details such as tuition of NT$48,000, 12 weeks of full-time study, and a five-subject entrance exam.
 
-[^5]: [AIA: First Cohort Prospectus for Executive Weekend Training Class](https://aiacademy.tw/admission-mgr-tp1/) — The official enrollment page of Taiwan AI School, detailing courses such as tuition NT$36,000, full-day every Saturday, and enrollment statistics (470 applicants, 320 admitted).
+[^5]: [AIA: Manager Weekend Workshop - First Cohort Recruitment Brochure](https://aiacademy.tw/admission-mgr-tp1/) — Official recruitment page for Taiwan AI Academy, containing course details such as tuition of NT$36,000, full-day sessions every Saturday, and enrollment figures (470 applicants, 320 admitted).
 
-[^6]: [Taiwan AI School English About Page](https://en.aiacademy.tw/about/) — The official English introduction page of AIA, listing the six co-sponsoring companies (Formosa Plastics, Chemico, EverMedia, Yilong Electronics, MediaTek, AUO) and the background of its founding.
+[^6]: [Taiwan AI Academy English 'About' Page](https://en.aiacademy.tw/about/) — AIA official English introduction page, containing the list of six co-sponsoring companies (Formosa Plastics, Chimei, Inventec, YIT, MediaTek, AUO) and founding background.
 
-[^7]: [Asia Times: Is AI a Lifeline for Taiwan? Six Companies Jointly Establish Taiwan AI School with NT$180 Million](https://futurecity.cw.com.tw/article/3368) — An in-depth report from Asia Times dated 2018, including interviews with Kong Xiang, the case of Hongyuan Industry, and visits to ten factories.
+[^7]: [CommonWealth Future City: AI to Save the Nation? Six Companies Jointly Invest NT$180 million to Establish Taiwan AI Academy](https://futurecity.cw.com.tw/article/3368) — In-depth report by CommonWealth Future City in 2018, containing an interview with Kung Hsiang-chung, the Hung Yuan case study, and the process of visiting ten factories.
 
-[^8]: [Wikipedia: Chen Sheng-wei (Supplementary Paragraph)](https://zh.wikipedia.org/zh-tw/陳昇瑋) — Same as [^1], supplementing records of the 2014 Taiwan Data Science Conference (up to 1,800 attendees) and the establishment of the 2016 Taiwan Data Science Association.
+[^8]: [Wikipedia: Chen Sheng-wei (Supplementary Section)](https://zh.wikipedia.org/zh-tw/陳昇瑋) — Same as [^1], supplementing records of the 2014 Taiwan Data Science Annual Conference (up to 1,800 attendees) and the establishment of the Taiwan Data Science Association in 2016.
 
-[^9]: [United News Network: Huang Nan-zhou Mourns Chen Sheng-wei](https://udn.com/news/story/7239/4488787) — A tribute article by Huang Nan-zhou, General Manager of E.Sun Bank, dated April 2020, including information that Chen Sheng-wei served as the CTO and CRV Big Data Team leader at E.Sun Financial Holding and E.Sun Bank in 2018 (a team of 80 people).
+[^9]: [UDN: Huang Nan-chou Mourns Chen Sheng-wei](https://udn.com/news/story/7239/4488787) — A memorial essay by E.SUN Financial CEO Huang Nan-chou in April 2020, containing information such as Chen Sheng-wei's appointment as CTO of E.SUN Financial Holding and E.SUN Bank in 2018, and the 80-person scale of the CRV Big Data team.
 
-[^10]: [Books.com: Artificial Intelligence in Taiwan — Opportunities and Challenges for Industrial Transformation](https://www.books.com.tw/products/0010821934) — Written by Chen Sheng-wei and Wen Yi-ling, published by Asia Times on July 3, 2019, a written manifesto of AIA's philosophy.
+[^10]: [Books.com.tw: AI in Taiwan — Opportunities and Challenges for Industrial Transformation](https://www.books.com.tw/products/0010821934) — Co-authored by Chen Sheng-wei and Wen Yi-ling, published by CommonWealth Magazine Publishing on July 3, 2019; a written manifesto of AIA's philosophy.
 
-[^11]: [Canopi Canopy: How Does the AI School 'Solve Its Own Problems'?](https://canopi.tw/tech-and-data/ai-academy/) — An in-depth interview from Canopy Life dated 2024 by Cai Ming-shun and Hou Yi-xiu, including the latest data of over 10,000 alumni and over 2,000 partner companies as of May 2024.
+[^11]: [Canopi: How does the AI Academy 'Solve Its Own Problems'?](https://canopi.tw/tech-and-data/ai-academy/) — In-depth interview in Canopi Life Magazine (2024) with Tsai Ming-shun and Hou Yi-hsiu, containing latest data from May 2024 showing alumni exceeding 10,000 and partner companies exceeding 2,000.
 
-[^12]: [AIA Announcement: Foundation Restructuring](https://aiacademy.tw/news-20200831/) — An official announcement from AIA dated August 31, 2020, recording the corporate restructuring after Chen Sheng-wei's passing, with Cai Ming-shun appointed as Acting CEO and Liao Hong-yuan as Acting Foundation CEO.
+[^12]: [AIA Announcement: Foundation Structural Adjustment](https://aiacademy.tw/news-20200831/) — Official AIA announcement on August 31, 2020, recording the reorganization of the legal structure after Chen Sheng-wei's passing, with Tsai Ming-shun serving as Acting CEO and Liao Hung-yuan as Acting Foundation CEO.
 
-[^13]: [Executive Yuan Global Information Network: AI Small Nation Grand Strategy](https://www.ey.gov.tw/Page/5A8A0CB5B41DA11E/50a08776-e33a-4be2-a07c-a6e523f5031b) — The official policy announcement page of the Executive Yuan, detailing Taiwan's five-year AI strategy announced by Minister of Science and Technology Chen Liang-ji in August 2017, including budget scale and policy framework.
+[^13]: [Executive Yuan Global Information Website: AI Small Nation Strategy](https://www.ey.gov.tw/Page/5A8A0CB5B41DA11E/50a08776-e33a-4be2-a07c-a6e523f5031b) — Official policy announcement page of the Executive Yuan, published on October 16, 2018, listing the purpose of the 'AI Small Nation Strategy' (approximately NT$16 billion over five years) and funding for its five strategies.
 
-[^14]: [TechNews: First Graduation Ceremony of Taiwan AI School is Coming Soon](https://technews.tw/2018/04/25/aiacademy-firdt-graduation-ceremony/) — A report from TechNews dated April 25, 2018, detailing the graduation ceremony preparations and the results of the first cohort's survey (72% returning to original company, 15% finding new jobs, 4% starting a business).
+[^14]: [TechNews: First Batch of Taiwan AI Academy Graduation Ceremony Approaching](https://technews.tw/2018/04/25/aiacademy-firdt-graduation-ceremony/) — TechNews report from April 25, 2018, containing details on the graduation ceremony preparations and results from the first batch alumni survey (72% returned to original companies, 15% found new jobs, 4% started businesses).
 
-[^15]: [Taipei Times: First batch of AI Academy graduates](https://www.taipeitimes.com/News/taiwan/archives/2018/04/29/2003692197) — An English report from Taipei Times dated April 29, 2018, covering the first graduation ceremony, which included companies such as MediaTek, AUO, EverMedia, Chunghwa Telecom, and Fubon Bank attending to recruit.
+[^15]: [Taipei Times: First batch of AI Academy graduates](https://www.taipeitimes.com/News/taiwan/archives/2018/04/29/2003692197) — English report by Taipei Times on April 29, 2018, covering the first graduation ceremony and noting the presence of companies such as MediaTek, AUO, Inventec, Chunghwa Telecom, and Cathay Financial for recruitment.
 
-[^16]: [AIA: Introductory Course for Large Language Models Enrollment Brochure](https://aiacademy.tw/admission-llma-tp/) — The Taiwan Artificial Intelligence School LLM-A introductory course 2024 enrollment page, including the 3-day 21-hour duration, NT$17,000 tuition fee, and course content (Gemini, ChatGPT, Ollama, Make, NotebookLM, Gamma, Suno, Line API).
+[^16]: [AIA: Large Language Model Implementation Beginner Class Recruitment Brochure](https://aiacademy.tw/admission-llma-tp/) — 2024 recruitment page for the AIA LLM-A beginner class, containing details of 3 days/21 hours, tuition of NT$17,000, and course content (Gemini, ChatGPT, Ollama, Make, NotebookLM, Gamma, Suno, Line API).
 
-[^17]: [AIA: Chen Cheng-wei Memorial Lecture Launched on 10/08](https://aiacademy.tw/sw1008/) — The official page for the Taiwan Artificial Intelligence School's Chen Cheng-wei Memorial Lecture on October 8, 2021, including speeches by He Jia-zhen, Liao Hong-yuan, and Jian Li-feng, and the theme of the first lecture.
+[^17]: [AIA: Chen Sheng-wei Memorial Lecture Launches on 10/08](https://aiacademy.tw/sw1008/) — Official page for the launch ceremony of the Chen Sheng-wei Memorial Lecture on October 8, 2021, including speeches by Ho Chia-chen, Liao Hung-yuan, and Chien Li-feng, as well as the first lecture topic.
 
-[^18]: [AIA: Personal Profile Page of CEO Chen Cheng-wei](https://aiacademy.tw/swc/) — The official profile page of the Taiwan Artificial Intelligence School, including his academic background (Tsinghua University Computer Science -> National Taiwan University Electrical Engineering PhD -> CAS Research Fellow 2006-08 -> Associate Researcher 2011-01 -> Regular Researcher 2015-03), over 130 papers, and awards.
+[^18]: [AIA: CEO Chen Sheng-wei Personal Profile](https://aiacademy.tw/swc/) — Official introduction page of Taiwan AI Academy, containing academic and professional history (NCTU CS → NTU EE PhD → Academia Sinica Assistant Researcher 2006-08 → Associate Researcher 2011-01 → Research Fellow 2015-03), 130+ papers, and award records.
 
-[^19]: [AIA Taiwan AI Conference 2024](https://aia.oen.tw/events/2kCHARAQm2ILhBKNrecvRZO2t8l) — The official event page for the Taiwan AI Conference held at CAS on September 27-28, 2024, continuing the context of the Taiwan Data Science Conference founded by Chen Cheng-wei in 2014.
+[^19]: [AIA Taiwan AI Annual Conference 2024](https://aia.oen.tw/events/2kCHARAQm2ILhBKNrecvRZO2t8l) — Official event page for the Taiwan AI Annual Conference held at Academia Sinica on September 27-28, 2024, continuing the lineage of the Taiwan Data Science Annual Conference founded by Chen Sheng-wei in 2014.
 
-[^20]: [AIA: Cai Ming-shun Awarded 100 MVP Executive for 2025](https://aiacademy.tw/2025-100mvp/) — The Taiwan Artificial Intelligence School's announcement in 2025 that Cai Ming-shun was honored as one of the '100 MVP Executives' by _Manager Magazine_, including his background at SAP / Oracle / Teradata.
+[^20]: [AIA: Tsai Ming-shun Named 2025 18th Batch 100MVP Manager](https://aiacademy.tw/2025-100mvp/) — 2025 announcement by Taiwan AI Academy regarding Tsai Ming-shun being honored as one of the 18th batch of '100MVP Managers' by Manager Magazine, including his career background at SAP / Oracle / Teradata.
 
-[^24]: [Konldom Magazine: The AI Driver Tying Taiwan – He Cautiously Said Two Days Before His Death, That He Wanted to Do One Thing](https://www.cw.com.tw/article/5099846) — A commemorative report by Konldom Magazine in 2020, recording the details of Chen Cheng-wei calling the editor of Konldom on March 27, two days before his passing, saying he 'wanted to do one thing' (the title and content summary can be obtained from public search results; parts are behind a paywall).
+[^24]: [CommonWealth Magazine: The AI Driver Concerned for Taiwan — Two Days Before the Accident, He Solemnly Said He Wanted to Do One Thing](https://www.cw.com.tw/article/5099846) — A 2020 memorial feature by CommonWealth Magazine, recording details of Chen Sheng-wei calling the editor-in-chief on March 27 (two days before his death) saying he 'wanted to do one thing' (titles and summaries available via public search; full text partially behind paywall).
 
-[^A2]: [Central News Agency: Chen Cheng-wei Drives Industrial Transformation with AI](https://www.cna.com.tw/news/ait/202004130368.aspx) — A commemorative feature by the Central News Agency on April 13, 2020, citing the authoritative quote from Chen Cheng-wei's book _Artificial Intelligence in Taiwan_: 'Data is the oil of the new era; AI is the electricity of the new era.'
+[^A2]: [CNA: Chen Sheng-wei Drives Industrial Transformation with AI](https://www.cna.com.tw/news/ait/202004130368.aspx) — Memorial feature by CNA on April 13, 2020, providing the authoritative source for the quote from Chen Sheng-wei's book 'AI in Taiwan': 'Data is the oil of the new era; AI is the electricity of the new era.'
 
-[^A3]: [Central News Agency: Chen Cheng-wei Promotes AI Development](https://www.cna.com.tw/news/firstnews/202004130323.aspx) — A commemorative feature by the Central News Agency on April 13, 2020, including Chen Cheng-wei's self-description as a 'worldly computer scientist and technological evangelist.'
+[^A3]: [CNA: Chen Sheng-wei Promotes AI Development](https://www.cna.com.tw/news/firstnews/202004130323.aspx) — Memorial feature by CNA on April 13, 2020, containing Chen Sheng-wei's self-description as an 'engaged computer scientist and technology missionary.'
 
-[^A4]: [Central News Agency: Chen Cheng-wei Promotes AI Development (Academic Responsibility Section)](https://www.cna.com.tw/news/firstnews/202004130323.aspx) — Same as [^A3], the Central News Agency's commemorative feature on April 13, 2020, further includes Chen Cheng-wei's self-account that 'academics just need to be willing to take a step.'
+[^A4]: [CNA: Chen Sheng-wei Promotes AI Development (Scholar Responsibility Section)](https://www.cna.com.tw/news/firstnews/202004130323.aspx) — Same as [^A3], the CNA 2020 memorial feature further includes Chen Sheng-wei's self-stated view that 'scholars only need to be willing to take one step forward.'
 
-[^A5]: [Konldom Future City: Remembering Chen Cheng-wei](https://futurecity.cw.com.tw/article/1838) — A commemorative feature on Chen Cheng-wei by Konldom Future City in 2020, which includes his repeatedly stated vision: 'To let the world see Taiwan, think of AI.'
+[^A5]: [CommonWealth Future City: Remembering Chen Sheng-wei](https://futurecity.cw.com.tw/article/1838) — 2020 memorial feature by CommonWealth Future City, recording his frequently repeated vision: 'When the world thinks of AI, they should think of Taiwan.'
 
-[^A6]: [Konldom Future City: Remembering Chen Cheng-wei and the Taiwanese Data Science Community (He Jia-zhen's Account)](https://futurecity.cw.com.tw/article/1838) — A commemorative feature on Chen Cheng-wei by Konldom Future City in 2020, where He Jia-zhen recounts something Chen Cheng-wei said to her late at night at the end of the 2013 Data Science Conference.
+[^A6]: [CommonWealth Future City: Remembering Chen Sheng-wei and the Taiwan Data Science Community (Ho Chia-chen's Account)](https://futurecity.cw.com.tw/article/1838) — 2020 memorial feature by CommonWealth Future City, where Ho Chia-chen recounts something Chen Sheng-wei said to her late one night in late 2013 during her closing speech at the 2020 Data Science Annual Conference.
 
-[^A7]: [National Tsing Hua University Alumni Center: Interview with Chen Cheng-wei](https://alumni.site.nthu.edu.tw/p/404-1346-174017.php) — An interview by the National Tsing Hua University Alumni Center, detailing Chen Cheng-wei's initial feelings ( 'To be honest, I was a bit resistant') about taking on the CEO position at Bank of Taiwan Financial Holding in 2018.
+[^A7]: [NCTU Alumni Center: Interview with Chen Sheng-wei](https://alumni.site.nthu.edu.tw/p/404-1346-174017.php) — Interview by National Chiao Tung University Alumni Center, regarding Chen Sheng-wei's initial mindset when accepting the CTO position at E.SUN Financial Holding in 2018 ('To be honest, I was somewhat resistant').
 
-[^A8]: [Right Plus TOEIC: Yu Meng-xun Mourns Chen Cheng-wei](https://rightplus.org/2020/04/14/59/) — A memorial article by the Right Plus Public Accountability Association on April 14, 2020, recording Chen Cheng-wei's direct and concise manner when handing over the public accountability platform to Yu Meng-xun.
+[^A8]: [Right Plus: Yu Meng-hsun Mourns Chen Sheng-wei](https://rightplus.org/2020/04/14/59/) — Memorial text by the non-profit Right Plus on April 14, 2020, recording Chen Sheng-wei's direct and decisive speaking style when handing over the public accountability platform to Yu Meng-hsun.
 
-[^B1]: [Yuanjian Magazine: Commemoration of Chen Cheng-wei's Passing](https://www.gvm.com.tw/article/72282) — A commemorative feature by Yuanjian Magazine on April 21, 2020, including the original words 'a rare talent in a century' from CAS Director Liao Jun-zhi and background information about an online memorial meeting.
+[^B1]: [Business Weekly: Chen Sheng-wei Memorial Feature](https://www.gvm.com.tw/article/72282) — Memorial feature by Business Weekly on April 21, 2020, including Academia Sinica President Liao Chun-zhi's quote calling him a 'once-in-a-century talent' and details of the online memorial service.
 
-[^B2]: [Yuanjian Magazine: Huang Nan-zhou Talks About Chen Cheng-wei](https://www.gvm.com.tw/article/72284) — A commemorative feature by Yuanjian Magazine in April 2020, where Bank of Taiwan CEO Huang Nan-zhou recounts Chen Cheng-wei's catchphrase.
+[^B2]: [Business Weekly: Huang Nan-chou on Chen Sheng-wei](https://www.gvm.com.tw/article/72284) — Memorial feature by Business Weekly in April 2020, where E.SUN Financial CEO Huang Nan-chou recounts Chen Sheng-wei's catchphrase.
 
-[^B3]: [CNA: Mei-Ling Chen Mourns Cheng Shih-Wei](https://www.cna.com.tw/news/ait/202004130368.aspx) — A CNA tribute special from 2020, including the views of Mei-Ling Chen, former head of the National Development Council, mourning Cheng Shih-Wei: "We will not wait for the government to provide resources; we will create our own resources."
+[^B3]: [CNA: Chen Mei-ling Mourns Chen Sheng-wei](https://www.cna.com.tw/news/ait/202004130368.aspx) — CNA 2020 memorial feature, including the perspective of former Minister of the National Development Council Chen Mei-ling: 'He did not wait for the government to provide resources, but created them himself.'
 
-[^B4]: [Tomorrow's City: Kong Xiang Revisit Interview (Macrovision Industry Segment)](https://futurecity.cw.com.tw/article/3368) — Same as [^7], a deep report from Tomorrow's City in 2018 recording Kong Xiang's recollections of the starting point of cooperation with Macrovision Industry.
+[^B4]: [CommonWealth Future City: Interview with Kung Hsiang-chung (Hung Yuan Case Study)](https://futurecity.cw.com.tw/article/3368) — Same as [^7], the 2018 in-depth report by CommonWealth Future City records Kung Hsiang-chung's memories of how the cooperation with Hung Yuan began.
 
-[^B5]: [AIA Student Experience Page](https://aiacademy.tw/student/) — The official student experience page of Taiwan Artificial Intelligence School, which includes the graduation reflections of student Chen Yan-Chin (AT071039) from the first cohort of the Technology Leader Training Class, including the metaphor "AI military academy."
+[^B5]: [AIA Student Testimonials Page](https://aiacademy.tw/student/) — Official student testimonial page of Taiwan AI Academy, featuring the graduation reflection of first-batch Technical Leader Training Program student Chen Yen-chin (AT071039), including the metaphor 'the West Point of AI.'
 
-[^B6]: [PTT Soft_Job: AIA Taichung Class Student Experiences](https://www.ptt.cc/bbs/Soft_Job/M.1542379875.A.DE5.html) — Student experiences from the AIA Taichung class posted by PTT Soft_Job netizen name0625 on November 16, 2018, containing specific critiques of curriculum integration, video quality, and job placement resources.
+[^B6]: [PTT Soft_Job: AIA Taichung Class Student Review](https://www.ptt.cc/bbs/Soft_Job/M.1542379875.A.DE5.html) — Student review of the AIA Taichung class posted by user name0625 on the PTT Soft_Job board on November 16, 2018, containing specific critiques regarding curriculum integration, video quality, and job placement resources.
 
-[^B7]: [AIA Memorial Lecture Launch Ceremony: Speech by He Jia-Chin](https://aiacademy.tw/sw1008/) — Same as [^17], the official page of the AIA Memorial Lecture Launch Ceremony includes the original speech delivered by He Jia-Chin on October 8, 2021.
+[^B7]: [AIA Memorial Lecture Launch Ceremony: Ho Chia-chen's Speech](https://aiacademy.tw/sw1008/) — Same as [^17], the official page for the AIA Memorial Lecture launch ceremony includes the full text of Ho Chia-chen's speech on October 8, 2021.
 
-[^B8]: [CNA: Yan Ze-Ya Mourns Cheng Shih-Wei](https://www.cna.com.tw/news/firstnews/202004130323.aspx) — A CNA tribute special from 2020 quoting writer Yan Ze-Ya's observations of Cheng Shih-Wei: "He could clearly make a lot of money, but he wanted to make a difference."
+[^B8]: [CNA: Yen Tse-ya Mourns Chen Sheng-wei](https://www.cna.com.tw/news/firstnews/202004130323.aspx) — The CNA 2020 memorial feature quotes writer Yen Tse-ya's observation of Chen Sheng-wei: 'He clearly could have made a lot of money, but he wanted to make a difference.'
 
-[^B9]: [CNA: Lin Yi-Ping Talks About Cheng Shih-Wei](https://www.cna.com.tw/news/firstnews/202004130323.aspx) — A CNA tribute special from 2020 including the recollection of Professor Lin Yi-Ping (a lifetime lecturer at NTU College of Computing) "meeting him last week to discuss cooperation."
+[^B9]: [CNA: Lin Yi-ping on Chen Sheng-wei](https://www.cna.com.tw/news/firstnews/202004130323.aspx) — The CNA 2020 memorial feature includes the memory of Professor Lin Yi-ping (Distinguished Professor of Computer Science at NCTU): 'I just met with him last week to discuss cooperation.'
 
-[^46]: [Korea Herald: South Korea aims to nurture 11,000 AI experts by 2027](https://www.koreaherald.com/article/10612847) — A 2024 report from the Korea Herald, including the background of South Korea completing national-level AI textbooks and 9 major strategic 100 actions in 2018, and the talent cultivation goal for 2027.
+[^46]: [Korea Herald: South Korea aims to nurture 11,000 AI experts by 2027](https://www.koreaherald.com/article/10612847) — Korea Herald report from 2024, containing the policy background of South Korea completing national-level AI textbook compilation in 2018 with 9 strategies and 100 actions, and its talent cultivation goal for 2027.
+
+[^47]: [Sing Tao: Chen Liang-chi Reports AI Research Strategy to Executive Yuan](https://newtalk.tw/news/view/2017-08-24/95783) — Report from August 24, 2017, recording Chen Liang-chi's report and the five major strategies presented at the Executive Yuan meeting.

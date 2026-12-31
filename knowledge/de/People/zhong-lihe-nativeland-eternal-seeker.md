@@ -57,7 +57,7 @@ Die Bedeutung von „Lishan-Farm“ in der taiwanesischen Literaturgeschichte li
 
 „Alte Heimat“ als geistiger Begriff hat in Zhong Lihes Schreiben eine eigenwillige Dialektik: Er verbrachte acht Jahre in „China“, ohne Zugehörigkeit zu spüren; erst nach der Rückkehr nach Meinung wurde ihm klar, dass die wahre alte Heimat die emotionale Bindung an Land und Sprache ist, nicht der geographische Ort. Diese umgekehrte Entdeckung gibt seinem Begriff der „alten Heimat“ in der taiwanesischen Literatur eine eigenwillige philosophische Tiefe.
 
-Zhong Lihe korrigierte seine Manuskripte auf dem Krankenbett; berühmt ist der Ausspruch „Ich will das Leben zu Ende schreiben, bevor ich sterbe“ (dieser Satz ist noch zu verifizieren, ob es eine Primärquellen-Aufzeichnung gibt).[^3]
+Zhong Lihe korrigierte seine Manuskripte auf dem Krankenbett;
 
 Wie genau auch immer die Quelle dieses Satzes sein mag, er beschreibt präzise eine Realität: In den letzten Jahren seines Lebens war sein Körper von Tuberkulose schwer gezeichnet, und doch schrieb und korrigierte er weiter. Das Schreiben war sein Wettlauf mit der Zeit; in den letzten, von der Tuberkulose gezeichneten Jahren schrieb und korrigierte er unaufhörlich weiter. Diese Haltung wurde später zum Hauptgrund, warum ihn die Nachwelt respektierte.
 
@@ -99,7 +99,7 @@ Vom Hakka-Bauernhof in Meinung über die Wanderjahre im Nordosten bis zum Land v
 
 [^2]: [China Times News: Lai Ho, Vater der neuen taiwanesischen Literatur](https://www.chinatimes.com/realtimenews/20200519005648-260405) — bestätigt, dass der Titel „Vater der neuen taiwanesischen Literatur“ Lai Ho gehört; Zhong Lihe wird meist „Vater der taiwanesischen Heimatliteratur“ genannt (auch dieser Titel ist umstritten).
 
-[^3]: [Zhong-Lihe-Kulturstiftung](http://www.jhong-li-ho.org.tw) — Leben, literarischer Geist und Werkszusammenfassung, inklusive Aufzeichnung zu „Ich will das Leben zu Ende schreiben, bevor ich sterbe“ (Primärquelle noch zu verifizieren).
+[^3]: [Zhong-Lihe-Kulturstiftung](http://www.jhong-li-ho.org.tw) — 
 
 [^4]: [Nationalmuseum der taiwanesischen Literatur: Zhong-Lihe-Digitalarchiv](https://www.nmtl.gov.tw/) — Werkarchiv und Lebensdaten Zhong Lihes, inklusive Schaffenszeiten und Aufzeichnungen zu „Heimatmensch“.
 

@@ -23,10 +23,10 @@ readingTime: 10
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Lifestyle/台灣機車文化.md'
-sourceCommitSha: '337a92a4e4'
-sourceContentHash: 'sha256:7bf785fb0bab1d33'
-sourceBodyHash: 'sha256:0dd1aaaaf54ac3c0'
-translatedAt: '2026-12-20T04:43:29+00:00'
+sourceCommitSha: '9ac97ef90a'
+sourceContentHash: 'sha256:77c3962c594b1749'
+sourceBodyHash: 'sha256:7e9d422a9369d827'
+translatedAt: '2026-12-23T00:04:39+08:00'
 ---
 
 # Die Motorkultur Taiwans
@@ -41,7 +41,7 @@ Nicht, weil Taiwanesen besonders gern Motorräder mögen. Sondern weil die Stadt
 
 ## Keine Wahl, sondern Zwang
 
-Taipeh hat [die MRT](/de/lifestyle/history-of-taiwan-mrt-development/), 2025 belief die Streckenlänge bei über 131 Kilometern. Doch was liegt außerhalb von Taipeh? Taichung bekam erst 2021 seine erste MRT-Strecke. Tainan und Hsinchu haben bis heute keinen Schienentransport. Die zwei Linien der Kaohsiung MRT bewegen täglich weniger als 200.000 Passagiere – und für die letzte Meile bleibt weiterhin das Motorrad die einzige Option.
+Taipeh hat [die MRT](/de/lifestyle/history-of-taiwan-mrt-development/), 2025 belief die Streckenlänge bei über 131 Kilometern. Doch was liegt außerhalb von Taipeh? Taichung bekam erst 2021 seine erste MRT-Strecke. In Tainan und Hsinchu ist bislang keine MRT-Linie in Betrieb. Die zwei Linien der Kaohsiung MRT bewegen täglich weniger als 200.000 Passagiere – und für die letzte Meile bleibt weiterhin das Motorrad die einzige Option.
 
 Das ist die wahre Ursache für Taiwans hohe Motorraddichte: keine kulturelle Vorliebe, sondern ein Infrastrukturmangel. In Taipeh liegen die Zahlen mit etwa 400 Motorrädern pro 1.000 Einwohner am niedrigsten Taiwans. In Pingtung, Yunlin und Jiayi hingegen steigen die Zahlen auf über 800 pro 1.000 – weil dort ein Bus eventuell 40 Minuten braucht, während das Motorrad fünf Minuten bis ins Zentrum braucht.
 

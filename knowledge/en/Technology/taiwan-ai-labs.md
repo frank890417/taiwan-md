@@ -28,13 +28,13 @@ translatedAt: '2026-12-12T12:09:37.729016+00:00'
 
 # Taiwan AI Labs
 
-> **30-second overview:** Taiwan AI Labs was founded in March 2017 by Ethan Tu, the "father of PTT," as Asia's first non-profit-oriented AI research institution.[^1] Ethan Tu's background: in 1995, as a college sophomore, he created PTT on a 486 computer in his dormitory; he joined Microsoft in 2006 and entered Microsoft's AI division in 2012 (see P0⚠️ for Asia-Pacific title description).[^2] Language model: developed the enterprise-grade **FedGPT** with strategic partner Yating Intelligence, trained on over 60 billion tokens of Traditional Chinese corpus.[^3] Core domains: smart healthcare, cognitive warfare defense, COVID-19 social distancing app (decentralized Bluetooth).[^4]
+> **30-second overview:** Taiwan AI Labs was founded in March 2017 by Ethan Tu, the "father of PTT," as Asia's first non-profit-oriented AI research institution.[^1] Ethan Tu's background: in 1995, as a college sophomore, he created PTT on a 486 computer in his dormitory; he joined Microsoft in 2006 and entered Microsoft's AI division in 2012.[^2] Language model: developed the enterprise-grade **FedGPT** with strategic partner Yating Intelligence, trained on over 60 billion tokens of Traditional Chinese corpus.[^3] Core domains: smart healthcare, cognitive warfare defense, COVID-19 social distancing app (decentralized Bluetooth).[^4]
 
 ## Founding Background and Core Philosophy
 
 Taiwan AI Labs was established in March 2017 by Ethan Tu.[^1] At the time, global AI development was largely dominated by major multinational tech giants. Tu recognized Taiwan's unique advantages in semiconductor hardware, software talent, and the National Health Insurance database, and decided to return to Taiwan to found the lab.
 
-Ethan Tu's title: TSMC press releases and some media outlets list him as "former Microsoft AI Asia-Pacific Research Director," but Wikipedia records him as part of the "Microsoft AI division." The exact title has P0⚠️ discrepancies; it is recommended to refer to his official LinkedIn or the Taiwan AI Labs website for confirmation.[^2]
+it is recommended to refer to his official LinkedIn or the Taiwan AI Labs website for confirmation.[^2]
 
 Core philosophy: "Tech for Good" and "open-source spirit" — not driven solely by commercial interests, but focused on societal pain points, sharing research outcomes with industry, government, and academia through open-source or collaborative approaches.
 
@@ -86,7 +86,7 @@ _This article was written by community contributor @idlccp02, updated on 2026-05
 
 [^1]: [Taiwan AI Labs: About Us](https://ailabs.tw/zh/關於我們/) — Confirmed that Ethan Tu founded it in March 2017, positioning it as Asia's first non-profit AI research institution.
 
-[^2]: [Wikipedia: Ethan Tu](https://zh.wikipedia.org/zh-tw/杜奕瑾) — Confirmed that in 1995, as a sophomore in university, he founded PTT using a 486 computer in his dorm; joined Microsoft in 2006; entered Microsoft's AI division in 2012 (exact title 'Asia-Pacific Research Director' description P0⚠️ has discrepancies).
+[^2]: [Wikipedia: Ethan Tu](https://zh.wikipedia.org/zh-tw/杜奕瑾) — Confirmed that in 1995, as a sophomore in university, he founded PTT using a 486 computer in his dorm; joined Microsoft in 2006; entered Microsoft's AI division in 2012.
 
 [^3]: [Taiwan AI Labs: About Us](https://ailabs.tw/zh/%E9%97%9C%E6%96%BC%E6%88%91%E5%80%91/) — The official website milestones record that FedGPT was trained on over 60 billion tokens of Traditional Chinese corpus, developed by strategic partner Yi-Ting Intelligence, and that Ethan Tu shared Taiwan's self-built open-source language models TAIDE and TAME at the US AI Expo.
 

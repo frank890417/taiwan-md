@@ -385,7 +385,7 @@ Este artigo usa 8 imagens, todas em cache em `public/article-images/music/` para
 
 [^51]: [The Reporter: Lao Mo fala do hip-hop mais real](https://www.twreporter.org/a/opinion-hiphop-and-gender-politics) — Recolhe frases originais de ?te, Yang Shu-ya, e síntese do músico Lao Mo «atitude de enfrentar de frente é o mais real, também o mais hip-hop».
 
-[^52]: [Yahoo News: ?te lidera She Vibes Festival Hip-hop, 8 vozes femininas de rap em revezamento](https://tw.news.yahoo.com/金曲新人壞特領軍-she-vibes-嬉哈音樂日陣容驚喜公開-8組饒舌女聲接力開唱-220000066.html) — Reporta Associação Cultural 2026-06-14 no The Wall, ?te organiza showcase 100% vozes femininas, inclui oito actos e parceria equidade menstrual (evento spore session 2026-06-09 WebSearch corrigido: original erro 2025; Central News Agency 2026-05-10 + iNDIEVOX bilheteira confirmam 2026-06-14 iminente).
+[^52]: [Yahoo News: ?te lidera She Vibes Festival Hip-hop, 8 vozes femininas de rap em revezamento](https://tw.news.yahoo.com/金曲新人壞特領軍-she-vibes-嬉哈音樂日陣容驚喜公開-8組饒舌女聲接力開唱-220000066.html) — Reporta Associação Cultural 2026-06-14 no The Wall, ?te organiza showcase 100% vozes femininas, inclui oito actos e parceria equidade menstrual.
 
 [^53]: [Yahoo News: Elenco She Vibes Festival Hip-hop revelado](https://tw.news.yahoo.com/金曲新人壞特領軍-she-vibes-嬉哈音樂日陣容驚喜公開-8組饒舌女聲接力開唱-220000066.html) — Mesma reportagem, cita ?te «finalmente temos hipótese de fazer um evento totalmente das raparigas» e Majin «dar às meninas que querem fazer música a mesma esperança».
 

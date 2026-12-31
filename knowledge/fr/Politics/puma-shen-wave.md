@@ -23,17 +23,17 @@ curation: 'incubating'
 lastVerified: 2026-12-13
 lastHumanReview: false
 translatedFrom: 'Politics/洋流.md'
-sourceCommitSha: '3b4352ab85'
-sourceContentHash: 'sha256:33da7345fe861dcc'
-sourceBodyHash: 'sha256:dfe49c6553080825'
-translatedAt: '2026-12-16T14:33:59.267193+00:00'
+sourceCommitSha: '98c236336e'
+sourceContentHash: 'sha256:807175f209ad4178'
+sourceBodyHash: 'sha256:c6e143892d440427'
+translatedAt: '2026-12-27T14:00:21+00:00'
 ---
 
 **Aperçu en 30 secondes :** _Yangliu_ est l'autodésignation des soutiens et la marque de campagne du candidat du Parti démocrate progressiste (DPP) Shen Bo-yang lors de l'élection municipale de Taipei de 2026. Lorsque Shen Bo-yang a été investi par le DPP en mai, il accusait un net retard dans les sondages ; après ses tournées aux marchés de nuit de Ningxia en août et de Gongguan en septembre, le _Yangliu_ a explosé sur Threads. Les soutiens s'autodésignent « petites gouttes », et l'engouement en ligne pour les rubans, goodies et balais décoratifs pour voitures s'est propagé dans la rue. Le 28 novembre, il obtient 664 586 voix (45,69 %), le deuxième meilleur score de l'histoire du DPP à la mairie de Taipei, mais s'incline de 117 079 voix face au sortant Chiang Wan-an. La question que laisse le _Yangliu_ est : comment convertir le buzz en ligne, les propositions et les bulletins de vote.
 
 Le soir du 18 août 2026, Shen Bo-yang fait une tournée au marché de nuit de Ningxia ; des soutiens brandissent des banderoles « Yangliu » faites main, la scène fait la une des médias — ce moment est généralement considéré comme le véritable point de départ de l'explosion du terme.[^5] D'après les données QSearch citées par Radio Taiwan International, le volume de publications mentionnant le _Yangliu_ sur Threads a crû d'environ 60 fois par la suite. Un mois plus tard, la tournée au marché de nuit de Gongguan le fait encore multiplier par environ 6.[^1]
 
-Cet article analyse le phénomène _Yangliu_ : comment soutiens, plateformes, équipe de campagne et adversaire l'ont façonné ensemble, et pourquoi il a fait grimper le volume sans remporter l'élection. Pour les recherches en criminologie de Shen Bo-yang, l'Académie de l'Ours noir et son inscription en enquête par la Chine, voir le portrait [Shen Bo-yang](/fr/people/puma-shen) sur le site ; pour les résultats détaillés et l'analyse par arrondissement, voir [Élection municipale de Taipei 2026](/politics/2026 台北市長選舉)。
+Cet article analyse le phénomène _Yangliu_ : comment soutiens, plateformes, équipe de campagne et adversaire l'ont façonné ensemble, et pourquoi il a fait grimper le volume sans remporter l'élection. Pour les recherches en criminologie de Shen Bo-yang, l'Académie de l'Ours noir et son inscription en enquête par la Chine, voir le portrait [Shen Bo-yang](/fr/people/puma-shen) sur le site ; pour les résultats détaillés et l'analyse par arrondissement, voir [Élection municipale de Taipei 2026](/fr/politics/2026-taipei-mayoral-election/)。
 
 ## Une nomination donnée perdante, d'abord baptisée « Yangliu »
 
@@ -160,7 +160,7 @@ Un candidat donné perdant, grâce aux marchés de nuit, aux rubans, à Threads 
 
 - [Shen Bo-yang](/fr/people/puma-shen) — Profil personnel : criminologie, Académie de l'Ours noir, enquête ouverte par la Chine et candidature 2026
 - [Chiang Wan-an](/fr/people/chiang-wan-an) — Le maire de Taipei réélu en 2026
-- [Élection du maire de Taipei 2026](/politics/2026 台北市長選舉) — Données de dépouillement de la CEC, arrondissements et taux de participation
+- [Élection du maire de Taipei 2026](/fr/politics/2026-taipei-mayoral-election/) — Données de dépouillement de la CEC, arrondissements et taux de participation
 - [Élections neuf-en-un 2026](/fr/politics/2026-local-elections-taiwan) — Panorama national des élections organisées le même jour
 - [Vague Han](/fr/politics/han-kuo-yu-wave) — Courant politique formé par les partisans de Han Kuo-yu en 2018
 - [Mobilisation électorale](/fr/politics/taiwan-campaign-rallies) — Culture de la mobilisation électorale à Taïwan

@@ -109,7 +109,7 @@ Le troisième rappel concerne le taux de participation. Avec 72,14 %, il s'agit 
 - [Chiang Wan-an](/fr/people/chiang-wan-an) — Le maire réélu, et la liste de ses quatre années de gestion municipale
 - [Shen Po-yang](/fr/people/puma-shen) — Chercheur sur la guerre cognitive chinoise, avec 45,69 % lors de sa première élection locale
 - [Courant océanique](/politics/洋流) — Le phénomène électoral des partisans de Shen Po-yang : d'une moquerie devenue une marque, entre influence médiatique et écart de voix
-- [Élections locales de 2026](/politics/2026 九合一選舉) — Vue d'ensemble de ces élections locales
+- [Élections locales de 2026](/fr/politics/2026-local-elections-taiwan/) — Vue d'ensemble de ces élections locales
 
 ## Références
 

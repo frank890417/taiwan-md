@@ -1,42 +1,42 @@
 ---
-title: '李登輝（り・とうき）'
-description: '農業経済学者から中華圏初の民主的リーダーへ、その波乱に満ちた人生'
+title: '李登輝'
+description: '農業経済学者から中華圏初の民主的指導者へ、対照的な人生'
 date: 2026-03-22
 category: 'People'
-tags: ['人物', '政治', '民主化', '大統領']
+tags: ['人物', '政治', '民主化', '総統']
 subcategory: '政治與民主'
 author: 'Taiwan.md'
 featured: false
 lastVerified: 2026-03-22
 lastHumanReview: false
-readingTime: 8
-curation: 'incubating'
-curationReason: 'unverified'
 image: '/article-images/people/lee-teng-hui-taipei-mayor-shuiyuan-road-inspection-1979.webp'
 imageCredit: '台灣新生報 / Wikimedia Commons'
 imageLicense: 'OGDL-Taiwan-1.0'
 imageSource: 'https://commons.wikimedia.org/wiki/File:%E8%87%BA%E5%8C%97%E5%B8%82%E9%95%B7%E6%9D%8E%E7%99%BB%E8%BC%9D%E5%B7%A1%E8%A6%96%E6%B0%B4%E6%BA%90%E5%BF%AB%E9%80%9F%E9%81%93%E8%B7%AF%E5%B7%A5%E7%A8%8B_01.jpg'
+readingTime: 8
+curation: 'incubating'
+curationReason: 'unverified'
 translatedFrom: 'People/李登輝.md'
-sourceCommitSha: '5b88d3fb'
-sourceContentHash: 'sha256:b7406ab07a0d09c2'
-sourceBodyHash: 'sha256:5c229e19645654a0'
-translatedAt: '2026-12-08T16:50:25+08:00'
+sourceCommitSha: 'cfd6891f1d'
+sourceContentHash: 'sha256:8712abe927981978'
+sourceBodyHash: 'sha256:71dd34df478b7bbe'
+translatedAt: '2026-12-23T00:20:02.301212+00:00'
 ---
 
 > **30秒概要：** 日本統治時代に生まれ、日本語で育った農業経済学博士が、最終的に中華圏における最初の民主的リーダーとなった。彼は12年の歳月をかけ、台湾を権威主義体制から民主政治へと平和的に移行させたが、その代償として台湾海峡ミサイル危機を引き起こし、「黒金（ヘイジン）教父」とも呼ばれることになった。
 
-## 岩里政男から李登輝へ
+## 李登輝から岩里政男へ、そして再び李登輝へ
 
-1995年6月9日の午後、アメリカのコーネル大学におけるオーリン講義。72歳の男性が英語で「民の欲するところ、常に我にあり」という題目の演説を行った。会場はアメリカの政界・学界の関係者で埋め尽くされ、CNNがライブ中継を行い、全世界がその様子を見守っていた。
+1995年6月9日午後、アメリカのコーネル大学オリン講堂。一人の72歳の男性が英語で講演を行い、そのテーマは「民の欲するところは、常に我が心にあり」でした。会場にはアメリカの政界・学界の関係者が詰めかけ、CNNが現場から生中継し、世界中が注目していました。
 
-しかし、この男性の第一言語が実は日本語であったことを知る者は少ない。彼の出生時の名は**岩里政男（いわさと まさお）**であり、1923年の日本統治時代、台湾の農家に生まれた。幼少期から日本語を話し、日本式の教育を受け、京都帝国大学の奨学金まで獲得した。当時の台湾人にとって、それはほぼ不可能なことだった。
+しかし、この男性が日本語を話し、日本の教育を受けて育ったことは、あまり知られていません。1923年、日本統治時代の台北州三芝で生まれ、その名は李登輝、父は警察官でした。台北高等学校に合格する前年、植民地政府が改姓名運動を推進し、彼は**岩里政男**（いわさと まさお）と改名しました。[^iwasato] その後、京都帝国大学の奨学金を得ることになります——当時としては、台湾人にとってほぼ不可能なことでした。
 
-> **💡 ご存知ですか？**
-> 李登輝は、台湾で極めて稀な、日本帝国大学の奨学金を得た本省籍（ほんしょうせき／台湾出身者）の学生であった。彼が農業経済学を選んだのは、農民の労働と収穫が不釣り合いであるという社会的不公正を目の当たりにしたからである。
+> **💡 ご存知ですか**
+> 李登輝は、日本の帝国大学の奨学金を得た台湾の本省籍学生として極めて稀な存在でした。彼が農業経済学を選んだのは、農民の労働と収穫が見合わない社会的不公正を目の当たりにしたからです。
 
-しかし、戦争がすべてを変えた。1945年に日本が敗戦し、台湾が「光復」を迎えると、岩里政男は京都帝国大学を去り、中国語を話す台湾へと戻らざるを得なくなった。こうして、彼は李登輝となったのである。
+しかし、戦争がすべてを変えました。京都帝大での学業は徴兵によって中断され、まず高雄の高射砲部隊へ、次いで日本の千葉で予備士官訓練を受けました。1945年の日本の敗戦、翌年彼は中国語を話す台湾へ戻り、台湾大学農業経済学科に編入学しました。[^iwasato] 彼は再び李登輝となりました。
 
-このアイデンティティの引き裂かれた感覚は、彼の生涯に付きまとうこととなった。
+このアイデンティティの引き裂かれるような感覚は、彼の一生を伴うことになります。
 
 ## 学者の政治的野心
 
@@ -165,13 +165,15 @@ translatedAt: '2026-12-08T16:50:25+08:00'
 
 これこそが、彼の最も重要な政治的遺産なのかもしれない。不完全であるが、真実であること。論争はあるが、継続していること。人間の欠陥に満ちているが、民主主義への希望を宿していること。
 
-## 参考文献
+## 参考資料
 
-[^term]: [中央選挙委員会 - 歴代総統・副総統選挙要旨](https://web.cec.gov.tw/central/article/19170) — 1997年の第四次憲法改正により、総統の任期が6年から4年に短縮され、第九代総統から適用された。修正への指摘に感謝する (@kidmoon0087, Issue #331)。
+- [李登輝氏死去：「静かな革命」を主導した「民主の父」と「売国奴」の親日派](https://www.bbc.com/zhongwen/trad/chinese-news-53607253)
+- [1995年李登輝総統のコーネル大学訪問 - ウィキペディア](https://zh.wikipedia.org/zh-tw/1995%E5%B9%B4%E6%9D%8E%E7%99%BB%E8%BC%9D%E7%B8%BD%E7%B5%B1%E5%BA%B7%E4%B9%83%E7%88%BE%E5%A4%A7%E5%AD%B8%E4%B9%8B%E8%A1%8C)
+- [李登輝氏、台湾の「民主の父」、97歳で死去 - ガーディアン紙](https://www.theguardian.com/world/2020/jul/30/lee-teng-hui-taiwan-father-of-democracy-first-president-dies-aged-97)
+- [日本での幼少期と農業経済学 - OFTaiwan](https://oftaiwan.org/taiwan-profiles/lee-teng-hui/japanese-childhood-and-agricultural-economics/)
+- [静かな革命 - ウィキペディア](https://zh.wikipedia.org/zh-tw/%E5%AF%A7%E9%9D%9C%E9%9D%A9%E5%91%BD)
+- [台湾の黒金政治 - ウィキペディア](https://zh.wikipedia.org/zh-hant/%E8%87%BA%E7%81%A3%E9%BB%91%E9%87%91%E6%94%BF%E6%B2%BB)
 
-- [李登輝逝去： 「静かな革命」を導いた「民主先生」か、「国家の尊厳を損なった」親日派か](https://www.bbc.com/zhongwen/trad/chinese-news-53607253)
-- [1995年 李登輝総統 コーネル大学訪問 - Wikipedia](https://zh.wikipedia.org/zh-tw/1995%E5%B9%B4%E6%9D%8E%E7%99%BB%E8%BC%9D%E7%B8%BD%E7%B5%B1%E5%BA%B7%E4%B9%83%E7%88%BE%E5%A4%A7%E5%AD%B8%E4%B9%8B%E8%A1%8C)
-- [Lee Teng-hui, Taiwan's 'father of democracy', dies aged 97 - The Guardian](https://www.theguardian.com/world/2020/jul/30/lee-teng-hui-taiwan-father-of-democracy-first-president-dies-aged-97)
-- [Japanese Childhood and Agricultural Economics - OFTaiwan](https://oftaiwan.org/taiwan-profiles/lee-teng-hui/japanese-childhood-and-agricultural-economics/)
-- [静かな革命 - Wikipedia](https://zh.wikipedia.org/zh-tw/%E5%AF%A7%E9%9D%9C%E9%9D%A9%E5%91%BD)
-- [台湾の黒金政治 - Wikipedia](https://zh.wikipedia.org/zh-hant/%E8%87%BA%E7%81%A3%E9%BB%91%E9%87%91%E6%94%BF%E6%B2%BB)
+[^iwasato]: [中央社：李登輝の成長過程、百年の時代の葛藤を巡る](https://www.cna.com.tw/news/aipl/202007300332.aspx) — 出生地と家族、改姓名運動で岩里政男と改名、戦時中の徴兵経験、1946年に台湾へ戻り台湾大学に編入。
+
+[^term]: [中央選挙委員会 - 歴代総統・副総統選挙の概要](https://web.cec.gov.tw/central/article/19170) — 1997年の第4次憲法改正で総統任期が6年から4年に短縮され、第9代総統から適用。@kidmoon0087 様のご指摘に感謝（Issue #331）。

@@ -1,111 +1,114 @@
 ---
-title: "Hi-Life: Dari Merah Guangquan ke Hijau Lianbang, Tembus Kepungan Jiwa 'Toko Kelontong Ketiga' di Taiwan"
-description: "Sebagai satu-satunya jaringan toko kelontong dengan darah murni lokal di Taiwan, bagaimana Hi-Life bertahan di bawah tekanan 7-ELEVEN dan FamilyMart melalui 'hidangan tahunan pertama' dan 'transformasi digital'? Bagaimana perubahan besar dalam hak pengelolaan pada tahun 2023 akan mengubah genetik toko tua berusia 35 tahun ini?"
+title: 'Hi-Life: Dari Merah Guangquan ke Hijau Federal, Terobosan Jiwa "Peringkat Ketiga" Minimarket Taiwan'
+description: 'Sebagai satu-satunya dari empat besar minimarket dengan darah lokal murni di Taiwan, bagaimana Hi-Life bertahan di tengah kepungan 7-ELEVEN dan FamilyMart melalui inovasi "menu tahun baru" dan "transformasi digital"? Bagaimana perombakan hak manajemen pada tahun 2023 akan mengubah gen perusahaan berusia 35 tahun ini?'
 date: 2026-07-21
 category: 'Economy'
 tags:
   [
     'Hi-Life',
-    'toko kelontong',
-    'Grup Lianbang',
+    'minimarket',
+    'Federal Group',
     'Guangquan',
     'transformasi digital',
-    'hak pengelolaan',
-    'keuangan ritel',
+    'hak manajemen',
+    'ritel keuangan',
   ]
 subcategory: '企業列傳'
 author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-07-21
 lastHumanReview: false
+image: '/article-images/economy/hi-life-dihua-store-2020.webp'
+imageCredit: 'Solomon203 / Wikimedia Commons'
+imageLicense: 'CC BY-SA 4.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:Hi-Life_Taipei_Dihua_Store_20200718.jpg'
 readingTime: 12
 relatedDiary: ['2026-07-23-214453-idlccp-clownfish-instrument']
-curation: 'incubating'
-curationReason: 'thin'
 translatedFrom: 'Economy/萊爾富.md'
-sourceCommitSha: '22286539e'
-sourceContentHash: 'sha256:16de3ef9123d401b'
-sourceBodyHash: 'sha256:1db4b0d8639cd770'
-translatedAt: '2026-11-04T14:43:22.319250+00:00'
+sourceCommitSha: '2c1ee273ee'
+sourceContentHash: 'sha256:81c928d8c1ff6bef'
+sourceBodyHash: 'sha256:247f506e382071ba'
+translatedAt: '2026-12-25T09:05:03+08:00'
 ---
 
-> **Ringkasan 30 Detik:** Didirikan pada tahun 1989 di Jalan Dihua, Hi-Life adalah toko kelontong pertama dan satu-satunya merek murni lokal di antara empat besar toko kelontong di Taiwan. Ia bukan produk lisensi asing, melainkan buah dari filosofi "sentimen lokal dan pandangan dunia" yang ditanam oleh keluarga Wang dari Guangquan. Meskipun jumlah gerainya selalu berada di posisi ketiga atau keempat, Hi-Life adalah pelopor inovasi seperti "pra-pemesanan hidangan tahunan" dan "mesin transaksi multimedia". Pada tahun 2023, hak pengelolaan berpindah dari keluarga Wang (Guangquan) ke Grup Lianbang. Toko lama dengan identitas "dasar merah" ini mulai berganti menjadi tampilan baru "biru-hijau", bertransformasi menjadi pos depan fisik untuk layanan keuangan dan pembayaran digital. Transaksi ini bukan sekadar aliran modal, melainkan eksperimen tentang bagaimana "semangat ritel lokal" dapat menerobos di era baru.
+> **Ringkasan 30 Detik:** Didirikan pada tahun 1989 di Jalan Dihua, Hi-Life (萊爾富) adalah merek lokal murni pertama di Taiwan dan satu-satunya di antara empat besar minimarket saat ini. Ia bukanlah produk lisensi modal asing, melainkan buah dari filosofi "sentimen lokal dan pandangan dunia" yang ditanam oleh keluarga Wang dari Guangquan. Meskipun jumlah gerainya selalu berada di peringkat ketiga atau keempat, Hi-Life adalah pelopor inovasi seperti "pre-order menu tahun baru" dan "mesin multimedia". Pada tahun 2023, hak manajemen berpindah dari keluarga Wang (Guangquan) ke Federal Group (聯邦集團). Minimarket lama yang identik dengan warna "merah" ini secara bertahap berganti pakaian menjadi "biru-hijau", bertransformasi menjadi garda depan fisik untuk layanan keuangan dan pembayaran digital. Transaksi ini bukan sekadar aliran modal, melainkan eksperimen tentang bagaimana "semangat ritel lokal" dapat melakukan terobosan di era baru.
 
-Pada April 1989, di salah satu sudut Jalan Dihua, Distrik Dadaojing, Taipei, Hi-Life International Co., Ltd. resmi mengumumkan pendiriannya [^1]. Saat itu, pasar toko kelontong di Taiwan sedang berada dalam arus "Westernisasi", dengan 7-ELEVEN yang memperkenalkan manajemen gaya Amerika dan FamilyMart yang membawa standar ala Jepang. Kelahiran Hi-Life melambangkan keinginan orang Taiwan untuk mendefinisikan apa itu "kenyamanan" dengan cara mereka sendiri. Ia bukan sekadar saluran distribusi, melainkan cermin yang memantulkan bagaimana perusahaan lokal Taiwan mencari jalan bertahan dan inovasi di bawah tekanan raksasa internasional.
+Pada April 1989, di sebuah sudut Jalan Dihua, Dadaocheng, Taipei, Hi-Life International Co., Ltd. resmi didirikan [^1]. Saat itu, pasar minimarket Taiwan sedang berada dalam gelombang "westernisasi" dengan masuknya manajemen ala Amerika oleh 7-ELEVEN dan standar Jepang oleh FamilyMart (全家). Kelahiran Hi-Life melambangkan keinginan orang Taiwan untuk mendefinisikan apa itu "kenyamanan" dengan cara mereka sendiri. Ia bukan sekadar saluran distribusi, melainkan cermin yang merefleksikan bagaimana perusahaan lokal Taiwan mencari jalan untuk bertahan hidup dan berinovasi di tengah kepungan raksasa internasional.
 
-### Laboratorium MIT: Eksperimen Tanpa Dogma Asing
+### MIT dalam Tulang: Laboratorium Tanpa Dogma Modal Asing
 
-Perbedaan terbesar antara Hi-Life dan toko kelontong lainnya adalah bahwa ia merupakan sebuah kertas putih. Karena tidak memiliki lisensi merek atau dogma operasional dari perusahaan Amerika atau Jepang, Hi-Life justru memiliki semacam "kebebasan si ketiga" dalam pengembangan produk dan alur layanan [^8]. Kebebasan ini menjadikannya sebagai "pelopor" bagi banyak layanan toko kelontong.
+Perbedaan terbesar antara Hi-Life dengan minimarket lainnya terletak pada statusnya sebagai "kertas putih". Karena tidak terikat oleh lisensi merek atau dogma manajemen dari perusahaan Amerika maupun Jepang, Hi-Life justru memiliki semacam "keberanian peringkat ketiga" dalam pengembangan produk dan proses layanan [^8]. Keberanian ini menjadikannya pelopor bagi banyak layanan minimarket lainnya.
 
-📝 Catatan Kurator: Di dunia toko kelontong Taiwan, Hi-Life seperti sebuah laboratorium yang tidak mengikuti aturan baku; karena tanpa beban, ia dapat lebih bebas mengeksplorasi kreativitas. "Sifat lokal"-nya bukan hanya soal garis keturunan, tetapi juga merupakan filosofi manajemen.
+📝 Catatan Kurator: Di dunia minimarket Taiwan, Hi-Life seperti sebuah laboratorium yang tidak mengikuti aturan baku; karena tidak memiliki beban warisan merek asing, mereka dapat lebih bebas mengeksplorasi kreativitas. "Lokalitas" mereka bukan sekadar garis keturunan, melainkan sebuah filosofi bisnis.
 
-Banyak layanan toko kelontong yang sekarang kita anggap biasa sebenarnya adalah hasil "permainan" Hi-Life. Misalnya, pada tahun 1997, Hi-Life mempelopori "pra-pemesanan hidangan tahunan", mengatasi masalah rumah tangga modern dalam menyiapkan makan malam besar Imlek. Layanan ini kemudian diikuti oleh toko kelontong di seluruh Taiwan, mengubah tradisi Tahun Baru bagi orang Taiwan secara total [^2]. Selain itu, ia juga merupakan salah satu saluran pertama yang berinvestasi dalam pengumpulan botol plastik dan layanan penukaran kupon faktur unifikasi (unified invoice). Inovasi-inovasi kecil ini, jika dikumpulkan, menjadi fondasi penting bagi kehidupan nyaman di Taiwan.
+Banyak layanan minimarket yang kini kita anggap biasa sebenarnya adalah hasil eksperimen Hi-Life. Misalnya, pada tahun 1997, Hi-Life mempelopori "pre-order menu tahun baru", yang menyelesaikan kesulitan keluarga modern dalam menyiapkan makan malam malam tahun baru. Layanan ini kemudian diikuti oleh seluruh minimarket di Taiwan dan mengubah tradisi perayaan Tahun Baru Imlek masyarakat Taiwan secara menyeluruh [^2]. Selain itu, ia juga merupakan salah satu saluran distribusi pertama yang terlibat dalam layanan daur ulang botol plastik dan penukaran hadiah undian faktur resmi. Inovasi-inovasi kecil ini, jika dikumpulkan, menjadi fondasi penting bagi kehidupan praktis di Taiwan.
 
-### Pionir Digital: Mesin Life-ET yang Diremehkan
+### Pionir Digital: Life-ET yang Diremehkan
 
-Saat publik berbicara tentang digitalisasi toko kelontong, mereka sering kali memikirkan ibon atau FamiPort terlebih dahulu. Namun, Hi-Life telah meluncurkan mesin transaksi multimedia "Life-ET" pada tahun 2004, sebuah upaya yang sangat visioner pada saat itu [^5]. Life-ET tidak hanya menyediakan layanan dasar seperti pembayaran tagihan dan pembelian tiket, tetapi juga menjadi kendaraan inti bagi Hi-Life untuk mendorong transformasi digital.
+Ketika publik berbicara tentang digitalisasi minimarket, mereka sering kali pertama kali memikirkan ibon atau FamiPort. Namun, Hi-Life telah meluncurkan mesin multimedia "Life-ET" pada tahun 2004, sebuah upaya yang sangat visioner pada masanya [^5]. Life-ET tidak hanya menyediakan layanan dasar seperti pembayaran tagihan dan pembelian tiket, tetapi juga menjadi sarana inti bagi Hi-Life dalam mendorong transformasi digital.
 
-Dedikasi Hi-Life terhadap aspek digital tidak hanya terlihat pada mesin. Pada tahun 2017, Hi-Life meluncurkan aplikasi "Toko Kelontong Cloud", yang memelopori model "beli secara massal, ambil bertahap" — memungkinkan konsumen membeli kopi dengan harga diskon besar dan mengambilnya di beberapa gerai berbeda [^5]. Desain ini kemudian dikembangkan oleh FamilyMart dan menjadi medan tempur utama ekonomi keanggotaan toko kelontong di Taiwan. Pada tahun 2023, Hi-Life bahkan mengadopsi teknologi label data AWS untuk memulai pemasaran presisi dan klasifikasi anggota, mencoba menemukan momentum pertumbuhan baru dalam arus data [^6].
+Kegigihan Hi-Life terhadap digitalisasi tidak hanya terlihat pada mesin. Pada tahun 2017, Hi-Life meluncurkan aplikasi "Cloud Convenience Store" yang mempelopori model "beli grosir, ambil eceran"—memungkinkan konsumen membeli kopi dengan harga diskon besar, lalu mengambilnya secara bertahap di gerai yang berbeda [^5]. Desain ini kemudian dikembangkan lebih lanjut oleh FamilyMart dan menjadi medan tempur utama ekonomi keanggotaan minimarket di Taiwan. Pada tahun 2023, Hi-Life juga mengadopsi teknologi pelabelan data AWS untuk memulai pemasaran presisi dan klasifikasi anggota, mencoba menemukan momentum pertumbuhan baru di tengah arus data [^6].
 
-> "Digitalisasi bukan dilakukan demi teknologi semata, melainkan agar konsumen dapat memperoleh layanan seluas mungkin di dalam ruang toko yang paling sempit." — Ini pernah menjadi keyakinan inti saat Hi-Life mendorong transformasi internal [^5]. Kalimat ini bukan sekadar strategi, tetapi jalan bertahan bagi Hi-Life melawan raksasa dengan sumber daya terbatas.
+> "Digitalisasi bukan demi teknologi semata, melainkan agar konsumen dapat memperoleh layanan seluas mungkin dalam ruang toko yang paling sempit." — Ini adalah keyakinan inti saat Hi-Life mendorong transformasi internal [^5]. Kalimat ini bukan sekadar strategi, melainkan cara bertahan hidup Hi-Life melawan raksasa dengan sumber daya yang terbatas.
 
-### Perubahan Besar Hak Pengelolaan 2023: Peralihan Jiwa dari "Merah Guangquan" ke "Hijau Lianbang"
+### Perombakan Hak Manajemen 2023: Peralihan Jiwa dari "Merah Guangquan" ke "Hijau Federal"
 
-Titik balik paling mengejutkan bagi pasar adalah transaksi ekuitas pada Oktober 2023 [^3]. Hi-Life yang dikelola oleh keluarga Wang dari Guangquan selama 34 tahun, secara resmi menjual 70% sahamnya kepada Grup Lianbang (yang mencakup entitas seperti Bank Lianbang dan Liberty Times) [^4]. Transaksi ini bukan sekadar pergantian pengelola, melainkan rekonstruksi gen identitas merek. Konsumen yang jeli akan melihat bahwa papan nama Hi-Life yang awalnya didominasi warna merah, mulai berganti menjadi identitas baru dengan tiga warna "biru, hijau, dan putih" [^7]. Ini tidak hanya bertujuan untuk menghilangkan unsur Guangquan, tetapi juga melambangkan upaya Grup Lianbang setelah mengambil alih untuk mengubah lebih dari 1.600 gerai Hi-Life di seluruh Taiwan menjadi titik sentuh fisik bagi layanan keuangan Bank Lianbang [^10].
+Titik balik Hi-Life yang paling mengguncang pasar adalah transaksi saham pada Oktober 2023 [^3]. Hi-Life, yang telah dikelola oleh keluarga Wang (Guangquan) selama 34 tahun, secara resmi menjual 70% sahamnya kepada Federal Group (yang mencakup entitas seperti Bank Federal dan Liberty Times) [^4]. Transaksi ini bukan sekadar pergantian pengelola, melainkan penyusunan ulang gen merek. Konsumen yang jeli akan menyadari bahwa papan nama Hi-Life yang awalnya didominasi warna merah, kini secara bertahap diganti dengan identitas baru berwarna "biru, hijau, dan putih" [^7]. Ini bukan hanya untuk menghilangkan jejak Guangquan, tetapi juga melambangkan upaya Federal Group setelah mengambil alih untuk mengubah lebih dari 1.600 gerai Hi-Life di seluruh Taiwan menjadi titik kontak fisik bagi layanan keuangan Bank Federal [^10].
 
-Di balik transaksi ini, terdapat faktor keluarga yang kompleks. Menurut laporan, terdapat konflik dan perselisihan internal dalam keluarga Wang terkait pengelolaan Hi-Life selama waktu yang lama, bahkan insiden ketidakharmonisan antara paman dan keponakan telah meletus sejak tahun 2003 [^9]. Akhirnya, demi keharmonisan keluarga, keluarga Wang memilih untuk menarik diri sepenuhnya dari hak pengelolaan [^9]. Namun, pihak luar lebih memperhatikan mengapa Hi-Life, di tengah kerugian jangka panjang, dapat menarik minat Grup Lianbang untuk mengambil alih dengan harga sekitar 4 miliar TWD (jauh lebih rendah dari penawaran awal sebesar 5,5 miliar TWD) [^3]?
+![Tampilan luar gerai Hi-Life Nangan Yucheng pada tahun 2025](/article-images/economy/hi-life-nangang-yucheng-store-2025.webp)
+_Gerai Hi-Life Nangan Yucheng pada 30 Juni 2025, berlokasi di Jalan Yucheng, Distrik Nangang, Taipei. Foto: [Xuan Sheng-sheng / Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Hi-Life%5FNangang%5FYucheng%5FStore%5F%2854622113262%29.jpg), CC0_
 
-Rencana Ketua Eksekutif Grup Lianbang, Lin Hong-lien, bukanlah sekadar melihat keuntungan dari bisnis ritel utama. Ia menghargai saluran fisik Hi-Life yang tersebar di seluruh Taiwan sebagai "pos terdepan terbaik" untuk memperluas cakupan keuangan ritel Bank Lianbang [^10]. Melalui gerai Hi-Life, Bank Lianbang dapat mempromosikan kartu kredit, pembayaran seluler, dan bahkan mungkin menyediakan lebih banyak layanan keuangan di masa depan. Ini bukan sekadar penggabungan antara "toko kelontong" dan "bank", melainkan integrasi mendalam antara "saluran distribusi" dan "aliran keuangan", menciptakan model bisnis baru [^11].
+Di balik transaksi ini, terdapat faktor keluarga yang kompleks. Menurut laporan, telah lama terjadi konflik dan perselisihan internal dalam manajemen Hi-Life di keluarga Wang (Guangquan), bahkan sempat meledak insiden ketidakcocokan antara paman dan keponakan pada tahun 2003 [^9]. Akhirnya, demi harmoni keluarga, keluarga Wang memilih untuk sepenuhnya mundur dari hak manajemen [^9]. Namun, hal yang lebih diperhatikan publik adalah: mengapa di tengah kerugian jangka panjang, Hi-Life mampu menarik Federal Group untuk mengambil alih dengan harga hampir NT$4 miliar (jauh di bawah permintaan awal sebesar NT$5,5 miliar) [^3]?
 
-### Tantangan dan Peluang: Pertahanan Hidup si Ketiga dan "Transformasi Agresif"
+Perhitungan Chairman Federal Group, Lin Hung-lien, bukan sekadar melihat keuntungan bisnis ritel murni. Ia menghargai jaringan saluran fisik Hi-Life yang tersebar di seluruh Taiwan sebagai "garda terdepan terbaik" bagi Bank Federal untuk memperluas cakupan ritel keuangan mereka [^10]. Melalui gerai Hi-Life, Bank Federal dapat mempromosikan kartu kredit, pembayaran seluler, dan bahkan mungkin menyediakan layanan keuangan yang lebih beragam di masa depan. Ini bukan sekadar penggabungan antara "minimarket" dan "bank", melainkan integrasi mendalam antara "saluran distribusi" dan "aliran uang", menciptakan model bisnis baru [^11].
 
-Meskipun terus berinovasi, tantangan yang dihadapi Hi-Life tetap berat. Dalam hal jumlah gerai, Hi-Life masih memiliki kesenjangan besar dengan dua pemimpin utama (7-ELEVEN dengan lebih dari 6.000 gerai, FamilyMart dengan lebih dari 4.000 gerai), yang secara langsung menyebabkan kelemahan dalam daya tawar pengadaan dan tekanan biaya logistik. Namun, masuknya Grup Lianbang memberikan "kepercayaan diri" baru bagi Hi-Life [^12].
+### Tantangan dan Peluang: Pertahanan Hidup Peringkat Ketiga dan "Transformasi Serigala"
 
-Sejak diambil alih oleh Grup Lianbang pada akhir 2023, Hi-Life menunjukkan "transformasi agresif" [^12]. Dari telur teh seharga 9 TWD dan minuman teh gaya Jepang hingga _fighting tops_ edisi terbatas, Hi-Life melakukan eksperimen berani dalam strategi produk. Melalui sumber daya Bank Lianbang, mereka meluncurkan aktivitas seperti diskon dengan kartu kredit yang secara efektif meningkatkan nilai rata-rata belanja dan pendapatan [^13]. Ini bukan hanya inovasi produk, tetapi juga pembentukan ulang model operasional, memungkinkan Hi-Life untuk perlahan membangun karakteristik uniknya sendiri di pasar toko kelontong yang kompetitif [^14].
+Meskipun inovasi terus berjalan, tantangan yang dihadapi Hi-Life tetap berat. Dalam hal jumlah gerai, Hi-Life masih memiliki jarak yang sangat besar dengan dua pemimpin pasar (7-ELEVEN dengan lebih dari 6.000 gerai, FamilyMart dengan lebih dari 4.000 gerai), yang secara langsung menyebabkan posisi tawar dalam pengadaan barang menjadi lemah dan tekanan pada biaya logistik. Namun, masuknya Federal Group memberikan "kekuatan baru" bagi Hi-Life [^12].
 
-### Penutup: Kebangkitan Kedua di Threads dan Kelanjutan Semangat Lokal
+Sejak Federal Group mengambil alih pada akhir 2023, Hi-Life menunjukkan "transformasi serigala" (狼性轉身) [^12]. Mulai dari telur teh seharga NT$9 dan minuman teh ala Jepang, hingga Beyblade edisi terbatas, Hi-Life melakukan eksperimen berani dalam strategi produk. Melalui sumber daya Bank Federal, mereka meluncurkan promosi seperti diskon pembayaran kartu, yang secara efektif meningkatkan nilai belanja rata-rata dan pendapatan [^13]. Ini bukan hanya inovasi produk, tetapi juga pembentukan ulang model operasional, memungkinkan Hi-Life untuk secara bertahap menciptakan karakteristiknya sendiri di pasar minimarket yang sangat kompetitif [^14].
 
-Menariknya, toko kelontong lama ini baru-baru ini menjadi sangat populer secara tidak terduga di platform media sosial Threads. Mulai dari teh Jepang seharga 39 TWD hingga _smoothie_ buah segar dan _fighting tops_ edisi terbatas, Hi-Life dinobatkan oleh banyak pengguna muda sebagai "Lawson versi Taiwan", karena dianggap memiliki pilihan produk yang lebih mengejutkan dibandingkan toko kelontong utama [^15]. "Kejutan yang tidak disengaja" ini mungkin adalah cita rasa Taiwan dari Hi-Life yang paling sulit digantikan di tengah kepungan lawan yang kuat.
+### Penutup: Kebangkitan Kedua di Threads dan Keberlanjutan Semangat Lokal
 
-Kisah Hi-Life bukan hanya tentang kejayaan dan kemunduran sebuah perusahaan, tetapi juga mikrokosmos dari semangat ritel lokal Taiwan. Ia bukanlah yang terkuat, melainkan tetangga lokal yang paling mirip dengan sosok yang tumbuh bersama orang Taiwan, berani mencoba hal-hal baru. Dari "sentimen lokal" keluarga Wang di Guangquan hingga "integrasi keuangan ritel" Grup Lianbang, Hi-Life terus berubah, namun ketangguhan lokal dalam intinya—yang tidak takut pada lawan kuat dan mampu beradaptasi dengan lincah—tetap tidak pernah berubah.
+Menariknya, minimarket lama ini baru-baru ini mendadak populer di platform media sosial Threads. Dari teh Jepang seharga NT$39 dan smoothie segar hingga Beyblade edisi terbatas, banyak netizen muda menjuluki Hi-Life sebagai "Lawson versi Taiwan", karena menganggap kurasi produk mereka lebih memberikan kejutan dibandingkan minimarket pemimpin pasar [^15]. "Kejutan yang tidak disengaja" ini mungkin adalah cita rasa khas Taiwan yang paling sulit digantikan oleh Hi-Life di tengah kepungan pesaing kuat.
+
+Kisah Hi-Life bukan sekadar tentang pasang surut sebuah perusahaan, melainkan mikrokosmos dari semangat ritel lokal Taiwan. Ia bukanlah yang terkuat, melainkan yang paling mirip dengan tetangga lokal yang tumbuh bersama orang Taiwan dan berani mencoba hal-hal baru. Dari "sentimen lokal" keluarga Wang (Guangquan) hingga "integrasi ritel keuangan" Federal Group, Hi-Life terus berubah, namun ketangguhan lokal yang tidak takut pada musuh kuat dan mampu beradaptasi dengan fleksibel tetap tidak pernah berubah di dalam jiwanya.
 
 ---
-
-### Referensi
 
 ## Bacaan Lanjutan
 
-- [Budaya Toko Kelontong Taiwan](/id/lifestyle/convenience-store-culture) — Bagaimana toko kelontong menjadi infrastruktur publik di Taiwan
-- [Faktur](#) — Faktur unifikasi dan pengumpulan faktur oleh toko kelontong sebagai ekonomi sehari-hari
+- [Budaya Minimarket Taiwan](/id/lifestyle/convenience-store-culture) — Bagaimana minimarket menjadi infrastruktur publik di Taiwan
+- [Faktur](/id/economy/taiwan-uniform-invoice) — Ekonomi harian faktur resmi dan layanan pembayaran di minimarket
 
 ## Referensi
 
-[^1]: [Wikipedia: Hi-Life](https://zh.wikipedia.org/zh-hant/%E8%90%8A%E7%88%BE%E5%AF%8C) — Memperkenalkan waktu pendirian dan latar belakang Hi-Life.
+[^1]: [Wikipedia: Hi-Life](https://zh.wikipedia.org/zh-hant/%E8%90%8A%E7%88%BE%E5%AF%8C) — Mengenai waktu pendirian dan latar belakang Hi-Life.
 
-[^8]: [TCFA: Apa Masalahnya dengan Toko Kelontong Ketiga! Hi-Life sebagai satu-satunya murni MIT dapat lebih bebas mengeksplorasi kreativitas](https://tcfa.org.tw/announce_detail.asp?id=9204250) — Evaluasi tinggi dari asosiasi resmi terhadap karakteristik operasional lokal Hi-Life.
+[^8]: [TCFA: Peringkat ketiga minimarket memang kenapa! Hi-Life sebagai satu-satunya merek lokal murni lebih bebas berkreasi karena tanpa beban](https://tcfa.org.tw/announce_detail.asp?id=9204250) — Penilaian tinggi dari asosiasi resmi terhadap karakteristik manajemen lokal Hi-Life.
 
-[^2]: [Weekly History: Kisah Merek Hi-Life](https://weeklyhistory.net/hi-life-brand-story/) — Memperkenalkan perjalanan kewirausahaan keluarga Wang di Guangquan dan pencapaian pertama hidangan tahunan.
+[^2]: [Weekly Time Machine: Kisah Merek Hi-Life](https://weeklyhistory.net/hi-life-brand-story/) — Mengenai proses kewirausahaan keluarga Wang (Guangquan) dan pencapaian mempelopori menu tahun baru secara mendalam.
 
-[^5]: [Era Digital: Transformasi Digital Hi-Life Menghubungkan Online dan Offline untuk Kenyamanan Hidup](https://www.bnext.com.tw/article/53324/hilife-innovation-02) — Mengeksplorasi bagaimana Life-ET dan Toko Kelontong Cloud mengintegrasikan belanja online dan offline, serta merujuk pada keyakinan internal.
+[^5]: [Digital Age: Transformasi digital Hi-Life menghubungkan online dan offline untuk hidup yang lebih praktis](https://www.bnext.com.tw/article/53324/hilife-innovation-02) — Membahas bagaimana Life-ET dan Cloud Convenience Store mengintegrasikan belanja online dan offline, serta mengutip keyakinan internal.
 
-[^6]: [Pusat Data Pemerintah Kota Taipei: Hi-Life Mengadopsi Label Data AWS untuk Klasifikasi Anggota dan Memulai Pemasaran Presisi](https://dbc.gov.taipei/Knowledge/News/Detail/1) — Mengungkapkan bagaimana Hi-Life menggunakan teknologi cloud untuk pemasaran presisi dan klasifikasi anggota.
+[^6]: [Pusat Big Data Pemerintah Kota Taipei: Hi-Life mengadopsi teknologi AWS untuk klasifikasi anggota guna memulai pemasaran presisi](https://dbc.gov.taipei/Knowledge/News/Detail/1) — Mengungkap bagaimana Hi-Life menggunakan teknologi cloud untuk pemasaran presisi dan klasifikasi anggota.
 
-[^3]: [FoodNext: Lebih Baik Rugi daripada Dijual ke FamilyMart? Mengungkap Rahasia Transaksi Lin Hong-lien di Grup Lianbang!](https://www.foodnext.net/news/industry/paper/5593897473) — Analisis mendalam tentang detail dan jumlah transaksi akuisisi Hi-Life oleh Grup Lianbang pada tahun 2023.
+[^3]: [FoodNext: Apakah Hi-Life lebih memilih menjual rugi daripada ke FamilyMart? Mengungkap rahasia transaksi Lin Hung-lien dari Federal Group!](https://www.foodnext.net/news/industry/paper/5593897473) — Analisis mendalam mengenai detail transaksi dan jumlah akuisisi Hi-Life oleh Federal Group pada tahun 2023.
 
-[^4]: [Sin Media: Perubahan Era di Hi-Life, Keluarga Wang Mundur dari Manajemen, Dipimpin oleh Grup Lianbang](https://www.cmmedia.com.tw/home/articles/43287) — Melaporkan penarikan diri penuh keluarga Wang dan pelantikan direktur baru Li Wen-ming.
+[^4]: [Xinchuan Media: Pergantian era di Hi-Life, keluarga Wang (Guangquan) mundur dari manajemen dan kini dipimpin oleh Federal Group](https://www.cmmedia.com.tw/home/articles/43287) — Laporan mengenai mundurnya keluarga Wang sepenuhnya dari hak manajemen dan pengangkatan Chairman baru, Li Wen-ming.
 
-[^7]: [Threads: Pemilik Hi-Life Awalnya adalah Guangquan (Itulah sebabnya Berwarna Merah)](https://www.threads.com/@marktosay/post/DQQP1V9gdy2/) — Observasi visual pengguna media sosial terhadap transisi identitas Hi-Life dari "merah" ke "biru dan hijau".
+[^7]: [Threads: Pemilik asli Hi-Life adalah Guangquan (karena itu berwarna merah)](https://www.threads.com/@marktosay/post/DQQP1V9gdy2/) — Observasi visual pengguna media sosial terhadap perubahan identitas Hi-Life dari "merah" ke "biru-hijau".
 
-[^10]: [Economic Daily: Bank Lianbang Bergandengan dengan Hi-Life Memperdalam Tata Letak Keuangan Ritel, Bonus 5% Diperpanjang hingga 2026](https://money.udn.com/money/story/5613/9145086) — Melaporkan Bank Lianbang memandang Hi-Life sebagai segmen penting dalam tata letak keuangan ritel.
+[^10]: [Economic Daily News: Bank Federal bekerja sama dengan Hi-Life untuk memperdalam tata letak ritel keuangan, cashback 5% diperpanjang hingga 2026](https://money.udn.com/money/story/5613/9145086) — Laporan mengenai Bank Federal yang memandang Hi-Life sebagai bagian penting dari strategi ritel keuangan.
 
-[^9]: [LINE TODAY: Air Mata Era! Hi-Life Pertama di Taiwan Padam Lampu pada 24/3: Disebut sebagai "Rumah Asal" Keluarga Wang dari Guangquan](https://today.line.me/tw/v3/article/kE6vZNk) — Menyebutkan faktor konflik internal keluarga dalam penarikan diri manajemen oleh keluarga Wang.
+[^9]: [LINE TODAY: Air mata zaman! Gerai pertama Hi-Life di Taiwan padam pada 24 Maret: Bisa disebut sebagai "rumah asal" keluarga Wang (Guangquan)](https://today.line.me/tw/v3/article/kE6vZNk) — Menyebutkan faktor konflik internal keluarga dalam mundurnya hak manajemen keluarga Wang.
 
-[^11]: [TechNews: Keluarga Wang Melepaskan Kekuasaan! Mengalahkan Mitsui Outlet Park, FamilyMart, dan PX Mart; Mengapa Grup Lianbang Masuk ke Hi-Life?](https://finance.technews.tw/2023/11/20/hi-life-offer-for-sale/) — Menganalisis pertimbangan strategis Grup Lianbang masuk ke Hi-Life, menekankan niat integrasi keuangan.
+[^11]: [TechNews: Keluarga Wang (Guangquan) melepaskan kekuasaan! Mengalahkan Shin Kong Mitsukoshi, FamilyMart, dan PX Mart, mengapa Federal Group mengambil alih Hi-Life?](https://finance.technews.tw/2023/11/20/hi-life-offer-for-sale/) — Menganalisis pertimbangan strategis Federal Group dalam mengambil alih Hi-Life, menekankan niat integrasi keuangan.
 
-[^12]: [Manager Monthly: "Transformasi Agresif" Setelah Diambil Alih oleh Grup Lianbang! Bagaimana Hi-Life Berubah dari Toko Ketiga yang Konservatif Menjadi Kuda Hitam Ritel?](https://www.managertoday.com.tw/columns/view/72187) — Menggambarkan strategi operasional Hi-Life setelah diambil alih oleh Grup Lianbang.
+[^12]: [Manager Monthly: "Transformasi Serigala" setelah Federal Group mengambil alih! Bagaimana Hi-Life berubah dari peringkat ketiga yang konservatif menjadi kuda hitam ritel?](https://www.managertoday.com.tw/columns/view/72187) — Mendeskripsikan strategi manajemen dan "transformasi serigala" Hi-Life setelah diambil alih oleh Federal Group.
 
-[^13]: [Threads: Setelah Diambil Alih oleh Lianbang, Hi-Life Benar-benar Semakin Menarik, Perlahan Membentuk Karakteristiknya Sendiri](https://www.threads.com/@marktosay/post/DW11YRIAdTl/) — Observasi pengguna media sosial terhadap perubahan produk dan aktivitas promosi di Hi-Life.
+[^13]: [Threads: Setelah Hi-Life dikelola Federal, rasanya semakin nyata, perlahan menciptakan karakteristiknya sendiri](https://www.threads.com/@marktosay/post/DW11YRIAdTl/) — Observasi pengguna media sosial terhadap perubahan produk dan aktivitas promosi Hi-Life.
 
-[^14]: [Vocus: Kisah Grup Lianbang Masuk ke Hi-Life](https://vocus.cc/article/69f4adfffd89780001ff2dbf) — Menjelaskan latar belakang dan arah strategis Grup Lianbang masuk ke Hi-Life.
+[^14]: [Vocus: Kisah Federal Group mengambil alih Hi-Life](https://vocus.cc/article/69f4adfffd89780001ff2dbf) — Ringkasan latar belakang dan arah strategi Federal Group dalam mengambil alih Hi-Life.
 
-[^15]: [Storm Media: Bukan 7-11 atau FamilyMart! "Satu Toko Kelontong" Beroperasi Lebih dari 35 Tahun Tiba-tiba Viral, Netizen Mengidentifikasi "3 Alasan" di Balik Kebangkitan Hi-Life](https://www.storm.mg/lifestyle/11125126) — Melaporkan fenomena viralnya Hi-Life di Threads dan evaluasi netizen.
+[^15]: [Feng Media: Bukan 7-11 atau FamilyMart! "Satu minimarket" beroperasi lebih dari 35 tahun mendadak viral, netizen temukan "3 alasan" yang membuat Hi-Life bangkit](https://www.storm.mg/lifestyle/11125126) — Melaporkan fenomena viralnya Hi-Life di Threads dan evaluasi netizen.

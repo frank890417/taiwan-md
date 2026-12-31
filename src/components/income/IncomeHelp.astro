@@ -1,0 +1,88 @@
+---
+interface Props {
+  label: string;
+  id?: string;
+}
+
+const { label, id } = Astro.props;
+---
+
+<details class="inc-help">
+  <summary aria-label={label}><span aria-hidden="true">i</span></summary>
+  <div class="inc-help-panel" id={id}><slot /></div>
+</details>
+
+<style>
+  .inc-help {
+    flex: none;
+  }
+  .inc-help summary {
+    display: grid;
+    place-items: center;
+    width: 2rem;
+    height: 2rem;
+    cursor: pointer;
+    list-style: none;
+    border-radius: 50%;
+    color: var(--inc-accent, var(--color-accent));
+  }
+  .inc-help summary::-webkit-details-marker {
+    display: none;
+  }
+  .inc-help summary span {
+    display: grid;
+    place-items: center;
+    width: 1.1rem;
+    height: 1.1rem;
+    border: 1px solid currentColor;
+    border-radius: 50%;
+    font: 700 0.75rem/1 var(--font-interface, sans-serif);
+  }
+  .inc-help summary:hover,
+  .inc-help[open] summary {
+    background: color-mix(
+      in srgb,
+      var(--inc-accent, var(--color-accent)) 12%,
+      transparent
+    );
+  }
+  .inc-help-panel {
+    position: absolute;
+    z-index: 3;
+    inset-inline: 0;
+    inset-block-start: 100%;
+    padding: 0.75rem;
+    border: 1px solid var(--color-border);
+    border-radius: 0.6rem;
+    background: var(--color-surface);
+    box-shadow: var(--shadow-soft);
+    font-size: 0.84rem;
+    font-weight: 400;
+    line-height: 1.55;
+    text-align: start;
+    color: var(--color-ink);
+    overflow-wrap: anywhere;
+  }
+  .inc-help-panel :global(p + p) {
+    margin-top: 0.5rem;
+  }
+</style>
+
+<script>
+  document.addEventListener('click', (event) => {
+    if (!(event.target instanceof Element)) return;
+    const current = event.target.closest('.inc-help');
+    document
+      .querySelectorAll<HTMLDetailsElement>('.inc-help[open]')
+      .forEach((help) => {
+        if (help !== current) help.open = false;
+      });
+  });
+  document.addEventListener('keydown', (event) => {
+    if (event.key !== 'Escape') return;
+    const help = document.querySelector<HTMLDetailsElement>('.inc-help[open]');
+    if (!help) return;
+    help.open = false;
+    help.querySelector('summary')?.focus();
+  });
+</script>

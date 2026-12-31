@@ -16,7 +16,7 @@ struct TaiwanMDApp: App {
                     if let url = act.webpageURL { model.handle(url: url) }
                 }
                 .onChange(of: phase) { _, p in
-                    if p == .active, model.ready {
+                    if p == .active, model.ready, !model.offlinePreview {
                         Task { await model.updater.checkIfDue(wifiOnly: model.wifiOnly) }
                     }
                 }

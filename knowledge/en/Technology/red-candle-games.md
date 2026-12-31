@@ -22,10 +22,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Technology/赤燭遊戲.md'
-sourceCommitSha: 'be13f045'
-sourceContentHash: 'sha256:33c90e10581f31c9'
-sourceBodyHash: 'sha256:1fba81d514ac33a3'
-translatedAt: '2026-05-01T08:56:11+08:00'
+sourceCommitSha: 'd6ac3daba'
+sourceContentHash: 'sha256:f8786de89233cadd'
+sourceBodyHash: 'sha256:4557f69d326bb5f5'
+translatedAt: '2026-12-23T01:01:04+08:00'
 ---
 
 > On January 13, 2017, a horror game set against the backdrop of 1960s Taiwan's White Terror era — _Detention_ — launched on Steam. Two years later, the follow-up _Devotion_ was completely banned in China over a paper charm bearing the words "Xi Jinping Winnie the Pooh," and to this day cannot be purchased on Steam. Five years after that, the same studio released _Nine Sols_, sold 800,000 copies, and won the 2025 Sony Indie Game Award. Red Candle Games' ten years represent the most dramatic arc in Taiwanese indie gaming: telling stories from their own history, being banned from the largest market, then proving with their next game that they were still there.
@@ -61,7 +61,7 @@ A game → a film → a TV series. _Detention_ completed the entire path of cros
 
 On February 19, 2019, Red Candle released their second game, _Devotion_ — a first-person horror puzzle game set in a 1980s Taiwanese apartment building, telling the story of a father whose obsession with folk religion leads to family tragedy.
 
-On launch day, simultaneous Twitch viewership broke 100,000. Sales surpassed one million copies within days. [^6]
+On launch day, simultaneous Twitch viewership broke 100,000.[^twitch-launch] SteamSpy estimated sales at more than one million copies, but on February 25, 2019, Red Candle Games said the estimate substantially overstated sales. [^6]
 
 Then someone discovered a paper charm in the game's environment.
 
@@ -98,7 +98,7 @@ Red Candle did one thing with _Nine Sols_: they proved that after losing the Chi
 
 Red Candle Games' ten-year arc distills every possibility and every risk facing Taiwanese indie games.
 
-_Detention_ proved that Taiwanese history can be game material — and the whole world will buy it. _Devotion_ proved that a single paper charm can make a game with over a million sales disappear from the earth. _Nine Sols_ proved that a banned studio can stand back up through its next work.
+_Detention_ proved that Taiwanese history can be game material — and the whole world will buy it. _Devotion_ was removed from Steam after the controversy over the paper charm. _Nine Sols_ proved that a banned studio can stand back up through its next work.
 
 In 2026, Red Candle remains lean in team size — never listed, never acquired, never pivoted to mobile. They are still the studio those six people started; their work has simply been recognized by the Golden Horse Awards and honored by Sony.
 
@@ -126,7 +126,9 @@ _Devotion_ is still not on Steam. But Red Candle is still here.
 
 [^5]: [From Detention to Devotion — Red Candle Tells Taiwan-flavored Stories Through Games — La Vie](https://www.wowlavie.com/article/ae1702163) — Harvard-Yenching Library collection
 
-[^6]: [Devotion Steam Sales Race Past One Million — Cool3c](https://www.cool3c.com/article/141256) — Launch day: 100,000 simultaneous Twitch viewers; sales over one million copies
+[^6]: [4Gamers: Red Candle Games responds to the Devotion sales estimate](https://www.4gamers.com.tw/news/detail/38102/devotion-sales-suppress-1-million-units-on-steam-by-steamspy) — SteamSpy estimated sales at more than one million copies, but on February 25, 2019, Red Candle Games said the estimate substantially overstated sales.
+
+[^twitch-launch]: [4Gamers: Devotion exceeds 100,000 Twitch viewers on launch night](https://www.4gamers.com.tw/news/detail/38059/taiwan-indie-game-devotion-reach-twitch-viewer-top-5-after-launch) — Reports the launch-night peak from Twitch Tracker.
 
 [^7]: [Red Candle Voluntarily Pulls Devotion from Steam — Timeline of Turmoil — Cool3c](https://www.cool3c.com/article/141357) — Charm text; removal timeline
 

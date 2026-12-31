@@ -1,6 +1,6 @@
 ---
 title: 'Fort Zeelandia: Bốn cái tên của một tòa thành'
-description: 'Năm 1624, người Hà Lan tái thiết một pháo đài tại Đại Viên, Đài Nam, ban đầu gọi là Fort Oranje, hai năm sau đổi tên thành Fort Zeelandia. Năm 1662, sau khi Trịnh Thành Công bao vây thành suốt chín tháng, thống đốc Hà Lan buộc phải bàn giao chìa khóa, nơi đây trở thành vương thành của nhà Minh Trịnh. Dưới thời nhà Thanh, tường thành bị dỡ bỏ để xây dựng Ức Tái Kim Thành; thời Nhật Bản, nội thành bị san phẳng; đến năm 2022, Bộ Văn hóa đã hợp nhất các di tích và đổi tên thành "Di tích pháo đài Zeelandia". Bốn cái tên, bốn giai đoạn cai trị.'
+description: 'Năm 1624, người Hà Lan tái thiết một pháo đài tại Đại Viên, Đài Nam, ban đầu gọi là Fort Oranje. Năm 1626, trụ sở công ty ra lệnh đổi tên thành Fort Zeelandia. Thông báo đến Đại Viên vào năm 1627. Năm 1662, sau khi Trịnh Thành Công bao vây thành suốt chín tháng, thống đốc Hà Lan buộc phải bàn giao chìa khóa, nơi đây trở thành vương thành của nhà Minh Trịnh. Dưới thời nhà Thanh, tường thành bị dỡ bỏ để xây dựng Ức Tái Kim Thành; thời Nhật Bản, nội thành bị san phẳng; đến năm 2022, Bộ Văn hóa đã hợp nhất các di tích và đổi tên thành "Di tích pháo đài Zeelandia". Bốn cái tên, bốn giai đoạn cai trị.'
 date: 2026-10-20
 category: 'History'
 tags:
@@ -28,15 +28,15 @@ imageCredit: 'Johannes Vingboons / Wikimedia Commons'
 imageLicense: 'Public domain'
 imageSource: 'https://commons.wikimedia.org/wiki/File:Zeelandia_from_Dutch.jpg'
 translatedFrom: 'History/熱蘭遮城.md'
-sourceCommitSha: '5b88d3fb'
-sourceContentHash: 'sha256:21bed584f71f5ada'
-sourceBodyHash: 'sha256:b49fb8120ec85e1b'
-translatedAt: '2026-10-25T01:38:02+08:00'
+sourceCommitSha: '17a4af0adc'
+sourceContentHash: 'sha256:2c1ef02ee6c8e620'
+sourceBodyHash: 'sha256:a1deeddfeb7cac2b'
+translatedAt: '2026-12-26T17:05:35.015229+00:00'
 ---
 
 # Fort Zeelandia: Bốn cái tên của một tòa thành
 
-> **Tóm tắt trong 30 giây:** Tháng 8 năm 1624, Công ty Đông Ấn Hà Lan tái thiết pháo đài tại Đại Viên (Dawan), Đài Nam và đặt tên là Fort Oranje, đến năm 1626 đổi tên thành Fort Zeelandia. Năm 1634, tòa chính phủ trung tâm hoàn thành, trở thành đầu mối quản lý quan trọng nhất của Hà Lan tại Đài Loan. Tháng 2 năm 1662, sau chín tháng bao vây của Trịnh Thành Công (Zheng Chenggong), thống đốc Hà Lan buộc phải bàn giao chìa khóa, nơi đây trở thành trấn An Bình và là vương thành của nhà Minh Trịnh. Dưới thời nhà Thanh, tường thành bị dỡ bỏ để xây dựng Ức Tái Kim Thành; thời Nhật Bản, nội thành bị san phẳng; năm 2022, Bộ Văn hóa đã hợp nhất các di tích và đổi tên thành "Di tích pháo đài Zeelandia".
+> **Tóm tắt trong 30 giây:** Tháng 8 năm 1624, Công ty Đông Ấn Hà Lan tái thiết pháo đài tại Đại Viên (Dawan), Đài Nam và đặt tên là Fort Oranje. Năm 1626, trụ sở công ty ra lệnh đổi tên thành Fort Zeelandia. Thông báo đến Đại Viên vào năm 1627. Năm 1634, tòa chính phủ trung tâm hoàn thành, trở thành đầu mối quản lý quan trọng nhất của Hà Lan tại Đài Loan. Tháng 2 năm 1662, sau chín tháng bao vây của Trịnh Thành Công (Zheng Chenggong), thống đốc Hà Lan buộc phải bàn giao chìa khóa, nơi đây trở thành trấn An Bình và là vương thành của nhà Minh Trịnh. Dưới thời nhà Thanh, tường thành bị dỡ bỏ để xây dựng Ức Tái Kim Thành; thời Nhật Bản, nội thành bị san phẳng; năm 2022, Bộ Văn hóa đã hợp nhất các di tích và đổi tên thành "Di tích pháo đài Zeelandia".
 
 ---
 
@@ -46,7 +46,7 @@ Một tòa thành đã thay đổi bốn cái tên trong suốt lịch sử Đà
 
 Năm 1624, người Hà Lan xây dựng pháo đài trên bờ biển Đại Viên, đặt tên là "Fort Oranje" (Thành Oranje) để tưởng nhớ Thân vương xứ Oranje, người lãnh đạo cuộc chiến giành độc lập của Hà Lan. [^1]
 
-Ngày 29 tháng 9 năm 1626, Hội đồng quản trị gồm 17 thành viên của Tổng công ty Amsterdam đã ra lệnh đổi tên thành "Fort Zeelandia" (Thành Zeelandia), theo tên tỉnh Zeeland, một trong bảy tỉnh của Hà Lan. Tháng 6 năm 1627, chính quyền Batavia đã gửi thông báo yêu cầu chính quyền Đại Viên khi công bố việc đổi tên phải bắn đại bác và tặng mũ cho người dân theo phong tục Hà Lan. [^1]
+Ngày 29 tháng 9 năm 1626, Hội đồng quản trị gồm 17 thành viên của Tổng công ty Amsterdam đã ra lệnh đổi tên thành "Fort Zeelandia" (Thành Zeelandia), theo tên tỉnh Zeeland, một trong bảy tỉnh của Hà Lan. Tháng 6 năm 1627, chính quyền Đại Viên nhận được thông báo qua chính quyền Batavia, trong đó yêu cầu khi công bố việc đổi tên phải bắn đại bác và tặng mũ cho người dân theo phong tục Hà Lan. [^1][^2]
 
 Năm 1662, Trịnh Thành Công tiếp quản tòa thành và đổi tên thành trấn An Bình. Ba thế hệ cai trị họ Trịnh đều cư ngụ tại đây, nên dân gian gọi là "Vương thành". [^1]
 
@@ -102,4 +102,6 @@ Năm 2022, hai di tích quốc gia này được hợp nhất và đổi tên th
 
 ## Tài liệu tham khảo
 
-[^1]: [Pháo đài An Bình (Fort Zeelandia) (Wikipedia)](https://zh.wikipedia.org/zh-tw/熱蘭遮城) — Xây dựng đồn lũy tạm thời ngày 25-10-1623 và bị hỏa công vào năm sau; tái thiết Fort Oranje tại vị trí cũ tháng 08-1624; đổi tên thành Fort Zeelandia ngày 29-09-1626; hoàn thành tòa chính phủ tầng trên năm 1632 và tầng dưới năm 1634; ngoại pháo năm 1637–1639; pháo đài Utrecht năm 1639; thành Prodomisha năm 1653; pháo đài hình sao đông bắc năm 1660; đổ bộ năm 1661 và nã pháo ngày 25-01-1662; ký văn bản đầu hàng ngày 01-02; trao chìa khóa ngày 09-02; trấn An Bình và Vương thành thời Minh Trịnh; sự hoang phế thời Thanh và chiến tranh Camphor năm 1868; Ức Tái Kim Thành năm 1874; ảnh chụp của Thomson năm 1871; san phẳng nội thành thời Nhật năm 1897 và chỉ định di tích năm 1933; hai di tích quốc gia năm 1983 và 2004; hợp nhất đổi tên thành Di tích pháo đài Zeelandia năm 2022.
+[^1]: [Pháo đài An Bình (Fort Zeelandia) (Wikipedia)](https://zh.wikipedia.org/zh-tw/熱蘭遮城) — Xây dựng đồn lũy tạm thời ngày 25-10-1623 và bị hỏa công vào năm sau; tái thiết Fort Oranje tại vị trí cũ tháng 08-1624; lệnh đổi tên thành Fort Zeelandia ngày 29-09-1626; hoàn thành tòa chính phủ tầng trên năm 1632 và tầng dưới năm 1634; ngoại pháo năm 1637–1639; pháo đài Utrecht năm 1639; thành Prodomisha năm 1653; pháo đài hình sao đông bắc năm 1660; đổ bộ năm 1661 và nã pháo ngày 25-01-1662; ký văn bản đầu hàng ngày 01-02; trao chìa khóa ngày 09-02; trấn An Bình và Vương thành thời Minh Trịnh; sự hoang phế thời Thanh và chiến tranh Camphor năm 1868; Ức Tái Kim Thành năm 1874; ảnh chụp của Thomson năm 1871; san phẳng nội thành thời Nhật năm 1897 và chỉ định di tích năm 1933; hai di tích quốc gia năm 1983 và 2004; hợp nhất đổi tên thành Di tích pháo đài Zeelandia năm 2022.
+
+[^2]: [Kho ký ức văn hóa Đài Loan — Fort Zeelandia](https://tcmb.culture.tw/zh-tw/detail?id=161884&indexCode=Culture_Place) · [Khảo sát lịch sử Vườn quốc gia Đài Giang](https://ws.moi.gov.tw/Download.ashx?icon=..pdf&n=MjAxMzExMjYxNTU3NDAxMTU0OTkucGRm&u=LzAwMS9VcGxvYWQvT2xkRmlsZV9USk5QL0ZpbGVVcGxvYWRMaXN0LzIwMTMxMTI2MTU1NzQwMTE1NDk5LnBkZg%3D%3D#page=59) — Nguồn thứ nhất ghi lệnh của trụ sở đề ngày 29 tháng 9 năm 1626. Nguồn thứ hai ghi thông báo qua Batavia đến Đại Viên vào tháng 6 năm 1627.

@@ -49,7 +49,7 @@ translatedFrom: 'Economy/台灣企業：台積電.md'
 sourceCommitSha: 'b1a5fea00'
 sourceContentHash: 'sha256:0052f66a7d8738c5'
 sourceBodyHash: 'sha256:6bdb1c40d1477a30'
-translatedAt: '2026-11-18T09:51:06.458850+00:00'
+translatedAt: '2026-12-29T18:17:53+08:00'
 ---
 
 # Empresas de Taiwan: TSMC
@@ -180,7 +180,7 @@ Este não é um evento isolado. Em fevereiro de 2025, Lai Ching-te visitou discr
 
 Isso vincula todos os processos avançados ainda mais firmemente ao solo americano.
 
-O progresso no Arizona está sendo mais rápido do que o esperado. A segunda fase da fábrica de 3nm, originalmente planejada para produção em massa em 2028, agora começará a receber equipamentos no terceiro trimestre de 2026, com previsão de produção em massa para 2027, um ano de antecipação[^8]. A terceira fase, de nível N2/A16, teve o início das obras em abril de 2025. Em fevereiro de 2025, a Apple anunciou que compraria "mais de 100 milhões" de chips fabricados em Phoenix em 2026[^10].
+Em 2024, a TSMC anunciou que sua segunda fábrica no Arizona entraria em produção em 2028. A empresa antecipou para o segundo semestre de 2027 a meta de iniciar a produção em volume com o processo N3. As obras da terceira fábrica, que deverá adotar os processos N2 e A16, começaram em abril de 2025[^8]. Em 24 de fevereiro de 2026, a Apple informou que esperava comprar naquele ano mais de 100 milhões de chips avançados produzidos pela TSMC no Arizona[^10].
 
 Este é o reverso da teoria do "Escudo de Silício". O legislador do KMT, Ko Chih-en, disse ao _Taipei Times_ em março de 2025, em inglês verbatim[^29]:
 
@@ -223,7 +223,7 @@ A resposta de Jensen Huang foi de outro tipo[^32]:
 | Margem bruta 2026 Q1                       | 66,2% / Margem operacional 58,1%               | [^2]                    |
 | Orçamento de capex para 2026               | US$ 52-56 bilhões (vs. 2025: US$ 40,9 bilhões) | [^3]                    |
 | Participação do 3nm na receita do Q1       | 25% (vs. 6% no 2023-Q3)                        | [^4]                    |
-| Rendimento (yield) de 2nm                  | 70-80% (test chips)                            | [^5]                    |
+| Início da produção em massa de 2 nm | Quarto trimestre de 2025 | [^5] |
 | Participação global em processos avançados | Mais de 90% (3nm)                              | Relatório anual da TSMC |
 | Participação global em fundição de wafers  | Cerca de 54%                                   | TrendForce              |
 | Valor de mercado em maio de 2026           | Cerca de US$ 1,7 trilhão (6º no mundo)         | [^33]                   |
@@ -231,7 +231,7 @@ A resposta de Jensen Huang foi de outro tipo[^32]:
 
 Os chips de treinamento de IA da NVIDIA, os processadores móveis da Apple e os chips de servidor da AMD são todos fabricados exclusivamente pela TSMC. Se as fábricas da TSMC parassem por uma semana, a indústria tecnológica global pararia junto.
 
-A produção em massa do processo de 2nm está prevista para o segundo semestre de 2026, e a capacidade total de 2026 das plantas duplas em Baoshan (Hsinchu) e Fab 22 (Kaohsiung) já foi totalmente reservada[^5]. O processo de 1,4nm (A14) foi apresentado oficialmente no simpósio técnico da América do Norte em abril de 2025, com previsão de produção em massa para 2028; espera-se que ele ofereça um aumento de velocidade de 10-15% ou uma economia de energia de 25-30% em relação ao 2nm, além de uma densidade lógica superior a 20%[^6].
+O processo de 2 nm (N2) da TSMC entrou em produção em massa no quarto trimestre de 2025[^5]. O processo de 1,4nm (A14) foi apresentado oficialmente no simpósio técnico da América do Norte em abril de 2025, com previsão de produção em massa para 2028; espera-se que ele ofereça um aumento de velocidade de 10-15% ou uma economia de energia de 25-30% em relação ao 2nm, além de uma densidade lógica superior a 20%[^6].
 
 O investimento em cada nova geração de processo supera o da anterior: uma única fábrica de 2nm custa mais de NT$ 1 trilhão (US$ 20 bilhões). À medida que os processos se aproximam dos limites físicos, o custo de cada passo adiante torna-se mais alto, e menos concorrentes conseguem acompanhar o ritmo.
 
@@ -274,17 +274,17 @@ Este artigo utiliza 2 imagens, todas armazenadas em cache em `public/article-ima
 
 [^4]: [Yahoo Finance: Recorde de lucros da TSMC no Q1 2026](https://finance.yahoo.com/markets/stocks/articles/tsmc-q1-2026-earnings-record-121456920.html) — Análise da estrutura de receita do Q1 2026 pela mídia financeira internacional, registrando que o processo de 3nm representou 25% da receita do Q1 (vs. 6% no Q3 de 2023 — um aumento de 4 vezes em três anos).
 
-[^5]: [TrendForce: TSMC acelera segunda fábrica no Arizona, 2nm esgotados](https://www.trendforce.com/news/2025/12/18/news-tsmc-reportedly-accelerates-arizona-2nd-fab-eyes-3q26-tool-install-2027-3nm-production/) — Reportagem da instituição global de pesquisa de semicondutores de 18-12-2025, registrando a produção em massa de 2nm no Q4 de 2025, operação dupla nas fábricas Hsinchu Fab 20 + Kaohsiung Fab 22, taxa de rendimento de 70-80% e previsão de capacidade mensal de 100.000 a 140.000 wafers até o final de 2026.
+[^5]: [Relatório anual de 2025 da TSMC: Carta aos acionistas](https://investor.tsmc.com/static/annualReports/2025/chinese/index.html) — Confirma o início da produção em massa do N2 no quarto trimestre de 2025.
 
 [^6]: [Comunicado de imprensa da TSMC: A14 (1,4nm) revelado no Simpósio da América do Norte](https://pr.tsmc.com/english/news/3228) — Comunicado de imprensa oficial da TSMC de abril de 2025, apresentando formalmente o processo A14 (1,4nm), com produção em massa prevista para 2028, oferecendo uma velocidade 10-15% superior ao N2 ou economia de energia de 25-30%.
 
 [^7]: [American Presidency Project: Transcrição da Casa Branca Trump-Wei 03-03-2025](https://www.presidency.ucsb.edu/documents/remarks-semiconductor-manufacturing-investment-and-exchange-with-reporters) — Transcrição literal do site do projeto histórico da presidência dos EUA, registrando o anúncio de Trump na Casa Branca em 03-03-2025 sobre o aumento de investimento da TSMC em US$ 100 bilhões, com o total de investimentos podendo chegar a US$ 165 bilhões, incluindo as falas literais em inglês: "Right now, he's the most important man in the room" e C.C. Wei dizendo "In Phoenix, Arizona, with 3,000 employees".
 
-[^8]: [TrendForce: TSMC acelera segunda fábrica no Arizona](https://www.trendforce.com/news/2025/12/18/news-tsmc-reportedly-accelerates-arizona-2nd-fab-eyes-3q26-tool-install-2027-3nm-production/) — Mesma fonte de [^5], registrando que a Fase 2 do Arizona (3nm) iniciará a instalação de equipamentos no Q3 de 2026, com produção em massa em 2027 (um ano de antecipação); e o início das obras da Fase 3 para os níveis N2/A16 em abril de 2025.
+[^8]: [TSMC, 2024-04-08](https://pr.tsmc.com/english/news/3122) · [TSMC Arizona: Key Milestones](https://www.tsmc.com/static/abouttsmcaz/index.htm) — O anúncio de 2024 previa o início da produção da segunda fábrica em 2028. A página de marcos no Arizona informa a meta de produção em volume com N3 para o segundo semestre de 2027 e o início das obras da terceira fábrica em abril de 2025.
 
 [^9]: [Fact Sheet da Casa Branca: Tarifas de semicondutores Seção 232, janeiro de 2026](https://www.whitehouse.gov/fact-sheets/2026/01/fact-sheet-president-donald-j-trump-takes-action-on-certain-advanced-computing-chips-to-protect-americas-economic-and-national-security/) — Fact sheet oficial da Casa Branca de 14-01-2026, registrando que Trump assinou a tarifa de 25% sobre semicondutores sob a Seção 232, com a TSMC recebendo uma cláusula de isenção de "2,5x a capacidade planejada" para seus investimentos nos EUA.
 
-[^10]: [Wikipedia: TSMC Arizona](https://en.wikipedia.org/wiki/TSMC_Arizona) — Entrada da Wikipedia sobre a TSMC no Arizona, registrando que em fevereiro de 2025 a Apple anunciou que compraria mais de 100 milhões de chips fabricados no Arizona em 2026; progresso das Fases 1-3 e estrutura de funcionários.
+[^10]: [Apple Newsroom, 2026-02-24](https://www.apple.com/newsroom/2026/02/apple-accelerates-us-manufacturing-with-mac-mini-production/) — Em 24 de fevereiro de 2026, a Apple informou a expectativa de comprar naquele ano mais de 100 milhões de chips avançados produzidos pela TSMC no Arizona.
 
 [^11]: [DigiTimes: Número de funcionários da TSMC atinge 84.512 em dezembro de 2024](https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000690785_T8Z6HY3S99B4JU4FMVK8H) — Estatística do início de 2025 da mídia chinesa do setor de semicondutores, registrando que o número de funcionários da TSMC atingiu 84.512 (dezembro de 2024), com estimativa de ultrapassar 90.000 em 2025.
 

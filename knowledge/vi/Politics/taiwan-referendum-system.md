@@ -113,7 +113,7 @@ Ba việc này không có lần nào là vấn đề kỹ thuật thuần túy, 
 
 - [Cơ chế Ủy ban Bầu cử Trung ương](/vi/politics/central-election-commission) — Cơ quan đưa án công dân biểu quyết từ đề xuất, liên ký đến bỏ phiếu đi hết con đường đó
 - [Lịch sử ngưỡng quyền bỏ phiếu](/vi/politics/voting-rights-threshold-history) — Đường線 ai có tư cách bước vào trạm bỏ phiếu, cũng là một đường sửa đổi liên tục
-- [Bầu cử Cửu hợp nhất 2026](/politics/2026 九合一選舉) — Nửa kia của tờ phiếu ngày 28 tháng 11
+- [Bầu cử Cửu hợp nhất 2026](/vi/politics/2026-local-elections-taiwan/) — Nửa kia của tờ phiếu ngày 28 tháng 11
 - [Thảo luận về Đài Loan và năng lượng hạt nhân](/vi/society/taiwan-nuclear-debate) — Bản thân án thứ 22 này: Điện hạt nhân Số 3 một chốt một chốt đang thẩm, điều kiện "xã hội có sự đồng thuận" được đặt vào cùng ngày công dân biểu quyết
 
 ## Tài liệu tham khảo

@@ -83,6 +83,26 @@ const VIZ_STRINGS: Record<Lang, VizStrings> = {
     mapViews: '地圖視角',
     mapLayers: '個圖層',
   },
+  th: {
+    srcPrefix: 'ที่มา: ',
+    county: 'เทศมณฑล',
+    value: 'ค่า',
+    unmatched: 'พื้นที่ที่จับคู่ไม่ได้: ',
+    listSep: ', ',
+    tilesAria: 'แผนที่ข้อมูลรายเมืองและเทศมณฑลของไต้หวัน',
+    waffleAria: 'แผนภูมิวาฟเฟิล',
+    fnAria: 'เชิงอรรถ',
+    fnBackAria: 'กลับไปยังจุดอ้างอิง',
+    fnSection: 'เชิงอรรถ',
+    majority: 'เสียงข้างมาก',
+    mapKicker: 'แผนที่แบบโต้ตอบ',
+    mapLoad: 'โหลดแผนที่แบบโต้ตอบ',
+    mapNote: 'แผนที่โหลดจากเว็บไซต์ภายนอก mini-taiwan-pulse.itsmigu.com',
+    mapOpen: 'เปิดใน Mini Taiwan Pulse',
+    mapCam: 'มุมมองปัจจุบัน',
+    mapViews: 'มุมมองแผนที่',
+    mapLayers: 'ชั้นข้อมูล',
+  },
   en: {
     srcPrefix: 'Source: ',
     county: 'County',
@@ -471,6 +491,52 @@ renderer.heading = function ({ text, tokens, depth }) {
   return `<h${depth} id="${id}">${this.parser.parseInline(tokens)}</h${depth}>`;
 };
 
+// ── 表格：外包捲動層＋多欄表的欄寬下限（2026-12-23）──────────────────────────
+// 中文每個字都能斷行，瀏覽器會把多欄表擠到一字一行也不溢出；拉丁語系相反，長單字
+// 撐開表格，超出正文的部分在手機被切掉、在桌機蓋住側欄。外包 .tw-table-scroll 讓
+// 溢出留在表格裡，四欄以上的表另給每欄一個下限（樣式在 article.template.astro，
+// 只在手機生效）。
+//   三欄以下：只有外包層，欄寬不管。
+//   四欄：下限 4.2em，360px 寬的手機仍放得下，不必捲。
+//   五欄以上：下限 6em，放不下就橫向捲。
+// 內容本來就短的欄（次序、數字）用自己的長度當下限，不佔多餘的寬度。
+function _cellEm(cell: { text: string }): number {
+  const plain = cell.text
+    .replace(/<sup id="fnref-[\s\S]*?<\/sup>/g, '')
+    .replace(/<br\s*\/?>/gi, '\n')
+    .replace(/<[^>]+>/g, '')
+    .replace(/!?\[([^\]]*)\]\([^)]*\)/g, '$1')
+    .replace(/[*_`~]/g, '');
+  return Math.max(
+    ...plain
+      .split('\n')
+      .map((line) =>
+        [...line.trim()].reduce(
+          (sum, ch) => sum + ((ch.codePointAt(0) ?? 0) >= 0x2e80 ? 1 : 0.6),
+          0,
+        ),
+      ),
+  );
+}
+const _defaultTable = marked.Renderer.prototype.table;
+renderer.table = function (token) {
+  const html = _defaultTable.call(this, token) as string;
+  const cols = token.header.length;
+  if (cols < 4) return `<div class="tw-table-scroll">${html}</div>\n`;
+  const cap = cols === 4 ? 4.2 : 6;
+  let i = 0;
+  const sized = html.replace(/<th(?=[ >])/g, () => {
+    const col = i++;
+    const widest = Math.max(
+      _cellEm(token.header[col]),
+      ...token.rows.map((row) => _cellEm(row[col])),
+    );
+    const min = Math.round(Math.min(cap, Math.max(1, widest)) * 10) / 10;
+    return `<th style="--col-min:${min}em"`;
+  });
+  return `<div class="tw-table-scroll tw-table-multi">${sized}</div>\n`;
+};
+
 renderer.link = ({ href, title, text }) => {
   const isExternal =
     href?.startsWith('http://') || href?.startsWith('https://');
@@ -685,6 +751,7 @@ function renderTwModule(lang: string, raw: string): string {
     'tw-arc',
     'tw-multiples',
     'tw-map',
+    'tw-works',
   ]);
   let modTitle = '';
   if (
@@ -769,15 +836,36 @@ function renderTwModule(lang: string, raw: string): string {
   }
 
   if (lang === 'tw-versus') {
-    // line1: 左標題 | 右標題；其餘列: 左 | 右
+    // 第一列為欄名，其餘列為資料。兩欄用對比卡，三欄以上改用表格。
     const [head, ...rows] = lines;
-    const [lt = '', rt = ''] = head.split('|').map((s) => s.trim());
+    const headers = head.split('|').map((s) => s.trim());
+    const cells = rows.map((row) => row.split('|').map((s) => s.trim()));
+    const columnCount = cells.reduce(
+      (max, row) => Math.max(max, row.length),
+      headers.length,
+    );
+    if (columnCount > 2) {
+      const columns = Array.from({ length: columnCount }, (_, index) => index);
+      const caption = modTitle ? `<caption>${_esc(modTitle)}</caption>` : '';
+      const header = columns
+        .map(
+          (index) => `<th scope="col">${_escText(headers[index] ?? '')}</th>`,
+        )
+        .join('');
+      const body = cells
+        .map(
+          (row) =>
+            `<tr>${columns.map((index) => `<td>${_escText(row[index] ?? '')}</td>`).join('')}</tr>`,
+        )
+        .join('');
+      return `<div class="tw-table-scroll"><table>${caption}<thead><tr>${header}</tr></thead><tbody>${body}</tbody></table></div>${_src}`;
+    }
+    const [lt = '', rt = ''] = headers;
     // 每格內嵌側別標籤（桌機隱藏、手機顯示）—— 兩欄收摺成單欄時配對識別不丟失
     const tagA = `<span class="tw-versus-tag">${_esc(lt)}</span>`;
     const tagB = `<span class="tw-versus-tag">${_esc(rt)}</span>`;
-    const body = rows
-      .map((r) => {
-        const [l = '', rr = ''] = r.split('|').map((s) => s.trim());
+    const body = cells
+      .map(([l = '', rr = '']) => {
         return `<div class="tw-versus-row"><div class="tw-versus-cell">${tagA}${_escText(l)}</div><div class="tw-versus-cell">${tagB}${_escText(rr)}</div></div>`;
       })
       .join('');
@@ -840,14 +928,29 @@ function renderTwModule(lang: string, raw: string): string {
   }
 
   if (lang === 'tw-timeline') {
-    // 每列: 年份 | 標題 | (選填說明)
+    // 支援分層模式：若含 `--- 時代分界` 或 `*年份`（個人重大轉折），啟用 .tw-timeline--layered；
+    // 未使用的既有文章完全走原樣式，不影響全站。
+    const isLayered = lines.some(
+      (l) => l.startsWith('---') || l.startsWith('*'),
+    );
     const body = lines
       .map((l) => {
-        const [year = '', t = '', desc = ''] = l
+        if (l.startsWith('---')) {
+          const eraText = l.replace(/^---+/, '').trim();
+          return `<div class="tw-timeline-era"><span>${_escText(eraText)}</span></div>`;
+        }
+        const [rawYear = '', t = '', desc = ''] = l
           .split('|')
           .map((s) => s.trim());
+        const isTurn = rawYear.startsWith('*');
+        const year = isTurn ? rawYear.slice(1).trim() : rawYear;
+        const itemCls = isLayered
+          ? isTurn
+            ? 'tw-timeline-item tw-timeline-item--turn'
+            : 'tw-timeline-item tw-timeline-item--minor'
+          : 'tw-timeline-item';
         return (
-          `<div class="tw-timeline-item"><div class="tw-timeline-year">${_escText(year)}</div>` +
+          `<div class="${itemCls}"><div class="tw-timeline-year">${_escText(year)}</div>` +
           `<div class="tw-timeline-node"></div>` +
           `<div class="tw-timeline-content"><div class="tw-timeline-title">${_escText(t)}</div>` +
           (desc
@@ -857,28 +960,117 @@ function renderTwModule(lang: string, raw: string): string {
         );
       })
       .join('');
-    return `<div class="tw-timeline">${_title}${body}</div>${_src}`;
+    return `<div class="tw-timeline${isLayered ? ' tw-timeline--layered' : ''}">${_title}${body}</div>${_src}`;
   }
 
   if (lang === 'tw-stat') {
-    // 每列: 數值 | 標籤 | (選填註記)
+    // 每列: 數值（或 [標題](#章節錨點)） | 標籤 | (選填註記)
     const cards = lines
       .map((l) => {
-        const [val = '', label = '', note = ''] = l
+        const [rawVal = '', label = '', note = ''] = l
           .split('|')
           .map((s) => s.trim());
-        return (
-          `<div class="tw-stat-card"><div class="tw-stat-val">${_escText(val)}</div>` +
+        const linkMatch = rawVal.match(/^\[([^\]]+)\]\(#([^)]+)\)$/);
+        const val = linkMatch ? linkMatch[1].trim() : rawVal;
+        const anchorId = linkMatch ? slugifyHeadingId(linkMatch[2].trim()) : '';
+        const inner =
+          `<div class="tw-stat-val">${_escText(val)}</div>` +
           (label ? `<div class="tw-stat-label">${_escText(label)}</div>` : '') +
-          (note ? `<div class="tw-stat-note">${_escText(note)}</div>` : '') +
-          `</div>`
-        );
+          (note ? `<div class="tw-stat-note">${_escText(note)}</div>` : '');
+        return anchorId
+          ? `<a class="tw-stat-card tw-stat-card--link" href="#${_esc(anchorId)}">${inner}</a>`
+          : `<div class="tw-stat-card">${inner}</div>`;
       })
       .join('');
     const statCore = `<div class="tw-stat">${cards}</div>`;
     return _title
       ? `<div class="tw-stat-wrap">${_title}${statCore}</div>${_src}`
       : `${statCore}${_src}`;
+  }
+
+  if (lang === 'tw-works') {
+    // 純 CSS 零 JS 點年份切換作品模組
+    // 每列: (*)年份 | 作品名 | 媒材 | 說明 | 圖片路徑(選填) | 出處名稱 | 出處網址
+    // 年份前加 `*` 代表預設顯示該年（建議設在已有開放圖檔的年份）
+    const uid =
+      'tw-w-' +
+      Math.abs(
+        lines
+          .join('')
+          .split('')
+          .reduce((a, c) => (a * 31 + c.charCodeAt(0)) | 0, 7),
+      ).toString(36);
+    const items = lines.map((l) => {
+      const [
+        rawYear = '',
+        name = '',
+        medium = '',
+        desc = '',
+        img = '',
+        credit = '',
+        url = '',
+      ] = l.split('|').map((s) => s.trim());
+      const def = rawYear.startsWith('*');
+      const year = def ? rawYear.slice(1).trim() : rawYear;
+      return { year, name, medium, desc, img, credit, url, def };
+    });
+    const defIdx = Math.max(
+      0,
+      items.findIndex((it) => it.def),
+    );
+    const radios = items
+      .map(
+        (_, i) =>
+          `<input type="radio" name="${uid}" id="${uid}-${i}" class="tw-works-radio"${i === defIdx ? ' checked' : ''}>`,
+      )
+      .join('');
+    const tabs = items
+      .map(
+        (it, i) =>
+          `<label for="${uid}-${i}" class="tw-works-tab">${_escText(it.year)}</label>`,
+      )
+      .join('');
+    const panes = items
+      .map((it, i) => {
+        const mediaHtml = it.img
+          ? `<img src="${_esc(it.img)}" alt="${_esc(it.name)}（${_esc(it.year)}）" loading="lazy">`
+          : `<div class="tw-works-ph"><div class="tw-works-ph-name">〈${_escText(it.name)}〉</div><div class="tw-works-ph-note">圖檔待授權後補入</div>` +
+            (it.url
+              ? `<a href="${_esc(it.url)}" target="_blank" rel="noopener noreferrer" class="tw-works-ph-link">先至館方典藏頁看原圖 ↗</a>`
+              : '') +
+            `</div>`;
+        const meta = [it.year + ' 年', it.medium].filter(Boolean).join(' · ');
+        const srcHtml = it.credit
+          ? it.url
+            ? `<a href="${_esc(it.url)}" target="_blank" rel="noopener noreferrer">${_escText(it.credit)}</a>`
+            : _escText(it.credit)
+          : '';
+        const prevBtn =
+          i > 0
+            ? `<label for="${uid}-${i - 1}" class="tw-works-nav-btn">‹ ${_escText(items[i - 1].year)}</label>`
+            : `<span class="tw-works-nav-btn is-disabled">‹</span>`;
+        const nextBtn =
+          i < items.length - 1
+            ? `<label for="${uid}-${i + 1}" class="tw-works-nav-btn">${_escText(items[i + 1].year)} ›</label>`
+            : `<span class="tw-works-nav-btn is-disabled">›</span>`;
+        const navHtml =
+          items.length > 1
+            ? `<div class="tw-works-nav">${prevBtn}<span class="tw-works-count">${i + 1} / ${items.length}</span>${nextBtn}</div>`
+            : '';
+        return (
+          `<div class="tw-works-pane">` +
+          `<div class="tw-works-pic">${mediaHtml}</div>` +
+          `<div class="tw-works-info">` +
+          `<div class="tw-works-meta">${_escText(meta)}</div>` +
+          `<div class="tw-works-name">〈${_escText(it.name)}〉</div>` +
+          `<div class="tw-works-desc">${_escText(it.desc)}</div>` +
+          (srcHtml ? `<div class="tw-works-credit">${srcHtml}</div>` : '') +
+          navHtml +
+          `</div></div>`
+        );
+      })
+      .join('');
+    return `<div class="tw-works">${_title}${radios}<div class="tw-works-tabs-wrap"><div class="tw-works-tabs" role="tablist">${tabs}</div></div><div class="tw-works-panes">${panes}</div></div>${_src}`;
   }
 
   if (lang === 'tw-waffle') {
@@ -2177,8 +2369,16 @@ export function renderArticleHtml(
     },
   ) as string;
 
+  // 緊鄰的兩個腳註（`[^3][^11]`）會讀成「311」，在後一個 <sup> 標記起來讓 CSS 留空隙。
+  // 只能在這裡標：CSS 的 `sup + sup` 看不到中間的文字，會誤中隔著一句話的兩個腳註；
+  // 而 processFootnotes 印出的字樣被 _FN_REF_ESCAPED 逐字比對，不能改。
+  const markedHtml = parsedHtml.replace(
+    /<\/sup><sup (id="fnref-[^"]*")>/g,
+    '</sup><sup $1 class="fn-adj">',
+  );
+
   const { html: fullHtml, heroImageInBody } = dedupeHeroImage(
-    parsedHtml,
+    markedHtml,
     heroImage,
   );
 

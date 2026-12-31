@@ -1,6 +1,6 @@
 ---
 title: "T.H. Tung: From Taipei Institute of Technology to Pegatron Becoming Apple's Largest Manufacturing Partner"
-description: 'A Taiwanese electronics industry entrepreneur who graduated from the Department of Electronics at Taipei Institute of Technology, not from NTU Electrical Engineering. He joined ASUS Computer in 1988, and on New Year''s Day 2008 led the spin-off of the brand and contract manufacturing businesses, founding Pegatron Corporation, which became a contract manufacturer for brands such as Apple, Sony, and Nintendo. In 2019 he invested in Eslite Bookstore, believing that "a society needs bookstores just like it needs hospitals"; he is also one of the most outspoken entrepreneurs in the tech industry on energy policy, having long advocated for "nuclear and green coexistence."'
+description: 'A Taiwanese electronics industry entrepreneur who graduated from the Department of Electronics at Taipei Institute of Technology, not from NTU Electrical Engineering. He co-founded ASUS Computer in 1989, and on New Year''s Day 2008 led the spin-off of the brand and contract manufacturing businesses, founding Pegatron Corporation, which became a contract manufacturer for brands such as Apple and Sony. In 2019 he invested in Eslite Bookstore, believing that "a society needs bookstores just like it needs hospitals"; he is also one of the most outspoken entrepreneurs in the tech industry on energy policy, having long advocated for "nuclear and green coexistence."'
 date: 2026-03-19
 category: 'People'
 tags:
@@ -26,7 +26,7 @@ translatedAt: '2026-11-27T02:10:39.102400+00:00'
 
 # Tzu-Hsien Tung: From Taipei Tech to Pegatron, Apple's Largest Manufacturing Partner
 
-> **30-second overview:** Tzu-Hsien Tung was born on June 25, 1960[^1]. He graduated from the Department of Electronics at Taipei Tech (now National Taipei University of Technology) and later earned a master's degree in Computer and Communication Engineering from the same institution — not from NTU Electrical Engineering[^2]. He joined ASUS Computer in 1988 and led the brand–ODM spin-off on January 1, 2008, founding Pegatron Corporation, which became a contract manufacturer for Apple, Sony, and Nintendo, among others[^1]. He invested in Eslite Bookstore in 2019. In 2025, he continued to publicly advocate for a "nuclear–renewables coexistence" energy policy[^3].
+> **30-second overview:** Tzu-Hsien Tung was born on June 25, 1960[^1]. He graduated from the Department of Electronics at Taipei Tech (now National Taipei University of Technology) and later earned a master's degree in Computer and Communication Engineering from the same institution — not from NTU Electrical Engineering[^2]. He co-founded ASUS Computer in 1989 and led the brand–ODM spin-off on January 1, 2008, founding Pegatron Corporation, which became a contract manufacturer for Apple and Sony, among others[^1][^7]. He invested in Eslite Bookstore in 2019. In 2025, he continued to publicly advocate for a "nuclear–renewables coexistence" energy policy[^3].
 
 ## A Technologist Forged at Taipei Tech
 
@@ -36,9 +36,9 @@ Tzu-Hsien Tung was born on June 25, 1960[^1]. His educational background is not 
 
 The difference between Taipei Tech's electronics program and NTU Electrical Engineering in that era was not the depth of technical training but rather the resource networks and brand prestige. Tung's subsequent trajectory — from engineer to company founder to public policy advocate — demonstrates that his vocational-school background was a starting point, not a ceiling. The combination of technical competence and managerial vision does not depend on the name of the institution attended.
 
-## 1988: Joining ASUS as a Motherboard Engineer
+## 1989: Co-founding ASUS as a Motherboard Engineer
 
-After joining ASUS Computer, Tung participated in the company's early motherboard design and product development. ASUS built its international reputation on motherboards in the 1990s, and he accumulated comprehensive experience — from engineering to management — in that fast-growth environment.
+After co-founding ASUS Computer in 1989 with three fellow Acer engineers[^6], Tung participated in the company's early motherboard design and product development. ASUS built its international reputation on motherboards in the 1990s, and he accumulated comprehensive experience — from engineering to management — in that fast-growth environment.
 
 ASUS's motherboard business in the 1990s was one of the early cases of Taiwan's electronics industry transitioning from pure contract manufacturing to brand ownership. Tung worked at the core of this transition for two decades, witnessing and participating in the critical phase of Taiwan's shift from "order-taking manufacturing" to "design-led manufacturing." This accumulated experience was the fundamental reason he could accurately judge, when leading the Pegatron spin-off, that "brand" and "ODM" needed to separate in order to each develop independently.
 
@@ -48,13 +48,13 @@ On January 1, 2008, Tung led the split of ASUS Group's brand and contract manufa
 
 The conflict between brand and ODM has been a long-standing structural problem in Taiwan's electronics industry: brand companies are accountable to consumers (design, marketing, after-sales service), while contract manufacturers are accountable to clients (manufacturing quality, delivery timelines, cost). The KPIs and cultural logic of the two are fundamentally different. Tung's 2008 spin-off was a clean cut through this conflict.
 
-Under his leadership, Pegatron became a major global electronics contract manufacturer, with key clients including Apple, Sony, and Nintendo, producing laptops, smartphones, game consoles, wearable devices, and more.
+Under his leadership, Pegatron became a major global electronics contract manufacturer, with key clients including Apple and Sony, producing laptops, smartphones, game consoles, and more[^7].
 
-Pegatron's manufacturing relationship with Apple is one of the most important bilateral relationships in the global consumer electronics supply chain. Pegatron assembles a portion of iPhones and MacBooks, providing a large-scale assembly capability alongside Foxconn. This relationship gives Taiwan an irreplaceable position in Apple's supply chain strategy: even as Apple actively diversifies risk, Taiwanese contract manufacturers remain a core link.
+Pegatron's manufacturing relationship with Apple is one of the most important bilateral relationships in the global consumer electronics supply chain. Pegatron assembles a portion of iPhones, providing a large-scale assembly capability alongside Foxconn. This relationship gives Taiwan an irreplaceable position in Apple's supply chain strategy: even as Apple actively diversifies risk, Taiwanese contract manufacturers remain a core link.
 
 ## Investing in Eslite: "Bookstores Are Urban Infrastructure"
 
-Eslite Bookstore has long been an important landmark in Taiwan's cultural landscape, and around 2019 it faced pressure to transform its business model[^4]. Tung took a stake to provide support (exact shareholding ratio pending further confirmation). He publicly stated: "A society needs bookstores the same way it needs hospitals." This quote was widely cited and reflects his tangible commitment to cultural enterprise.
+Eslite Bookstore has long been an important landmark in Taiwan's cultural landscape, and around 2019 it faced pressure to transform its business model[^4]. Tung took a stake to provide support. He publicly stated: "A society needs bookstores the same way it needs hospitals." This quote was widely cited and reflects his tangible commitment to cultural enterprise.
 
 For an electronics contract manufacturer, this investment decision does not conform to typical capital allocation logic: bookstores are not high-return assets. Tung's choice to invest in Eslite is closer to a personal judgment about urban cultural infrastructure: he believes the value of certain things cannot be measured solely by financial return, and Eslite is one of the things he is willing to sustain with capital.
 
@@ -84,7 +84,7 @@ From the Department of Electronics at Taipei Tech to Chairman of Pegatron Corpor
 
 His three directions — contract manufacturing, cultural investment, and energy advocacy — may appear scattered on the surface, but they share a common logic: he has a consistent framework for judging "how systems can survive long-term." Brand and ODM must separate to each remain healthy; bookstores need external support to exist in the market; power grids need baseload electricity to supply stably. All three judgments are systems-level, not reactions to individual events.
 
-Pegatron's contract manufacturing portfolio across Apple, Sony, Nintendo, and other clients means it does not depend on the business cycle of a single brand client. This multi-client strategy is the key to a contract manufacturer's ability to maintain relatively stable profitability under the strong bargaining power of brand clients. Tung chose to design this diversification into Pegatron's business structure from the beginning, demonstrating that his contract manufacturing logic was always "risk-managed manufacturing," not just "order-taking manufacturing."
+Pegatron has not, however, escaped its dependence on a major client. In the fourth quarter of 2025, 62% of its revenue came from communications products, mainly iPhone assembly for Apple.[^8]
 
 **Further reading:** [Tzu-Hsien Tung — Wikipedia](https://zh.wikipedia.org/wiki/童子賢) ｜ [Pegatron Corporation Official Website](https://www.pegatroncorp.com/)
 
@@ -99,3 +99,9 @@ Pegatron's contract manufacturing portfolio across Apple, Sony, Nintendo, and ot
 [^4]: [Eslite Bookstore: Board of Directors](https://www.eslite.com/about/board-members) — Official Eslite board information, including background on Tung's investment.
 
 [^5]: [Pegatron Corporation Official Website: Company Profile](https://www.pegatroncorp.com/about) — Official Pegatron data, including contract manufacturing scope and major clients.
+
+[^6]: [遠見雜誌：告別宏碁，發展利基－華碩電腦](https://www.gvm.com.tw/article/4284) — Global Views Monthly, June 1996: four Acer engineers, including Tung, left in 1989 to found ASUS
+
+[^7]: [數位時代：和碩上市後首場法說會](https://www.bnext.com.tw/article/15847/BN-ARTICLE-15847) — Business Next, August 2010: Pegatron orders for the CDMA iPhone, Sony PS3 and notebooks
+
+[^8]: [今周刊：和碩 AI 伺服器大躍進](https://www.businesstoday.com.tw/article/category/183015/post/202603310083/) — Business Today, March 2026: 62% of Q4 2025 revenue came from communications, mainly iPhone assembly

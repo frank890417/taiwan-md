@@ -1,0 +1,34 @@
+{
+  // Taiwan.md 孢子發佈器。介面、部署步驟、哪些步驟要哲宇本人做：見 README.md。
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "taiwanmd-publisher",
+  "main": "src/index.js",
+  "compatibility_date": "2026-10-01",
+  "workers_dev": true,
+  "preview_urls": false,
+  "observability": {
+    "enabled": true,
+    // 只留程式自己寫的事件，不自動記每個請求。
+    "logs": { "enabled": true, "invocation_logs": false },
+    // 一定要關：追蹤會記下對外請求的完整網址，而 Meta 的權杖放在查詢字串裡。
+    "traces": { "enabled": false },
+  },
+  "vars": {
+    // 三個平台各自的開關，只有字串 "true" 才算開。
+    "THREADS_ENABLED": "false",
+    "INSTAGRAM_ENABLED": "false",
+    "X_ENABLED": "false",
+    // R2 桶的公開網域，例如 https://media.taiwan.md（結尾不要斜線）。留空時不收圖。
+    "MEDIA_BASE_URL": "",
+  },
+  "r2_buckets": [{ "binding": "MEDIA", "bucket_name": "taiwanmd-media" }],
+  "durable_objects": {
+    "bindings": [{ "name": "PUBLISHER", "class_name": "Publisher" }],
+  },
+  "migrations": [{ "tag": "v1", "new_sqlite_classes": ["Publisher"] }],
+  // secrets：
+  //   ADMIN_KEY        管理鑰匙，32 字元以上
+  //   TOKEN_KEY        加密平台權杖的主金鑰，32 位元組的 base64
+  //   X_CLIENT_ID      X App 的 Client ID
+  //   X_CLIENT_SECRET  X App 的 Client Secret（confidential client 才有）
+}

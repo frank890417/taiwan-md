@@ -2,9 +2,7 @@
 title: 'Academia Kuma: una escuela de defensa civil que espera no tener que existir algún día'
 description: 'En 2021, cinco voluntarios conversaron durante cinco horas en una cafetería y decidieron enseñar a la gente de Taiwán a enfrentar la guerra; tras organizar unas pocas actividades, ya acumulaban una deuda de 210.000 dólares taiwaneses. Al año siguiente, Rusia invadió Ucrania; Robert Tsao donó 600 millones y lanzó la meta de tres millones de “guerreros osos negros” en tres años. La Academia enseña torniquetes, refugio y prevención de fraudes, y declara explícitamente que “de ningún modo entrena milicias”; cuanto más seriamente enseña, más China la incluye en listas de independentistas taiwaneses y más se convierte en pelota política dentro de la isla. Una escuela nacida por la guerra, pero que espera que un día nadie necesite usarla.'
 date: 2026-06-21
-author: 'Taiwan.md Contributors'
 category: 'Society'
-subcategory: '公民社會'
 tags:
   [
     'Defensa civil',
@@ -16,22 +14,26 @@ tags:
     'Resiliencia de defensa de toda la sociedad',
     'Sociedad civil',
   ]
+subcategory: '公民社會'
+author: 'Taiwan.md Contributors'
+difficulty: 'intermediate'
 readingTime: 20
+featured: false
 lastVerified: 2026-06-21
 lastHumanReview: false
-featured: false
+researchReport: 'reports/research/2026-06/黑熊學院.md'
+image: '/article-images/society/kuma-academy-blue-magpie-drill-2024.webp'
+imageCredit: 'Tan Xudong / Voice of America'
+imageLicense: 'Public Domain'
+imageSource: 'https://commons.wikimedia.org/wiki/File:%E9%BB%91%E7%86%8A%E5%AD%B8%E9%99%A2%E8%97%8D%E9%B5%B2%E8%A1%8C%E5%8B%95_20240127.jpg'
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Society/黑熊學院.md'
-sourceCommitSha: 'be13f045'
-sourceContentHash: 'sha256:f79e860b49a16b41'
-sourceBodyHash: 'sha256:dd6e524ad9f23527'
-translatedAt: '2026-06-22T00:40:58+08:00'
-image: /article-images/society/kuma-academy-blue-magpie-drill-2024.webp
-imageCredit: Tan Xudong / Voice of America
-imageLicense: Public Domain
-imageSource: https://commons.wikimedia.org/wiki/File:%E9%BB%91%E7%86%8A%E5%AD%B8%E9%99%A2%E8%97%8D%E9%B5%B2%E8%A1%8C%E5%8B%95_20240127.jpg
-difficulty: 'intermediate'
+sourceCommitSha: 'b34d32e6f2'
+sourceContentHash: 'sha256:c1799647bb903291'
+sourceBodyHash: 'sha256:d33f4da214503945'
+translatedAt: '2026-12-31T06:04:29.665632+00:00'
+patchedBy: 'ollama:gemma4:26b'
 ---
 
 # Academia Kuma: una escuela de defensa civil que espera no tener que existir algún día
@@ -178,24 +180,25 @@ Al poner estos casos juntos, emerge la singularidad de la Academia Kuma. En otro
 
 Después de las lecciones de Ucrania, el estándar finlandés y las restricciones propias de Taiwán, el destino al que más quiere llegar esta escuela está escrito en su propio propósito fundacional: un destino en el que espera desaparecer.
 
-## Una escuela que espera desaparecer
+## Una escuela que espera su propia desaparición
 
-La Academia Kuma formuló su propósito de fundación en una frase muy anómala: “El objetivo de su fundación es esperar que algún día Taiwán ya no necesite a la Academia Kuma”[^34].
+La Black Bear Academy ha redactado su propósito fundacional con una frase muy inusual: «El objetivo de nuestra fundación es esperar que algún día Taiwán ya no necesite a la Black Bear Academy».[^34]
 
-Pocas organizaciones en el mundo incorporan a su misión el deseo de que “algún día no se las necesite”. Una empresa quiere sobrevivir, una institución quiere crecer; pero el mayor deseo de la Academia Kuma es que en Taiwán algún día ya no haga falta que nadie enseñe torniquetes, refugio ante ataques aéreos ni cómo mantenerse lúcido entre desinformación. Nació de la amenaza de la guerra, pero construyó todo su método sobre la “capacidad”, no sobre el “miedo”. China quiere que la gente de Taiwán sienta miedo e impotencia; la respuesta de la Academia Kuma es lograr que una oficinista de poco más de treinta años pueda, en el lodo y bajo la lluvia, apretar correctamente un torniquete.
+Es poco común encontrar organizaciones que incluyan en sus estatutos el deseo de «no ser necesarias algún día». Una empresa busca sobrevivir, una institución busca expandirse; pero el mayor deseo de la Black Bear Academy es que llegue el día en que Taiwán no necesite que nadie enseñe a usar un torniquete, a protegerse de los ataques aéreos o a mantener el juicio crítico ante la desinformación. Nació debido a la amenaza de la guerra, pero ha construido todo su método sobre la base de la «capacidad» y no del «miedo». Mientras China busca que los taiwaneses sientan miedo e impotencia, la respuesta de la Black Bear Academy es permitir que una trabajadora de unos treinta años pueda, entre el barro y la lluvia, apretar correctamente un torniquete.
 
-No es una escuela que enseñe a tener miedo; es exactamente lo contrario. Cuanto más exitosa sea, más la incluirán en listas al otro lado del estrecho y más quedará atrapada en la política interna; pero lo que realmente acumula es esa pequeña habilidad adicional en las manos de decenas de miles de personas comunes, y esa pequeña porción de impotencia que desaparece de su ánimo. Su éxito no debería medirse por la cifra de tres millones, sino por otra pregunta: cuando una persona común de Taiwán piensa en “el peor día”, ¿solo puede esperar, o sabe que en realidad puede hacer algunas cosas?
+Esta no es una escuela para enseñar a tener miedo; al contrario. Cuanto más éxito tenga, más probable será que sea incluida en las listas del otro lado del estrecho o que se vea envuelta en la política interna de la isla; pero lo que realmente está acumulando son esas pequeñas habilidades adicionales en las manos de decenas de miles de personas comunes y una reducción de su sentimiento de impotencia. Su éxito no debería medirse con la cifra de tres millones, sino con otra pregunta: cuando un taiwanés corriente piensa en «el peor de los días», ¿solo puede esperar, o sabe que realmente es capaz de hacer algo?
 
-Volvamos a aquel césped bajo la llovizna. La oficinista que apretaba el torniquete aprendió una maniobra de primeros auxilios, y también una postura: incluso si llega el peor día, no quiero quedarme de brazos cruzados. Y el deseo que la Academia Kuma formula para todo esto es que algún día ella nunca tenga que usar ese torniquete; ese día, esta escuela desaparecerá de Taiwán de buena gana.
+Volviendo a aquel prado bajo la llovizna. Aquella trabajadora que sujetaba el torniquete aprendió un movimiento de primeros auxilios, pero también una actitud: incluso si llega el peor de los días, no me quedaré de brazos cruzados. Y el deseo que la Black Bear Academy ha formulado para todo esto es que llegue el día en que ella ya no necesite ese torniquete; cuando ese día llegue, esta escuela desaparecerá de Taiwán con total voluntad.
 
 ---
 
-**Lecturas complementarias**:
+**Lecturas adicionales**:
 
-- [Puma Shen](/es/people/puma-shen) — Cofundador y decano honorario de la Academia Kuma; investiga la guerra cognitiva del Partido Comunista Chino y luego fue investigado por China por “delito de secesión”
-- [Guerra cognitiva](/es/society/cognitive-warfare-against-taiwan) — Contexto completo de uno de los cuatro módulos del campamento básico de la Academia Kuma y panorama de la guerra informativa del Partido Comunista Chino contra Taiwán
-- [Defensa nacional y modernización militar de Taiwán](/es/society/taiwan-defense-modernization) — Relación complementaria entre defensa civil y defensa nacional total; otra cara para entender por qué “defensa civil no es defensa nacional”
-- [El país invisible](/es/art/invisible-nation) — El documental concluye con taiwaneses tomando clases de defensa civil: la versión audiovisual de esta clase de la Academia Kuma
+- [Shen Po-yang](/es/people/puma-shen) — Cofundador y director honorario de la Black Bear Academy, investigador de la guerra cognitiva del PCCh, posteriormente investigado por China bajo el cargo de «separatismo».
+- [Guerra cognitiva](/es/society/cognitive-warfare-against-taiwan) — El trasfondo completo de uno de los cuatro módulos del campamento básico de la Black Bear Academy; el panorama de la guerra de información del PCCh contra Taiwán.
+- [Defensa y modernización militar de Taiwán](/es/society/taiwan-defense-modernization) — La relación complementaria entre la defensa civil y la defensa nacional, para entender la otra cara de «la defensa civil no es la defensa nacional».
+- [El Estado invisible](/es/art/invisible-nation) — El documental concluye con taiwaneses asistiendo a clases de defensa civil; es precisamente la versión visual de estas lecciones de la Black Bear Academy.
+- [Resiliencia de toda la sociedad: cuando se cortaron los cables submarinos en Matsu las comunicaciones no fallaron, pero la alarma en Guangfu fue ahogada por un generador](/es/society/whole-of-society-defense-resilience) — El comité de la Presidencia mencionado por Liu Wen, que en dos años ha desglosado la defensa civil en seis tareas principales.
 
 ## Fuentes de las imágenes
 

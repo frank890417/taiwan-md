@@ -30,7 +30,7 @@ translatedAt: '2026-11-27T02:26:09.324861+00:00'
 
 # Hsu Wen-lung: Tainan 1928, Chi Mei Corporation 1959 ao Fundador do Museu com a Maior Coleção de Violinos do Mundo
 
-> **Visão geral de 30 segundos:** Hsu Wen-lung (許文龍) nasceu em 25 de fevereiro de 1928 em Tainan, faleceu em 18 de novembro de 2023, aos 95 anos. [^1] Em outubro de 1959, fundou a Chi Mei Corporation com capital de 2 milhões, inicialmente produzindo matérias-primas plásticas. [^2] A partir de 1990, passou a adquirir violinos antigos de forma sistemática, acumulando finalmente 1.362 instrumentos, a maior coleção privada do mundo. [^3] Em 1º de janeiro de 2015, o Chimei Museum foi inaugurado oficialmente no Parque Metropolitano de Tainan. [^4] O museu anunciou inicialmente entrada gratuita ao público (política atual P0⚠️ recomenda-se consultar o site oficial para confirmação).
+> **Visão geral de 30 segundos:** Hsu Wen-lung (許文龍) nasceu em 25 de fevereiro de 1928 em Tainan, faleceu em 18 de novembro de 2023, aos 95 anos. [^1] Em outubro de 1959, fundou a Chi Mei Corporation com capital de 2 milhões, inicialmente produzindo matérias-primas plásticas. [^2] A partir de 1990, passou a adquirir violinos antigos de forma sistemática, acumulando finalmente 1.362 instrumentos, a maior coleção privada do mundo. [^3] Em 1º de janeiro de 2015, o Chimei Museum foi inaugurado oficialmente no Parque Metropolitano de Tainan. [^4] O museu anunciou inicialmente entrada gratuita ao público.
 
 ## Da infância em Tainan ao crescimento durante o período japonês
 
@@ -72,7 +72,7 @@ Ele também enfatizava que fazer negócios requer "saber compartilhar benefício
 
 Em 1º de janeiro de 2015, o Chimei Museum foi inaugurado oficialmente no Parque Metropolitano de Tainan. [^4] A arquitetura do museu imita o estilo de palácio europeu, ocupando três hectares, com acervo contendo pinturas ocidentais (coleção de réplicas), esculturas, armas antigas e a coleção de violinos.
 
-Inicialmente anunciou entrada gratuita ao público (política atual P0⚠️ recomenda-se consultar o [site oficial do Chimei Museum](https://www.chimeimuseum.org) para confirmação). O ideal de Hsu Wen-lung ao criar o museu era permitir que crianças de qualquer canto de Taiwan pudessem ver arte ocidental de alto nível, não um lugar só para ricos. [^4]
+Inicialmente anunciou entrada gratuita ao público. O ideal de Hsu Wen-lung ao criar o museu era permitir que crianças de qualquer canto de Taiwan pudessem ver arte ocidental de alto nível, não um lugar só para ricos. [^4]
 
 ## Falecimento aos 95 anos e os dois legados deixados
 

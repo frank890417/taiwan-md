@@ -109,7 +109,7 @@ Peringatan ketiga adalah tingkat partisipasi pemilih. Angka 72,14% adalah yang t
 - [Chiang Wan-an](/id/people/chiang-wan-an) — Wali kota terpilih kembali, beserta daftar pencapaian pemerintahannya selama empat tahun
 - [Shen Po-yang](/id/people/puma-shen) — Akademisi yang meneliti perang kognitif Tiongkok, perolehan 45,69% dalam pemilihan lokal pertamanya
 - [Arus Laut (Yangliu)](/id/politics/puma-shen-wave) — Fenomena kampanye pendukung Shen Po-yang: dari ejekan menjadi sebuah merek, serta kesenjangan antara popularitas dan suara
-- [Pemilihan Lokal 2026](/politics/2026 九合一選舉) — Gambaran menyeluruh dari pemilihan lokal ini
+- [Pemilihan Lokal 2026](/id/politics/2026-local-elections-taiwan/) — Gambaran menyeluruh dari pemilihan lokal ini
 
 ## Referensi
 

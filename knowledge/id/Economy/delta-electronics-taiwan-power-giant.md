@@ -96,11 +96,11 @@ Angka paling mencengangkan dari Delta bukanlah pendapatan, melainkan kontribusi 
 
 **Kuncinya adalah bahwa Delta mengubah keberlanjutan dari slogan menjadi model bisnis.**
 
-Pada Maret 2021, Delta mengumumkan keanggotaannya dalam RE100, berjanji untuk menggunakan energi terbarukan sebesar 100% di seluruh lokasi global pada tahun 2030. Ini adalah perusahaan pertama di industri manufaktur teknologi tinggi Taiwan yang membuat komitmen ini[^14] (TSMC bergabung pada tahun 2020 dan merupakan perusahaan kelima di Taiwan[^15]). Penetapan harga karbon internal dimulai lebih awal: pada tahun 2014, mereka menggunakan "harga bayangan" tanpa penagihan aktual; mulai tahun 2021, mereka menagih biaya karbon internal sebesar NT$300 per ton kepada unit bisnis; pengurangan emisi karbon tahunan diterapkan sebesar 13,5%, dan menurun lebih lanjut sebesar 39% pada tahun 2023[^16].
+Pada Maret 2021, Delta mengumumkan keanggotaannya dalam RE100, berjanji untuk menggunakan energi terbarukan sebesar 100% di seluruh lokasi global pada tahun 2030. Ini adalah perusahaan pertama di industri manufaktur teknologi tinggi Taiwan yang membuat komitmen ini[^14] (TSMC bergabung pada tahun 2020 dan merupakan perusahaan kelima di Taiwan[^15]). Penetapan harga karbon internal dimulai lebih awal: pada tahun 2014, mereka menggunakan "harga bayangan" tanpa penagihan aktual; mulai tahun 2021, mereka menagih biaya karbon internal sebesar US$300 per ton kepada unit bisnis; pada tahun 2022, tahun penuh pertama, emisi langsung dan tidak langsung 13,5% lebih rendah daripada tingkat tahun 2021, dan pada tahun 2023 39% lebih rendah daripada tingkat tahun 2021[^16][^21].
 
 > **📊 Sumber Data**
 > Menurut laporan CSR@Tianxia, biaya karbon yang dikumpulkan juga digunakan Delta untuk berinvestasi dalam energi terbarukan.
-> Sebuah anak perusahaan menerima tagihan biaya karbon pada tahun 2021 dan menemukan jumlahnya melebihi perkiraan, sehingga memutuskan untuk mengajukan investasi lebih dari NT$20 juta dalam proyek pengurangan emisi; emisi tahun berikutnya berkurang 38%, dan biaya karbon selanjutnya menurun drastis[^16].
+> Sebuah anak perusahaan menerima tagihan biaya karbon pada tahun 2021 dan menemukan jumlahnya melebihi perkiraan, sehingga memutuskan untuk mengajukan investasi lebih dari US$20 juta dalam proyek pengurangan emisi; emisi tahun berikutnya berkurang 38%, dan biaya karbon selanjutnya menurun drastis[^16].
 
 Menurut estimasi Energy Innovation, setiap peningkatan 1% efisiensi catu daya server dapat menghemat sekitar 1 megawatt per pusat data[^17]. Ini bukan nasihat moral, melainkan matematika—di era kenaikan biaya energi global, penghematan energi adalah daya saing.
 
@@ -190,7 +190,7 @@ Di dunia yang membutuhkan efisiensi, keberlanjutan, dan kecerdasan yang lebih be
 
 [^15]: [TSMC Bergabung dengan RE100 - Greenpeace](https://www.greenpeace.org/taiwan/press/19690/) — TSMC secara resmi bergabung dengan RE100 pada tanggal 27 Juli 2020, dan merupakan perusahaan kelima di Taiwan yang berpartisipasi.
 
-[^16]: [Chengbruce Delta Electronics: Penetapan Harga Karbon Internal Mempercepat RE100 - CSR@Tianxia](https://csr.cw.com.tw/article/44044) — Mengadopsi harga bayangan pada tahun 2014, dan mulai menagih NT$300 per ton secara aktual sejak tahun 2021; pengurangan emisi tahunan sebesar 13,5%, dan penurunan lebih lanjut sebesar 39% pada tahun 2023; sebuah anak perusahaan mengajukan investasi lebih dari NT$20 juta dalam proyek pengurangan emisi, dan emisi tahun berikutnya berkurang 38%.
+[^16]: [Chengbruce Delta Electronics: Penetapan Harga Karbon Internal Mempercepat RE100 - CSR@Tianxia](https://csr.cw.com.tw/article/44044) — Mengadopsi harga bayangan pada tahun 2014, dan mulai menagih US$300 per ton secara aktual sejak tahun 2021; sebuah anak perusahaan mengajukan investasi lebih dari US$20 juta dalam proyek pengurangan emisi, dan emisi tahun berikutnya berkurang 38%.
 
 [^17]: [Texas Instruments Bekerja Sama dengan Delta - Tech News](https://technews.tw/2021/09/23/texas-instruments-joins-hands-with-delta-to-attack-the-third-generation-semiconductor-market/) — Energy Innovation memperkirakan bahwa setiap peningkatan 1% efisiensi dapat menghemat 1 megawatt per pusat data.
 
@@ -199,6 +199,8 @@ Di dunia yang membutuhkan efisiensi, keberlanjutan, dan kecerdasan yang lebih be
 [^19]: [Arena Olimpiade Kaohsiung - AFP](https://www.cna.com.tw/news/ahel/202607145002.aspx) — Dirancang oleh Toyo Ito, atapnya ditanami 8.844 panel surya, menjadikannya sistem pembangkit listrik fotovoltaik bangunan tunggal terbesar di dunia pada saat itu.
 
 [^20]: [Chengping Menggantikan - Konfusional](https://www.businesstoday.com.tw/article/category/80394/post/201207050008/) — Pada rapat pemegang saham tahun 2012, Chengbruce pensiun, Hai Ying-jun menjabat sebagai ketua direksi, dan Chengping sebagai CEO; Chengping memulai dari posisi mandor tingkat bawah di pabrik Tiongkok setelah menyelesaikan gelar manajemen di AS pada usia 27 tahun.
+
+[^21]: [Laporan Penetapan Harga Karbon Internal Delta Electronics](https://filecenter.deltaww.com/about/download/esg/%E5%8F%B0%E9%81%94%E5%85%A7%E9%83%A8%E7%A2%B3%E5%AE%9A%E5%83%B9%E5%A0%B1%E5%91%8A%E6%9B%B8.pdf) — Emisi langsung dan tidak langsung (berbasis pasar) turun 13,5% pada 2022 dan 39,0% pada 2023, keduanya dibandingkan dengan 2021
 
 ### Referensi Tambahan
 

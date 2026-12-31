@@ -49,7 +49,7 @@ translatedFrom: 'Economy/台灣企業：台積電.md'
 sourceCommitSha: 'b1a5fea00'
 sourceContentHash: 'sha256:0052f66a7d8738c5'
 sourceBodyHash: 'sha256:6bdb1c40d1477a30'
-translatedAt: '2026-11-18T08:45:44.415841+00:00'
+translatedAt: '2026-12-29T18:17:53+08:00'
 ---
 
 # Perusahaan Taiwan: TSMC
@@ -180,7 +180,7 @@ Ini bukan insiden terisolasi. Lai Ching-te Februari 2025 sudah diam-diam kunjung
 
 Ini mengikat semua proses canggih lebih erat ke tanah AS.
 
-Kemajuan Arizona lebih cepat dari dugaan. Tahap dua pabrik 3 nm awal rencana 2028 produksi massal, sekarang kuartal ketiga 2026 mulai pasang peralatan, rencana 2027 produksi massal, mundur satu tahun[^8]. Tahap tiga tingkat N2/A16 sudah April 2025 mulai dibangun. Februari 2025 Apple umumkan 2026 akan beli "lebih 100 juta chip" buatan Phoenix[^10].
+Pada 2024, TSMC mengumumkan bahwa pabrik keduanya di Arizona direncanakan mulai berproduksi pada 2028. Perusahaan kemudian memajukan target produksi massal dengan proses N3 menjadi paruh kedua 2027. Pembangunan pabrik ketiga, yang direncanakan untuk proses N2 dan A16, dimulai pada April 2025[^8]. Pada 24 Februari 2026, Apple menyatakan bahwa pembeliannya pada tahun itu diperkirakan akan mencakup lebih dari 100 juta cip canggih buatan TSMC di Arizona[^10].
 
 Ini sisi balik teori "Perisai Silikon". Anggota DPR KMT Ke Chih-en Maret 2025 ke _Taipei Times_ bilang verbatim Inggris[^29]：
 
@@ -223,7 +223,7 @@ Respons Jensen Huang beda lagi[^32]：
 | Margin Kotor 2026 Q1               | 66,2% / Margin Operasional 58,1%    | [^2]                 |
 | Anggaran Capex 2026                | USD 52-56M (vs 2025: 40,9M)         | [^3]                 |
 | Porsi 3 nm Q1 Pendapatan           | 25% (vs 2023-Q3: 6%)                | [^4]                 |
-| Yield 2 nm                         | 70-80% (test chips)                 | [^5]                 |
+| Awal produksi massal 2 nm | Kuartal IV 2025 | [^5] |
 | Pangsa Pasar Proses Canggih Global | >90% (3 nm)                         | Laporan Tahunan TSMC |
 | Pangsa Pasar Foundry Global        | ~54%                                | TrendForce           |
 | Kapitalisasi Mei 2026              | ~1,7 triliun USD (Global #6)        | [^33]                |
@@ -231,7 +231,7 @@ Respons Jensen Huang beda lagi[^32]：
 
 Chip pelatihan AI NVIDIA, prosesor ponsel Apple, chip server AMD, semuanya diproduksi eksklusif TSMC. Kalau pabrik TSMC berhenti seminggu, industri teknologi global ikut berhenti.
 
-2 nm rencana kuartal kedua 2026 produksi massal, Fab 20 Hsinchu Baoshan dan Fab 22 Kaohsiung ganda sudah dipesan penuh kapasitas 2026 penuh[^5]. 1,4 nm (A14) April 2025 di Forum Teknologi Amerika Utara resmi diluncurkan, rencana 2028 produksi massal, vs 2 nm kecepatan naik 10-15% atau hemat daya 25-30%, kepadatan logika tambah 20%+[^6].
+Proses 2 nm (N2) TSMC memasuki tahap produksi massal pada kuartal IV 2025[^5]. 1,4 nm (A14) April 2025 di Forum Teknologi Amerika Utara resmi diluncurkan, rencana 2028 produksi massal, vs 2 nm kecepatan naik 10-15% atau hemat daya 25-30%, kepadatan logika tambah 20%+[^6].
 
 Setiap generasi proses investasinya melebihi generasi sebelumnya: 2 nm satu pabrik melebihi 20 miliar USD. Proses semakin mendekati batas fisik, setiap langkah maju biayanya semakin tinggi, pesaing yang bisa ikut semakin sedikit.
 
@@ -274,17 +274,17 @@ Artikel ini pakai 2 gambar, semua cache di `public/article-images/economy/` hind
 
 [^4]: [Yahoo Finance: Pendapatan Q1 2026 TSMC Rekor](https://finance.yahoo.com/markets/stocks/articles/tsmc-q1-2026-earnings-record-121456920.html) — Media keuangan internasional analisis struktur pendapatan Q1 2026, catat 3 nm porsi Q1 pendapatan 25% (vs 2023-Q3 6%——tiga tahun naik 4x lipat).
 
-[^5]: [TrendForce: TSMC Percepat Pabrik Kedua Arizona, 2 nm Terjual Habis](https://www.trendforce.com/news/2025/12/18/news-tsmc-reportedly-accelerates-arizona-2nd-fab-eyes-3q26-tool-install-2027-3nm-production/) — Lembaga riset semikonduktor global 2025-12-18, catat 2 nm Q4 2025 produksi massal, Fab 20 Hsinchu + Fab 22 Kaohsiung dua lokasi, yield 70-80%, rencana akhir 2026 capai kapasitas bulanan 100.000-140.000 keping.
+[^5]: [Laporan Tahunan TSMC 2025: Surat kepada Pemegang Saham](https://investor.tsmc.com/static/annualReports/2025/chinese/index.html) — Mencatat dimulainya produksi massal N2 pada kuartal IV 2025.
 
 [^6]: [Siaran Pers TSMC: A14 (1,4nm) Diluncurkan di Simposium Amerika Utara](https://pr.tsmc.com/english/news/3228) — Situs resmi TSMC 2025-04 siaran pers, resmi luncurkan A14 (1,4nm), rencana 2028 produksi massal, vs N2 kecepatan naik 10-15% atau hemat daya 25-30%.
 
 [^7]: [American Presidency Project: Transkrip Trump-Wei 2025-03-03 Gedung Putih](https://www.presidency.ucsb.edu/documents/remarks-semiconductor-manufacturing-investment-and-exchange-with-reporters) — Situs proyek sejarah kepresidenan AS transkrip verbatim, catat Trump 2025-03-03 Gedung Putih umumkan TSMC tambah 100 miliar USD, total investasi hingga 165 miliar, termasuk "Right now, he's the most important man in the room" dan Wei "In Phoenix, Arizona, with 3,000 employees" verbatim Inggris.
 
-[^8]: [TrendForce: TSMC Percepat Pabrik Kedua Arizona](https://www.trendforce.com/news/2025/12/18/news-tsmc-reportedly-accelerates-arizona-2nd-fab-eyes-3q26-tool-install-2027-3nm-production/) — Sama [^5] artikel sama, catat Arizona Tahap 2 (3nm) 2026-Q3 mulai pasang peralatan, 2027 produksi massal (mundur 1 tahun); Tahap 3 tingkat N2/A16 2025-04 mulai dibangun.
+[^8]: [TSMC, 2024-04-08](https://pr.tsmc.com/english/news/3122) · [TSMC Arizona: Key Milestones](https://www.tsmc.com/static/abouttsmcaz/index.htm) — Pengumuman 2024 menyebut 2028 sebagai rencana awal produksi pabrik kedua. Laman tonggak Arizona mencatat target produksi massal N3 pada paruh kedua 2027 dan awal pembangunan pabrik ketiga pada April 2025.
 
 [^9]: [Fact Sheet Gedung Putih: Section 232 Tarif Semikonduktor 2026-01](https://www.whitehouse.gov/fact-sheets/2026/01/fact-sheet-president-donald-j-trump-takes-action-on-certain-advanced-computing-chips-to-protect-americas-economic-and-national-security/) — Fact sheet resmi Gedung Putih 2026-01-14, catat Trump tandatangani Section 232 tarif 25% semikonduktor, TSMC investasi AS dapat kebebasan "kapasitas perencanaan 2,5x".
 
-[^10]: [Wikipedia: TSMC Arizona](https://en.wikipedia.org/wiki/TSMC_Arizona) — Wikipedia entri TSMC Arizona, catat 2025-02 Apple umumkan 2026 akan beli 100 juta+ chip buatan Arizona; kemajuan Tahap 1-3 & struktur karyawan.
+[^10]: [Apple Newsroom, 2026-02-24](https://www.apple.com/newsroom/2026/02/apple-accelerates-us-manufacturing-with-mac-mini-production/) — Pada 24 Februari 2026, Apple menyatakan bahwa pembeliannya pada tahun itu diperkirakan melampaui 100 juta cip canggih buatan TSMC di Arizona.
 
 [^11]: [DigiTimes: Jumlah Karyawan TSMC 2024-12 Capai 84.512 Orang](https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000690785_T8Z6HY3S99B4JU4FMVK8H) — Media industri semikonduktor Mandarin awal 2025 statistik, catat karyawan TSMC 84.512 org (2024-12), 2025 estimasi >90 ribu.
 

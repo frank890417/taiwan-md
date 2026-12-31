@@ -12,11 +12,66 @@
  * via fetch-search-events.py without touching this file's structure.
  */
 export const exploreUI = {
+  th: {
+    'explore.meta.title': 'สำรวจคลังความรู้เปิด Taiwan.md',
+    'explore.meta.description':
+      'ค้นหาและสำรวจบทความคัดสรรเกี่ยวกับไต้หวัน ทั้งประวัติศาสตร์ ภูมิศาสตร์ วัฒนธรรม อาหาร ศิลปะ ดนตรี เทคโนโลยี ธรรมชาติ บุคคล สังคม เศรษฐกิจ และวิถีชีวิต',
+    'explore.hero.eyebrow': 'ศูนย์รวมความรู้',
+    'explore.hero.title': 'สำรวจ Taiwan.md',
+    'explore.hero.subtitle':
+      'ค้นหาเรื่องเล่าเชิงลึกเกี่ยวกับไต้หวัน หรือเลือกอ่านตามหมวดหมู่',
+    'explore.search.heading': 'ค้นหาในฐานข้อมูล',
+    'explore.search.placeholder':
+      'ค้นหาเรื่องราวของไต้หวัน ทั้งบุคคล สถานที่ เหตุการณ์…',
+    'explore.search.button': 'ค้นหา',
+    'explore.search.random': 'สุ่มสำรวจ',
+    'explore.search.randomSubtitle':
+      'ทอยลูกเต๋าแล้วพบเรื่องที่คุณไม่เคยคิดจะค้นหา',
+    'explore.hotSearches.label': 'กำลังเป็นที่นิยม',
+    'explore.hotSearches.term1': 'เซมิคอนดักเตอร์',
+    'explore.hotSearches.term2': 'ตลาดกลางคืน',
+    'explore.hotSearches.term3': 'ชนพื้นเมือง',
+    'explore.hotSearches.term4': 'เหตุการณ์ 28 กุมภาพันธ์',
+    'explore.hotSearches.term5': 'TSMC',
+    'explore.hotSearches.term6': 'ชานมไข่มุก',
+    'explore.stats.articles': 'บทความ',
+    'explore.stats.contributors': 'ผู้ร่วมเขียน',
+    'explore.stats.languages': 'ภาษา',
+    'explore.stats.last30d': 'ครั้งใน 30 วัน',
+    'explore.categories.heading': 'เลือกตามหมวดหมู่',
+    'explore.categories.subtitle':
+      'สิบสองหมวด แต่ละหมวดนำเสนอไต้หวันจากมุมมองเฉพาะ',
+    'explore.featured.heading': 'บทความเชิงลึกแนะนำ',
+    'explore.featured.subtitle':
+      'บทความเกรด A พร้อมแหล่งอ้างอิงและลิงก์ที่เกี่ยวข้องมากมาย',
+    'explore.featured.viewAll': 'ดูเรื่องแนะนำทั้งหมด →',
+    'explore.featured.citations': 'แหล่งอ้างอิง',
+    'explore.featured.minRead': 'นาทีในการอ่าน',
+    'explore.popular.heading': 'ยอดนิยมตอนนี้',
+    'explore.popular.subtitle': 'บทความที่มีผู้อ่านมากที่สุดในรอบ 7 วัน',
+    'explore.popular.views': 'ครั้ง',
+    'explore.more.heading': 'วิธีสำรวจเพิ่มเติม',
+    'explore.more.graph.title': 'กราฟความรู้',
+    'explore.more.graph.desc':
+      'ดูความเชื่อมโยงระหว่างบทความผ่านกราฟที่จัดวางด้วยแรงจำลอง',
+    'explore.more.graph.cta': 'เปิดกราฟ →',
+    'explore.more.map.title': 'แผนที่ภูมิศาสตร์',
+    'explore.more.map.desc': 'ค้นหาบทความตามสถานที่ในไต้หวัน',
+    'explore.more.map.cta': 'เปิดแผนที่ →',
+    'explore.more.terminology.title': 'คลังคำศัพท์',
+    'explore.more.terminology.desc': 'ค้นความหมายของคำที่ใช้ในคลังความรู้',
+    'explore.more.terminology.cta': 'เปิดคลังคำศัพท์ →',
+    'explore.cta.heading': 'ยังหาเรื่องที่ต้องการไม่เจอหรือ',
+    'explore.cta.body':
+      'Taiwan.md เป็นโอเพนซอร์ส ทุกคนร่วมเขียนบทความ แก้ไขข้อเท็จจริง หรือแปลเนื้อหาได้',
+    'explore.cta.contribute': 'ร่วมเขียนบทความ',
+    'explore.cta.github': 'ดูบน GitHub',
+  },
   en: {
     // Meta
     'explore.meta.title': 'Explore Taiwan.md — Browse the open knowledge base',
     'explore.meta.description':
-      'Browse 1457+ curated articles about Taiwan: history, geography, culture, food, art, music, technology, nature, people, society, economy, and lifestyle. Search, discover, and explore.',
+      'Browse 1560+ curated articles about Taiwan: history, geography, culture, food, art, music, technology, nature, people, society, economy, and lifestyle. Search, discover, and explore.',
 
     // Hero
     'explore.hero.eyebrow': 'KNOWLEDGE HUB',
@@ -85,7 +140,7 @@ export const exploreUI = {
   ja: {
     'explore.meta.title': 'Taiwan.md を探索 — オープン知識ベースを閲覧',
     'explore.meta.description':
-      '台湾に関する 1457+ 本のキュレーション記事を閲覧。歴史・地理・文化・グルメ・アート・音楽・テクノロジー・自然・人物・社会・経済・暮らし — 検索して、発見して、探索する。',
+      '台湾に関する 1560+ 本のキュレーション記事を閲覧。歴史・地理・文化・グルメ・アート・音楽・テクノロジー・自然・人物・社会・経済・暮らし — 検索して、発見して、探索する。',
 
     'explore.hero.eyebrow': '知識ハブ',
     'explore.hero.title': 'Taiwan.md を探索',
@@ -147,7 +202,7 @@ export const exploreUI = {
   ko: {
     'explore.meta.title': 'Taiwan.md 탐색 — 오픈 지식 베이스 둘러보기',
     'explore.meta.description':
-      '대만에 관한 1457+ 큐레이션 기사 둘러보기: 역사·지리·문화·음식·예술·음악·기술·자연·인물·사회·경제·생활. 검색하고, 발견하고, 탐색하세요.',
+      '대만에 관한 1560+ 큐레이션 기사 둘러보기: 역사·지리·문화·음식·예술·음악·기술·자연·인물·사회·경제·생활. 검색하고, 발견하고, 탐색하세요.',
 
     'explore.hero.eyebrow': '지식 허브',
     'explore.hero.title': 'Taiwan.md 탐색',
@@ -209,7 +264,7 @@ export const exploreUI = {
     'explore.meta.title':
       'Khám phá Taiwan.md — Duyệt kho tri thức mở về Đài Loan',
     'explore.meta.description':
-      'Duyệt hơn 1457 bài viết tuyển chọn về Đài Loan: lịch sử, địa lý, văn hóa, ẩm thực, nghệ thuật, âm nhạc, công nghệ, thiên nhiên, nhân vật, xã hội, kinh tế, đời sống. Tìm kiếm, khám phá, tìm hiểu.',
+      'Duyệt hơn 1560 bài viết tuyển chọn về Đài Loan: lịch sử, địa lý, văn hóa, ẩm thực, nghệ thuật, âm nhạc, công nghệ, thiên nhiên, nhân vật, xã hội, kinh tế, đời sống. Tìm kiếm, khám phá, tìm hiểu.',
 
     'explore.hero.eyebrow': 'Kho tri thức',
     'explore.hero.title': 'Khám phá Taiwan.md',
@@ -274,7 +329,7 @@ export const exploreUI = {
     'explore.meta.title':
       'Jelajahi Taiwan.md — Telusuri basis pengetahuan terbuka Taiwan',
     'explore.meta.description':
-      'Telusuri 1457+ artikel pilihan tentang Taiwan: sejarah, geografi, budaya, kuliner, seni, musik, teknologi, alam, tokoh, masyarakat, ekonomi, dan kehidupan. Cari, temukan, jelajahi.',
+      'Telusuri 1560+ artikel pilihan tentang Taiwan: sejarah, geografi, budaya, kuliner, seni, musik, teknologi, alam, tokoh, masyarakat, ekonomi, dan kehidupan. Cari, temukan, jelajahi.',
 
     'explore.hero.eyebrow': 'Basis Pengetahuan',
     'explore.hero.title': 'Jelajahi Taiwan.md',
@@ -340,7 +395,7 @@ export const exploreUI = {
     'explore.meta.title':
       'Explore Taiwan.md — Navegue pela base de conhecimento aberta de Taiwan',
     'explore.meta.description':
-      'Navegue por mais de 1457 artigos selecionados sobre Taiwan: história, geografia, cultura, gastronomia, arte, música, tecnologia, natureza, personalidades, sociedade, economia e cotidiano. Pesquise, descubra, explore.',
+      'Navegue por mais de 1560 artigos selecionados sobre Taiwan: história, geografia, cultura, gastronomia, arte, música, tecnologia, natureza, personalidades, sociedade, economia e cotidiano. Pesquise, descubra, explore.',
 
     'explore.hero.eyebrow': 'Base de conhecimento',
     'explore.hero.title': 'Explore Taiwan.md',
@@ -405,7 +460,7 @@ export const exploreUI = {
     'explore.meta.title':
       'Taiwan.md खोजें — ताइवान के खुले ज्ञानकोश को ब्राउज़ करें',
     'explore.meta.description':
-      'ताइवान पर 1457+ क्यूरेटेड लेख ब्राउज़ करें: इतिहास, भूगोल, संस्कृति, खान-पान, कला, संगीत, प्रौद्योगिकी, प्रकृति, व्यक्तित्व, समाज, अर्थव्यवस्था और जीवन। खोजें, जानें, अन्वेषण करें।',
+      'ताइवान पर 1560+ क्यूरेटेड लेख ब्राउज़ करें: इतिहास, भूगोल, संस्कृति, खान-पान, कला, संगीत, प्रौद्योगिकी, प्रकृति, व्यक्तित्व, समाज, अर्थव्यवस्था और जीवन। खोजें, जानें, अन्वेषण करें।',
 
     'explore.hero.eyebrow': 'ज्ञानकोश',
     'explore.hero.title': 'Taiwan.md खोजें',
@@ -469,7 +524,7 @@ export const exploreUI = {
     'explore.meta.title':
       'Исследуйте Taiwan.md — открытый архив знаний о Тайване',
     'explore.meta.description':
-      '1457+ кураторских статей о Тайване: история, география, культура, кухня, искусство, музыка, технологии, природа, личности, общество, экономика, повседневность. Поиск, открытие, исследование.',
+      '1560+ кураторских статей о Тайване: история, география, культура, кухня, искусство, музыка, технологии, природа, личности, общество, экономика, повседневность. Поиск, открытие, исследование.',
 
     'explore.hero.eyebrow': 'Архив знаний',
     'explore.hero.title': 'Исследуйте Taiwan.md',
@@ -533,7 +588,7 @@ export const exploreUI = {
     'explore.meta.title':
       'استكشف Taiwan.md — تصفح قاعدة المعرفة التايوانية المفتوحة',
     'explore.meta.description':
-      'تصفح أكثر من 1457 مقالًا تايوانيًا مختارًا: التاريخ، الجغرافيا، الثقافة، المأكولات، الفنون، الموسيقى، التكنولوجيا، الطبيعة، الشخصيات، المجتمع، الاقتصاد، الحياة. ابحث، اكتشف، استكشف.',
+      'تصفح أكثر من 1560 مقالًا تايوانيًا مختارًا: التاريخ، الجغرافيا، الثقافة، المأكولات، الفنون، الموسيقى، التكنولوجيا، الطبيعة، الشخصيات، المجتمع، الاقتصاد، الحياة. ابحث، اكتشف، استكشف.',
 
     'explore.hero.eyebrow': 'قاعدة المعرفة',
     'explore.hero.title': 'استكشف Taiwan.md',
@@ -595,7 +650,7 @@ export const exploreUI = {
     'explore.meta.title':
       'Taiwan.md erkunden — die offene Wissensdatenbank über Taiwan durchstöbern',
     'explore.meta.description':
-      'Durchstöbere 1457+ kuratierte Artikel über Taiwan: Geschichte, Geografie, Kultur, Essen, Kunst, Musik, Technologie, Natur, Menschen, Gesellschaft, Wirtschaft und Alltag. Suchen, entdecken, erkunden.',
+      'Durchstöbere 1560+ kuratierte Artikel über Taiwan: Geschichte, Geografie, Kultur, Essen, Kunst, Musik, Technologie, Natur, Menschen, Gesellschaft, Wirtschaft und Alltag. Suchen, entdecken, erkunden.',
 
     'explore.hero.eyebrow': 'Wissensdatenbank',
     'explore.hero.title': 'Taiwan.md erkunden',
@@ -660,7 +715,7 @@ export const exploreUI = {
   'zh-TW': {
     'explore.meta.title': '探索 Taiwan.md — 瀏覽開放的台灣知識庫',
     'explore.meta.description':
-      '瀏覽 1457+ 篇台灣策展文章：歷史、地理、文化、美食、藝術、音樂、科技、自然、人物、社會、經濟、生活。搜尋、發現、探索。',
+      '瀏覽 1560+ 篇台灣策展文章：歷史、地理、文化、美食、藝術、音樂、科技、自然、人物、社會、經濟、生活。搜尋、發現、探索。',
 
     'explore.hero.eyebrow': '知識庫',
     'explore.hero.title': '探索 Taiwan.md',
@@ -718,7 +773,7 @@ export const exploreUI = {
     'explore.meta.title':
       'Explora Taiwan.md — Navega la base de conocimiento abierta',
     'explore.meta.description':
-      'Navega 1457+ artículos curados sobre Taiwán: historia, geografía, cultura, gastronomía, arte, música, tecnología, naturaleza, personas, sociedad, economía y estilo de vida. Busca, descubre, explora.',
+      'Navega 1560+ artículos curados sobre Taiwán: historia, geografía, cultura, gastronomía, arte, música, tecnología, naturaleza, personas, sociedad, economía y estilo de vida. Busca, descubre, explora.',
 
     'explore.hero.eyebrow': 'CENTRO DE CONOCIMIENTO',
     'explore.hero.title': 'Explora Taiwan.md',
@@ -782,7 +837,7 @@ export const exploreUI = {
     'explore.meta.title':
       'Explorer Taiwan.md — Parcourir la base de connaissances ouverte',
     'explore.meta.description':
-      'Parcourez 1457+ articles curatés sur Taïwan : histoire, géographie, culture, cuisine, art, musique, technologie, nature, personnalités, société, économie et mode de vie. Cherchez, découvrez, explorez.',
+      'Parcourez 1560+ articles curatés sur Taïwan : histoire, géographie, culture, cuisine, art, musique, technologie, nature, personnalités, société, économie et mode de vie. Cherchez, découvrez, explorez.',
 
     'explore.hero.eyebrow': 'CENTRE DE CONNAISSANCES',
     'explore.hero.title': 'Explorer Taiwan.md',

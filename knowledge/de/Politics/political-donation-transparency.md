@@ -22,8 +22,8 @@ readingTime: 12
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Politics/政治獻金透明度.md'
-sourceCommitSha: 'be13f045'
-sourceContentHash: 'sha256:8a7814971a9249c7'
+sourceCommitSha: '129f9fe0f7'
+sourceContentHash: 'sha256:d30a52fd806683c2'
 sourceBodyHash: 'sha256:214c403ec0d7137c'
 translatedAt: '2026-09-22T17:41:10+08:00'
 ---
@@ -283,7 +283,7 @@ Seit zwanzig Jahren ist ein unsichtbarer Geldfluss abfragbar gemacht worden.
 
 - [Open Source Community und g0v](/de/technology/open-source-and-g0v) – Wie funktioniert die zivilgesellschaftliche Hacker-Community und warum gibt es dieses Ökosystem in Taiwan?
 - [Politik Hub](/politics) – Eine Gesamtansicht der demokratischen Infrastruktur.
-- [Wahlen 2026 Neun-in-Eins](/politics/2026 九合一選舉) – Übersicht über das System und den Zeitplan der Wahlen 2026.
+- [Wahlen 2026 Neun-in-Eins](/de/politics/2026-local-elections-taiwan/) – Übersicht über das System und den Zeitplan der Wahlen 2026.
 - [System der Nationalen Wahlkommission](/de/politics/central-election-commission) – Design und Betrieb der Nationalen Wahlkommission.
 - [Was ist Neun-in-Eins?](/de/politics/nine-in-one-elections-explained) – Die neun Ämter, die neun Geschichten.
 

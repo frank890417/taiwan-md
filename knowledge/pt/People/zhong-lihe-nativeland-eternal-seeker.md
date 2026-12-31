@@ -21,10 +21,11 @@ readingTime: 7
 curation: 'incubating'
 curationReason: 'thin'
 translatedFrom: 'People/鍾理和.md'
-sourceCommitSha: '2556505034'
-sourceContentHash: 'sha256:cddbfe1c856d1966'
-sourceBodyHash: 'sha256:59814996cd0ea2c6'
-translatedAt: '2026-11-27T02:41:33.173371+00:00'
+sourceCommitSha: '758c26050b'
+sourceContentHash: 'sha256:9960c83045d179a0'
+sourceBodyHash: 'sha256:f5ad89cd996d417d'
+translatedAt: '2026-12-26T05:41:31.527941+00:00'
+patchedBy: 'ollama:gemma4:26b'
 ---
 
 # Chung Li-ho: Meinong 1915, o Lavrador da Pena Tombado em Sangue
@@ -51,17 +52,17 @@ Nesses oito anos no Nordeste da China, Chung Li-ho viveu na "terra ancestral" co
 
 A significância de "Fazenda Lishan" na história literária de Taiwan não reside apenas na sua anterioridade temporal, mas no facto de a sua escrita rural não adotar a perspetiva de observador do intelectual urbano. Ele não "foi ao campo dar uma volta" para depois escrever para leitores citadinos; ele nasceu e cresceu naquela terra, e escrevia a sua própria realidade. Essa perspetiva interna viria a influenciar a bitola de escrita da literatura nativista taiwanesa posterior.
 
-## "O Homem da Terra Natal": conto escrito em 1959
+## 《原鄉人》: O conto escrito em 1959
 
-"O Homem da Terra Natal" (原鄉人) é um conto criado por Chung Li-ho a partir da sua própria experiência de exílio e errância.[^1] Escrito em 1959, é uma obra importante da fase final da sua vida. "Terra natal" (原鄉) no romance refere-se a um refúgio espiritual; Meinong, como endereço geográfico, é apenas o ponto de partida.
+《原鄉人》 é um conto criado por Chung Li-ho com base em sua própria experiência de deixar sua terra natal e viver como um errante. [^1] Escrito em 1959, é uma obra importante do estágio final de sua vida. No romance, "terra natal" refere-se ao refúgio espiritual; o endereço de Meinong é apenas o ponto de partida.
 
-A "terra natal" como conceito espiritual possui na escrita de Chung Li-ho uma dialética única: passou oito anos na "China" sem sentir pertença; ao regressar a Meinong percebeu que a verdadeira terra natal é o apego emocional à terra e à língua, não a coordenada geográfica. Essa descoberta inversa confere ao seu conceito de "terra natal" uma profundidade filosófica singular na literatura de Taiwan.
+Como conceito espiritual, a "terra natal" apresenta uma dialética única na escrita de Chung Li-ho: ele passou oito anos na "China" sem sentir um senso de pertencimento e só percebeu, ao retornar para Meinong, que a verdadeira terra natal é o apego emocional à terra e à língua, e não uma localização geográfica. Essa descoberta inversa confere ao seu conceito de "terra natal" uma profundidade filosófica única na literatura de Taiwan.
 
-Chung Li-ho reviu manuscritos no leito de morte; há a famosa frase "quero terminar de escrever a vida, depois morro" (esta frase carece de confirmação em fonte primária).[^3]
+Chung Li-ho revisando seus manuscritos em seu leito de enfermo. [^3]
 
-Independentemente da fonte exata, a frase descreve com precisão uma realidade: nos últimos anos de vida, o corpo já severamente corroído pela tuberculose, ele continuava a escrever, continuava a rever. A escrita era a sua corrida contra o tempo; nos derradeiros anos em que a tuberculose lhe consumia a vida, ele ainda escrevia, ainda revia. Essa atitude tornou-se depois a principal razão pela qual é reverenciado pelas gerações seguintes.
+Independentemente da fonte exata dessa frase, ela descreve com precisão uma realidade: nos últimos anos de sua vida, embora seu corpo estivesse sendo severamente corroído pela tuberculose, ele continuava escrevendo e revisando. A escrita era sua corrida contra o tempo; nos últimos anos em que a tuberculose consumia sua vida, ele ainda escrevia e ainda revisava. Essa atitude tornou-se, posteriormente, a principal razão pela qual ele é respeitado pelas gerações mais novas.
 
-<!-- TODO: Estrela Celestial — confirmar a fonte original de "quero terminar de escrever a vida, depois morro" (cartas/diário/entrevista); sugerido consultar https://www.gjtaiwan.com/new/?p=9285 -->
+<!-- TODO: Tianji Xing — Confirmar a fonte original de "Vou terminar de escrever minha vida antes de morrer" (carta/diário/entrevista); sugere-se pesquisar https://www.gjtaiwan.com/new/?p=9285 -->
 
 ## Tombado sobre o manuscrito aos 44 anos
 
@@ -95,12 +96,12 @@ Da aldeia hakka de Meinong à deriva no Nordeste, da terra de Meinong à revisã
 
 ## Referências
 
-[^1]: [Wikipédia: Chung Li-ho](https://zh.wikipedia.org/zh-tw/鍾理和) — Confirma nascimento a 15 de dezembro de 1915 em Meinong, Kaohsiung; falecimento a 4 de agosto de 1960 (aos 44 anos); estadia no Nordeste da China de 1938 a 1946; "Fazenda Lishan" (romance), "O Homem da Terra Natal" (conto, escrito em 1959), "Marido e Mulher Pobres"; epíteto "o lavrador da pena tombado em sangue".
+[^1]: [Wikipédia: Zhong Lihe](https://zh.wikipedia.org/zh-tw/鍾理和) — Confirmação de que nasceu em Meinong, Kaohsiung, em 15 de dezembro de 1915, e faleceu em 4 de agosto de 1960 (aos 44 anos); viagem ao Nordeste entre 1938 e 1946; obras "Fazenda de Lishan" (romance), "Pessoas da Terra Natal" (conto, escrito em 1959), "Casal Pobre" e o título "O Escritor Caído em um Mar de Sangue".
 
-[^2]: [China Times: Lai Ho, pai da nova literatura de Taiwan](https://www.chinatimes.com/realtimenews/20200519005648-260405) — Confirma que o título "pai da nova literatura de Taiwan" pertence a Lai Ho; Chung Li-ho é usualmente chamado "pai da literatura nativista de Taiwan" (título também controverso).
+[^2]: [China Times: Lai He, o Pai da Nova Literatura de Taiwan](https://www.chinatimes.com/realtimenews/20200519005648-260405) — Confirma que o título "Pai da Nova Literatura de Taiwan" pertence a Lai He, enquanto Zhong Lihe é geralmente chamado de "Pai da Literatura Regionalista de Taiwan" (título este que também é objeto de controvérsia).
 
-[^3]: [Fundação Cultural e Educacional Chung Li-ho](http://www.jhong-li-ho.org.tw) — Dados biográficos, espírito literário e bibliografia de Chung Li-ho, incluindo menções a "quero terminar de escrever a vida, depois morro" (carece de confirmação da fonte primária).
+[^3]: [Fundação Cultural e Educacional Zhong Lihe](http://www.jhong-li-ho.org.tw) — Dados sobre a vida, o espírito literário e as obras de Zhong Lihe.
 
-[^4]: [Museu Nacional de Literatura de Taiwan: Arquivo Digital Chung Li-ho](https://www.nmtl.gov.tw/) — Acervo de obras e dados biográficos de Chung Li-ho, incluindo datas de criação e registos sobre "O Homem da Terra Natal".
+[^4]: [Museu Nacional de Literatura de Taiwan: Acervo Digital de Zhong Lihe](https://www.nmtl.gov.tw/) — Acervo das obras e dados biográficos de Zhong Lihe, incluindo o período de criação e registros relacionados a "Pessoas da Terra Natal".
 
-[^5]: [Museu Memorial Chung Li-ho de Kaohsiung](https://heritage.khcc.gov.tw/home02.aspx?ID=$7001&IDK=2&AP=$7001_HISTORY-0) — Museu Memorial de Meinong, com dados expositivos biográficos detalhados.
+[^5]: [Memorial Zhong Lihe de Kaohsiung](https://heritage.khcc.gov.tw/home02.aspx?ID=$7001&IDK=2&AP=$7001_HISTORY-0) — Memorial Zhong Lihe em Meinong, contendo informações detalhadas sobre exposições de sua biografia.

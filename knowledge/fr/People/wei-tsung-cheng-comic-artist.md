@@ -65,9 +65,9 @@ Ainsi, la localité de _Ming Zhan Lu_ n'apparaît pas seulement dans les noms de
 Cette porte d'entrée de lecture peut être connectée aux trois articles de contexte du site. Le lecteur comprend d'abord la position de création de Wei Zongcheng à travers le contexte de publication et des médias du manga taïwanais, puis la position de croyance de Mazu à travers la culture religieuse et des temples taïwanais, et enfin, en confrontant _Ming Zhan Lu_ avec l'article sur l'opéra Gezaixi, comment il entre dans les arts de la scène traditionnels. Ces trois nœuds ne constituent pas une liste d'œuvres, mais différentes facettes d'une même question : comment un personnage change de sens entre la bande dessinée, la croyance et la scène.
 
 ```tw-article
-art/taïwan-manga | Comprendre la position de création de Wei Zongcheng à travers le contexte industriel et médiatique du manga taïwanais
-culture/taïwan-religion-temples | Comprendre le contexte culturel de Mazu et des croyances populaires, pour ne pas voir Lin Moniang uniquement comme un personnage mignon
-art/opera-gezaixi | Confronter la traduction de la langue scénique de *Ming Zhan Lu* de la bande dessinée à l'opéra Gezaixi
+art/台灣漫畫 | Comprendre la position de création de Wei Zongcheng à travers le contexte industriel et médiatique du manga taïwanais
+culture/台灣宗教與寺廟文化 | Comprendre le contexte culturel de Mazu et des croyances populaires, pour ne pas voir Lin Moniang uniquement comme un personnage mignon
+art/歌仔戲 | Confronter la traduction de la langue scénique de *Ming Zhan Lu* de la bande dessinée à l'opéra Gezaixi
 ```
 
 ## De _L'Empereur Ma descend du ciel_ : le gag comme méthode d'observation

@@ -51,7 +51,7 @@ Hsieh Su-wei a remporté sept titres en double dames en Grand Slam :[^3]
 
 Wimbledon 2013 (avec Peng Shuai), Roland-Garros 2014, Wimbledon 2019, Wimbledon 2021 (avec Elise Mertens), Roland-Garros 2023 (avec Wang Xinyu), Wimbledon 2023, Open d'Australie 2024 (avec Mertens).
 
-(Note : les noms des partenaires pour Roland-Garros 2014, Wimbledon 2019 et Wimbledon 2023 n'ont pas été fournis par P0 ⚠️ ; à confirmer.)
+
 
 Sept trophées d'or répartis sur onze ans (2013-2024). Maintenir un niveau d'excellence en double dames au plus haut niveau pendant plus d'une décennie au sein du même circuit exige non seulement une constance technique, mais aussi la capacité à trouver continuellement des partenaires dont le style est complémentaire. Hsieh Su-wei a connu le succès avec Peng Shuai (Wimbledon 2013), Mertens (Wimbledon 2021, Open d'Australie 2024) et Wang Xinyu (Roland-Garros 2023). Ces succès avec différentes partenaires démontrent que sa capacité d'adaptation en double est transversale, et ne dépend pas d'une alchimie unique avec une seule coéquipière.
 

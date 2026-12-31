@@ -27,6 +27,7 @@
 import { readdir, readFile, writeFile, mkdir } from 'node:fs/promises';
 import { resolve, join, basename } from 'node:path';
 import matter from 'gray-matter';
+import { normalizeShortTitle } from '../../src/utils/article-summary-core.mjs';
 import { ENABLED_LANGUAGE_CODES } from '../../src/config/languages.mjs';
 import { CONTENT_CATEGORY_FOLDERS } from '../../src/config/categories.mjs';
 
@@ -91,6 +92,7 @@ async function main() {
         }
         items.push({
           title: fm.title || slug,
+          shortTitle: normalizeShortTitle(fm.shortTitle, fm.title), // 沒填就不輸出這個鍵
           desc: fm.description || '',
           category: catSlug,
           href: href(lang, catSlug, slug),

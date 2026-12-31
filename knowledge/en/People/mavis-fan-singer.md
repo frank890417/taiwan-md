@@ -1,5 +1,5 @@
 ---
-title: "Elva Hsiao: From the 'Healthy Song' Little Witch to 100% Band Frontwoman, a Thirty-Year Journey Refusing to be Defined by an Era"
+title: "Mavis Fan: From the 'Healthy Song' Little Witch to 100% Band Frontwoman, a Thirty-Year Journey Refusing to be Defined by an Era"
 description: "From the little witch with a ponytail in the 'Healthy Song' to the singer-songwriter who shaved her head to declare her musical independence. Debuting in 1995, she won a Golden Melody Award for 'I Want Us to Be Together' in 1999, transitioned into jazz with 'The Peerless Diva' in 2001, and navigated nearly three years of depressive lows. In 2007, she formed the band 100% with three members, and in 2010, she won the Golden Melody Award for Best Single Producer for 'Master'. In 2025, she released her first new work in sixteen years, 'Passerby'. In her thirty years since debut, she has repeatedly refused to be defined by the trends of any single era."
 date: 2026-04-20
 category: 'People'

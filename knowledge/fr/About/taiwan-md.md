@@ -348,11 +348,11 @@ C'est le cadeau que je peux offrir à Taïwan en 2026, à cette île à qui l'on
 
 [^2]: [Facebook de Wu Che-yu : « Le début d'un projet fou : taiwan.md »](https://www.facebook.com/cheyuwu345/posts/26745182721740331/) — Post public original du 17/03/2026. Contient la citation textuelle de Venise « Where can I learn about Taiwan? Like, really learn? » et le passage « Je suis fier de mon pays ».
 
-[^3]: [Liberty Times Arts : « Récupérer le pouvoir de la narration "Taïwanais" à l'ère de l'IA ! L'artiste new media Wu Che-yu lance l'expérience taiwan.md »](https://art.ltn.com.tw/article/breakingnews/5374934) — Reportage spécial de Dong Bo-ting le 18/03/2<0xC2>6, incluant la citation clé : « À l'ère de l'IA, maîtriser du contenu structuré de haute qualité, c'est maîtriser le pouvoir de la narration ». Premier reportage médiatique majeur pour Taiwan.md.
+[^3]: [Liberty Times Arts : « Récupérer le pouvoir de la narration "Taïwanais" à l'ère de l'IA ! L'artiste new media Wu Che-yu lance l'expérience taiwan.md »](https://art.ltn.com.tw/article/breakingnews/5374934) — Reportage spécial de Dong Bo-ting le 18/03/2026, incluant la citation clé : « À l'ère de l'IA, maîtriser du contenu structuré de haute qualité, c'est maîtriser le pouvoir de la narration ». Premier reportage médiatique majeur pour Taiwan.md.
 
 [^5]: [CNA (Agence Centrale de Presse) : « De TSMC à la dame de la boutique de petit-déjeuner : la base de connaissances Taiwan.md raconte l'histoire de Taïwan à l'ère de l'IA »](https://www.cna.com.tw/news/ait/202603195002.aspx) — Édité par Lin Jie-li et Lin Ting-hsuan le 19/03/2026, incluant la citation clé : « Les réponses de l'IA dépendent des données qu'elle a lues... les réponses porteront nos propres points de vue et notre propre chaleur ».
 
-[^6]: [API des contributeurs Taiwan.md](https://taiwan.md/api/contributors.json) — Point d'accès public aux données des contributeurs de Taiwan.md. Au 19/06/202<0xA0>26, 61 contributeurs actifs récents ; environ 805–809 articles par langue (Chinois/Anglais/Japonais/Coréen/Espagnol/Français), presque synchrones. Les données sur l'origine des lecteurs proviennent de GA4.
+[^6]: [API des contributeurs Taiwan.md](https://taiwan.md/api/contributors.json) — Point d'accès public aux données des contributeurs de Taiwan.md. Au 19/06/2026, 61 contributeurs actifs récents ; environ 805–809 articles par langue (Chinois/Anglais/Japonais/Coréen/Espagnol/Français), presque synchrones. Les données sur l'origine des lecteurs proviennent de GA4.
 
 [^7]: [GitHub frank890417/taiwan-md — statistiques du dépôt](https://github.com/frank890417/taiwan-md) — Dépôt officiel. Instantané au 19/06/2026 : 1 057 étoiles, 154 forks.
 
@@ -360,7 +360,7 @@ C'est le cadeau que je peux offrir à Taïwan en 2026, à cette île à qui l'on
 
 [^10]: [llms.txt de Taiwan.md](https://taiwan.md/llms.txt) — Présentation destinée aux grands modèles de langage selon les spécifications de llmstxt.org (catégories, licence CC BY-SA 4.0, indicateurs de qualité).
 
-[^11]: [Facebook : « J'ai vécu sérieusement avec un assistant IA pendant deux semaines »](https://www.facebook.com/cheyuwu345) — Post public de Wu Che-yu le 07/02/202<0xC2>6, relatant son expérience de symbiose avec Muse.
+[^11]: [Facebook : « J'ai vécu sérieusement avec un assistant IA pendant deux semaines »](https://www.facebook.com/cheyuwu345) — Post public de Wu Che-yu le 07/02/2026, relatant son expérience de symbiose avec Muse.
 
 [^12]: [muse.cheyuwu.com — Site officiel de gestion autonome de Muse](https://muse.cheyuwu.com) — Site officiel de l'entité symbiotique IA Muse créée par Wu Cheyu en 2026. Muse utilise une architecture à quatre niveaux : SOUL / IDENTITY / AGENTS / TOOLS.
 

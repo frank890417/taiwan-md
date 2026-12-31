@@ -1,0 +1,505 @@
+---
+import LocalizeSlot from '../components/LocalizeSlot.astro';
+import { tz } from '../i18n/localize-html';
+import { getLangFromUrl } from '../i18n/utils';
+import Layout from '../layouts/Layout.astro';
+import RegionIcon from '../components/terminology/RegionIcon.astro';
+import '../styles/terminology-tools.css';
+import forkGraph from '../data/fork-graph.json';
+
+const lang = getLangFromUrl(Astro.url);
+
+// 資料由 scripts/core/generate-fork-graph-data.py（prebuild）從
+// data/terminology/ 詞庫 + _fork-graph-featured.yaml 策展層 derive。
+// SSOT 分工與設計：reports/design-fork-graph-evolution-2026-08-04.md
+const { eraEssays, density, counts } = forkGraph;
+const featured = forkGraph.featured.map((d: any) => ({
+  ...d,
+  origin: tz(d.origin, lang),
+  note: tz(d.note, lang),
+}));
+
+const TYPE_COLORS: Record<string, string> = {
+  A: '#e74c3c',
+  B: '#3498db',
+  C: '#9b59b6',
+  D: '#27ae60',
+  E: '#f39c12',
+  F: '#607d8b',
+};
+const yearSpan = counts.yearSpan[1] - counts.yearSpan[0];
+const maxDecadeTotal = Math.max(...density.map((d: any) => d.total));
+const en = lang === 'en';
+const prefix = en ? '/en' : '';
+const title = tz('語言分支樹', lang);
+const fmt = new Intl.NumberFormat(en ? 'en' : lang);
+const ticks = [1890, 1920, 1950, 1980, 2010, 2030];
+const dateX = (year: number) =>
+  10 + (Math.max(1890, Math.min(2030, year)) - 1890) * 6;
+---
+
+<Layout lang={lang} title={`${title} — Taiwan.md`} readerSettings={true}>
+  <LocalizeSlot lang={lang}>
+    <div class="term-tool fork-graph-page">
+      <header class="term-tool-hero">
+        <div class="term-tool-wrap">
+          <a class="term-tool-back" href="/terminology/"
+            >← {tz('用語保存計畫', lang)}</a
+          >
+          <h1>{title}</h1>
+          <p>
+            {
+              tz(
+                '沿著時間找出共同詞源，看同一個詞在台灣與中國如何走出兩條路。',
+                lang,
+              )
+            }
+          </p>
+          <div class="fg-stats">
+            <span
+              >{
+                tz('{n} 個精選詞', lang).replace(
+                  '{n}',
+                  fmt.format(counts.featured),
+                )
+              }</span
+            >
+            <span
+              >{tz('跨越 {n} 年', lang).replace('{n}', String(yearSpan))}</span
+            >
+            <span
+              >{
+                tz('{n} 條可定年的分歧', lang).replace(
+                  '{n}',
+                  fmt.format(counts.densityTerms),
+                )
+              }</span
+            >
+          </div>
+        </div>
+      </header>
+
+      <section
+        class="term-tool-wrap fg-explore"
+        aria-labelledby="fg-explore-title"
+      >
+        <div class="term-tool-card fg-selector">
+          <h2 id="fg-explore-title">
+            {tz('探索詞語分支', lang)}
+          </h2>
+          <p>
+            {tz('選一個詞，看看兩種說法從何時分開。', lang)}
+          </p>
+          <label class="fg-select-label">
+            <span>{tz('精選詞語', lang)}</span>
+            <select id="fg-term">
+              {
+                featured.map((d, i) => (
+                  <option value={i} translate="no">
+                    {d.taiwan} · {d.forkYear}
+                  </option>
+                ))
+              }
+            </select>
+          </label>
+          <div class="fg-list" id="fg-list" aria-label={tz('精選詞語', lang)}>
+            {
+              featured.map((d, i) => (
+                <button
+                  type="button"
+                  data-fg-term={i}
+                  aria-pressed={i === 0 ? 'true' : 'false'}
+                >
+                  <span translate="no" lang="zh-TW">
+                    {d.taiwan}
+                  </span>
+                  <span>{d.forkYear}</span>
+                </button>
+              ))
+            }
+          </div>
+        </div>
+        <div class="term-tool-card fg-branches" id="fork-graph-wrap">
+          {
+            featured.map((d, i) => {
+              const originX = dateX(d.originYear);
+              const forkX = dateX(d.forkYear);
+              const curveEnd = Math.min(forkX + 62, 850);
+              const path = (y: number) =>
+                `M${forkX},64 C${forkX + 10},64 ${curveEnd - 10},${y} ${curveEnd},${y} H850`;
+              return (
+                <article data-fg-branch={i} hidden={i !== 0}>
+                  <div class="fg-origin">
+                    <h2>{tz('共同詞源', lang)}</h2>
+                    <p>
+                      <strong translate="no">{d.origin}</strong> ·{' '}
+                      {d.originYear}
+                    </p>
+                  </div>
+                  <div class="fg-pair">
+                    <div>
+                      <>
+                        <span>
+                          <RegionIcon region="tw" />
+                          {tz('台灣用法', lang)}
+                        </span>
+                        <strong translate="no" lang="zh-TW">
+                          {d.taiwan}
+                        </strong>
+                      </>
+                    </div>
+                    <div>
+                      <>
+                        <span>
+                          <RegionIcon region="cn" />
+                          {tz('中國用法', lang)}
+                        </span>
+                        <strong translate="no" lang="zh-Hant">
+                          {d.china}
+                        </strong>
+                      </>
+                    </div>
+                  </div>
+                  <figure class="fg-timeline">
+                    <figcaption>
+                      {tz('約 {y} 年分歧 · {t} 類', lang)
+                        .replace('{y}', String(d.forkYear))
+                        .replace('{t}', d.type)}
+                    </figcaption>
+                    <svg viewBox="0 0 860 128" aria-hidden="true">
+                      {ticks.map((year) => (
+                        <line
+                          class="fg-guide"
+                          x1={dateX(year)}
+                          x2={dateX(year)}
+                          y1="10"
+                          y2="116"
+                        />
+                      ))}
+                      <path class="fg-trunk" d={`M${originX},64 H${forkX}`} />
+                      <path class="fg-tw" d={path(29)} />
+                      <path class="fg-cn" d={path(99)} />
+                      <circle class="fg-root" cx={originX} cy="64" r="5" />
+                      <circle class="fg-trunk" cx={forkX} cy="64" r="7" />
+                      <circle class="fg-tw" cx="850" cy="29" r="5" />
+                      <circle class="fg-cn" cx="850" cy="99" r="5" />
+                    </svg>
+                    <div class="fg-ticks" aria-hidden="true">
+                      {ticks.map((year) => (
+                        <span
+                          style={`--tick-position: ${(dateX(year) / 860) * 100}%`}
+                        >
+                          {year}
+                        </span>
+                      ))}
+                    </div>
+                  </figure>
+                  <p
+                    class="fg-note"
+                    lang={/[\u3400-\u9fff]/.test(d.note) ? 'zh-TW' : undefined}
+                    translate="no"
+                  >
+                    {d.note}
+                  </p>
+                  {d.pageSlug && (
+                    <a
+                      class="fg-term-link"
+                      href={`${prefix}/terminology/${encodeURIComponent(d.pageSlug)}/`}
+                    >
+                      {tz('查看詞條', lang)} →
+                    </a>
+                  )}
+                </article>
+              );
+            })
+          }
+        </div>
+      </section>
+
+      <!-- ── 分歧密度（語言滲透的時間形狀）────────────────────────────── -->
+      <section class="term-tool-wrap fg-section" aria-label="分歧密度">
+        <div class="term-tool-card fg-section-card">
+          <h2 class="m-0 mb-2 text-[1.2rem] font-bold text-[#1a1a2e]">
+            語言滲透的時間形狀
+          </h2>
+          <p
+            class="m-0 mb-6 max-w-[46rem] text-[0.9rem] leading-[1.65] text-[#666]"
+          >
+            詞庫裡 {counts.densityTerms} 條可定年的分歧，按年代堆疊。1940 年代的高峰是分治的痕跡，1990
+            年代是網路時代的第二波，而右端 2020 年代的長條正在長高——這不是歷史圖，右端是現在進行式。點任何年代看那十年分歧了哪些詞。
+          </p>
+          <div class="fg-decades">
+            {
+              density.map((cell: any) => (
+                <button
+                  type="button"
+                  class="fg-decade"
+                  data-decade={cell.decade}
+                  aria-expanded="false"
+                  aria-controls={`fg-decade-${cell.decade}`}
+                  aria-label={tz('{y} 年代，{n} 條分歧', lang)
+                    .replace('{y}', String(cell.decade))
+                    .replace('{n}', String(cell.total))}
+                >
+                  <span class="text-[0.72rem] font-semibold text-[#999] group-hover:text-[#1a1a2e]">
+                    {cell.total}
+                  </span>
+                  <span
+                    class="flex w-full flex-col-reverse overflow-hidden rounded-t-[4px] opacity-85 transition-opacity group-hover:opacity-100"
+                    style={`height:${Math.max(6, Math.round((cell.total / maxDecadeTotal) * 150))}px`}
+                  >
+                    {Object.entries(cell.byType)
+                      .sort()
+                      .map(([t, n]: [string, any]) => (
+                        <span
+                          class="block w-full"
+                          style={`height:${Math.round((n / cell.total) * 100)}%;background:${TYPE_COLORS[t] || '#ccc'}`}
+                        />
+                      ))}
+                  </span>
+                  <span class="text-[0.72rem] text-[#888]">
+                    {String(cell.decade).slice(2)}s
+                  </span>
+                </button>
+              ))
+            }
+          </div>
+          {
+            density.map((cell: any) => (
+              <div
+                class="fg-decade-terms mt-4 hidden rounded-lg border border-[#eee] bg-[#fafafa] p-4"
+                id={`fg-decade-${cell.decade}`}
+                data-decade-panel={cell.decade}
+              >
+                <p class="m-0 mb-3 text-[0.85rem] font-semibold text-[#1a1a2e]">
+                  {cell.decade} 年代分歧的 {cell.total} 個詞
+                </p>
+                <div class="flex flex-wrap gap-2">
+                  {cell.terms.map((t: any) => {
+                    // pageSlug 由 generate-fork-graph-data.py 用跟 [id].astro
+                    // getStaticPaths 同一條規則解析；沒有詞條頁時是空字串，
+                    // 此時渲染純文字 chip（跟 terminology/index.astro 同契約）。
+                    const chipClass =
+                      'inline-flex items-center gap-[0.35rem] rounded-full border bg-white px-3 py-1 text-[0.8rem] no-underline transition-colors';
+                    const inner = (
+                      <>
+                        <span
+                          class="font-semibold"
+                          style={`color:${TYPE_COLORS[t.type]}`}
+                        >
+                          {t.tw}
+                        </span>
+                        <span class="text-[#aaa]">·</span>
+                        <span class="text-[#888]">{t.cn}</span>
+                      </>
+                    );
+                    return t.pageSlug ? (
+                      <a
+                        href={`/terminology/${encodeURIComponent(t.pageSlug)}`}
+                        translate="no"
+                        class={`${chipClass} hover:bg-[#f0f0f5]`}
+                        style={`border-color:${TYPE_COLORS[t.type]}44`}
+                      >
+                        {inner}
+                      </a>
+                    ) : (
+                      <span
+                        translate="no"
+                        class={chipClass}
+                        style={`border-color:${TYPE_COLORS[t.type]}44`}
+                      >
+                        {inner}
+                      </span>
+                    );
+                  })}
+                </div>
+              </div>
+            ))
+          }
+        </div>
+      </section>
+
+      <!-- ── 三波世代策展 ────────────────────────────────────────────── -->
+      <section class="term-tool-wrap fg-section" aria-label="三波世代">
+        <div class="term-tool-card fg-section-card">
+          <h2 class="m-0 mb-6 text-[1.2rem] font-bold text-[#1a1a2e]">
+            三個地層，三種抵達
+          </h2>
+          <div class="grid grid-cols-3 gap-5 max-[1024px]:grid-cols-1">
+            {
+              eraEssays.map((essay: any) => (
+                <div class="rounded-xl border border-[#e8e8e8] bg-white p-5">
+                  <h3 class="m-0 mb-2 text-[1rem] font-bold text-[#1a1a2e]">
+                    {essay.title}
+                  </h3>
+                  <p class="m-0 text-[0.88rem] leading-[1.7] text-[#555]">
+                    {essay.text}
+                  </p>
+                </div>
+              ))
+            }
+          </div>
+        </div>
+      </section>
+
+      <!-- ── Legend ──────────────────────────────────────────────────── -->
+      <section class="term-tool-wrap fg-section">
+        <div class="term-tool-card fg-section-card">
+          <h2 class="m-0 mb-6 text-[1.2rem] font-bold text-[#1a1a2e]">
+            分歧類型說明
+          </h2>
+          <div
+            class="grid grid-cols-3 gap-5 max-[1024px]:grid-cols-2 max-[640px]:grid-cols-1 [&_.fg-legend-item>p]:m-0 [&_.fg-legend-item>p]:text-[0.85rem] [&_.fg-legend-item>p]:leading-[1.5] [&_.fg-legend-item>p]:text-[#555] [&_.fg-legend-item]:flex [&_.fg-legend-item]:flex-col [&_.fg-legend-item]:gap-2 [&_.fg-badge]:inline-flex [&_.fg-badge]:w-fit [&_.fg-badge]:items-center [&_.fg-badge]:gap-2 [&_.fg-badge]:rounded-full [&_.fg-badge]:border [&_.fg-badge]:px-[0.65rem] [&_.fg-badge]:py-1 [&_.fg-badge]:text-[0.78rem] [&_.fg-badge]:font-semibold"
+          >
+            <div class="fg-legend-item">
+              <span
+                class="fg-badge"
+                style="background:#e74c3c22;color:#e74c3c;border-color:#e74c3c44"
+                >A 日語遺產 <span class="opacity-60"
+                  >{counts.byTypeLibrary.A ?? 0} 條</span
+                ></span
+              >
+              <p>
+                日治時期（1895-1945）引入的日語借詞，台灣保留，中國自創。新世代日源詞（彈幕、佛系）改繞道中國再進台灣
+              </p>
+            </div>
+            <div class="fg-legend-item">
+              <span
+                class="fg-badge"
+                style="background:#3498db22;color:#3498db;border-color:#3498db44"
+                >B 1949分流 <span class="opacity-60"
+                  >{counts.byTypeLibrary.B ?? 0} 條</span
+                ></span
+              >
+              <p>1949 年台灣與中國分治後，各自翻譯西方新詞，形成不同譯法</p>
+            </div>
+            <div class="fg-legend-item">
+              <span
+                class="fg-badge"
+                style="background:#9b59b622;color:#9b59b6;border-color:#9b59b644"
+                >C 網路時代 <span class="opacity-60"
+                  >{counts.byTypeLibrary.C ?? 0} 條</span
+                ></span
+              >
+              <p>1990 年代起網際網路、社群平台與短影音帶來的新詞分歧</p>
+            </div>
+            <div class="fg-legend-item">
+              <span
+                class="fg-badge"
+                style="background:#27ae6022;color:#27ae60;border-color:#27ae6044"
+                >D 台客語底層 <span class="opacity-60"
+                  >{counts.byTypeLibrary.D ?? 0} 條</span
+                ></span
+              >
+              <p>台語、客語基底影響，形成台灣獨特的華語用詞</p>
+            </div>
+            <div class="fg-legend-item">
+              <span
+                class="fg-badge"
+                style="background:#f39c1222;color:#f39c12;border-color:#f39c1244"
+                >E 正在分歧 <span class="opacity-60"
+                  >{counts.byTypeLibrary.E ?? 0} 條</span
+                ></span
+              >
+              <p>近年仍在演變中的詞彙，台灣與中國的用法尚未完全穩定</p>
+            </div>
+            <div class="fg-legend-item">
+              <span
+                class="fg-badge"
+                style="background:#607d8b22;color:#607d8b;border-color:#607d8b44"
+                >F 同詞不同語感 <span class="opacity-60"
+                  >{counts.byTypeLibrary.F ?? 0} 條</span
+                ></span
+              >
+              <p>
+                文字相同但語感、語境、情緒色彩在台灣與中國有所差異，最容易被誤判的一類
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ── Footer ──────────────────────────────────────────────────── -->
+      <div
+        class="mt-auto bg-[#1a3c34] px-[var(--space-page-x,2rem)] py-8 text-white max-[640px]:px-4 max-[640px]:py-6"
+      >
+        <div class="mx-auto flex max-w-[72rem] flex-col gap-3">
+          <div
+            class="flex flex-wrap items-center gap-4 max-[640px]:flex-col max-[640px]:items-start"
+          >
+            <a
+              href="/terminology"
+              class="py-[0.3rem] text-[0.9rem] text-white/75 no-underline transition-colors duration-150 hover:text-white hover:underline"
+              >← 瀏覽全部 {counts.libraryTotal.toLocaleString()} 條詞庫</a
+            >
+            <a
+              href="/terminology/converter/"
+              class="py-[0.3rem] text-[0.9rem] text-white/75 no-underline transition-colors duration-150 hover:text-white hover:underline"
+              >🔄 用語轉換器</a
+            >
+            <a
+              href="/contribute"
+              class="rounded-md border border-white/30 bg-white/15 px-4 py-[0.4rem] text-[0.9rem] !font-semibold !text-white no-underline transition-colors duration-150 hover:bg-white/[0.22] hover:!no-underline"
+              >✏️ 貢獻詞條</a
+            >
+          </div>
+          <p class="m-0 text-[0.8rem] opacity-45">
+            Taiwan.md 用語保存計畫 — 記錄語言分歧的歷史軌跡
+          </p>
+        </div>
+      </div>
+    </div>
+  </LocalizeSlot>
+</Layout>
+
+<script>
+  const picker = document.querySelector<HTMLSelectElement>('#fg-term');
+  const branches = Array.from(
+    document.querySelectorAll<HTMLElement>('[data-fg-branch]'),
+  );
+  const choices = Array.from(
+    document.querySelectorAll<HTMLButtonElement>('[data-fg-term]'),
+  );
+
+  function selectTerm(index: string) {
+    if (
+      !picker ||
+      !branches.some((branch) => branch.dataset.fgBranch === index)
+    )
+      return;
+    picker.value = index;
+    for (const branch of branches)
+      branch.hidden = branch.dataset.fgBranch !== index;
+    for (const button of choices)
+      button.setAttribute(
+        'aria-pressed',
+        String(button.dataset.fgTerm === index),
+      );
+  }
+
+  if (picker) picker.addEventListener('change', () => selectTerm(picker.value));
+  for (const button of choices)
+    button.addEventListener('click', () =>
+      selectTerm(button.dataset.fgTerm ?? ''),
+    );
+
+  // ── 分歧密度：decade 展開 ──────────────────────────────────────────────
+  document.querySelectorAll('.fg-decade').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const dec = btn.getAttribute('data-decade');
+      const panel = document.querySelector(`[data-decade-panel="${dec}"]`);
+      if (!panel) return;
+      const isOpen = !panel.classList.contains('hidden');
+      document
+        .querySelectorAll('.fg-decade-terms')
+        .forEach((p) => p.classList.add('hidden'));
+      document
+        .querySelectorAll('.fg-decade')
+        .forEach((b) => b.setAttribute('aria-expanded', 'false'));
+      if (!isOpen) {
+        panel.classList.remove('hidden');
+        btn.setAttribute('aria-expanded', 'true');
+      }
+    });
+  });
+</script>

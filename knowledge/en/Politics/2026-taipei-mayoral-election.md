@@ -25,10 +25,11 @@ rationale:
   where_it_hedges: '所有得票與投票率以中選會計票頁與中央社引述的北市選委會統計為準；2022 年 67.7%、2018 年 65.97%、2014 年 70.46% 為中央社報導的比較值；12 個行政區的得票率採風傳媒依中選會資料的整理，未自行計算；沈伯洋「民進黨史上第二高票」與文山、內湖、中山等區的比較採中央社選後分析。'
   whos_pushing_back: '認為地方選舉不該用全國政治框架解讀的讀者；認為投票率上升必然代表某一方動員成功的讀者；以及認為行政區得票率分析會掩蓋里級差異的讀者。'
 translatedFrom: 'Politics/2026 台北市長選舉.md'
-sourceCommitSha: '585ff6641f'
-sourceContentHash: 'sha256:5ee08ef5ece0c6f2'
-sourceBodyHash: 'sha256:e251eb6f5210e07d'
-translatedAt: '2026-12-13T12:17:54.195429+00:00'
+sourceCommitSha: '129f9fe0f7'
+sourceContentHash: 'sha256:ea49fb5a29bf42f8'
+sourceBodyHash: 'sha256:5df47ca6d4d6b685'
+translatedAt: '2026-12-31T03:26:14.664120+00:00'
+patchedBy: 'ollama:gemma4:26b'
 ---
 
 On November 28, 2026, turnout in the Taipei mayoral election was 72.14%.[^2]
@@ -102,14 +103,14 @@ The first reminder is that the vote share and the number of seats are two differ
 
 The second reminder is the significance of the "second-highest vote share." While 45.69% did not break Chen Shui-bian's 1998 record of 45.91%, it has pushed the DPP's vote share in Taipei mayoral elections back into that range.[^4]
 
-The third reminder is the voter turnout. At 72.14%, it is the highest in the last four election cycles; current data cannot yet answer which specific voters these additional votes came from, or whether they will turn out to vote again next time.[^2]
+The third reminder is voter turnout. At 72.14%, it is the highest in the last four election cycles; existing data cannot yet answer which voters these additional votes came from, or whether they will turn out to vote again next time.[^2]
 
 **Further Reading**:
 
-- [Chiang Wan-an](/en/people/chiang-wan-an) — The re-elected mayor, and a list of his four years in municipal administration
-- [Shen Po-yang](/en/people/puma-shen) — A scholar studying China's cognitive warfare; 45.69% in his first local election
-- [Ocean Current](/en/politics/puma-shen-wave) — An electoral phenomenon among Shen Po-yang's supporters: from mockery to a brand, and the gap between buzz and votes
-- [2026 Nine-in-One Elections](/politics/2026 九合一選舉) — The full picture of this local election
+- [Chiang Wan-an](/en/people/chiang-wan-an) — The re-elected mayor, and a list of his four years in municipal government
+- [Shen Po-yang](/en/people/puma-shen) — A scholar researching China's cognitive warfare, and his 45.69% in his first local election
+- [Ocean Current](/en/politics/puma-shen-wave) — The election phenomenon among Shen Po-yang's supporters: from mockery to a brand, and the gap between buzz and votes
+- [2026 Nine-in-One Elections](/en/politics/2026-local-elections-taiwan/) — The full picture of this local election
 
 ## References
 

@@ -1,0 +1,84 @@
+---
+import Layout from '../../../layouts/Layout.astro';
+import '../../../styles/terminology-extension.css';
+
+const title = '用語保存計畫插件隱私權政策';
+const description =
+  '詞庫隨插件安裝，網頁文字在瀏覽器內比對。說明網站存取權與停用設定存放方式。';
+---
+
+<Layout title={title} description={description}>
+  <main class="extension-page">
+    <header class="extension-hero">
+      <p><a href="/terminology/extension/">Taiwan.md · 用語保存計畫插件</a></p>
+      <h1>插件隱私權政策</h1>
+      <p>插件 1.0.0 · <a href="#english" lang="en">English</a></p>
+    </header>
+    <div class="extension-body">
+      <h2>比對在你的瀏覽器內完成</h2>
+      <p>
+        詞庫與程式都隨插件安裝。插件只在你正在讀的一般網頁上比對、標示及替換文字。不收集、保留或傳送頁面內容、瀏覽紀錄、完整網址、命中詞、替換結果或表單內容。插件沒有帳號、遙測、遠端詞庫或遠端程式。
+      </p>
+
+      <h2>權限與用途</h2>
+      <ul>
+        <li>
+          <code>http://*/*</code> 與 <code>https://*/*</code> 讓插件自動在一般網頁的最上層頁面標示與替換文字。插件略過表單、可編輯區、程式碼與引文。工具列面板只對目前分頁切換顯示方式。
+        </li>
+        <li>
+          <code>storage</code> 只用來將你手動停用的網站主機名稱寫進瀏覽器的本機插件儲存空間（<code
+            >storage.local</code
+          >）。設定留在這個瀏覽器設定檔，取消勾選即移除該主機的設定。
+        </li>
+      </ul>
+
+      <h2>你主動開啟網站連結時</h2>
+      <p>
+        點開詞條或回報連結會前往
+        Taiwan.md。插件不會在連結裡附上來源頁面、選取的文字或瀏覽內容。開啟網站後，那次造訪適用於
+        <a href="/privacy/">Taiwan.md 網站隱私權政策</a>。
+      </p>
+      <p>
+        頁面本身的程式可能看見文字被標示或替換。你可在瀏覽器限制插件的網站存取，也可在面板選擇讓該網站永遠顯示原文。
+      </p>
+      <p>有疑問可使用 <a href="/contribute/#form">Taiwan.md 回饋表單</a>。</p>
+
+      <section id="english" lang="en" aria-labelledby="privacy-en">
+        <h2 id="privacy-en">Extension Privacy Policy</h2>
+        <p>
+          The extension ships with its dictionary and code. Matching,
+          highlighting and replacement run in your browser. The extension does
+          not collect, retain or transmit page content, browsing history, full
+          URLs, matches, replacements or form content. It has no account system,
+          telemetry, remote dictionary or remote code.
+        </p>
+        <ul>
+          <li>
+            <code>http://*/*</code> and <code>https://*/*</code> allow automatic highlighting
+            and replacement on top-level web pages. The extension skips forms, editable
+            areas, code and quotations. The toolbar panel controls the current tab.
+          </li>
+          <li>
+            <code>storage</code> only saves hostnames you choose to pause in your
+            browser profile through <code>storage.local</code>. Unchecking the
+            site setting removes that hostname.
+          </li>
+        </ul>
+        <p>
+          When you choose to open a dictionary entry or feedback form, the
+          extension opens Taiwan.md without sending the source page or selected
+          text in the link or referrer. Visits to Taiwan.md are subject to the <a
+            href="/en/privacy/">website privacy policy</a
+          >.
+        </p>
+        <p>
+          Web pages may detect changes to their displayed text. You can restrict
+          the extension's site access in your browser or tell it to always show
+          the original on a site. For questions, use the <a
+            href="/contribute/#form">Taiwan.md feedback form</a
+          >.
+        </p>
+      </section>
+    </div>
+  </main>
+</Layout>

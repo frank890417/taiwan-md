@@ -66,7 +66,7 @@ A sua visão sobre sistemas é igualmente precisa: «**Um bom sistema faz com qu
 
 > 📝 **Nota do curador**: A narrativa corrente diz que Wang Yung-ching teve sucesso por «poupar», mas a lógica profunda real está mais próxima de «cálculo rigoroso mensurável» — ele estabeleceu o sistema de reuniões de análise de custos, forçando cada unidade a explicar claramente o destino de cada cêntimo. Poupar é apenas o resultado, «tornar a estrutura de custos transparente» é o método. Este pensamento deixou uma influência na cultura empresarial de Taiwan mais duradoura do que as chaminés da Sexta Unidade de Craqueamento.
 
-Nos anos 1980, o Grupo Formosa Plastics investiu numa fábrica petroquímica no Texas, EUA,[^1] tornando-se um dos primeiros casos de investimento petroquímico em grande escala no exterior por empresários taiwaneses. (Ano exato do investimento: 1980 ou 1986, P0⚠️ as fontes divergem, recomenda-se consultar o relatório anual oficial para confirmar.)
+Nos anos 1980, o Grupo Formosa Plastics investiu numa fábrica petroquímica no Texas, EUA,[^1] tornando-se um dos primeiros casos de investimento petroquímico em grande escala no exterior por empresários taiwaneses.
 
 ## Anos 1980: o império toma forma, o método não muda
 

@@ -134,11 +134,11 @@ Elle décrit ici l'essence même du _nakashi_. Cet art n'a jamais été destiné
 
 ## Lectures complémentaires
 
-- [L'évolution des chansons taïwanaises](/music/taiwanese-hokkien-song-evolution/) : Le récit du _nakashi_ comme terreau fertile de la chanson taïwanaise, de l'itinérance à l'époque contemporaine.
-- [Jody Chiang](/people/jody-chiang/) : Comment une enfant ayant commencé par l'itinérance à Beitou est devenue une icône de la musique.
+- [L'évolution des chansons taïwanaises](/fr/music/taiwanese-hokkien-song-evolution/) : Le récit du _nakashi_ comme terreau fertile de la chanson taïwanaise, de l'itinérance à l'époque contemporaine.
+- [Jody Chiang](/fr/people/jody-chiang/) : Comment une enfant ayant commencé par l'itinérance à Beitou est devenue une icône de la musique.
 - [La culture KTV à Taïwan](/fr/music/ktv-culture/) : Comment le karaoké et le KTV ont repris le marché laissé par l'accompagnement en direct.
-- [Musique pop taïwanaise](/music/taiwingese-pop-music/) : De l'essor et du déclin de l'industrie du disque à la censure sous la loi martiale.
-- [Musiques de films et séries taïwanaises](/music/taiwanese-film-and-tv-soundtracks/) : L'exemple contemporain de Lin Sheng-xiang intégrant l'esprit du _nakashi_ dans la bande originale de _The Great Buddha+_.
+- [Musique pop taïwanaise](/fr/music/golden-melodies-legacy-taiwan-pop-music/) : De l'essor et du déclin de l'industrie du disque à la censure sous la loi martiale.
+- [Musiques de films et séries taïwanaises](/fr/music/taiwan-screen-scoring-from-cinema-to-games/) : L'exemple contemporain de Lin Sheng-xiang intégrant l'esprit du _nakashi_ dans la bande originale de _The Great Buddha+_.
 
 ## Références
 

@@ -179,7 +179,7 @@ A confusão daquele professor alemão é, na verdade, a resposta.
 
 - [Tofu Fedorento: O Aroma Estranho da China](https://www.taiwan-panorama.com/Articles/Details?Guid=beb7ff70-9a54-42a4-8a57-49f402159aab&CatId=10) — Taiwan Guanghua Magazine, 1993
 - [Cultura do Mercado Noturno de Taiwan: Não é um conto romântico](https://www.taiwan-panorama.com/Articles/Details?Guid=8c15ae35-f89b-461c-bed1-f481e2681fb7&CatId=10) — Taiwan Guanghua Magazine
-- [Um copo de bubble tea cria o novo milagre econômico taiwanês](https://event.gvm.com.tw/201811_bubble-tea/) — Yanxue Magazine
+- [Um copo de bubble tea cria o novo milagre econômico taiwanês](https://event.gvm.com.tw/201811_bubble-tea/) — Global Views Monthly
 - [Comida de Rua de Taiwan](https://zh.wikipedia.org/zh-tw/%E5%8F%B0%E7%81%A3%E5%B0%8F%E5%90%83) — Wikipédia
 - [O Oysters Pancakes foi inventado por Zheng Chenggong? Isso tem a ver com uma batalha de 300 anos atrás?](https://today.line.me/tw/v2/article/YaYa5DQ) — Travel Reading Magazine, 2024
 - [Relatório Estatístico de Vendedores](https://www.moea.gov.tw/) — Escritório Central do Ministério da Economia, 2023

@@ -24,10 +24,11 @@ imageSource: 'https://commons.wikimedia.org/wiki/File:Gua-bao_by_the_Yuan_Fang_G
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Food/刈包.md'
-sourceCommitSha: 'b1a5fea00'
-sourceContentHash: 'sha256:6fe952ad9ad0a5fa'
+sourceCommitSha: 'dd0d184273'
+sourceContentHash: 'sha256:d12f413eb4566914'
 sourceBodyHash: 'sha256:6b2255cbc29cf54c'
-translatedAt: '2026-11-18T15:04:48.554038+00:00'
+translatedAt: '2026-12-28T12:30:31.763895+00:00'
+patchedBy: 'ollama:gemma4:26b'
 ---
 
 ![Bánh bao kẹp tại Huaxi Street Nguồn Phương, bao quanh nửa tròn gập đôi chứa đầy thịt lợn kho, dưa chua, bột lạc và rau mùi—là một trong những bánh bao kẹp truyền thống đặc trưng nhất của Đài Bắc](/article-images/food/gua-bao-yuanfang-2023.webp)
@@ -148,13 +149,14 @@ Năm 2023, BAO lần đầu tiên quay lại Á châu tổ chức popup, địa 
 
 Ăn một chiếc bánh bao kẹp, ăn chính là bốn trăm năm lịch sử đường biển người Phúc Kiến di cư, một trăm năm nghi lễ lao động-tư bản và hai mươi năm quá trình tượng trưng hoá toàn cầu. Lần tới khi có người xếp hàng ở đường Huaxi, công viên, hoặc đường Lexington Luân Đôn, chiếc bánh gập đôi ở tay họ, với con lợn kho 1927 trong nhật ký của Hoàng Vượng Thành, đó chính là thực phẩm cùng một loại.
 
-## Mở rộng
+## Đọc thêm
 
-- [Ẩm thực Đài Loan](/vi/food/taiwanese-street-food) — Hệ sinh thái ẩm thực vỉa hè ngoài rộng, bánh bao kẹp là một nhánh then chốt
-- [Văn hóa chợ đêm](/vi/food/night-market-culture) — Lịch sử bánh bao kẹp từ lễ tết cuối năm vào chợ đêm
-- [Văn hóa tiệc ngồi thức Đài Loan](/vi/food/taiwan-banquet-culture) — Nghi lễ lao động tư bản của lễ tết cuối năm và tiệc ngồi thức, hướng mỏ gà và bánh chó cắn lợn
-- [Văn hóa cơm gạo Đài Loan](/vi/food/taiwan-rice-cuisine-culture) — Ngữ cảnh bánh mì của bánh bao kẹp và cấu trúc ẩm thực đôi bánh mỳ-gạo của Đài Loan
-- [Gà chín muối phục Đài Loan](/vi/food/taiwanese-popcorn-chicken-redux) — Một loại ẩm thực vặt khác của Đài Loan trên con đường tới nhãn hiệu quốc tế CNN
+- [Ẩm thực đường phố Đài Loan](/vi/food/taiwanese-street-food) — Hệ sinh thái tổng thể của các món ăn đường phố, trong đó quẩy kẹp thịt (guabao) là một mắt xích quan trọng.
+- [Văn hóa chợ đêm](/vi/food/night-market-culture) — Lịch sử việc quẩy kẹp thịt rời khỏi bối cảnh tiệc tất niên để tiến vào các khu chợ đêm.
+- [Văn hóa bàn tiệc Ban Zhuo tại Đài Loan](/vi/food/taiwan-banquet-culture) — Logic nghi lễ của tiệc tất niên và bàn tiệc Ban Zhuo, từ hướng đầu gà đến món "hổ cắn lợn".
+- [Tiệc tất niên tại Đài Loan](/vi/culture/taiwan-weiya-year-end-banquet) — Các phong tục làm lễ, truyền thuyết về đầu gà và tiệc tất niên của người nghèo, nơi quẩy kẹp thịt xuất hiện trên bàn tiệc.
+- [Văn hóa ẩm thực gạo tại Đài Loan](/vi/food/taiwan-rice-cuisine-culture) — Mạch nguồn thực phẩm từ bột mì của quẩy kẹp thịt và cấu trúc ăn uống song hành giữa gạo và mì tại Đài Loan.
+- [Gà chiên muối Đài Loan (Yan Su Ji)](/vi/food/taiwanese-popcorn-chicken-redux) — Một món ăn bình dân khác từ Đài Loan đã vươn ra tầm nhìn quốc tế qua CNN.
 
 ## Nguồn hình ảnh
 

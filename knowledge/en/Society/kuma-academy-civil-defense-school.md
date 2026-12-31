@@ -2,9 +2,7 @@
 title: "'Kuma Academy: A Civil Defense School That Hopes One Day It Will No Longer Need to Exist'"
 description: "In 2021, five volunteers talked for five hours in a cafe and decided to teach Taiwanese people how to face war. After holding only a few events, they were NT$210,000 in debt. The next year, Russia invaded Ukraine, Robert Tsao donated NT$600 million, and the call went out to train three million Kuma Warriors in three years. The academy teaches tourniquets, evacuation, and fraud prevention, and states plainly that it is 'absolutely not training militia.' The more seriously it teaches, the more China puts it on Taiwan independence lists and the more it becomes a political football inside Taiwan. A school born because of war, yet hoping one day it will never be needed."
 date: 2026-06-21
-author: 'Taiwan.md Contributors'
 category: 'Society'
-subcategory: '公民社會'
 tags:
   [
     'civil defense',
@@ -16,22 +14,26 @@ tags:
     'whole-of-society defense resilience',
     'civil society',
   ]
+subcategory: '公民社會'
+author: 'Taiwan.md Contributors'
+difficulty: 'intermediate'
 readingTime: 20
+featured: false
 lastVerified: 2026-06-21
 lastHumanReview: false
-featured: false
+researchReport: 'reports/research/2026-06/黑熊學院.md'
+image: '/article-images/society/kuma-academy-blue-magpie-drill-2024.webp'
+imageCredit: 'Tan Xudong / Voice of America'
+imageLicense: 'Public Domain'
+imageSource: 'https://commons.wikimedia.org/wiki/File:%E9%BB%91%E7%86%8A%E5%AD%B8%E9%99%A2%E8%97%8D%E9%B5%B2%E8%A1%8C%E5%8B%95_20240127.jpg'
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Society/黑熊學院.md'
-sourceCommitSha: 'be13f045'
-sourceContentHash: 'sha256:f79e860b49a16b41'
-sourceBodyHash: 'sha256:dd6e524ad9f23527'
-translatedAt: '2026-06-22T00:40:58+08:00'
-image: /article-images/society/kuma-academy-blue-magpie-drill-2024.webp
-imageCredit: Tan Xudong / Voice of America
-imageLicense: Public Domain
-imageSource: https://commons.wikimedia.org/wiki/File:%E9%BB%91%E7%86%8A%E5%AD%B8%E9%99%A2%E8%97%8D%E9%B5%B2%E8%A1%8C%E5%8B%95_20240127.jpg
-difficulty: 'intermediate'
+sourceCommitSha: 'b34d32e6f2'
+sourceContentHash: 'sha256:c1799647bb903291'
+sourceBodyHash: 'sha256:d33f4da214503945'
+translatedAt: '2026-12-30T11:27:42.124580+00:00'
+patchedBy: 'ollama:gemma4:26b'
 ---
 
 # Kuma Academy: A Civil Defense School That Hopes One Day It Will No Longer Need to Exist
@@ -178,24 +180,25 @@ Placed together, Kuma Academy's uniqueness becomes clear. In other countries, wh
 
 Having passed through Ukraine's lesson, Finland's standard, and Taiwan's own improvisation, the endpoint this school most wants to reach is actually written in its own founding purpose. It is an endpoint that hopes for its own disappearance.
 
-## A School That Hopes to Disappear
+## A School That Hopes for Its Own Disappearance
 
-Kuma Academy wrote its founding purpose into a very counterintuitive sentence: "The purpose of our founding is to hope that one day, Taiwan will no longer need Kuma Academy."[^34]
+Kuma Academy has written its purpose of establishment in a very unusual sentence: "The purpose of our establishment is that one day, Taiwan will no longer need Kuma Academy."[^34]
 
-Few organizations in the world write "we hope one day we will no longer be needed" into their purpose. A company wants to survive; an institution wants to grow. But Kuma Academy's highest wish is that Taiwan will one day no longer need anyone to teach tourniquets, teach how to evade air raids, or teach how to stay clear-headed amid disinformation. It was born because of the threat of war, yet built its entire method on "capacity," not "fear." China wants Taiwanese people to be both afraid and helpless. Kuma Academy's response is to enable an office worker in her early thirties, in mud and rain, to wrap a tourniquet tightly and correctly.
+Few organizations in the world include "hoping to become obsolete" in their mission statement. A company wants to survive; an institution wants to expand; but Kuma Academy's ultimate wish is that one day, Taiwan will no longer need anyone to teach how to use a tourniquet, how to take cover from air raids, or how to remain vigilant amidst disinformation. It was born from the threat of war, yet it builds its entire methodology on "capability" rather than "fear." While China wants the people of Taiwan to be both terrified and helpless, Kuma Academy's response is to ensure that an office worker in her thirties can effectively tighten a tourniquet amidst mud and rain.
 
-This is not a school that teaches people to be afraid. Quite the opposite. The more successful it is, the more it will be put on lists across the Strait and pulled into politics inside Taiwan. But what it is truly accumulating is a little more skill in the hands of tens of thousands of ordinary people, and a little less helplessness in their hearts. Its success should not be measured by the number three million. It should be measured by another question: When an ordinary Taiwanese person thinks of "the worst day," can they only wait, or do they know they can actually do something?
+This is not a school that teaches people to be afraid; quite the opposite. The more successful it becomes, the more likely it is to be blacklisted by the other side or swept into domestic politics; but what it is truly accumulating is that extra bit of skill in the hands of tens of thousands of ordinary people, and the reduction of that sense of helplessness in their hearts. Its success should not be measured by the figure of 3 million, but by another question: when an ordinary Taiwanese person thinks of "the worst day," can they only wait, or do they know that they can actually do something?
 
-Return to that patch of grass in the light rain. The office worker gripping the tourniquet learned a first-aid procedure, and also a posture: even if the worst day comes, I refuse to be helpless. And Kuma Academy's wish for all of this is that one day she will never need that tourniquet again. On that day, this school will willingly disappear from Taiwan.
+Returning to that rain-drizzled meadow. What that office worker clutching the tourniquet learned was not just a first-aid maneuver, but also an attitude: even if the worst day comes, I will not be helpless. And the wish Kuma Academy makes for all of this is that one day, she will never need that tourniquet again; on that day, this school will willingly disappear from Taiwan.
 
 ---
 
 **Further Reading**:
 
-- [Puma Shen](/en/people/puma-shen) — Kuma Academy co-founder and honorary dean, a researcher of the CCP's cognitive warfare who was later investigated by China for "splittism"
-- [Cognitive Warfare](/en/society/cognitive-warfare-against-taiwan) — the full background to one of Kuma Academy's four basic camp modules, and the broader picture of the CCP's information warfare against Taiwan
-- [Taiwan's National Defense and Military Modernization](/en/society/taiwan-defense-modernization) — the complementary relationship between civil defense and all-out national defense, another side of understanding why "civil defense is not national defense"
-- [Invisible Nation](/en/art/invisible-nation) — a documentary that ends with Taiwanese people attending a civil defense class, effectively the film version of Kuma Academy's lesson
+- [Shen Po-yang](/en/people/puma-shen) — Co-founder and Honorary Dean of Kuma Academy, researcher of the CCP's cognitive warfare, who was later investigated by China for "splittism."
+- [Cognitive Warfare](/en/society/cognitive-warfare-against-taiwan) — The full background of one of the four modules in Kuma Academy's basic camp; a complete picture of the CCP's information warfare against Taiwan.
+- [Taiwan's Defense and Military Modernization](/en/society/taiwan-defense-modernization) — The complementary relationship between civil defense and whole-of-society defense, understanding the other side of "civil defense is not national defense."
+- [The Invisible State](/en/art/invisible-nation) — This documentary concludes with Taiwanese people attending civil defense classes, serving as a visual version of Kuma Academy's lessons.
+- [Whole-of-Society Resilience: When Matsu's cables were cut, communications didn't fail, but the sirens in Guangfu Township were drowned out by generators](/en/society/whole-of-society-defense-resilience) — The Presidential Office committee mentioned by Liu Wen; how it has broken down civil defense into six specific tasks over the past two years.
 
 ## Image Sources
 

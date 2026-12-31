@@ -18,10 +18,10 @@ featured: false
 lastVerified: 2026-03-19
 lastHumanReview: true
 translatedFrom: 'People/陳玉勳.md'
-sourceCommitSha: 'd0a3d68bdb'
-sourceContentHash: 'sha256:1991c8045c2f2c40'
-sourceBodyHash: 'sha256:ae4d7d2f8418495d'
-translatedAt: '2026-12-02T21:07:37+08:00'
+sourceCommitSha: 'b0586c5b9'
+sourceContentHash: 'sha256:dc19bc289d6ab6a5'
+sourceBodyHash: 'sha256:a2d899f5ea9e337d'
+translatedAt: '2026-12-26T09:25:05.347684+00:00'
 ---
 
 # Chen Yu-hsun: Der warme Magier des taiwanesischen Komödienfilms
@@ -66,7 +66,7 @@ Nach Jahren der intensiven Arbeit präsentierte Chen Yu-hsun 2013 mit „Master 
 
 Der Erfolg von „Master Chef“ beruhte auf der tiefgehenden Auseinandersetzung mit der traditionellen taiwanesischen Kultur. Chen präsentierte die Essenz der Bankettkultur in komödiantischer Form und machte so jungen Zuschauern den Wert traditioneller Handwerkskunst näher.
 
-Der Film besetzte ein Star-Ensemble mit Schauspielern wie Yang Yo-ning und [Brigitte Lin](/de/people/brigitte-lin-legendary-actress/) und fand eine gute Balance zwischen Kommerzialität und künstlerischem Anspruch. „Master Chef“ war nicht nur ein Erfolg an den Kinokassen, sondern auch bei der Kritik.
+Die Hauptrollen spielten Yang Yo-ning, Kimi Hsia und Lin Mei-hsiu[^6]. „Master Chef“ war nicht nur ein Erfolg an den Kinokassen, sondern auch bei der Kritik.
 
 ## Magischer Realismus: „The Vanished Valentine“
 
@@ -143,3 +143,5 @@ Nach dreißig Jahren des Schaffens sind die Filme von Chen Yu-hsun immer noch un
 [^4]: Taipei Golden Horse Film Festival, Bestes Originaldrehbuch für „Tropical Fish“ bei den 32. Golden Horse Awards, https://www.goldenhorse.org.tw/
 
 [^5]: National Center for Traditional Arts, Entwicklungskontext des taiwanesischen Komödienfilms, https://www.tfai.org.tw/
+
+[^6]: [Busan International Film Festival — Zone Pro Site: The Moveable Feast (2013)](https://www.biff.kr/kor/html/archive/arc_history_view.asp?kind=search&m_idx=10885&pyear=2013) — Das Festivalprogramm von 2013 nennt die drei Hauptdarsteller.

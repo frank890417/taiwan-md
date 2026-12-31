@@ -6,19 +6,19 @@
 « Taipei chinois »。`retranslation-drift-check.py` 只比數字與拉丁專名，而且那篇舊譯文少一章，
 按章對齊會直接報「結構變了」；`sovereignty-lexicon-check.py` 是絕對比對，語境判不了。
 這支只問差值：某個主權寫法在新譯文裡變多了，中文對應的詞有沒有跟著變多？沒有就列出來。
-整篇計數、不按章對齊，所以章節數不等的譯文也量得到。
+先量全文；原文未改且譯文二級標題穩定時，另找跨節抵銷的候選。
 
 三組寫法，各自綁中文原文的詞：
   中華台北   ← 中華台北／中華臺北／中華奧會
   再統一     ← 統一／併吞（中文寫「統一」，譯文卻從「統一」變成「重新統一」）
   台灣屬中國 ← 中國台灣／中國臺灣／台灣省／中國的一部分 等
 
-已知限制：同一篇裡一處改好、一處改壞會互相抵銷；中文同時增減同一個詞時會少報。
+已知限制：同節內增減仍會抵銷；段落搬家也可能列為候選；中文同時增減同一個詞時會少報。
 報出來的是「要人讀」，不是錯誤判定。
 
 用法：
   python3 scripts/tools/lang-sync/sovereignty-drift-check.py --since '7 days ago'
-  python3 scripts/tools/lang-sync/sovereignty-drift-check.py --commit dfa988cf3
+  python3 scripts/tools/lang-sync/sovereignty-drift-check.py --commit dfa988cf3 --show-skipped
   exit 0 = 量完（有沒有候選都是 0，這支不擋路）；exit 2 = 沒有東西可量或 git 讀取失敗
 """
 from __future__ import annotations
@@ -66,6 +66,7 @@ GROUPS: dict[str, tuple[re.Pattern, re.Pattern]] = {
 }
 SHA_RE = re.compile(r"^sourceCommitSha:\s*['\"]?([0-9a-f]{6,40})", re.M)
 FROM_RE = re.compile(r"^translatedFrom:\s*(['\"]?)(.+?)\1\s*$", re.M)
+EMPTY_FROM_RE = re.compile(r"""translatedFrom:[ \t]*(?:""|''|~|null)?[ \t]*(?:#[^\r\n]*)?(?=\r?\n|$)""")
 FN_DEF_RE = re.compile(r"^\[\^[^\]]+\]:.*$", re.M)
 URL_RE = re.compile(r"https?://\S+|\]\([^)]*\)")
 
@@ -75,10 +76,35 @@ def body_of(text: str) -> str:
     return URL_RE.sub(" ", FN_DEF_RE.sub("", text))
 
 
+def sections(text: str) -> dict[str, str]:
+    """只在譯文內對齊。重複標題或不完整的程式碼區塊不猜位置。"""
+    parts: dict[str, list[str]] = {"前言": []}
+    current = "前言"
+    fence = ""
+    for line in text.splitlines():
+        if fence:
+            if re.fullmatch(r" {0,3}" + fence[0] + "{%d,}[ \t]*" % len(fence), line):
+                fence = ""
+        elif match := re.match(r"^ {0,3}(`{3,}|~{3,})", line):
+            fence = match[1]
+        elif re.match(r"^ {0,3}##[ \t]+\S", line):
+            current = line.strip()
+            if current in parts:
+                return {}
+            parts[current] = []
+        parts[current].append(line)
+    if fence or len(parts) == 1:
+        return {}
+    return {heading: "\n".join(lines) for heading, lines in parts.items()}
+
+
 def compare(old: str, new: str, zh_old: str, zh_new: str) -> list[str]:
     """回傳候選說明；四個參數都是全文。"""
     o, n, zo, zn = map(body_of, (old, new, zh_old, zh_new))
     out = []
+    before = sections(o) if zh_old == zh_new else {}
+    after = sections(n) if before else {}
+    aligned = bool(before) and list(before) == list(after)
     for name, (zh_re, tr_re) in GROUPS.items():
         a, b = len(tr_re.findall(o)), len(tr_re.findall(n))
         # 中文自己也會寫外文原名（「Taiwan, Province of China」），一起算進中文這邊
@@ -86,6 +112,16 @@ def compare(old: str, new: str, zh_old: str, zh_new: str) -> list[str]:
         if b - a > max(0, zb - za):
             forms = sorted({m.group(0) for m in tr_re.finditer(n)})
             out.append(f"「{name}」類寫法 {a}→{b}，中文對應詞 {za}→{zb}：{'、'.join(forms[:4])}")
+        elif aligned and a >= b > 0:
+            # 全文沒有增加，仍可能從某節消失、在另一節出現。
+            for heading, text in after.items():
+                prev = len(tr_re.findall(before[heading]))
+                hits = tr_re.findall(text)
+                if len(hits) > prev:
+                    out.append(
+                        f"「{name}」類寫法 {heading[:80]!r} {prev}→{len(hits)}"
+                        f"（全文 {a}→{b}，請核對是否移段）"
+                    )
     return out
 
 
@@ -138,11 +174,44 @@ def changes(since: str | None, commits: list[str]) -> list[tuple[str, str]]:
     return out
 
 
+def read_versions(blobs: Blobs, sha: str, path: str) -> tuple[str, str, str, str] | str:
+    """讀出比對用的四個版本，或回傳第一個使這筆無法比對的原因。"""
+    old_rev = f"{sha}^"
+    old, new = blobs.get(old_rev, path), blobs.get(sha, path)
+    if not old:
+        return f"讀不到舊譯文 {old_rev}:{path}" if old is None else f"舊譯文為空 {old_rev}:{path}"
+    if not new:
+        return f"讀不到新譯文 {sha}:{path}" if new is None else f"新譯文為空 {sha}:{path}"
+
+    src = FROM_RE.search(new)
+    s_old, s_new = SHA_RE.search(old), SHA_RE.search(new)
+    if not src:
+        return "新譯文缺 translatedFrom"
+    if not s_old:
+        return "舊譯文缺 sourceCommitSha 或格式無法辨識"
+    if not s_new:
+        return "新譯文缺 sourceCommitSha 或格式無法辨識"
+
+    zh = f"knowledge/{src.group(2)}"
+    old_src, new_src = s_old.group(1), s_new.group(1)
+    zh_old, zh_new = blobs.get(old_src, zh), blobs.get(new_src, zh)
+    # FROM_RE can cross an empty field into the next line. Keep the existing
+    # lookup, but explain the field when the comparison already has to skip.
+    if (zh_old is None or zh_new is None) and EMPTY_FROM_RE.match(new, src.start()):
+        return "新譯文的 translatedFrom 為空"
+    if zh_old is None:
+        return f"讀不到舊中文母稿 {old_src}:{zh}"
+    if zh_new is None:
+        return f"讀不到新中文母稿 {new_src}:{zh}"
+    return old, new, zh_old, zh_new
+
+
 def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__.split("\n")[0])
     g = ap.add_mutually_exclusive_group(required=True)
     g.add_argument("--since", help="回頭量這段時間落地的重翻，例如 '7 days ago'")
     g.add_argument("--commit", action="append", default=[], help="只量這個 commit（可重複）")
+    ap.add_argument("--show-skipped", action="store_true", help="列出未能比對的譯文、提交與原因")
     args = ap.parse_args()
     todo = changes(args.since, args.commit)
     if not todo:
@@ -151,19 +220,14 @@ def main() -> int:
     blobs = Blobs()
     measured = skipped = hits = 0
     for sha, path in todo:
-        new, old = blobs.get(sha, path), blobs.get(f"{sha}^", path)
-        src = FROM_RE.search(new or "")
-        s_old, s_new = SHA_RE.search(old or ""), SHA_RE.search(new or "")
-        if not (new and old and src and s_old and s_new):
+        versions = read_versions(blobs, sha, path)
+        if isinstance(versions, str):
             skipped += 1
-            continue
-        zh = f"knowledge/{src.group(2)}"
-        zh_old, zh_new = blobs.get(s_old.group(1), zh), blobs.get(s_new.group(1), zh)
-        if zh_old is None or zh_new is None:
-            skipped += 1
+            if args.show_skipped:
+                print(f"略過 {path} @ {sha[:10]}：{versions}")
             continue
         measured += 1
-        notes = compare(old, new, zh_old, zh_new)
+        notes = compare(*versions)
         if notes:
             hits += 1
             print(f"🔎 {path} @ {sha[:10]}")

@@ -8,6 +8,7 @@
  * 沒給或事實不可渲染的格子一律是「看官方頁」連結（有 link）或空白橫線，不打勾也不打叉。
  * 語意 <table>；窄螢幕 CSS 把每列改成卡片堆疊（data-label 帶欄名）。
  */
+import { txTree } from '../../../i18n/overlay.ts';
 import { esc, type TravelWidget } from '../render-core';
 import { rows } from '../widget-utils';
 
@@ -29,7 +30,7 @@ const S = {
 const widget: TravelWidget = {
   kind: 'tw-transit-matrix',
   render(body, ctx) {
-    const s = ctx.zh ? S.zh : S.en;
+    const s = ctx.zh ? S.zh : txTree(S.en, ctx.lang, S.zh);
     const trs: string[] = [];
     for (const r of rows(body)) {
       const [name, ...cells] = r;

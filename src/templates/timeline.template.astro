@@ -1,4 +1,6 @@
 ---
+import { recordBuildDate } from '../utils/build-deps';
+import { resolveStaticHref } from '../utils/staticRoutes';
 /**
  * /timeline — 時間台灣（history timeline）v3：年表冊。
  *
@@ -46,7 +48,13 @@ type Localized = Record<string, string>;
 const L = (v: string | Localized | undefined): string => {
   if (v == null) return '';
   if (typeof v === 'string') return v;
-  return v[lang] ?? v['zh-TW'] ?? Object.values(v)[0] ?? '';
+  return (
+    v[lang] ??
+    (lang === 'th' ? v.en : undefined) ??
+    v['zh-TW'] ??
+    Object.values(v)[0] ??
+    ''
+  );
 };
 
 const zhIndex = await getArticlesIndex('zh-TW');
@@ -148,6 +156,7 @@ const stats = [
 ];
 
 // ── 總覽：起訖年沿用首頁的 getEraBand（只取 start／end，用 id 對）──────────
+recordBuildDate();
 const thisYear = new Date().getFullYear();
 const band = getEraBand(lang);
 const bandById = new Map((band?.eras ?? []).map((b) => [b.id, b]));
@@ -328,7 +337,7 @@ const jsonLd = JSON.stringify({
         <ul class="tl-outro-links" role="list">
           <li>
             <a
-              href={`${langPrefix}/contribute`}
+              href={resolveStaticHref(lang, '/contribute')}
               class="tl-outro-link"
               data-ga-section="timeline_page"
               data-ga-label="outro_contribute"
@@ -348,7 +357,7 @@ const jsonLd = JSON.stringify({
           </li>
           <li>
             <a
-              href={`${langPrefix}/map`}
+              href={resolveStaticHref(lang, '/map')}
               class="tl-outro-link"
               data-ga-section="timeline_page"
               data-ga-label="outro_map"

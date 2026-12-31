@@ -1,0 +1,30 @@
+---
+interface Props {
+  region?: 'tw' | 'cn' | 'hk';
+}
+const { region } = Astro.props;
+---
+
+{
+  region && (
+    <img
+      src={`/icons/term-${region}.svg`}
+      width="24"
+      height="16"
+      alt=""
+      aria-hidden="true"
+      class="term-region"
+    />
+  )
+}
+<style>
+  img.term-region {
+    display: inline-block;
+    width: 1.35em;
+    height: 0.9em;
+    margin-inline-end: 0.35em;
+    vertical-align: -0.08em;
+    border-radius: 2px;
+    outline: 1px solid var(--id-line);
+  }
+</style>

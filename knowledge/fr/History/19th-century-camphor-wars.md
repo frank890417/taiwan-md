@@ -37,7 +37,7 @@ translatedAt: '2026-12-17T03:01:51.286526+00:00'
 
 ## Le calcul
 
-Le 6 février 1864, à Tamsui. Le consul britannique Swinton (史溫侯) inscrivit trois chiffres dans son rapport consulaire : **6, 1<0xA0>16,<0xC2><0xA0>28**.
+Le 6 février 1864, à Tamsui. Le consul britannique Swinton (史溫侯) inscrivit trois chiffres dans son rapport consulaire : **6, 16, 28**.
 
 Une charge de camphre (environ 60 kg) coûtait 6 dollars à la production. Le prix auquel le _Dao-tai_ (道台) de Taïwan l'achetait aux producteurs était de 16 dollars. Une même charge transportée jusqu'à Hong Kong se vendait 28 dollars[^1].
 
@@ -101,7 +101,7 @@ Deux mois après les tirs, Gibson fut démis de ses fonctions par le nouveau gou
 
 Cependant, le monopole ne disparut pas vraiment ; il changea simplement de forme. En 1886, le premier gouverneur de Taïwan, Liu Ming-chuan, instaura un second monopole sur le camphre, créant le « Bureau du Camphre » (_Nǎowùjú_) comme organe de gestion, qui fonctionna jusqu'en 1890[^9]. Officiellement, il s'agissait d'augmenter les revenus de l'État ; en réalité, il s'agissait de réorganiser les profits exorbitants autrefois détenus par le _Dao-tai_ en un système étatique modernisé.
 
-Parallèlement à ce système apparut la politique de « pacification des tribus et ouverture des montagnes » (_kāishān fǔfān_). Entre 1886 et 1<0xA0>1892, Liu Ming-chuan lança des opérations militaires contre le groupe Atayal de Dàqūkàn (actuel district de Fuxing à Taoyuan), une période connue sous le nom de bataille de Dàqūkàn[^10]. Lignes téléphoniques, mines terrestres, lignes de défense (_ài-yǒng-xiàn_) — la technologie progressait. Les travailleurs du camphre pouvaient désormais s'enfoncer plus profondément dans les montagnes.
+Parallèlement à ce système apparut la politique de « pacification des tribus et ouverture des montagnes » (_kāishān fǔfān_). Entre 1886 et 1892, Liu Ming-chuan lança des opérations militaires contre le groupe Atayal de Dàqūkàn (actuel district de Fuxing à Taoyuan), une période connue sous le nom de bataille de Dàqūkàn[^10]. Lignes téléphoniques, mines terrestres, lignes de défense (_ài-yǒng-xiàn_) — la technologie progressait. Les travailleurs du camphre pouvaient désormais s'enfoncer plus profondément dans les montagnes.
 
 Entre 1891 et 1895, les exportations de camphre de Taïwan représentaient entre 30 % et 66 % de l'offre mondiale[^11].
 

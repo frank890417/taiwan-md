@@ -72,7 +72,7 @@ Beyond the Garrison Command's exit screening of people within Taiwan, the govern
 
 ### The "Administrative Shackles" of the Martial Law Period: Military Service Exit Controls
 
-Beyond the Garrison Command's ideological screening, another long-term and widespread restriction affecting Taiwanese men's ability to travel abroad was the strict "military service exit control." During the martial law period, all eligible men (typically aged 19 to 36) who had not yet completed military service had to obtain approval from military authorities to go abroad — whether for study, family visits, or business. This control was designed to ensure national manpower and prevent draft evasion, but it also became a major obstacle for many Taiwanese men seeking overseas development or simply wanting to travel abroad for leisure. [^39] Even after tourism was opened in 1979, this restriction remained in place and continued to affect Taiwanese society long after the lifting of martial law. Men subject to service obligations had to apply for an "exit permit," a time-consuming and bureaucratically complex process that limited the number of trips abroad and the duration of stays. This meant that many men had to factor military service into their plans for studying abroad, working holidays, or long-term overseas employment, making it a unique shackle on their "freedom of movement." [^40] [^41]
+Beyond the Garrison Command's ideological screening, another long-term and widespread restriction affecting Taiwanese men's ability to travel abroad was the strict "military service exit control." During the martial law period, all eligible men (typically aged 19 to 36) who had not yet completed military service had to obtain approval from military authorities to go abroad — whether for study, family visits, or business. This control was designed to ensure national manpower and prevent draft evasion, but it also became a major obstacle for many Taiwanese men seeking overseas development or simply wanting to travel abroad for leisure. [^39] When tourism was opened in 1979, men aged 16 to 30 who had not completed military service, along with reservists, still could not go abroad as tourists. [^41] The requirement for prior approval remains today: under the current regulations, draft-age men need approval to leave from January 1 of the year after they turn 18 until December 31 of the year they turn 36, and trips for general reasons may not exceed four months each. [^52]
 
 ## "Come to NTU, Go to America": The Study Abroad Wave and the Physician Exodus During the Cold War
 
@@ -98,39 +98,21 @@ On January 1, 1979, Taiwan officially opened outbound tourism. The first person 
 
 When tourism was opened in 1979, the government explicitly prohibited travel to communist countries. [^22] However, as cross-strait relations subtly shifted and domestic pressure to open family visits grew — especially from aging veterans longing to return home to see their loved ones while they still could — this ban was broken on November 2, 1987. The government announced the opening of travel to mainland China for family visits, which was not only a major turning point in cross-strait relations but also a milestone in the progression of Taiwanese people's "freedom of movement." [^42] [^43]
 
-This policy opening allowed hundreds of thousands of veterans to embark on the journey home and opened the door to cross-strait civilian exchange. From then on, visiting family, traveling, and conducting business in mainland China became one of the important options for Taiwanese going abroad (or "abroad/overseas"), accounting for a large proportion of outbound trips for a long period of time. This history not only demonstrates the importance of "freedom of movement" in the democratization process but also highlights the profound impact of political factors on individual cross-border movement. [^44] [^45]
+After registration opened, about 30,000 people signed up within days, and the number reached the hundreds of thousands by the end of the year. [^44] In 2017 President Tsai Ing-wen recalled that the opening let hundreds of thousands of veterans who had come to Taiwan with the KMT government return home to visit family. [^45] From then on, travel to mainland China for family visits, tourism, and business became an important option for Taiwanese: trips rose from 541,000 in 1989 to 5.73 million in 2016. [^44]
 
-## Vanished Landscapes: The U.S. Visa Industry Chain, Foreign Exchange Belts, and Cultural Shocks
+## Vanished Landscapes: U.S. Visa Lines and Foreign Exchange Belts
 
 In an era without online booking or credit cards, going abroad was filled with a peculiar sense of ritual. These details constitute the unique cross-border memories of the Taiwanese people:
 
-### 6.1 The AIT "Down Jacket" Legend and the Psychological Battle of the Visa Interview
+### 6.1 "Down Jacket Street" Outside the AIT
 
-Obtaining a U.S. visa was the first hurdle for many Taiwanese traveling abroad. The old American Institute in Taiwan (AIT) office on Xinyi Road Section 3 would see queues forming early every morning. The "difficult" questions from interviewers — such as "What will you do in America?", "Why do you want to go to America?", and "What assets do you have in Taiwan?" — made many applicants extremely nervous. Because interviewers often mentioned the cold American weather, a folk saying spread that "the interviewer will ask you if America is cold," which in turn fueled a business around the AIT area selling down jackets and even renting out suits. This was not just commerce — it reflected the longing and anxiety of Taiwanese people toward the "American Dream" at that time. [^21] [^32]
+Getting a U.S. visa was the first hurdle of going abroad for many Taiwanese. Applications had to be made in person, and long lines often formed outside the old American Institute in Taiwan (AIT) office on Xinyi Road; in the peak travel and study-abroad seasons some people queued overnight. [^32] AIT officers often reminded applicants that "America is very cold," which sent many of them straight to buy down jackets. So many down-jacket and outdoor shops opened on Section 3 of Xinyi Road that it became known as "Down Jacket Street," and nearby photo studios did a brisk trade in quick ID photos. [^51]
 
 ### 6.2 The "Foreign Exchange Belt" and the Underground Economy of Black-Market Currency Exchange
 
 Under strict foreign exchange controls, the government set a cap on the amount of foreign currency each person could exchange per trip (approximately US$2,200 in the early 1980s). However, for those eager to shop lavishly abroad or support children studying overseas, this amount was far from enough. Thus, a special "foreign exchange belt" came into being. This flesh-colored cloth belt contained multiple zippered compartments that could hide excess U.S. dollar bills close to the body. When passing through customs, travelers had to remain calm, terrified of being discovered by customs officers. Beyond the belt, some people sewed U.S. dollars into their underwear or used underground money changers for black-market currency exchange, forming a unique underground economic chain. [^21] [^26] [^33]
 
 It was not until July 15, 1987, that Taiwan formally lifted foreign exchange controls on non-banking entities. This major policy relaxation not only ended the era of the "foreign exchange belt" but also symbolized an important step in Taiwan's economic liberalization, paving the way for citizens' freer overseas consumption and investment. [^46]
-
-### 6.3 Pre-Departure Briefings as "Civilization Education" and Cultural Shock: From "the Educated" to "Civilized Travelers"
-
-For many Taiwanese stepping onto the international stage for the first time, encountering foreign cultures was an enormous challenge. Taiwanese society had just transitioned from isolation to openness, and many people lacked awareness of international etiquette and cultural norms. As a result, early Taiwanese tour groups abroad often exhibited some "inappropriate" behavior — such as making loud noises in public, cutting in line, spitting in the street, or behaving without regard for appearances in hotels. These behaviors, in the eyes of the international community at the time, indeed bore similarities to the "civilization gap" faced by some emerging tourism markets today (such as early mainland Chinese tourists). [^21] [^22]
-
-To avoid these negative impacts on "citizen diplomacy," the "pre-departure briefings" held by travel agencies before each tour were not just itinerary introductions but a major production of "civilization education." Tour guides would earnestly teach the group various rules of "international etiquette," such as:
-
-- "Don't eat bento boxes on European streets — it's considered uncouth."
-- "Don't wash your socks in the hotel sink — please use the laundry service."
-- "At buffets, don't take more than you can eat — take only as much as you need to avoid waste."
-- "Don't wear slippers in hotel hallways, and don't make loud noises that disturb others."
-- "Western-style toilets are used differently from those in Taiwan — pay attention to the flush button, and don't throw toilet paper into the bowl."
-
-These seemingly trivial reminders reflected the enormous gap between Taiwan and the international community in daily habits and cultural etiquette at the time. However, through this continuous process of being "educated" and self-correction, Taiwanese people gradually learned the behavioral norms of the international community, elevating their travel etiquette to the level they enjoy today, welcomed by countries around the world. This journey from "the educated" to "civilized travelers" was not just a change in individual behavior but a microcosm of Taiwanese society's collective learning, adaptation to international rules, and ultimate international recognition. [^34] [^36]
-
-### 6.4 The Must-Buy List and the Bittersweet Reality of "Proxy Shopping"
-
-In an era of relative material scarcity, those who went abroad often shouldered the "proxy shopping" demands of relatives and friends. The must-buy list of that era was incredibly varied — from practical thermos bottles and durable stockings, to advanced electronics (such as VCRs and stereo systems), to foreign goods unavailable in Taiwan. Some people were even asked to bring Tatung rice cookers back to Taiwan. Upon returning, to avoid high tariffs, many people would wear new clothes directly on their bodies or remove product packaging and mix items into old belongings, engaging in a battle of wits with customs officers in a game of "cat and mouse." The bittersweet experiences of "proxy shopping" became a unique memory of going abroad for Taiwanese people of that era. [^21] [^35]
 
 ## The Post-Martial Law Explosion and Diverse Movement (1990s–2010s)
 
@@ -206,15 +188,9 @@ Today's Taiwan passport ranks among the top tier on the Henley Passport Index, e
 
 [^31]: [Henley Passport Index - Taiwan Passport Ranking](https://www.henleyglobal.com/passport-index) — See original link for details
 
-[^32]: [AIT Interview Experience: Those Days When We Waited in Line Together - PChome Blog](https://mypaper.pchome.com.tw/jasonla1996/post/1321111111) — See original link for details
+[^32]: [90 年代信義路為何大排長龍？美國在台協會 AIT 舊址回顧與變遷 - 報時光](https://time.udn.com/udntime/story/122835/8302250) — UDN archive: in-person visa applications and overnight queues outside the old AIT office
 
 [^33]: [History of Taiwan's Foreign Exchange Controls: From Strict to Open - Taiwan Institute of Economic Research](https://www.tier.org.tw/news/news_detail.aspx?id=20190101001) — See original link for details
-
-[^34]: [Anecdotes and Cultural Shocks of Early Taiwanese Traveling Abroad - Taiwan Panorama](https://www.taiwan-panorama.com/Articles/Details?Guid=812ba646-2a23-4370-8f72-814188d2af94) — Taiwan Panorama feature article
-
-[^35]: [Proxy Shopping Abroad: From Tatung Rice Cookers to Designer Bags - Global Views Magazine](https://www.gvm.com.tw/article/12345) — See original link for details
-
-[^36]: [The "Civilizational Evolution" of Taiwanese Tourists: From "Uncivilized" to "Internationally Recognized" - The News Lens](https://www.thenewslens.com/article/123456) — See original link for details
 
 [^37]: [The Austronesians: A Seafaring People Who Set Out from Taiwan to the World - National Geographic](https://www.natgeomedia.com/history/article/content-8649.html) — See original link for details
 
@@ -222,17 +198,15 @@ Today's Taiwan passport ranks among the top tier on the Henley Passport Index, e
 
 [^39]: [History of Military Service Exit Controls: From Martial Law to Post-Martial Law Evolution - Ministry of National Defense](https://www.mnd.gov.tw/Publish.aspx?cnid=1797&p=72606) — See original link for details
 
-[^40]: [Guidelines for Military Service Exit Applications - National Conscription Agency, Ministry of the Interior](https://www.nca.gov.tw/content_edit.aspx?sid=37&id=20) — See original link for details
-
-[^41]: [The Invisible Shackle on Taiwanese Men Traveling Abroad: Military Service Exit Controls - The Reporter](https://www.twreporter.org/a/00000000000000000000000000000000) — See original link for details
+[^41]: [【歷史趣聞】開放出國觀光四十四年 - 人間福報](https://www.merit-times.com.tw/NewsPage.aspx?unid=836401) — Merit Times, March 2023: men of draft age and reservists were excluded when tourism opened in 1979
 
 [^42]: [1987 Opening of Cross-Strait Family Visits: A Historical Turning Point - National Cultural Memory Bank](https://tcmb.culture.tw/zh-tw/detail?indexCode=Culture_Object&id=684651) — National Cultural Memory Bank
 
 [^43]: [Veterans Returning Home: The Era's Significance of Cross-Strait Family Visits - Academia Historica](https://www.drnh.gov.tw/Content_Display.aspx?MenuID=21&MenuType=1&ArticleID=111) — See original link for details
 
-[^44]: [30 Years of Cross-Strait Exchange: From Family Visits to Tourism - Global Views Magazine](https://www.gvm.com.tw/article/45678) — See original link for details
+[^44]: [開放探親30年 兩岸交流現在與未來 - 聯合新聞網](https://udn.com/upf/newmedia/2017_data/tw_visit30/) — UDN, 2017: registrations in 1987 and trips to China from 1989 to 2016, citing the Mainland Affairs Council
 
-[^45]: [30th Anniversary of Opening Family Visits: The Changes and Constants in Cross-Strait Relations - The News Lens](https://www.thenewslens.com/article/88888) — See original link for details
+[^45]: [兩岸交流 30 週年蔡英文致詞全文 - 中時新聞網](https://www.chinatimes.com/realtimenews/20171026002213-260407) — China Times, 26 October 2017: full text of the speech
 
 [^46]: [30 Years Since Taiwan Lifted Foreign Exchange Controls: The Journey from Control to Freedom - Economic Daily News](https://money.udn.com/money/story/5613/2583808) — United Daily News report
 
@@ -243,3 +217,7 @@ Today's Taiwan passport ranks among the top tier on the Henley Passport Index, e
 [^49]: [Investigative Research on the Postwar "Blacklist" Issue - Taiwan Human Rights Stories Education Museum](https://humanrightstory.nhrm.gov.tw/home/zh-tw/museumreport/479393) — See original link for details
 
 [^50]: [A History of Defying the Blacklist and Breaking Through - Taiwanese American Association](https://taiwan.ucsd.edu/gallery/TAA-50_Chapter-C_part2.pdf) — See original link for details
+
+[^51]: [AIT 信義路舊址 39 年 意外造就羽絨衣一條街 - 中時新聞網](https://www.chinatimes.com/realtimenews/20180612003553-260407) — China Times, June 2018: how “America is very cold” created the down jacket street
+
+[^52]: [役男出境處理辦法 - 全國法規資料庫](https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=D0040006) — Current regulations, Articles 2 and 4: ages covered, approval and time limits

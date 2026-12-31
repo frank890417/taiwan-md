@@ -1,0 +1,35 @@
+id: '推論'
+category: tech
+subcategory: 人工智慧
+fork_type: E
+auto_convert: false
+
+display:
+  taiwan: '推論'
+  china: '推理'
+
+english: 'inference'
+
+etymology:
+  origin: '模型訓練完成後，拿來處理新輸入、產生結果的階段，英文叫 inference。'
+  taiwan_path: '樂詞網的經濟學名詞把 inference 譯為「推論」，數學與教育學名詞「推論」「推理」並收。NVIDIA 台灣網站的產品頁寫「AI 推論」。'
+  china_path: '中國信息通信研究院 2026 年的報告以「大模型推理」指稱同一階段，NVIDIA 中國網站寫「AI 推理」。'
+  fork_cause: '兩邊對 inference 選了不同的譯詞；台灣另有一個 reasoning 要譯，多寫「推理」，兩個詞因此能分開。'
+
+usage:
+  taiwan_formal: true
+  taiwan_casual: true
+  exceptions: '指 reasoning（逐步思考、解題）時，台灣也寫「推理」，推理小說、邏輯推理都是正常用法，所以不做自動轉換。'
+
+status: 'shifting'
+
+notes: '判斷方式：講的是模型上線後的運算階段用「推論」，講的是思考過程用「推理」。'
+
+sources:
+  - '國家教育研究院樂詞網：inference，https://terms.naer.edu.tw/search/?match_type=phrase&query_op=&query_field=title&query_term=inference'
+  - 'NVIDIA 台灣：AI 推論，https://www.nvidia.com/zh-tw/solutions/ai/inference/'
+  - 'NVIDIA 中國：AI 推理（簡體原文），https://www.nvidia.cn/solutions/ai/inference/'
+  - '中國信息通信研究院《大模型推理優化關鍵技術及應用實踐研究報告（2026 年）》（簡體原文），https://www.caict.ac.cn/kxyj/qwfb/ztbg/202604/P020260415615308750699.pdf'
+
+added: '2026-12-24'
+updated: '2026-12-24'

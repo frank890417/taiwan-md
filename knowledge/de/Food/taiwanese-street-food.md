@@ -179,7 +179,7 @@ Die Verwirrung des deutschen Professors ist in der Tat die Antwort.
 
 - [Fäkalischer Tofu: Ein chinesisches Aroma](https://www.taiwan-panorama.com/Articles/Details?Guid=beb7ff70-9a54-42a4-8a57-49f402159aab&CatId=10) — Taiwan Panorama, 1993
 - [Taiwan-Nachtmarktkultur: Keine romantische Legende](https://www.taiwan-panorama.com/Articles/Details?Guid=8c15ae35-f89b-461c-bed1-f481e2681fb7&CatId=10) — Taiwan Panorama
-- [Ein Schluck Tee mit Perlen – Taiwans wirtschaftliches Wunder](https://event.gvm.com.tw/201811_bubble-tea/) — Trend-Magazin
+- [Ein Schluck Tee mit Perlen – Taiwans wirtschaftliches Wunder](https://event.gvm.com.tw/201811_bubble-tea/) — Global Views Monthly
 - [Taiwan-Straßenimbisse](https://zh.wikipedia.org/zh-tw/%E5%8F%B0%E7%81%A3%E5%B0%8F%E5%90%83) — Wikipedia
 - [Ist der Austernpfannkuchen von Koxinga erfunden worden? Was hat das mit einem Krieg vor 300 Jahren zu tun?](https://today.line.me/tw/v2/article/YaYa5DQ) — Reise-Magazin, 2024
 - [Statistischer Bericht über Straßenverkäufer](https://www.moea.gov.tw/) — Ministerium für Wirtschaft, Büro ZentralTaiwan, 2023

@@ -19,6 +19,20 @@ interface Props {
   lastModified?: string;
   commitHash?: string;
   revisionCount?: number;
+  /**
+   * 專業引用分（日期與修訂次數之間）。undefined＝這次建置沒有分數檔，整欄不放；
+   * data undefined＝這篇沒有可計分的腳註，放「尚未計分」空狀態。
+   */
+  citation?: {
+    label: string;
+    data?: { score: number; barHtml: string; aria: string };
+    /** 文章頁統計框的錨點；這頁沒有腳註區時是空字串，分數就不做成連結 */
+    href: string;
+    none: string;
+    noneHint: string;
+  };
+  /** 文章狀態（查證進度）：值是 curation.stage.* 的字串 */
+  status?: { label: string; kind: CiteStatus; value: string };
   contributors?: Contributor[];
   category: string;
   categoryName?: string;
@@ -35,6 +49,8 @@ const {
   lastModified,
   commitHash = '',
   revisionCount = 0,
+  citation,
+  status,
   contributors = [],
   category,
   slug,
@@ -55,6 +71,8 @@ function intlDateLocaleFor(locale: Locale): string {
       return 'zh-TW';
     case 'en':
       return 'en-US';
+    case 'th':
+      return 'th-TH-u-ca-gregory';
     case 'ja':
       return 'ja';
     case 'ko':
@@ -126,6 +144,10 @@ const normalizedContributors = contributors.map((contributor) => {
   };
 });
 import { iconSvg } from '../icons/taiwan-icons.mjs';
+import { citeStatusHtml, type CiteStatus } from './cite-grade/cite-grade';
+import './cite-grade/cite-grade.css';
+
+const statusChip = status ? citeStatusHtml(status.kind, status.value) : '';
 import { useEmbedT } from '../i18n/embed';
 import { articleEmbedTrigger } from '../utils/embed/triggers';
 ---
@@ -183,6 +205,73 @@ import { articleEmbedTrigger } from '../utils/embed/triggers';
           <span>
             {updatedLabel} {displayModified}
           </span>
+        </div>
+      )
+    }
+    {
+      /* 專業引用分＋文章狀態：等級色只上在比例條，分數與文字都是墨色（規範：/brand/#sources）。
+         分數包一層 dir="ltr"，阿拉伯文頁才不會排成「100/ 47」；不放在 ms-auto 那層，免得靠邊方向跟著翻。
+         值不換行，英文「Not scored」才不會斷成兩行。 */
+    }
+    {
+      citation && (
+        <div class="meta-cite mb-2" data-sidebar-citation>
+          <div class="meta-row !mb-0">
+            <Fragment set:html={iconSvg('chart')} />
+            <span>{citation.label}</span>
+            {citation.data ? (
+              citation.href ? (
+                <a
+                  href={citation.href}
+                  class="ms-auto whitespace-nowrap font-semibold tabular-nums text-[var(--cg-ink)] no-underline hover:underline"
+                  title={citation.data.aria}
+                >
+                  <span dir="ltr">
+                    {citation.data.score}
+                    <span class="font-normal text-[var(--cg-ink-3)]">/100</span>
+                  </span>
+                </a>
+              ) : (
+                <span
+                  class="ms-auto whitespace-nowrap font-semibold tabular-nums text-[var(--cg-ink)]"
+                  title={citation.data.aria}
+                >
+                  <span dir="ltr">
+                    {citation.data.score}
+                    <span class="font-normal text-[var(--cg-ink-3)]">/100</span>
+                  </span>
+                </span>
+              )
+            ) : (
+              <span
+                class="ms-auto whitespace-nowrap text-[var(--cg-ink-3)]"
+                title={citation.noneHint}
+                data-citation-none
+              >
+                {citation.none}
+              </span>
+            )}
+          </div>
+          {citation.data && (
+            <div
+              class="mt-[0.4rem] ps-[calc(1em+0.55rem)] text-[0.82rem]"
+              set:html={citation.data.barHtml}
+            />
+          )}
+        </div>
+      )
+    }
+    {
+      status && (
+        <div
+          class="meta-row flex-wrap [&_.cg]:whitespace-normal"
+          data-sidebar-status={status.kind}
+        >
+          <Fragment
+            set:html={iconSvg(status.kind === 'incubating' ? 'seed' : 'check')}
+          />
+          <span>{status.label}</span>
+          <span class="ms-auto text-[0.95em]" set:html={statusChip} />
         </div>
       )
     }
@@ -374,6 +463,31 @@ import { articleEmbedTrigger } from '../utils/embed/triggers';
         if (textEl) textEl.textContent = defaultLabel;
         btn.style.color = '';
       }, 2200);
+    });
+  })();
+
+  // 引用分連到參考資料上方的統計框。頁面設了平滑捲動，而內文配圖是 lazy 且沒寫
+  // 寬高，捲動途中經過的圖一張張載入把頁面撐長，平滑捲動停下時會差兩千多像素。
+  // 改成瞬間跳過去（中間的圖不會被觸發載入），下一幀再對齊一次。
+  (function () {
+    const link = document.querySelector<HTMLAnchorElement>(
+      '[data-sidebar-citation] a[href^="#"]',
+    );
+    if (!link) return;
+    link.addEventListener('click', (e) => {
+      const hash = link.getAttribute('href') || '';
+      const target = document.getElementById(hash.slice(1));
+      if (!target) return;
+      e.preventDefault();
+      const root = document.documentElement;
+      const prev = root.style.scrollBehavior;
+      root.style.scrollBehavior = 'auto';
+      if (location.hash === hash) target.scrollIntoView({ block: 'start' });
+      else location.hash = hash;
+      requestAnimationFrame(() => {
+        target.scrollIntoView({ block: 'start' });
+        root.style.scrollBehavior = prev;
+      });
     });
   })();
 </script>

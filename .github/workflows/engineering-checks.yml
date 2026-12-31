@@ -1,10 +1,10 @@
 name: Engineering contracts
 on:
   pull_request:
-    paths: ['docs/semiont/harvest/**', 'tsconfig.json', 'astro.config.mjs', 'src/**', 'scripts/**', 'tests/**', 'workers/**', 'supabase/**', 'config/**', 'cli/**', 'package*.json', '.github/workflows/**']
+    paths: ['public/assets/sounds/**', 'assets/sounds/**', 'docs/semiont/harvest/**', 'tsconfig.json', 'astro.config.mjs', 'src/**', 'scripts/**', 'tests/**', 'workers/**', 'supabase/**', 'config/**', 'cli/**', 'package*.json', '.github/workflows/**', 'knowledge/*/*.md', 'data/sources/**', 'SOURCES.md', 'data/terminology-article-review.json']
   push:
     branches: [main]
-    paths: ['docs/semiont/harvest/**', 'tsconfig.json', 'astro.config.mjs', 'src/**', 'scripts/**', 'tests/**', 'workers/**', 'supabase/**', 'config/**', 'cli/**', 'package*.json', '.github/workflows/**']
+    paths: ['public/assets/sounds/**', 'assets/sounds/**', 'docs/semiont/harvest/**', 'tsconfig.json', 'astro.config.mjs', 'src/**', 'scripts/**', 'tests/**', 'workers/**', 'supabase/**', 'config/**', 'cli/**', 'package*.json', '.github/workflows/**', 'knowledge/*/*.md', 'data/sources/**', 'SOURCES.md', 'data/terminology-article-review.json']
 permissions:
   contents: read
 jobs:
@@ -14,7 +14,68 @@ jobs:
   #   types        fork-graph 資料 → astro check（check:types 讀 fork-graph 產的檔，所以留在同一條）
   #   subprojects  四個子專案的 audit / check / build / test
   # 任一條紅，這個 workflow 就紅，閘門強度不變。
+  #
+  # 2026-12-31 加上中文文章（knowledge/*/*.md）、來源名單（data/sources/）與 SOURCES.md 的觸發，
+  # 給 citation 這條輕的 job 查引用分。只改文章時上面三條重的 job 不必跑，所以多一條 scope
+  # 先看改了什麼：全部落在 knowledge/ 底下才輸出 code=false，重的 job 跳過；列不出改動清單、
+  # scope 本身壞掉，一律照跑（!= 'false'），寧可多跑也不漏跑。改名單或 SOURCES.md 算 code，
+  # 因為 pytest 有比對兩者的測試。
+  scope:
+    runs-on: ubuntu-latest
+    outputs:
+      code: ${{ steps.scope.outputs.code }}
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          fetch-depth: 2
+          filter: blob:none
+          sparse-checkout: scripts/ci
+      - id: scope
+        env:
+          EVENT_BEFORE: ${{ github.event.before }}
+        run: |
+          code=true
+          if files=$(bash scripts/ci/changed-files.sh); then
+            if [ -n "$files" ] && ! grep -qv '^knowledge/' <<<"$files"; then code=false; fi
+          fi
+          echo "改到 $(printf '%s\n' "$files" | grep -c . || true) 個檔，code=$code"
+          echo "code=$code" >> "$GITHUB_OUTPUT"
+  # 專業引用分上線檢查（SOURCES.md §四；寫稿時的查分在 REWRITE-PIPELINE-SINGLE Step 3.6）。
+  # 第一步檢查名單格式與 SOURCES.md 兩張表：名單壞掉，建置的 prebuild:citation 也會壞，所以這步可以紅。
+  # 第二步對這次改到的中文文章算分，名單上沒有的網域印成 ::warning 標在腳註那一行，只報警告、不擋上線。
+  # 只檢出名單、工具與中文文章（約 40 MB），不抓 1 GB 的整個工作樹。
+  citation:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          fetch-depth: 2
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /knowledge/*/*.md
+            /scripts/tools/
+            /scripts/ci/
+            /data/sources/
+            /src/config/categories.json
+            /SOURCES.md
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - name: 來源名單格式檢查
+        run: python3 scripts/tools/source-registry.py --check
+      - name: 改到的文章查引用分（未列網域只報警告）
+        env:
+          EVENT_BEFORE: ${{ github.event.before }}
+        run: |
+          if ! bash scripts/ci/changed-files.sh > "$RUNNER_TEMP/changed.txt"; then
+            echo "::warning title=引用分未查::列不出這次改到的檔，這次不查分"
+            exit 0
+          fi
+          python3 scripts/tools/citation-score.py --github --files-from "$RUNNER_TEMP/changed.txt"
   contracts:
+    needs: scope
+    if: ${{ !cancelled() && needs.scope.outputs.code != 'false' }}
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v5
@@ -29,6 +90,9 @@ jobs:
       # 一條 job 只真的報了一件事。閘門強度不變，任一步紅整條 job 仍然紅。
       - run: npm run test:contracts
         if: ${{ !cancelled() }}
+      - name: 文章右側資訊欄引用分與狀態
+        run: node --experimental-strip-types --test tests/citation-score.test.mjs tests/cite-grade.test.mjs
+        if: ${{ !cancelled() }}
       - uses: actions/setup-python@v6
         with:
           python-version: '3.12'
@@ -38,6 +102,8 @@ jobs:
       - run: python -m pytest tests -q
         if: ${{ !cancelled() }}
   types:
+    needs: scope
+    if: ${{ !cancelled() && needs.scope.outputs.code != 'false' }}
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v5
@@ -52,9 +118,13 @@ jobs:
       # fork-graph 腳本要 PyYAML；拆 job 前是前面 pytest 那步順手裝到的
       - run: pip install PyYAML==6.0.3
       - run: npm run prebuild:fork-graph
+      # 詞彙頁 import 的 terminology-articles.json 不進版控，型別檢查前要先產
+      - run: npm run prebuild:term-articles
       - run: npm run check:types
         if: ${{ !cancelled() }}
   subprojects:
+    needs: scope
+    if: ${{ !cancelled() && needs.scope.outputs.code != 'false' }}
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v5
@@ -65,8 +135,8 @@ jobs:
       # harvest/ui 的 build 會往上讀根目錄 tsconfig.json（extends astro/tsconfigs/strict），
       # 要根目錄的 node_modules；拆 job 前是 contracts 那條第一步裝的
       - run: npm ci --ignore-scripts --no-audit
-      # 以下四個子專案互相獨立，所以用 `if: !cancelled()` 讓其中一個紅掉時
-      # 另外三個照樣跑完。沒有這一行的話，步驟是循序的、第一個紅的就讓後面
+      # 以下五個子專案互相獨立，所以用 `if: !cancelled()` 讓其中一個紅掉時
+      # 另外四個照樣跑完。沒有這一行的話，步驟是循序的、第一個紅的就讓後面
       # 全部 skipped——2026-10-24 那次 main 的 run 就是這樣：repo 根的 audit
       # 紅了，後面十一個步驟（含 check:types、pytest、四個子專案）全是
       # skipped，一條 job 只報了一件事。閘門強度不變：任一步紅，整條 job 仍然紅。
@@ -78,6 +148,9 @@ jobs:
         if: ${{ !cancelled() }}
       - run: npm ci --ignore-scripts && npm audit --audit-level=high && npm test
         working-directory: workers/mcp
+        if: ${{ !cancelled() }}
+      - run: npm ci --ignore-scripts && npm audit --audit-level=high && npm test
+        working-directory: workers/publisher
         if: ${{ !cancelled() }}
       # cli 的 vitest 在 2026-10-08 前只跑在 npm-publish-cli.yml 裡，而那條靠
       # `cli-v*` tag 觸發——意思是 CLI 的紅燈要等到「發佈那一刻」才會被看到。
@@ -91,6 +164,8 @@ jobs:
         working-directory: cli
         if: ${{ !cancelled() }}
   feedback-db:
+    needs: scope
+    if: ${{ !cancelled() && needs.scope.outputs.code != 'false' }}
     runs-on: ubuntu-latest
     services:
       postgres:

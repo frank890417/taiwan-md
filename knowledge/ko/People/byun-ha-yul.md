@@ -1,29 +1,30 @@
 ---
-title: '변하율: CTBC 한국 치어의 시즌 넘는 기둥'
-description: 'CTBC 브라더스의 한국 응원 대표에서 시즌을 넘는 잔류까지—높은 인기 뒤에서 그녀는 공개 인터뷰에서 가족 건강 문제가 자신의 감정에 끼친 영향을 솔직히 털어놓으며 응원 노동자의 실제 압력 면을 보여 주었다.'
+title: '변하율'
+description: "중신 브라더스 Passion Sisters의 한국인 주전 중 한 명으로, 2026년 시즌 전 새 라인업 발표 때도 주전 명단에 남아 있어 시즌 간 고정 멤버로 자리 잡았다. 그녀는 시즌 전 기자회견에서 월드 베이스볼 클래식에 대해 이야기하며, 대만에서 활동한 지 일정 시간이 지나 이 땅에 깊은 애정을 갖게 되었다고 말했고, 외할아버지 건강이 안 좋고 어머니가 걱정하셔서 자신이 우울한 심정임을 솔직히 털어놓았다. 외부에서는 응원단이 항상 긍정적이길 기대하지만, 그녀는 '컨디션이 좋지 않다'고 명확히 밝혀, 높은 감시 아래 응원 업무의 정서적 비용을 팬들이 볼 수 있게 했다."
 date: 2026-05-13
-category: People
-subcategory: '流行人物'
+category: 'People'
 tags:
   [
-    '팝 문화',
+    '인기 인물',
     '변하율',
     '한국',
-    '치어리딩',
-    'CTBC 브라더스',
-    '패션 시스터즈',
-    'CPBL',
+    '치어리더',
+    '중신 브라더스',
+    'Passion Sisters',
+    '중화직업봉구',
   ]
+subcategory: '流行人物'
 author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-05-13
-translatedFrom: 'People/邊荷律.md'
+lastHumanReview: false
 readingTime: 9
-sourceCommitSha: '69b3afd91'
+curation: 'incubating'
+translatedFrom: 'People/邊荷律.md'
+sourceCommitSha: '1553701c77'
 sourceContentHash: 'sha256:860b8c0055b0c881'
 sourceBodyHash: 'sha256:34601056f655cc89'
-translatedAt: '2026-05-17T05:33:00Z'
-lastHumanReview: false
+translatedAt: '2026-12-22T19:59:19.104985+00:00'
 ---
 
 > **30초 요약:** 변하율은 CTBC 브라더스 패션 시스터즈의 한국 주력 멤버 중 하나다. 2026년 시즌 전후 공개 인터뷰에서 그녀는 WBC와 대만에서의 심정뿐 아니라 가족의 건강 상황이 자신의 감정에 어떻게 영향을 주는지도 설명했다—덕분에 논의가 「무대 매력」에서 「노동과 가족의 긴장」으로 확장되었다.

@@ -18,6 +18,7 @@ import {
 import { getTopics } from '../utils/topics/registry';
 
 const currentPath = Astro.url.pathname;
+const impactPage = /^\/(?:en\/)?impact(?:\/|$)/.test(currentPath);
 
 const lang = getLangFromUrl(Astro.url);
 const t = useTranslations(lang);
@@ -25,7 +26,11 @@ const translatePath = useTranslatedPath(lang);
 // 2026-06-10 deploy-heal：nav / dropdown 一律用 existence-aware href。
 // translatePath 盲目加語言前綴，對該語言不存在的靜態頁（/semiont ja/ko/es/fr、
 // /bench es/fr…）每頁生死鏈；navHref 查 src/pages 樹，不存在就退回 zh 路徑。
-const navHref = (p: string) => resolveStaticHref(lang, p);
+// 靜態預覽遇到 /th 等無尾斜線的目錄會回傳中文首頁，仍回 200。
+// 泰文版導覽與進出泰文的語言選單直接連到目錄，包含缺譯時的中文頁。
+const directoryHref = (href: string, target: Lang = lang) =>
+  (lang === 'th' || target === 'th') && !href.endsWith('/') ? href + '/' : href;
+const navHref = (p: string) => directoryHref(resolveStaticHref(lang, p));
 // 介紹簡報有繁中、英文兩份（public/deck/、public/deck/en/，原始碼 deck/）：中文介面給繁中版，其他語言給英文版
 const deckHref = lang === DEFAULT_LANGUAGE.code ? '/deck/' : '/deck/en/';
 
@@ -46,7 +51,8 @@ type LangOption = {
   has: boolean;
   isActive: boolean;
 };
-const isLangActive = (prefix: string) => currentPath.startsWith(`/${prefix}`);
+const isLangActive = (prefix: string) =>
+  currentPath === `/${prefix}` || currentPath.startsWith(`/${prefix}/`);
 const nonDefaultCodes = ENABLED_LANGUAGE_CODES.filter(
   (c) => c !== DEFAULT_LANGUAGE.code,
 );
@@ -136,6 +142,8 @@ const navConfig = [
       currentPath.startsWith('/mcp') ||
       currentPath.startsWith(mcpPath) ||
       currentPath.startsWith('/embed') ||
+      underPath('/civil-defense') ||
+      underPath('/resilience') ||
       isToolsArea;
   }
   // 2026-06-10: /opendata（OpenData 策展）lives under 數據 subnav.
@@ -172,6 +180,7 @@ const mobileSubLinks: Record<
     { href: navHref('/latest'), label: `🆕 ${t('nav.latest')}` },
     { href: navHref('/timeline'), label: `⏳ ${t('nav.timeline')}` },
     { href: navHref('/topics'), label: `📰 ${t('nav.topics')}` },
+    { href: navHref('/gallery'), label: `🖼️ ${t('nav.gallery')}` },
     { href: navHref('/graph'), label: `🕸️ ${t('nav.graph-view')}` },
     { href: navHref('/terminology'), label: `📖 ${t('nav.terminology')}` },
     // nav.travel 的 i18n 字串已內含字首 🧳，不重複加
@@ -190,6 +199,24 @@ const mobileSubLinks: Record<
     { href: navHref('/budget'), label: `🧾 ${t('nav.data.budget')}` },
   ],
   '/resources': [
+    ...(lang === 'zh-TW' || lang === 'en'
+      ? [
+          {
+            href: navHref('/civil-defense'),
+            label: lang === 'zh-TW' ? '民防' : 'Civil defense',
+          },
+        ]
+      : []),
+    // 國防韌性專題總頁（2026-12-30 哲宇：放在資源裡民防下面）；十五篇只有中英版，其他語言不出這條
+    ...(lang === 'zh-TW' || lang === 'en'
+      ? [
+          {
+            // 直接寫有結尾斜線的網址：沒斜線的在正式站會多一次轉址
+            href: lang === 'zh-TW' ? '/resilience/' : '/en/resilience/',
+            label: lang === 'zh-TW' ? '國防韌性' : 'Defense Resilience',
+          },
+        ]
+      : []),
     { href: navHref('/tools'), label: t('nav.tools') },
     { href: navHref('/mcp'), label: `🔌 ${t('nav.mcp')}` },
     // 嵌入中心（2026-12-02 哲宇：放在「資源」主分類）；名稱住 i18n/embed.ts center.name
@@ -424,6 +451,12 @@ import { iconSvg } from '../icons/taiwan-icons.mjs';
                         >
                           📰 {t('nav.topics')}
                         </a>
+                        <a
+                          href={navHref('/gallery')}
+                          class="dropdown-item dropdown-section-header"
+                        >
+                          🖼️ {t('nav.gallery')}
+                        </a>
                         <div class="dropdown-divider" />
                         <a
                           href={navHref('/graph')}
@@ -542,19 +575,33 @@ import { iconSvg } from '../icons/taiwan-icons.mjs';
                         </a>
                         <div class="dropdown-divider" />
                         <a
-                          href={`${navHref('/data')}#global`}
+                          href={
+                            impactPage
+                              ? navHref('/data') + '/#s-intl'
+                              : `${navHref('/data')}#global`
+                          }
                           class="dropdown-item"
                         >
                           🌏 {t('nav.data.global')}
                         </a>
                         <a
-                          href={`${navHref('/data')}#democracy`}
+                          href={
+                            impactPage
+                              ? lang === 'en'
+                                ? '/en/technology/open-source-and-g0v/'
+                                : '/technology/開源社群與g0v/'
+                              : `${navHref('/data')}#democracy`
+                          }
                           class="dropdown-item"
                         >
                           📡 {t('nav.data.democracy')}
                         </a>
                         <a
-                          href={`${navHref('/data')}#opendata`}
+                          href={
+                            impactPage
+                              ? navHref('/opendata')
+                              : `${navHref('/data')}#opendata`
+                          }
                           class="dropdown-item"
                         >
                           📊 {t('nav.data.opendata')}
@@ -772,7 +819,7 @@ import { iconSvg } from '../icons/taiwan-icons.mjs';
             {
               visibleLangOptions.map((opt) => (
                 <a
-                  href={opt.link}
+                  href={directoryHref(opt.link, opt.code)}
                   class:list={['lang-dropdown-item', { active: opt.isActive }]}
                   role="menuitem"
                   aria-current={opt.isActive ? 'page' : undefined}
@@ -936,6 +983,7 @@ import { iconSvg } from '../icons/taiwan-icons.mjs';
 
 <script>
   const header = document.getElementById('main-header');
+  const headerContainer = document.getElementById('header-container');
   if (header) {
     // Block transitions on initial load to prevent flash
     header.style.transition = 'none';
@@ -976,7 +1024,8 @@ import { iconSvg } from '../icons/taiwan-icons.mjs';
     const publishHeaderHeight = () => {
       const covered = Math.max(
         0,
-        Math.round(header.getBoundingClientRect().bottom),
+        Math.ceil(header.getBoundingClientRect().bottom),
+        Math.ceil(headerContainer?.getBoundingClientRect().bottom ?? 0),
       );
       if (covered > 0) {
         document.documentElement.style.setProperty(
@@ -987,7 +1036,9 @@ import { iconSvg } from '../icons/taiwan-icons.mjs';
     };
     publishHeaderHeight();
     if (typeof ResizeObserver !== 'undefined') {
-      new ResizeObserver(publishHeaderHeight).observe(header);
+      const observer = new ResizeObserver(publishHeaderHeight);
+      observer.observe(header);
+      if (headerContainer) observer.observe(headerContainer);
     }
     window.addEventListener('resize', publishHeaderHeight, { passive: true });
   }
@@ -1471,6 +1522,8 @@ import { iconSvg } from '../icons/taiwan-icons.mjs';
        of staying pinned to the physical right — 2026-07-25 RTL audit. */
     inset-inline-end: 0;
     min-width: 11rem;
+    max-height: calc(100dvh - 5rem);
+    overflow-y: auto;
     background: var(--card-bg, #fff);
     border: 1px solid var(--lang-border);
     border-radius: 10px;

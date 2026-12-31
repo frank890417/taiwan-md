@@ -49,7 +49,7 @@ translatedFrom: 'Economy/台灣企業：台積電.md'
 sourceCommitSha: 'b1a5fea00'
 sourceContentHash: 'sha256:0052f66a7d8738c5'
 sourceBodyHash: 'sha256:6bdb1c40d1477a30'
-translatedAt: '2026-11-19T08:04:39.112628+00:00'
+translatedAt: '2026-12-29T18:17:53+08:00'
 ---
 
 # Taiwan Enterprises: TSMC
@@ -180,7 +180,7 @@ This is not an isolated event. In February 2025, Lai Ching-te had already privat
 
 This binds all advanced processes even more tightly to American soil.
 
-Progress in Arizona is faster than expected. The second phase 3nm plant, originally planned for mass production in 2028, will now begin equipment installation in Q3 2026 and is expected to mass produce in 2027—one year ahead of schedule[^8]. The third phase N2/A16 class has already begun construction in April 2025. In February 2025, Apple announced it would purchase "over 100 million" chips manufactured in Phoenix in 2026[^10].
+In 2024, TSMC announced that its second Arizona fab would begin production in 2028. The company has since moved its target for N3 volume production up to the second half of 2027. Construction of the third fab, planned for the N2 and A16 processes, began in April 2025[^8]. On February 24, 2026, Apple said it expected its 2026 purchases of advanced chips made by TSMC in Arizona to exceed 100 million[^10].
 
 This is the flip side of the "Silicon Shield" theory. KMT Legislator Ko Chih-en told the _Taipei Times_ in March 2025, verbatim English[^29]:
 
@@ -223,7 +223,7 @@ Jensen Huang's response was another kind of warning[^32]:
 | 2026 Q1 Gross Margin          | 66.2% / Operating Margin 58.1%       | [^2]               |
 | 2026 Capex Budget             | USD 52-56B (vs 2025: 40.9B)          | [^3]               |
 | 3nm share of Q1 Revenue       | 25% (vs 6% in 2023-Q3)               | [^4]               |
-| 2nm Yield                     | 70-80% (test chips)                  | [^5]               |
+| 2 nm volume production began | Q4 2025 | [^5] |
 | Global Advanced Process Share | Over 90% (3nm)                       | TSMC Annual Report |
 | Global Foundry Market Share   | Approx. 54%                          | TrendForce         |
 | May 2026 Market Cap           | Approx. $1.7 trillion (6th globally) | [^33]              |
@@ -231,7 +231,7 @@ Jensen Huang's response was another kind of warning[^32]:
 
 NVIDIA's AI training chips, Apple's mobile processors, and AMD's server chips are all exclusively manufactured by TSMC. If TSMC's factories were to stop for one week, the global technology industry would grind to a halt.
 
-2nm is expected to enter mass production in the second half of 202<u>6</u>; the dual capacity of Hsinchu Baoshan and Kaohsiung Fab 22 is already fully booked for all of 2026[^5]. The 1.4nm (A14) process was officially unveiled at a North American symposium in April 2025, with mass production expected in 2028; compared to 2nm, it promises a 10-15% speed increase or 25-30% power savings, and over 20% more logic density[^6].
+TSMC’s 2 nm process (N2) entered volume production in the fourth quarter of 2025[^5]. The 1.4nm (A14) process was officially unveiled at a North American symposium in April 2025, with mass production expected in 2028; compared to 2nm, it promises a 10-15% speed increase or 25-30% power savings, and over 20% more logic density[^6].
 
 The investment for each generation of process exceeds the previous one: a single 2nm fab costs over $20 billion. As processes approach physical limits, every step forward becomes more expensive, and fewer competitors can keep up.
 
@@ -274,17 +274,17 @@ This article uses 2 images, all cached at `public/article-images/economy/` to av
 
 [^4]: [Yahoo Finance: TSMC Q1 2026 earnings record](https://finance.yahoo.com/markets/stocks/articles/tsmc-q1-2026-earnings-record-121456920.html) — International financial media analysis of Q1 2026 revenue structure, recording 3nm share of Q1 revenue at 25% (vs 6% in 2023-Q3—a fourfold increase within three years).
 
-[^5]: [TrendForce: TSMC accelerates Arizona 2nd fab, 2nm sold out](https://www.trendforce.com/news/2025/12/18/news-tsmc-reportedly-accelerates-arizona-2nd-fab-eyes-3q26-tool-install-2027-3nm-production/) — Global semiconductor research institution report (2025-12-18), recording 2nm mass production in Q4 2025, dual sites at Hsinchu Fab 20 + Kaohsiung Fab 22, yields of 70-80%, and expected monthly capacity of 100,000-140,000 wafers by the end of 2026.
+[^5]: [TSMC 2025 Annual Report: Letter to Shareholders](https://investor.tsmc.com/static/annualReports/2025/chinese/index.html) — Confirms that N2 entered volume production in the fourth quarter of 2025.
 
 [^6]: [TSMC press release: A14 (1.4nm) unveiled at North America Symposium](https://pr.tsmc.com/english/news/3228) — TSMC official press release (2025-04), officially unveiling the A14 (1.4nm) process, expected mass production in 2028, with a 10-15% speed increase or 25-30% power savings relative to N2.
 
 [^7]: [American Presidency Project: Trump-Wei 2025-03-03 White House transcript](https://www.presidency.ucsb.edu/documents/remarks-semiconductor-manufacturing-investment-and-exchange-with-reporters) — Verbatim transcript from the U.S. Presidential Projects website, recording Trump's announcement at the White House on 2025-03-03 regarding TSMC increasing investment by $100 billion, total investment reaching $165 billion, including verbatim English statements: "Right now, he's the most important man in the room" and C.C. Wei's "In Phoenix, Arizona, with 3,000 employees."
 
-[^8]: [TrendForce: TSMC accelerates Arizona 2nd fab](https://www.trendforce.com/news/2025/12/18/news-tsmc-reportedly-accelerates-arizona-2nd-fab-eyes-3q26-tool-install-2027-3nm-production/) — Same as [^5], recording Arizona Phase 2 (3nm) equipment installation starting in 2026-Q3 and mass production in 2027 (one year early); Phase 3 N2/A16 class construction began in 2025-04.
+[^8]: [TSMC, 2024-04-08](https://pr.tsmc.com/english/news/3122) · [TSMC Arizona: Key Milestones](https://www.tsmc.com/static/abouttsmcaz/index.htm) — The 2024 announcement gives 2028 as the planned production start for the second fab. The Arizona milestones give the second half of 2027 as the N3 volume production target and April 2025 as the third fab’s groundbreaking date.
 
 [^9]: [White House Fact Sheet: Section 232 Semiconductor Tariffs 2026-01](https://www.whitehouse.gov/fact-sheets/2026/01/fact-sheet-president-donald-j-trump-takes-action-on-certain-advanced-computing-chips-to-protect-americas-economic-and-national-security/) — Official White House fact sheet (2026-01-14), recording Trump's signing of Section 232 25% semiconductor tariffs, with an exemption clause for TSMC's US investments based on "2.5x planned capacity."
 
-[^10]: [Wikipedia: TSMC Arizona](https://en.wikipedia.org/wiki/TSMC_Arizona) — Wikipedia entry for TSMC Arizona, recording Apple's February 2025 announcement to purchase over 100 million chips manufactured in Arizona in 2026; progress of Phases 1-3 and employee structure.
+[^10]: [Apple Newsroom, 2026-02-24](https://www.apple.com/newsroom/2026/02/apple-accelerates-us-manufacturing-with-mac-mini-production/) — On February 24, 2026, Apple said it expected its 2026 purchases of advanced chips made by TSMC in Arizona to exceed 100 million.
 
 [^11]: [DigiTimes: TSMC employee count reached 84,512 as of 2024-12](https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000690785_T8Z6HY3S99B4JU4FMVK8H) — Chinese semiconductor industry media statistics from early 2025, recording TSMC's employee count at 84,512 (as of 2024-12), with an estimate exceeding 90,000 in 2025.
 

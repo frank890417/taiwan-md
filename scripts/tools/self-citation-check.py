@@ -41,7 +41,7 @@ KNOWLEDGE = ROOT / "knowledge"
 FOOTNOTE_RE = re.compile(r"^\+?\s*\[\^[^\]]+\]:\s*\[[^\]]*\]\(([^)\s]+)")
 NON_ARTICLE_FIRST_SEGMENTS = {
     "api", "about", "semiont", "dashboard", "changelog", "map", "companies",
-    "resources", "embed", "data", "terminology", "search", "graph", "soundscape",
+    "resources", "embed", "data", "terminology", "search", "graph", "soundscape", "gallery",
     "latest", "contribute", "spores", "elections", "taiwan-shape", "assets", "images",
 }
 

@@ -96,7 +96,7 @@ Deltas beeindruckendste Zahl ist nicht der Umsatz, sondern der Beitrag zur globa
 
 **Entscheidend ist, dass Delta Nachhaltigkeit vom Slogan zum Geschäftsmodell machte.**
 
-Im März 2021 trat Delta der RE100 bei und verpflichtete sich, bis 2030 an allen globalen Standorten 100 % Erneuerbare Energien zu nutzen – das erste taiwanesische Hightech-Fertigungsunternehmen, das dies tat[^14] (TSMC war bereits 2020 beigetreten, als fünftes Unternehmen Taiwans[^15]). Internes Carbon Pricing begann früher: 2014 als „Schattenpreis“ ohne echte Verrechnung, ab 2021 mit realer interner CO₂-Abgabe von 300 USD pro Tonne an die Geschäftsbereiche; im Jahr nach Einführung sank der Ausstoß um 13,5 %, 2023 weiter um 39 %[^16].
+Im März 2021 trat Delta der RE100 bei und verpflichtete sich, bis 2030 an allen globalen Standorten 100 % Erneuerbare Energien zu nutzen – das erste taiwanesische Hightech-Fertigungsunternehmen, das dies tat[^14] (TSMC war bereits 2020 beigetreten, als fünftes Unternehmen Taiwans[^15]). Internes Carbon Pricing begann früher: 2014 als „Schattenpreis“ ohne echte Verrechnung, ab 2021 mit realer interner CO₂-Abgabe von 300 USD pro Tonne an die Geschäftsbereiche; 2022, im ersten vollen Jahr, lagen die direkten und indirekten Emissionen 13,5 % unter dem Stand von 2021, 2023 lagen sie 39 % unter dem Stand von 2021[^16][^21].
 
 > **📊 Datenquelle**
 > Laut _CSR@天下_ fließen die eingenommenen CO₂-Gebühren in Erneuerbare-Energien-Investitionen.
@@ -190,7 +190,7 @@ In einer Welt, die effizienter, grüner, intelligenter sein muss, ist Delta Elec
 
 [^15]: [TSMC Joins RE100 - Greenpeace](https://www.greenpeace.org/taiwan/press/19690/) — TSMC officially joined RE100 on 27 July 2020, 5th Taiwanese company to participate
 
-[^16]: [Delta Sustainability VP Chang Chih-hung: Internal Carbon Pricing Accelerates RE100 - CSR@天下](https://csr.cw.com.tw/article/44044) — 2014 introduced shadow price, 2021 began actual collection at 300 USD/tonne; year after implementation emissions down 13.5 %, 2023 further down 39 %; one subsidiary received unexpectedly high carbon bill, applied for over 20 million USD decarbonization investment, next year emissions down 38 %, subsequent carbon fees dropped sharply
+[^16]: [Delta Sustainability VP Chang Chih-hung: Internal Carbon Pricing Accelerates RE100 - CSR@天下](https://csr.cw.com.tw/article/44044) — 2014 introduced shadow price, 2021 began actual collection at 300 USD/tonne; one subsidiary received unexpectedly high carbon bill, applied for over 20 million USD decarbonization investment, next year emissions down 38 %, subsequent carbon fees dropped sharply
 
 [^17]: [TI Partners with Delta - TechNews (科技新報)](https://technews.tw/2021/09/23/texas-instruments-joins-hands-with-delta-to-attack-the-third-generation-semiconductor-market/) — Energy Innovation estimates each 1 % efficiency improvement saves ~1 megawatt per data center
 
@@ -199,6 +199,8 @@ In einer Welt, die effizienter, grüner, intelligenter sein muss, ist Delta Elec
 [^19]: [Kaohsiung World Games Main Stadium - CNA (中央社)](https://www.cna.com.tw/news/ahel/202607145002.aspx) — Designed by Toyo Ito, roof covered with 8,844 solar panels, world's largest single-building photovoltaic system at the time
 
 [^20]: [Cheng Ping Succession - Business Weekly (今周刊)](https://www.businesstoday.com.tw/article/category/80394/post/201207050008/) — 2012 AGM Cheng Ching-hua retires, Hai Ying-chun chairman, Cheng Ping CEO; Cheng Ping went to US for management degree at 27, then started as shift supervisor in China factories
+
+[^21]: [Bericht von Delta Electronics zur internen CO₂-Bepreisung](https://filecenter.deltaww.com/about/download/esg/%E5%8F%B0%E9%81%94%E5%85%A7%E9%83%A8%E7%A2%B3%E5%AE%9A%E5%83%B9%E5%A0%B1%E5%91%8A%E6%9B%B8.pdf) — Direkte und indirekte Emissionen (marktbasiert) 2022 um 13,5 % und 2023 um 39,0 % niedriger, jeweils gegenüber 2021
 
 ### Weiterführende Literatur
 

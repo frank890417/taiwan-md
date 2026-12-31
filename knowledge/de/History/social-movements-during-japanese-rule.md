@@ -25,9 +25,9 @@ imageSource: 'https://commons.wikimedia.org/wiki/File:%E6%B2%BB%E8%AD%A6%E4%BA%8
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'History/日治時期臺灣社會運動.md'
-sourceCommitSha: '66d82982de'
-sourceContentHash: 'sha256:fbdfa92c6cd4f978'
-sourceBodyHash: 'sha256:404b899a07fee60d'
+sourceCommitSha: '0d8c8014'
+sourceContentHash: 'sha256:b140de51b434d760'
+sourceBodyHash: 'sha256:1fa9211285551974'
 translatedAt: '2026-12-18T17:43:12.377656+00:00'
 ---
 
@@ -164,7 +164,7 @@ Die 677 Kontrollakten, die die japanische Polizei hinterließ, sind heute im Nat
 
 Sie dokumentieren, wie Menschen in der Enge der Kolonialherrschaft versuchten, Raum für ihre Anliegen zu schaffen – durch Petitionen, ärztliche Berichte, Gründungen von Versammlungen, Reden auf dem Land und geheime Manifeste. Sie dokumentieren auch, wie diese Bemühungen durch gegenseitigen Misstrauen erschöpft wurden, bevor das Imperium überhaupt eingreifen konnte.
 
-Bei der Massengräberung von Chiang Wei-shu wusste niemand von einer weiteren Wendung des Schicksals Taiwans im Jahr 1945; niemand wusste, dass sein Slogan „Die Volksgenossen müssen sich vereinen“ in einem völlig anderen politischen Treffen halben Jahrhundert später auftauchen würde. Die organisatorische Ausbildung und das politische Bewusstsein, die diese Bewegung hinterließ, wurden nach dem Vorfall von [228](/knowledge/History/二二八事件) weitergetragen und keimten in einer anderen Form während der [Demokratisierung Taiwans](/knowledge/History/台灣民主轉型) wieder auf.
+Bei der Massengräberung von Chiang Wei-shu wusste niemand von einer weiteren Wendung des Schicksals Taiwans im Jahr 1945; niemand wusste, dass sein Slogan „Die Volksgenossen müssen sich vereinen“ in einem völlig anderen politischen Treffen halben Jahrhundert später auftauchen würde. Die organisatorische Ausbildung und das politische Bewusstsein, die diese Bewegung hinterließ, wurden nach dem Vorfall von [228](/de/history/228-incident/) weitergetragen und keimten in einer anderen Form während der [Demokratisierung Taiwans](/de/history/taiwan-democratization/) wieder auf.
 
 Die Geschichte schreitet selten so, wie man sie sich vorstellt. Die Menschen dieser Ära nutzten alle Mittel, die ihnen bekannt waren, und hinterließen diese Dokumente, diese Brüche und das Faktum der spontanen Versammlung von 5.000 Menschen an diesem Nachmittag. Das ist vielleicht das Letzte, was diese Zeit hinterließ – etwas, das nicht gefälscht werden konnte.
 

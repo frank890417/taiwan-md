@@ -23,10 +23,10 @@ featured: false
 lastVerified: 2026-04-24
 lastHumanReview: true
 translatedFrom: 'Nature/福爾摩沙鳥類學.md'
-sourceCommitSha: '1955c074c9'
-sourceContentHash: 'sha256:d1293bcf641ce299'
+sourceCommitSha: 'fffa96c4b1'
+sourceContentHash: 'sha256:50e5dbe981fddf85'
 sourceBodyHash: 'sha256:44c9000276437d2c'
-translatedAt: '2026-12-05T05:33:03.746890+00:00'
+translatedAt: '2026-12-26T16:35:19.749141+00:00'
 ---
 
 > **En 30 secondes :** En avril 1862, une peau de faisan bleu est portée depuis la montagne jusqu'à Tamsui par un chasseur.
@@ -161,11 +161,11 @@ Ces oiseaux vivaient à Formosa depuis des millénaires. 1863 est l'année où i
 
 ## Pour approfondir
 
-- **→ [史溫侯](/zh-tw/people/史溫侯)** — Article biographique sur la figure centrale de cet texte, couvrant l'ensemble de sa carrière diplomatique et ses recherches non ornithologiques à Taïwan.
-- **→ [台灣島嶼博物學](/zh-tw/nature/台灣島嶼博物學)** — Un cadre d'histoire naturelle plus large : la ligne Wallace, les migrations austronésiennes, l'ADn du mûrier à papier dans une perspective interdisciplinaire.
-- **→ [清法戰爭](/zh-tw/history/清法戰爭)** — Un autre épisode de la rencontre entre Formosa et l'Occident à la même époque, à 22 ans d'intervalle.
-- **→ [李仙得](/zh-tw/people/李仙得)** — Un autre Occidental de la même époque ayant transformé le récit de Formosa, en 1867 lors de l'incident du _Rover_.
-- **→ [黑冠麻鷺](/zh-tw/nature/黑冠麻鷺)** — Le spécimen de Bihoreau à couronne noire collecté par Swinhoe à Tamsui en 1865 figure dans ce répertoire ; l'oiseau « rare » de l'époque est devenu, 160 ans plus tard, un familier des campus et parcs de Taipei — la suite la plus spectaculaire de ce répertoire.
+- **→ [史溫侯](/fr/people/robert-swinhoe-naturalist/)** — Article biographique sur la figure centrale de cet texte, couvrant l'ensemble de sa carrière diplomatique et ses recherches non ornithologiques à Taïwan.
+- **→ [台灣島嶼博物學](/fr/nature/taiwan-island-natural-history/)** — Un cadre d'histoire naturelle plus large : la ligne Wallace, les migrations austronésiennes, l'ADn du mûrier à papier dans une perspective interdisciplinaire.
+- **→ [清法戰爭](/fr/history/sino-french-war-in-taiwan/)** — Un autre épisode de la rencontre entre Formosa et l'Occident à la même époque, à 22 ans d'intervalle.
+- **→ [李仙得](/fr/people/charles-le-gendre/)** — Un autre Occidental de la même époque ayant transformé le récit de Formosa, en 1867 lors de l'incident du _Rover_.
+- **→ [黑冠麻鷺](/fr/nature/malayan-night-heron/)** — Le Musée national des sciences naturelles fait remonter le premier signalement de cet oiseau à Taïwan à un spécimen trouvé à Kaohsiung en juin 1865. Swinhoe a publié cette observation dans la revue _Ibis_ en 1866[^26]. Autrefois jugé rare, l’oiseau est aujourd’hui courant dans les parcs et sur les campus de Taipei.
 
 ---
 
@@ -224,3 +224,5 @@ Les sources secondaires consultées incluent _British Naturalists in Qing China_
 [^24]: [Timal de Morrison Sisil et la culture de l'augure aviaire — Centre d'information environnementale](https://e-info.org.tw/node/236611) — Le Timal de Morrison est appelé Sisil dans le Gaga des Atayal et des Seediq, et constitue un oiseau sacré d'augure avant la chasse. En langue Tsou, il s'appelle Oazomu ; en Bunun, il porte un autre nom spécifique. Ces dénominations en langues autochtones sont antérieures de plusieurs siècles, voire millénaires, à la nomenclature latine. Voir aussi [Commission des affaires autochtones — Mythes et légendes autochtones](https://www.apc.gov.tw/portal/kids/tale/atayal_txt.htm).
 
 [^25]: [Auto-description par Swinhoe de la liste de la faune de Formosa — Taiwan Panorama](https://www.taiwan-panorama.com/zh/Articles/Details?Guid=c6fa9d92-4c13-4e9e-bd57-3bd138d9e48a) — Swinhoe décrit lui-même sa liste d'oiseaux de Taïwan comme « a very fine list of the avifauna of this hitherto unknown island ». Cette citation apparaît dans le récit des réalisations de Swinhoe par Taiwan Panorama ; l'auteur de cet article conserve la phrase originale en anglais tout en précisant qu'il s'agit de l'auto-évaluation de Swinhoe et non d'un commentaire tiers.
+
+[^26]: [Musée national des sciences naturelles — Notice de l’espèce](https://www.nmns.edu.tw/ch/research/specimen/featured/Collection-000530/) — Robert Swinhoe, _Ibis_ (1866), pp. 122–123.

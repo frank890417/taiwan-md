@@ -21,10 +21,10 @@ lastVerified: 2026-04-08
 lastHumanReview: true
 readingTime: 12
 translatedFrom: 'Society/為台灣而教TFT.md'
-sourceCommitSha: '4b6d28c54'
-sourceContentHash: 'sha256:d24206673c791f9a'
-sourceBodyHash: 'sha256:2ed9c66e6cdd44d6'
-translatedAt: '2026-07-25T12:49:30+08:00'
+sourceCommitSha: '60650584a3'
+sourceContentHash: 'sha256:d6b1f1e0cfa232da'
+sourceBodyHash: 'sha256:1a41300d52188e05'
+translatedAt: '2026-12-22T18:24:35.607781+00:00'
 ---
 
 > **Resumo em 30 segundos:** Taiwan tem notas de topo no PISA global, mas o desempenho dos alunos desfavorecidos fica até seis anos atrás dos seus pares. Em 2014, Liu An-ting, graduada de Princeton aos 24 anos, usou dois mil dólares taiwaneses para fundar a \"Ensinar por Taiwan\" (TFT), enviando graduados de universidades de elite para lecionar por dois anos em escolas primárias do interior. Onze anos depois, mais de quatrocentos professores da TFT atuaram em oitenta e cinco escolas de nove condados e cidades, acompanhando mais de sete mil crianças. Oitenta por cento dos ex-alunos permanecem na área da educação. Mas as críticas nunca pararam: seis semanas de formação bastam? A elite urbana compreende as aldeias indígenas? Isto é uma solução sistémica ou outra forma de invasão cultural bem-intencionada?
@@ -37,19 +37,19 @@ Na altura tinha 26 anos e já passara dois anos nos distritos escolares mais pob
 
 \"Sorte\", na boca dela, não era retórica. Estava a dizer: o facto de você poder sentar-se aqui a ouvir este discurso é em si um resultado injusto. Como vai lidar com esta injustiça?
 
-## Seis anos de diferença: o número que a educação de Taiwan menos quer enfrentar
+## Uma lacuna de seis anos: os números que o sistema educacional de Taiwan menos quer encarar
 
-O desempenho educacional de Taiwan está entre os melhores do mundo. No teste PISA, os alunos de Taiwan em matemática e ciências mantêm-se consistentemente no top 10 global. Mas se movermos a lente da média para o intervalo entre as notas mais altas e as mais baixas — Taiwan já foi número um no mundo[^2].
+O desempenho educacional de Taiwan é um dos melhores do mundo. Nos testes PISA, o desempenho em matemática dos estudantes taiwaneses esteve entre os cinco primeiros do mundo em todas as sete avaliações realizadas entre 2006 e 2025; em ciências, ocupou a 4ª posição em 2025[^21]. Mas se desviarmos o foco da média para observar a lacuna entre as pontuações mais altas e as mais baixas — Taiwan já foi o número um do mundo[^2].
 
-Os números são estes: as crianças com condições socioeconómicas mais desfavorecidas têm um desempenho escolar até seis anos atrás das crianças de famílias favorecidas[^3]. A probabilidade de um aluno de Taipé entrar na universidade é 3,32 vezes a de um aluno do interior[^4]. Em todo Taiwan há 814 escolas primárias classificadas como \"remotas\", acolhendo quase cem mil alunos, 5,3% do total nacional[^5].
+Os números são os seguintes: crianças de contextos socioeconômicos mais vulneráveis apresentam um desempenho escolar até seis anos atrás em relação às crianças de famílias privilegiadas[^3]. A probabilidade de um estudante de Taipé ingressar na universidade é 3,32 vezes maior que a de um estudante de áreas remotas[^4]. Em todo o Taiwan, existem 814 escolas primárias classificadas como "remotas", que acolhem quase cem mil alunos, representando 5,3% do total de estudantes do país[^5].
 
-A média de alunos por turma nas escolas remotas é 14,4, apenas metade da média nacional. A relação professor-aluno parece melhor na superfície (6:1 contra 11,17:1 nacional), mas este número esconde o verdadeiro problema: não é que haja professores a mais, é que os alunos estão a desaparecer. E entre os professores que ficam, 19,8% são professores contratados temporários (média nacional 14,1%)[^5].
+O número médio de alunos por turma em escolas remotas é de 14,4, apenas metade da média nacional. A proporção entre professores e alunos parece melhor (6:1 contra a média nacional de 11,17:1), mas esse número mascara o verdadeiro problema: não é que haja professores demais, é que os alunos estão desaparecendo. E, entre os professores que permanecem, 19,8% são professores substitutos ou temporários (contra uma média nacional de 14,1%)[^5].
 
-Média de permanência de professores em escolas remotas: 4,5 anos[^6].
+Tempo médio de permanência dos professores em escolas remotas: 4,5 anos[^6].
 
-> \"Muitas escolas remotas abrem vagas e ninguém se candidata.\" Não é por causa do salário — o salário docente é unificado nacionalmente. É porque professores jovens não querem ir para um sítio sem loja de conveniência, com sinal de telemóvel intermitente, onde depois das aulas a aldeia inteira só tem você como forasteiro, e ficar lá os melhores anos da sua vida.
+> "Muitas escolas em áreas remotas abrem vagas para professores e ninguém se candidata." Não é por causa do salário, pois o vencimento dos professores é unificado em todo o país. É porque os professores jovens não querem passar os melhores anos de suas vidas em um lugar sem lojas de conveniência, com sinal de celular intermitente e onde, após o horário escolar, você é a única pessoa de fora em toda a aldeia.
 
-É esta a pergunta que a TFT tenta responder: se os melhores professores não vão para o interior, como é que as crianças do interior podem dar a volta por cima?
+Esta é a questão que a TFT tenta responder: se os melhores professores não forem para as áreas remotas, como as crianças dessas regiões poderão mudar suas realidades?
 
 ## A graduada de Princeton e os dois mil dólares
 
@@ -146,42 +146,44 @@ Nas salas de aula das escolas do interior, algumas luzes fluorescentes piscam. L
 
 ## Referências
 
-[^1]: [Mulheres: discurso de formatura de Liu An-ting na NCKU \"O que você faz com a sua sorte?\"](https://womany.net/read/article/10943) — Texto integral do discurso de formatura de 2016 na Universidade Nacional Cheng Kung, inclui a história de A-wei e o enquadramento completo da questão da \"sorte\".
+[^1]: [Woman's Fascination: Liu An-ting discursa em cerimônia de graduação da NCKU — "Para que você usa a sorte?"](https://womany.net/read/article/10943) — Contém o texto completo do discurso de formatura na Universidade Nacional Cheng Kung (NCKU) em 2016, incluindo a história de A-Wei e o contexto completo sobre o tema da "sorte".
 
-[^2]: [United Daily News: análise dos resultados PISA 2022 de Taiwan](https://udn.com/news/story/6885/7620793) — Variação inter-escolas no PISA 2012 de 42% caiu para 38% em 2022, evolução histórica do intervalo entre grupos de notas altas e baixas.
+[^2]: [UDN: Análise do desempenho de Taiwan no PISA 2022](https://udn.com/news/story/6885/7620793) — A variação inter-escolar do PISA caiu de 42% em 2012 para 38% em 2022, mostrando mudanças históricas na disparidade entre os grupos de pontuação alta e baixa.
 
-[^3]: [TFT oficial: Os desafios que vemos](https://www.teach4taiwan.org/challenge/thinkings/) — Análise sistémica da TFT sobre a desigualdade educacional em Taiwan, definição do quadro 3A, dado-chave de alunos desfavorecidos seis anos atrás.
+[^3]: [Oficial TFT: Os desafios que vemos](https://www.teach4taiwan.org/challenge/thinkings/) — Análise sistêmica da desigualdade educacional em Taiwan pela TFT, definição do framework 3A e dados cruciais mostrando que alunos em situação de vulnerabilidade ficam seis anos atrás.
 
-[^4]: [HundrED: Teach for Taiwan](https://hundred.org/en/innovations/teach-for-taiwan) — Avaliação internacional do modelo TFT pela organização finlandesa de inovação educacional, inclui reconhecimento do Ministério da Educação em 2018 para estágio docente, diferença de 3,32 vezes na taxa de acesso ao ensino superior em Taipé.
+[^4]: [HundrED: Teach for Taiwan](https://hundred.org/en/innovations/teach-for-taiwan) — Avaliação internacional do modelo TFT por uma organização finlandesa de inovação educacional, incluindo o reconhecimento do estágio de formação de professores pelo Ministério da Educação em 2018 e a disparidade de 3,32 vezes na taxa de admissão escolar em Taipei.
 
-[^5]: [Departamento de Estatística do Ministério da Educação: estatísticas de escolas em regiões remotas](https://stats.moe.gov.tw/files/brief/) — Dados oficiais do governo: 814 escolas primárias remotas, 99.461 alunos (5,31%), média de 14,4 alunos por turma, 19,8% de professores contratados.
+[^5]: [Departamento de Estatística do Ministério da Educação: Estatísticas de escolas em áreas remotas](https://stats.moe.gov.tw/files/brief/) — Dados primários do governo: 814 escolas primárias remotas, 99.461 alunos (5,31%), média de 14,4 alunos por turma e taxa de professores substitutos de 19,8%.
 
-[^6]: [Fundação Zhi-Shan: relatório sobre as dificuldades dos professores do interior](https://www.zhi-shan.org/article/12/3440) — Permanência média de 4,5 anos nas escolas remotas, proporção de professores abaixo dos 30 anos 13,5% (média nacional 9,4%).
+[^6]: [Fundação Tzu Shan: Relatório sobre as dificuldades dos professores em áreas rurais](https://www.zhi-shan.org/article/12/3440) — Tempo médio de permanência de professores em escolas remotas é de 4,5 anos; a proporção de professores com menos de 30 anos é de 13,5% (contra 9,4% em todo o país).
 
-[^7]: [Wikipédia: Liu An-ting](https://zh.wikipedia.org/zh-tw/劉安婷) — Dados biográficos, formação, prémio de tese de Princeton, antecedentes familiares (Fundação Linyeh), verificado em múltiplas fontes.
+[^7]: [Wikipedia: Liu An-ting](https://zh.wikipedia.org/zh-tw/劉安婷) — Dados biográficos, formação acadêmica, prêmio de tese em Princeton, histórico familiar (Fundação Linye Sheng), verificados por múltiplas fontes.
 
-[^8]: [Social Enterprise Insights: Liu An-ting — do Gana a Taiwan](https://www.seinsights.asia/article/1848) — Experiências internacionais de voluntariado nos quatro anos de Princeton (Gana, Haiti, prisão nos EUA, Genebra, Paris, Camboja).
+[^8]: [Social Enterprise Flow: Liu An-ting — De Gana para Taiwan](https://www.seinsights.asia/article/1848) — Experiências de voluntariado internacional durante os quatro anos em Princeton (Gana, Haiti, prisões nos EUA, Genebra, Paris, Camboja).
 
-[^9]: [TFT oficial: Sobre nós](https://www.teach4taiwan.org/about/) — Processo de fundação, origem no acampamento de empresa social de 2013, primeira leva de nove pessoas em oito escolas em 2014, evolução do registo jurídico.
+[^9]: [Oficial TFT: Sobre nós](https://www.teach4taiwan.org/about/) — Processo de fundação, origem do acampamento de empreendedorismo social em 2013, a primeira turma de nove pessoas em oito escolas em 2014 e o histórico de registro jurídico.
 
-[^10]: [Wikipédia: Teach For All](https://en.wikipedia.org/wiki/Teach_For_All) — Rede global do modelo Teach For America, abrange atualmente 62+ países, a TFT é o ramo de Taiwan.
+[^10]: [Wikipedia: Teach For All](https://en.wikipedia.org/wiki/Teach_For_All) — Rede global baseada no modelo Teach For America, que atualmente abrange mais de 62 países; a TFT é a ramificação taiwanesa desta rede.
 
-[^11]: [Revista Taiwan Panorama: reportagem TFT educação no interior](https://www.taiwan-panorama.com/en-us/Articles/Details?Guid=4460c37f-237f-4895-a213-4df718fd2d96) — Publicação governamental, inclui caso da Escola Primária Zhengmin, ThereforEd de Wu Chia-hui, história avô-neto de inglês em Pingtung, início com dois mil dólares.
+[^11]: [Revista Taiwan Guanghua: Reportagem sobre educação rural da TFT](https://www.taiwan-panorama.com/en-us/Articles/Details?Guid=4460c37f-237f-4895-a213-4df718fd2d96) — Publicação governamental, incluindo exemplos de escolas primárias rurais, Wu Chia-hui (ThereforEd), histórias de avós e netos em língua inglesa em Pingtung, e projetos começando com NT$2.000.
 
-[^12]: [TFT oficial: Informações de recrutamento](https://www.teach4taiwan.org/recruitment/) — Dois anos de ensino a tempo inteiro, salário mensal quarenta mil, mais de 500 horas de formação, seis semanas de formação intensiva.
+[^12]: [Oficial TFT: Informações de recrutamento](https://www.teach4taiwan.org/recruitment/) — Dois anos de ensino em tempo integral, salário mensal de NT$40.000, mais de 500 horas de treinamento e seis semanas de treinamento intensivo.
 
-[^13]: [CommonWealth Magazine: dados de recrutamento da sexta edição da TFT](https://www.cw.com.tw/article/5096675) — 694 candidaturas, 63 admitidos, 49 colocados, processo de seleção em três fases.
+[^13]: [天下 (CommonWealth) Magazine: Dados de recrutamento da 6ª turma da TFT](https://www.cw.com.tw/article/5096675) — 694 inscritos, 63 admitidos, 49 iniciaram as atividades; processo de seleção em três etapas.
 
-[^14]: [TFT oficial: Impacto](https://www.teach4taiwan.org/impact/) — Dados acumulados mais recentes: 400+ professores, 7.000+ alunos, 85 escolas, 9 condados/cidades, cobertura 40%+ em Hengchun, 80%+ ex-alunos permanecem na educação.
+[^14]: [Oficial TFT: Impacto](https://www.teach4taiwan.org/impact/) — Dados acumulados mais recentes: mais de 400 professores, mais de 7.000 alunos, 85 escolas, 9 condados/cidades, cobertura de mais de 40% em Hengchun e mais de 80% de ex-membros que permanecem na área da educação.
 
-[^15]: [Cheers: reflexão de Liu An-ting sobre TEDx](https://www.cheers.com.tw/article/article.action?id=5076408) — Auto-relato de Liu An-ting sobre efeitos não previstos da palestra TED, reflexão sobre a comunicação social enquadrar o movimento sistémico como história de herói.
+[^15]: [Cheers: Reflexão de Liu An-ting sobre o TEDx](https://www.cheers.com.tw/article/article.action?id=5076408) — Relato de Liu An-ting sobre os efeitos inesperados de sua palestra no TED, refletindo sobre como a mídia enquadrou um movimento sistêmico como uma história de heroísmo individual.
 
-[^16]: [Cheers: Não acreditem em mim como pessoa](https://www.cheers.com.tw/article/article.action?id=5086065) — Entrevista original de Liu An-ting: \"Quem tem influência não sou eu como pessoa, é a crença em que acredito.\"
+[^16]: [Cheers: Não acredite em mim pessoalmente](https://www.cheers.com.tw/article/article.action?id=5086065) — Citação direta da entrevista com Liu An-ting: "O que tem impacto não sou eu pessoalmente, mas sim as crenças nas quais acredito."
 
-[^17]: [NPOst Estação de Intercâmbio de ONGs: Sugestões para a TFT](https://npost.tw/archives/6898) — Crítica externa mais sistemática de 2014: formação insuficiente, falta de integração com assistência social, suspeita de invasão cultural, questionamento de motivação, lacuna de prestação de contas. Inclui dados socioeconómicos de alunos do interior.
+[^17]: [NPOst Estação de Intercâmbio de Beneficência Pública: Sugestões para a TFT](https://npost.tw/archives/6898) — A crítica externa mais sistêmica de 2014: treinamento insuficiente, falta de integração com o bem-estar social, preocupações com invasão cultural, questionamentos sobre motivação e lacunas de prestação de contas. Inclui dados socioeconômicos de alunos em áreas rurais.
 
-[^18]: [PTT studyteacher: discussão sobre qualificação de professores TFT](https://www.ptt.cc/bbs/studyteacher/M.1524054875.A.209.html) — Questionamento de professores da base sobre entrada de professores TFT como contratados, reflete tensão entre formação docente regular e via alternativa.
+[^18]: [PTT studyteacher: Discussão sobre a qualificação de professores da TFT](https://www.ptt.cc/bbs/studyteacher/M.1524054875.A.209.html) — Questionamentos de professores da base sobre a entrada da TFT nas escolas como professores substitutos, refletindo a tensão entre a formação docente regular e caminhos alternativos.
 
-[^19]: [Base de Dados Nacional de Leis: Lei de Desenvolvimento da Educação em Escolas de Regiões Remotas](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=H0070073) — Aprovada em 2017, 24 artigos. Permite 1/3 de professores contratados, sistema de professores dedicados, mínimo de 6 anos de serviço.
+[^19]: [Base de Dados Jurídicos Nacional: Regulamento para o Desenvolvimento da Educação em Áreas Remotas](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=H0070073) — Aprovado em 2017, texto integral com 24 artigos. Permite 1/3 de professores contratados, sistema de professores especialistas e período mínimo de serviço de 6 anos.
 
-[^20]: [Parenting: casamento de Liu An-ting e Lu Kuan-wei no meio educativo](https://www.parenting.com.tw/article/5076324) — Reportagem do casamento de janeiro de 2018, parceria de reforma educacional TFT × Junyi.
+[^20]: [Parenting (天下) Magazine: O casamento na área da educação entre Liu An-ting e Lu Kuan-wei](https://www.parenting.com.tw/article/5076324) — Reportagem do casamento em janeiro de 2018, destacando a parceria educacional entre TFT e Junyi Education.
+
+[^21]: [Apresentação da coletiva de imprensa PISA 2025 — Centro Nacional de Pesquisa PISA de Taiwan](https://pr.ntnu.edu.tw/archive/file/PISA%2025%E8%A8%98%E8%80%85%E6%9C%83%E7%B0%A1%E5%A0%B1.pdf) — Universidade Nacional de Normal de Taiwan, setembro de 2026; as páginas 16 e 20 listam os rankings históricos de Taiwan: em Matemática, desde 2006 a sequência foi 1, 5, 4, 4, 5, 3, 4; em Ciências, a sequência foi 4, 12, 13, 4, 10, 4, 4.

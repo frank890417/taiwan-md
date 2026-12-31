@@ -1,9 +1,10 @@
 #!/usr/bin/env python3
-"""threads-read.py — Threads 官方 API 唯讀試做（孢子收成用）
+"""threads-read.py — Threads 官方 API 唯讀（孢子收成用）
 
 只讀：整支腳本只發 GET，沒有任何發文、回覆、隱藏、刪除的呼叫。
-不寫 spore-db：harvest 只「印出」spore-db add-metrics 指令，要不要寫入由人決定。
-權杖只住 macOS 鑰匙圈（service=taiwanmd-threads-readonly, account=taiwandotmd），
+harvest 預設只「印出」spore-db add-metrics 指令；加 --write --batch <敘事檔名> 才寫進 spore-metrics.json。
+權杖住 macOS 鑰匙圈（service=taiwanmd-threads-readonly, account=taiwandotmd）；營運機與 Linux 放檔案
+~/.config/taiwan-md/credentials/taiwanmd-threads-readonly.token（權限 600），有檔案就先用檔案。
 不進 git、不印在畫面上、不放在指令參數裡。
 
 用法：
@@ -13,6 +14,8 @@
   python3 scripts/tools/threads-api/threads-read.py refresh         # 長期權杖換新（60 天內要換一次）
   python3 scripts/tools/threads-api/threads-read.py harvest --spore 177
   python3 scripts/tools/threads-api/threads-read.py harvest --recent 6 --show-replies
+  python3 scripts/tools/threads-api/threads-read.py harvest --within-days 30 --write --batch batch-2026-12-23-3-spores
+  python3 scripts/tools/threads-api/threads-read.py replies --since 2026-12-15   # 全帳號新留言（含舊貼文、巢狀）
   python3 scripts/tools/threads-api/threads-read.py harvest --spore 177 --json --out /tmp/x.json
 
 離線測試：THREADS_READ_FIXTURE=fixture.json 時不碰網路也不碰鑰匙圈，
@@ -25,14 +28,17 @@ fixture 是 {"/me/threads": {...}, "/<id>/insights": {...}, "/<id>/conversation"
 
 import argparse
 import getpass
+import http.client
 import json
 import os
 import re
+import shlex
 import subprocess
 import sys
 import urllib.error
 import urllib.parse
 import urllib.request
+from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
@@ -45,6 +51,7 @@ API_VERSION = "v1.0"
 KEYCHAIN_SERVICE = os.environ.get("THREADS_KEYCHAIN_SERVICE", "taiwanmd-threads-readonly")  # 環境變數只給測試用
 KEYCHAIN_LABEL = "Taiwan.md Threads 唯讀權杖"  # threads-post.py 會換成發文權杖的 service 與 label
 KEYCHAIN_ACCOUNT = "taiwandotmd"
+CREDS_DIR = Path(os.environ.get("TWMD_CREDS_DIR", Path.home() / ".config/taiwan-md/credentials"))
 OUR_USERNAME = "taiwandotmd"
 INSIGHT_METRICS = ("views", "likes", "replies", "reposts", "quotes", "shares")
 FIXTURE = os.environ.get("THREADS_READ_FIXTURE")
@@ -59,9 +66,28 @@ class ApiError(Exception):
         self.subcode = subcode
 
 
-# ────────────────── 鑰匙圈 ──────────────────
+# ────────────────── 權杖檔（營運機、Linux）與鑰匙圈 ──────────────────
+
+def token_file():
+    """第一行是權杖，第二行（可有可無）是「# stored=…; expires=…」。threads-post.py 會換 service 名稱。"""
+    return CREDS_DIR / f"{KEYCHAIN_SERVICE}.token"
+
+
+def token_file_lines():
+    f = token_file()
+    if not f.is_file():
+        return []
+    if f.stat().st_mode & 0o077:
+        raise SystemExit(f"❌ {f} 別的帳號也讀得到，先跑 chmod 600 再試。")
+    return f.read_text(encoding="utf-8").split("\n")
+
 
 def keychain_read():
+    lines = token_file_lines()
+    if lines:
+        return lines[0].strip() or None
+    if sys.platform != "darwin":
+        return None
     r = subprocess.run(
         ["security", "find-generic-password", "-s", KEYCHAIN_SERVICE,
          "-a", KEYCHAIN_ACCOUNT, "-w"],
@@ -72,6 +98,11 @@ def keychain_read():
 
 
 def keychain_comment():
+    lines = token_file_lines()
+    if lines:
+        return lines[1].lstrip("# ").strip() if len(lines) > 1 else ""
+    if sys.platform != "darwin":
+        return ""
     r = subprocess.run(
         ["security", "find-generic-password", "-s", KEYCHAIN_SERVICE,
          "-a", KEYCHAIN_ACCOUNT],
@@ -85,6 +116,15 @@ def keychain_write(token, comment):
     if not re.fullmatch(r"[A-Za-z0-9_\-.|]+", token):
         raise SystemExit("❌ 權杖含非預期字元，不存。請重新複製一次（不要帶空白或引號）。")
     safe_comment = re.sub(r'[^0-9A-Za-z=;:\- ]', "", comment)
+    f = token_file()
+    if f.is_file() or sys.platform != "darwin":  # 先寫暫存檔再換上去，中途斷掉不會弄丟舊權杖
+        f.parent.mkdir(parents=True, exist_ok=True)
+        tmp = f.with_suffix(".tmp")
+        fd = os.open(tmp, os.O_WRONLY | os.O_CREAT | os.O_TRUNC, 0o600)
+        with os.fdopen(fd, "w", encoding="utf-8") as h:
+            h.write(f"{token}\n# {safe_comment}\n")
+        os.replace(tmp, f)
+        return
     line = (f'add-generic-password -U -s "{KEYCHAIN_SERVICE}" -a "{KEYCHAIN_ACCOUNT}" '
             f'-l "{KEYCHAIN_LABEL}" -j "{safe_comment}" -w "{token}"\n')
     r = subprocess.run(["security", "-i"], input=line, capture_output=True, text=True)
@@ -98,7 +138,7 @@ def get_token():
     tok = keychain_read()
     if not tok:
         raise SystemExit(
-            f"❌ 鑰匙圈裡沒有「{KEYCHAIN_LABEL}」（service={KEYCHAIN_SERVICE}）。\n"
+            f"❌ 找不到「{KEYCHAIN_LABEL}」：{token_file()} 和鑰匙圈（service={KEYCHAIN_SERVICE}）都沒有。\n"
             f"   先跑 setup，或照 README 用 security 指令存。{README_HINT}")
     return tok
 
@@ -141,6 +181,10 @@ def api_get(path, params=None, token=None, versioned=True):
             raise ApiError(_scrub(f"HTTP {e.code}: {body[:200]}", token)) from None
     except urllib.error.URLError as e:
         raise ApiError(_scrub(f"連線失敗：{e.reason}", token)) from None
+    except (OSError, http.client.HTTPException) as e:
+        # 讀到一半逾時或斷線丟的是 TimeoutError／IncompleteRead，不會包成 URLError；
+        # 不接住的話，一則貼文逾時會讓整個 replies 掃描中斷（2026-12-25 收成班實例）
+        raise ApiError(_scrub(f"連線中斷：{type(e).__name__} {e}", token)) from None
 
 
 def api_pages(path, params, token, max_pages=30):
@@ -211,7 +255,7 @@ def cmd_setup(args):
             raise SystemExit(f"❌ 換到的長期權杖讀不到 /me：{e} {token_hint(e)}")
         keychain_write(long_tok, _expiry_comment(resp.get("expires_in")))
         del secret, short_tok
-    print(f"✓ 已存進鑰匙圈：@{me.get('username')}（{keychain_comment()}）")
+    print(f"✓ 權杖已存好：@{me.get('username')}（{keychain_comment()}）")
     if me.get("username") != OUR_USERNAME:
         print(f"⚠️ 這個權杖是 @{me.get('username')}，不是 @{OUR_USERNAME}。確認一下是不是用對帳號授權。")
     return 0
@@ -227,7 +271,7 @@ def cmd_whoami(args):
     print(f"@{me.get('username')} id={me.get('id')} name={me.get('name')}")
     c = keychain_comment() if not FIXTURE else ""
     if c:
-        print(f"鑰匙圈紀錄：{c}")
+        print(f"權杖紀錄：{c}")
         m = re.search(r"expires=(\d{4}-\d{2}-\d{2})", c)
         if m:
             left = (datetime.strptime(m.group(1), "%Y-%m-%d").date() - datetime.now(TPE).date()).days
@@ -253,7 +297,7 @@ def cmd_refresh(args):
         print("❌ 換新回應裡沒有權杖", file=sys.stderr)
         return 1
     keychain_write(new_tok, _expiry_comment(resp.get("expires_in")))
-    print(f"✓ 權杖已換新並存回鑰匙圈（{keychain_comment()}）")
+    print(f"✓ 權杖已換新並存回（{keychain_comment()}）")
     return 0
 
 
@@ -283,8 +327,13 @@ def pick_spores(args):
         for s in sorted(spores, key=lambda s: s["id"])[-args.recent:]:
             if s not in picked:
                 picked.append(s)
+    if args.within_days is not None:
+        floor = (datetime.now(TPE).date() - timedelta(days=args.within_days)).isoformat()
+        picked.extend(s for s in spores if s["date"] >= floor and s not in picked)
+        if not picked:
+            return []  # 這段期間沒有發 Threads，不是錯誤
     if not picked:
-        raise SystemExit("❌ 給 --spore N 或 --recent K")
+        raise SystemExit("❌ 給 --spore N、--recent K 或 --within-days D")
     return sorted(picked, key=lambda s: s["id"])
 
 
@@ -403,9 +452,27 @@ def add_metrics_cmd(spore_id, d_plus, batch, at, metrics):
     return " ".join(parts)
 
 
+def write_metrics(rec, batch, at):
+    """用 spore-db.py add-metrics 寫入（數字的唯一入口）。回傳錯誤訊息，成功回 None。"""
+    cmd = add_metrics_cmd(rec["spore"], rec["d_plus"], batch, at, rec["metrics"])
+    if not cmd:
+        return "沒有讀到任何數字，不寫"
+    argv = shlex.split(cmd)
+    r = subprocess.run([sys.executable, str(REPO / argv[1]), *argv[2:]],
+                       capture_output=True, text=True)
+    return None if r.returncode == 0 else (r.stderr or r.stdout).strip()
+
+
 def cmd_harvest(args):
+    if args.write and FIXTURE:
+        raise SystemExit("❌ fixture 模式不寫 spore-db")
+    if args.write and not args.batch:
+        raise SystemExit("❌ --write 要給 --batch（用這班敘事檔名，例如 batch-2026-12-23-4-spores）")
     tok = get_token()
     spores = pick_spores(args)
+    if not spores:
+        print(f"最近 {args.within_days} 天沒有 Threads 孢子，沒有東西要收。")
+        return 0
     now = datetime.now(TPE)
     at = args.at or now.strftime("%Y-%m-%d %H:%M")
     batch = args.batch or f"threads-api-poc-{now:%Y-%m-%d}"
@@ -445,6 +512,12 @@ def cmd_harvest(args):
                           "reposts": reposts, "comments": ins.get("replies"),
                           "shares": ins.get("shares")}
         rec["add_metrics"] = add_metrics_cmd(s["id"], rec["d_plus"], batch, at, rec["metrics"])
+        if args.write:
+            err = write_metrics(rec, batch, at)
+            if err:
+                rec["error"] = f"讀到了但沒寫進 spore-db：{err}"
+            else:
+                rec["written"] = True
         if args.show_replies or args.json:
             rec["replies"] = [{"depth": r["_depth"], "username": r.get("username"),
                                "timestamp": r.get("timestamp"), "permalink": r.get("permalink"),
@@ -460,7 +533,7 @@ def cmd_harvest(args):
         print(json.dumps(payload, ensure_ascii=False, indent=2))
         return 0 if all("error" not in r for r in results) else 1
 
-    print(f"# Threads API 唯讀收成 {at}（batch={batch}，不寫入 spore-db）\n")
+    print(f"# Threads API 唯讀收成 {at}（batch={batch}，{'寫入 spore-db' if args.write else '不寫入 spore-db'}）\n")
     for r in results:
         print(f"## #{r['spore']} {r['date']} D+{r['d_plus']} {r['slug']}")
         if "error" in r:
@@ -479,12 +552,70 @@ def cmd_harvest(args):
                 ind = "  " * ((rp["depth"] or 1) - 1)
                 txt = re.sub(r"\s+", " ", rp["text"])[:80]
                 print(f"     {ind}└ @{rp['username']} {(rp['timestamp'] or '')[:16]} {txt}")
+        if r.get("written"):
+            print("   ✓ 已寫進 spore-metrics.json\n")
+            continue
         print(f"   {r['add_metrics'] or '（沒有讀到任何數字，不產生 add-metrics 指令）'}\n")
     return 0 if all("error" not in r for r in results) else 1
 
 
+# ────────────────── replies：全帳號新留言 ──────────────────
+
+def cmd_replies(args):
+    """掃帳號所有貼文的回覆串，列出 --since 之後讀者留的話（含巢狀）。
+
+    取代「登入後看動態頁回覆分頁」。看不到的：別人在自己貼文提到我們（要 threads_manage_mentions）。
+    """
+    try:
+        since = datetime.strptime(args.since, "%Y-%m-%d %H:%M" if " " in args.since else "%Y-%m-%d")
+    except ValueError:
+        raise SystemExit("❌ --since 格式是 YYYY-MM-DD 或 'YYYY-MM-DD HH:MM'（台北時間）") from None
+    since = since.replace(tzinfo=TPE)
+    tok = get_token()
+    try:
+        posts = [p for page in api_pages("/me/threads", {"fields": "id,permalink,timestamp,text",
+                                                          "limit": 100}, tok) for p in page]
+    except ApiError as e:
+        print(f"❌ 讀 /me/threads 失敗：{e} {token_hint(e)}", file=sys.stderr)
+        return 1
+
+    def scan(post):
+        try:
+            return post, read_conversation(post["id"], tok), None
+        except ApiError as e:
+            return post, [], f"{e} {token_hint(e)}".strip()
+
+    found, errs = [], []
+    with ThreadPoolExecutor(max_workers=8) as ex:
+        for post, rows, err in ex.map(scan, posts):
+            if err:
+                errs.append({"permalink": post.get("permalink"), "error": err})
+            for r in rows:
+                if r.get("username") == OUR_USERNAME or not r.get("timestamp"):
+                    continue
+                at = datetime.strptime(r["timestamp"], "%Y-%m-%dT%H:%M:%S%z").astimezone(TPE)
+                if at >= since:
+                    found.append({"at": at.strftime("%Y-%m-%d %H:%M"), "username": r.get("username"),
+                                  "text": r.get("text") or "", "permalink": r.get("permalink"),
+                                  "depth": r["_depth"], "hide_status": r.get("hide_status"),
+                                  "post": post.get("permalink")})
+    found.sort(key=lambda r: r["at"])
+    if args.json:
+        print(json.dumps({"since": args.since, "posts_scanned": len(posts), "failed": errs,
+                          "replies": found}, ensure_ascii=False, indent=2))
+        return 1 if errs else 0
+    print(f"# {args.since} 之後的讀者留言：{len(found)} 則（掃了 {len(posts)} 則貼文，失敗 {len(errs)} 則）\n")
+    for r in found:
+        print(f"## {r['at']} @{r['username']}（第 {r['depth'] or '?'} 層）{r['permalink']}")
+        print(f"   在 {r['post']}")
+        print("   " + r["text"].replace("\n", "\n   ") + "\n")
+    for e in errs:
+        print(f"⚠️ 沒讀到 {e['permalink']}：{e['error']}")
+    return 1 if errs else 0
+
+
 def main():
-    p = argparse.ArgumentParser(description="Threads 官方 API 唯讀試做（只 GET、不寫 spore-db）")
+    p = argparse.ArgumentParser(description="Threads 官方 API 唯讀（只 GET；harvest --write 才寫 spore-db）")
     sub = p.add_subparsers(dest="cmd", required=True)
     s = sub.add_parser("setup", help="隱藏輸入權杖，換長期後存進鑰匙圈")
     s.add_argument("--long-lived", action="store_true", help="手上已經是長期權杖，直接存")
@@ -493,14 +624,19 @@ def main():
     h = sub.add_parser("harvest", help="抓孢子的成效與回覆串，印出 add-metrics 指令")
     h.add_argument("--spore", type=int, action="append", help="spore id，可重複")
     h.add_argument("--recent", type=int, default=0, help="最近 K 則 Threads 孢子")
+    h.add_argument("--within-days", type=int, default=None, help="最近 D 天發的 Threads 孢子全收")
+    h.add_argument("--write", action="store_true", help="直接寫進 spore-metrics.json（要給 --batch）")
     h.add_argument("--batch", default=None, help="預設 threads-api-poc-YYYY-MM-DD")
     h.add_argument("--at", default=None, help="預設現在（TPE）")
     h.add_argument("--show-replies", action="store_true", help="列出每則回覆（含巢狀縮排）")
     h.add_argument("--json", action="store_true", help="整包 JSON 印到 stdout")
     h.add_argument("--out", default=None, help="另存 JSON 檔（不要存進 repo）")
+    rp = sub.add_parser("replies", help="掃全帳號貼文，列出某個時間之後的讀者留言（含巢狀）")
+    rp.add_argument("--since", required=True, help="YYYY-MM-DD 或 'YYYY-MM-DD HH:MM'（台北時間）")
+    rp.add_argument("--json", action="store_true")
     args = p.parse_args()
     return {"setup": cmd_setup, "whoami": cmd_whoami, "refresh": cmd_refresh,
-            "harvest": cmd_harvest}[args.cmd](args)
+            "harvest": cmd_harvest, "replies": cmd_replies}[args.cmd](args)
 
 
 if __name__ == "__main__":

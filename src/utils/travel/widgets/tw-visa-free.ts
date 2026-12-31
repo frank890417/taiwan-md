@@ -10,6 +10,7 @@
  * 版面包裝（2026-12 T5b）：選擇器與答案卡包在 .tv-visa-top、兩個註記收合包在 .tv-visa-more，
  * 容器夠寬時（visa.css）各自左右並排；文字與資料不變。
  */
+import { pickLoc, tx, txTree } from '../../../i18n/overlay.ts';
 import { esc, type TravelWidget } from '../render-core';
 
 const S = {
@@ -46,6 +47,17 @@ const S = {
     notesN: (n: number) => `Notes (${n})`,
   },
 };
+
+function visaCopy(lang: string): typeof S.en {
+  if (lang === 'en') return S.en;
+  return {
+    ...txTree(S.en, lang, S.zh),
+    seeN: (n) =>
+      tx('See countries ({n})', lang, '看 {n} 國').replace('{n}', String(n)),
+    notesN: (n) =>
+      tx('Notes ({n})', lang, '註記（{n}）').replace('{n}', String(n)),
+  };
+}
 
 const CLIENT = `(function(){
   var roots=document.querySelectorAll('.tv-visa');
@@ -95,8 +107,8 @@ const widget: TravelWidget = {
     const v = ctx.visa;
     if (!v || !v.verifiedAt || !Array.isArray(v.groups) || !v.groups.length)
       return '';
-    const s = ctx.zh ? S.zh : S.en;
-    const name = (c: { zh: string; en: string }) => (ctx.zh ? c.zh : c.en);
+    const s = ctx.zh ? S.zh : visaCopy(ctx.lang);
+    const name = (c: { zh: string; en: string }) => pickLoc(c, ctx.lang);
     ctx.useSource({
       url: v.sourceUrl,
       name: v.sourceName,
@@ -179,7 +191,7 @@ const widget: TravelWidget = {
       .join('');
     const general = (v.notes ?? [])
       .filter((n) => !n.internal)
-      .map((n) => `<li>${esc(ctx.zh ? n.zh : n.en)}</li>`)
+      .map((n) => `<li>${esc(pickLoc(n, ctx.lang))}</li>`)
       .join('');
 
     return (
@@ -199,7 +211,7 @@ const widget: TravelWidget = {
         ? `<details class="tv-visa-notesbox"><summary>${esc(s.notes)}</summary><ul class="tv-visa-notes">${general}</ul></details>`
         : '') +
       (foot || general ? '</div>' : '') +
-      `<span class="tv-fact-stale" hidden>${ctx.zh ? '可能已變動' : 'May have changed'}</span></div>`
+      `<span class="tv-fact-stale" hidden>${ctx.zh ? '可能已變動' : tx('May have changed', ctx.lang, '可能已變動')}</span></div>`
     );
   },
 };

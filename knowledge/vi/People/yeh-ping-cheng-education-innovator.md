@@ -1,16 +1,16 @@
 ---
-title: 'Diệp Bính Thành'
-description: 'Giáo sư Khoa Điện-Điện tử, Đại học Quốc gia Đài Loan, tác giả nền tảng PaGamO dựa trên trò chơi vì không hài lòng với phương pháp giáo dục truyền thống, đã giành giải thưởng Giáo dục Tái tưởng tượng toàn cầu năm 2014'
+title: 'Diệp Bính Thành (Yeh Bing-cheng)'
+description: 'Giáo sư khoa Điện tử tại Đại học Quốc gia Đài Loan, người đã tạo ra nền tảng học tập trò chơi hóa PaGamO vì không hài lòng với giáo dục nhồi nhét, giành giải thưởng đổi mới giáo dục toàn cầu năm 2014.'
 date: 2026-03-20
 category: 'People'
 tags:
   [
     'Giáo dục',
-    'Giáo dục Lật ngược',
+    'Giáo dục đảo ngược',
     'PaGamO',
-    'Học tập dựa trên trò chơi',
+    'Học tập trò chơi hóa',
     'Đại học Quốc gia Đài Loan',
-    'Đổi mới Giáo dục',
+    'Đổi mới giáo dục',
   ]
 subcategory: '教育與社會'
 author: 'Taiwan.md'
@@ -20,49 +20,50 @@ lastHumanReview: false
 readingTime: 5
 curation: 'incubating'
 translatedFrom: 'People/葉丙成.md'
-sourceCommitSha: '69b3afd91'
-sourceContentHash: 'sha256:340bb6abbf6b93a5'
-sourceBodyHash: 'sha256:f85ae58b5cc5815d'
-translatedAt: '2026-09-20T22:14:49.086584+00:00'
+sourceCommitSha: 'ae70739905'
+sourceContentHash: 'sha256:bb77011cb83fd260'
+sourceBodyHash: 'sha256:c6971609c3ac11e4'
+translatedAt: '2026-12-30T09:32:12+08:00'
+translatedBy: 'ollama:gemma4:26b'
 ---
 
-# Diệp Bính Thành: Từ Lớp Xác Suất đến Cuộc Cách Mạng Giáo Dục Dựa Trên Trò Chơi
+# Diệp Bính Thành: Từ lớp học xác suất đến cuộc cách mạng giáo dục bằng trò chơi
 
-> **30 giây nhìn lại:** Giáo sư Diệp Bính Thành (葉丙成) từ Khoa Điện-Điện tử, Đại học Quốc gia Đài Loan, vào năm 2013 đã dẫn dắt sinh viên xây dựng PaGamO — một trò chơi trực tuyến cho phép học sinh "đánh quái vật và chiếm lãnh thổ" để thực hành kiến thức các môn học. Năm 2014, PaGamO đã nổi bật giữa 1.500 phương án toàn cầu và giành được giải Wharton-QS Reimagine Education Award. Câu nói được trích dẫn thường xuyên nhất của ông là: "Học sinh không phải là không yêu thích học tập, mà là không thích học tập nhàm chán." [^1]
+> **Tóm tắt trong 30 giây:** Giáo sư khoa Điện tử tại Đại học Quốc gia Đài Loan (NTU) Diệp Bính Thành (Yeh Bing-cheng) đã dẫn dắt sinh viên xây dựng PaGamO vào năm 2013 — một trò chơi trực tuyến cho phép học sinh "đánh quái chiếm lãnh thổ" để ôn luyện kiến thức các môn học. Năm 2014, từ 427 đơn vị dự thi tại 43 quốc gia, PaGamO đã cùng với PhET của Đại học Colorado (Hoa Kỳ) giành giải Quán quân chung cuộc tại giải thưởng Wharton-QS Reimagine Education Award. Câu nói thường được ông trích dẫn nhất là: "Học sinh không phải không yêu việc học, mà là không yêu cách học nhàm chán."[^1]
 
-## Một nước cờ táo bạo trong lớp học xác suất
+## Sự nổi loạn từ một lớp học xác suất
 
-Năm 2012, trong phòng học xác suất của Khoa Điện-Điện tử Đại học Quốc gia Đài Loan, một điều đã khiến Diệp Bính Thành quyết định hành động khác biệt. Ông nhìn thấy những học sinh có thành tích xuất sắc ngồi trong lớp học, nhưng ánh mắt của họ lại hướng về phía ngoài cửa sổ — họ ghi nhớ được các công thức, nhưng không thực sự hiểu tại sao cần phải học chúng. Phương pháp giáo dục truyền thống đã huấn luyện "trả lời đúng" rất tốt, nhưng bản năng "muốn biết" lại dần tắt dần.
+Năm 2012, trong một tiết học về xác suất tại khoa Điện tử của Đại học Quốc gia Đài Loan, có một điều đã khiến Diệp Bính Thành quyết định phải làm khác đi. Ông nhìn những sinh viên có thành tích xuất sắc ngồi trong lớp nhưng ánh mắt lại lơ đãng nhìn ra ngoài cửa sổ — họ nhớ được công thức, nhưng không thực sự hiểu tại sao mình cần phải học chúng. Giáo dục nhồi nhét rèn luyện rất tốt kỹ năng "trả lời đúng", nhưng bản năng "muốn tìm hiểu" thì lại dần bị dập tắt.
 
-Ông bắt đầu với lớp học lật ngược (Flipped Classroom): sinh viên xem video tại nhà để chuẩn bị, còn thời gian lớp học dành cho thảo luận và giải bài tập. Đây là một phương pháp bất thường tại Đài Loan vào thời điểm đó, nhưng nó đã thay đổi rõ ràng không khí của lớp học. Tuy nhiên, ông muốn đạt được nhiều hơn.
+Ông quyết định bắt đầu với mô hình lớp học đảo ngược (Flipped Classroom): học sinh về nhà xem video chuẩn bị trước, thời gian trên lớp dành cho thảo luận và giải quyết vấn đề. Vào thời điểm đó tại Đài Loan, đây là một phương pháp khác biệt, nhưng nó đã làm thay đổi rõ rệt bầu không khí trong lớp học của ông. Tuy nhiên, ông vẫn muốn tiến xa hơn nữa.
 
-## PaGamO: Đóng gói sách giáo khoa thành một trò chơi
+## PaGamO: Biến sách giáo khoa thành trò chơi
 
-Năm 2013, Diệp Bính Thành cùng với học sinh đã tạo ra PaGamO (từ tiếng Đài "đánh Game học" — đánh trò chơi để học). Logic thiết kế rất đơn giản: học sinh thích chơi điện tử vì trò chơi có phản hồi tức thời, có sự cạnh tranh, có cảm giác thành tích. Vậy tại sao không đưa những cơ chế này vào quá trình học tập?
+Năm 2013, Diệp Bính Thành cùng sinh viên đã tạo ra PaGamO (tên gọi lấy cảm hứng từ cụm từ tiếng Đài Loan "đánh game để học"). Logic thiết kế rất trực diện: học sinh thích chơi điện tử vì trò chơi có phản hồi tức thì, có tính cạnh tranh và cảm giác đạt được thành tựu. Vậy tại sao không đưa những cơ chế này vào việc học?
 
-Trong PaGamO, học sinh trả lời các câu hỏi để "chiếm" các lãnh thổ ảo trên bản đồ, cạnh tranh với các bạn. Trả lời đúng = mở rộng lãnh thổ; trả lời sai = bị xâm chiếm. Lớp vỏ trò chơi bao quanh những bài tập học tập thực sự. Vì muốn giành chiến thắng và không muốn thua cuộc, học sinh tự động tìm kiếm công thức. [^2]
+Trong PaGamO, học sinh trả lời các câu hỏi để "chiếm đóng" lãnh thổ trên bản đồ ảo, tạo nên sự cạnh tranh giữa các bạn cùng lớp. Trả lời đúng = mở rộng bản đồ; trả lời sai = bị xâm chiếm. Lớp vỏ trò chơi hóa bao bọc bên trong chính là việc ôn luyện kiến thức thực thụ. Để không thua trong cuộc chiến công thành, học sinh sẽ tự mình tìm tòi tra cứu công thức.[^2]
 
-Năm 2014, PaGamO đã giành được giải nhất trong cuộc tuyển chọn Wharton-QS Reimagine Education Award, vượt qua hơn 1.500 phương án đổi mới giáo dục từ khắp nơi trên thế giới. Giải thưởng này đã giúp đổi mới giáo dục Đài Loan lần đầu tiên nhận được sự chú ý quốc tế. [^3]
+Năm 2014, PaGamO đã cùng với PhET giành giải Quán quân chung cuộc tại kỳ Wharton-QS Reimagine Education Award đầu tiên, chia nhau giải thưởng trị giá NT$1,6 triệu (50.000 USD), được tuyển chọn từ 427 đơn vị dự thi của 43 quốc gia.[^3]
 
-Nền tảng sau đó đã mở rộng ra hàng ngàn trường học khắp Đài Loan, và tiến vào thị trường giáo dục ở Hồng Kông, Singapore và các nước khác, bao gồm các môn học như toán học, tiếng Anh, thiết kế lập trình.
+Nền tảng này sau đó đã mở rộng ra hàng nghìn trường học trên khắp Đài Loan và tiến vào thị trường giáo dục tại Hồng Kông, Singapore cùng nhiều nơi khác, với các môn học bao gồm Toán học, Tiếng Anh, Lập trình, v.v.
 
-## Từ công cụ đến chiến trường quan điểm
+## Từ công cụ đến chiến trường của những tư tưởng
 
-Diệp Bính Thành không dừng lại ở tầng công cụ. Ông đã phát biểu lâu dài trên các diễn đàn công khai về chế độ tuyển sinh, giáo dục năng lực, học tập kỹ thuật số, đồng thời xuất bản nhiều cuốn sách về giáo dục và tích tụ lượng lớn người theo dõi trên phương tiện truyền thông xã hội.
+Diệp Bính Thành không dừng lại ở mức độ công cụ. Ông đã lên tiếng lâu dài trên các diễn đàn công cộng về chế độ thi cử, giáo dục năng lực và học tập kỹ thuật số, đồng thời xuất bản nhiều tác phẩm về giáo dục và tích lũy được lượng người theo dõi lớn trên mạng xã hội.
 
-Lập trường cốt lõi của ông không bao giờ thay đổi: giáo dục Đài Loan đã huấn luyện khả năng "trả lời đúng câu hỏi" của học sinh, nhưng không nuôi dạy khả năng "đặt ra câu hỏi tốt" và "giải quyết vấn đề thực tế". Ông cho rằng, trong thời đại AI nhanh chóng tiếp quản "bộ nhớ và tính toán", các trường học Đài Loan vẫn đang kiểm tra những khả năng dễ bị thay thế nhất. Phê bình này không phải là cáo buộc đối với giáo viên, mà là thắc mắc về toàn bộ thiết kế hệ thống.
+Quan điểm cốt lõi của ông vẫn không thay đổi: Giáo dục Đài Loan đã rèn luyện cho học sinh khả năng "trả lời đúng câu hỏi", nhưng chưa bồi dưỡng được khả năng "đặt ra những câu hỏi hay" và "giải quyết các vấn đề thực tế". Ông cho rằng, trong kỷ nguyên mà AI đang nhanh chóng tiếp quản việc "ghi nhớ và tính toán", các trường học tại Đài Loan vẫn đang kiểm tra những năng lực dễ bị thay thế nhất. Sự phê phán này không phải là lời cáo buộc nhắm vào giáo viên, mà là sự chất vấn đối với toàn bộ thiết kế của hệ thống.
 
-**Đọc thêm:**
+**Đọc thêm**:
 
-- [[黃國珍]] — Một nhà cải cách giáo dục khác thúc đẩy giáo dục về năng lực đọc hiểu ở Đài Loan
-- [[呂冠緯]] — Chủ tịch nền tảng Giáo dục Quân Nhất, từ bỏ y học để dạy học và xây dựng phiên bản Đài Loan của Khan Academy
-- [[嚴長壽]] — Doanh nhân xã hội chuyển từ ngành du lịch sang giáo dục khu vực hẻo lánh
-- [[唐鳳]] — Điểm giao thoa giữa quản trị kỹ thuật số và đổi mới giáo dục
+- [Hoàng Quốc Trân](/vi/people/huang-kuo-chen) — Một nhà đổi mới giáo dục khác đang thúc đẩy giáo dục năng lực đọc hiểu tại Đài Loan
+- [Lữ Quán Vĩ](/vi/people/lu-guan-wei-junyiacademy-founder) — Chủ tịch nền tảng giáo dục Junyi, người từ bỏ ngành y để theo nghiệp giáo dục, xây dựng "Khan Academy phiên bản Đài Loan"
+- [Nghiêm Trường Thọ](/vi/people/stanley-yen) — Doanh nhân xã hội chuyển hướng từ ngành du lịch sang giáo dục vùng sâu vùng xa
+- [Đường Phụng](/vi/people/audrey-tang) — Điểm giao thoa giữa quản trị kỹ thuật số và đổi mới giáo dục
 
-## Tham khảo
+## Tài liệu tham khảo
 
-[^1]: Diệp Bính Thành đã lặp lại câu này trong nhiều bài nói công khai và phỏng vấn truyền thông, bao gồm TEDx Taipei 2014 và chuyên đề giáo dục tại _Đạo Hạ Tạp Chí_. Văn bản gốc được tìm thấy trong các báo cáo truyền thông khác nhau.
+[^1]: Diệp Bính Thành đã lặp lại câu nói này trong nhiều bài diễn thuyết công khai và phỏng vấn truyền thông, bao gồm TEDx Taipei 2014 và chuyên đề giáo dục của tạp chí _天下雜誌_ (CommonWealth Magazine). Nguyên văn có tại các báo cáo truyền thông.
 
-[^2]: [Giới thiệu chính thức PaGamO](https://www.pagamo.com/) — Giải thích về cơ chế trò chơi của PaGamO
+[^2]: [Giới thiệu chính thức về PaGamO](https://www.pagamo.com/) — Giải thích cơ chế trò chơi PaGamO
 
-[^3]: [Giải thưởng Giáo dục Tái tưởng tượng Wharton-QS 2014](https://www.reimagine-education.com/) — Giải thưởng đổi mới giáo dục toàn cầu, hàng năm tuyển chọn những đổi mới giáo dục đặc sắc nhất; PaGamO giành được giải nhất "Học tập dựa trên trò chơi" năm 2014
+[^3]: [Knowledge at Wharton: A Glimpse of the Future: The ‘Oscars of Innovation in Higher Education’](https://knowledge.wharton.upenn.edu/article/glimpse-future-oscars-innovation-higher-education/) — Báo cáo của Trường Kinh doanh Wharton về giải thưởng đầu tiên: 427 đơn vị từ 43 quốc gia, PaGamO và PhET cùng giành giải Quán quân chung cuộc, chia nhau giải thưởng NT$1,6 triệu (50.000 USD)

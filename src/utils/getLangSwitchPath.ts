@@ -1,3 +1,4 @@
+import { translationFiles } from './translation-files.mjs';
 import { readFile, readdir } from 'fs/promises';
 import { resolve } from 'path';
 import type { Lang } from '../config/languages';
@@ -106,6 +107,8 @@ async function loadPrebuiltRegistry(): Promise<LangMapRegistry | null> {
         { toZh: Record<string, string>; fromZh: Record<string, string> }
       >;
     } = JSON.parse(raw);
+    if (NON_DEFAULT_ENABLED_LANGS.some((lang) => !data.registry[lang]))
+      return null;
     const registry: LangMapRegistry = new Map();
     for (const lang of NON_DEFAULT_ENABLED_LANGS) {
       const entry = data.registry[lang];
@@ -154,8 +157,13 @@ async function buildLangMapRegistryUncached(): Promise<LangMapRegistry> {
     const translationsRaw: Record<string, string> = JSON.parse(raw);
     // Defensive filter: drop entries whose zh target doesn't exist on disk.
     const validZh = await getValidZhFiles();
+    const files = await translationFiles(
+      resolve(process.cwd(), 'knowledge'),
+      NON_DEFAULT_ENABLED_LANGS,
+    );
     for (const [lf, zf] of Object.entries(translationsRaw)) {
-      if (validZh.has(zf)) translations[lf] = zf;
+      if (validZh.has(zf) && files.has(lf.normalize('NFC')))
+        translations[lf] = zf;
     }
   } catch {
     return registry;

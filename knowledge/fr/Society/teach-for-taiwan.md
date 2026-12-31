@@ -21,10 +21,10 @@ lastVerified: 2026-04-08
 lastHumanReview: true
 readingTime: 12
 translatedFrom: 'Society/為台灣而教TFT.md'
-sourceCommitSha: '4b6d28c54'
-sourceContentHash: 'sha256:d24206673c791f9a'
-sourceBodyHash: 'sha256:2ed9c66e6cdd44d6'
-translatedAt: '2026-05-09T14:31:09Z'
+sourceCommitSha: '60650584a3'
+sourceContentHash: 'sha256:d6b1f1e0cfa232da'
+sourceBodyHash: 'sha256:1a41300d52188e05'
+translatedAt: '2026-12-22T18:21:46.166192+00:00'
 ---
 
 > **En 30 secondes :** Taïwan se classe parmi les meilleurs au monde au PISA, mais les élèves défavorisés accusent jusqu'à six ans de retard sur leurs pairs. En 2014, Liu An-Ting, diplômée de Princeton à 24 ans, a fondé Teach For Taiwan (TFT) avec deux mille dollars taïwanais, en envoyant des diplômés des meilleures universités enseigner deux ans dans des écoles rurales. Onze ans plus tard, plus de quatre cents enseignants TFT sont présents dans quatre-vingt-cinq établissements répartis dans neuf comtés, aux côtés de plus de sept mille enfants. Huit anciens élèves sur dix restent dans le domaine de l'éducation. Mais les critiques n'ont jamais cessé : six semaines de formation suffisent-elles ? Les élites citadines comprennent-elles vraiment les communautés rurales ? S'agit-il d'une solution systémique, ou d'une nouvelle forme d'invasion culturelle bien intentionnée ?
@@ -37,19 +37,19 @@ Elle avait 26 ans. Elle venait de passer deux ans dans les quartiers scolaires l
 
 Dans sa bouche, « chance » n'était pas une figure de style. Elle voulait dire : le fait même que vous soyez assis ici à écouter ce discours est le résultat d'une injustice. Qu'allez-vous faire de cette injustice ?
 
-## Un écart de six ans : le chiffre que l'éducation taïwanaise préférerait ignorer
+## Six ans d'écart : les chiffres que le système éducatif taïwanais refuse de regarder en face
 
-Les résultats scolaires de Taïwan se classent parmi les meilleurs au monde. Au PISA, les élèves taïwanais figurent régulièrement dans le top dix mondial en mathématiques et en sciences. Mais si l'on déplace le regard de la moyenne vers l'écart entre les meilleurs et les moins bons résultats, Taïwan a un moment été numéro un mondial[^2].
+Les performances éducatives de Taïwan figurent parmi les meilleures au monde. Lors des tests PISA, les résultats des élèves taïwanais en mathématiques se sont classés dans le top 5 mondial lors des sept évaluations menées entre 2006 et 2025, tandis qu'en sciences, ils occupaient la 4e place en 2025[^21]. Cependant, si l'on déplace l'objectif de la moyenne pour se concentrer sur l'écart entre les scores les plus élevés et les plus bas, on s'aperçoit que Taïwan a autrefois été le premier au monde[^2].
 
-Les chiffres parlent d'eux-mêmes : les enfants issus des milieux les plus défavorisés accusent jusqu'à six ans de retard sur ceux des familles aisées[^3]. La probabilité d'accéder à l'université est 3,32 fois plus élevée pour un élève de Taipei que pour un élève d'une zone rurale[^4]. À l'échelle nationale, 814 écoles primaires sont classées « reculées », accueillant près de cent mille élèves, soit 5,3 % du total[^5].
+Les chiffres sont les suivants : les enfants issus des milieux socio-économiques les plus défavorisés accusent un retard de performance scolaire allant jusqu'à six ans par rapport aux enfants de familles privilégiées[^3]. La probabilité qu'un élève de Taipei soit admis à l'université est 3,32 fois supérieure à celle d'un élève des zones reculées[^4]. À Taïwan, 814 écoles primaires sont classées comme « reculées » ; elles accueillent près de cent mille élèves, soit 5,3 % de l'effectif national[^5].
 
-La taille moyenne des classes dans ces écoles est de 14,4 élèves, soit la moitié de la moyenne nationale. Le ratio élèves-enseignants semble meilleur en apparence (6 pour 1, contre 11,17 pour 1 au niveau national), mais ce chiffre masque le vrai problème : ce ne sont pas les enseignants qui sont trop nombreux, ce sont les élèves qui fuient. Et parmi ceux qui restent, les enseignants contractuels représentent 19,8 % des effectifs (contre 14,1 % en moyenne nationale)[^5].
+Le nombre moyen d'élèves par classe dans les écoles reculées est de 14,4, soit seulement la moitié de la moyenne nationale. Le ratio enseignants-élèves semble meilleur en apparence (6:1 contre 11,17:1 au niveau national), mais ce chiffre masque le véritable problème : il ne s'agit pas d'un surplus d'enseignants, mais d'une érosion constante des effectifs d'élèves. De plus, parmi les enseignants restants, les professeurs remplaçants représentent 19,8 % du personnel (contre une moyenne nationale de 14,1 %)[^5].
 
-Durée moyenne de présence des enseignants dans les écoles reculées : 4,5 ans[^6].
+Nombre d'années moyen de présence des enseignants dans les écoles reculées : 4,5 ans[^6].
 
-> « Beaucoup d'écoles rurales ouvrent des postes d'enseignants et ne reçoivent aucune candidature. » Ce n'est pas une question de salaire — la grille salariale des enseignants est nationale et uniforme. C'est parce que les jeunes enseignants ne veulent pas passer leurs plus belles années dans un endroit sans supérette, avec un signal téléphonique défaillant, où vous êtes le seul venu de l'extérieur une fois les cours terminés.
+> « De nombreuses écoles rurales affichent des postes vacants, mais personne ne postule. » Ce n'est pas à cause du salaire, car la rémunération des enseignants est uniformisée sur tout le territoire. C'est parce que les jeunes professeurs ne veulent pas passer les meilleures années de leur vie dans un endroit sans supérette, où le signal mobile est intermittent et où, après l'école, vous êtes la seule personne extérieure dans tout le village.
 
-Voilà la question à laquelle TFT tente de répondre : si les meilleurs enseignants ne vont pas dans les zones rurales, comment les enfants de ces zones peuvent-ils s'en sortir ?
+C'est précisément à cette question que la TFT tente de répondre : si les meilleurs enseignants refusent d'aller dans les zones reculées, comment les enfants de ces régions pourront-ils s'en sortir ?
 
 ## Deux mille dollars et une diplômée de Princeton
 
@@ -146,42 +146,44 @@ Dans les salles de classe des écoles rurales, les néons clignotent parfois. La
 
 ## Références
 
-[^1]: [Womany : Discours de Liu An-Ting à la cérémonie de remise des diplômes de Cheng Kung — « Que faites-vous de votre chance ? »](https://womany.net/read/article/10943) — Texte intégral du discours de 2016, incluant l'histoire d'A-Wei et le développement complet du thème de la « chance ».
+[^1]: [Woman's Magazine : Liu An-ting prononce un discours lors de la remise des diplômes de l'Université Nationale de Success : « Que faites-vous de votre chance ? »](https://womany.net/read/article/10943) — Texte intégral du discours de remise des diplômes de l'Université Nationale de Success en 2016, incluant l'histoire d'A-Wei et le contexte complet de la thématique de la « chance ».
 
-[^2]: [UDN : Analyse des résultats taïwanais au PISA 2022](https://udn.com/news/story/6885/7620793) — Évolution historique de l'écart entre les groupes à haut et bas résultats, de 42 % de variance inter-établissements en 2012 à 38 % en 2022.
+[^2]: [UDN : Analyse des résultats de Taïwan pour PISA 2022](https://udn.com/news/story/6885/7620793) — La variation interscolaire de PISA est passée de 42 % en 2012 à 38 % en 2022, montrant une évolution historique de l'écart entre les groupes de scores élevés et faibles.
 
-[^3]: [TFT officiel : Les défis que nous observons](https://www.teach4taiwan.org/challenge/thinkings/) — Analyse systémique des inégalités éducatives à Taïwan par TFT, définition du cadre 3A, donnée clé sur le retard de six ans des élèves défavorisés.
+[^3]: [Officiel TFT : Les défis que nous observons](https://www.teach4taiwan.org/challenge/thinkings/) — Analyse systémique de l'inégalité éducative à Taïwan par la TFT, définition du cadre 3A, données clés montrant un retard de six ans pour les élèves défavorisés.
 
-[^4]: [HundrED : Teach for Taiwan](https://hundred.org/en/innovations/teach-for-taiwan) — Évaluation internationale du modèle TFT par l'organisation finlandaise d'innovation éducative, incluant la reconnaissance du ministère en 2018 et l'écart de 3,32 fois dans l'accès à l'université.
+[^4]: [HundrED : Teach for Taiwan](https://hundred.org/en/innovations/teach-for-taiwan) — Évaluation internationale du modèle TFT par l'organisation finlandaise d'innovation éducative, incluant la reconnaissance des stages de formation des enseignants par le ministère de l'Éducation en 2018 et un écart de taux de réussite de 3,32 fois à Taipei.
 
-[^5]: [Bureau des statistiques du ministère de l'Éducation : statistiques sur les écoles des zones reculées](https://stats.moe.gov.tw/files/brief/) — Données officielles : 814 écoles primaires reculées, 99 461 élèves (5,31 %), taille de classe de 14,4 élèves, part de 19,8 % d'enseignants contractuels.
+[^5]: [Bureau des statistiques du Ministère de l'Éducation : Statistiques sur les écoles des zones reculées](https://stats.moe.gov.tw/files/brief/) — Données gouvernementales directes : 814 écoles primaires en zone reculée, 99 461 élèves (5,31 %), effectif moyen de 14,4 élèves par classe, taux d'enseignants remplaçants de 19,8 %.
 
-[^6]: [Fondation Zhi Shan : rapport sur les difficultés des enseignants ruraux](https://www.zhi-shan.org/article/12/3440) — Durée moyenne de présence de 4,5 ans dans les écoles reculées, part de 13,5 % d'enseignants de moins de 30 ans (contre 9,4 % au niveau national).
+[^6]: [Fondation Tzu Shan : Rapport sur les difficultés des enseignants en zone rurale](https://www.zhi-shan.org/article/12/3440) — Ancienneté moyenne des enseignants dans les écoles reculées : 4,5 ans ; proportion d'enseignants de moins de 30 ans : 13,5 % (contre 9,4 % au niveau national).
 
-[^7]: [Wikipédia : Liu An-Ting](https://zh.wikipedia.org/zh-tw/劉安婷) — Biographie, parcours scolaire, prix de thèse à Princeton, contexte familial (Fondation Linye Sheng), vérifié par recoupement de sources.
+[^7]: [Wikipédia : Liu An-ting](https://zh.wikipedia.org/zh-tw/劉安婷) — Informations biographiques, formation académique, prix de la thèse de Princeton, contexte familial (Fondation Lin Yeh Sheng), vérifié par recoupement de plusieurs sources.
 
-[^8]: [Social Enterprise Insights : Liu An-Ting — Du Ghana à Taïwan](https://www.seinsights.asia/article/1848) — Expériences bénévoles internationales pendant les quatre années à Princeton (Ghana, Haïti, prison aux États-Unis, Genève, Paris, Cambodge).
+[^8]: [SIEW : Liu An-ting — Du Ghana à Taïwan](https://www.seinsights.asia/article/1848) — Expériences de volontariat international durant ses quatre années à Princeton (Ghana, Haïti, prisons américaines, Genève, Paris, Cambodge).
 
-[^9]: [TFT officiel : À propos](https://www.teach4taiwan.org/about/) — Historique de la fondation, origines dans le camp d'entreprise sociale de 2013, neuf premières personnes dans huit écoles en 2014, historique d'enregistrement juridique.
+[^9]: [Officiel TFT : À propos de nous](https://www.teach4taiwan.org/about/) — Processus de fondation, origine des camps d'entrepreneuriage social en 2013, première promotion de neuf personnes dans huit écoles en 2014, historique de l'enregistrement juridique.
 
-[^10]: [Wikipédia : Teach For All](https://en.wikipedia.org/wiki/Teach_For_All) — Réseau mondial du modèle Teach For America, présent dans plus de 62 pays ; TFT en est la branche taïwanaise.
+[^10]: [Wikipédia : Teach For All](https://en.wikipedia.org/wiki/Teach_For_All) — Réseau mondial basé sur le modèle Teach For America, couvrant actuellement plus de 62 pays, dont la TFT est la branche taïwanaise.
 
-[^11]: [Taiwan Panorama : Reportage sur TFT et l'éducation rurale](https://www.taiwan-panorama.com/en-us/Articles/Details?Guid=4460c37f-237f-4895-a213-4df718fd2d96) — Publication gouvernementale, incluant le cas de l'école Zhengmin, l'association ThereforEd de Wu Jia-Hui, l'histoire grand-parents/anglais à Pingtung, et le démarrage à deux mille dollars.
+[^11]: [Magazine Taiwan Guanghua : Reportage de la TFT sur l'éducation en zone rurale](https://www.taiwan-panorama.com/en-us/Articles/Details?Guid=4460c37f-237f-4895-a213-4df718fd2d96) — Publication gouvernementale, incluant des exemples d'écoles primaires publiques, Wu Jia-hui (ThereforEd), l'histoire des grands-parents et petits-enfants en anglais à Pingtung, débutant avec NT$2 000.
 
-[^12]: [TFT officiel : Recrutement](https://www.teach4taiwan.org/recruitment/) — Enseignement à temps plein sur deux ans, salaire mensuel de quarante mille TWD, plus de 500 heures de formation, six semaines de formation intensive.
+[^12]: [Officiel TFT : Informations de recrutement](https://www.teach4taiwan.org/recruitment/) — Enseignement à plein temps pendant deux ans, salaire mensuel de NT$40 000, plus de 500 heures de formation, six semaines de formation intensive.
 
-[^13]: [CommonWealth Magazine : Données de recrutement de la 6e promotion TFT](https://www.cw.com.tw/article/5096675) — 694 candidats, 63 admis, 49 déployés, processus de sélection en trois étapes.
+[^13]: [CommonWealth Magazine : Données de recrutement de la 6ème promotion de la TFT](https://www.cw.com.tw/article/5096675) — 694 candidats, 63 admis, 49 en poste, processus de sélection en trois étapes.
 
-[^14]: [TFT officiel : Impact](https://www.teach4taiwan.org/impact/) — Données cumulées les plus récentes : 400+ enseignants, 7 000+ élèves, 85 établissements, 9 comtés, couverture de 40 %+ à Hengchun, 80 %+ d'anciens élèves restant dans l'éducation.
+[^14]: [Officiel TFT : Impact](https://www.teach4taiwan.org/impact/) — Dernières données cumulées : plus de 400 enseignants, plus de 7 000 élèves, 85 écoles, 9 comtés/villes, taux de couverture de plus de 40 % à Hengchun, plus de 80 % d'alumni restant dans le domaine de l'éducation.
 
-[^15]: [Cheers : Réflexions de Liu An-Ting sur le TEDx](https://www.cheers.com.tw/article/article.action?id=5076408) — Liu An-Ting décrit les effets inattendus de son discours TED et la façon dont les médias ont transformé un mouvement systémique en récit héroïque.
+[^15]: [Cheers : Réflexion sur le TEDx de Liu An-ting](https://www.cheers.com.tw/article/article.action?id=5076408) — Liu An-ting relate les effets imprévus de sa conférence TED et réfléchit à la manière dont les médias ont cadré un mouvement systémique comme une histoire de héros individuel.
 
-[^16]: [Cheers : « Ne croyez pas en moi personnellement »](https://www.cheers.com.tw/article/article.action?id=5086065) — Citation originale de Liu An-Ting : « Ce qui a de l'influence, ce n'est pas moi, c'est la conviction en laquelle je crois. »
+[^16]: [Cheers : Ne croyez pas en moi personnellement](https://www.cheers.com.tw/article/article.action?id=5086065) — Citation directe de Liu An-ting lors d'un entretien : « Ce qui a de l'influence, ce n'est pas ma personne, mais les convictions auxquelles je crois. »
 
-[^17]: [NPOst : Suggestions à TFT](https://npost.tw/archives/6898) — Critique externe la plus systématique de 2014 : formation insuffisante, absence d'intégration avec le travail social, risque d'invasion culturelle, question de motivation, lacunes dans la responsabilité. Inclut des données socio-économiques sur les élèves ruraux.
+[^17]: [NPOst Station d'échange pour le bien public : Suggestions pour la TFT](https://npost.tw/archives/6898) — Critiques externes les plus systémiques de 2014 : formation insuffisante, manque d'intégration des services sociaux, inquiétudes sur l'invasion culturelle, remise en question des motivations, lacunes en matière de responsabilité. Inclut des données socio-économiques sur les élèves des zones rurales.
 
-[^18]: [PTT studyteacher : Discussion sur le statut des enseignants TFT](https://www.ptt.cc/bbs/studyteacher/M.1524054875.A.209.html) — Questionnements des enseignants de terrain sur l'entrée des enseignants TFT en tant que remplaçants contractuels, reflétant la tension entre formation initiale traditionnelle et voies alternatives.
+[^18]: [PTT studyteacher : Discussion sur la qualification des enseignants de la TFT](https://www.ptt.cc/bbs/studyteacher/M.1524054875.A.209.html) — Doutes des enseignants de terrain sur l'entrée de la TFT dans les écoles en tant qu'enseignants remplaçants, reflétant la tension entre la formation pédagogique officielle et les parcours alternatifs.
 
-[^19]: [Base de données nationale de législation : Loi sur le développement de l'éducation dans les écoles des zones reculées](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=H0070073) — Adoptée en 2017, 24 articles au total. Autorise 1/3 d'enseignants contractuels, institue le statut d'enseignant spécialisé, fixe un service minimum de 6 ans.
+[^19]: [Base de données juridiques nationale : Loi sur le développement de l'éducation dans les zones reculées](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=H0070073) — Adoptée en 2017, texte intégral de 24 articles. Autorise 1/3 d'enseignants contractuels, un système d'enseignants spécialisés et une durée minimale de service de 6 ans.
 
-[^20]: [Parenting : Le mariage du monde de l'éducation entre Liu An-Ting et Lü Guan-Wei](https://www.parenting.com.tw/article/5076324) — Reportage sur le mariage de janvier 2018, partenariat TFT × Junyi dans la réforme éducative.
+[^20]: [Parenting Taiwan : Le mariage dans le milieu de l'éducation entre Liu An-ting et Lu Kuan-wei](https://www.parenting.com.tw/article/5076324) — Reportage sur le mariage en janvier 2018, partenariat de réforme éducative entre TFT et Junyi Education.
+
+[^21]: [Présentation de la conférence de presse PISA 2025 — Centre national de recherche PISA de Taïwan](https://pr.ntnu.edu.tw/archive/file/PISA%2025%E8%A8%98%E8%80%85%E6%9C%83%E7%B0%A1%E5%A0%B1.pdf) — Université Nationale de Normalisation de Taïwan, septembre 2026 ; les pages 16 et 20 listent les classements historiques de Taïwan : en mathématiques depuis 2006, respectivement 1, 5, 4, 4, 5, 3, 4 ; en sciences, 4, 12, 13, 4, 10, 4, 4.

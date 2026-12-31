@@ -23,10 +23,10 @@ readingTime: 10
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Lifestyle/台灣機車文化.md'
-sourceCommitSha: '337a92a4e4'
-sourceContentHash: 'sha256:7bf785fb0bab1d33'
-sourceBodyHash: 'sha256:0dd1aaaaf54ac3c0'
-translatedAt: '2026-12-20T04:43:29+00:00'
+sourceCommitSha: '9ac97ef90a'
+sourceContentHash: 'sha256:77c3962c594b1749'
+sourceBodyHash: 'sha256:7e9d422a9369d827'
+translatedAt: '2026-12-23T00:04:39+08:00'
 ---
 
 # Budaya Skuter Taiwan
@@ -41,7 +41,7 @@ Bukan karena orang Taiwan sangat mencintai skuter. Namun karena pembangunan perk
 
 ## Bukan Pilihan, Melainkan Satu-satunya
 
-Taipei memiliki [MRT](/id/lifestyle/history-of-taiwan-mrt-development/), dengan jaringan lebih dari 131 kilometer pada tahun 2025. Namun bagaimana dengan di luar Taipei? Taichung baru memiliki jalur MRT pertama pada tahun 2021. Tainan dan Hsinchu hingga kini belum memiliki transportasi rel. Dua jalur MRT Kaohsiung digabungkan hanya melayani kurang dari 200.000 penumpang per hari, sehingga untuk "mil terakhir" antar stasiun, penduduk tetap mengandalkan skuter.
+Taipei memiliki [MRT](/id/lifestyle/history-of-taiwan-mrt-development/), dengan jaringan lebih dari 131 kilometer pada tahun 2025. Namun bagaimana dengan di luar Taipei? Taichung baru memiliki jalur MRT pertama pada tahun 2021. Belum ada jalur MRT yang beroperasi di Tainan dan Hsinchu. Dua jalur MRT Kaohsiung digabungkan hanya melayani kurang dari 200.000 penumpang per hari, sehingga untuk "mil terakhir" antar stasiun, penduduk tetap mengandalkan skuter.
 
 Inilah penyebab sebenarnya dari kepadatan skuter di Taiwan: bukan preferensi budaya, melainkan kesenjangan infrastruktur. Di Kota Taipei, terdapat sekitar 400 skuter per seribu orang, yang merupakan angka terendah di seluruh Taiwan. Di Pingtung, Yunlin, dan Chiayi, rasionya melonjak hingga lebih dari 800 skuter per seribu orang, karena satu bus mungkin harus ditunggu selama 40 menit, sementara skuter dapat mencapai pusat kota dalam 5 menit.
 

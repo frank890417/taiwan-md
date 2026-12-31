@@ -43,6 +43,7 @@ export const brandVi = {
     'brand.ch.graphics': 'Yếu tố đồ họa',
     'brand.ch.categories': 'Gạch chủ đề',
     'brand.ch.layout': 'Bố cục và giọng văn',
+    'brand.ch.sources': 'Mức nguồn và điểm nguồn',
     'brand.ch.apps': 'Ứng dụng',
     'brand.ch.use': 'Quy định sử dụng',
     'brand.ch.downloads': 'Tải về',
@@ -642,6 +643,52 @@ export const brandVi = {
       'Một cặp cú mồi vàng cần sáu cây số dòng suối mới nuôi sống được.',
     'brand.layout.voice.no.2':
       'Không ngừng hoàn thiện để kiến tạo một hệ sinh thái tri thức tốt đẹp hơn.',
+
+    // ── 來源等級與專業引用分（/brand/#sources，2026-12-31）──
+    'brand.sources.lede':
+      'Mỗi trích dẫn có một mức, mỗi bài có một điểm nguồn. Mức được đánh dấu cùng lúc bằng màu, ký hiệu và chữ, để vẫn đọc được khi thiếu một trong ba.',
+    'brand.sources.grades.title': 'Bốn mức',
+    'brand.sources.grades.desc':
+      'Một họ màu xanh lá từ đậm đến nhạt, để người mù màu vẫn phân biệt các mức qua độ sáng. Chữ luôn dùng màu mực và đạt WCAG AA. Định nghĩa theo bảng xếp hạng trong SOURCES.md.',
+    'brand.sources.col.sample': 'Mẫu',
+    'brand.sources.col.glyph': 'Ký hiệu',
+    'brand.sources.col.color': 'Màu (sáng / tối)',
+    'brand.sources.col.def': 'Định nghĩa',
+    'brand.sources.glyph.h': 'Ba vạch đặc',
+    'brand.sources.glyph.m': 'Hai vạch đặc',
+    'brand.sources.glyph.l': 'Một vạch đặc',
+    'brand.sources.glyph.u': 'Ba vạch rỗng, viền nét đứt',
+    'brand.sources.unrated.title': 'Chưa xếp hạng khác Thấp ở đâu',
+    'brand.sources.unrated.desc':
+      'Thấp là đánh giá đã có: blog cá nhân, bài đăng lại và trang không rõ ai chịu trách nhiệm. Chưa xếp hạng nghĩa là bảng chưa có trang đó. Tạm thời được tính trọng số như Thấp, nhưng trang không được gắn nhãn Thấp, nên dùng vạch rỗng và viền nét đứt thay cho một vạch đặc.',
+    'brand.sources.score.title': 'Điểm nguồn',
+    'brand.sources.score.desc':
+      'Khung tóm tắt lấy điểm số làm điểm nhấn; thanh tỉ lệ bên cạnh cho thấy thành phần, và mục "Cách xếp hạng nguồn" mở ra mỗi mức một dòng. Quy tắc tính và lưu ý đặt ở cuối bằng chữ nhỏ.',
+    'brand.sources.score.color':
+      'Điểm số luôn dùng màu mực, không đổi màu theo khoảng. Điểm là bản tóm tắt thành phần; tô đỏ, vàng, xanh sẽ bị đọc như một phán quyết. Muốn biết con số từ đâu ra, hãy xem thanh tỉ lệ.',
+    'brand.sources.use.title': 'Cách dùng',
+    'brand.sources.use.1':
+      'Danh sách tài liệu tham khảo: một nhãn có viền ở đầu mỗi chú thích.',
+    'brand.sources.use.2':
+      'Khung tóm tắt: số đếm không viền cạnh thanh tỉ lệ, nhãn có viền trong phần chú giải.',
+    'brand.sources.use.3':
+      'Thẻ chú thích khi rê chuột: nhãn chuyển lên dòng trên cùng của thẻ, tiêu đề nguồn giữ nguyên vẹn.',
+    'brand.sources.use.code.before': 'Cả ba nơi đều gọi cùng một thành phần, ',
+    'brand.sources.use.code.after': '; không viết tay nhãn.',
+    'brand.sources.dont.title': 'Đừng làm thế này',
+    'brand.sources.dont.color.title': 'Chỉ dùng màu',
+    'brand.sources.dont.color.desc':
+      'Bỏ ký hiệu và chữ, người mù màu không phân biệt được các mức.',
+    'brand.sources.dont.traffic.title': 'Tô điểm theo đèn giao thông',
+    'brand.sources.dont.traffic.desc':
+      'Điểm là bản tóm tắt thành phần; tô màu sẽ bị đọc như phán quyết.',
+    'brand.sources.dont.bare.title': 'Chữ trơn dính vào tiêu đề',
+    'brand.sources.dont.bare.desc':
+      'Hiển thị mức bằng thành phần để thẻ rê chuột có thể chuyển nó đi.',
+    'brand.sources.dont.alarm.title':
+      'Vẽ Thấp hay Chưa xếp hạng thành cảnh báo',
+    'brand.sources.dont.alarm.desc':
+      'Thấp là một loại nguồn, Chưa xếp hạng là chưa đánh giá; cả hai đều không có nghĩa bài viết sai.',
 
     // ── 10 Applications ──────────────────────────────────────────
     'brand.apps.lede':

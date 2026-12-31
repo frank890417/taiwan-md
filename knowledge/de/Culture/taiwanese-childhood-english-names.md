@@ -1,6 +1,6 @@
 ---
 title: 'Englische Vornamen von Taiwanern in der Kindheit: Mary, Kevin und die Namensgewalt der Nachhilfelehrer'
-description: 'Am ersten Tag des Kurses sah der Englischlehrer auf die Liste, nannte Zhang San „John“ und A-Tao „Mary“, ohne dass jemand protestierte, weil er bereits einen Namen habe. 1983 eröffnete He Chia-jen die erste Zweigstelle, woraufhin Bildungsinstitute wie Jidibao, Giraffe und Sesame Street English folgten. Studien zeigen, dass der erste englische Name der meisten jungen Taiwaner von ihrem ersten Englischlehrer stammt; 70,6 % davon entfallen auf traditionelle Namen aus den Top 1000 der US SSA. Von der dreifachen Schreibweise im Reisepass und Befragungen beim Zoll am Flughafen bis hin zur Gesetzesänderung des „Namensgesetzes“ im Jahr 2024, die es indigenen Völkern erlaubt, ihre Stammesnamen separat zu führen – der Akt der Namenszuweisung wurde nie abgeschafft, nur die Person, die den Namen vergibt, hat sich geändert.'
+description: 'Am ersten Tag des Kurses sah der Englischlehrer auf die Liste, nannte Zhang San „John“ und A-Tao „Mary“, ohne dass jemand protestierte, weil er bereits einen Namen habe. 1983 eröffnete He Chia-jen die erste Zweigstelle, woraufhin Bildungsinstitute wie Jidibao, Giraffe und Sesame Street English folgten. Die meisten der 76 Befragten erhielten ihren ersten englischen Namen von ihrer ersten Englischlehrkraft. Von der dreifachen Schreibweise im Reisepass und Befragungen beim Zoll am Flughafen bis hin zur Gesetzesänderung des „Namensgesetzes“ im Jahr 2024, die es indigenen Völkern erlaubt, ihre Stammesnamen separat zu führen – der Akt der Namenszuweisung wurde nie abgeschafft, nur die Person, die den Namen vergibt, hat sich geändert.'
 date: 2026-06-17
 category: 'Culture'
 tags:
@@ -28,7 +28,7 @@ verification:
     [
       '何嘉仁 1983 / 吉的堡 1986 / 長頸鹿 1986 / 芝麻街 1987',
       'NO CHINESE, ENGLISH PLEASE 為芝麻街美語 1987 引進口號（天下雜誌）',
-      'Barešová & Pikhart 2020 MDPI Social Sciences 9(4)/60 N=76 / 70.6% SSA top 1000',
+      'Barešová & Pikhart 2020 MDPI Social Sciences 9(4)/60 N=76 / 70.6% worldwide top 1000 (The Meaning of the Name)',
       '護照條例施行細則第 14 條「國家語言讀音逐字音譯」+ 第五款「以一次為限」',
       '2019/8/9 外授領一字第 1086603416 號令：國語 → 國家語言',
       '通用拼音 2002/8/22 行政院備查；漢語拼音 2009/1/1 生效',
@@ -36,7 +36,7 @@ verification:
       '創氏改名 2.06%（12.6 萬人）/ 朝鮮 80%（喜多由浩 產經新聞）',
       '1946/5/21 修正臺灣省人民回復原有姓名辦法 + 3 個月限期 + 字典隨意分配',
       'Kolas Yotaka 2024 依新法成為首位身分證完全去漢字者',
-      '鮭魚之亂改名 3 次上限 + 4 年後 80% 已改回',
+      '姓名條例第 9 條：依第一項第六款（字義不雅、音譯過長或特殊原因）改名以三次為限；鮭魚之亂 4 年後八成改回為台中市 50 人的統計',
       '統一星巴克 1998/3/28 天母西路首店',
     ]
   single_source:
@@ -64,17 +64,17 @@ rationale:
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Culture/台灣人小時候的英文名字.md'
-sourceCommitSha: 'd6420fe005'
-sourceContentHash: 'sha256:2903e3b196ae9d4b'
-sourceBodyHash: 'sha256:9aed0f1a904887ba'
-translatedAt: '2026-12-05T12:19:26.036356+00:00'
+sourceCommitSha: 'a9aad749a'
+sourceContentHash: 'sha256:5edee244dbc608b4'
+sourceBodyHash: 'sha256:1da24d664c73acbd'
+translatedAt: '2026-12-26T07:32:38.750992+00:00'
 ---
 
 # Englische Namen aus der taiwanischen Kindheit: Mary, Kevin und die Namensgebungsmacht der Nachhilfelehrer
 
 > **30-Sekunden-Überblick:** 1983 eröffnete Hess seine erste Filiale. In den folgenden drei Jahren entstanden nacheinander drei weitere Ketten von Englischschulen für Kinder: Kid Castle, Giraffe und Sesame Street English. 1987 rief Sesame Street English in Taipeh den Slogan „NO CHINESE, ENGLISH PLEASE" aus. Von diesem Moment an bekamen Kinder in Taiwan am ersten Tag im Klassenzimmer aus dem Mund ihrer Lehrkraft einen englischen Namen, den sie sich nie selbst ausgesucht hatten: Mary, John, Kevin, Peter – meist entnommen aus Longman-Lehrbüchern und den Namenslisten der Figuren in Nachhilfe-Lehrmaterialien. Eine wissenschaftliche Studie über diese „zugewiesene Generation" (Barešová & Pikhart 2020, N=76) besagt, dass die meisten ihren ersten englischen Namen von ihrer ersten Englischlehrkraft erhielten. Im Erwachsenenalter wird dieser Name dann immer wieder verhört – bei der Pass-Romanisierung, im Outlook-Konto eines internationalen Unternehmens, auf dem Starbucks-Becher, am Flughafenzoll –, bis eines Tages jemand am Zoll in Kalifornien fragt: „So your name is Chia-hao, not Kevin?"
 
-Kolas Yotaka wurde 2024 nach dem neuen Namensgesetz die erste Person in Taiwan, deren Personalausweis vollständig frei von chinesischen Schriftzeichen ist und nur noch ihren indigenen Namen trägt[^1]. In einem Interview mit der _China Times_ erwähnte sie einmal etwas: „Yotaka ist der japanische Name meines Vaters" – Nachtschwalbe, きよたか, jener Klang, der während der Kōminka-Zeit ins Haushaltsregister eingetragen wurde[^2]. Eine Linie führt vom japanischen Namen ihres Vaters zu ihrem indigenen Namen; dazwischen liegt eine ganze Geschichte davon, dass Taiwaner ihre Namen von anderen aufgeschrieben bekamen. Während sie daran dachte, dass dieser Name nun endlich nach Hause gekommen war, bekam vielleicht gerade um die Straßenecke, in einer Englischschule für Kinder, eine andere Gruppe von Fünfjährigen von ihrer Lehrkraft die Namen Olivia, Aiden und Mason zugeteilt. Der Akt des zugewiesenen Benennens wurde nie abgeschafft – nur die Person, die die Namen vergibt, hat gewechselt.
+Kolas Yotaka ließ 2024 nach der Änderung des Namensgesetzes nur noch ihren indigenen Namen auf dem Personalausweis eintragen[^1]. In einem Interview mit der _China Times_ erwähnte sie einmal etwas: „Yotaka ist der japanische Name meines Vaters" – geschrieben mit dem Zeichen 豐, jener Klang, der während der Kōminka-Zeit ins Haushaltsregister eingetragen wurde[^2]. Eine Linie führt vom japanischen Namen ihres Vaters zu ihrem indigenen Namen; dazwischen liegt eine ganze Geschichte davon, dass Taiwaner ihre Namen von anderen aufgeschrieben bekamen. Während sie daran dachte, dass dieser Name nun endlich nach Hause gekommen war, bekam vielleicht gerade um die Straßenecke, in einer Englischschule für Kinder, eine andere Gruppe von Fünfjährigen von ihrer Lehrkraft die Namen Olivia, Aiden und Mason zugeteilt. Der Akt des zugewiesenen Benennens wurde nie abgeschafft – nur die Person, die die Namen vergibt, hat gewechselt.
 
 ## „Mary, John, A-Tao": Die 30 Sekunden, in denen die Lehrkraft auf die Liste schaute
 
@@ -89,7 +89,7 @@ Ein Erinnerungsbeitrag von 2019 auf dem PTT-Brett StupidClown erzählt, wie der 
 > 📝 **Kuratorische Notiz**
 > Diese 30 Sekunden waren der Moment, in dem die Namensgebungsmacht zum ersten Mal übergeben wurde. Die Lehrkraft zögerte nicht, ob sie einen Namen vergeben sollte, sondern welchen – und alle 30 Augenpaare in der Klasse waren sich einig: Nur zu. Von dem Tag an, an dem die Eltern ihr Kind in eine Englischschule für Kinder schickten, war das Eigentum am Akt der Namensgebung bereits übergegangen. Im Wort „spontan" bei Chris Wang steckt eine nie gestellte Frage: Wer erlaubte der Lehrkraft, auf diese Weise Namen zu vergeben? Die Antwort: alle erlaubten es, das Kind selbst eingeschlossen.
 
-Die bislang vollständigste wissenschaftliche Studie zur Praxis der Vergabe englischer Namen bei taiwanischer Jugend ist „Going by an English Name" von Barešová und Pikhart, veröffentlicht 2020 in _MDPI Social Sciences_, mit einer Stichprobe von 76 taiwanischen jungen Menschen im Alter von 18 bis 41 Jahren (61 Frauen, 15 Männer)[^5]. Die Studie formuliert es ganz direkt: „**the majority received their first English name from their first teacher of English at an educational institution**" – die meisten Befragten erhielten ihren ersten englischen Namen von ihrer ersten Englischlehrkraft[^5]. Die Studie hält zudem ein Detail zur Altersgruppe fest: Bei den unter 30-Jährigen erhielten die meisten ihren Namen im Alter von 8 bis 11 Jahren, bei den über 31-Jährigen meist im Alter von 12 bis 13 Jahren. Die Englischschulen für Kinder haben die Schwelle für den Erhalt eines englischen Namens Generation für Generation weiter nach vorn verschoben.
+Die bislang vollständigste wissenschaftliche Studie zur Praxis der Vergabe englischer Namen bei taiwanischer Jugend ist „Going by an English Name" von Barešová und Pikhart, veröffentlicht 2020 in _MDPI Social Sciences_, mit einer Stichprobe von 76 taiwanischen jungen Menschen im Alter von 18 bis 41 Jahren (61 Frauen, 15 Männer)[^5]. Die Studie formuliert es ganz direkt: „**the majority received their first English name from their first teacher of English at an educational institution**" – die meisten Befragten erhielten ihren ersten englischen Namen von ihrer ersten Englischlehrkraft[^5].
 
 ## Vier Kinder-Englischschulen, die innerhalb von drei Jahren explodierten
 
@@ -128,15 +128,15 @@ Die Antwort ist nicht irgendein Buch mit dem Titel „Großes Lexikon englischer
 
 Im Hongkonger Forum baby-kingdom erinnert sich ein Elternteil an die englischen Bücher aus der eigenen Kindheit: „**In den Longman-Englischbüchern kamen folgende Figuren vor: Tom, Mary, Peter, Betty**"[^12]. Auf dem taiwanischen Plurk findet sich derselbe Hinweis: „Ich bin von Peter/Mary, Tom/Sally"[^13]. Ein und dasselbe Longman-Englischlehrmaterial überschwemmte in den 1980er- und 1990er-Jahren den gesamten Markt der Englischschulen für Kinder in Hongkong und Taiwan und pflanzte dieselben vier bis fünf Namen (Peter, Mary, Tom, Sally, Betty) in das Gedächtnis zweier Generationen. Ob die Lehrkraft tatsächlich im Buch nachschlug, war eigentlich nebensächlich – die Namensliste in ihrem Kopf stammte längst aus dem Lehrbuch.
 
-In der Studie von Barešová und Pikhart lohnt sich ein Detail, das man zweimal lesen sollte: Sie hielten für die 76 untersuchten taiwanischen jungen Menschen Namen wie Angela, Elena, Claire, Cindy, Michelle, Tina, Eason, Jack, James, Jessica, Nicole, Grace und Heidi fest, von denen **70,6 % zu den Top-1000-Klassikern der SSA (US-amerikanische Sozialversicherungsbehörde) zählten**[^5]. Mit anderen Worten: Die Standardlisten der Nachhilfeschulen und Lehrbücher lieferten im Grunde die häufigsten Namen amerikanischer Babys verpackt direkt ins taiwanische Klassenzimmer. Die Mary, die ein taiwanisches Kind bekam, war dieselbe Mary, die in den 1950er-Jahren der beliebteste Name für amerikanische Neugeborene war.
+Barešová und Pikhart nennen Beispiele wie Cindy, Michelle, Tina und Eason. Laut der weltweiten Statistik von The Meaning of the Name gehörten **70,6 %** der englischen Namen der Befragten zu den 1.000 häufigsten[^5].
 
 ```tw-figure
 70,6 %
-Der englische Name taiwanischer Jugendlicher fällt in die SSA-Top-1000-Klassiker
-Barešová & Pikhart 2020, N=76
+Anteil der englischen Namen der Befragten unter den 1.000 weltweit häufigsten Namen
+Barešová & Pikhart 2020, N=76 · The Meaning of the Name
 ```
 
-Diese 70,6 % sind der Beleg für eine ganze Landkarte. Die Englischschulen für Kinder in Taiwan haben keine eigene Namenslogik entwickelt, sondern lediglich das Ende der Namenslogik amerikanischer Mittelschichtsfamilien übernommen. Die damaligen Lehrkräfte hatten für die Frage, wie ein englischer Name auszusehen habe, eine sehr konkrete Referenz im Kopf: was im Lehrbuch stand, was der vorherige Jahrgang benutzt hatte, was ihnen selbst als Schülerin oder Schüler beigebracht worden war. Wo diese Linie beginnt, lässt sich nicht mehr auflösen, weil sie sich die ganze Zeit selbst reproduziert hat.
+Die Rangliste zeigt, wie verbreitet die Namen waren. Woher die Lehrkräfte ihre Listen hatten, bleibt offen.
 
 > 💡 **Wussten Sie schon?**
 > Der Verlag Longman entstand 1724 im Innenhof der St.-Pauls-Kathedrale in London und besteht damit seit fast 300 Jahren. Tom und Mary sind das Ergebnis einer Sprachverlagsindustrie des britischen Empire, die im 18. Jahrhundert zu wachsen begann und Ende des 20. Jahrhunderts ein standardisiertes Englischlernpaket für Kinder daraus schnürte, das als Standard-Schulbuch an den gesamten chinesischsprachigen Raum verkauft wurde. Die ganze Generation, die in Hongkong und Taiwan benannt wurde, wurde in Wirklichkeit von einem britischen Verlag benannt.
@@ -209,47 +209,47 @@ NT$0 zusätzlich | Namensänderungs-Kontingent | Nur einmalig zulässig; danach 
 Quelle: Durchführungsverordnung zum Passgesetz, Artikel 14-1 (Ausländischer Alias) und praktische Kostenanalyse[^22][^28]
 ```
 
-Die Gesellschaft in Taiwan hat das Thema Namensänderung im Jahr 2021 einmal eindrucksvoll demonstriert. Damals bot ein Sushi-Restaurant eine Aktion an, bei der Personen, die ihren Namen in „Lachs“ (_Salmon_) änderten, kostenlosen Lachs erhielten. 331 Menschen gingen zum Standesamt, um ihren Namen zu ändern – ein Ereignis, das als „Lachs-Chaos“ (_Salmon Chaos_) in die Geschichte einging[^29]. Die Reaktion von Chang Wan-yi, der Leiterin des Registrierungsamtes des Innenministeriums, wurde später zu einem geflügelten Spruch: „**Sobald das Kontingent für Namensänderungen aufgebraucht ist, wird es mit dem Namen ‚Lachs‘ wirklich ernst**“[^30]. Gemäß Artikel 9 des Namensgesetzes (_姓名條例_) kann jeder Mensch in seinem Leben seinen Namen dreimal ändern. Eine Nachverfolgung vier Jahre später ergab: Von den 331 „Lachsen“ hatten **80 % ihren ursprünglichen Namen bereits wieder angenommen, während 20 % immer noch mit dem Namen Lachs durch das Leben gehen**; die aufgezeichneten Namensänderungen bleiben dauerhaft in den Standesamtsakten erhalten[^29].
+Die Gesellschaft in Taiwan hat das Thema Namensänderung im Jahr 2021 einmal eindrucksvoll demonstriert. Damals bot ein Sushi-Restaurant eine Aktion an, bei der Personen, die ihren Namen in „Lachs“ (_Salmon_) änderten, kostenlosen Lachs erhielten. 331 Menschen gingen zum Standesamt, um ihren Namen zu ändern – ein Ereignis, das als „Lachs-Chaos“ (_Salmon Chaos_) in die Geschichte einging[^29]. Das Innenministerium scherzte auf Facebook, wer alle Änderungen ausgeschöpft habe, bleibe womöglich ein „Lachs“[^30]. Artikel 9 des Namensgesetzes erlaubt höchstens drei Vornamensänderungen wegen einer anstößigen Bedeutung, einer zu langen Umschrift oder besonderer Gründe[^39]. Vier Jahre später meldete Taichung, dass rund 80 % der 50 dort registrierten Personen die Rückkehr zum alten Namen beantragt hatten. Rund 20 % trugen noch „Lachs“ im Namen[^29].
 
-Der ausländische Name im Pass und der chinesische Name auf dem Personalausweis sind zwei unabhängige Pfade: Der eine ist „auf einmal begrenzt“, der andere „auf dreimal begrenzt“. Doch beide lehren dasselbe: In Taiwan haben Namen Gewicht, sobald sie in offizielle Dokumente eingetragen sind; eine Rückkehr zum alten Namen hat ihren Preis. Der günstigere Weg – das Hinzufügen eines Alias für NT$1.300 – ist also eigentlich ein systemischer Kompromiss. Er besagt: „Dieses in deiner Kindheit zugewiesene ‚Kevin‘ muss nicht geändert werden; wir lassen es einfach zusammen mit dem transkribierten Namen auf derselben Seite existieren.“
+Der ausländische Name im Pass und der chinesische Name auf dem Personalausweis sind zwei unabhängige Pfade: Der eine ist „auf einmal begrenzt“, der andere „aus den genannten Gründen auf drei Änderungen begrenzt“. Doch beide lehren dasselbe: In Taiwan haben Namen Gewicht, sobald sie in offizielle Dokumente eingetragen sind; eine Rückkehr zum alten Namen hat ihren Preis. Der günstigere Weg – das Hinzufügen eines Alias für NT$1.300 – ist also eigentlich ein systemischer Kompromiss. Er besagt: „Dieses in deiner Kindheit zugewiesene ‚Kevin‘ muss nicht geändert werden; wir lassen es einfach zusammen mit dem transkribierten Namen auf derselben Seite existieren.“
 
-## Kolas' västliga namn: Urfolk som namngavs tre gånger
+## Der japanische Name von Kolas’ Vater: Wie indigene Menschen dreimal benannt wurden
 
-Bisher har den namngivningshistoria som skrivits handlat om Han-kineser. Men i Taiwan finns människor som har blivit namngivna tre gånger, och dessa tre tillfällen var inte resultatet av mjuka kulturella strukturer, utan direkta statliga ingrepp.
+Bis hierhin ging es vor allem um die Namensgeschichte der Han-Bevölkerung. Manche Angehörige der indigenen Völker Taiwans wurden dreimal umbenannt. Dabei griff der Staat direkt in ihre Namensgebung ein.
 
-```tw-versus
-Sōshi-kaimei (japansk namnbyte) 1940–1945 | Han-kinesisk assimilering 1946 | Engelska namn i barn-engelskkurser från 1980-talet
-Aktör: Det japanska imperiet | Aktör: Republiken Chinas regering | Aktör: Föräldrar + lärare i extraundervisning
-Målgrupp: Hela Taiwan | Målgrupp: Alla (särskilt urfolk) | Målgrupp: Förskolebarn till grundskoleelever
-Tvångsnivå: Tillståndssystem (2,06 % ändrade) | Tvångsnivå: 100 % inom en tidsfrist på 3 månader | Tvångsnivå: Frivilligt, standard i barn-engelskkurser
-Namnets placering: Lagstadgat folkbokföringsnamn | Namnets placering: Lagstadgat folkbokföringsnamn | Namnets placering: Permanent smeknamn i klassrummet
-Avskaffande: Återgång till ursprungligt namn 1945/12/15 | Avskaffande: Möjlighet att återgå till traditionella namn från 1995 | Aldrig avskaffat
-Källor: Källor rörande Sōshi-kaimei under Kōminka-rörelsen, ”Metod för återgång till ursprungliga namn för invånare i provinsen Taiwan” (1946) samt historiskt material om urfolkens rätt till egna namn[^33][^34]
-```
+| Japanische Namensänderung (Sōshi-kaimei), 1940–1945          | Sinisierung durch die Nationalregierung, 1946                          | Englische Namen im Kinderunterricht, seit den 1980er-Jahren |
+| ------------------------------------------------------------ | ---------------------------------------------------------------------- | ----------------------------------------------------------- |
+| Wer den Namen vergab: Japanisches Kaiserreich                | Wer den Namen vergab: Regierung der Republik China                     | Wer den Namen vergab: Eltern und Lehrkräfte                 |
+| Betroffene: Bevölkerung ganz Taiwans                         | Betroffene: gesamte Bevölkerung, besonders indigene Menschen           | Betroffene: Kinder im Vorschul- und Grundschulalter         |
+| Zwang: Genehmigungsverfahren, 2,06 % änderten ihren Namen    | Zwang: alle Betroffenen mussten binnen drei Monaten handeln            | Zwang: freiwillig, aber im Englischunterricht üblich        |
+| Wo der Name galt: amtliches Melderegister                    | Wo der Name galt: amtliches Melderegister                              | Wo der Name galt: Rufname im Unterricht                     |
+| Ende der Regelung: Rückkehr zum früheren Namen am 15.12.1945 | Ende der Regelung: Rückkehr zum traditionellen Namen seit 1995 möglich | Bis heute üblich                                            |
 
-Den 11 februari 1940 (en lyckobringande dag enligt den japanska kejsarkalendern år 2600) utfärdade det japanska generalguvernörens ämbete en ändring av „Huskontrollreglerna“ genom guvernörsorder nr 19, vilket inledde ”Sōshi-kaimei” (skapandet av japanska efternamn). Wikipedia-artikeln om Kōminka-rörelsen sammanställer siffrorna: „Vid slutet av 1941 hade cirka 1 % av befolkningen i hela Taiwan ändrat sina namn. Mellan 1940 och 1943 var antalet personer som ändrade namn totalt 126 000. Med en total befolkning i Taiwan på cirka 6,13 miljoner år 1943 utgjorde de som ändrat namn cirka **2,06 %** av den totala befolkningen“[^31]. Jämför man med siffrorna från Korea under samma period, sammanställer Kita Yasuhiro, redaktionskommittémedlem vid Nikkei Shimbun, det som: „Korea: **80 %** genomförde ‚Sōshi-kaimei‘; Taiwan: **några procent** ändrade namn“[^32]. Skillnaden mellan Taiwans 2 % och Koreas 80 % låg inte i viljan, utan i den institutionella utformningen. I Taiwan var det ett ”tillståndssystem med villkorlig prövning” (krav på att familjen använde japanska i vardagen samt en ”imperialistisk karaktär”), medan det i Korea var ”frivillig anmälan, men de som vägrade uteslöts från livsmedelsransonering, offentliga tjänster och prioriterades inte vid tvångsarbete“[^31].
+Quellen: Sōshi-kaimei im Rahmen der Kōminka-Bewegung, die Regelung zur Wiederherstellung früherer Namen in Taiwan von 1946 und Quellen zur Bewegung für indigene Namensrechte[^33][^34]
 
-När kriget tog slut 1945 meddelade nationalregeringen den 21 maj 1946 „Metod för återgång till ursprungliga namn för invånare i provinsen Taiwan“, vilket krävde att alla i Taiwan skulle byta tillbaka sina japanska namn från den japanska ockupationstiden till kinesiska namn inom tre månader[^33]. För familjer under den japanska perioden innebar detta bara att man skrev de kinesiska tecknen, men för urfolken var det en språklig utplåning, eftersom deras traditionella namn inte hade några motsvarande kinesiska tecken. Relaterade studier från Institutet för etnologi vid Academia Sinica registrerar:
+Am 11. Februar 1940, einem als günstig angesehenen Tag im 2600. Jahr der japanischen Kaiserzeitrechnung, änderte der Generalgouverneur von Taiwan mit Verordnung Nr. 19 die Meldevorschriften. Damit begann die Einführung japanischer Namen, bekannt als Sōshi-kaimei. Der Wikipedia-Artikel zur Kōminka-Bewegung fasst die Zahlen zusammen: Bis Ende 1941 hatten rund 1 % der Bevölkerung Taiwans ihren Namen geändert. Von 1940 bis 1943 waren es insgesamt 126.000 Personen. Bezogen auf die rund 6,13 Millionen Einwohnerinnen und Einwohner im Jahr 1943 ergibt das etwa **2,06 %**[^31]. Der Journalist Kita Yoshihiro von der Kulturredaktion der japanischen _Sankei Shimbun_ nennt für Korea rund **80 %**, für Taiwan dagegen nur einige Prozent[^32]. Die koreanische Zahl bezieht sich auf Haushalte, die fristgerecht einen neuen Namen meldeten. Die taiwanische Zahl zählt Personen, deren Name geändert wurde. Die Zahlen haben unterschiedliche Bezugsgrößen. Auch die Verfahren unterschieden sich. In Taiwan mussten Familien eine Genehmigung beantragen. Zu den Voraussetzungen gehörten der Gebrauch des Japanischen zu Hause und eine als kaisertreu bewertete Haltung. In Korea war die Anmeldung freiwillig, doch wer sich ihr verweigerte, wurde von der Lebensmittelzuteilung und vom öffentlichen Dienst ausgeschlossen und vorrangig zur Zwangsarbeit herangezogen[^31].
 
-> **✦** „Under pressen att slutföra detta inom tre månader... tilldelade folkbokföringskontoren **ursprungsbefolkningen namn godtyckligt med hjälp av nationella ordböcker och andra allmänna uppslagsverk**... vilket ledde till situationer där hela byar eller samhällen fick kollektiva namn för att underlätta registreringen.“[^34]
+Der Krieg endete 1945. Am 21. Mai 1946 veröffentlichte die Nationalregierung die geänderte Regelung zur Wiederherstellung der früheren Namen der Bevölkerung der Provinz Taiwan. Sie verlangte, die während der japanischen Kolonialzeit angenommenen japanischen Namen binnen drei Monaten durch chinesische zu ersetzen[^33]. Für Familien mit früheren chinesischen Namen bedeutete das die Rückkehr zu den alten Schriftzeichen. Für indigene Familien war es ein Eingriff in ihre Sprache. Ihre traditionellen Namen hatten keine Entsprechung in chinesischen Schriftzeichen. Forschungen des Instituts für Ethnologie der Academia Sinica beschreiben das Vorgehen:
 
-Från 1950-talet och framåt började många urfolk dyka upp med nya efternamn som ”**Gao**” (syftande på bergstfolk), ”**Pan**” (med vattenradikalen plus tecknet för ’barbar’), ”**Tang**” (med koppling till floder), ”**Yang**” (stort träd) och ”**Wu**” (gudinna). Eftersom personer från samma klan kunde skickas till olika folkbokföringskontor, kunde de få olika kinesiska efternamn, vilket ”**ledde till att urfolkssamhällen uppvisade situationer där medlemmar av samma klan och familj hade olika kinesiska efternamn**”[^34]. Konsekvenserna sträckte sig ända till senare generationer, där fall förekom där släktingar gifte sig med varandra utan att veta om sitt släktskap[^34].
+> **✦** Unter dem Druck der Dreimonatsfrist wiesen die Meldeämter indigenen Menschen anhand von Mandarin-Wörterbüchern und anderen gebräuchlichen Nachschlagewerken willkürlich Namen zu. Mancherorts wurden ganze Dörfer oder Gemeinschaften zusammengebracht, damit die Behörden die Namen für die Registrierung vergeben konnten.[^34]
 
-Rörelsen för namnrättigheter inleddes på 1980-talet och har tagit steg vartannat år:
+Seit den 1950er-Jahren trugen viele indigene Menschen neue Nachnamen wie **Gao** (高, hier ein Verweis auf die Bevölkerung der Bergregionen), **Pan** (潘, mit dem Wasser-Radikal neben 番), **Tang** (湯, mit der Vorstellung eines Flusses verbunden), **Yang** (楊, ein großer Baum) oder **Wu** (巫, hier als „Göttin“ gedeutet). Wer zu verschiedenen Meldeämtern geschickt wurde, konnte selbst innerhalb derselben Familie oder desselben Klans unterschiedliche chinesische Nachnamen erhalten[^34]. Die Folgen reichten bis in spätere Generationen. Es gab Fälle, in denen Verwandte heirateten, ohne von ihrer Verwandtschaft zu wissen[^34].
+
+Seit den 1980er-Jahren setzte sich eine Bewegung für das Recht auf indigene Namen ein:
 
 ```tw-timeline
-1994/8/1 | Japanska namn → Urfolk | Konstitutionell ändring antagen av National Assembly 7/28, tillkännagav av Lee Teng-hui |
-1995 | Möjlighet att återgå till traditionella namn (kinesiska tecken) | Ändring i namnlagen |
-2001 | Möjlighet att använda romersk skrift parallellt | Användning av både kinesiska tecken och latinska bokstäver |
-2003 | Romersk skrift tillåten för både traditionella namn och kinesiska efternamn | Tredje vågen av lättnader |
-2024/5/14 | Möjlighet att endast ange stamnamn (enbart romersk skrift) | Lagstiftande Yuan antog ändringen i namnlagen vid tredje läsningen |
-Källor: Tidigare ändringar i namnlagen och rapporter om urfolkens rätt till egna namn[^1][^2][^35]
+1994/8/1 | Von „Bergbewohnern“ (山胞) zu „indigenen Menschen“ (原住民) | Verfassungsänderung, am 28.7. von der Nationalversammlung beschlossen und von Lee Teng-hui verkündet
+1995 | Rückkehr zum traditionellen Namen möglich | In chinesischen Schriftzeichen, nach Änderung des Namensgesetzes
+2001 | Lateinische Umschrift darf ergänzt werden | Chinesische Schriftzeichen und lateinische Buchstaben nebeneinander
+2003 | Lateinische Umschrift des traditionellen Namens auch neben einem Han-chinesischen Namen möglich | Weitere Lockerung
+2024/5/14 | Traditioneller Name kann allein in lateinisch basierter indigener Schrift eingetragen werden | Der Legislativ-Yuan verabschiedet die Änderung des Namensgesetzes in dritter Lesung
+Quellen: Änderungen des Namensgesetzes und Berichte zur Bewegung für indigene Namensrechte[^1][^2][^35]
 ```
 
-Den ändring av namnlagen som den lagstiftande församlingen (Legislative Yuan) antog vid tredje läsningen den 14 maj 2024, tillåter urfolk att endast ange sitt stamnamn (enbart med romerska bokstäver) på sitt identitetskort, utan att behöva bifoga kinesiska tecken[^35]. Samma år blev Kolas Yotaka, tack vare den nya lagen, **den första personen i Taiwan vars identitetskort helt saknar kinesiska tecken**[^1]. I en intervju med _China Times_ 2018 nämnde hon sitt namn: „**Yotaka är min fars japanska namn**“, nattfalken, Kiyotaka[^2]. Det urfolksspecifika namnet Kolas Yotaka för en dotter av Amis-folket bär på det japanska ljudet som hennes far registrerades med under Kōminka-perioden. Tre lager av namngivningshistoria ligger staplade på samma identitetskort: det japanska namnet → det kinesiserade namnet → det rättmätiga urfolksnamnet.
+Mit der am 14. Mai 2024 vom Legislativ-Yuan in dritter Lesung verabschiedeten Änderung des Namensgesetzes können Angehörige der indigenen Völker Taiwans ihren traditionellen Namen auf dem Personalausweis allein in der lateinisch basierten Schrift ihrer indigenen Sprache eintragen lassen. Chinesische Schriftzeichen müssen dabei nicht ergänzt werden[^35]. Noch im selben Jahr ließ Kolas Yotaka ihren **Personalausweis allein auf ihren indigenen Namen** ausstellen[^1]. In einem Interview mit der _China Times_ sagte sie 2018: „**Yotaka ist der japanische Name meines Vaters**“ – geschrieben mit dem Zeichen 豐[^2]. Der Name dieser Amis-Frau trägt den japanischen Klang weiter, unter dem ihr Vater zur Zeit der Kōminka-Bewegung im Melderegister eingetragen wurde. Auf ihrem Ausweis treffen drei Etappen der Namensgeschichte zusammen: japanischer Name → chinesischer Name → Wiederherstellung des indigenen Namens.
 
-> ⚠️ **Denna linje ska inte likställas med ett likhetstecken**
-> Att ett barn av Han-kinesisk härkomst får namnet Mary i en extraundervisningskurs, och att ett urfolk får ett kinesiskt efternamn godtyckligt tilldelat av staten via en ordbok, **kan beskrivas som en strukturell koppling, men de får inte likställas**. Det förstnämnda är en mjuk kulturell struktur kombinerat med föräldrars val i en globaliserad värld (de flesta föräldrar väljer aktivt att skicka sina barn till dessa kurser), medan det sistnämnda är statligt våld – det handlar om en tidsfrist på tre månader, godtycklig användning av ordböcker och ett brott mot hela generationers klanidentitet. Det stämmer att båda innebär att ”rätten att namnge har överlåtits”, men tyngden i denna överlåtelse är fundamentalt olika, och kostnaden för att återställa det är inte densamma. Jämförelsetabellen visar den strukturella likheten i att ”inte kunna namnge sig själv”, inte att de två händelserna är utbytbara.
+> ⚠️ **Die beiden Situationen sind nicht gleichzusetzen**
+> Wenn ein Han-Kind im Englischkurs den Namen Mary bekommt und ein Meldeamt einer indigenen Person willkürlich einen chinesischen Namen aus dem Wörterbuch zuweist, entscheiden in beiden Fällen andere über den Namen. Im ersten Fall wirken gesellschaftliche Gewohnheiten und die Entscheidung der Eltern zusammen, die ihre Kinder selbst zum Kurs anmelden. Im zweiten Fall setzte der Staat eine Dreimonatsfrist, griff willkürlich zum Wörterbuch und zerriss über Generationen gewachsene Namensverbindungen innerhalb von Klans. Die Tabelle zeigt, wer den Namen vergibt. Wie groß der Zwang und der Aufwand einer späteren Änderung sind, unterscheidet sich grundlegend.
 
 ## Von der Nachhilfelehrkraft zur SSA-Top-Names-List
 
@@ -264,18 +264,17 @@ Auch die Referenzquelle für die Namenswahl hat sich verändert. Die Lehrkräfte
 Von der Nachhilfelehrkraft zugewiesen | Von den Eltern selbst ausgesucht
 Orientierung an Figurennamen aus Longman-Lehrbüchern | Orientierung an der US-amerikanischen SSA-Top-Names-List
 Ganze Klasse mit gleichem Namen: „Kevin K / Kevin C / Kevin S" | Aiden, Olivia – Namensgleichheit selten
-Erster Name im Alter von 8–11 Jahren | Name schon im Vorschulalter von 3–5 Jahren
-Quelle: Barešová & Pikhart 2020 + Medienrecherche
+Quelle: Beispiele aus Schule und Familie
 ```
 
-Die Studie von Barešová und Pikhart hält auch diesen Trend zur Vorverlagerung des Alters fest: Die unter 30-Jährigen erhielten ihren ersten englischen Namen mehrheitlich im Alter von 8 bis 11 Jahren, die über 31-Jährigen mehrheitlich im Alter von 12 bis 13 Jahren[^5]. Mit anderen Worten: Mit jeder Generation verschiebt sich das Alter um 3 bis 4 Jahre nach vorn. Führt man diese Linie weiter, liegt in der Generation der zweisprachigen Kindergärten der 2020er-Jahre das **Alter für den Erhalt eines englischen Namens bereits bei 3 bis 5 Jahren** – noch vor dem Schulalter.
+Die meisten erhielten ihren ersten englischen Namen vor oder während der Grundschulzeit. Die Altersangaben je Gruppe zeigen, wann der schulische Englischunterricht spätestens begann. Manche hatten schon früher Privatunterricht[^5].
 
 > 📝 **Kuratorische Notiz**
-> Die Namensgebungsmacht scheint auf dem Weg nach Hause zu sein – von der Nachhilfelehrkraft zurück zu den Eltern, und von den Eltern weiter zum Kind selbst (die Umbenennung von Mary zu Chloe in der Highschool ist ein gängiger Weg). Doch gleichzeitig verschiebt sich auch das Alter, in dem der Akt der Namensgebung eingreift, immer weiter nach vorn – von 8 auf 5 auf 3 Jahre. Das Tempo der Heimkehr und das Tempo des Eingriffs beschleunigen sich gleichzeitig und heben sich gegenseitig auf. Der Moment „Wann darf ich wirklich selbst entscheiden, wie ich heiße?" kommt deshalb womöglich nie wirklich. Er wird nur auf das nächste Identitätsdokument verschoben – Universität, Pass, Migration, berufliche Markenbildung –, wo ihn das nächste System weiter verhört.
+> Die Namensgebungsmacht scheint auf dem Weg nach Hause zu sein – von der Nachhilfelehrkraft zurück zu den Eltern, und von den Eltern weiter zum Kind selbst (die Umbenennung von Mary zu Chloe in der Highschool ist ein gängiger Weg). Der Moment „Wann darf ich wirklich selbst entscheiden, wie ich heiße?" kommt deshalb womöglich nie wirklich. Er wird nur auf das nächste Identitätsdokument verschoben – Universität, Pass, Migration, berufliche Markenbildung –, wo ihn das nächste System weiter verhört.
 
 Hongkong liefert eine Vergleichszahl: Laut einer Untersuchung des Sozialwissenschaftlichen Forschungszentrums der Universität Hongkong von 2015 durch die drei Wissenschaftler Bacon-Shone, Bolton und Luke haben „25,8 % der Hongkonger einen englischen Vornamen im gesetzlichen Namen, weitere 38,3 % benutzen zwar keinen englischen Namen im gesetzlichen Namen, aber im Alltag" – zusammen **64,1 %**[^37]. Der entscheidende Unterschied liegt darin: Der englische Name kann in Hongkong in den **Hongkonger Personalausweis** eingetragen werden, während der englische Name in Taiwan für immer nur ein Klassenzimmer-Spitzname bleibt – er kommt weder in den Personalausweis noch in das offizielle Namensfeld des Passes[^38]. Hongkong verfügt über einen durch die Kolonialgeschichte gestützten legalen Status, Taiwan hat nur das Nachhilfeschulgeld, das die Eltern selbst bezahlen.
 
-Kolas Yotaka, wie sie 2024 auf dem Personalausweis steht, markiert bislang den weitesten Punkt auf der taiwanischen Namensgeschichte – ein Name, der einst von Kolonisatoren umgeschrieben wurde, ist endlich auf dem eigenen Personalausweis nach Hause gekommen. Doch im selben Moment steht, am ersten Tag einer Englischschule für Kinder irgendwo in Taipeh, eine Lehrkraft vor einem fünfjährigen Kind, wirft einen Blick auf die Liste und verkündet: „Du heißt Olivia." Olivia nimmt diesen Namen entgegen, während sie gerade noch das Zhuyin-Lautschriftsystem lernt.
+Kolas Yotaka, wie sie 2024 auf dem Personalausweis steht, zeigt, wie Taiwans Namensgeschichte in ein amtliches Dokument eingeschrieben ist – ein Name, der einst von Kolonisatoren umgeschrieben wurde, ist endlich auf dem eigenen Personalausweis nach Hause gekommen. Doch im selben Moment steht, am ersten Tag einer Englischschule für Kinder irgendwo in Taipeh, eine Lehrkraft vor einem fünfjährigen Kind, wirft einen Blick auf die Liste und verkündet: „Du heißt Olivia." Olivia nimmt diesen Namen entgegen, während sie gerade noch das Zhuyin-Lautschriftsystem lernt.
 
 Zwischen Yotaka und Olivia liegen 86 Jahre.
 
@@ -295,15 +294,15 @@ _(Hero- und Szenenbilder werden in Stage 4 der Medienrecherche nachgetragen. Vor
 
 ## Referenzen
 
-[^1]: [Wikipedia: Kolas Yotaka](https://zh.wikipedia.org/zh-hant/%E8%B0%B7%E8%BE%A3%E6%96%AF%C2%B7%E5%B0%A4%E9%81%94%E5%8D%A1) — Amis-Politikerin der Demokratischen Fortschrittspartei; änderte 2005/2006 ihren Namen zurück zum Stammesnamen und wurde 2024 nach dem neuen Namensgesetz die erste Person in Taiwan mit vollständig von chinesischen Schriftzeichen befreitem Personalausweis. Dokumentiert den vollständigen Namensrektifikationsprozess und den Hintergrund der dreischichtigen Namensgeschichte.
+[^1]: [Wikipedia: Kolas Yotaka](https://zh.wikipedia.org/zh-hant/%E8%B0%B7%E8%BE%A3%E6%96%AF%C2%B7%E5%B0%A4%E9%81%94%E5%8D%A1) — Amis-Politikerin der Demokratischen Fortschrittspartei; änderte 2005/2006 ihren Namen zurück zum Stammesnamen und ließ 2024 nach der Änderung des Namensgesetzes ihren indigenen Namen ohne chinesische Schriftzeichen auf dem Personalausweis eintragen. Dokumentiert den vollständigen Namensrektifikationsprozess und den Hintergrund der dreischichtigen Namensgeschichte.
 
-[^2]: [China Times, Interview mit Kolas Yotaka vom 14.7.2018](https://zh.wikipedia.org/zh-hant/%E8%B0%B7%E8%BE%A3%E6%96%AF%C2%B7%E5%B0%A4%E9%81%94%E5%8D%A1) — Kolas' eigene Aussage „Yotaka ist der japanische Name meines Vaters" (Nachtschwalbe, きよたか) ist das zentrale Selbstzeugnis für die dreifache koloniale Schichtung (Name aus der japanischen Kolonialzeit → Sinisierung → Namensrektifikation); im Artikel per Wikipedia-Eintrag kreuzverifiziert.
+[^2]: [China Times, Interview mit Kolas Yotaka vom 14.7.2018](https://zh.wikipedia.org/zh-hant/%E8%B0%B7%E8%BE%A3%E6%96%AF%C2%B7%E5%B0%A4%E9%81%94%E5%8D%A1) — Kolas' eigene Aussage „Yotaka ist der japanische Name meines Vaters" (geschrieben 豐) ist das zentrale Selbstzeugnis für die dreifache koloniale Schichtung (Name aus der japanischen Kolonialzeit → Sinisierung → Namensrektifikation); im Artikel per Wikipedia-Eintrag kreuzverifiziert.
 
 [^3]: [Chris Wang: „Notizen: Englische Namen" (Medium, 2017)](https://chris916.medium.com/%E9%9A%A8%E7%AD%86-%E8%8B%B1%E6%96%87%E5%90%8D%E5%AD%97-f8ae337a2772) — Persönlicher Blogbeitrag, der das Ritual der „spontanen Zuweisung" durch Englischlehrkräfte in der Nachhilfeschulzeit festhält und das zeitgenössische Ich-Perspektiv-Beispiel „Zhang San heißt John, Li Si heißt Tom, A-Tao heißt Mary" liefert.
 
 [^4]: [PTT-Brett StupidClown: kriss' Erinnerung an Sesame Street English in der vierten Grundschulklasse (2019)](https://www.ptt.cc/bbs/StupidClown/M.1554441033.A.21E.html) — Nutzer kriss schildert die konkrete Szene, in der eine Englischlehrkraft, „deren Hand kurz zitterte, nach einer 30-sekündigen Pause", dem 74 Kilogramm schweren Jungen den Namen Romeo gab; eines der vollständigsten Ich-Perspektiv-Beispiele für das Ritual der „spontanen Zuweisung" in diesem Artikel.
 
-[^5]: [Barešová & Pikhart: „Going by an English Name" (_MDPI Social Sciences_ 9(4)/60, 2020)](https://www.mdpi.com/2076-0760/9/4/60/htm) — Die bislang vollständigste wissenschaftliche Studie zur Praxis der Vergabe englischer Namen bei taiwanischer Jugend, N=76 (61 Frauen / 15 Männer), Alter 18–41; liefert die drei zentralen Fakten „die meisten erhielten ihren ersten englischen Namen von ihrer ersten Englischlehrkraft", „70,6 % sind SSA-Top-1000-Klassiker" und „unter 30-Jährige erhielten ihren ersten Namen im Alter von 8–11 Jahren".
+[^5]: [Barešová & Pikhart: „Going by an English Name" (_MDPI Social Sciences_ 9(4)/60, 2020)](https://www.mdpi.com/2076-0760/9/4/60) — Vergabe und Häufigkeit englischer Namen (N=76, §3.1, §3.3).
 
 [^6]: [Hess Educational Organization: Unternehmensphilosophie](https://www.hess.com.tw/about/) — Offizielle Unternehmensseite der Hess-Gruppe; dokumentiert die vollständige Firmengeschichte: 1983 gemeinsam vom Ehepaar Karen Hess (der Namensgeberin) und Joseph Chu gegründet, 1987 Aufbau eines Forschungs- und Entwicklungsteams aus einheimischen und ausländischen Lehrkräften, 1990 Eröffnung der ersten Hess-Buchhandlung.
 
@@ -351,9 +350,9 @@ _(Hero- und Szenenbilder werden in Stage 4 der Medienrecherche nachgetragen. Vor
 
 [^28]: [Büro für Konsularangelegenheiten des Außenministeriums: Bestimmungen zum fremdsprachigen Passalias](https://www.boca.gov.tw/cp-2-4226-c0eff-1.html) — Bestimmungen zum fremdsprachigen Alias (Foreign Alias) nach Artikel 14-1 der Durchführungsverordnung zum Passgesetz, einschließlich „ein zweiter fremdsprachiger Alias darf nicht mehr hinzugefügt werden", „nach der Änderung ist der ursprüngliche fremdsprachige Name als Alias zu führen" sowie der praktischen Vorgaben: Antragsgebühr NT$1.300, regulär 10 Arbeitstage, im Eilverfahren 3 Arbeitstage.
 
-[^29]: [_Liberty Times_: Vierjährige Nachverfolgung zum „Lachs-Chaos"](https://news.ltn.com.tw/news/life/breakingnews/3469721) — Die _Liberty Times_ verfolgt den Zustand der 331 Personen, die sich 2021 beim „Lachs-Chaos" umbenannten, vier Jahre später: 80 % hatten ihren ursprünglichen Namen zurückgeändert, 20 % trugen weiterhin ihren Lachsnamen, und die Namensänderungen bleiben dauerhaft in den Akten des Haushaltsregisters erhalten.
+[^29]: [NOWnews, 2025-09-10](https://www.nownews.com/news/6729476) — Vier Jahre später meldete Taichung, dass rund 80 % der 50 dort registrierten Personen die Rückkehr zum alten Namen beantragt hatten. Rund 20 % trugen noch „Lachs“ im Namen.
 
-[^30]: [Wikipedia: Lachs-Chaos](https://zh.wikipedia.org/zh-tw/%E9%AE%AD%E9%AD%9A%E4%B9%8B%E4%BA%82) — Der Eintrag zum „Lachs-Chaos" hält das geflügelte Wort von Chang Wan-yi, der Leiterin der Abteilung für Haushaltsregistrierung im Innenministerium, fest: „Ist das Namensänderungskontingent erst einmal aufgebraucht, wird man wirklich in jeder Hinsicht zum ‚Lachs'", sowie die gesetzliche Grundlage in Artikel 9 des Namensgesetzes, der Namensänderungen auf drei Mal begrenzt.
+[^30]: [自由時報, 2021-03-17](https://news.ltn.com.tw/news/life/breakingnews/3469721) — Das Innenministerium scherzte auf Facebook, wer alle Änderungen ausgeschöpft habe, bleibe womöglich ein „Lachs“.
 
 [^31]: [Wikipedia: Kōminka-Bewegung](https://zh.wikipedia.org/zh-tw/%E7%9A%87%E6%B0%91%E5%8C%96%E9%81%8B%E5%8B%95) — Der Eintrag zur Kōminka-Bewegung hält zentrale Zahlen zum Sōshi-kaimei fest: Beginn am 11.2.1940, Ende 1941 rund 1 % Namensänderungen, von 1940 bis 1943 kumuliert 126.000 Personen (2,06 % der damaligen Gesamtbevölkerung), sowie den institutionellen Unterschied zwischen Taiwans „Genehmigungssystem" und Koreas „freiwilliger Meldung mit Ausschluss der Verweigerer von Lebensmittelrationen".
 
@@ -370,3 +369,5 @@ _(Hero- und Szenenbilder werden in Stage 4 der Medienrecherche nachgetragen. Vor
 [^37]: [Wikipedia: Hongkonger name](https://en.wikipedia.org/wiki/Hongkonger_name) — Eine Untersuchung des Sozialwissenschaftlichen Forschungszentrums der Universität Hongkong durch Bacon-Shone, Bolton und Luke (2015) hält fest: „25.8% of Hongkongers have English given names as part of their legal names; a further 38.3% of Hongkongers go by English given names even though those are not part of their legal names"; liefert die scharfe Vergleichszahl von 64,1 % für den Kontrast mit Taiwan.
 
 [^38]: [Wikipedia: Hong Kong identity card](https://en.wikipedia.org/wiki/Hong_Kong_identity_card) — Dokumentation zum Hongkonger Personalausweissystem; hält die aus der Kolonialgeschichte stammende institutionelle Wurzel fest, dass englische Namen in den gesetzlichen Personalausweis aufgenommen werden können (Englisch war bis 1974 die einzige Amtssprache), und bildet damit den institutionellen Kontrast zu Taiwan, wo „der englische Name für immer nur ein Klassenzimmer-Spitzname bleibt und nicht in den Personalausweis gelangt".
+
+[^39]: [姓名條例 § 9 I (6), II](https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0030011&flno=9) — Artikel 9 des Namensgesetzes erlaubt höchstens drei Vornamensänderungen wegen einer anstößigen Bedeutung, einer zu langen Umschrift oder besonderer Gründe.

@@ -25,10 +25,11 @@ rationale:
   where_it_hedges: '歷次公投的票數與投票率採維基百科彙整表（該表逐案標明來源為中選會），2026 年第 22 案的成案經過採遠見與壹蘋新聞對中選會審議結果的報導，投票結果採中選會 12 月 4 日新聞稿，開票時間的估計是主委在記者會的預估，不是保證。'
   whos_pushing_back: '主張公投門檻應再降低、讓多數民意更容易成案的一方，以及主張公投容易被動員與假訊息帶走、門檻不該放太寬的一方。'
 translatedFrom: 'Politics/台灣公投制度.md'
-sourceCommitSha: '857b5cae79'
-sourceContentHash: 'sha256:544dab997033189a'
-sourceBodyHash: 'sha256:85d978c739b4b76a'
-translatedAt: '2026-12-16T03:27:08.442936+00:00'
+sourceCommitSha: '129f9fe0f7'
+sourceContentHash: 'sha256:6b1ac79288a716d5'
+sourceBodyHash: 'sha256:9a4cf950e5266c22'
+translatedAt: '2026-12-30T08:06:20.965822+00:00'
+patchedBy: 'ollama:gemma4:26b'
 ---
 
 # Das taiwanesische Referendumssystem: Seit 1947 in der Verfassung verankert, 56 Jahre auf ein Gesetz gewartet
@@ -101,20 +102,20 @@ Daraus ergab sich die Situation für 2026: Am Tag der Kommunalwahlen am 28. Nove
 
 Am 4. Dezember prüfte das Komitee der CEC das Ergebnis. Die Anzahl der Wahlberechtigten für die 22. Vorlage betrug 20.003.835 Personen; es gab 7.434.677 Ja-Stimmen und 4.557.768 Nein-Stimmen. Da die Ja-Stimmen die Nein-Stimmen überstiegen und 37,17 % der Wahlberechtigten ausmachten – womit die Hürde von einem Viertel (5.000.959 Stimmen) überschritten wurde – gab die CEC das Ergebnis „angenommen“ bekannt. [^11]
 
-## Warum diese Entwicklung wichtig ist
+## Warum diese Linie es wert ist, sich zu merken
 
-Betrachtet man jede Debatte, so wägt das taiwanesische Referendumssystem in der Praxis immer drei Dinge ab.
+Betrachtet man jede Debatte im Detail, so wägt das taiwanesische Referendumssystem in der Praxis immer wieder nur drei Dinge ab.
 
-Auf der einen Seite des Wagens steht die Hürde: Das Problem der sechs Vorlagen in den Jahren 2004 und 2008 war eine zu strenge Hürde – man mobilisierte Stimmen, scheiterte aber dennoch. Nach der Einführung des Viertel-Modells 2017 verschob sich das Problem auf die andere Seite: Eine niedrige Wahlbeteiligung kann trotz hoher Ja-Stimmen zum Scheitern führen, wie das 21. Referendum im Jahr 2025 zeigte. Die zweite Seite ist die Kapazität der Wahlverwaltung: Das Jahr mit zehn Vorlagen am selben Tag brachte die Belastbarkeit der Wahllokale an ihre Grenzen, was zur Entkopplung 2019 führte; nach der Trennung wurde jedoch die Intensität der Debatten infrage gestellt, was zur Wiedereinführung 2025 führte. Die dritte Seite ist die Frage: „Wessen Meinung findet den Weg auf den Stimmzettel?“ – dies hängt davon ab, ob Unterschriften auf Papier oder elektronisch erfolgen können und ob Briefwahl möglich ist; für beides fehlen noch die ausführenden Gesetze. [^6]
+Auf der einen Waagschale liegt die Hürde: Das Problem bei den sechs Vorlagen in den Jahren 2004 und 2008 war, dass die Hürden zu streng waren – obwohl die Mobilisierung der Wähler erfolgreich war, wurden sie nicht angenommen. Nachdem das System 2017 auf die Viertel-Regelung umgestellt wurde, verschob sich das Problem auf die andere Seite: Eine niedrige Wahlbeteiligung in Kombination mit einem hohen Anteil an Ja-Stimmen kann dazu führen, dass eine Vorlage dennoch scheitert; die Vorlage Nr. 21 im Jahr 2025 ist genau ein solches Beispiel für diese Kombination. Auf der anderen Waagschale liegt die Kapazität der Wahlbehörden: Ein Jahr mit zehn Vorlagen am selben Tag brachte die Belastbarkeit der Wahllokale an ihre Grenzen, was zur Entkopplung im Jahr 2019 führte. Nach dieser Entkopplung wurde jedoch die Debattenintensität über Referenden infrage gestellt, woraufhin es 2025 zur erneuten Kopplung kam. Der dritte Punkt ist die Frage: „Wessen Meinung schafft es auf den Stimmzettel?“ – dies hängt davon ab, ob für Unterschriftensammlungen Papierformulare erforderlich sind und ob Briefwahl möglich ist; für beide Punkte stehen die gesetzlichen Regelungen zur Umsetzung noch aus. [^6]
 
-Keines dieser drei Themen ist ein rein technisches Problem; jedes wurde auf der politischen Bühne neu verhandelt. Die Spuren im System sind deutlich erkennbar: In welchem Jahr wurde reformiert, welcher Artikel wurde geändert, wie hoch war die Wahlbeteiligung und ob die Hürde bei einem Viertel oder einer Hälfte lag. Wenn man diese Zahlen chronologisch ordnet, sieht man den Prozess, wie diese Insel lernt, direkte Demokratie zu nutzen und gleichzeitig ihre institutionellen Gefäße anzupassen.
+Keines dieser drei Themen ist ein rein technisches Problem; jedes Mal wird es auf der politischen Bühne neu kalkuliert. Die Spuren, die das System hinterlässt, sind leicht zu identifizieren: In welchem Jahr wurde das Gesetz geändert, welcher Artikel wurde reformiert, wie hoch war die Wahlbeteiligung und lag die Hürde bei einem Viertel oder einer Hälfte? Wenn man diese Zahlen chronologisch nach Jahren ordnet, sieht man den Prozess, wie diese Insel lernt, direkte Demokratie anzuwenden, während sie gleichzeitig ihr eigenes Gefäß anpasst.
 
 **Weiterführende Literatur**:
 
-- [Das System der CEC](/politics/中選會制度) — Die Behörde, die den Weg einer Vorlage von der Einreichung über die Unterschrift bis zur Abstimmung verwaltet.
-- [Geschichte der Wahlhürden](/politics/投票權門檻歷史) — Die Linie, wer berechtigt ist, ein Wahllokal zu betreten, wurde ebenfalls stetig reformiert.
-- [2026 Kommunalwahlen](/politics/2026 九合一選舉) — Die andere Hälfte der Stimme vom 28. November.
-- [Debatten über Taiwan und Kernenergie](/society/台灣與核能的討論) — Das Thema der 22. Vorlage selbst: Die Frage der Kernkraft wird in Etappen geprüft, wobei die Bedingung „gesellschaftlicher Konsens“ in dieselbe Abstimmung einfloss.
+- [System der CEC](/de/politics/central-election-commission) — Die Behörde, die den Weg einer Referendumsvorlage von der Einreichung und Unterschriftensammlung bis zur Abstimmung verwaltet
+- [Geschichte der Wahlrechtsgrenzen](/de/politics/voting-rights-threshold-history) — Die Linie, wer berechtigt ist, ein Wahllokal zu betreten, wurde ebenfalls schrittweise reformiert
+- [Kommunalwahlen 2026](/de/politics/2026-local-elections-taiwan/) — Die andere Hälfte des Stimmzettels vom 28. November
+- [Debatten über Taiwan und Kernenergie](/de/society/taiwan-nuclear-debate) — Die Vorlage Nr. 22 selbst: Während die Sicherheit von Kernkraftwerk Nr. 3 schrittweise geprüft wird, wurde die Bedingung eines „gesellschaftlichen Konsenses“ in dieselbe Volksabstimmung am selben Tag aufgenommen
 
 ## Referenzen
 

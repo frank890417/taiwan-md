@@ -186,7 +186,7 @@ Ia menulis sampai minggu terakhir. Ia menulis sampai putri **termuda** kembali u
 
 📝 **Catatan Kurator:** Alasan pemberian Penghargaan Seni Nasional ke-16 pada tahun 2012 oleh _Guoyu_ sangat akurat[^37]: "Menciptakan karya selama 60 tahun dengan pencapaian yang luar biasa dan akumulatif; memberikan kontribusi inovatif dan orisinal terhadap sastra anak. Bahasa karyanya bebas dan hidup, merangkai artikel dengan keindahan bahasa sederhana yang khas, membentuk gaya seni yang harmonis dan hangat." Paragraf ini terasa seperti ditujukan untuk Lin Liang, sekaligus untuk periode awal sejarah sastra anak Taiwan pasca-perang secara keseluruhan.
 
-🧬 _Teks ini EVOLVE dari dlccp edisi pertama 2026-03-27, ditulis ulang dengan penelitian lengkap Tahap 1 (22 WebSearch + 11 WebFetch, [laporan penelitian](../../reports/research/2026-04/林良.md)). Latar tempat di tepi Sungai Kowloon, kutipan verbatim seni Bahasa Sederhana, adegan penulisan oleh putri, dan karya terakhir 〈Burung Gagak Kecil Menghabiskan Musim Dingin〉 semuanya ditambahkan dari penelitian ini._
+
 
 **Bacaan Lanjutan**:
 

@@ -22,8 +22,8 @@ readingTime: 12
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Politics/投票權門檻歷史.md'
-sourceCommitSha: 'be13f045'
-sourceContentHash: 'sha256:eb0a0062b5494500'
+sourceCommitSha: '129f9fe0f7'
+sourceContentHash: 'sha256:79db6e0325eb869c'
 sourceBodyHash: 'sha256:a759a5339dd81f4b'
 translatedAt: '2026-09-23T11:48:01+08:00'
 ---
@@ -199,7 +199,7 @@ translatedAt: '2026-09-23T11:48:01+08:00'
 ## مقروئات إضافية
 
 - [ما هي انتخابات التسعية الموحدة؟](/ar/politics/nine-in-one-elections-explained)： أصل نظام انتخابات التسعة وظائف التي سيتم إجراؤها في نوفمبر 2026
-- [انتخابات التسعية الموحدة 2026](/politics/2026 九合一選舉)： جدول الزمن والترشيحات والمواضيع في هذه الانتخابات
+- [انتخابات التسعية الموحدة 2026](/ar/politics/2026-local-elections-taiwan/)： جدول الزمن والترشيحات والمواضيع في هذه الانتخابات
 - [حركة الزهرة الشمسية](/ar/society/sunflower-movement)： حدث رمزي للوعي السياسي بين الجيل الشاب في عام 2014
 - [التحرير الديمقراطي](/ar/history/taiwan-democratization-history)： البنية الطويلة الأمد للتحرير الديمقراطي في تايوان بعد الحرب
 - [تحويل تايوان الديمقراطي](/ar/history/taiwan-democratization)： التحول المؤسسي من الحكم الاستبدادي إلى الديمقراطي

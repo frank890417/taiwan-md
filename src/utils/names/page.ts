@@ -2,6 +2,7 @@
  * page.ts — /names 兩個模板共用的建置期小工具：語言選欄、來源編號、文案轉 HTML、
  * 建置時用字音表把名字轉成拼音（英文頁在漢字旁邊標威妥瑪）。
  */
+import { pickLoc } from '../../i18n/overlay.ts';
 import { recordDep, untracked } from '../build-deps';
 import { readFileSync } from 'node:fs';
 import { resolve } from 'node:path';
@@ -13,10 +14,10 @@ import {
   SURNAME_READINGS,
 } from './romanize';
 
-export type NLang = 'zh' | 'en' | 'ja';
-export const nlang = (lang: string): NLang =>
-  lang === 'zh-TW' ? 'zh' : lang === 'ja' ? 'ja' : 'en';
-export const pick3 = (o: L3, l: NLang): string => o[l] ?? o.en ?? o.zh;
+/** zh 或任一頁面語言代碼 */
+export type NLang = string;
+export const nlang = (lang: string): NLang => (lang === 'zh-TW' ? 'zh' : lang);
+export const pick3 = (o: L3, l: NLang): string => pickLoc(o, l);
 
 const esc = (s: string) =>
   s.replace(

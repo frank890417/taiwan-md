@@ -1,6 +1,6 @@
 ---
 title: 'Era Spanyol dan Belanda pada Masa Ming Zheng'
-description: 'Pada tahun 1624, Perusahaan Hindia Timur Belanda membangun Benteng Zeeland di Tayouan, Tainan; pada tahun 1626, orang Spanyol memasuki Keelung dan Tamsui sebelum akhirnya dikalahkan oleh Belanda pada tahun 1642. Pada tahun 1662, Zheng Chenggong mengalahkan Gubernur Belanda, Frederick Coyett, dan mendirikan Kerajaan Dongning yang memerintah selama 21 tahun di bawah tiga pemimpin: Zheng Chenggong, Zheng Jing, dan Zheng Kezhong. Pada tahun 1683, Shi Lang menaklukkan Penghu, dan klan Zheng menyerah kepada Dinasti Qing. Selama enam puluh tahun terjadi pergantian empat rezim, populasi etnis Han meningkat dari sekitar 100.000 pada masa Belanda menjadi sekitar 200.000 pada masa Ming Zheng, dan Taiwan mulai terlibat dalam jaringan perdagangan maritim global.'
+description: 'Pada tahun 1624, Perusahaan Hindia Timur Belanda membangun Benteng Zeeland di Tayouan, Tainan; pada tahun 1626, orang Spanyol tiba di Keelung, lalu di Tamsui pada 1628, sebelum akhirnya dikalahkan oleh Belanda pada tahun 1642. Pada tahun 1662, Zheng Chenggong mengalahkan Gubernur Belanda, Frederick Coyett, dan mendirikan Kerajaan Dongning yang memerintah selama 21 tahun di bawah tiga pemimpin: Zheng Chenggong, Zheng Jing, dan Zheng Kezhong. Pada tahun 1683, Shi Lang menaklukkan Penghu, dan klan Zheng menyerah kepada Dinasti Qing. Selama enam puluh tahun terjadi pergantian empat rezim, populasi etnis Han meningkat dari sekitar 100.000 pada masa Belanda menjadi sekitar 200.000 pada masa Ming Zheng, dan Taiwan mulai terlibat dalam jaringan perdagangan maritim global.'
 date: 2026-03-17
 category: 'History'
 tags:
@@ -23,10 +23,10 @@ lastHumanReview: true
 created: 2026-03-17
 readingTime: 10
 translatedFrom: 'History/荷西明鄭時期.md'
-sourceCommitSha: '66d82982de'
-sourceContentHash: 'sha256:63ac1f41561d9b5f'
-sourceBodyHash: 'sha256:b9a9258412d16bc5'
-translatedAt: '2026-12-17T02:35:16.667085+00:00'
+sourceCommitSha: '413e58e92f'
+sourceContentHash: 'sha256:0ea03b4115d9f09b'
+sourceBodyHash: 'sha256:bd06c2c0fb7770fd'
+translatedAt: '2026-12-26T16:45:19.228118+00:00'
 ---
 
 # Periode Belanda-Spanyol-Ming-Zheng
@@ -39,7 +39,7 @@ Shi Lang mengemukakan hal ini untuk membuktikan bahwa pemerintahan Qing seharusn
 
 Enam puluh tahun sebelumnya, pulau ini barulah pertama kali secara sistematis dicatatkan ke dalam peta perdagangan dunia.
 
-> **Ringkasan 30 Detik:** Pada 1624, Perusahaan Hindia Timur Belanda mendirikan Kantor Dagang Tayouan (kemudian disebut Benteng Zeelandia) di Tainan saat ini, pada 1626 orang Spanyol masuk ke Chi-lung dan Tan-shui, pada 1642 Belanda mengalahkan Spanyol dan menyatukan seluruh Taiwan, pada 1662 Cheng Ch'eng-kung mengalahkan Gubernur Belanda Coyett dan mendirikan Kerajaan Tung-ning, pada 1683 Shi Lang menguasai P'eng-hu, dan keluarga Cheng menyerah. Dalam enam puluh tahun, empat kekuasaan bergantian, Taiwan berubah dari masyarakat mandiri pribumi menjadi masyarakat imigran yang didominasi keturunan Han, sekaligus terseret ke dalam jaringan perdagangan maritim Asia Timur dan global.
+> **Ringkasan 30 Detik:** Pada 1624, Perusahaan Hindia Timur Belanda mendirikan Kantor Dagang Tayouan (kemudian disebut Benteng Zeelandia) di Tainan saat ini, pada 1626 orang Spanyol tiba di Keelung dan pada 1628 mencapai Tamsui, pada 1642 Belanda mengalahkan Spanyol dan menyatukan seluruh Taiwan, pada 1662 Cheng Ch'eng-kung mengalahkan Gubernur Belanda Coyett dan mendirikan Kerajaan Tung-ning, pada 1683 Shi Lang menguasai P'eng-hu, dan keluarga Cheng menyerah. Dalam enam puluh tahun, empat kekuasaan bergantian, Taiwan berubah dari masyarakat mandiri pribumi menjadi masyarakat imigran yang didominasi keturunan Han, sekaligus terseret ke dalam jaringan perdagangan maritim Asia Timur dan global.
 
 ## Formosa Pertama Kali Muncul di Peta Eropa
 
@@ -47,7 +47,7 @@ Pada tahun 1596, sebuah buku terbit di Amsterdam berjudul _Itinerario_ (《東�
 
 Ini adalah salah satu kemunculan terawal nama "Formosa" dalam literatur Eropa. Pada periode yang sama, buku pelayaran Tionghoa _Shunfeng Xiangsong_ (《順風相送》) mencatat "Gunung Keelung di Xiao Liuqiu" (小琉球雞籠頭山, kini Pulau Keelung) di ujung utara Taiwan, dan "Gunung Daowan di Beigang Samatou" (北港沙馬頭大灣山, kini Tanjung Mao Bi) di ujung selatannya, keduanya merupakan penanda penting pada rute pelayaran Asia Timur.[^2]
 
-Pada tahun 1624, VOC (Perusahaan Hindia Timur Belanda) terpaksa keluar dari Penghu oleh pasukan Ming, lalu pindah ke Tayouan di Tainan dan mendirikan Benteng Zeelandia. Dua tahun kemudian, 1626, orang Spanyol datang dari Filipina ke utara, mendirikan Benteng San Salvador di Pulau Heping, Keelung, dan Benteng Santo Domingo di Tamsui.[^3]
+Pada tahun 1624, VOC (Perusahaan Hindia Timur Belanda) terpaksa keluar dari Penghu oleh pasukan Ming, lalu pindah ke Tayouan di Tainan dan mendirikan Benteng Zeelandia. Dua tahun kemudian, pada 1626, orang Spanyol berlayar ke utara dari Filipina dan mendirikan Benteng San Salvador di Pulau Heping, Keelung.[^3] Ekspedisi Spanyol mencapai muara Sungai Tamsui pada 1628. Orang Spanyol kemudian mendirikan Benteng Santo Domingo di sana.[^8][^9]
 
 Dua kekuatan laut terbesar dunia pada abad ke-17, satu di selatan dan satu di utara, masing-masing menduduki satu sudut Taiwan.
 
@@ -136,4 +136,8 @@ Nuansa asing dan multikulturalisme, dengan laut sebagai jalan, tiba di Taiwan, m
 
 [^6]: [2-5 Prefektur Taiwan Kecil: Awal Pemerintahan Kaisaran Qing — Desa Pemula Sejarah Taiwan, Museum Sejarah Nasional Taiwan](https://ilhaformosa.nmth.gov.tw/home/zh-tw/02-5) — Mencatat perdebatan internal pengadilan Qing mengenai apakah memerintah Taiwan, fakta sejarah bahwa Shi Lang menanyakan keinginan orang Belanda setelah menaklukkan Taiwan, serta Feng Bingzheng yang diperintah Kangxi datang ke Taiwan untuk survei dan menggambar peta pada 1710 (kemudian terkumpul dalam terjemahan Prancis 'Peta Lengkap Huangyu', nomor koleksi Museum Sejarah Nasional Taiwan 2003.015.0041.0002).
 
-[^7]: [Masa Kolonial Belanda-Spanyol di Taiwan — Wikipedia](https://zh.wikipedia.org/wiki/%E8%87%BA%E7%81%A3%E8%8D%B7%E8%A5%BF%E6%AE%96%E6%B0%91%E6%99%82%E6%9C%9F) — Menyediakan ejaan nama Gubernur Belanda Coyett (Frederik Coyett), detail tambahan tentang periode pemerintahan Spanyol di Keelung-Danshui (1626-1642), serta organisasi dan statistik populasi VOC di Taiwan.
+[^7]: [Masa Kolonial Belanda-Spanyol di Taiwan — Wikipedia](https://zh.wikipedia.org/wiki/%E8%87%BA%E7%81%A3%E8%8D%B7%E8%A5%BF%E6%AE%96%E6%B0%91%E6%99%82%E6%9C%9F) — Menyediakan ejaan nama Gubernur Belanda Coyett (Frederik Coyett), detail tambahan tentang periode pemerintahan Spanyol di Taiwan utara (1626–1642), serta organisasi dan statistik populasi VOC di Taiwan.
+
+[^8]: [Kajian Benteng San Domingo dan bangunan bersejarah di sekitarnya](https://www.tshs.ntpc.gov.tw/files/file_pool/1/0G258505150028547604/%E3%80%90%E5%85%A7%E6%96%87%E3%80%91100%E5%B9%B4%E5%BA%A6%E4%B8%96%E7%95%8C%E9%81%BA%E7%94%A2%E6%96%87%E8%B3%87%E6%95%B4%E5%82%99%E5%B9%B3%E5%8F%B0%E5%A7%94%E8%A8%97%E6%A1%88-%E7%B4%85%E6%AF%9B%E5%9F%8E%E5%8F%8A%E5%85%B6%E9%80%B1%E9%81%AD%E6%AD%B7%E5%8F%B2%E5%BB%BA%E7%AF%89%E7%BE%A4%28%E5%A3%93%E7%B8%AE%29.pdf#page=23) — Membedakan pembangunan benteng di Keelung pada 1626 dari awal pembangunan pertahanan di Tamsui sekitar 1628.
+
+[^9]: [Rencana pelestarian Benteng San Domingo di Tamsui](https://www.tshs.ntpc.gov.tw/files/file_pool/1/0L285384230904242355/%E3%80%90%E5%85%A7%E6%96%87%E3%80%91%E6%B7%A1%E6%B0%B4%E7%B4%85%E6%AF%9B%E5%9F%8E%E5%8F%A4%E8%B9%9F%E5%8D%80%E4%BF%9D%E5%AD%98%E8%A8%88%E7%95%AB.pdf#page=10) — Chen Kuo-tung mencatat kedatangan ekspedisi di muara pada 1628 dan pembangunan Benteng Santo Domingo pada 1629.

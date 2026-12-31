@@ -30,10 +30,10 @@ relatedDiary: ['2026-06-14-013210-呂冠緯-evolve']
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'People/呂冠緯.md'
-sourceCommitSha: 'd6420fe005'
-sourceContentHash: 'sha256:31321e2281658622'
-sourceBodyHash: 'sha256:5b5dbb7b472ae1b0'
-translatedAt: '2026-12-05T06:37:32.173154+00:00'
+sourceCommitSha: 'bceedfc739'
+sourceContentHash: 'sha256:ed9f49c19bed81ec'
+sourceBodyHash: 'sha256:36b071d60b539e4c'
+translatedAt: '2026-12-22T16:20:25.706855+00:00'
 ---
 
 # Lü Guan-wei: Lulus Ujian Izin Praktik Dokter Tapi Tidak Mengenakan Jas Putih, Ia Bertaruh pada Sesuatu yang Lebih Sulit Dibuktikan daripada Menyelamatkan Nyawa
@@ -144,28 +144,30 @@ Tapi hati-hati "pembelajaran adaptif AI" kata ini diupayakan jadi semacam keahli
 
 Bilang mudah, AI di Junyi alat berguna, tapi "pembelajaran adaptif" label ini, pemasaran berteriak lebih keras dari teknologi yang bisa dikerjakan. Pembedaan jujur ini penting, karena langsung nyambung kontradiksi paling keras seluruh artikel.
 
-## Teknologi Paling Bantu, Justru Orang Paling Tidak Kurang
+## Hal yang Paling Bisa Dibantu oleh Teknologi, Justru Adalah Mereka yang Tidak Kekurangan
 
-Taruhan Lü Guan-wei: pakai platform pembelajaran mandiri daring, bisa meratakan kesenjangan pendidikan.
+Premis yang dipertaruhkan oleh Lü Guan-wei adalah: dengan menggunakan platform belajar mandiri daring, kesenjangan pendidikan dapat dihapuskan.
 
-Tapi bukti akademik global, hampir sepakat arah berlawanan. Peneliti teknologi pendidikan Justin Reich di _Failure to Disrupt_ (Teknologi Sendiri Tidak Bisa Membalikkan Pendidikan) berulang argumen: sumber belajar daring gratis, sering dipakai lebih baik oleh orang yang dari awal sudah punya sumber[^23]. Peneliti pendidikan Mark Burns 2023 bilang lebih lugas: efek nyata pendidikan daring sering "the educationally rich getting richer while the educationally poor get poorer" (kaya pendidikan makin kaya, miskin pendidikan makin miskin)[^24]. Ini yang dunia pendidikan sebut "efek Matteo": mau pakai baik alat pembelajaran mandiri daring, butuh perangkat, jaringan stabil, disiplin, masih ada orang tua temenin: dan ini, justru anak lemah paling kurang. Penelitian Belanda masa pandemi temukan, anak keluarga pendidikan rendah, kerugian belajar lebih tinggi sekitar enam puluh persen dari anak lain[^25]. Kursus daring skala besar (MOOC) tingkat selesai lama di bawah 13%, dan yang selesai membelah garis sosial-ekonomi dan geografis[^26].
+Namun, bukti akademis global hampir seluruhnya menunjukkan arah yang sebaliknya. Peneliti teknologi pendidikan Justin Reich dalam 《Failure to Disrupt》 (Teknologi Saja Tidak Bisa Membalikkan Keadaan Pendidikan) berulang kali membuktikan bahwa: sumber daya pembelajaran daring gratis sering kali digunakan dengan lebih baik oleh mereka yang memang sudah memiliki sumber daya[^23]. Peneliti pendidikan Mark Burns pada tahun 2023 menyatakannya dengan lebih lugas: efek nyata dari pendidikan daring sering kali adalah "the educationally rich getting richer while the educationally poor get poorer" (yang kaya secara pendidikan semakin kaya, yang miskin secara pendidikan semakin miskin)[^24]. Inilah yang disebut sebagai "Efek Matius" dalam dunia pendidikan: untuk dapat menggunakan alat belajar mandiri daring dengan baik, Anda memerlukan perangkat, internet yang stabil, disiplin diri, serta pendampingan orang tua; dan hal-hal inilah yang justru paling tidak dimiliki oleh anak-anak dari kelompok rentan. Penelitian di Belanda selama masa pandemi menemukan bahwa anak-anak dari keluarga dengan tingkat pendidikan rendah mengalami kerugian belajar sekitar 60% lebih tinggi dibandingkan anak-anak lainnya[^25]. Tingkat penyelesaian kursus daring masif (MOOC) secara jangka panjang berada di bawah 13%, dan mereka yang menyelesaikannya pun terfragmentasi berdasarkan garis sosial ekonomi dan geografis[^26].
 
-> ⚠️ **Pandangan Kontroversial**: Kritik Audrey Watters lebih tajam—ia percaya "gratis" jualan ini sendiri jebak: saat sumber klaim gratis buka untuk semua, yang aktual diperluas sering adalah orang sudah punya kemampuan pakai dan orang lain jarak[^27]. UNESCO 2023 bahkan pakai "Ed-Tech Tragedy" (Tragedi Teknologi Pendidikan) gambarkan konsekuensi digitalisasi tergesa masa pandemi[^28]. Suara ini bukan sasarkan Junyi perorangan, tapi angin struktural platform semacam Junyi wajib tanggung.
+> ⚠️ **Pandangan Kontroversial**: Kritik dari kritikus teknologi pendidikan Audrey Watters bahkan lebih tajam—ia menganggap nilai jual "gratis" itu sendiri adalah sebuah jebakan: ketika sebuah sumber daya diklaim terbuka secara gratis untuk semua orang, kenyataannya yang meluas justru adalah kesenjangan antara mereka yang sudah mampu menggunakannya dengan mereka yang tidak[^27]. UNESCO bahkan menggunakan istilah "Ed-Tech Tragedy" (Tragedi Teknologi Pendidikan) pada tahun 2023 untuk menggambarkan konsekuensi dari digitalisasi yang terburu-buru selama pandemi[^28]. Suara-suara ini tidak ditujukan kepada platform tertentu, tetapi merupakan angin kencang struktural yang secara alami harus dihadapi oleh platform jenis ini.
 
-Angka Taiwan juga buktikan angin ini nyata. Menurut PISA 2022, siswa kota dan desa Taiwan matematika beda 54 poin, konversi kira-kira 2,7 tahun pelajaran; membaca beda 49, sains beda 44[^29].
+Data di Taiwan juga mendukung bahwa angin kencang ini nyata. Berdasarkan penilaian kemampuan siswa internasional PISA tahun 2022, terdapat perbedaan skor matematika sebesar 54 poin antara siswa di perkotaan dan pedesaan di Taiwan, yang jika dikonversi setara dengan sekitar 2,7 tahun ajaran; selisih membaca adalah 49 poin, dan sains adalah 44 poin[^29].
 
 ```tw-bars
-*Matematika | 54 | ≈2,7 tahun pelajaran
-Membaca | 49 |
-Sains | 44 |
-Sumber: PISA 2022 (OECD), kesenjangan tiga mata pelajaran siswa kota-desa Taiwan (poin)
+Matematika | 54 | ≈2,7 tahun ajaran
+Membaca    | 49 |
+Sains     | 44 |
+Sumber: PISA 2022 (OECD), Kesenjangan Skor Tiga Mata Pelajaran Siswa Perkotaan dan Pedesaan di Taiwan (poin)
 ```
 
-Tapi sini ada pembalikan sering diabaikan. Peneliti Akademia Sinica Huang Min-xiong dll tunjukkan, kesenjangan belajar Taiwan tidak cuma "kota lawan desa" "sekolah lawan sekolah" antar, lebih dalam bedanya justru tersembunyi dalam sekolah yang sama, bahkan kelas yang sama; dan mayoritas siswa nilai rendah, terkumpul di kota dan kota kecil, bukan desa terpencil[^30]. Temuan ini bikin label "kesenjangan kota-desa" yang enak jadi kompleks: kesenjangan nyata, tapi bentuknya, lebih pecah dari "perkotaan vs daerah terpencil", lebih sulit satu platform serentak tambal.
+PISA 2025 yang akan diumumkan pada September 2026 juga menunjukkan pengaruh latar belakang keluarga: siswa dengan kondisi sosial ekonomi terbaik dan terburuk masing-masing seperempat dari total populasi, memiliki perbedaan rata-rata skor sains sebesar 91 poin, mendekati rata-rata OECD sebesar 85 poin, dan kesenjangan ini tidak mengecil dari tahun 2015 hingga 2025[^52].
 
-Angin terbalik paling konkret, di lapangan daerah terpencil yang wartawan catat. Masa pandemi libur sekolah, SMP Sanmin Yuli, 112 siswa ada 29 harus pinjam komputer sekolah: hampir seperempat anak rumah tidak punya perangkat bisa pakai[^31]. SD Wan-an Cabang Zhenxing cuma ADSL 2M, jalanin tidak video daring, siswa harus jalan ke pusat kegiatan warga baru bisa internet[^32]. Guru SMP Alishan Xiao Wang Yi-qian pernah bilang kalimat bikin orang sunyi: "Tiga bagian lain, adalah teman lama yang tidak tetap, kita semua mengejar tiga bagian itu."[^33] Pendiri Teach for Taiwan (TFT) Liu An-ting juga bilang, daerah ini, tantangan libur sekolah penuh kira-kira cuma separpuluh bisa jawab relatif simpel, "9 bagian lain masalah sampai sekarang belum punya jawaban"[^34].
+Namun, ada satu titik balik yang sering diabaikan di sini. Para akademisi seperti Huang Min-xiong dari Academia Sinica menunjukkan bahwa kesenjangan belajar di Taiwan tidak hanya terjadi antara "perkotaan vs pedesaan" atau "sekolah vs sekolah", melainkan kesenjangan yang lebih dalam sebenarnya tersembunyi di dalam satu sekolah yang sama, bahkan di dalam kelas yang sama; selain itu, mayoritas siswa dengan prestasi rendah terkonsentrasi di area perkotaan dan kota kecil, bukan di daerah pelosok yang paling terpencil[^30]. Temuan ini membuat label praktis "kesenjangan kota-desa" menjadi rumit: kesenjangannya nyata, tetapi bentuknya lebih terfragmentasi dan lebih sulit untuk ditutupi secara merata oleh satu platform dibandingkan pola "kota vs pelosok".
 
-Platform apapun bagus, mesti dulu punya komputer, jaringan cukup cepat, ada orang temenin. Efek Matteo di sini konkret: 29 komputer pinjaman Yuli, ADSL Wan-an yang tidak jalan, "tidak tetap" tiga bagian di mulut Wang Yi-qian. Yang Lü Guan-wei taruh, nanti lawan angin ini.
+Angin kencang yang paling konkret terlihat dari catatan lapangan para jurnalis di daerah pelosok. Selama masa penutupan sekolah akibat pandemi, di SMP Sanmin, Yuli, terdapat 29 dari 112 siswa yang harus meminjam komputer dari sekolah: hampir seperempat anak tidak memiliki perangkat yang bisa digunakan di rumah[^31]. Cabang Zhenxing SD Wan'an hanya memiliki ADSL 2M yang tidak kuat menjalankan video daring, sehingga siswa harus pergi ke pusat kegiatan komunitas untuk mendapatkan koneksi internet[^32]. Wang Yi-chien, seorang guru di sekolah dasar dan menengah Alishan, pernah mengucapkan kalimat yang membuat orang terdiam: "Sepertiga lainnya adalah teman lama yang tidak bisa kami jangkau secara rutin; kami semua sedang mengejar sepertiga itu."[^33] Pendiri Taiwan Fund (TFT), Liu An-ting, juga mengatakan bahwa di daerah-daerah ini, tantangan akibat penutupan sekolah secara menyeluruh mungkin hanya 10% yang bisa dijawab dengan solusi sederhana, "90% masalah lainnya masih belum ada jawabannya"[^34].
+
+Sehebat apa pun sebuah platform, ia harus memiliki komputer, internet yang cukup cepat, dan seseorang untuk mendampingi penggunaannya. Efek Matius di sini sangat nyata: ia adalah 29 komputer pinjaman di Yuli, ia adalah koneksi internet yang lambat di Wan'an, dan ia adalah "sepertiga yang tidak bisa dijangkau" dalam ucapan Wang Yi-chien. Hal yang dipertaruhkan oleh Lü Guan-wei adalah melawan arus angin ini.
 
 <div
   class="video-embed"
@@ -173,7 +175,7 @@ Platform apapun bagus, mesti dulu punya komputer, jaringan cukup cepat, ada oran
 >
   <iframe
     src="https://www.youtube.com/embed/neveYWSctgE"
-    title="Lü Guan-wei：REMOTE TAIWAN｜Platform Pendidikan Junyi Tahun 2030 Pendidikan AI Tahunan"
+    title="Lü Guan-wei: REMOTE TAIWAN｜Junyi Education Platform 2030 Education AI Annual Conference"
     style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;"
     loading="lazy"
     allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
@@ -181,7 +183,7 @@ Platform apapun bagus, mesti dulu punya komputer, jaringan cukup cepat, ada oran
   ></iframe>
 </div>
 
-_Saluran resmi Junyi: Pidato "Remote Taiwan" Lü Guan-wei di Tahunan Pendidikan AI 2030, bicara angin terbalik daerah terpencil ini, dan ia menuntut daerah terpencil butuh bukan belas kasihan, tapi dilihat._
+_Saluran resmi Junyi Education Platform: Pidato "Remote Taiwan" oleh Lü Guan-wei di Konferensi Tahunan AI Pendidikan 2030, membahas tentang angin kencang di daerah pelosok ini, serta argumennya bahwa yang dibutuhkan daerah pelosok bukanlah simpati, melainkan untuk dilihat._
 
 ## Dia Gimana Lawan Angin Itu: Dan Dinding Yang Dia Jujur Akui
 
@@ -257,104 +259,106 @@ Artikel ini pakai 3 gambar lisensi publik dan 3 video resmi Junyi. Gambar semua 
 
 ## Referensi
 
-[^1]: [Lü Guan-wei: Buat Mahasiswa Baru Program Medis Universitas Taiwan](https://kuanweilu.blogspot.com/2015/09/NewNTUMEDers.html) — Blog Lü Guan-wei 2015, auto-cerita "lewati tujuh tahun pelatihan medis, lulus ujian izin praktik dokter umum, tapi tidak masuk pelatihan dokter rumah sakit", sumber langsung paling tegas "tidak kenakan jas putih".
+[^1]: [Lu Guan-wei: Untuk Mahasiswa Baru Fakultas Kedokteran NTU](https://kuanweilu.blogspot.com/2015/09/NewNTUMEDers.html) — Blog Lu Guan-wei tahun 2015, menyatakan secara pribadi bahwa "setelah menjalani tujuh tahun pelatihan medis dan lulus ujian lisensi dokter umum, saya tidak masuk ke pelatihan residen", merupakan sumber tangan pertama yang paling langsung mengenai pernyataan "tidak mengenakan jas putih".
 
-[^2]: [Profil Samping Fang Xin-zhou: Kasih Peluang Anak Muda](https://official.junyiacademy.org/blog/chance-to-youth/) — Web resmi Junyi ditulis Lü Guan-wei, catat dia tahun ketujuh magang Cabang Yunlin Universitas Taiwan, terinspirasi Khan Academy, pensiun lalu masuk Chengzhi garis waktu.
+[^2]: [Profil Fang Xin-zhou: Memberikan Kesempatan bagi Kaum Muda](https://official.junyiacademy.org/blog/chance-to-youth/) — Ditulis oleh Lu Guan-wei di situs resmi Junyi, mencatat lini masa saat ia menjalani magang di NTU Yunlin pada tahun ketujuh kuliahnya, terinspirasi oleh Khan Academy, dan bergabung dengan Cheng-Chih setelah menyelesaikan wajib militer.
 
-[^3]: [Future Family: Lü Guan-wei Yang Terima Tongkat](https://futureparenting.cwgv.com.tw/family/content/index/28863) — Wawancara Far East Future Family, wartawan ceritakan Lü Guan-wei di Cabang Yunlin bertemu pasien skip-generation, tanya kalau diri sendiri di posisi itu bisa jadi hari ini.
+[^3]: [Future Family: Lu Guan-wei yang Menerima Tongkat Estafet](https://futureparenting.cwgv.com.tw/family/content/index/28863) — Wawancara eksklusif Future Family oleh Vision Forum; reporter mengutip pernyataan Lu Guan-wei tentang pertemuannya dengan pasien anak yang dibesarkan oleh kakek-nenek di Yunlin, dan mempertanyakan apakah ia bisa menjadi dirinya yang sekarang jika berada di posisi tersebut.
 
-[^4]: [Lü Guan-wei: Kenapa Aku Tinggal Dokter Jadi Guru](https://raylu.medium.com/我為何棄醫從教-86711e0d3300) — Medium Lü Guan-wei auto-cerita, catat pengalaman ruang paliatif sadar "manusia sebelum pergi paling peduli hubungan dan keinginan belum tercapai" teks asli.
+[^4]: [Lu Guan-wei: Mengapa Saya Meninggalkan Kedokteran untuk Mengajar](https://raylu.medium.com/我為何棄醫從教-86711e0d3300) — Narasi pribadi Lu Guan-wei di Medium, mencatat kutipan verbatim mengenai pemahamannya di bangsal paliatif bahwa "hal yang paling dipedulikan orang sebelum pergi adalah hubungan dan keinginan yang belum terpenuhi".
 
-[^5]: [Lü Guan-wei: Kenapa Aku Tinggal Dokter Jadi Guru](https://raylu.medium.com/我為何棄醫從教-86711e0d3300) — Auto-cerita sama, catat pengamatan bimbel "hanya bisa layani orang sanggup bayar biaya bimbel tinggi".
+[^5]: [Lu Guan-wei: Mengapa Saya Meninggalkan Kedokteran untuk Mengajar](https://raylu.medium.com/我為何棄醫從教-86711e0d3300) — Narasi pribadi yang sama, mencatat observasinya bahwa bimbingan belajar "hanya dapat melayani mereka yang mampu membayar biaya kursus yang tinggi".
 
-[^6]: [Ucapan Selamat Wisuda Junyi 2022](https://official.junyiacademy.org/blog/3mforgraduation/) — Ucapan selamat Lü Guan-wei buat lulusan, "dokter butuh satu per satu selamatkan⋯⋯ lebih awal, lebih banyak" teks asli, ganti kutipan lama tidak temukan sumber.
+[^6]: [Pidato Kelulusan Junyi 2022](https://official.junyiacademy.org/blog/3mforgraduation/) — Pidato Lu Guan-wei kepada para lulusan, kutipan verbatim "dokter perlu menyelamatkan satu orang demi satu orang... dalam skala yang lebih awal dan lebih besar", menggantikan kutipan versi lama yang tidak diketahui sumbernya.
 
-[^7]: [Lü Guan-wei: Kenapa Aku Tinggal Dokter Jadi Guru](https://raylu.medium.com/我為何棄醫從教-86711e0d3300) — Auto-cerita sama, catat dia beri diri "terjun pendidikan tiga tahun tidak hasil balik rumah sakit" batas rugi.
+[^7]: [Lu Guan-wei: Mengapa Saya Meninggalkan Kedokteran untuk Mengajar](https://raylu.medium.com/我為何棄醫從教-86711e0d3300) — Narasi pribadi yang sama, mencatat batas waktu "cut loss" yang ia tetapkan untuk dirinya sendiri: "jika tidak ada hasil setelah tiga tahun terjun ke dunia pendidikan, saya akan kembali ke rumah sakit".
 
-[^8]: [Lü Guan-wei: Kenapa Aku Tinggal Dokter Jadi Guru](https://raylu.medium.com/我為何棄醫從教-86711e0d3300) — Auto-cerita sama, catat dia dengan orang tua dialog, janji "aku hidupi sendiri, tidak repotkan mereka" teks asli.
+[^8]: [Lu Guan-wei: Mengapa Saya Meninggalkan Kedokteran untuk Mengajar](https://raylu.medium.com/我為何棄醫從教-86711e0d3300) — Narasi pribadi yang sama, mencatat kutipan verbatim percakapannya dengan orang tua, berjanji bahwa "saya akan menghidupi diri sendiri dan tidak akan merepotkan mereka".
 
-[^9]: [Profil Samping Fang Xin-zhou: Kasih Peluang Anak Muda](https://official.junyiacademy.org/blog/chance-to-youth/) — Web resmi Junyi catat Lü Guan-wei Juli 2013 pensiun lalu identitas guru proyek masuk Chengzhi Yayasan Pendidikan.
+[^9]: [Profil Fang Xin-zhou: Memberikan Kesempatan bagi Kaum Muda](https://official.junyiacademy.org/blog/chance-to-youth/) — Situs resmi Junyi mencatat bahwa Lu Guan-wei bergabung dengan Cheng-Chih Educational Foundation sebagai guru proyek pada Juli 2013 setelah menyelesaikan wajib militer.
 
-[^10]: [Profil Samping Fang Xin-zhou: Kasih Peluang Anak Muda](https://official.junyiacademy.org/blog/chance-to-youth/) — Web resmi Junyi Lü Guan-wei tulis, catat Fang Xin-zhou 2013 kanker paru operasi sebelum telepon itu "tolong lanjutkan⋯⋯ minimal sepuluh tahun, boleh? Aku percaya kamu" teks asli.
+[^10]: [Profil Fang Xin-zhou: Memberikan Kesempatan bagi Kaum Muda](https://official.junyiacademy.org/blog/chance-to-youth/) — Ditulis oleh Lu Guan-wei di situs resmi Junyi, mencatat kutipan verbatim dari telepon sebelum operasi kanker kelenjar paru Fang Xin-zhou pada tahun 2013: "Tolong teruskan... setidaknya sepuluh tahun, ya? Saya percaya padamu".
 
-[^11]: [Artikel Kenangan Fang Xin-zhou](https://official.junyiacademy.org/blog/xin-zhou-fang/) — Web resmi Junyi kenang Fang Xin-zhou, catat dia "di Junyi kerjakan baik 10 tahun, karena 10 tahun baru punya peluang ada perubahan pendidikan" titipan.
+[^11]: [Tulisan Peringatan Fang Xin-zhou](https://official.junyiacademy.org/blog/xin-zhou-fang/) — Situs resmi Junyi untuk memperingati Fang Xin-zhou, mencatat amanahnya: "Lakukanlah dengan baik di Junyi selama 10 tahun, karena hanya dalam 10 tahun ada kesempatan untuk perubahan pendidikan".
 
-[^12]: [Profil Samping Fang Xin-zhou: Kasih Peluang Anak Muda](https://official.junyiacademy.org/blog/chance-to-youth/) — Artikel sama, catat tanggapan Lü Guan-wei ke percaya Fang Xin-zhou "ternyata⋯⋯ tapi anak muda punya potensi berkembang" teks asli.
+[^12]: [Profil Fang Xin-zhou: Memberikan Kesempatan bagi Kaum Muda](https://official.junyiacademy.org/blog/chance-to-youth/) — Artikel yang sama, mencatat kutipan verbatim respons Lu Guan-wei terhadap kepercayaan Fang Xin-zhou: "Ternyata... dia adalah seorang pemuda dengan potensi pengembangan".
 
-[^13]: [Junyi FAQ Pertanyaan Umum](https://official.junyiacademy.org/about/faqs/) — Penjelasan resmi Junyi 2018 Januari 1 dari Chengzhi Yayasan independen mendirikan "Yayasan Pendidikan Platform Junyi", Lü Guan-wei 겸任 Ketua Yayasan dan Direktur Eksekutif perkembangan organisasi.
+[^13]: [FAQ Junyi (Pertanyaan Umum)](https://official.junyiacademy.org/about/faqs/) — Penjelasan resmi Junyi mengenai sejarah organisasi, di mana pada 1 Januari 2018, "Junyi Learning Platform Foundation" didirikan secara independen dari Cheng-Chih Foundation, dengan Lu Guan-wei menjabat sebagai Ketua Dewan Direksi merangkap CEO.
 
-[^14]: [Wawancara Junyi 2018 Dari Direktur Eksekutif Jadi Ketua Yayasan](https://official.junyiacademy.org/blog/kuan_wei_interview_2018/) — Web resmi Junyi wawancara, catat Lü Guan-wei ambil Ketua Yayasan lalu "hukum harus bertanggung jawab, perasaan beda total" perasaan asli.
+[^14]: [Wawancara Junyi 2018: Dari CEO menjadi Ketua Dewan Direksi](https://official.junyiacademy.org/blog/kuan_wei_interview_2018/) — Wawancara di situs resmi Junyi, mencatat perasaan Lu Guan-wei setelah menjabat sebagai Ketua Dewan Direksi bahwa "secara hukum saya harus bertanggung jawab, dan perasaannya benar-benar berbeda".
 
-[^15]: [Wikipedia: Platform Pendidikan Junyi](https://zh.wikipedia.org/zh-tw/均一教育平台) — Masuk "Junyi" ambil "Jun-deng, Yi-liu", nama pinjam Yan Chang-shou Taitung SMP Junyi asal nama (perlu silang cek sumber langsung).
+[^15]: [Wikipedia: Junyi Learning Platform](https://zh.wikipedia.org/zh-tw/均一教育平台) — Mencantumkan asal nama "Junyi" yang diambil dari "kesetaraan (jun) dan kelas satu (yi)", serta penggunaan nama yang meminjam dari Sekolah Menengah Junyi di Taitung (perlu diverifikasi silang dengan sumber tangan pertama).
 
-[^16]: [Wikipedia: Platform Pendidikan Junyi](https://zh.wikipedia.org/zh-tw/均一教育平台) — Masuk Junyi 2012 Oktober online, dari terjemah Khan Academy lebih seribu video mulai sejarah awal.
+[^16]: [Wikipedia: Junyi Learning Platform](https://zh.wikipedia.org/zh-tw/均一教育平台) — Mencantumkan sejarah awal Junyi yang diluncurkan pada Oktober 2012, dimulai dari penerjemahan lebih dari seribu video Khan Academy.
 
-[^17]: [junyiacademy/perseus (GitHub)](https://github.com/junyiacademy/perseus) — Repositori kode sumber Junyi di GitHub fork sistem soal Khan Academy Perseus, bukti lisensi terbuka CC BY-NC-SA sambungan teknis bukan perjanjian eksklusif.
+[^17]: [junyiacademy/perseus (GitHub)](https://github.com/junyiacademy/perseus) — Repositori kode sumber di GitHub tempat Junyi melakukan fork terhadap sistem soal Perseus milik Khan Academy, membuktikan integrasi teknis melalui lisensi terbuka CC BY-NC-SA dan bukan perjanjian eksklusif.
 
-[^18]: [Wikipedia: Platform Pendidikan Junyi](https://zh.wikipedia.org/zh-tw/均一教育平台) — Masuk Junyi 2014 mulai buat sendiri konten selaras kurikulum Taiwan, Lü Guan-wei bertemu pendiri Khan Academy Sal Khan catatan.
+[^18]: [Wikipedia: Junyi Learning Platform](https://zh.wikipedia.org/zh-tw/均一教育平台) — Mencantumkan catatan sejak 2014 saat Junyi membuat konten mandiri yang selaras dengan kurikulum Taiwan, dan kunjungan Lu Guan-wei kepada pendiri Khan Academy, Sal Khan.
 
-[^19]: [Laporan Dampak Tahunan Junyi 2024](https://official.junyiacademy.org/2024-annual-report/) — KPMG audit laporan tahunan, angka SSOT: akun kumulatif 5.289.000, aktif bulanan 271.000, video 29.162, soal latihan 121.539.
+[^19]: [Laporan Dampak Tahunan Junyi 2024](https://official.junyiacademy.org/2024-annual-report/) — Laporan tahunan yang diaudit oleh KPMG, angka SSOT: akumulasi pendaftaran 5.289.000, pengguna aktif bulanan 271.000, video 29.162, soal latihan 121.539.
 
-[^20]: [Laporan Dampak Tahunan Junyi 2024](https://official.junyiacademy.org/2024-annual-report/) — Junyi posisi sendiri "platform pembelajaran digital K12 gratis terbesar Taiwan", tapi tidak ada lembaga ketiga pengakuan, harus tandai "klaim sendiri".
+[^20]: [Laporan Dampak Tahunan Junyi 2024](https://official.junyiacademy.org/2024-annual-report/) — Junyi memposisikan dirinya sebagai "platform pembelajaran digital K12 gratis terbesar di Taiwan", namun karena tidak ada pengakuan dari lembaga pihak ketiga, maka harus diberi label "klaim sendiri".
 
-[^21]: [iKala: Kasus Teknis Platform Pendidikan Junyi](https://ikala.cloud/cases/junyi) — Catat diagnostik cerdas Junyi dibangun Google Cloud, pakai pemrosesan bahasa alami rekomendasi soal, substansi teknis LLM generate soal + pohon pengetahuan berbasis aturan, bukan model pelacakan pengetahuan akademisi.
+[^21]: [iKala: Studi Kasus Teknologi Junyi Learning Platform](https://ikala.cloud/cases/junyi) — Mencatat bahwa diagnosis cerdas Junyi dibangun di atas Google Cloud dan menggunakan pemrosesan bahasa alami (NLP) untuk rekomendasi; secara teknis merupakan kombinasi soal yang dihasilkan LLM + pohon pengetahuan berbasis aturan, bukan model pelacakan pengetahuan akademis.
 
-[^22]: [Cerita Siswa Pakai Jutor Junyi](https://official.junyiacademy.org/blog/jutor-story/) — Web resmi Junyi masukin siswa SMA pilihan pertama Zhi-qing pakai Jutor latihan bicara pengalaman asli.
+[^22]: [Cerita Penggunaan Siswa Junyi Jutor](https://official.junyiacademy.org/blog/jutor-story/) — Situs resmi Junyi mencantumkan kutipan verbatim pengalaman Zhi-qing, seorang siswa yang berhasil masuk SMA pilihan pertamanya, dalam menggunakan Jutor untuk melatih kemampuan berbicara.
 
-[^23]: [Justin Reich _Failure to Disrupt_ (Stanford Digital Education)](https://digitaleducation.stanford.edu/book-series/2023/justin-reich-failure-disrupt-why-technology-alone-cant-transform-education) — Karya representatif peneliti teknologi pendidikan argumen teknologi sendiri tidak bisa balikin pendidikan, sumber gratis dipakai lebih baik oleh orang punya sumber.
+[^23]: [Justin Reich, "Failure to Disrupt" (Pendidikan Digital Stanford)](https://digitaleducation.stanford.edu/book-series/2023/justin-reich-failure-disrupt-why-technology-alone-cant-transform-education) — Karya representatif dari akademisi teknologi pendidikan yang berargumen bahwa teknologi saja tidak dapat merevolusi pendidikan, dan sumber daya gratis justru sering digunakan lebih baik oleh mereka yang sudah memiliki sumber daya.
 
-[^24]: [How the Other Half Learns Online (UKFIET, Burns 2023)](https://www.ukfiet.org/2023/how-the-other-half-learns-online-educations-equity-issues/) — Mark Burns argumen kesetaraan pendidikan daring, mengemukakan "kaya pendidikan makin kaya, miskin pendidikan makin miskin" efek Matteo.
+[^24]: [How the Other Half Learns Online (UKFIET, Burns 2023)](https://www.ukfiet.org/2023/how-the-other-half-learns-online-educations-equity-issues/) — Mark Burns membahas masalah keadilan dalam pendidikan daring, mengemukakan efek Matthew di mana "yang kaya dalam pendidikan akan semakin kaya, dan yang miskin akan semakin miskin".
 
-[^25]: [Penelitian Kerugian Belajar Belanda (arXiv 2509.22136)](https://arxiv.org/pdf/2509.22136) — Penelitian akademik tunjuk masa pandemi anak keluarga pendidikan rendah kerugian belajar lebih tinggi sekitar enam puluh persen.
+[^25]: [Studi Kesenjangan Kerugian Pembelajaran di Belanda (arXiv 2509.22136)](https://arxiv.org/pdf/2509.22136) — Penelitian akademis menunjukkan bahwa selama pandemi, kerugian pembelajaran pada anak-anak dari keluarga dengan tingkat pendidikan rendah sekitar enam puluh persen lebih tinggi.
 
-[^26]: [Apakah Pendidikan Daring Memperluas Ketidaksetaraan (ScienceDirect)](https://www.sciencedirect.com/science/article/abs/pii/S1043951X24001937) — Paper akademik cek efek memperluas ketidaksetaraan pendidikan daring, masuk bukti tingkat selesai MOOC di bawah 13% dan membelah garis sosial-ekonomi geografis.
+[^26]: [Apakah Pendidikan Daring Memperlebar Ketimpangan? (ScienceDirect)](https://www.sciencedirect.com/science/article/abs/pii/S1043951X24001937) — Makalah akademis meninjau efek amplifikasi ketimpangan dalam pendidikan daring, termasuk bukti tingkat penyelesaian MOOC yang kurang dari 13% serta adanya divergensi sosio-ekonomi dan geografis.
 
-[^27]: [Audrey Watters: Ketidaksetaraan Pendidikan Daring](http://hackeducation.com/2015/04/08/inequalities) — Kritikus teknologi pendidikan argumen sumber "gratis" sering memperluas orang sudah punya kemampuan pakai dan orang lain jarak.
+[^27]: [Audrey Watters: The Inequalities of Online Education](http://hackeducation.com/2015/04/08/inequalities) — Kritikus teknologi pendidikan membahas bagaimana sumber daya "gratis" sering kali memperlebar jarak antara pengguna yang sudah memiliki kemampuan dengan pengguna lainnya.
 
-[^28]: [UNESCO: Ed-Tech Tragedy](https://www.unesco.org/en/digital-education/ed-tech-tragedy) — UNESCO pakai "Tragedi Teknologi Pendidikan" cek konsekuensi digitalisasi tergesa masa pandemi.
+[^28]: [UNESCO: Ed-Tech Tragedy](https://www.unesco.org/en/digital-education/ed-tech-tragedy) — UNESCO meninjau konsekuensi dari digitalisasi yang terburu-buru selama pandemi dalam laporan "Tragedi Teknologi Pendidikan".
 
-[^29]: [Media Sinar: PISA 2022 Kesenjangan Kota-Desa Taiwan](https://www.cmmedia.com.tw/home/articles/43949) — Kutip data OECD PISA 2022, Taiwan siswa kota-desa matematika beda 54 poin (kira-kira 2,7 tahun pelajaran)、membaca beda 49、sains beda 44.
+[^29]: [Xin Media: Kesenjangan Perkotaan dan Pedesaan PISA 2022 di Taiwan](https://www.cmmedia.com.tw/home/articles/43949) — Mengutip data OECD PISA 2022, siswa di perkotaan dan pedesaan Taiwan memiliki perbedaan skor matematika sebesar 54 poin (sekitar 2,7 tahun ajaran), membaca 49 poin, dan sains 44 poin.
 
-[^30]: [PanSci: Huang Min-xiong Bicara Kesenjangan Belajar](https://pansci.asia/archives/123763) — Peneliti Akademia Sinica Huang Min-xiong tunjuk Taiwan kesenjangan belajar lebih dalam tersembunyi internal sekolah bahkan kelas、mayoritas nilai rendah terkumpul kota kota kecil bukan daerah terpencil nuance.
+[^30]: [Pan-Science: Huang Min-xiong Membahas Kesenjangan Pembelajaran](https://pansci.asia/archives/123763) — Penelitian Huang Min-xiong dari Academia Sinica menunjukkan nuansa bahwa kesenjangan pembelajaran di Taiwan lebih dalam tersembunyi di dalam sekolah bahkan di dalam kelas, dengan mayoritas siswa berprestasi rendah terkonsentrasi di area perkotaan dan bukan di daerah terpencil.
 
-[^31]: [The Reporter: Ketidaksetaraan Peluang Pendidikan Bawah Pandemi](https://www.twreporter.org/a/covid-19-education-opportunity-inequality) — The Reporter lapangan daerah terpencil, catat SMP Sanmin Yuli 112 siswa 29 orang pinjam komputer kesenjangan perangkat digital.
+[^31]: [The Reporter: Ketimpangan Kesempatan Pendidikan di Masa Pandemi](https://www.twreporter.org/a/covid-19-education-opportunity-inequality) — Laporan lapangan The Reporter di daerah pedesaan, mencatat kesenjangan perangkat digital di mana 29 dari 112 siswa SMP San-Min di Yuli perlu meminjam komputer.
 
-[^32]: [The Reporter: Ketidaksetaraan Peluang Pendidikan Bawah Pandemi](https://www.twreporter.org/a/covid-19-education-opportunity-inequality) — Artikel sama, catat SD Wan-an Cabang Zhenxing cuma ADSL 2M、siswa harus ke pusat kegiatan warga baru bisa internet.
+[^32]: [The Reporter: Ketimpangan Kesempatan Pendidikan di Masa Pandemi](https://www.twreporter.org/a/covid-19-education-opportunity-inequality) — Artikel yang sama, mencatat bahwa Cabang Zhen-xing SD Wan-an hanya memiliki koneksi 2M ADSL, sehingga siswa harus pergi ke pusat kegiatan komunitas untuk dapat terhubung ke internet.
 
-[^33]: [The Reporter: Ketidaksetaraan Peluang Pendidikan Bawah Pandemi](https://www.twreporter.org/a/covid-19-education-opportunity-inequality) — Artikel sama, masukin guru SMP Alishan Xiao Wang Yi-qian "tiga bagian lain, adalah teman lama yang tidak tetap, kita semua mengejar tiga bagian itu" teks asli.
+[^33]: [The Reporter: Ketimpangan Kesempatan Pendidikan di Masa Pandemi](https://www.twreporter.org/a/covid-19-education-opportunity-inequality) — Artikel yang sama, mencantumkan kutipan verbatim guru SD/SMP Alishan, Wang Yi-qian: "Sepertiga lainnya adalah teman lama yang tidak bisa ditemui secara tetap, kami semua sedang mengejar sepertiga itu".
 
-[^34]: [The Reporter: Ketidaksetaraan Peluang Pendidikan Bawah Pandemi](https://www.twreporter.org/a/covid-19-education-opportunity-inequality) — Artikel sama, masukin pendiri Teach for Taiwan Liu An-ting "9 bagian lain masalah sampai sekarang belum punya jawaban" teks asli.
+[^34]: [The Reporter: Ketimpangan Kesempatan Pendidikan di Masa Pandemi](https://www.twreporter.org/a/covid-19-education-opportunity-inequality) — Artikel yang sama, mencantumkan kutipan verbatim pendiri Teach For Taiwan, Liu An-ting: "90% masalah lainnya masih belum memiliki jawaban".
 
-[^35]: [Laporan Dampak Tahunan Junyi 2024](https://official.junyiacademy.org/2024-annual-report/) — Catat Junyi "bantuan belajar adalah guru bawa pakai" "bukan gunung bukan kota" kelas di dalamnya posisi daerah terpencil mekanisme lawan efek Matteo.
+[^35]: [Laporan Dampak Tahunan Junyi 2024](https://official.junyiacademy.org/2024-annual-report/) — Mencatat mekanisme anti-efek Matthew dari Junyi, seperti "bantuan pembelajaran yang dibawa oleh guru" dan penempatan di kelas pedesaan "non-pegunungan dan non-perkotaan".
 
-[^36]: [Platform Kemanusiaan: Program Lengserkan Guru Benih Daerah Terpencil](https://www.thealliance.org.tw/service/275) — Catat lengserkan guru benih daerah terpencil (265 orang、delapan puluh persen orang asli) dan pelatihan guru bimbingan lemah (87% dulu tidak pakai platform digital).
+[^36]: [Platform Filantropi: Program Pembinaan Benih Pedesaan](https://www.thealliance.org.tw/service/275) — Mencatat pembinaan guru benih pedesaan (265 orang, 80% adalah penduduk asli) dan pelatihan pengajar bimbingan belajar bagi kelompok rentan (87% sebelumnya tidak pernah menggunakan platform digital).
 
-[^37]: [Laporan Dampak Tahunan Junyi 2024](https://official.junyiacademy.org/2024-annual-report/) — Junyi auto-evaluasi efektivitas bantuan belajar: pakai grup lolos 27% vs tidak pakai 23%、bukan gunung bukan kota 32% vs 25% (lacak 6.000+ siswa).
+[^37]: [Laporan Dampak Tahunan Junyi 2024](https://official.junyiacademy.org/2024-annual-report/) — Evaluasi mandiri Junyi terhadap efektivitas bantuan pembelajaran: tingkat kelulusan kelompok pengguna 27% vs non-pengguna 23%, wilayah non-pegunungan/non-perkotaan 32% vs 25% (melacak lebih dari 6.000 siswa).
 
-[^38]: [Laporan Dampak Tahunan Junyi 2024](https://official.junyiacademy.org/2024-annual-report/) — Laporan tahunan tidak kasih RCT independen ketiga atau penelitian efektivitas review sebaya, juga tidak publik tingkat retensi/churn anak daerah terpencil (negative finding, lewat 34 kali cari konfirmasi tidak ada penelitian independen publik).
+[^38]: [Laporan Dampak Tahunan Junyi 2024](https://official.junyiacademy.org/2024-annual-report/) — Laporan tahunan tidak menyediakan studi efektivitas RCT independen pihak ketiga atau peninjauan sejawat, serta tidak mempublikasikan tingkat retensi/atrisi di pedesaan (temuan negatif; telah dikonfirmasi melalui 34 pencarian bahwa tidak ada penelitian independen yang dipublikasikan).
 
-[^39]: [Hasil Efektivitas Khan Academy (2024)](https://blog.khanacademy.org/khan-academy-efficacy-results-november-2024/) — Khan Academy publikkan RCT skala 11 ribu Toronto、5.500 India efektivitas, sebagai banding Junyi "tidak ada RCT".
+[^39]: [Khan Academy Efficacy Results (2024)](https://blog.khanacademy.org/khan-academy-efficacy-results-november-2024/) — Khan Academy mengumumkan hasil RCT berskala besar di Toronto (11.000 orang) dan India (5.500 orang), sebagai pembanding bagi Junyi yang "tanpa RCT".
 
-[^40]: [Advokat: Alat Digital Tidak Sama Transformasi Digital](https://ubrand.udn.com/ubrand/story/11817/5996382) — United Daily News Advokat liputan, masukin Lü Guan-wei 2021 "Penggunaan alat digital, tidak sama dengan kedatangan transformasi digital" teks asli.
+[^40]: [Advocator: Alat Digital Tidak Sama dengan Transformasi Digital](https://ubrand.udn.com/ubrand/story/11817/5996382) — Laporan Advocator dari United Daily News, mencantumkan kutipan verbatim Lu Guan-wei pada tahun 2021: "Penggunaan alat digital tidak sama dengan kedatangan transformasi digital".
 
-[^41]: [Media Sinar: Masalah Keadilan Setiap Siswa Tablet](https://www.cmmedia.com.tw/home/articles/43949) — Kutip Lü Guan-wei argumen beda bimbingan keluarga sosial-ekonomi tinggi rendah pakai tablet、"setiap siswa tablet mesti berpasangan setiap siswa guru" pandangan.
+[^41]: [Xin Media: Masalah Keadilan Penggunaan Tablet oleh Siswa](https://www.cmmedia.com.tw/home/articles/43949) — Mengutip pendapat Lu Guan-wei mengenai perbedaan panduan penggunaan tablet antara keluarga sosio-ekonomi tinggi dan rendah, serta pandangan bahwa "penggunaan tablet oleh siswa harus dibarengi dengan kehadiran guru bagi siswa".
 
-[^42]: [Lü Guan-wei: Di Jalan Menggabungkan Beragam Junyi Goyang-goyang (Medium)](https://raylu.medium.com/在融合多元的路上跌跌撞撞的均一-21abbed48cc9) — Lü Guan-wei bicara visi Junyi 2.0, jujur "aku belum punya semua jawabannya".
+[^42]: [Lu Guan-wei: Junyi yang Terhuyung-huyung di Jalan Menuju Integrasi Keberagaman (Medium)](https://raylu.medium.com/在融合多元的路上跌跌撞撞的均一-21abbed48cc9) — Lu Guan-wei membahas visi Junyi 2.0, dan mengakui secara terbuka bahwa "saya belum memiliki semua jawabannya".
 
-[^43]: [Junyi FAQ Pertanyaan Umum](https://official.junyiacademy.org/about/faqs/) — Penjelasan resmi Junyi "tiga tidak prinsip" di antaranya tidak tender proyek pemerintah alasan, teks asli masukin "baru bisa main peran pengawas baik".
+[^43]: [FAQ Junyi (Pertanyaan Umum)](https://official.junyiacademy.org/about/faqs/) — Penjelasan resmi Junyi mengenai alasan tidak bersaing dalam tender pemerintah dalam "Prinsip Tiga Tidak", mencantumkan kutipan verbatim: "agar dapat menjalankan peran pengawasan dengan baik".
 
-[^44]: [Laporan Dampak Tahunan Junyi 2024](https://official.junyiacademy.org/2024-annual-report/) — Data keuangan SSOT: 2024 total pendapatan kira-kira 96,92 juta、donasi 98,87%、bantuan pemerintah 0、KPMG audit.
+[^44]: [Laporan Dampak Tahunan Junyi 2024](https://official.junyiacademy.org/2024-annual-report/) — Data keuangan SSOT: Total pendapatan tahun 2024 sekitar NT$96,92 juta, donasi mencakup 98,87%, subsidi pemerintah 0, diaudit oleh KPMG.
 
-[^45]: [Laporan Dampak Tahunan Junyi 2024](https://official.junyiacademy.org/2024-annual-report/) — Catat donatur utama Google、TSMC、ASML、DBS, dan Google.org 2019 kira-kira satu juta dolar donasi dua tahun, contoh pertama Taiwan.
+[^45]: [Laporan Dampak Tahunan Junyi 2024](https://official.junyiacademy.org/2024-annual-report/) — Mencatat donor utama seperti Google, TSMC, ASML, DBS, serta donasi pertama di Taiwan dari Google.org pada tahun 2019 yang bernilai sekitar satu juta dolar AS.
 
-[^46]: [Artikel Kenangan Fang Xin-zhou](https://official.junyiacademy.org/blog/xin-zhou-fang/) — Catat Fang Xin-zhou Junyi independen sebelum tiap tahun keluarin dana、independen setelah tahun pertama dana operasi, sekarang "mitra pendiri".
+[^46]: [Tulisan Peringatan Fang Xin-zhou](https://official.junyiacademy.org/blog/xin-zhou-fang/) — Mencatat pendanaan tahunan oleh Fang Xin-zhou sebelum Junyi berdiri secara independen, dan dana operasional tahun pertama setelah kemandirian; saat ini menjabat sebagai "Mitra Pendiri".
 
-[^47]: [Junyi: Forum Pendidikan Chengchi Bicara AI](https://official.junyiacademy.org/blog/junyi_nccu_ai/) — Masukin Lü Guan-wei "tahun lalu seluruh Taiwan cuma 107 ribu bayi baru, tahun ini Februari cuma 6 ribu lebih" data lahir rendah teks asli.
+[^47]: [Junyi: Diskusi AI di Forum Pendidikan NCCU](https://official.junyiacademy.org/blog/junyi_nccu_ai/) — Mencantumkan data verbatim mengenai penurunan angka kelahiran oleh Lu Guan-wei: "Tahun lalu hanya ada 107.000 bayi baru lahir di seluruh Taiwan, dan pada Februari tahun ini hanya ada sekitar 6.000".
 
-[^48]: [Junyi: Forum Pendidikan Chengchi Bicara AI](https://official.junyiacademy.org/blog/junyi_nccu_ai/) — Artikel sama, masukin Lü Guan-wei "masalah intelektual, sebenarnya sembilan puluh persen bisa serahkan AI" tuntutan teks asli.
+[^48]: [Junyi: Diskusi AI di Forum Pendidikan NCCU](https://official.junyiacademy.org/blog/junyi_nccu_ai/) — Artikel yang sama, mencantumkan klaim verbatim Lu Guan-wei: "Masalah kecerdasan intelektual benar-benar dapat diserahkan 90% kepada AI".
 
-[^49]: [Junyi: Forum Pendidikan Chengchi Bicara AI](https://official.junyiacademy.org/blog/junyi_nccu_ai/) — Artikel sama, masukin "Taiwan sudah tidak punya waktu nunggu⋯⋯ karena efek bunga paling lama, adalah pendidikan" teks asli.
+[^49]: [Junyi: Diskusi AI di Forum Pendidikan NCCU](https://official.junyiacademy.org/blog/junyi_nccu_ai/) — Artikel yang sama, mencantumkan kutipan verbatim: "Taiwan sudah tidak punya waktu untuk menunggu lagi... karena efek bunga majemuk yang paling panjang adalah pendidikan".
 
-[^50]: [Human Rights Watch: Students Not Products (2022)](https://www.hrw.org/report/2022/05/25/how-dare-they-peep-my-private-life/childrens-rights-violations-governments) — HRW cek berbagai negara teknologi pendidikan pengumpulan data anak, tunjuk website Junyi ada Google Analytics dan DoubleClick tracker.
+[^50]: [Human Rights Watch: Students Not Products (2022)](https://www.hrw.org/report/2022/05/25/how-dare-they-peep-my-private-life/childrens-rights-violations-governments) — Human Rights Watch meninjau pengumpulan data anak-anak dalam teknologi pendidikan di berbagai negara, menunjukkan bahwa situs web Junyi mengandung pelacak Google Analytics dan DoubleClick.
 
-[^51]: [Platform Kemanusiaan: Program Lengserkan Guru Benih Daerah Terpencil](https://www.thealliance.org.tw/service/275) — Catat Kaohsiung Namasia Desa Banana Flower suku Bunun anak pakai Jutor latihan Inggris、bisa ke tamu internasional pakai Inggris cerita cerita tradisional suku.
+[^51]: [Platform Filantropi: Program Pembinaan Benih Pedesaan](https://www.thealliance.org.tw/service/275) — Mencatat anak-anak suku Bunun di desa Namasia, Kaohsiung, yang menggunakan Jutor untuk melatih bahasa Inggris, sehingga mampu menceritakan kisah tradisional suku mereka dalam bahasa Inggris kepada delegasi internasional.
+
+[^52]: [PISA 2025 Results (Volume I) — Country Notes: Chinese Taipei](https://www.oecd.org/en/publications/pisa-2025-results-volume-i-country-notes_2d4ff9ea-en/chinese-taipei_84f6c873-en.html) — Laporan negara Taiwan yang akan diterbitkan OECD pada September 2026: perbedaan skor sains antara 25% siswa sosio-ekonomi tertinggi dan terendah adalah 91 poin (rata-rata OECD 85 poin); kesenjangan ini tetap stabil dari tahun 2015 hingga 2025, sementara rata-rata kesenjangan OECD menyusut pada periode yang sama.

@@ -1,0 +1,174 @@
+---
+/**
+ * TopicStrip — 開場底下的一條分類小標籤：地圖＋十三個主題（2026-12-25，#615）。
+ *
+ * 為什麼有這一條：兩則英文讀者回報（#2010、#2012）都說首頁找不到歷史、地理這些分類，
+ * 也沒有台灣地圖。分類格其實在，但排在引語、四扇門、工具之後，要捲好幾個螢幕才到；
+ * 地圖更後面。這一條讓讀者捲過開場就看到全部主題，分類格照舊負責說明與篇數。
+ *
+ * 排法：
+ *   - 手機與平板：一列，手指左右滑；尾端淡出，露出半個標籤表示後面還有。
+ *   - 桌機（900px 以上）：自動換行，十四個一次全部看得到，不用捲。
+ *   - 順序跟分類格、導覽列同一份（categoryIcons 的順序），三個地方一致。
+ * 字串全部用十三語都已經有的鍵，沒有新增。方向一律用邏輯屬性，阿拉伯文從右邊開始。
+ * 注意：class 名字不要帶 card（dark-polish.css 的全站規則會在深色下鋪底）。
+ */
+import {
+  useTranslations,
+  getLangFromUrl,
+  useTranslatedPath,
+} from '../../i18n/utils';
+import { categoryIcons, iconSvg } from '../../icons/taiwan-icons.mjs';
+import { getCategoryConfigs } from '../../utils/categoryConfig';
+import { useHomeT } from './home-i18n';
+
+const lang = getLangFromUrl(Astro.url);
+const t = useTranslations(lang);
+const th = useHomeT(lang);
+const translatePath = useTranslatedPath(lang);
+const configs = getCategoryConfigs(t) as Record<string, { name: string }>;
+
+const topics = Object.entries(categoryIcons as Record<string, string>)
+  .filter(([slug]) => slug !== 'about')
+  .map(([slug, icon]) => ({ slug, icon, name: configs[slug]?.name }));
+---
+
+<nav class="home-wrap strip" aria-label={t('CategoryGrid.aria-section')}>
+  <p class="strip-label" aria-hidden="true">{th('home.categories.eyebrow')}</p>
+  <ul class="strip-row" role="list">
+    <li>
+      <a
+        href={translatePath('/map')}
+        class="strip-tag strip-tag--map"
+        data-ga-section="topic_strip"
+        data-ga-label="map"
+      >
+        <Fragment set:html={iconSvg('map')} />
+        <span>{th('home.hall.res.map.name')}</span>
+      </a>
+    </li>
+    {
+      topics.map((c) => (
+        <li>
+          <a
+            href={translatePath(`/${c.slug}`)}
+            class="strip-tag"
+            style={`--topic:var(--cat-${c.slug})`}
+            data-ga-section="topic_strip"
+            data-ga-label={c.slug}
+          >
+            <Fragment set:html={iconSvg(c.icon)} />
+            <span>{c.name}</span>
+          </a>
+        </li>
+      ))
+    }
+  </ul>
+</nav>
+
+<style>
+  .strip {
+    padding-block: var(--space-5) var(--space-4);
+  }
+  .strip-label {
+    margin: 0 0 0.7rem;
+    font-family: var(--font-interface);
+    font-size: 0.84rem;
+    font-weight: 600;
+    color: var(--color-ink-soft);
+  }
+  .strip-row {
+    display: flex;
+    gap: 0.5rem;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+  .strip-row > li {
+    flex: 0 0 auto;
+    margin: 0;
+  }
+  .strip-tag {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.45rem;
+    min-height: 44px;
+    border: 1px solid var(--home-rule-strong);
+    border-radius: 999px;
+    padding-inline: 0.95rem;
+    font-family: var(--font-interface);
+    font-size: 0.95rem;
+    font-weight: 600;
+    line-height: 1.2;
+    white-space: nowrap;
+    color: var(--color-ink);
+    text-decoration: none;
+    transition:
+      background-color 0.2s ease,
+      border-color 0.2s ease;
+  }
+  .strip-tag :global(svg) {
+    flex: 0 0 auto;
+    width: 1.15em;
+    height: 1.15em;
+    color: var(--topic, currentColor);
+  }
+  .strip-tag--map {
+    border-color: var(--home-accent);
+    background: var(--home-accent);
+    color: var(--color-bg);
+  }
+  .strip-tag:hover {
+    border-color: var(--home-accent);
+    background: var(--home-faint);
+  }
+  .strip-tag--map:hover {
+    background: var(--color-ink);
+  }
+  .strip-tag:focus-visible {
+    outline: 2px solid var(--color-accent);
+    outline-offset: 2px;
+  }
+  /* 分類色是為亮底調的深色，深色模式往字色靠（同 TopicIndex） */
+  :global(:root[data-theme='dark']) .strip-tag :global(svg) {
+    color: color-mix(in srgb, var(--topic, currentColor) 45%, var(--color-ink));
+  }
+  :global(:root[data-theme='dark']) .strip-tag--map :global(svg) {
+    color: currentColor;
+  }
+
+  @media (min-width: 900px) {
+    .strip-row {
+      flex-wrap: wrap;
+    }
+  }
+  @media (max-width: 899.98px) {
+    /* 滑動列延伸到螢幕兩邊，第一個標籤仍跟上面的字對齊 */
+    .strip-row {
+      margin-inline: calc(-1 * var(--home-gutter));
+      padding-inline: var(--home-gutter);
+      padding-block: 3px;
+      overflow-x: auto;
+      overscroll-behavior-x: contain;
+      scroll-snap-type: x proximity;
+      scroll-padding-inline: var(--home-gutter);
+      scrollbar-width: none;
+      --fade: to right;
+      mask-image: linear-gradient(var(--fade), #000 86%, transparent);
+    }
+    .strip-row::-webkit-scrollbar {
+      display: none;
+    }
+    .strip-row > li {
+      scroll-snap-align: start;
+    }
+    :global([dir='rtl']) .strip-row {
+      --fade: to left;
+    }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .strip-tag {
+      transition: none;
+    }
+  }
+</style>

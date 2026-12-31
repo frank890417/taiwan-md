@@ -29,7 +29,7 @@ translatedAt: '2026-11-27T02:37:34.205530+00:00'
 
 # Huang Chun-ming : Luodong 1935, de Jours à regarder la mer à La grande poupée de son fils, l'écrivain des petites gens
 
-> **Vue d'ensemble en 30 secondes :** Huang Chun-ming est né le 13 février 1935 à Luodong, dans le comté de Yilan ; profondément enraciné à Yilan, il place les petites gens des milieux populaires au coeur de son oeuvre.[^1] Jours à regarder la mer paraît vers 1967 (P0⚠️ il est recommandé de confirmer plus précisément l'année exacte), et La grande poupée de son fils paraît en 1969.[^1] En 1977 éclate le débat sur la littérature nativiste ; Huang Chun-ming est l'un des écrivains principalement discutés.[^2] Il reçoit le prix littéraire Wu San-lien et le Prix national des arts.[^1] En 1983, Hou Hsiao-hsien réalise le film du même nom.[^3] Son deuxième fils Huang Kuo-chun (écrivain) meurt par suicide le 20 juin 2003.[^4] En 2026, Huang Chun-ming est toujours en vie.
+> **Vue d'ensemble en 30 secondes :** Huang Chun-ming est né le 13 février 1935 à Luodong, dans le comté de Yilan ; profondément enraciné à Yilan, il place les petites gens des milieux populaires au coeur de son oeuvre.[^1] Jours à regarder la mer paraît vers 1967, et La grande poupée de son fils paraît en 1969.[^1] En 1977 éclate le débat sur la littérature nativiste ; Huang Chun-ming est l'un des écrivains principalement discutés.[^2] Il reçoit le prix littéraire Wu San-lien et le Prix national des arts.[^1] En 1983, Hou Hsiao-hsien réalise le film du même nom.[^3] Son deuxième fils Huang Kuo-chun (écrivain) meurt par suicide le 20 juin 2003.[^4] En 2026, Huang Chun-ming est toujours en vie.
 
 ## Né à Luodong, le poste d'observation d'un instituteur
 

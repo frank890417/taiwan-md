@@ -17,26 +17,26 @@ readingTime: 8
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'People/李登輝.md'
-sourceCommitSha: '5b88d3fbff'
-sourceContentHash: 'sha256:b7406ab07a0d09c2'
-sourceBodyHash: 'sha256:5c229e19645654a0'
-translatedAt: '2026-12-09T00:37:34.615041+00:00'
+sourceCommitSha: 'cfd6891f1d'
+sourceContentHash: 'sha256:8712abe927981978'
+sourceBodyHash: 'sha256:71dd34df478b7bbe'
+translatedAt: '2026-12-23T00:21:01.156108+00:00'
 ---
 
 > **Aperçu en 30 secondes :** Un homme né sous la colonisation japonaise, élevé en japonais, devenu docteur en économie agricole, qui finit par devenir le premier dirigeant démocratique du monde sinophone. En 12 ans, il a fait passer Taïwan d'un régime autoritaire à la démocratie sans effusion de sang, mais au prix de la crise des missiles dans le détroit de Taïwan et de l'étiquette de « parrain de la politique argent-sale ».
 
-## De Iwasato Masao à Lee Teng-hui
+## De Lee Teng-hui à Iwasato Masao, puis de retour à Lee Teng-hui
 
-Le 9 juin 1995, amphithéâtre Olin de l'université Cornell aux États-Unis. Un homme de 72 ans prononce une conférence en anglais, intitulée « Ce que le peuple désire est toujours dans mon cœur ». La salle est comble de personnalités politiques et universitaires américaines, CNN diffuse en direct, le monde entier regarde.
+L'après-midi du 9 juin 1995, lors d'une conférence à la Cornell University Olin Hall, un homme de 72 ans prononce un discours en anglais intitulé « Ce que le peuple désire est toujours dans mon cœur ». L'auditoire est composé de personnalités américaines issues des milieux politique et académique ; CNN diffuse l'événement en direct, et le monde entier regarde.
 
-Peu de gens savent pourtant que la première langue de cet homme est le japonais. Il est né sous le nom d'**Iwasato Masao** (岩里政男), en 1923, dans une famille paysanne de Taïwan sous colonisation japonaise. Il a grandi en parlant japonais, a reçu une éducation japonaise, a même obtenu une bourse pour l'université impériale de Kyoto — à cette époque, une opportunité quasi inaccessible pour un Taïwanais.
+Pourtant, peu de gens savent que cet homme parle japonais et a grandi avec une éducation japonaise. Né en 1923 à Sanzhi, dans la préfecture de Taipei sous l'occupation japonaise, il s'appelle Lee Teng-hui et son père était policier. L'année précédant son admission à la Haute École de Taipei, le gouvernement colonial mit en œuvre une campagne de changement de noms ; il changea alors son nom pour **Iwasato Masao** (いわさと まさお).[^iwasato] Plus tard, il obtint une bourse d'études de l'Université impériale de Kyoto — ce qui, à cette époque, était une prouesse presque impossible pour un Taïwanais.
 
-> **💡 Savez-vous que**
-> Lee Teng-hui fait partie des très rares Taïwanais « de souche » (本省籍) à avoir obtenu une bourse d'une université impériale japonaise. Il a choisi l'économie agricole après avoir constaté l'injustice sociale du décalage entre le labeur des paysans et leurs récoltes.
+> **💡 Le saviez-vous ?**
+> Lee Teng-hui est l'un des rares étudiants d'origine locale (_benshengren_) à avoir obtenu une bourse de l'Université impériale japonaise. Il a choisi l'économie agricole après avoir constaté l'injustice sociale représentée par le travail disproportionné des agriculteurs par rapport à leurs récoltes.
 
-Mais la guerre a tout changé. En 1945, le Japon capitule, Taïwan est « rétrocédé » (光復), Iwasato Masao est contraint de quitter l'université impériale de Kyoto pour revenir dans un Taïwan qui parle chinois. Dès lors, il devient Lee Teng-hui.
+Cependant, la guerre changea tout. Ses études à l'Université impériale de Kyoto furent interrompues par sa mobilisation : il fut d'abord affecté à une unité de canons antiaériens à Kaohsiung, puis reçut une formation d'officier de réserve à Chiba, au Japon. En 1945, après la défaite du Japon, il retourna l'année suivante dans un Taïwan où l'on parlait désormais chinois, et intégra le département d'économie agricole de l'Université nationale de Taïwan.[^iwasato] Il redevint Lee Teng-hui.
 
-Ce sentiment de déchirement identitaire ne le quittera plus.
+Ce sentiment de déchirure identitaire l'accompagnera toute sa vie.
 
 ## L'ambition politique d'un universitaire
 
@@ -167,11 +167,13 @@ C'est peut-être là son héritage politique le plus important : imparfait, mais
 
 ## Références
 
-[^term]: [Commission électorale centrale - Résumé des élections présidentielles et vice-présidentielles successives](https://web.cec.gov.tw/central/article/19170) — La quatrième révision constitutionnelle de 1997 a réduit le mandat présidentiel de six à quatre ans, applicable à partir du neuvième mandat présidentiel. Merci à @kidmoon0087 pour la correction (Issue #331).
+- [Décès de Lee Teng-hui : le « père de la démocratie » qui a dirigé la « révolution tranquille » et le pro-japonais accusé d'avoir « humilié la nation »](https://www.bbc.com/zhongwen/trad/chinese-news-53607253)
+- [Visite du président Lee Teng-hui à l'Université Cornell en 1995 - Wikipédia](https://zh.wikipedia.org/zh-tw/1995%E5%B9%B4%E6%9D%8E%E7%99%BB%E8%BC%9D%E7%B8%BD%E7%B5%B1%E5%BA%B7%E4%B9%83%E7%88%BE%E5%A4%A7%E5%AD%B8%E4%B9%8B%E8%A1%8C)
+- [Lee Teng-hui, Taiwan's 'father of democracy', dies aged 97 - The Guardian](https://www.theguardian.com/world/2020/jul/30/lee-teng-hui-taiwan-father-of-democracy-first-president-dies-aged-97)
+- [Japanese Childhood and Agricultural Economics - OFTaiwan](https://oftaiwan.org/taiwan-profiles/lee-teng-hui/japanese-childhood-and-agricultural-economics/)
+- [Révolution tranquille - Wikipédia](https://zh.wikipedia.org/zh-tw/%E5%AF%A7%E9%9D%9C%E9%9D%A9%E5%91%BD)
+- [Politique du « Black Gold » à Taïwan - Wikipédia](https://zh.wikipedia.org/zh-hant/%E8%87%BA%E7%81%A3%E9%BB%91%E9%87%91%E6%94%BF%E6%B2%BB)
 
-- [Décès de Lee Teng-hui : « Monsieur Démocratie » ayant mené la « révolution silencieuse » et « pro-japonais » accusé de « brader la souveraineté »](https://www.bbc.com/zhongwen/trad/chinese-news-53607253)
-- [La visite de Lee Teng-hui à l'université Cornell en 1995 - Wikipédia](https://zh.wikipedia.org/zh-tw/1995%E5%B9%B4%E6%9D%8E%E7%99%BB%E8%BC%9D%E7%B8%BD%E7%B5%B1%E5%BA%B7%E4%B9%83%E7%88%BE%E5%A4%A7%E5%AD%B8%E4%B9%8B%E8%A1%8C)
-- [Lee Teng-hui, « père de la démocratie » de Taïwan, meurt à 97 ans - The Guardian](https://www.theguardian.com/world/2020/jul/30/lee-teng-hui-taiwan-father-of-democracy-first-president-dies-aged-97)
-- [Enfance japonaise et économie agricole - OFTaiwan](https://oftaiwan.org/taiwan-profiles/lee-teng-hui/japanese-childhood-and-agricultural-economics/)
-- [Révolution silencieuse - Wikipédia](https://zh.wikipedia.org/zh-tw/%E5%AF%A7%E9%9D%9C%E9%9D%A9%E5%91%BD)
-- [Politique argent-sale à Taïwan - Wikipédia](https://zh.wikipedia.org/zh-hant/%E8%87%BA%E7%81%A3%E9%BB%91%E9%87%91%E6%94%BF%E6%B2%BB)
+[^iwasato]: [CNA : Le parcours de croissance de Lee Teng-hui impliqué dans les tourments d'un siècle](https://www.cna.com.tw/news/aipl/202007300332.aspx) — Lieu de naissance et famille, changement de nom lors du mouvement de changement de noms (devenu Ivasato Masao), service militaire pendant la guerre, retour à Taïwan en 1946 pour intégrer l'Université nationale de Taïwan.
+
+[^term]: [Commission électorale centrale - Résumé des élections présidentielles et vice-présidentielles successives](https://web.cec.gov.tw/central/article/19170) — La quatrième révision constitutionnelle en 1997 a réduit le mandat présidentiel de six à quatre ans, applicable à partir du neuvième président. Merci à @kidmoon0087 pour la correction (Issue #331).

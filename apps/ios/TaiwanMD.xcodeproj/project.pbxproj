@@ -13,9 +13,11 @@
 		0B61D94AF4DA73949DB1D011 /* Language.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCD054525FC0FEC9914012CA /* Language.swift */; };
 		10D6B5F8A12A1E26BDCDE3EF /* TaiwanMDTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 658C383F5E4A4A0B002FFAA8 /* TaiwanMDTests.swift */; };
 		10E167920FD6EE6D6906CCF9 /* TodayView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 527C99736DA9596455596ADB /* TodayView.swift */; };
+		12FF3257D52D2BA628026D0E /* Terminology.swift in Sources */ = {isa = PBXBuildFile; fileRef = 61DCE93EC45200823EFA36EF /* Terminology.swift */; };
 		13714C06BB3AC4EE4DEB96F6 /* timeline-eras.json in Resources */ = {isa = PBXBuildFile; fileRef = 135CF3B1370750A5E0932C7C /* timeline-eras.json */; };
 		1F1BF759A580BD699FE2CF89 /* reader.css in Resources */ = {isa = PBXBuildFile; fileRef = 1D3FD184EA7D48E46803E335 /* reader.css */; };
 		25A985A529F79FCCCA33105C /* Library.swift in Sources */ = {isa = PBXBuildFile; fileRef = C828344B3A46E25488378301 /* Library.swift */; };
+		39D46F126CFACEE31084427D /* terminology.json in Resources */ = {isa = PBXBuildFile; fileRef = 12699C9452F4506BA924F22B /* terminology.json */; };
 		3ABB3646EBE993B567543BCE /* pack-en.sqlite.lzma in Resources */ = {isa = PBXBuildFile; fileRef = 3F7F27F8012D1553AB7BFCCD /* pack-en.sqlite.lzma */; };
 		3C6F286EEA498DEC12B4D98B /* ExploreView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 20D67A1233035FE3F1D6B61D /* ExploreView.swift */; };
 		47E7E7555E869EF2CC972452 /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7F995E27DE8C0AE71CAE8689 /* RootView.swift */; };
@@ -42,6 +44,7 @@
 		A834312982A8491C26E59F7E /* packs-index.json in Resources */ = {isa = PBXBuildFile; fileRef = 71D3922A0EC8AA21793110F5 /* packs-index.json */; };
 		AD8C162312D447E03E12587D /* tokens.css in Resources */ = {isa = PBXBuildFile; fileRef = E87E457D1D202A53A010E31E /* tokens.css */; };
 		BFE3E85ACF00BBDB69C802C2 /* reader.js in Resources */ = {isa = PBXBuildFile; fileRef = 6AED5C5F312BA80C82CDCE14 /* reader.js */; };
+		DA79E2831F8DA48B15686A00 /* footer-tiles.webp in Resources */ = {isa = PBXBuildFile; fileRef = 05DFEC88BB0490968DDCF365 /* footer-tiles.webp */; };
 		DE3CDB4F5B2ED4AC8072293D /* normalize-cases.json in Resources */ = {isa = PBXBuildFile; fileRef = 320628F0BD713939C3B71082 /* normalize-cases.json */; };
 		E2C5D540BCC88133429934C8 /* LibraryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7D4D58E2DE60F57B0927D103 /* LibraryView.swift */; };
 		E4A1241C34B9606FB704DD55 /* Components.swift in Sources */ = {isa = PBXBuildFile; fileRef = 34ACF923C17D56143808AB5E /* Components.swift */; };
@@ -49,6 +52,7 @@
 		EB54AD02F7E840FFA90B163E /* article-modules.css in Resources */ = {isa = PBXBuildFile; fileRef = C489AF9E308D4831ED109C89 /* article-modules.css */; };
 		EB960FA7180ED948256085CF /* SQLiteDB.swift in Sources */ = {isa = PBXBuildFile; fileRef = FAFC6148B9CE26AED1EE1172 /* SQLiteDB.swift */; };
 		F862EE905D6D63AAEE5D0804 /* WidgetSnapshot.swift in Sources */ = {isa = PBXBuildFile; fileRef = F86E757F5C9C59788C583B72 /* WidgetSnapshot.swift */; };
+		FA924213163D888A0B815164 /* TerminologyView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DAACCA16A8BCF9BE60396D4A /* TerminologyView.swift */; };
 		FE59DD80DF4543A806DE4728 /* WidgetSnapshot.swift in Sources */ = {isa = PBXBuildFile; fileRef = F86E757F5C9C59788C583B72 /* WidgetSnapshot.swift */; };
 		FE97105AA09AE4ED0A8E0FA6 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = F2E49CB6D7DCB219961D7308 /* PrivacyInfo.xcprivacy */; };
 /* End PBXBuildFile section */
@@ -86,10 +90,12 @@
 
 /* Begin PBXFileReference section */
 		0350F65CFF6D46E35F41BD75 /* Category.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Category.swift; sourceTree = "<group>"; };
+		05DFEC88BB0490968DDCF365 /* footer-tiles.webp */ = {isa = PBXFileReference; path = "footer-tiles.webp"; sourceTree = "<group>"; };
 		0F7E9EDEB91CAE49481BE970 /* TaiwanMD.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = TaiwanMD.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		0F9B828EDF3D7A997EB8667A /* AboutView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AboutView.swift; sourceTree = "<group>"; };
 		10CA82DD72617F521736962A /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		12234FF15625AB6158B5D510 /* ja */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = ja; path = ja.lproj/InfoPlist.strings; sourceTree = "<group>"; };
+		12699C9452F4506BA924F22B /* terminology.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = terminology.json; sourceTree = "<group>"; };
 		135CF3B1370750A5E0932C7C /* timeline-eras.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "timeline-eras.json"; sourceTree = "<group>"; };
 		1D3FD184EA7D48E46803E335 /* reader.css */ = {isa = PBXFileReference; lastKnownFileType = text.css; path = reader.css; sourceTree = "<group>"; };
 		1F600097B05D1FCC8526D536 /* AppModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppModel.swift; sourceTree = "<group>"; };
@@ -104,6 +110,7 @@
 		527C99736DA9596455596ADB /* TodayView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TodayView.swift; sourceTree = "<group>"; };
 		5DE128221EDAE81A3C7A71C1 /* ArticleWebView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ArticleWebView.swift; sourceTree = "<group>"; };
 		610DC7B7CC51E920AE76BCED /* Article.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Article.swift; sourceTree = "<group>"; };
+		61DCE93EC45200823EFA36EF /* Terminology.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Terminology.swift; sourceTree = "<group>"; };
 		658C383F5E4A4A0B002FFAA8 /* TaiwanMDTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TaiwanMDTests.swift; sourceTree = "<group>"; };
 		6AED5C5F312BA80C82CDCE14 /* reader.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = reader.js; sourceTree = "<group>"; };
 		712028412B4EE917713C8899 /* zh-Hant */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = "zh-Hant"; path = "zh-Hant.lproj/InfoPlist.strings"; sourceTree = "<group>"; };
@@ -122,6 +129,7 @@
 		C489AF9E308D4831ED109C89 /* article-modules.css */ = {isa = PBXFileReference; lastKnownFileType = text.css; path = "article-modules.css"; sourceTree = "<group>"; };
 		C828344B3A46E25488378301 /* Library.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Library.swift; sourceTree = "<group>"; };
 		CF8FFA4387F1D27189787F85 /* TodayArticleWidget.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TodayArticleWidget.swift; sourceTree = "<group>"; };
+		DAACCA16A8BCF9BE60396D4A /* TerminologyView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TerminologyView.swift; sourceTree = "<group>"; };
 		DACFBA6FD433E1B0D35D4EC3 /* en */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = en; path = en.lproj/InfoPlist.strings; sourceTree = "<group>"; };
 		E6BEFF4504A7A60540634550 /* Era.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Era.swift; sourceTree = "<group>"; };
 		E87E457D1D202A53A010E31E /* tokens.css */ = {isa = PBXFileReference; lastKnownFileType = text.css; path = tokens.css; sourceTree = "<group>"; };
@@ -159,6 +167,7 @@
 				3A7D3EEC67D69237D38C631E /* PackUpdater.swift */,
 				F94E000DE9394FD2016E5405 /* SearchEngine.swift */,
 				FAFC6148B9CE26AED1EE1172 /* SQLiteDB.swift */,
+				61DCE93EC45200823EFA36EF /* Terminology.swift */,
 				9E3AFFBF58A0CB185E044E4B /* TextNormalizer.swift */,
 			);
 			path = Data;
@@ -167,6 +176,7 @@
 		309013EAC1BDC92A67EEAC6D /* Data */ = {
 			isa = PBXGroup;
 			children = (
+				12699C9452F4506BA924F22B /* terminology.json */,
 				135CF3B1370750A5E0932C7C /* timeline-eras.json */,
 			);
 			path = Data;
@@ -200,6 +210,7 @@
 				E3D36A65E30835FBE1A3D76E /* Reader */,
 				018DC2533FD5E655C93B3CE9 /* Search */,
 				A18837B75E423AAE8A78B355 /* Settings */,
+				76337C45C86461556002A3B2 /* Terminology */,
 				5048177F5BF1D4BDD3EB90D3 /* Timeline */,
 				5D079833DEC2FBB9C734EB6B /* Today */,
 			);
@@ -242,6 +253,22 @@
 				9D286899A7A661101426C1E9 /* Resources */,
 			);
 			path = App;
+			sourceTree = "<group>";
+		};
+		76337C45C86461556002A3B2 /* Terminology */ = {
+			isa = PBXGroup;
+			children = (
+				DAACCA16A8BCF9BE60396D4A /* TerminologyView.swift */,
+			);
+			path = Terminology;
+			sourceTree = "<group>";
+		};
+		7BE7DC1FB323ED5C1449210F /* images */ = {
+			isa = PBXGroup;
+			children = (
+				05DFEC88BB0490968DDCF365 /* footer-tiles.webp */,
+			);
+			path = images;
 			sourceTree = "<group>";
 		};
 		8F1AC18F13B28B05E907C162 /* Model */ = {
@@ -316,15 +343,33 @@
 			path = Reader;
 			sourceTree = "<group>";
 		};
+		EAC35A32E8B2929A9B9BA6AA /* public */ = {
+			isa = PBXGroup;
+			children = (
+				7BE7DC1FB323ED5C1449210F /* images */,
+			);
+			path = public;
+			sourceTree = "<group>";
+		};
 		EF2EC0D881F49220EA7AB955 = {
 			isa = PBXGroup;
 			children = (
 				6C2A353616AF452ECDF6DD37 /* App */,
 				30E0C1FBD2EE0DA88B8BBF36 /* Shared */,
 				DD18E92FEC85585398A52EF1 /* Tests */,
+				F03FCC80D72F1C9DA8C6DFCD /* twmd-tf */,
 				A2B66BF830F9699A42D5FEBA /* Widget */,
 				DBD0F03E11C125A35BD55CE6 /* Products */,
 			);
+			sourceTree = "<group>";
+		};
+		F03FCC80D72F1C9DA8C6DFCD /* twmd-tf */ = {
+			isa = PBXGroup;
+			children = (
+				EAC35A32E8B2929A9B9BA6AA /* public */,
+			);
+			name = "twmd-tf";
+			path = ../..;
 			sourceTree = "<group>";
 		};
 		FDE0273F00CE4BE5E08DA202 /* Packs */ = {
@@ -405,7 +450,7 @@
 			isa = PBXProject;
 			attributes = {
 				BuildIndependentTargetsInParallel = YES;
-				LastUpgradeCheck = 1430;
+				LastUpgradeCheck = 1600;
 				TargetAttributes = {
 					277826174BA14258E37BADCC = {
 						DevelopmentTeam = UXN5GBD9Q5;
@@ -453,12 +498,14 @@
 				60D8D66D7B8D403CD35B6B30 /* InfoPlist.strings in Resources */,
 				FE97105AA09AE4ED0A8E0FA6 /* PrivacyInfo.xcprivacy in Resources */,
 				EB54AD02F7E840FFA90B163E /* article-modules.css in Resources */,
+				DA79E2831F8DA48B15686A00 /* footer-tiles.webp in Resources */,
 				3ABB3646EBE993B567543BCE /* pack-en.sqlite.lzma in Resources */,
 				82D77E5303926D83C318B71A /* pack-ja.sqlite.lzma in Resources */,
 				56DD60603687C35CF9EA0563 /* pack-zh-TW.sqlite.lzma in Resources */,
 				A834312982A8491C26E59F7E /* packs-index.json in Resources */,
 				1F1BF759A580BD699FE2CF89 /* reader.css in Resources */,
 				BFE3E85ACF00BBDB69C802C2 /* reader.js in Resources */,
+				39D46F126CFACEE31084427D /* terminology.json in Resources */,
 				13714C06BB3AC4EE4DEB96F6 /* timeline-eras.json in Resources */,
 				AD8C162312D447E03E12587D /* tokens.css in Resources */,
 			);
@@ -526,6 +573,8 @@
 				8D2A4AB601173252D4206F41 /* SearchView.swift in Sources */,
 				897E64E320028E26E0EC3BBB /* SettingsView.swift in Sources */,
 				A7B092681D69716128DB70CA /* TaiwanMDApp.swift in Sources */,
+				12FF3257D52D2BA628026D0E /* Terminology.swift in Sources */,
+				FA924213163D888A0B815164 /* TerminologyView.swift in Sources */,
 				76E63CBF78BDFFC4262BD1F5 /* TextNormalizer.swift in Sources */,
 				023EB5C1B322C4B6860D0537 /* TimelineView.swift in Sources */,
 				10E167920FD6EE6D6906CCF9 /* TodayView.swift in Sources */,
@@ -648,7 +697,7 @@
 				GCC_WARN_UNUSED_VARIABLE = YES;
 				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
 				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
-				MARKETING_VERSION = 1.0;
+				MARKETING_VERSION = 1.0.2;
 				MTL_ENABLE_DEBUG_INFO = NO;
 				MTL_FAST_MATH = YES;
 				PRODUCT_NAME = "$(TARGET_NAME)";
@@ -719,7 +768,7 @@
 				GCC_WARN_UNUSED_VARIABLE = YES;
 				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
 				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
-				MARKETING_VERSION = 1.0;
+				MARKETING_VERSION = 1.0.2;
 				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
 				MTL_FAST_MATH = YES;
 				ONLY_ACTIVE_ARCH = YES;

@@ -6,6 +6,13 @@
  * 季節帶（2026-12 T5b）：色條只是條，字放在條上方的紙上（.tv-y-bdl），寬度＝該季的月數（--span），
  * 可以換行，不再被欄寬截斷。版面一律一個月一欄；窄螢幕整張圖橫向捲動、左邊標籤欄固定（year.css）。
  */
+import {
+  fmtDateFor,
+  monthShort,
+  pickLoc,
+  tx,
+  txTree,
+} from '../../../i18n/overlay.ts';
 import { esc, type TravelWidget } from '../render-core';
 
 const MO_EN = [
@@ -98,10 +105,32 @@ const S = {
   },
 };
 
+const md = (iso: string, lang: string) =>
+  fmtDateFor(iso, lang, { month: 'short', day: 'numeric' });
+
+/** 中文以外的文案：英文原句走譯文疊層，月份名交給 Intl。 */
+function yearCopy(lang: string): typeof S.en {
+  if (lang === 'en') return S.en;
+  return {
+    ...txTree(S.en, lang, S.zh),
+    mo: (i) => monthShort(i, lang),
+    cap: (a, b, m) =>
+      tx(
+        'Typhoons that hit Taiwan cluster from {a} to {b}, with the most in {m}',
+        lang,
+        '侵臺颱風集中在 {a} 到 {b}，{m}最多',
+      )
+        .replace('{a}', monthShort(a - 1, lang))
+        .replace('{b}', monthShort(b - 1, lang))
+        .replace('{m}', monthShort(m - 1, lang)),
+    tot: () => tx('Monthly totals, 1911–2025', lang, '1911–2025 逐月累計'),
+  };
+}
+
 const widget: TravelWidget = {
   kind: 'tw-year',
   render(_body, ctx) {
-    const s = ctx.zh ? S.zh : S.en;
+    const s = ctx.zh ? S.zh : yearCopy(ctx.lang);
     const cl = ctx.climate;
     const st = cl?.normals?.stations?.find((x: any) => x.id === 'taipei');
     const tyRaw: Array<number | null> | undefined = cl?.typhoons?.months;
@@ -153,10 +182,12 @@ const widget: TravelWidget = {
         const a = ds0[0].split('-').map(Number);
         const z = ds0[ds0.length - 1].split('-').map(Number);
         const same = a[1] === z[1];
-        const nm0 = ctx.zh ? h.names[0][0] : h.names[0][1];
+        const nm0 = pickLoc({ zh: h.names[0][0], en: h.names[0][1] }, ctx.lang);
         const dt0 = ctx.zh
           ? `${a[1]}/${a[2]}–${same ? '' : z[1] + '/'}${z[2]}`
-          : `${MO_EN[a[1] - 1]} ${a[2]}–${same ? '' : MO_EN[z[1] - 1] + ' '}${z[2]}`;
+          : ctx.lang === 'en'
+            ? `${MO_EN[a[1] - 1]} ${a[2]}–${same ? '' : MO_EN[z[1] - 1] + ' '}${z[2]}`
+            : `${md(ds0[0], ctx.lang)}–${md(ds0[ds0.length - 1], ctx.lang)}`;
         hol[a[1] - 1].push(
           `<span class="tv-y-hol">${esc(nm0)} <b>${esc(dt0)}</b></span>`,
         );
@@ -165,8 +196,12 @@ const widget: TravelWidget = {
       (f.dates as string[]).forEach((d, i) => {
         const [, mm, dd] = d.split('-').map(Number);
         const nm = h.names[Math.min(i, h.names.length - 1)];
-        const name = ctx.zh ? nm[0] : nm[1];
-        const dt = ctx.zh ? `${mm}/${dd}` : `${MO_EN[mm - 1]} ${dd}`;
+        const name = pickLoc({ zh: nm[0], en: nm[1] }, ctx.lang);
+        const dt = ctx.zh
+          ? `${mm}/${dd}`
+          : ctx.lang === 'en'
+            ? `${MO_EN[mm - 1]} ${dd}`
+            : md(d, ctx.lang);
         hol[mm - 1].push(
           `<span class="tv-y-hol">${esc(name)} <b>${esc(dt)}</b></span>`,
         );

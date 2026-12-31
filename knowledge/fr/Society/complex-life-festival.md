@@ -33,10 +33,10 @@ relatedDiary: ['2026-06-07-153821-複雜生活節']
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Society/複雜生活節.md'
-sourceCommitSha: 'be13f045'
-sourceContentHash: 'sha256:a80f1c8939a4c258'
-sourceBodyHash: 'sha256:94ee6147a8f08b1e'
-translatedAt: '2026-10-13T00:57:21.760039+00:00'
+sourceCommitSha: '26d15dc492'
+sourceContentHash: 'sha256:8463b4d5ab14a7f3'
+sourceBodyHash: 'sha256:c3e2406b3ce2c7f3'
+translatedAt: '2026-12-27T14:04:01+00:00'
 ---
 
 > **Aperçu en 30 secondes :** Le Festival de la vie complexe (Complex Life Festival) a organisé cinq éditions à Taichung entre 2016 et 2020. Ses initiateurs sont deux camarades de l'Université de médecine et de pharmacie de Chine, destinés à devenir médecins : Hsiao Hao-ning (médecine traditionnelle chinoise) et Huang Yen-lin (alias Huang Dou-ni, médecine occidentale). Le nom joue subtilement à l'envers de celui du « Festival de la vie simple » porté par la génération de Li Zong-sheng, positionnant les participants comme des « non-réussis », réunissant deux à trois cents personnes par édition, avec pour seul thème autorisé la « croissance » et l'interdiction de parler de « réussite »[^1]. Cinq ans plus tard, l'organisateur principal Hsiao Hao-ning reste à Taichung comme médecin en MTC, ouvre une librairie et perd une élection municipale ; son assistant visuel Huang Dou-ni quitte la médecine pour la cryptomonnaie et devient en 2025 chercheur invité à l'Harvard Kennedy School[^2]. Une organisation qui refusait la « réussite » a vu ses organisateurs et ses participants sombrer chacun dans une forme de réussite, tandis que sa question la plus acérée reste celle que Hsiao Hao-ning posait sur scène : « Voulez-vous mourir avec des regrets ou renoncer en vivant ? »[^3]
@@ -282,7 +282,7 @@ Source : Medium officiel du Festival de la vie complexe, archives du Simple Life
 - [Mouvement des tournesols](/fr/society/sunflower-movement) — Le contexte historique du Festival de la vie complexe : comment ce mouvement de 2014 s'est fragmenté après les manifestations de rue en plusieurs voies pour la jeunesse, telles que New Power Party, g0v, les écoles alternatives et le Festival de la vie complexe.
 - [Écoles alternatives (Zá xué xiào)](/fr/society/za-share) — Une énergie alternative issue de la même vague du 318, mais suivant une trajectoire opposée : devenant le plus grand carnaval éducatif d'Asie, offrant un contraste entre l'échelle (_scale_) et l'intimité par rapport à la « petite taille volontaire » du Festival de la vie complexe.
 - [La génération "slash" de Taïwan](/fr/society/taiwan-slash-generation-multi-job-economy) — Le contexte structurel expliquant pourquoi les participants du Festival de la vie complexe se qualifient de « workaholics » : comment le salaire médian et la pression de survie ont poussé cette génération à cumuler plusieurs fonctions.
-- [FAB DAO et le Projet des Cent Montagnes](/art/FAB DAO與百岳計畫) — Où est allée Huang Dou-ni après avoir abandonné la médecine : sa prochaine œuvre, intégrant « l'esprit cyberpunk dans la société numérique taïwanaise ».
+- [FAB DAO et le Projet des Cent Montagnes](/fr/art/fab-dao/) — Où est allée Huang Dou-ni après avoir abandonné la médecine : sa prochaine œuvre, intégrant « l'esprit cyberpunk dans la société numérique taïwanaise ».
 
 ## Sources des images
 

@@ -1,6 +1,6 @@
 ---
-title: 'From Cheer Chen to Anpu — Two Names, the Same Question'
-description: 'Jiao Anpu wrote "Baby" at age 13, and under the stage name "Cheer Chen" became a representative voice of Taiwan''s independent music scene. In 2013, she raised the Republic of China flag at a concert in the UK, leading to a ban from the Chinese market; in 2015 she voluntarily retired her stage name, disappeared for three years, then returned under her real name "Anpu", releasing "9522" in 2022. From the days when The Witch Shop had only two tables of customers to today, her two life chapters answer the same difficult question about name and stance.'
+title: 'From Deserts Chang to Anpu — Two Names, the Same Question'
+description: 'Jiao Anpu wrote "Baby" at age 13, and under the stage name "Deserts Chang" became a representative voice of Taiwan''s independent music scene. In 2013, she raised the Republic of China flag at a concert in the UK, leading to a ban from the Chinese market; in 2015 she voluntarily retired her stage name, disappeared for three years, then returned under her real name "Anpu", releasing "9522" in 2022. From the days when The Witch Shop had only two tables of customers to today, her two life chapters answer the same difficult question about name and stance.'
 date: 2026-04-12
 category: 'Music'
 tags:
@@ -8,7 +8,7 @@ tags:
     'Independent Music',
     'Social Movements',
     'Identity',
-    'Cheer Chen',
+    'Deserts Chang',
     'Anpu',
     'Jiao Anpu',
     'Golden Melody Awards',
@@ -523,7 +523,7 @@ At 10:01 PM on October 1, 2024, Anpu's management uploaded a photograph of a han
 
 The person who had been banned from China eleven years ago for raising a Republic of China flag was now wishing the People's Republic a happy birthday.
 
-Taiwanese fans' reaction was not anger — it was heartbreak. The person who sang "Rose-Colored You," who spoke out during the Sunflower Movement, who said "It's just a flag" in Manchester — how could she have written this? Her close friend Ho Hsin-sui tried to soften the blow and was excoriated for it [^27]. One writer directly analyzed her recent trajectory, calling it "long-premeditated loyalty-signaling" [^28]. Political scientist Huang Chao-nien identified the move as part of China's "three middles and one youth" (三中一青) united-front strategy: forcing Taiwanese artists to declare political positions in order to influence young people's identity [^29].
+Taiwanese fans' reaction was not anger — it was heartbreak. The person who sang "Rose-Colored You," who spoke out during the Sunflower Movement, who said "It's just a flag" in Manchester — how could she have written this? Her close friend Ho Hsin-sui tried to soften the blow and was excoriated for it [^27]. One writer directly analyzed her recent trajectory, calling it "long-premeditated loyalty-signaling" [^28]. Political scientist Huang Chao-nien identified the move as one element of China's "three middles and one youth" (三中一青) united-front strategy: forcing Taiwanese artists to declare political positions in order to influence young people's identity [^29].
 
 Eleven days later, on October 12, the Takao Festival. Before Anpu took the stage, the crowd was already full of Taiwan independence whale flags and Jade Mountain flags. A fan called out directly: "Chiao An-pu — why?"
 
@@ -559,11 +559,11 @@ Perhaps the daughter learned the same thing from her father. Only the answer she
 
 ## Further Reading
 
-- Taiwan Independent Music (zh only 台灣獨立音樂) — The indie music scene Deserts Chang belongs to
-- History of Taiwanese Rock Music (zh only 台灣搖滾樂發展史) — From the era of banned songs to the Hohaiyan Rock Festival
-- Sunflower Movement (zh only 太陽花學運) — The thirty seconds in 2014 that changed Taiwan
-- Taiwan Music Festival Culture (zh only 台灣音樂祭文化) — From Gongliao to the Takao Festival
-- Yang Chen-lin (zh only 楊丞琳) — Another trajectory for a Mandarin female singer across 25 years, from being produced to self-producing: a same-generation contrast to An-pu's journey from teenage singer to complete author
+- [Taiwan Independent Music](/en/music/indie-music-scene/) — The indie music scene Deserts Chang belongs to
+- [History of Taiwanese Rock Music](/en/music/taiwan-rock-from-underground-to-mainstream/) — From the era of banned songs to the Hohaiyan Rock Festival
+- [Sunflower Movement](/en/society/sunflower-movement/) — The thirty seconds in 2014 that changed Taiwan
+- [Taiwan Music Festival Culture](/en/music/taiwan-music-festival-culture/) — From Gongliao to the Takao Festival
+- [Rainie Yang](/en/people/rainie-yang/) — Another trajectory for a Mandarin female singer across 25 years, from being produced to self-producing: a same-generation contrast to An-pu's journey from teenage singer to complete author
 
 ## References
 

@@ -136,6 +136,11 @@ const { readerSettings } = Astro.props;
               : 'light'
             : 'light';
       if (effective === 'dark') html.setAttribute('data-theme', 'dark');
+      try {
+        if (localStorage.getItem('tw-md-reader-focus') === '1') {
+          html.setAttribute('data-reader-focus', '');
+        }
+      } catch (_) {}
       var size = null;
       try {
         size = localStorage.getItem('tw-md-text-size');

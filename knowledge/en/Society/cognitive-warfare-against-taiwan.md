@@ -20,6 +20,10 @@ author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-04-23
 lastHumanReview: false
+image: '/article-images/society/puma-shen-kuma-academy-lecture-2023.webp'
+imageCredit: 'S099001 / Wikimedia Commons'
+imageLicense: 'CC BY 4.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:Dr_Puma_Shen_at_Kuma_Academy_Lecture_24_Feb_2023.jpg'
 readingTime: 28
 sporeLinks:
   - id: 41
@@ -33,10 +37,10 @@ sporeLinks:
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Society/認知作戰.md'
-sourceCommitSha: '84addc798c'
-sourceContentHash: 'sha256:e88ff1bf14e5b4eb'
-sourceBodyHash: 'sha256:f4f38273358eca06'
-translatedAt: '2026-12-05T06:10:29.922139+00:00'
+sourceCommitSha: '4c754912f1'
+sourceContentHash: 'sha256:ae85d4fbb065ee6f'
+sourceBodyHash: 'sha256:a1b7f9ed82f55625'
+translatedAt: '2026-12-25T03:45:39.131682+00:00'
 ---
 
 > **30-Second Overview:**
@@ -135,45 +139,48 @@ The contrast between these two lines reveals both a difference in counterattack 
 
 ## Beyond the CCP: Local Shadows, Platform Responsibility, and Lexical Tension
 
-Beyond defense, an honest observation must acknowledge a reality: there are also shadows of information operations within Taiwan, as well as the tension caused by the overuse of the term "cognitive warfare" itself.
+Beyond defense, an honest observation must acknowledge a reality: there are also shadows of information operations within Taiwan, as well as tension regarding the overuse of the term "cognitive warfare" itself.
 
 ### Local Internet Armies: Lin Wei-feng, 1450, and the "47 Account Blunder"
 
-In 2021, pro-Green writer Lin Wei-feng was exposed for using the PTT account `bj26bj` to post pro-China content in a "reverse roleplay" manner, only to later use his real name on Facebook to accuse PTT of being infiltrated[^30]. The Investigation Bureau received over 70 reports, and the incident escalated for several months. Lin's spouse, Yang Min-shih, served as the deputy director of the Democratic Progressive Party (DPP) Social Media Center[^30].
+In 2021, pro-Green writer Lin Wei-feng was exposed for using the PTT account `bj26bj` to post pro-China content in a "reverse roleplay" manner, only to later use his real name on Facebook to accuse PTT of being infiltrated[^30]. The Investigation Bureau received over 70 reports, and the incident dragged on for months. Lin's spouse, Yang Min-shih, was a former deputy director of the Democratic Progressive Party (DPP) Social Media Center[^30].
 
-The term "1450" refers to the DPP's online wing. The official version is that it was named after a NT$14.5 million online marketing budget allocated by the Council of Agriculture in 2019. The opposition version, however, directly points to organized water army operations by the DPP[^31]. Another case involved the DPP authorities listing 47 internet accounts as Chinese "agents," only for verification to reveal that **most were actually supporters of the DPP themselves**[^32].
+The term "1450" refers to the DPP's online wing. The official version is that it originated from a NT$14.5 million online marketing budget allocated by the Council of Agriculture in 2019. The opposition version, however, directly points to organized water army operations by the DPP[^31]. Another case involved the DPP authorities listing 47 online accounts as Chinese "agents," only for verification to reveal that **most were actually the DPP's own supporters**[^32].
 
-### The Kansai Airport Incident: A Historical Lesson in Truth and Falsehood
+### The Kansai Airport Incident: A Historical Textbook of Truth and Falsehood
 
 The September 2018 Kansai Airport incident remains one of the most difficult yet valuable case studies regarding the "boundaries of cognitive warfare."
 
-On September 6 of that year, Typhoon Swanhme struck the Kansai region. Afterward, false information spread wildly on Taiwanese social media claiming that "the Chinese Embassy sent vehicles to pick up Chinese travelers," criticizing the Taipei Representative Office in Osaka for inaction. Shen Po-yang later traced the source, confirming that the fake video first appeared on the Chinese Weibo account "Flood Beast Baby" and was produced as news by "Guancha.cn" 24 hours before Taiwanese news outlets reported it[^33].
+On September 4 of that year, Typhoon Podul struck Kansai Airport[^66]. Subsequently, false information went viral on Taiwan's internet claiming that "the Chinese Embassy sent vehicles to pick up Chinese travelers," criticizing the Taipei Representative Office in Osaka for inaction. Shen Po-yang later traced the source, confirming that the fake video first appeared on the Chinese Weibo account "Flood Beast Baby" and was produced as news by "Guancha.cn" 24 hours before Taiwan's news outlets reported it[^33].
 
-But that is only half the story. On the local Taiwan side, Yang Hui-ru provided internet access to Tsai Fu-ming, who used the PTT account `idcc` to harshly criticize the Osaka Representative Office as being "so rotten it's a disgrace, a remnant of the party-state" [sic]. Within one minute, instructions were sent via the LINE group "Kaohsiung Group" for internet armies to push the narrative[^34]. On September 14, **Su Chi-cheng**, the Director of the Taipei Representative Office in Osaka, committed suicide at his residence. His suicide note did not directly mention the pressure from fake news; it only stated he "did not want to be humiliated" and "was unwilling to be punished with demotion or demerit due to groundless accusations"[^35]. In November 2021, Yang Hui-ru was sentenced to six months in the first instance trial[^36]. Following an application for constitutional interpretation, the Constitutional Court ruled in March 2025 that the crime of insulting a public official was unconstitutional, resulting in the final dismissal of charges against Yang Hui-ru[^37].
+![Aerial view of flooding at Kansai International Airport](/article-images/society/kansai-airport-flooded-typhoon-jebi-2018.webp)
+_Kansai International Airport flooded due to a typhoon on September 4, 2018. Photo: [Ministry of Land, Infrastructure, Transport and Tourism Kinki Regional Development Bureau / Wikimedia Commons](<https://commons.wikimedia.org/wiki/File:Damage%5Fby%5F2018%5FTyphoon%5FJebi%5Fin%5FKansai%5FInternational%5FAirport%5F(1).jpg>), CC BY 4.0_
 
-📝 Curator's Note: The value of this case lies in how it lays bare the boundary between "cognitive warfare" and "local internet armies." A single event can simultaneously involve fake news originating from China and a relay by local Taiwanese internet armies; any simplification is disrespectful to the deceased. Su Chi-cheng's family has never recovered, while the Constitutional Court's ruling finalized the dismissal of legal responsibility: justice, truth, and trauma are three lines that cannot be aligned.
+But that is only half the story. On the local Taiwanese side, Yang Hui-ru provided internet access to Tsai Fu-ming, who used the PTT account `idcc` to harshly criticize the Osaka Representative Office as "rotten to death, a remnant of the party-state"[^34]. Within one minute, instructions were sent via the LINE group "Kaohsiung Group" for internet armies to push the topic[^34]. On September 14, **Su Chi-cheng**, the Director of the Taipei Representative Office in Osaka, committed suicide at his residence. His suicide note did not directly mention the pressure from fake news; it only stated he "did not want to be humiliated" and "was unwilling to be punished by demotion or demerit due to groundless accusations"[^35]. In November 2021, Yang Hui-ru was sentenced to six months in the first instance[^36]. Following an application for constitutional interpretation, the Constitutional Court ruled in March 2025 that the crime of insulting a public official was unconstitutional; consequently, Yang's dismissal of charges became final[^37].
+
+📝 Curator's Note: The value of this case lies in how it lays bare the boundary between "cognitive warfare" and "local internet armies." A single event can simultaneously involve fake news from a Chinese source and a relay by local Taiwanese internet armies; any simplification is disrespectful to the deceased. Su Chi-cheng's family has never recovered, while the Constitutional Court's ruling made the dismissal of legal responsibility final: justice, truth, and pain—these three lines cannot be aligned.
 
 ### Wang Hung-en's Reminder: The Three Elements of Cognitive Warfare
 
-Wang Hung-en, an assistant professor in the Department of Political Science at the University of Nevada, Las Vegas (UNLV), outlined the three essential elements of "cognitive warfare" in a long-form article on Medium: **originating from abroad, coordinated attacks, and specific motives**—all three are indispensable[^5]. He also cautioned:
+In a long-form article on Medium, Wang Hung-en, an assistant professor in the Department of Political Science at the University of Nevada, Las Vegas (UNLV), explicitly lists the three elements of "cognitive warfare": **originating from abroad, coordinated attacks, and specific motives**. All three are indispensable[^5]. He also cautioned:
 
-> **"Even if a group of accounts always goes online at the same time to provide mutual support, they might truly just be a group of good friends."**
+> **"Even if a group of accounts always comes online simultaneously to provide mutual support, they might truly just be a group of good friends."**
 >
-> **"The probability of messages from people of different political colors being identified as fake news varies."**
+> **"The probability of messages sent by people of different political colors being identified as fake news varies."**
 
-Wang's position is not to excuse the CCP; he himself researches CCP cognitive warfare. He points out the risk of methodological double standards: most academic research can only access public data and cannot reach financial flows or communication channels. Meanwhile, the government acts as both the punisher and the holder of information, creating an agency problem. TPP legislator Chang Chi-lu has made similar remarks: "Treating everyone who criticizes the government as a CCP collaborator or someone acting under Beijing's instructions will instead make people feel that this is the Green Camp's own cognitive warfare."[^38]
+Wang's position is not to excuse the CCP; he himself researches CCP cognitive warfare. Rather, he points out the risk of methodological double standards: most academic research can only access public data and cannot touch financial flows or communication channels. Since the government acts as both the punisher and the holder of information, an agency problem exists. TPP legislator Chang Chi-lu has made similar remarks: "Treating everyone who criticizes the government as a CCP collaborator or someone acting under Beijing's direction will instead make people feel that this is cognitive warfare by the Green Camp."[^38]
 
 ### Why the Digital Intermediary Services Act Was Withdrawn
 
-On June 29, 2022, the National Communications Commission (NCC) passed the draft of the _Digital Intermediary Services Act_. During the third public hearing on August 18, Meta, Google, and PTT strongly protested, arguing that the law would stifle freedom of speech. On August 20, Premier Su Tseng-chang intervened to delay the hearings. On September 7, the NCC announced it was withdrawing the draft for re-examination by an internal working group, with no timeline provided[^39]. The core concern of opponents is that platform responsibility mechanisms might cause providers to expand content deletion to avoid liability, turning them into "speech gatekeepers."
+On June 29, 2022, the National Communications Commission (NCC) passed the draft of the _Digital Intermediary Services Act_. During the third public hearing on August 18, Meta, Google, and PTT strongly protested, arguing that the law would stifle freedom of speech. On August 20, Premier Su Tseng-chang intervened to delay the hearings. On September 7, the NCC announced it was withdrawing the draft for re-examination by an internal working group, with no timeline provided[^39]. The core concern of opponents is that platform responsibility mechanisms might cause providers to expand content deletion to avoid liability, turning them into "gatekeepers of speech."
 
-This withdrawal serves as a concrete symbol of the tension between "governing cognitive warfare" and "freedom of speech." As of April 2026, the Digital Intermediary Services Act has still not been resubmitted.
+This withdrawal serves as a concrete symbol of the tension between "governing cognitive warfare" and "freedom of speech." As of April 2026, the Digital Intermediary Services Act has yet to be resubmitted.
 
-### Meta's NT$314 Billion Threshold
+### Meta's NT$480 Billion Threshold
 
-The platform responsibility of Facebook is also worth noting. An exclusive Reuters investigation in November 2025 revealed that Meta internally estimates that **approximately US$16 billion (accounting for 10% of global revenue) in 2024 came from fraudulent advertisements**[^40]. The daily push of "high-risk" scam ads reaches as high as 15 billion, with annual revenue of US$7 billion. Meta only bans an ad when its automated system is **95% certain it is a scam**, because implementing widespread advertiser verification would reduce revenue.
+The platform responsibility of Facebook is also worth noting. An exclusive Reuters investigation in November 2025 revealed that Meta internally estimates **approximately US$16 billion (accounting for 10% of global revenue) came from fraudulent advertisements in 2024**[^40]. The daily push of "high-risk" scam ads reaches as high as 15 billion, with annual revenue of US$7 billion. Meta only bans an ad when its automated system is **95% certain it is a scam**, because widespread implementation of advertiser verification would reduce revenue.
 
-However, one detail serves as a positive signal for Taiwan: **Meta only implements advertiser verification in regions with "legal mandates," such as Singapore and Taiwan**[^40]. This means that Taiwan's specialized anti-fraud laws have indeed forced Meta to perform an extra layer of verification; legal agency is not zero.
+However, one detail serves as a positive signal for Taiwan: **Meta only implements advertiser verification in "legally mandated" regions such as Singapore and Taiwan**[^40]. This means Taiwan's specialized anti-fraud laws have indeed forced Meta to perform an extra layer of verification; legal agency is not zero.
 
 ## Governance Layer: Government, Law, and Technology
 
@@ -267,132 +274,134 @@ The ultimate battlefield of cognitive warfare is **the relationship of trust its
 
 ## References
 
-[^1]: [YouTuber Bajiong's New Documentary Reveals CCP's United Front Tactics Against Taiwan](https://www.cna.com.tw/news/aipl/202412280227.aspx) — CNA, 2024-12-28, details from the first part of Bajiong and Chen Boyuan's "China United Front Documentary"
+[^1]: [YouTuber Ba Jiong's New Documentary Reveals CCP's United Front Tactics in Taiwan](https://www.cna.com.tw/news/aipl/202412280227.aspx) — CNA, 2024-12-28, Details from the first part of YouTuber Ba Jiong + Chen Bo-yuan's "China United Front Documentary"
 
-[^2]: [AI Fake Doctor Impersonates Medical Center; Taipei Veterans General Hospital Clarifies No Such Person Exists](https://www.cna.com.tw/news/ahel/202512280162.aspx) — CNA, 2025-12-28, primarily reveals reports, statement from Vice President Lee Wei-chiang, and TFC technical analysis
+[^2]: [AI Fake Doctor Impersonates Medical Center; Taipei Veterans General Hospital Clarifies No Such Person Exists](https://www.cna.com.tw/news/ahel/202512280162.aspx) — CNA, 2025-12-28, Main report coverage along with statement from Vice President Lee Wei-chiang and TFC technical analysis
 
-[^3]: [Reuters: CCP Launches Information Warfare Against Taiwan Using Local Voices](https://www.cna.com.tw/news/aipl/202604170313.aspx) — CNA citing Reuters, 2026-04-17, data on 1,076 accounts, 560,000 videos, and 57 Taiwanese individuals
+[^3]: [Reuters: CCP Launches Information Warfare Against Taiwan Using Local Voices](https://www.cna.com.tw/news/aipl/202604170313.aspx) — CNA citing Reuters, 2026-04-17, Data on 1,076 accounts, 560,000 videos, and 57 Taiwanese individuals
 
-[^4]: [Chongqing Public Security Bureau Files Case Against Shen Po-yang](https://m.mps.gov.cn/n6935718/n6936559/c10280070/content.html) — Official website of the Ministry of Public Security, China, 2025-10-28, original text of the case filing notice for "Crime of Subverting the State"
+[^4]: [Chongqing Public Security Bureau Files Case Against Shen Po-yang](https://m.mps.gov.cn/n6935718/n6936559/c10280070/content.html) — Official website of the Ministry of Public Security, China, 2025-10-28, Original text of the "Subversion of State Power" case filing notice
 
-[^5]: [Freedom of Speech, Cognitive Warfare, Research Restrictions, Moral Dilemmas, and Double Standards](https://austinwang-23988.medium.com/%E8%A8%80%E8%AB%96%E8%87%AA%E7%94%B1-%E8%AA%8D%E7%9F%A5%E4%BD%9C%E6%88%B0-%E7%A0%94%E7%A9%B6%E9%99%90%E5%88%B6-%E9%81%93%E5%BE%B7%E5%9B%B0%E5%A2%83-%E8%88%87%E9%9B%99%E9%87%8D%E6%A8%99%E6%BA%96-53e8280c2db3) — Wang Hung-en Medium, a long-form reflective essay by an Assistant Professor of Political Science at UNLV
+[^5]: [Freedom of Speech, Cognitive Warfare, Research Restrictions, Moral Dilemmas, and Double Standards](https://austinwang-23988.medium.com/%E8%A8%80%E8%AB%96%E8%87%AA%E7%94%B1-%E8%AA%8D%E7%9F%A5%E4%BD%9C%E6%88%B0-%E7%A0%94%E7%A9%B6%E9%99%90%E5%88%B6-%E9%81%93%E5%BE%B7%E5%9B%B0%E5%A2%83-%E8%88%87%E9%9B%99%E9%87%8D%E6%A8%99%E6%BA%96-53e8280c2db3) — Wang Hung-en Medium, Long-form reflection by Assistant Professor of Political Science at UNLV
 
-[^6]: [Viral YT Doctor Exposed as Fake; 23,000 People Deceived](https://www.storm.mg/lifestyle/11091094) — China Post, 2025-12-28, details regarding subscriber and view counts
+[^6]: [Viral YT Doctor Exposed as Fake; 23,000 People Deceived](https://www.storm.mg/lifestyle/11091094) — China News Tribune, 2025-12-28, Details on subscriber and view counts
 
-[^7]: [New Taipei Social Affairs Bureau Confirms AI Fake News Regarding Elderly Subsidies](https://news.ltn.com.tw/news/NewTaipei/breakingnews/5282196) — Liberty Times, 2025, specific identification clues
+[^7]: [New Taipei Social Affairs Bureau Confirms AI Fake News Regarding Elderly Subsidies](https://news.ltn.com.tw/news/NewTaipei/breakingnews/5282196) — Liberty Times, 2025, Specific identification clues
 
-[^8]: [Celebrity Wang Jen-fu's Family Targeted by AI Voice Scam](https://www.gvm.com.tw/article/100491) — CommonWealth Magazine, a specific Taiwanese case of voice cloning fraud
+[^8]: [Celebrity Wang Jen-fu's Family Targeted by AI Voice Scam](https://www.gvm.com.tw/article/100491) — CommonWealth Magazine, A specific Taiwanese case of voice cloning fraud
 
-[^9]: [Taiwan's First AI Voice Scam Case Solved](https://www.mirrormedia.mg/story/20221201soc008) — Mirror Media, Criminal Investigation Bureau's 20+ dialogue scenarios, 70 victims, and NT$20 million in a single case
+[^9]: [First Case of AI Voice Scam Solved in Taiwan](https://www.mirrormedia.mg/story/20221201soc008) — Mirror Media, Criminal Investigation Bureau's 20+ dialogue scenarios, 70 victims, NT$20 million in a single case
 
-[^10]: [National Security Bureau Reveals 5 CCP Cognitive Warfare Methods; NT$2.31 Million in Disputes Annually](https://www.storm.mg/article/11094106) — China Post, 2025, public summary of the NSB's "2025 Analysis of CCP Cognitive Warfare Tactics Against Taiwan"
+[^10]: [NSC Reveals 5 CCP Cognitive Warfare Methods; NT$2.31 Million in Legal Disputes Annually](https://www.storm.mg/article/11094106) — China News Tribune, 2025, Public summary of the NSC's "2025 Analysis of CCP Cognitive Warfare Tactics Against Taiwan"
 
-[^11]: [IORG: Suspicious Narratives and Their Origins](https://iorg.tw/_en/a/press-release-20230921) — Taiwan Information Environment Research Center, a study tracking 84 discourses
+[^11]: [IORG: Suspicion of 'Pro-China' Narratives and Their Origins](https://iorg.tw/_en/a/press-release-20230921) — Taiwan Information Environment Research Center, Study tracking 84 discourses
 
-[^12]: [Doublethink Lab TikTok Youth Survey 2025](https://medium.com/doublethinklab-tw/%E7%B2%BE%E6%BA%96%E6%8E%A8%E6%92%AD%E8%88%87%E8%AA%8D%E7%9F%A5%E6%BB%B2%E9%80%8F-tiktok-458e3c5f7475) — Taiwanese Democracy Lab, summary version of three interconnected reports
+[^12]: [Doublethink Lab TikTok Youth Survey 2025](https://medium.com/doublethinklab-tw/%E7%B2%BE%E6%BA%96%E6%8E%A8%E6%92%AD%E8%88%87%E8%AA%8D%E7%9F%A5%E6%BB%B2%E9%80%8F-tiktok-458e3c5f7475) — Taiwan Democracy Lab, Summary version of three interconnected reports
 
-[^13]: [Shen Po-yang: 80% of Opinion Warfare is Unrelated to Truth or Falsehood; It Is Narrative Attack](https://feja.org.tw/74059/) — Excellence in Journalism Award Foundation, documentary record of Shen Po-yang's speech
+[^13]: [Shen Po-yang: 80% of Information Warfare is Unrelated to Truth or Falsehood; It Is Narrative Attack](https://feja.org.tw/74059/) — Excellence in Journalism Award Foundation, Documentary of Shen Po-yang's speech
 
-[^14]: [IORG: Disinformed democracy - Taiwan Misinformation Research](https://iorg.tw/_en/a/disinformed-democracy) — Deconstruction of 2020 election interference methods; involvement of Chinese officials is a new phenomenon
+[^14]: [IORG: Disinformed democracy - Taiwan Misinformation Research](https://iorg.tw/_en/a/disinformed-democracy) — Deconstruction of 2020 election interference methods; involvement of Chinese officials as a new phenomenon
 
-[^15]: [National Security Bureau: AI Virtual Anchors Become CCP Tools for Election Interference](https://www.epochtimes.com/b5/26/1/11/n14673839.htm) — The Epoch Times, 2026-01, new characteristics following the 2024 presidential election
+[^15]: [NSC: AI Virtual Anchors Become CCP Tools for Election Interference](https://www.epochtimes.com/b5/26/1/11/n14673839.htm) — The Epoch Times, 2026-01, New characteristics following the 2024 Presidential Election
 
-[^16]: [AI-manipulated video of Lai Ching-te "using profanity"](https://news.ltn.com.tw/news/politics/breakingnews/5157285) — Liberty Times, 2025; DPP's Hsu Shu-hua criticizes the CCP for profiting from fake news
+[^16]: [AI Manipulates Video of Lai Ching-te "Swearing"](https://news.ltn.com.tw/news/politics/breakingnews/5157285) — Liberty Times, 2025, DPP's Hsu Shu-hua criticizes: "The ones profiting from fake news are the CCP"
 
-[^17]: [Threads @derek_foxx warning about how unicorns are named](https://www.threads.com/@derek_foxx/post/DGPyYuIpzjK) — Threads, 2025-02-18; user demonstrates how to infer suspicious channels through tone and trends
+[^17]: [Threads @derek_foxx Warning on How 'Unicorns' Are Named](https://www.threads.com/@derek_foxx/post/DGPyYuIpzjK) — Threads, 2025-02-18, User demonstrates how to reverse-engineer suspicious channels via accent and trends
 
-[^18]: [Threads @derek_foxx follow-up observations](https://www.threads.com/@derek_foxx/post/DQI5HNKCWEq/) — Follow-up posts documenting the behavioral patterns of suspicious channel fans
+[^18]: [Threads @derek_foxx Follow-up Observations](https://www.threads.com/@derek_foxx/post/DQI5HNKCWEq/) — Follow-up posts documenting the follower behavior patterns of suspicious channels
 
-[^19]: [Threads user @kuilam409 observation](https://www.threads.com/@kuilam409/post/DXM9ZQDEuK1) — Another user lists common controversial themes of the channel
+[^19]: [Threads User @kuilam409 Observation](https://www.threads.com/@kuilam409/post/DXM9ZQDEuK1) — Another user lists common controversial themes of the channel
 
-[^20]: [Steve Kramer admits faking Biden's voice in NH primary robocall](https://www.nbcnews.com/politics/2024-election/steve-kramer-admitted-deepfaking-bidens-voice-new-hampshire-primary-rcna153626) — NBC News, 2024; judicial details regarding a US case
+[^20]: [Steve Kramer admits faking Biden's voice in NH primary robocall](https://www.nbcnews.com/politics/2024-election/steve-kramer-admitted-deepfaking-bidens-voice-new-hampshire-primary-rcna153626) — NBC News, 2024, Judicial details of a US case
 
-[^21]: [Taylor Swift deepfake pornography controversy](https://en.wikipedia.org/wiki/Taylor_Swift_deepfake_pornography_controversy) — Wikipedia; 2024 events and the legislative push for the DEFIANCE Act
+[^21]: [Taylor Swift deepfake pornography controversy](https://en.wikipedia.org/wiki/Taylor_Swift_deepfake_pornography_controversy) — Wikipedia, 2024 incident and the push for DEFIANCE Act legislation
 
-[^22]: [TAKE IT DOWN Act](https://en.wikipedia.org/wiki/TAKE_IT_DOWN_Act) — Wikipedia; signed into law by Trump on 2025-05-19, mandating platforms to remove non-consensual intimate imagery
+[^22]: [TAKE IT DOWN Act](https://en.wikipedia.org/wiki/TAKE_IT_DOWN_Act) — Wikipedia, Signed into law by Trump on 2025-05-19, mandates platforms to remove non-consensual intimate imagery
 
-[^23]: [DEFIANCE Act S.1837 in Senate](https://www.congress.gov/bill/119th-congress/senate-bill/1837) — US Congress; passed unanimously by the Senate in January 2026
+[^23]: [DEFIANCE Act S.1837 in Senate](https://www.congress.gov/bill/119th-congress/senate-bill/1837) — US Congress, Passed unanimously by the Senate in 2026-01
 
-[^24]: [Taiwanese YouTuber releases sequel documentary exposing CCP's united front tactics](https://www.voachinese.com/a/taiwanese-youtuber-releases-sequel-documentary-exposing-ccp-s-united-front-tactics-122824/7917109.html) — VOA Chinese, 2024-12; views for the sequel and details regarding Chen Po-yuan's backlash
+[^24]: [Taiwanese YouTuber releases sequel documentary exposing CCP's united front tactics](https://www.voachinese.com/a/taiwanese-youtuber-releases-sequel-documentary-exposing-ccp-s-united-front-tactics-122824/7917109.html) — VOA Chinese, 2024-12, Details on the second part's view count + Chen Bo-yuan backlash
 
-[^25]: [Ba Jiong's documentary exposes CCP United Front; MAC responds with strict investigation](https://news.ltn.com.tw/news/politics/breakingnews/4907609) — Liberty Times; the film claims 200,000 Taiwanese people hold Chinese IDs
+[^25]: [Ba Jiong Documentary Exposes CCP United Front; MAC Responds with Strict Investigation](https://news.ltn.com.tw/news/politics/breakingnews/4907609) — Liberty Times, The film claims 200,000 Taiwanese people hold Chinese IDs
 
-[^26]: [Shen Po-yang Wikipedia](https://zh.wikipedia.org/wiki/%E6%B2%88%E4%BC%AF%E6%B4%8B) — Black Bear Academy scale, Cao Hsing-cheng's NT$600 million donation, and academic/professional background
+[^26]: [Shen Po-yang Wikipedia](https://zh.wikipedia.org/wiki/%E6%B2%88%E4%BC%AF%E6%B4%8B) — Scale of Black Bear Academy, Cao Hsing-cheng's NT$600 million donation, academic and professional background
 
-[^27]: [IORG Official Website](https://iorg.tw/_en) — Background of the establishment and research scope of the Institute for Open Information and Research in Taiwan
+[^27]: [IORG Official Website](https://iorg.tw/_en) — Background and research scope of the Taiwan Information Environment Research Center
 
-[^28]: [Taiwan Affairs Office announces list of "stubborn Taiwan independence elements"](http://www.gwytb.gov.cn/xwdt/xwfb/wyly/202410/t20241014_12656119.htm) — Taiwan Affairs Office, 2024-10-14; Shen Po-yang included on the list
+[^28]: [Taiwan Affairs Office Announces List of "Taiwan Independence Stubborn Elements"](http://www.gwytb.gov.cn/xwdt/xwfb/wyly/202410/t20241014_12656119.htm) — Taiwan Affairs Office, 2024-10-14, Shen Po-yang included on the list
 
-[^29]: [CCTV exposes Shen Po-yang in nearly 8-minute report, threatening global arrest](https://news.ltn.com.tw/news/politics/breakingnews/5239735) — Liberty Times, 2025-10; Shen Po-yang's response regarding "one country on each side"
+[^29]: [CCTV Spends Nearly 8 Minutes Exposing Shen Po-yang; Threatens Global Arrest](https://news.ltn.com.tw/news/politics/breakingnews/5239735) — Liberty Times, 2025-10, Shen Po-yang's "One Side, One Country" response
 
-[^30]: [Lin Wei-feng cross-dressing incident: Pro-Green writer posting pro-China content on PTT](https://news.ltn.com.tw/news/society/breakingnews/3545245) — Liberty Times, 2021; a case of local information operations in Taiwan
+[^30]: [Lin Wei-feng Cross-dressing Incident: Pro-Green Writers Posting Pro-China Content on PTT](https://news.ltn.com.tw/news/society/breakingnews/3545245) — Liberty Times, 2021, A case of local information operations in Taiwan
 
-[^31]: [1450 Internet Army](https://zh.wikipedia.org/zh/1450%E7%B6%B2%E8%BB%8D) — Wikipedia, presenting both official and opposing versions of the term '1450'
+[^31]: [1450 Internet Army](https://zh.wikipedia.org/zh/1450%E7%B6%B2%E8%BB%8D) — Wikipedia, Presents both official and opposition versions of the term "1450"
 
-[^32]: [Scholars Criticize Green Camp Labeling: The 47 Account Blunder Case](https://www.thenewslens.com/article/177909) — The News Co., controversies regarding other political parties' wingmen and labeling
+[^32]: [Scholar Criticizes Green Camp Labeling; 47-Account Blunder Case](https://www.thenewslens.com/article/177909) — ＠udn.com, Controversies regarding other political party wingmen and labeling
 
-[^33]: [Shen Po-yang: Tracing the Source of the 2019 Kansai Airport Incident](https://newtalk.tw/news/view/2019-12-02/334745) — Newtalk, Shen Po-yang's public speech revealing the Weibo source in China
+[^33]: [Shen Po-yang: Tracing the Source of the 2019 Kansai Airport Incident](https://newtalk.tw/news/view/2019-12-02/334745) — Newtalk, Shen Po-yang's public speech revealing the source on Chinese Weibo
 
-[^34]: [Yang Hui-ru First Instance Trial (6 Months): PTT Influencing Public Opinion](https://www.cna.com.tw/news/firstnews/202111120033.aspx) — CNA, 2021-11-12, details of the one-minute mobilization within the LINE group 'Kaohsiung Group'
+[^34]: [Yang Hui-ju First Instance Trial - 6 Months: PTT Influencing Trends](https://www.cna.com.tw/news/firstnews/202111120033.aspx) — CNA, 2021-11-12, Details of the "Kaohsiung Group" LINE group's one-minute mobilization
 
-[^35]: [Su Chi-cheng Wikipedia](https://zh.wikipedia.org/zh-hant/%E8%98%87%E5%95%9F%E8%AA%A0) — Content of suicide note and timeline of events: Wikipedia entry
+[^35]: [Su Chi-cheng Wikipedia](https://zh.wikipedia.org/zh-hant/%E8%98%87%E5%95%9F%E8%AA%A0) — Contents of suicide note, timeline of events: Wikipedia entry
 
-[^36]: [Yang Hui-ru Kansai Airport Case First Instance Verdict](https://www.cna.com.tw/news/firstnews/202111120033.aspx) — CNA, same as [^34]
+[^36]: [Yang Hui-ju Kansai Airport Case First Instance Verdict](https://www.cna.com.tw/news/firstnews/202111120033.aspx) — CNA report on the first instance verdict of Yang Hui-ju's Kansai Airport case
 
-[^37]: [Cultivating Internet Armies to Insult Osaka Office: Yang Hui-ru Acquitted](https://www.ettoday.net/news/20250221/2912746.htm) — ETtoday, 2025-02-21, acquittal finalized after the Constitutional Court ruled the crime of insulting public duties unconstitutional
+[^37]: [Internet Army Used to Insult Osaka Office; Yang Hui-ju Acquitted](https://www.ettoday.net/news/20250221/2912746.htm) — ETtoday, 2025-02-21, Acquittal finalized after Constitutional Court ruled the crime of insulting public duties unconstitutional
 
-[^38]: [TPP's Chang Chi-lu: Labeling Criticism May Be Green Camp Cognitive Warfare](https://udn.com/news/story/10930/5610468) — UDN, 2021, position of the Taiwan People's Party
+[^38]: [TPP's Chang Chi-lu: Labeling Criticism May Be Green Camp Cognitive Warfare](https://udn.com/news/story/10930/5610468) — udn.com, Taiwan People Party stance, 2021
 
-[^39]: [Digital Intermediary Services Act Controversy](https://zh.wikipedia.org/zh-hant/%E6%95%B8%E4%BD%8D%E4%B8%AD%E4%BB%8B%E6%9C%8D%E5%8B%99%E6%B3%95%E7%88%AD%E8%AD%B0%E4%BA%8B%E4%BB%B6) — Wikipedia, complete timeline of the withdrawal of the Digital Intermediary Services Act in 2022
+[^39]: [Digital Intermediary Services Act Controversy](https://zh.wikipedia.org/zh-hant/%E6%95%B8%E4%BD%8D%E4%B8%AD%E4%BB%8B%E6%9C%8D%E5%8B%99%E6%B3%95%E7%88%AD%E8%AD%B0%E4%BA%8B%E4%BB%B6) — Wikipedia, Complete timeline of the withdrawal of the Digital Intermediary Services Act in 2022
 
 [^40]: [Meta estimated 10% of 2024 sales from scam and fraud ads](https://www.cnbc.com/2025/11/06/meta-reportedly-projected-10percent-of-2024-sales-came-from-scam-fraud-ads.html) — CNBC citing Reuters, 2025-11-06, US$16 billion, 95% threshold, mandatory verification laws in Taiwan and Singapore
 
-[^41]: [MOHW: AI Fake Doctors to be Penalized Under the Medical Act](https://www.cna.com.tw/news/ahel/202512280182.aspx) — CNA, 2025-12-28, inter-departmental cooperation planning
+[^41]: [MOHW: AI Fake Doctors to be Penalized Under the Medical Act](https://www.cna.com.tw/news/ahel/202512280182.aspx) — CNA, 2025-12-28, Inter-departmental cooperation planning
 
-[^42]: [MOHW Studying Strengthening Enforcement of AI Content](https://technews.tw/2025/12/29/ai-doctor-dispute) — TechNews, 2025-12-29, revealing doctor identities following the US model
+[^42]: [MOHW Discusses Strengthening AI Content Enforcement](https://technews.tw/2025/12/29/ai-doctor-dispute) — TechNews, 2025-12-29, Revealing doctor identities following the US model
 
-[^43]: [Ministry of Digital Affairs Begins Testing Fraud Reporting and Inquiry Website](https://www.ithome.com.tw/news/164718) — iThome, 2024, 'Using AI to combat AI' diversion architecture and the policy philosophy of NGOs serving as members of the disinformation committee
+[^43]: [Ministry of Digital Affairs Begins Testing Fraud Reporting Query Website](https://www.ithome.com.tw/news/164718) — iThome, 2024, "Using AI to fight AI" triage architecture; policy philosophy of NGOs serving as members of the misinformation committee
 
-[^44]: [Huang Yen-nan Resigns to Return to Academia After Secondment Period Ends](https://newtalk.tw/news/view/2025-08-22/989343) — Newtalk, 2025-08-22
+[^44]: [Huang Yen-nan Resigns After Secondment Period Ends to Return to Academia at Academia Sinica](https://newtalk.tw/news/view/2025-08-22/989343) — Newtalk, 2025-08-22
 
-[^45]: [Legal Restriction Status of TikTok in Taiwan](https://moda.gov.tw/press/clarification/3473) — Ministry of Digital Affairs clarification, ban on public sector vs. no restrictions for general public
+[^45]: [Legal Restriction Status of TikTok in Taiwan](https://moda.gov.tw/press/clarification/3473) — Clarification from the Ministry of Digital Affairs: Banned in public sectors vs. not restricted for general citizens
 
-[^46]: [Regulations on TikTok in the Draft Prevention of Fraud Crimes Harm Act](https://www.thenewslens.com/article/177703) — The NewsNet, legal representative and website blocking clauses
+[^46]: [Regulations on TikTok in the Draft Fraud Crime Prevention Act](https://www.thenewslens.com/article/177703) — ＠udn.com, Legal representative and website blocking clauses
 
 [^47]: [C2PA Official Website](https://c2pa.org/) — Coalition for Content Provenance and Authenticity, Steering Committee members
 
-[^48]: [OpenAI Joins C2PA Steering Committee](https://spec.c2pa.org/post/openai_pr/) — C2PA official, DALL-E 3 embeds Content Credentials
+[^48]: [OpenAI Joins C2PA Steering Committee](https://spec.c2pa.org/post/openai_pr/) — C2PA Official, DALL-E 3 embedding Content Credentials
 
-[^49]: [Pixel 10 brings C2PA Content Credentials to photos](https://security.googleblog.com/2025/09/pixel-android-trusted-images-c2pa-content-credentials.html) — Google Security Blog, 2025-09-10, reaches Assurance Level 2
+[^49]: [Pixel 10 brings C2PA Content Credentials to photos](https://security.googleblog.com/2025/09/pixel-android-trusted-images-c2pa-content-credentials.html) — Google Security Blog, 2025-09-10, Reaching Assurance Level 2
 
-[^50]: [TFC 2025 Annual Review](https://tfc-taiwan.org.tw/2025-annual-review/) — Taiwan FactCheck Center annual output statistics (the site was temporarily unstable at the time of writing; URL is correct)
+[^50]: [TFC 2025 Annual Review](https://tfc-taiwan.org.tw/2025-annual-review/) — Taiwan FactCheck Center annual output statistics (Website was temporarily unstable at the time of writing; URL is correct)
 
-[^51]: [Cofacts Really or Not](https://cofacts.tw/) — g0v community crowdsourced fact-checking LINE bot
+[^51]: [Cofacts: Real or Fake?](https://cofacts.tw/) — g0v community crowdsourced fact-checking LINE bot
 
-[^52]: [MyGoPen Stop Being Fooled](https://www.mygopen.com/) — Fact-checking service for text, images, videos, and audio media
+[^52]: [MyGoPen: Stop Being Fooled](https://www.mygopen.com/) — Fact-checking service for text, images, videos, and audio
 
 [^53]: [LINE Message Verification](https://fact-checker.line.me/) — LINE official integration of four major fact-checking platform portals
 
-[^54]: [Institute for Defense Studies](https://indsr.org.tw/) — Established 2018-05-01, features the Institute for Cybersecurity and Decision Simulation
+[^54]: [Institute for National Defense and Security Research (INDSR)](https://indsr.org.tw/) — Established 2018-05-01, features the Institute of Cyber Security and Decision Simulation
 
-[^55]: [Elderly LINE Dependency and Information Fraud](https://www.commonhealth.com.tw/article/83033) — Kompass Magazine, 18 million users, 90% of those aged 40-65 use it
+[^55]: [Elderly LINE Dependency and Information Fraud](https://www.commonhealth.com.tw/article/83033) — Health Magazine, 18 million users; 90% of 40-65 year olds use it
 
-[^56]: [Content Farm Investigation: Seniors Proactively Verify Information](https://www.twreporter.org/a/information-warfare-business-disinformation-fake-news-behind-line-groups) — The Reporter, 30% of seniors proactively report content
+[^56]: [Content Farm Investigation: Seniors Actively Verify Information](https://www.twreporter.org/a/information-warfare-business-disinformation-fake-news-behind-line-groups) — The Reporter, 30% of seniors actively report misinformation
 
 [^57]: [Critical Algorithmic Literacy](https://rcais.medium.com/ai%E4%BD%9C%E7%82%BA%E5%AA%92%E4%BB%8B-%E8%A9%A6%E8%AB%96%E6%89%B9%E5%88%A4%E6%BC%94%E7%AE%97%E6%B3%95%E7%B4%A0%E9%A4%8A-critical-algorithmic-literacy-%E7%9A%84%E5%85%A7%E6%B6%B5-dde8235a0a4e) — Soochow University AI Social Research Center (RCAIS)
 
-[^58]: [StopFake and NAFO: Ukrainian Grassroots Self-Organizations](https://www.twreporter.org/a/russian-invasion-of-ukraine-2022-stopfake) — The Reporter, grassroots tactical countermeasures after 2022
+[^58]: [StopFake and NAFO: Ukrainian Civilian Self-Organizations](https://www.twreporter.org/a/russian-invasion-of-ukraine-2022-stopfake) — The Reporter, Civilian tactical countermeasures since 2022
 
 [^59]: [EU AI Act Article 50 Transparency Obligations](https://artificialintelligenceact.eu/article/50/) — EU AI Act, obligations for labeling deepfakes and AI-generated content
 
-[^60]: [EU Code of Practice for Transparency in AI Content](https://digital-strategy.ec.europa.eu/en/policies/code-practice-ai-generated-content) — European Commission, timeline for the transparency code of conduct
+[^60]: [EU Code of Practice for Transparency in AI Content](https://digital-strategy.ec.europa.eu/en/policies/code-practice-ai-generated-content) — European Commission, Timeline of the transparency code of conduct
 
-[^61]: [Prince Group Transnational Criminal Organization Case](https://zh.wikipedia.org/zh-hant/%E5%A4%AA%E5%AD%90%E9%9B%86%E5%9C%98%E8%B7%A8%E5%9C%8B%E7%8A%AF%E7%BD%AA%E7%B5%84%E7%B9%94%E6%A1%88) — Wikipedia, 2025-10-14 US and UK sanctions, 15 billion Bitcoin, and details of seizures in Taiwan
+[^61]: [Prince Group Transnational Criminal Organization Case](https://zh.wikipedia.org/zh-hant/%E5%A4%AA%E5%AD%90%E9%9B%86%E5%9C%98%E8%B7%A8%E5%9C%8B%E7%8A%AF%E7%BD%AA%E7%B5%84%E7%B9%94%E6%A1%88) — Wikipedia, 2025-10-14 US and UK sanctions, 15 billion Bitcoin, details on seizures in Taiwan
 
-[^62]: [A Preliminary Study of China's Cognitive Warfare Model: Using the 2020 Taiwan Election as an Example](https://www.airitilibrary.com/Article/Detail/15601696-202101-202103190013-202103190013-1-65) — Shen Po-yang, Vision Foundation Quarterly Vol. 22 No. 1, 2021-01, pp. 1-65; abstract lists the Diamond Model, approximately 320,000 pieces of data from May 2019 to January 2020, and four patterns
+[^62]: [Preliminary Study of China's Cognitive Domain Warfare Model: Using the 2020 Taiwan Election as an Example](https://www.airitilibrary.com/Article/Detail/15601696-202101-202103190013-202103190013-1-65) — Shen Po-yang, "Vision Foundation Quarterly" Vol. 22 No. 1, 2021-01, pp. 1-65; summary lists the Diamond Model, approximately 320,000 data points from May 2019 to January 2020, and four patterns
 
-[^63]: [Shen Po-yang: Interpreting China's Information Warfare Under the Pandemic](https://news.pts.org.tw/article/777255) — PTS News PNN, 2020-06-19; reporter summarizes Shen Po-yang's analysis from a June 2020 lecture, explaining the content of four patterns: external propaganda, 'pink' influencers, troll farms, and collaborators
+[^63]: [Shen Po-yang: Interpreting China's Information Warfare Under the Pandemic](https://news.pts.org.tw/article/777255) — PTS News PNN, 2020-06-19, Reporter's summary of Shen Po-yang's June 2020 lecture analysis, explaining the content of four modes: propaganda, pinks, farms, and collaborators
 
-[^64]: [Written Testimony of Puma Shen](https://www.uscc.gov/sites/default/files/2023-03/Puma_Shen_Testimony.pdf) — US-China Economic and Security Review Commission, 2023-03-23; pages 7 to 8 explain the 3I framework regarding information flow, financial flow, and human flow; page 7 notes that a large volume of disinformation does not necessarily mean people are being influenced
+[^64]: [Puma Shen Written Testimony](https://www.uscc.gov/sites/default/files/2023-03/Puma_Shen_Testimony.pdf) — US-China Economic and Security Review Commission, 2023-03-23, Pages 7 to 8 explain the 3I framework (Information, Financial, and Human flows); page 7 notes that a large amount of misinformation does not necessarily mean people are influenced
 
-[^65]: [Human Flow, Financial Flow, Information Flow: Deconstructing the CCP's Cognitive Warfare Tactics and Countermeasures through the Russia-Ukraine War: An Interview with Shen Po-yang (Transcript)](https://tfc-taiwan.org.tw/migration_article_105515_7933/) — Taiwan FactCheck Center published an interview from National Education Radio's 'News True or False'; broadcast on 2022-07-24, transcript published on 2022-07-26 and updated on 2022-11-16; Shen Po-yang explains human flow, financial flow, and information flow
+[^65]: [Human, Financial, and Information Flows: Deconstructing CCP Cognitive Warfare Tactics and Responses via the Russia-Ukraine War: Interview with Shen Po-yang (Transcript)](https://tfc-taiwan.org.tw/migration_article_105515_7933/) — Taiwan FactCheck Center published an interview from National Education Radio's "News True or False," broadcast 2022-07-24, transcript published 2022-07-26 and updated 2022-11-16; Shen Po-yang explains human, financial, and information flows
+
+[^66]: ["Typhoon Malakas" Hits Japan Hard, Causing 10 Deaths and Over 300 Injuries](https://news.pts.org.tw/article/405392) — PTS News Network, 2018-09-05, Reports Typhoon Malakas made landfall in Japan at noon on the 4th; seawater rushed into Kansai Airport at 1:30 PM that day, and closure was announced at 3:00 PM

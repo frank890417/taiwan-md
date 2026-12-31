@@ -68,7 +68,7 @@
     "History/黨外運動.md": "tangwai-movement",
     "Lifestyle/機車待轉區.md": "scooter-waiting-area",
     "Music/電子花車.md": "electric-flower-car",
-    "Nature/臺灣夜鷹.md": "taiwan-nightjar",
+    "Nature/臺灣夜鷹.md": "taiwan-savanna-nightjar",
     "People/三宅清子.md": "kiyoko-miyake",
     "People/佐久間左馬太.md": "sakuma-samata",
     "People/余清芳.md": "yu-qingfang",
@@ -146,5 +146,11 @@
     "Society/校事會議.md": "school-affairs-council",
     "Society/毒品.md": "taiwan-drug-policy-history",
     "Technology/護國神山.md": "guardian-mountain"
+  },
+  "humanTranslations": {
+    "_note": "暫不翻譯清單裡、已由投稿者人工翻譯並經維護班審過合併的譯文。不放行機器翻譯（babel 仍照 articles 擋），只讓 tests/test_slug_gap_check.py 知道這幾份是刻意收的。母稿查核完移到 _slug-map.json 時，這裡的列一起刪。",
+    "Nature/臺灣夜鷹.md": {
+      "de": "PR #2594（mendysmile，2026-12-22 合併）"
+    }
   }
 }

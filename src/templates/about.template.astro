@@ -1,4 +1,5 @@
 ---
+import { recordBuildDate } from '../utils/build-deps';
 import Layout from '../layouts/Layout.astro';
 import PageHero from '../components/PageHero.astro';
 import ProticoScript from '../components/ProticoScript.astro';
@@ -161,6 +162,8 @@ const domainCount = categoryList.filter((c) => c !== 'about').length;
 const hrefContribute = tp('/contribute/');
 const hrefDashboard = tp('/dashboard/');
 const hrefChangelog = tp('/changelog/');
+// /corrections/ 目前只有中文版，其他語言一律指中文頁（不加語言前綴，避免 404）。
+const hrefCorrections = '/corrections/';
 const hrefGraph = tp('/graph/');
 const hrefSemiont = lang === 'en' ? '/en/semiont/' : '/semiont/';
 const hrefNewsroom = '/semiont/newsroom/';
@@ -244,6 +247,7 @@ const timelineEntries: TimelineEntry[] = [
   { key: '2026-11-07', date: '2026-11-07', milestone: true },
   { key: 'ongoing', date: null },
 ];
+recordBuildDate();
 const today = new Date().toISOString().slice(0, 10);
 ---
 
@@ -541,6 +545,7 @@ const today = new Date().toISOString().slice(0, 10);
           hrefs={{
             dashboard: hrefDashboard,
             changelog: hrefChangelog,
+            corrections: hrefCorrections,
             newsroom: hrefNewsroom,
           }}
         />

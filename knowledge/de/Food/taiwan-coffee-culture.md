@@ -19,15 +19,15 @@ lastVerified: 2026-04-06
 lastHumanReview: true
 readingTime: 12
 translatedFrom: 'Food/台灣咖啡文化.md'
-sourceCommitSha: '2ce8b5e2a9'
-sourceContentHash: 'sha256:c85026e28d80cf65'
-sourceBodyHash: 'sha256:03d08a9a7732fc3b'
-translatedAt: '2026-12-14T07:09:45.725933+00:00'
+sourceCommitSha: '56d13e01c6'
+sourceContentHash: 'sha256:df87b4cacf4f7ac4'
+sourceBodyHash: 'sha256:6021f0199acc702c'
+translatedAt: '2026-12-26T16:46:09.426670+00:00'
 ---
 
 # Die Kaffee-Kultur Taiwans: Die Insel, die jährlich 600 Millionen Tassen verkauft
 
-> **30-Sekunden-Zusammenfassung:** Der 7-ELEVEN in Taiwan verkauft jährlich über 400 Millionen frisch zubereiteten Kaffee, und FamilyMart (全家) über 200 Millionen. Der jährliche Absatz von Kaffee aus Convenience Stores beträgt somit über 600 Millionen Tassen. Louisa Coffee betreibt etwa 550 Filialen im ganzen Land und konkurriert damit fast gleichauf mit Starbuckss 570 Filialen. Alishan-Bohnen haben in internationalen Cupping-Wettbewerben Bewertungen von über 90 Punkten erreicht. Die Geschichte des Kaffees auf dieser Insel ist zwar nur hundert Jahre alt, aber die Dichte und Vielfalt haben Europa eingeholt, das seit dreihundert Jahren Kaffee trinkt. Von dem 45-NT-Americano im Convenience Store bis zum 200-NT Filterkaffee in unabhängigen Cafés hat Taiwan durch die Bandbreite der Preise den Kaffeebedarf aller abgedeckt.
+> **30-Sekunden-Zusammenfassung:** Der 7-ELEVEN in Taiwan verkauft jährlich über 400 Millionen frisch zubereiteten Kaffee, und FamilyMart (全家) über 200 Millionen. Der jährliche Absatz von Kaffee aus Convenience Stores beträgt somit über 600 Millionen Tassen. Ende 2023 hatte Louisa Coffee in Taiwan 546 Filialen und lag damit knapp hinter Starbucks mit 564 Filialen[^8]. Alishan-Bohnen haben in internationalen Cupping-Wettbewerben Bewertungen von über 90 Punkten erreicht. Die Geschichte des Kaffees auf dieser Insel ist zwar nur hundert Jahre alt, aber die Dichte und Vielfalt haben Europa eingeholt, das seit dreihundert Jahren Kaffee trinkt. Von dem 45-NT-Americano im Convenience Store bis zum 200-NT Filterkaffee in unabhängigen Cafés hat Taiwan durch die Bandbreite der Preise den Kaffeebedarf aller abgedeckt.
 
 Im Jahr 1956 eröffnete Cao Zhi-guang (曹志光) das Café „Fengda Coffee“ (蜂大咖啡) auf Chengdu Road in Ximending, Taipeh[^1]. Damals tranken die Menschen in Taiwan Schwarztee und Reissirup; Kaffee war ein Getränk für US-Soldaten und Diplomaten. Die Existenz von Fengda Coffee war fast eine Anomalie – ein Café, das in einer Stadt ohne etablierte Kaffeekultur Kaffee verkaufte.
 

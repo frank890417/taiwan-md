@@ -38,6 +38,9 @@
  * 設計報告：reports/design-footnote-source-cards-2026-08-28.md
  */
 import { useTranslations } from '../i18n/utils';
+// 來源等級小標（共用元件）：腳註 li 開頭那顆，卡片把它搬到頂端那一行
+import { CITE_GRADE_SELECTOR } from './cite-grade/cite-grade.ts';
+import './cite-grade/cite-grade.css';
 
 export interface Props {
   lang: string;
@@ -81,6 +84,7 @@ import { iconSvg } from '../icons/taiwan-icons.mjs';
     <span class="twmd-fn-kind">{S.source}</span>
     <span class="twmd-fn-dot" aria-hidden="true">·</span>
     <span class="twmd-fn-domain"></span>
+    <span class="twmd-fn-grade" hidden></span>
   </p>
 
   <a
@@ -108,7 +112,7 @@ import { iconSvg } from '../icons/taiwan-icons.mjs';
   </div>
 </div>
 
-<script define:vars={{ S, pageType }}>
+<script define:vars={{ S, pageType, CITE_GRADE_SELECTOR }}>
   (function () {
     var card = document.querySelector('.twmd-fn-card');
     var scrim = document.querySelector('.twmd-fn-scrim');
@@ -127,6 +131,7 @@ import { iconSvg } from '../icons/taiwan-icons.mjs';
     var elKind = card.querySelector('.twmd-fn-kind');
     var elDot = card.querySelector('.twmd-fn-dot');
     var elDomain = card.querySelector('.twmd-fn-domain');
+    var elGrade = card.querySelector('.twmd-fn-grade');
     var elTitle = card.querySelector('.twmd-fn-title');
     var elDesc = card.querySelector('.twmd-fn-desc');
     var elOpen = card.querySelector('.twmd-fn-open');
@@ -232,6 +237,12 @@ import { iconSvg } from '../icons/taiwan-icons.mjs';
       var backrefs = clone.querySelectorAll('.footnote-backref');
       for (var i = 0; i < backrefs.length; i++) backrefs[i].remove();
 
+      // 來源等級小標（cite-grade 共用元件）整顆拿出來另外放，不然會跟標題黏成
+      // 「低PBS…」，標題也因為不在開頭而抽不出來。
+      var gradeEl = clone.querySelector(CITE_GRADE_SELECTOR);
+      var grade = gradeEl ? gradeEl.outerHTML : '';
+      if (gradeEl) gradeEl.remove();
+
       var anchors = clone.querySelectorAll('a[href]');
       var link = null;
       for (var j = 0; j < anchors.length; j++) {
@@ -267,6 +278,7 @@ import { iconSvg } from '../icons/taiwan-icons.mjs';
         title: leading ? title : '',
         html: clone.innerHTML.trim(),
         domain: url ? domainOf(url) : '',
+        grade: grade,
       };
     }
 
@@ -289,6 +301,8 @@ import { iconSvg } from '../icons/taiwan-icons.mjs';
       elDot.hidden = !showDomain;
       elDomain.hidden = !showDomain;
       elDomain.textContent = data.domain;
+      elGrade.hidden = !data.grade;
+      elGrade.innerHTML = data.grade;
 
       if (data.title && data.url) {
         elTitle.hidden = false;
@@ -662,8 +676,20 @@ import { iconSvg } from '../icons/taiwan-icons.mjs';
     text-overflow: ellipsis;
     white-space: nowrap;
   }
+  .twmd-fn-grade {
+    display: inline-flex;
+    flex: none;
+    margin-inline-start: auto;
+    font-size: 0.72rem;
+    letter-spacing: 0;
+    text-transform: none;
+  }
+  .twmd-fn-grade .cg-chip {
+    font-size: 1em;
+  }
   .twmd-fn-dot[hidden],
   .twmd-fn-domain[hidden],
+  .twmd-fn-grade[hidden],
   .twmd-fn-title[hidden],
   .twmd-fn-desc[hidden],
   .twmd-fn-open[hidden] {

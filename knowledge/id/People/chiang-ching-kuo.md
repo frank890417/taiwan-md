@@ -23,10 +23,10 @@ imageSource: 'https://commons.wikimedia.org/wiki/File:Portrait_of_Chiang_Ching-k
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'People/蔣經國.md'
-sourceCommitSha: '67c4c72fc'
-sourceContentHash: 'sha256:f9a8cbc00c40313a'
-sourceBodyHash: 'sha256:6f49b2d59aaa9fe7'
-translatedAt: '2026-11-06T08:24:17.699415+00:00'
+sourceCommitSha: 'cfd6891f1d'
+sourceContentHash: 'sha256:9b5b555d0629dfb9'
+sourceBodyHash: 'sha256:4123386441503086'
+translatedAt: '2026-12-23T00:16:02.252199+00:00'
 ---
 
 > **Ringkasan 30 Detik:** Chiang Ching-kuo menjadi presiden pada 1978, pada 15 Juli 1987 mengumumkan pencabutan hukum darurat yang berlangsung 38 tahun di Taiwan; kedua peristiwa itu menjadikannya sekaligus pengendali rezim otoriter dan pembuka kebijakan pembukaan politik. Artikel ini tidak memandang demokratisasi sebagai anugerah satu orang, melainkan menempatkan reformanya, kekerasan negara, serta masyarakat yang terus beraksi setelah Peristiwa Kaohsiung dalam satu rantai sebab-akibat yang sama.
@@ -41,15 +41,15 @@ _Gambar: Ado／Wikimedia Commons, CC BY-SA 4.0._
 > **📝 Catatan Kurator**
 > Pencabutan hukum darurat patut diingat, bukan karena seorang pemimpin keras tiba-tiba menjadi baik hati, melainkan karena bahkan pemimpin keras pun terpaksa menghadapi masyarakat yang sudah dewasa.
 
-## Seseorang yang Menggantikan di Tengah Krisis
+## Seorang yang Menerima Jabatan di Tengah Krisis
 
-Chiang Ching-kuo menjabat sebagai Ketua Partai Nasionalis Tiongkok (Kuomintang) dan juga Kepala Pemerintahan pada tahun 1975, sebelum menjadi presiden pada tahun 1978. Penelitian oleh Wu Nai-te dari Academia Sinica menempatkan demokratisasi di tahun 1980-an dalam konteks Insiden Penghinaan di Penghu dan partisipasi masyarakat serta gerakan oposisi, mengingatkan pembaca agar tidak terlalu mengaitkan demokratisasi hanya kepada Chiang Ching-kuo. [^6]
+Chiang Ching-kuo pada 1972 menjabat Premier, 1975 menjabat Ketua Partai Nasionalis Tiongkok (KMT), 1978 menjadi Presiden. [^10] Penelitian Wu Nai-teh dari Akademi Sinica kemudian meletakkan kembali demokratisasi 1980-an ke dalam konteks Peristiwa Kaohsiung dan partisipasi massa serta pelaku gerakan oposisi, mengingatkan pembaca untuk tidak mengkreditkan demokratisasi secara berlebihan kepada Chiang Ching-kuo sendirian. [^6]
 
-Latar belakang ini penting karena mengubah bobot kata "reformasi". Bagi seorang penguasa yang masih ingin mempertahankan kekuasaan, lokalisasi, pemilu, pembangunan sosial, dan keterbukaan politik belum tentu berarti melepaskan kekuasaan; itu juga bisa menjadi cara untuk menjaga kelangsungan rezim. Analisis dari Retrospect Journal menunjukkan bahwa pada akhir tahun 1970-an, Taiwan kehilangan pengakuan resmi Amerika Serikat, yang memperburuk kondisi diplomatik. Chiang Ching-kuo tidak lagi menghadapi masalah tata kelola di pulau saja, tetapi pertanyaan tentang apakah rezim dapat bertahan dalam perubahan lanskap Perang Dingin. [^8]
+Konteks ini penting, karena ia mengubah bobot kata "reformasi". Bagi seorang penguasa yang tetap ingin mempertahankan kekuasaan, lokalisasi, pemilu, pembangunan sosial, dan pembukaan politik tidak selamanya berarti melepaskan kekuasaan; hal-hal itu juga bisa menjadi cara agar rezim tetap bertahan. Analisis Retrospect Journal tentang titik balik ini menegaskan, pada akhir 1970-an Taiwan kehilangan pengakuan formal AS, posisi diplomatiknya memburuk, dan Chiang Ching-kuo menghadapi bukan lagi sekadar tata kelola pulau, melainkan pertanyaan apakah rezimnya bisa terus eksis di tengah pergeseran Perang Dingin. [^8]
 
-Halaman tokoh resmi Kepresidenan menyajikan masa jabatannya dengan bahasa yang lebih positif: ia mendorong pembangunan daerah, membina elit Taiwan, mengurangi kesenjangan antara kota dan desa, serta memajukan reformasi parlemen dan demokratisasi secara politik; pencabutan status darurat pada tahun 1987, diikuti dengan izin pembentukan surat kabar baru dan partai baru, dan pada November 1987, ia juga mengizinkan warga Taiwan mengunjungi kerabat di Tiongkok daratan. [^1] Narasi resmi ini memberikan kerangka reformasi, tetapi kerangka bukanlah seluruh tubuhnya.
+Halaman biografi resmi Istana Presiden merangkum masa jabatannya dengan bahasa yang lebih positif: ia mendorong pembangunan daerah, mengembangkan elit Taiwan, mengecilkan kesenjangan kota-desa, dan di bidang politik mendorong restrukturisasi parlemen serta demokratisasi; 1987 mencabut hukum darurat, kemudian mengizinkan pendirian surat kabar baru dan partai baru, November 1987 juga membuka akses bagi warga Taiwan ke Tiongkok daratan untuk mengunjungi keluarga. [^1] Narasi resmi ini menyediakan kerangka reformasi, tapi kerangka bukanlah seluruh tubuhnya.
 
-Karena sebelum itu, ruang politik Taiwan masih dibentuk oleh status darurat, larangan partai, sensor media, pembatasan pertemuan, dan sistem patronase. Sistem-sistem ini tidak tiba-tiba jatuh dari langit pada suatu hari, dan mereka tidak akan hilang semua hanya dengan satu dekrit pencabutan status darurat.
+Karena sebelum itu, ruang politik Taiwan tetap dibentuk oleh hukum darurat, larangan partai, larangan pers, pembatasan berkumpul, dan sistem intelijen bersama-sama. Sistem-sistem ini tidak tiba-tiba jatuh dari langit suatu hari, dan juga tidak akan lenyap semuanya hanya karena satu surat perintah pencabutan hukum darurat.
 
 ## Masyarakat Sudah Berbicara Sebelum Pencabutan Status Darurat
 
@@ -140,20 +140,22 @@ Inilah warisan Chiang Ching-kuo yang paling sulit dan paling berguna bagi Taiwan
 
 ## Referensi
 
-[^1]: [Chiang Ching-kuo (Masa Jabatan ke-6 - ke-7) — Presiden sejak 1947](https://english.president.gov.tw/Page/85) — Halaman tokoh resmi Kepresidenan, mencatat masa jabatan Chiang Ching-kuo, pencabutan status darurat, pelonggaran sensor media dan larangan partai, serta kunjungan ke Tiongkok daratan.
+[^1]: [Chiang Ching-kuo (Masa Ke-6 - Ke-7) — Presiden Sejak 1947](https://english.president.gov.tw/Page/85) — Halaman resmi tokoh Presiden, mencatat masa jabatan Chiang Ching-kuo, pembukaan hukum darurat, pembukaan larangan surat kabar dan partai, serta kunjungan ke Tiongkok Daratan untuk berkunjung ke keluarga.
 
-[^2]: [Evaluasi Ulang Sejarah Chiang Ching-kuo dan Perkembangan Politik Taiwan](https://www.npf.org.tw/2/3855) — Xue Hua-yuan menganalisis perbedaan antara pencabutan status darurat, liberalisasi, dan demokratisasi, serta tanggung jawab Chiang Ching-kuo terhadap pemerintahan otoriter dan pelanggaran HAM.
+[^2]: [Penilaian Ulang Sejarah tentang Chiang Ching-kuo dan Perkembangan Politik Taiwan](https://www.npf.org.tw/2/3855) — Xue Huayuan menganalisis perbedaan antara pembukaan hukum darurat, liberalisasi, dan demokratisasi, serta tanggung jawab Chiang Ching-kuo terhadap pemerintahan otoriter dan pelanggaran HAM.
 
-[^3]: [Tuan Jingguo dan Demokratisasi Taiwan](http://www.cck.org.tw/life/life_taiwan.html) — Situs peringatan seratus tahun Chiang Ching-kuo menyimpan terjemahan bahasa Mandarin "Zaman berubah, lingkungan berubah, tren juga berubah" dan narasi pencabutan status darurat.
+[^3]: [Bapak Ching-kuo dan Demokratisasi Taiwan](http://www.cck.org.tw/life/life_taiwan.html) — Situs web peringatan 100 tahun kelahiran Chiang Ching-kuo menyimpan parafrase bahasa Tionghoa dari 'Zaman berubah, lingkungan berubah, arus juga berubah' serta narasi pembukaan hukum darurat.
 
-[^4]: [Kasus Jiangnan — Arsip Memori Hak Asasi Manusia: Peristiwa](https://memory.nhrm.gov.tw/TopicExploration/Event/Detail/39) — Arsip Memori Hak Asasi Manusia menyusun garis waktu Kasus Jiangnan tahun 1984, keterlibatan biro intelijen, penanganan Chiang Ching-kuo, dan tekanan investigasi AS.
+[^4]: [Kasus Jiangnan — Arsip Memori HAM Negara: Peristiwa](https://memory.nhrm.gov.tw/TopicExploration/Event/Detail/39) — Arsip Memori HAM Negara menyusun garis waktu peristiwa Kasus Jiangnan 1984, keterlibatan Biro Intelijen, penanganan Chiang Ching-kuo, dan tekanan investigasi AS.
 
-[^5]: [Presiden Diberi Wawancara Eksklusif oleh "The Washington Post" dan Menerbitkan dengan Judul "Pemimpin Taiwan Memajukan Referendum untuk Bergabung di PBB atas Nama 'Taiwan'"](https://www.president.gov.tw/NEWS/11435) — Dokumen kenangan Kepresidenan yang disimpan, menyusun hubungan antara Insiden Penghinaan di Penghu, pembentukan DPP, dan rencana pencabutan status darurat oleh Chiang Ching-kuo kepada Graham pada tahun 1986.
+[^5]: [Presiden Menerima Wawancara Eksklusif 'Washington Post' AS dan Diterbitkan dengan Judul 'Pemimpin Taiwan Mendorong Referendum untuk Bergabung PBB atas Nama Taiwan'](https://www.president.gov.tw/NEWS/11435) — Materi kenangan 2007 yang disimpan Istana Presiden, merangkum Peristiwa Formosa, pembentukan DPP, dan hubungan dengan pengungkapan rencana pembukaan hukum darurat Chiang Ching-kuo kepada Graham pada 1986.
 
-[^6]: [Peran Ide Spiritual dalam Perubahan Sejarah—Insiden Penghinaan di Penghu dan Demokratisasi Taiwan](https://www.ios.sinica.edu.tw/people/personal/wnd/%E4%BA%BA%E7%9A%84%E7%B2%BE%E7%A5%9E%E7%90%86%E5%BF%B5%E5%9C%A8%E6%AD%B7%E5%8F%B2%E8%AE%8A%E9%9D%A9%E4%B8%AD%E7%9A%84%E4%BD%9C%E7%94%A8%EF%BC%9A%E7%BE%8E%E9%BA%97%E5%B3%B6%E4%BA%8B%E4%BB%B6%E5%92%8C%E5%8F%B0%E7%81%A3%E6%B0%91%E4%B8%BB%E5%8C%96.pdf) — Penelitian Wu Nai-te dari Academia Sinica tentang peran Insiden Penghinaan di Penghu, masyarakat, dan gerakan oposisi dalam demokratisasi Taiwan, serta mengkritik interpretasi yang terlalu mengaitkan demokratisasi hanya kepada Chiang Ching-kuo.
+[^6]: [Peran Konsep Semangat Manusia dalam Perubahan Sejarah — Peristiwa Formosa dan Demokratisasi Taiwan](https://www.ios.sinica.edu.tw/people/personal/wnd/%E4%BA%BA%E7%9A%84%E7%B2%BE%E7%A5%9E%E7%90%86%E5%BF%B5%E5%9C%A8%E6%AD%B7%E5%8F%B2%E8%AE%8A%E9%9D%A9%E4%B8%AD%E7%9A%84%E4%BD%9C%E7%94%A8%EF%BC%9A%E7%BE%8E%E9%BA%97%E5%B3%B6%E4%BA%8B%E4%BB%B6%E5%92%8C%E5%8F%B0%E7%81%A3%E6%B0%91%E4%B8%BB%E5%8C%96.pdf) — Wu Naide dari Akademia Sinica mempelajari Peristiwa Formosa, peran massa dan gerakan oposisi dalam demokratisasi Taiwan, serta mengevaluasi interpretasi yang terlalu mengkreditkan demokratisasi kepada Chiang Ching-kuo.
 
-[^7]: [Akhir Status Darurat: Hari Jadi Penting bagi Taiwan](https://www.lowyinstitute.org/the-interpreter/end-martial-law-important-anniversary-taiwan) — Tinjauan Lowy Institute tentang kelanjutan UU Keamanan Nasional, reformasi konstitusional, memori publik, dan gerakan demokratis setelah pencabutan status darurat.
+[^7]: [Akhir Hukum Darurat: Momen Penting bagi Taiwan](https://www.lowyinstitute.org/the-interpreter/end-martial-law-important-anniversary-taiwan) — Lowy Institute meninjau undang-undang keamanan nasional pasca-pembukaan hukum darurat, reformasi konstitusi, memori publik, dan kelanjutan gerakan demokrasi.
 
-[^8]: [Demokrat Otoriter: Mengapa Chiang Ching-kuo Membongkar Rezim Otoriter Taiwan?](https://retrospectjournal.com/2024/03/17/the-autocratic-democrat-why-did-chiang-ching-kuo-dismantle-taiwans-authoritarian-regime/) — Ulasan jurnal sejarah dari Universitas Edinburgh yang menganalisis motif reformasi Chiang Ching-kuo dari krisis diplomasi Perang Dingin dan gelombang demokratisasi internasional.
+[^8]: [Demokrasi Otoriter: Mengapa Chiang Ching-kuo Membubarkan Rezim Otoriter Taiwan?](https://retrospectjournal.com/2024/03/17/the-autocratic-democrat-why-did-chiang-ching-kuo-dismantle-taiwans-authoritarian-regime/) — Kajian jurnal sejarah Universitas Edinburgh, menganalisis motif kemungkinan reformasi Chiang Ching-kuo dari krisis diplomasi Perang Dingin dan gelombang demokratisasi internasional.
 
-[^9]: [Membongkar Foto Lama » Presiden Chiang Ching-kuo Mengumumkan Pencabutan Status Darurat](https://www.cna.com.tw/news/ahel/202307135003.aspx) — Arsip Central News Agency menyusun tanggal 7 Juli 1987 Dewan Legislatif, perintah presiden 14 Juli, dan berlakunya pencabutan status darurat pada 15 Juli serta reformasi selanjutnya.
+[^9]: [Membuka Album Foto Tua: Presiden Chiang Ching-kuo Mengumumkan Pembukaan Hukum Darurat](https://www.cna.com.tw/news/ahel/202307135003.aspx) — CNA merangkum tanggal 7 Juli 1987 keputusan Yuan Legislatif, 14 Juli 1987 perintah presiden, dan 15 Juli 1987 pembukaan hukum darurat berlaku serta reformasi lanjutan.
+
+[^10]: [Kepala Kabinet Administratif Sepanjang Masa: Chiang Ching-kuo](https://www.ey.gov.tw/Page/A18BAA74355CBD8/0b6e9091-a390-4b35-b3f3-b06e96a983ad) — Tabel riwayat resmi Yuan Eksekutif: Tahun Minguo 61-67 menjabat Kepala Yuan Eksekutif, 64-77 menjabat Ketua KMT, 67-77 menjabat Presiden.

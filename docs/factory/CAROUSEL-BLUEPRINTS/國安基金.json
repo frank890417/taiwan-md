@@ -1,0 +1,92 @@
+{
+  "slug": "國安基金",
+  "category": "economy",
+  "url": "taiwan.md/economy/國安基金",
+  "heroImage": "public/article-images/economy/nsf-twse-market-display-2021.webp",
+  "_note": "事實繼承 knowledge/Economy/國安基金.md（截至 2026-12-23）。第 6 張只比第 4 到第 9 次，不能寫「最久」。",
+  "slides": [
+    {
+      "type": "cover",
+      "kicker": "國安基金",
+      "title": "一樣是借錢，\n為什麼它等得起？",
+      "subtitle": "<span style='color:#f4f0ea;font-weight:700'>2008 年停手以後，過了 <em>618 天</em>才賣完股票</span>",
+      "hero": true
+    },
+    {
+      "type": "figure",
+      "pull": "凌晨四點多，有人還醒著",
+      "image": "public/article-images/economy/nsf-twse-exhibition-center-2025.webp",
+      "caption": "證交所，2025 年某日開盤前。Photo: Ontaem1321，CC BY-SA 4.0",
+      "body": "2025 年 4 月股市大跌，PTT 股票板上有人互報維持率，也就是股票市值除以借款。他們把股票押出去借錢，再跌就得補錢，不然股票可能被賣掉。發文的人剩 135%，說「撐住一張沒賣」。"
+    },
+    {
+      "type": "section",
+      "kw": "股市重感冒，\n鄉民喊<em>國安糖漿</em>",
+      "body": "那一次，國安基金也進場了。它 2000 年成立，在股市失序時拿錢買股票。鄉民戲稱它「國安糖漿」，哏來自老牌的國安感冒液，廣告台詞是「哈啾！你感冒囉！」財經新聞解釋這個綽號，說得比較損：不一定喝了就有效。"
+    },
+    {
+      "type": "versus",
+      "title": "一樣向人借錢，\n差在虧了誰來補",
+      "left": "國安基金",
+      "right": "融資戶",
+      "rows": [
+        {
+          "l": "拿國庫的股票擔保，向銀行借",
+          "r": "拿買進的股票擔保，向券商借"
+        },
+        { "l": "年度虧損，國庫隔年編預算補", "r": "跌破門檻，自己補錢" },
+        { "l": "法律沒寫哪天以前要賣完", "r": "期限內補不出來，可能被賣掉" }
+      ]
+    },
+    {
+      "type": "figure",
+      "pull": "國庫真的補過 467 億元",
+      "image": "public/article-images/economy/nsf-ministry-of-finance-2010.webp",
+      "caption": "台北愛國西路的財政部大樓，2010 年。Photo: 玄史生，公有領域",
+      "body": "2000 年它進場兩次，接連兩個年度虧損，國庫先填了約 467 億元，有現金，也有台糖股票。還沒賣掉的帳面虧損，法律也算進去。財政部說，2010 年底前已全部歸還。"
+    },
+    {
+      "type": "chart-bars",
+      "title": "2008 年那次停手，\n618 天後才賣完",
+      "sort": false,
+      "bars": [
+        { "label": "第 4 次　金融海嘯", "value": 618, "display": "618 天" },
+        { "label": "第 5 次　歐債危機", "value": 209, "display": "209 天" },
+        { "label": "第 6 次　陸股暴跌", "value": 162, "display": "162 天" },
+        { "label": "第 7 次　新冠肺炎", "value": 28, "display": "28 天" },
+        { "label": "第 8 次　美國通膨", "value": 256, "display": "256 天" },
+        { "label": "第 9 次　對等關稅", "value": 114, "display": "114 天" }
+      ],
+      "source_note": "停手到賣完的天數，依官方日期推算；前三次 2007 年才清完"
+    },
+    {
+      "type": "section",
+      "kw": "糖漿開了十三天，\n<em>520 戶</em>被斷頭",
+      "body": "2026 年 11 月 6 日，國安基金第十次決議進場，到 12 月 23 日還沒公告停手。11 月 19 日台股又大跌，自由時報引述「台股儀表板」統計，當天 520 戶融資戶被斷頭：借錢買的股票跌破門檻、錢補不足，被券商賣掉。"
+    },
+    {
+      "type": "figure",
+      "pull": "糖漿要不要換大瓶？",
+      "image": "public/article-images/society/legislative-yuan-chamber-2017.webp",
+      "caption": "立法院議場，2017 年。Photo: 林高志，CC BY-SA 4.0",
+      "body": "立委提案把 5,000 億元額度加到 1 兆元以上，立法院正在審。成大財金所所長林軒竹說「一兆可行，兩兆不嫌多」；政大教授李桐豪擔心「規則不清楚，錢越多，風險越大」。"
+    },
+    {
+      "type": "quote",
+      "text": "國安會護\n但你也要能撐到\n國安進場",
+      "by": "PTT 八卦板網友，2026 年 6 月，第十次進場前五個月"
+    },
+    {
+      "type": "source",
+      "sources": [
+        "國安基金條例、歷次任務說明",
+        "財政部、行政院、立法院",
+        "關鍵評論網、商業周刊、自由時報、Yahoo",
+        "PTT 股票板、八卦板",
+        "封面：總統府，2021 年，CC BY 2.0"
+      ],
+      "url": "taiwan.md/economy/國安基金",
+      "cta": "想記住糖漿怎麼運作 → 收藏\n身邊有人在看盤 → 分享給他們\n追蹤 Taiwan.md，台灣人自己寫的台灣\n（整理公開資料，不是投資建議）"
+    }
+  ]
+}

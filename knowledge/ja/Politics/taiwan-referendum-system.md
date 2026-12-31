@@ -113,7 +113,7 @@ translatedAt: '2026-12-16T04:37:38.118827+00:00'
 
 - [中選会の制度](/ja/politics/central-election-commission) — 提案から署名、投票に至るまでのプロセスを担う機関
 - [投票権ハードルの歴史](/ja/politics/voting-rights-threshold-history) — 投票所に足を踏み入れる資格を定めるラインも、改正の歴史である
-- [2026 九合一選挙](/politics/2026 九合一選舉) — 11月28日のその票のもう半分
+- [2026 九合一選挙](/ja/politics/2026-local-elections-taiwan/) — 11月28日のその票のもう半分
 - [台湾と原子力に関する議論](/ja/society/taiwan-nuclear-debate) — 第22号案という問いそのもの：原発三号機は一つ一つの関門を審査中であり、「社会的な合意」という条件が同日の国民投票に組み込まれた
 
 ## 參考資料

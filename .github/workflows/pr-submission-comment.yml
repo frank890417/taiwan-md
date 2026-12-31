@@ -1,0 +1,106 @@
+name: PR Submission Comment
+
+# 把投稿標準的批改貼到 PR（同一則留言就地更新）。
+#
+# workflow_run 只跑主線版本的這個檔案。分兩個 job：
+#   recheck  只讀、沒有寫入權限，用主線的程式重新產生報告（不吃 PR 端產出的任何檔案）
+#   comment  只有 pull-requests: write，不 checkout，只貼上一步的報告
+
+on:
+  workflow_run:
+    workflows: ['PR Submission Standard']
+    types: [completed]
+
+permissions: {}
+
+jobs:
+  recheck:
+    if: github.event.workflow_run.event == 'pull_request' && github.event.workflow_run.conclusion != 'cancelled'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    permissions:
+      contents: read
+      pull-requests: read
+    outputs:
+      pr: ${{ steps.pr.outputs.number }}
+    steps:
+      - name: Find the PR for this commit
+        id: pr
+        uses: actions/github-script@v8
+        with:
+          script: |
+            const sha = context.payload.workflow_run.head_sha;
+            const prs = await github.paginate(github.rest.pulls.list, {
+              ...context.repo, state: 'open', per_page: 100,
+            });
+            const pr = prs.find((p) => p.head.sha === sha && p.base.ref === 'main');
+            if (!pr) return core.info('沒有對應的開啟中 PR（可能已有新 commit）');
+            core.setOutput('number', String(pr.number));
+            core.setOutput('base', pr.base.sha);
+            core.setOutput('head', pr.head.sha);
+
+      - name: Checkout trusted base
+        if: steps.pr.outputs.number
+        uses: actions/checkout@v5
+        with:
+          ref: main
+          fetch-depth: 0
+          persist-credentials: false
+          filter: blob:none
+          sparse-checkout: |
+            scripts/tools
+            src/config
+
+      - name: Fetch PR commit and build report
+        if: steps.pr.outputs.number
+        env:
+          PR_NUMBER: ${{ steps.pr.outputs.number }}
+          BASE_SHA: ${{ steps.pr.outputs.base }}
+          HEAD_SHA: ${{ steps.pr.outputs.head }}
+        run: |
+          git fetch --no-tags --filter=blob:none origin "refs/pull/${PR_NUMBER}/head"
+          python3 -I scripts/tools/submission-gate.py --base "$BASE_SHA" --head "$HEAD_SHA" --out "$RUNNER_TEMP/report.md" || true
+
+      - name: Upload report
+        if: steps.pr.outputs.number
+        uses: actions/upload-artifact@v4
+        with:
+          name: submission-report
+          path: ${{ runner.temp }}/report.md
+          if-no-files-found: ignore
+          retention-days: 7
+
+  comment:
+    needs: recheck
+    if: needs.recheck.outputs.pr
+    runs-on: ubuntu-latest
+    permissions:
+      pull-requests: write
+    steps:
+      - uses: actions/download-artifact@v5
+        continue-on-error: true
+        with:
+          name: submission-report
+          path: report
+
+      - uses: actions/github-script@v8
+        env:
+          PR_NUMBER: ${{ needs.recheck.outputs.pr }}
+        with:
+          script: |
+            const fs = require('fs');
+            const marker = '<!-- twmd-submission-standard -->';
+            if (!fs.existsSync('report/report.md')) return core.warning('沒有報告可貼');
+            const body = fs.readFileSync('report/report.md', 'utf8').slice(0, 60000);
+            const issue_number = Number(process.env.PR_NUMBER);
+            const comments = await github.paginate(github.rest.issues.listComments, {
+              ...context.repo, issue_number, per_page: 100,
+            });
+            const mine = comments.find(
+              (c) => c.user.login === 'github-actions[bot]' && c.body.startsWith(marker),
+            );
+            if (mine) {
+              await github.rest.issues.updateComment({ ...context.repo, comment_id: mine.id, body });
+            } else if (!body.includes('## 投稿標準：這次不適用')) {
+              await github.rest.issues.createComment({ ...context.repo, issue_number, body });
+            }

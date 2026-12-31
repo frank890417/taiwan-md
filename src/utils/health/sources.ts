@@ -2,6 +2,7 @@
  * sources.ts — /health 專題的來源登記表：把三份資料檔的 sources 合成一份，給每個來源一個固定編號，
  * 頁面上的腳註（[[key]] → 上標數字）與頁尾來源清單都從這裡取。
  */
+import { tx } from '../../i18n/overlay.ts';
 import topic from '../../data/health/topic.json';
 import ltc from '../../data/health/ltc-rules.json';
 import nhi from '../../data/health/nhi-rules.json';
@@ -48,6 +49,7 @@ export function rich(
   s: string,
   vars: Record<string, string | number> = {},
   used?: Set<string>,
+  lang = 'zh-TW',
 ): string {
   let out = esc(s);
   for (const [k, v] of Object.entries(vars))
@@ -56,7 +58,7 @@ export function rich(
   out = out.replace(/\[\[([\w.]+)\]\]/g, (_, key) => {
     const src = source(key);
     used?.add(key);
-    return `<sup class="hea-fn"><a href="#src-${src.n}" aria-label="來源 ${src.n}">${src.n}</a></sup>`;
+    return `<sup class="hea-fn"><a href="#src-${src.n}" aria-label="${esc(tx('Source', lang, '來源'))} ${src.n}">${src.n}</a></sup>`;
   });
   return out;
 }

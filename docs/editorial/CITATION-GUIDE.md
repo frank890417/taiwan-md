@@ -91,6 +91,7 @@ upstream_canonical:
 - 同一個網站最多算 2 個來源（5 個維基百科連結 ≠ 5 個來源）
 - 至少 **2 個一手來源**（政府/學術/官方報告）
 - 至少 **1 個英文來源**
+- **專業引用分**（2026-12-30 起）：每個來源依 [SOURCES.md §四](../../SOURCES.md) 分高／中／低，文章實際引用、去重後的腳註加權成一個分數，顯示在文章頁腳註區開頭。它也是升等級的門檻之一：🌱 轉正候選要 ≥ 45、🔎 要 ≥ 60，計入來源都要 ≥ 10 筆。腳註定稿後跑 `python3 scripts/tools/citation-score.py knowledge/{分類}/{檔名}.md` 看每條腳註的等級（[REWRITE-PIPELINE-SINGLE Step 3.6](../pipelines/REWRITE-PIPELINE-SINGLE.md)，量測不擋 commit）。印出「未列網域」的，照 SOURCES.md §四 4.1 補判進 `data/sources/registry.json`，或在研究稿記下原因；查單一網址用 `--url 網址 --title 腳註標題`（平台網址一定要帶標題），全站未列網域用 `--unlisted`。上線時 CI 會對改到的文章再算一次，未列網域只標 warning、不擋上線。分數只看引用了誰，說法對不對照樣要逐條查證。設計：[reports/design-professional-citation-score-2026-12-30.md](../../reports/design-professional-citation-score-2026-12-30.md) §九
 
 ---
 
@@ -121,5 +122,6 @@ upstream_canonical:
 
 ---
 
-_版本：v1.0 | 2026-04-04_
+_版本：v1.1 | 2026-12-31 — 專業引用分一條補上寫稿時的查分步驟（`--url`、`--unlisted`）與上線時的 CI 警告_
+_v1.0 | 2026-04-04_
 _從 EDITORIAL.md v4.1 §來源引用 獨立，整合引用密度標準與腳註格式規範_

@@ -2,9 +2,38 @@ import { defineCollection } from 'astro:content';
 import { ALL_LANGUAGE_CODES } from '../config/languages';
 import { z } from 'astro/zod';
 
+// YAML 不加引號的日期會解析成 Date，加引號是字串，兩種都收。
+const perspectiveDate = z.union([z.string(), z.date()]).optional();
+
+const perspectiveSchema = z.object({
+  author: z.union([z.string(), z.number()]),
+  text: z.string(),
+  dimension: z.string().optional(),
+  kind: z
+    .enum([
+      'factcheck',
+      'official',
+      'research',
+      'stance',
+      'firsthand',
+      'reader',
+    ])
+    .optional(),
+  role: z.string().optional(),
+  sourceName: z.string().optional(),
+  // 舊欄位：內部編輯紀錄（哪則留言、觸發了哪次修正），元件不顯示
+  source: z.string().optional(),
+  url: z.string().optional(),
+  date: perspectiveDate,
+});
+
 // Shared schema for all language collections — they have identical shape.
 const articleSchema = z.object({
   title: z.string(),
+  // 列表頁與卡片用的短標題（#316／#615）。選填：沒填就顯示 title。文章頁的大標、
+  // 網頁標題、搜尋與分享圖一律用 title。讀法統一在 article-summary-core.mjs 的
+  // normalizeShortTitle。
+  shortTitle: z.string().optional(),
   description: z.string().optional(),
   tags: z.array(z.string()).optional(),
   date: z.date().optional(),
@@ -31,6 +60,20 @@ const articleSchema = z.object({
     .union([z.boolean(), z.string()])
     .optional()
     .transform((v) => v === true || v === 'true'),
+  // 多元觀點區塊（src/components/Perspectives.astro）。文章頁直接讀 knowledge/
+  // 的 frontmatter，這裡宣告是讓 collection 驗得到形狀、不被 strip。每一條可自帶
+  // 出處與性質標籤；kind 清單跟 src/utils/perspectives.mjs 的 PERSPECTIVE_KINDS
+  // 同一份。寫法：docs/editorial/graph.md §多元觀點區塊。
+  perspectives: z.array(perspectiveSchema).optional(),
+  perspectivesMeta: z
+    .object({
+      title: z.string().optional(),
+      intro: z.string().optional(),
+      sourceName: z.string().optional(),
+      url: z.string().optional(),
+      date: perspectiveDate,
+    })
+    .optional(),
 });
 
 // Generate one collection per registered language. Adding a language to

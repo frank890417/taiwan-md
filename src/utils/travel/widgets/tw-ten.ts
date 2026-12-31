@@ -8,6 +8,7 @@
  * 預設收合、不靠 JS，內容仍在 HTML 裡。不可渲染的事實整列不畫，編號照實際畫出的列連續編。
  * 2026-12-07 拿掉每列的小磚：原本輪流套十片分類磚，圖跟內容對不上（評圖第五輪，計程車配調色盤、捷運配古錢）。
  */
+import { tx } from '../../../i18n/overlay.ts';
 import { esc, type TravelWidget } from '../render-core';
 import { emphasizeNumber } from '../widget-utils';
 
@@ -29,7 +30,7 @@ const widget: TravelWidget = {
       const n = items.length + 1;
       const more =
         anchor && ANCHOR_RE.test(anchor)
-          ? `<a class="tv-ten-more" href="#${esc(anchor)}">${ctx.zh ? '看細節' : 'Details'}<span class="tv-ten-more-ic" aria-hidden="true">${ctx.icon('arrow-down')}</span></a>`
+          ? `<a class="tv-ten-more" href="#${esc(anchor)}">${ctx.zh ? '看細節' : tx('Details', ctx.lang, '看細節')}<span class="tv-ten-more-ic" aria-hidden="true">${ctx.icon('arrow-down')}</span></a>`
           : '';
       items.push(
         `<li class="tv-ten-item"><details class="tv-ten-d" data-fact-id="${esc(id)}" ${ctx.staleAttrs(f)}>` +
@@ -40,7 +41,7 @@ const widget: TravelWidget = {
           `<span class="tv-ten-chev" aria-hidden="true">${ctx.icon('chevron-down')}</span>` +
           `</summary>` +
           `<div class="tv-ten-body"><p class="tv-ten-claim">${ctx.inline(id, 'claim')}` +
-          `<span class="tv-fact-stale" hidden>${ctx.zh ? '可能已變動' : 'May have changed'}</span></p>` +
+          `<span class="tv-fact-stale" hidden>${ctx.zh ? '可能已變動' : tx('May have changed', ctx.lang, '可能已變動')}</span></p>` +
           more +
           `</div></details></li>`,
       );

@@ -3,6 +3,8 @@
 import textwrap
 from pathlib import Path
 
+import pytest
+
 from lib.article_health import registry
 from lib.article_health.checks import (
     format_structure,
@@ -199,6 +201,39 @@ def test_inline_image_existing_file_passes(tmp_path, monkeypatch):
     violations = list(image_health.check(target, {}))
     missing_file = [v for v in violations if "不存在" in v.message]
     assert missing_file == []
+
+
+def test_image_inside_html_comment_not_measured(tmp_path, monkeypatch):
+    """註釋不渲染：裡面的圖片語法不報「不存在」、不計數，只給一條 warn（2026-12-31）。"""
+    monkeypatch.chdir(tmp_path)
+    body = "段落一\n\n<!-- 圖片待放：放入時改回 ![alt](/article-images/x/missing.webp) -->\n\n![外](/article-images/x/also-missing.webp) 段落"
+    target = load_target(_write_article(tmp_path, body))
+    violations = list(image_health.check(target, {}))
+    missing = [v for v in violations if "不存在" in v.message]
+    assert len(missing) == 1 and "also-missing" in missing[0].message
+    pending = [v for v in violations if "HTML 註釋" in v.message]
+    assert len(pending) == 1 and pending[0].severity == Severity.WARN
+    assert any("1 inline" in v.message for v in violations)
+
+
+def test_html_comment_mask_keeps_line_numbers(tmp_path, monkeypatch):
+    monkeypatch.chdir(tmp_path)
+    body = "<!-- 一\n二\n三 -->\n![alt](/article-images/x/missing.webp)"
+    target = load_target(_write_article(tmp_path, body))
+    lines = {v.line for v in image_health.check(target, {}) if "不存在" in v.message}
+    plain = load_target(_write_article(tmp_path, "一\n二\n三\n![alt](/article-images/x/missing.webp)"))
+    plain_lines = {v.line for v in image_health.check(plain, {}) if "不存在" in v.message}
+    assert lines == plain_lines
+
+
+@pytest.mark.parametrize("opener", [r"\<!--", "`<!--`", "`` `<` <!-- ``", "~~~md\n<!--\n~~~"])
+def test_literal_comment_opener_does_not_hide_body_image(tmp_path, monkeypatch, opener):
+    monkeypatch.chdir(tmp_path)
+    body = f"{opener}\n\n![alt](/article-images/x/missing.webp)\n\n段落 -->"
+    target = load_target(_write_article(tmp_path, body))
+    violations = list(image_health.check(target, {}))
+    assert any("圖片檔不存在" in v.message for v in violations)
+    assert not any("HTML 註釋" in v.message for v in violations)
 
 
 def test_external_hotlink_flagged(tmp_path, monkeypatch):

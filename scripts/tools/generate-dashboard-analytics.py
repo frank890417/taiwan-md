@@ -18,6 +18,9 @@ What we write:
     traffic taken out, plus how big that slice is. ga.totals and ga.topPages stay raw.
     Definition: scripts/tools/lib/suspected_automation.py (copied into
     ga.suspectedAutomation.definition). Old caches without the split leave these out.
+    Since 2026-12-31 (ga4-fingerprint-v2, two fingerprints OR'd) ga.suspectedAutomation
+    also carries byFingerprint: each fingerprint's views, share, engagement rate and
+    session length. The dashboard defaults to the excluding numbers with a raw toggle.
   - ga.startDate / endDate / label
   - searchConsole7d (new section — 20 queries + totals + opportunities)
 
@@ -319,6 +322,19 @@ def build_suspected_automation_fields(ga_raw, raw_totals):
     if suspected is None or excluding is None:
         return {}
     sus = ga_totals(suspected)
+    # 2026-12-31 (ga4-fingerprint-v2): each fingerprint's own size and behaviour.
+    # Fingerprints may overlap, so these are shown side by side, not summed.
+    by_fingerprint = []
+    for fp_id, fp_overall in (ga_raw.get("overall_suspected_automation_by_fingerprint") or {}).items():
+        fp = ga_totals(fp_overall)
+        by_fingerprint.append({
+            "id": fp_id,
+            "screenPageViews": fp["screenPageViews"],
+            "activeUsers": fp["activeUsers"],
+            "engagementRate": fp["engagementRate"],
+            "avgEngagementSeconds": fp["avgEngagementSeconds"],
+            "shareOfPageViews": _share(fp["screenPageViews"], raw_totals["screenPageViews"]),
+        })
     return {
         "totalsExcludingSuspectedAutomation": ga_totals(excluding),
         "topPagesExcludingSuspectedAutomation": dedup_pages(
@@ -332,6 +348,7 @@ def build_suspected_automation_fields(ga_raw, raw_totals):
             "shareOfPageViews": _share(sus["screenPageViews"], raw_totals["screenPageViews"]),
             "shareOfActiveUsers": _share(sus["activeUsers"], raw_totals["activeUsers"]),
             "shareOfEvents": _share(sus["events"], raw_totals["events"]),
+            "byFingerprint": by_fingerprint,
         },
     }
 

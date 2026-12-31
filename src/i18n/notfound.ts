@@ -1,4 +1,36 @@
 export const notFoundUI = {
+  th: {
+    'notfound.generic.title': 'ไม่พบหน้านี้',
+    'notfound.generic.desc':
+      'ลิงก์อาจหมดอายุ บทความอาจย้ายไปแล้ว หรือพิมพ์ที่อยู่ผิด',
+    'notfound.untranslated.title': 'บทความนี้ยังไม่มีคำแปล',
+    'notfound.untranslated.desc.prefix': 'บทความ “',
+    'notfound.untranslated.desc.suffix': '” ยังไม่มีฉบับภาษาไทย',
+    'notfound.untranslated.view': 'อ่านในภาษาอื่น',
+    'notfound.untranslated.contribute': 'อยากช่วยแปลบทความนี้ไหม',
+    'notfound.back': '← หน้าแรก',
+    'notfound.search.placeholder': 'ค้นหาใน Taiwan.md…',
+    'notfound.search.label': 'ค้นหา',
+    'notfound.search.prompt': 'ลองค้นหาสิ่งที่คุณต้องการ',
+    'notfound.explore': 'หรือสำรวจหัวข้อเหล่านี้',
+    'notfound.bug.title': '🐛 เว็บไซต์มีปัญหาหรือเปล่า',
+    'notfound.bug.desc': 'หากคิดว่าควรมีหน้านี้ โปรดแจ้งเรา',
+    'notfound.bug.btn': '📋 แจ้งลิงก์เสีย (GitHub Issue)',
+    'notfound.lang.zhTW': 'จีน',
+    'notfound.lang.en': 'อังกฤษ',
+    'notfound.lang.ja': 'ญี่ปุ่น',
+    'notfound.lang.ko': 'เกาหลี',
+    'notfound.cat.history': '📜 ประวัติศาสตร์',
+    'notfound.cat.culture': '🎭 วัฒนธรรม',
+    'notfound.cat.food': '🧋 อาหาร',
+    'notfound.cat.art': '🎨 ศิลปะ',
+    'notfound.cat.music': '🎵 ดนตรี',
+    'notfound.cat.technology': '💻 เทคโนโลยี',
+    'notfound.cat.nature': '🌿 ธรรมชาติ',
+    'notfound.cat.people': '👥 บุคคล',
+    'notfound.cat.economy': '📈 เศรษฐกิจ',
+    'notfound.cat.society': '⚖️ สังคม',
+  },
   en: {
     'notfound.generic.title': 'Page Not Found',
     'notfound.generic.desc':
@@ -240,26 +272,22 @@ export const notFoundUI = {
     'notfound.generic.title': 'Diese Seite existiert nicht',
     'notfound.generic.desc':
       'Möglicherweise ist der Link abgelaufen, der Artikel wurde verschoben oder die Adresse wurde falsch eingegeben.',
-    'notfound.untranslated.title':
-      'Dieser Artikel wurde noch nicht übersetzt',
+    'notfound.untranslated.title': 'Dieser Artikel wurde noch nicht übersetzt',
     'notfound.untranslated.desc.prefix': '„',
     'notfound.untranslated.desc.suffix':
       '“ ist noch nicht auf Deutsch verfügbar.',
-    'notfound.untranslated.view':
-      'Andere Sprachversionen ansehen:',
-    'notfound.untranslated.contribute': 'Möchten Sie bei der Übersetzung helfen?',
+    'notfound.untranslated.view': 'Andere Sprachversionen ansehen:',
+    'notfound.untranslated.contribute':
+      'Möchten Sie bei der Übersetzung helfen?',
     'notfound.back': '← Zur Startseite',
     'notfound.search.placeholder': 'Taiwan.md durchsuchen…',
     'notfound.search.label': 'Suchen',
-    'notfound.search.prompt':
-      'Suchen Sie nach dem gewünschten Inhalt:',
-    'notfound.explore':
-      'Oder erkunden Sie diese Themen:',
+    'notfound.search.prompt': 'Suchen Sie nach dem gewünschten Inhalt:',
+    'notfound.explore': 'Oder erkunden Sie diese Themen:',
     'notfound.bug.title': '🐛 Ist das ein Bug?',
     'notfound.bug.desc':
       'Wenn Sie meinen, dass diese Seite existieren sollte, melden Sie das Problem, damit wir es beheben können:',
-    'notfound.bug.btn':
-      '📋 Ungültigen Link melden (GitHub Issue)',
+    'notfound.bug.btn': '📋 Ungültigen Link melden (GitHub Issue)',
     'notfound.lang.zhTW': 'Chinesisch',
     'notfound.lang.en': 'English',
     'notfound.lang.ja': 'Japanisch',

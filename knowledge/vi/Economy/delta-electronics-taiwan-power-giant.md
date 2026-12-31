@@ -96,7 +96,7 @@ Con số đáng kinh ngạc nhất của Delta không phải là doanh thu, mà 
 
 **Điểm mấu chốt là Delta đã biến sự bền vững từ khẩu hiệu thành mô hình kinh doanh.**
 
-Vào tháng 3 năm 2021, Delta công bố tham gia RE100, cam kết sử dụng 100% năng lượng tái tạo tại các cơ sở toàn cầu vào năm 2030, là doanh nghiệp tiên phong trong ngành sản xuất công nghệ cao của Đài Loan thực hiện cam kết này[^14] (TSMC đã tham gia vào năm 2020 và là doanh nghiệp thứ 5 ở Đài Loan[^15]). Việc định giá carbon nội bộ còn bắt đầu sớm hơn: ban đầu sử dụng "giá bóng" không thu phí thực tế vào năm 2014, và từ năm 2021 trở đi đã tính phí carbon nội bộ với mức 300 USD mỗi tấn cho các đơn vị kinh doanh; áp dụng giảm phát thải hàng năm là 13,5%, và tiếp tục giảm thêm 39% vào năm 2023[^16].
+Vào tháng 3 năm 2021, Delta công bố tham gia RE100, cam kết sử dụng 100% năng lượng tái tạo tại các cơ sở toàn cầu vào năm 2030, là doanh nghiệp tiên phong trong ngành sản xuất công nghệ cao của Đài Loan thực hiện cam kết này[^14] (TSMC đã tham gia vào năm 2020 và là doanh nghiệp thứ 5 ở Đài Loan[^15]). Việc định giá carbon nội bộ còn bắt đầu sớm hơn: ban đầu sử dụng "giá bóng" không thu phí thực tế vào năm 2014, và từ năm 2021 trở đi đã tính phí carbon nội bộ với mức 300 USD mỗi tấn cho các đơn vị kinh doanh; năm 2022, năm áp dụng trọn vẹn đầu tiên, lượng phát thải trực tiếp và gián tiếp thấp hơn 13,5% so với mức năm 2021, và năm 2023 thấp hơn 39% so với mức năm 2021[^16][^21].
 
 > **📊 Nguồn dữ liệu**
 > Theo báo cáo của CSR@Thiên Hạ, phí carbon thu được cũng được Delta đầu tư vào năng lượng tái tạo.
@@ -190,7 +190,7 @@ Trong một thế giới đòi hỏi hiệu quả hơn, xanh hơn và thông min
 
 [^15]: [TSMC tham gia RE100 - Greenpeace](https://www.greenpeace.org/taiwan/press/19690/) — TSMC chính thức tham gia RE100 vào ngày 27 tháng 7 năm 2020, là doanh nghiệp thứ 5 ở Đài Loan tham gia.
 
-[^16]: [Trưởng Châu Chí Hồng của Delta Electronics về sự bền vững: Định giá carbon nội bộ đẩy nhanh RE100 - CSR@Thiên Hạ](https://csr.cw.com.tw/article/44044) — Áp dụng giá bóng vào năm 2014, bắt đầu thu phí thực tế với mức 300 USD mỗi tấn từ năm 2021; giảm phát thải hàng năm là 13,5%, và tiếp tục giảm thêm 39% vào năm 2023; một công ty con xin tài trợ hơn 20 triệu USD cho các dự án giảm thiểu carbon, giảm 38% phát thải trong năm tiếp theo.
+[^16]: [Trưởng Châu Chí Hồng của Delta Electronics về sự bền vững: Định giá carbon nội bộ đẩy nhanh RE100 - CSR@Thiên Hạ](https://csr.cw.com.tw/article/44044) — Áp dụng giá bóng vào năm 2014, bắt đầu thu phí thực tế với mức 300 USD mỗi tấn từ năm 2021; một công ty con xin tài trợ hơn 20 triệu USD cho các dự án giảm thiểu carbon, giảm 38% phát thải trong năm tiếp theo.
 
 [^17]: [Texas Instruments hợp tác với Delta - Báo Công nghệ Tân Báo](https://technews.tw/2021/09/23/texas-instruments-joins-hands-with-delta-to-attack-the-third-generation-semiconductor-market/) — Energy Innovation ước tính mỗi 1% cải thiện hiệu suất có thể tiết kiệm 1 Megawatt tại mỗi trung tâm dữ liệu.
 
@@ -199,6 +199,8 @@ Trong một thế giới đòi hỏi hiệu quả hơn, xanh hơn và thông min
 [^19]: [Sân vận động Thế vận hội Cao Hùng - Thông tấn xã Trung ương](https://www.cna.com.tw/news/ahel/202607145002.aspx) — Được thiết kế bởi Itō Toyo (伊東豊雄), mái nhà lắp đặt 8.844 tấm pin mặt trời, là hệ thống phát điện năng lượng mặt trời đơn lẻ có quy mô lớn nhất thế giới vào thời điểm đó.
 
 [^20]: [Trịnh Bình kế nhiệm - Kim Chuẩn](https://www.businesstoday.com.tw/article/category/80394/post/201207050008/) — Tại cuộc họp cổ đông năm 2012, Trịnh Sùng Hoa nghỉ hưu, Hải Anh Tuấn làm Chủ tịch, Trịnh Bình làm Giám đốc điều hành; Trịnh Bình sau khi học bằng quản lý ở Mỹ đã bắt đầu từ vị trí trưởng nhóm cấp cơ sở tại nhà máy Trung Quốc.
+
+[^21]: [Báo cáo định giá carbon nội bộ của Delta Electronics](https://filecenter.deltaww.com/about/download/esg/%E5%8F%B0%E9%81%94%E5%85%A7%E9%83%A8%E7%A2%B3%E5%AE%9A%E5%83%B9%E5%A0%B1%E5%91%8A%E6%9B%B8.pdf) — Phát thải trực tiếp và gián tiếp (theo thị trường) giảm 13,5% năm 2022 và 39,0% năm 2023, cả hai đều so với năm 2021
 
 ### Tham khảo mở rộng
 

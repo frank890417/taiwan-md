@@ -17,26 +17,26 @@ readingTime: 8
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'People/李登輝.md'
-sourceCommitSha: '5b88d3fbff'
-sourceContentHash: 'sha256:b7406ab07a0d09c2'
-sourceBodyHash: 'sha256:5c229e19645654a0'
-translatedAt: '2026-12-09T00:35:12.984402+00:00'
+sourceCommitSha: 'cfd6891f1d'
+sourceContentHash: 'sha256:8712abe927981978'
+sourceBodyHash: 'sha256:71dd34df478b7bbe'
+translatedAt: '2026-12-23T00:22:15.845847+00:00'
 ---
 
 > **Visão geral em 30 segundos:** Um homem nascido no período colonial japonês, criado a falar japonês, doutor em economia agrícola, que se tornou o primeiro líder democrático do mundo sinófono. Ele usou 12 anos para transformar Taiwan de um regime autoritário para uma democracia de forma pacífica, mas o preço foi desencadear a crise de mísseis no Estreito de Taiwan e ser rotulado de "padrinho da política de dinheiro sujo".
 
-## De Iwasato Masao a Lee Teng-hui
+## De Lee Teng-hui a Iwasato Masao, e de volta a Lee Teng-hui
 
-A 9 de junho de 1995, à tarde, na Cátedra Olin da Universidade Cornell, nos Estados Unidos. Um homem de 72 anos proferiu uma palestra em inglês, intitulada "A vontade do povo está sempre no meu coração". A plateia estava repleta de figuras da política e da academia americanas, a CNN transmitia ao vivo, o mundo inteiro observava.
+Na tarde de 9 de junho de 1995, na Cátedra Olin da Universidade Cornell nos Estados Unidos. Um homem de 72 anos proferiu uma palestra em inglês, com o tema "O que o povo deseja, está sempre no meu coração". A plateia estava repleta de figuras políticas e acadêmicas americanas, a CNN transmitia ao vivo, e o mundo inteiro assistia.
 
-Mas poucos sabem que a primeira língua desse homem era, na verdade, o japonês. O seu nome de nascimento era **Iwasato Masao** (岩里政男), filho de uma família camponesa de Taiwan em 1923, durante o período colonial japonês. Desde criança falava japonês, recebeu educação japonesa, chegou a obter uma bolsa de estudos da Universidade Imperial de Quioto — naqueles tempos, isso era quase impossível para um taiwanês.
+Mas poucas pessoas sabem que este homem cresceu falando japonês e recebendo educação japonesa. Em 1923, ele nasceu em Sanzhi, Prefeitura de Taipé, durante o período de domínio japonês, com o nome de Lee Teng-hui, filho de um policial. No ano anterior a ingressar na Escola Secundária de Taipé, o governo colonial implementou a campanha de mudança de nomes, e ele adotou o nome **Iwasato Masao** (岩里政男). [^iwasato] Mais tarde, ele ainda obteve uma bolsa de estudos da Universidade Imperial de Quioto — naqueles tempos, isso era quase impossível para um taiwanês.
 
-> **💡 Sabe você?**
-> Lee Teng-hui foi um dos raríssimos estudantes taiwaneses de origem "bensheng" (本省籍) a obter uma bolsa de uma Universidade Imperial japonesa. Ele escolheu economia agrícola por ter testemunhado a injustiça social do trabalho dos camponeses não ser recompensado à altura da colheita.
+> **💡 Sabia que?**
+> Lee Teng-hui foi um dos raros estudantes taiwaneses de origem local (bensheng) a obter uma bolsa de estudos de uma universidade imperial japonesa. Ele escolheu economia agrícola porque via a injustiça social de o trabalho dos agricultores ser desproporcional à sua colheita.
 
-No entanto, a guerra mudou tudo. Em 1945, o Japão rendeu-se, Taiwan "retrocedeu" à soberania chinesa, Iwasato Masao foi forçado a deixar a Universidade Imperial de Quioto e regressar a um Taiwan que falava chinês. A partir daí, ele passou a chamar-se Lee Teng-hui.
+No entanto, a guerra mudou tudo. Seus estudos na Universidade Imperial de Quioto foram interrompidos pela convocação; primeiro foi designado para uma unidade de artilharia antiaérea em Kaohsiung, depois para a província de Chiba, no Japão, para treinamento de oficial da reserva. Com a derrota do Japão em 1945, no ano seguinte ele retornou a um Taiwan que agora falava chinês, ingressando por transferência no Departamento de Economia Agrícola da Universidade de Taiwan. [^iwasato] Ele tornou-se novamente Lee Teng-hui.
 
-Essa sensação de ruptura identitária acompanhou-o a vida inteira.
+Essa sensação de identidade dilacerada o acompanharia por toda a vida.
 
 ## A ambição política do académico
 
@@ -168,11 +168,13 @@ Este é talvez o seu legado político mais importante: imperfeito, mas real; con
 
 ## Referências
 
-[^term]: [Comissão Eleitoral Central - Resumo das eleições presidenciais e vice-presidenciais anteriores](https://web.cec.gov.tw/central/article/19170) — A quarta revisão constitucional de 1997 reduziu o mandato presidencial de seis para quatro anos, aplicável a partir do nono Presidente. Agradecimento a @kidmoon0087 pela correção (Issue #331).
-
-- [Morte de Lee Teng-hui: o "Sr. Democracia" que liderou a "Revolução Silenciosa" e o "traidor da pátria" pró-japonês](https://www.bbc.com/zhongwen/trad/chinese-news-53607253)
-- [A visita do Presidente Lee Teng-hui à Universidade Cornell em 1995 - Wikipédia](https://zh.wikipedia.org/zh-tw/1995%E5%B9%B4%E6%9D%8E%E7%99%BB%E8%BC%9D%E7%B8%BD%E7%B5%B1%E5%BA%B7%E4%B9%83%E7%88%BE%E5%A4%A7%E5%AD%B8%E4%B9%8B%E8%A1%8C)
-- [Lee Teng-hui, 'pai da democracia' de Taiwan, morre aos 97 anos - The Guardian](https://www.theguardian.com/world/2020/jul/30/lee-teng-hui-taiwan-father-of-democracy-first-president-dies-aged-97)
-- [Infância japonesa e Economia Agrícola - OFTaiwan](https://oftaiwan.org/taiwan-profiles/lee-teng-hui/japanese-childhood-and-agricultural-economics/)
+- [Morte de Lee Teng-hui: líder da "Revolução Silenciosa", "Sr. Democracia" e pró-japonês "que perdeu direitos e humilhou o país"](https://www.bbc.com/zhongwen/trad/chinese-news-53607253)
+- [Visita do presidente Lee Teng-hui à Universidade Cornell em 1995 - Wikipédia](https://zh.wikipedia.org/zh-tw/1995%E5%B9%B4%E6%9D%8E%E7%99%BB%E8%BC%9D%E7%B8%BD%E7%B5%B1%E5%BA%B7%E4%B9%83%E7%88%BE%E5%A4%A7%E5%AD%B8%E4%B9%8B%E8%A1%8C)
+- [Lee Teng-hui, "pai da democracia" de Taiwan, morre aos 97 anos - The Guardian](https://www.theguardian.com/world/2020/jul/30/lee-teng-hui-taiwan-father-of-democracy-first-president-dies-aged-97)
+- [Infância japonesa e economia agrícola - OFTaiwan](https://oftaiwan.org/taiwan-profiles/lee-teng-hui/japanese-childhood-and-agricultural-economics/)
 - [Revolução Silenciosa - Wikipédia](https://zh.wikipedia.org/zh-tw/%E5%AF%A7%E9%9D%9C%E9%9D%A9%E5%91%BD)
 - [Política de dinheiro sujo em Taiwan - Wikipédia](https://zh.wikipedia.org/zh-hant/%E8%87%BA%E7%81%A3%E9%BB%91%E9%87%91%E6%94%BF%E6%B2%BB)
+
+[^iwasato]: [Agência Central de Notícias: Trajetória de crescimento de Lee Teng-hui envolve emaranhados de cem anos de era](https://www.cna.com.tw/news/aipl/202007300332.aspx) — Local de nascimento e família, mudança de nome para Iwasato Masao durante o movimento de mudança de nomes, experiência de alistamento durante a guerra, retorno a Taiwan em 1946 e ingresso na Universidade de Taiwan.
+
+[^term]: [Comissão Eleitoral Central - Resumo das eleições presidenciais e vice-presidenciais ao longo dos anos](https://web.cec.gov.tw/central/article/19170) — A quarta emenda constitucional de 1997 reduziu o mandato presidencial de seis para quatro anos, aplicável a partir do nono presidente. Agradecimentos a @kidmoon0087 pela correção (Issue #331).

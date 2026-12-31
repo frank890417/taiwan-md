@@ -1,0 +1,232 @@
+---
+/**
+ * HelpCard.astro — 多語求助卡（/travel 的「出事了」段、/civil-defense 的「求助電話」段共用）。
+ * 資料只讀 src/data/help-lines.json（SSOT）；改號碼、時段、語言只改那一份。
+ * zh-TW 顯示中文，其他語言顯示英文並標 lang="en"（跟旅遊頁未翻譯語言的做法一致）。
+ * 樣式寫在元件裡的 <style is:inline>：民防頁「存離線版」複製整篇 HTML 時會一起帶走。
+ * 顏色只用 currentColor 混色，深淺模式、兩個頁面的配色都能沿用外層。
+ */
+import data from '../data/help-lines.json';
+
+interface Props {
+  lang: string;
+  id?: string;
+  heading?: boolean;
+}
+const { lang, id = 'help-lines', heading = true } = Astro.props;
+const zh = lang === 'zh-TW';
+type Txt = { zh: string; en: string } | null | undefined;
+const pick = (v: Txt) => (v ? (zh ? v.zh : v.en) : null);
+const t = (a: string, b: string) => (zh ? a : b);
+const missing = t('官方頁未列', 'Not listed by the official page');
+const sep = t('、', ', ');
+---
+
+<div class="hc" id={id} lang={zh ? 'zh-Hant-TW' : 'en'} dir="ltr">
+  <style is:inline>
+    .hc {
+      --hc-rule: color-mix(in srgb, currentColor 18%, transparent);
+      --hc-soft: color-mix(in srgb, currentColor 4%, transparent);
+      margin: 1.5rem 0;
+    }
+    .hc * {
+      box-sizing: border-box;
+    }
+    .hc-h {
+      font-size: 1.15rem;
+      margin: 0 0 0.25rem;
+      line-height: 1.35;
+    }
+    .hc-lede {
+      margin: 0 0 1rem;
+      font-size: 0.95rem;
+      opacity: 0.85;
+    }
+    .hc-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: grid;
+      gap: 12px;
+      grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    }
+    .hc-item {
+      border: 1px solid var(--hc-rule);
+      border-radius: 10px;
+      padding: 14px 16px;
+      background: var(--hc-soft);
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    .hc-name {
+      margin: 0;
+      font-size: 0.95rem;
+      font-weight: 650;
+      line-height: 1.4;
+    }
+    .hc-num {
+      display: inline-flex;
+      align-items: center;
+      min-height: 48px;
+      padding: 4px 14px;
+      border-radius: 8px;
+      border: 2px solid currentColor;
+      font-size: 1.6rem;
+      font-weight: 750;
+      letter-spacing: 0.02em;
+      text-decoration: none !important;
+      font-variant-numeric: tabular-nums;
+      align-self: flex-start;
+    }
+    .hc-dl {
+      margin: 0;
+      display: grid;
+      grid-template-columns: auto 1fr;
+      gap: 4px 12px;
+      font-size: 0.9rem;
+      line-height: 1.5;
+    }
+    .hc .hc-dl dt {
+      font-weight: 650;
+      color: inherit;
+      opacity: 0.75;
+      margin: 0;
+    }
+    .hc .hc-list > li {
+      margin: 0;
+    }
+    .hc-dl dd {
+      margin: 0;
+    }
+    .hc-miss {
+      opacity: 0.6;
+      font-style: italic;
+    }
+    .hc-note {
+      margin: 0;
+      font-size: 0.88rem;
+    }
+    .hc-src {
+      margin: auto 0 0;
+      padding-top: 6px;
+      border-top: 1px dashed var(--hc-rule);
+      font-size: 0.8rem;
+      line-height: 1.5;
+    }
+    .hc-src a {
+      word-break: break-word;
+    }
+    .hc-res {
+      margin: 1rem 0 0;
+      padding: 0;
+      list-style: none;
+      display: grid;
+      gap: 8px;
+    }
+    .hc .hc-res li {
+      margin: 0;
+      font-size: 0.9rem;
+      line-height: 1.55;
+    }
+    .hc-foot {
+      margin: 0.75rem 0 0;
+      font-size: 0.8rem;
+      opacity: 0.75;
+    }
+    @media (max-width: 420px) {
+      .hc-list {
+        grid-template-columns: 1fr;
+      }
+    }
+    @media print {
+      .hc-item {
+        break-inside: avoid;
+      }
+    }
+  </style>
+  {
+    heading && (
+      <h3 class="hc-h">
+        {t(
+          '求助電話：外國居民、新住民、移工、旅客',
+          'Helplines for foreign residents, migrant workers and visitors',
+        )}
+      </h3>
+    )
+  }
+  <p class="hc-lede">
+    {
+      t(
+        '在手機上點號碼就能撥。每一條都附官方出處與核對日；官方頁沒寫的就寫「官方頁未列」。',
+        'On a phone, tap a number to dial. Each line links to its official source and the date we checked it. Where the official page says nothing, we say so.',
+      )
+    }
+  </p>
+  <ul class="hc-list">
+    {
+      data.lines.map((l) => (
+        <li class="hc-item" id={`${id}-${l.id}`}>
+          <p class="hc-name">{pick(l.name)}</p>
+          <a class="hc-num" href={`tel:${l.tel}`} set:text={l.number} />
+          <dl class="hc-dl">
+            <dt>{t('服務對象', 'For')}</dt>
+            <dd>{pick(l.who)}</dd>
+            <dt>{t('接聽語言', 'Languages')}</dt>
+            <dd class={l.languages ? undefined : 'hc-miss'}>
+              {pick(l.languages) ?? missing}
+            </dd>
+            <dt>{t('時段', 'Hours')}</dt>
+            <dd class={l.hours ? undefined : 'hc-miss'}>
+              {pick(l.hours) ?? missing}
+            </dd>
+            <dt>{t('國外撥打', 'From abroad')}</dt>
+            <dd class={l.abroad ? undefined : 'hc-miss'}>
+              {l.abroad ? (
+                <a href={`tel:${l.abroad.tel}`}>{l.abroad.number}</a>
+              ) : (
+                missing
+              )}
+            </dd>
+          </dl>
+          {l.note && <p class="hc-note">{pick(l.note)}</p>}
+          <p class="hc-src">
+            {t('官方出處：', 'Source: ')}
+            {l.sources.map((s, i) => (
+              <>
+                {i > 0 && sep}
+                <a href={s.url} rel="noopener" set:text={pick(s.name)} />
+              </>
+            ))}
+            <br />
+            {t('最後核對', 'Last checked')} {l.verifiedAt}
+          </p>
+        </li>
+      ))
+    }
+  </ul>
+  <ul class="hc-res">
+    {
+      data.resources.map((r) => (
+        <li id={`${id}-${r.id}`}>
+          <a href={r.sources[0].url} rel="noopener">
+            <b set:text={pick(r.name)} />
+          </a>{' '}
+          {pick(r.body)}{' '}
+          {t('語言：', 'Languages: ') + pick(r.languages) + t('。', '.')}
+          <span class="hc-foot">
+            {t('最後核對', 'Last checked')} {r.verifiedAt}
+          </span>
+        </li>
+      ))
+    }
+  </ul>
+  <p class="hc-foot">
+    {
+      t(
+        '本卡由 Taiwan.md 依官方頁整理，不代替官方公告；撥打前以官方最新資訊為準。',
+        'Compiled by Taiwan.md from official pages. Official notices take precedence.',
+      )
+    }
+  </p>
+</div>

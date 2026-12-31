@@ -74,35 +74,35 @@ sporeLinks:
     date: '2026-04-18'
     url: 'https://x.com/taiwandotmd/status/2045412116665172331'
 translatedFrom: 'People/草東沒有派對.md'
-sourceCommitSha: '5af60752ce'
-sourceContentHash: 'sha256:62a474db99f7907b'
-sourceBodyHash: 'sha256:df0b89348caf6487'
-translatedAt: '2026-11-29T03:26:01.264744+00:00'
+sourceCommitSha: 'd2f1431f2b'
+sourceContentHash: 'sha256:ea16dd3e72c97709'
+sourceBodyHash: 'sha256:b7692f4874413c14'
+translatedAt: '2026-12-27T13:59:13.040122+00:00'
+patchedBy: 'ollama:gemma4:26b'
 ---
 
-> **Vue d’ensemble en 30 secondes :** No Party for Cao Dong est un groupe indépendant formé en 2012 à Taipei, à Yangmingshan, « au croisement de la rue Jianxian et de la rue Caodong ». En 2016, il fait presser à ses frais 2 000 CD artisanaux, écoulés en trois jours ; en 2017, à la 28e édition des Golden Melody Awards, il remporte de manière écrasante, dès le premier tour, le prix du meilleur groupe avec 19 voix, celui du meilleur nouvel artiste avec 19 voix, et celui de la chanson de l’année avec 18 voix pour [〈大風吹〉](https://www.youtube.com/watch?v=HqmpIQ9l-uA), battant Mayday. Le 30 octobre 2021, la batteuse Fan-Fan (Tsai Yi-fan, 26 ans) meurt dans un hôtel de quarantaine à Taipei, et le groupe entre dans près de deux ans de silence. Le 20 mai 2023, il sort son deuxième album, 《瓦合》 : le terme « 瓦合 » apparaît dans les _Mémoires historiques_ (_Shiji_), « Biographies des lettrés confucéens », tandis que le sens élargi de « tessons brisés réunis, assemblés sans être uniformes » vient d’un commentaire de Yan Shigu, sous les Tang, sur le _Livre des Han_, « Biographies de Li, Lu, Zhu, Liu et Shusun ». [^19] En 2024, avec 《瓦合》, le groupe remporte trois prix à la 35e édition des Golden Melody Awards : album de l’année, meilleur album en mandarin et meilleur groupe. Le soir de la remise des prix, le groupe est absent ; son manager reçoit les prix et déclare : « 草東沒有派對從來都不是只有站在舞台上的 4 個人。 » C’est une histoire de douze ans dont le noyau est **perdre, se taire, revenir ; puis perdre encore, se taire encore, revenir encore**.
+> **Résumé en 30 secondes :** No Party (草東沒有派對) est un groupe de rock indépendant composé de quatre membres, formé en 2012 à l'intersection des rues Jianxian et Caodong, à Yangmingshan, Taipei. En 2016, ils ont épuisé en trois jours leur premier pressage auto-financé de 2 000 CD artisanaux ; en 2017, lors de la 28e cérémonie des Golden Melody Awards, ils ont remporté de manière écrasante trois prix dès le premier tour (avec 19, 19 et 18 voix) : Meilleur groupe (devant Mayday), Révélation de l'année et Chanson de l'année ([« Da Feng Chui »](https://www.youtube.com/watch?v=HqmpIQ9l-uA)). Le 30 octobre 2021, le batteur Fanfan (Tsai Yi-fan, 26 ans) est décédé dans un hôtel de quarantaine à Taipei, plongeant le groupe dans un silence de près de deux ans. Le 20 mai 2023, ils ont sorti leur deuxième album, 《Wa He》 — le terme « Wa He » apparaît dans le _Shi Ji_ (Mémoires historiques), section « Biographies des lettrés », et porte le sens étendu de « fragments de tuiles qui s'assemblent, bien qu'unis, sans être identiques », issu des commentaires de Yan Shigu sur la biographie de Li Lu, Zhu Liu et Sun Shu dans le _Han Shu_. [^19] En 2024, avec 《Wa He》, ils ont réalisé un triplé aux 35e Golden Melody Awards : Album de l'année, Meilleur album Mandopop et Meilleur groupe. Le groupe était absent lors de la remise des prix, laissant leur manager recevoir les trophées en déclarant : « No Party n'a jamais été composé uniquement des quatre personnes sur scène. » C'est une histoire de douze ans dont le cœur est **la perte, le silence, le retour ; puis à nouveau la perte, le silence et le retour**.
 
-Le soir du 29 juin 2024, lors de la 35e cérémonie des Golden Melody Awards, No Party for Cao Dong remporte trois grands prix : album de l’année, meilleur album en mandarin et meilleur groupe. Mais personne ne monte sur scène. [^1]
+Le soir du 29 juin 2024, lors de la 35e cérémonie des [Golden Melody Awards](/fr/music/pop-music-and-golden-melody-awards/), No Party a remporté trois grands prix : Album de l'année, Meilleur album Mandopop et Meilleur groupe. Mais personne n'est monté sur scène. [^1]
 
-Ce soir-là, le groupe joue au Bubble Island Music Festival à Guiyang, en Chine continentale, et n’est pas présent dans la salle. C’est son manager qui monte sur scène à sa place et prononce ces mots :
+Ce soir-là, le groupe jouait au festival Bubble Island à Guiyang, en Chine continentale, et n'était pas présent. C'est leur manager qui est monté à leur place pour prononcer ces mots :
 
-> « Pour nous, No Party For Cao Dong n’a jamais été seulement les quatre personnes sur scène, mais chacun de ceux qui ont pris part, d’un même cœur, à ces six caractères. »[^1]
+> « Dans nos cœurs, No Party n'a jamais été composé uniquement des quatre personnes sur scène, mais de chaque personne ayant participé de tout cœur à ces six mots. » [^1]
 
-Cette phrase provoque un silence dans la salle. Tous ceux qui connaissent leur histoire savent que ce « pas seulement quatre personnes » n’est pas une formule de remerciement de circonstance : c’est la reconnaissance directe, par un groupe, d’une membre morte trois ans plus tôt.
+Cette phrase a provoqué un silence dans la salle. Quiconque connaît leur histoire sait que ce « pas seulement quatre personnes » n'était pas une formule de remerciement protocolaire d'artiste, mais une reconnaissance directe du groupe envers un membre décédé trois ans auparavant.
 
-C’est la meilleure porte d’entrée pour comprendre les douze ans de No Party for Cao Dong : non pas la nuit de 2017 où ils ont battu Mayday, mais celle de 2024 où ils n’étaient pas eux-mêmes présents.
+C'est la meilleure porte d'entrée pour comprendre les douze ans de No Party : non pas la nuit de 2017 où ils ont battu Mayday, mais la nuit de 2024 où ils étaient absents.
 
-📝 Note curatoriale : l’histoire de Cao Dong n’est pas une histoire de groupe faite d’« ascension, réussite, maintien ». C’est une histoire d’« explosion, disparition, premier retour, nouvelle interruption par la mort, second retour ». Comprendre ce rythme est nécessaire pour comprendre pourquoi ils sont la voix la plus importante de la musique indépendante en mandarin de cette décennie.
+📝 Note du commissaire : L'histoire de No Party n'est pas une chronique de groupe suivant le schéma « ascension, succès, maintien ». C'est une histoire d'« explosion, disparition, un retour, une nouvelle interruption par la mort, puis un nouveau retour ». Comprendre ce rythme est essentiel pour comprendre pourquoi ils sont la voix la plus importante de la musique indépendante Mandopop de cette décennie.
 
 ```tw-timeline
-Douze ans : entre deux victoires, une mort
-2012 | La rue Caodong à Yangmingshan | Des étudiants issus de l’Université nationale des arts de Taipei forment un groupe au croisement de la rue Jianxian, en partant du dance-punk
-2016 | 2 000 CD artisanaux | 《醜奴兒》 est écoulé en trois jours, avec une subvention du ministère de la Culture et sans maison de disques
-2017 | « Ces types sont des génies » | Aux 28e Golden Melody Awards, triplé écrasant dès le premier tour, Mayday battu
-2021 | Tudou, 14 ans, 15 heures | La batteuse Fan-Fan meurt dans un hôtel de quarantaine, à 26 ans ; le groupe se tait près de deux ans
-2023 | Les sept ans d’attente de 〈床〉 | Retour avec une vieille chanson jouée depuis sept ans ; 《瓦合》 est dédié à Fan-Fan
-2024 | Personne ne monte sur scène | Nouveau triplé aux 35e Golden Melody Awards ; le groupe est à Guiyang, le manager reçoit les prix
-Source : synthèse Taiwan.md à partir de Wikipédia, des palmarès des Golden Melody Awards et d’entretiens du groupe
+Douze ans : entre deux triplés, un décès
+2012 | Rue Caodong, Yangmingshan | Des étudiants de l'Université des Arts de Taipei forment le groupe à l'intersection de Jianxian, débutant avec le dance-punk
+2016 | 2 000 CD artisanaux | 《Chou Nu Er》 épuisé en trois jours ; subvention du Ministère de la Culture, sans maison de disques
+2017 | « Ce sont des génies » | Triplé écrasant dès le premier tour aux 28e GMA, battant Mayday
+2021 | Tudou, 14 ans, 15 heures | Le batteur Fanfan décède dans un hôtel de quarantaine à 26 ans ; silence du groupe pendant près de deux ans
+2024 | Personne sur scène | Nouveau triplé aux 35e GMA ; le groupe est à Guiyang, le manager reçoit les prix en leur nom
+Source : Texte compilé à partir de Wikipédia, des listes de lauréats des Golden Melody Awards et d'entretiens avec le groupe
 ```
 
 ## Des camarades de lycée qui traînaient à moto à Yangmingshan
@@ -164,31 +164,31 @@ Le critique musical Ma Shih-fang qualifiera plus tard le positionnement généra
 
 Ce positionnement devient un fait au cours de la décennie suivante : pendant six années consécutives, le vote de l’Université nationale des sciences et technologies de Taïwan sur « la chanson qui représente le mieux ma génération » place 〈大風吹〉 parmi les premières ; MC HotDog l’échantillonne ; à l’automne 2017, le cours « Sociologie des perdants » de Lee Ming-tsung, professeur assistant au département de sociologie de l’Université nationale de Taïwan, attire plus de 600 étudiants et sature la salle. [^7] Si une chanson peut faire cela, ce n’est pas parce qu’elle est agréable à écouter : c’est parce qu’elle **dit, pour toute une génération, ce qu’elle n’avait pas réussi à formuler elle-même**.
 
-## La nuit du « ces types sont des génies »
+## La nuit où l'on a dit : « Ces quelques-uns sont des génies »
 
-Le 24 juin 2017, lors de la 28e cérémonie des Golden Melody Awards, No Party for Cao Dong est nommé dans six catégories et en remporte trois, avec une victoire écrasante dès le premier tour : meilleur nouvel artiste avec 19 voix, meilleur groupe avec 19 voix, chanson de l’année pour 〈大風吹〉 avec 18 voix. [^6]
+Le 24 juin 2017, lors de la 28e cérémonie des Golden Melody Awards. No Party For Nothing était nominé pour six prix et en a remporté trois, avec une victoire écrasante dès le premier tour de scrutin : 19 voix pour le meilleur nouvel artiste, 19 voix pour le meilleur groupe, et 18 voix pour la chanson de l'année, 〈Dàfēngchuī〉. [^6]
 
 ```tw-stat
-Trois chiffres pour un groupe autoproduit
-2 000 exemplaires | Des CD artisanaux écoulés en trois jours | 《醜奴兒》 en 2016, subvention du ministère de la Culture, pas de maison de disques
-3 prix | Victoire écrasante dès le premier tour aux 28e Golden Melody Awards | Meilleur nouvel artiste / meilleur groupe / chanson de l’année, Mayday battu
-2 prix | Golden Melody Award du meilleur groupe | 2017 et 2024, séparés par la mort de Fan-Fan et deux ans de silence
-Source : palmarès des Golden Melody Awards
+Trois chiffres pour un groupe autofinancé
+2 000 exemplaires | CD artisanaux vendus en trois jours | 《Chǒunú'ér》 (2016), subventionné par le ministère de la Culture, sans maison de disques
+3 titres | Victoire écrasante au 28e Golden Melody Awards | Meilleur nouvel artiste / Meilleur groupe / Chanson de l'année, battant Mayday
+2 prix | Meilleur groupe aux Golden Melody Awards | 2017 et 2024, séparés par la mort de Fan-Fan et deux années de silence
+Source : Liste des lauréats des Golden Melody Awards
 ```
 
-Huang Yun-ling, présidente du jury, décrit le groupe comme « **l’explosion d’une génération étouffée** » : « ils ont produit un choc immense et brisé la perception que chacun avait du son ». [^6]
+La présidente du jury, Huang Yun-ling, a décrit le groupe comme « **l'explosion de la génération étouffée** » : « Ils apportent un choc immense, brisant les perceptions habituelles du son. » [^6]
 
-Le détail le plus narratif est alors la réaction d’Ashin, de Mayday. Après avoir entendu les chansons de Cao Dong, il dit en coulisses à Masa : « Et si on allait faire leur connaissance ? Ces types sont des génies ! » [^8]
+À l'époque, le détail le plus mémorable fut la réaction d'Ashin, du groupe [Mayday](/fr/music/mayday-band/). Après avoir écouté les morceaux de No Party For Nothing, il a dit à Masa en coulisses : « On devrait aller les rencontrer, ces quelques-uns sont des génies ! » [^8]
 
-Les médias réduisent vite l’histoire à une « succession générationnelle » : un groupe indépendant qui a pressé ses CD à ses frais bat les géants du rock en mandarin. Mais Ashin lui-même n’adhère pas à ce récit : « Cela n’a rien à voir avec une alternance de générations. Être toujours positif et constructif, c’est aussi fatigant ; de temps en temps, laisser sortir une énergie différente, c’est très bien aussi. » [^8]
+Les médias ont rapidement simplifié l'histoire en un récit de « passage de témoin générationnel » : un groupe indépendant, autofinançant ses propres CD, venait de terrasser le géant du rock mandarin. Mais Ashin lui-même n'a pas adhéré à ce récit : « Cela n'a rien à voir avec un passage de témoin. Être toujours positif et constructif est épuisant ; il est aussi excellent d'avoir parfois une énergie différente pour s'exprimer. » [^8]
 
-Wu Du refuse lui aussi ce récit lorsqu’il monte sur scène recevoir les prix. En recevant celui du meilleur groupe, il dit : « Ce prix appartient à tout le monde. » Pour le prix du meilleur nouvel artiste, les yeux embués, il dit : « Nous avons beaucoup de chance : dans tout ce néant, il y a toujours un groupe de personnes qui s’efforce de chercher la voix qui lui appartient. » Et à propos de Mayday :
+Lorsqu'ils sont montés sur scène pour recevoir leurs prix, les membres de Tudou ont également rejeté ce récit. En recevant le prix du meilleur groupe, l'un d'eux a déclaré : « Ce prix appartient à tout le monde. » Les yeux embués en recevant celui du meilleur nouvel artiste, il a ajouté : « Nous avons la chance d'avoir un groupe de personnes qui, au milieu de ce vide, s'efforcent constamment de trouver leur propre voix. » Et concernant Mayday :
 
-> « Ce n’est pas une question de rivalité : la place de Mayday est irremplaçable. »[^8]
+> « Ce n'est pas une question de compétition ; la place occupée par Mayday est irremplaçable. » [^8]
 
-Cette nuit-là, deux générations de groupes se cèdent mutuellement la place ; cela aurait dû être le point culminant de la soirée. Mais les médias retiennent le titre « ils ont battu Mayday » et manquent ce moment de **reconnaissance réciproque**.
+Ce soir-là, les groupes de deux générations différentes ont cédé mutuellement leur place, ce qui aurait dû être le point culminant de la soirée. Mais les médias se sont focalisés sur le titre « Ils ont battu Mayday », passant à côté de cet instant de **reconnaissance mutuelle**.
 
-📝 Note curatoriale : Cao Dong et Mayday n’ont jamais été adversaires. Ils sont deux réponses de deux générations à la question « que peut faire le rock ? » : Mayday répond par l’étreinte publique ; Cao Dong, par la douleur privée. Les deux réponses sont justes.
+📝 Note du commissaire : No Party For Nothing et Mayday n'ont jamais été des rivaux. Ils représentent deux réponses générationnelles différentes à la question « que peut faire le rock » : Mayday propose une étreinte publique, tandis que No Party For Nothing exprime une souffrance privée. Les deux réponses sont valables.
 
 ## Tudou, 14 ans, 15 heures
 

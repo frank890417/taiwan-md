@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <meta charset="utf-8" /><title>用語保存計畫</title>
+  <link rel="stylesheet" href="popup.css" />
+  <header>
+    Taiwan.md
+    <h1>用語保存計畫</h1>
+  </header>
+  <main>
+    <div>
+      <button id="original">原文</button><button id="mark">標示</button
+      ><button id="replace">換成台灣用語</button>
+    </div>
+    <p id="summary" role="status">正在讀取這一頁…</p>
+    <p>實線可換，虛線看語境。滑過標示看說明，或從下面打開詞條。</p>
+    <ul id="terms" aria-label="這一頁出現的詞"></ul>
+    <label><input id="off" type="checkbox" /> 這個網站永遠顯示原文</label>
+    <footer>
+      只在本機比對<a
+        href="https://taiwan.md/contribute/#form"
+        target="_blank"
+        rel="noopener noreferrer"
+        >回報新詞 ↗</a
+      >
+    </footer>
+  </main>
+  <script src="popup.js"></script>
+</html>

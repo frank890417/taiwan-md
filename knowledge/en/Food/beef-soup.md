@@ -94,7 +94,7 @@ This is also why it can only be eaten in Tainan. It is not that the chef's skill
 
 - [Drinking a bowl of Tainan beef soup, seeing the real inside story of cattle from ranch to table — CitiOrange](https://buzzorange.com/citiorange/2018/07/20/what-is-the-source-of-beef/)
 - [Tainan Beef Soup: The road from ranch to table — Upstream News](https://www.newsmarket.com.tw/blog/110742/)
-  <0xA0><0xC2><0xA0>- [Beef Soup — Wikipedia](https://zh.wikipedia.org/zh-tw/%E7%89%9B%E8%82%89%E6%B9%AF)
+- [Beef Soup — Wikipedia](https://zh.wikipedia.org/zh-tw/%E7%89%9B%E8%82%89%E6%B9%AF)
 - ["An invented tradition"! When did beef soup become one of Tainan's representative delicacies? — Upleap](https://www.upmedia.mg/news_info.php?Type=5&SerialNo=105780)
 - [When in Tainan, you must have a bowl of beef soup! The origins and tips of Tainan beef soup — Story Circle](https://storycircle571.com/2024/12/17/%E5%88%B0%E5%8F%B0%E5%8D%97%EF%BC%8C%E4%B8%80%E5%AE%9A%E8%A6%81%E4%BE%86%E7%A2%97%E7%89%9B%E8%82%89%E6%B9%AF%EF%BC%81%E5%8F%B0%E5%8D%97%E7%89%9B%E8%82%89%E6%B9%AF%E7%9A%84%E7%B7%A3%E8%B5%B7%E3%80%81/)
 - [Why is warm-body beef so delicious? — Liberty Times Net Recipe Freedom Mix](https://food.ltn.com.tw/article/9647)

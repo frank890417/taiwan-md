@@ -7,6 +7,35 @@
  * Design: reports/design-search-results-page-2026-08-23.md.
  */
 export const searchUI = {
+  th: {
+    'search.meta.title': 'ค้นหาในเว็บไซต์',
+    'search.meta.desc':
+      'ค้นหาบทความทั้งหมดใน Taiwan.md เรียงผลลัพธ์และกรองตามวันที่ได้',
+    'search.title': 'ผลการค้นหา',
+    'search.input.placeholder': 'ค้นหาทุกเรื่องเกี่ยวกับไต้หวัน',
+    'search.count': 'พบ {n} รายการสำหรับ “{q}”',
+    'search.sort.label': 'เรียงตาม',
+    'search.sort.relevance': 'ความเกี่ยวข้อง',
+    'search.sort.latest': 'ใหม่ที่สุด',
+    'search.sort.oldest': 'เก่าที่สุด',
+    'search.sort.updated': 'อัปเดตล่าสุด',
+    'search.time.label': 'ช่วงเวลา',
+    'search.time.any': 'ทุกช่วงเวลา',
+    'search.time.day': 'วันที่ผ่านมา',
+    'search.time.week': 'สัปดาห์ที่ผ่านมา',
+    'search.time.month': 'เดือนที่ผ่านมา',
+    'search.time.year': 'ปีที่ผ่านมา',
+    'search.time.custom': 'กำหนดช่วงเวลา',
+    'search.time.from': 'ตั้งแต่',
+    'search.time.to': 'ถึง',
+    'search.loadmore': 'โหลดเพิ่มเติม',
+    'search.empty': 'พิมพ์คำเพื่อเริ่มค้นหา',
+    'search.noresults': 'ไม่พบผลลัพธ์สำหรับ “{q}”',
+    'search.loading': 'กำลังโหลดระบบค้นหา…',
+    'search.date.published': 'เผยแพร่',
+    'search.date.updated': 'อัปเดต',
+    'nav.search-modal.view-all': 'ดูผลลัพธ์ทั้งหมด {n} รายการ →',
+  },
   en: {
     'search.meta.title': 'Site Search',
     'search.meta.desc':

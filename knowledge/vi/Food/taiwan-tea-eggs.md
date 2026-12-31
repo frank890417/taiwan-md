@@ -30,17 +30,17 @@ rationale:
 readingTime: 10
 curation: incubating
 translatedFrom: 'Food/茶葉蛋.md'
-sourceCommitSha: 'e974b4c9e'
-sourceContentHash: 'sha256:83d81cce2c438e4f'
-sourceBodyHash: 'sha256:dd4ad0be3d863dd2'
-translatedAt: '2026-09-09T15:01:50+08:00'
+sourceCommitSha: '37da4e01b'
+sourceContentHash: 'sha256:95f3c2000e51dce4'
+sourceBodyHash: 'sha256:9d1f5603ebd41620'
+translatedAt: '2026-12-25T05:29:41.477699+00:00'
 ---
 
 Trứng trà: Một quả trứng nứt, làm sao thành mùi của cửa hàng tiện lợi Đài Loan
 
-> 30 giây tổng quan: Năm 1987, 7-ELEVEN Đài Loan bắt đầu bán trứng trà, ba năm sau mới thêm cơm nắm và bánh hầm. Công ty mẹ người Mỹ kỳ vọng cửa hàng Đài Loan bán cà phê, bánh mì và hamburger, nhưng cà phê chỉ bán được một năm, trứng trà với vỏ nứt ngâm trong nước dùng sẫm màu lại tồn tại. Nó không phải là phát minh của Đài Loan, nhưng nó trở thành một ví dụ cụ thể về cách Đài Loan nấu nên định dạng cửa hàng tiện lợi nước ngoài thành hàng ngày địa phương. Đọc bài này, bạn sẽ thấy một quả trứng làm sao kết nối khu vực ẩm thực đường phố, chuỗi cung ứng cửa hàng, an toàn thực phẩm, chi phí giá cả và thương hiệu địa phương.
+> 30 giây tổng quan: Năm 1987, 7-ELEVEN Đài Loan bắt đầu bán trứng trà, năm 1997 mới thêm cơm nắm và bánh hầm. Công ty mẹ người Mỹ kỳ vọng cửa hàng Đài Loan bán cà phê, bánh mì và hamburger, nhưng cà phê chỉ bán được một năm, trứng trà với vỏ nứt ngâm trong nước dùng sẫm màu lại tồn tại. Nó không phải là phát minh của Đài Loan, nhưng nó trở thành một ví dụ cụ thể về cách Đài Loan nấu nên định dạng cửa hàng tiện lợi nước ngoài thành hàng ngày địa phương. Đọc bài này, bạn sẽ thấy một quả trứng làm sao kết nối khu vực ẩm thực đường phố, chuỗi cung ứng cửa hàng, an toàn thực phẩm, chi phí giá cả và thương hiệu địa phương.
 
-Năm 1987, 7-ELEVEN Đài Loan bắt đầu bán trứng trà. Ba năm sau, cơm nắm và bánh hầm mới bổ sung vào đội ngũ thực phẩm nấu nóng của nó. Lúc đó, công ty mẹ người Mỹ mong muốn Đài Loan bán cà phê, bánh mì và hamburger, kết quả là cà phê chỉ hoạt động được một năm, trứng trà với vỏ nứt, ngâm trong nước dùng sẫm màu lại tồn tại. [^1] [^2]
+Năm 1987, 7-ELEVEN Đài Loan bắt đầu bán trứng trà. Năm 1997, cơm nắm và bánh hầm mới bổ sung vào thực đơn món nóng. Khi trứng trà mới được bán, công ty mẹ người Mỹ mong muốn Đài Loan bán cà phê, bánh mì và hamburger, kết quả là cà phê chỉ hoạt động được một năm, trứng trà với vỏ nứt, ngâm trong nước dùng sẫm màu lại tồn tại. [^1] [^2]
 
 Hôm nay, khi bước vào cửa hàng tiện lợi Đài Loan, cái đầu tiên bạn nhận ra có thể không phải là hiệu ký, mà là làn khí từ nồi thực phẩm nấu nóng — một hỗn hợp của trà, nước tương và hồi echoed lên nóng bỏng. Trứng trà không phải là thức ăn phát minh của Đài Loan, nó có những cách làm và phiên bản địa phương khác nhau trong vòng ẩm thực của người Hoa. Nhưng Đài Loan đặt nó vào một không gian bán lẻ ban đầu xuất phát từ Mỹ, khiến một quả trứng cần đợi để thấm nước, trở thành hàng ngày có thể lấy đi bất kỳ lúc nào.
 
@@ -53,7 +53,7 @@ _Chú thích hình ảnh: Trứng trà trong nồi thực phẩm nấu nóng c�
 
 Cái sáng nào không tương ứng với tưởng tượng của người Mỹ
 
-Nhiệm vụ ban đầu của 7-ELEVEN Đài Loan không phải là phát minh một loại thức ăn nhẹ mới, mà là biến cửa hàng tiện lợi chuỗi từ \"nơi mua đồ\" thành \"nơi có thể ăn ngay\". Từ Trọng Nhân trước tiên cố gắng bán cà phê theo hướng của công ty mẹ, nhưng thói quen ăn uống lúc đó của Đài Loan, hình thức ăn ngoài và bối cảnh bữa sáng của tài xế xe tải người Mỹ là khác nhau. Cà phê không tạo thành nhu cầu, trứng trà lại được mua vì nó quen thuộc, rẻ tiền, nóng. [^1]
+Nhiệm vụ ban đầu của 7-ELEVEN Đài Loan không phải là phát minh một loại thức ăn nhẹ mới, mà là biến cửa hàng tiện lợi chuỗi từ \"nơi mua đồ\" thành \"nơi có thể ăn ngay\". Từ Trọng Nhân bán trứng trà trước, sau đó mới thử bán cà phê theo yêu cầu của giám sát viên người Mỹ, nhưng thói quen ăn uống lúc đó của Đài Loan, hình thức ăn ngoài và bối cảnh bữa sáng của tài xế xe tải người Mỹ là khác nhau. Cà phê không tạo thành nhu cầu, trứng trà lại được mua vì nó quen thuộc, rẻ tiền, nóng. [^1]
 
 Cách làm trứng trà có vẻ đơn giản, trước hết vỗ nứt vỏ trứng nấu chín, sau đó nhúng vào nước dùng pha trà, nước tương, rượu và gia vị nóng rồi nấu chậm. Các cửa hàng khác nhau sẽ sử dụng trà mạnh, trà ô long, trà đỏ hoặc trà Phổ Nhĩ, hương vị cũng có thể ngả về ngọt, mặn hoặc có mùi hồi và quế. Các vết nứt cho phép màu sắc và hương vị xâm nhập vào lòng trắng trứng, cũng khiến mỗi quả trứng có sơ đồ không hoàn toàn giống nhau. [^1] [^3]
 
@@ -79,7 +79,7 @@ Thực phẩm nấu nóng bán lẻ còn có một đặc tính dễ bị bỏ q
 
 \"Địa phương hóa\" của một quả trứng
 
-Từ Trọng Nhân sau này nhìn lại, 7-ELEVEN Đài Loan không phải là sao chép trực tiếp các hàng hóa của người Mỹ, mà là quan sát những gì người Đài thực sự sẽ mua tại cửa hàng. Năm 1990, đã ra mắt Hot Dog Big Burger, năm 1997 lại thêm cơm nắm và bánh hầm. Con đường này cho phép các mặt hàng ăn uống tại cửa hàng dần dần tiếp cận gần hơn với thói quen ăn uống của người Đài Loan tập trung vào cơm và thực phẩm nấu nóng. [^1]
+Từ Trọng Nhân sau này nhìn lại, 7-ELEVEN Đài Loan không phải là sao chép trực tiếp các hàng hóa của người Mỹ, mà là quan sát những gì người Đài thực sự sẽ mua tại cửa hàng. Năm 1990, đã ra mắt bánh mì hot dog “大亨堡”, năm 1997 lại thêm cơm nắm và bánh hầm. Con đường này cho phép các mặt hàng ăn uống tại cửa hàng dần dần tiếp cận gần hơn với thói quen ăn uống của người Đài Loan tập trung vào cơm và thực phẩm nấu nóng. [^1]
 
 [Hình ảnh: Wikimedia Commons Trứng trà]
 
@@ -118,7 +118,7 @@ Khi trứng trà được đóng gói thành quà lưu niệm, bán vượt biê
 
 [Hình ảnh: Wikimedia Commons Trứng trà]
 
-_Chú thích hình ảnh: Trứng trà cắt ngang hiển thị sơ đồ được tạo bởi vỏ nứt và nước dùng. Nhiếp ảnh: NeoBatfreak, Wikimedia Commons, CC BY-SA 4.0, xem chi tiết tại [trang tệp](https://commons.wikimedia.org/wiki/File:Marble_Tea_Eggs_(%E8%8C%B6%E8%91%89%E8%9B%8B).jpg).\_
+_Chú thích hình ảnh: Trứng trà cắt ngang hiển thị sơ đồ được tạo bởi vỏ nứt và nước dùng. Nhiếp ảnh: NeoBatfreak, Wikimedia Commons, CC BY-SA 4.0, xem chi tiết tại [trang tệp](https://commons.wikimedia.org/wiki/File%3AMarble_Tea_Eggs_%28%E8%8C%B6%E8%91%89%E8%9B%8B%29.jpg).\_
 
 Hoa văn trên vỏ trứng do đó có ý nghĩa lớp thứ hai. Ban đầu nó là kết quả của nước dùng thấm vào, sau đó trở thành độ nhận dạng hàng hóa. Khách hàng có thể từ ngoại hình đoán nó có phải là trứng trà hay không, nhưng không thể chỉ dựa vào hoa văn đoán được nguồn gốc trứng, quy trình sản xuất hoặc an toàn. Vết nứt đẹp là cửa vào, không phải toàn bộ câu trả lời.
 
@@ -171,6 +171,6 @@ Tài liệu tham khảo
 
 [^14]: [File:Tea eggs of FamilyMart Beijie Store 20190810.jpg](https://commons.wikimedia.org/wiki/File:Tea_eggs_of_FamilyMart_Beijie_Store_20190810.jpg) — Xem chi tiết dữ liệu bổ sung nội dung liên kết gốc
 
-[^15]: [File:Marble Tea Eggs (茶葉蛋).jpg](https://commons.wikimedia.org/wiki/File:Marble_Tea_Eggs_(%E8%8C%B6%E8%91%B6%E8%9B%8B) — .jpg) — Xem chi tiết dữ liệu bổ sung nội dung liên kết gốc
+[^15]: [File:Marble Tea Eggs (茶葉蛋).jpg](https://commons.wikimedia.org/wiki/File%3AMarble_Tea_Eggs_%28%E8%8C%B6%E8%91%89%E8%9B%8B%29.jpg) — NeoBatfreak, Wikimedia Commons, CC BY-SA 4.0.
 
 _Bài viết này là một bài viết được quản lý bởi Taiwan.md, tất cả các tuyên bố thực tế đều được kiểm tra lại với tài liệu tham khảo từng mục, ghi chú của người quản lý là các quan điểm được chỉ rõ._

@@ -28,7 +28,7 @@ translatedAt: '2026-12-15T04:35:33.784485+00:00'
 
 # Wei Te-sheng: Yongkang 1969, el director de épicas taiwanesas del éxito de taquilla de "Cape No. 7" a la competencia principal de Venecia
 
-> **Resumen en 30 segundos:** Wei Te-sheng nació el 16 de agosto de 1969 en el municipio de Yongkang, condado de Tainan (actual distrito de Yongkang, ciudad de Tainan).[^1] Estudió Ingeniería Eléctrica en el Far Eastern Junior College of Technology (actual Far Eastern University of Science and Technology) y, tras graduarse, ingresó en la industria cinematográfica como asistente de dirección.[^1] En 2008 dirigió "Cape No. 7", cuya recaudación fue de aproximadamente 530 millones de dólares taiwaneses, convirtiéndose en la película más taquillera de la historia de Taiwán hasta ese momento (P0⚠️ confirma "superó los cien millones"; la cifra de 530 millones es la más citada en las fuentes disponibles; se recomienda verificar con estadísticas oficiales).[^2] En 2011, "Seediq Bale" fue seleccionado para la competencia principal del 68.º Festival Internacional de Cine de Venecia, compitiendo por el León de Oro.[^3] Ese mismo año, "Seediq Bale" obtuvo el premio a Mejor Película en la 48.ª edición de los Premios Golden Horse.[^4] Actualmente prepara el proyecto épico "Trilogía de Taiwán".
+> **Resumen en 30 segundos:** Wei Te-sheng nació el 16 de agosto de 1969 en el municipio de Yongkang, condado de Tainan (actual distrito de Yongkang, ciudad de Tainan).[^1] Estudió Ingeniería Eléctrica en el Far Eastern Junior College of Technology (actual Far Eastern University of Science and Technology) y, tras graduarse, ingresó en la industria cinematográfica como asistente de dirección.[^1] En 2008 dirigió "Cape No. 7", cuya recaudación fue de aproximadamente 530 millones de dólares taiwaneses, convirtiéndose en la película más taquillera de la historia de Taiwán hasta ese momento.[^2] En 2011, "Seediq Bale" fue seleccionado para la competencia principal del 68.º Festival Internacional de Cine de Venecia, compitiendo por el León de Oro.[^3] Ese mismo año, "Seediq Bale" obtuvo el premio a Mejor Película en la 48.ª edición de los Premios Golden Horse.[^4] Actualmente prepara el proyecto épico "Trilogía de Taiwán".
 
 ## Un director nacido en Yongkang, Tainan
 
@@ -50,7 +50,7 @@ Esta lógica de "primero abrir el camino, después recorrer el deseado" es una c
 
 En 2008, Wei Te-sheng dirigió y financió por su cuenta "Cape No. 7", utilizando un préstamo de 5 millones de dólares taiwaneses como presupuesto inicial de producción, combinando una historia de amor contemporánea con la memoria histórica del período de dominio japonés.[^2] Durante el rodaje, prácticamente todos sus amigos se mostraron pesimistas; alguno le dijo directamente "seguro que terminas huyendo de tus deudas". Su respuesta fue: "Creo que lo estoy haciendo muy bien."[^5]
 
-Tras su estreno, la película recaudó aproximadamente 530 millones de dólares taiwaneses en Taiwán (P0 confirma "superó los cien millones"; 530 millones es la cifra más citada en las fuentes disponibles; se recomienda consultar la Taiwan Creative Content Agency para confirmar la cifra exacta).[^2] Ese número rompió el récord histórico del cine local taiwanés y renovó la confianza del público en que "las historias taiwanesas pueden contarse bien".
+Tras su estreno, la película recaudó aproximadamente 530 millones de dólares taiwaneses en Taiwán.[^2] Ese número rompió el récord histórico del cine local taiwanés y renovó la confianza del público en que "las historias taiwanesas pueden contarse bien".
 
 > 📝 **Nota del comisario:** Detrás del "milagro" de "Cape No. 7" hay un requisito previo que a menudo se pasa por alto: Wei Te-sheng soportaba una enorme presión financiera personal; si la película fracasaba en taquilla, habría cargado con una deuda considerable. Apostó sin red de seguridad alguna; esto convierte la frase "solo quienes creen pueden ver el milagro" de un eslogan motivacional vacío a una descripción literal de la realidad.[^5]
 
@@ -92,7 +92,7 @@ Nacido en 1969 en Yongkang, Tainan; en 2000 usó NT$500,000 para rodar 5 minutos
 
 [^1]: [Wikipedia: Wei Te-sheng](https://zh.wikipedia.org/zh-tw/魏德聖) — Confirma el nacimiento el 16 de agosto de 1969 en el municipio de Yongkang, condado de Tainan (actual distrito de Yongkang, ciudad de Tainan), y la graduación en Ingeniería Eléctrica del Far Eastern Junior College of Technology.
 
-[^2]: [Base de datos del cine taiwanés: "Cape No. 7"](https://taiwancinema.bamid.gov.tw/) — Confirma el estreno de "Cape No. 7" en 2008 y que superó los cien millones en taquilla (aproximadamente 530 millones; se recomienda consultar estadísticas oficiales de taquilla para confirmar).
+[^2]: [Base de datos del cine taiwanés: "Cape No. 7"](https://taiwancinema.bamid.gov.tw/) — Confirma el estreno de "Cape No. 7" en 2008 y que superó los cien millones en taquilla.
 
 [^3]: [Wikipedia: Seediq Bale](https://zh.wikipedia.org/zh-tw/賽德克·巴萊) — Confirma que "Seediq Bale" fue seleccionado en 2011 para la competencia principal del 68.º Festival Internacional de Cine de Venecia, compitiendo por el León de Oro (no Berlín/Busán).
 

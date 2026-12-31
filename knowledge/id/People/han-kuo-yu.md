@@ -111,7 +111,7 @@ Yang lebih buruk adalah performa Han Kuo-yu dalam pemilihan presiden. Pada pemun
 - Han Kuo-yu / Chang Shan-cheng: **5.522.119 suara** (38,61%)
 - James Soong / Yu Xiang: 1.050.600 suara (4,26%)
 
-**Han Kuo-yu kalah dengan selisih 2,65 juta suara**. Selisih perolehan suara ini adalah yang ketiga terbesar dalam sejarah pemilihan presiden langsung di Taiwan, setelah selisih 2,21 juta suara antara Ma Ying-jeou dan Frank Hsieh pada 2008, serta 3,08 juta suara antara Tsai Ing-wen dan Eric Chu pada 2016.
+**Han Kuo-yu kalah dengan selisih 2,65 juta suara**. Selisih perolehan suara ini adalah yang ketiga terbesar dalam sejarah pemilihan presiden langsung di Taiwan, setelah selisih 3,54 juta suara antara Lee Teng-hui dan Peng Ming-min pada 1996, serta 3,08 juta suara antara Tsai Ing-wen dan Eric Chu pada 2016.[^10]
 
 Mitos "Han Liu" dari tahun 2018 berubah menjadi kehancuran "Han Liu" pada Januari 2020, hanya dalam waktu 13 bulan.
 
@@ -206,3 +206,5 @@ Kebenarannya mungkin berada di antara keduanya. Dan Han Kuo-yu sendiri, mungkin 
 [^8]: [Kasus Pemberhentian Han Kuo-yu - Wikipedia](https://zh.wikipedia.org/zh-tw/%E9%9F%93%E5%9C%8B%E7%91%9C%E7%BD%B7%E5%85%8D%E6%A1%88) — Wikipedia mencatat secara lengkap prosedur hukum kasus pemberhentian Han, kecepatan pengumpulan petisi (dari estimasi empat bulan menjadi dua bulan), tingkat partisipasi 42%, dan detail penghitungan suara di setiap distrik administratif.
 
 [^9]: [Han Kuo-yu - Wikipedia](https://zh.wikipedia.org/zh-tw/%E9%9F%93%E5%9C%8B%E7%91%9C) — Wikipedia mencatat latar belakang keputusan Chu Li-luan pada November 2023 untuk menempatkan Han Kuo-yu sebagai nomor satu dalam daftar anggota legislatif proporsional KMT tahun 2024, serta proses pelantikannya sebagai Presiden Legislatif ke-11 dengan 54 suara pada 1 Februari 2024.
+
+[^10]: [1996 presidential election, all Taiwan - NSYSU](https://ips.nsysu.edu.tw/en/explore/election/president/1996) — Central Election Commission data: Lee Teng-hui 5,813,699, Peng Ming-min 2,274,586; [2016](https://ips.nsysu.edu.tw/en/explore/election/president/2016): Tsai Ing-wen 6,894,744, Eric Chu 3,813,365

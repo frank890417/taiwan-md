@@ -29,10 +29,10 @@ imageCredit: 'Sdfery / Wikimedia Commons'
 imageLicense: 'CC BY-SA 4.0'
 imageSource: 'https://commons.wikimedia.org/wiki/File:%E7%B4%85%E6%AF%9B%E5%9F%8E%E4%B9%8B%E7%BE%8E.jpg'
 translatedFrom: 'History/西班牙北台灣十六年.md'
-sourceCommitSha: '5b88d3fb'
-sourceContentHash: 'sha256:f4c559f74b831681'
-sourceBodyHash: 'sha256:668bc7ad11b86341'
-translatedAt: '2026-10-25T02:08:50+08:00'
+sourceCommitSha: '81855d7d39'
+sourceContentHash: 'sha256:3f20f6a967586761'
+sourceBodyHash: 'sha256:cb10d301014bdef7'
+translatedAt: '2026-12-26T16:56:53.286156+00:00'
 ---
 
 # Enam Belas Tahun Spanyol di Taiwan Utara: Upaya Kolonisasi dari Pulau Heping hingga Tamsui
@@ -65,7 +65,7 @@ Awal dari sebuah kolonisasi adalah krisis pangan.
 
 Pada tahun 1627, karena kekurangan pangan, Vaz mengirim 20 tentara ke Sungai Tamsui untuk bersiap membeli makanan dari penduduk asli suku Guijou. Setelah pasukan tersebut tinggal selama satu atau dua bulan, mereka menghadapi perlawanan gabungan dari suku-suku setempat; pemimpin pasukan dan tujuh tentara tewas, sementara sisanya melarikan diri kembali ke Keelung. [^1]
 
-Pada tahun 1628, Vaz mengirim 100 tentara untuk menyerang. Penduduk asli yang kalah melarikan diri, dan pasukan Spanyol memasuki desa untuk merampas makanan. Setelah penduduk asli menyerahkan tanah sebagai bagian dari perdamaian, orang Spanyol membangun Kota Santo Domingo (sekarang Fort San Domingo) di lokasi tersebut sebagai basis, sementara suku Guijou pindah ke tempat lain. [^1]
+Pada tahun 1628, Vaz mengirim 100 tentara untuk menyerang. Penduduk asli yang kalah melarikan diri, dan pasukan Spanyol memasuki desa untuk merampas makanan. Setelah penduduk asli menyerahkan tanah sebagai bagian dari perdamaian, orang Spanyol membangun Benteng Santo Domingo (di kawasan Benteng San Domingo sekarang) di lokasi tersebut sebagai basis, sementara suku Guijou pindah ke tempat lain. [^1]
 
 Pada Juli 1629, Belanda mengirim pasukan ke utara untuk menyerang benteng Tamsui, namun mereka kalah karena pertahanan yang kuat. Sejak saat itu, Spanyol telah mengendalikan wilayah dari sebelah barat Keelung hingga Tamsui. [^1]
 
@@ -93,7 +93,7 @@ Pada tahun 1637, untuk mengurangi pengeluaran, Gubernur Jenderal Filipina Coquil
 
 Pada Agustus 1642, pasukan Belanda melancarkan serangan besar-besaran ke Keelung dan merebut titik tinggi di Pulau Heping. Pasukan Spanyol sudah tidak mampu lagi melawan, dan pada akhir Agustus mereka menyerah kepada pasukan Belanda serta mundur dari Taiwan. [^1]
 
-Enam belas tahun kekuasaan Spanyol di Taiwan Utara tidak meninggalkan rezim politik, melainkan beberapa nama tempat dan sisa-sisa tembok kota: Kota San Salvador di Pulau Heping, Fort San Domingo di muara Sungai Tamsui, serta nama "Elmoza".
+Jejak enam belas tahun kekuasaan Spanyol di Taiwan utara masih dapat ditelusuri di situs Benteng San Salvador di Pulau Heping, di bekas lokasi benteng di muara Sungai Tamsui, dan dalam nama “Hermosa”. Orang Spanyol membongkar benteng Santo Domingo mereka.[^2] Bangunan utama Benteng San Domingo yang berdiri sekarang adalah Benteng Antonio kedua, yang mulai dibangun Belanda pada 1644 dan selesai pada 1646.[^3]
 
 **Bacaan Lanjutan**:
 
@@ -104,3 +104,7 @@ Enam belas tahun kekuasaan Spanyol di Taiwan Utara tidak meninggalkan rezim poli
 ## Referensi
 
 [^1]: [Masa Pemerintahan Spanyol di Taiwan (Wikipedia)](https://zh.wikipedia.org/zh-tw/臺灣西班牙統治時期) — Strategi Manila terhadap Taiwan dan memorandum Martin tahun 1619; ekspedisi 05-05-1626 dan masuk ke Pelabuhan Keelung pada 12-05; upacara pendudukan 16-05 dan Kota San Salvador; krisis pangan di awal pendaratan; konflik suku Guijou di Tamsui tahun 1627–1628 dan Kota Santo Domingo; kegagalan serangan Belanda ke Tamsui tahun 1629; penjelajahan Cekungan Taipei dan konflik Kavalan tahun 1632; garnisun 250–300 orang dan kapal pasokan; pembagian distrik; pengurangan pasukan tahun 1637 dan jatuhnya Keelung ke tangan Belanda tahun 1642.
+
+[^2]: [Museum Sejarah Tamsui — Benteng San Domingo](https://en.tshs.ntpc.gov.tw/xmdoc/cont?lang=en&xsmsid=0G292396897604829770) — Menerangkan pembongkaran benteng Spanyol dan pembangunan benteng Belanda di dekat situs lama.
+
+[^3]: [Museum Sejarah Tamsui — Jalur budaya Benteng San Domingo](https://www.tshs.ntpc.gov.tw/xmdoc/cont?sid=0L280565298685972558&xsmsid=0L279341464575735818) — Benteng Antonio kedua dibangun pada 1644–1646 dan bangunan utamanya masih berdiri.

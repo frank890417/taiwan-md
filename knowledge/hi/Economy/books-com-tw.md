@@ -22,8 +22,8 @@ lastVerified: 2026-08-07
 lastHumanReview: false
 readingTime: 12
 translatedFrom: 'Economy/博客來.md'
-sourceCommitSha: '5e15a7d9d'
-sourceContentHash: 'sha256:204a3cf0ff763d30'
+sourceCommitSha: '5adc203bb1'
+sourceContentHash: 'sha256:0fe0aaeefa7c26b6'
 sourceBodyHash: 'sha256:70cf0c01c1c3b9f1'
 translatedAt: '2026-08-10T09:48:23+08:00'
 ---
@@ -106,7 +106,7 @@ translatedAt: '2026-08-10T09:48:23+08:00'
 
 - **[ताइवानी उद्यम: यूनिफाइड एंटरप्राइज](/hi/economy/taiwan-enterprise-uni-president)** — यूनिफाइड समूह द्वारा पूरे ताइवान के खुदरा लेआउट का रणनीतिक खाका
 - **[प्यूनियन वेलफेयर सेंटर](/hi/economy/pxmart-supermarket)** — वेलफेयर सोसाइटी से खुदरा राजा तक की चैनल प्रतिस्पर्धा
-- **[शॉपिंग डिजाइन](/culture/Shopping Design)** — डिजाइन को दैनिक उपभोग और जीवनशैली का मीडिया अभ्यास बनाने की प्रथा
+- **[शॉपिंग डिजाइन](/hi/culture/shopping-design/)** — डिजाइन को दैनिक उपभोग और जीवनशैली का मीडिया अभ्यास बनाने की प्रथा
 
 ## संदर्भ सामग्री
 

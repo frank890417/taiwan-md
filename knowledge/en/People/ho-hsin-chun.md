@@ -1,153 +1,156 @@
 ---
 title: 'Ho Hsin-chun'
-description: 'Born into a KMT "red faction" councilor family, Ho Hsin-chun first ran as an independent for Taichung County Council in 1998, losing with 1,959 votes. She later joined the DPP and served three terms as a county/city councilor and four terms as a legislator, winning the Taichung mayoralty in 2026 with 776,310 votes and taking office on December 25.'
+description: 'Born into a KMT "Red Faction" family, Ho Hsin-chun ran as an independent in 1998 before joining the DPP to serve three terms as a county/city councilor and four terms as a legislator; she was elected Mayor of Taichung in 2026.'
 date: 2026-12-11
 category: 'People'
 tags:
   [
     'Ho Hsin-chun',
-    'Taichung mayor',
-    '2026 nine-in-one elections',
-    'legislator',
-    'women in politics',
+    'Mayor of Taichung',
+    '2026 Nine-in-One Elections',
+    'Legislator',
+    'Women in Politics',
   ]
 subcategory: '政治與民主'
 author: 'Taiwan.md Contributors'
 featured: false
-lastVerified: 2026-12-12
+lastVerified: 2026-12-27
 lastHumanReview: false
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'People/何欣純.md'
-sourceCommitSha: 'b6a5732629'
-sourceContentHash: 'sha256:8dbc4fa99f8eeb68'
-sourceBodyHash: 'sha256:553709de720034eb'
-translatedAt: '2026-12-12T05:00:18+08:00'
+sourceCommitSha: '4a8b34d5f1'
+sourceContentHash: 'sha256:b161a1343d7afd53'
+sourceBodyHash: 'sha256:3d427894b3cec11e'
+translatedAt: '2026-12-31T13:41:30+08:00'
+translatedBy: 'ollama:gemma4:26b'
 ---
 
 # Ho Hsin-chun
 
-> **Election year note**: Ho Hsin-chun is the winner of the 2026 Taichung mayoral election, taking office on December 25. This page is community-contributed and still under verification; it does not constitute an endorsement of any candidate. For election-related information, please refer to official sources such as the Central Election Commission; all candidates can be found at [2026 Nine-in-One Elections](/elections/2026).
+> **30-Second Overview:** Born in 1973 in Dali Township, Taichung County, Ho Hsin-chun's mother was a former Taichung County Councilor from the Kuomintang (KMT). While studying history at National Cheng Kung University, she engaged with Taiwanese history and social movements. During her studies in the UK, her mother fell ill, prompting her return to Taiwan to work with survivors of domestic violence. After an unsuccessful independent run for office in 1998, she joined the Democratic Progressive Party (DPP) and was elected as a Taichung County Councilor for two terms and a Taichung City Councilor for one term. She entered the Legislative Yuan in 2012 and served until her 11th term. On November 28, 2026, she was elected Mayor of Taichung and was sworn into office on December 25.
 
-> **30-second overview:** Ho Hsin-chun was born in 1973 in Dali Township, Taichung County (now Dali District, Taichung City). Her mother was a former KMT Taichung County councilor. She encountered Taiwanese history and social movements while studying history at National Cheng Kung University, and during her studies in the UK her mother fell ill, prompting her return to Taiwan to work in services for battered women. In 1998 she ran as an independent and lost; from 2002 onward she won two terms as a Taichung County councilor and one term as a Taichung City councilor on the DPP ticket, entered the Legislative Yuan in 2012, and won re-election through the 11th term. On November 28, 2026, she was elected Taichung mayor, taking office on December 25.
+![Official portrait of Ho Hsin-chun, 11th term Legislator.](/article-images/people/ho-hsin-chun-legislator-portrait.webp)
 
-![Ho Hsin-chun, official portrait as 11th-term legislator.](/article-images/people/ho-hsin-chun-legislator-portrait.webp)
+_Official portrait of Ho Hsin-chun, 11th term Legislator. (Legislative Yuan Global Information Website / Wikimedia Commons)_
 
-_Ho Hsin-chun's official portrait as 11th-term legislator. (Legislative Yuan Global Information Network / Wikimedia Commons)_
+On November 28, 2026, Ho Hsin-chun won the Taichung mayoral election with 776,310 votes, a 50.68% vote share, defeating the KMT's Chiang Chi-chen by a margin of 35,079 votes. [^1] She was sworn into office on December 25, succeeding Lu Show-yen, whose two terms had expired, marking the end of eight years of KMT rule in Taichung. [^2][^23] Prior to the election, she served as a legislator for the 11th term, representing Taichung City's 7th constituency (Taiping and Dali). [^3][^4]
 
-On November 28, 2026, Ho Hsin-chun received 776,310 votes in the Taichung mayoral election, a vote share of 50.68%, defeating the KMT's Chiang Chi-chen by a margin of 35,079 votes.[^1] She will take office on December 25, succeeding two-term incumbent Lu Shiow-yen, ending the KMT's eight years of governance in Taichung.[^2] Before the election she was an 11th-term legislator representing Taichung's Seventh Electoral District (Taiping, Dali).[^3][^4]
+Her starting point was on the other side of the political spectrum. Her mother, Lin Shu-man, was a former Taichung County Councilor from the KMT and belonged to the local "Red Faction" (a pro-unification/establishment faction). [^4][^5] Although her mother repeatedly urged her to join the party, she declined, running for her first election as an independent. [^5] Her cousin is Lin Chang-tso (Freddy Lim), the former lead singer of SuperNothing and a former legislator who currently serves as Taiwan's representative to Finland. [^4][^5]
 
-Her starting point was on the other side. Her mother, Lin Shu-man, was a KMT-affiliated former Taichung County councilor, belonging to the local "red faction."[^4][^5] Her mother had long urged her to join the KMT, but she declined; her first candidacy was as an independent.[^5] Her maternal cousin is Freddy Lim, lead vocalist of Chthonic, former legislator, and current representative to Finland.[^4][^5]
+## Life: A Daughter Raised in Dali
 
-## Life: A Daughter Who Grew Up in Dali
+Ho Hsin-chun was born in 1973 in Dali Township, Taichung County (now Dali District, Taichung City). [^5] She is the eldest daughter with two younger brothers. Her father ran a construction company in Dali; on the eve of the Lunar New Year when she was 11, her father suffered a cerebral hemorrhage and passed away three days later. [^4] Her mother entered politics as a Taichung County Councilor, winning her first election but losing her bid for reelection, which left the family in debt. From high school onward, Ho worked to fund her own tuition and living expenses, once working alongside classmates picking fruit in the mountain tribes of Lishan. [^4]
 
-Ho Hsin-chun was born in 1973 in Dali Township, Taichung County, now Dali District, Taichung City.[^5] She is the eldest of three children, with two younger brothers. Her father ran a construction company in Dali; on the eve of Lunar New Year when she was 11, he suffered a cerebral hemorrhage and died three days later.[^4] Her mother ran for Taichung County councilor, winning on her first attempt but losing her re-election bid, leaving the family in debt. From high school onward she raised her own tuition and living expenses, once working picking fruit with classmates in the Huan-shan tribal area of Lishan.[^4]
+She attended Tu-cheng Elementary School and Cheng-kung Junior High School in Dali, later studying at Taichung Girls' Senior High School and the Department of History at National Cheng Kung University. [^3] Originally intending to become a teacher or an office worker, she discovered Taiwanese history, social movements, and feminism through dissident student groups at university, which led her to participate in street protests; when news reached home, her mother and daughter entered a period of "cold war." [^4] When she expressed a desire to study abroad, her mother believed a woman's education should end at university. Ho managed to persuade her mother to give her one year, eventually securing a Master's in Women's Studies at the University of York in the UK. [^4]
 
-She attended Tucheng Elementary School and Chenggong Junior High in Dali, then Taichung Girls' Senior High School and the Department of History at National Cheng Kung University.[^3] She originally thought she would become a teacher or office worker, but in school dissent clubs she read Taiwanese history, social movements, and feminism, and began joining street protests; when word reached home, mother and daughter entered a cold war.[^4] She wanted to study abroad; her mother believed a university education was enough for a girl. She asked her mother for one year, and was admitted to the MA in Women's Studies at the University of York in the UK.[^4]
+Only one year into her studies abroad, her mother fell ill, causing financial hardship for the family. In an interview with _CommonWealth Magazine_, she recalled that in her twenties, she returned to Taiwan to care for her mother and brothers, accompanying her mother to dialysis three times a week while also facing debt collectors at her doorstep. [^4]
 
-Just one year after going abroad, her mother fell ill and the family faced financial trouble. In an interview with _Business Weekly_, she recalled that in her twenties she returned to Taiwan to care for her mother and brothers, accompanying her mother to the hospital for dialysis three times a week, while also facing alone the creditors who came to the door with promissory notes.[^4]
+Upon returning to Taiwan, she founded the Taichung County Women's Rights Promotion Association to assist survivors of domestic violence. In the same interview, she recalled that at the time, the _Domestic Violence Prevention Act_ was not widely implemented, and domestic abuse was often dismissed as a "private family matter." She accompanied injured women to police stations, only to find the police were passive and that abusers often used local influence to exert pressure. Even as the chairperson of a women's organization, she found herself lacking institutional power at the police station, which led her to decide to become an elected representative with public authority. [^4]
 
-After returning, she founded the Taichung County Women's Rights Promotion Association to assist battered women. In the same interview she recalled that the Domestic Violence Prevention Act had not yet been widely implemented, and domestic violence was often treated as a private family matter; she accompanied injured women to police stations, where police handled cases passively, and perpetrators sometimes used local influence to apply pressure. Even as head of a women's organization, she lacked institutional leverage at the police station, which led her to decide to become an elected representative with public authority.[^4]
+After marriage, she had two daughters. When they were born, she returned to her campaign schedule immediately after her postpartum recovery, leaving the children in the care of her mother-in-law, husband, and sister-in-law; once her daughters started primary school, she began bringing them along during weekend campaigns, listening to them talk about school in the car. [^4]
 
-After marriage she had two daughters. When they were born, she returned to campaigning after finishing her postpartum confinement, leaving the children with her mother-in-law, husband, and sister-in-law; after the daughters entered elementary school, she began bringing them along on weekend campaign trips, listening to them talk about school in the car.[^4]
-
-> **📝 Curator's note:** Her mother was a KMT county councilor; the daughter did not join the party, ran first as an independent, and only later joined the DPP. Many profiles of her begin with this family story.
+> **📝 Curator's Note:** Her mother was a KMT county councilor, yet the daughter did not join the party, first running as an independent before later joining the DPP. Many reports introduce her by starting with this family history.
 
 ## From County Councilor to City Councilor
 
-In 1998, she ran as an independent for Taichung County Council, receiving 1,959 votes, and was not elected.[^5]
+In 1998, she ran for Taichung County Councilor as an independent but received only 1,959 votes and was not elected. [^5]
 
-After the loss, she was introduced by her NCKU professor Lin Rui-ming into the Taichung County Government under Magistrate Liao Yung-lai, first serving as temporary staff at the County Administration Service Center handling petitions, then as a contract secretary in the Deputy Magistrate's Office.[^5] In 2002, she ran as a DPP candidate for Taichung County Council, winning with 4,821 votes, and won re-election for a second term.[^5][^3] In 2010, after the county-city merger, she won the highest vote total citywide to become a member of the first Taichung City Council.[^4][^3]
+Following her defeat, through the introduction of professor Lin Jui-ming from National Cheng Kung University, she joined the Taichung County Government under County Magistrate Liao Yung-lai. She initially worked as a temporary staff member in the County Government Service Center handling petitions before becoming an appointed secretary in the Deputy Magistrate's office. [^5] In 2002, she ran for Taichung County Councilor as a DPP candidate, winning with 4,821 votes and subsequently serving one reelection term. [^5][^3] Following the merger of counties and cities in 2010, she was elected as the first Taichung City Councilor with the highest number of votes in the city. [^4][^3]
 
-After three terms as councilor, the Tun District area around Dali became her political base, and locals called her the "Queen of the Tun District."[^4]
+After three terms as a councilor, the Tun District area around Dali became her political stronghold, earning her the nickname "Queen of the Tun District." [^4]
 
 ## Four Terms as Legislator
 
-In 2012, she contested the Taichung Seventh Electoral District legislative seat, winning her first term in the Legislative Yuan.[^5][^3]
+In 2012, she transitioned to running for the Legislative Yuan in Taichung City's 7th constituency, entering the legislature for the first time. [^5][^3]
 
-She won re-election in 2016 with 119,098 votes, the highest among all Taichung district winners; in 2020 she received 149,538 votes, the highest of any district legislator nationwide; and won a fourth term in 2024.[^6][^7][^4][^5] In the Legislative Yuan she served as DPP caucus whip, secretary-general, and convenor of the Education and Culture Committee and the Transportation Committee.[^3][^5]
+She was reelected in 2016 with 119,098 votes, the highest among all elected candidates in Taichung; in 2020, she received 149,538 votes, making her the highest vote-getter for a regional legislator nationwide; and she was elected for a fourth time in 2024. [^6][^7][^4][^5] In the Legislative Yuan, she served as the DPP caucus Deputy Secretary-General, Secretary-General, and as a convener for the Education and Culture and Transportation Committees. [^3][^5]
 
-During the 2026 campaign, the KMT legislative caucus alleged that during her 2002–2010 tenure as Taichung County councilor, her husband, architect Hsieh Chun-hsiung, had secured 17 contracts from the Taichung County Government and county-run schools totaling approximately NT$9.5 million, for which the Ministry of Justice fined him approximately NT$9.5 million under the Act on Recusal of Public Servants Due to Conflicts of Interest; the administrative litigation was finalized in 2014. The KMT caucus questioned why, as a public representative, she had not prevented her spouse from bidding on contracts from agencies she oversaw, and demanded an explanation to the public.[^8][^9] Ho's campaign office responded that the fine had been paid in accordance with the law, the Control Yuan completed its investigation in 2013 and found no wrongdoing by Ho, and Constitutional Court Interpretation No. 716 had declared portions of the early Conflict of Interest Act unconstitutional, accusing the KMT of dredging up an old case.[^9][^10]
+During the 2026 campaign, the KMT legislative caucus questioned her tenure as a Taichung County Councilor from 2002 to 2010, alleging that her husband, architect Hsieh Chun-hsiung, had secured 17 bids from the Taichung County Government and county schools totaling approximately NT$9.5 million. The Ministry of Justice had fined them approximately NT$9.5 million under the _Act on Recusal of Public Servants Due to Conflicts of Interest_, with administrative litigation finalized in 2014. The KMT caucus questioned why, as a representative, she did not prevent her spouse from accepting bids from agencies under her supervision and demanded an explanation for the citizens. [^8][^9] Ho's campaign responded that the fine had been paid in full, the Control Yuan had completed its investigation in 2013 finding no illegality, and that the Constitutional Court's Interpretation No. 716 had declared certain early provisions of the conflict-of-interest law unconstitutional, suggesting the KMT was merely rehashing an old case. [^9][^10]
 
-## Seeking the Nomination
+## Seeking Nomination
 
-In April 2022, she held a press conference declaring her hope that party chair Tsai Ing-wen would draft her to run for Taichung mayor, saying "From the grassroots perspective, I am the most suitable person."[^11] On that occasion the DPP ultimately drafted then-Legislative Yuan Vice President Tsai Chi-chang.[^12]
+In April 2022, she held a press conference expressing her hope that DPP Chairwoman Tsai Ing-wen would nominate her for Taichung Mayor, stating, "From a grassroots perspective, I am the most suitable person." [^11] However, during the final nomination process, the DPP instead nominated then-Legislative Vice President Tsai Chi-chang. [^12]
 
-On October 22, 2025, the DPP formally nominated her for the 2026 Taichung mayoral election.[^13] The KMT fielded Legislative Yuan Vice President Chiang Chi-chen.[^2]
+On October 22, 2025, the DPP officially nominated her to run for Taichung Mayor in 2026. [^13] The KMT fielded Legislative Vice President Chiang Chi-chen. [^2]
 
-During the campaign she emphasized her identity as a "Haixian daughter-in-law of over 20 years in Qingshui." In September 2026, she unveiled the "4321 Haixian Grand Offensive": four rail projects, three transportation arteries, two upgraded air and sea ports, aiming to "build the number one Haixian." Among these, Taichung International Airport would advance a third terminal, taxiways, and aprons, targeting a doubling of international flights and annual passenger throughput exceeding 5 million within four years; Taichung Port would combine cruise tourism, renovation of the old port authority building, and a tourist railway linking Wuqi Fishing Port and Gaomei Wetlands.[^14]
+During the campaign, she emphasized that she was a "coastline daughter-in-law who married into Qingshui over 20 years ago." In September 2026, she proposed her "4321 Coastline Grand Offensive": 4 rail construction projects, 3 vital transportation arteries, and 2 upgrades for air and sea ports, aiming to "build the No. 1 coastline." [^14] This included advancing the third terminal, taxiways, and aprons at Taichung International Airport, with a goal of doubling international flights and exceeding 5 million annual passengers within four years; meanwhile, Taichung Port would integrate cruise tourism, the renovation of old port buildings, and tourist railways to connect Wugu Fishing Port with the Gaomei Wetlands. [^14]
 
-## Priorities at the Policy Presentation Forum
+## Priorities in the Policy Debate
 
-At the publicly funded policy presentation forum on November 17, she said her first task upon taking office would be improving transportation — MRT, highways, buses, and pedestrian spaces — all to be advanced within the first four years; financial planning for the MRT Blue Line, Orange Line, Green Line extension, Red Line, and Purple Line must be detailed. On buses, she said it was not enough to optimize routes; frequency and quality must also improve.[^15]
+At the official policy debate on November 17, she stated that her first priority upon taking office would be improving transportation, including MRT, highways, buses, and pedestrian spaces, all of which were to be promoted within her first four years; she emphasized the need for detailed financial planning for the extensions of the Blue, Orange, and Green MRT lines, as well as the Red and Purple lines. Regarding buses, she stated that it was not just about optimizing routes but also improving frequency and quality. [^15]
 
-She summarized her platform as "Three Firsts and One Big Airport": breaking ground on the MRT Blue Line, extending the Green and Orange Lines, dual-tracking and elevating the Mountain-Sea Loop Line and Haixian Railway, installing smart traffic management on the entire Provincial Highway 74, and expanding Taichung International Airport's terminal to double international flights. On industry, she advocated securing central government establishment of a "Taichung Unmanned Smart Manufacturing Center" in Taichung to guide SMEs into aerospace, drones, and related fields.[^16] On welfare, she pledged to launch Taichung's first "universal cash payout" without borrowing, and planned increased birth subsidies, NT$50,000 per postpartum confinement, doubling public childcare and age-2 dedicated class spots, extended night and holiday emergency childcare, enhanced elderly health insurance subsidies and a non-expiring senior citizen card, and the creation of a "Youth Affairs Bureau."[^16] She said elderly health insurance subsidies and free school lunches would be continued and increased.[^15]
+She summarized her platform as "3 Firsts and 1 Grand Airport": initiating construction on the Blue MRT line, extending the Green and Orange lines, dual-tracking the Mountain-Sea Loop Line and the Coastline Railway, implementing smart traffic control across the entire Highway 74 area, and expanding Taichung International Airport terminals to double international flights. [^16] In terms of industry, she advocated for securing central government support to establish a "Taichung Unmanned Vehicle Smart Manufacturing Center" to assist SMEs in transitioning to aerospace and drone sectors. [^16]
 
-At her post-election thank-you rally, she said her first act would be a fiscal inventory and a supplementary budget proposal in the council's first session: "As long as the council agrees, everyone can look forward to the universal cash payout." KMT Taichung City Council caucus secretary-general Lee Chung said if the money can be found they will fully support it, but she must fulfill her campaign promises; DPP caucus whip Chou Yung-hung said the caucus would fully support it; TPP councilor Chiang Ho-shu also expressed support for a NT$50,000 universal payout.[^17]
+Regarding welfare, she promised to launch Taichung's first "universal cash handout" without incurring new debt, and planned for increased childbirth subsidies, a NT$50,000 subsidy per child for postpartum care, doubling the capacity of public childcare and 2-year-old classes, extending nighttime and weekend childcare services, enhancing elderly health insurance, ensuring senior citizen cards do not reset to zero, and establishing a new "Youth Bureau." [^16] She stated that subsidies for elderly health insurance and free nutritious lunches would be continued and expanded. [^15]
 
-## After the Election
+During her post-election victory speech, she said her first task would be an audit of the finances to propose a supplementary budget in the first session of the council, adding, "As long as the council agrees, everyone can look forward to the universal cash handout." Li Chung, the KMT Taichung City Council caucus secretary-general, stated they would support it fully if funding could be found but also demanded she fulfill her pre-election promises; DPP caucus convener Chou Yung-hung said they would provide full support; and TPP Councilor Chiang Ho-shu expressed support for a NT$50,000 universal handout. [^17]
 
-According to the Central Election Commission's published results, Ho Hsin-chun received 776,310 votes to Chiang Chi-chen's 741,231.[^1] In the Taichung City Council elected the same day, the DPP won 29 seats, edging out the KMT's 28 by one seat to become the largest party; the TPP took 3 seats and independents 5, with no party holding a majority (33 seats required).[^18]
+## Post-Election
 
-The transition began quickly. On December 1, Lu Shiow-yen called to congratulate Ho, with City Government Secretary-General Huang Chung-tien heading the city's transition team.[^19] On December 3, Ho announced that former Minister of Justice Chiu Tai-san would lead her transition team, with the city government expected to complete the handover by December 24.[^20]
+The Central Election Commission announced that Ho Hsin-chun received 776,130 votes and Chiang Chi-chen received 741,231 votes. [^1] In the Taichung City Council elections held on the same day, the DPP won 29 seats, becoming the largest party by a single seat over the KMT's 28; the TPP won 3 seats and independents won 5, meaning no single party achieved a majority (which requires 33 seats). [^18]
 
-After the election, netizens discovered that at 13 of Taichung's 1,980 polling stations, the two candidates received exactly identical vote totals, raising suspicions. The Taichung City Election Commission explained that both the Blue and Green camps had observers present during vote counting, and this was the actual result.[^21]
+The transition began quickly. On December 1, Lu Show-yen called to congratulate Ho Hsin-chun, and the city government appointed Secretary-General Huang Chung-tien as the convener of the transition team. [^19] On December 3, Ho Hsin-chun announced that former Minister of Justice Chiu Tai-san would serve as her transition team convener, with the city government expected to complete the handover by December 24. [^20]
 
-On December 9, Ho's office announced that after remitting the statutory one-third of the election subsidy to the party headquarters, the remaining approximately NT$15,526,200 would be donated in full to public welfare, benefiting over ten organizations including the Garden of Hope Foundation, Taichung City Hope Home, Maria Social Welfare Foundation, and Ten Directions Social Welfare Foundation. The office said this continued her practice as a legislator of donating election subsidy remainders.[^22]
+After the election, netizens discovered that among Taichung's 1,980 polling stations, there were 13 stations where the two candidates received identical vote counts, sparking suspicion. The Taichung City Election Commission explained that both the KMT and DPP had sent observers to monitor the counting, and these were the actual results. [^21]
+
+On December 9, Ho Hsin-chun's office announced that after paying one-third of the mayoral election subsidy to the central party as required, the remaining approximately NT$15.5262 million would be donated entirely to charity, including over ten organizations such as the Lih Sin Foundation, Taichung Hope Home, Maria Foundation, and the Shifang Social Welfare Foundation. The office stated this follows her practice of donating election subsidies since serving as a legislator. [^22]
 
 ## Further Reading
 
-- [Freddy Lim](/en/people/freddy-lim) — Ho Hsin-chun's maternal cousin, former legislator and representative to Finland, originally lead vocalist of Chthonic.
-- [Lu Shiow-yen](/en/people/lu-hsiu-yan) — The two-term Taichung mayor whom Ho Hsin-chun succeeds.
-- [Taichung](/en/geography/taichung-city) — The city Ho Hsin-chun is about to take over.
-- [2026 Nine-in-One Elections](/elections/2026) — Candidates and vote data for all counties and cities.
+- [Lin Chang-tso](/en/people/freddy-lim) — Ho Hsin-chun's cousin, former legislator and lead singer of SuperNothing, currently Taiwan's representative to Finland.
+- [Lu Show-yen](/en/people/lu-hsiu-yan) — The two terms of Taichung Mayor preceding Ho Hsin-chun.
+- [Taichung City](/en/geography/taichung-city) — The city where Ho Hsin-chun serves as Mayor.
+- [2026 Nine-in-One Elections](/elections/2026) — Candidate and vote counting data for various counties and cities.
 
 ## References
 
-[^1]: [Central Election Commission: Taichung Special Municipality Mayor Election Candidate Vote Counts](https://vote.cec.gov.tw/2026-local/zh-TW/TC/66000000000000000.html) — CEC results page (data as of December 4), Ho Hsin-chun 776,310 votes, 50.68% vote share; Chiang Chi-chen 741,231 votes, 48.39%; Hung Li-hua 14,113 votes.
+[^1]: [Central Election Commission: Vote Counts for Taichung City Mayoral Candidates](https://vote.cec.gov.tw/2026-local/zh-TW/TC/66000000000000000.html) — CEC results page (as of Dec 4), Ho Hsin-chun 776,130 votes (50.68%), Chiang Chi-chen 741,231 votes (48.39%), Hung Li-hua 14,113 votes.
 
-[^2]: [Focus Taiwan: DPP's Ho claims Taichung mayoral victory, ending KMT's 8-year rule](https://focustaiwan.tw/politics/202611280031) — CNA English report: Ho Hsin-chun wins, KMT's 8-year rule ends, inauguration December 25; Chiang Chi-chen was then Legislative Yuan Vice President.
+[^2]: [Focus Taiwan: DPP's Ho claims Taichung mayoral victory, ending KMT's 8-year rule](https://focustaiwan.tw/politics/202611280031) — CNA English report on Ho's victory, the end of KMT rule, and her Dec 25 inauguration; Chiang Chi-chen was then Legislative Vice President.
 
-[^3]: [Legislative Yuan Global Information Network: Committee Ho Hsin-chun](https://www.ly.gov.tw/Pages/List.aspx?nodeid=46765) — 11th-term committee data: Taichung Seventh Electoral District, education, 8th–11th term legislator and caucus whip, secretary-general, etc.
+[^3]: [Legislative Yuan Global Information Website: Legislator Ho Hsin-chun](https://www.ly.gov.tw/Pages/List.aspx?nodeid=46765) — Data for the 11th term, Taichung City's 7th constituency, education, and experience as a legislator/caucus official from the 8th to 11th terms.
 
-[^4]: [Business Weekly: Ho Hsin-chun Interview / Lonely Second-Generation Politician Once Resisted Politics, How the Tun District Queen Transformed Through Adversity](https://www.businesstoday.com.tw/article/category/183027/post/202610060036/) — October 6, 2026 interview, covering father's early death, mother's illness and return to Taiwan, battered women work, Tun District Queen title, cousin Freddy Lim and electoral district.
+[^4]: [CommonWealth Magazine: Interview with Ho Hsin-chun / Lonely Second-Generation Politician Once Resisted Politics; How the Queen of Tun District Transformed Through Adversity](https://www.businesstoday.com.tw/article/category/183027/post/202610060036/) — Oct 6, 2026 interview covering her father's death, mother's illness, work with domestic violence survivors, the "Queen of Tun District" title, and her cousin Lin Chang-tso.
 
-[^5]: [The News Lens: Profile | Ho Hsin-chun Flips Taichung! Deep-Blue Family Enters Green Camp, Scolded by Mother](https://www.knews.com.tw/news/B54D539C96F0FF549219F6E777B1945E) — 2026 post-election profile, covering 1998 independent run with only 1,959 votes, service in Taichung County Government, 2002 election as county councilor with 4,821 votes.
+[^5]: [Zhi News: Person | Ho Hsin-chun Flips Taichung! Deep Blue Family Joins Green Camp and is Scolded by Mother](https://www.knews.com.tw/news/B54D539C96F0FF549219F6E777B1945E) — Post-election profile from 2026, detailing her 1998 independent run (1,959 votes), her time at the Taichung County Government, and her 2002 election as a county councilor (4,821 votes).
 
-[^6]: [Central Election Commission Election Database: 9th Legislative Election Taichung City District Vote Counts](https://db.cec.gov.tw/static/elections/data/tickets/ELC/L0/L1/d6a7beec795ae3988e9f8d5d6615d931/A/66_000_00_000_0000.json) — 2016 Taichung Seventh District: Ho Hsin-chun 119,098 votes, 63.07% vote share, highest among Taichung district winners.
+[^6]: [Central Election Commission Election Database: Votes by Constituency in Taichung City for the 9th Legislative Yuan Election](https://db.cec.gov.tw/static/elections/data/tickets/ELC/L0/L1/d6a7beec795ae3988e9f8d5d6615d931/A/66_000_00_000_0000.json) — Ho Hsin-chun received 119,098 votes (63.07%) in Taichung's 7th constituency in 2016, the highest among all elected candidates in Taichung.
 
-[^7]: [Central Election Commission Election Database: 10th Legislative Election Taichung City District Vote Counts](https://db.cec.gov.tw/static/elections/data/tickets/ELC/L0/L1/be404784efb488c1004009663c892e18/A/66_000_00_000_0000.json) — 2020 Taichung Seventh District: Ho Hsin-chun 149,538 votes, 63.3% vote share.
+[^7]: [Central Election Commission Election Database: Votes by Constituency in Taichung City for the 10th Legislative Yuan Election](https://db.cec.gov.tw/static/elections/data/tickets/ELC/L0/L1/be404784efb488c1004009663c892e18/A/66_000_00_000_0000.json) — Ho Hsin-chun received 149,538 votes (63.3%) in Taichung's 7th constituency in 2020.
 
-[^8]: [NOWnews: "Hsin-chun Cash Flow 2.0" Controversy Erupts Again! Blue Camp Accuses Ho Hsin-chun's Husband of 17 Contracts, Fined NT$9.5 Million](https://www.nownews.com/news/6891680) — November 12, 2026 report: KMT caucus alleges Hsieh Chun-hsiung fined approximately NT$9.5 million by Ministry of Justice, finalized by Supreme Administrative Court in 2014.
+[^8]: [NOWnews: "Xin-Chao Flow 2.0" Controversy! KMT attacks Ho Hsin-chun, alleging husband took 17 bids and was fined NT$9.5 million](https://www.nownews.com/news/6891680) — Nov 12, 2026 report on the KMT caucus's allegations regarding Hsieh Chun-hsiung's bids and the 2014 final ruling by the Supreme Administrative Court.
 
-[^9]: [TVBS: Blue Camp Questions Husband's Alleged Corruption, Ho Hsin-chun Campaign: Control Yuan Already Cleared Her](https://news.tvbs.com.tw/politics/4049624) — November 12, 2026 report: KMT caucus questions 17 contracts and NT$9.5 million fine; campaign office explains fine paid, Control Yuan 2013 investigation results, and Constitutional Court interpretation.
+[^9]: [TVBS: KMT questions husband's involvement in corruption; Ho's campaign: Control Yuan already found no illegality](https://news.tvbs.com.tw/politics/4049624) — Nov 12, 2026 report on the KMT's allegations and the campaign's response regarding the fine payment and the 2013 investigation.
 
-[^10]: [Liberty Times: KMT Digs Up 10-Year-Old Case for Fierce Attack, Ho Hsin-chun Campaign Produces 2013 Document to Clear Name](https://news.ltn.com.tw/news/politics/breakingnews/5638243) — November 12, 2026 report: Ho Hsin-chun campaign cites Control Yuan 2013 investigation and Constitutional Court Interpretation No. 716 in response.
+[^10]: [Liberty Times: KMT digs up old case from 10 years ago to attack; Ho's campaign presents 2013 documents for self-clearing](https://news.ltn.com.tw/news/politics/breakingnews/5638243) — Nov 12, 2026 report on the campaign's use of the 2013 investigation and Interpretation No. 716.
 
-[^11]: [TVBS: Standing with the Orthodox Legislature, Ho Hsin-chun Declares Taichung Mayoral Bid: I Am the Most Suitable Person](https://news.tvbs.com.tw/politics/1770009) — April 19, 2022 press conference: Ho Hsin-chun declares bid for DPP nomination for Taichung mayor.
+[^11]: [TVBS: Supported by the NPP, Ho Hsin-chun expresses desire to run for Taichung Mayor: "I am the most suitable person"](https://news.tvbs.com.tw/politics/1770009) — April 19, 2022 press conference regarding her interest in being nominated by the DPP.
 
-[^12]: [PTS News: Green Camp Plans to Draft Tsai Chi-chang for Taichung, Blue Camp: Should Resign as Legislative Yuan Vice President](https://news.pts.org.tw/article/577854) — April 25, 2022 report: DPP campaign office recommends drafting Tsai Chi-chang, mentions Ho Hsin-chun's earlier declaration.
+[^12]: [PTS News: Green camp plans to nominate Tsai Chi-chang for Taichung; Blue camp: He should resign as Legislative Vice President](https://news.pts.org.tw/article/577854) — April 25, 2022 report on the DPP's recommendation of Tsai Chi-chang and Ho Hsin-chun's prior interest.
 
-[^13]: [Newtalk: DPP First Wave of 4 County/City Mayor Nominations Confirmed! Lai Ching-te: Outstanding Talents Deeply Rooted in Localities](https://newtalk.tw/news/view/2025-10-22/1000442) — October 22, 2025 report: DPP nominates Ho Hsin-chun for Taichung mayor.
+[^13]: [Sing Tao: First wave of four DPP mayoral nominations confirmed! Lai Ching-te: Outstanding talent deeply rooted in local areas](https://newtalk.tw/news/view/2025-10-22/1000442) — Oct 22, 2025 report on the DPP nominating Ho Hsin-chun for Taichung Mayor.
 
-[^14]: [The Reporter: Taichung Mayoral Campaign Clash, Chiang Chi-chen and Ho Hsin-chun Trade Haixian Transportation Platforms](https://www.fountmedia.io/article/437180) — Reprints CNA October 22, 2026 piece; Ho Hsin-chun explains 4321 Haixian Grand Offensive airport and port content (same piece also includes Chiang Chi-chen's Haixian platform).
+[^14]: [Dragon Media: Taichung Mayoral Campaign Clash; Chiang Chi-chen and Ho Hsin-chun exchange coastline transportation policies](https://www.fountmedia.io/article/437180) — Repost of CNA Oct 22, 2026 article detailing Ho's "4321 Coastline Grand Offensive" (includes Chiang's policies).
 
-[^15]: [CNA: Taichung Mayoral Policy Forum, Ho Hsin-chun Prioritizes Transportation, Chiang Chi-chen Focuses on Smart Safety](https://www.cna.com.tw/news/aloc/202611170312.aspx) — November 17, 2026 publicly funded policy presentation forum report: Ho Hsin-chun lists transportation as first priority upon taking office, plus bus, elderly health insurance, and school lunch positions.
+[^15]: [CNA: Taichung Mayoral Policy Debate; Ho Hsin-chun prioritizes transportation, Chiang Chi-chen focuses on smart safety](https://www.cna.com.tw/news/aloc/202611170312.aspx) — Nov 17, 2026 report on the official policy debate.
 
-[^16]: [PTS News: Taichung Policy Forum Ho Hsin-chun Proposes Transportation Improvements, Chiang Chi-chen Advocates Smart City Development](https://news.pts.org.tw/article/836220) — November 17, 2026 report: Summarizes Ho Hsin-chun's "Three Firsts and One Big Airport," universal cash payout and welfare platforms, unmanned smart manufacturing center.
+[^16]: [PTS News: At Taichung Policy Debate, Ho Hsin-chun proposes transportation improvements; Chiang Chi-chen advocates for smart city development](https://news.pts.org.tw/article/836220) — Nov 17, 2026 report summarizing Ho's "3 Firsts and 1 Grand Airport," cash handouts, social welfare, and the manufacturing center.
 
-[^17]: [UDN: Thank-You Rally Sweep, Ho Hsin-chun: Universal Cash Payout Worth Expecting](https://udn.com/news/story/124652/9909625) — Post-election thank-you rally report: Ho Hsin-chun explains fiscal inventory, supplementary budget, universal cash payout, and council caucus responses.
+[^17]: [UDN: Post-election campaign; Ho Hsin-chun: Universal cash handout is worth looking forward to](https://udn.com/news/story/124652/9909625) — Report on post-election campaigning and responses from various party caucuses regarding the budget and cash handouts.
 
-[^18]: [Business Next: 2026 Taoyuan, Taichung Councilor Winners List, All District Results at a Glance](https://www.bnext.com.tw/article/93256/2026-taoyuan-taichung-city-councilor-election-results) — Taichung City Council results: DPP 29 seats, KMT 28, TPP 3, independents 5; majority requires 33.
+[^18]: [Digital Times: 2026 Taoyuan and Taichung City Councilor Election Results at a Glance](https://www.bnext.com.tw/article/93256/2026-taoyuan-taichung-city-councilor-election-results) — Taichung City Council election results showing seat counts for DPP, KMT, TPP, and independents.
 
-[^19]: [CNA: Lu Shiow-yen Calls to Congratulate Ho Hsin-chun, Appoints City Gov't Secretary-General to Form Transition Team](https://www.cna.com.tw/news/aloc/202612010036.aspx) — December 1, 2026 report: Lu Shiow-yen congratulates by phone, Secretary-General Huang Chung-tien heads transition team.
+[^19]: [CNA: Lu Show-yen calls to congratulate Ho Hsin-chun, appoints Secretary-General to lead transition team](https://www.cna.com.tw/news/aloc/202612010036.aspx) — Dec 1, 2026 report on the congratulatory call and the appointment of Huang Chung-tien.
 
-[^20]: [SET News: Former Justice Minister Chiu Tai-san to Head Taichung City Gov't Transition Team](https://www.setn.com/ampnews/1948803) — December 3, 2026 report: Ho Hsin-chun appoints Chiu Tai-san as transition team head; city government aims to complete handover by December 24.
+[^20]: [Sanlih E-News: Former Justice Minister Chiu Tai-san to serve as convener for Taichung City Government transition team](https://www.setn.com/ampnews/1948803) — Dec 3, 2026 report on Ho's appointment of Chiu Tai-san.
 
-[^21]: [ETtoday: Ho Hsin-chun and Chiang Chi-chen Identical Votes at 13 Polling Stations, Taichung Election Commission Responds](https://news.ebc.net.tw/news/politics/584210) — Questions over 13 stations with identical tallies; Taichung City Election Commission explains both Blue and Green camps had observers during counting.
+[^21]: [EBC News: Ho Hsin-chun and Chiang Chi-chen have identical votes in 13 polling stations; Taichung Election Commission responds](https://news.ebc.net.tw/news/politics/584210) — Report on the suspicion regarding identical vote counts and the commission's explanation.
 
-[^22]: [CNA: Ho Hsin-chun Donates NT$15.52 Million Election Subsidy Remainder to Over 10 Public Welfare Groups](https://www.cna.com.tw/news/aloc/202612090090.aspx) — December 9, 2026 report: Election subsidy remainder of approximately NT$15,526,200 donated in full to public welfare and beneficiary organizations.
+[^22]: [CNA: Ho Hsin-chun donates NT$15.52 million election subsidy to over 10 charities](https://www.cna.com.tw/news/aloc/202612090090.aspx) — Dec 9, 2026 report on the donation of the remaining election subsidy.
+
+[^23]: [UDN: Ho Hsin-chun sworn in as Taichung Mayor; hopes for "Action, Warmth, and Innovation" to break bureaucracy](https://udn.com/news/story/125082/9961761) — Dec 25, 2026 report on her inauguration and the three guiding principles.
 
 ## Image Sources
 
-- [Ho Hsin-chun 11th-Term Legislator Official Portrait (Wikimedia Commons)](https://commons.wikimedia.org/wiki/File:%E7%AC%AC%E5%8D%81%E4%B8%80%E5%B1%86%E7%AB%8B%E6%B3%95%E5%A7%94%E5%93%A1%E4%BD%95%E6%AC%A3%E7%B4%94%E8%82%96%E5%83%8F.jpg) — Provided by Legislative Yuan Global Information Network, licensed under Government Website Data Open Declaration; attribution required when used.
+- [Official portrait of Ho Hsin-chun, 11th term Legislator (Wikimedia Commons)](https://commons.wikimedia.org/wiki/File:%E7%AC%AC%E5%8D%81%E4%B8%80%E5%B1%86%E7%AB%8B%E6%B3%95%E5%A7%94%E5%93%A1%E4%BD%95%E6%AC%A3%E7%B4%94%E8%82%96%E5%83%8F.jpg) — Provided by the Legislative Yuan Global Information Website; licensed under government open data declaration.

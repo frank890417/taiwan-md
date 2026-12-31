@@ -69,6 +69,27 @@ _RE_DIALOGUE_RESIDUE = re.compile(
     "|".join(re.escape(p) for p in _DIALOGUE_RESIDUE_PHRASES)
 )
 
+# (d) 內部工作筆記外露 — 研究／查核時寫給自己人的標記留在讀者看得到的文字裡。
+# 2026-12-25 版面實看抓到「P0⚠️待確認」「22 WebSearch + 11 WebFetch」
+# 「anti-bot」「本條 audit 時降階」「具體報導連結待補」上線。
+# 只收明確是工作筆記的寫法；散文裡正常的「待確認」「尚待查證」不算。
+# HTML 註解讀者看不到，不算。
+_RE_INTERNAL_NOTE = re.compile(
+    r"P[0-2]\s*⚠|⚠️\s*P[0-2](?![0-9A-Za-z-])"
+    r"|(?<![0-9A-Za-z_=-])P0(?=\s?(?:確認|建議|此說|待|confirm|подтверд))"
+    r"|(?<![A-Za-z])(?:WebSearch|WebFetch)(?![A-Za-z])"
+    r"|⚠️[^\n]{0,80}anti-?bot|anti-?bot[）)]"
+    r"|本條\s*audit|audit\s*時降階"
+    r"|Stage\s?[0-5](?:\.\d)?\s*(?:紀錄|筆記|注記|fact-flag|完整研究|研究記錄|寫的|寫「)|本輪\s*Stage|fact-flag"
+    r"|待天機星|天機星補?確認"
+    r"|待補(?:官方)?(?:來源|連結|出處)|(?:連結|出處)待補"
+    r"|[（(][^（()）\n]{0,30}(?:詳情|細節)待確認[^（()）\n]{0,10}[）)]|（待確認(?:具體)?(?:詳情|細節|年份)）"
+    r"|⚠️\s*連結現為\s*[45]\d\d"
+    r"|等?待進一步(?:確認|查證)|建議進一步查閱"
+    r"|⚠️[^。\n]{0,20}Stage\s?[0-5](?![0-9])"
+)
+_RE_HTML_COMMENT = re.compile(r"<!--.*?-->", re.DOTALL)
+
 # A model sometimes returns a complete article as one ```markdown wrapper.
 # The loader correctly protects ordinary code examples, but that also made a
 # whole wrapped article invisible to every prose/content check.  Match only
@@ -182,4 +203,21 @@ def check(target: FileTarget, config: dict[str, Any]) -> Iterator[Violation]:
             snippet=m.group(0),
             editorial_ref=EDITORIAL_REF,
             fix_suggestion="刪除 AI 助理對話式前後綴，只留正文本身",
+        )
+
+    visible = _RE_HTML_COMMENT.sub(lambda c: re.sub(r"[^\n]", " ", c.group(0)), body)
+    hits = [(_line_at(visible, m.start()), m) for m in _RE_INTERNAL_NOTE.finditer(visible)]
+    # frontmatter 只看讀者看得到的欄位（YAML 註解本來就不在 parsed 值裡）
+    for key in ("title", "description"):
+        value = str((target.frontmatter or {}).get(key, ""))
+        hits += [(1, m) for m in _RE_INTERNAL_NOTE.finditer(value)]
+    for line_no, m in hits:
+        yield Violation(
+            check=CHECK_NAME,
+            severity=DEFAULT_SEVERITY,
+            message=f"內部工作筆記外露「{m.group(0)[:40]}」",
+            line=line_no,
+            snippet=m.group(0)[:80],
+            editorial_ref=EDITORIAL_REF,
+            fix_suggestion="刪掉工作筆記；它標的事實若沒有出處，連那句一起拿掉或補出處",
         )

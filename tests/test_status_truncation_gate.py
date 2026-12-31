@@ -59,3 +59,15 @@ def test_armor_residue_regex_catches_both_engine_shapes():
         "正文 ⟦U12⟧ 與 [text](@@LINK3@@) 還有 ⟦Un⟧、以及壞掉的 ⟦U1⟪")
     assert len(hits) == 4
     assert MODULE.ARMOR_RESIDUE_RE.findall("乾淨的譯文沒有任何佔位符") == []
+
+
+def test_hex_escape_is_forced_stale_even_with_matching_provenance():
+    """位元組轉義閘（2026-12-24，issue #2625）：`<0xE9><0xB7><0x82>` 印在頁面上（含 title），
+    三個 hash 照樣對得上 → 永遠 fresh。不能機械解碼（位元組常被改過），判 stale 讓產線重翻。"""
+    r = MODULE.classify(_zh(), _tr(hexEscape=3))
+    assert r["status"] == "stale" and r["reason"].startswith("hex-escape")
+
+
+def test_hex_escape_regex_counts_each_byte_token():
+    hits = MODULE.HEX_ESCAPE_RE.findall("喊利<0xE9><0xB7><0x82> 與 199<0xA0>0s，正常的 0x1F 與 <0xZZ> 不算")
+    assert len(hits) == 4

@@ -19,10 +19,6 @@
 
 玉山 3,952 公尺。布農族叫它 Tongku Saveq（東谷沙飛），意思是「庇護所」。
 
-平均每 1,659 人就有一家便利商店。
-
-早餐店更多：2023 年 7 月，全台有 18,919 家。
-
 </div>
 
 <details class="tv-more"><summary>這幾句出自哪幾篇</summary>
@@ -294,29 +290,6 @@ Food/台灣鐵路便當
 
 ## 錢與連線 {#money-and-phone photo=raohe-night-market tile=cat-economy}
 
-### 買東西怎麼退稅？
-
-```tw-steps
-step | money-and-phone.tax-refund.threshold
-step | money-and-phone.tax-refund.deadline
-step | money-and-phone.tax-refund.airport-procedure
-side | money-and-phone.tax-refund.on-the-spot-cap | 另一條路
-```
-
-<details class="tv-more"><summary>退稅的其他條件與例外</summary>
-
-```tw-fact
-money-and-phone.tax-refund.eligibility
-money-and-phone.tax-refund.on-the-spot-lifetime
-money-and-phone.tax-refund.city-refund
-money-and-phone.tax-refund.fee
-money-and-phone.tax-refund.hotline
-```
-
-辦法條文在[全國法規資料庫](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=K0110023)。
-
-</details>
-
 <div class="tv-grid">
 
 <div class="tv-span-4">
@@ -358,6 +331,29 @@ money-and-phone.wifi.itaiwan
 </div>
 
 </div>
+
+### 買東西怎麼退稅？
+
+```tw-steps
+step | money-and-phone.tax-refund.threshold
+step | money-and-phone.tax-refund.deadline
+step | money-and-phone.tax-refund.airport-procedure
+side | money-and-phone.tax-refund.on-the-spot-cap | 另一條路
+```
+
+<details class="tv-more"><summary>退稅的其他條件與例外</summary>
+
+```tw-fact
+money-and-phone.tax-refund.eligibility
+money-and-phone.tax-refund.on-the-spot-lifetime
+money-and-phone.tax-refund.city-refund
+money-and-phone.tax-refund.fee
+money-and-phone.tax-refund.hotline
+```
+
+辦法條文在[全國法規資料庫](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=K0110023)。
+
+</details>
 
 ```tw-articles
 list

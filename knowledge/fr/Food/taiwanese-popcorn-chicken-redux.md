@@ -19,10 +19,10 @@ featured: true
 lastVerified: 2026-06-26
 lastHumanReview: true
 translatedFrom: 'Food/台灣鹽酥雞.md'
-sourceCommitSha: '2ef99f287'
-sourceContentHash: 'sha256:274d81ffebc02b90'
-sourceBodyHash: 'sha256:e39ae3ebbe8cb44c'
-translatedAt: '2026-11-04T14:15:58.688016+00:00'
+sourceCommitSha: '7112a42174'
+sourceContentHash: 'sha256:40e60cfb383b6495'
+sourceBodyHash: 'sha256:7163b90735590aea'
+translatedAt: '2026-12-23T17:59:02.491185+00:00'
 ---
 
 > **En 30 secondes :** Le salt-and-pepper chicken (鹽酥雞, _yán sū jī_) est la référence absolue de la friture populaire à Taïwan. En 1975, Chen Ting-zhi installe son premier étal à Ximending, Taipei : des morceaux de poulet marinés selon une recette de famille, frits jusqu'au croustillant parfait, puis saupoudrés de sel au poivre et de basilic thaï[^1]. Cinquante ans plus tard, les étals fleurissent à chaque coin de rue, dans chaque marché nocturne et chaque quartier résidentiel. CNN l'a deux fois sélectionné parmi les « aliments indispensables de Taïwan »[^2]. Mais ce qui rend ce plat vraiment unique, ce n'est pas son goût — c'est son rôle d'infrastructure nocturne : pas de boutique, pas d'enseigne, une charrette, une cuve d'huile, une poignée de basilic, et c'est parti.
@@ -43,15 +43,15 @@ Le nord de l'île penche pour 鹽酥雞, quand le centre et le sud préfèrent s
 
 Ce débat perdure parce que les deux lectures se défendent : 鹽 renvoie à la technique d'assaisonnement (le sel au poivre), tandis que 鹹 décrit simplement le goût. Les Taïwanais y mettent à peu près autant de passion que les Italiens à disputer quelle ville fait la meilleure pizza.
 
-## Un self-service dans une cuve d'huile
+## Un buffet dans une seule poêle
 
-Ce qui rend le salt-and-pepper chicken vraiment singulier, ce n'est pas que le poulet.
+Ce qui rend le _yán sū jī_ vraiment unique, ce n'est pas seulement le poulet.
 
-Approchez-vous d'un étal : vous découvrez toute une rangée d'ingrédients — morceaux de poulet, peau de poulet, tempura (甜不辣), brocoli, haricots verts, champignons pleurotes roi, gâteau de riz au sang (米血糕), petits pains frits (銀絲卷), tofu cent-feuilles, triangles d'os de porc, calamars… Vous saisissez une pince, vous choisissez ce qui vous plaît, vous déposez le tout dans un panier. Le patron se charge du reste : tout plonge dans la friture ensemble. Au moment de sortir les morceaux, il ajoute une poignée de basilic thaï, qui explose en parfum au contact de l'huile chaude. Égouttage, sel au poivre, ail haché, et le tout atterrit dans un sachet en papier[^6].
+En vous approchant d'un stand de _yán sū jī_, vous verrez toute une rangée d'ingrédients : morceaux de poulet, peau de poulet, _tián bù là_ (beignet de poisson), brocolis, haricots verts, champignons king oyster, gâteaux de sang (_mǐ xuè gāo_), rouleaux de vermicelles de fromage, tofu de soja, cartilages de poulet, calamar... Vous choisissez ce que vous voulez manger et le donnez au vendeur, qui fait ensuite tout frire ensemble dans la même poêle. Juste avant de retirer les aliments de l'huile, on y jette une poignée de _jiǔ céng tǎ_ (basilic thaï) pour exhaler ses arômes, puis on égoutte le tout, on saupoudre de sel au poivre, on mélange avec de l'ail haché et on sert dans un sac en papier[^6].
 
-> 📝 **Note de curation :** Ce système « vous choisissez, je fris » est quasi introuvable ailleurs dans la street food mondiale. Ce n'est pas un fast-food au poulet (où vous commandez sur un menu imposé), ni un self-service (où vous vous servez et mangez directement). C'est une boutique de friture personnalisée en temps réel — chaque sachet est une combinaison unique.
+> **📝 Note de la rédaction :** Ce mode de consommation « vous choisissez, je fais frire » se situe entre le restaurant de poulet frit et le buffet : dans un restaurant de poulet frit, on commande selon un menu ; dans un buffet, on se sert et on mange directement ; au stand de _yán sū jī_, on choisit ses ingrédients avant qu'ils ne passent à la friture. Ainsi, chaque sac que l'on reçoit possède une combinaison unique.
 
-Le basilic thaï, c'est l'âme du plat. Celui de Taïwan a un parfum plus prononcé que le basilic italien : à la seconde où il touche l'huile brûlante, ses notes herbacées et une légère pointe piquante explosent ensemble — c'est cela qui distingue le salt-and-pepper chicken de toutes les autres recettes de poulet frit au monde. Le moment où on l'ajoute compte aussi : trop tôt, le parfum s'évapore ; trop tard, il ne s'imprègne pas. Les anciens le saupoudrent juste après la sortie du panier et laissent la chaleur résiduelle libérer les arômes. Un salt-and-pepper chicken sans basilic, c'est comme un hamburger sans oignon : techniquement possible, mais spirituellement incomplet.
+Le _jiǔ céng tǎ_ est l'âme du plat. L'arôme du basilic thaï de Taïwan est plus intense que celui du basilic italien ; au moment où il touche l'huile chaude, son parfum herbacé mêlé à une légère pointe de piquant explose littéralement. C'est ce qui distingue le _yán sū jī_ de tous les autres poulets frits du monde. Le moment de l'ajout est également crucial : trop tôt, l'arôme s'évapore ; trop tard, il ne s'infuse pas. Les experts attendent la fin de la cuisson pour le saupoudrer immédiatement, utilisant la chaleur résiduelle pour faire ressortir toute sa fragrance. Un _yán sū jī_ sans _jiǔ céng tǎ_, c'est comme un hamburger sans oignon : techniquement possible, mais spirituellement incomplet.
 
 ## Salt-and-pepper chicken vs karaage japonais : deux philosophies dans un morceau de poulet frit
 

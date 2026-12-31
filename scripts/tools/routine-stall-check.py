@@ -359,6 +359,10 @@ def memory_covers(
             continue
         if file_date < due_date or file_date > now_date:
             continue
+        # handle 偶爾漏寫 twmd- 前綴（2026-12-27 `news-lens-weekly` 準時跑完仍被報
+        # miss）；營運狀態板同日改成補前綴再比對，這裡跟它同一把尺。
+        if not handle.startswith("twmd-"):
+            handle = f"twmd-{handle}"
         if handle in aliases or canonical_task_id(handle) in aliases:
             return fname
     return None

@@ -116,6 +116,10 @@ EN_ONLY = [
     "translatedFrom", "sourceCommitSha", "sourceContentHash",
     "translatedAt", "translatedFromInferred",
 ]
+# zh 有、譯文可以沒有的欄位。shortTitle（列表用短標題，選填）：翻譯工具刻意不抄中文值，
+# 譯文沒有時列表顯示翻好的 title。判缺欄位的話，還沒翻過的語言會永遠過不了 §14b。
+# heal-missing-frontmatter.py 的 ZH_OPTIONAL 是同一份，改這邊要改那邊（有測試比對）。
+ZH_OPTIONAL = {"shortTitle"}
 
 
 def parse_fm(content: str) -> tuple[dict, str]:
@@ -586,16 +590,22 @@ def main():
     en_url_values = _urls(en_body)
     zh_urls = len(zh_url_values)
     en_urls = len(en_url_values)
-    missing_urls = list((Counter(zh_url_values) - Counter(en_url_values)).elements())
-    extra_urls = list((Counter(en_url_values) - Counter(zh_url_values)).elements())
-    if zh_urls != en_urls:
-        add("URL count", "FAIL", f"zh={zh_urls} vs en={en_urls}")
-    elif missing_urls or extra_urls:
+    missing_urls = Counter(zh_url_values) - Counter(en_url_values)
+    extra_urls = Counter(en_url_values) - Counter(zh_url_values)
+    if missing_urls or extra_urls:
         detail = []
-        if missing_urls:
-            detail.append(f"missing/altered={missing_urls[0][:90]}")
-        if extra_urls:
-            detail.append(f"extra/altered={extra_urls[0][:90]}")
+        if zh_urls != en_urls:
+            detail.append(f"zh={zh_urls} vs en={en_urls}")
+        for label, differences in (("missing/altered", missing_urls), ("extra/altered", extra_urls)):
+            if not differences:
+                continue
+            examples = []
+            for url, count in list(differences.items())[:3]:
+                example = url if len(url) <= 90 else f"{url[:90]}…"
+                examples.append(f"{example} (×{count})" if count > 1 else example)
+            if len(differences) > len(examples):
+                examples.append(f"additional distinct URLs: {len(differences) - len(examples)}")
+            detail.append(f"{label}={', '.join(examples)}")
         add("URL count", "FAIL", "; ".join(detail))
     else:
         add("URL count", "PASS", f"exact multiset preserved ({zh_urls})")
@@ -725,11 +735,12 @@ def main():
     #
     # 判準取最保守：只報「zh 有值、譯文整個欄位不存在」。譯文多出欄位不報
     # （EN_ONLY 那組本來就該多），值不同也不報（翻譯本來就會不同）。
-    KNOWN_TRANSLATION_ONLY = set(EN_ONLY) | {"translatedAt", "sourceBodyHash"}
+    KNOWN_TRANSLATION_ONLY = set(EN_ONLY) | {"translatedAt", "sourceBodyHash", "translatedBy", "patchedBy"}
     dropped = [
         k for k in zh_fm
         if k not in en_fm
         and k not in KNOWN_TRANSLATION_ONLY
+        and k not in ZH_OPTIONAL
         and str(zh_fm.get(k, "")).strip()
     ]
     # 既有債不擋（2026-08-01 01:25 巡檢實撞）：本檢查上線後，`es/鄭愁予` 走

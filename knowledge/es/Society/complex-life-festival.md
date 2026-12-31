@@ -33,10 +33,10 @@ relatedDiary: ['2026-06-07-153821-複雜生活節']
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Society/複雜生活節.md'
-sourceCommitSha: 'be13f045'
-sourceContentHash: 'sha256:a80f1c8939a4c258'
-sourceBodyHash: 'sha256:94ee6147a8f08b1e'
-translatedAt: '2026-10-13T00:56:18.839828+00:00'
+sourceCommitSha: '26d15dc492'
+sourceContentHash: 'sha256:8463b4d5ab14a7f3'
+sourceBodyHash: 'sha256:c3e2406b3ce2c7f3'
+translatedAt: '2026-12-27T14:04:01+00:00'
 ---
 
 > **Resumen en 30 segundos:** El Complejo Festival de Vida fue un encuentro juvenil que se celebró cinco ediciones entre 2016 y 2020 en Taichung. Sus fundadores fueron dos compañeros de la Universidad de Medicina China que debían haber sido médicos: Hsu Hao-ning, del departamento de medicina tradicional china, y Huang Yen-lin (conocida en internet como Mashbean), del departamento de medicina occidental. El nombre es una inversión juguetona de la «Celebración de la Vida Simple» de la generación de Jonathan Lee; posicionaba a los participantes como «personas que no han tenido éxito» y, en cada edición, solo se permitía hablar de «crecimiento», pero nunca de «éxito»[^1]. Cinco años después, el organizador principal, Hsu Hao-ning, se quedó en Taichung para ejercer como médico de medicina tradicional china, abrió una librería y perdió las elecciones al concejo municipal; la asistente visual, Mashbean, dejó la medicina por las criptomonedas y en 2025 se convirtió en investigadora visitante en el área de democracia del Harvard Kennedy School[^2]. Un foro que rechazaba el «éxito» terminó viendo cómo tanto sus organizadores como sus asistentes alcanzaban su propio tipo de éxito; y su pregunta más punzante fue la que Hsu Hao-ning lanzó desde el escenario: «¿Quieres morir con arrepentimiento o rendirte mientras vives?»[^3].
@@ -282,7 +282,7 @@ Fuente: Medium oficial del Festival de la Vida Compleja, datos históricos del F
 - [Movimiento de los Girasoles](/es/society/sunflower-movement) — El contexto histórico del Festival de la Vida Compleja: cómo aquel movimiento de 2014, tras dispersarse en las calles, se ramificó en diversas salidas juveniles como el Fuerza de la Era (New Power Party), g0v, la Escuela de Aprendizaje (Zazhu School) y el Festival de la Vida Compleja.
 - [Escuela de Aprendizaje](/es/society/za-share) — Una energía alternativa tras la ola del 318, pero con un rumbo opuesto: creció hasta convertirse en el carnaval educativo más grande de Asia, lo que contrasta la escala frente a la «escala pequeña deliberada» del Festival de la Vida Compleja (scale vs. intimacy).
 - [La generación polivalente de Taiwán](/es/society/taiwan-slash-generation-multi-job-economy) — El trasfondo estructural de por qué los participantes del Festival de la Vida Compleja se autodenominan «workaholics»: cómo el salario medio y la presión por sobrevivir empujaron a esta generación hacia la multiplicidad de roles.
-- [FAB DAO y el Proyecto Baiyue](/art/FAB DAO與百岳計畫) — A dónde fue Mashbean tras dejar la medicina: su siguiente obra, que busca «integrar el espíritu cyberpunk en la sociedad digital de Taiwán».
+- [FAB DAO y el Proyecto Baiyue](/es/art/fab-dao/) — A dónde fue Mashbean tras dejar la medicina: su siguiente obra, que busca «integrar el espíritu cyberpunk en la sociedad digital de Taiwán».
 
 ## Fuentes de las imágenes
 

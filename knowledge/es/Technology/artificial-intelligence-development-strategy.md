@@ -25,10 +25,10 @@ imageCredit: 'BQUB25-UPoch (own work, AlphaFold + PyMOL)'
 imageLicense: 'CC BY 4.0'
 imageSource: 'https://commons.wikimedia.org/wiki/File:Estructura_tridimensional_de_la_prote%C3%AFna_CBLN1_per_AlphaFold_amb_codificaci%C3%B3_rainbow.png'
 translatedFrom: 'Technology/台灣人工智慧發展與未來策略.md'
-sourceCommitSha: 'b22767fc05'
-sourceContentHash: 'sha256:712349c439e19c5e'
-sourceBodyHash: 'sha256:c9bd2279625f6cd9'
-translatedAt: '2026-12-12T11:06:20.360576+00:00'
+sourceCommitSha: 'ad004df091'
+sourceContentHash: 'sha256:7fd5cd0f429011a8'
+sourceBodyHash: 'sha256:281cd71fd1a0becd'
+translatedAt: '2026-12-24T18:45:42.641329+00:00'
 ---
 
 # Desarrollo de la inteligencia artificial en Taiwán y su estrategia futura: ya se tiene el billete para el hardware, ¿dónde está la próxima batalla?
@@ -232,29 +232,29 @@ La verdadera apuesta de la IA en Taiwán reside en las aplicaciones verticales e
 
 En 2026, Taiwán se encuentra en una posición única: nunca ha sido tan indispensable en la cadena de suministro de hardware de IA, pero sigue estando en la periferia del ecosistema de software de IA.
 
-Esto no es del todo malo. Históricamente, el modelo de éxito de Taiwán ha sido «no ser la marca, sino la marca detrás de las marcas». El modelo de fabricación por contrato puro inventado por Morris Chang en 1987 permitió que TSMC se convirtiera en una de las diez empresas con mayor capitalización bursátil del mundo. Hoy, la misma lógica se repite en la industria de los servidores de IA: Foxconn no desarrolla modelos de IA, pero todos los modelos de IA del mundo se ejecutan en servidores ensamblados por Foxconn.
+Esto no es del todo malo. Históricamente, el modelo de éxito de Taiwán ha sido «no ser la marca, sino la marca detrás de las marcas». El modelo de fabricación por contrato puro que Morris Chang adoptó al fundar TSMC en 1987 permitió que esta se convirtiera en una de las diez empresas con mayor capitalización bursátil del mundo. Hoy, la misma lógica se repite en la industria de los servidores de IA: Foxconn no desarrolla modelos de IA, pero todos los modelos de IA del mundo se ejecutan en servidores ensamblados por Foxconn.
 
-Sin embargo, las reglas del juego en la era de la IA podrían ser diferentes. Cuando el centro de valor se desplaza del hardware hacia el software y los datos, el margen de beneficio de dedicarse únicamente a la fabricación por contrato se verá comprimido. Los dos ganadores de los Premios Nobel otorgados en 2024 pertenecen íntegramente al nivel del software. Hopfield escribió modelos matemáticos, Hinton escribió algoritmos de entrenamiento y Hassabis escribió métodos de resolución biológica. Todos estos trabajos se ejecutan en hardware fabricado en Taiwán, pero el premio no se otorga al hardware.
+Sin embargo, las reglas del juego en la era de la IA podrían ser distintas. Cuando el centro de valor se desplaza del hardware hacia el software y los datos, el margen de beneficio de dedicarse únicamente a la fabricación por contrato se verá comprimido. Los dos premios Nobel otorgados en 2024 pertenecieron íntegramente a personas de la capa de software. Hopfield escribió modelos matemáticos, Hinton escribió algoritmos de entrenamiento y Hassabis escribió métodos de resolución biológica. Todo este trabajo se ejecuta en hardware fabricado en Taiwán, pero el premio no es para el hardware.
 
-Taiwán necesita desarrollar capacidades de software y datos sobre la base de su hegemonía en el hardware: el hardware sigue siendo el chasis, pero una nueva capa de valor se superpone a él. TAIDE es un intento, CyCraft es un intento y Taiwan AI Labs es un intento. Su punto en común es que no buscan crear «la IA más grande del mundo», sino «la IA que mejor entiende a Taiwán».
+Taiwán necesita desarrollar capacidades de software y datos sobre la base de su hegemonía en el hardware: el hardware sigue siendo el chasis, y las nuevas capas de valor se superponen a él. TAIDE es un intento, CyCraft es un intento y Taiwan AI Labs es un intento. Su punto en común es que no buscan crear «la IA más grande del mundo», sino «la IA que mejor entiende a Taiwán».
 
-Hace 42 años, cuando Hopfield escribió aquellas 12 páginas en Princeton, nadie sabía que se convertirían en la base matemática de los modelos de memoria humana actuales. Hace 50 años, cuando Anfinsen propuso la hipótesis del plegamiento de proteínas en su discurso del Nobel, nadie previó que habría que esperar hasta aquella tarde de 2020 para que un grupo de londinenses la descifrara. La escala temporal de la investigación básica es más larga que cualquier feria Computex.
+Hace 42 años, cuando Hopfield escribió aquellas 12 páginas en Princeton, nadie sabía que se convertirían en la base matemática de los modelos de memoria humana actuales. Hace 50 años, cuando Anfinsen propuso la hipótesis del plegamiento de proteínas en su discurso del Nobel, nadie previó que habría que esperar hasta aquella tarde de 2020 para que un grupo de personas en Londres lo resolviera. La escala temporal de la investigación básica es más larga que cualquier edición de Computex.
 
-Esa cena en el mercado nocturno de Ningxia representa la posición acumulada por Taiwán durante estos 42 años. El próximo campo de batalla no está frente a un puesto de _o-a-chien_ (tortilla de ostras), sino en si Taiwán tiene el valor de permitir que un estudiante que hoy programa en una residencia de la Universidad Nacional de Taiwán consiga, dentro de veinte o treinta años, un Nobel que pertenezca a esta isla.
+Esa cena en el mercado nocturno de Ningxia representa la posición acumulada por Taiwán durante estos 42 años. Dónde estará la próxima batalla no es frente a un puesto de _o-a-chien_ (tortilla de ostra), sino en si Taiwán tiene el valor de permitir que un estudiante que hoy programa en una residencia de la Universidad Nacional de Taiwán pueda, dentro de veinte o treinta años, recibir un Nobel que pertenezca a esta isla.
 
 ---
 
 **Lecturas adicionales**:
 
-- [El auge de la nación insular de la IA: El marco de políticas de la inteligencia artificial en Taiwán](/es/technology/ai-development-in-taiwan) — Resumen del marco de políticas: las dos fases del plan de acción de IA, los cinco campos estratégicos principales y la Ley Básica de Inteligencia Artificial que se aprobará en tercera lectura a finales de 2025.
-- [Industria de la inteligencia artificial](/es/technology/artificial-intelligence-industry) — El lado empresarial: cómo sectores como la medicina, la fabricación y las finanzas implementan la IA en el terreno.
-- [Taiwan AI Labs](/es/technology/taiwan-ai-labs) — La trayectoria completa de Yi-Chin Du desde PTT hasta AI Labs, y su modelo de lenguaje en chino tradicional de nivel empresarial, FedGPT.
-- [TAIDE: 7B frente a 175B, ¿por qué Taiwán necesita desarrollar sus propios modelos de lenguaje?](/technology/TAIDE) — La versión completa de la sección sobre TAIDE de este artículo: cómo se puso en marcha el proyecto, las distintas versiones del modelo y los dos muros de la capacidad de cómputo y los datos.
-- [Taiwan AI School](/es/technology/taiwan-ai-academy) — Aquella llamada que no terminó y la academia militar de IA establecida con una recaudación privada de NT$180 millones liderada por Chen Sheng-wei: la historia de formación de talento con más de diez mil alumnos en ocho años.
-- [El día a día de la IA en Taiwán](/es/technology/taiwan-ai-in-daily-life) — Crónica de la entrada de la IA generativa en la vida cotidiana de Taiwán, desde pedir comida en una tienda de conveniencia hasta las observaciones de escenarios en las revisiones por lotes de la Oficina de Salud Nacional.
+- [El ascenso de la nación insular de la IA: El marco de políticas de la inteligencia artificial en Taiwán](/es/technology/ai-development-in-taiwan) — Resumen del marco de políticas: el plan de acción de IA en dos fases, los cinco campos estratégicos y la Ley Básica de Inteligencia Artificial que se someterá a tercera lectura a finales de 2025.
+- [Industria de la inteligencia artificial](/es/technology/artificial-intelligence-industry) — El lado empresarial: cómo sectores como la medicina, la fabricación y las finanzas integran la IA en sus operaciones.
+- [Taiwan AI Labs](/es/technology/taiwan-ai-labs) — La trayectoria completa de Yi-Chin Du, desde PTT hasta AI Labs, y el modelo de nivel empresarial en chino tradicional, FedGPT.
+- [TAIDE: 70 mil millones de parámetros frente a 175 mil millones, ¿por qué Taiwán debe desarrollar sus propios modelos de lenguaje?](/es/technology/taide) — La versión completa de la sección sobre TAIDE de este artículo: cómo se puso en marcha el proyecto, la evolución de las versiones del modelo y los dos muros de la capacidad de cómputo y los datos.
+- [Taiwan AI School](/es/technology/taiwan-ai-academy) — Aquella llamada que no terminó y la academia militar de IA establecida con una recaudación privada de NT$180 millones por Chen Sheng-wei: la historia de formación de talento con más de diez mil alumnos en ocho años.
+- [El día a día de la IA en Taiwán](/es/technology/taiwan-ai-in-daily-life) — Crónica de la entrada de la IA generativa en la vida cotidiana de Taiwán, desde pedir comida en un _convenience store_ hasta las observaciones de nivel de escenario sobre las revisiones por lotes de la Autoridad de Salud de Taiwán.
 - [Empresa taiwanesa: TSMC](/es/economy/tsmc) — El líder mundial en la fabricación de obleas, el núcleo de la producción de chips de IA; desde el modelo de fabricación pura de Morris Chang hasta la historia del empaquetado avanzado.
 - [Industria de los semiconductores](/es/technology/taiwan-semiconductor-industry) — Desde el diseño de circuitos integrados (IC) hasta el ensamblaje y prueba, el panorama completo del ecosistema de semiconductores de Taiwán.
-- [Desarrollo de la industria de la ciberseguridad en Taiwán](/es/technology/taiwan-cybersecurity-industry-development) — Cómo las presiones geopolíticas han dado lugar a una industria de ciberseguridad de IA de nivel Asia-Pacífico.
+- [Desarrollo de la industria de ciberseguridad en Taiwán](/es/technology/taiwan-cybersecurity-industry-development) — Cómo las presiones geopolíticas han dado lugar a una industria de ciberseguridad de IA de nivel Asia-Pacífico.
 
 ---
 

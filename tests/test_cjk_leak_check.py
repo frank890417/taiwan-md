@@ -472,9 +472,19 @@ def _bib_translation(tmp_path, title):
     return path
 
 
-def test_simplified_source_title_quoted_verbatim_from_zh_is_allowed(tmp_path):
-    # zh 原稿自己引的就是簡體標題（網易），譯文照抄是對的
-    path = _bib_translation(tmp_path, "史学大师许倬云：身体残疾，爱情不将就 - 网易")
+def test_simplified_source_title_quoted_verbatim_from_zh_is_allowed(tmp_path, monkeypatch):
+    # zh 原稿自己引的就是簡體標題（網易），譯文照抄是對的。
+    # 原稿用自備樣本：真文章一改寫，引的標題就可能不在了（2026-12-25 許倬雲重寫後 main 紅）。
+    title = "史学大师许倬云：身体残疾，爱情不将就 - 网易"
+    real_read = Path.read_text
+    monkeypatch.setattr(
+        Path,
+        "read_text",
+        lambda self, *a, **k: f"[^9]: [{title}](https://example.com/a)\n"
+        if self.name == "許倬雲.md"
+        else real_read(self, *a, **k),
+    )
+    path = _bib_translation(tmp_path, title)
     assert not [h for h in MODULE.scan_file(path, lang="ru") if "簡體" in h]
 
 

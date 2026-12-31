@@ -20,6 +20,10 @@ author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-04-23
 lastHumanReview: false
+image: '/article-images/society/puma-shen-kuma-academy-lecture-2023.webp'
+imageCredit: 'S099001 / Wikimedia Commons'
+imageLicense: 'CC BY 4.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:Dr_Puma_Shen_at_Kuma_Academy_Lecture_24_Feb_2023.jpg'
 readingTime: 28
 sporeLinks:
   - id: 41
@@ -33,10 +37,10 @@ sporeLinks:
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Society/認知作戰.md'
-sourceCommitSha: '84addc798c'
-sourceContentHash: 'sha256:e88ff1bf14e5b4eb'
-sourceBodyHash: 'sha256:f4f38273358eca06'
-translatedAt: '2026-12-05T05:16:49.913751+00:00'
+sourceCommitSha: '4c754912f1'
+sourceContentHash: 'sha256:ae85d4fbb065ee6f'
+sourceBodyHash: 'sha256:a1b7f9ed82f55625'
+translatedAt: '2026-12-25T05:59:08.469773+00:00'
 ---
 
 > **Tóm tắt trong 30 giây:**
@@ -133,47 +137,50 @@ Sự trả đũa cũng đi theo cùng một trục lộ. Ngày 14 tháng 10 năm
 
 Sự đối chiếu giữa hai tuyến đường này đồng thời tiết lộ sự khác biệt trong chiến lược phản công (Bát Huống đi theo hướng thâm nhập cảm xúc và đại diện cá nhân qua ống kính, còn Thẩm Bá Dương đi theo hướng nghiên cứu học thuật và đào tạo dân phòng), cũng như mức độ chính xác trong sự trả đũa của ĐCSTQ: đối với YouTuber là xóa tài khoản, đối với những người xây dựng thể chế là lập án hình sự.
 
-## Phía sau ĐCSTQ: Bóng tối nội tại, trách nhiệm nền tảng và sự căng thẳng về thuật ngữ
+## Ngoài ĐCSTQ: Bóng tối nội tại, trách nhiệm nền tảng và sự căng thẳng về thuật ngữ
 
-Bên cạnh việc phòng thủ, một quan sát trung thực phải thừa nhận rằng: bên trong Đài Loan cũng tồn tại bóng tối của các chiến dịch thao túng thông tin, cùng với sự căng thẳng khi bản thân thuật ngữ "tác chiến nhận thức" đang bị lạm dụng.
+Bên cạnh việc phòng thủ, một quan sát trung thực phải thừa nhận rằng: bên trong Đài Loan cũng tồn tại bóng tối của các chiến dịch thao túng thông tin, cùng với sự căng thẳng khi chính thuật ngữ "tác chiến nhận thức" đang bị lạm dụng.
 
 ### Đội quân mạng nội địa: Lâm Vĩ Phong, 1450 và "Sự nhầm lẫn 47 tài khoản"
 
-Năm 2021, cây viết thân Xanh Lâm Vĩ Phong (Lin Wei-feng) bị vạch trần việc sử dụng tài khoản `bj26bj` trên PTT để đóng giả làm người ủng hộ Trung Quốc nhằm đăng các bài viết thân TQ, sau đó lại dùng tên thật trên Facebook để cáo buộc PTT bị xâm nhập[^30]. Cục Điều tra đã tiếp nhận hơn 70 đơn tố giác, khiến sự việc kéo dài nhiều tháng. Vợ của Lâm Vĩ Phong là Dương Mẫn Thời (Yang Min-shih) khi đó đang giữ chức Phó Giám đốc Trung tâm Cộng đồng mạng của Đảng Dân tiến[^30].
+Năm 2021, người viết lách thân xanh Lâm Vĩ Phong (Lin Wei-feng) bị vạch trần việc sử dụng tài khoản `bj26bj` trên PTT để đóng giả phe đối lập nhằm đăng các bài viết thân Trung Quốc, sau đó lại dùng tên thật trên Facebook để cáo buộc PTT bị xâm nhập[^30]. Cục Điều tra đã tiếp nhận hơn 70 đơn tố giác, và sự việc kéo dài trong nhiều tháng. Vợ của Lâm Vĩ Phong là Dương Mẫn Thời (Yang Min-shih) khi đó đang giữ chức Phó giám đốc Trung tâm Cộng đồng mạng của Đảng Dân tiến[^30].
 
-Thuật ngữ "1450" dùng để chỉ các lực lượng cánh hữu trên mạng của Đảng Dân tiến. Phiên bản chính thức cho rằng cái tên này bắt nguồn từ việc Ủy ban Nông nghiệp năm 2019 đã lập ngân sách tiếp thị trực tuyến là 14,5 triệu Đài tệ[^30]. Ngược lại, phiên bản của phe đối lập chỉ thẳng đây là hoạt động điều phối "thủy quân" (đội quân mạng) có tổ chức của Đảng Dân tiến[^31]. Một trường hợp khác là: chính quyền Đảng Dân tiến từng liệt kê 47 tài khoản mạng là "người đại diện" cho Trung Quốc, nhưng sau khi xác minh thì phát hiện ra **đa số là những người ủng hộ chính Đảng Dân tiến**[^32].
+Thuật ngữ "1450" dùng để chỉ các lực lượng cánh hữu trên mạng của Đảng Dân tiến. Phiên bản chính thức cho rằng cái tên này bắt nguồn từ việc Ủy ban Nông nghiệp năm 2019 đã lập ngân sách tiếp thị trực tuyến trị giá 14,5 triệu Đài tệ. Ngược lại, phiên bản của phe đối lập chỉ thẳng đây là hoạt động điều phối "thủy quân" (đội quân mạng) có tổ chức của Đảng Dân tiến[^31]. Một trường hợp khác là: chính quyền Đảng Dân tiến từng liệt kê 47 tài khoản mạng là "đại lý" của Trung Quốc, nhưng sau khi kiểm chứng thì phát hiện ra **đa số là những người ủng hộ chính Đảng Dân tiến**[^32].
 
-### Sự kiện sân bay Kansai: Giáo trình lịch sử về thật và giả
+### Sự kiện sân bay Kansai: Giáo trình lịch sử về ranh giới thật - giả
 
-Sự kiện sân bay Kansai vào tháng 9 năm 2018 là một trường hợp khó xử lý nhất nhưng cũng có giá trị tham khảo cao nhất về "ranh giới của tác chiến nhận thức" cho đến nay.
+Sự kiện sân bay Kansai vào tháng 9 năm 2018 là một trường hợp khó xử lý nhất nhưng cũng có giá trị tham khảo cao nhất về "ranh giới của tác chiến nhận thức" cho đến tận ngày nay.
 
-Vào ngày 6 tháng 9 năm đó, bão Yagi đã đổ bộ vào khu vực sân bay Kansai. Sau đó, trên mạng xã hội Đài Loan lan truyền chóng mặt tin giả rằng "Đại sứ quán Trung Quốc đã cử xe đến đón hành khách Trung Quốc", nhằm chỉ trích Văn phòng Đại diện Đài Bắc tại Osaka không làm tròn trách nhiệm. Thẩm Bá Dương (Shen Po-yang) sau đó đã truy tìm nguồn gốc và xác nhận video giả mạo xuất hiện sớm nhất trên tài khoản Weibo "Hồng thủy mãnh thú baby" của Trung Quốc, được "Quan sát giả võng" (Observer Network) biên tập thành tin tức trước các bản tin tại Đài Loan 24 giờ[^33].
+Vào ngày 4 tháng 9 năm đó, bão Tsubame đã đổ bộ vào sân bay Kansai[^66]. Sau đó, trên mạng xã hội Đài Loan lan truyền chóng mặt thông tin giả về việc "Đại sứ quán Trung Quốc cử xe đến đón hành khách Trung Quốc", nhằm chỉ trích Văn phòng Đại diện Đài Bắc tại Osaka không làm tròn trách nhiệm. Ông Thẩm Bá Dương (Shen Po-yang) sau đó đã truy tìm nguồn gốc và xác nhận video giả mạo xuất hiện sớm nhất trên tài khoản Weibo "Hồng thủy mãnh thú baby" của Trung Quốc, được "Quan sát giả võng" (Observer Network) biên tập thành tin tức trước các bản tin tại Đài Loan 24 giờ[^33].
 
-Tuy nhiên, đó mới chỉ là một nửa câu chuyện. Tại Đài Loan, Dương Huệ Như (Yang Hui-ju) đã cung cấp thông tin mạng cho Thái Phúc Minh (Tsai Fu-ming) để sử dụng tài khoản PTT `idcc` chỉ trích dữ dội Văn phòng Đại diện tại Osaka là "tồi tệ đến mức đáng chết, tàn dư của đảng quốc", và trong vòng một phút, thông qua nhóm LINE "Tổ Cao Hùng", đã chỉ đạo đội quân mạng đẩy cao làn sóng chỉ trích[^34]. Ngày 14 tháng 9, Trưởng Văn phòng Đại diện tại Osaka **Tô Khải Thành (Su Chi-cheng)** đã tự sát tại tư gia. Di chúc của ông không trực tiếp nhắc đến áp lực từ tin giả, mà chỉ viết "không muốn chịu sự sỉ nhục", "không muốn vì những tội danh vô căn cứ mà phải chịu hình phạt điều chuyển công tác hay kỷ luật"[^35]. Tháng 11 năm 2021, Dương Huệ Như bị tuyên án 6 tháng tù trong phiên sơ thẩm[^36]. Sau đó, sau khi yêu cầu giải thích hiến pháp, Tòa án Hiến pháp vào tháng 3 năm 2025 đã phán quyết tội xúc phạm chức vụ là vi hiến, do đó Dương Huệ Như chính thức được miễn truy tố[^37].
+![Hình ảnh chụp từ trên không cảnh sân bay quốc tế Kansai bị ngập lụt](/article-images/society/kansai-airport-flooded-typhoon-jebi-2018.webp)
+_Ngày 4 tháng 9 năm 2018, Sân bay Quốc tế Kansai bị ngập do bão. Ảnh: [Cục Chỉnh trang Địa phương Kinki, Bộ Đất đai, Hạ tầng, Giao thông và Du lịch Nhật Bản / Wikimedia Commons](<https://commons.wikimedia.org/wiki/File:Damage%5Fby%5F2018%5FTyphoon%5FJebi%5Fin%5FKansai%5FInternational%5FAirport%5F(1).jpg>), CC BY 4.0_
 
-📝 Ghi chú của người biên tập: Giá trị của trường hợp này nằm ở chỗ nó phơi bày ranh giới giữa "tác chiến nhận thức" và "đội quân mạng nội địa". Cùng một sự kiện có thể đồng thời tồn tại tin giả từ nguồn Trung Quốc và sự tiếp sức của đội quân mạng Đài Loan; bất kỳ sự đơn giản hóa nào cũng là thiếu tôn trọng đối với người đã khuất. Gia đình Tô Khải Thành cho đến nay vẫn chưa thể phục hồi, trong khi phán quyết của Tòa án Hiến pháp khiến trách nhiệm pháp lý được miễn truy tố: Tư pháp, sự thật và nỗi đau — ba đường thẳng này không thể trùng khít với nhau.
+Nhưng đó mới chỉ là một nửa câu chuyện. Tại Đài Loan, Dương Huệ Như (Yang Hui-ju) đã cung cấp thông tin mạng cho Thái Phúc Minh (Tsai Fu-ming) để sử dụng tài khoản PTT `idcc` chỉ trích dữ dội Văn phòng Đại diện tại Osaka là "tồi tệ đến chết đi được, tàn dư của đảng quốc", và trong vòng một phút, thông qua nhóm LINE "Tổ Cao Hùng", đã chỉ đạo đội quân mạng đẩy cao làn sóng chỉ trích[^34]. Ngày 14 tháng 9, Trưởng Văn phòng Đại diện tại Osaka **Tô Khởi Thành (Su Chi-cheng)** đã tự sát tại nhà riêng. Di thư của ông không trực tiếp nhắc đến áp lực từ tin giả, mà chỉ viết "không muốn chịu sự sỉ nhục", "không muốn vì những tội danh vô căn cứ mà phải chịu hình phạt điều chuyển công tác hay kỷ luật"[^35]. Tháng 11 năm 2021, Dương Huệ Như bị tuyên án sơ thẩm 6 tháng tù[^36]. Sau đó, sau khi yêu cầu giải thích hiến pháp, vào tháng 3 năm 2025, Tòa án Hiến pháp đã phán quyết tội xúc phạm chức vụ là vi hiến, và Dương Huệ Như chính thức được miễn truy tố[^37].
+
+📝 Ghi chú của người biên tập: Giá trị của trường hợp này nằm ở chỗ nó phơi bày ranh giới giữa "tác chiến nhận thức" và "đội quân mạng nội địa". Cùng một sự kiện có thể đồng thời tồn tại tin giả từ nguồn Trung Quốc và sự tiếp sức của đội quân mạng Đài Loan; bất kỳ sự đơn giản hóa nào cũng là thiếu tôn trọng đối với người đã khuất. Gia đình ông Tô Khởi Thành cho đến nay vẫn không thể phục hồi, trong khi phán quyết của Tòa án Hiến pháp khiến trách nhiệm pháp lý được miễn truy tố: Tư pháp, sự thật và nỗi đau — ba đường thẳng này không thể trùng khít với nhau.
 
 ### Lời nhắc nhở của Vương Hồng Ân: Ba yếu tố của tác chiến nhận thức
 
-Vương Hồng Ân (Wang Hung-en), trợ lý giáo sư khoa Chính trị tại Đại học Nevada, Las Vegas (UNLV), trong một bài viết dài trên Medium đã nêu rõ ba yếu tố cấu thành "tác chiến nhận thức": **đến từ nước ngoài, tấn công có phối hợp và có động cơ cụ thể**[^5]. Ông đồng thời cảnh báo:
+Trong một bài viết dài trên Medium, trợ lý giáo sư Vương Hồng Ân (Wang Hung-en) thuộc khoa Chính trị tại Đại học Nevada, Las Vegas (UNLV), đã liệt kê rõ ba yếu tố cấu thành "tác chiến nhận thức": **đến từ nước ngoài, tấn công có phối hợp, và có động cơ cụ thể**; thiếu một trong ba đều không được coi là tác chiến nhận thức[^5]. Ông cũng đồng thời nhắc nhở:
 
-> **"Một nhóm tài khoản dù luôn cùng lúc trực tuyến để tương tác với nhau, cũng có thể thực sự chỉ là một nhóm bạn thân."**
+> **"Một nhóm tài khoản dù luôn cùng lúc trực tuyến để tương trợ nhau, thì cũng có thể thực sự chỉ là một nhóm bạn thân."**
 >
-> **"Xác suất tin nhắn của những người thuộc các màu sắc chính trị khác nhau bị coi là tin giả là không giống nhau."**
+> **"Xác suất thông tin do những người thuộc các màu sắc chính trị khác nhau truyền đi bị coi là tin giả là không giống nhau."**
 
-Lập trường của Vương Hồng Ân không phải là bào chữa cho ĐCSTQ: bản thân ông cũng nghiên cứu về tác chiến nhận thức của ĐCSTQ. Điều ông chỉ ra là rủi ro về tiêu chuẩn kép trong phương pháp luận: nghiên cứu học thuật đa phần chỉ có thể tiếp cận dữ liệu công khai, không thể chạm tới dòng tiền và liên lạc nội bộ. Chính phủ, với tư cách vừa là bên đưa ra hình phạt vừa là bên nắm giữ thông tin, sẽ tồn tại vấn đề về người đại diện (agency problem). Nghị sĩ Đảng Nhân dân Trương Kỳ Lộc (Chang Chi-lu) cũng từng nói điều tương tự: "Việc coi tất cả những người chỉ trích chính phủ đều là đồng phạm của ĐCSTQ hoặc chịu sự chỉ đạo của Bắc Kinh, ngược lại sẽ khiến người ta cảm thấy đây chính là tác chiến nhận thức của phe Xanh."[^38]
+Lập trường của Vương Hồng Ân không phải là bào chữa cho ĐCSTQ: bản thân ông cũng nghiên cứu về tác chiến nhận thức của ĐCSTQ. Điều ông chỉ ra là rủi ro về tiêu chuẩn kép trong phương pháp luận: các nghiên cứu học thuật đa phần chỉ có thể tiếp cận dữ liệu công khai, không thể chạm tới dòng tiền và các kênh liên lạc bí mật. Chính phủ vừa đóng vai trò là bên xử phạt, vừa là bên nắm giữ thông tin, nên tồn tại vấn đề về đại lý (agency problem). Dân biểu Đảng Nhân dân Trương Kỳ Lộc (Chang Chi-lu) cũng từng nói điều tương tự: "Việc coi tất cả những người chỉ trích chính phủ đều là đồng phạm của ĐCSTQ hoặc chịu sự chỉ đạo của Bắc Kinh, ngược lại sẽ khiến người ta cảm thấy đây chính là tác chiến nhận thức của phe Xanh."[^38]
 
 ### Tại sao Dự luật Dịch vụ Trung gian Kỹ thuật số bị trả về
 
-Ngày 29 tháng 6 năm 2022, Ủy ban Truyền thông Quốc gia (NCC) đã thông qua dự thảo 《Dự luật Dịch vụ Trung gian Kỹ thuật số》. Trong buổi điều trần thứ ba vào ngày 18 tháng 8, Meta, Google và PTT đã phản đối mạnh mẽ, cho rằng dự luật này kìm hãm tự do ngôn luận. Ngày 20 tháng 8, Thủ tướng Tô Trinh Xương (Su Tseng-chang) đã can thiệp để hoãn buổi điều trần. Ngày 7 tháng 9, NCC thông báo rút lại dự thảo để nhóm nội bộ xem xét lại và không có lộ trình cụ thể[^39]. Mối lo ngại cốt lõi của phe phản đối là: cơ chế trách nhiệm nền tảng có thể khiến các doanh nghiệp xóa bài viết quá mức để tránh trách nhiệm, trở thành "người gác cổng ngôn luận".
+Ngày 29 tháng 6 năm 2022, Ủy ban Truyền thông Quốc gia (NCC) đã thông qua dự thảo 《Dự luật Dịch vụ Trung gian Kỹ thuật số》. Trong buổi điều trần thứ ba vào ngày 18 tháng 8, Meta, Google và PTT đã phản đối mạnh mẽ, cho rằng luật này kìm hãm tự do ngôn luận. Ngày 20 tháng 8, Viện Hành chính do Thủ tướng Tô Trình Xương (Su Tseng-chang) đứng đầu đã can thiệp để hoãn buổi điều trần. Ngày 7 tháng 9, NCC thông báo rút lại dự thảo để nhóm nội bộ xem xét lại mà không có lộ trình cụ thể[^39]. Mối lo ngại cốt lõi của phe phản đối là: cơ chế trách nhiệm nền tảng có thể khiến các doanh nghiệp xóa bài viết tràn lan để tránh trách nhiệm, trở thành "người gác cổng ngôn luận".
 
 Việc dự luật bị trả về này là dấu hiệu cụ thể nhất cho sự căng thẳng giữa "quản trị tác chiến nhận thức" và "tự do ngôn luận". Tính đến tháng 4 năm 2026, Dự luật Dịch vụ Trung gian vẫn chưa được trình lên xem xét lại.
 
 ### Ngưỡng 16 tỷ USD của Meta
 
-Trách nhiệm nền tảng của Facebook cũng là một vấn đề đáng lưu tâm. Một cuộc điều tra độc quyền của Reuters vào tháng 11 năm 2025 tiết lộ rằng, ước tính nội bộ của Meta cho thấy **khoảng 16 tỷ USD doanh thu năm 2024 (chiếm 10% doanh thu toàn cầu) đến từ quảng cáo lừa đảo**[^40]. Mỗi ngày có tới 15 tỷ quảng cáo lừa đảo "nguy cơ cao" được đẩy đi, mang lại doanh thu hàng năm là 7 tỷ USD. Meta chỉ **phong tỏa khi hệ thống tự động xác định chắc chắn 95% là lừa đảo**, vì việc áp dụng xác minh nhà quảng cáo rộng rãi sẽ làm giảm doanh thu.
+Trách nhiệm nền tảng của Facebook cũng là một vấn đề đáng để xem xét. Một cuộc điều tra độc quyền của Reuters vào tháng 11 năm 2025 tiết lộ rằng, ước tính nội bộ của Meta cho thấy **khoảng 16 tỷ USD doanh thu năm 2024 (chiếm 10% doanh thu toàn cầu) đến từ quảng cáo lừa đảo**[^40]. Mỗi ngày có tới 15 tỷ quảng cáo lừa đảo "nguy cơ cao" được đẩy đi, mang lại doanh thu hàng năm khoảng 7 tỷ USD. Meta chỉ **khóa tài khoản khi hệ thống tự động xác định chắc chắn 95% là lừa đảo**, vì việc áp dụng xác minh nhà quảng cáo rộng rãi sẽ làm giảm doanh thu.
 
-Tuy nhiên, có một chi tiết là tín hiệu tích cực đối với Đài Loan: **Meta chỉ áp dụng xác minh nhà quảng cáo tại các khu vực có "cưỡng chế pháp lý" như Singapore và Đài Loan**[^40]. Điều này có nghĩa là 《Luật chuyên biệt chống lừa đảo》 của Đài Loan thực sự đã buộc Meta phải thực hiện thêm một bước xác minh, cho thấy tính năng động của luật pháp không phải bằng không.
+Tuy nhiên, có một chi tiết là tín hiệu tích cực đối với Đài Loan: **Meta chỉ áp dụng xác minh nhà quảng cáo tại các khu vực có "cưỡng chế pháp lý" như Singapore và Đài Loan**[^40]. Điều này có nghĩa là 《Luật Chuyên biệt chống lừa đảo》 của Đài Loan thực sự đã buộc Meta phải thực hiện thêm một bước xác minh, cho thấy tính năng động của luật pháp không phải bằng không.
 
 ## Tầng quản trị: Chính phủ, Pháp luật và Công nghệ
 
@@ -267,132 +274,134 @@ Chiến trường cuối cùng của tác chiến nhận thức chính là **b�
 
 ## Tài liệu tham khảo
 
-[^1]: [Phim tài liệu mới của YouTuber Bát Huống tiết lộ chiến dịch thống nhất của ĐCSTQ đối với Đài Loan](https://www.cna.com.tw/news/aipl/202412280227.aspx) — CNA, 28-12-2024, chi tiết tập đầu phim tài liệu "Trung Quốc Thống nhất" của Bát Huống và Trần Bách Nguyên
+[^1]: [Phim tài liệu mới của YouTuber Bát Hoàng (Ba Huang) tiết lộ chiến dịch thống nhất của ĐCSTQ đối với Đài Loan](https://www.cna.com.tw/news/aipl/202412280227.aspx) — CNA, 28-12-2024, chi tiết tập đầu phim tài liệu "Trung Quốc Thống nhất" của Bát Hoàng + Trần Bách Nguyên
 
-[^2]: [Bác sĩ giả mạo bằng AI mạo danh trung tâm y tế; Bắc Vinh đính chính không có người này](https://www.cna.com.tw/news/ahel/202512280162.aspx) — CNA, 28-12-2025, chủ yếu tiết lộ báo cáo cùng tuyên bố của Phó Viện trưởng Lý Vĩ Cường và phân tích kỹ thuật từ TFC
+[^2]: [Bác sĩ giả mạo bằng AI mạo danh trung tâm y tế; Bắc Vinh (VGH) làm rõ không có người này](https://www.cna.com.tw/news/ahel/202512280162.aspx) — CNA, 28-12-2025, tiết lộ chính về báo cáo cùng tuyên bố của Phó Viện trưởng Lý Vĩ Cường và phân tích kỹ thuật từ TFC
 
-[^3]: [Reuters: ĐCSTQ lợi dụng các tiếng nói tại Đài Loan để phát động chiến tranh thông tin chống lại Đài Loan](https://www.cna.com.tw/news/aipl/202604170313.aspx) — CNA dẫn nguồn Reuters, 17-04-2026, dữ liệu về 1.076 tài khoản, 560.000 video và 57 nhân vật Đài Loan
+[^3]: [Reuters: ĐCSTQ lợi dụng các tiếng nói tại Đài Loan để phát động chiến tranh thông tin](https://www.cna.com.tw/news/aipl/202604170313.aspx) — CNA dẫn nguồn Reuters, 17-04-2026, dữ liệu về 1.076 tài khoản, 560.000 video và 57 nhân vật Đài Loan
 
-[^4]: [Công an Trùng Khánh lập án điều tra Thẩm Bá Dương](https://m.mps.gov.cn/n6935718/n6936559/c10280070/content.html) — Trang web chính thức của Bộ Công an Trung Quốc, 28-10-2025, nguyên văn thông báo lập án về "tội ly khai nhà nước"
+[^4]: [Cục Công an Trùng Khánh lập án điều tra Thẩm Bá Dương](https://m.mps.gov.cn/n6935718/n6936559/c10280070/content.html) — Trang web chính thức của Bộ Công an Trung Quốc, 28-10-2025, nguyên văn thông báo lập án về "tội ly khai nhà nước"
 
-[^5]: [Tự do ngôn luận, tác chiến nhận thức, hạn chế nghiên cứu, nghịch lý đạo đức và tiêu chuẩn kép](https://austinwang-23988.medium.com/%E8%A8%80%E8%AB%96%E8%87%AA%E7%94%B1-%E8%AA%8D%E7%9F%A5%E4%BD%9C%E6%88%B0-%E7%A0%94%E7%A9%B6%E9%99%90%E5%88%B6-%E9%81%93%E5%BE%B7%E5%9B%B0%E5%A2%83-%E8%88%87%E9%9B%99%E9%87%8D%E6%A8%99%E6%BA%96-53e8280c2db3) — Vương Hồng Ân Medium, bài viết phản tư dài của Trợ lý Giáo sư khoa Chính trị tại UNLV
+[^5]: [Tự do ngôn luận, chiến tranh nhận thức, hạn chế nghiên cứu, nghịch lý đạo đức và tiêu chuẩn kép](https://austinwang-23988.medium.com/%E8%A8%80%E8%AB%96%E8%87%AA%E7%94%B1-%E8%AA%8D%E7%9F%A5%E4%BD%9C%E6%88%B0-%E7%A0%94%E7%A9%B6%E9%99%90%E5%88%B6-%E9%81%93%E5%BE%B7%E5%9B%B0%E5%A2%83-%E8%88%87%E9%9B%99%E9%87%8D%E6%A8%99%E6%BA%96-53e8280c2db3) — Vương Hồng Ân (Wang Hong-en) trên Medium, bài viết phản tư dài của Trợ lý Giáo sư khoa Chính trị tại UNLV
 
-[^6]: [Bác sĩ nổi tiếng trên YT bị vạch trần là giả mạo, 23.000 người đều bị lừa](https://www.storm.mg/lifestyle/11091094) — Fengmedia, 28-12-2025, chi tiết về số lượng đăng ký và lượt xem
+[^6]: [Bác sĩ nổi tiếng trên YT bị vạch trần là giả, 23.000 người bị lừa](https://www.storm.mg/lifestyle/11091094) — Storm Media, 28-12-2025, chi tiết về số lượng đăng ký và lượt xem
 
-[^7]: [Cục Xã hội Tân Bắc xác nhận tin giả AI về trợ cấp cho người cao tuổi](https://news.ltn.com.tw/news/NewTaipei/breakingnews/5282196) — Liberty Times, 2025, các manh mối nhận diện cụ thể
+[^7]: [Cục Xã hội Tân Bắc xác nhận tin giả AI về trợ cấp người cao tuổi](https://news.ltn.com.tw/news/NewTaipei/breakingnews/5282196) — Liberty Times, 2025, các manh mối nhận diện cụ thể
 
-[^8]: [Nghệ sĩ Vương Nhân Phủ và gia đình gặp phải lừa đảo bằng giọng nói AI](https://www.gvm.com.tw/article/100491) — Tạp chí Vision, trường hợp cụ thể tại Đài Loan về lừa đảo sao chép giọng nói (voice cloning)
+[^8]: [Nghệ sĩ Vương Nhân Phủ (Wang Jen-fu) gặp phải lừa đảo bằng giọng nói AI](https://www.gvm.com.tw/article/100491) — Tạp chí Common Wealth, trường hợp cụ thể tại Đài Loan về lừa đảo sao chép giọng nói
 
-[^9]: [Phá vụ án lừa đảo bằng giọng nói AI đầu tiên tại Đài Loan](https://www.mirrormedia.mg/story/20221201soc008) — Mirror Media, hơn 20 tình huống đối thoại của Cục Hình sự, 70 người bị lừa, một vụ lên tới NT$20 triệu
+[^9]: [Vụ án lừa đảo giọng nói AI đầu tiên tại Đài Loan được phá](https://www.mirrormedia.mg/story/20221201soc008) — Mirror Media, Cục Hình sự xử lý hơn 20 tình huống đối thoại, 70 người bị lừa, thiệt hại một vụ lên tới NT$20 triệu
 
-[^10]: [Cục An ninh Quốc gia tiết lộ 5 thủ đoạn tác chiến nhận thức của ĐCSTQ, mỗi năm có 2,31 triệu vụ tranh chấp pháp lý](https://www.storm.mg/article/11094106) — Fengmedia, 2025, bản tóm tắt công khai từ "Phân tích phương thức tác chiến nhận thức của ĐCSTQ đối với Đài Loan năm 2025" của Cục An ninh Quốc gia
+[^10]: [Cục An ninh Quốc gia tiết lộ 5 thủ đoạn chiến tranh nhận thức của ĐCSTQ, thiệt hại 2,31 triệu Đài tệ mỗi năm](https://www.storm.mg/article/11094106) — Storm Media, 2025, tóm tắt công khai từ "Phân tích các phương thức thao tác chiến tranh nhận thức của ĐCSTQ đối với Đài Loan năm 2025" của Cục An ninh Quốc gia
 
-[^11]: [IORG: Thuyết nghi ngờ Mỹ và nguồn gốc của chúng](https://iorg.tw/_en/a/press-release-20230921) — Trung tâm Nghiên cứu Môi trường Thông tin Đài Loan, nghiên cứu theo dõi 84 luận điểm
+[^11]: [Nghiên cứu về thuyết nghi ngờ Mỹ của IORG và nguồn gốc của chúng](https://iorg.tw/_en/a/press-release-20230921) — Trung tâm Nghiên cứu Môi trường Thông tin Đài Loan, nghiên cứu theo dõi 84 luận điểm
 
-[^12]: [Doublethink Lab: Khảo sát thanh thiếu niên trên TikTok 2025](https://medium.com/doublethinklab-tw/%E7%B2%BE%E6%BA%96%E6%8E%A8%E6%92%AD%E8%88%87%E8%AA%8D%E7%9F%A5%E6%BB%B2%E9%80%8F-tiktok-458e3c5f7475) — Phòng thí nghiệm Dân chủ Đài Loan, bản tóm tắt của ba báo cáo liên kết
+[^12]: [Khảo sát thanh thiếu niên trên TikTok của Doublethink Lab 2025](https://medium.com/doublethinklab-tw/%E7%B2%BE%E6%BA%96%E6%8E%A8%E6%92%AD%E8%88%87%E8%AA%8D%E7%9F%A5%E6%BB%B2%E9%80%8F-tiktok-458e3c5f7475) — Phòng thí nghiệm Dân chủ Đài Loan, bản tóm tắt của ba báo cáo liên kết
 
-[^13]: [Thẩm Bá Dương: 80% chiến tranh dư luận không liên quan đến thật giả, mà là tấn công bằng diễn ngôn](https://feja.org.tw/74059/) — Quỹ Giải thưởng Báo chí Xuất sắc, ghi chép bài phát biểu của Thẩm Bá Dương
+[^13]: [Thẩm Bá Dương: 80% chiến tranh dư luận không liên quan đến thật giả, mà là tấn công bằng diễn ngôn](https://feja.org.tw/74059/) — Quỹ Giải thưởng Tin tức Xuất sắc, ghi chép bài phát biểu của Thẩm Bá Dương
 
-[^14]: [IORG: Disinformed democracy - Nghiên cứu tin giả tại Đài Loan](https://iorg.tw/_en/a/disinformed-democracy) — Phân tích các thủ đoạn can thiệp bầu cử năm 2020, sự can thiệp của quan chức Trung Quốc là một hiện tượng mới
+[^14]: [IORG: Disinformed democracy - Nghiên cứu tin giả tại Đài Loan](https://iorg.tw/_en/a/disinformed-democracy) — Phân tích các phương thức can thiệp bầu cử năm 2020, sự can thiệp của quan chức Trung Quốc là một hiện tượng mới
 
 [^15]: [Cục An ninh Quốc gia: MC ảo AI trở thành công cụ can thiệp bầu cử của ĐCSTQ](https://www.epochtimes.com/b5/26/1/11/n14673839.htm) — The Epoch Times, tháng 01-2026, đặc điểm mới sau cuộc bầu cử Tổng thống năm 2024
 
-[^16]: [Video AI giả mạo Lại Thanh Đức "chửi thề"](https://news.ltn.com.tw/news/politics/breakingnews/5157285) — Tự do Thời báo, 2025, Đảng Dân tiến Hứa Thục Hoa chỉ trích "kẻ trục lợi từ tin giả là ĐCSTQ"
+[^16]: [AI biến đổi video Lại Thanh Đức (Lai Ching-te) "chửi thề"](https://news.ltn.com.tw/news/politics/breakingnews/5157285) — Liberty Times, 2025, Hứa Thục Hoa thuộc Dân tiến Đảng chỉ trích "kẻ trục lợi từ tin giả là ĐCSTQ"
 
-[^17]: [Threads @derek_foxx cảnh báo cách gọi các 'kỳ lân'](https://www.threads.com/@derek_foxx/post/DGPyYuIpzjK) — Threads, 2025-02-18, người dùng minh họa cách suy luận ngược từ giọng điệu và xu hướng để nhận diện các kênh khả nghi
+[^17]: [Threads @derek_foxx cảnh báo cách nhận biết kênh khả nghi qua giọng điệu](https://www.threads.com/@derek_foxx/post/DGPyYuIpzjK) — Threads, 18-02-2025, người dùng minh họa cách suy luận ngược từ ngữ điệu và xu hướng để tìm ra các kênh đáng ngờ
 
-[^18]: [Threads @derek_foxx quan sát hậu kỳ](https://www.threads.com/@derek_foxx/post/DQI5HNKCWEq/) — Các bài đăng tiếp theo ghi lại mô hình hành vi của người hâm mộ trên các kênh khả nghi
+[^18]: [Quan sát tiếp theo của Threads @derek_foxx](https://www.threads.com/@derek_foxx/post/DQI5HNKCWEq/) — Các bài đăng tiếp theo ghi lại mô hình hành vi người hâm mộ của các kênh khả nghi
 
-[^19]: [Quan sát của người dùng Threads @kuilam409](https://www.threads.com/@kuilam409/post/DXM9ZQDEuK1) — Một người dùng khác liệt kê các chủ đề gây tranh cãi thường gặp của các kênh này
+[^19]: [Quan sát của người dùng Threads @kuilam409](https://www.threads.com/@kuilam409/post/DXM9ZQDEuK1) — Một người dùng khác liệt kê các chủ đề tranh cãi thường gặp của các kênh này
 
-[^20]: [Steve Kramer thừa nhận giả mạo giọng nói Biden trong cuộc gọi tự động tại bầu cử sơ bộ New Hampshire](https://www.nbcnews.com/politics/2024-election/steve-kramer-admitted-deepfaking-bidens-voice-new-hampshire-primary-rcna153626) — NBC News, 2024, chi tiết tư pháp của một trường hợp tại Hoa Kỳ
+[^20]: [Steve Kramer thừa nhận làm giả giọng nói của Biden trong cuộc gọi tự động tại vòng sơ bộ New Hampshire](https://www.nbcnews.com/politics/2024-election/steve-kramer-admitted-deepfaking-bidens-voice-new-hampshire-primary-rcna153626) — NBC News, 2024, chi tiết tư pháp về trường hợp tại Hoa Kỳ
 
 [^21]: [Tranh cãi về nội dung khiêu dâm deepfake của Taylor Swift](https://en.wikipedia.org/wiki/Taylor_Swift_deepfake_pornography_controversy) — Wikipedia, sự kiện năm 2024 và việc thúc đẩy lập pháp Đạo luật DEFIANCE
 
-[^22]: [Đạo luật TAKE IT DOWN](https://en.wikipedia.org/wiki/TAKE_IT_DOWN_Act) — Wikipedia, ngày 19-05-2025 ông Trump đã ký ban hành, bắt buộc các nền tảng phải gỡ bỏ hình ảnh thân mật không có sự đồng thuận
+[^22]: [Đạo luật TAKE IT DOWN](https://en.wikipedia.org/wiki/TAKE_IT_DOWN_Act) — Wikipedia, có hiệu lực sau khi Trump ký vào ngày 19-05-2025, buộc các nền tảng gỡ bỏ hình ảnh thân mật không tự nguyện
 
-[^23]: [Đạo luật DEFIANCE S.1837 tại Thượng viện](https://www.congress.gov/bill/119th-congress/senate-bill/1837) — Quốc hội Hoa Kỳ, tháng 01-2026 đã được Thượng viện nhất trí thông qua
+[^23]: [Đạo luật DEFIANCE S.1837 tại Thượng viện](https://www.congress.gov/bill/119th-congress/senate-bill/1837) — Quốc hội Hoa Kỳ, được Thượng viện nhất trí thông qua vào tháng 01-2026
 
-[^24]: [YouTuber Đài Loan phát hành phim tài liệu phần tiếp theo vạch trần chiến thuật mặt trận thống nhất của ĐCSTQ](https://www.voachinese.com/a/taiwanese-youtuber-releases-sequel-documentary-exposing-ccp-s-united-front-tactics-122824/7917109.html) — VOA tiếng Trung, tháng 12-2024, lượt xem phần tiếp theo + chi tiết về sự phản phệ đối với Trần Bách Nguyên
+[^24]: [YouTuber Đài Loan phát hành phim tài liệu phần tiếp theo vạch trần chiến thuật mặt trận thống nhất của ĐCSTQ](https://www.voachinese.com/a/taiwanese-youtuber-releases-sequel-documentary-exposing-ccp-s-united-front-tactics-122824/7917109.html) — VOA Trung văn, tháng 12-2024, chi tiết về lượt xem tập sau + sự phản pháo của Trần Bách Nguyên
 
-[^25]: [Phim tài liệu của Bát Hoàng vạch trần chiến thuật thống nhất của ĐCSTQ, Ủy ban Công vụ Đài Loan phản hồi sẽ kiểm tra nghiêm ngặt](https://news.ltn.com.tw/news/politics/breakingnews/4907609) — Tự do Thời báo, nội dung phim tuyên bố có 200.000 người Đài Loan làm chứng minh thư Trung Quốc
+[^25]: [Phim tài liệu của Bát Hoàng vạch trần thống nhất của ĐCSTQ; Ủy ban Công vụ Đài Loan đáp trả sẽ kiểm tra nghiêm ngặt](https://news.ltn.com.tw/news/politics/breakingnews/4907609) — Liberty Times, tuyên bố trong phim rằng có 200.000 người Đài Loan mang chứng minh thư Trung Quốc
 
-[^26]: [Thẩm Bá Dương Wikipedia](https://zh.wikipedia.org/wiki/%E6%B2%88%E4%BC%AF%E6%B4%8B) — Quy mô của Học viện Hắc Hùng, khoản quyên góp 600 triệu NT$ của Tào Hưng Thành, học vấn và kinh nghiệm
+[^26]: [Thẩm Bá Dương Wikipedia](https://zh.wikipedia.org/wiki/%E6%B2%88%E4%BC%AF%E6%B4%8B) — Quy mô của Học viện Gấu Đen, khoản quyên góp 600 triệu của Tào Hưng Thành, học vấn và kinh nghiệm
 
 [^27]: [Trang web chính thức của IORG](https://iorg.tw/_en) — Bối cảnh thành lập và phạm vi nghiên cứu của Trung tâm Nghiên cứu Môi trường Thông tin Đài Loan
 
-[^28]: [Văn phòng Công vụ Đài Loan - Trung Quốc công bố danh sách "phần tử Đài độc ngoan cố"](http://www.gwytb.gov.cn/xwdt/xwfb/wyly/202410/t20241014_12656119.htm) — Văn phòng Công vụ Đài Loan - Trung Quốc, 14-10-2024, Thẩm Bá Dương bị liệt vào danh sách
+[^28]: [Văn phòng Công tác Đài Loan và Hồng Kông thông báo danh sách "phần tử Đài độc ngoan cố"](http://www.gwytb.gov.cn/xwdt/xwfb/wyly/202410/t20241014_12656119.htm) — Văn phòng Công tác Đài Loan và Hồng Kông, 14-10-2024, Thẩm Bá Dương bị đưa vào danh sách
 
-[^29]: [CCTV bóc trần Thẩm Bá Dương trong gần 8 phút, đe dọa bắt giữ trên toàn cầu](https://news.ltn.com.tw/news/politics/breakingnews/5239735) — Tự do Thời báo, tháng 10-2025, phản hồi của Thẩm Bá Dương về quan điểm "một bên một nước"
+[^29]: [CCTV vạch trần Thẩm Bá Dương trong gần 8 phút, đe dọa bắt giữ toàn cầu](https://news.ltn.com.tw/news/politics/breakingnews/5239735) — Liberty Times, tháng 10-2025, phản hồi của Thẩm Bá Dương về vấn đề "một bên một nước"
 
-[^30]: [Sự kiện Lâm Vĩ Phong giả gái: Người viết thuê thân xanh đăng bài ủng hộ Trung Quốc trên PTT](https://news.ltn.com.tw/news/society/breakingnews/3545245) — Tự do Thời báo, 2021, trường hợp thao túng thông tin tại Đài Loan
+[^30]: [Sự kiện Lâm Vĩ Phong (Lin Wei-feng) giả dạng: Người viết thuê thân Xanh đăng bài ủng hộ Trung Quốc trên PTT](https://news.ltn.com.tw/news/society/breakingnews/3545245) — Liberty Times, 2021, trường hợp thao tác thông tin bản địa tại Đài Loan
 
-[^31]: [Đội quân mạng 1450](https://zh.wikipedia.org/zh/1450%E7%B6%B2%E8%BB%8D) — Wikipedia, trình bày song song các phiên bản chính thống và phiên bản của phe đối lập về thuật ngữ 1450
+[^31]: [Đội quân mạng 1450](https://zh.wikipedia.org/zh/1450%E7%B6%B2%E8%BB%8D) — Wikipedia, trình bày song song các phiên bản chính thức và của phe đối lập về thuật ngữ 1450
 
-[^32]: [Học giả chỉ trích việc gắn nhãn của phe Xanh: Trường hợp sai sót liên quan đến 47 tài khoản](https://www.thenewslens.com/article/177909) — 關鍵評論網 (Koments), các tranh cãi về đội ngũ cánh hữu của các đảng phái khác và việc gắn nhãn chính trị
+[^32]: [Học giả chỉ trích việc gắn nhãn phe Xanh; trường hợp nhầm lẫn của 47 tài khoản](https://www.thenewslens.com/article/177909) — udn Critical Knowledge, các tranh cãi về phe cánh và việc gắn nhãn của các đảng phái khác
 
-[^33]: [Thẩm Bá Dương truy tìm nguồn gốc sự kiện sân bay Kansai năm 2019](https://newtalk.tw/news/view/2019-12-02/334745) — Newtalk, bài diễn thuyết công khai của Thẩm Bá Dương tiết lộ nguồn gốc từ Weibo Trung Quốc
+[^33]: [Thẩm Bá Dương: Truy tìm nguồn gốc sự kiện sân bay Kansai năm 2019](https://newtalk.tw/news/view/2019-12-02/334745) — Newtalk, bài phát biểu công khai của Thẩm Bá Dương tiết lộ nguồn gốc từ Weibo Trung Quốc
 
-[^34]: [Phiên tòa sơ thẩm vụ Dương Huệ Như vào tháng 6: PTT định hướng dư luận](https://www.cna.com.tw/news/firstnews/202111120033.aspx) — 中央社 (CNA), ngày 12-11-2021, chi tiết về việc huy động trong nhóm LINE 「Cao Hùng tổ」 chỉ trong một phút
+[^34]: [Phiên tòa sơ thẩm vụ Dương Huệ Như (Yang Hui-ju) kéo dài 6 tháng: PTT dẫn dắt dư luận](https://www.cna.com.tw/news/firstnews/202111120033.aspx) — CNA, 12-11-2021, chi tiết về việc huy động trong một phút của nhóm LINE "Cao Hùng"
 
-[^35]: [Tô Khải Thành - Wikipedia](https://zh.wikipedia.org/zh-hant/%E8%98%87%E5%95%9F%E8%AA%A0) — Nội dung di chúc và trình tự sự kiện: Mục từ Wikipedia
+[^35]: [Tô Khải Thành (Su Chi-cheng) Wikipedia](https://zh.wikipedia.org/zh-hant/%E8%98%87%E5%95%9F%E8%AA%A0) — Nội dung di chúc, trình tự sự kiện: Mục Wikipedia
 
-[^36]: [Phán quyết sơ thẩm vụ án sân bay Kansai của Dương Huệ Như](https://www.cna.com.tw/news/firstnews/202111120033.aspx) — 中央社 (CNA), cùng nguồn với [^34]
+[^36]: [Phán quyết sơ thẩm vụ án sân bay Kansai của Dương Huệ Như](https://www.cna.com.tw/news/firstnews/202111120033.aspx) — Báo cáo của CNA về kết quả phán quyết sơ thẩm vụ án sân bay Kansai của Dương Huệ Như
 
-[^37]: [Nuôi đội quân mạng nhục mạ Văn phòng đại diện tại Osaka, Dương Huệ Như được tuyên miễn truy tố](https://www.ettoday.net/news/20250221/2912746.htm) — ETtoday, ngày 21-02-2025, xác định việc miễn truy tố sau khi Tòa án Hiến pháp tuyên bố tội nhục mạ chức vụ là vi hiến
+[^37]: [Nuôi đội quân mạng nhục mạ Văn phòng Osaka, Dương Huệ Như được tuyên miễn truy tố](https://www.ettoday.net/news/20250221/2912746.htm) — ETtoday, 21-02-2025, sau khi Tòa án Hiến pháp tuyên tội nhục mạ chức vụ là vi hiến, việc miễn truy tố đã được xác định
 
-[^38]: [Trương Kỳ Lộc thuộc Đảng Nhân dân: Việc chỉ trích bằng cách gắn nhãn có thể là chiến dịch tác chiến nhận thức của phe Xanh](https://udn.com/news/story/10930/5610468) — 聯合新聞網 (UDN), năm 2021, lập trường của Đảng Nhân dân
+[^38]: [Trương Kỳ Lộc (Chang Chi-lu) của Đảng Dân chúng: Chỉ trích gắn nhãn có thể là chiến tranh nhận thức của phe Xanh](https://udn.com/news/story/10930/5610468) — udn News, 2021, lập trường của Đảng Dân chúng
 
-[^39]: [Tranh cãi về Dự luật Dịch vụ Trung gian Kỹ thuật số](https://zh.wikipedia.org/zh-hant/%E6%95%B8%E4%BD%8D%E4%B8%AD%E4%BB%8B%E6%9C%8D%E5%8B%99%E6%B3%95%E7%88%AD%E8%AD%B0%E4%BA%8B%E4%BB%B6) — Wikipedia, trình tự đầy đủ về việc rút lại Dự luật Dịch vụ Trung gian Kỹ thuật số vào năm 2022
+[^39]: [Tranh cãi về Luật Dịch vụ Trung gian Kỹ thuật số](https://zh.wikipedia.org/zh-hant/%E6%95%B8%E4%BD%8D%E4%B8%AD%E4%BB%8B%E6%9C%8D%E5%8B%99%E6%B3%95%E7%88%AD%E8%AD%B0%E4%BA%8B%E4%BB%B6) — Wikipedia, trình tự đầy đủ việc rút lại dự luật năm 2022
 
-[^40]: [Meta ước tính 10% doanh thu năm 2024 đến từ quảng cáo lừa đảo và gian lận](https://www.cnbc.com/2025/11/06/meta-reportedly-projected-10percent-of-2024-sales-came-from-scam-fraud-ads.html) — CNBC dẫn nguồn Reuters, ngày 06-11-2025, con số 16 tỷ USD, ngưỡng 95%, quy định xác thực bắt buộc theo luật pháp Đài Loan và Singapore
+[^40]: [Meta ước tính 10% doanh thu năm 2024 đến từ quảng cáo lừa đảo và gian lận](https://www.cnbc.com/2025/11/06/meta-reportedly-projected-10percent-of-2024-sales-came-from-scam-fraud-ads.html) — CNBC dẫn nguồn Reuters, 06-11-2025, NT$16 tỷ USD, ngưỡng 95%, yêu cầu xác minh pháp lý bắt buộc tại Đài Loan và Singapore
 
-[^41]: [Bộ Y tế và Phúc lợi: Xử phạt bác sĩ giả mạo bằng AI theo Luật Bác sĩ](https://www.cna.com.tw/news/ahel/202512280182.aspx) — 中央社 (CNA), ngày 28-12-2025, kế hoạch hợp tác liên bộ
+[^41]: [Bộ Y tế và Phúc lợi: Xử phạt bác sĩ giả mạo AI theo Luật Bác sĩ](https://www.cna.com.tw/news/ahel/202512280182.aspx) — CNA, 28-12-2025, kế hoạch hợp tác liên bộ
 
-[^42]: [Bộ Y tế và Phúc lợi nghiên cứu tăng cường thực thi pháp luật đối với nội dung AI](https://technews.tw/2025/12/29/ai-doctor-dispute) — TechNews, ngày 29-12-2025, mô phỏng mô hình Hoa Kỳ về việc công khai danh tính bác sĩ
+[^42]: [Bộ Y tế và Phúc lợi nghiên cứu tăng cường thực thi pháp luật đối với nội dung AI](https://technews.tw/2025/12/29/ai-doctor-dispute) — TechNews, 29-12-2025, mô phỏng mô hình Hoa Kỳ để tiết lộ danh tính bác sĩ
 
-[^43]: [Bộ Kỹ thuật số bắt đầu thử nghiệm trang web tra cứu báo cáo chống lừa đảo](https://www.ithome.com.tw/news/164718) — iThome, năm 2024, triết lý chính sách về cấu trúc phân luồng 「dùng AI đối kháng AI」 và việc các tổ chức phi chính phủ (NGO) đảm nhiệm vai trò thành viên ủy ban tin giả
+[^43]: [Bộ Kỹ thuật số bắt đầu thử nghiệm trang web tra cứu báo cáo lừa đảo](https://www.ithome.com.tw/news/164718) — iThome, 2024, cấu trúc phân luồng "dùng AI chống lại AI", triết lý chính sách về việc các tổ chức phi chính phủ (NGO) làm thành viên ủy ban tin giả
 
-[^44]: [Hoàng Ngạn Nam từ chức để trở lại Viện Nghiên cứu Trung ương sau khi hết thời hạn biệt phái](https://newtalk.tw/news/view/2025-08-22/989343) — Newtalk, ngày 22-08-2025
+[^44]: [Hoàng Ngạn Nam (Huang Yen-nan) xin từ chức để trở về làm việc tại Viện Nghiên cứu Trung ương sau khi hết thời hạn biệt phái](https://newtalk.tw/news/view/2025-08-22/989343) — Newtalk, 22-08-2025
 
-[^45]: [Tình trạng hạn chế pháp lý của TikTok tại Đài Loan](https://moda.gov.tw/press/clarification/3473) — Văn bản làm rõ của Bộ Phát triển Kỹ thuật số, cấm sử dụng trong khu vực công so với việc không hạn chế đối với người dân bình thường
+[^45]: [Tình trạng hạn chế pháp lý của TikTok tại Đài Loan](https://moda.gov.tw/press/clarification/3473) — Bản làm rõ của Bộ Phát triển Kỹ thuật số, cấm trong khu vực công vs. không hạn chế đối với người dân bình thường
 
-[^46]: [Quy định đối với TikTok trong Dự thảo Luật Phòng chống Nguy cơ từ Tội phạm Lừa đảo](https://www.thenewslens.com/article/177703) — Kompas bình luận, về các điều khoản liên quan đến người đại diện theo pháp luật và việc chặn trang web
+[^46]: [Quy định đối với TikTok trong Dự thảo Luật Phòng chống Nguy hại từ Tội phạm Lừa đảo](https://www.thenewslens.com/article/177703) — udn Critical Knowledge, các điều khoản về người đại diện pháp luật và phong tỏa trang web
 
-[^47]: [Trang web chính thức của C2PA](https://c2pa.org/) — Liên minh về tính xác thực nội dung, thành viên Ban chỉ đạo
+[^47]: [Trang web chính thức của C2PA](https://c2pa.org/) — Liên minh về Tính xác thực Nội dung, thành viên hội đồng chỉ đạo
 
-[^48]: [OpenAI gia nhập Ban chỉ đạo C2PA](https://spec.c2pa.org/post/openai_pr/) — C2PA chính thức, DALL-E 3 tích hợp Content Credentials
+[^48]: [OpenAI gia nhập Hội đồng chỉ đạo C2PA](https://spec.c2pa.org/post/openai_pr/) — C2PA chính thức, DALL-E 3 tích hợp Content Credentials
 
-[^49]: [Pixel 10 mang Content Credentials của C2PA đến với hình ảnh](https://security.googleblog.com/2025/09/pixel-android-trusted-images-c2pa-content-credentials.html) — Google Security Blog, 10-09-2025, đạt Mức độ đảm bảo (Assurance Level) 2
+[^49]: [Pixel 10 mang Content Credentials của C2PA đến với hình ảnh](https://security.googleblog.com/2025/09/pixel-android-trusted-images-c2pa-content-credentials.html) — Google Security Blog, 10-09-2025, đạt Mức độ Đảm bảo (Assurance Level) 2
 
-[^50]: [Tổng kết năm 2025 của TFC](https://tfc-taiwan.org.tw/2025-annual-review/) — Thống kê sản lượng hàng năm của Trung tâm Kiểm chứng Sự thật Đài Loan (tại thời điểm hoàn thành bản thảo trang web tạm thời không ổn định, URL chính xác)
+[^50]: [TFC Tổng kết năm 2025](https://tfc-taiwan.org.tw/2025-annual-review/) — Thống kê sản lượng hàng năm của Trung tâm Kiểm chứng Sự thật Đài Loan (tại thời điểm hoàn thành bản thảo, trang web tạm thời không ổn định, URL vẫn chính xác)
 
-[^51]: [Cofacts Thật hay Giả](https://cofacts.tw/) — Bot LINE kiểm chứng thông tin theo hình thức crowdsourcing của cộng đồng g0v
+[^51]: [Cofacts Thật hay Giả](https://cofacts.tw/) — LINE bot kiểm chứng dựa trên cộng đồng của g0v
 
-[^52]: [MyGoPen Mạch Cách Phiến](https://www.mygopen.com/) — Dịch vụ kiểm chứng có thể tra cứu bốn loại phương tiện: văn bản, hình ảnh, video và âm thanh
+[^52]: [MyGoPen Mạch Cách Phiến (Đừng lừa nữa)](https://www.mygopen.com/) — Dịch vụ kiểm chứng có thể tra cứu bốn loại phương tiện: văn bản, hình ảnh, video và âm thanh
 
-[^53]: [Xác minh tin nhắn LINE](https://fact-checker.line.me/) — LINE chính thức tích hợp cổng truy cập của bốn nền tảng kiểm chứng lớn
+[^53]: [Xác minh tin nhắn LINE](https://fact-checker.line.me/) — Cổng tích hợp của LINE với bốn nền tảng kiểm chứng lớn
 
-[^54]: [Viện Nghiên cứu An ninh Quốc phòng](https://indsr.org.tw/) — Thành lập ngày 01-05-2018, thiết lập Viện Nghiên cứu An ninh mạng và Diễn tập Quyết sách
+[^54]: [Viện Nghiên cứu An ninh Quốc phòng](https://indsr.org.tw/) — Thành lập ngày 01-05-2018, có Viện nghiên cứu về an ninh mạng và diễn tập quyết sách
 
-[^55]: [Sự phụ thuộc vào LINE của người cao tuổi và lừa đảo thông tin](https://www.commonhealth.com.tw/article/83033) — Tạp chí Health, với 18 triệu người dùng, 90% độ tuổi từ 40-65 có sử dụng
+[^55]: [Sự phụ thuộc vào LINE ở người cao tuổi và lừa đảo thông tin](https://www.commonhealth.com.tw/article/83033) — Tạp chí Health, 18 triệu người dùng, 90% độ tuổi 40-65 có sử dụng
 
-[^56]: [Điều tra về trang tin rác (Content Farm): Người cao tuổi chủ động kiểm chứng](https://www.twreporter.org/a/information-warfare-business-disinformation-fake-news-behind-line-groups) — The Reporter, 30% người cao tuổi chủ động báo cáo vi phạm
+[^56]: [Khảo sát về trang tin rác (Content Farm): Người cao tuổi chủ động kiểm chứng](https://www.twreporter.org/a/information-warfare-business-disinformation-fake-news-behind-line-groups) — The Reporter, 30% người cao tuổi chủ động báo cáo
 
-[^57]: [Năng lực hiểu biết thuật toán phản biện (Critical Algorithmic Literacy)](https://rcais.medium.com/ai%E4%BD%9C%E7%82%BA%E5%AA%92%E4%BB%8B-%E8%A9%A6%E8%AB%96%E6%89%B9%E5%88%A4%E6%BC%94%E7%AE%97%E6%B3%95%E7%B4%A0%E9%A4%8A-critical-algorithmic-literacy-%E7%9A%84%E5%85%A7%E6%B6%B5-dde8235a0a4e) — Trung tâm Nghiên cứu Xã hội AI RCAIS thuộc Đại học Đông Ngô
+[^57]: [Năng lực hiểu biết thuật toán phê phán (Critical Algorithmic Literacy)](https://rcais.medium.com/ai%E4%BD%9C%E7%82%BA%E5%AA%92%E4%BB%8B-%E8%A9%A6%E8%AB%96%E6%89%B9%E5%88%A4%E6%BC%94%E7%AE%97%E6%B3%95%E7%B4%A0%E9%A4%8A-critical-algorithmic-literacy-%E7%9A%84%E5%85%A7%E6%B6%B5-dde8235a0a4e) — Trung tâm Nghiên cứu Xã hội AI RCAIS, Đại học Đông Ngô
 
-[^58]: [StopFake và NAFO: Các tổ chức dân sự tự phát tại Ukraine](https://www.twreporter.org/a/russian-invasion-of-ukraine-2022-stopfake) — The Reporter, các biện pháp phản công cấp chiến thuật của dân sự sau năm 2022
+[^58]: [StopFake và NAFO: Các tổ chức dân sự tự phát tại Ukraine](https://www.twreporter.org/a/russian-invasion-of-ukraine-2022-stopfake) — The Reporter, các biện pháp phản kháng cấp chiến thuật của dân sự sau năm 2022
 
-[^59]: [Nghĩa vụ minh bạch theo Điều 50 của Đạo luật AI EU](https://artificialintelligenceact.eu/article/50/) — Đạo luật AI của Liên minh Châu Âu, nghĩa vụ dán nhãn deepfake và nội dung do AI tạo ra
+[^59]: [EU AI Act Điều 50: Nghĩa vụ minh bạch](https://artificialintelligenceact.eu/article/50/) — Đạo luật AI của EU, nghĩa vụ gắn nhãn deepfake và nội dung do AI tạo ra
 
-[^60]: [Bộ Quy tắc Thực hành của EU về tính minh bạch trong nội dung AI](https://digital-strategy.ec.europa.eu/en/policies/code-practice-ai-generated-content) — Ủy ban Châu Âu, trình tự thời gian của bộ quy tắc ứng xử về tính minh bạch
+[^60]: [EU Code of Practice for Transparency in AI Content](https://digital-strategy.ec.europa.eu/en/policies/code-practice-ai-generated-content) — Ủy ban Châu Âu, trình tự thời gian của bộ quy tắc ứng xử về tính minh bạch
 
-[^61]: [Vụ án tổ chức tội phạm xuyên quốc gia Tập đoàn Thái Tử](https://zh.wikipedia.org/zh-hant/%E5%A4%AA%E5%AD%90%E9%9B%86%E5%9C%98%E8%B7%A8%E5%9C%8B%E7%8A%AF%E7%BD%AA%E7%B5%84%E7%B9%94%E6%A1%88) — Wikipedia, 2025-10-14; các lệnh trừng phạt từ Mỹ và Anh, 15 tỷ Bitcoin và chi tiết về việc tịch thu tại Đài Loan
+[^61]: [Vụ án tổ chức tội phạm xuyên quốc gia Tập đoàn Thái Tử (Prince Group)](https://zh.wikipedia.org/zh-hant/%E5%A4%AA%E5%AD%90%E9%9B%86%E5%9C%98%E8%B7%A8%E5%9C%8B%E7%8A%AF%E7%BD%AA%E7%B5%84%E7%B9%94%E6%A1%88) — Wikipedia, Mỹ và Anh trừng phạt vào 14-10-2025, 15 tỷ Bitcoin, chi tiết tịch thu tại Đài Loan
 
-[^62]: [Sơ thảo mô hình tác chiến lĩnh vực nhận thức của Trung Quốc: Lấy cuộc bầu cử Đài Loan năm 2020 làm ví dụ](https://www.airitilibrary.com/Article/Detail/15601696-202101-202103190013-202103190013-1-65) — Thẩm Bá Dương, 《Tạp chí Quý của Quỹ Viễn Cảnh》 tập 22 số 1, 2021-01, trang 1-65; phần tóm tắt liệt kê mô hình Kim cương, khoảng 320.000 dữ liệu từ tháng 5 năm 2019 đến tháng 1 năm 2020 và bốn loại hình thức
+[^62]: [Sơ lược về mô hình chiến tranh nhận thức của Trung Quốc: Lấy cuộc bầu cử Đài Loan năm 2020 làm ví dụ](https://www.airitilibrary.com/Article/Detail/15601696-202101-202103190013-202103190013-1-65) — Thẩm Bá Dương, "Tạp chí Quý của Quỹ Viễn Cảnh" Tập 22 Số 1, 2021-01, trang 1-65, tóm tắt liệt kê mô hình Kim cương, khoảng 320.000 dữ liệu từ tháng 5-2019 đến tháng 1-2020 và bốn loại mô hình
 
-[^63]: [Thẩm Bá Dương: Giải mã chiến tranh thông tin của Trung Quốc dưới đại dịch](https://news.pts.org.tw/article/777255) — Tin tức PNN, 2020-06-19; phóng viên tổng hợp phân tích từ bài giảng tháng 6 năm 2020 của Thẩm Bá Dương, giải thích nội dung của bốn hình thức: tuyên truyền đối ngoại, 'hồng phấn', trang trại thông tin và sự phối hợp
+[^63]: [Thẩm Bá Dương: Giải mã chiến tranh thông tin của Trung Quốc dưới bối cảnh đại dịch](https://news.pts.org.tw/article/777255) — Tin tức PNN (PTS), 19-06-2020, phóng viên tổng hợp phân tích từ bài giảng tháng 6-2020 của Thẩm Bá Dương, giải thích nội dung về bốn mô hình: tuyên truyền đối ngoại, 'pink' (hồng), trang tin rác và cộng tác
 
-[^64]: [Lời chứng bằng văn bản của Puma Shen](https://www.uscc.gov/sites/default/files/2023-03/Puma_Shen_Testimony.pdf) — Ủy ban Kiểm soát Kinh tế và An ninh Mỹ-Trung, 2023-03-23; trang 7 đến 8 giải thích về khung 3I cùng các dòng thông tin, dòng tiền và dòng người; trang 7 lưu ý rằng lượng lớn thông tin giả không nhất thiết đồng nghĩa với việc mọi người đều bị ảnh hưởng
+[^64]: [Lời chứng văn bản của Puma Shen](https://www.uscc.gov/sites/default/files/2023-03/Puma_Shen_Testimony.pdf) — Ủy ban Kiểm tra Kinh tế và An ninh Mỹ-Trung, 23-03-2023, trang 7 đến 8 giải thích khung 3I cùng dòng chảy thông tin, dòng chảy tiền tệ và dòng chảy con người; trang 7 lưu ý rằng lượng lớn tin giả không nhất thiết đồng nghĩa với việc mọi người đều bị ảnh hưởng
 
-[^65]: [Dòng người, dòng tiền, dòng thông tin: Phân tích phương thức tác chiến nhận thức của ĐCSTQ và cách ứng phó từ cuộc chiến Nga-Ukraine: Phỏng vấn chuyên sâu Thẩm Bá Dương (Bản ghi chép nguyên văn)](https://tfc-taiwan.org.tw/migration_article_105515_7933/) — Trung tâm Kiểm chứng Sự thật Đài Loan đăng tải nội dung phỏng vấn từ chương trình 《Phân biệt Tin thật - Giả》 của Đài Phát thanh Giáo dục Quốc gia, phát sóng ngày 2022-07-24, bản ghi chép được đăng vào 2022-07-26 và cập nhật vào 2022-11-16; Thẩm Bá Dương giải thích về dòng người, dòng tiền và dòng thông tin
+[^65]: [Dòng chảy con người, dòng chảy tiền tệ, dòng chảy thông tin - Phân tích thủ đoạn chiến tranh nhận thức của ĐCSTQ và cách ứng phó từ cuộc chiến Nga-Ukraine: Phỏng vấn Thẩm Bá Dương (Bản ghi nguyên văn)](https://tfc-taiwan.org.tw/migration_article_105515_7933/) — Trung tâm Kiểm chứng Sự thật Đài Loan đăng tải bài phỏng vấn chương trình "Tin tức Thật Giả" của Đài Phát thanh Giáo dục Quốc gia, phát sóng 24-07-2022, bản ghi nguyên văn đăng ngày 26-07-2022 và cập nhật ngày 16-11-2022, Thẩm Bá Dương giải thích về dòng chảy con người, tiền tệ và thông tin
+
+[^66]: [Bão "Enagi" tàn phá Nhật Bản, khiến 10 người chết và hơn 300 người bị thương](https://news.pts.org.tw/article/405392) — PTS News, 05-09-2018, viết về việc bão Enagi đổ bộ vào Nhật Bản vào trưa ngày thứ 4, lúc 1 giờ rưỡi chiều hôm đó nước biển tràn vào sân bay Kansai và đến 3 giờ thì tuyên bố đóng cửa

@@ -24,7 +24,8 @@ BSD find 沒有 -newermt）。`knowledge/` 是 SSOT 且永遠跟 HEAD 同步，�
   2. 圖片與靜態資產路徑（/images/ /article-images/ /assets/ …）另有工具管，跳過
   3. `/lang/分類/slug` → `knowledge/<lang>/<分類>/<slug>.md` 在不在（分類段不分大小寫）
   4. `/分類/中文名` → `knowledge/<分類>/<中文名>.md` 在不在
-  5. 判不出來的一律不報（寧可漏報也不誤報，同 cross_link_localizer 的紀律）
+  5. `config/redirects-generated.json` 裡有對應文章的舊路徑也可用
+  6. 判不出來的一律不報（寧可漏報也不誤報，同 cross_link_localizer 的紀律）
 
 用法：
   python3 scripts/tools/lang-sync/internal-link-check.py <檔案...>
@@ -54,15 +55,15 @@ ASSET = re.compile(r"^/(images|article-images|assets|og-images|_astro|api|fonts)
 NON_ARTICLE_ROOTS = {
     "about", "assets", "bench", "budget", "changelog", "companies", "contribute",
     "dashboard", "data", "elections", "embed", "explore", "feedback-uxtest", "fork-graph",
-    "graph", "health", "housing", "income", "industry", "latest", "lifetree", "map", "mcp",
+    "gallery", "graph", "health", "housing", "income", "industry", "latest", "lifetree", "map", "mcp",
     "names", "opendata", "projects", "resources",
     "search", "semiont", "soundscape", "taiwan-shape", "terminology", "timeline",
     "tools", "topics",
 }
 
 
-def _index() -> tuple[dict, dict]:
-    """(語言 → {slug 小寫: 路徑}, 中文檔名 → 路徑)。從 knowledge/ 直接建，跟 HEAD 同步。"""
+def _index() -> tuple[dict, set, set]:
+    """索引各語文章、中文文章，以及指向已存在文章的 Astro 轉址。"""
     per_lang: dict[str, set] = {}
     zh: set = set()
     for f in KNOWLEDGE.rglob("*.md"):
@@ -74,7 +75,21 @@ def _index() -> tuple[dict, dict]:
             per_lang.setdefault(parts[0], set()).add((parts[1].lower(), f.stem.lower()))
         else:
             zh.add((parts[0].lower(), f.stem))
-    return per_lang, zh
+    redirect_paths = set()
+    redirects_file = REPO / "config" / "redirects-generated.json"
+    if redirects_file.is_file():
+        article_paths = {f"/{category}/{slug}" for category, slug in zh}
+        article_paths.update(
+            f"/{lang}/{category}/{slug}"
+            for lang, routes in per_lang.items()
+            for category, slug in routes
+        )
+        redirects = json.loads(redirects_file.read_text(encoding="utf-8"))
+        for source, target in redirects.items():
+            if target.removesuffix("/") in article_paths:
+                route = source.removesuffix("/")
+                redirect_paths.update((route, urllib.parse.quote(route)))
+    return per_lang, zh, redirect_paths
 
 
 def _zh_source(f: Path) -> Path | None:
@@ -88,7 +103,7 @@ def _zh_source(f: Path) -> Path | None:
 
 
 def check_file(f: Path, idx) -> list[tuple[str, str]]:
-    per_lang, zh = idx
+    per_lang, zh, redirect_paths = idx
     dead = []
     text = f.read_text(encoding="utf-8", errors="ignore")
     for m in LINK.finditer(text):
@@ -101,6 +116,7 @@ def check_file(f: Path, idx) -> list[tuple[str, str]]:
         root = seg[1].lower() if seg[0] in LANGS else seg[0].lower()
         if root in NON_ARTICLE_ROOTS:
             continue  # 不是文章路由，不歸這支管
+        is_redirect = url.removesuffix("/") in redirect_paths
         if seg[0] in LANGS:
             lang, cat, slug = seg[0], seg[1].lower(), seg[-1].lower()
             # 大小寫要單獨報。站上分類目錄一律小寫，`/en/People/x/` 在 case-sensitive
@@ -111,11 +127,11 @@ def check_file(f: Path, idx) -> list[tuple[str, str]]:
                 dead.append((url, f"分類段有大寫（{seg[1]}）——case-sensitive 主機上是 404，"
                                   f"應為 {seg[1].lower()}"))
                 continue
-            if (cat, slug) not in per_lang.get(lang, set()):
+            if (cat, slug) not in per_lang.get(lang, set()) and not is_redirect:
                 dead.append((url, f"knowledge/{lang}/ 沒有 {cat}/{slug}.md"))
         else:
             cat, name = seg[0].lower(), seg[-1]
-            if (cat, name) not in zh:
+            if (cat, name) not in zh and not is_redirect:
                 dead.append((url, f"knowledge/ 沒有 {seg[0]}/{name}.md"))
     return dead
 

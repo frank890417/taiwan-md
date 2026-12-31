@@ -20,7 +20,7 @@
         "zh-TW": "總人口",
         "en": "Population"
       },
-      "value": 23213251,
+      "value": 23197511,
       "format": "count",
       "decimals": 1,
       "unit": {
@@ -28,10 +28,10 @@
         "en": "people"
       },
       "period": {
-        "zh-TW": "2026 年 9 月底",
-        "en": "end of September 2026"
+        "zh-TW": "2026 年 11 月底",
+        "en": "end of November 2026"
       },
-      "asOf": "2026-09-30",
+      "asOf": "2026-11-30",
       "compare": {
         "value": 23603121,
         "period": {
@@ -63,8 +63,8 @@
       "basis": "official",
       "cadence": "monthly",
       "insight": {
-        "zh-TW": "2019 年底到頂之後起伏往下，比高點少了大約 39 萬人。",
-        "en": "Past its peak at the end of 2019 and drifting down since, about 390,000 below the high."
+        "zh-TW": "2019 年底到頂之後起伏往下，比高點少了大約 41 萬人。",
+        "en": "Past its peak at the end of 2019 and drifting down since, about 410,000 below the high."
       },
       "why": {
         "zh-TW": "2015 到 2025 年，總人口只少了 19 萬人，組成換得更兇：15 到 64 歲的人少了 142 萬，65 歲以上多了 173 萬。繳稅、繳保費的人變少，需要照顧的人變多。",
@@ -261,14 +261,14 @@
         "zh-TW": "65 歲以上人口占比",
         "en": "Share of population aged 65+"
       },
-      "value": 20.7,
+      "value": 20.88,
       "format": "percent",
       "decimals": 2,
       "period": {
-        "zh-TW": "2026 年 9 月底",
-        "en": "end of September 2026"
+        "zh-TW": "2026 年 11 月底",
+        "en": "end of November 2026"
       },
-      "asOf": "2026-09-30",
+      "asOf": "2026-11-30",
       "compare": {
         "value": 12.51,
         "period": {
@@ -300,8 +300,8 @@
       "basis": "official",
       "cadence": "monthly",
       "insight": {
-        "zh-TW": "2025 年 12 月底跨過 20%，台灣進入超高齡社會；14 歲以下只剩 11.2%。",
-        "en": "It crossed 20% at the end of December 2025, making Taiwan a super-aged society; under-15s are down to 11.2%."
+        "zh-TW": "2025 年 12 月底跨過 20%，台灣進入超高齡社會；14 歲以下只剩 11.1%。",
+        "en": "It crossed 20% at the end of December 2025, making Taiwan a super-aged society; under-15s are down to 11.1%."
       },
       "why": {
         "zh-TW": "超過兩成，代表每 5 個人就有 1 位 65 歲以上，照顧、醫療與年金的支出跟著墊高。2025 年 4 月，照顧台灣長輩的外籍看護已有 21.5 萬人。",
@@ -467,17 +467,17 @@
         "zh-TW": "同性婚姻登記累計",
         "en": "Same-sex marriages registered"
       },
-      "value": 21647,
+      "value": 22156,
       "format": "number",
       "unit": {
         "zh-TW": "對",
         "en": "couples"
       },
       "period": {
-        "zh-TW": "2019 年 5 月 24 日至 2026 年 9 月底",
-        "en": "24 May 2019 to end of September 2026"
+        "zh-TW": "2019 年 5 月 24 日至 2026 年 11 月底",
+        "en": "24 May 2019 to end of November 2026"
       },
-      "asOf": "2026-09-30",
+      "asOf": "2026-11-30",
       "series": [
         [2019, 2939],
         [2020, 2387],
@@ -518,7 +518,7 @@
         "zh-TW": "外籍與陸港澳配偶",
         "en": "Foreign and mainland-born spouses"
       },
-      "value": 622789,
+      "value": 624911,
       "format": "count",
       "decimals": 1,
       "unit": {
@@ -526,10 +526,10 @@
         "en": "people"
       },
       "period": {
-        "zh-TW": "2026 年 8 月底",
-        "en": "end of August 2026"
+        "zh-TW": "2026 年 11 月底",
+        "en": "end of November 2026"
       },
-      "asOf": "2026-08-31",
+      "asOf": "2026-11-30",
       "compare": {
         "value": 521136,
         "period": {
@@ -547,12 +547,12 @@
       "basis": "official",
       "cadence": "monthly",
       "insight": {
-        "zh-TW": "陸港澳配偶 39.4 萬人、外籍配偶 22.9 萬人，以女性為多；陸港澳部分計的是申請證件人數。",
-        "en": "393,700 from China, Hong Kong and Macau and 229,000 from other countries, mostly women; the mainland figure counts permit applicants."
+        "zh-TW": "陸港澳配偶 39.4 萬人、外籍配偶 23.1 萬人，以女性為多；陸港澳部分計的是申請證件人數。",
+        "en": "394,100 from China, Hong Kong and Macau and 230,800 from other countries, mostly women; the mainland figure counts permit applicants."
       },
       "why": {
         "zh-TW": "62 萬名配偶與他們的孩子，讓台灣有不少家庭一開始就是跨國的。2025 年每 100 對新人，就有 18.5 對有一方是外籍或陸港澳配偶。",
-        "en": "622,000 spouses and their children mean many Taiwanese families are transnational from the start. In 2025, 18.5 of every 100 marrying couples included a foreign or mainland, Hong Kong or Macau spouse."
+        "en": "625,000 spouses and their children mean many Taiwanese families are transnational from the start. In 2025, 18.5 of every 100 marrying couples included a foreign or mainland, Hong Kong or Macau spouse."
       },
       "articles": [
         "Culture/族群（閩南客家原住民外省新住民）",
@@ -926,14 +926,14 @@
         "zh-TW": "失業率",
         "en": "Unemployment rate"
       },
-      "value": 3.36,
+      "value": 3.31,
       "format": "percent",
       "decimals": 2,
       "period": {
-        "zh-TW": "2026 年 9 月",
-        "en": "September 2026"
+        "zh-TW": "2026 年 11 月",
+        "en": "November 2026"
       },
-      "asOf": "2026-09-30",
+      "asOf": "2026-11-30",
       "compare": {
         "value": 3.35,
         "period": {
@@ -946,17 +946,17 @@
           "zh-TW": "行政院主計總處",
           "en": "DGBAS, Executive Yuan"
         },
-        "url": "https://www.stat.gov.tw/News_Content.aspx?n=3703&s=236801"
+        "url": "https://www.stat.gov.tw/News_Content.aspx?n=3703&s=236955"
       },
       "basis": "official",
       "cadence": "monthly",
       "insight": {
-        "zh-TW": "失業 40.5 萬人，就業 1,164 萬人，勞動力參與率 59.59%。",
-        "en": "405,000 unemployed and 11.64 million employed, with labour force participation at 59.59%."
+        "zh-TW": "失業 39.8 萬人，就業 1,163.4 萬人，勞動力參與率 59.56%。",
+        "en": "398,000 unemployed and 11.63 million employed, with labour force participation at 59.56%."
       },
       "why": {
-        "zh-TW": "失業率低，只說明想工作的人大多找得到工作。勞動力參與率 59.59% 是另一半：退休、照顧家人、在學這些沒在找工作的人，不算進失業。",
-        "en": "A low rate only says that most people looking for work find it. The participation rate of 59.59% is the other half: people who are retired, caring for family or studying are not looking, so they are not counted."
+        "zh-TW": "失業率低，只說明想工作的人大多找得到工作。勞動力參與率 59.56% 是另一半：退休、照顧家人、在學這些沒在找工作的人，不算進失業。",
+        "en": "A low rate only says that most people looking for work find it. The participation rate of 59.56% is the other half: people who are retired, caring for family or studying are not looking, so they are not counted."
       },
       "articles": ["Society/誰算低薪", "Society/台灣青年的生涯迷航"]
     },
@@ -999,8 +999,8 @@
       "basis": "official",
       "cadence": "annual",
       "insight": {
-        "zh-TW": "一半的受僱者一年領不到 56.6 萬元，平均每月約 4.72 萬，比前一年多 3.6%（含本國籍全時、部分工時與產業移工）；只算本國籍全時員工是 60.2 萬。",
-        "en": "Half of employees earn less than NT$566,000 a year, about NT$47,200 a month, up 3.6% on the year (counting full-time nationals, part-timers and migrant workers); for full-time nationals alone the median is NT$602,000."
+        "zh-TW": "一半的受僱者一年領不到 56.6 萬元，平均每月約 4.72 萬，比前一年多 3.6%（含本國籍全時、部分工時與產業移工），女性 52.9 萬、男性 60.1 萬；只算本國籍全時員工是 60.2 萬。",
+        "en": "Half of employees earn less than NT$566,000 a year, about NT$47,200 a month, up 3.6% on the year (counting full-time nationals, part-timers and migrant workers), with women at NT$529,000 and men at NT$601,000; for full-time nationals alone the median is NT$602,000."
       },
       "why": {
         "zh-TW": "中位數比平均數更接近一般人的薪水。2016 到 2024 年最低工資漲了三成七，中位數只漲一成八，薪資底部和中間的距離在縮小。",
@@ -1607,7 +1607,7 @@
         "zh-TW": "外匯存底",
         "en": "Foreign exchange reserves"
       },
-      "value": 600745000000,
+      "value": 589638000000,
       "format": "money",
       "decimals": 1,
       "prefix": {
@@ -1619,10 +1619,10 @@
         "en": ""
       },
       "period": {
-        "zh-TW": "2026 年 9 月底",
-        "en": "end of September 2026"
+        "zh-TW": "2026 年 11 月底",
+        "en": "end of November 2026"
       },
-      "asOf": "2026-09-30",
+      "asOf": "2026-11-30",
       "compare": {
         "value": 499598000000,
         "period": {
@@ -1635,17 +1635,17 @@
           "zh-TW": "中央銀行",
           "en": "Central Bank"
         },
-        "url": "https://www.cbc.gov.tw/tw/cp-302-192976-352ee-1.html"
+        "url": "https://www.cbc.gov.tw/tw/cp-302-195283-18c6a-1.html"
       },
       "basis": "official",
       "cadence": "monthly",
       "insight": {
-        "zh-TW": "同一則公告註明，外資持有的台灣股票、債券與新臺幣存款折合 19,272 億美元，約是外匯存底的 3.2 倍。",
-        "en": "The same release notes that foreign holdings of Taiwanese stocks, bonds and NT dollar deposits equal US$1.93 trillion, about 3.2 times the reserves."
+        "zh-TW": "同一則公告註明，外資持有的台灣股票、債券與新臺幣存款折合 15,527 億美元，約是外匯存底的 2.6 倍。",
+        "en": "The same release notes that foreign holdings of Taiwanese stocks, bonds and NT dollar deposits equal US$1.55 trillion, about 2.6 times the reserves."
       },
       "why": {
-        "zh-TW": "外匯存底是央行穩住新臺幣的彈藥。外資在台的股票、債券與存款是它的 3.2 倍，外資大進大出時，匯率與股市會一起晃。",
-        "en": "Foreign-exchange reserves are the central bank's ammunition for steadying the New Taiwan dollar. Foreign holdings of Taiwanese stocks, bonds and deposits are 3.2 times larger, so when foreign money moves, the currency and the stock market move together."
+        "zh-TW": "外匯存底是央行穩住新臺幣的彈藥。外資在台的股票、債券與存款是它的 2.6 倍，外資大進大出時，匯率與股市會一起晃。",
+        "en": "Foreign-exchange reserves are the central bank's ammunition for steadying the New Taiwan dollar. Foreign holdings of Taiwanese stocks, bonds and deposits are 2.6 times larger, so when foreign money moves, the currency and the stock market move together."
       },
       "articles": ["Economy/新台幣", "Economy/台灣股市與資本市場"]
     },

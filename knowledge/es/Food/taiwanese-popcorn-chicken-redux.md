@@ -1,17 +1,17 @@
 ---
-title: 'Pollo crujiente taiwanés (yán sū jī)'
-description: 'En 1975, Chen Ting-chih (陳廷智), un taiwanés de Tainan cuyo restaurante había fracasado, montó un carrito en Ximending, Taipéi, y freía trozos de pollo con una marinada familiar. Cincuenta años después, el pollo crujiente taiwanés se convirtió en uno de los pocos aperitivos de Taiwán que pueden sobrevivir sin necesidad de mercado nocturno ni local, bastando un carrito y una olla de aceite — CNN lo incluyó dos veces en su lista de imprescindibles de Taiwán, pero su forma más auténtica de comerlo sigue siendo esperar esa bolsa de papel a medianoche en la calle.'
+title: 'Pollo frito taiwanés (Yan Su Ji)'
+description: 'En 1975, Chen Ting-chih, un residente de Tainan cuyo restaurante había fracasado, comenzó a vender en un carrito en Ximending usando una receta familiar de marinado para trozos de pollo fritos. Cincuenta años después, el Yan Su Ji se ha convertido en uno de los pocos bocadillos en Taiwán que no necesita un mercado nocturno ni un local físico; basta con un carrito y una olla de aceite para prosperar. CNN lo ha incluido dos veces en su lista de comidas imprescindibles en Taiwán, pero la forma más auténtica de disfrutarlo siempre será esperando esa bolsa de papel al borde del camino a mitad de la noche.'
 date: 2026-04-01
 category: 'Food'
 tags:
   [
-    'pollo crujiente taiwanés',
-    'pollo salado crujiente',
-    'aperitivo',
-    'mercado nocturno',
-    'fritura',
-    'cultura de medianoche',
-    'albahaca tailandesa',
+    'Yan Su Ji',
+    'Pollo frito salado',
+    'Bocadillos locales',
+    'Mercados nocturnos',
+    'Frituras',
+    'Cultura de la cena nocturna',
+    'Albahaca tailandesa',
   ]
 subcategory: '經典小吃'
 author: 'Taiwan.md Contributors'
@@ -19,10 +19,10 @@ featured: true
 lastVerified: 2026-06-26
 lastHumanReview: true
 translatedFrom: 'Food/台灣鹽酥雞.md'
-sourceCommitSha: '2ef99f287'
-sourceContentHash: 'sha256:274d81ffebc02b90'
-sourceBodyHash: 'sha256:e39ae3ebbe8cb44c'
-translatedAt: '2026-11-04T16:20:25+08:00'
+sourceCommitSha: '7112a42174'
+sourceContentHash: 'sha256:40e60cfb383b6495'
+sourceBodyHash: 'sha256:7163b90735590aea'
+translatedAt: '2026-12-23T17:57:55.207338+00:00'
 ---
 
 > **Resumen en 30 segundos:** El pollo crujiente taiwanés es el aperitivo frito popular más representativo de Taiwán. En 1975, Chen Ting-chih montó el primer puesto en Ximending, Taipéi, friendo trozos de pollo con una marinada especial, espolvoreándolos con sal y pimienta y albahaca tailandesa, y tuvo un éxito inmediato[^1]. Cincuenta años después, los puestos de pollo crujiente taiwanés están en cada esquina, mercado nocturno y zona residencial de la isla; CNN lo incluyó dos veces en su lista de «comidas sin las que Taiwán no puede vivir»[^2], pero lo más singular no es su sabor, sino su modo de existencia como «infraestructura nocturna»: no necesita local ni letrero, basta un carrito, una olla de aceite y un manojo de albahaca tailandesa para abrir.
@@ -43,15 +43,15 @@ En el norte se usa más «鹽酥雞», mientras que en el sur y el centro muchos
 
 Pero el debate persiste porque ambos caracteres tienen sentido: «sal» se refiere al método de condimentar (sal y pimienta), «salado» al sabor. La seriedad con que los taiwaneses tratan este asunto es comparable a la de los italianos discutiendo qué ciudad tiene la pizza más auténtica.
 
-## Un bufé en una sola olla de aceite
+## Un buffet en una sola sartén
 
-Lo realmente único del pollo crujiente taiwanés no es solo el pollo.
+Lo que hace que el _yansuji_ sea verdaderamente único no es solo el pollo.
 
-Al acercarte a un puesto de pollo crujiente taiwanés, ves una fila completa de ingredientes: trozos de pollo, piel de pollo, _tian bu la_ (pastel de pescado dulce), coliflor, judías verdes, setas _king oyster_, pastel de sangre de arroz al vapor, panecillos al vapor enrollados, tofu _bai ye_, huesos triangulares, calamar… Eliges con pinzas, los pones en una cesta, se la das al dueño y todo se fríe junto. Antes de sacar, echa un manojo de albahaca tailandesa para que suelte su aroma, escurre el aceite, espolvorea sal y pimienta, mezcla con ajo picado y mete en una bolsa de papel[^6].
+Al acercarte a un puesto de _yansuji_, lo que ves es una fila entera de ingredientes: trozos de pollo, piel de pollo, _tenpura_ (pasteles de pescado), coliflor, judías verdes, setas _king oyster_, pastel de sangre de arroz (_mixuegao_), rollitos de fideos, tofu de cien capas, cartílago de pollo, calamar... Eliges lo que quieres comer y se lo entregas al dueño; todo se echa a la sartén para freírse junto. Justo antes de sacarlo, se añade un puñado de albahaca de Taiwán (_jiucengta_) para aromatizar, se escurre el aceite, se espolvorea sal y pimienta, se mezcla con ajo picado y se sirve en una bolsa de papel[^6].
 
-> **📝 Nota curatorial:** Este modelo de «tú eliges, yo frío» casi no tiene equivalente en la comida callejera mundial. No es una pollería (solo pides lo que hay en el menú), ni un bufé (te sirves y comes). Es una tienda de fritura personalizada al instante: la bolsa que recibe cada persona tiene una combinación distinta.
+> **📝 Perspectiva del editor:** Este método de «tú eliges, yo freo» se sitúa entre una tienda de pollo frito y un buffet: en una tienda de pollo frito pides según el menú, en un buffet te sirves y comes; en un puesto de _yansuji_, seleccionas los ingredientes antes de que entren en la sartén. La combinación de cada bolsa que recibe cada persona es distinta.
 
-La albahaca tailandesa es el alma. La albahaca tailandesa de Taiwán tiene un aroma más intenso que la albahaca italiana; al caer en el aceite caliente, la fragancia herbal mezclada con un toque picante estalla al instante: esa es la clave que diferencia al pollo crujiente taiwanés de todos los pollos fritos del mundo. El momento de añadirla también importa: demasiado pronto pierde aroma, demasiado tarde no se integra; los expertos la espolvorean justo al sacar del aceite, usando el calor residual para extraer la fragancia. Un pollo crujiente taiwanés sin albahaca tailandesa es como una hamburguesa sin cebolla: técnicamente posible, espiritualmente incompleto.
+La albahaca de Taiwán es el alma del plato. Su aroma es más intenso que el de la albahaca italiana y, en el momento en que toca el aceite caliente, su fragancia herbal mezclada con un toque ligeramente picante estalla; este es el factor clave que distingue al _yansuji_ de cualquier otro pollo frito del mundo. El momento de añadirla también es crucial: si se añade demasiado pronto, el aroma se pierde; si es demasiado tarde, no se integra bien. Los expertos la espolvorean inmediatamente después de sacar el pollo de la sartén, usando el calor residual para extraer todo su aroma. Un _yansuji_ sin albahaca de Taiwán es como una hamburguesa sin cebolla: técnicamente puede funcionar, pero espiritualmente está incompleto.
 
 ## Pollo crujiente taiwanés vs. _karaage_ japonés: dos filosofías de un mismo pollo frito
 

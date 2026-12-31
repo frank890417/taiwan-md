@@ -109,7 +109,7 @@ translatedAt: '2026-12-13T12:19:41.043568+00:00'
 - [장완안](/ko/people/chiang-wan-an) — 연임에 성공한 시장, 그의 4년간의 시정 목록
 - [션보양](/ko/people/puma-shen) — 중국의 인지전(Cognitive Warfare)을 연구하는 학자, 첫 지방 선거에서의 45.69%
 - [양류(洋流)](/ko/politics/puma-shen-wave) — 션보양 지지자들의 선거 현상: 조롱에서 브랜드로, 화제성과 득표율의 차이
-- [2026 구합일 선거](/politics/2026 九合一選舉) — 이번 지방 선거의 전체 모습
+- [2026 구합일 선거](/ko/politics/2026-local-elections-taiwan/) — 이번 지방 선거의 전체 모습
 
 ## 참고 자료
 

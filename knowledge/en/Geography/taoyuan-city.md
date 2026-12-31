@@ -121,7 +121,7 @@ The water on Taoyuan tableland has never been evenly distributed.
 On June 14, 1964, Vice President Chen Cheng presided over the completion ceremony of Shimen Reservoir[^16]. **The dam height is 133.1 meters, the total storage capacity is 309,120,000 cubic meters**, and at that time it was "**the largest reservoir in the Far East**"[^16]. The construction cost was "**about NT$3.2 billion, including NT$1.9 billion in aid from the United States**"[^16]. Starting from 1954, it took 8 years to prepare and construct, mobilizing over 7,500 people. Shimen Reservoir is located at the junction of Longtan District and Daxi and Xingfeng Districts in Taoyuan City. Shimen Grand Canal was completed in June 1964, irrigating 22,000 hectares of farmland.
 
 ![Shimen Reservoir, located at the junction of Longtan District and Daxi and Xingfeng Districts in Taoyuan City. On June 14, 1964, Vice President Chen Cheng presided over the completion ceremony, with a dam height of 133.1 meters and a total storage capacity of 309 million cubic meters, the largest reservoir in the Far East at the time.](https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Shihmen_Reservoir_%280275%29.JPG/1280px-Shihmen_Reservoir_%280275%29.JPG)
-_Shimen Reservoir. Photo: Wikimedia Commons contributor, [CC BY-SA via Wikimedia](https://commons.wikimedia.org/wiki/File:Shihmen_Reservoir_(0275).\_
+_Shimen Reservoir. Photo: Wikimedia Commons contributor, [CC BY-SA via Wikimedia](<https://commons.wikimedia.org/wiki/File:Shihmen_Reservoir_(0275).JPG>)._
 
 Before the reservoir was built, Taoyuan tableland relied on ponds.
 

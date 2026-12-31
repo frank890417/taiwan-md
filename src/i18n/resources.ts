@@ -4679,11 +4679,13 @@ export const resourcesUI = {
 
     // Core section
     'resources.core.title': '🏆 Zentrale Auswahl',
-    'resources.core.desc': 'Die wichtigsten maßgeblichen Taiwan-Ressourcen aus der Mindmap',
+    'resources.core.desc':
+      'Die wichtigsten maßgeblichen Taiwan-Ressourcen aus der Mindmap',
 
     // More section
     'resources.more.title': '🔍 Weitere Kategorien',
-    'resources.more.desc': 'Detaillierte Ressourcen zu Kommunalverwaltungen, Universitäten und weiteren Bereichen',
+    'resources.more.desc':
+      'Detaillierte Ressourcen zu Kommunalverwaltungen, Universitäten und weiteren Bereichen',
 
     // Category labels (heroData)
     'resources.category.government.label': '🏛️ Behörden',
@@ -4696,41 +4698,54 @@ export const resourcesUI = {
 
     // Section titles & descriptions
     'resources.section.localGov.title': '🏙️ Kommunalverwaltungen',
-    'resources.section.localGov.desc': 'Offizielle Websites der sechs regierungsunmittelbaren Städte sowie der Landkreise und Städte Taiwans',
+    'resources.section.localGov.desc':
+      'Offizielle Websites der sechs regierungsunmittelbaren Städte sowie der Landkreise und Städte Taiwans',
 
-    'resources.section.universities.title': '🎓 Universitäten und Forschungseinrichtungen',
-    'resources.section.universities.desc': 'Führende Universitäten und bedeutende Forschungseinrichtungen Taiwans',
+    'resources.section.universities.title':
+      '🎓 Universitäten und Forschungseinrichtungen',
+    'resources.section.universities.desc':
+      'Führende Universitäten und bedeutende Forschungseinrichtungen Taiwans',
 
     'resources.section.nationalParks.title': '🏔️ Nationalparks',
-    'resources.section.nationalParks.desc': 'Verwaltungen der Nationalparks und Landschaftsschutzgebiete Taiwans',
+    'resources.section.nationalParks.desc':
+      'Verwaltungen der Nationalparks und Landschaftsschutzgebiete Taiwans',
 
     'resources.section.artsCulture.title': '🎭 Kunst- und Kulturstätten',
-    'resources.section.artsCulture.desc': 'Bedeutende Museen, Kunstmuseen und Veranstaltungsorte',
+    'resources.section.artsCulture.desc':
+      'Bedeutende Museen, Kunstmuseen und Veranstaltungsorte',
 
     'resources.section.healthcare.title': '🏥 Gesundheit und Medizin',
-    'resources.section.healthcare.desc': 'Gesundheitsbehörden und bedeutende medizinische Einrichtungen',
+    'resources.section.healthcare.desc':
+      'Gesundheitsbehörden und bedeutende medizinische Einrichtungen',
 
     'resources.section.ngoSociety.title': '🤝 NGOs / Zivilgesellschaft',
-    'resources.section.ngoSociety.desc': 'Bedeutende gemeinnützige Organisationen und zivilgesellschaftliche Gruppen',
+    'resources.section.ngoSociety.desc':
+      'Bedeutende gemeinnützige Organisationen und zivilgesellschaftliche Gruppen',
 
     'resources.section.ministries.title': '🏛️ Ministerien und Behörden',
-    'resources.section.ministries.desc': 'Ministerien und nachgeordnete Behörden des Exekutiv-Yuan',
+    'resources.section.ministries.desc':
+      'Ministerien und nachgeordnete Behörden des Exekutiv-Yuan',
 
     'resources.section.companies.title': '🏢 Bedeutende Unternehmen',
-    'resources.section.companies.desc': 'Führende Unternehmen und Technologiekonzerne Taiwans',
+    'resources.section.companies.desc':
+      'Führende Unternehmen und Technologiekonzerne Taiwans',
 
     'resources.section.mediaExtra.title': '📺 Traditionelle Medien',
-    'resources.section.mediaExtra.desc': 'Etablierte Nachrichtenmedien sowie Hörfunk und Fernsehen',
+    'resources.section.mediaExtra.desc':
+      'Etablierte Nachrichtenmedien sowie Hörfunk und Fernsehen',
 
     'resources.section.transportation.title': '🚄 Verkehr und Mobilität',
-    'resources.section.transportation.desc': 'Öffentlicher Verkehr und Verkehrsdienste',
+    'resources.section.transportation.desc':
+      'Öffentlicher Verkehr und Verkehrsdienste',
 
     'resources.section.digitalCulture.title': '💾 Digitale Kultur',
-    'resources.section.digitalCulture.desc': 'Plattformen für digitale Sammlungen und Wissenschaftsvermittlung',
+    'resources.section.digitalCulture.desc':
+      'Plattformen für digitale Sammlungen und Wissenschaftsvermittlung',
 
     // Projects
     'resources.projects.title': '🚀 Community-Projekte',
-    'resources.projects.desc': 'Kreativität und Engagement aus der Community: Taiwan durch Programmcode kennenlernen',
+    'resources.projects.desc':
+      'Kreativität und Engagement aus der Community: Taiwan durch Programmcode kennenlernen',
 
     'resources.projects.food.title': '🍔 Kulinarische Karte',
     'resources.projects.food.burger.name': 'Taipeh-Burgerkarte',
@@ -4755,7 +4770,8 @@ export const resourcesUI = {
       'Kollaborativer Faktencheck-Chatbot gegen Desinformation',
     'resources.projects.civictech.cofacts.tech': 'JavaScript / GraphQL',
 
-    'resources.projects.civictech.disfactory.name': 'Disfactory – Illegale Fabriken auf Agrarland',
+    'resources.projects.civictech.disfactory.name':
+      'Disfactory – Illegale Fabriken auf Agrarland',
     'resources.projects.civictech.disfactory.desc':
       'Plattform zur Meldung illegaler Fabriken auf Agrarland zum Schutz der landwirtschaftlichen Flächen Taiwans',
     'resources.projects.civictech.disfactory.tech': 'Vue.js / Django',
@@ -4816,9 +4832,11 @@ export const resourcesUI = {
     'resources.insight.media.ngo.label': 'NGOs',
 
     'resources.insight.econ.tsmc.number': '92%',
-    'resources.insight.econ.tsmc.label': 'fortschrittliche TSMC-Fertigungsverfahren',
+    'resources.insight.econ.tsmc.label':
+      'fortschrittliche TSMC-Fertigungsverfahren',
     'resources.insight.econ.hsr.number': '99.5%',
-    'resources.insight.econ.hsr.label': 'Pünktlichkeitsquote der Hochgeschwindigkeitsbahn',
+    'resources.insight.econ.hsr.label':
+      'Pünktlichkeitsquote der Hochgeschwindigkeitsbahn',
     'resources.insight.econ.nhi.number': '99.9%',
     'resources.insight.econ.nhi.label': 'Abdeckung der Krankenversicherung',
 
@@ -4842,7 +4860,8 @@ export const resourcesUI = {
     'resources.sub.openData': 'Offene Daten',
     'resources.sub.openData.desc':
       'Hier nahm Taiwans Bürgertechnologie-Wunder seinen Anfang. Maskenkarten, Impfterminsysteme und Luftqualitätsmessungen gingen von diesen Plattformen aus.',
-    'resources.sub.universities': 'Führende Hochschulen und Forschungseinrichtungen',
+    'resources.sub.universities':
+      'Führende Hochschulen und Forschungseinrichtungen',
     'resources.sub.universities.desc':
       'Taiwans Hochschulen sind mehr als Lehranstalten. Das Quantencomputerlabor der Nationaluniversität Taiwan und das Halbleiterforschungszentrum der Nationaluniversität Cheng Kung sind wichtige Knotenpunkte im globalen Wissenschaftsnetzwerk.',
     'resources.sub.museums': 'Museen und Bibliotheken',
@@ -4879,7 +4898,8 @@ export const resourcesUI = {
     'resources.sub.foodMaps': 'Kulinarik- und Kulturkarten',
 
     // Related articles
-    'resources.related.democracy': 'Weiterführend: Taiwans demokratischer Wandel',
+    'resources.related.democracy':
+      'Weiterführend: Taiwans demokratischer Wandel',
     'resources.related.label': 'Weiterführende Artikel',
     'resources.related.government.1': 'Taiwans demokratischer Wandel',
     'resources.related.government.2': 'Wahlen und Parteienpolitik',
@@ -4950,7 +4970,8 @@ export const resourcesUI = {
 
     'resources.featured.tsmc':
       'Das wertvollste Halbleiterunternehmen der Welt produziert 92% der modernsten Chips für AI, Smartphones und Supercomputer.',
-    'resources.featured.twse': 'Das Herzstück des taiwanischen Kapitalmarkts und Börsenplatz von TSMC und Hon Hai.',
+    'resources.featured.twse':
+      'Das Herzstück des taiwanischen Kapitalmarkts und Börsenplatz von TSMC und Hon Hai.',
     'resources.featured.nhi':
       'Eine allgemeine Krankenversicherung, die 99.9% der Bevölkerung abdeckt und nur 6.6% des GDP beansprucht – ein weltweit von Gesundheitspolitikern untersuchtes Modell.',
 
@@ -4996,11 +5017,15 @@ export const resourcesUI = {
     'resources.site.mnd': 'Verteidigungsministerium',
     'resources.site.moj': 'Justizministerium',
     'resources.site.mohw': 'Ministerium für Gesundheit und Soziales',
-    'resources.site.trade': 'Behörde für internationalen Handel des Wirtschaftsministeriums',
-    'resources.site.sme': 'Behörde für kleine, mittlere und neu gegründete Unternehmen',
-    'resources.site.tipo': 'Amt für geistiges Eigentum des Wirtschaftsministeriums',
+    'resources.site.trade':
+      'Behörde für internationalen Handel des Wirtschaftsministeriums',
+    'resources.site.sme':
+      'Behörde für kleine, mittlere und neu gegründete Unternehmen',
+    'resources.site.tipo':
+      'Amt für geistiges Eigentum des Wirtschaftsministeriums',
     'resources.site.fsc': 'Finanzaufsichtskommission',
-    'resources.site.immigration': 'Nationale Einwanderungsbehörde des Innenministeriums',
+    'resources.site.immigration':
+      'Nationale Einwanderungsbehörde des Innenministeriums',
     'resources.site.cwa': 'Zentrale Wetterbehörde',
     'resources.site.nstc': 'Nationaler Rat für Wissenschaft und Technologie',
 
@@ -5044,7 +5069,8 @@ export const resourcesUI = {
     'resources.site.itri': 'Forschungsinstitut für Industrietechnologie',
     'resources.site.niar': 'Nationale Institute für angewandte Forschung',
     'resources.site.airitilibrary': 'Airiti Library',
-    'resources.site.ndltd': 'Taiwanesisches Wissenssystem für Hochschulschriften',
+    'resources.site.ndltd':
+      'Taiwanesisches Wissenssystem für Hochschulschriften',
 
     'resources.site.ncl': 'Nationale Zentralbibliothek',
     'resources.site.npm': 'Nationales Palastmuseum',
@@ -5109,7 +5135,8 @@ export const resourcesUI = {
     'resources.site.tfc': 'Taiwanisches Zentrum für Faktenprüfung',
     'resources.site.twnic': 'Taiwan Network Information Center',
     'resources.site.wikimedia': 'Wikimedia Taiwan',
-    'resources.site.digitalDiplomacy': 'Taiwanische Vereinigung für digitale Diplomatie',
+    'resources.site.digitalDiplomacy':
+      'Taiwanische Vereinigung für digitale Diplomatie',
 
     'resources.site.tsmc': 'Taiwan Semiconductor Manufacturing',
     'resources.site.umc': 'United Microelectronics',
@@ -5130,11 +5157,14 @@ export const resourcesUI = {
 
     'resources.site.cdc': 'Behörde für Seuchenkontrolle',
     'resources.site.nhi': 'Nationale Krankenversicherungsbehörde',
-    'resources.site.ntuh': 'Universitätsklinikum der Nationaluniversität Taiwan',
+    'resources.site.ntuh':
+      'Universitätsklinikum der Nationaluniversität Taiwan',
     'resources.site.vghtpe': 'Veteranenkrankenhaus Taipeh',
     'resources.site.cgmh': 'Chang-Gung-Krankenhausverbund',
-    'resources.site.cmuh': 'Universitätsklinikum der Medizinischen Universität China',
-    'resources.site.kmuh': 'Universitätsklinikum der Medizinischen Universität Kaohsiung',
+    'resources.site.cmuh':
+      'Universitätsklinikum der Medizinischen Universität China',
+    'resources.site.kmuh':
+      'Universitätsklinikum der Medizinischen Universität Kaohsiung',
 
     'resources.site.stat': 'Nationale Statistik',
     'resources.site.twse': 'Taiwan Stock Exchange',
@@ -5150,7 +5180,8 @@ export const resourcesUI = {
     'resources.site.goodinfo': 'Goodinfo Taiwan-Aktieninformationen',
     'resources.site.ccw': 'Bürgervereinigung zur parlamentarischen Kontrolle',
     'resources.site.thaubing': 'Transparenter Fußabdruck',
-    'resources.site.politicalDonation': 'Öffentliche Suche nach politischen Spenden',
+    'resources.site.politicalDonation':
+      'Öffentliche Suche nach politischen Spenden',
     'resources.site.burgerMap': 'Burgerkarte Taipehs',
     'resources.site.nightMarket': 'Nachtmarkt-App',
     'resources.site.cofacts': 'Cofacts Echt oder falsch',

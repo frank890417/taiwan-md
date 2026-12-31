@@ -1,60 +1,60 @@
 {
-  "totalArticles": 17212,
+  "totalArticles": 17783,
   "totalCategories": 15,
-  "estimatedContributors": 87,
-  "totalTags": 9391,
+  "estimatedContributors": 89,
+  "totalTags": 9608,
   "categories": [
     {
       "name": "people",
-      "count": 4210
+      "count": 4265
     },
     {
       "name": "society",
-      "count": 1809
+      "count": 1916
     },
     {
       "name": "culture",
-      "count": 1751
+      "count": 1828
     },
     {
       "name": "history",
-      "count": 1742
+      "count": 1755
     },
     {
       "name": "economy",
-      "count": 1251
-    },
-    {
-      "name": "food",
-      "count": 1196
+      "count": 1359
     },
     {
       "name": "geography",
-      "count": 1195
+      "count": 1257
+    },
+    {
+      "name": "food",
+      "count": 1250
     },
     {
       "name": "technology",
-      "count": 976
+      "count": 1000
     },
     {
       "name": "lifestyle",
-      "count": 794
+      "count": 797
     },
     {
       "name": "art",
-      "count": 689
+      "count": 716
     },
     {
       "name": "nature",
-      "count": 556
+      "count": 582
     },
     {
       "name": "music",
-      "count": 506
+      "count": 508
     },
     {
       "name": "politics",
-      "count": 394
+      "count": 407
     },
     {
       "name": "about",
@@ -68,23 +68,23 @@
   "topTags": [
     {
       "name": "人物",
-      "count": 59
-    },
-    {
-      "name": "企業",
-      "count": 49
+      "count": 55
     },
     {
       "name": "YouTuber",
       "count": 48
     },
     {
-      "name": "Economy",
+      "name": "企業",
       "count": 43
     },
     {
+      "name": "Economy",
+      "count": 37
+    },
+    {
       "name": "ODM",
-      "count": 32
+      "count": 31
     },
     {
       "name": "政治",
@@ -103,15 +103,7 @@
       "count": 27
     },
     {
-      "name": "文化",
-      "count": 26
-    },
-    {
-      "name": "원주민",
-      "count": 26
-    },
-    {
-      "name": "建築",
+      "name": "台南",
       "count": 25
     },
     {
@@ -119,15 +111,19 @@
       "count": 25
     },
     {
+      "name": "원주민",
+      "count": 25
+    },
+    {
+      "name": "文化",
+      "count": 24
+    },
+    {
       "name": "飲食文化",
       "count": 24
     },
     {
-      "name": "台南",
-      "count": 23
-    },
-    {
-      "name": "경제",
+      "name": "建築",
       "count": 23
     },
     {
@@ -135,52 +131,58 @@
       "count": 22
     },
     {
-      "name": "기업",
+      "name": "高雄",
       "count": 22
     },
     {
-      "name": "経済",
+      "name": "客家",
       "count": 21
     },
     {
-      "name": "高雄",
-      "count": 21
+      "name": "경제",
+      "count": 20
+    },
+    {
+      "name": "기업",
+      "count": 19
     }
   ],
   "languageDistribution": {
-    "es": 1312,
-    "hi": 1312,
-    "ko": 1312,
-    "en": 1313,
-    "pt": 1314,
-    "ja": 1313,
-    "vi": 1314,
-    "de": 1312,
-    "fr": 1314,
-    "ru": 1311,
-    "zh-TW": 1459,
-    "id": 1312,
-    "ar": 1314
+    "es": 1348,
+    "hi": 1347,
+    "ko": 1353,
+    "en": 1356,
+    "pt": 1352,
+    "ja": 1359,
+    "de": 1348,
+    "fr": 1347,
+    "ru": 1352,
+    "zh-TW": 1562,
+    "vi": 1349,
+    "id": 1351,
+    "ar": 1349,
+    "th": 10
   },
-  "lastUpdated": "2026-12-21T22:04:40.384Z",
-  "stars": 1308,
-  "forks": 201,
-  "zhPages": 1457,
+  "lastUpdated": "2026-12-30T22:05:59.339Z",
+  "stars": 1317,
+  "forks": 204,
+  "zhPages": 1560,
   "languagePages": {
-    "zh-TW": 1457,
-    "en": 1313,
-    "ja": 1313,
-    "ko": 1312,
-    "es": 1312,
-    "fr": 1314,
-    "vi": 1314,
-    "id": 1312,
-    "pt": 1314,
-    "hi": 1312,
-    "ar": 1314,
-    "ru": 1311,
-    "de": 1312
+    "zh-TW": 1560,
+    "en": 1356,
+    "ja": 1359,
+    "ko": 1353,
+    "es": 1348,
+    "fr": 1347,
+    "vi": 1349,
+    "id": 1351,
+    "pt": 1352,
+    "hi": 1347,
+    "ar": 1349,
+    "ru": 1352,
+    "de": 1348,
+    "th": 10
   },
-  "enPages": 1313,
-  "totalPages": 1457
+  "enPages": 1356,
+  "totalPages": 1560
 }

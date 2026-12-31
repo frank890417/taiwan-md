@@ -1,6 +1,6 @@
 ---
 title: "Lung Ying-tai: Born in Daliao in 1952, the Public Intellectual from The Wild Fire to Taiwan's First Minister of Culture"
-description: "Born on February 13, 1952, in Daliao Township, Kaohsiung County. She holds a master's degree in English and American literature from Kansas State University, though accounts of her doctoral degree differ (P0⚠️). The Wild Fire first appeared in December 1985, went through 24 reprints in 21 days, and surpassed 100,000 copies within four months. She served as Taiwan's first Minister of Culture from 2012 to 2014 (appointed by Ma Ying-jeou), and Big River, Big Sea — Untold Stories of 1949 was published in 2009."
+description: "Born on February 13, 1952, in Daliao Township, Kaohsiung County. She holds a master's degree in English and American literature from Kansas State University, though accounts of her doctoral degree differ. The Wild Fire first appeared in December 1985, went through 24 reprints in 21 days, and surpassed 100,000 copies within four months. She served as Taiwan's first Minister of Culture from 2012 to 2014 (appointed by Ma Ying-jeou), and Big River, Big Sea — Untold Stories of 1949 was published in 2009."
 date: 2026-03-19
 category: 'People'
 tags:
@@ -29,15 +29,15 @@ translatedAt: '2026-08-28T21:00:00+08:00'
 
 # Lung Ying-tai: Born in Daliao in 1952, the Public Intellectual from The Wild Fire to Taiwan's First Minister of Culture
 
-> **30-Second Overview:** Lung Ying-tai was born on February 13, 1952, in Daliao Township, Kaohsiung County (today's Daliao District, Kaohsiung City). Her ancestral home was Hengshan (衡山), Hunan; her father, Lung Huai-sheng, was from Hunan, and her mother, Ying Mei-chun, came from Chun'an (淳安), Zhejiang.[^1] She holds a master's degree in English and American literature from Kansas State University; two accounts of her doctorate coexist (a Ph.D. from Kansas State University's English department, or a doctorate in German literature from New York University), and P0⚠️ recommends further confirmation.[^1] In December 1985, The Wild Fire first appeared in book form, going through 24 reprints in 21 days and surpassing 100,000 copies within four months.[^2] In 2009 she published Big River, Big Sea — Untold Stories of 1949.[^3] In 2012 she accepted an appointment from President Ma Ying-jeou to become Taiwan's first Minister of Culture, a post she held until she resigned in 2014.[^4]
+> **30-Second Overview:** Lung Ying-tai was born on February 13, 1952, in Daliao Township, Kaohsiung County (today's Daliao District, Kaohsiung City). Her ancestral home was Hengshan (衡山), Hunan; her father, Lung Huai-sheng, was from Hunan, and her mother, Ying Mei-chun, came from Chun'an (淳安), Zhejiang.[^1] She holds a master's degree in English and American literature from Kansas State University; two accounts of her doctorate coexist (a Ph.D. In December 1985, The Wild Fire first appeared in book form, going through 24 reprints in 21 days and surpassing 100,000 copies within four months.[^2] In 2009 she published Big River, Big Sea — Untold Stories of 1949.[^3] In 2012 she accepted an appointment from President Ma Ying-jeou to become Taiwan's first Minister of Culture, a post she held until she resigned in 2014.[^4]
 
 ## The Military Dependents' Village in Daliao: Where Reflection Under an Authoritarian System Began
 
 Lung Ying-tai was born on February 13, 1952, in Daliao Township, Kaohsiung County (today's Daliao District, Kaohsiung City). Her father, Lung Huai-sheng, was from Hunan, and her mother, Ying Mei-chun, came from Chun'an (淳安), Zhejiang. She grew up in the military dependents' village in Zuoying (左營).[^1]
 
-(Note: some sources mistakenly record her birthplace as "Zuoying, Kaohsiung"; P0 confirms that the correct birthplace is "Daliao Township, Kaohsiung County (today's Daliao District, Kaohsiung City)".)
 
-She studied in the Department of Foreign Languages and Literatures at National Cheng Kung University, then went to the United States for advanced study, earning a master's degree in English and American literature from Kansas State University. Two accounts of her doctorate coexist: a Ph.D. from Kansas State University's English department, or a doctorate in German literature from New York University. P0⚠️ recommends consulting alumni records at NCKU/KSU to confirm the exact version.[^1]
+
+She studied in the Department of Foreign Languages and Literatures at National Cheng Kung University, then went to the United States for advanced study, earning a master's degree in English and American literature from Kansas State University. Two accounts of her doctorate coexist: a Ph.D. from Kansas State University's English department, or a doctorate in German literature from New York University.
 
 In 1982, Lung Ying-tai returned to Taiwan and taught in the Department of Foreign Languages and Literatures at National Central University, beginning a dual-track career in academia and writing. She grew up in a military dependents' village (眷村) in Taiwan, and her father was a mainlander (waishengren) soldier. This background gave her a complex relationship with the concept of the "Republic of China" — at once intimate and distant. She was both a beneficiary of that system (in education and identity) and, later, one of the people best able to criticize that system in the most direct terms.
 

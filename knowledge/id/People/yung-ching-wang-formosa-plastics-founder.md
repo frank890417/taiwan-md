@@ -66,7 +66,7 @@ Pandangannya tentang sistem juga sama tepatnya: "**Sistem yang baik dapat membua
 
 > 📝 **Catatan Kurasi**: Narasi lazim adalah Wang Yung-ching berhasil melalui "penghematan", tetapi logika dasar yang sesungguhnya lebih dekat dengan "perhitungan presisi yang dapat diukur" — sistem rapat analisis biaya yang dia dirikan, memaksa setiap unit untuk menjelaskan dengan transparan ke mana setiap sen pergi. Penghematan hanya hasilnya, "mengubah struktur biaya menjadi transparan" adalah metodenya. Cara berpikir ini meninggalkan pengaruh pada budaya perusahaan Taiwan yang lebih berkelanjutan daripada cerobong asap Naphtha Cracker Keenam.
 
-Pada 1980-an, Grup Formosa Plastics berinvestasi di pabrik petrokimia di Texas, Amerika Serikat,[^1] menjadi salah satu kasus awal investasi petrokimia berskala besar Taiwan di luar negeri. (Tahun investasi pasti 1980 atau 1986, P0⚠️ berbagai sumber memiliki perbedaan deskripsi, disarankan untuk mengecek laporan resmi perusahaan.)
+Pada 1980-an, Grup Formosa Plastics berinvestasi di pabrik petrokimia di Texas, Amerika Serikat,[^1] menjadi salah satu kasus awal investasi petrokimia berskala besar Taiwan di luar negeri.
 
 ## Tahun 1980-an: Pembentukan Kekaisaran, Metode Tetap Sama
 

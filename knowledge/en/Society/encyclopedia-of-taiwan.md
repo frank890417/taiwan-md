@@ -86,9 +86,9 @@ The future of Taiwanese knowledge sovereignty may not lie in a "national definit
 **Further Reading:**
 
 - Ministry of Culture — The government agency that led this project
-- [Wikipedia](維基百科) — Web 2.0 collaborative encyclopedia paradigm from the same period
+- [Wikipedia](/en/technology/wikipedia-in-taiwan/) — Web 2.0 collaborative encyclopedia paradigm from the same period
 - [General Science](/en/society/pansci) — A comparative case of a civilian popular science community and knowledge platform, showing how knowledge is transformed in the platform economy through articles, courses, videos, and creator services
-- [National Cultural Memory Bank](國家文化記憶庫) — The successor platform that received the entries from this project
+- [National Cultural Memory Bank](/en/technology/national-cultural-memory-bank/) — The successor platform that received the entries from this project
 
 ---
 

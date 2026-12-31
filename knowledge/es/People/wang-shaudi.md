@@ -19,10 +19,11 @@ featured: false
 lastVerified: 2026-03-28
 lastHumanReview: true
 translatedFrom: 'People/王小棣.md'
-sourceCommitSha: '20dcddf339'
-sourceContentHash: 'sha256:50eb815f9c92fea3'
-sourceBodyHash: 'sha256:1ab1bdb7f132ff60'
-translatedAt: '2026-11-25T08:44:38+08:00'
+sourceCommitSha: '6ca1aeab3c'
+sourceContentHash: 'sha256:9dd0b55a3eae60c9'
+sourceBodyHash: 'sha256:79233fa4170ce479'
+translatedAt: '2026-12-30T15:43:44+00:00'
+patchedBy: 'ollama:gemma4:26b'
 ---
 
 > **Resumen en 30 segundos:** Wang Shaudi es una de las directoras de drama televisivo más importantes de Taiwán; durante cuarenta años ha formado a toda una generación de actores y guionistas. Su padre, el general Wang Sheng, dirigía el aparato de inteligencia en la época de la ley marcial; ella, en cambio, eligió dar voz a los pequeños. Desde _Retrato familiar_ (1989) hasta Qseries Drama Platform (2016), su cámara ha registrado la dignidad de los márgenes de la sociedad taiwanesa, demostrando con hechos que hacer televisión es una forma de activismo social. En 2014 recibió el Premio Nacional de las Artes.
@@ -69,21 +70,21 @@ Finales de los 80 y 90, en CTV rueda una serie de dramas «de gente menuda»: _R
 > **📝 Nota del comisario**
 > Estudió cine; el director Tsai Ming-liang dice que Wang Shaudi fue su iniciación al cine. Pero ella siempre eligió la televisión antes que el cine. ¿Por qué? «Hacer cine da libertad creativa. Pero hacer televisión es un movimiento social: en cuanto se enciende el televisor entra en cada hogar, la influencia es mucho mayor.» Esa frase lo explica todo.
 
-## La época de la televisión pública: pionera del drama laboral
+## La era de PTS: el pionero de los dramas de entorno laboral
 
-2000, Wang Shaudi rueda _El hospital_ para la televisión pública, protagonizada por Lan Cheng-lung y Ma Chih-hsiang. Ese año _Meteor Garden_ arrasa en Asia y el _idol drama_ se convierte en la palabra clave de la televisión taiwanesa. _El hospital_ se comparó con _Meteor Garden_ y fue alabado como «la primera generación de _idol dramas_ taiwaneses» — pero era, al mismo tiempo, **el primer drama laboral auténtico de Taiwán**.
+En el año 2000, Wang Hsiao-ti dirigió para la emisora pública PTS 《大醫院小醫師》 (Grand Hospital, Little Doctor), protagonizada por Lan Cheng-lung y Ma Chih-hsiang. Ese mismo año, 《流星花園》 (Meteor Garden) arrasó en Asia, convirtiendo a los dramas de ídolos en una palabra clave de la televisión taiwanesa. 《大醫院小醫師》 fue comparada con 《流星花園》 y apodada como «la primera generación de dramas de ídolos de Taiwán», pero al mismo tiempo fue el primer verdadero **drama de entorno laboral** de Taiwán.
 
-Quince años después, las listas de los Golden Bell repetían una y otra vez el nombre «Wang Shaudi»:
+Durante los siguientes quince años, el nombre de Wang Hsiao-ti apareció repetidamente en las listas de los Premios Golden Bell:
 
-1. **1999** — Golden Bell a la mejor dirección de drama: _El año de mis nueve años_ (televisión pública)
-2. **2004** — Golden Bell al mejor drama: _El banquete_ (televisión pública)
-3. **2008** — Golden Bell al mejor guion de drama: _En Kenting, tiempo despejado_ (televisión pública, compartido con Wen Yu-fang y otros)
-4. **2014** — Golden Bell al mejor drama + mejor guion: _El chico erizo_ (televisión pública)
+1. **1999** — Premio Golden Bell a la Mejor Dirección de Programas Dramáticos: 《九歲那年》 (Cuando tenía nueve años) de PTS.
+2. **2004** — Premio Golden Bell al Mejor Programa Dramático: 《赴宴》 (La invitación) de PTS.
+3. **2008** — Premio Golden Bell al Mejor Guion de Programas Dramáticos: 《我在墾丁＊天氣晴》 (Kenting, un día soleado) de PTS (ganado conjuntamente con Wen Yu-fang y otros).
+4. **2014** — Premio Golden Bell al Mejor Programa Dramático + Mejor Guion: 《刺蝟男孩》 (Hedgehog Boy) de PTS.
 
-2014: Wang Shaudi recibe el **18.º Premio Nacional de las Artes**, por su contribución vitalicia al audiovisual taiwanés.
+En 2014, Wang Hsiao-ti fue galardonado con el **18.º Premio Nacional de las Artes** en reconocimiento a su contribución de por vida al cine y la televisión de Taiwán.
 
-> **💡 ¿Sabías que…?**
-> 1997, Wang Shaudi dirigió el clásico de animación _La abuela mágica_ — aventura fantástica de una abuela y su nieto. Premiada en el Festival de Cine de Taipéi, el Festival Internacional de Hong Kong y el Festival Internacional de Vancouver. 2025, 28 años después, se estrena la secuela _La abuela mágica 2: El brote mágico_.
+> **💡 ¿Sabías que...?**
+> En 1998 se estrenó el largometraje de animación dibujado a mano [Grandma and Her Ghosts](/art/魔法阿媽/) (artículo en chino), dirigido por Wang Hsiao-ti y escrito por Huang Li-ming, con quien la directora cofundó Rice Film Studio. La película narra una aventura fantástica entre una abuela y su nieto. Fue nominada al premio Golden Horse a la mejor película de animación, que quedó vacante aquel año. Ganó el premio a la mejor película del año en el Festival de Cine de Taipéi y recibió una mención honorífica de animación en el Festival Internacional de Cine Infantil de Chicago en 1999. También se proyectó en festivales de Hong Kong y Vancouver ([registro oficial de premios y proyecciones](https://mofaama.com/record)). Wang escribió y dirigió la secuela «魔法阿媽2：在很遠的地方找到你», seleccionada para el Festival Internacional de Cine de Róterdam de 2027. Su estreno en Taiwán estaba previsto para el primer semestre de 2027 ([SET News, 22 de diciembre de 2026](https://www.setn.com/news/1959922)).
 
 ## Qseries Drama Platform: la suave revolución de la gallina y sus polluelos
 

@@ -25,10 +25,10 @@ imageCredit: 'BQUB25-UPoch (own work, AlphaFold + PyMOL)'
 imageLicense: 'CC BY 4.0'
 imageSource: 'https://commons.wikimedia.org/wiki/File:Estructura_tridimensional_de_la_prote%C3%AFna_CBLN1_per_AlphaFold_amb_codificaci%C3%B3_rainbow.png'
 translatedFrom: 'Technology/台灣人工智慧發展與未來策略.md'
-sourceCommitSha: 'b22767fc05'
-sourceContentHash: 'sha256:712349c439e19c5e'
-sourceBodyHash: 'sha256:c9bd2279625f6cd9'
-translatedAt: '2026-12-12T05:22:08.770712+00:00'
+sourceCommitSha: 'ad004df091'
+sourceContentHash: 'sha256:7fd5cd0f429011a8'
+sourceBodyHash: 'sha256:281cd71fd1a0becd'
+translatedAt: '2026-12-24T08:30:02.298633+00:00'
 ---
 
 # Taiwan's AI Development and Future Strategy: Got the Hardware Entry Ticket, Where's the Next Battle?
@@ -238,31 +238,33 @@ In these domains, Taiwan has unique data and scenario advantages that others wil
 
 ## An Island's AI Choice
 
-In 2026, Taiwan stands in a unique position: it has never been more indispensable in the AI hardware supply chain, yet remains marginal in the AI software ecosystem.
+In 2026, Taiwan stands in a unique position: it has never been more indispensable to the AI hardware supply chain, yet it remains on the periphery of the AI software ecosystem.
 
-This is not entirely a bad thing. Historically, Taiwan's success model has always been "don't be the brand, be the brand behind the brand." Morris Chang's 1987 invention of the pure-play foundry model made TSMC one of the world's top ten companies by market capitalization. Today, the same logic is replaying in the AI server industry: Foxconn doesn't make AI models, but the world's AI models all run on servers assembled by Foxconn.
+This is not entirely a bad thing. Historically, Taiwan's success model has always been "not being the brand, but being the brand behind the brand." The pure foundry model adopted by Morris Chang when he founded TSMC in 1987 allowed TSMC to become one of the top ten companies globally by market capitalization. Today, the same logic is playing out in the AI server industry: Foxconn does not build AI models, but the world's AI models run on servers assembled by Foxconn.
 
-But the rules of the game in the AI era may be different. When the center of value shifts from hardware to software and data, the profit margin for pure contract manufacturing gets squeezed. The Nobel Prizes awarded over those two days in 2024 all went to people in the software layer. Hopfield wrote mathematical models, Hinton wrote training algorithms, Hassabis wrote biological solution methods. All this work runs on Taiwan-made hardware, but the medals weren't awarded to hardware.
+However, the rules of the game in the AI era may be different. As the center of value shifts from hardware toward software and data, the profit margins for pure manufacturing will be compressed. The two Nobel Prizes awarded in 2024 were both given to people working at the software layer. Hopfield wrote mathematical models, Hinton wrote training algorithms, and Hassabis wrote biological solution methods. All of this work runs on hardware manufactured in Taiwan, but the prizes are not awarded to the hardware.
 
-Taiwan needs to grow software and data capabilities on the foundation of its hardware hegemony: hardware remains the chassis, with new value layers stacked on top. TAIDE is an attempt, CyCraft is an attempt, Taiwan AI Labs is an attempt. Their commonality: they don't pursue building "the world's largest AI," but "the AI that understands Taiwan best."
+Taiwan needs to grow its software and data capabilities upon its foundation of hardware hegemony: hardware remains the chassis, with new layers of value stacked on top of it. TAIDE is an attempt, CyCraft is an attempt, and Taiwan AI Labs is an attempt. Their commonality is this: they do not pursue being "the world's largest AI," but rather "the AI that understands Taiwan best."
 
-Forty-two years ago, when Hopfield wrote those 12 pages at Princeton, no one knew they would become the mathematical foundation of today's human memory models. Fifty years ago, when Anfinsen proposed the protein folding hypothesis in his Nobel lecture, no one anticipated it would take until that afternoon in 2020 for a group of Londoners to solve it. The time scale of basic research is longer than every Computex.
+Forty-two years ago, when Hopfield wrote those 12 pages at Princeton, no one knew it would become the mathematical foundation for human memory models today. Fifty years ago, when Anfinsen proposed the protein folding hypothesis in his Nobel lecture, no one predicted it would take until that afternoon in 2020 to be solved by a group of people in London. The timescale of fundamental research is longer than any single Computex.
 
-That meal at Ningxia Night Market is the position Taiwan has accumulated over these 42 years. Where is the next battle? Not in front of the oyster omelet stall, but in whether Taiwan has the courage to let some student writing code in an NTU dormitory win the Nobel that belongs to this island twenty or thirty years from now.
+That meal at Ningxia Night Market represents the position Taiwan has accumulated over these 42 years. Where the next battle lies—it is not in front of an _o-a-chien_ (oyster omelet) stall, but whether Taiwan has the courage to allow a student currently writing code in a NTU dormitory to win a Nobel Prize belonging to this island twenty or thirty years from now.
 
 ---
 
 **Further Reading**:
 
-- [The Rise of an AI Island Nation: Taiwan's AI Policy Framework](/en/technology/ai-development-in-taiwan) — Policy framework overview: two phases of the AI Action Plan, five major strategic domains, and the Artificial Intelligence Basic Act passed on third reading in late 2025.
-- [AI Industry](/en/technology/artificial-intelligence-industry) — The enterprise side: how industries like healthcare, manufacturing, and finance put AI to work on the ground.
-- [Taiwan AI Labs](/en/technology/taiwan-ai-labs) — Ethan Tu's complete journey from PTT to AI Labs, and the enterprise-grade traditional Chinese model FedGPT.
-- [TAIDE: 7 Billion Parameters vs. 175 Billion — Why Does Taiwan Still Build Its Own Language Model?](/technology/TAIDE) — The full version of the TAIDE section in this article: how the project launched, the model's version history, and the two walls of compute and data.
-- [Taiwan AI Academy](/en/technology/taiwan-ai-academy) — That unfinished phone call, and the AI academy Chen Sheng-wei built with NT$180 million in private fundraising: eight years, over ten thousand alumni, a history of talent cultivation.
-- [Taiwan's AI Daily Life](/en/technology/taiwan-ai-in-daily-life) — A documentary account of generative AI entering daily life in Taiwan, from convenience store ordering to NHI batch review, scene-level observations.
-- [Taiwan Enterprise: TSMC](/en/economy/tsmc) — Global foundry leader, core of AI chip manufacturing, from Morris Chang's pure-play foundry model to the story of advanced packaging.
-- [Semiconductor Industry](/en/technology/taiwan-semiconductor-industry) — From IC design to packaging and testing, the full picture of Taiwan's semiconductor ecosystem.
-- [Development of Taiwan's Cybersecurity Industry](/en/technology/taiwan-cybersecurity-industry-development) — How geopolitical pressure gave birth to an Asia-Pacific-class AI cybersecurity industry.
+- [The Rise of an AI Island Nation: The Policy Framework of Taiwan's Artificial Intelligence](/en/technology/ai-development-in-taiwan) — An overview of the policy framework: the two stages of the AI Action Plan, five strategic areas, and the Artificial Intelligence Basic Act which passed its third reading at the end of 2025.
+- [The AI Industry](/en/technology/artificial-intelligence-industry) — From the corporate side: how industries such as healthcare, manufacturing, and finance implement AI on the ground.
+- [Taiwan AI Labs](/en/technology/taiwan-ai-labs) — Ethan Tu's complete journey from PTT to AI Labs, and the enterprise-grade Traditional Chinese model, FedGPT.
+- [TAIDE: 7 Billion Parameters vs. 175 Billion, Why Taiwan Still Needs to Build Its Own Language Model](/en/technology/taide) — The full version of the TAIDE section in this article: how the project was launched, the evolution of model versions, and the two walls of computing power and data.
+- [Taiwan AI School](/en/technology/taiwan-ai-academy) — That unfinished phone call, and the AI military academy established through NT$180 million in private fundraising by Chen Sheng-wei: a history of talent cultivation with over 10,000 alumni in eight years.
+- [Daily Life with AI in Taiwan](/en/technology/taiwan-ai-in-daily-life) — A documentary look at generative AI entering daily life in Taiwan, from ordering food at convenience stores to batch reviews by the National Health Insurance Administration.
+- [Taiwanese Companies: TSMC](/en/economy/tsmc) — The global leader in wafer foundry and the core of AI chip manufacturing; the story from Morris Chang's pure foundry model to advanced packaging.
+- [Semiconductor Industry](/en/technology/taiwan-semiconductor-industry) — A complete view of Taiwan's semiconductor ecosystem, from IC design to OSAT (Outsourced Semiconductor Assembly and Test).
+- [Development of Taiwan's Cybersecurity Industry](/en/technology/taiwan-cybersecurity-industry-development) — How geopolitical pressure has fostered an Asia-Pacific level AI cybersecurity industry.
+
+---
 
 ## Image Sources
 

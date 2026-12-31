@@ -1,15 +1,15 @@
-id: "obasang"
+id: 'obasang'
 category: culture
 subcategory: 文化
 fork_type: A
 
 display:
-  taiwan: "歐巴桑"
+  taiwan: '歐巴桑'
   china: 大媽
-  hongkong: "師奶 / 大媽"
-  southeast_asia: "—"
+  hongkong: '師奶 / 大媽'
+  southeast_asia: '—'
 
-english: "middle-aged / elderly woman (colloquial)"
+english: 'middle-aged / elderly woman (colloquial)'
 
 etymology:
   origin: >
@@ -27,7 +27,7 @@ etymology:
     中國沒有「歐巴桑」的對應詞，依年齡/關係稱「阿姨」「大嬸」「大媽」。
     「大媽」2010年代在中國網路語境中獲得特定意涵（廣場舞大媽、
     搶黃金的大媽等），語感帶有刻板印象，與台灣「歐巴桑」的中性語感不同。
-  fork_point: "~1895（日治借詞）"
+  fork_point: '~1895（日治借詞）'
   fork_cause: >
     日本殖民統治帶來的日語親屬/稱謂詞彙系統，
     「おばさん」是台灣接受最廣泛的日語稱謂借詞之一。
@@ -39,7 +39,7 @@ usage:
     正式文章（如新聞報導）較少使用「歐巴桑」，多用「婦女」「女性」或
     依年齡描述。口語、社群媒體、輕鬆文體廣泛使用。
 
-status: "stable"
+status: 'stable'
 
 notes: >
   對應的男性稱呼是「歐吉桑」（おじさん，ojisan），同樣是台灣常用日語借詞。
@@ -47,9 +47,9 @@ notes: >
   較強的刻板印象，兩者文化語感差異值得注意。
 
 sources:
-  - "教育部台灣閩南語常用詞辭典"
-  - "日語おばさん詞源考（近代日本語研究）"
-  - "台灣日語借詞研究 — 國立台灣師範大學"
+  - '教育部臺灣台語常用詞辭典：oo-bá-sáng https://sutian.moe.edu.tw/zh-hant/su/20472/'
+  - '日語おばさん詞源考（近代日本語研究）'
+  - '台灣日語借詞研究 — 國立台灣師範大學'
 
-added: "2026-03-29"
-updated: "2026-03-29"
+added: '2026-03-29'
+updated: '2026-03-29'

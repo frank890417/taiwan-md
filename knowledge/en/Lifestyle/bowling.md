@@ -26,7 +26,7 @@ translatedAt: '2026-08-04T12:41:09+08:00'
 ---
 
 > **30-Second Overview:**
-> The 199<0xA0>0s were the golden age of bowling in Taiwan. During this era, Taiwanese players utilized the self-invented, biomechanically unconventional "UFO Ball" (_feidi qiu_) technique to dominate international arenas, most notably achieving a brilliant record of six gold medals at the 1998 Bangkok Asian Games. At its peak, Taiwan boasted over 600 bowling alleys, which served as vital social and competitive hubs. However, with the rise of digital entertainment and the international community cracking the technique's secrets, this sport—which once set the island ablaze—has gradually transformed into a nostalgic collective memory.
+> The 1990s were the golden age of bowling in Taiwan. During this era, Taiwanese players utilized the self-invented, biomechanically unconventional "UFO Ball" (_feidi qiu_) technique to dominate international arenas, most notably achieving a brilliant record of six gold medals at the 1998 Bangkok Asian Games. At its peak, Taiwan boasted over 600 bowling alleys, which served as vital social and competitive hubs. However, with the rise of digital entertainment and the international community cracking the technique's secrets, this sport—which once set the island ablaze—has gradually transformed into a nostalgic collective memory.
 
 ---
 
@@ -46,7 +46,7 @@ UFO Ball requires the player to point their palm downward at the moment of relea
 
 ## Bangkok Asian Games: The Golden Age of 300,000 TWD Daily Revenue
 
-The 199<0xA0>8 Bangkok Asian Games represented the most dazzling moment in Taiwan's bowling history. Taiwan's delegation (competing as Chinese Taipei) captured 19 gold medals, with bowling contributing six—sweeping the men's, women's, doubles, and team events.[^5] The men's singles gold medalist, Wu Fu-lung, even received a congratulatory telegram from the Vice President.[^6]
+The 1998 Bangkok Asian Games represented the most dazzling moment in Taiwan's bowling history. Taiwan's delegation captured 19 gold medals, with bowling contributing six—sweeping the men's, women's, doubles, and team events.[^5] The men's singles gold medalist, Wu Fu-lung, even received a congratulatory telegram from the Vice President.[^6]
 
 This frenzy was reflected in economic data: investing in a 30-lane bowling alley required approximately 30 million TWD, but during its 1990s peak, daily revenues could reach 200,000 to 300,000 TWD, with a payback period of only one year.[^13] Bowling alleys frequently featured "Red Pin Games"—if a red pin appeared in the No. 1 spot and resulted in a strike, the game was free or a prize was awarded.[^13] At the time, bowling alleys were not just arenas for competition, but 2_4-hour social hubs.[^8]
 
@@ -72,7 +72,7 @@ Although bowling is no longer a sports headline, it continues to spin quietly in
 
 [^2]: [UFO Ball... from original invention to being cracked](https://sports.ltn.com.tw/news/paper/29826) — Liberty Times 2005, Liberty Sports Feature
 
-[^3]: [Taiwan invents UFO Ball, gaining worldwide fame](https://www.merit-times.com.tw/NewsPage.aspx?unid=113079) — <0xC2><0xA0>— Humanistic Report 2009, Li Yu-cheng Column
+[^3]: [Taiwan invents UFO Ball, gaining worldwide fame](https://www.merit-times.com.tw/NewsPage.aspx?unid=113079) — Humanistic Report 2009, Li Yu-cheng Column
 
 [^4]: [What are the actual characteristics and charm of the UFO Ball, which originated in Taiwan and swept the world?](https://www.facebook.com/bowlingmen/videos/1515557145839087/) — Facebook Guangu Zhugong 2024 Video Commentary
 

@@ -1,20 +1,20 @@
 ---
 title: "Taiwan's Transportation System: How an Island Compressed Itself into 90 Minutes"
-description: "In 1946 Taiwan switched from left-hand to right-hand traffic overnight. The Central Mountain Range bisects the 36,000 km² island north–south for 273 km. Six decades later the HSR squeezed 394 km into 90 minutes, and the Hsuehshan Tunnel cut the Taipei–Yilan drive from two hours to 40. Another decade on, 14 million scooters clog every intersection. This island's transportation story is its identity story."
+description: 'In 1946, Taiwan switched from left-hand to right-hand drive overnight. The Central Mountain Range runs north to south, splitting the 36,000 square kilometer island into eastern and western halves. Sixty years later, the High Speed Rail compressed 394 kilometers into a 90-minute journey, and the Xueshan Tunnel reduced the drive to Yilan from 2 hours to 40 minutes. A decade later, 14 million scooters fill every intersection. The transportation story of this island is its story of identity.'
 date: 2026-04-26
 category: 'Lifestyle'
 tags:
   [
-    'transportation',
-    'high-speed rail',
-    'metro',
-    'scooters',
+    'Transportation',
+    'High Speed Rail',
+    'MRT',
+    'Scooter',
     'YouBike',
     'Gogoro',
     'EasyCard',
-    'aviation',
-    'maritime',
-    'Hsuehshan Tunnel',
+    'Aviation',
+    'Maritime Transport',
+    'Xueshan Tunnel',
   ]
 subcategory: '交通與移動'
 author: 'Taiwan.md Contributors'
@@ -42,10 +42,10 @@ datasets:
     why: '文中「2023 年死亡超過 3,000 人」是全國數字，這是同一條曲線的單一直轄市 24 年序列'
     verified: 2026-06-10
 translatedFrom: 'Lifestyle/台灣交通系統.md'
-sourceCommitSha: '43e4f0bd21'
-sourceContentHash: 'sha256:4d9178ed213c2c69'
-sourceBodyHash: 'sha256:6af5218200c9be2b'
-translatedAt: '2026-12-03T20:05:09+08:00'
+sourceCommitSha: '7112a42174'
+sourceContentHash: 'sha256:9d80f7c305c5c614'
+sourceBodyHash: 'sha256:747cb56177e76717'
+translatedAt: '2026-12-23T16:06:41.351596+00:00'
 ---
 
 # Taiwan's Transportation System: How an Island Compressed Itself into 90 Minutes
@@ -58,28 +58,28 @@ The day before, the island still drove on the left: a rule left by fifty years o
 
 This mirrored flip is the most violent moment in Taiwan's transportation history. But it is also a metaphor: this island's transportation system has never grown organically; it has been reshaped again and again by one decision after another.
 
-## The Central Mountain Range: The Wall That Cleaves the Island in Two
+## The Central Mountain Range: The Wall That Splits the Island in Two
 
-To understand Taiwan's transportation, you must first understand the island's shape.
+To understand Taiwan's transportation, one must first understand the shape of this island.
 
-394 km long, 144 km wide, 36,193 km² in area. The Central Mountain Range runs north–south for roughly 273 km, with an average elevation above 2,000 m, slicing the island into two completely different halves[^21]. The west is a plain corridor below 100 m elevation, flat all the way from Keelung to Kaohsiung, cramming in 90 % of Taiwan's population, five of the six special municipalities, and all of TSMC's advanced-process fabs. The east comprises Hualien and Taitung counties, combined population under 600,000, tethered to the outside world by a single railway (the North-link / South-link) and a single highway (the Suhua / South-link).
+The main island is 394 km long, 144 km wide, and covers an area of 35,808 $\text{km}^2$[^21]. The Central Mountain Range stretches approximately 320 km in a straight line from Suao in the north to Eluanbi in the south, splitting the island into two completely different halves[^29]. The west is a lowland corridor below 100 meters above sea level, running flat from Keelung to Kaohsiung; it holds 90% of Taiwan's population, five of the six special municipalities, and all of TSMC's advanced process fabrication plants. The east consists of Hualien and Taitung counties, with a combined population of less than 600,000, relying on a single railway line (the North-Link / South-Link lines) and a single highway (the Suhua / South-Link Highway) to maintain external connections.
 
-![Entrance to the Hsuehshan Tunnel on National Freeway 5, a vehicle entering the tunnel, red-and-white management buildings beside the portal on the hillside](/article-images/lifestyle/hsuehshan-tunnel-portal-2008.webp)
+![The entrance to the Hsuehshan Tunnel on National Highway No. 5, with a car driving into the tunnel; next to the entrance are red-and-white management buildings and a hillside](/article-images/lifestyle/hsuehshan-tunnel-portal-2008.webp)
 
-_The Hsuehshan Tunnel portal in 2008, two years after opening. 12.9 km through the mountain's belly, turning the Taipei–Yilan trip from going over the mountain to going through it. Photo: pacificmorningpost. [CC BY 2.0 via Wikimedia Commons](https://commons.wikimedia.org/wiki/File:June_25,_2008_Hsuehshan_Tunnel.jpg)._
+_The entrance to the Hsuehshan Tunnel in 2008, two years after opening. This 12.9 km stretch through the heart of the mountain transformed the journey from Taipei to Yilan from climbing over mountains to passing through them. Photo: pacificmorningpost. [CC BY 2.0 via Wikimedia Commons](https://commons.wikimedia.org/wiki/File:June_25,_2008_Hsuehshan_Tunnel.jpg)._
 
-This geographic wall dictated the priority of every major transportation project. Before the Hsuehshan Tunnel opened in 2006, Taipei to Yilan meant detouring via the Northern Cross-Island Highway or taking the North-link Railway—nearly two hours by car. The Hsuehshan Tunnel, 12.9 km long and then Asia's second-longest road tunnel, compressed that to 40 minutes[^22]. When the Suhua Improvement fully opened in 2020, the treacherous coastal stretch between Su'ao and Chongde was straightened and tunnelled, shrinking 2.5 hours to one—but simultaneously sparking environmental controversy: how much nature should be sacrificed for transport convenience remains unresolved[^23].
+This geographical wall shapes the priorities of all major transportation infrastructure. Before the Hsuehshan Tunnel opened in 2006, traveling from Taipei to Yilan required taking the North-link Expressway or the North-Link Line railway, with a driving time of nearly 2 hours. The 12.9 km long Hsuehshan Tunnel—the second longest road tunnel in Asia at the time—compressed this journey into 40 minutes[^22]. In 2020, the full completion of the Suhua Highway Improvement Project saw the treacherous coastal sections from Suao to Chongde straightened and supplemented with tunnels, reducing travel time from 2.5 hours to 1 hour; however, it also triggered environmental controversies: there is no consensus on how much natural cost should be paid for transportation convenience[^23].
 
 ```tw-slope
-Hsuehshan Tunnel (2006) and Suhua Improvement (2020), each cutting travel time by over 60 % (minutes)
-Before opening | After opening
+Hsuehshan Tunnel (2006) and Suhua Highway Improvement Project (2020), each reducing travel time by over 60% (minutes)
+Before Opening | After Opening
 Taipei → Yilan | 120 | 40
-Su'ao → Chongde | 150 | 60
-Source: National Freeway 5 Hsuehshan Tunnel, Provincial Highway 9 Suhua Improvement project data (compiled from Wikipedia entries)
+Suao → Chongde | 150 | 60
+Source: National Highway No. 5 Hsuehshan Tunnel and Provincial Highway 9 Suhua Highway Improvement Project data (compiled from Wikipedia entries)
 ```
 
 > **📝 Curator's Note**
-> The Central Mountain Range is the "non-negotiable parameter" of Taiwan's transportation construction. Every cross-mountain tunnel multiplies cost and adds a decade-plus to the schedule. That is why the HSR runs the western corridor (flatlands), why north–south speed far exceeds east–west speed, and why Hualien–Taitung still has no freeway. Geography dictated path dependence.
+> The Central Mountain Range is the "non-negotiable parameter" of Taiwan's transportation infrastructure. The engineering difficulty of every mountain tunnel doubles construction costs and extends project timelines by over a decade. This is why the HSR follows the western corridor (the plains), why north-south travel speeds are far greater than east-west speeds, and why there is still no highway connecting Hualien and Taitung to the rest of the island. Geography dictates path dependency.
 
 ## High Speed Rail: A Political Gamble Choosing Japan
 
@@ -246,58 +246,60 @@ All 5 CC/public-domain images in this article are cached in `public/article-imag
 
 ## References
 
-[^1]: [Left- and right-hand traffic — Wikipedia](https://en.wikipedia.org/wiki/Left-_and_right-hand_traffic) — 8 June 1946 Taiwan switched from left-hand to right-hand traffic, aligning with Nationalist government unification decree
+[^1]: [Left- and right-hand traffic — Wikipedia](https://en.wikipedia.org/wiki/Left-_and_right-hand_traffic) — On June 8, 1946, Taiwan switched from left-hand drive to right-hand drive to comply with the unified regulations of the National Government.
 
-[^2]: [Taiwan High Speed Rail — Wikipedia](https://zh.wikipedia.org/wiki/%E5%8F%B0%E7%81%A3%E9%AB%98%E9%90%B5) — 2000 decision process switching from European TGV system to Japanese Shinkansen
+[^2]: [Taiwan High Speed Rail — Wikipedia](https://zh.wikipedia.org/wiki/%E5%8F%B0%E7%81%A3%E9%AB%98%E9%90%B5) — The decision-making process regarding the selection of the Japanese Shinkansen over the European TGV system in 2000.
 
-[^3]: [Economic Daily News: HSR Ridership Explodes, Surpasses Pre-pandemic Peak](https://money.udn.com/money/story/8888/7723056) — 2024 full-year ridership 78.25 million, daily average 214,000
+[^3]: [Economic Daily: HSR Passenger Volume Explodes, Surpassing Pre-pandemic Peaks](https://money.udn.com/money/story/8888/7723056) — Total annual passenger trips reached 78.25 million in 2024, with a daily average of 214,000.
 
-[^4]: [Taiwan HSR Official Website: Corporate Information](https://www.thsrc.com.tw/corp/9571df11-8524-4935-8a46-0d5a72e6bc7c) — Cumulative ridership approaching 1 billion (as of early 2026)
+[^4]: [Taiwan High Speed Rail Official Website: Corporate Information](https://www.thsrc.com.tw/corp/9571df11-8524-4935-8a46-0d5a72e6bc7c) — Cumulative passenger count approaching 1 billion (as of early 2026).
 
-[^5]: [Taipei Metro — Wikipedia](https://zh.wikipedia.org/zh-tw/%E8%87%BA%E5%8C%97%E6%8D%B7%E9%81%8B) — 28 March 1996 Muzha Line opens
+[^5]: [Taipei Metro — Wikipedia](https://zh.wikipedia.org/zh-tw/%E8%87%BA%E5%8C%97%E6%8D%B7%E9%81%8B) — The Wuzhou Line opened on March 28, 1996.
 
-[^6]: [Taipei Rapid Transit Corporation Official Website](https://www.metro.taipei/) — 117 stations, 131.1 km, daily ridership over 2 million
+[^6]: [Taipei Rapid Transit Corporation Official Website](https://www.metro.taipei/) — 131.1 km across 117 stations, with a daily average ridership exceeding 2 million.
 
-[^7]: Taipei Metro food/drink ban enforced since 1996 opening, fines NT$1,500–7,500. Long-standing social consensus in Taiwan
+[^7]: The Taipei Metro ban on eating and drinking has been in effect since its opening in 1996; violators are subject to fines of NT$1,500–NT$7,500. This is a long-standing social consensus in Taiwan.
 
-[^8]: [Kaohsiung Light Rail — Wikipedia](https://zh.wikipedia.org/wiki/%E9%AB%98%E9%9B%84%E8%BC%95%E8%BB%8C) — Circular Light Rail route and operations overview
+[^8]: [Kaohsiung Light Rail — Wikipedia](https://zh.wikipedia.org/wiki/%E9%AB%98%E9%9B%84%E8%BC%95%E8%BB%8C) — Circular light rail route and operational overview.
 
-[^9]: Taiwan scooter registrations ~14 million, ~678 per 1,000 people. Source: Directorate General of Highways statistics
+[^9]: The number of registered scooters in Taiwan is approximately 14 million, or about 678 per thousand people. Source: Statistics from the Highway Bureau, Ministry of Transportation and Communications.
 
-[^10]: "Scooter waterfall" is a common term by foreign tourists and social media for Taiwan intersection scooter hordes; related videos widely circulated on YouTube
+[^10]: 'Scooter waterfall' is a common term used by foreign tourists and on social media to describe groups of scooters at intersections in Taiwan; related videos are widely circulated on YouTube.
 
-[^11]: [Legal Plain Language: Scooter Rights Special—Breaking Scooter Martial Law?](https://opinion.udn.com/opinion/story/10043/6442871) — Analysis of historical context and reform debate on Taiwan scooter restrictions
+[^11]: [Legal Plain Language: Scooter Road Rights Special Topic — Breaking the Scooter Martial Law?](https://opinion.udn.com/opinion/story/10043/6442871) — An analysis of the historical context and reform debates regarding scooter road right restrictions in Taiwan.
 
-[^12]: 2023 Taiwan traffic fatalities ~3,000, high among developed economies. Scooter accidents account for the largest share. Exact figures per MOTC Road Safety Information Query System
+[^12]: In 2023, the number of traffic fatalities in Taiwan was approximately 3,000, which is on the higher side among developed countries. Scooter accidents account for a large portion. Specific figures should refer to the Traffic Safety Information Query System of the Ministry of Transportation and Communications.
 
-[^13]: [Gogoro Official Website](https://www.gogoro.com/) — Battery swap system description and GoStation deployment info
+[^13]: [Gogoro Official Website](https://www.gogoro.com/) — Battery swapping system explanation and GoStation deployment information.
 
-[^14]: [Gogoro Investor Relations: Horace Luke](https://investor.gogoro.com/management/horace-luke) — Luke background: Nike → Microsoft Xbox → HTC CIO → 2011 founded Gogoro
+[^14]: [Gogoro Investor Relations: Horace Luke](https://investor.gogoro.com/management/horace-luke) — Horace Luke's career path: Nike → Microsoft Xbox → HTC Innovation Chief → Founded Gogoro in 2011.
 
-[^15]: Gogoro GoStation count exceeds 2,500 as of 2025. Source: Gogoro official data
+[^15]: The number of Gogoro GoStation battery swapping stations exceeded 2,500 by 2025. Source: Gogoro official data.
 
-[^16]: [Gogoro — Wikipedia](https://en.wikipedia.org/wiki/Gogoro) — April 2022 US Nasdaq listing, Taiwan's first unicorn startup to IPO in America
+[^16]: [Gogoro — Wikipedia](https://en.wikipedia.org/wiki/Gogoro) — Listed on the US Nasdaq in April 2022, it is Taiwan's first unicorn startup to list in the United States.
 
-[^17]: Taiwan electric scooter market share ~10 % (2024 estimate); Gogoro persistent losses per public financial reports
+[^17]: Taiwan's electric scooter market share is approximately 10% (2024 estimate); Gogoro's ongoing losses are disclosed in public financial reports.
 
-[^18]: [YouBike Official Website](https://www.youbike.com.tw/) — System introduction and station info: see original link content
+[^18]: [YouBike Official Website](https://www.youbike.com.tw/) — System introduction and station information: See original link for details.
 
-[^19]: [YouBike Operational Results](https://www.youbike.com.tw/region/taipei/operation/) — Taipei City station count ~1,745 as of March 2026
+[^19]: [YouBike Operational Results](https://www.youbike.com.tw/region/taipei/operation/) — The number of YouBike stations in Taipei City was approximately 1,745 as of March 2026.
 
-[^20]: [EasyCard — Wikipedia](https://zh.wikipedia.org/wiki/%E6%82%A0%E9%81%8A%E5%8D%A1) — Launched 2002, integrates Metro, buses, convenience stores, diverse payments
+[^20]: [EasyCard — Wikipedia](https://zh.wikipedia.org/wiki/%E6%82%A0%E9%81%8A%E5%8D%A1) — Launched in 2002, integrating diverse payments for the metro, buses, convenience stores, etc.
 
-[^21]: [Taiwan — Wikipedia](https://zh.wikipedia.org/wiki/%E8%87%BA%E7%81%A3) — Central Mountain Range length ~273 km, area 36,193 km², east–west width ~144 km, basic geographic data
+[^21]: [Geography of Taiwan — Wikipedia](https://en.wikipedia.org/wiki/Geography_of_Taiwan) — The main island of Taiwan is 394 km long, 144 km wide, and has an area of 35,808 square kilometers.
 
-[^22]: [Hsuehshan Tunnel — Wikipedia](https://zh.wikipedia.org/wiki/%E9%9B%AA%E5%B1%B1%E9%9A%A7%E9%81%93) — 12.9 km, opened 2006, core project of National Freeway 5 Chiang Wei-shui Expressway, cut Taipei–Yilan from ~2 hours to 40 minutes
+[^22]: [Xueshan Tunnel — Wikipedia](https://zh.wikipedia.org/wiki/%E9%9B%AA%E5%B1%B1%E9%9A%A7%E9%81%93) — 12.9 km long, opened in 2006; it is the core project of National Highway No. 5 (Jiang Weishui Expressway), reducing travel time from Taipei to Yilan from approximately 2 hours to 40 minutes.
 
-[^23]: [Suhua Improvement — Wikipedia](https://zh.wikipedia.org/wiki/%E5%8F%B0%E9%84%A89%E7%B7%9A%E8%98%87%E8%8A%B1%E5%85%AC%E8%B7%AF%E5%B1%B1%E5%8D%80%E8%B7%AF%E5%BB%8A%E6%94%B9%E5%96%84%E8%A8%88%E7%95%AB) — Fully opened 2020, Su'ao–Chongde from 2.5 hours to 1 hour, includes engineering and environmental controversy
+[^23]: [Suhua Highway Improvement Project — Wikipedia](https://zh.wikipedia.org/wiki/%E5%8F%B0%E9%84%A89%E7%B7%9A%E8%98%87%E8%8A%B1%E5%85%AC%E8%B7%AF%E5%B1%B1%E5%8D%80%E8%B7%AF%E5%BB%8A%E6%94%B9%E5%96%84%E8%A8%88%E7%95%AB) — The entire line opened in 2020, reducing travel time from Suao to Chongde from 2.5 hours to 1 hour; includes discussions on environmental controversies during construction.
 
-[^24]: [Taoyuan International Airport — Wikipedia](https://zh.wikipedia.org/wiki/%E8%87%BA%E7%81%A3%E6%A1%83%E5%9C%92%E5%9C%8B%E9%9A%9B%E6%A9%9F%E5%A0%B4) — 2024 passenger throughput ~44 million, Taiwan's largest international airport
+[^24]: [Taoyuan International Airport — Wikipedia](https://zh.wikipedia.org/wiki/%E8%87%BA%E7%81%A3%E6%A1%83%E5%9C%92%E5%9C%8B%E9%9A%9B%E6%A9%9F%E5%A0%B4) — Passenger volume was approximately 44 million in 2024, making it Taiwan's largest international airport.
 
-[^25]: [Taoyuan International Airport Terminal 3 — Wikipedia](https://zh.wikipedia.org/wiki/%E8%87%BA%E7%81%A3%E6%A1%83%E5%9C%92%E5%9C%8B%E9%9A%9B%E6%A9%9F%E5%A0%B4%E7%AC%AC%E4%B8%89%E8%88%AA%E5%BB%88) — Includes construction progress and plan for full-completion capacity rise to 82 million
+[^25]: [Taoyuan International Airport Terminal 3 — Wikipedia](https://zh.wikipedia.org/wiki/%E8%87%BA%E7%81%A3%E6%A1%83%E5%9C%92%E5%9C%8B%E9%9A%9B%E6%A9%9F%E5%A0%B4%E7%AC%AC%E4%B8%89%E8%88%AA%E5%BB%88) — Includes construction progress and plans to increase airport capacity to 82 million passengers upon full completion.
 
-[^26]: [Port of Kaohsiung — Wikipedia](https://zh.wikipedia.org/wiki/%E9%AB%98%E9%9B%84%E6%B8%AF) — Includes 1980s–2000s history as world's third-largest container port
+[^26]: [Port of Kaohsiung — Wikipedia](https://zh.wikipedia.org/wiki/%E9%AB%98%E9%9B%84%E6%B8%AF) — Includes the historical narrative of being the world's third-largest container port during the 1980s–2000s.
 
-[^27]: [Lloyd's List Top 100 Container Ports 2024](https://lloydslist.com/) — Global container port ranking, 2024 Kaohsiung rank 18, annual throughput ~9.43 million TEU (specific annual ranking per official announcement)
+[^27]: [Lloyd's List Top 100 Container Ports 2024](https://lloydslist.com/) — Global container port rankings; in 2024, the Port of Kaohsiung ranked 18th with an annual throughput of approximately 9.43 million TEU (specific annual rankings are subject to official announcements).
 
-[^28]: [Port of Keelung — Wikipedia](https://zh.wikipedia.org/wiki/%E5%9F%BA%E9%9A%86%E6%B8%AF) — Includes cruise home port transformation strategy and 2024 international cruise call record
+[^28]: [Port of Keelung — Wikipedia](https://zh.wikipedia.org/wiki/%E5%9F%BA%E9%9A%86%E6%B8%AF) — Includes cruise homeport transformation strategies and international cruise ship docking records for 2024.
+
+[^29]: [Central Mountain Range — Wikipedia](https://zh.wikipedia.org/zh-tw/%E4%B8%AD%E5%A4%AE%E5%B1%B1%E8%84%88) — Mountain range extent and north-south linear distance is approximately 320 km.

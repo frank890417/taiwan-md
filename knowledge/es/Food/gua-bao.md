@@ -24,10 +24,11 @@ imageSource: 'https://commons.wikimedia.org/wiki/File:Gua-bao_by_the_Yuan_Fang_G
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Food/刈包.md'
-sourceCommitSha: 'b1a5fea00'
-sourceContentHash: 'sha256:6fe952ad9ad0a5fa'
+sourceCommitSha: 'dd0d184273'
+sourceContentHash: 'sha256:d12f413eb4566914'
 sourceBodyHash: 'sha256:6b2255cbc29cf54c'
-translatedAt: '2026-11-18T16:23:52.188768+00:00'
+translatedAt: '2026-12-28T12:29:35.778023+00:00'
+patchedBy: 'ollama:gemma4:26b'
 ---
 
 ![Gua bao de Yuanfang Gua Bao, en la calle Huaxi: una masa semicircular doblada que envuelve panceta de cerdo estofada, hojas de mostaza encurtidas, maní molido y cilantro; uno de los gua bao tradicionales más representativos de Taipéi](/article-images/food/gua-bao-yuanfang-2023.webp)
@@ -148,13 +149,14 @@ En 2023, BAO hizo por primera vez un _pop-up_ en Asia, en A STAND by Foodie Ambe
 
 Comer un gua bao es comer cuatrocientos años de rutas marítimas migratorias desde Fuzhou, cien años de rituales laborales y patronales, y veinte años de simbolización global. La próxima vez que alguien haga fila en la calle Huaxi, en Gongguan o en Lexington Street, Londres, la masa doblada que tendrá en la mano será el mismo alimento que el “tigre que muerde al cerdo” del diario de Huang Wang-cheng de 1927.
 
-## Lecturas complementarias
+## Lecturas adicionales
 
-- [Bocadillos taiwaneses](/es/food/taiwanese-street-food) — El ecosistema general de la comida callejera, dentro del cual el gua bao es una línea clave
-- [Cultura de los mercados nocturnos](/es/food/night-market-culture) — La historia del gua bao al salir del contexto del weiya y entrar en los mercados nocturnos
-- [Cultura taiwanesa del banquete callejero](/es/food/taiwan-banquet-culture) — La lógica ritual del weiya y del _bando_, con la cabeza del pollo y el “tigre que muerde al cerdo”
-- [Cultura taiwanesa del arroz](/es/food/taiwan-rice-cuisine-culture) — El contexto de masas del gua bao y la doble estructura alimentaria taiwanesa de arroz y trigo
-- [Pollo frito salado taiwanés](/es/food/taiwanese-popcorn-chicken-redux) — Otro bocadillo popular que pasó de Taiwán a la mirada internacional de CNN
+- [Comida callejera de Taiwán](/es/food/taiwanese-street-food) — El ecosistema general de la comida callejera; el gua bao es un elemento clave en este contexto.
+- [Cultura de los mercados nocturnos](/es/food/night-market-culture) — La historia de cómo el gua bao pasó de los banquetes de _weiya_ a los mercados nocturnos.
+- [Cultura del _ban-tō_ en Taiwán](/es/food/taiwan-banquet-culture) — La lógica ritual de los banquetes de _weiya_ y _ban-tō_, la orientación de la cabeza del pollo y el «tigre que muerde al cerdo».
+- [El _weiya_ en Taiwán](/culture/台灣的尾牙) — Las tradiciones de _zuo-ya_, las leyendas sobre la cabeza del pollo y los banquetes para los más humildes; la mesa donde aparece el gua bao.
+- [Cultura del arroz y los cereales en Taiwán](/es/food/taiwan-rice-cuisine-culture) — El contexto de los productos de harina del gua bao y la estructura dietética dual de arroz y trigo en Taiwán.
+- [El _yan-su-chi_ de Taiwán](/es/food/taiwanese-popcorn-chicken-redux) — Otro aperitivo popular que ha pasado de las calles de Taiwán a la atención internacional de CNN.
 
 ## Fuentes de las imágenes
 

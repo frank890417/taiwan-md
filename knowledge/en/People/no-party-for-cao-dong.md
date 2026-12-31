@@ -74,34 +74,35 @@ sporeLinks:
     date: '2026-04-18'
     url: 'https://x.com/taiwandotmd/status/2045412116665172331'
 translatedFrom: 'People/草東沒有派對.md'
-sourceCommitSha: '5af60752ce'
-sourceContentHash: 'sha256:62a474db99f7907b'
-sourceBodyHash: 'sha256:df0b89348caf6487'
-translatedAt: '2026-11-29T03:12:39.181278+00:00'
+sourceCommitSha: 'd2f1431f2b'
+sourceContentHash: 'sha256:ea16dd3e72c97709'
+sourceBodyHash: 'sha256:b7692f4874413c14'
+translatedAt: '2026-12-27T15:01:22.584381+00:00'
+patchedBy: 'ollama:gemma4:26b'
 ---
 
-> **30-second overview:** No Party for Cao Dong is a four-piece independent band founded in 2012 at the "intersection of Jianxian Street and Cao Dong Street" on Yangmingshan in Taipei. In 2016, they self-funded 2,000 handmade CDs and sold them out in three days; at the 28th Golden Melody Awards in 2017, they won Best Band, defeating Mayday, Best New Artist, and Song of the Year, [“Simon Says”](https://www.youtube.com/watch?v=HqmpIQ9l-uA), by overwhelming first-round vote counts of 19, 19, and 18. On October 30, 2021, drummer Fanfan (Tsai Yi-fan, age 26) died in a Taipei quarantine hotel, and the band fell into nearly two years of silence. On May 20, 2023, they released their second album, _The Clod_. The term _wahe_ appears in “Biographies of Confucian Scholars” in _Records of the Grand Historian_; its extended meaning, “broken tiles joined together, gathered but not made uniform,” comes from the Tang dynasty scholar Yan Shigu’s annotation to “Biographies of Li, Lu, Zhu, Liu, Shusun” in the _Book of Han_.[^19] In 2024, _The Clod_ won the 35th Golden Melody Awards triple crown of Album of the Year, Best Mandarin Album, and Best Band; the band was absent on the night of the ceremony, and their manager accepted on their behalf, declaring: “No Party for Cao Dong has never been only the four people standing onstage.” This is a twelve-year story whose core is **loss, silence, return; then loss again, silence again, return again**.
+> **TL;DR:** No Party for Cao Dong is a four-piece indie band formed in 2012 at the intersection of Jianxian Street and Cao Dong Street on Yangmingshan, Taipei. In 2016, they self-funded the production of 2,000 handmade CDs, which sold out in three days; in 2017, at the 28th Golden Melody Awards, they achieved an overwhelming victory in the first round of voting (19, 19, and 18 votes) to sweep Best Band (defeating Mayday), Best New Artist, and Song of the Year ([“Da Feng Chui”](https://www.youtube.com/watch?v=HqmpIQ9l-uA)). On October 30, 2021, drummer Fanfan (Tsai Yi-fan, aged 26) passed away in a quarantine hotel in Taipei, leading to nearly two years of silence from the band. On May 20, 2023, they released their second album, _The Clod_—the term "wahe" (瓦合, meaning "clods joined together") appears in the _Records of the Grand Historian: Biographies of the Confucian Scholars_, with an extended meaning of "broken tiles fitting together, being gathered but not uniform," derived from Yan Shigu's Tang Dynasty commentary on the _Book of Han_.[^19] In 2024, they achieved a triple crown at the 35th Golden Melody Awards for Album of the Year, Best Mandarin Album, and Best Band. The band was absent on the night of the ceremony; their manager accepted the awards on their behalf, declaring: "No Party for Cao Dong has never been just about the four people standing on stage." This is a twelve-year story, at its core: **loss, silence, return; then loss again, silence again, and return once more.**
 
-On the evening of June 29, 2024, at the 35th Golden Melody Awards ceremony, No Party for Cao Dong won three major awards: Album of the Year, Best Mandarin Album, and Best Band. But no one went onstage.[^1]
+On the evening of June 29, 2024, during the 35th [Golden Melody Awards](/en/music/pop-music-and-golden-melody-awards/) ceremony, No Party for Cao Dong won three major awards: Album of the Year, Best Mandarin Album, and Best Band. But no one went on stage.[^1]
 
-The band was performing that night at the Bubble Island Music Festival in Guiyang, China, and was not present at the ceremony. Their manager went onstage in their place and said:
+The band was performing at the Bubble Island Music Festival in Guiyang, China, that night and was not present. Their manager went up in their stead and said:
 
-> “In our hearts, No Party for Cao Dong has never been only the four people standing onstage, but every person who has joined together in these six characters.”[^1]
+> "In our hearts, No Party for Cao Dong has never been just about the four people standing on stage, but everyone who has participated wholeheartedly in these six words."[^1]
 
-That line brought a quiet over the room. Everyone who knew their story understood that “not only four people” was not a routine artist’s thank-you. It was a band’s direct recognition of a member who had died three years earlier.
+Those words brought a silence to the venue. Anyone who understands their story knows that this phrase—"not just four people"—was not a standard celebrity thank-you speech; it was a band's direct acknowledgment of a member who passed away three years ago.
 
-This is the best entry point for understanding No Party for Cao Dong’s twelve years: not the night in 2017 when they defeated Mayday, but the night in 2024 when they themselves were not there.
+This is the best entry point to understanding No Party for Cao Dong's twelve years: not the night they defeated Mayday in 2017, but the night they themselves were absent in 2024.
 
-📝 Curator’s note: Cao Dong’s story is not a band history of “rise, success, maintenance.” It is a story of “explosion, disappearance, one return, then interruption by death, then another return.” Only by understanding this rhythm can one understand why they have been the most important voice in Mandarin-language independent music over the past decade.
+📝 Curator's Note: The story of No Party for Cao Dong is not a band history of "rise, success, and maintenance." It is a story of "explosion, disappearance, one return, being interrupted by death again, and returning once more." Only by understanding this rhythm can one understand why they have been the most important voice in Mandopop indie music over the last decade.
 
 ```tw-timeline
-Twelve years: between two crowns, a death
-2012 | Cao Dong Street on Yangmingshan | Students from the Taipei National University of the Arts circle formed a band at the Jianxian Street intersection, starting from dance-punk
-2016 | 2,000 handmade CDs | The Servile sold out in three days, with Ministry of Culture funding and no record company
-2017 | “These guys are geniuses” | An overwhelming first-round triple win at the 28th Golden Melody Awards, defeating Mayday
-2021 | Tudou, 14 years, 15 hours | Drummer Fanfan died in a quarantine hotel at 26; the band was silent for nearly two years
-2023 | The seven-year wait for “Lie” | They returned with an old song they had performed for seven years; The Clod was dedicated to Fanfan
-2024 | No one onstage | They won three more awards at the 35th Golden Melody Awards; the band was in Guiyang, and their manager accepted for them
+Twelve Years: A Death Separates Two Triple Crowns
+2012 | Cao Dong Street, Yangmingshan | Students from Taipei University of the Arts formed the band at the Jianxian Street intersection, starting with dance-punk
+2016 | 2,000 Handmade CDs | *The Servile* sold out in three days; funded by Ministry of Culture grants, no record label
+2017 | "These guys are geniuses" | Overwhelming triple crown victory in the first round of the 28th GMA, defeating Mayday
+2021 | Potatoes, 14 years, 15 hours | Drummer Fanfan passed away in a quarantine hotel at age 26; band fell silent for nearly two years
+2023 | Seven-year wait for "Chuang" | Returned with old songs performed for seven years; *The Clod* dedicated to Fanfan
+2024 | No one on stage | Another triple crown at the 35th GMA; band was in Guiyang, manager accepted awards on their behalf
 Source: Compiled from Wikipedia, Golden Melody Awards winner lists, and band interviews
 ```
 
@@ -164,31 +165,31 @@ Later, music critic Ma Shih-fang positioned Cao Dong’s generation as the “**
 
 Over the following decade, that positioning became fact: a National Taiwan University of Science and Technology poll on “the song that best represents my generation” placed “Simon Says” near the top for six consecutive years; MC HotDog sampled the song; and the “Sociology of Losers” course opened in fall 2017 by National Taiwan University Department of Sociology assistant professor Lee Ming-tsung packed the classroom with more than 600 students.[^7] A song can do these things not because it sounds good, but because it **said for an entire generation what they had not said aloud themselves**.
 
-## The Night of “These Guys Are Geniuses”
+## The Night of "These Guys are Geniuses"
 
-On June 24, 2017, at the 28th Golden Melody Awards ceremony, No Party for Cao Dong was nominated in six categories and won three, all by overwhelming first-round victories: Best New Artist with 19 votes, Best Band with 19 votes, and Song of the Year for “Simon Says” with 18 votes.[^6]
+June 24, 2017, the 28th Golden Melody Awards ceremony. No Party for Cao Dong was nominated for six categories and won three, all through overwhelming first-round victories: 19 votes for Best New Artist, 19 votes for Best Band, and 18 votes for Song of the Year for 〈Da Feng Chui〉 (The Big Wind Blows).[^6]
 
 ```tw-stat
-Three numbers for a self-funded band
-2,000 copies | Handmade CDs sold out in three days | The Servile, 2016, Ministry of Culture funding, no record company
-3 awards | Overwhelming first-round wins at the 28th Golden Melody Awards | Best New Artist / Best Band / Song of the Year, defeating Mayday
-2 wins | Golden Melody Best Band | 2017 and 2024, separated by Fanfan’s death and two years of silence
-Source: Golden Melody Awards winner lists
+Three figures for a self-funded band
+2,000 copies | Handmade CDs sold out in three days | _The Clod_ (2016), funded by the Ministry of Culture, no record label
+3 wins | Overwhelming first-round victories at the 28th GMA | Best New Artist / Best Band / Song of the Year, defeating Mayday
+2 wins | Golden Melody Award for Best Band | 2017 and 2024, separated by Fanfan's death and two years of silence
+Source: List of previous Golden Melody Award winners
 ```
 
-Jury chair Kay Huang described the band as “**the explosion of a muted generation**”: “They brought an enormous impact and broke people’s understanding of sound.”[^6]
+Chou Yi-tun, chair of the judging committee, described the band as an "**explosion of the stifled generation**": "They brought a massive impact, breaking everyone's perception of sound."[^6]
 
-The most narratively charged detail at the time was the reaction of Mayday’s Ashin. After hearing Cao Dong’s songs, he told Masa backstage: “Should we go meet them? These guys are geniuses!”[^8]
+The most storied detail at the time was the reaction of [Mayday](/en/music/mayday-band/)'s Ashin. After listening to No Party for Cao Dong's songs, he told Masha backstage: "Should we go introduce ourselves? These guys are geniuses!"[^8]
 
-The media quickly simplified the story into “generational succession”: an independent band that had self-funded its CDs defeated the giant of Mandarin-language rock. But Ashin himself did not buy that narrative: “It has nothing to do with generational succession. Being forever positive and proactive is tiring too; occasionally having a different energy to release is also great.”[^8]
+The media quickly simplified the story into a "generational handover": a self-funded independent band that pressed its own CDs had defeated the giants of Mandopop rock. But Ashin himself did not buy into this narrative: "It has nothing to do with a generational handover. Being positive all the time is exhausting; it's also great to occasionally release a different kind of energy."[^8]
 
-When Wudu went onstage to accept the awards, he also rejected that narrative. When accepting Best Band, he said, “This award belongs to everyone.” For Best New Artist, with tears in his eyes, he said, “We are very lucky that there is always a group of people who, amid all this nothingness, keep trying to find a voice that belongs to themselves.” And regarding Mayday:
+When Wudu took the stage to accept awards, he also rejected this narrative. While accepting Best Band, he said, "This award belongs to everyone." While accepting Best New Artist, his eyes welled with tears as he said, "It is very lucky that there is always a group of people who, amidst all this nihilism, keep working hard to find their own voice." And regarding Mayday:
 
-> “This is not something to view through a competitive mindset. Mayday’s position is irreplaceable.”[^8]
+> "Looking at this not from a competitive mindset, Mayday's status is irreplaceable."[^8]
 
-Two generations of bands yielded space to each other on the same night. That should have been the climax of the evening. But the media seized the “defeated Mayday” headline and missed the moment of **mutual recognition**.
+Two generations of bands yielding their positions to one another on the same night should have been the highlight of the evening. But the media grabbed the headline "Defeated Mayday," missing that moment of **mutual recognition**.
 
-📝 Curator’s note: Cao Dong and Mayday were never opponents. They are two generations’ two answers to the question of “what can rock do?” Mayday says it is a public embrace; Cao Dong says it is private pain. Both answers are correct.
+📝 Curator's Note: No Party for Cao Dong and Mayday were never rivals. They are two different answers from two different generations to the question of "what rock music can do": Mayday says a public embrace; No Party for Cao Dong says private pain. Both answers are correct.
 
 ## Tudou, 14 Years, 15 Hours
 

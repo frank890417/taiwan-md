@@ -1,0 +1,33 @@
+id: '遞迴神經網路'
+category: tech
+subcategory: 人工智慧
+fork_type: E
+auto_convert: false
+
+display:
+  taiwan: '遞迴神經網路'
+  china: '循環神經網絡'
+
+english: 'recurrent neural network (RNN)'
+
+etymology:
+  origin: '會把前一步的狀態帶到下一步的神經網路，用來處理文字、語音這類有順序的資料。'
+  taiwan_path: '樂詞網的電機工程名詞收「遞迴神經網路」，測量及圖學名詞收「循環神經網路」，航海名詞兩者並列，電子計算機名詞收「循環類神經網路」。'
+  china_path: '簡體教材《動手學深度學習》寫「循環神經網絡」。'
+  fork_cause: 'recurrent 有「遞迴」「循環」兩種譯法，network 台灣寫「網路」、中國寫「網絡」。'
+
+usage:
+  taiwan_formal: true
+  taiwan_casual: true
+  exceptions: '台灣寫「循環神經網路」也是正式用法；真正穩定的差別在「網路／網絡」。'
+
+status: 'shifting'
+
+notes: 'recursive neural network 是另一種架構，也有人譯作「遞迴神經網路」，寫作時最好附上英文。'
+
+sources:
+  - '國家教育研究院樂詞網：recurrent neural network，https://terms.naer.edu.tw/search/?match_type=phrase&query_op=&query_field=title&query_term=recurrent+neural+network'
+  - '《動手學深度學習》循環神經網路一節（簡體原文），https://zh.d2l.ai/chapter_recurrent-neural-networks/rnn.html'
+
+added: '2026-12-24'
+updated: '2026-12-24'

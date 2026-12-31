@@ -22,8 +22,8 @@ readingTime: 12
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Politics/投票權門檻歷史.md'
-sourceCommitSha: 'be13f045'
-sourceContentHash: 'sha256:eb0a0062b5494500'
+sourceCommitSha: '129f9fe0f7'
+sourceContentHash: 'sha256:79db6e0325eb869c'
 sourceBodyHash: 'sha256:a759a5339dd81f4b'
 translatedAt: '2026-09-19T01:37:21+08:00'
 ---
@@ -199,7 +199,7 @@ L’échelle de temps des institutions démocratiques est plus longue que celle 
 ## Lectures complémentaires
 
 - [九合一選舉是什麼](/fr/politics/nine-in-one-elections-explained) : origine institutionnelle des élections unies à neuf postes, à voter en novembre 2026
-- [2026 九合一選舉](/politics/2026 九合一選舉) : calendrier, candidatures et suivi des enjeux de cette élection
+- [2026 九合一選舉](/fr/politics/2026-local-elections-taiwan/) : calendrier, candidatures et suivi des enjeux de cette élection
 - [太陽花學運](/fr/society/sunflower-movement) : événement marquant de la prise de conscience politique des jeunes générations en 2014
 - [民主化](/fr/history/taiwan-democratization-history) : structure à long terme de la démocratisation de Taïwan après la guerre civile
 - [台灣民主轉型](/fr/history/taiwan-democratization) : transformation institutionnelle de l’autorité à la démocratie

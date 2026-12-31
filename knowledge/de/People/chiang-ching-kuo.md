@@ -23,10 +23,10 @@ imageSource: 'https://commons.wikimedia.org/wiki/File:Portrait_of_Chiang_Ching-k
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'People/蔣經國.md'
-sourceCommitSha: '67c4c72fc'
-sourceContentHash: 'sha256:f9a8cbc00c40313a'
-sourceBodyHash: 'sha256:6f49b2d59aaa9fe7'
-translatedAt: '2026-11-19T13:33:41.147119+00:00'
+sourceCommitSha: 'cfd6891f1d'
+sourceContentHash: 'sha256:9b5b555d0629dfb9'
+sourceBodyHash: 'sha256:4123386441503086'
+translatedAt: '2026-12-23T00:18:10.843609+00:00'
 ---
 
 > **30-Sekunden-Überblick:** Chiang Ching-kuo wurde 1978 Präsident und verkündete am 15. Juli 1987 das Ende des 38-jährigen Kriegsrechts in Taiwan. Diese beiden Ereignisse machten ihn gleichzeitig zum Steuermann eines autoritären Systems und zum Entscheidungsträger für die politische Öffnung. Dieser Artikel betrachtet die Demokratisierung nicht als ein Geschenk einer einzelnen Person, sondern stellt seine Reformen, die staatliche Gewalt und die gesellschaftlichen Bewegungen nach dem Kaohsiung-Incident (Meilidao-Ereignis) in eine gemeinsame Kausalkette.
@@ -41,15 +41,15 @@ _Bild: A-do / Wikimedia Commons, CC BY-SA 4.0._
 > **📝 Kuratorische Notiz**
 > Die Aufhebung des Kriegsrechts ist deshalb erinnerungswürdig, nicht weil ein starker Mann plötzlich gütig wurde, sondern weil selbst ein solcher Machthaber der wachsenden Gesellschaft gegenüber nicht länger untätig bleiben konnte.
 
-## Ein Erbe, das in einer Krise antrat
+## Eine Nachfolge in der Krise
 
-Chiang Ching-kuo trat 1975 die Parteispitze der Kuomintang an und wurde gleichzeitig Ministerpräsident; 1978 wurde er Präsident. Die Forschung von Wu Nai-teh vom Institut für Geschichte und Sprache führt die Demokratisierung der 1980er in den Kontext des Maievents und der Massen- und Oppositionsbewegungen und warnt die Leser davor, die Demokratisierung übermäßig auf Chiang Ching-kuo zurückzuführen. [^6]
+Chiang Ching-kuo wurde 1972 Premierminister des Exekutiv-Yuans, übernahm 1975 den Vorsitz der Kuomintang und wurde 1978 Präsident. [^10] Die Forschung von Wu Naide von der Academia Sinica ordnet die Demokratisierung der 1980er Jahre in den Kontext des Kaohsiung-Maievents sowie der Beteiligung von Massen und Oppositionsbewegungen ein, um die Leser darauf hinzuweisen, die Demokratisierung nicht allein Chiang Ching-kuo zuzuschreiben. [^6]
 
-Dieser Hintergrund ist wichtig, weil er das Gewicht des Worts „Reform“ verändert. Für einen Herrscher, der seine Macht noch behaupten will, sind Lokalisierung, Wahlen, soziale Entwicklung und politische Öffnung nicht zwingend gleichbedeutend mit Machtverlust; sie können auch Mittel sein, um die Macht am Leben zu erhalten. Die Analyse des Retrospect Journal zeigt, dass Taiwans Verlust der offiziellen US-Anerkennung Ende der 1970er und die Verschlechterung der diplomatischen Lage bedeuteten, dass Chiang Ching-kuo nicht länger nur innerhalb der Insel regieren musste, sondern die Frage, ob die Macht im Kalten Krieg weiterhin bestehen konnte, beantworten musste. [^8]
+Dieser Hintergrund ist wichtig, da er das Gewicht des Wortes „Reform“ verändert. Für einen Machthaber, der an der Macht festhalten will, bedeuten Lokalisierung, Wahlen, gesellschaftlicher Aufbau und politische Öffnung nicht zwangsläufig den Verzicht auf Macht; sie können auch Methoden sein, um das Regime am Leben zu erhalten. Eine Analyse des _Retrospect Journal_ zu diesem Wendepunkt weist darauf hin, dass Taiwan Ende der 1970er Jahre die formelle Anerkennung durch die USA verlor und sich die diplomatische Lage verschlechterte. Chiang Ching-kuo stand nicht mehr nur vor der Aufgabe der inneren Verwaltung, sondern vor der Frage, ob das Regime inmitten des Wandels des Kalten Krieges fortbestehen konnte. [^8]
 
-Die offizielle Präsidentenseite beschreibt seine Amtszeit in positiveren Worten: Er förderte lokale Entwicklungen, pflegte taiwanesische Eliten, verkleinerte den Stad-Land-Kluft und setzte politisch auf Parlamentsreformen und Demokratisierung; 1987 wurde das Kriegsrecht aufgehoben, gefolgt von der Erlaubnis für neue Zeitungen und Parteien; im November 1987 durfte taiwanesische Bürger auch nach Festlandchina reisen. [^1] Diese offizielle Darstellung liefert das Gerüst der Reformen – doch ein Gerüst ist nicht dasselbe wie der ganze Körper.
+Die offizielle Personenseite des Präsidialamtes fasst seine Amtszeit in einer eher positiven Sprache zusammen: Er förderte den lokalen Aufbau, kultivierte die taiwanesische Elite, verringerte das Stadt-Land-Gefälle und trieb politisch die Umstrukturierung des Parlaments sowie die Demokratisierung voran; 1987 wurde das Kriegsrecht aufgehoben, gefolgt von der Erlaubnis zur Gründung neuer Zeitungen und Parteien. Im November 1987 wurde zudem taiwanesischen Staatsbürgern die Reise zu Familienbesuchen auf das chinesische Festland gestattet. [^1] Diese offizielle Darstellung liefert das Skelett der Reformen, aber ein Skelett ist noch nicht der gesamte Körper.
 
-Denn zuvor war der politische Raum Taiwans noch durch Kriegsrecht, Parteiverbot, Prescensur, Versammlungsbeschränkungen und ein Geheimdienstsystem geprägt. Diese Institutionen fielen nicht von einem Tag auf den anderen vom Himmel, und sie verschwinden auch nicht einfach durch ein Dokument zur Kriegsrechtsaufhebung.
+Denn davor wurde der politische Raum in Taiwan durch das Kriegsrecht, das Parteiverbot, das Medienverbot, Versammlungsbeschränkungen und das System der politischen Geheimpolizei bestimmt. Diese Institutionen fielen nicht plötzlich eines Tages vom Himmel und verschwanden auch nicht vollständig durch ein einziges Dekret zur Aufhebung des Kriegsrechts.
 
 ## Bevor das Kriegsrecht aufgehoben wurde, sprach die Gesellschaft bereits
 
@@ -138,22 +138,24 @@ Das ist das schwierigste und nützlichste Erbe, das Chiang Ching-kuo Taiwan hint
 
 - [Audreytude / Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Portrait_of_Chiang_Ching-kuo.jpg) — CC BY-SA 4.0
 
-## Quellen
+## Referenzen
 
-[^1]: [Chiang Ching-kuo (6th - 7th terms) — Presidents since 1947](https://english.president.gov.tw/Page/85) — Offizielle Präsidentenseite, dokumentiert Chiang Ching-kuos Amtszeit, Kriegsrechtsaufhebung, Prescensur- und Parteiverbot-Aufhebung sowie Reisen ins chinesische Festland.
+[^1]: [Chiang Ching-kuo (6. – 7. Amtszeit) — Präsidenten seit 1947](https://english.president.gov.tw/Page/85) — Offizielle Personenseite des Präsidialamtes; dokumentiert die Amtszeiten von Chiang Ching-kuo, die Aufhebung der Kriegsgesetzgebung, die Liberalisierung der Presse- und Parteienfreiheit sowie seine Besuche bei Verwandten in Festlandchina.
 
-[^2]: [Chiang Ching-kuo und eine Neubewertung der taiwanesischen politischen Entwicklung](https://www.npf.org.tw/2/3855) — Shih Hua-yuan analysiert die Unterschiede zwischen Kriegsrechtsaufhebung, Liberalisierung und Demokratisierung sowie Chiang Ching-kuos Verantwortung für autoritäre Herrschaft und Menschenrechtsverletzungen.
+[^2]: [Historische Neubewertung von Chiang Ching-kuo und der politischen Entwicklung Taiwans](https://www.npf.org.tw/2/3855) — Hsueh Hua-yuan analysiert die Unterschiede zwischen der Aufhebung des Kriegsgesetzes, der Liberalisierung und der Demokratisierung sowie die Verantwortung Chiang Ching-kuos für die autoritäre Herrschaft und Menschenrechtsverletzungen.
 
-[^3]: [Herr Chiang und die taiwanesische Demokratisierung](http://www.cck.org.tw/life/life_taiwan.html) — Die Gedenkwebsite zum 100. Geburtstag von Chiang Ching-kuo bewahrt die chinesische Wiedergabe von „Die Zeit verändert sich, die Umwelt verändert sich, die Strömung verändert sich“ sowie die Narrative zur Kriegsrechtsaufhebung.
+[^3]: [Präsident Chiang Ching-kuo und die Demokratisierung Taiwans](http://www.cck.org.tw/life/life_taiwan.html) — Die Gedenkwebsite zum 100. Geburtstag von Chiang Ching-kuo bewahrt das chinesische Zitat „Die Zeiten ändern sich, das Umfeld ändert sich, und auch der Trend ändert sich“ sowie die Narrative zur Aufhebung des Kriegsgesetzes.
 
-[^4]: [Jiangnan-Fall — Archiv des Nationalen Menschenrechtsspeichers: Ereignisse](https://memory.nhrm.gov.tw/TopicExploration/Event/Detail/39) — Das Archiv dokumentiert den Jiangnan-Fall 1984, die Beteiligung des Geheimdienstes, Chiang Ching-kuos Reaktion und den US-Investigationsdruck.
+[^4]: [Der Jiangnan-Fall — Nationales Archiv für Menschenrechtsgedächtnis: Ereignis](https://memory.nhrm.gov.tw/TopicExploration/Event/Detail/39) — Das Nationale Archiv für Menschenrechtsgedächtnis hat den Zeitstrahl zum Jiangnan-Fall von 1984 zusammengestellt, einschließlich der Verwicklung des Geheimdienstes, der Maßnahmen durch Chiang Ching-kuo und des Drucks durch US-Untersuchungen.
 
-[^5]: [Präsident gibt US-„Washington Post“-Interview und veröffentlicht unter dem Titel „Taiwan setzt auf UN-Mitgliedschaft im Namen von Taiwan“](https://www.president.gov.tw/NEWS/11435) — Erinnerungsdokumente des Präsidentenamts aus dem Jahr 2007, die das Maievent, die Gründung der DPP und Chiang Ching-kuos Enthüllung des Kriegsrechtsplans gegenüber Graham zusammenfassen.
+[^5]: [Präsident gibt Interview mit der „Washington Post“; Bericht unter dem Titel „Taiwanischer Führer treibt Referendum voran, um unter dem Namen ‚Taiwan‘ den UN beizutreten“](https://www.president.gov.tw/NEWS/11435) — Vom Präsidialamt aufbewahrte Erinnerungsdaten aus dem Jahr 2007, die den Zusammenhang zwischen dem Kaohsiung-Incident (Meilidao-Ereignis), der Gründung der DPP und der Mitteilung von Chiang Ching-kuo an Graham über die Pläne zur Aufhebung des Kriegsgesetzes im Jahr 1986 dokumentieren.
 
-[^6]: [Die Rolle ideeller Ideen in historischen Veränderungen — Maievent und taiwanesische Demokratisierung](https://www.ios.sinica.edu.tw/people/personal/wnd/%E4%BA%BA%E7%9A%84%E7%B2%BE%E7%A5%9E%E7%90%86%E5%BF%B5%E5%9C%A8%E6%AD%B7%E5%8F%B2%E8%AE%8A%E9%9D%A9%E4%B8%AD%E7%9A%84%E4%BD%9C%E7%94%A8%EF%BC%9A%E7%BE%8E%E9%BA%97%E5%B3%B6%E4%BA%8B%E4%BB%B6%E5%92%8C%E5%8F%B0%E7%81%A3%E6%B0%91%E4%B8%BB%E5%8C%96.pdf) — Wu Nai-teh vom Institut für Geschichte und Sprache untersucht die Rolle des Maievents, der Massen und der Oppositionsbewegungen in der taiwanesischen Demokratisierung und kritisiert die Überbewertung von Chiang Ching-kuo.
+[^6]: [Die Rolle menschlicher Geistesschriften im historischen Wandel – Das Kaohsiung-Incident und die Demokratisierung Taiwans](https://www.ios.sinica.edu.tw/people/personal/wnd/%E4%BA%BA%E7%9A%84%E7%B2%BE%E7%A5%9E%E7%90%86%E5%BF%B5%E5%9C%A8%E6%AD%B7%E5%8F%B2%E8%AE%8A%E9%9D%A9%E4%B8%AD%E7%9A%84%E4%BD%9C%E7%94%A8%EF%BC%9A%E7%BE%8E%E9%BA%97%E5%B3%B6%E4%BA%8B%E4%BB%B6%E5%92%8C%E5%8F%B0%E7%81%A3%E6%B0%91%E4%B8%BB%E5%8C%96.pdf) — Wu Nai-te von der Academia Sinica untersucht die Rolle des Kaohsiung-Incidents, der Massenbewegungen und der Opposition bei der Demokratisierung Taiwans und hinterfragt die Interpretation, die die Demokratisierung übermäßig Chiang Ching-kuo zuschreibt.
 
-[^7]: [Das Ende des Kriegsrechts: Ein wichtiger Jahrestag für Taiwan](https://www.lowyinstitute.org/the-interpreter/end-martial-law-important-anniversary-taiwan) — Das Lowy-Institut betrachtet die Nachwirkungen des Kriegsrechts: Nationalesicherheitsgesetz, Verfassungsreformen, öffentliche Erinnerung und soziale Bewegungen.
+[^7]: [The end of martial law: An important anniversary for Taiwan](https://www.lowyinstitute.org/the-interpreter/end-martial-law-important-anniversary-taiwan) — Das Lowy Institute blickt zurück auf das nationale Sicherheitsgesetz nach der Aufhebung des Kriegsgesetzes, die Verfassungsreformen, das kollektive Gedächtnis und die Fortsetzung der Demokratiebewegung.
 
-[^8]: [Der autoritäre Demokrat: Warum hat Chiang Ching-kuo Taiwans autoritäres System abgebaut?](https://retrospectjournal.com/2024/03/17/the-autocratic-democrat-why-did-chiang-ching-kuo-dismantle-taiwans-authoritarian-regime/) — Edinburgh University Press analysiert die möglichen Motivationen für Chiang Ching-kuos Reformen angesichts der Kalten-Krieg-Diplomatiekrise und der globalen Demokratiewelle.
+[^8]: [The Autocratic Democrat: why did Chiang Ching-kuo dismantle Taiwan’s authoritarian regime?](https://retrospectjournal.com/2024/03/17/the-autocratic-democrat-why-did-chiang-ching-kuo-dismantle-taiwans-authoritarian-regime/) — Ein Kommentar in einer historischen Fachzeitschrift der University of Edinburgh, der mögliche Motive für die Reformen von Chiang Ching-kuo vor dem Hintergrund des diplomatischen Kalten Krieges und der internationalen Demokratisierungswelle analysiert.
 
-[^9]: [Auspacken alter Fotos: Präsident Chiang Ching-kuo erklärt die Kriegsrechtsaufhebung](https://www.cna.com.tw/news/ahel/202307135003.aspx) — Das Staatsinformationsbüro fasst die Daten des 7. Juli (Parlamentsbeschluss), 14. Juli (Präsidentschaftsdekret) und 15. Juli (Kriegsrechtsaufhebung) sowie die folgenden Reformen zusammen.
+[^9]: [Archiv alter Fotos: Präsident Chiang Ching-kuo verkündet die Aufhebung des Kriegsgesetzes](https://www.cna.com.tw/news/ahel/202307135003.aspx) — Die Central News Agency (CNA) fasst die Daten zusammen: die Resolution des Legislativ-Yuans am 7. Juli 1987, das Präsidialdekret am 14. Juli und das Inkrafttreten der Aufhebung des Kriegsgesetzes am 15. Juli sowie die darauffolgenden Reformen.
+
+[^10]: [Ehemalige Exekutiv-Yuans-Minister: Chiang Ching-kuo](https://www.ey.gov.tw/Page/A18BAA74355CBD8/0b6e9091-a390-4b35-b3f3-b06e96a983ad) — Offizielle Vita des Exekutiv-Yuans: Minister des Exekutiv-Yuans von 1972 bis 1978, Vorsitzender der Kuomintang von 1975 bis 1988 und Präsident von 1978 bis 1988.

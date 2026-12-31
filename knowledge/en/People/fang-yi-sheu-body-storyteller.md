@@ -44,7 +44,7 @@ In 1995, Fang-Yi Sheu passed her audition and joined the Martha Graham Dance Com
 
 The Graham Company's audition process is itself a first filter: dancers from around the world compete for these positions. When Sheu passed her audition, she was one of the very few Asian dancers to enter this殿堂 in the 1990s. In the New York modern dance world, her presence broke an unspoken geographical bias: high-level physical language training does not happen only in Europe and America.
 
-During her time with the company, Sheu performed Graham's classic works including _Diversion of Angels_ and _Night Journey_, earning praise from New York dance critics. In 2005, _The New York Times_ called her "one of the most compelling dancers" (exact wording pending further verification).[^1]
+During her time with the company, Sheu performed Graham's classic works including _Diversion of Angels_ and _Night Journey_, earning praise from New York dance critics.
 
 The core of Graham technique is "contraction and release"—a movement language centered on the spine, emphasizing emotional tension expressed through shifts in the body's center of gravity. Sheu rose from company member to principal within this system, which means she was able to tell her own stories in Graham's vocabulary. Technical mastery was the entry ticket; that is the standard for a principal.
 

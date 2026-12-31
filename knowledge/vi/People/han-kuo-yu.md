@@ -118,7 +118,7 @@ Còn tệ hơn nữa là biểu hiện của Hần Quốc Du trong cuộc bầu 
 - Hần Quốc Du / Trương Thiện Chính: **5.522.119 phiếu** (38,61%)
 - Tống Sở Du / Dư Tương: 1.050.600 phiếu (4,26%)
 
-**Hần Quốc Du thua với chênh lệch 2.650.000 phiếu**. Chênh lệch phiếu này là chênh lệch lớn thứ ba trong lịch sử bầu cử tổng thống trực tiếp Đài Loan, chỉ sau cuộc bầu cử 2008 của Mã Anh Cửu so với Tạ Trường Đình với 2.210.000 phiếu và cuộc bầu cử 2016 của Thái Anh Văn so với Chu Lập Luân với 3.080.000 phiếu.
+**Hần Quốc Du thua với chênh lệch 2.650.000 phiếu**. Chênh lệch phiếu này là chênh lệch lớn thứ ba trong lịch sử bầu cử tổng thống trực tiếp Đài Loan, chỉ sau cuộc bầu cử 1996 của Lý Đăng Huy so với Bành Minh Mẫn với 3.540.000 phiếu và cuộc bầu cử 2016 của Thái Anh Văn so với Chu Lập Luân với 3.080.000 phiếu.[^10]
 
 Huyền thoại Hần lưu năm 2018 chỉ 13 tháng sau đó vào tháng 1 năm 2020 trở thành sự pháy tắt của Hần lưu.
 
@@ -217,3 +217,5 @@ Sự thật có lẽ nằm ở giữa cả hai. Và bản thân Hàn Quốc Du c
 [^8]: [韓國瑜 bãi miễn案 - 維基百科](https://zh.wikipedia.org/zh-tw/%E9%9F%93%E5%9C%8B%E7%91%9C%E7%BD%B7%E5%85%8D%E6%A1%88) — Wikipedia ghi chép hoàn chỉnh quy trình pháp lý của vụ bãi miễn Hần, tốc độ đăng ký (dự kiến ban đầu bốn tháng rút ngắn thành hai tháng đạt mục tiêu), tỷ lệ tham gia bỏ phiếu 42% và chi tiết kiểm phiếu từng khu vực hành chính.
 
 [^9]: [韓國瑜 - 維基百科](https://zh.wikipedia.org/zh-tw/%E9%9F%93%E5%9C%8B%E7%91%9C) — Wikipedia ghi lại bối cảnh quyết định của Chu Lập Luân tháng 11 năm 2023 công bố Hần Quốc Du nằm trong danh sách đại biểu không phân khu vực thứ nhất của Quốc Dân Đảng năm 2024, cũng như quy trình nhậm chức được bầu làm chủ tịch Viện Lập pháp khóa 11 với 54 phiếu vào ngày 1 tháng 2 năm 2024.
+
+[^10]: [1996 presidential election, all Taiwan - NSYSU](https://ips.nsysu.edu.tw/en/explore/election/president/1996) — Central Election Commission data: Lee Teng-hui 5,813,699, Peng Ming-min 2,274,586; [2016](https://ips.nsysu.edu.tw/en/explore/election/president/2016): Tsai Ing-wen 6,894,744, Eric Chu 3,813,365

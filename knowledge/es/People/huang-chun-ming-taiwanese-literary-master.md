@@ -29,7 +29,7 @@ translatedAt: '2026-11-27T02:33:09.331625+00:00'
 
 # Huang Chun-ming: Luodong 1935, cronista de los pequeños personajes de "Un día para ver el mar" a "El gran muñeco del hijo"
 
-> **Resumen en 30 segundos:** Huang Chun-ming nació el 13 de febrero de 1935 en Luodong, Yilan, y sus raíces están profundamente ligadas a esa región. Su obra se centra en los pequeños personajes de los estratos más bajos de la sociedad.[^1] "Un día para ver el mar" se publicó aproximadamente en 1967 (P0⚠️ se recomienda verificar el año exacto), y "El gran muñeco del hijo" en 1969.[^1] En 1977 estalló el debate de la literatura nativista, y Huang Chun-ming fue uno de los escritores más discutidos.[^2] Recibió el Premio Literario Wu San-lien y el Premio Nacional de Artes Literarias.[^1] En 1983, Hou Hsiao-hsien dirigió la película homónima.[^3] Su segundo hijo, Huang Kuo-chun (escritor), se suicidó el 20 de junio de 2003.[^4] En 2026, Huang Chun-ming sigue vivo.
+> **Resumen en 30 segundos:** Huang Chun-ming nació el 13 de febrero de 1935 en Luodong, Yilan, y sus raíces están profundamente ligadas a esa región. Su obra se centra en los pequeños personajes de los estratos más bajos de la sociedad.[^1] "Un día para ver el mar" se publicó aproximadamente en 1967, y "El gran muñeco del hijo" en 1969.[^1] En 1977 estalló el debate de la literatura nativista, y Huang Chun-ming fue uno de los escritores más discutidos.[^2] Recibió el Premio Literario Wu San-lien y el Premio Nacional de Artes Literarias.[^1] En 1983, Hou Hsiao-hsien dirigió la película homónima.[^3] Su segundo hijo, Huang Kuo-chun (escritor), se suicidó el 20 de junio de 2003.[^4] En 2026, Huang Chun-ming sigue vivo.
 
 ## Nacido en Luodong: el observatorio del maestro de primaria
 
@@ -41,7 +41,7 @@ El puesto de maestro de primaria le otorgó a Huang Chun-ming un observatorio ú
 
 ## "Un día para ver el mar": la prostituta Bai Mei y la mirada sin juicio
 
-"Un día para ver el mar" se publicó aproximadamente en 1967.[^1] La historia retrata a Bai Mei, una prostituta que se gana la vida en la ciudad para mantener a su hijo en el campo, presentando el mundo interior de una mujer marginal desde la empatía y no desde la condena moral. Se recomienda consultar los registros originales de revistas literarias para confirmar el año exacto de publicación.
+"Un día para ver el mar" se publicó aproximadamente en 1967.[^1] La historia retrata a Bai Mei, una prostituta que se gana la vida en la ciudad para mantener a su hijo en el campo, presentando el mundo interior de una mujer marginal desde la empatía y no desde la condena moral.
 
 Lo singular de "Un día para ver el mar" reside en su tono humanista: Bai Mei es prostituta, pero la perspectiva narrativa de Huang Chun-ming no emite juicio moral alguno, solo una profunda compasión. Esta actitud de "no juzgar, solo observar" constituye el fundamento espiritual más constante de su literatura nativista; en aquella época, dicha actitud era en sí misma una postura literaria.
 

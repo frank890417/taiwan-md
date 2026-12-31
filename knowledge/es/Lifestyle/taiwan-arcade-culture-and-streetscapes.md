@@ -1,6 +1,6 @@
 ---
-title: 'Cultura de los qilou y paisajes urbanos de Taiwán'
-description: 'Los qilou de Taiwán son una forma arquitectónica promovida en 1900 durante la época colonial japonesa, que fusiona la arquitectura colonial del Sudeste Asiático con las necesidades locales: el diseño con el segundo piso sobresaliente y la planta baja abierta crea un espacio semi-público que alberga múltiples funciones como puestos callejeros, estacionamiento de motos y socialización vecinal. Refugiarse de la lluvia, comprar pollo frito tras la escuela, charlar en el qilou en noches de verano — esta galería que protege del viento y la lluvia lleva la memoria de vida compartida de los taiwaneses.'
+title: 'Cultura de los pórticos (qilou) y paisajes urbanos en Taiwán'
+description: 'Los pórticos de Taiwán, conocidos como *ting-á-kha*, existen desde la dinastía Qing y se popularizaron tras integrarse en las leyes de construcción durante el periodo colonial japonés en 1900. Su diseño —con un segundo piso volado y una planta baja abierta— crea un espacio semipúblico que alberga puestos ambulantes, estacionamiento de motocicletas y la interacción vecinal.'
 date: 2026-03-20
 category: 'Lifestyle'
 tags: ['Estilo de vida', 'qilou', 'paisaje urbano', 'cultura urbana']
@@ -11,114 +11,116 @@ lastVerified: 2026-03-20
 lastHumanReview: true
 curation: 'incubating'
 translatedFrom: 'Lifestyle/台灣騎樓文化與街景.md'
-sourceCommitSha: 'dba1a13f6'
-sourceContentHash: 'sha256:2b233a45daf622e6'
-sourceBodyHash: 'sha256:8f231aa6641c39c8'
-translatedAt: '2026-10-15T20:17:56+08:00'
+sourceCommitSha: '7112a42174'
+sourceContentHash: 'sha256:87178721e1828a57'
+sourceBodyHash: 'sha256:abe822223634c276'
+translatedAt: '2026-12-23T20:50:52+08:00'
 ---
 
-> **Resumen en 30 segundos:** Los qilou de Taiwán son una forma arquitectónica que comenzó a promoverse en 1900 durante la época colonial japonesa, combinando la arquitectura colonial del Sudeste Asiático con las necesidades locales. El diseño con el segundo piso sobresaliente y la planta baja abierta crea un espacio semi-público que alberga la cultura de puestos callejeros, estacionamiento de motos, socialización vecinal y otras múltiples funciones, convirtiéndose en el paisaje urbano más cálido de Taiwán.
+> **Resumen en 30 segundos:** Los pórticos de Taiwán, también llamados _ting-á-kha_, existen desde las viviendas de la dinastía Qing y se popularizaron en toda la isla tras ser incluidos en las normativas de construcción durante el periodo colonial japonés en 1900[^1][^2]. Su diseño, con un segundo piso volado y una planta baja abierta, crea un espacio semipúblico que alberga múltiples funciones como la cultura de los puestos ambulantes, el estacionamiento de motocicletas y la interacción vecinal, convirtiéndose en uno de los paisajes urbanos con mayor calidez humana en Taiwán.
 
-Si creciste en Taiwán, seguro tienes este tipo de recuerdos: refugiarte de la lluvia caminando bajo los qilou, comprar pollo frito bajo el qilou después de clase, sentarte en el qilou en las noches de verano charlando con el ventilador encendido. Este corredor que protege del viento y la lluvia lleva la memoria de vida compartida de los taiwaneses.
+Si creciste en Taiwán, seguramente tienes este recuerdo: refugiarte de la lluvia bajo un pórtico, comprar un filete de pollo frito (_jipai_) al salir de clase o sentarte en un pórtico una noche de verano para charlar con un ventilador cerca. Este corredor que protege del viento y la lluvia es el portador de la memoria colectiva de los taiwaneses.
 
-## El trasplante del Sudeste Asiático durante la época colonial japonesa
+## Los _ting-á-kha_ ya existían en la dinastía Qing y se regularizaron en el periodo colonial japonés
 
-El qilou no es un invento taiwanés, sino una sabiduría arquitectónica que los japoneses aprendieron en el Sudeste Asiático.
+El nombre en lengua taiwanesa para estos pórticos es _ting-á-kha_. Este tipo de corredor ya estaba presente en las viviendas urbanas de la dinastía Qing; por ejemplo, cuando Liu Ming-chuan planificó el distrito de Dadaocheng, la administración oficial también los promovió[^1].
 
-En 1900, el gobierno colonial japonés impulsó el «Plan de Reforma del Distrito Urbano de Taipéi», introduciendo por primera vez a gran escala la arquitectura de qilou. En ese momento, la Gobernación General descubrió que las _shop house_ (casas-tienda) de Singapur, Penang y otros lugares eran muy adecuadas para el clima y las necesidades comerciales de Taiwán.
+En 1900, el Gobierno General de Taiwán promulgó las «Reglas de Construcción de Viviendas de Taiwán», que estipulaban que los propietarios debían dejar un pasaje público dentro de sus límites de propiedad[^1]. A partir de entonces, las casas-tienda con _ting-á-kha_ se popularizaron en diversas regiones[^2].
 
-Este tipo de arquitectura tiene un ingenio: la planta baja se retranquea, el segundo piso sobresale, formando un corredor con techo. Tanto protege del sol y la lluvia como aumenta la superficie construida, matando dos pájaros de un tiro.
+Este tipo de arquitectura posee una idea ingeniosa: la planta baja se retrae parcialmente mientras que el segundo piso sobresale, formando un corredor techado. Esto permite protegerse del sol y la lluvia al mismo tiempo que aumenta la superficie construida, logrando un doble beneficio.
 
-La planificación japonesa era muy estandarizada: distancia entre columnas unificada, altura consistente, profundidad fija. Lo que querían era una ciudad moderna ordenada y uniforme, simbolizando el orden y la eficiencia del régimen colonial.
+Las «Normas de Implementación para la Regulación de Viviendas Urbanas» de 1903 fueron aún más detalladas, exigiendo requisitos para la fachada, la estructura, los materiales, las dimensiones, los letreros y el mantenimiento de la limpieza[^1]. A partir de 1910, con la implementación de las reformas urbanas en toda la isla, las calles se ensancharon y las casas-tienda adyacentes fueron remodeladas, extendiendo los _ting-á-kha_ hacia los pueblos y ciudades locales[^2].
 
-En 1905 en Kaohsiung, en los años 1920 en Taichung y Tainan, toda la isla promovía la arquitectura de qilou. Los qilou de esa época ciertamente se veían muy «japoneses» — reglamentados, limpios, ordenados.
+## El crecimiento espontáneo y localizado tras la posguerra
 
-## El crecimiento salvaje de la localización tras la guerra
+En 1945, con la salida de los japoneses, los taiwaneses asumieron el control de estos pórticos. Fue entonces cuando empezaron a ocurrir cosas interesantes.
 
-En 1945 los japoneses se fueron, y los taiwaneses tomaron el control de estos qilou. Empezaron a pasar cosas interesantes.
+Sin las restricciones de una estandarización rígida, los taiwaneses comenzaron a remodelar los pórticos según sus propias necesidades. Algunos los elevaron, otros los ensancharon, algunos instalaron rejas de hierro y otros colocaron azulejos. Los pórticos, que antes eran uniformes, se convirtieron en un estilo «mixto» con características únicas para cada lugar.
 
-Sin las restricciones de la estandarización, los taiwaneses comenzaron a transformar los qilou según sus propias necesidades. Algunos los elevaron, otros los ensancharon, algunos instalaron rejas de hierro, otros pusieron azulejos. Los qilou originalmente ordenados y uniformes se convirtieron en un «estilo ecléctico» cada uno con su carácter.
+Más importante aún, el uso de los pórticos se diversificó. Ya no eran solo tiendas; también se transformaron en fábricas, almacenes, salas de estar o restaurantes. Negocios en la planta baja, viviendas en la segunda y alquileres en la tercera: este modelo de «uso mixto residencial-comercial» se convirtió en una característica del desarrollo urbano de Taiwán.
 
-Lo más importante es que los usos del qilou también se diversificaron. No solo tiendas, sino también fábricas, almacenes, salas de estar, restaurantes. Planta baja para el negocio, segundo piso para la familia, tercer piso alquilado — este modelo de «vivienda y comercio mixtos» se convirtió en una característica del desarrollo urbano de Taiwán.
+## El escenario de la economía de los puestos ambulantes
 
-## El escenario de la economía de puestos callejeros
+Si el pórtico es un teatro, los puestos ambulantes son sus actores más activos.
 
-Si el qilou es un teatro, los puestos callejeros son los actores más activos.
+La cultura de los puestos ambulantes en Taiwán está especialmente desarrollada, en gran medida porque el pórtico proporciona un espacio de operación «semilegal». Teóricamente, el pórtico es propiedad privada, pero permite el tránsito de peatones; los vendedores encuentran su espacio de supervivencia en esta zona gris.
 
-La cultura de puestos callejeros de Taiwán está especialmente desarrollada, y una gran razón es que el qilou proporciona un espacio de operación «semi-legal». Teóricamente el qilou es terreno privado, pero los peatones pueden transitar, y los puestos encuentran su espacio de supervivencia en esta zona gris.
+Los carritos de desayuno ocupan un rincón del pórtico por la mañana y se retiran al terminar. Los puestos de fruta aparecen por la tarde y recogen sus cosas al anochecer. Por la noche, los puestos de los mercados nocturnos convierten el pórtico en una calle gastronómica.
 
-Los carros de desayuno ocupan una esquina del qilou por la mañana, se van cuando terminan. Los puestos de fruta aparecen por la tarde, recogen por la noche. Los puestos de mercado nocturno convierten el qilou en una calle gastronómica por la noche.
+Este modelo de gestión «guerrillera» ha brindado a muchas personas la oportunidad de emprender con una barrera de entrada baja. Con un pequeño carrito, un hornillo de gas y unos cuantos taburetes, se puede iniciar un negocio bajo el pórtico.
 
-Este modo de operación de «guerrilla» de los puestos dio a mucha gente la oportunidad de emprender con baja barrera de entrada. Un carrito, una estufa de gas, unos banquitos, y ya se puede empezar a hacer negocio bajo el qilou.
+Por supuesto, esto también genera dolores de cabeza en la gestión. ¿De quién es realmente el pórtico? ¿Pueden los vendedores hacer negocios aquí? Los estándares de aplicación de la ley del gobierno han sido siempre ambiguos, creando un estado curioso de «legalmente no permitido, pero prácticamente aceptado».
 
-Por supuesto, esto también crea dolores de cabeza de gestión. ¿De quién es el qilou? ¿Pueden los puestos hacer negocio aquí? Los estándares de aplicación de la ley del gobierno siempre han sido ambiguos, formando un estado curioso de «ilegal en teoría, tolerado en la práctica».
+## El refugio del reino de las motocicletas
 
-## El refugio del reino de la moto
+A partir de la década de 1980, Taiwán entró en la era del «reino de las motocicletas». Cada familia tiene una motocicleta, y el estacionamiento se convirtió en un gran problema.
 
-A partir de los años 1980, Taiwán entró en la era del «reino de la moto». Cada familia tiene moto, y el estacionamiento se volvió un gran problema.
+El pórtico demostró una vez más su capacidad de adaptación. Su espacio semipúblico es ideal para estacionar motocicletas: protege del clima sin ocupar la calzada.
 
-El qilou mostró una vez más su adaptabilidad. El espacio semi-abierto es perfecto para aparcar motos — tanto protege del viento y la lluvia como no ocupa la calzada.
+Gradualmente, estacionar la motocicleta bajo el pórtico se convirtió en un equipamiento estándar de las ciudades taiwanesas. Al comprar una casa, se busca si tiene pórtico; al alquilar, se confirma si se puede estacionar la moto. Gran parte del valor de un pórtico proviene de su «función de estacionamiento».
 
-Poco a poco, aparcar la moto en el qilou se convirtió en equipamiento estándar de las ciudades taiwanesas. Comprar casa hay que ver si tiene qilou, alquilar hay que confirmar si cabe la moto. El valor del qilou, en gran parte, viene de su «función de estacionamiento».
+Sin embargo, esto trajo nuevos problemas: el pórtico fue diseñado para que la gente caminara, pero ahora es un estacionamiento. ¿Por dónde deben pasar los peatones? Muchos pórticos están tan saturados de motocicletas que los peatones se ven obligados a caminar por la calle, creando el caos urbano del «conflicto entre peatones y vehículos».
 
-Pero esto también trae nuevos problemas: el qilou era para que caminara la gente, ahora se vuelve aparcamiento, ¿por dónde caminan los peatones? Muchos qilou están llenos de motos, los peatones tienen que ir a la calzada, formando el caos urbano de «disputa entre personas y vehículos».
+## El impacto visual del bosque de letreros
 
-## El impacto visual de la jungla de letreros
+Al caminar por las calles de Taiwán, lo más sorprendente es la densidad de los letreros.
 
-Caminando por las calles de Taiwán, lo más impactante son los densos letreros.
+Cada tienda quiere destacar, por lo que los letreros son cada vez más grandes y brillantes. Desde luces de neón hasta LED, desde caracteres chinos hasta inglés, desde formatos horizontales hasta verticales; la fachada del pórtico se convierte en un campo de batalla de letreros.
 
-Cada tienda quiere ser más visible, los letreros se hacen cada vez más grandes, más brillantes. De neón a LED, de chino a inglés, de horizontal a vertical, la fachada del qilou se vuelve campo de batalla de letreros.
+Los extranjeros que visitan Taiwán por primera vez suelen quedar impactados por esta «densidad de letreros». El director de cine de Hong Kong, Wong Kar-wai, mencionó una vez que el paisaje urbano de Taipéi parece una película de ciencia ficción, donde la densidad de letreros y luces de neón crea una atmósfera de ciudad futurista.
 
-Los extranjeros que vienen por primera vez a Taiwán a menudo quedan impactados por esta «densidad de letreros». El director de Hong Kong Wong Kar-wai dijo una vez que el paisaje urbano de Taipéi parece de película de ciencia ficción, los densos letreros y neones crean una atmósfera de ciudad futurista.
+Pero para los taiwaneses, estos letreros son parte de su vida cotidiana. El letrero rojo de «Fideos de ternera Lao Zhang», la caja de luz rosa de una peluquería local o el letrero escrito a mano de la tienda de una abuela; cada uno tiene una historia y cada historia tiene un toque humano.
 
-Pero para los taiwaneses, estos letreros son parte de la vida diaria. El letrero rojo de «Fideos de ternera del viejo Zhang», la caja de luz rosa de «Peluquería de la pequeña Mei», el letrero manuscrito de «La tienda de la abuela» — cada letrero tiene una historia, cada historia tiene sabor humano.
+## Un punto de encuentro para la calidez humana
 
-## El punto de encuentro del sabor humano
+Lo más valioso de un pórtico no es la arquitectura en sí, sino el «espacio de humanidad» que crea.
 
-Lo más valioso del qilou no es la arquitectura en sí, sino el «espacio humano» que crea.
+Al atardecer en verano, los ancianos suelen sentarse en taburetes bajo el pórtico para charlar. Los niños juegan allí y las dueñas de los negocios lavan verduras. Estas escenas de la vida cotidiana aportan calidez a la fría ciudad.
 
-En las tardes de verano, los mayores ponen banquitos bajo el qilou a charlar. Los niños juegan en el qilou, la dueña lava verduras en el qilou. Estas escenas de la vida diaria hacen que la fría ciudad tenga temperatura.
+Especialmente en los alrededores de los mercados tradicionales, los pórticos rebosan vitalidad. Una abuela que vende verduras puede estar organizando su mercancía bajo el pórtico mientras conversa con un vecino; una ama de casa puede comparar precios y discutir qué puesto tiene la verdura más fresca.
 
-Especialmente los qilou alrededor de los mercados tradicionales, están aún más llenos de vida. La abuela que vende verduras las arregla en el qilou, y de paso charla con la vecina. La ama de casa que compra compara precios en el qilou, discute en qué puesto las verduras están más frescas.
+Este «espacio semipúblico» crea un modelo social especial: no es totalmente privado ni totalmente público, sino un «espacio vecinal» intermedio. Aquí, los extraños pueden empezar a hablar por refugiarse de la lluvia, y los vecinos pueden conocerse debido al lugar donde estacionan sus motocicletas.
 
-Este «espacio semi-público» crea un modelo social especial: ni completamente privado, ni completamente público, sino un «espacio vecinal» entre ambos. Aquí, extraños pueden empezar a charlar por refugiarse de la lluvia, vecinos pueden conocerse por la posición de aparcar la moto.
+## El desafío de supervivencia en la era de la renovación urbana
 
-## El desafío de la supervivencia en la era de la renovación urbana
+En años recientes, la ola de renovación urbana ha impactado a los pórticos tradicionales.
 
-En los últimos años, la ola de renovación urbana impacta los qilou tradicionales.
+Los nuevos edificios buscan diseños modernos que generalmente no incluyen pórticos. Los estacionamientos subterráneos han sustituido al estacionamiento bajo el pórtico, los centros comerciales con aire acondicionado han reemplazado a las tiendas de calle, y los vestíbulos con ascensor han ocupado el espacio social del pórtico.
 
-Los nuevos edificios buscan diseño moderno, usualmente no incluyen qilou. Los aparcamientos subterráneos reemplazan el estacionamiento en qilou, los centros comerciales con aire acondicionado reemplazan las tiendas de qilou, los vestíbulos de ascensores reemplazan el espacio social del qilou.
+Algunos barrios con pórticos clásicos enfrentan la presión de ser demolidos para su reconstrucción. Los promotores consideran que los pórticos «no son lo suficientemente modernos» y el gobierno considera que su «gestión es difícil». Ante el beneficio económico, la cultura histórica parece vulnerable.
 
-Algunos barrios clásicos de qilou enfrentan presión de demolición y reconstrucción. Los promotores creen que el qilou «no es bastante moderno», el gobierno también piensa que el qilou «es difícil de gestionar». Frente al beneficio económico, la historia y la cultura parecen frágiles.
+Sin embargo, también hay ejemplos de conservación exitosa. La calle Dihua en Taipéi, mediante una planificación integral, ha conservado sus edificios con pórticos de estilo barroco, combinándolos con el turismo y la cultura creativa para recuperar su vitalidad. Las calles antiguas de Lukang y Daxi también destacan por su arquitectura de pórticos, desarrollando sus propias marcas turísticas.
 
-Pero también hay ejemplos de preservación exitosa. La calle Dihua de Taipéi, mediante una planificación integral, preservó la arquitectura de qilou barroca, y combinando turismo e industrias culturales, recuperó vitalidad. La calle antigua de Lukang, la calle antigua de Daxi, también desarrollaron sus propias marcas turísticas con la arquitectura de qilou como característica.
+## Memoria espacial e identidad local
 
-## La memoria espacial de la identidad local
+Para los taiwaneses, el pórtico no es solo una construcción, sino un portador de la memoria colectiva.
 
-Para los taiwaneses, el qilou no es solo arquitectura, sino portador de memoria colectiva.
+Cada persona tiene su propia historia con los pórticos: esperar el autobús cuando era niño, tener una cita en la adolescencia o comprar comida nocturna al crecer. Estas experiencias aparentemente ordinarias constituyen la memoria vital compartida de Taiwán.
 
-Todos tienen su propia historia de qilou: de niño esperando el autobús en el qilou, en la adolescencia citándose en el qilou, de adulto comprando cena nocturna en el qilou. Estas experiencias aparentemente ordinarias componen la memoria de vida compartida de los taiwaneses.
+Especialmente bajo el impacto de la globalización, la cultura del pórtico se vuelve más preciosa. Cuando las cadenas multinacionales comienzan a reemplazar a las pequeñas tiendas tradicionales y la arquitectura moderna sustituye a las casas históricas, el pórtico se convierte en un símbolo importante para mantener la identidad local.
 
-Especialmente bajo el impacto de la globalización, la cultura del qilou se vuelve más preciosa. Cuando las cadenas transnacionales empiezan a reemplazar las tiendas tradicionales, cuando la arquitectura moderna empieza a reemplazar las casas callejeras históricas, el qilou se vuelve un símbolo importante para mantener la identidad local.
-
-La característica de un lugar no está en cuánto se parece al extranjero, sino en cuánto es diferente. La cultura del qilou de Taiwán es precisamente la encarnación de esta «diferencia» — un espacio único que fusiona historia colonial, adaptación local y sabiduría popular.
+La singularidad de un lugar no reside en cuánto se parece al extranjero, sino en cuán diferente es. La cultura del pórtico en Taiwán es la expresión de esa «diferencia»: un espacio único que fusiona la historia colonial, la adaptación local y la sabiduría popular.
 
 ## Posibilidades futuras
 
-¿Hacia dónde va la cultura del qilou?
+¿Hacia dónde irá la cultura del pórtico?
 
-Por un lado, los qilou tradicionales ciertamente enfrentan desafíos. Problemas de seguridad de edificios antiguos, nuevas necesidades de vida moderna, consideraciones de eficiencia de gestión urbana, todo forma presión sobre la supervivencia del qilou.
+Por un lado, los pórticos tradicionales enfrentan desafíos reales: problemas de seguridad en edificios antiguos, nuevas necesidades de la vida moderna y consideraciones de eficiencia en la gestión urbana.
 
-Pero por otro lado, el qilou también busca nuevas posibilidades. Algunos jóvenes empiezan a abrir cafeterías, librerías, estudios en viejos qilou, interpretando el espacio tradicional de nuevas maneras. El gobierno también empieza a valorar el valor cultural del qilou, impulsando planes de preservación y revitalización.
+Por otro lado, el pórtico también está buscando nuevas posibilidades. Algunos jóvenes han comenzado a abrir cafeterías, librerías o estudios en viejos pórticos, reinterpretando el espacio tradicional con nuevos enfoques. El gobierno también ha empezado a valorar su importancia cultural, impulsando planes de conservación y revitalización.
 
-Lo más importante es que esos valores que lleva el qilou — la conexión entre personas, la temperatura de la comunidad, la flexibilidad de la vida — siguen siendo preciosos en la ciudad moderna. Quizás los qilou del futuro no sean completamente como antes, pero la idea de «espacio humanizado» que representan, sigue mereciendo que la apreciemos y promovamos.
+Más importante aún es que los valores que el pórtico sostiene —la conexión entre las personas, la calidez de la comunidad y la flexibilidad de la vida— siguen siendo valiosos en la ciudad moderna. Quizás los pórticos del futuro no sean exactamente iguales a los del pasado, pero su concepto de «espacio humanizado» sigue siendo algo que merece ser apreciado y promovido.
 
-Al fin y al cabo, la belleza de una ciudad no solo está en cuán moderna es, sino en cuán cálida es. Y el qilou es precisamente testigo de esa calidez.
+Después de todo, la belleza de una ciudad no reside solo en qué tan moderna es, sino en qué tan cálida puede llegar a ser. Y el pórtico es, precisamente, el testigo de esa calidez.
 
 ## Referencias
 
-- [Ministerio de Cultura: Investigación de activos culturales de arquitectura de qilou de Taiwán](https://www.moc.gov.tw/)
-- [Oficina de Renovación Urbana de Taipéi: Plan de preservación de barrios históricos](https://uro.gov.taipei/)
-- [Agencia de Construcción: Normas de revisión de diseño urbano](https://www.cpami.gov.tw/)
-- [Instituto de Historia de Taiwán de Academia Sinica: Historia del desarrollo urbano de Taiwán](https://www.ith.sinica.edu.tw/)
-- [Museo Nacional de Taiwán: Exposición especial de cultura arquitectónica de Taiwán](https://www.ntm.gov.tw/)
+- [Ministerio de Cultura: Investigación del patrimonio cultural de la arquitectura de los pórticos en Taiwán](https://www.moc.gov.tw/)
+- [Departamento de Renovación Urbana de la ciudad de Taipéi: Plan de preservación de barrios históricos](https://uro.gov.taipei/)
+- [Administración de Construcción: Normas de revisión de diseño urbano](https://www.cpami.gov.tw/)
+- [Instituto de Historia de Taiwán, Academia Sinica: Historia del desarrollo urbano en Taiwán](https://www.ith.sinica.edu.tw/)
+- [Museo Nacional de Taiwán: Exposición especial sobre la cultura arquitectónica de Taiwán](https://www.ntm.gov.tw/)
+
+[^1]: [Zhi Shang Mei Jing Cun: El origen híbrido de las casas-tienda en la ciudad de Taipéi](https://www.thenewslens.com/article/58053) — Komology, artículo de Ling Zong-kui, explica la promoción oficial de los _ting-á-kha_ en Dadaocheng durante la dinastía Qing, así como el contenido de las «Reglas de Construcción de Viviendas de Taiwán» de 1900 y las «Normas de Implementación para la Regulación de Viviendas Urbanas» de 1903.
+
+[^2]: [La popularización de los paisajes urbanos con _ting-á-kha_ en las pequeñas ciudades de Taiwán durante el periodo de dominio japonés](https://www.jstage.jst.go.jp/article/aija/79/700/79_1459/_article/-char/ja) — Journal of Architecture Institute of Japan, Vol. 79, No. 700 (2014). El resumen en inglés indica que las reglas de 1900 popularizaron las casas-tienda con _ting-á-kha_ y que a partir de 1910 se implementaron reformas urbanas en toda la isla.

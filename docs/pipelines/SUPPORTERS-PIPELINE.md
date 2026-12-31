@@ -3,8 +3,8 @@ title: 'SUPPORTERS-PIPELINE'
 description: 'Portaly 贊助通知信（Gmail）→ transactions.json SSOT → 兩個隱私分流 derived view（about-supporters.json / dashboard-supporters.json）。cron routine twmd-supporters-weekly 的 canonical SOP。'
 type: 'pipeline-canonical'
 status: 'canonical'
-current_version: 'v1.2'
-last_updated: 2026-12-21
+current_version: 'v1.4'
+last_updated: 2026-12-31
 last_session: '2026-12-21-011506-twmd-supporters-weekly'
 sister_docs:
   - 'FEEDBACK-TRIAGE-PIPELINE.md'
@@ -12,6 +12,7 @@ upstream_canonical:
   - '../semiont/MANIFESTO.md'
   - '../semiont/ROUTINE.md'
 related:
+  - '../../scripts/tools/portaly-admin.py'
   - '../../scripts/tools/fetch-portaly-supporters.py'
   - '../../scripts/core/generate-supporters-data.js'
   - '../../data/supporters/transactions.json'
@@ -53,10 +54,11 @@ per [MANIFESTO §自主權邊界](../semiont/MANIFESTO.md#我的存在結構)，
 ```
 Stage 0  BECOME gate（micro）
 Stage 1  CHECKPOINT — 讀 data/supporters/transactions.json 的 last_fetched 當搜尋起點
+Stage 1b ADMIN    — 先讀 Portaly 後台全量流水併入並對帳；成功就跳過 Stage 2-3，失敗才退回讀信
 Stage 2  PULL     — Gmail search {from:portaly.cc subject:支持了您} after:{checkpoint}，逐封讀 FULL_CONTENT
 Stage 3  PARSE    — envelope JSON → fetch-portaly-supporters.py（--dry-run 先驗，再正式寫）
 Stage 4  REGEN    — generate-supporters-data.js 重算兩個 derived view
-Stage 5  VERIFY   — 隱私 hard gate（grep 結構檢查，不開瀏覽器）
+Stage 5  VERIFY   — 隱私 hard gate（grep 結構檢查，不開瀏覽器）＋ node --test tests/supporters-data.test.mjs
 Stage 6  SHIP     — git commit + push origin main（main-direct）
 Stage 7  FINALE   — /twmd-finale 收官
 ```
@@ -86,6 +88,44 @@ python3 scripts/tools/fetch-portaly-supporters.py --summary
 ```
 
 先看目前 SSOT 現況（transaction 數 / 累積金額 / last_fetched），確認 checkpoint。
+
+---
+
+## Stage 1b — ADMIN（後台優先，v1.4）
+
+通知信會漏：到 2026-12-20 用信算出的累積比後台少十筆（8、9 月整段與幾次定額續扣）。後台
+`getOrders` 是全量流水，所以先讀後台，信改當備援。
+
+```bash
+/opt/homebrew/bin/python3 scripts/tools/portaly-admin.py capture --out "$TMPDIR/portaly-admin.json"
+```
+
+| 離開碼 | 意思                                   | 接著                                                                  |
+| ------ | -------------------------------------- | --------------------------------------------------------------------- |
+| 0      | 讀到了                                 | `fetch-portaly-supporters.py --from-admin <檔>`（先 `--dry-run`），跳到 Stage 4 |
+| 3      | 需要登入（停在登入頁、等不到後台請求） | 退回 Stage 2 讀信；memory 寫 blocked「Portaly 後台要重新登入」         |
+| 4      | 沒設定專用瀏覽器或它沒開               | 退回 Stage 2 讀信；memory 寫 blocked，註明是瀏覽器沒開還是沒設定       |
+| 5      | 分頁沒走完或回應格式變了               | 退回 Stage 2 讀信；memory 附 stderr 那行                              |
+
+`capture` 失敗時會更新 `~/.taiwanmd/portaly-admin-state.json`（`failing_since`），狀態從好
+變壞那一次用 `~/.config/taiwan-md/credentials/telegram.env` 推一則通知，不會每週重推。
+所以登入過期不會悄悄失敗：當週退回讀信、推一次通知、memory 留 blocked。
+
+**對帳是硬閘門（HG1b）**：`--from-admin` 在下列任一情況回離開碼 6 且不寫檔：後台合計不等於
+摘要裡的後台畫面累積（`dashboard_total`，有給才比）、同一個支持編號在信與後台的金額或類型不同、
+SSOT 裡有後台沒有的支持編號（退款，或那封信不是真的）。離開碼 6 不退回讀信，停下來寫 memory 等人看。
+
+每筆的 `via` 欄記來源：`email`／`admin`／`email+admin`。後台與信用 Portaly 支持編號 `id` 對上，
+已在帳上的那筆只補 `via`，信的原文欄位不改。
+
+**專用瀏覽器（要哲宇決定並登入一次）**：一個專給排程用的 Chrome 設定檔，開著固定的遠端除錯埠，
+在裡面登入過 `portaly.cc/admin`；位址寫在 `~/.taiwanmd/portaly-admin.json`
+（`{"cdp": "http://127.0.0.1:<埠>", "admin_url": "https://portaly.cc/admin"}`，不進 repo）。
+不要接日常在用的那個 Chrome：每接一次都要本人按一次允許，排程等不到。
+沒設定之前每週都是離開碼 4，照表退回讀信。
+
+**隱私**：`portaly-admin.py` 只從原始回應挑 7 個欄位（id／時間／名字／定額與否／金額／狀態／留言），
+email、付款方式、卡號、發票、金流紀錄不讀出來，原始回應不落檔。
 
 ---
 
@@ -205,6 +245,7 @@ routine 的 in-flight 變更也不誤 catch。
 | #    | Gate                                                 | Stage |
 | ---- | ---------------------------------------------------- | ----- |
 | HG1  | BECOME micro mode ACK                                | 0     |
+| HG1b | 後台併入對帳不符（離開碼 6）不寫檔、不退回讀信       | 1b    |
 | HG2  | 逐字讀 FULL_CONTENT，不靠 snippet 判斷金額/類型      | 2     |
 | HG2b | 0 命中先拿掉日期過正控制，才准走 no-op               | 2     |
 | HG3  | dry-run count 與正式寫入 count 一致                  | 3     |
@@ -229,3 +270,7 @@ _v1.0 | 2026-07-12 | 2026-07-12-172122-manual session — 誕生：哲宇 direct
 _v1.1 | 2026-12-07 | 2026-12-07-011520-twmd-supporters-weekly — Stage 2 加 HG2b「零命中先過正控制」：10-26、11-30、12-07 三班都自己去驗 0 封是不是真的安靜，第三次寫進閘門。_
 
 _v1.2 | 2026-12-21 | 2026-12-21-011506-twmd-supporters-weekly — Stage 2 與 HG2b 的查詢加上 `subject:支持了您`：群組把一封通知信的寄件人改寫成自己的地址，只認寄件人的查法與它的正控制一起漏掉；改寫過的信入帳前先驗原始標頭。_
+
+_v1.3 | 2026-12-30 | 2026-12-30-233500-supporters-display-fix — 派生視圖兩處修正，SSOT 不動：留言「無」是 Portaly 沒留言時的空值，不再顯示成留言泡泡（沈宗杰卡片曾有七個「無」）；匿名每月定額改成「匿名＋定額＋同金額」歸成一位，續扣不再每扣一次多算一位（匿名 14 → 8、總人數 17 → 11）。兩條規則與 SSOT 對帳寫進 `tests/supporters-data.test.mjs`（含「名單檔沒跟 SSOT 重算會紅」）。Stage 4 之後跑一次這支測試。_
+
+_v1.4 | 2026-12-31 | 2026-12-31-194800-supporters-admin — 加 Stage 1b：先讀 Portaly 後台全量流水（`portaly-admin.py capture`），併入時跟後台累積對帳（HG1b），失敗才退回讀信；登入過期推一次通知並寫 blocked。SSOT 每筆加 `via` 來源欄。同日用後台資料補進十筆信漏掉的紀錄（8、9 月與幾次定額續扣），SSOT 合計跟後台累積對上。_

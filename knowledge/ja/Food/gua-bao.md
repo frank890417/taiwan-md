@@ -17,10 +17,11 @@ imageSource: 'https://commons.wikimedia.org/wiki/File:Gua-bao_by_the_Yuan_Fang_G
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Food/刈包.md'
-sourceCommitSha: 'b1a5fea00'
-sourceContentHash: 'sha256:6fe952ad9ad0a5fa'
+sourceCommitSha: 'dd0d184273'
+sourceContentHash: 'sha256:d12f413eb4566914'
 sourceBodyHash: 'sha256:6b2255cbc29cf54c'
-translatedAt: '2026-11-18T15:49:38.172599+00:00'
+translatedAt: '2026-12-28T12:57:58.343552+00:00'
+patchedBy: 'ollama:gemma4:26b'
 ---
 
 ![華西街の源芳刈包。半円形に折りたたんだ生地で、煮込んだ豚バラ肉、酸菜、ピーナッツ粉、香菜を挟む。台北を代表する伝統的な刈包の一つです](/article-images/food/gua-bao-yuanfang-2023.webp)
@@ -143,11 +144,12 @@ Netil Market の小屋のメニューは四品だけでした。第一世代の�
 
 ## 関連記事
 
-- [台湾小吃](/ja/food/taiwanese-street-food) — 街頭軽食の全体的な生態。刈包はその中の重要な文脈の一つです
-- [夜市文化](/ja/food/night-market-culture) — 刈包が尾牙の場面を離れ、夜市、すなわちナイトマーケットに入っていく歴史
-- [台湾辦桌文化](/ja/food/taiwan-banquet-culture) — 尾牙と辦桌の儀礼的論理、鶏の頭の向きと虎咬豬
-- [台湾米食文化](/ja/food/taiwan-rice-cuisine-culture) — 刈包の麺食としての文脈と、台湾における米・麺二系統の飲食構造
-- [台湾鹽酥雞](/ja/food/taiwanese-popcorn-chicken-redux) — 台湾から CNN の国際的視野へ向かった、もう一つの庶民的軽食
+- [台湾の小吃](/ja/food/taiwanese-street-food) — ストリートフード全体の生態系、刈包はその中の一つの重要な文脈
+- [夜市の文化](/ja/food/night-market-culture) — 刈包が尾牙（年越しの宴）の場から夜市へと広がっていった歴史
+- [台湾の辦桌（バンチュオ）文化](/ja/food/taiwan-banquet-culture) — 尾牙と辦桌の儀礼的ロジック、鶏の頭の向きと虎咬豬
+- [台湾の尾牙](/ja/culture/taiwan-weiya-year-end-banquet) — 做牙、鶏の頭の伝説と寒士の尾牙、刈包が登場するあの宴席
+- [台湾の米食文化](/ja/food/taiwan-rice-cuisine-culture) — 刈包の麺食としての文脈と、台湾における米と麺の二重的な食構造
+- [台湾の塩酥鶏（イェンスージー）](/ja/food/taiwanese-popcorn-chicken-redux) — 台湾からCNNの国際的な視点へと広がったもう一つの庶民的な小吃
 
 ## 画像出典
 

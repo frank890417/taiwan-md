@@ -41,7 +41,7 @@ Wenn das Meiden der „Vier“ dem Trübsal-Entgehen dient, so ist das Erjagen v
 
 Am begehrtesten ist „8888“, weil „acht“ (bā) wie „reich werden“ (fā) klingt. 2017 ersteigerte ein Autobesitzer das Kennzeichen „AMG-8888“ um 889.000 NT$, ein damaliger Rekord. Auch „5888“ (ich werde reich reich reich), „9999“ (ewig und ewig) sind heiß begehrt.
 
-Interessant: Die Homophon-Kultur „wechselt die Dynastie“. In jüngerer Zeit gewinnt „8787“ an Beliebtheit, weil es im Minnan-Dialekt als „nicht wollen, nicht wollen“ (m̄-beh m̄-beh) gelesen wird – in manchen Kontexten wird es so zum Glücksbringer, der Unglück abweist.
+Interessant: Die Homophon-Kultur „wechselt die Dynastie“. „87“ klingt ähnlich wie das taiwanische Wort für „Idiot“ (白癡, pe̍h-tshi) und wird oft benutzt, um andere aufzuziehen; trotzdem mögen manche Leute Kennzeichen mit „8787“.
 
 ## Die Zahlenlehre bei Hochzeits-Geldgeschenken
 
@@ -81,6 +81,7 @@ Auf dieser von Homophon-Tabus durchzogenen Insel sind Zahlen nicht bloß Zahlen,
 
 - [Das Tabu der Vier – Wikipedia](https://zh.wikipedia.org/wiki/四的禁忌)
 - [Wissen erweitern! Auch Nummernschild-Homophone haben „Dynastiewechsel“ – 8888 ist out, 8787 beliebt](https://theme.udn.com/theme/story/6774/2816580)
+- [Telefonnummer des Bezirksamts Songshan in Taipeh lautet „87878787“, das Netz schmunzelt](https://news.ltn.com.tw/news/Taipei/breakingnews/5386364) — Liberty Times, 29.03.2026: „87“ klingt wie das taiwanische Wort für „Idiot“
 - [Wie viel in den Hochzeits-Umschlag 2026? Aktuelle Preistabelle, Zahlen-Tabus, Glückwunsch-Formulierungen](https://www.businessweekly.com.tw/focus/blog/3016539)
 - [Guishan oder Linkou? Das Ineinander von Taoyuan und Neu-Taipeh hat Hintergründe](https://www.chinatimes.com/realtimenews/20210123001049-260405)
 - [Das „Linkou-Chang-Gung-Spital“ liegt eigentlich in Guishan, Taoyuan](https://blog.udn.com/glwang/108403013)

@@ -21,10 +21,10 @@ lastVerified: 2026-04-08
 lastHumanReview: true
 readingTime: 12
 translatedFrom: 'Society/為台灣而教TFT.md'
-sourceCommitSha: '4b6d28c54'
-sourceContentHash: 'sha256:d24206673c791f9a'
-sourceBodyHash: 'sha256:2ed9c66e6cdd44d6'
-translatedAt: '2026-07-26T23:26:49+08:00'
+sourceCommitSha: '60650584a3'
+sourceContentHash: 'sha256:d6b1f1e0cfa232da'
+sourceBodyHash: 'sha256:1a41300d52188e05'
+translatedAt: '2026-12-22T18:23:15.175856+00:00'
 ---
 
 > **Tóm tắt 30 giây:** Điểm PISA của Đài Loan thế giới đứng đầu, nhưng học sinh yếu thế hiệu suất học tập chậm lại khoảng sáu năm so với đồng trùng tuổi. Năm 2014, cô gái 24 tuổi Liu An-ting với 2.000 USD thành lập “Vì Đài Loan dạy học” (TFT), đưa các cựu sinh viên xuất sắc của các đại học hàng đầu vào lớp học ở vùng nông thôn để làm hai năm giáo viên. 11 năm sau, hơn 400 giáo viên TFT đã đăng khi ở 85 trường học ở 9 tỉ thành, cùng hành động với hơn 7.000 học sinh. Khoảng 80% cựu thành viên vẫn giữ vai trò trong lĩnh vực giáo dục. Nhưng phản biện vẫn chưa ngừng: sáu tuần đào tạo có đủ không? Người tư vấn đô thị có hiểu không bối cảnh bản địa? Đây có phải là giải pháp hệ thống, hay chỉ là xâm lấn văn hóa bằng lòng tốt?
@@ -37,19 +37,19 @@ Lúc đó cô 26 tuổi, đã ở lại hai năm trong khu vực học tập ngh
 
 Từ “may mắn” trong miệng cô không phải là tấm lịnh sử. Cô đang nói: việc bạn có thể ngồi nghe bài thuyết trình ở đây, chính là một kết quả bất công. Bạn sẽ xử lý khẩu sinh này như thế nào?
 
-## Sáu năm khoảng cách: Số liệu Đài Loan không ai muốn thấu hiểu về giáo dục
+## Khoảng cách sáu năm: Những con số mà giáo dục Đài Loan không muốn đối mặt nhất
 
-Hiệu suất giáo dục của Đài Loan trên thế giới rất xuất sắc. Trong bài kiểm tra PISA, điểm số của học sinh Đài Loan toán học, khoa học thường xuyên xếp hạng trong top 10 thế giới. Nhưng nếu dịch chuyểt góc nhìn từ trung bình, đối chiếu với điểm cao nhất và thấp nhất — Đài Loan từng đứng đầu thế giới[^2].
+Hiệu suất giáo dục của Đài Loan luôn nằm trong nhóm hàng đầu thế giới. Trong các kỳ đánh giá PISA, điểm toán của học sinh Đài Loan đã lọt vào top 5 toàn cầu trong cả bảy lần đánh giá từ năm 2006 đến năm 2025, và môn khoa học xếp thứ 4 vào năm 2025[^21]. Tuy nhiên, nếu rời mắt khỏi các con số trung bình để nhìn thẳng vào khoảng cách giữa điểm số cao nhất và thấp nhất — Đài Loan đã từng đứng đầu thế giới về sự chênh lệch này[^2].
 
-Số liệu như sau: học sinh trong hoàn cảnh xã hội kinh tế yếu thế, hiệu suất học tập chậm lại sáu năm so với học sinh trong gia đình thu nhập cao[^3]. Cơ hội học sinh Đài Quận đạt đại học là ba lần chênh lệch so với học sinh nông thôn[^4]. Trên toàn bán đảo, có 814 trường tiểu học được phân loại là “nông thôn”, đón 100.000 học sinh, chiếm 5,3% tổng số học sinh toàn quốc[^5].
+Các con số cụ thể như sau: Những trẻ em có điều kiện kinh tế - xã hội yếu thế nhất có kết quả học tập tụt hậu so với trẻ em từ các gia đình có ưu thế tới tận sáu năm[^3]. Tỷ lệ học sinh tại Đài Bắc thi đỗ đại học cao gấp 3,32 lần so với học sinh ở vùng sâu vùng xa[^4]. Toàn Đài Loan có 814 trường tiểu học được phân loại là "vùng sâu vùng xa", nơi đang nuôi dưỡng gần 100.000 học sinh, chiếm 5,3% tổng số học sinh cả nước[^5].
 
-Số lớp trung bình ở trường học nông thôn là 14,4 người, chỉ đôi một với trường trung bình quốc gia. Tỷ lệ giáo viên – học sinh trông dày đặc hơn (6:1 so với 11,17:1 toàn quốc), nhưng con số này che giấu vấn đề xuyên dạng: không phải do thiếu giáo viên, mà là do học sinh rời đi. Trong số giáo viên còn lại, tỷ lệ giáo viên thay thế chiếm 19,8% (trên quốc gia trung bình 14,1%)[^5].
+Sĩ số trung bình của các lớp học tại các trường vùng sâu vùng xa là 14,4 học sinh, chỉ bằng một nửa so với mức trung bình toàn quốc. Tỷ lệ giáo viên trên học sinh nhìn bề ngoài có vẻ tốt hơn (6:1 so với mức trung bình toàn quốc là 11,17:1), nhưng con số này đã che lấp vấn đề thực sự: không phải là thừa giáo viên, mà là học sinh đang dần mất đi. Và trong số các giáo viên còn trụ lại, giáo viên hợp đồng và dạy thay chiếm tới 19,8% (so với mức trung bình toàn quốc là 14,1%)[^5].
 
-Thời gian trung bình giáo viên giữ chức ở trường học nông thôn: 4,5 năm[^6].
+Số năm công tác trung bình của giáo viên tại các trường vùng sâu vùng xa: 4,5 năm[^6].
 
-> “Nhiều trường học nông thôn đang thiếu hụt giáo viên, không ai đủ tinh thần đăng ký.” Không phải do lương thấp, vì mức lương giáo viên được quy định nhất quán toàn quốc. Mà là do giáo viên trẻ không muốn đến một nơi không có cửa hàng tiện lợi, tín hiệu điện thoại liên tục mất, sau giờ học cả thị xã chỉ còn một người du nhất, không ai là người bạn của mình, để ở lại trong những năm quan trọng nhất của đời mình.
+> 「Rất nhiều trường ở vùng sâu vùng xa thông báo chỉ tiêu tuyển dụng giáo viên nhưng căn bản không có ai ứng tuyển.」 Không phải vì lương thấp, bởi lương giáo viên được áp dụng thống nhất trên toàn quốc. Mà là vì các giáo viên trẻ không muốn dành những năm tháng đẹp nhất của cuộc đời mình để ở một nơi không có cửa hàng tiện lợi, tín hiệu điện thoại chập chờn, và sau giờ học cả ngôi làng chỉ còn lại duy nhất một người từ nơi khác đến như họ.
 
-Đây chính là vấn đề TFT cố gắng trả lời: nếu những giáo viên tốt nhất không đến nông thôn, trẻ em ở nông thôn sẽ thế nào có cơ hội vươn lên?
+Đây chính là câu hỏi mà TFT đang nỗ lực tìm lời giải: Nếu những giáo viên giỏi nhất không đến với vùng sâu vùng xa, làm sao trẻ em ở những nơi này có thể thay đổi số phận?
 
 ## Cô gái Princeton với 2.000 USD
 
@@ -146,42 +146,44 @@ Năm 2025, TFT tổ chức “Festival Cảm nghĩ” tại khu vực sáng tạ
 
 ## Tài liệu tham khảo
 
-[^1]: [Nữ trang: Lời nói của Liu An-ting tại lễ kỷ niệm xuất sắc đại học “Bạn sẽ làm gì với may mắn của mình?”](https://womany.net/read/article/10943) — Bài phát biểu đầy đủ năm 2016 tại Đại học Thành đông, bao gồm câu chuyện A-we và bối cảnh đầy đủ của đề tài “may mắn”.
+[^1]: [Womanly: Lưu An Đình trở thành diễn giả tại lễ tốt nghiệp đại học - "Bạn lấy sự may mắn để làm gì?"](https://womany.net/read/article/10943) — Đăng tải toàn văn bài diễn thuyết tại lễ tốt nghiệp Đại học Thành Công năm 2016, bao gồm câu chuyện về A Vi và bối cảnh đầy đủ của chủ đề "may mắn".
 
-[^2]: [Báo tin học số: Phân tích điểm PISA 2022 Đài Loan](https://udn.com/news/story/6885/7620793) — Biến thiên theo lớp học PISA 2012 giảm 42% xuống còn 38% năm 2022, thay đổi khoảng cách giữa điểm cao và thấp theo năm.
+[^2]: [United Daily News: Phân tích thành tích PISA 2022 của Đài Loan](https://udn.com/news/story/6885/7620793) — Biến thiên giữa các trường học trong PISA 2012 giảm từ 42% xuống còn 38% vào năm 2022, cho thấy sự thay đổi lịch sử về khoảng cách giữa nhóm điểm cao và thấp.
 
-[^3]: [TFT chính thức: Thách thức chúng tôi nhìn thấy](https://www.teach4taiwan.org/challenge/thinkings/) — Phân tích hệ thống về bất công giáo dục ở Đài Loan, khung 3A xác định, số liệu sáu năm chậm lại cho học sinh yếu thế.
+[^3]: [Chính thức từ TFT: Những thách thức chúng tôi nhìn thấy](https://www.teach4taiwan.org/challenge/thinkings/) — Phân tích mang tính hệ thống của TFT về sự bất bình đẳng giáo dục tại Đài Loan, định nghĩa khung 3A, dữ liệu then chốt cho thấy học sinh yếu thế bị tụt hậu 6 năm.
 
-[^4]: [HundrED: Dạy học vì Đài Loan](https://hundred.org/en/innovations/teach-for-taiwan) — Tổ chức đổi mới giáo dục Phần Lan đánh giá mô hình TFT quốc tế, bao gồm chấp nhận đào tạo giáo viên năm 2018 bởi Bộ Giáo dục, khoảng cách ba lần về tỷ lệ đại học giữa Đài Quận và nông thôn.
+[^4]: [HundrED: Teach for Taiwan](https://hundred.org/en/innovations/teach-for-taiwan) — Đánh giá quốc tế của tổ chức đổi mới giáo dục Phần Lan đối với mô hình TFT, bao gồm việc Bộ Giáo dục công nhận thực tập sư phạm vào năm 2018 và khoảng cách tỷ lệ thăng tiến tại Đài Bắc gấp 3,32 lần.
 
-[^5]: [Bộ Thống kê Giáo dục: Thống kê trường học ở vùng nông thôn](https://stats.moe.gov.tw/files/brief/) — Dữ liệu chính phủ: 814 trường tiểu học nông thôn, 99.461 học sinh (5,31%) tổng số học sinh toàn quốc, 14,4 người trung bình mỗi lớp, tỷ lệ giáo viên thay thế 19,8%.
+[^5]: [Cục Thống kê Bộ Giáo dục: Thống kê các trường học tại khu vực vùng sâu vùng xa](https://stats.moe.gov.tw/files/brief/) — Dữ liệu trực tiếp từ chính phủ: 814 trường tiểu học vùng sâu vùng xa, 99.461 học sinh (5,31%), sĩ số lớp trung bình 14,4 người, tỷ lệ giáo viên thỉnh giảng là 19,8%.
 
-[^6]: [Quỹ Tốt đẹp: Báo cáo về khó khăn của giáo viên ở vùng nông thôn](https://www.zhi-shan.org/article/12/3440) — Giáo viên trung bình giữ chức 4,5 năm, tỷ lệ dưới 30 tuổi 13,5% (toàn quốc 9,4%).
+[^6]: [Quỹ Chí Thiện: Báo cáo về khó khăn của giáo viên vùng sâu vùng xa](https://www.zhi-shan.org/article/12/3440) — Số năm công tác trung bình của giáo viên tại các trường vùng sâu vùng xa là 4,5 năm, tỷ lệ giáo viên dưới 30 tuổi là 13,5% (so với mức 9,4% toàn quốc).
 
-[^7]: [Wikipedia: Liu An-ting](https://zh.wikipedia.org/zh-tw/劉安婷) — Hồ sơ hồi sinh, trường học, giải thưởng luận văn Princeton, nền tảng gia đình (Tổ chức Lĩnh vực Giao lưu Nông nghiệp), xác nhận đa nguồn.
+[^7]: [Wikipedia: Lưu An Đình](https://zh.wikipedia.org/zh-tw/劉安婷) — Thông tin tiểu sử, học vấn, giải thưởng luận văn tại Princeton, bối cảnh gia đình (Quỹ Lâm Nghi Sinh), đã được kiểm chứng chéo qua nhiều nguồn.
 
-[^8]: [Kinh tế xã hội: Liu An-ting — Từ Gia Nghĩa đến Đài Loan](https://www.seinsights.asia/article/1848) — Kinh nghiệm thực hành quốc tế trong bốn năm Princeton (Gia Nghĩa, Haiti, tù nhân tình thiếu niên Mỹ, Geneva, Paris, Campuchia).
+[^8]: [Social Enterprise Flow: Lưu An Đình — Từ Ghana đến Đài Loan](https://www.seinsights.asia/article/1848) — Trải nghiệm tình nguyện quốc tế trong 4 năm tại Princeton (Ghana, Haiti, nhà tù Hoa Kỳ, Geneva, Paris, Campuchia).
 
-[^9]: [TFT chính thức: Về chúng tôi](https://www.teach4taiwan.org/about/) — Lịch sử thành lập, nguồn gốc từ chương trình thực hành năm 2013, chín người đầu tiên vào tám trường, tiến trình đăng ký.
+[^9]: [Chính thức từ TFT: Về chúng tôi](https://www.teach4taiwan.org/about/) — Quá trình thành lập, nguồn gốc của trại hè doanh nghiệp xã hội năm 2013, nhóm 9 người đầu tiên tiến vào 8 trường học năm 2014, và lịch sử đăng ký pháp nhân.
 
-[^10]: [Wikipedia: Teach For All](https://en.wikipedia.org/wiki/Teach_For_All) — Mạng lưới toàn cầu của mô hình Teach For America, hiện bao phủ 62+ quốc gia, TFT là chi nhánh của Đài Loan.
+[^10]: [Wikipedia: Teach For All](https://en.wikipedia.org/wiki/Teach_For_All) — Mạng lưới toàn cầu của mô hình Teach For America, hiện bao gồm hơn 62 quốc gia, trong đó TFT là chi nhánh tại Đài Loan.
 
-[^11]: [Tạp chí Ánh sáng Đài Loan: Báo cáo giáo dục nông thôn TFT](https://www.taiwan-panorama.com/en-us/Articles/Details?Guid=4460c37f-237f-4895-a213-4df718fd2d96) — Báo chí chính phủ, bao gồm ví dụ trường Chungmin ở Nông hòa, ThereforEd của Wu Ji-hui, câu chuyện gia đình tiếng Anh tại Hạ Châu, khởi đầu với 2.000 USD.
+[^11]: [Tạp chí Quang Hoa Đài Loan: Báo cáo về giáo dục vùng sâu vùng xa của TFT](https://www.taiwan-panorama.com/en-us/Articles/Details?Guid=4460c37f-237f-4895-a213-4df718fd2d96) — Ấn phẩm do chính phủ xuất bản, bao gồm các ví dụ thực tế tại các trường tiểu học chính quy, Ngô Giai Tuệ (ThereforEd), câu chuyện về ông bà và cháu ở Bính Đông, bắt đầu từ NT$2.000.
 
-[^12]: [TFT chính thức: Thông tin tuyển dụng](https://www.teach4taiwan.org/recruitment/) — Giáo viên toàn thời gian hai năm, lương tháng bốn mươi nghìn, hơn năm nghìn giờ đào tạo, sáu tuần đào tạo tích cực.
+[^12]: [Chính thức từ TFT: Thông tin tuyển dụng](https://www.teach4taiwan.org/recruitment/) — Giảng dạy toàn thời gian trong hai năm, lương tháng NT$40.000, hơn 500 giờ đào tạo, bao gồm sáu tuần đào tạo chuyên sâu.
 
-[^13]: [Tạp chí Thế giới: Số liệu tuyển dụng đợt sáu TFT](https://www.cw.com.tw/article/5096675) — 694 người đăng ký, 63 người được chọn, 49 người tham gia, ba giai đoạn lọc.
+[^13]: [Tạp chí天下 (天下雜誌): Dữ liệu tuyển dụng khóa thứ 6 của TFT](https://www.cw.com.tw/article/5096675) — 694 người đăng ký, 63 người trúng tuyển, 49 người bắt đầu công tác, quy trình sàng lọc qua ba vòng.
 
-[^14]: [TFT chính thức: Tác động](https://www.teach4taiwan.org/impact/) — Số liệu tích lũy mới nhất: 400+ giáo viên, 7.000+ học sinh, 85 trường, 9 tỉ thành, tỷ lệ phủ sóng hơn 40% tại Hạ Châu, 80% cựu thành viên vẫn giữ vai trò trong lĩnh vực giáo dục.
+[^14]: [Chính thức từ TFT: Tầm ảnh hưởng](https://www.teach4taiwan.org/impact/) — Dữ liệu tích lũy mới nhất: hơn 400 giáo viên, hơn 7.000 học sinh, 85 trường, 9 thành phố/huyện, tỷ lệ bao phủ tại Hằng Xuân trên 40%, hơn 80% cựu thành viên tiếp tục làm việc trong lĩnh vực giáo dục.
 
-[^15]: [Cheers: Phản chiếu TEDx của Liu An-ting](https://www.cheers.com.tw/article/article.action?id=5076408) — Liu An-ting tự nói về tác động không lường trước từ bài thuyết trình TED, phản ánh cách truyền thông khung hoạt động thành một câu chuyện anh hùng thay vì một phong trào hệ thống.
+[^15]: [Cheers: Sự phản tư về bài diễn thuyết TEDx của Lưu An Đình](https://www.cheers.com.tw/article/article.action?id=5076408) — Lưu An Đình tự thuật về những hiệu ứng ngoài dự kiến từ bài nói chuyện TED, sự phản tư về việc truyền thông đã đóng khung một phong trào hệ thống thành một câu chuyện anh hùng.
 
-[^16]: [Cheers: Đừng tin vào cá nhân tôi](https://www.cheers.com.tw/article/article.action?id=5086065) — Lời trích dẫn nguyên văn của Liu An-ting trong phỏng vấn: “Những người có tác động không phải là tôi cá nhân, mà là những niềm tin tôi tin vào.”
+[^16]: [Cheers: Đừng tin vào cá nhân tôi](https://www.cheers.com.tw/article/article.action?id=5086065) — Lời phỏng vấn trực tiếp của Lưu An Đình: "Thứ có sức ảnh hưởng không phải là cá nhân tôi, mà là niềm tin mà tôi theo đuổi."
 
-[^17]: [Trang trao đổi công hữu: Gợi ý dành cho TFT](https://npost.tw/archives/6898) — Bài phản biện có hệ thống nhất năm 2014: đào tạo không đủ, thiếu hợp nhất xã hội, nghi ngờ xâm lấn văn hóa, động cơ nghi ngờ, thiếu giám sát. Bao gồm số liệu xã hội kinh tế của học sinh nông thôn.
+[^17]: [NPOst Trạm giao lưu công ích: Gợi ý cho TFT](https://npost.tw/archives/6898) — Những phê bình mang tính hệ thống nhất vào năm 2014: đào tạo chưa đủ, thiếu sự tích hợp phúc lợi xã hội, lo ngại về xâm nhập văn hóa, nghi vấn về động cơ và lỗ hổng trong trách nhiệm giải trình. Bao gồm cả dữ liệu kinh tế xã hội của học sinh vùng sâu vùng xa.
 
-[^18]: [PTT diễn đàn phản biện giáo viên: Phản biện về giấy phép giáo viên TFT](https://www.ptt.cc/bbs/studyteacher/M.1524054875.A.209.html) — Các giáo viên cơ sở phản biện về việc TFT xuất hiện vào trường học với vai trò giáo viên thay thế, phản ánh căng thẳng giữa hệ thống đào tạo giáo viên chính thức và các lối đi thay thế.
+[^18]: [Diễn đàn PTT studyteacher: Thảo luận về tư cách giáo viên TFT](https://www.ptt.cc/bbs/studyteacher/M.1524054875.A.209.html) — Sự nghi vấn của các giáo viên cơ sở về việc TFT vào trường với tư cách giáo viên thỉnh giảng, phản ánh sự căng thẳng giữa đào tạo sư phạm chính quy và các lộ trình thay thế.
 
-[^19]: [Cơ sở dữ liệu luật quốc gia: Bộ luật phát triển giáo dục cho trường học ở vùng nông thôn](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=H0070073) — Thông qua năm 2017, 24 điều khoản. Cho phép giáo viên bằng hợp đồng tối đa một phần ba, hệ thống giáo viên chuyên ngành, yêu cầu ít nhất sáu năm phục vụ tại vùng nông thôn để chuyển động, và cung cấp khoản thưởng giữ chức.
+[^19]: [Cơ sở dữ liệu pháp luật toàn quốc: Điều lệ phát triển giáo dục các trường học vùng sâu vùng xa](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=H0070073) — Thông qua năm 2017, toàn văn 24 điều. Cho phép 1/3 giáo viên hợp đồng, chế độ giáo viên chuyên trách, thời hạn phục vụ tối thiểu 6 năm.
 
-[^20]: [Cha mẹ và con: Hôn lễ giáo dục của Liu An-ting và Lü Guan-wei](https://www.parenting.com.tw/article/5076324) — Báo cáo hôn lễ năm 1 tháng 1 2018, quan hệ đối tác giữa TFT và nền tảng đồng đều trong lĩnh vực giáo dục.
+[^20]: [Parenting (親子天下): Đám cưới của Lưu An Đình và Lữ Quán Vĩ trong giới giáo dục](https://www.parenting.com.tw/article/5076324) — Báo cáo về đám cưới vào tháng 1 năm 2018, mối quan hệ đối tác cải cách giáo dục giữa TFT × Junyi.
+
+[^21]: [Trình chiếu họp báo PISA 2025 — Trung tâm Nghiên cứu Quốc gia PISA Đài Loan](https://pr.ntnu.edu.tw/archive/file/PISA%2025%E8%A8%98%E8%80%85%E6%9C%83%E7%B0%A1%E5%A0%B1.pdf) — Đại học Sư phạm Quốc gia Đài Loan, tháng 9 năm 2026; trang 16 và 20 liệt kê thứ hạng các kỳ PISA trước đây của Đài Loan: môn Toán từ năm 2006 lần lượt là 1, 5, 4, 4, 5, 3, 4; môn Khoa học là 4, 12, 13, 4, 10, 4, 4.

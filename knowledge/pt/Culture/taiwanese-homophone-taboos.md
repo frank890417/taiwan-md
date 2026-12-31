@@ -47,7 +47,7 @@ Se evitar o "quatro" visa atrair sorte e afastar azar, disputar números auspici
 
 O mais cobiçado é "8888", pois "oito" (八) soa como "prosperar/enriquecer" (發). Em 2017, um proprietário arrematou "AMG-8888" por 889 000 dólares taiwaneses, recorde na época. "5888" (eu enriqueço-enriqueço-enriqueço), "9999" (longa duração, eternidade) também são muito procurados.
 
-Curiosamente, a cultura homofónica também "muda de dinastia". Nos últimos anos "8787" ganhou popularidade, pois em minnan (hokkien) lê-se "m̄-beh m̄-beh" (不要不要, "não quero, não quero"), transformando-se nalguns contextos em bom agouro para recusar a má sorte.
+Curiosamente, a cultura homofónica também "muda de dinastia". "87" soa parecido com a palavra taiwanesa para "idiota" (白癡, pe̍h-tshi) e é muito usado para gozar com alguém, mas há quem goste de matrículas "8787".
 
 ## A numerologia dos envelopes vermelhos
 
@@ -87,6 +87,7 @@ Nesta ilha cheia de tabus homofónicos, os números não são apenas números, s
 
 - [Tabu do quatro - Wikipédia](https://zh.wikipedia.org/wiki/四的禁忌)
 - [Saiba mais! Homófonos de placas também "mudam de dinastia": 8888 já é antiquado, 8787 tem adeptos](https://theme.udn.com/theme/story/6774/2816580)
+- [O telefone da administração do distrito de Songshan, em Taipé, é "87878787" e a internet ri-se](https://news.ltn.com.tw/news/Taipei/breakingnews/5386364) — Liberty Times, 29/03/2026: "87" soa como "idiota" em taiwanês
 - [Envelope vermelho de casamento 2026: quanto dar? Tabela actualizada, tabus numéricos, fórmulas de felicitações](https://www.businessweekly.com.tw/focus/blog/3016539)
 - [Guishan é Linkou? Taoyuan e Nova Taipé entrelaçam-se com razões internas](https://www.chinatimes.com/realtimenews/20210123001049-260405)
 - [O "Hospital Chang Gung de Linkou" fica afinal em Guishan, Taoyuan](https://blog.udn.com/glwang/108403013)

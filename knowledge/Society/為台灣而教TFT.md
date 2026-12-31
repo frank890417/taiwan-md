@@ -52,9 +52,15 @@ readingTime: 12
 
 在普林斯頓，她讀的是公共與國際事務學院（Woodrow Wilson School）。畢業論文寫柬埔寨公民社會，拿了系上論文獎[^7]。但真正改變她的不是學術成就，而是那四年裡她跑去的那些地方：迦納教小學、海地帳篷學校志工、美國青少年監獄（那是她第一次站上講台教書）、日內瓦實習、巴黎貧民區、柬埔寨 NGO[^8]。
 
+![一棟有成排白色細柱的長形建築，前方水池中央立著深色雕塑](/article-images/society/princeton-robertson-hall-woodrow-wilson-school-2010.webp)
+_普林斯頓大學公共與國際事務學院所在的 Robertson Hall，2010 年 8 月 14 日。Photo: [Zane R. / Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Woodrow%5FWilson%5FSchool%5Fof%5FPublic%5Fand%5FInternational%5FAffairs%5F-%5FRobertson%5FHall.jpg), CC BY 2.0_
+
 她繞了地球一圈，看了全世界弱勢孩子的處境，然後問自己一個問題：台灣呢？
 
 2013 年，她在公益平台基金會辦的社會企業營隊裡，遇到了嚴長壽、方新舟、和台大教授李吉仁。他們在討論偏鄉教育的「人才問題」——不是沒有教育資源，是沒有願意留下來的好老師[^9]。營隊結束後，劉安婷花了六個月做可行性研究，跑遍偏鄉、訪談校長和老師、研究國際案例。她參考的模型是 Teach For America——普林斯頓校友 Wendy Kopp 在 1989 年創辦的計畫，用頂尖大學畢業生填補美國貧困學區的教師缺口[^10]。
+
+![Wendy Kopp 坐在世界經濟論壇的藍色背板前，對著麥克風說話，雙手比劃](/article-images/society/wendy-kopp-davos-2012.webp)
+_Teach For America 創辦人 Wendy Kopp，2012 年 1 月 26 日攝於瑞士達沃斯的世界經濟論壇年會。Photo: [Sebastian Derungs / World Economic Forum / Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Wendy%5FKopp%5F-%5FWorld%5FEconomic%5FForum%5FAnnual%5FMeeting%5F2012.jpg), CC BY-SA 2.0_
 
 2014 年，TFT 正式成立。資本額：兩千元[^11]。
 

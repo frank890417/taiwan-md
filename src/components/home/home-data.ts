@@ -8,6 +8,7 @@
  *
  * 全部是同步讀檔加上 module 層快取，13 個語言的首頁共用一次讀取。
  */
+import { recordBuildDate } from '../../utils/build-deps';
 import { readFileSync, readdirSync } from 'node:fs';
 import { resolve, join } from 'node:path';
 import { ENABLED_LANGUAGE_CODES } from '../../config/languages';
@@ -312,6 +313,7 @@ export function getEraBand(lang: string): EraBand | null {
       const m = label.match(/^\s*(\d{4})/);
       return m ? parseInt(m[1], 10) : null;
     });
+    recordBuildDate();
     const thisYear = new Date().getFullYear();
     const out = eras.map((e, i) => {
       const nextStart = starts.slice(i + 1).find((s) => s !== null) ?? null;
@@ -450,6 +452,7 @@ export interface ElectionState {
  * 投票日當天還算有效，隔天起首頁的那一格自動換成時間軸。
  */
 export function getElectionState(now: Date = new Date()): ElectionState | null {
+  recordBuildDate();
   const data = readJson<any>('src/data/elections-2026.json');
   const date = data?.election?.date;
   if (typeof date !== 'string' || !/^\d{4}-\d{2}-\d{2}$/.test(date))

@@ -1,16 +1,20 @@
 ---
-title: "Sun Cake: From the Martial Law Era's Forbidden 'Sunflower' to a Hundred Competing Shops on Taichung's Freedom Road"
-description: "In 1964, the 'Sun Hall' pastry shop opened on Freedom Road in Taichung. The sunflower mosaic mural by artist Yan Shui-long was sealed behind wooden boards for 25 years due to political suspicion. This round pastry — originating from a late Qing maltose biscuit and refined by Wei Ching-hai — how did it evolve from a railway bento side item into Taichung's most iconic cultural symbol?"
+title: 'Sun Cake: From the "Sunflower" Taboo of the Martial Law Era to the Flourishing Competition on Ziyou Road, Taichung'
+description: 'In 1964, the "Taiyang Tang" bakery opened on Ziyou Road in Taichung, but an artist''s sunflower mosaic mural was sealed for 25 years due to political taboo. How did this pastry, evolved from Qing Dynasty malt crackers by Wei Ching-hai, become Taichung''s most iconic cultural symbol?'
 date: 2026-04-26
+image: '/article-images/food/suncake-bought-in-taiwan-2022.webp'
+imageCredit: 'Meguromaguro / Wikimedia Commons'
+imageLicense: 'CC BY-SA 4.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:Suncake.jpg'
 category: 'Food'
 tags:
   [
     'Sun Cake',
     'Taichung Food',
     'Wei Ching-hai',
-    'Yan Shui-long',
-    'Sun Hall',
-    'Maltose',
+    'Yen Shui-long',
+    'Taiyang Tang',
+    'maltose',
   ]
 subcategory: '烘焙與甜點'
 author: 'Taiwan.md'
@@ -21,66 +25,71 @@ readingTime: 8
 curation: 'incubating'
 curationReason: 'thin'
 translatedFrom: 'Food/太陽餅.md'
-sourceCommitSha: '22286539e'
-sourceContentHash: 'sha256:9280fef1e637d1d1'
-sourceBodyHash: 'sha256:4b1b088d8a0fbe11'
-translatedAt: '2026-11-05T05:35:45.612659+00:00'
+sourceCommitSha: '8fc77748cb'
+sourceContentHash: 'sha256:1705624c32a08ac3'
+sourceBodyHash: 'sha256:79100dc2e3bd0a8a'
+translatedAt: '2026-12-27T18:35:07+08:00'
+translatedBy: 'ollama:gemma4:26b'
 ---
 
-> **30-Second Overview:** The sun cake was not always called a sun cake. Its origins trace to the "maltose biscuit" (麥芽酥餅) popular in the Beitun and Tanzih areas of Taichung during the late Qing and early Republican eras. Only after master baker Wei Ching-hai refined it did it evolve into today's thin-pastry, fragrant form. In 1964, artist Yan Shui-long's sunflower mosaic mural for the "Sun Hall" shop was sealed behind wooden boards for 25 years after being suspected of "propaganda for the Communist enemy" — a political episode that only added to the pastry's legendary status.
+> **30-Second Overview:** Sun cake was not born with the name "Sun Cake." It originated as _maiya su bing_ (malt crackers) during the late Qing Dynasty and early Republican era. Through the refinements of master Wei Ching-hai from Beitun, Taichung, it evolved into the thin-crusted, crispy delicacy known today. In 1964, a sunflower mosaic mural designed by artist Yen Shui-long for "Taiyang Tang" was sealed for 25 years due to suspicions of "propaganda for bandits"—a political episode that inadvertently added a layer of legend to the pastry.
 
-In 1964, the "Sun Hall" (太陽堂) pastry shop opened ceremoniously at No. 23, Section 2, Freedom Road, Taichung. On its walls, a "sunflower" mosaic mural created by artist Yan Shui-long over months of painstaking work was originally meant to express sunlight and vitality. Yet in that era of martial law where any misstep brought consequence, the brilliant sunflower attracted the attention of the security apparatus, who suspected it of implying "turning toward the sun (Mao Zedong)," amounting to Communist propaganda. To avoid trouble, shop owner Lin Shao-song had no choice but to seal the mural behind wooden boards. That sealing lasted a full 25 years.[^1]
+In 1964, the "Taiyang Tang" bakery at No. 23, Section 2, Ziyou Road, Taichung, held its grand opening. On the shop's wall hung a "Sunflower" mosaic mural, created by artist Yen Shui-long (顏水龍) over several months to showcase sunlight and vitality. However, in that era of Martial Law where one could be penalized for the slightest transgression, this brilliant sunflower caught the eye of political intelligence units. They suspected the sunflower symbolized "turning one's heart toward the sun (Mao Zedong)" and served as propaganda for bandits. To avoid trouble, the shop owner, Lin Shao-sung, had no choice but to reluctantly seal the mural behind wooden boards. This sealing lasted for a full 25 years. [^1]
 
-This "never seeing daylight" episode ironically condensed the intimate relationship between sun cakes and Taichung's urban development: they are not merely a pastry — they are a cross-section of Taiwanese social change.
+This period of "darkness" ironically encapsulates the close relationship between Sun Cake and the urban development of Taichung: it is not merely a pastry, but a microcosm of Taiwan's social transformation.
 
-## From Maltose Biscuit to Sun Cake: Wei Ching-hai's "Round Revolution"
+## From Malt Crackers to Sun Cake: Wei Ching-hai's "Circular Revolution"
 
-The sun cake's prototype was not entirely a modern invention; its roots trace back to the "maltose biscuit" (麥芽酥餅) popular in the Beitun (北屯) and Tanzih (潭子) areas of Taichung during the late Qing and early Republican eras.[^2] The biscuits of that era were larger and thicker, primarily served as local snacks or energy boosts during the farming busy season.
+The prototype of Sun Cake was not entirely a modern invention; its roots can be traced back to the _maiya su bing_ (malt crackers) that were popular in the Shengang and Tanzi areas of Taichung during the late Qing Dynasty and early Republican era. [^2] At that time, these crackers were larger and thicker, serving primarily as local snacks or energy supplements during busy farming seasons.
 
-The person who truly gave the sun cake its modern soul was master baker Wei Ching-hai — known as "Master A-ming" (阿明師) — from Beitun in Taichung. In 1949, Wei Ching-hai and Guo Ding established the "Yuan Ming Shop" (元明商店) in Beitun, Taichung. He refined the original rough biscuit, developing a round pastry with a thin, crispy crust and a maltose filling that was soft and fragrant without being sticky.[^3] This refined biscuit, with its round shape and golden color resembling the red sun on Japan's flag, began in the twilight of the Japanese colonial era to be called the "sun cake."[^4]
+![A cross-section of a sun cake, showing layers of pastry and brown sugar filling](/article-images/food/taiwanese-suncake-taichung-2013.webp)
+_Cross-section of a brown sugar flavored sun cake, showing layered pastry with sugar filling, photographed in 2013. Photo: [Connie Ma / Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Taiwanese%5FSuncake%5F(flickr11069409046).jpg, CC BY-SA 2.0_
 
-📝 Curator's Note: The sun cake's birth was not an instantaneous innovation but a refinement movement — transforming a rural filling snack into an urban refined gift.
+The person who truly gave Sun Cake its modern soul was Master Wei Ching-hai (魏清海), known as "Ah-ming Shi," who hailed from Beitun, Taichung. In 1949, Wei Ching-hai and Guo Ding established the "Yuan-ming Store" in Beitun. He refined the original coarse crackers to develop a circular pastry with thin, crispy crust and a soft, fragrant maltose filling that was not sticky to the teeth. [^3] Because of its round shape and golden color, which closely resembled the red sun on the Japanese flag, these refined pastries began to be called "Sun Cake" during the waning years of the Japanese colonial period. [^4]
 
-## No. 23 Freedom Road: The Vanished "Original" and a Hundred Competing Shops
+📝 Curator's Note: The birth of Sun Cake was not an overnight innovation, but rather a movement of "refinement," transforming a rustic, filling snack into a sophisticated urban gift.
 
-When old Taichung residents think of sun cakes, the one coordinate in their hearts is usually the Sun Hall pastry shop at "Section 2, No. 23, Freedom Road." This shop was founded in 1954 by Lin Shao-song and He Xiu-mei, with Wei Ching-hai engaged as the pastry master.[^5] Sun Hall's ability to stand out came not only from Wei Ching-hai's craft but also from the Lin family's deep friendship with artist Yan Shui-long. Yan created not only the famous mural but also designed Sun Hall's packaging, trademarks, and even in-store furniture — a remarkably avant-garde "brand design" concept for its time.[^6]
+## No. 23 Ziyou Road: The Vanished "Authentic" and the Flourishing Competition
 
-However, on May 13, 2012, this shop that had operated for half a century abruptly announced closure. Manager Lin Yi-bo cited "physical exhaustion and no successor" as he lowered the shutters.[^7] The closure shook all of Taiwan and also unveiled a long-running battle over "authenticity" in the sun cake market. Because "sun cake" (太陽餅) was determined to be a generic name — unable to be registered as a trademark — Taichung City at one point saw over two hundred shops all claiming to be the "authentic original."[^8]
+When mentioning Sun Cake, the sole landmark in the minds of old Taichung residents is usually the Taiyang Tang bakery at No. 23, Section 2, Ziyou Road. Lin Shao-sung had previously opened a shop on Jiguang Street in Taichung in 1954 [^9]. The Taiyang Tang at No. 23, Section 2, Ziyou Road opened in 1964 [^1]. The refinement of the Sun Cake is associated with the baker Wei Ching-hai [^5][^9]. The iconic image of Taiyang Tang came from the designs of artist Yen Shui-long. Yen not only created the famous mural but also designed the packaging, logo, and even the shop furniture for Taiyang Tang—a highly avant-garde concept of "brand design" at the time. [^6]
 
-## Cultural Ambassador on the Rails: Why Does Sun Cake Belong to Taichung?
+However, on May 13, 2012, this "old shop" that had operated for half a century announced its closure without warning. The proprietor, Lin Yi-bo, lowered the metal shutters, citing "exhaustion and lack of a successor." [^7] This closure sent shockwaves across Taiwan and opened the curtain on the long-standing dispute over what constitutes "authentic" Sun Cake. While "Sun Cake" is the name of the pastry, the shop name "Taiyang Tang" was once registered as trademark No. 46909. According to an analysis published by the Feng Chia University Library, the original shop at No. 23 Ziyou Road applied for the trademark on October 9, 1970, but later failed to actively maintain the trademark rights, leading to many shops appearing on the market today bearing the "Taiyang Tang" sign. [^8]
 
-Beyond flavor and brand, the reason sun cakes could become synonymous with Taichung owes much to the golden age of Taiwan's railway transport. In the 1960s and 1970s before the freeway opened, Taichung Railway Station was an important relay point for north-south travel. The railway bento boxes sold by Taiwan Railways often included a sun cake as a dessert; passengers on platforms could also hear vendors calling out sun cakes for sale.[^9]
+## From Highways to Railways: How Sun Cake Left Taichung
 
-This "railway souvenir" model let sun cakes spread across Taiwan along the railway tracks. For many older Taiwanese, the taste of sun cake is often intertwined with the sound of a train whistle and memories of Taichung Station's platforms.
+Beyond being sold in shops, Sun Cake traveled across the country via highway buses and railways. According to reports from _Liberty Times_, the Highway Bureau's Jinma Express in 1959, the Taiwan Railways Administration (TRA) Sightseeing Express in 1961, and the TRA Guanghua Express in 1966 all featured "stewardesses" who promoted Sun Cake on board, giving travelers from all over the chance to purchase this snack. [^9]
 
-## The Bitterness Behind the Sweetness: Brand Inheritance and Collapse
+## Bitterness Behind the Sweetness: Brand Succession and Decline
 
-Sun cake's history is not only the sweetness of maltose — behind it hides the sorrow of traditional family businesses navigating modernity. Wei Ching-hai's third-generation heir Wei Yu-qi (Master A-qi), who once wholeheartedly wanted to carry forward his grandfather's name, chose to end his life in 2013 under the crushing weight of fierce brand competition and debt.[^10] This tragedy reminds the world once more: beneath the halo of "venerable shops," how traditional crafts survive in modern commercial logic is an immensely difficult question.
+The history of Sun Cake is not solely composed of the sweetness of maltose; it also hides the sorrow of traditional family businesses undergoing transformation. Wei Ching-hai's third-generation successor, Wei Yu-chi (魏郁奇), known as "Ah-chi Shi," once hoped to promote his grandfather's name, but in 2013, he chose to end his life due to the heavy pressure of brand competition and debt. [^10] This tragedy serves as a reminder that beneath the halo of an "old shop," how traditional craftsmanship survives within modern commercial logic remains a difficult question.
 
-Today in Taichung, sun cakes remain everywhere — from traditional lard-based recipes to modern butter-based versions, even honey and brown sugar flavors have appeared.[^11] Although the mural at Freedom Road No. 23 has been unveiled again with the establishment of a museum, that memory of the sunflower sealed for 25 years still reminds us: beneath every sun cake's flaky crust is wrapped a Taiwanese story about politics, art, and survival.
+![The red brick facade of Taichung Chuan-an Tang, with the Chuan-an Tang plaque hanging in the center](/article-images/food/taiwan-sun-cake-museum-2017.webp)
+_The red brick facade of the Taiwan Sun Cake Museum at Chuan-an Tang, Taichung, photographed in 2017. Photo: [Alexander Synaptic / Wikimedia Commons](https://commons.wikimedia.org/wiki/File:2017%5FTaiwan%5FSun%5FCake%5FMuseum.jpg), CC BY-SA 2.0_
+
+In today's Taichung, Sun Cake is still ubiquitous, ranging from traditional lard recipes to modern butter-based versions, and even diverse flavors like honey and brown sugar. [^11] The mural at No. 23 Ziyou Road finally saw the light of day again in 1989 [^1]. That memory of the sunflower, sealed for 25 years, continues to remind us: beneath the crispy crust of every Sun Cake lies a Taiwanese story of politics, art, and survival.
 
 ---
 
 ### References
 
-[^1]: [Historical Today: Yan Shui-long's birthday](https://www.twpeace.org.tw/wordpress/?p=2803) — Describes the history of Yan Shui-long's sunflower mural being sealed due to political sensitivity.
+[^1]: [Today in History: The Birthday of Yen Shui-long](https://www.twpeace.org.tw/wordpress/?p=2803) — Describes the 1964 opening of Taiyang Tang on Ziyou Road and the process of the Yen Shui-long mural being covered and rediscovered in 1989.
 
-[^2]: [Things even Taichung people may not know: 7 fun facts about sun cake](https://www.dcard.tw/@taiwansociology/post/260882174) — Notes that the sun cake prototype is the Qing-era maltose biscuit.
+[^2]: [Even Taichung Locals Might Not Know: 7 Small Facts About Sun Cake](https://www.dcard.tw/@taiwansociology/post/260882174) — Mentions that the prototype of Sun Cake was the malt cracker from the Qing Dynasty.
 
-[^3]: [Introduction to sun cake history — sun cake historical origins](https://forum.babyhome.com.tw/topic/3197158) — Records Wei Ching-hai establishing Yuan Ming Shop in 1949.
+[^3]: [Introducing Sun Cake History ~ Origins of Sun Cake](https://forum.babyhome.com.tw/topic/3197158) — Records the process of Wei Ching-hai establishing the Yuan-ming Store in 1949.
 
-[^4]: [Heirs of the Sun Vol. 1 — Who is the sun cake's creator?](https://medium.com/@tctimewalk/%E5%A4%AA%E9%99%BD%E7%9A%84%E7%B9%BC%E6%89%BF%E8%80%85%E5%80%91-vol-1-%E5%85%A8%E5%AE%89%E5%A0%82%E5%A4%AA%E9%99%BD%E9%A4%85%E5%8D%9A%E7%89%A9%E9%A4%A8-%E4%B8%8A-f4d63a1327fa) — Explores the connection between the sun cake's naming and the Japanese flag.
+[^4]: [Successors of the Sun Vol. 1 — Who is the Founder of Sun Cake?](https://medium.com/@tctimewalk/%E5%A4%AA%E9%99%BD%E7%9A%84%E7%B9%BC%E6%89%BF%E8%80%85%E5%80%91-vol-1-%E5%85%A8%E5%AE%89%E5%A0%82%E5%A4%AA%E9%99%BD%E9%A4%85%E5%8D%9A%E7%89%A9%E9%A4%A8-%E4%B8%8A-f4d63a1327fa) — Explores the origin of the name "Sun Cake" and its connection to the Japanese flag.
 
-[^5]: [A Sun Cake Without Sun](https://curation.culture.tw/curation/public?id=1758) — National Cultural Memory Database records of Wei Ching-hai refining the biscuit and Sun Hall's founding.
+[^5]: [Sun Cake Without a Sun](https://curation.culture.tw/curation/public?id=1758) — A record in the National Cultural Memory Bank regarding Wei Ching-hai's refinement of the crackers.
 
-[^6]: [Yan Shui-long and the Sunflower](https://sites.google.com/mezzoart.net/vip/%E5%B0%88%E6%96%87-article/%E9%A1%8F%E6%B0%B4%E9%BE%8D%E8%88%87%E5%90%91%E6%97%A5%E8%91%B5) — Describes Yan Shui-long's cross-disciplinary collaboration designing packaging and store art for Sun Hall.
+[^6]: [Yen Shui-long and the Sunflower](https://sites.google.com/mezzoart.net/vip/%E5%B0%88%E6%96%87-article/%E9%A1%8F%E6%B0%B4%E9%BE%8D%E8%88%87%E5%90%91%E6%97%A5%E8%91%B5) — Describes Yen Shui-long's cross-disciplinary collaboration designing packaging and shop art for Taiyang Tang.
 
-[^7]: [Taichung Sun Hall's unexpected closure: Municipal government criticized for inaction](https://www.epochtimes.com/b5/12/5/16/n3590462.htm) — Records the May 13, 2012 surprise closure of Freedom Road No. 23's Sun Hall.
+[^7]: [Sudden Closure of Taichung's Old Shop Taiyang Tang; City Government Criticized for Inaction](https://www.epochtimes.com/b5/12/5/16/n3590462.htm) — Records the news of the unannounced closure of Taiyang Tang at No. 23 Ziyou Road in 2012.
 
-[^8]: ["Sun Hall" — Only one sun?](https://blogcastle.lib.fcu.edu.tw/archives/2306) — Analyzes the phenomenon of the sun cake name becoming generic due to lack of trademark protection.
+[^8]: ["Taiyang Tang" — There is Only One Sun?](https://blogcastle.lib.fcu.edu.tw/archives/2306) — Records the original shop at No. 23 Ziyou Road applying for and obtaining the "Taiyang Tang" trademark, and the owner's failure to actively maintain it.
 
-[^9]: [Mention Taichung and think of sun cake? The real reason it became famous is...](https://food.ltn.com.tw/article/725) — Describes sun cakes spreading throughout Taiwan through railway bento boxes and station sales.
+[^9]: [Think of Taichung and Think of Sun Cake? The Real Reason It Became a Hit Is...](https://food.ltn.com.tw/article/725) — Describes Lin Shao-sung opening a shop on Jiguang Street in 1954, and the sales of Sun Cake by stewardesses on the Jinma, Sightseeing, and Guanghua expresses.
 
-[^10]: [Death of a sun cake master: Does your product have "value" in consumers' eyes?](https://www.thenewslens.com/article/1600) — Commentary on Wei Ching-hai heir Wei Yu-qi's death and the cruelty of brand competition.
+[^10]: [The Death of a Sun Cake Master: Does Your Product Have "Value" in the Eyes of Consumers?](https://www.thenewslens.com/article/1600) — A commentary on the death of Wei Ching-hai's successor, Wei Yu-chi, and the cruelty of brand competition.
 
-[^11]: [How does maltose get made? Maltose syrup is actually made this way!](https://www.suncakelei.com.tw/ko/blogs/news/142440) — Introduction to sun cake's core ingredient maltose production craft and flavor evolution.
+[^11]: [Where Does Malt Come From? This is How Maltose is Made!](https://www.suncakelei.com.tw/ko/blogs/news/142440) — Introduces the production process and flavor evolution of maltose, the core ingredient of Sun Cake.

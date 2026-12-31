@@ -111,7 +111,7 @@ Worse still was Han Kuo-yu's performance in the presidential election. On Januar
 - Han Kuo-yu / Chang San-cheng: **5,522,119 votes** (38.61%)
 - James Soong / Yu Hsiang: 1,050,600 votes (4.26%)
 
-**Han Kuo-yu lost by a margin of 2.65 million votes**. This was the third-largest margin of defeat in the history of Taiwan's direct presidential elections, behind only Ma Ying-jeou's 2.21 million-vote margin over Frank Hsieh in 2008 and Tsai Ing-wen's 3.08 million-vote margin over Eric Chu in 2016.
+**Han Kuo-yu lost by a margin of 2.65 million votes**. This was the third-largest margin of defeat in the history of Taiwan's direct presidential elections, behind only Lee Teng-hui's 3.54 million-vote margin over Peng Ming-min in 1996 and Tsai Ing-wen's 3.08 million-vote margin over Eric Chu in 2016.[^10]
 
 The Han Wave mythology of 2018 became the Han Wave collapse thirteen months later, in January 2020.
 
@@ -206,3 +206,5 @@ The truth likely lies somewhere in between. And Han Kuo-yu himself may be the qu
 [^8]: [Han Kuo-yu Recall Case — Wikipedia](https://zh.wikipedia.org/zh-tw/%E9%9F%93%E5%9C%8B%E7%91%9C%E7%BD%B7%E5%85%8D%E6%A1%88) — Wikipedia's complete record of the legal procedures of the Han recall case, the petition speed (originally estimated at four months, shortened to two months to reach the threshold), 42% turnout, and district-by-district vote count details.
 
 [^9]: [Han Kuo-yu — Wikipedia](https://zh.wikipedia.org/zh-tw/%E9%9F%93%E5%9C%8B%E7%91%9C) — Wikipedia's record of Eric Chu's November 2023 announcement placing Han Kuo-yu as the KMT's number-one party-list legislator for 2024, and the process by which Han was elected President of the 11th Legislative Yuan with 54 votes on February 1, 2024.
+
+[^10]: [1996 presidential election, all Taiwan - NSYSU](https://ips.nsysu.edu.tw/en/explore/election/president/1996) — Central Election Commission data: Lee Teng-hui 5,813,699, Peng Ming-min 2,274,586; [2016](https://ips.nsysu.edu.tw/en/explore/election/president/2016): Tsai Ing-wen 6,894,744, Eric Chu 3,813,365

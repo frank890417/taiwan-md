@@ -1,0 +1,979 @@
+---
+/**
+ * resilience.template.astro — 國防韌性與社會專題總頁：/resilience/（中文）與
+ * /en/resilience/（英文）共用。語言由網址決定，跟 civil-defense.template.astro 同一套
+ * 做法：介面字串用 t(中文, 英文)，內容資料用 hubFor(lang) 取同一份 key 的英文。
+ * 英文版的卡片與連結都指向十五篇的英文版（knowledge/en/ 底下）。
+ *
+ * 規劃：docs/planning/defence-and-societal-resilience.md
+ * 內容資料：src/data/resilience/hub.ts（篇目、六軸指標、時間軸、區域彙總、圖表）
+ * 樣式：src/styles/resilience.css（class 前綴 rz-，只用 tokens，深色自動跟上）
+ * 封面小圖與七問配圖：scripts/tools/resilience-covers.mjs → public/resilience/covers/、questions/
+ * 專題開場：src/components/resilience/ResilienceIntro.astro（文字在 src/data/resilience/intro.ts）
+ * 頁首：跟主題頁同一套花磚牆加紙卡（社會類的牆與磚），見 category-hub.template.astro
+ *
+ * 跟 /civil-defense/ 的分工：那一頁是「警報響了現在怎麼做」的行動指引（可存離線、
+ * 可列印）；這一頁是「為什麼、做到哪裡、還缺什麼」的研究專題入口。兩頁互連，
+ * 不重複放行動指引的內容。
+ *
+ * 圖表用文章同一套 tw-* 模組（renderVizBlock），自帶資料表與來源 caption，
+ * 螢幕閱讀器與 AI 爬蟲都讀得到；關鍵數字另外寫進每張圖下的段落。
+ * 時間軸與區域彙總只寫公開事件與區域，不寫設施名稱與位置。
+ */
+import '../styles/resilience.css';
+import { existsSync, readFileSync } from 'node:fs';
+import { join, basename } from 'node:path';
+import matter from 'gray-matter';
+import Layout from '../layouts/Layout.astro';
+import Icon from '../components/Icon.astro';
+import ResilienceIntro from '../components/resilience/ResilienceIntro.astro';
+import type { icons } from '../icons/taiwan-icons.mjs';
+import { CATEGORY_FOLDERS } from '../config/categories.mjs';
+import { renderVizBlock } from '../utils/article-render';
+import { getLangFromUrl } from '../i18n/utils';
+import { QUESTIONS, QUESTIONS_CHECKED } from '../data/resilience/questions';
+import { hubFor, CHECKED } from '../data/resilience/hub';
+
+const lang = getLangFromUrl(Astro.url) === 'en' ? 'en' : 'zh-TW';
+const en = lang === 'en';
+const t = (zh: string, english: string) => (en ? english : zh);
+// 站內路徑：中文不加前綴，英文加 /en。
+const L = (path: string) => (en ? `/en${path}` : path);
+const {
+  ARTICLES,
+  PARTS,
+  AXES,
+  INDICATOR_KINDS,
+  EVENTS,
+  EVENT_KINDS,
+  REGIONS,
+  CHARTS,
+  DEFENCE_VERSUS,
+  READING_NOTES,
+} = hubFor(lang);
+
+const ROOT = process.cwd();
+const folderToSlug = Object.fromEntries(
+  Object.entries(CATEGORY_FOLDERS).map(([slug, folder]) => [folder, slug]),
+);
+
+function articleInfo(file: string) {
+  const [folder, name] = file.split('/');
+  const md = join(ROOT, 'knowledge', ...(en ? ['en'] : []), `${file}.md`);
+  const live = existsSync(md);
+  const data = live ? matter(readFileSync(md, 'utf8')).data : {};
+  const fullTitle = String(data.title || name);
+  // 短標題取冒號前那段（中文全形、英文半形冒號）。
+  const short = fullTitle.split(en ? /:\s/ : '：')[0];
+  const image = typeof data.image === 'string' ? data.image : '';
+  const small = image
+    ? `/resilience/covers/${basename(image).replace(/\.\w+$/, '')}.webp`
+    : '';
+  const cover =
+    small && existsSync(join(ROOT, 'public', small)) ? small : image;
+  const slug = folderToSlug[folder] || folder.toLowerCase();
+  return {
+    live,
+    href: live ? L(`/${slug}/${name}/`) : '',
+    title: fullTitle,
+    short,
+    cover,
+  };
+}
+
+// 十五篇都已上線：原稿不在就讓建置失敗，不在總頁上留「撰寫中」的空卡。
+const articles = new Map(
+  ARTICLES.map((a) => {
+    const info = articleInfo(a.file);
+    if (!info.live)
+      throw new Error(
+        `國防韌性總頁：缺原稿 knowledge/${en ? 'en/' : ''}${a.file}.md`,
+      );
+    return [a.no, { ...a, ...info }];
+  }),
+);
+const art = (no: number) => articles.get(no)!;
+const no2 = (n: number) => String(n).padStart(2, '0');
+
+const charts = CHARTS.map((c) => ({
+  ...c,
+  html: renderVizBlock(c.module, c.body, lang),
+}));
+const versusHtml = renderVizBlock('tw-versus', DEFENCE_VERSUS, lang);
+
+const events = [...EVENTS].sort((a, b) => a.t - b.t);
+const firstYear = Math.floor(events[0].t);
+const lastYear = Math.floor(events[events.length - 1].t);
+// 時間軸的年代分段：同一個年代的事件放在同一組底下。
+const eras: { label: string; items: typeof events }[] = [];
+for (const e of events) {
+  const decade = Math.floor(e.t / 10) * 10;
+  const label = en ? `${decade}s` : `${decade} 年代`;
+  const last = eras[eras.length - 1];
+  if (last && last.label === label) last.items.push(e);
+  else eras.push({ label, items: [e] });
+}
+
+// 站內延伸：英文版連到各篇的英文譯本（檔不在就不列）。
+const extras = (
+  en
+    ? [
+        ['Society/taiwan-grid-resilience', 'Grid resilience'],
+        ['Technology/submarine-cables-taiwan-lifeline', 'Submarine cables'],
+        [
+          'Technology/taiwan-disaster-medicine-system',
+          "Taiwan's disaster medicine system",
+        ],
+        ['Society/kuma-academy-civil-defense-school', 'Kuma Academy'],
+        ['Society/doublethink-lab', 'Doublethink Lab'],
+        [
+          'Society/generative-ai-and-taiwan-information-warfare',
+          "Generative AI and Taiwan's information warfare",
+        ],
+        [
+          'History/taiwan-strait-crises-and-cross-strait-relations',
+          'Taiwan Strait crises and cross-Strait relations',
+        ],
+      ]
+    : [
+        ['Society/電網韌性', '電網韌性'],
+        ['Technology/海底電纜', '海底電纜'],
+        ['Technology/台灣災難醫療體系', '台灣災難醫療體系'],
+        ['Society/黑熊學院', '黑熊學院'],
+        ['Society/台灣民主實驗室', '台灣民主實驗室'],
+        ['Society/生成式AI與台灣的資訊戰', '生成式 AI 與台灣的資訊戰'],
+        ['History/台海危機與兩岸關係發展', '台海危機與兩岸關係發展'],
+        ['Society/豪豬法案與美台軍售', '豪豬法案與美台軍售'],
+      ]
+)
+  .map(([file, label]) => ({ label, ...articleInfo(file) }))
+  .filter((x) => x.live);
+
+const related: Record<string, string[][]> = {
+  power: [
+    [
+      L(t('/society/電網韌性/', '/society/taiwan-grid-resilience/')),
+      t('電網韌性', 'Grid resilience'),
+    ],
+  ],
+  bus: [
+    [
+      L(t('/lifestyle/台灣的公車系統/', '/lifestyle/taiwan-bus-system/')),
+      t('台灣的公車系統', 'Buses in Taiwan'),
+    ],
+  ],
+  shelter: [
+    [L('/civil-defense/#alert'), t('警報響起時', 'During an alert')],
+    [
+      L(t('/society/防空避難/', '/society/air-raid-shelters-taiwan/')),
+      t('防空避難', 'Air raid shelters'),
+    ],
+  ],
+  cables: [
+    [L('/civil-defense/#family'), t('家庭聯絡卡', 'Family contact card')],
+    [L('/civil-defense/#radio'), t('廣播頻率', 'Radio frequencies')],
+    [
+      L(t('/technology/台灣行動支付/', '/technology/taiwan-mobile-payment/')),
+      t('台灣行動支付', 'Mobile payments'),
+    ],
+  ],
+};
+// 七問配圖：scripts/tools/resilience-covers.mjs 裁好 480／960 兩種寬度，
+// 小圖不在就退回原圖。出處與授權在 questions.ts 的 photo，答題區照那裡標。
+function questionPic(photo: (typeof QUESTIONS)[number]['photo']) {
+  const base = `/resilience/questions/${basename(photo.image).replace(/\.\w+$/, '')}`;
+  const has = (w: number) =>
+    existsSync(join(ROOT, 'public', `${base}-${w}.webp`));
+  return {
+    small: has(480) ? `${base}-480.webp` : photo.image,
+    large: has(960) ? `${base}-960.webp` : photo.image,
+    alt: en ? photo.en : photo.zh,
+  };
+}
+const questions = QUESTIONS.map((q) => ({
+  ...q,
+  ...q[en ? 'en' : 'zh'],
+  pic: questionPic(q.photo),
+}));
+// 七問的主題標籤與圖示（src/icons/taiwan-icons.mjs 行線圖示）。
+const TOPICS: Record<string, { icon: keyof typeof icons; label: string }> = {
+  rice: { icon: 'bowl', label: t('糧食', 'Food') },
+  power: { icon: 'plug', label: t('電力', 'Power') },
+  bus: { icon: 'train', label: t('通勤', 'Commute') },
+  shelter: { icon: 'shield', label: t('避難', 'Shelter') },
+  cables: { icon: 'antenna', label: t('通訊', 'Connections') },
+  video: { icon: 'comment', label: t('訊息', 'Information') },
+  help: { icon: 'heart', label: t('照顧', 'Care') },
+};
+const jump = [
+  ['axes', t('六項任務', 'Six tasks')],
+  ['numbers', t('數字', 'Numbers')],
+  ['timeline', t('時間軸', 'Timeline')],
+  ['regions', t('區域', 'Regions')],
+  ['articles', t('十五篇', '15 articles')],
+  ['reading', t('怎麼讀', 'How to read')],
+];
+
+// 首頁頭圖：六項任務排成一圈（裝飾用，文字在下方 DOM 裡）。
+const ring = AXES.map((a, i) => {
+  const ang = (-90 + i * 60) * (Math.PI / 180);
+  return {
+    ...a,
+    i,
+    x: 160 + Math.cos(ang) * 112,
+    y: 160 + Math.sin(ang) * 112,
+  };
+});
+
+const title = t(
+  '國防韌性與社會：從早飯到晚安，台灣人的七個問題',
+  'Defense and Societal Resilience: Seven Questions About Daily Life in Taiwan',
+);
+const description = t(
+  '停電、斷纜、天災、封鎖與假訊息來的時候，電、糧食、通訊、醫療和交通怎麼維持？十五篇文章對照委員會的六項任務、八二三到馬太鞍溪的十三次衝擊，以及烏克蘭、芬蘭、以色列與波羅的海三國的經驗，數字都附出處與年份。',
+  "When blackouts, cable cuts, disasters, blockades, or false information hit, how do power, food, communications, medical care, and transport keep going? Fifteen articles set against the committee's six tasks, thirteen shocks from the 1958 bombardment to the 2025 Mataian River flood, and the experience of Ukraine, Finland, Israel, and the Baltic states, with a source and year for every number.",
+);
+---
+
+<Layout
+  title={title}
+  description={description}
+  lang={lang}
+  image="/article-images/society/whole-society-resilience-committee-8th-2026.webp"
+  dateModified={QUESTIONS_CHECKED}
+  readerSettings={true}
+  collectionItems={[...articles.values()].map((a) => ({
+    name: a.title,
+    url: `https://taiwan.md${a.href}`,
+  }))}
+  breadcrumb={[
+    { name: 'Taiwan.md', url: `https://taiwan.md${L('/')}` },
+    {
+      name: t('國防韌性專題', 'Defense resilience'),
+      url: `https://taiwan.md${L('/resilience/')}`,
+    },
+  ]}
+>
+  <main class="rz" id="top">
+    <header class="rz-hero">
+      <div class="rz-wrap">
+        <div class="rz-hero-card">
+          <img
+            class="rz-hero-tile"
+            src="/brand/tile/render/cat-society-256.webp"
+            width="256"
+            height="256"
+            alt=""
+            decoding="async"
+          />
+          <p class="rz-eyebrow">
+            {
+              t(
+                'Taiwan.md 專題｜國防韌性與社會',
+                'Taiwan.md special | Defense and societal resilience',
+              )
+            }
+          </p>
+          <h1 class="rz-title">
+            {
+              lang === 'zh-TW' ? (
+                <>
+                  <span>從早飯到晚安，</span>台灣人的七個問題
+                </>
+              ) : (
+                'Seven questions about daily life in Taiwan'
+              )
+            }
+          </h1>
+          <p class="rz-lede">
+            {
+              t(
+                '打開米桶，還夠煮幾餐？挑一件今天會做的事，看看萬一出了狀況，還能找誰。',
+                'How many meals are left in the rice bin? Choose a question to see what could change and where to turn.',
+              )
+            }
+          </p>
+          <a class="rz-alert" href={L('/civil-defense/#alert')}>
+            <Icon name="alert" class="rz-alert-icon" />
+            <span
+              >{
+                t(
+                  '防空警報響起，先就近避難。看民防指引 →',
+                  'Air raid alert? Take shelter nearby. See the guide →',
+                )
+              }</span
+            >
+          </a>
+        </div>
+      </div>
+    </header>
+
+    {
+      /* 專題開場：先講兩種韌性、為什麼、誰在做、平時與緊急時，再接七問。文字在 intro.ts */
+    }
+    <ResilienceIntro lang={lang} />
+
+    <section class="rz-qs" aria-label={t('生活七問', 'Seven questions')}>
+      <div class="rz-wrap">
+        <nav
+          class="rz-menu"
+          id="questions"
+          aria-label={t('生活七問', 'Seven questions')}
+        >
+          <div class="rz-menu-intro">
+            <p class="rz-kicker">{t('生活七問', 'Seven questions')}</p>
+            <p>
+              {
+                t(
+                  '每題先回答，再附數字和出處，最後是今天可以做的事。',
+                  'Each one starts with a short answer, then the figures, the sources, and something you can do today.',
+                )
+              }
+            </p>
+          </div>
+          {
+            questions.map((q, i) => (
+              <a href={'#ask-' + q.id} class="rz-qcard">
+                <span class="rz-qcard-media">
+                  <img
+                    src={q.pic.small}
+                    alt=""
+                    width="480"
+                    height="300"
+                    decoding="async"
+                  />
+                  <b>{no2(i + 1)}</b>
+                </span>
+                <span class="rz-qcard-text">
+                  <span class="rz-qcard-topic">
+                    <Icon name={TOPICS[q.id].icon} />
+                    {TOPICS[q.id].label}
+                  </span>
+                  <span class="rz-qcard-q">{q.short}</span>
+                </span>
+              </a>
+            ))
+          }
+        </nav>
+        <nav class="rz-jump" aria-label={t('本頁目錄', 'On this page')}>
+          <p class="rz-jump-label">{t('往下還有', 'Further down')}</p>
+          <ul>
+            {
+              jump.map(([id, label]) => (
+                <li>
+                  <a href={`#${id}`}>{label}</a>
+                </li>
+              ))
+            }
+          </ul>
+        </nav>
+      </div>
+    </section>
+
+    <div class="rz-wrap rz-answers">
+      {
+        questions.map((q, i) => (
+          <article
+            id={'ask-' + q.id}
+            class="rz-answer"
+            aria-labelledby={'q-' + q.id}
+          >
+            <header class="rz-answer-head">
+              <p class="rz-kicker">
+                <span class="rz-answer-no">{no2(i + 1)} / 07</span>
+                <span class="rz-answer-topic">
+                  <Icon name={TOPICS[q.id].icon} />
+                  {TOPICS[q.id].label}
+                </span>
+              </p>
+              <h2 class="rz-h2" id={'q-' + q.id}>
+                {q.question}
+              </h2>
+            </header>
+            <figure class="rz-answer-fig">
+              <img
+                src={q.pic.large}
+                srcset={`${q.pic.small} 480w, ${q.pic.large} 960w`}
+                sizes="(max-width: 719px) 100vw, 380px"
+                alt={q.pic.alt}
+                width="960"
+                height="600"
+                loading="lazy"
+                decoding="async"
+              />
+              <figcaption>
+                {/* 同一個運算式輸出，避免換行變成標點前的空格 */}
+                {[
+                  t('照片：', 'Photo: ') + q.photo.credit + t('／', ' / '),
+                  <a href={q.photo.url}>Wikimedia Commons</a>,
+                  t('，', ', ') + q.photo.license,
+                ]}
+              </figcaption>
+            </figure>
+            <div class="rz-answer-body">
+              <div class="rz-direct-box">
+                <p class="rz-label">{t('簡答', 'Short answer')}</p>
+                <p class="rz-direct">{q.answer}</p>
+              </div>
+              <div class="rz-fact">
+                <p class="rz-label">{t('數字', 'The figures')}</p>
+                <p>{q.fact}</p>
+                <div class="rz-links rz-sources">
+                  <strong>{t('出處', 'Sources')}</strong>
+                  {q.sources.map((source) => (
+                    <a href={source.url}>{t(source.zh, source.en)}</a>
+                  ))}
+                </div>
+              </div>
+              <p class="rz-impact">{q.impact}</p>
+            </div>
+            <div class="rz-action">
+              <h3>{t('今天可以做的事', 'What you can do today')}</h3>
+              <p>{q.action}</p>
+              <h3>{t('接著讀', 'Keep reading')}</h3>
+              {q.articles.map((n) => (
+                <a href={art(n).href}>{art(n).short}</a>
+              ))}
+              {related[q.id]?.map(([href, label]) => (
+                <a href={href}>{label}</a>
+              ))}
+              <a href={'#' + q.target}>
+                {q.target.startsWith('chart')
+                  ? t('看相關圖表', 'See the chart')
+                  : t('看相關任務', 'See the task')}{' '}
+                ↓
+              </a>
+            </div>
+            <a class="rz-return" href="#questions">
+              ↑ {t('回到七問', 'All seven questions')}
+            </a>
+          </article>
+        ))
+      }
+    </div>
+    <div class="rz-wrap rz-hero-grid rz-overview">
+      <div>
+        <h2 class="rz-h2">
+          {
+            t(
+              '從七個問題看六項公共任務',
+              'From seven questions to six public tasks',
+            )
+          }
+        </h2>
+        <p class="rz-lede rz-lede-soft">
+          {
+            t(
+              '每篇都把政府的宣告、演練與實際復原分開寫，數字附出處與年份；有爭議的題目，各方的論點與證據並列。',
+              "Every article keeps government announcements, drills, and actual recovery apart, and every number comes with a source and a year. On contested topics, each side's arguments and evidence appear side by side.",
+            )
+          }
+        </p>
+        <ul class="rz-facts" aria-label={t('專題概況', 'At a glance')}>
+          <li>
+            <b>{articles.size}</b><span>{t('篇文章', 'articles')}</span>
+          </li>
+          <li><b>6</b><span>{t('項民生任務', 'civil tasks')}</span></li>
+          <li>
+            <b>{events.length}</b><span
+              >{t('次衝擊紀錄', 'recorded shocks')}</span
+            >
+          </li>
+          <li>
+            <b>{firstYear}–{lastYear}</b><span
+              >{t('時間跨度', 'years covered')}</span
+            >
+          </li>
+        </ul>
+        <div class="rz-cta">
+          <a class="rz-btn rz-btn-primary" href={art(1).href}>
+            {
+              t(
+                `從〈${art(1).short}〉開始讀 →`,
+                `Start with "${art(1).short}" →`,
+              )
+            }
+          </a>
+          <a class="rz-btn" href={L('/civil-defense/')}>
+            {
+              t(
+                '警報響了怎麼做：民防行動指引 →',
+                'When the siren sounds: civil defense guide →',
+              )
+            }
+          </a>
+        </div>
+      </div>
+      <figure class="rz-ring" aria-hidden="true">
+        <svg viewBox="0 0 320 320" role="presentation" focusable="false">
+          <circle class="rz-ring-track" cx="160" cy="160" r="112"></circle>
+          <circle class="rz-ring-inner" cx="160" cy="160" r="66"></circle>
+          {
+            ring.map((n) => (
+              <line class="rz-ring-spoke" x1="160" y1="160" x2={n.x} y2={n.y} />
+            ))
+          }
+          {
+            ring.map((n) => (
+              <g class={`rz-ring-node rz-c${n.i}`}>
+                <circle cx={n.x} cy={n.y} r="34" />
+                <text
+                  x={n.x}
+                  y={n.y + (en ? 4 : 5)}
+                  text-anchor="middle"
+                  class={en ? 'rz-ring-sm' : undefined}
+                >
+                  {n.short}
+                </text>
+              </g>
+            ))
+          }
+          <text class="rz-ring-center" x="160" y="153" text-anchor="middle"
+            >{t('全社會', 'Societal')}</text
+          >
+          <text class="rz-ring-center" x="160" y="177" text-anchor="middle"
+            >{t('防衛韌性', 'resilience')}</text
+          >
+        </svg>
+      </figure>
+    </div>
+    <section id="axes" class="rz-section rz-wrap" aria-labelledby="axes-h">
+      <p class="rz-kicker">{t('六項任務', 'Six tasks')}</p>
+      <h2 id="axes-h" class="rz-h2">
+        {
+          t(
+            '從民力到交通，每項任務都有一個看得懂的數字',
+            'From civilian manpower to transportation, each task has one number you can read',
+          )
+        }
+      </h2>
+      <p class="rz-intro">
+        {
+          t(
+            '總統府全社會防衛韌性委員會在 2026 年把工作拆成六項任務。每項挑一個公開數字，並標出它是哪一種證據：名冊、存量、法定標準，還是一次真實事件裡量到的結果。',
+            "In 2026 the Presidential Office's Whole-of-Society Defense Resilience Committee split its work into six tasks. Each task gets one public figure, labelled with the kind of evidence it is: a roster, a stockpile, a legal minimum, or a result measured during a real event.",
+          )
+        }
+      </p>
+      <dl class="rz-kinds" aria-label={t('指標性質說明', 'Kinds of evidence')}>
+        {
+          Object.entries(INDICATOR_KINDS).map(([k, v]) => (
+            <div class={`rz-kind rz-kind-${k}`}>
+              <dt>{v.label}</dt>
+              <dd>{v.hint}</dd>
+            </div>
+          ))
+        }
+      </dl>
+      <ol class="rz-axes">
+        {
+          AXES.map((a, i) => (
+            <li class={`rz-axis rz-c${i}`} id={`axis-${a.id}`}>
+              <div class="rz-axis-head">
+                <span class="rz-axis-no" aria-hidden="true">
+                  {no2(i + 1)}
+                </span>
+                <h3>{a.name}</h3>
+              </div>
+              <p class="rz-axis-covers">{a.covers}</p>
+              <p class="rz-axis-value">{a.value}</p>
+              <p class="rz-axis-label">{a.label}</p>
+              <p class="rz-axis-meta">
+                <span class={`rz-tag rz-kind-${a.kind}`}>
+                  {INDICATOR_KINDS[a.kind].label}
+                </span>
+                <span class="rz-axis-source">
+                  {t('來源：', 'Source: ')}
+                  {a.source}
+                </span>
+              </p>
+              <p class="rz-axis-links">
+                {a.articles.map((n) => {
+                  const x = art(n);
+                  return (
+                    <a href={x.href}>
+                      {t(
+                        `讀 ${no2(n)}〈${x.short}〉→`,
+                        `Read ${no2(n)} "${x.short}" →`,
+                      )}
+                    </a>
+                  );
+                })}
+              </p>
+            </li>
+          ))
+        }
+      </ol>
+    </section>
+
+    <section
+      id="numbers"
+      class="rz-section rz-band"
+      aria-labelledby="numbers-h"
+    >
+      <div class="rz-wrap">
+        <p class="rz-kicker">{t('數字', 'Numbers')}</p>
+        <h2 id="numbers-h" class="rz-h2">
+          {
+            t(
+              '六組數字：依賴落在哪裡，備援補上了多少',
+              'Six sets of numbers: where the dependence lies, and how much backup has been added',
+            )
+          }
+        </h2>
+        <p class="rz-intro">
+          {
+            t(
+              '從十五篇的研究資料裡挑出六組。每張圖下附資料表與出處，關鍵數字也寫在圖下的段落裡。',
+              'Six sets drawn from the research behind the fifteen articles. Each chart comes with a data table and source, and the key figures are also written out in the paragraph below it.',
+            )
+          }
+        </p>
+        <div class="rz-charts">
+          {
+            charts.map((c) => {
+              const x = art(c.article);
+              return (
+                <article class="rz-chart" id={`chart-${c.id}`}>
+                  <p class="rz-chart-kicker">{c.kicker}</p>
+                  <div class="rz-chart-body" set:html={c.html} />
+                  <p class="rz-chart-reading">{c.reading}</p>
+                  <a class="rz-chart-link" href={x.href}>
+                    {t(
+                      `出自 ${no2(c.article)}〈${x.short}〉→`,
+                      `From ${no2(c.article)} "${x.short}" →`,
+                    )}
+                  </a>
+                </article>
+              );
+            })
+          }
+        </div>
+        <article class="rz-chart rz-chart-wide" id="chart-defence">
+          <p class="rz-chart-kicker">
+            {t('國防｜建軍路線', 'Defense | Force design')}
+          </p>
+          <h3 class="rz-h3">
+            {
+              t(
+                '兩種建軍主張，各自的理由並列',
+                "Two views on building the armed forces, with each side's reasons",
+              )
+            }
+          </h3>
+          <p class="rz-chart-reading">
+            {
+              t(
+                '預算要多放在小型、分散的防空反艦系統，還是戰機與軍艦？兩派都同意不對稱應該是改革的基礎，差別在要先應付入侵初期，還是天天發生的灰色地帶侵擾。',
+                'Should more of the budget go to small, dispersed air defense and anti-ship systems, or to fighters and warships? Both camps agree that asymmetry should be the foundation of reform. They differ on whether to prepare first for the opening of an invasion or for the gray-zone incursions that happen every day.',
+              )
+            }
+          </p>
+          <div class="rz-chart-body" set:html={versusHtml} />
+          <a class="rz-chart-link" href={art(11).href}>
+            {t(`出自 11〈${art(11).short}〉→`, `From 11 "${art(11).short}" →`)}
+          </a>
+        </article>
+      </div>
+    </section>
+
+    <section
+      id="timeline"
+      class="rz-section rz-wrap"
+      aria-labelledby="timeline-h"
+    >
+      <p class="rz-kicker">{t('時間軸', 'Timeline')}</p>
+      <h2 id="timeline-h" class="rz-h2">
+        {
+          t(
+            `從八二三到馬太鞍溪，${events.length} 次衝擊留下的紀錄`,
+            `From the August 23 Bombardment to the Mataian River flood: the record of ${events.length} shocks`,
+          )
+        }
+      </h2>
+      <p class="rz-intro">
+        {
+          t(
+            '軍事危機、天災、疫病、停電、斷纜與訊息事件排在同一條線上。每一則都連到寫它的那一篇；設施名稱與位置不寫。',
+            'Military crises, natural disasters, epidemics, blackouts, cable cuts, and information events on one line. Each entry links to the article that covers it; facility names and locations are left out.',
+          )
+        }
+      </p>
+      <ul class="rz-legend" aria-label={t('事件類型', 'Event types')}>
+        {
+          Object.entries(EVENT_KINDS).map(([k, label]) => (
+            <li class={`rz-ev-${k}`}>
+              <span class="rz-dot" aria-hidden="true" />
+              {label}
+            </li>
+          ))
+        }
+      </ul>
+      <div class="rz-timeline">
+        {
+          eras.map((era) => (
+            <section class="rz-era" aria-label={era.label}>
+              <p class="rz-era-label" aria-hidden="true">
+                {era.label}
+              </p>
+              <ol>
+                {era.items.map((e) => {
+                  const x = art(e.article);
+                  return (
+                    <li class={`rz-ev rz-ev-${e.kind}`}>
+                      <span class="rz-dot" aria-hidden="true" />
+                      <p class="rz-ev-date">
+                        <time>{e.date}</time>
+                        <span class="rz-ev-kind">{EVENT_KINDS[e.kind]}</span>
+                      </p>
+                      <h3 class="rz-ev-title">{e.title}</h3>
+                      <p class="rz-ev-body">{e.body}</p>
+                      <a class="rz-ev-link" href={x.href}>
+                        {t(
+                          `${no2(e.article)}〈${x.short}〉→`,
+                          `${no2(e.article)} "${x.short}" →`,
+                        )}
+                      </a>
+                    </li>
+                  );
+                })}
+              </ol>
+            </section>
+          ))
+        }
+      </div>
+    </section>
+
+    <section
+      id="regions"
+      class="rz-section rz-band"
+      aria-labelledby="regions-h"
+    >
+      <div class="rz-wrap">
+        <p class="rz-kicker">{t('區域', 'Regions')}</p>
+        <h2 id="regions-h" class="rz-h2">
+          {
+            t(
+              '案例落在哪裡：按區域彙總，不標地點',
+              'Where the cases happened, grouped by region without marking locations',
+            )
+          }
+        </h2>
+        <p class="rz-intro">
+          {
+            t(
+              '專題裡寫到的台灣案例，按北、中、南、東與離島彙總。方塊大致照相對位置排，不畫地圖形狀，也不標任何設施的位置。',
+              'The Taiwan cases in this series, grouped into north, central, south, east, and the outlying islands. The boxes sit roughly in their relative positions; there is no map outline, and no facility locations are marked.',
+            )
+          }
+        </p>
+        <div class="rz-regions">
+          {
+            REGIONS.map((r) => (
+              <section
+                class={`rz-region rz-region-${r.id}`}
+                aria-labelledby={`region-${r.id}`}
+              >
+                <h3 id={`region-${r.id}`}>
+                  {r.name}
+                  <span class="rz-region-count">
+                    {t(
+                      `${r.cases.length} 則`,
+                      `${r.cases.length} ${r.cases.length === 1 ? 'case' : 'cases'}`,
+                    )}
+                  </span>
+                </h3>
+                <ul>
+                  {r.cases.map((c) => {
+                    const x = art(c.article);
+                    return (
+                      <li>
+                        <span class="rz-region-year">{c.year}</span>
+                        <a href={x.href}>{c.text}</a>
+                      </li>
+                    );
+                  })}
+                </ul>
+              </section>
+            ))
+          }
+          <section
+            class="rz-region rz-region-abroad"
+            aria-labelledby="region-abroad"
+          >
+            <h3 id="region-abroad">
+              {t('國際對照', 'Abroad, for comparison')}
+            </h3>
+            <ul>
+              {
+                [12, 13].map((n) => {
+                  const x = art(n);
+                  return (
+                    <li>
+                      <span class="rz-region-year">{no2(n)}</span>
+                      <a href={x.href}>{x.short}</a>
+                    </li>
+                  );
+                })
+              }
+            </ul>
+          </section>
+        </div>
+      </div>
+    </section>
+
+    <section
+      id="articles"
+      class="rz-section rz-wrap"
+      aria-labelledby="articles-h"
+    >
+      <p class="rz-kicker">{t('十五篇', '15 articles')}</p>
+      <h2 id="articles-h" class="rz-h2">
+        {t('十五篇文章，分成六組讀', 'Fifteen articles in six groups')}
+      </h2>
+      <p class="rz-intro">
+        {
+          t(
+            '編號是專題地圖上的順序。第一次來，建議從 01 總覽讀起，再挑自己最關心的那一項。',
+            'The numbers follow the series map. If this is your first visit, start with the 01 overview, then pick the area you care about most.',
+          )
+        }
+      </p>
+      {
+        PARTS.map((p, pi) => (
+          <section class="rz-part" aria-labelledby={`part-${p.id}`}>
+            <header class="rz-part-head">
+              <span class="rz-part-no" aria-hidden="true">
+                {String.fromCharCode(65 + pi)}
+              </span>
+              <div>
+                <h3 id={`part-${p.id}`}>{p.title}</h3>
+                <p>{p.lede}</p>
+              </div>
+            </header>
+            <ul class="rz-cards">
+              {p.articles.map((n) => {
+                const a = art(n);
+                const inner = (
+                  <>
+                    <div class="rz-card-media">
+                      {a.cover ? (
+                        <img
+                          src={a.cover}
+                          alt=""
+                          width="640"
+                          height="400"
+                          loading="lazy"
+                          decoding="async"
+                        />
+                      ) : null}
+                      <span class="rz-card-no">{no2(n)}</span>
+                    </div>
+                    <div class="rz-card-text">
+                      <h4 class="rz-card-title">{a.short}</h4>
+                      <p class="rz-card-q">{a.question}</p>
+                      <span class="rz-card-go">
+                        {t('閱讀全文 →', 'Read the article →')}
+                      </span>
+                    </div>
+                  </>
+                );
+                return (
+                  <li>
+                    <a class="rz-card" href={a.href} title={a.title}>
+                      {inner}
+                    </a>
+                  </li>
+                );
+              })}
+            </ul>
+          </section>
+        ))
+      }
+    </section>
+
+    <section
+      id="reading"
+      class="rz-section rz-band"
+      aria-labelledby="reading-h"
+    >
+      <div class="rz-wrap">
+        <p class="rz-kicker">{t('怎麼讀', 'How to read')}</p>
+        <h2 id="reading-h" class="rz-h2">
+          {t('讀這個專題的五個提醒', 'Five things to keep in mind')}
+        </h2>
+        <ol class="rz-notes">
+          {
+            READING_NOTES.map((n, i) => (
+              <li>
+                <span class="rz-note-no" aria-hidden="true">
+                  {i + 1}
+                </span>
+                <h3>{n.title}</h3>
+                <p>{n.body}</p>
+              </li>
+            ))
+          }
+        </ol>
+      </div>
+    </section>
+
+    <section class="rz-section rz-wrap rz-foot" aria-labelledby="foot-h">
+      <h2 id="foot-h" class="rz-h2 rz-h2-sm">
+        {t('出處、更正與回報', 'Sources, corrections, and reports')}
+      </h2>
+      <div class="rz-foot-grid">
+        <div>
+          <p>
+            {
+              t(
+                `七問逐題附出處，核對日為 ${QUESTIONS_CHECKED}。六項任務、圖表與事件取自十五篇文章，出處見各篇腳註。資料核對日 `,
+                `Each answer cites its sources, checked on ${QUESTIONS_CHECKED}. The six tasks, charts and events draw on the fifteen articles and their footnotes. Data checked on `,
+              )
+            }<time datetime={CHECKED}>{CHECKED}</time>{
+              t(
+                '。數字更新後，舊的圖仍會在網路上流傳，引用時請看圖上的年份與來源。',
+                '. Old charts keep circulating after numbers are updated, so when you cite one, check the year and source shown on it.',
+              )
+            }
+          </p>
+          <p>
+            {
+              t(
+                '看到錯誤或過時的數字，可以用頁面右下角的回報按鈕，或到 ',
+                'If you spot a wrong or outdated number, use the report button at the bottom right of the page, or ',
+              )
+            }<a href="https://github.com/frank890417/taiwan-md/issues"
+              >{t('GitHub 開 issue', 'open an issue on GitHub')}</a
+            >{t('。改過的地方會留在', '. Changes are recorded in the ')}<a
+              href="/corrections/">{t('更正紀錄', 'corrections log')}</a
+            >{t('。', ' (in Chinese).')}
+          </p>
+        </div>
+        <div>
+          <h3 class="rz-h3">{t('站內延伸', 'More on Taiwan.md')}</h3>
+          <ul class="rz-extras">
+            <li>
+              <a href={L('/civil-defense/')}>
+                {
+                  t(
+                    '民防行動指引：警報、避難、斷網與家庭聯絡卡',
+                    'Civil defense guide: sirens, shelters, outages, and family contact cards',
+                  )
+                }
+              </a>
+            </li>
+            {
+              extras.map((x) => (
+                <li>
+                  <a href={x.href}>{x.label}</a>
+                </li>
+              ))
+            }
+          </ul>
+        </div>
+      </div>
+      <a class="rz-top" href="#top">{t('↑ 回到頁首', '↑ Back to top')}</a>
+    </section>
+  </main>
+</Layout>

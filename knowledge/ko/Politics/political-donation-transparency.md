@@ -22,8 +22,8 @@ featured: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Politics/政治獻金透明度.md'
-sourceCommitSha: 'be13f045'
-sourceContentHash: 'sha256:8a7814971a9249c7'
+sourceCommitSha: '129f9fe0f7'
+sourceContentHash: 'sha256:d30a52fd806683c2'
 sourceBodyHash: 'sha256:214c403ec0d7137c'
 translatedAt: '2026-07-11T00:35:00+08:00'
 ---
@@ -283,7 +283,7 @@ g0v 커뮤니티가 「정치자금 × 선거 비용 교차 검증」을 시도�
 
 - [오픈소스 커뮤니티와 g0v](/ko/technology/open-source-and-g0v) — 시민 해커 커뮤니티의 운영 방식과 대만에 이 생태계가 존재하는 이유
 - [정치 허브](/politics) — 민주주의 인프라의 전망
-- [2026 구일합일 선거](/politics/2026 九合一選舉) — 2026년 선거의 제도와 일정 정리
+- [2026 구일합일 선거](/ko/politics/2026-local-elections-taiwan/) — 2026년 선거의 제도와 일정 정리
 - [중앙선거관리위원회 제도](/ko/politics/central-election-commission) — 중앙선거관리위원회의 설계와 운영
 - [구일합일 선거란](/ko/politics/nine-in-one-elections-explained) — 아홉 가지 직위, 아홉 가지 역사
 

@@ -82,6 +82,13 @@ struct TodayView: View {
         }
         .navigationTitle(L.t("今日", "Today", "今日"))
         .toolbarTitleDisplayMode(.inlineLarge)
+        .toolbar {
+            ToolbarItem(placement: .topBarTrailing) {
+                NavigationLink(value: Route.settings) {
+                    Label(L.t("設定", "Settings", "設定"), systemImage: "gearshape")
+                }
+            }
+        }
         .overlay {
             if all.isEmpty { MissingPackView(lang: model.contentLang) }
         }

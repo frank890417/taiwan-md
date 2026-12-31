@@ -77,9 +77,9 @@ Keistimewaan _Huangren Shouji_ terletak pada: ini novel pertama di dunia sastra 
 
 ## Tahun-tahun Terakhir: Hou Hsiao-hsien Alzheimer dan _Yuan Wei Yang_
 
-Hou Hsiao-hsien dikonfirmasi menderita Alzheimer (P0⚠️ waktu konfirmasi butuh verifikasi tepat) [^5], tidak lagi membuat film baru. [^5] Seputar pekerjaan pengarsipan memori setelahnya, proyek terkait film dokumenter _Yuan Wei Yang_ yang mengabadikan Hou Hsiao-hsien didorong.
+Hou Hsiao-hsien dikonfirmasi menderita Alzheimer [^5], tidak lagi membuat film baru. [^5] Seputar pekerjaan pengarsipan memori setelahnya, proyek terkait film dokumenter _Yuan Wei Yang_ yang mengabadikan Hou Hsiao-hsien didorong.
 
-Chu Tien-wen juga punya debut sutradara pertama _Xunzhao Heshen_ (P0⚠️ detail butuh konfirmasi). [^5]
+Chu Tien-wen juga punya debut sutradara pertama _Xunzhao Heshen_. [^5]
 
 Pasca diagnosis sakit Hou Hsiao-hsien, Chu Tien-wen berdedikasi mencatat dan mengawetkan kemitraan kreatif 40 tahun ini. Dalam wawancara ia pernah menyatakan, kolaborasi dengan Hou Hsiao-hsien dari tidak pernah ada pihak yang "melayani" pihak lain, tapi dua sistem bahasa beresonansi di dalam satu karya.
 

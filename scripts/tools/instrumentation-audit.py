@@ -52,7 +52,7 @@ TRACKER_FILES = [
     REPO / "src" / "components" / "EventTracker.astro",
     REPO / "src" / "layouts" / "Layout.astro",
     REPO / "src" / "pages" / "404.astro",
-    REPO / "src" / "templates" / "soundscape.template.astro",
+    REPO / "src" / "components" / "soundscape" / "soundscape-client.ts",
     REPO / "src" / "components" / "FootnoteCard.astro",
 ]
 

@@ -121,7 +121,7 @@ Dos años después, le dijo al _Liberty Times_:
 
 Y a la agencia _CNA_:
 
-> **<0xC2>sLa respuesta de la IA depende de los datos que haya leído. Si el contenido más completo, estructurado y fácil de entender para las máquinas sobre Taiwán es escrito por los propios taiwaneses en chino tradicional, entonces las respuestas de la IA llevarán nuestros propios puntos de vista y nuestra propia calidez».**[^5]
+> **«La respuesta de la IA depende de los datos que haya leído. Si el contenido más completo, estructurado y fácil de entender para las máquinas sobre Taiwán es escrito por los propios taiwaneses en chino tradicional, entonces las respuestas de la IA llevarán nuestros propios puntos de vista y nuestra propia calidez».**[^5]
 
 Más tarde, escribió en su publicación original de Facebook:
 

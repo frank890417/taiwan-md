@@ -1,335 +1,264 @@
 ---
-title: 'Kepala Distrik Masyarakat Adat di Kota Besar: Posisi Pemilihan yang Dipertahankan oleh Amandemen Hukum 2014'
-description: 'Pada 25 Desember 2014 ketika Taoyuan naik status menjadi kota besar, kepala hsuan (bupati) dari Fuxing—yang sebelumnya adalah kabupaten berisi desa adat—akan kehilangan posisi terpilih. Efek samping promosi adalah pencabutan otonomi masyarakat adat. Dewan Legislatif dengan cepat mengubah Hukum Sistem Pemerintahan Lokal, membuat posisi baru "Distrik Masyarakat Adat Kota Besar", memungkinkan semua bekas kabupaten pegunungan adat dalam enam kota besar untuk terus memilih kepala distrik dan perwakilan rakyat secara demokratis. Enam total di seluruh Taiwan, mencakup desa-desa Atayal, Bunun, Tsou, Rukai, Hakka, dan campuran Hoklo di hutan. Ini adalah penerapan konkret Pasal 10 Amandemen Konstitusi "secara aktif melindungi dan mengembangkan budaya masyarakat adat" di tingkat sistem pemerintahan lokal.'
+title: 'Kepala Distrik Pegunungan Suku Asli Kota Tingkat Provinsi: Kepala Terpilih Warga Distrik, Dana Alokasi Pemerintah Kota'
+description: 'Taiwan memiliki enam distrik yang kepalanya dipilih melalui pemungutan suara warga: Wulai, Fuxing, Heping, Maolin, Taoyuan, Namasia. Lima distrik setelah restrukturisasi kota dan kabupaten pada 2010, kepala distrik ditunjuk oleh walikota, hingga perbaikan undang-undang pada 2014 memulihkan pemilihan, sedangkan Fuxing sejak hari restrukturisasi sudah memiliki kepala terpilih. Urusan otonomi distrik tidak mencakup pajak dan utang publik, undang-undang menetapkan bahwa kota tingkat provinsi menghitung dan memberikan subsidi sumber dana otonomi. Dewan Perwakilan Rakyat (Legislative Yuan) pada 2025 mengubah rumus subsidi, pada akhir 2026, enam kepala distrik baru akan menjabat dengan rumus baru.'
 date: 2026-05-27
 category: 'Politics'
 tags:
   [
-    'kepala distrik masyarakat adat',
-    'otonomi masyarakat adat',
-    'hukum sistem pemerintahan lokal',
-    'promosi 2014',
-    'pemilihan 2026',
+    'Distrik Pegunungan Suku Asli Kota Tingkat Provinsi',
+    'Kepala Distrik',
+    'Suku Asli',
+    'Undang-Undang Sistem Daerah',
+    'Otonomi Daerah',
+    'Sistem Pemilihan',
+    'Pemilihan 2026',
   ]
 subcategory: '選舉制度'
 author: 'Taiwan.md'
 featured: false
-lastVerified: 2026-05-27
+readingTime: 14
+lastVerified: 2026-12-23
 lastHumanReview: false
-readingTime: 12
 curation: 'incubating'
 curationReason: 'unverified'
+rationale:
+  why_this_hook: '從 2012 年一位里長反問官派區長會不會帶族人抗議開場，因為「區長聽誰的」這個問題，比條號更快讓人懂得民選與任用的差別。'
+  whats_excluded: '不寫歷屆得票沿革、涉案的前區長與地方派系，也不評價 2026 年的六位當選人。'
+  where_it_hedges: '改制後補助變多或變少沒有統一計算，各方數字並列地區、年度與口徑。新算式的實際增額還沒有公布的結果。'
+  whos_pushing_back: '主張補助逐年增加的財政部、擔心重複補助的直轄市政府，以及認為身分限制違憲的非山地原住民參選人。'
+viewpoint_formed: true
+researchReport: 'reports/research/2026-12/直轄市山地原住民區長.md'
+image: '/article-images/politics/fuxing-township-office-2008.webp'
+imageAlt: 'Gedung administrasi dengan papan nama Kantor Distrik Fuxing dan Dewan Perwakilan Rakyat Distrik Fuxing, 2008'
+imageCredit: 'Mnb（Chinese Wikipedia）'
+imageLicense: 'CC BY-SA 3.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:Fusing_Township_Administration_Building_20080601.jpg'
 translatedFrom: 'Politics/直轄市山地原住民區長.md'
-sourceCommitSha: 'be13f0452'
-sourceContentHash: 'sha256:529adc4e4a8cd340'
-sourceBodyHash: 'sha256:4dad7b27d2c04ae8'
-translatedAt: '2026-11-19T01:59:06.916135+00:00'
+sourceCommitSha: '850ec0d46c'
+sourceContentHash: 'sha256:fa0240fa05a6fad2'
+sourceBodyHash: 'sha256:e0ca809b78af183b'
+translatedAt: '2026-12-22T23:06:58.339196+00:00'
 ---
 
-# Kepala Distrik Masyarakat Adat di Kota Besar: Posisi Pemilihan yang Dipertahankan oleh Amandemen Hukum 2014
+> **Ringkasan 30 detik:** Kepala distrik sebagian besar kota madya ditunjuk oleh walikota, kepala distrik enam distrik Wulai, Fuxing, Heping, Maolin, Taoyuan, dan Namasia dipilih oleh warga distrik. Enam distrik ini awalnya adalah township pegunungan (山地鄉), di mana lima di antaranya berhenti mengadakan pemilu setelah perubahan status administratif tahun 2010, pemilu baru dipulihkan melalui perubahan undang-undang tahun 2014, sementara Fuxing sudah memiliki kepala distrik terpilih rakyat sejak hari perubahan status. Distrik memiliki dewan perwakilan sendiri, namun urusan otonominya tidak mencakup pajak dan utang publik sebagaimana tercantum untuk township, sumber dana otonomi dihitung dan disalurkan sebagai subsidi oleh kota madya. Tahun 2025 Yuan Legislatif mengubah rumus subsidi, namun pemberi dananya tetap pemerintah kota.
 
-> **Ringkasan 30 detik:** Pada 25 Desember 2014, ketika Taoyuan naik status menjadi kota besar, kepala hsuan Fuxing—yang sebelumnya adalah kabupaten pegunungan adat dengan konsentrasi desa Atayal—akan kehilangan posisi terpiih. Promosi sama dengan pencabutan hak otonomi masyarakat adat. Dewan Legislatif dengan cepat melewatkan tiga pembacaan amandemen Hukum Sistem Pemerintahan Lokal, menambahkan Pasal 83-1 hingga 83-12, menciptakan tingkat baru: "**Distrik Masyarakat Adat Kota Besar**"—memungkinkan semua wilayah yang dulu menjadi kabupaten pegunungan di enam kota besar untuk **terus memilih kepala distrik dan perwakilan rakyat secara demokratis**. Total enam di seluruh Taiwan: Distrik Wulai Kota Besar Taipei Baru, Distrik Fuxing Kota Taoyuan, Distrik Heping Kota Besar Taichung, Distrik Namasia Kota Besar Kaohsiung, Distrik Taoyuan, Distrik Maolin. Ini adalah penerapan konkret Pasal 10 Amandemen Konstitusi Republik Tiongkok "secara aktif melindungi dan mengembangkan bahasa dan budaya masyarakat adat" di tingkat sistem pemerintahan lokal, dan juga merupakan salah satu desain sistem paling penting namun paling sedikit dibicarakan dalam pemilihan Taiwan.
+Pada 2 Juli 2012, kepala desa Gaojhong di Distrik Taoyuan, Kota Kaohsiung, Lai Wen-de menerima wawancara. Bicara soal hak orang suku yang harus diperjuangkan sendiri, kepala desa suku Bunun ini menanyakbalik: 「Apakah kepala distrik di sini saat ini mau memimpin kami berdemo?」
 
----
+Lalu ia membayangkan konsekuensi bagi kepala distrik: 「Jika benar memimpin kami demo ke pemerintah Kota Kaohsiung, besok kepala distrik itu tidak akan lagi di posisinya, karena dia ditunjuk pejabat, tentu saja condong ke pihak pemerintah kota.」[^1]
 
-## Hari Tanggal 25 Desember 2014
+Lai Wen-de berbicara secara hipotetis, ia tidak menyebut contoh nyata kepala distrik yang kehilangan jabatan karena alasan itu. Namun siapa yang menentukan kepala Distrik Taoyuan, memang baru saja berubah. Satu setengah tahun lalu, tempat ini masih disebut township Taoyuan (桃源鄉), kepala township dipilih melalui pemungutan suara warga township, dan township memiliki dewan perwakilan sendiri.
 
-Pada 25 Desember 2014, Kabupaten Taoyuan secara resmi naik status menjadi Kota Taoyuan—kota besar keenam Republik Tiongkok[^1]. Upacara promosi berlangsung di depan gedung pemerintah kota Taoyuan, dengan kembang api, pertunjukan singa, pidato pelantikan walikota, dan para perwakilan dari berbagai hsuan yang saling berjabat tangan. Kamera berita berfokus pada gambar pelantikan walikota besar pertama.
+## Kepala Lima Kecamatan Pegunungan Masyarakat Adat, Diubah Menjadi Ditunjuk oleh Walikota
 
-Namun pada hari itu, di kantor hsuan Fuxing di Kabupaten Taoyuan, identitas hsuan terpilih sebelumnya sedang didefinisikan ulang secara diam-diam oleh logika hukum.
+Pada 14 Desember 2010, perwakilan masyarakat adat dari berbagai tempat berkumpul di depan Yuan Legislatif. Sebelas hari lagi, Kabupaten Taipei akan berubah menjadi Kota New Taipei, Kabupaten dan Kota Taichung serta Kabupaten dan Kota Kaohsiung akan masing-masing bergabung, dan lima kecamatan pegunungan masyarakat adat — Wulai, Heping, Maolin, Taoyuan, dan Namasia — akan bersama-sama menjadi distrik di bawah kota madya. Kepala suku Maolin, Xue Zhi-yong, khawatir setelah digabung ke kota madya, hak-hak, kesejahteraan, tanah, dan wilayah tradisional masyarakat adat akan hilang. Pembicara di tempat yang sama, Ba Shang, khawatir tentang hak keputusan: warga kecamatan asalnya bisa memilih kepala kecamatan, memiliki dewan perwakilan sendiri, dan aset kecamatan juga dikuasai di tingkat kecamatan, tetapi setelah jadi distrik, urusan [tanah](/id/society/indigenous-land-justice-and-traditional-territories) harus diserahkan ke dewan kota untuk diputuskan. Para demonstran menuntut Yuan Legislatif segera mengubah undang-undang, agar kecamatan pegunungan masyarakat adat dikecualikan dari ruang lingkup pembentukan kota madya[^2].
 
-Menurut Pasal 58 Hukum Sistem Pemerintahan Lokal asli, "Distrik" di bawah kota besar adalah badan cabang, **kepala distrik ditunjuk oleh walikota kota besar, bukan terpilih**[^2]. Promosi Taoyuan berarti 12 hsuan terpilih asli (termasuk kepala hsuan Fuxing) akan kehilangan status terpiih pada hari ini, dan akan diganti dengan penunjukan oleh walikota kota.
+Perubahan undang-undang ini tidak sempat sebelum pembentukan kota madya. Mulai 25 Desember, lima kecamatan itu menjadi distrik di bawah pemerintah kota, dan penjelasan Kementerian Dalam Negeri adalah „berdasarkan hukum tidak lagi menerapkan otonomi”[^3]. Kepala distrik ditunjuk oleh walikota berdasarkan hukum; kepala kecamatan yang masih menjabat sebelum pembentukan kota madya dapat dipertahankan sebagai kepala distrik selama empat tahun melalui cara penunjangan pejabat kepercayaan oleh walikota, kecuali yang sudah menjabat dua periode, dituntut atas kejahatan tertentu, atau hanya menjabat sebagai pelaksana tugas kepala kecamatan berdasarkan hukum[^4]. Dewan perwakilan warga kecamatan berhenti beroperasi, perwakilan asalnya dipekerjakan kembali sebagai komite konsultatif distrik, tanpa gaji, kewenangannya adalah memberikan konsultasi dan saran inovasi bagi pemerintahan distrik[^5]. Hukum mempertahankan satu batasan identitas: distrik yang dibentuk dari kecamatan pegunungan, kepala distriknya tetap harus dipegang oleh masyarakat adat pegunungan[^4].
 
-Untuk 11 hsuan dan shi lainnya, ini adalah masalah teknis administrasi—hsuan terpilih menjadi distrik terpilih, perubahan dari dipilih menjadi ditunjuk, posisi terus beroperasi.
+Lai Wen-de dalam wawancara yang sama menyebutkan bahwa setelah pembentukan kota madya, daerah „tidak memiliki panggung interpelasi dan mekanisme pengawasan”. Dahulu kecamatan bisa langsung menyusun anggaran, setelah bergabung penyusunan anggaran harus dikirim ke departemen terkait pemerintah kota untuk koordinasi, ia berkata „banyak anggaran yang diajukan justru dikurangi”[^1].
 
-Namun Fuxing berbeda. Fuxing adalah salah satu dari 30 hsuan kabupaten pegunungan adat Taiwan, adalah kabupaten pegunungan dengan konsentrasi desa Atayal[^3]. Kandidat hsuan sesuai Pasal 57 Hukum Sistem Pemerintahan Lokal harus memiliki identitas masyarakat adat; hal-hal dalam hsuan melibatkan pertemuan desa, wilayah tradisional, pelestarian bahasa masyarakat adat, antarmuka antara kebiasaan tradisional dan hukum modern. Jika promosi diubah menjadi penunjukan, itu berarti **walikota kota besar memiliki wewenang untuk menunjuk seorang yang tidak terpilih, dan mungkin bukan warga masyarakat adat, untuk memimpin desa Atayal ini**.
+Yu De-fang dari suku Dona Maolin saat itu adalah anggota Komite Masyarakat Adat Kota Kaohsiung, saat diwawancarai Juli 2012 ia membandingkan dengan perbaikan jalan: dulu setelah bencana angin, kantor kecamatan survei selesai langsung bisa tender, „sekarang harus mengandalkan belas kasihan pemerintah kota, dan birokrasi berlapis-lapis, efisiensi menurun drastis”[^6].
 
-Ini bukan detail teknis, ini adalah **promosi mencabut otonomi masyarakat adat**.
+Kepala Museum Distrik Taoyuan, Gao Yu, perasaannya berbeda. Ia berkata pembentukan kota madya ada baik dan buruknya, jika dihitung keuntungannya lebih banyak, karena era kecamatan „semua adalah politik kontraktor”, sedangkan surat elektronik pasca pembentukan kota madya memiliki batas waktu[^7]. Mantan perwakilan Namasia, Chen Yu-mei, berkata secara administratif „secara besar puas”, tapi juga merasa kekuasaan kepala distrik jadi lebih kecil, melakukan pekerjaan jadi tidak berdaya[^8].
 
-Kontroversi saat itu telah muncul di paruh kedua 2014[^4]. Kelompok masyarakat adat, anggota Dewan Legislatif (terutama anggota legislatif masyarakat adat), ilmuwan, dan kepala desa mengajukan keberatan kuat terhadap struktur pemerintahan Fuxing pasca-promosi. Komite Urusan Dalam Negeri Dewan Legislatif dengan urgensi menjadwalkan Pasal Hukum Sistem Pemerintahan Lokal untuk ulasan, pada 14 Januari 2014 tiga pembacaan berlalu, menambahkan Pasal 83-1 hingga 83-12, menciptakan tingkat baru yang sepenuhnya baru: "**Distrik Masyarakat Adat Kota Besar**"[^5].
+Yu De-fang juga mengakui pemilu meninggalkan perselisihan di tingkat lokal, hanya tidak mau desakan itu menyerahkan hak pilih: „Kepala kecamatan dan perwakilan adalah saluran aspirasi masyarakat adat lokal, meskipun pemilu membawa perselisihan, tapi tidak boleh membuang bayi dengan air mandinya.”[^6]
 
-Logika inti dari tingkatan ini hanya satu kalimat: **Di bawah kota besar adalah distrik masyarakat adat, dipandang sebagai badan otonomi lokal, kepala distrik dan perwakilan rakyat dipilih oleh rakyat distrik sesuai hukum**[^5].
+![Suku Taoyuan di Distrik Taoyuan, Kota Kaohsiung (Ngani), Desember 2023](/article-images/politics/ngani-taoyuan-kaohsiung-2023.webp)
+_Suku Taoyuan di Distrik Taoyuan, Kota Kaohsiung (Ngani), Desember 2023. Foto: Taiwankengo, CC BY 4.0._
 
-Dengan kata lain—efek samping promosi ditangkap oleh tingkat legislatif.
+## Amandemen 2014, Enam Distrik Memilih Kepala Distrik Sendiri
 
----
+Pada 14 Januari 2014, Dewan Legislatif (Legislative Yuan) loloskan amandemen Undang-Undang Sistem Pemerintahan Daerah (《地方制度法》) pada bacaan ketiga, menambahkan satu bab "Distrik Masyarakat Adat Pegunungan Kota Madya (直轄市山地原住民區)"[^3]. Peraturan baru berlaku tanggal 28 Mei, mengatur bahwa distrik yang direformasi dari kecamatan pegunungan (山地鄉) adalah badan otonomi daerah, mendirikan kantor distrik (區公所) dan juga dewan perwakilan warga distrik (區民代表會), banyak ketentuan mengikuti model kecamatan/kota (鄉鎮市)[^9].
 
-## Enam Distrik Masyarakat Adat Kota Besar di Seluruh Taiwan
+Kecamatan Fuxing (復興鄉) Kabupaten Taoyuan (桃園縣) juga tercantum dalam bab ini, tetapi prosesnya berbeda dengan lima distrik lainnya. Taoyuan baru naik pangkat menjadi kota madya pada 25 Desember 2014, dan Fuxing pada hari itu berubah dari kecamatan menjadi distrik, tanpa melewati empat tahun kepala distrik ditunjuk oleh walikota. Sesuai desain peraturan baru, keenam distrik pada hari itu direformasi menjadi badan otonomi, kepala distrik dan dewan perwakilan warga harus dipilih terlebih dahulu[^10].
 
-Setelah amandemen disahkan, ada total 6 wilayah di seluruh Taiwan yang memenuhi syarat untuk menjadi "Distrik Masyarakat Adat Kota Besar", tersebar di empat kota besar[^6]:
+Taiwan memiliki tiga puluh kecamatan dan distrik masyarakat adat pegunungan, di antaranya dua puluh empat adalah kecamatan, di bawah kewenangan kabupaten, sedangkan enam lainnya adalah distrik-distrik yang berada di kota madya[^11]. Setelah amandemen, penduduk kedua sisi sama-sama memilih kepala daerah melalui pemungutan suara, masa jabatan kepala distrik juga empat tahun seperti kepala kecamatan, dan dapat dipilih kembali untuk satu kali[^12]. Dari alamat tidak terlihat perbedaan ini, penulisan Kota Taoyuan Distrik Taoyuan (桃園市桃園區) dan Kota Taoyuan Distrik Fuxing (桃園市復興區) sama, tetapi asal-usul kedua kepala distriknya sangat berbeda.
 
-| Kota Besar      | Distrik | Masyarakat Adat Utama                       | Waktu Promosi |
-| --------------- | ------- | ------------------------------------------- | ------------- |
-| Taipei Baru     | Wulai   | Atayal                                      | 2010-12-25    |
-| Taoyuan         | Fuxing  | Atayal                                      | 2014-12-25    |
-| Taichung Besar  | Heping  | Atayal (dengan Hakka, campuran Hoklo)       | 2010-12-25    |
-| Kaohsiung Besar | Namasia | Bunun, Tsou                                 | 2010-12-25    |
-| Kaohsiung Besar | Taoyuan | Bunun                                       | 2010-12-25    |
-| Kaohsiung Besar | Maolin  | Rukai, Bunun (termasuk tiga kelompok bawah) | 2010-12-25    |
+```tw-versus
+Sama-sama disebut "Distrik", asal-usul Kepala Distrik Fuxing dan Distrik Taoyuan berbeda
+Distrik Umum | Distrik Masyarakat Adat Pegunungan
+Walikota menunjuk Kepala Distrik menurut hukum | Warga distrik memilih Kepala Distrik melalui pemungutan suara, masa jabatan empat tahun, dapat dipilih kembali sekali
+Tidak ada Dewan Perwakilan Warga Distrik | Ada Dewan Perwakilan Warga Distrik
+Adalah distrik administrasi di bawah pemerintah kota | Adalah badan otonomi daerah, memiliki urusan otonomi sendiri
+Contoh: Distrik Taoyuan, Distrik Zhongli | Wulai, Fuxing, Heping, Maolin, Taoyuan, Namasia
+Sumber: Pasal 5, 57, 58, 83-2 Undang-Undang Sistem Pemerintahan Daerah, versi 3 Desember 2025
+```
 
-Jangkauan geografis dari 6 distrik ini sebenarnya sangat besar. Distrik Wulai memiliki luas 321 kilometer persegi, hampir 1,2 kali luas kota Taipei secara keseluruhan[^7]. Distrik Heping memiliki luas 1.037 kilometer persegi, adalah wilayah administrasi terbesar Taichung, lebih dari seperempat total luas kota[^8]. Tiga distrik Kaohsiung (Namasia, Taoyuan, Maolin) memiliki luas gabungan sekitar 1.500 kilometer persegi, hampir mencakup seluruh wilayah pegunungan Kaohsiung[^9].
+Cakupan pemilih dan calon tidak sama. Warga distrik yang memenuhi kualifikasi pemilih, terlepas dari kelompok etnis, semuanya dapat memilih kepala distrik, tetapi calon kepala distrik harus berupa orang masyarakat adat pegunungan. Orang masyarakat adat di Distrik Heping (和平區) Kota Taichung (台中市) sekitar empat puluh dua persen dari populasi[^13], pada 3 September 2026, dewan perwakilan warga distrik setempat Wu Tien-yu (吳天祐) mendaftar ke kantor distrik sebagai calon kepala distrik. Wu Tien-yu tidak memiliki identitas masyarakat adat pegunungan, berpendapat batasan identitas tersebut melanggar konstitusi, dan juga berpendapat Pasal 83 ayat 8 (第 83 條之 8) sudah mengecualikan penerapan Pasal 58, batasan asal sudah terhapus[^14].
 
-Namun jumlah populasi sangat tidak seimbang dengan luas lahan. Distrik Heping hanya memiliki sekitar 11.000 penduduk, Distrik Namasia hanya sekitar 3.000 orang, Distrik Taoyuan sekitar 4.300 orang, dan Distrik Maolin hanya sekitar 1.800 orang[^10]. Distrik Wulai juga hanya sekitar 6.000 orang. Seorang kepala distrik mengelola jangkauan geografis yang mungkin merentang beberapa puncak gunung, beberapa lembah sungai, namun pemilih hanya beberapa ribu orang.
+Komisi Pemilihan Kota Taichung mengutip surat edaran Kementerian Dalam Negeri bulan Juli, menjelaskan kepala distrik tetap dibatasi pada masyarakat adat pegunungan[^14]. Dasarnya ada di dua pasal lain: Pasal 83 ayat 2 (第 83 條之 2) membuat keenam distrik ini mengikuti ketentuan kecamatan/kota, Pasal 57 mengatur kepala kecamatan pegunungan dibatasi pada masyarakat adat pegunungan[^9][^12]. Alasan legislatif 2014 juga tertulis, Pasal 83 ayat 8 mengecualikan peraturan lama, karena cara pengisian jabatan kepala distrik sudah mengikuti Pasal 57[^15]. Komisi Pemilihan Umum Pusat (中選會) akhirnya mengumumkan lima calon kepala distrik Heping, Wu Tien-yu tidak di antaranya[^16].
 
-Struktur "**luas besar, populasi kecil, ketinggian tinggi, lintas etnis**" adalah karakteristik pemerintahan bersama dari 6 distrik ini.
+> **📝 Catatan Kurator**
+>
+> Pemilihan kepala distrik dan otonomi etnis adalah dua hal berbeda. Pasal 83 ayat 2 memberikan status otonomi pada sebuah wilayah administrasi, warga non-asli di distrik juga ikut memilih. Undang-Undang Dasar Masyarakat Adat (《原住民族基本法》) Pasal 4 tertulis 'melaksanakan otonomi masyarakat adat' (「實行原住民族自治」), dengan etnis sebagai subjek[^17], cakupannya tidak harus tumpang tindih dengan batas keenam distrik. Memilih kepala distrik, hanya menjawab hal pertama.
 
----
+![Distrik Heping Kota Taichung, Lishan, Juli 2018](/article-images/politics/lishan-heping-taichung-2018.webp)
+_Distrik Heping Kota Taichung, Lishan, Juli 2018. Fotografi: De-Shao Liu (Terry850324), CC BY-SA 4.0._
 
-## Inti Amandemen: Empat Struktur Pemilihan yang Diwariskan
+## Enam Distrik Otonomi, Kekurangan Pajak dan Utang Publik
 
-Pasal 83-1 hingga 83-12 Hukum Sistem Pemerintahan Lokal memiliki total 12 pasal, logika keseluruhan adalah menggeser struktur otonomi kabupaten pegunungan adat asli "**seluruhnya pindah ke bawah kota besar**"[^5]. Ada empat warisan inti:
+Tugas yang harus diurus oleh kepala distrik yang dipilih tidak sedikit. 《地方制度法》Pasal 83-3 mencantumkan kesejahteraan sosial, jalan, fasilitas pemakaman, pengangkutan sampah, pariwisata, pencegahan dan penanggulangan bencana, item-itemnya hampir sama dengan kecamatan/kota/kabupaten. Membandingkan dengan daftar kecamatan/kota/kabupaten di Pasal 20 secara item per item, di bagian keuangan kekurangan dua item: pajak, serta utang publik[^18][^19]。
 
-**Warisan Satu: Kepala Distrik Terpilih, Kandidat Harus Mempunyai Identitas Masyarakat Adat**
+Yuan Eksekutif dalam penjelasan revisi undang-undang tahun 2014 menulis alasan: 「Untuk menghindari pengaruh bagi bagi hasil pajak dan alokasi pajak terpusat terhadap kota madya oleh distrik masyarakat adat, distrik masyarakat adat tidak berlaku ketentuan terkait penerimaan pajak dan pinjaman dalam Undang-Undang Pembagian Keuangan serta Peraturan Alokasi Pajak Terpusat Pusat.」[^15]Yang disebut alokasi pajak terpusat, adalah uang yang dikumpulkan pusat melalui pajak, kemudian dibagikan kepada masing-masing pemerintah daerah sesuai ketentuan。
 
-Pasal 83-4 menetapkan bahwa setiap Distrik Masyarakat Adat Kota Besar memiliki satu kepala distrik, dipilih oleh rakyat distrik sesuai hukum, masa jabatan empat tahun, dapat dipilih kembali satu kali[^5]. Pasal 83-5 menetapkan bahwa kepala distrik kandidat **harus memiliki identitas masyarakat adat**.
+Anggota legislatif dari distrik pemilihan Maolin, Wu Li-hua Saidhai Tahovecahe, sebelas tahun kemudian memberikan penjelasan lain. Dia dalam rapat bersama bulan Juni 2025 mengucapkan terima kasih kepada anggota legislatif tahun itu yang memulihkan status badan hukum publik distrik, lalu berkata: 「Pada saat itu ada kelalaian serius, yaitu lupa memulihkan otonomi keuangan.」[^20]Tulisan Yuan Eksekutif menunjukkan, lembaga pengusul saat menyusun rancangan undang-undang sudah mengetahui kedua item ini dikecualikan。
 
-Ini membentuk kontras struktural dengan kepala distrik 5 distrik non-adat lainnya (ditunjuk, tidak ada pembatasan identitas)—meskipun keduanya disebut "kepala distrik", status hukum sama sekali berbeda.
+Usulan menambahkan kembali kedua item tersebut juga muncul pada 2025. Wu Li-hua, Kao Chin Su-mei, Lu Hsien-yi masing-masing mengusulkan untuk memasukkan pajak dan utang publik ke dalam urusan otonomi enam distrik. Kementerian Dalam Negeri dalam laporan tertulis bulan Mei menyatakan, hal ini akan mempengaruhi sumber keuangan dan ruang pinjaman kota madya, sebagian pemerintah kota madya juga khawatir, jika distrik bisa memungut pajak sendiri, meminjam uang, dan tetap menerima subsidi kota, uang akan diberikan dua kali[^21]。Hari rapat, Kementerian Keuangan menyarankan hanya menangani pasal subsidi, Pasal 83-3 tidak dibahas dulu, Kao Chin Su-mei setuju, dengan syarat pasal subsidi harus bisa mencakup tuntutan asli[^21]。
 
-**Warisan Dua: Perwakilan Rakyat Distrik Terpilih**
+Sumber dana tertulis terpisah di Pasal 83-7, ditetapkan subsidi oleh kota madya. Pasal tahun 2014 mengharuskan kota madya mempertimbangkan tiga faktor: urusan apa yang harus ditangani distrik, rata-rata penerimaan pajak tiga tahun sebelum perubahan status, serta faktor relevan lainnya. Subsidi juga harus mempertahankan tingkat sumber dana alokasi terpusat yang diterima kecamatan pegunungan sebelum perubahan status[^22]。Wu Li-hua kemudian mengkritik, dengan penulisan seperti ini, meskipun anggaran bertambah setiap tahun, hasilnya justru 「terhenti selamanya di tiga tahun sebelum perubahan status」[^20]。Saat komite meninjau, ada yang mengusulkan agar pusat menutupi kekurangan, kalimat ini tidak masuk ke pasal bacaan ketiga[^15]。
 
-Pasal 83-2 menetapkan bahwa setiap Distrik Masyarakat Adat Kota Besar memiliki satu majelis perwakilan rakyat distrik, dengan 7 hingga 11 perwakilan rakyat distrik, bervariasi menurut jumlah penduduk[^5]. Perwakilan rakyat distrik dipilih oleh rakyat distrik sesuai hukum. Struktur ini mewarisi majelis perwakilan rakyat hsuan asli dari kabupaten pegunungan adat.
+Januari 2025, Kepala Distrik Namasia Kong Hsien-chieh menghitung anggaran kantor distrik di Televisi Masyarakat Adat: 「80 juta cukup potong biaya personel hanya tersisa 30 jutaan, harus urus kesejahteraan sosial, urus administrasi kependudukan, budaya.」Kepala Distrik Taoyuan saat itu Tu Chi-wei berkata, 「Dana-dana ini hanya bisa untuk menambal-tambal saja」[^23]。
 
-Jumlah perwakilan rakyat distrik total dari 6 distrik sekitar 50 orang, pada pemilihan lokal tahun 2022 benar-benar memilih 49 perwakilan rakyat distrik[^11]. Kursi perlindungan perempuan sesuai Pasal 33 Hukum Sistem Pemerintahan Lokal, **setiap empat kursi harus memiliki satu perempuan**[^12], ini untuk wilayah pemilihan skala kecil 7-11 orang berarti paling sedikit satu kursi, paling banyak tiga kursi disediakan untuk kandidat perempuan.
+## Kao Chin Su-mei dan Kementerian Keuangan, Mengukur Subsidi dengan Dua Standar Berbeda
 
-**Warisan Tiga: Kantor Distrik Memiliki Anggaran Independen**
+Apakah subsidi yang diberikan sudah cukup, Dewan Legislatif sudah menanyakan sejak Januari 2025. Pada rapat bersama tanggal 19 Mei, anggota legislatif Kao Chin Su-mei mengatakan, enam kepala distrik bersama mengajukan keluhan ke anggota legislatif berketurunan masyarakat adat, berharap menemukan kembali keuangan yang seharusnya dimiliki daerah otonomi[^21]. Dia membandingkan pengeluaran sebelum dan sesudah restrukturisasi, yaitu berapa banyak pengeluaran yang dianggarakan kantor distrik dalam setahun penuh, dengan titik awal tahun anggaran 2010. Hingga rapat paripurna bulan November, dia mengatakan setelah Kota Madya Kaohsiung berubah status, anggaran tiga distrik masyarakat adat berkurang NT$1,09 miliar, \"hanya tersisa seperempat dari semula\"[^24].
 
-Pasal 83-7 menetapkan bahwa Distrik Masyarakat Adat Kota Besar adalah badan otonomi lokal, **memiliki status badan hukum publik**[^5]. Ini berarti kantor distrik bukan hanya badan cabang pemerintah kota besar, tetapi badan otonomi dengan wewenang penganggaran independen.
+Wakil Menteri Keuangan Juan Ching-hua menjelaskan dalam rapat bulan Mei bahwa Kao Chin Su-mei menggunakan pengeluaran, sedangkan Kementerian Keuangan \"menghitung berdasarkan penerimaan pajak, kami menghitung sesuai peraturan\". Pasal saat itu memang tertulis penerimaan pajak, dan tabel Kementerian Keuangan juga dimulai dari tahun anggaran 2015 setelah sistem baru berlaku[^21].
 
-Dalam praktik, biaya kantor distrik masih bergantung terutama pada pendanaan subsidi yang dialokasikan pemerintah kota besar, namun memiliki anggaran sendiri, kategori pendapatan dan pengeluaran sendiri, proses audit sendiri[^13]. Ini berbeda dari struktur distrik tunjukan "seluruhnya digabungkan ke anggaran total kota besar".
+Anggota legislatif Wu Szu-yao langsung menghitung menggunakan tabel Kementerian Keuangan. Dari tahun anggaran 2015 hingga 2023, dana otonomi ditambah subsidi lainnya, Wulai, Heping, Maolin, Taoyuan, Namasia semuanya mengalami peningkatan, hanya Fuxing yang berkurang sekitar NT$70 juta. Anggota legislatif Cheng Tien-tsai Sra Kacaw menambahkan, tabel tidak memiliki tahun anggaran 2010, sehingga tidak terlihat kesenjangan sebelum dan sesudah restrukturisasi[^21]. Tabel ini hanya bisa membandingkan subsidi tahun anggaran 2015 dan 2023, tidak dapat menilai berapa penambahan atau pengurangan sebelum dan sesudah restrukturisasi.
 
-**Warisan Empat: Wewenang Pembuatan Peraturan Otonomi**
+Anggota legislatif Lu Hsien-yi menggunakan cara perbandingan lain, membandingkan dengan kecamatan pegunungan di kabupaten. Lu Hsien-yi mengatakan, Kecamatan Jinfeng Kabupaten Taitung memiliki penerimaan dan pengeluaran sekitar NT$300 juta per tahun, sedangkan Distrik Taoyuan Kota Kaohsiung hanya NT$200 juta, Distrik Namasia kurang dari NT$100 juta, tanpa menyebutkan data tahun anggaran berapa[^21].
 
-Pasal 83-9 menetapkan bahwa Distrik Masyarakat Adat Kota Besar dapat membuat peraturan otonomi, isinya mencakup kebiasaan tradisional masyarakat adat, manajemen lahan, warisan budaya, pendidikan bahasa, operasi pertemuan desa, dan sebagainya[^5].
+Pada 2 Juni rapat diadakan lagi, Juan Ching-hua menjelaskan mengapa tahun anggaran 2010 tidak cocok sebagai titik awal. Tahun tersebut, menurut Juan Ching-hua, ada faktor khusus bencana badai Morakot, anggaran lebih tinggi dari biasa, \"jika kita bandingkan dengan tahun 98, hampir setiap kota madya mengalami peningkatan\"[^20]. Tahun Minguo 98 adalah tahun anggaran 2009.
 
-Dalam operasi sebenarnya, 6 distrik secara bertahap telah membuat rancangan peraturan otonomi terkait—misalnya peraturan otonomi wilayah tradisional Distrik Wulai, peraturan otonomi operasi pertemuan desa Distrik Namasia, peraturan otonomi warisan budaya tradisional Distrik Taoyuan—tetapi **dari rancangan hingga benar-benar memiliki kekuatan hukum untuk dijalankan**, ada kesenjangan. Banyak peraturan otonomi setelah dibuatakan sulit diterapkan karena pembagian tanggung jawab yang tidak jelas dengan peraturan pusat (Hukum Dasar Masyarakat Adat, Hukum Pelestarian Satwa Liar, Hukum Hutan)[^14].
+Pendapat pemerintah kota, dalam kedua rapat tersebut disampaikan oleh pejabat pusat. Menteri Dalam Negeri Liu Shih-fang mengatakan, saat sebelumnya mengonsultasikan usulan beberapa anggota legislatif lain, enam kantor distrik semuanya menyatakan tidak ada keberatan atau mendukung, sedangkan empat pemerintah kota madya New Taipei, Taoyuan, Taichung, Kaohsiung bersikap menahan diri, mayoritas menyebutkan jangan ada subsidi ganda. Juan Ching-hua menyebutkan, Kota Kaohsiung sudah mengambil alih taman kanak-kanak di distrik, rencana perbaikan jalan Taoyuan juga ditangani oleh pemerintah kota[^21]. Beberapa pekerjaan sudah dipindahkan ke pemerintah kota, sehingga anggaran kantor distrik dua tahun anggaran berturut-turut bukan pengeluaran untuk satu kelompok urusan yang sama. Menurut Cheng Tien-tsai, setelah subsidi meningkat, pemerintah kota akan mengembalikan urusan tersebut ke kantor distrik[^21].
 
-Empat warisan ini bersama-sama membentuk badan otonomi yang setara secara struktural—distrik masyarakat adat di bawah kota besar, **secara hukum setara dengan kabupaten pegunungan adat non-kota besar**, hanya induk tingkat atasnya berubah.
+## Yuan Legislatif mengubah rumus, yang memberi uang tetap Pemerintah Kota
 
----
+Pada 21 November 2025, Yuan Legislatif menyetujui revisi Pasal 83-7 pada bacaan ketiga, dan diberlakukan pada 3 Desember[^25][^26]. Standar subsidi diganti dari rata-rata penerimaan pajak tiga tahun sebelum reformasi, menjadi rata-rata belanja anggaran total untuk periode yang sama. Belanja tidak dapat dihitung utuh; harus dikurangi rata-rata subsidi tambahan dari pemerintah tingkat atas, serta biaya urusan yang diserahkan ke kota madya setelah reformasi[^26].
 
-## Perbandingan dengan Hsuan Masyarakat Adat Non-Kota Besar
+Titik awal diganti ke belanja, perbedaannya karena desa pegunungan awalnya memang tidak menerima banyak pajak. Penjelasan usulan dari Lu Hsien-yi dan lainnya tertulis, pendapatan tahunan desa pegunungan sebelum reformasi sudah sangat sulit, jika hanya melihat rata-rata penerimaan pajak di dalamnya, subsidi bagi distrik «tidak memiliki manfaat nyata»[^27]. Kementerian Dalam Negeri pada bulan Mei menyimpan pendapat terhadap usulan asli ini, menunjuk bahwa desa/kota lain dan desa pegunungan sebelum reformasi sama-sama tidak memiliki mekanisme jaminan serupa[^21]. Pada hari bacaan ketiga, rilis pers Kementerian Dalam Negeri menyatakan, peraturan baru dapat membuat distrik masyarakat adat pegunungan memiliki lebih banyak sumber daya[^25].
 
-Untuk memahami makna posisi ini, harus membandingkan dengan struktur 30 hsuan adat di seluruh Taiwan[^15]:
+Wu Li-hua pada bulan Juni masih berusaha untuk penulisan yang lebih ketat. Dia berharap teks utama pasal langsung menyatakan, subsidi «tidak boleh lebih rendah dari» rata-rata belanja tiga tahun sebelum reformasi setelah dikurangi subsidi tambahan, menjadikannya batas bawah tetap[^20]. Pasal bacaan ketiga tidak ditulis demikian, rata-rata belanja adalah salah satu dari empat faktor yang harus dipertimbangkan saat kota madya menghitung, yang ditulis sebagai batas bawah hanya tingkat sumber dana statistik alokasi sebelum reformasi[^26].
 
-| Kategori                                     | Jumlah | Sumber Hukum                         | Identitas Kepala                  | Terpilih / Ditunjuk |
-| -------------------------------------------- | ------ | ------------------------------------ | --------------------------------- | ------------------- |
-| Distrik Masyarakat Adat Kota Besar           | 6      | Hukum Pemerintahan Lokal §83-1~83-12 | Kepala Distrik (Adat)             | Terpilih            |
-| Kabupaten Pegunungan Adat Non-Kota Besar     | 17     | Hukum Pemerintahan Lokal §57         | Kepala Hsuan (Adat)               | Terpilih            |
-| Hsuan Masyarakat Adat Dataran Non-Kota Besar | 7      | Hukum Pemerintahan Lokal §57         | Kepala Hsuan (Adat)               | Terpilih            |
-| Distrik Non-Adat Kota Besar                  | ~170   | Hukum Pemerintahan Lokal §58         | Kepala Distrik (Tanpa Pembatasan) | Ditunjuk            |
+Pasal baru juga memasukkan uang tambahan yang nantinya diterima kota madya. Jika statistik alokasi pajak umum yang sebenarnya dibagikan pusat ke kota madya lebih tinggi dari angka yang awalnya diberitahukan, kota madya seharusnya pada tahun anggaran berikutnya atau tahun-tahun setelahnya, sesuai tingkat kenaikan «menambah dengan pertimbangan» subsidi untuk enam distrik[^26].
 
-Dari tabel ini dapat dilihat dua hal:
+Kao Chin Su-mei pada bulan Mei juga mengajukan usulan perubahan, sama-sama dengan belanja sebagai dasar. Menurut keterangannya di rapat, teks untuk belanja dan statistik alokasi keduanya ditulis mengikuti kajian Kementerian Keuangan. Saat membahas bagaimana jika statistik alokasi lebih banyak, Juan Ching-hua berpendapat menulis «menambah» sama dengan ketentuan kaku, menyarankan «menambah dengan pertimbangan», mempertahankan ruang pertimbangan menyeluruh kota madya. Usulan juga ingin menyerahkan detail subsidi ke otoritas keuangan pusat untuk ditetapkan, Kementerian Keuangan berpendapat hal ini termasuk otonomi daerah, seharusnya tetap ditetapkan melalui musyawarah antara kota madya dan distrik[^21]. Versi yang akhirnya disetujui, diajukan bersama oleh Fraksi KMT dan Fraksi TPP, pada bacaan kedua tidak ada keberatan[^24].
 
-**Pertama**, semua kepala hsuan adat asli di Taiwan (terlepas dari promosi) semuanya terpilih—kesetaraan struktural dipertahankan.
+Kao Chin Su-mei pada bulan Juni menanyakan lanjutan, jika Pemerintah Kota Kaohsiung tetap tidak menambah, pusat punya cara apa. Juan Ching-hua menjawab: «Karena ini adalah masalah otonomi daerah.»[^20] Pasal bacaan ketiga mengikuti saran Kementerian Keuangan, item, prosedur, dan cara subsidi, tetap «ditetapkan melalui musyawarah antara kota madya dan distrik masyarakat adat pegunungan». Pasal 83-3 tidak ikut diubah, pajak dan utang publik tetap tidak ada dalam daftar[^18][^26].
 
-**Kedua**, **"promosi" tindakan teknis ini pada awalnya akan merusak kesetaraan ini**. Jika tidak ada amandemen penyelamat 2014, kepala Hsuan Fuxing Taoyuan akan menjadi kepala distrik tunjukan, otonomi masyarakat adat di kota besar dicabut. Kehadiran amandemen berarti tingkat legislatif Taiwan **mencapai konsensus tentang "promosi tidak bisa mengorbankan otonomi masyarakat adat"**.
+Pasal menentukan standar rujukan penambahan dengan pertimbangan, yaitu tingkat kelebihan statistik alokasi pajak. Setiap distrik konkret bertambah berapa, urusan yang diserahkan harus dikurangi berapa, pasal tidak menulis jumlah uang, tergantung bagaimana kota madya menghitung, serta hasil musyawarah kedua belah pihak.
 
-Konsensus ini bukan muncul dengan sendirinya. Ini berakar pada Pasal 10 Amandemen Konstitusi Republik Tiongkok yang dilewatkan pada 1991: "**Negara mengakui budaya yang beragam, dan secara aktif melindungi dan mengembangkan bahasa dan budaya masyarakat adat**" "**Negara harus sesuai dengan keinginan etnis, melindungi status dan partisipasi politik masyarakat adat**"[^16].
+```tw-versus
+Titik awal subsidi dari pajak diganti ke belanja, detail subsidi tetap oleh kota madya musyawarah
+Pasal 2014 | Pasal 2025
+Lihat rata-rata penerimaan pajak tiga tahun sebelum reformasi | Lihat rata-rata belanja anggaran total tiga tahun sebelum reformasi, dikurangi subsidi tambahan dan biaya urusan yang diserahkan
+Tidak menulis bagaimana jika statistik alokasi pajak lebih banyak | Saat alokasi aktual lebih tinggi dari angka diberitahukan, kota madya seharusnya menambah subsidi dengan pertimbangan sesuai tingkat
+Mempertahankan tingkat sumber dana statistik alokasi sebelum reformasi | Sama mempertahankan tingkat ini
+Ditetapkan melalui musyawarah antara kota madya dan distrik masyarakat adat pegunungan | Tetap ditetapkan melalui musyawarah antara kota madya dan distrik masyarakat adat pegunungan
+Sumber: Undang-Undang Sistem Daerah Pasal 83-7, versi diumumkan pada 29 Januari 2014 dan 3 Desember 2025
+```
 
-Dari janji tingkat konstitusi, hingga kerangka Hukum Dasar Masyarakat Adat (2005), hingga penerapan konkret Pasal 83-1 Hukum Sistem Pemerintahan Lokal, ini adalah jalur sistem 23 tahun.
+![Dari Gunung Weiliao memandang lembah dan permukiman Distrik Maolin Kota Kaohsiung, Februari 2024](/article-images/politics/maolin-from-weiliao-2024.webp)
+_Dari Gunung Weiliao memandang Kota Kaohsiung Distrik Maolin, Februari 2024. Fotografi: Tiouraren (Y.-C. Tsai), CC BY-SA 4.0._
 
----
+## Enam Kepala Distrik, 25 Desember Menerima Rumus Baru
 
-## Dari 1999 hingga 2014: Kronologi Historis Efek Samping Promosi
+Dalam [pemilu serentak 28 November 2026](/id/politics/2026-local-elections-taiwan), enam distrik memilih kepala distrik keempat pasca-pengubahan, semua pemenang mencalonkan diri sebagai independen[^16][^28][^29][^30][^31][^32]. Fuxing, Maolin, dan Namasia masing-masing hanya memiliki satu calon. Chen Te-fu dari Taoyuan unggul 2 suara dari peringkat kedua, dan setelah perhitungan ulang di Pengadilan Negeri Qiaotou, jumlah suara tidak berubah[^33].
 
-Untuk memahami Distrik Masyarakat Adat Kota Besar, harus menempatkannya dalam kronologi sejarah sistem pemerintahan lokal Taiwan[^17]:
+| Distrik (Kota Madya Induk) | Populasi Nov 2026 | Proporsi Adat | Kepala Distrik Terpilih | Suara                       |
+| -------------------------- | ----------------- | ------------- | ----------------------- | --------------------------- |
+| Wulai (New Taipei)         | 6.133             | 49,4%         | Shih Chun-hsiung        | 1.986[^28]                  |
+| Fuxing (Taoyuan)           | 13.287            | 73,1%         | Su Tso-hsi              | 6.571 (tak berlawatan)[^29] |
+| Heping (Taichung)          | 10.382            | 42,0%         | Chen Wen-shu            | 2.931[^16]                  |
+| Maolin (Kaohsiung)         | 1.893             | 95,4%         | Lo Wei-chih             | 1.272 (tak berlawatan)[^30] |
+| Taoyuan (Kaohsiung)        | 4.155             | 92,9%         | Chen Te-fu              | 737[^31]                    |
+| Namasia (Kaohsiung)        | 3.087             | 87,1%         | Kung Hsien-chieh        | 1.778 (tak berlawatan)[^32] |
 
-**Januari 1999**: Hukum Sistem Pemerintahan Lokal disahkan. Saat itu Taiwan hanya memiliki dua kota besar (Taipei, Kaohsiung), sisanya adalah kabupaten. Struktur otonomi hsuan adat pegunungan diletakkan dalam Pasal 57 (kepala hsuan terpilih, perlu identitas adat)—struktur bersih.
+_Sumber populasi dan proporsi adat: Direktorat Administrasi Kependudukan Kementerian Dalam Negeri, November 2026[^13]._
 
-**25 Desember 2010**: Gelombang promosi lima kota besar pertama. Kabupaten Taipei naik status menjadi Kota Besar Taipei Baru, Kabupaten dan Kota Taichung bergabung naik status menjadi Kota Besar Taichung, Kabupaten dan Kota Tainan bergabung naik status menjadi Kota Besar Tainan, Kabupaten dan Kota Kaohsiung bergabung naik status menjadi Kota Besar Kaohsiung, ditambah Kota Taipei Besar, Kota Kaohsiung Besar asli, total lima kota besar[^18].
+Total populasi enam distrik kurang dari 39.000 jiwa, perbedaan antar distrik sangat besar: Fuxing lebih dari 13.000, Maolin kurang dari 2.000. Faktor perhitungan Pasal 83-7 tidak mencantumkan populasi dan luas wilayah secara terpisah[^26], apakah kedua faktor ini dimasukkan dan bagaimana dicerminkan dalam perhitungan bantuan oleh masing-masing kota, tergantung pada hasil perhitungan dan negosiasi masing-masing kota.
 
-Promosi pertama kali menimbulkan kontroversi "**hsuan adat pegunungan berubah menjadi distrik tunjukan**". Wulai dari Kota Besar Taipei Baru (Atayal), Heping dari Kota Besar Taichung (Atayal / Hakka / campuran Hoklo), Namasia dari Kota Besar Kaohsiung (Bunun / Tsou), Taoyuan (Bunun), Maolin (Rukai / Bunun)—total lima hsuan pegunungan adat karena promosi berubah menjadi distrik, kepala hsuan kehilangan status terpilih[^19].
+Pada hari yang sama, enam distrik juga memilih 50 orang wakil warga distrik: Fuxing dan Heping masing-masing 11 kursi, empat distrik lainnya masing-masing 7 kursi[^34]. Berdasarkan ketentuan yang diterapkan, dewan wakil warga distrik berhak menetapkan anggaran distrik[^35]. Di antara mereka, dewan wakil warga lima distrik pernah dihentikan pada pengubahan 2010.
 
-Saat itu ada kelompok masyarakat adat, anggota legislatif mengajukan perubahan hukum, tetapi karena waktu terbatas, kasus kompleks, urutan prioritas politik dan faktor lainnya, **tidak sempat menyelesaikan perubahan hukum sebelum promosi 2010 berlaku efektif**. Dari akhir 2010 hingga akhir 2014, lima distrik ini benar-benar mengalami periode transisi "kepala distrik tunjukan" hampir empat tahun.
+Enam pemenang dilantik 25 Desember, masa jabatan empat tahun, berdasarkan perhitungan hukum berlaku, ini akan menjadi masa jabatan penuh pertama yang sejak hari pertama menerapkan rumus baru. Buku anggaran masing-masing kota akan mencantumkan bantuan untuk tiap distrik, berapa banyak yang berasal dari rumus baru masih tergantung pada hasil perhitungan yang diumumkan masing-masing kota.
 
-**14 Januari 2014**: Dewan Legislatif melewatkan tiga pembacaan amandemen Hukum Sistem Pemerintahan Lokal, menambahkan Pasal 83-1 hingga 83-12, menciptakan sistem "Distrik Masyarakat Adat Kota Besar"[^5].
+Januari 2025, rumus belum berubah, kepala distrik Maolin Lo Wei-chih berbicara ke Televisi Masyarakat Adat tentang posisinya meminta dana ke atasannya: "Kadang-kadang kita minta uang harus lihat ekspresi wajah, ini dilemma politik yang terpaksa tunduk."[^23]
 
-**25 Desember 2014**: Taoyuan naik status menjadi kota besar, Distrik Fuxing Taoyuan pada saat yang sama menurut hukum baru menjadi Distrik Masyarakat Adat Kota Besar. Pada hari yang sama, Distrik Wulai Kota Besar Taipei Baru, Distrik Heping Kota Besar Taichung, tiga distrik Kaohsiung Besar (Namasia, Taoyuan, Maolin) juga secara resmi mengembalikan status terpilih.
+Lo Wei-chih terpilih kembali 2026, yang memilihnya adalah warga Maolin. Lai Wen-de 2012 bilang kepala distrik adalah pejabat penunjukan, condong ke pemerintah kota pun wajar. Ketentuan penunjukan kepala distrik oleh walikota, kini tidak berlaku untuk enam distrik ini[^36]. Kantor distrik yang ingin memperoleh bantuan tahun depan, tetap harus negosiasi dengan Pemerintah Kota Kaohsiung.
 
-**29 November 2014**: Malam sebelum promosi berlaku, enam Distrik Masyarakat Adat Kota Besar sesuai hukum baru menjalankan pemilihan kepala distrik dan perwakilan rakyat distrik pertama kali[^20]. Ini adalah **pemilihan pertama** dari tingkat "Distrik Masyarakat Adat Kota Besar".
+**Bacaan Lanjutan**:
 
-**2018, 2022, 2026**: Pemilihan putaran kedua, ketiga, keempat.
+- [Apa Itu Pemilu Serentak](/id/politics/nine-in-one-elections-explained) — Kepala distrik gunung masyarakat adat dan wakil warga distrik, adalah dua dari sembilan jabatan publik lokal yang dipilih pada hari yang sama.
+- [Sistem Anggota Dewan](/id/politics/city-councilor-system-taiwan) — Kewenangan, jumlah kursi, dan cara pengawasan pemerintah kota oleh anggota dewan kota madya dan kabupaten/kota.
+- [Penamaan Kembali Masyarakat Adat](/id/politics/indigenous-name-rectification) — Dari "saudara gunung" hingga tertulis dalam konstitusi sebagai "masyarakat adat", proses perjuangan suku untuk penamaan dan hak kolektif.
 
-Dari 1999 hingga 2014, kronologi ini menunjukkan satu hal—**hukum dapat dirusak oleh promosi, dan juga dapat diperbaiki oleh amandemen**. Amandemen 2014 bukan desain pendahuluan, adalah perbaikan retrospektif; bukan dorongan inisiatif pusat, adalah hasil bertahun-tahun advokasi dari kelompok masyarakat adat dan anggota legislatif masyarakat adat[^21].
+## Referensi
 
----
+## Sumber Gambar
 
-## Wulai: Distrik Masyarakat Adat Pertama Yang Dipromosikan
+- [Gedung Administratif Lama Kantor Distrik Fuxing](https://commons.wikimedia.org/wiki/File:Fusing_Township_Administration_Building_20080601.jpg)：Mnb (Wikipedia Bahasa Tionghoa)，1 Juni 2008，CC BY-SA 3.0
+- [Desa Taoyuan](https://commons.wikimedia.org/wiki/File:2023_Ngani,_Taoyuan_District,_Kaohsiung,_Taiwan_D.jpg)：Taiwankengo，8 Desember 2023，CC BY 4.0
+- [Lishan, Distrik Heping](https://commons.wikimedia.org/wiki/File:台中市和平區梨山-01.jpg)：De-Shao Liu (Terry850324)，13 Juli 2018，CC BY-SA 4.0
+- [Melihat Maolin dari Gunung Weiliao](https://commons.wikimedia.org/wiki/File:Maolin_viewed_from_Mount_Weiliao_February_2024.jpg)：Tiouraren (Y.-C. Tsai)，28 Februari 2024，CC BY-SA 4.0
 
-Untuk mengubah konsep hukum abstrak "Distrik Masyarakat Adat Kota Besar" menjadi konkret, dapat melihat Wulai.
+[^1]: [Studi Evaluasi Dampak Pembentukan 'Daerah Otonomi Masyarakat Adat' terhadap Kota Kaohsiung](https://research.kcg.gov.tw/upload/RelFile/Research/929/634913386307170490.pdf) — Penelitian yang dikomisi oleh Badan Penelitian dan Pertimbangan Kota Kaohsiung, Oktober 2012; lampiran wawancara Lai Wen-de, halaman cetak 197-199, diwawancarai pada 2 Juli 2012.
 
-Wulai terletak di ujung selatan Kota Besar Taipei Baru, berbatasan dengan Distrik Fuxing Taoyuan dan Hsuan Dataran Yilan, seluruh wilayah terletak di cabang Gunung Xueshan[^22]. Ketinggian dari lembah Sungai Nanshi 150 meter hingga sistem Gunung Lala di atas 1.500 meter, perbedaan ketinggian lebih dari 1.300 meter. Di wilayah ini ada lima kelompok sosial besar dari enam kelompok sosial Atayal, termasuk kelompok sosial Ququ, Fukshan, Xinxian, Zhongzhi, Wulai dan lainnya.
+[^2]: [Pusat Informasi Lingkungan: Kelompok Masyarakat Adat Menolak Lima Kecamatan Pegunungan Digabung ke Kota Madya](https://e-info.org.tw/node/61931) — Laporan 15 Desember 2010 tentang tuntutan di depan Yuan Legislatif sehari sebelumnya, mencantumkan lima kecamatan pegunungan dan pidato Xue Zhi-yong.
 
-Wulai pada 25 Desember 2010 berubah dari Hsuan Wulai menjadi Distrik Wulai, saat itu menurut Hukum Sistem Pemerintahan Lokal lama kepala distrik berubah ditunjuk. Dari 2010 hingga 2014, kepala Distrik Wulai ditunjuk oleh walikota Kota Besar Taipei Baru. Meskipun kepala distrik yang ditunjuk masih memiliki identitas Atayal (ini adalah pilihan politik pemerintah Kota Besar Taipei Baru pada waktu itu), tetapi **"pemilihan" kekuatan struktural ini** sudah diambil.
+[^3]: [Rilis Pers Kementerian Dalam Negeri: Rancangan Perubahan Sebagian Undang-Undang Sistem Pemerintahan Daerah Lolos Bacaan Ketiga](https://www.moi.gov.tw/News_Content.aspx?n=11421&s=138585) — Diterbitkan 14 Januari 2014, menjelaskan kondisi lima kecamatan pegunungan setelah perubahan status 2010 dan isi bab baru.
 
-Pada 25 Desember 2014, Wulai kembali menjadi tingkat "Distrik Masyarakat Adat Kota Besar", kepala distrik dan perwakilan rakyat distrik kembali terpilih[^23]. Pada 29 November 2014 diadakan pemilihan kepala distrik pertama kali.
+[^4]: [Pasal 58 Undang-Undang Sistem Pemerintahan Daerah](https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0040003&flno=58) — Basis Data Peraturan Nasional; syarat penunjukan Kepala Distrik oleh Walikota, pengangkatan Kepala Kecamatan Amts sebagai pegawai kepercayaan, serta batasan identitas masyarakat adat pegunungan.
 
-Majelis Perwakilan Rakyat Distrik Wulai memiliki 7 perwakilan rakyat distrik, sesuai Pasal 33 Hukum Sistem Pemerintahan Lokal paling sedikit 1 kursi perlindungan perempuan[^24]. Kompetisi partai setiap pemilihan menunjukkan fitur yang jelas—**proporsi kandidat tanpa parpol tinggi**, mirip ekologi pemilihan kepala kelurahan tetapi lebih ekstrem. Faksionisme dalam desa adat (kelompok sosial berbeda, gereja berbeda, garis keluarga kepala desa berbeda) memiliki pengaruh jauh lebih besar daripada parpol modern.
+[^5]: [Pasal 58-1 Undang-Undang Sistem Pemerintahan Daerah](https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0040003&flno=58-1) — Basis Data Peraturan Nasional; Wakil Rakyat Kecamatan sebelum perubahan status diangkat sebagai Anggota Dewan Pertimbangan Pemerintahan Distrik, dan ditetapkan sebagai jabatan tidak berupah.
 
-Pada Agustus 2015, Wulai mengalami kerusakan berat oleh Badai Sudile, air Sungai Nanshi meluap dan menghancurkan sebagian besar jalan penghubung dan toko jalanan, kantor distrik saat itu adalah pusat perintah garis depan pasca-bencana[^25]. Bencana ini menonjolkan peran kepala distrik dan perwakilan rakyat distrik dalam manajemen krisis modern—bukan hanya hal-hal desa adat tradisional, tetapi juga antarmuka dengan respons bencana, pemulihan pariwisata, permohonan anggaran, koordinasi lintas etnis.
+[^6]: [Studi Evaluasi Dampak Pembentukan 'Daerah Otonomi Masyarakat Adat' terhadap Kota Kaohsiung: Wawancara Yu De-fang](https://research.kcg.gov.tw/upload/RelFile/Research/929/634913386307170490.pdf) — Lampiran penelitian yang sama, halaman cetak 209, diwawancarai 10 Juli 2012, membahas perbaikan jalan dan wakil rakyat.
 
-Contoh Wulai menunjukkan satu hal—kepala Distrik Masyarakat Adat Kota Besar harus secara bersamaan menjadi **wakil desa adat, kepala administrasi lokal, koordinator lintas etnis**. Tiga identitas bertumpuk dalam satu posisi.
+[^7]: [Studi Evaluasi Dampak Pembentukan 'Daerah Otonomi Masyarakat Adat' terhadap Kota Kaohsiung: Wawancara Gao Yu](https://research.kcg.gov.tw/upload/RelFile/Research/929/634913386307170490.pdf) — Lampiran penelitian yang sama, halaman cetak 191, diwawancarai 3 Juli 2012, membahas politik kontraktor dan surat-menyurat elektronik.
 
----
+[^8]: [Studi Evaluasi Dampak Pembentukan 'Daerah Otonomi Masyarakat Adat' terhadap Kota Kaohsiung: Wawancara Chen Yu-mei](https://research.kcg.gov.tw/upload/RelFile/Research/929/634913386307170490.pdf) — Lampiran penelitian yang sama, halaman cetak 205, diwawancarai 15 Juli 2012, membahas kepuasan administrasi dan kekuasaan Kepala Distrik.
 
-## Namasia: Desa Bunun Yang Lahir Kembali Setelah Bencana Badai 88
+[^9]: [Pasal 83-2 Undang-Undang Sistem Pemerintahan Daerah](https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0040003&flno=83-2) — Basis Data Peraturan Nasional; Daerah Masyarakat Adat Pegunungan adalah badan otonomi daerah, mendirikan Dewan Perwakilan Penduduk Distrik dan Kantor Distrik, menerapkan peraturan kecamatan/kota.
 
-Jika Wulai mewakili masalah hukum promosi, maka Namasia mewakili tantangan ganda promosi ditumpuk dengan bencana.
+[^10]: [Pasal 83-4 Undang-Undang Sistem Pemerintahan Daerah](https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0040003&flno=83-4) — Basis Data Peraturan Nasional; menetapkan hari berakhirnya masa jabatan Walikota Madya Amts sebagai hari perubahan status, dan mengatur batas waktu pemilihan pertama.
 
-Namasia terletak di wilayah pegunungan di timur laut Kota Besar Kaohsiung, terdiri dari tiga kecamatan Maiya, Dakanuwa, Nanshaluo, dengan penduduk utama Bunun dan Tsou[^26]. Dulunya adalah Hsuan Sanmin (memperingati "Tiga Prinsip Rakyat" dari bapak pendiri Sun Yat-sen), pada 2008 berubah nama menjadi Hsuan Namasia, mengambil nama Sungai Nanzixiangxi lokal dalam bahasa Bunun "Namasia"—adalah nama dari pemuda dalam legenda Bunun yang berkorban untuk menyelamatkan keluarganya[^27].
+[^11]: [Kementerian Kesehatan dan Kesejahteraan: Daftar Kecamatan Masyarakat Adat Pegunungan dan Kecamatan Masyarakat Adat Dataran Rendah](https://www.mohw.gov.tw/dl-43099-1e66c710-951e-492c-afed-55b00d4ce67b.html) — Lampiran pedoman bantuan, mencantumkan satu per satu tiga puluh kecamatan pegunungan dan dua puluh lima kecamatan/kota masyarakat adat dataran rendah, enam daerah masyarakat adat pegunungan kota madya tercantum dalam daftar pegunungan.
 
-Pada 8 Agustus 2009, Badai Morakot merusak berat Taiwan selatan, Desa Xiaoling di Hsuan Jiaxian (Hsuan Xiaoling bukan Namasia, tetapi berdekatan geografis) hampir seluruh desa hilang; Namasia sendiri juga mengalami tanah longsor berskala besar, Kecamatan Nanshaluo hampir sepenuhnya hancur[^28]. Bencana ini mengubah struktur populasi Namasia, distribusi pemukiman, pola penghidupan.
+[^12]: [Pasal 57 Undang-Undang Sistem Pemerintahan Daerah](https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0040003&flno=57) — Basis Data Peraturan Nasional; Kepala Kecamatan/Kota dipilih oleh penduduk, masa jabatan empat tahun, dapat dipilih kembali untuk satu periode, Kepala Kecamatan Pegunungan dibatasi untuk masyarakat adat pegunungan.
 
-Pada 25 Desember 2010, Hsuan Namasia dengan penggabungan kabupaten dan kota Kaohsiung naik status menjadi Distrik Namasia Kota Besar Kaohsiung. Desa adat yang baru-baru ini pulih dari bencana, mengalami lagi perubahan dramatis tingkat administrasi—kepala hsuan berubah menjadi kepala distrik tunjukan, sistem anggaran diatur ulang, alur administrasi berubah sesuai pemerintah kota besar.
+[^13]: [Data Terbuka Direktorat Administrasi Kependudukan Kementerian Dalam Negeri: Jumlah Rumah Tangga per Desa/Kelurahan, Populasi Usia Tunggal](https://www.ris.gov.tw/rs-opendata/api/v1/datastore/ODRP013/11511) — Populasi per desa/kelurahan dan populasi masyarakat adat November 2026, angka enam distrik dihitung proporsi setelah menjumlahkan data desa/kelurahan.
 
-Pada 29 November 2014, Namasia menjalankan pemilihan kepala distrik Distrik Masyarakat Adat Kota Besar pertama kali[^29]. Maknanya bagi penduduk Namasia jauh melampaui teknis administrasi—**kekuatan keputusan rekonstruksi pasca-bencana kembali ke tangan desa adat sendiri**.
+[^14]: [Liberty Times: Wakil Penduduk Dataran Rendah Distrik Heping Mendaftar Calon Kepala Distrik](https://news.ltn.com.tw/news/politics/breakingnews/5561486) — Laporan 3 September 2026, serta mencantumkan pendapat Wu Tian-you dan surat petunjuk Kementerian Dalam Negeri yang dikutip Komisi Pemilihan Umum Kota Taichung.
 
-Majelis Perwakilan Rakyat Distrik Namasia memiliki 7 perwakilan, melintas kelompok Bunun dan Tsou. Koordinasi lintas etnis adalah kebiasaan dalam operasi distrik—misalnya bahasa pertemuan desa adat, pembagian wilayah tradisional, pilihan bahasa kebijakan pendidikan (bahasa Bunun, bahasa Tsou, bahasa Mandarin tiga bahasa), semua memerlukan negosiasi lintas etnis antara kepala distrik dan perwakilan rakyat[^30].
+[^15]: [Laporan Kajian Komite Internal Yuan Legislatif: Rancangan Perubahan Undang-Undang Sistem Pemerintahan Daerah](https://v2.ly.govapi.tw/bills/1030107070300100/doc_html) — Laporan kajian Januari 2014, memuat penjelasan usulan Yuan Eksekutif, usulan anggota, dan proses kajian.
 
-Contoh Namasia menunjukkan—ketegangan pemerintahan Distrik Masyarakat Adat Kota Besar, bukan hanya "koordinasi dengan pemerintah kota besar", lebih "**lintas etnis, lintas generasi, lintas trauma pasca-bencana**" koordinasi sintetis.
+[^16]: [Komisi Pemilihan Umum Pusat: Hasil Pemilihan Kepala Distrik Heping Kota Taichung Tahun 2026](https://vote.cec.gov.tw/2026-local/zh-TW/TD/66000002900000000.html) — Jumlah suara dan tingkat suara lima kandidat, Chen Wen-shu memperoleh 2.931 suara, tingkat suara 46,68%.
 
----
+[^17]: [Undang-Undang Dasar Masyarakat Adat Pasal 4](https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0130003&flno=4) — Basis Data Peraturan Perundangan Nasional; Pemerintah harus menjamin kedudukan setara dan pengembangan mandiri sesuai kehendak masyarakat adat, serta melaksanakan otonomi masyarakat adat.
 
-## Ketegangan Struktural
+[^18]: [Undang-Undang Sistem Daerah Pasal 83-3](https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0040003&flno=83-3) — Basis Data Peraturan Perundangan Nasional; Urusan otonomi distrik masyarakat adat pegunungan, di bidang keuangan berupa pengelolaan penerimaan dan pengeluaran keuangan serta pengelolaan dan pelaksanaan aset.
 
-Sistem desain Distrik Masyarakat Adat Kota Besar sudah berjalan dua belas tahun, telah mengakumulasi beberapa ketegangan struktural yang tidak sepenuhnya terselesaikan[^31]:
+[^19]: [Undang-Undang Sistem Daerah Pasal 20](https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0040003&flno=20) — Basis Data Peraturan Perundangan Nasional; Urusan otonomi kecamatan, kota, dan kota, di bidang keuangan tercantum terpisah pajak dan utang publik.
 
-**Konflik antara kehidupan perkotaan dan desa adat**: Kepala distrik harus menyeimbangkan antara "logika administrasi modern pemerintah kota besar" dan "logika kebiasaan tradisional pertemuan desa adat". Kantor distrik rapat menggunakan PowerPoint dan laporan anggaran Excel; pertemuan desa adat menggunakan bahasa adat, memiliki proses ritual, metode keputusan berbeda menurut kebiasaan etnis. Satu kepala distrik harus mahir dengan kedua sistem bahasa ini.
+[^20]: [Berita Resmi Lembaga Legislatif: Catatan Rapat Bersama 2 Juni 2025](https://v2.ly.govapi.tw/gazette_agenda_doc/1145601_00003/txt) — Catatan pidato Wu Li-hua, Kao Chin Su-mei, dan Wakil Menteri Keuangan Ruan Qing-hua mengenai Pasal 83-7.
 
-**Pembagian tanggung jawab antara Komisi Masyarakat Adat vs Pemerintah Kota Besar**: Bisnis masyarakat adat sebagian adalah tanggung jawab Komisi Masyarakat Adat Pusat (penetapan wilayah tradisional, subsidi budaya, promosi bahasa), sebagian adalah tanggung jawab pemerintah kota besar (infrastruktur dasar, kesejahteraan sosial, pendidikan), sebagian adalah tanggung jawab kantor distrik sendiri (pertemuan desa adat, kebiasaan tradisional). Batas tanggung jawab sering kabur—hal yang sama mungkin memiliki tiga lembaga berbicara tetapi tidak ada orang yang memiliki kekuatan keputusan final[^32].
+[^21]: [Berita Resmi Lembaga Legislatif: Catatan Rapat Bersama 19 Mei 2025](https://v2.ly.govapi.tw/gazette_agenda_doc/1145001_00009/txt) — Catatan diskusi Kao Chin Su-mei, Wu Szu-yao, Cheng Tien-tsai, Ruan Qing-hua, dan Liu Shih-fang mengenai cakupan data bantuan dan redaksi pasal.
 
-**Kesenjangan efek sebenarnya dari peraturan otonomi**: 6 distrik semua telah membuat rancangan peraturan otonomi ganda, tetapi yang benar-benar memiliki kekuatan hukum dan dapat dijalankan tidak banyak. Penyebab termasuk: konflik dengan Hukum Pelestarian Satwa Liar, Hukum Hutan, Hukum Taman Nasional, kekurangan tenaga pelaksanaan, anggaran tidak cukup, ketika konflik dengan hukum pusat posisi peraturan otonomi lebih rendah[^14].
+[^22]: [Versi Perubahan Undang-Undang Sistem Daerah Januari 2014](https://v2.ly.govapi.tw/law_contents?版本編號=04818:2014-01-14-修正) — Versi sejarah data hukum Lembaga Legislatif, dapat membaca faktor bantuan sebelum perubahan Pasal 83-7.
 
-**Keluaran penduduk dan kesenjangan kembali ke kampung**: 6 distrik menghadapi masalah umum keluaran pemuda. Populasi Distrik Maolin dari sekitar 2.000 orang saat promosi turun ke sekitar 1.800 orang tahun 2024; Namasia sekitar 3.000 orang; Taoyuan sekitar 4.300 orang[^10]. Keluaran pemuda berarti kumpulan kandidat untuk calon kepala distrik dan perwakilan rakyat distrik bertahun-tahun menyusut, warisan generasi pertemuan desa adat juga menghadapi tantangan.
+[^23]: [Televisi Masyarakat Adat: Tiga Kepala Distrik Masyarakat Adat Pegunungan Membahas Sumber Dana](https://news.ipcf.org.tw/153322) — Laporan 14 Januari 2025, mencatat pidato Lo Wei-chih, Kong Hsien-chieh, dan Tu Szu-wei.
 
-**Makna substansial kursi perlindungan perempuan**: Sesuai Pasal 33 Hukum Sistem Pemerintahan Lokal, paling sedikit satu perempuan dari setiap empat perwakilan rakyat distrik[^12]. Distrik dengan 7 perwakilan harus memiliki paling sedikit 1 kursi perempuan, 11 harus memiliki paling sedikit 2-3 kursi. Dalam operasi sebenarnya kursi perlindungan perempuan sering tepat mencapai minimum hukum, untuk terobosan ke "representasi substansial" masih ada jarak.
+[^24]: [Berita Resmi Lembaga Legislatif: Catatan Sidang Paripurna 21 November 2025](https://v2.ly.govapi.tw/gazette_agenda_doc/1149701_00004/txt) — Pidato diskusi luas Kao Chin Su-mei, serta pasal dan prosedur bacaan kedua dan ketiga Pasal 83-7.
 
-Ketegangan-ketegangan ini tidak akan hilang karena desain sistem sempurna—mereka adalah produk struktural dari "efek samping promosi + otonomi masyarakat adat + administrasi modern" tiga lapisan bertumpuk.
+[^25]: [Pers Kementerian Dalam Negeri: Perubahan Undang-Undang Sistem Daerah](https://www.moi.gov.tw/News_Content.aspx?n=4&s=333628) — Penjelasan perubahan 2025, termasuk penyesuaian bantuan perhitungan sumber dana distrik masyarakat adat pegunungan.
 
----
+[^26]: [Undang-Undang Sistem Daerah Pasal 83-7](https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0040003&flno=83-7) — Basis Data Peraturan Perundangan Nasional; Pasal berlaku yang diumumkan 3 Desember 2025, mencantumkan empat kategori faktor perhitungan dan ketentuan negosiasi.
 
-## Titik Pengamatan Tahun 2026
+[^27]: [Usulan 18 Orang Lu Hsien-yi: Draf Perubahan Sebagian Pasal Undang-Undang Sistem Daerah](https://v2.ly.govapi.tw/bills/202110080350000/doc_html) — Dokumen Hubungan Usulan Lembaga Legislatif, kolom penjelasan Pasal 83-7 menyatakan masalah hanya menghitung rata-rata berdasarkan penerimaan pajak.
 
-Kurang enam bulan sampai pemungutan suara 28 November 2026 pemilihan lokal gabungan. Ada beberapa indikator layak perhatian untuk pemilihan Distrik Masyarakat Adat Kota Besar:
+[^28]: [Komisi Pemilihan Umum Pusat: Hasil Pemilihan Kepala Distrik Wulai Kota New Taipei Tahun 2026](https://vote.cec.gov.tw/2026-local/zh-TW/TD/65000002900000000.html) — Jumlah suara dan tingkat suara setiap kandidat, Shih Chun-hsiung memperoleh 1.986 suara, tingkat suara 55,77%.
 
-**Penggantian 6 kepala distrik**: Sesuai Pasal 83-4 Hukum Sistem Pemerintahan Lokal, kepala distrik dapat dipilih kembali satu kali. Banyak kepala distrik yang sekarang sedang dalam titik kritis apakah dapat terus mencalonkan. Strategi pemilihan, afiliasi parpol, latar belakang generasi dari 6 kepala distrik Wulai, Fuxing, Heping, Namasia, Taoyuan, Maolin, ketika dikombinasikan akan mencerminkan keadaan keseluruhan politik basis masyarakat adat.
+[^29]: [Komisi Pemilihan Umum Pusat: Hasil Pemilihan Kepala Distrik Fuxing Kota Taoyuan Tahun 2026](https://vote.cec.gov.tw/2026-local/zh-TW/TD/68000001300000000.html) — Pemilihan tanpa lawan, satu-satunya kandidat Su Tso-hsi memperoleh 6.571 suara, kolom partai pendukung berupa non-partai.
 
-**Sekitar 50 perwakilan rakyat distrik penggantian**: Setiap pemilihan mempertahankan sekitar 49-50 orang. Proporsi perempuan, warna parpol, proporsi tanpa parpol, distribusi generasi, adalah indikator pengamatan konkret.
+[^30]: [Komisi Pemilihan Umum Pusat: Hasil Pemilihan Kepala Distrik Maolin Kota Kaohsiung Tahun 2026](https://vote.cec.gov.tw/2026-local/zh-TW/TD/64000003600000000.html) — Pemilihan tanpa lawan, satu-satunya kandidat Lo Wei-chih memperoleh 1.272 suara, kolom partai pendukung berupa non-partai.
 
-**Kompetisi parpol setiap distrik**: Pengamatan setiap pemilihan menunjukkan pola—tanpa parpol dominan, Partai Demokratik Progresif memiliki basis tertentu dalam isu masyarakat adat, Kuomintang masih memiliki fondasi tradisional pada kelompok adat tertentu (khususnya sistem adat pegunungan), parpol baru (Partai Kekuatan Waktu, Partai Rakyat Demokrasi) memiliki tata letak sporadis pada pemilih adat muda[^33]. Apakah tahun 2026 akan memecah atau melanjutkan pola ini?
+[^31]: [Komisi Pemilihan Pusat: Hasil Pemilihan Kepala Distrik Taoyuan Kota Kaohsiung Tahun 2026](https://vote.cec.gov.tw/2026-local/zh-TW/TD/64000003700000000.html) — Chen Defu memperoleh 737 suara, Zhang Zhicheng memperoleh 735 suara, keduanya berbeda 2 suara.
 
-**Proporsi perempuan**: Kursi perlindungan perempuan adalah minimum hukum. Secara aktual dapat tembus ke proporsi lebih tinggi (khususnya di tingkat kepala distrik, saat ini proporsi perempuan dari 6 kepala distrik masih rendah) layak lacak.
+[^32]: [Komisi Pemilihan Pusat: Hasil Pemilihan Kepala Distrik Namasia Kota Kaohsiung Tahun 2026](https://vote.cec.gov.tw/2026-local/zh-TW/TD/64000003800000000.html) — Pemilihan tidak berkontestan, satu-satunya calon Kong Xianjie memperoleh 1.778 suara, kolom partai pendukung berupa independen.
 
-**Pemuda adat kembali ke kampung terlibat pemilihan**: Tren baru diamati dalam beberapa tahun terakhir—pemuda adat yang menerima pendidikan tinggi di kota, memiliki pengalaman gerakan sosial atau organisasi nirlaba, secara bertahap kembali ke kampung untuk terlibat pemilihan kepala distrik atau perwakilan rakyat distrik[^34]. Batch kandidat ini biasanya umur 30-40 tahun, gaya pemilihan berbeda dari generasi tradisional 50-60 tahun (menggunakan media sosial, menekankan revitalisasi pengetahuan tradisional, koneksi lintas etnis, kolaborasi dengan kelompok lingkungan). Apakah tahun 2026 akan melihat lebih banyak kemenangan pemuda kembali ke kampung ini?
+[^33]: [CNA: Hasil Verifikasi Suara Kepala Distrik Taoyuan Kaohsiung Keluar](https://www.cna.com.tw/news/aloc/202612070260.aspx) — Dilaporkan pada 7 Desember 2026, Pengadilan Negeri Qiaotou menyelesaikan penghitungan ulang suara, Chen Defu tetap menang dengan selisih 2 suara.
 
-**Hubungan antara pertemuan desa adat dengan pemungutan suara pemilihan**: Banyak distrik pertemuan desa adat sebelum pemilihan akan mendiskusikan konsensus kandidat, mekanisme informal ini memiliki dampak substansial pada hasil pemilihan tetapi berada di luar hukum. Diskusi akademik dan desa adat sendiri tentang "**konsensus pertemuan desa adat vs otonomi pemungutan suara individual**" hubungan apakah akan muncul kemajuan baru pada 2026?
+[^34]: [Komisi Pemilihan Pusat: Hasil Pemungutan Suara Daerah Pemilihan Ke-1 Wakil Rakyat Distrik Fuxing Tahun 2026](https://vote.cec.gov.tw/2026-local/zh-TW/T6/68000011300000000.html) — Wakil rakyat distrik diumumkan per halaman daerah pemilihan, enam distrik total 16 daerah pemilihan, halaman ini untuk Daerah Pemilihan Ke-1 Distrik Fuxing, 5 kursi terpilih, total semua halaman 50 kursi.
 
-Titik pengamatan ini tidak akan membuat berita headline. Pemilihan Distrik Masyarakat Adat Kota Besar, total suara hanya beberapa puluh ribu, membentang empat kota besar, melintasi lima sistem masyarakat adat (Atayal, Bunun, Tsou, Rukai, ditambah campuran multi-etnis Heping). Sinyalnya lebih halus, tetapi untuk jalur jangka panjang otonomi masyarakat adat Taiwan adalah titik pengukuran kritis.
+[^35]: [Teks Lengkap Undang-Undang Sistem Daerah](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=A0040003) — Basis Data Peraturan Nasional; Pasal 33 mengatur batas atas jumlah kursi wakil berdasarkan perhitungan populasi, Pasal 37 mengatur dewan perwakilan rakyat desa/kota/kecamatan menetapkan anggaran, berlaku mutatis mutandis untuk distrik orang asli pegunungan.
 
----
-
-## Kesimpulan: Efek Samping Promosi, Respons Legislatif
-
-Kehadiran posisi Distrik Masyarakat Adat Kota Besar pada esensinya adalah **perbaikan legislatif terhadap "efek samping promosi"**.
-
-Ketika gelombang promosi lima kota besar pertama 2010, lima hsuan adat pegunungan berubah menjadi distrik tunjukan, hak otonomi hilang dengan teknisitas. Sebelum promosi Taoyuan keenam di akhir 2014, Dewan Legislatif dengan segera mengubah hukum menambahkan Pasal 83-1 hingga 83-12, mengembalikan struktur otonomi ini ke terpilih. Dari kekhilafan 2010 hingga perbaikan 2014, tengah-tengahnya adalah operasi politik empat tahun, advokasi kelompok masyarakat adat, negosiasi anggota legislatif.
-
-Setelah amandemen, kepala distrik dan perwakilan rakyat distrik dari 6 distrik kembali terpilih—Wulai (Atayal), Fuxing (Atayal), Heping (Atayal / Hakka / campuran Hoklo), Namasia (Bunun / Tsou), Taoyuan (Bunun), Maolin (Rukai / Bunun). 50 posisi, sekitar 50 ribu pemilih, 4 kota besar, 5 sistem masyarakat adat—ini adalah bagian paling sedikit dibicarakan tetapi paling kritis secara struktural dalam pemilihan Taiwan.
-
-Maknanya bukan dalam skala, tetapi dalam prinsip—**"promosi tidak bisa mengorbankan otonomi masyarakat adat" ini dituliskan konkret ke dalam hukum pada tingkat legislatif**.
-
-Amandemen Konstitusi Republik Tiongkok Pasal 10 menulis "Negara mengakui budaya beragam, dan secara aktif melindungi dan mengembangkan bahasa dan budaya masyarakat adat" "melindungi status dan partisipasi politik masyarakat adat"[^16]. Untuk janji konstitusi turun ke tingkat sistem pemerintahan lokal, memerlukan bukan hanya deklarasi, tetapi istilah konkret seperti Pasal 83-1 hingga 83-12.
-
-Pada 28 November 2026, kepala distrik dan 50 perwakilan rakyat distrik dari 6 distrik akan menerima pemeriksaan pemilih desa adat lagi. Kebanyakan orang Taiwan tidak akan memperhatikan pemilihan ini—tidak ada dalam fokus media, tidak ada di rapat besar, tidak ada di debat program opini.
-
-Tetapi pemilihan ini adalah otonomi masyarakat adat Taiwan, adalah praktik konkret "promosi tidak bisa setara dengan pencabutan", adalah ujung saraf paling akhir dari janji konstitusi budaya multi-etnis.
-
-Ini berjalan selama dua belas tahun. 2026 adalah awal dari empat tahun berikutnya.
-
----
-
-## Bacaan Lanjutan
-
-- [Hub Politik](/politics) — Pusat Pengetahuan Pilihan Politik Taiwan.md
-- [Pemilihan Lokal Gabungan 2026](/politics/2026 九合一選舉) — Sistem Lengkap dan Jadwal
-- [Apa itu Pemilihan Gabungan Sembilan](/id/politics/nine-in-one-elections-explained) — Diseksi "Gabungan Sembilan" Sembilan Jabatan
-- [Sistem Kepala Kelurahan](/id/politics/village-chief-system) — 7.748 Pemimpin Terpilih, Unit Politik Paling Dasar
-- [Sistem Anggota Dewan](/id/politics/city-councilor-system-taiwan) — Kekuatan dan Operasi Hukum Anggota Dewan Kota Besar dan Anggota Dewan Kabupaten/Kota
-- [Sistem Komisi Pemilihan Pusat](/id/politics/central-election-commission) — Desain Sistem Administrasi Pemilihan
-- [Demokratisasi](/id/history/taiwan-democratization-history) — Perjalanan Taiwan dari Otoritarian ke Demokrasi
-
----
-
-## Catatan Kaki
-
-[^1]: [Portal Jurnal Pemerintah — Pengumuman Promosi Kabupaten Taoyuan menjadi Kota Besar Taoyuan](https://gazette.nat.gov.tw/) — Pada 25 Desember 2014 Kabupaten Taoyuan naik status menjadi Kota Taoyuan, total kota besar Taiwan bertambah menjadi enam.
-
-[^2]: [Database Hukum Nasional — Hukum Sistem Pemerintahan Lokal Pasal 58](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=A0040003) — Kantor distrik kota besar dan kota adalah badan cabang pemerintah kota, menempatkan satu kepala distrik, ditunjuk oleh walikota sesuai hukum.
-
-[^3]: [Komisi Masyarakat Adat — Pengenalan Area Administrasi Masyarakat Adat](https://www.cip.gov.tw/) — Distribusi 30 hsuan kabupaten masyarakat adat seluruh Taiwan dan komposisi etnis.
-
-[^4]: [Dewan Legislatif — Catatan Rapat Komite Urusan Dalam Negeri Periode Kedelapan Sesi Keenam](https://www.ly.gov.tw/) — Proses Pemeriksaan Amandemen Hukum Sistem Pemerintahan Lokal 2013-2014 dan Catatan Petisi Kelompok Masyarakat Adat.
-
-[^5]: [Database Hukum Nasional — Hukum Sistem Pemerintahan Lokal Pasal 83-1 hingga 83-12](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=A0040003) — Status Hukum Distrik Masyarakat Adat Kota Besar, Pemilihan Kepala Distrik, Majelis Perwakilan Rakyat Distrik, Kekuatan Pembuatan Peraturan Otonomi dan Peraturan Lainnya.
-
-[^6]: [Departemen Urusan Dalam Negeri — Tinjauan Distrik Masyarakat Adat Kota Besar](https://www.moi.gov.tw/) — Data Administrasi 6 Distrik Masyarakat Adat Kota Besar Seluruh Taiwan.
-
-[^7]: [Kantor Distrik Wulai Kota Besar Taipei Baru — Pengenalan Keadaan Distrik](https://www.wulai.ntpc.gov.tw/) — Luas Distrik Wulai 321,13 kilometer persegi, data dasar populasi, lokasi geografis.
-
-[^8]: [Kantor Distrik Heping Kota Besar Taichung — Pengenalan Keadaan Distrik](https://www.heping.taichung.gov.tw/) — Luas Distrik Heping 1.037 kilometer persegi, adalah distrik administrasi terbesar Kota Besar Taichung.
-
-[^9]: [Pemerintah Kota Besar Kaohsiung — Pembagian Administrasi](https://www.kcg.gov.tw/) — Data Luas 38 Distrik Administrasi Kota Besar Kaohsiung, termasuk tiga Distrik Masyarakat Adat Kota Besar.
-
-[^10]: [Departemen Urusan Dalam Negeri — Laporan Statistik Populasi Bulanan Biro Registrasi Sipil](https://www.ris.gov.tw/) — Data Statistik Populasi Akhir 2024 Setiap Distrik Masyarakat Adat Kota Besar.
-
-[^11]: [Komisi Pemilihan Pusat — Data Pemilihan Pejabat Lokal Tahun 2022](https://www.cec.gov.tw/) — Hasil Pemilihan Putaran Ketiga Kepala Distrik Masyarakat Adat Kota Besar dan Perwakilan Rakyat Distrik.
-
-[^12]: [Database Hukum Nasional — Hukum Sistem Pemerintahan Lokal Pasal 33](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=A0040003) — Peraturan Kursi Perlindungan Perempuan Perwakilan Rakyat Setiap Tingkatan.
-
-[^13]: [Biro Audit — Laporan Audit Anggaran Keputusan Pemerintah Lokal](https://www.audit.gov.tw/) — Kasus Audit Anggaran Kantor Distrik Masyarakat Adat Kota Besar dan Analisis Struktur.
-
-[^14]: [Komisi Masyarakat Adat — Laporan Penelitian Peraturan Otonomi Masyarakat Adat](https://www.cip.gov.tw/) — Keadaan Pembuatan Peraturan Otonomi 6 Distrik Masyarakat Adat Kota Besar dan Analisis Kesenjangan Implementasi.
-
-[^15]: [Komisi Masyarakat Adat — Tinjauan Hsuan Kabupaten Masyarakat Adat](https://www.cip.gov.tw/) — Statistik Menyeluruh 30 Hsuan Kabupaten Masyarakat Adat (termasuk 6 Distrik Masyarakat Adat Kota Besar, 17 Kabupaten Pegunungan Adat Non-Kota Besar, 7 Hsuan Kabupaten Adat Dataran Non-Kota Besar).
-
-[^16]: [Database Hukum Nasional — Amandemen Konstitusi Republik Tiongkok Pasal 10](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=A0000002) — Pasal Dasar Budaya Multi-etnis, Bahasa dan Budaya Masyarakat Adat, Partisipasi Politik Masyarakat Adat.
-
-[^17]: [Departemen Urusan Dalam Negeri — Evolusi Hukum Sistem Pemerintahan Lokal](https://www.moi.gov.tw/) — Penetapan 1999, Promosi Lima Kota Besar 2010, Promosi Taoyuan dan Amandemen Pasal 83-1 2014 Kronologi Historis.
-
-[^18]: [Departemen Urusan Dalam Negeri — Data Promosi Lima Kota Besar](https://www.moi.gov.tw/) — Konten Reorganisasi Distrik Administrasi Promosi Lima Kota Besar 25 Desember 2010.
-
-[^19]: [Asosiasi Pengembangan Budaya Masyarakat Adat Republik Tiongkok — Penilaian Dampak Kebijakan Promosi terhadap Hsuan Adat](https://www.tipd.org.tw/) — Analisis Dampak Sosial Lima Hsuan Adat Pegunungan Berubah Menjadi Distrik Tunjukan Saat Promosi 2010.
-
-[^20]: [Komisi Pemilihan Pusat — Data Pemilihan Pejabat Lokal Tahun 2014](https://www.cec.gov.tw/) — Hasil Pemilihan Putaran Pertama Kepala Distrik Masyarakat Adat Kota Besar dan Perwakilan Rakyat Distrik (29 November 2014).
-
-[^21]: [Dewan Legislatif — Catatan Tanya Jawab Anggota Legislatif Masyarakat Adat](https://www.ly.gov.tw/) — Catatan Usulan dan Pidato Anggota Legislatif Masyarakat Adat Gao Jinsumei, Liao Guodong, Kong Wenji dan Lainnya mengenai Amandemen Hukum Sistem Pemerintahan Lokal 2013-2014.
-
-[^22]: [Wikipedia — Distrik Wulai](https://zh.wikipedia.org/wiki/%E7%83%8F%E4%BE%86%E5%8D%80) — Data Komprehensif Geografis, Sejarah, Populasi, Struktur Etnis Distrik Wulai.
-
-[^23]: [Kantor Distrik Wulai Kota Besar Taipei Baru — Kepala Distrik Setiap Generasi](https://www.wulai.ntpc.gov.tw/) — Data Perubahan Kepala Distrik Distrik Wulai dari Promosi hingga Pemulihan Pemilihan.
-
-[^24]: [Biro Urusan Sipil Pemerintah Kota Besar Taipei Baru — Data Majelis Perwakilan Rakyat Distrik](https://www.cab.ntpc.gov.tw/) — Konfigurasi Kursi Majelis Perwakilan Rakyat Distrik Wulai dan Kursi Perlindungan Perempuan.
-
-[^25]: [Biro Meteorologi Pusat — Catatan Badai Sudile](https://www.cwa.gov.tw/) — Catatan Meteorologi Badai Sudile 2015 yang Merusak Berat Wulai dan Catatan Bencana.
-
-[^26]: [Kantor Distrik Namasia Kota Besar Kaohsiung — Pengenalan Keadaan Distrik](https://namasia.kcg.gov.tw/) — Data Dasar Sejarah, Etnis (Bunun, Tsou), Lokasi Geografis Distrik Namasia.
-
-[^27]: [Komisi Masyarakat Adat — Pengumuman Perubahan Nama Hsuan Sanmin menjadi Hsuan Namasia](https://www.cip.gov.tw/) — Latar Belakang Sejarah dan Legenda Adat Perubahan Nama Hsuan Namasia Tahun 2008.
-
-[^28]: [Komite Promosi Rekonstruksi Pasca Badai Morakot Kantor Pemerintah Pusat — Catatan Rekonstruksi Pasca-Bencana Namasia](https://www.morakot.ndc.gov.tw/) — Keadaan Bencana Namasia Badai 88 2009 dan Rencana Rekonstruksi.
-
-[^29]: [Biro Urusan Sipil Pemerintah Kota Besar Kaohsiung — Data Distrik Masyarakat Adat Kota Besar](https://cabu.kcg.gov.tw/) — Data Administrasi dan Pemilihan Tiga Distrik Masyarakat Adat Kota Besar Kaohsiung (Namasia, Taoyuan, Maolin).
-
-[^30]: [Kantor Distrik Namasia — Peraturan Operasi Pertemuan Desa Adat](https://namasia.kcg.gov.tw/) — Mekanisme Operasi Pertemuan Desa Adat Lintas Bunun dan Tsou Distrik Namasia.
-
-[^31]: [Jurnal Riset Masyarakat Adat Taiwan — Penilaian Operasi Sepuluh Tahun Distrik Masyarakat Adat Kota Besar](https://www.airitilibrary.com/) — Penilaian Akademik Operasi Sistem 2014-2024 Enam Distrik Masyarakat Adat Kota Besar.
-
-[^32]: [Komisi Masyarakat Adat — Penelitian Pembagian Tanggung Jawab Hukum Dasar Masyarakat Adat dan Hukum Sistem Pemerintahan Lokal](https://www.cip.gov.tw/) — Diskusi Batas Tanggung Jawab Tiga Tingkatan Pusat, Kota Besar, Kantor Distrik.
-
-[^33]: [Komisi Pemilihan Pusat — Statistik Pemilihan Pejabat Lokal Setiap Generasi](https://www.cec.gov.tw/) — Kompetisi Parpol Setiap Pemilihan Distrik Masyarakat Adat Kota Besar dan Distribusi Perolehan Suara.
-
-[^34]: [Garis Depan Pemuda Masyarakat Adat — Laporan Survei Partisipasi Politik Pemerintahan Lokal Pemuda yang Kembali ke Kampung](https://www.facebook.com/IndigenousYouthFront/) — Laporan Observasi Pemuda Adat yang Kembali ke Kampung Terlibat Pemilihan Kepala Distrik dan Perwakilan Rakyat Distrik Tahun-tahun Terakhir.
-
----
-
-_Pembaruan Terakhir: 2026-05-27 — Bagian dari Seri Artikel Pemilihan Lokal Gabungan 2026_
+[^36]: [Pasal 83-8 Undang-Undang Sistem Daerah](https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0040003&flno=83-8) — Basis Data Peraturan Nasional; ketentuan Pasal 58 dan Pasal 58-1 tidak berlaku di distrik orang asli pegunungan.

@@ -23,10 +23,10 @@ author: 'Taiwan.md'
 featured: false
 readingTime: 10
 translatedFrom: 'Geography/台灣地圖怎麼讀.md'
-sourceCommitSha: '4b6d28c5'
-sourceContentHash: 'sha256:098044cbe17d84d6'
-sourceBodyHash: 'sha256:0dee5d4db7ae7893'
-translatedAt: '2026-05-13T01:07:52Z'
+sourceCommitSha: '458097278c'
+sourceContentHash: 'sha256:dfff558c852eb971'
+sourceBodyHash: 'sha256:760bca4c393acd07'
+translatedAt: '2026-12-24T08:04:08+00:00'
 lastVerified: 2026-04-07
 lastHumanReview: true
 ---
@@ -41,7 +41,7 @@ A map is a way of seeing. Who is drawing it, for whom, and what is deliberately 
 
 ## One Island, Two Names, Five Hundred Years of Shape
 
-What does Taiwan look like? Ask a Taiwanese person, and most will say: a sweet potato (番薯, bān-tsî in Taiwanese).[^2]
+What does Taiwan look like? Many people in Taiwan will say: a sweet potato (番薯, han-tsî in Taiwanese).[^2]
 
 The sweet potato metaphor is not only about shape. Early immigrants crossed the treacherous Black Water Channel to make a living in Taiwan, and the sweet potato was the easiest crop to survive: it could grow in poor soil, needed little water, and lay underground, safe from typhoons. Taiwanese people called themselves "sweet potato folk" (番薯仔), with an implicit meaning: we are as tough as sweet potatoes.[^2]
 
@@ -51,7 +51,7 @@ The older image is the whale. Classical Chinese writers called Taiwan "Kun Islan
 
 The sweet potato is a metaphor for survival. The whale is a metaphor for sovereignty. The same outline, interpreted differently depending on who is looking.
 
-By the numbers, Taiwan's main island stretches 394 kilometers north to south and 144 kilometers at its widest east-to-west, covering 35,808 square kilometers[^4] — roughly the size of the Netherlands, but two-thirds of it is mountains.
+By the numbers, Taiwan's main island stretches 394 kilometers north to south and 144 kilometers at its widest east-to-west, covering 35,808 square kilometers. The eastern two-thirds of the island is mostly mountainous.[^4]
 
 ## The Kangxi Half-Map
 
@@ -93,7 +93,7 @@ Taiwan's geography education divides the main island into five major landforms:[
 
 **Basins** account for roughly 11%. The Taichung Basin at 380 square kilometers is the largest; the Taipei Basin at 200 square kilometers is the best known; and the Puli Basin cluster is surrounded on all sides by mountains.
 
-Two-thirds mountains, one-third land for nine-tenths of the population. That ratio alone explains many things about Taiwan: why population density in the east is so low, why traffic is so congested in the west, why indigenous peoples mostly live in the mountains.
+The eastern two-thirds is mostly mountainous, while about nine in ten people live on the western plains.[^4] That distribution helps explain why the east is sparsely populated and why traffic is heavier in the west. At the end of 2025, 165,869 of Taiwan's 629,456 registered Indigenous people, about 26.4%, had household registrations in one of the 30 designated mountainous Indigenous districts.[^20][^21]
 
 ## The Line That Does Not Exist
 
@@ -142,7 +142,7 @@ From Lopo Homem's sheepskin map of 1554 to Google Maps on your phone in 2026, ev
 
 [^3]: [Born in Taiwan, how many stories of Taiwan and the whale have we heard? — Story Studio](https://storystudio.tw/article/gushi/whale-story-and-tw) — From the ancient name "Kun Island" to the whale imagery of the independence flag; Chen Gang-yi's artwork.
 
-[^4]: [Geography of Taiwan — Wikipedia (EN)](https://en.wikipedia.org/wiki/Geography_of_Taiwan) — Taiwan's basic geographical data: area 35,808 km², north-to-south 394 km, east-to-west 144 km.
+[^4]: [Geography of Taiwan — Wikipedia (EN)](https://en.wikipedia.org/wiki/Geography_of_Taiwan) — Taiwan's main island covers 35,808 km², measures 394 km north to south and 144 km east to west, and is mostly mountainous in its eastern two-thirds. The western plains are home to about 90% of the population.
 
 [^5]: [Kangxi Imperial Atlas — Wikipedia](https://zh.wikipedia.org/zh-tw/%E5%BA%B7%E7%86%99%E7%9A%87%E8%BC%BF%E5%85%A8%E8%A6%BD%E5%9C%96) — The 1708–1718 Jesuit survey ordered by the Kangxi Emperor; the historical circumstances and political significance of drawing only Taiwan's western half.
 
@@ -173,3 +173,7 @@ From Lopo Homem's sheepskin map of 1554 to Google Maps on your phone in 2026, ev
 [^18]: [Tsao Yung-ho — Wikipedia](https://zh.wikipedia.org/zh-hant/%E6%9B%B9%E6%B0%B8%E5%92%8C) — Self-taught Academia Sinica academician, proficient in eight languages, proposed the "Taiwan Island History" concept in 1990.
 
 [^19]: [Stepping onto the World Stage — Taiwan Panorama (EN)](https://www.taiwan-panorama.com/en/Articles/Details?Guid=72902122-4b8a-42d6-a8cd-ed66bdb3a601&CatId=7&postname=Stepping+onto+the+World+Stage-Taiwan+on+Old+Maps) — Wang Chia-hsiang's twenty-year tracking of Taiwan across world historical maps; "maps record how the world sees Taiwan."
+
+[^20]: [Council of Indigenous Peoples: Indigenous population statistics for December 2025](https://www.cip.gov.tw/zh-tw/news/data-list/6EBE68EA8288674E/8460768000536E29A4B571F18AE92066-info.html) — The district tables list population by place of household registration. The 30 designated mountainous Indigenous districts total 165,869 people.
+
+[^21]: [Ministry of the Interior: Indigenous population at the end of 2025](https://www.moi.gov.tw/News_Content.aspx?n=2&s=336847&sms=9009) — The nationwide registered Indigenous population was 629,456 at year-end.

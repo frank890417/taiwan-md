@@ -64,7 +64,7 @@ const halls: HallProse[] = [
       },
       {
         category: 'music',
-        text: "In 1933, Teng Yu-hsien's \"Longing for the Spring Breeze\" appeared, singing a young woman's heart in Taiwanese. In 1943, Takanori Kurosawa recorded the Bunun Pasibutbut at Kanding village in Taitung; in 1952 the recording was sent to the International Folk Music Council (IFMC), and only then did Western scholars take notice. [[🎵 Taiwan's sound]] runs from old tribal songs, the 898 songs banned under martial law, and campus folk songs, all the way to Mandopop and the Golden Melody Awards. Sangpuy singing in Puyuma, ABAO in Paiwan and Lee Chu-hsin in Taiwanese have each won Album of the Year, an award open to every language.",
+        text: "In 1933, Teng Yu-hsien's \"Longing for the Spring Breeze\" appeared, singing a young woman's heart in Taiwanese. In 1943, Takatomo Kurosawa recorded the Bunun Pasibutbut at Kanding village in Taitung; in 1952 the recording was sent to the International Folk Music Council (IFMC), and only then did Western scholars take notice. [[🎵 Taiwan's sound]] runs from old tribal songs, the 898 songs banned under martial law, and campus folk songs, all the way to Mandopop and the Golden Melody Awards. Sangpuy singing in Puyuma, ABAO in Paiwan and Lee Chu-hsin in Taiwanese have each won Album of the Year, an award open to every language.",
       },
     ],
   },

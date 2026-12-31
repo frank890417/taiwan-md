@@ -18,6 +18,11 @@
     已有就更新。沒給 --reason 時不動既有的 curationReason（舊 342 篇缺欄位，顯示預設「待查證」）
   - --set verified 會一併拿掉 curationReason（轉正後說明條不再顯示，留著就是過期欄位，
     curation-consistency 會 WARN）
+  - --set verified 要先過專業引用分門檻（2026-12-30 哲宇選 A、B 兩個都要，A＝分數當升等級的
+    門檻之一）：分數 ≥ 60 且計入來源 ≥ 10（數字住 census.py THRESHOLDS 的 verified_cite_*）。
+    沒過就不寫，列出分數；真的要轉（例：當事人官網為主的題目）加 --allow-low-citation，
+    並在 commit 訊息寫理由。分數只是門檻之一，🔎 仍要有逐條查證證據。
+    reports/design-professional-citation-score-2026-12-30.md §九
   - 文字級編輯，不重排 YAML；檔案不存在或無 frontmatter 一律 fail-loud 列出
 """
 
@@ -28,11 +33,21 @@ import re
 import sys
 from pathlib import Path
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from lib.article_health.census import THRESHOLDS, citation_gate, citation_summary  # noqa: E402
+
 VALID = {'verified', 'incubating'}
 REASONS = {'unverified', 'thin'}
 
 
-def process(path: Path, value: str, apply: bool, reason: str | None = None, keep_featured: bool = False) -> str:
+def verified_gate(body: str) -> str | None:
+    """🔎 的專業引用分門檻。過了回 None，沒過回原因。"""
+    return citation_gate({'citation': citation_summary(body)},
+                         'verified_cite_score', 'verified_cite_counted', THRESHOLDS)
+
+
+def process(path: Path, value: str, apply: bool, reason: str | None = None, keep_featured: bool = False,
+            allow_low_citation: bool = False) -> str:
     text = path.read_text(encoding='utf-8')
     if not text.startswith('---'):
         return 'NO_FRONTMATTER'
@@ -41,6 +56,12 @@ def process(path: Path, value: str, apply: bool, reason: str | None = None, keep
         return 'BROKEN_FRONTMATTER'
     fm = text[: end + 1]  # 含 opening --- 到 closing 前一行
     body = text[end + 1 :]  # 從 closing --- 行開始
+
+    already = re.search(rf'^curation:\s*{value}\s*$', fm, flags=re.M)
+    if value == 'verified' and not already and not allow_low_citation:
+        why = verified_gate(body)
+        if why:
+            return f'LOW_CITATION {why}'
 
     actions = []
     if re.search(r'^curation:', fm, flags=re.M):
@@ -87,6 +108,8 @@ def main():
     ap.add_argument('--limit', type=int, help='只處理前 N 檔（dry-run 抽檢用）')
     ap.add_argument('--keep-featured', action='store_true',
                     help='--set incubating 時不動 featured（精選文章補標用）')
+    ap.add_argument('--allow-low-citation', action='store_true',
+                    help='--set verified 時略過專業引用分門檻（理由寫進 commit 訊息）')
     args = ap.parse_args()
     if args.reason and args.value != 'incubating':
         ap.error('--reason 只能配 --set incubating')
@@ -111,7 +134,12 @@ def main():
             print(f'❌ MISSING  {t}')
             missing += 1
             continue
-        result = process(p, args.value, args.apply, args.reason, args.keep_featured)
+        result = process(p, args.value, args.apply, args.reason, args.keep_featured,
+                         args.allow_low_citation)
+        if result.startswith('LOW_CITATION'):
+            print(f'⛔ 專業引用分未過 🔎 門檻，沒寫入：{result[len("LOW_CITATION "):]}  {t}')
+            missing += 1
+            continue
         if result in ('NO_FRONTMATTER', 'BROKEN_FRONTMATTER'):
             print(f'❌ {result}  {t}')
             missing += 1

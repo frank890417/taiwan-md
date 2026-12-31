@@ -3,6 +3,7 @@
  * QinganOpen：5.10 還沒有答案的問題（openQuestions 全列）與資料來源表（sources 全列：機關、文件、連結）。
  * openQuestions 只有中文，英文版用 EN_DATA.open（依序對應）。
  */
+import { tx } from '../../../i18n/overlay';
 import { housingSub, EN_DATA } from '../../../i18n/housing-sub';
 import { fill } from '../../../utils/housing/format';
 import { DATA, agencyName, fmtPeriod } from '../../../utils/housing/data';
@@ -17,7 +18,9 @@ const S = T.qa.open;
 const q: any = DATA.qingan;
 const questions: string[] = isZh(lang)
   ? q.openQuestions
-  : q.openQuestions.map((x: string, i: number) => EN_DATA.open[i] ?? x);
+  : q.openQuestions.map((x: string, i: number) =>
+      tx(EN_DATA.open[i] ?? x, lang, x),
+    );
 const sources = Object.entries(q.sources) as [string, any][];
 ---
 

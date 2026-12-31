@@ -1,11 +1,13 @@
 #!/bin/bash
-# 出新版到 TestFlight（照 muse-pocket tools/testflight.sh 280f996 的流程）。在 MacBook Pro 上跑：
+# 出新版到 TestFlight（照 muse-pocket tools/testflight.sh 280f996 的流程）。有 Xcode 與 xcodegen 的 Mac 都能跑（MacBook Pro 或 Mac Studio）：
 #   bash apps/ios/tools/testflight.sh [--archive-only] [<packs 目錄>]
 # ① 內建三包＋網站樣式同步 ② Release archive（build 號＝時間）③ 匯出 ipa ④ App Store Connect API 金鑰上傳
 # 規矩：只開內部測試、不送審。金鑰只帶路徑與編號，不讀內容。
 set -euo pipefail
 cd "$(dirname "$0")/.."
 export DEVELOPER_DIR=/Applications/Xcode.app/Contents/Developer   # 27.1；命令列預設的 26.5 傳不了
+# 匯出 ipa 用的 rsync 要是系統那支：Homebrew 的 rsync 3.x 排在前面時，匯出會停在「Copy failed」（2026-12-29 Mac Studio 實測）
+export PATH="/usr/bin:$PATH"
 ARCHIVE_ONLY=0
 if [ "${1:-}" = "--archive-only" ]; then ARCHIVE_ONLY=1; shift; fi
 PACKS="${1:-}"

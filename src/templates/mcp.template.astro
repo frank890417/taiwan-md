@@ -15,12 +15,14 @@
  * developer-session surface). Real CLI source: `taiwanmd --help`; MCP server:
  * cli/src/lib/mcp-server.js.
  */
+import { txTree } from '../i18n/overlay';
 import Layout from '../layouts/Layout.astro';
 import { getLangFromUrl } from '../i18n/utils';
 import { MCP_CONTENT, type McpLang } from '../data/mcp-content';
 
 const lang = getLangFromUrl(Astro.url) as McpLang;
-const c = MCP_CONTENT[lang] ?? MCP_CONTENT['zh-TW'];
+const c =
+  MCP_CONTENT[lang] ?? txTree(MCP_CONTENT.en, lang, MCP_CONTENT['zh-TW']);
 
 // ── SHARED structural data (identical across languages) ────────────────────
 const oneLiner = 'claude mcp add taiwanmd -- npx -y taiwanmd mcp serve';

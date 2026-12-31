@@ -22,8 +22,8 @@ lastVerified: 2026-08-07
 lastHumanReview: false
 readingTime: 12
 translatedFrom: 'Economy/博客來.md'
-sourceCommitSha: '5e15a7d9d'
-sourceContentHash: 'sha256:204a3cf0ff763d30'
+sourceCommitSha: '5adc203bb1'
+sourceContentHash: 'sha256:0fe0aaeefa7c26b6'
 sourceBodyHash: 'sha256:70cf0c01c1c3b9f1'
 translatedAt: '2026-08-09T10:51:39+08:00'
 ---
@@ -34,7 +34,7 @@ El 14 de diciembre de 2000, la junta directiva de Seven-Eleven decidió adquirir
 
 ## Una librería en la frontera y la apuesta de Chang Tian-li
 
-En diciembre de 1995, el internet en Taiwán se encontraba en la era primitiva de las conexiones por módem. El público estaba acostumbrado a elegir y hojear libros en librerías físicas (como Kingstone o Eslite), y mantenía una desconfianza instintiva hacia la idea de «comprar libros en un mundo virtual invisible». En este contexto, el fundador Chang Tian-li fundó Books.com.<0xC2>.tw Digital Technology, que se lanzó oficialmente en 1996, convirtiéndose en la primera librería en línea de Taiwán[^1].
+En diciembre de 1995, el internet en Taiwán se encontraba en la era primitiva de las conexiones por módem. El público estaba acostumbrado a elegir y hojear libros en librerías físicas (como Kingstone o Eslite), y mantenía una desconfianza instintiva hacia la idea de «comprar libros en un mundo virtual invisible». En este contexto, el fundador Chang Tian-li fundó Books.com.tw Digital Technology, que se lanzó oficialmente en 1996, convirtiéndose en la primera librería en línea de Taiwán[^1].
 
 En sus inicios, con recursos extremadamente escasos, Books.com.tw tuvo que enfrentar dos grandes desafíos: la desconfianza de los consumidores hacia la seguridad de las transacciones en línea y los elevados y poco eficientes costes de distribución logística. En aquel entonces, no existían métodos de pago de terceros maduros, la penetración del pago con tarjeta en internet era bajísima y el servicio de mensajería de la oficina de correos presentaba altas tasas de devolución debido a la ausencia de destinatarios en sus domicilios. Durante sus primeros años, Books.com.tw sobrevivió con dificultad, entre pérdidas financieras y experimentación, apoyándose únicamente en su pasión por los libros y un sistema logístico propio.
 
@@ -106,7 +106,7 @@ La historia de Books.com.tw es, en esencia, un microcosmos del desarrollo de int
 
 - **[Empresas de Taiwán: Uni-President Enterprises](/es/economy/taiwan-enterprise-uni-president)** — La estrategia de expansión del Grupo Uni-President en todo el panorama minorista de Taiwán.
 - **[PX Mart (P\u02CA\u02CA Mart)](/es/economy/pxmart-supermarket)** — La competencia de canales desde una cooperativa de bienestar hasta el rey del retail.
-- **[Shopping Design](/culture/Shopping Design)** — Un medio que transforma el diseño en consumo cotidiano y estilo de vida.
+- **[Shopping Design](/es/culture/shopping-design/)** — Un medio que transforma el diseño en consumo cotidiano y estilo de vida.
 
 ## Referencias
 

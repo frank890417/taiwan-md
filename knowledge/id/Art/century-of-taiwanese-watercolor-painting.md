@@ -9,26 +9,34 @@ author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-05-13
 lastHumanReview: true
-curation: 'incubating'
-curationReason: 'thin'
+image: '/article-images/art/ni-chiang-huai-tianliao-river-1926.webp'
+imageCredit: '倪蔣懷 / Wikimedia Commons'
+imageLicense: 'Public domain'
+imageSource: 'https://commons.wikimedia.org/wiki/File:%E7%94%B0%E5%AF%AE%E6%B2%B3%E7%95%94.jpg'
 translatedFrom: 'Art/台灣水彩畫的百年流變.md'
-sourceCommitSha: '22286539e'
-sourceContentHash: 'sha256:0b51fe43b7a1bf00'
-sourceBodyHash: 'sha256:de90bfe09eb0461c'
-translatedAt: '2026-11-04T16:46:17.401272+00:00'
+sourceCommitSha: '2c1ee273ee'
+sourceContentHash: 'sha256:34b9e944111a5291'
+sourceBodyHash: 'sha256:54490c087f50f46d'
+translatedAt: '2026-12-25T01:48:05.883625+00:00'
 ---
 
-Kepadatan populasi pelajar cat air di Taiwan tergolong tertinggi di dunia, dan belakangan ini sering meraih prestasi di kompetisi cat air internasional. Dari kotak cat yang dibawa seorang guru Jepang pada masa pendudukan Jepang, hingga kini tiga asosiasi cat air nasional berdiri beriringan dan menggelar pameran cat air internasional tahunan, seni cat air Taiwan telah berjalan selama seratus tahun penuh.
+Kepadatan penduduk yang mempelajari cat air di Taiwan dapat dikatakan sebagai salah satu yang tertinggi di dunia, dengan pencapaian gemilang dalam berbagai kompetisi cat air internasional dalam beberapa tahun terakhir. Dari kotak pigmen yang dibawa oleh seorang guru Jepang pada masa penjajahan Jepang, hingga keberadaan tiga asosiasi cat air tingkat nasional saat ini yang masing-masing menyelenggarakan pameran cat air internasional setiap tahunnya, seni lukis cat air Taiwan telah menempuh perjalanan selama seratus tahun penuh.
 
-## Menabur Benih: Ishikawa Kinichirō dan Generasi Pertama (1907–1945)
+## Penaburan Benih: Ishikawa Kinichirō dan Generasi Pertama (1907–1945)
 
-Pada tahun 1907, pelukis cat air Jepang [Ishikawa Kinichirō](https://zh.wikipedia.org/wiki/石川欽一郎)（1871–1945） datang ke Taiwan untuk pertama kalinya, mengajar di Sekolah Bahasa Nasional Kantor Gubernur Jenderal Taiwan. Ia menganut cara pandang aliran Impresionis Barat, menganggap melukis langsung dari alam (sketsa) sebagai jalan menuju keindahan alam. Ishikawa tidak hanya mengajar teknik, ia mengajarkan siswanya untuk melihat Taiwan dengan mata mereka sendiri—pada era itu, dunia seni Taiwan masih didominasi oleh kaligrafi dan dekorasi kuil, sehingga bersedia memegang kuas cat air sudah merupakan semacam pemberontakan.
+Pada tahun 1907, pelukis cat air asal Jepang [Ishikawa Kinichirō](https://zh.wikipedia.org/wiki/石川欽一郎) (1871–1945) pertama kali datang ke Taiwan dan mengajar di Sekolah Bahasa Nasional Pemerintah Umum Taiwan. Ia mengadopsi cara pandang Impresionisme Barat, yang memandang sketsa langsung sebagai jalan untuk mengejar keindahan alam. Ishikawa tidak hanya mengajarkan teknik, ia juga mengajarkan murid-muridnya untuk melihat Taiwan dengan mata mereka sendiri—pada masa itu, dunia seni Taiwan masih didominasi oleh kaligrafi dan dekorasi kuil, sehingga kesediaan untuk mengangkat kuas cat air sudah merupakan sebuah bentuk pemberontakan.
 
-Ishikawa melahirkan generasi pertama pelukis gaya Barat Taiwan: [Ni Chiang-huai](https://en.wikipedia.org/wiki/Ni_Chiang-huai)（1894–1943） adalah salah satu pelukis cat air paling awal Taiwan, serta menjadi kolektor lokal pertama yang mendanai gerakan seni dengan uangnya sendiri; [Li Ze-fan](https://zh.wikipedia.org/wiki/李澤藩)（1907–1989） terkenal dengan pemandangan Hsinchu, membawa cat air ke dalam sistem pendidikan guru Taiwan; [Chen Cheng-po](https://zh.wikipedia.org/wiki/陳澄波)（1895–1947） meski terkenal karena lukisan minyaknya yang terpilih untuk Teiten, sketsa cat airnya pun gemilang, namun ia menjadi korban dalam Peristiwa 228.
+![Karya Ishikawa Kinichirō 《洋畫印象錄》](/article-images/art/ishikawa-yoga-inshoroku-book.webp)
+_《洋畫印象錄》 yang ditulis oleh Ishikawa Kinichirō selama masa tinggalnya di Taiwan, koleksi Zheng Shi-fan di Perpustakaan Daxian, Universitas Nanshan Nasional. Photo: [丘崈 / Wikimedia Commons](https://commons.wikimedia.org/wiki/File:%E3%80%8A%E6%B4%8B%E7%95%AB%E5%8D%B0%E8%B1%A1%E9%8C%84%E3%80%8B.jpg), CC0_
 
-Pada tahun 1927, Ishikawa bersama [Shiozuki Tōho](https://zh.wikipedia.org/wiki/鹽月桃甫)（1886–1954, guru seni SMA Taipei）、Gōhara Koto、Kinoshita Seigai、dan pelukis Jepang lainnya mendorong pendirian 「[Pameran Seni Taiwan](https://zh.wikipedia.org/wiki/臺灣美術展覽會)」（Taiwan Bijutsu Tenrankai, disingkat Taiten），setara dengan Teiten di Jepang sendiri，menjadi panggung pentas paling penting bagi pelukis Taiwan。[^1] Setelah Ishikawa pulang ke Jepang pada 1932，murid-muridnya mendirikan 「Iro-kai」（Persatuan Satu Pondok） berdasarkan nama pena (gō) sang guru，dan terus menggelar pameran tahunan。
+Ishikawa membina generasi pertama pelukis seni Barat di Taiwan: [Ni Jiang-huai](https://en.wikipedia.org/wiki/Ni_Chiang-huai) (1894–1943) adalah salah satu pelukis cat air paling awal di Taiwan, sekaligus kolektor lokal pertama yang menggunakan dana pribadinya untuk mendukung gerakan seni; [Li Tse-fan](https://zh.wikipedia.org/wiki/李澤藩) (1907–1989) terkenal dengan pemandangan Hsinchu dan membawa seni cat air ke dalam sistem pendidikan keguruan di Taiwan; [Chen Cheng-po](https://zh.wikipedia.org/wiki/陳澄波) (1895–1947), meskipun dikenal karena lukisan minyaknya yang terpilih dalam Pameran Kekaisaran (Teiten), sketsa cat airnya juga sangat luar biasa, namun ia gugur dalam Peristiwa 228.
 
-Pada 1934，delapan pelukis gaya Barat lokal—Liao Chi-chun、Chen Cheng-po、Yang San-lang、dan lainnya—mendirikan 「[Persatuan Seni Taiyang](https://zh.wikipedia.org/zh-tw/臺陽美術協會)」（Taiyō Bijutsu Kyōkai，disingkat Taiyang Bijutsu Kyōkai） di Taipei，menjadi organisasi seni inopposition pertama di Taiwan yang sepenuhnya dibentuk oleh pelukis lokal sendiri。Taiyang Bijutsu Kyōkai menggelar Pameran Taiyang (Taiyō-ten) setiap tahun，menciptakan dua jalur kompetisi bersebelahan dengan Taiten resmi，memberikan ruang pentas independen bagi seniman lokal tanpa bergantung pada sistem resmi Jepang。[^2]
+![Lukisan cat air Ni Jiang-huai tahun 1929 〈台北李春生紀念館〉](/article-images/art/ni-chiang-huai-li-chun-sheng-memorial-hall-1929.webp)
+_Ni Jiang-huai, 〈台北李春生紀念館〉, 1929, cat air, koleksi Museum Seni Taipei. Photo: [倪蔣懷 / Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Ni%5FChiang-huai%5F1929a%5FDadaocheng%5FTaipei.jpg), Public domain_
+
+Pada tahun 1927, Ishikawa bersama pelukis berkebangsaan Jepang lainnya seperti [Shiozuki Momofu](https://zh.wikipedia.org/wiki/鹽月桃甫) (1886–1954, guru seni di Sekolah Menengah Tinggi Taipei), H原 Kotō, dan Kinoshita Seiga, bersama-sama mendorong pendirian "[Taiwan Art Exhibition](https://zh.wikipedia.org/wiki/臺灣美術展覽會)" (Taiwan Art Exhibition/Teitai), yang setara dengan Pameran Kekaisaran di Jepang, dan menjadi panggung presentasi terpenting bagi para pelukis Taiwan. [^1] Setelah Ishikawa kembali ke Jepang pada tahun 1932, murid-muridnya mendirikan "Yiluhui" berdasarkan nama julukan gurunya, dan terus menyelenggarakan pameran setiap tahun.
+
+Pada tahun 1934, delapan pelukis seni Barat lokal termasuk Liao Chi-chun, Chen Cheng-po, dan Yang San-lang mendirikan "[Taiyang Art Association](https://zh.wikipedia.org/zh-tw/臺陽美術協會)" (Taiyang Meixie) di Taipei, yang merupakan kelompok seni independen pertama di Taiwan yang dibentuk sepenuhnya oleh para pelukis lokal. Taiyang Meixie mengadakan Pameran Taiyang setiap tahun, menciptakan persaingan dua jalur dengan pameran resmi pemerintah (Taiwan Art Exhibition), sehingga memberikan ruang presentasi mandiri bagi seniman lokal tanpa harus bergantung pada sistem resmi Jepang. [^2]
 
 ## Bermekaran: Dari Pasca-Perang hingga Kebangkitan Lokal (1945–1990)
 

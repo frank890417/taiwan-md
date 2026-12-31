@@ -10,10 +10,10 @@ featured: false
 lastVerified: 2026-03-19
 lastHumanReview: true
 translatedFrom: 'People/陳玉勳.md'
-sourceCommitSha: 'd0a3d68bdb'
-sourceContentHash: 'sha256:1991c8045c2f2c40'
-sourceBodyHash: 'sha256:ae4d7d2f8418495d'
-translatedAt: '2026-12-02T21:07:23+08:00'
+sourceCommitSha: 'b0586c5b9'
+sourceContentHash: 'sha256:dc19bc289d6ab6a5'
+sourceBodyHash: 'sha256:a2d899f5ea9e337d'
+translatedAt: '2026-12-26T09:25:05.347684+00:00'
 ---
 
 # 陳玉勳：台湾コメディ映画の温かな魔術師
@@ -58,7 +58,7 @@ translatedAt: '2026-12-02T21:07:23+08:00'
 
 『總鋪師』の成功は、台湾の伝統文化に対する深い掘り下げにある。陳玉勳はコメディの形式を用いて辦桌文化の精髄を表現し、若い観客に伝統技術の価値を認識させた。
 
-映画には楊祐寧（ヤン・ユーニン／シュー・ユーニン）や[林青霞](/ja/people/brigitte-lin-legendary-actress/)といったスター陣容が集結し、商業性と芸術性の間で良好なバランスを実現した。『總鋪師』は興行的な成功だけでなく、批評家からも高く評価された。
+楊祐寧（ヤン・ヨウニン）、夏于喬（キミ・シア）、林美秀（リン・メイシュウ）が主演した[^6]。『總鋪師』は興行的な成功だけでなく、批評家からも高く評価された。
 
 ## マジックリアリズム：『消失的情人節』
 
@@ -135,3 +135,5 @@ translatedAt: '2026-12-02T21:07:23+08:00'
 [^4]: 台北金馬映画祭、第32回金馬賞『熱帯魚』最優秀原案脚本、https://www.goldenhorse.org.tw/
 
 [^5]: 国家電影及視聴文化中心、台湾コメディ映画の発展の文脈、https://www.tfai.org.tw/
+
+[^6]: [Busan International Film Festival — Zone Pro Site: The Moveable Feast (2013)](https://www.biff.kr/kor/html/archive/arc_history_view.asp?kind=search&m_idx=10885&pyear=2013) — 2013年の映画祭プログラムに主要キャスト3名が掲載されている。

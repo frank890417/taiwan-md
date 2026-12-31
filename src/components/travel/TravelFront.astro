@@ -1,0 +1,67 @@
+---
+import photos from '../../data/travel/scene-photos.json';
+interface Props {
+  zh: boolean;
+  title: string;
+  label: string;
+}
+const { zh, title, label } = Astro.props;
+const photo = photos['pingxi-lantern-festival-2014'];
+const shortcuts = [
+  ['ten', '行前十件事', 'Before you go'],
+  ['entry', '查護照與入境', 'Check entry rules'],
+  ['getting-around', '從機場進城', 'Airport to Taipei'],
+  ['help', '找緊急電話', 'Emergency calls'],
+];
+---
+
+<header class="tv-front">
+  <div class="tv-intro">
+    <a class="tv-atlas" href={zh ? '/map/' : '/en/map/'}>
+      <img
+        src="/brand/tile/render/travel-lantern-256.webp"
+        width="44"
+        height="44"
+        alt=""
+      />
+      {zh ? '打開台灣地圖' : 'Explore the Taiwan map'}
+      <span aria-hidden="true">↗</span>
+    </a>
+    <h1>{title}</h1>
+    <p>
+      {
+        zh
+          ? '來台灣的第一個早上，留一點時間給早餐店。點份蛋餅，拿到飲料先別急著插吸管，看看封膜上寫了什麼。'
+          : 'On your first morning in Taiwan, order a danbing (egg crêpe) and a cup of tea. Before you poke the straw through the lid, look for the joke printed on top.'
+      }
+    </p>
+    <nav aria-label={label}>
+      {
+        shortcuts.map(([id, cn, en]) => (
+          <a href={`#${id}`}>
+            {zh ? cn : en}
+            <span aria-hidden="true">↓</span>
+          </a>
+        ))
+      }
+    </nav>
+    <slot />
+  </div>
+  <figure>
+    <img
+      src={photo.src}
+      alt={photo.alt[zh ? 'zh' : 'en']}
+      width={photo.w}
+      height={photo.h}
+      fetchpriority="high"
+    />
+    <figcaption>
+      {zh ? '平溪天燈節' : 'Pingxi Sky Lantern Festival'} · {photo.year}
+      <span
+        ><a href={photo.sourceUrl}>{photo.author}</a> · <a
+          href={photo.licenseUrl}>{photo.license}</a
+        ></span
+      >
+    </figcaption>
+  </figure>
+</header>

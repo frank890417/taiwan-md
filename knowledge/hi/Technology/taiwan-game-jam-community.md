@@ -13,9 +13,9 @@ lastHumanReview: true
 curation: 'incubating'
 curationReason: 'thin'
 translatedFrom: 'Technology/台灣Game-Jam社群.md'
-sourceCommitSha: '02a02dd2a7'
-sourceContentHash: 'sha256:f932c57f5b497190'
-sourceBodyHash: 'sha256:09023ab1d3d01f3b'
+sourceCommitSha: 'c700bb434'
+sourceContentHash: 'sha256:eebf80ffaf0fcf7a'
+sourceBodyHash: 'sha256:96ef34f6e50b8e4a'
 translatedAt: '2026-12-16T07:04:27.493049+00:00'
 ---
 
@@ -105,9 +105,9 @@ KUSO GAME JAM की इतिहास की कृतियाँ बेत�
 
 ### संबंधित विषय
 
-- **→ [ताइवान खेल उद्योग और डिजिटल मनोरंजन](/zh-tw/technology/台灣遊戲產業與數位娛樂)**
-- **→ [रेड कैंडल गेम्स](/zh-tw/technology/赤燭遊戲)**
-- **→ [ताइवान मुक्त स्रोत भावना](/zh-tw/technology/台灣開源精神)**
+- **→ [ताइवान खेल उद्योग और डिजिटल मनोरंजन](/hi/technology/taiwan-gaming-industry/)**
+- **→ [रेड कैंडल गेम्स](/hi/technology/red-candle-games/)**
+- **→ [ताइवान मुक्त स्रोत भावना](/hi/technology/taiwan-open-source-spirit/)**
 
 ---
 

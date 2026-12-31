@@ -1,103 +1,99 @@
 ---
-title: 'Lu Rou Fan (Riz au porc braisé taïwanais)'
-description: "Passant des cuisines des villages de militaires à celui de plat national, le Lu Rou Fan est le vecteur central de la mémoire culinaire populaire à Taïwan : appelé Lu Rou Fan au nord et Rou Zao Fan au sud, les méthodes de découpe et d'assaisonnement diffèrent, révélant une divergence artisanale derrière cette « guerre des noms » entre le nord et le sud. En 2011, une erreur de traduction dans la version anglaise du Guide Michelin l'attribuant à une origine du Shandong a déclenché un mouvement national pour rétablir sa véritable identité, consolidant ainsi le statut de ce plat populaire authentique."
+title: 'Le *lùròu fàn* de Taïwan'
+description: "Passé de la cuisine de rue à l'emblème national, le *lùròu fàn* est au cœur de la mémoire culinaire populaire : appelé *lùròu fàn* au nord et *ròuzào fàn* au sud, ses variantes révèlent une divergence technique."
 date: 2026-03-19
 category: 'Food'
-tags:
-  [
-    'Lu Rou Fan',
-    'Rou Zao Fan',
-    'Cuisine des villages militaires',
-    'Plat national',
-    'Différences nord-sud',
-  ]
+tags: ['lùròu fàn', 'ròuzào fàn', 'cuisine nationale', 'différences nord-sud']
 subcategory: '族群飲食'
 author: 'Taiwan.md'
 featured: true
 lastVerified: 2026-05-16
 lastHumanReview: true
 image: '/images/food/braised-pork-rice.jpg'
-imageAlt: 'Lu Rou Fan à Taichung'
+imageAlt: 'Lùròu fàn à Taichung'
 imageCredit: 'Wikimedia Commons, CC BY-SA'
 readingTime: 8
 translatedFrom: 'Food/台灣滷肉飯.md'
-sourceCommitSha: 'dba1a13f6'
-sourceContentHash: 'sha256:6170c025ca20811f'
-sourceBodyHash: 'sha256:41cfdb3eed2dcde1'
-translatedAt: '2026-10-15T23:09:04.836890+00:00'
+sourceCommitSha: '7112a42174'
+sourceContentHash: 'sha256:5a36fc731bb1c77f'
+sourceBodyHash: 'sha256:f37c98b31389a204'
+translatedAt: '2026-12-23T20:50:55+08:00'
 ---
 
-# Le riz au porc braisé de Taïwan
+# Le _lùròu fàn_ de Taïwan
 
-> **En 30 secondes :** Le riz au porc braisé (lurou fan) est le pilier de la mémoire culinaire populaire à Taïwan, né dans les cuisines des villages militaires après 1949. Au Nord, on dit « lurou fan » (riz au porc braisé) ; au Sud, « rouzao fan » (riz au porc haché) — préparation, taille de coupe et assaisonnement diffèrent : derrière cette guerre des noms se cache une bifurcation des techniques. En 2011, l'édition anglaise du Guide Michelin l'a mal traduit en « Shandong-style », attribuant une origine shandongaise — ce qui a déclenché une mobilisation nationale pour rectifier ; depuis, « le riz au porc braisé est un plat populaire authentiquement taïwanais » est devenu un consensus international.
+> **Résumé en 30 secondes :** Le _lùròu fàn_ est un pilier de la mémoire culinaire populaire de Taïwan. Appelé « _lùròu fàn_ » au nord et « _ròuzào fàn_ » au sud, ses méthodes de préparation, sa découpe et son assaisonnement diffèrent — cette guerre de noms entre le nord et le sud cache en réalité une divergence des savoir-faire culinaires. En 2011, la version anglaise du Guide Michelin l'a erronément attribué à la province du Shandong en Chine, ce qui a poussé le gouvernement de la ville de Taipei à mener une campagne pour rétablir son nom correct[^3].
 
-![Riz au porc braisé à Taichung](/images/food/braised-pork-rice.jpg)
-_Crédit photo : [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Braised_pork_rice_in_Taichung.jpg) | CC BY-SA | Photographe inconnu_
+![Lùròu fàn à Taichung](/images/food/braised-pork-rice.jpg)
+_Source de l'image : [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Braised_pork_rice_in_Taichung.jpg) | CC BY-SA | Photographe inconnu_
 
-Un bol de riz au porc braisé est un vecteur de la mémoire collective du peuple taïwanais. Ce plat en apparence modeste a pourtant écrit un chapitre mémorable de l'histoire culinaire de Taïwan. Né dans les cuisines des villages militaires après 1949, il s'est progressivement imposé comme un mets national à travers toute l'île, allant jusqu'à déclencher une véritable guerre Nord-Sud autour de sa « légitimité »[^1].
+Un bol de _lùròu fàn_ est un vecteur de la mémoire collective du peuple taïwanais. Ce plat, d'apparence simple, a marqué l'histoire culinaire de Taïwan de manière indélébile. On en trouve dans tout le pays, et même son nom ainsi que sa recette font l'objet de débats passionnés[^1].
 
-## La guerre des noms : riz au porc braisé contre riz au porc haché
+## Guerre des noms : _lùròu fàn_ vs _ròuzào fàn_
 
-L'une des querelles gastronomiques les plus fascinantes de Taïwan concerne le nom même de ce plat. Les habitants du Nord insistent pour l'appeler « riz au porc braisé » (滷肉飯), tandis que ceux du Sud estiment qu'il devrait s'appeler « riz au porc haché » (肉燥飯)[^2]. Derrière cette différence de vocabulaire se cache une divergence radicale de préparation.
+L'un des débats gastronomiques les plus intéressants à Taïwan concerne le nom de ce plat. Les habitants du nord insistent pour l'appeler « _lùròu fàn_ », tandis que ceux du sud soutiennent qu'il s'agit de « _ròuzào fàn_ »[^2]. Derrière cette différence terminologique se cache une distinction fondamentale dans la méthode de préparation.
 
-Dans le Nord, le riz au porc braisé est préparé avec de la poitrine de porc avec la peau, coupée en morceaux relativement gros, puis mijotés lentement dans une sauce à base de sauce soja, de sucre candi et de vin de riz. Les morceaux, alternant gras et maigre, libèrent une riche gélatine lors de la cuisson prolongée, formant une sauce onctueuse et épaisse. Dans le Sud, le riz au porc haché privilégie une viande coupée plus finement, parfois hachée, avec un assaisonnement plus léger et une plus grande attention portée au parfum de l'oignon frit (紅蔥頭).
+Le _lùròu fàn_ du nord utilise traditionnellement de la poitrine de porc avec la peau, coupée en morceaux relativement larges, mijotée lentement avec de la sauce soja, du sucre cristallisé et du vin de riz. La cuisson prolongée des morceaux de viande alternant gras et maigre libère une riche gélatine qui forme une sauce onctueuse. À l'inverse, le _ròuzào fàn_ du sud préfère une viande hachée plus finement, parfois même en petits morceaux, avec un assaisonnement plus léger mettant l'accent sur l'arôme des échalotes rouges (_hóngcōngtóu_).
 
-Cette guerre Nord-Sud n'a pas de réponse définitive, mais elle illustre parfaitement la diversité de la culture culinaire taïwanaise. Le « Concours du riz au porc braisé » organisé en 2011 par la municipalité de Taipei en est une manifestation concète de cette fierté régionale.
+Cette « guerre » entre le nord et le sud n'a pas de réponse unique ; elle est plutôt le témoin de la diversité culturelle culinaire de Taïwan. Le « Concours de _lùròu fàn_ » organisé par la municipalité de Taipei en 2011 illustre parfaitement cette fierté régionale.
 
-## L'erreur du Guide Michelin 2011 sur l'« origine shandongaise »
+## L'incident Michelin de 2011 : l'erreur de l'origine shandongienne
 
-Dans l'histoire du riz au porc braisé, l'épisode le plus célèbre reste la controverse suscitée en 2011 par la version anglaise du _Guide Michelin : Taïwan — Guide vert_. Le guide traduisait le plat par « Lu (Shandong-style) Meat Rice » et affirmait dans sa description qu'il était originaire du Shandong, en Chine. [^3]
+L'épisode le plus célèbre de l'histoire du _lùròu fàn_ est la controverse déclenchée en 2011 par la version anglaise du _Guide Michelin : Taiwan Green Guide_. À la page 42, l'article mentionnait le « _lǔròu fàn_ » en affirmant que son origine provenait de la province du Shandong, en Chine.[^3]
 
-Cette erreur provenait d'une confusion entre le caractère « 滷 » (braiser) et le caractère « 魯 » (cuisine Lu, c'est-à-dire la cuisine du Shandong), couramment utilisé dans le langage populaire. Le « 魯 » étant l'abréviation de la province du Shandong, les réducteurs avaient fait un rapprochement erroné. L'incident provoqua une vive réaction de la société taïwanaise. Le maire de Taipei de l'époque, Hao Longbin, déclara publiquement que « le riz au porc braisé est un mets authentiquement taïwanais, issu du peuple », et exigea une correction de la part du Guide Michelin. Cette affaire devint un jalon important dans l'affirmation de l'identité culinaire propre de Taïwan.
+Cette erreur provient probablement d'une confusion entre le caractère « _lù_ » (mijoter) et le terme « _lǔ_ » associé à la cuisine du Shandong (_lǔcài_). Comme « _lǔ_ » est l'abréviation de la province du Shandong, l'auteur a fait un rapprochement erroné. Le maire de Taipei de l'époque, Hao Lung-bin, a qualifié cela de « malentendu » et a entrepris de promouvoir le nom correct, envisageant même d'utiliser la prononciation taïwanaise pour la transcription anglaise[^6].
 
-## Origine dans les villages militaires et mémoire populaire
+## Tables des villages de militaires et mémoire populaire
 
-L'origine du riz au porc braisé remonte à la culture des villages militaires (眷村) après 1949. À cette époque, un grand nombre de familles de militaires s'installèrent à Taïwan et, confrontées à des difficultés économiques, durent préparer des repas nourrissants avec les ingrédients les moins chers possibles. Le porc étant relativement abordable, accompagné de riz blanc, il suffisait à nourrir toute une famille.
+Nous n'avons pas de sources historiques fiables sur l'origine exacte du _lùròu fàn_. Après 1949, l'arrivée massive de familles de militaires à Taïwan a imposé une cuisine économique face à la précarité. Le porc étant relativement abordable, combiné au riz blanc, il permettait de nourrir une famille entière.
 
-Les mères de ces villages combinèrent les techniques culinaires de leur région d'origine avec les ingrédients locaux taïwanais, développant ainsi une recette de porc braisé unique. Elles utilisaient de la couenne de porc pour enrichir la gélatine, du sucre candi pour rehausser la douceur, et un feu vif pour réduire la sauce et intensifier sa couleur. Ces gestes en apparence simples recelaient en réalité un savoir-faire culinaire profond.
+Les mères dans les villages de militaires (_juàncūn_) ont fusionné leurs techniques culinaires d'origine avec les ingrédients locaux de Taïwan pour développer une méthode unique de braisage. Elles utilisaient la peau de porc pour enrichir le plat en gélatine, le sucre cristallisé pour la douceur, et réduisaient la sauce à feu vif pour obtenir une couleur plus profonde. Ces techniques simples cachent en réalité une grande sagesse culinaire.
 
-Avec la démolition progressive des villages militaires, ces savoir-faire se répandirent dans toute l'île. De nombreux établissements emblématiques de riz au porc braisé peuvent retracer leurs racines jusqu'à ces communautés. Par exemple, le riz au porc braisé servi par la patronne du restaurant Liu Shandong Beef Noodles à Taipei conserve une forte saveur shandongaise.
+Avec la démolition progressive des villages de militaires, ces savoir-faire se sont diffusés partout sur l'île. Par exemple, le _lùròu fàn_ servi par la propriétaire du restaurant de [牛肉麵](/fr/food/beef-noodle-soup/) Liu Shāndōng à Taipei conserve un goût prononcé rappelant le Shandong.
 
 ## La controverse du « plat national » en 2011
 
-En 2011, un débat sur le « plat national de Taïwan » captiva l'attention de toute l'île. À l'initiative d'un média, un vote fut organisé : le riz au porc braisé l'emporta face à des concurrents de taille comme le [bœuf nouilles](fr/Food/beef-noodle-soup/) et l'[omelette aux huîtres](fr/Food/oyster-omelet/), remportant le titre honorifique de « plat national ». Ce résultat déclencha une controverse animée. Ses partisans estimaient que le riz au porc braisé représentait le mieux la culture populaire taïwanaise, tandis que ses détracteurs remettaient en question ses origines historiques.
+En 2011, un débat sur le titre de « plat national taïwanais » a captivé l'île. Un média avait lancé un vote où le _lùròu fàn_ l'avait emporté face à des concurrents de taille comme le [牛肉麵](/fr/food/beef-noodle-soup/) ou l'[蚵仔煎](/fr/food/oyster-omelet/), recevant ainsi l'honneur du « plat national ». Ce résultat a suscité une vive polémique : ses partisans affirmaient qu'il représentait le mieux la culture populaire taïwanaise, tandis que ses détracteurs questionnaient ses racines historiques.
 
-Le cœur du débat portait sur la définition même de la « représentativité ». Bien que le riz au porc braisé soit né parmi les immigrants de Chine continentale, après plusieurs décennies d'adaptation locale, il s'est profondément intégré dans le quotidien des Taïwanais. On le trouve sur les stands de rue, dans les supérettes, dans les restaurants gastronomiques comme sur les tables familiales. Cette accessibilité et cette proximité avec le peuple lui confèrent indéniablement les qualités d'un « mets national ».
+Le cœur de la controverse résidait dans la définition même de la « représentativité ». Bien que le _lùròu fàn_ soit issu des migrants venus de Chine continentale, il s'est profondément intégré au quotidien des Taïwanais après des décennies d'adaptation locale. On le trouve partout : stands de rue, supérettes, restaurants gastronomiques et tables familiales. Cette omniprésence lui confère indéniablement les caractéristiques d'une « cuisine nationale ».
 
-En définitive, cette controverse n'apporta pas de réponse tranchée, mais elle encouragea la société taïwanaise à réfléchir à son identité culinaire. Qu'est-ce que la saveur taïwanaise ? Une cuisine autochtone au lignage pur, ou une cuisine née de fusions et d'évolutions ? L'exemple du riz au porc braisé nous enseigne que l'identité culturelle est rarement une question binaire.
+En fin de compte, ce débat n'a pas apporté de réponse définitive, mais il a encouragé la société taïwanaise à réfléchir sur son identité culinaire. Qu'est-ce que le « goût taïwanais » ? Est-ce la cuisine pure des autochtones, ou une cuisine issue de l'évolution et du métissage ? Le cas du _lùròu fàn_ nous enseigne que l'identité culturelle n'est pas un choix binaire.
 
-## Mondialisation et rayonnement culturel
+## Mondialisation et exportation culturelle
 
-Ces dernières années, le gouvernement taïwanais a commencé à promouvoir un « Festival du riz au porc braisé de Taïwan », espérant faire rayonner la culture culinaire taïwanaise à l'international grâce à ce mets national[^5]. Dans les restaurants taïwanais de Los Angeles, Tokyo, Singapour ou Melbourne, le riz au porc braisé taïwanais gagne progressivement en notoriété au sein des communautés chinoises d'outre-mer.
+Ces dernières années, le gouvernement taïwanais a commencé à promouvoir le « Festival du _lùròu fàn_ de Taïwan », espérant faire découvrir la culture culinaire de l'île à l'international via ce plat emblématique[^5]. Dans les restaurants taïwanais de Los Angeles, Tokyo, Singapour ou Melbourne, le _lùròu fàn_ gagne en notoriété auprès de la diaspora chinoise à l'étranger.
 
-Ces restaurants taïwanais à l'étranger proposent souvent le riz au porc braisé comme plat phare, accompagné d'autres spécialités taïwanaises. Fait intéressant, la controverse sur l'« authenticité » est bien moins virulente à l'étranger : les saveurs du Nord et du Sud coexistent souvent, laissant le libre choix au client. [^4]
+Ces établissements proposent souvent le _lùròu fàn_ comme l'un de leurs plats signatures, accompagné d'autres spécialités taïwanaises. Curieusement, les débats sur « l'authenticité » y sont moins intenses qu'à Taïwan : les saveurs du nord et du sud coexistent souvent, laissant le choix aux clients.[^4]
 
-L'internationalisation du riz au porc braisé se heurte aussi au défi de l'adaptation locale. Au Japon, certains établissements ajoutent du zeste de yuzu ; aux États-Unis, certains restaurants proposent une version végétarienne. Ces variations, bien qu'éloignées de la « tradition », témoignent de la capacité d'adaptation et de l'inclusivité de la culture culinaire taïwanaise.
+L'internationalisation du _lùròu fàn_ fait aussi face au défi de l'adaptation locale. Au Japon, certains établissements ajoutent des zestes de yuzu pour l'assaisonnement ; aux États-Unis, certains restaurants proposent des versions végétariennes. Bien que ces variations s'éloignent de la « tradition », elles reflètent l'inclusivité et la capacité d'adaptation de la culture culinaire taïwanaise.
 
-## Évolution contemporaine et innovations
+## Évolutions contemporaines et innovation
 
-Aujourd'hui, le riz au porc braisé dépasse largement la recette traditionnelle. Certains restaurants proposent des versions « premium », utilisant des ingrédients haut de gamme comme du bœuf wagyu ou du porc noir ; d'autres misent sur une approche plus saine, réduisant les matières grasses et augmentant la part de légumes.
+Aujourd'hui, le _lùròu fàn_ ne se limite plus aux recettes traditionnelles. Certains restaurants proposent des versions « premium » utilisant des ingrédients de luxe comme le bœuf Wagyu ou le porc noir ; d'autres adoptent une approche santé en réduisant les graisses et en augmentant la part de légumes.
 
-Le riz au porc braisé micro-ondable des supérettes est le reflet de la vie moderne. Bien que sa saveur ne puisse rivaliser avec une préparation artisanale, sa praticité reste un atout irremplaçable. Cette version industrialisée a, d'une certaine manière, élargi l'influence de ce plat.
+Le _lùròu fàn_ micro-ondable des supérettes est un reflet fidèle de la vie moderne. Bien que son goût ne puisse égaler celui d'une préparation artisanale, sa commodité est un avantage irremplaçable. Cette version industrialisée a, d'une certaine manière, étendu l'influence du plat.
 
-Plus fascinant encore est l'émergence d'une version « branchée » du riz au porc braisé. De nouveaux restaurants reconditionnent le plat avec un dressage soigné et une décoration à l'esthétique raffinée, attirant une clientèle jeune. Bien que certains critiquent cette approche comme étant affectée, elle permet à un plat traditionnel de trouver une nouvelle génération de consommateurs.
+Le phénomène le plus intéressant est l'apparition de la version « hipster » (_wénqīng_). Certains nouveaux restaurants repackagent le _lùròu fàn_ avec un dressage raffiné et une décoration artistique pour attirer les jeunes générations. Bien que certains critiquent cette approche comme étant superficielle, elle permet à ce plat traditionnel de trouver de nouveaux consommateurs.
 
-De la nostalgie d'une grand-mère de village militaire au déjeuner réconfortant d'un employé de bureau, jusqu'à la première découverte de Taïwan pour un touriste, chaque bol de riz au porc braisé porte une version différente de la mémoire. Ce plat en apparence simple est en réalité un miroir des mutations de la société taïwanaise et un vecteur concret d'identité culturelle.
+De la nostalgie des mères dans les villages de militaires au déjeuner réconfortant des travailleurs, jusqu'à la première expérience des touristes, chaque bol de _lùròu fàn_ porte une version différente de la mémoire. Ce plat apparemment simple est en réalité un microcosme des mutations sociales de Taïwan et un support concret de l'identité culturelle.
 
-## Pour aller plus loin
+## Lectures complémentaires
 
-- [Bœuf nouilles](/fr/food/beef-noodle-soup) — Autre mets national introduit à Taïwan par les migrants de 1949, partageant avec le riz au porc braisé l'héritage des villages militaires
-- [Culture du petit-déjeuner taïwanais](/fr/food/taiwan-breakfast-culture) — De la galette farcie aux burgers et boulettes de riz, une autre facette de la fusion alimentaire taïwanaise
-- [Repli du gouvernement nationaliste et reconstruction d'après-guerre](/fr/history/kmt-government-relocation-and-postwar-reconstruction) — Le contexte historique de la naissance du riz au porc braisé : la recomposition alimentaire après le repli de 1,2 million de militaires et civils
+- [Aperçu de la gastronomie taïwanaise](/food/台灣美食總覽) — Une carte complète, des autochtones au Michelin : pourquoi le _lùròu fàn_ est le dénominateur commun de l'alimentation à Taïwan.
+- [牛肉麵](/food/牛肉麵) — Un autre plat national souvent associé aux souvenirs des villages de militaires.
+- [Culture du petit-déjeuner taïwanais](/food/台灣早餐文化) — Des _shāobǐng yóutiáo_ aux burgers de riz, une autre facette du métissage culinaire à Taïwan.
+- [Déplacement du gouvernement national et reconstruction d'après-guerre](/history/國民政府遷台與戰後重建) — Le contexte historique de la naissance du _lùròu fàn_, lié au déplacement de 1,2 million de personnes vers le sud.
 
 ## Références
 
-[^1]: [Wikipédia : Riz au porc braisé](https://zh.wikipedia.org/zh-tw/%E6%BB%B7%E8%82%89%E9%A3%AF) — Résumé du contexte historique du riz au porc braisé (incluant les premières sociétés agricoles et la fusion avec la culture des villages militaires).
+[^1]: [Ròuzào fàn — Wikipédia](https://zh.wikipedia.org/zh-tw/%E8%82%89%E8%87%8A%E9%A3%AF) — Article sur le _ròuzào fàn_, détaillant sa vente à travers Taïwan et les différences de préparation régionales.
 
-[^2]: [Wikipédia : Riz au porc braisé](https://zh.wikipedia.org/zh-tw/%E6%BB%B7%E8%82%89%E9%A3%AF) — Documentation des différences de nom et de préparation entre le « riz au porc braisé » du Nord et le « riz au porc haché » du Sud de Taïwan.
+[^2]: [Ròuzào fàn — Wikipédia](https://zh.wikipedia.org/zh-tw/%E8%82%89%E8%87%8A%E9%A3%AF) — Distinction entre le nom utilisé au nord et au sud, ainsi que les différences de découpe de la viande.
 
-[^3]: [Wikipédia : Riz au porc braisé](https://zh.wikipedia.org/zh-tw/%E6%BB%B7%E8%82%89%E9%A3%AF) — Compte rendu détaillé de l'erreur du _Guide Michelin_ de 2011 concernant l'« origine shandongaise ».
+[^3]: [Michelin : Le guide ne se concentre pas sur la gastronomie](https://web.archive.org/web/20231218152845/https://tw.news.yahoo.com/%E7%B1%B3%E5%85%B6%E6%9E%97-%E6%8C%87%E5%8D%97%E4%B8%8D%E8%81%9A%E7%84%A6%E7%BE%8E%E9%A3%9F-130316179.html) — Reportage spécial de la CNA depuis Paris le 21 juin 2011, relatant les erreurs dans les versions anglaise et française du Green Guide (archive web).
 
-[^4]: [CNN Travel: Taiwan's 40 best foods and drinks](https://edition.cnn.com/travel/article/40-taiwan-food/index.html) — Classement CNN des 40 plats et boissons incontournables de Taïwan, où le riz au porc braisé figure en tête, confirmant son statut de mets national sur la scène internationale.
+[^4]: [CNN Travel: Taiwan’s 40 best foods and drinks](https://edition.cnn.com/travel/article/40-taiwan-food/index.html) — CNN a sélectionné les 40 meilleurs aliments et boissons de Taïwan, plaçant le _lùròu fàn_ en tête, confirmant son statut international de plat national.
 
-[^5]: [Ministère de l'Économie (Département du Commerce) : Festival du riz au porc braisé de Taïwan 2019 (YouTube)](https://www.youtube.com/watch?v=zkvOChbvzAQ) — Vidéo promotionnelle officielle du « Festival du riz au porc braisé de Taïwan », témoignant de l'effort gouvernemental pour promouvoir ce mets national sur la scène internationale.
+[^5]: [Ministère de l'Économie, Direction du Commerce : Festival du lùròu fàn de Taïwan 2019 (YouTube)](https://www.youtube.com/watch?v=zkvOChbvzAQ) — Vidéo promotionnelle officielle du festival, témoignant des efforts du gouvernement pour promouvoir ce plat national sur la scène internationale.
+
+[^6]: [Rectification du nom du lùròu fàn : ce 'lù' n'est pas le 'lǔ' du Shandong](https://web.archive.org/web/20231218152347/https://tw.news.yahoo.com/%E6%BB%B7%E8%82%89%E9%A3%AF%E6%AD%A3%E5%90%8D-%E6%AD%A4%E6%BB%B7%E9%9D%9E%E5%BD%BC%E9%AD%AF-072543904.html) — Reportage de la CNA du 19 juin 2011 sur la réponse de Hao Lung-bin (archive web).

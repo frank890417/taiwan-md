@@ -1,0 +1,30 @@
+id: 報銷
+category: daily
+fork_type: F
+auto_convert: false
+display:
+  taiwan: 核銷 / 報帳（報銷本有報廢義）
+  china: 報銷（費用請款）
+english: expense reimbursement
+etymology:
+  origin: 報銷兩義辭典古已有之，一是領用款項報請核可銷帳，二是物品破損不堪使用報告銷帳，日常說東西報銷了就是報廢。
+  taiwan_path: 台灣職場講費用請款原本多說核銷、報帳，報銷在台語與日常語感偏報廢，帶可惜意味。
+  china_path: 中國日常把報銷當費用請款的預設詞，開發票報銷。近年這個預設義在台灣職場擴張，年輕世代語感翻轉，先想到請款。
+  fork_point: '~2010s'
+  fork_cause: 不是新造詞，是日常預設義位移。中國費用義用法擴散，蓋過台灣原本的報廢語感。
+usage:
+  example: 出差的車票記得拿去核銷。
+  note: 費用義辭典古已有、不是中國新造。這條記的是台灣日常預設義從報廢翻成請款的位移，寫職場文件用核銷、報帳最不會誤會。
+  taiwan_formal: false
+  taiwan_casual: false
+status: shifting
+notes: |
+  觀察詞：2026-12-28 Taiwan.md 耳返篇 Threads 留言有人說報銷這詞很討厭，整個被改用法。台灣也有人討論最近大家用報銷指拿發票請款，自己第一反應是東西要丟掉。
+  誠信標註：查證後修正方向，壞掉義不是中國口語專屬，兩岸辭典都有。爭議在日常預設義翻轉，所以標語義位移，不寫成純支語對照。
+  反方意見：也有人說三十年前台灣公司就常用報銷指請款。詞庫收的是語感位移的紀錄，不是要禁止誰講話。
+sources:
+  - https://www.threads.net/t/DhhWGM-BXX3（2026-12-28 耳返篇留言指認報銷用法被改）
+  - https://pedia.cloud.edu.tw/Entry/Detail/?title=報銷&search=一來二去（教育部辭典：報銷兩義，含物品破損不堪使用）
+  - https://www.threads.com/@npbear/post/Dg_S_brE3q9（台灣語感討論：報銷先想到丟東西，熟悉的是核銷）
+added: '2026-12-29'
+updated: '2026-12-30'

@@ -14,16 +14,21 @@ tags:
   ]
 subcategory: '經濟發展'
 author: 'Taiwan.md'
-difficulty: 'intermediate'
-readingTime: 15
 featured: true
 lastVerified: 2026-03-19
 lastHumanReview: true
+image: '/article-images/economy/nanzih-epz-yamaha-guitar-factory-1971.webp'
+imageCredit: '中國農村復興聯合委員會 / Wikimedia Commons'
+imageLicense: 'Public domain'
+imageSource: 'https://commons.wikimedia.org/wiki/File:1971%E9%AB%98%E9%9B%84%E6%A5%A0%E6%A2%93%E5%8A%A0%E5%B7%A5%E5%87%BA%E5%8F%A3%E5%8D%80%EF%BC%9A%E5%B1%B1%E8%91%89%E6%A8%82%E5%99%A8%E5%B7%A5%E5%BB%A0.jpg'
+difficulty: 'intermediate'
+readingTime: 15
 translatedFrom: 'Economy/台灣產業轉型升級.md'
-sourceCommitSha: '66d82982de'
-sourceContentHash: 'sha256:d25d9026ab841b3f'
-sourceBodyHash: 'sha256:ebbc94611dc1b8f9'
-translatedAt: '2026-12-17T03:00:39.175806+00:00'
+sourceCommitSha: 'b353bb0d09'
+sourceContentHash: 'sha256:9f8566eba5ef0bff'
+sourceBodyHash: 'sha256:26feb4fc928324b1'
+translatedAt: '2026-12-27T07:11:36.132855+00:00'
+patchedBy: 'ollama:gemma4:26b'
 ---
 
 # Taiwan's Industrial Transformation and Upgrading: From Manufacturing Powerhouse to Innovation Powerhouse
@@ -40,49 +45,53 @@ Taiwan's industrial transformation and upgrading are central to national competi
 
 ## Four Stages of Industrial Evolution
 
-### Stage One: Agricultural Society (1945-1960s)
+### Stage 1: Agricultural Society (1945–1960s)
 
-In the early postwar period, Taiwan was primarily agricultural. Agriculture accounted for more than 30% of GDP, and agricultural products such as rice and cane sugar were the main exports used to earn foreign exchange.
+In the early post-war period, Taiwan was primarily an agricultural economy, with agriculture accounting for over 30% of GDP. Agricultural products such as rice and sugarcane were the main exports used to earn foreign exchange.
 
-**U.S. Aid and Land Reform: The Two Pillars of Postwar Reconstruction**
+**U.S. Aid and Land Reform: The Two Pillars of Post-War Reconstruction**
 
-Between 1950 and 1965, total U.S. economic aid to Taiwan was approximately US$1.5 billion. On average, the United States provided about US$100 million per year in material, technical, and financial support, accounting for roughly 40% of Taiwan's capital formation during the period[^1]. U.S. aid not only filled postwar material shortages but also supplied the initial capital for basic industries such as synthetic fibers, glass, and plastics. It was a key external resource in Taiwan's transition from agriculture to light industry.
+Between 1950 and 1965, approximately US$1.5 billion in economic aid from the United States was invested in Taiwan, providing an average of about US$100 million annually in supplies, technology, and financial support. This accounted for approximately 40% of Taiwan's capital formation during that period[^1]. U.S. aid not only compensated for the post-war shortage of goods but also established the initial capital for basic industries such as chemical fibers, glass, and plastics, serving as a critical external resource for Taiwan's transition from agriculture to light industry.
 
-Land reform during the same period was completed in three stages. The 1949 "37.5% Rent Reduction" capped tenant farmers' land rent at 37.5% of the harvest[^2]. The 1951 "Sale of Public Farmland" transferred public arable land to tenant farmers. The 1953 "Land-to-the-Tiller" program compulsorily purchased landlords' holdings beyond the retention limit and resold the land to tenant farmers. Across the three stages, more than 280,000 tenant-farmer households obtained owner-cultivated land. This dismantled the traditional landlord class, while the released rural surplus population became a later source of labor for light industry and cities. Compensation received by landlords was partly converted into industrial investment, such as shares in the four major state-owned companies Taiwan Cement, Taiwan Paper, Taiwan Agriculture and Forestry, and Taiwan Industrial and Mining. This completed a historic conversion from land capital to industrial capital.
+The land reforms implemented during this period were completed in three stages: In 1949, "37.5% Rent Reduction" (三七五減租) capped tenant land rent at 37.5% of the harvest[^2]. In 1951, "Public Land Distribution" (公地放領) released public farmland to tenant farmers. In 1953, "Land-to-the-Tiller" (耕者有其田) forcibly requisitioned land held by landlords in excess of permitted limits and resold it to tenant farmers. These three stages allowed over 280,000 tenant households to acquire their own farmland, dismantling the traditional landlord class and releasing a surplus rural population that became the source of labor for the subsequent light industry and urban sectors. The compensation received by landlords was partially converted into industrial investment (such as shares in the four major state-owned companies: Taiwan Cement, Taiwan Paper, Agriculture and Forestry, and Mining and Industrial), completing a historic transition from land capital to industrial capital.
 
-### Stage Two: The Age of Light Industry (1960s-1980s)
+### Stage 2: The Era of Light Industry (1960s–1980s)
 
-Through the export processing zone policy, Taiwan developed labor-intensive light industry. Textiles, including garments and footwear, became major exports; the assembly of consumer electronics such as televisions and radios laid the foundation for the electronics industry; and Formosa Plastics Group established the framework of the petrochemical industry. The phrase that defined this era was "the living room as factory," when large numbers of households participated in export production chains through subcontracted work.
+Through Export Processing Zone policies, Taiwan developed labor-intensive light industries. Textiles (garments and footwear) became major exports, while the assembly of consumer electronics like televisions and radios formed the foundation of the electronics industry; meanwhile, the Formosa Plastics Group laid the framework for the petrochemical industry. The hallmark of this era was "the living room as a factory," as many households participated in export production chains through OEM (Original Equipment Manufacturing) work.
 
-**The Major Policy Turn from Import Substitution to Export Orientation**
+**The Policy Shift from Import Substitution to Export Orientation**
 
-In the early 1960s, Taiwan encountered the market-size limits of import-substitution industrialization: domestic demand was limited, and domestic products were difficult to expand further. In 1960, the government promulgated the Statute for the Encouragement of Investment, offering tax reductions and exemptions to attract foreign capital. In 1965, it passed the Act for the Establishment and Administration of Export Processing Zones, and on December 3, 1966, established the world's first export processing zone, the Kaohsiung Export Processing Zone[^3]. This institutional innovation, led by Minister of Economic Affairs K. T. Li, allowed firms to process imported raw materials inside the zone and export all products tax-free. The design later became a model studied by the Shenzhen Special Economic Zone and Singapore's Jurong Industrial Estate. The Nanzih Export Processing Zone was established in 1969, followed by the Taichung Export Processing Zone in 1971. Together, the three major zones employed more than 60,000 workers, and the foreign exchange they generated became a key foundation of Taiwan's foreign-trade surplus.
+In the early 1960s, Taiwan faced market scale bottlenecks caused by import-substitution industrialization: the domestic market was limited, making it difficult for domestic products to expand further. In 1960, the government announced the _Statute for Encouragement of Investment_ to attract foreign capital through tax incentives. In 1965, the _Export Processing Zone Act_ was passed, leading to the establishment of the world's first export processing zone, the "[Kaohsiung Export Processing Zone](/en/history/kaohsiung-export-processing-zone/)," on December 3, 1966[^3]. This innovative system, led by Minister of Economic Affairs Lee Kuo-ding, allowed manufacturers within the zone to process imported raw materials and export all finished products tax-free. This design later became a model for the Shenzhen Special Economic Zone and Singapore's Jurong Industrial Estate. The Nanzih Export Processing Zone was established in 1969, followed by the Taichung Export Processing Zone in 1971. These three major zones employed over 60,000 workers, and the foreign exchange they generated became a key foundation for Taiwan's trade surplus.
 
-**The Ten Major Construction Projects: Infrastructure Investment as State Will**
+![Female technician wearing a work cap looking through a microscope in a factory](/article-images/economy/taichung-epz-microscope-worker-1971.webp)
+_In 1971, a female technician works with a microscope in a factory within the Taichung Export Processing Zone. Photo: [中國農村復興聯合委員會 / Wikimedia Commons](https://commons.wikimedia.org/wiki/File:1971%E8%87%BA%E4%B8%AD%E5%8A%A0%E5%B7%A5%E5%87%BA%E5%8F%A3%E5%8D%80%E5%B7%A5%E5%BB%A0%E5%B7%A5%E4%BA%BA%E4%BD%9C%E6%A5%AD%E6%83%85%E5%BD%A2.jpg), Public domain_
 
-After the first oil crisis in 1973, Premier Chiang Ching-kuo promoted the "Ten Major Construction Projects" from 1974 to 1979. Total investment was approximately NT$209.4 billion, equal to 25-30% of GDP at the time. The projects covered six infrastructure works, including the Sun Yat-sen Freeway, railway electrification, the North-Link Railway, Taoyuan International Airport, Taichung Harbor, and Su'ao Harbor; three heavy-industry projects, including China Steel, China Shipbuilding, and the petrochemical industry; and nuclear power plants[^4]. The Ten Major Construction Projects not only sustained Taiwan's economic growth during a global recession marked by soaring oil prices, but also laid the infrastructure and heavy-industrial foundation for subsequent industrial upgrading. They remain a representative case of the "developmental state" model.
+**Ten Major Construction Projects: Infrastructure Investment as National Will**
 
-### Stage Three: Heavy Industry and High Technology (1980s-2000s)
+Following the first oil crisis in 1973, Premier Chiang Ching-kuo promoted the "[Ten Major Construction Projects](/en/history/ten-major-construction-projects/)" (1974–1979). The total investment was approximately NT$209.4 billion (about 25–30% of GDP at the time), covering six infrastructure projects (the Sun Yat-sen Freeway, railway electrification, the North-Link Line, Taoyuan International Airport, Port of Taichung, and Port of Suao), three heavy industries (CPC Corporation, China Shipbuilding Corporation, and the petrochemical industry), and nuclear power plants[^4]. The Ten Major Construction Projects not only maintained Taiwan's economic growth during a global recession caused by soaring oil prices but also laid the infrastructure and heavy industrial foundation for subsequent industrial upgrading, serving as a representative case of the "developmental state" model.
 
-After the Ten Major Construction Projects, Taiwan advanced heavy industry and high technology in parallel. In petrochemicals, the Sixth Naphtha Cracker project was completed. In steel, China Steel sustained a pillar industry. In semiconductors, the founding of TSMC in 1987 established the basis of the foundry model. The PC industrial chain was also fully established during this period.
+### Stage 3: Heavy Industry and High Tech (1980s–2000s)
 
-**Hsinchu Science Park and the Semiconductor Industry: A Cradle of High Technology**
+Following the Ten Major Construction Projects, heavy industry and high technology advanced in tandem. In petrochemicals, the Sixth Naphtha Cracker project was completed; in steel, CPC Corporation provided a pillar of support; in semiconductors, the foundation for wafer foundry services was laid with the founding of TSMC in 1987; and the PC (Personal Computer) supply chain was fully established during this era.
 
-Hsinchu Science Park was formally established on December 15, 1980. It was Taiwan's first science park, planned under the leadership of the National Science Council and modeled on the Stanford Industrial Park in Silicon Valley, with the park combining universities and firms in a symbiotic ecosystem[^5]. In its early years, Hsinchu Science Park attracted Chinese American and returning overseas Taiwanese scholars to start companies. As the Industrial Technology Research Institute actively cultivated semiconductor technology, the park became the core cluster of Taiwan's semiconductor industry by the late 1980s.
+**Hsinchu Science Park and the Semiconductor Industry: The Cradle of High Tech**
 
-The foundation of the semiconductor industry can be traced to the establishment of ITRI's Electronics Research and Service Organization in 1973. In 1976, ITRI acquired RCA semiconductor technology licensing and sent 19 engineers to the United States for training, including Robert Tsao and Shih Chin-tay. This group became the technical backbone of later companies such as United Microelectronics Corporation, TSMC, and Vanguard International Semiconductor[^6]. UMC was founded in 1980, TSMC was founded by Morris Chang in 1987, and UMC invested US$160 million to build an 8-inch wafer fab in 1994. Within these 14 years, Taiwan built a complete semiconductor industrial chain from scratch. In 2024, TSMC's share of the global foundry market exceeded 60%[^7], which is the origin of its reputation as the "sacred mountain protecting the nation."
+On December 15, 1980, Hsinchu Science Park was officially established as Taiwan's first science park. Planned under the leadership of the National Science and Technology Council, it adopted a model similar to Stanford Research Park in Silicon Valley (where the park integrates universities and enterprises in a symbiotic relationship)[^5]. In its early years, the Hsinchu Science Park attracted overseas Chinese and returning scholars to start businesses. As the Industrial Technology Research Institute (ITRI) actively cultivated semiconductor technologies, the park became the core cluster of Taiwan's [semiconductor industry](/en/technology/taiwan-semiconductor-industry/) in the late 1980s.
 
-### Stage Four: The Knowledge Economy Era (2000-Present)
+![The red brick pillars at the gate of the Guangfu Road section of Hsinchu Science Park](/article-images/technology/hsinchu-science-park-main-gate-2025.webp)
+_The entrance pillars at the intersection of Guangfu 1st Road and Park 1st Road, Hsinchu Science Park, December 2025. Photo: [T Gordon Cheng / Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Hsinchu%5FScience%5FPark%5F%E5%85%89%E5%BE%A9%E8%B7%AF%E5%9C%92%E5%8D%80%E5%A4%A7%E9%96%80%E7%AB%8B%E6%9F%B1%5F2025-12-02.jpg), CC BY-SA 4.0_
 
-Taiwan has shifted toward a knowledge-intensive and technology-oriented industrial structure. Semiconductors occupy the leading position in global foundry services. Precision machinery has extended from machine tools to whole-plant automation equipment. Biotechnology and medical industries have entered pharmaceutical and medical-device contract manufacturing. Green-energy technology has established staged positions in supply chains for solar and wind power.
+The foundation of the semiconductor industry can be traced back to the establishment of ITRI's Electronics Research Laboratories in 1973. In 1976, after obtaining technology licenses from RCA, 19 engineers were sent to the United States for training (including individuals such as Tsao Hsing-cheng and Shih Chin-tai); this group became the technical backbone of future companies like UMC, TSMC, and Vanguard International Semiconductor[^6]. UMC was established in 1980, TSMC was founded by Morris Chang in 1987, and in 1994, UMC invested US$160 million to establish an 8-inch wafer fab. Within these 14 years, Taiwan built a complete semiconductor industry chain from scratch. By 2024, TSMC's global market share in wafer foundry services exceeded 60%[^7], earning it the nickname "the Guardian of the Nation" (護國神山).
 
-**Comparison with the Four Asian Tigers: Features of the Taiwan Model**
+### Stage 4: The Knowledge Economy Era (2000–Present)
 
-From the 1960s to the 1990s, the Four Asian Tigers, Taiwan, South Korea, Hong Kong, and Singapore, were grouped together as newly industrialized economies, but each followed a different development path. The **South Korean model** was led by chaebol conglomerates in large-scale heavy industry. Samsung, LG, Hyundai, and other conglomerates developed steel, shipbuilding, automobiles, and electronics with government support. The **Singapore model** relied on a strong state to attract multinational corporations to establish factories and built a hub for entrepot trade and financial services. The **Hong Kong model** used a laissez-faire market and British legal system to establish a financial and trade hub, but lacked a complete manufacturing base.
+Taiwan has transitioned toward a knowledge-intensive, technology-oriented industrial structure. Semiconductors hold a leading global position in wafer foundry services; precision machinery has expanded from machine tools to full-scale automated production equipment; biotechnology and medical sectors have entered pharmaceutical and device OEM; and green energy technology has established a phased supply chain position in solar and wind power.
 
-The **distinctiveness of the Taiwan model** lies in the combination of "small and medium-sized enterprises plus high-tech contract manufacturing." In the 1980s, Taiwan's SMEs, defined as firms with fewer than 200 employees, accounted for more than 97% of all enterprises and became the core engine of the "living room as factory" economy and foreign-trade surpluses. During the same period, the semiconductor and PC industries were cultivated by public research institutions such as ITRI and supported by state capital such as the National Development Fund, before transforming into private high-tech companies. This dual engine of "flexible SME exports plus strategic high-tech cultivation" created a more dispersed and resilient industrial structure than South Korea's chaebol concentration, Singapore's state-led model, or Hong Kong's financial services. It was a key reason for Taiwan's relative stability during the 1997 Asian financial crisis and the 2008 global financial crisis.
+**Comparison of the Four Asian Tigers: Characteristics of the Taiwan Model**
 
----
+During the 1960s–1990s, the Four Asian Tigers (Taiwan, South Korea, Hong Kong, and Singapore) were recognized as emerging industrialized economies, each following a different developmental path. The **South Korean model** was dominated by _chaebols_ (large family-owned conglomerates) leading large-scale heavy industries; groups like Samsung, LG, and Hyundai developed steel, shipbuilding, automotive, and electronics under government support. The **Singapore model** featured a strong government driving the attraction of multinational corporations to set up factories, establishing itself as a transshipment trade and financial services hub. The **Hong Kong model** utilized a laissez-faire market and the British legal system to establish itself as a financial and trade hub, though it lacked a complete manufacturing base.
+
+The **uniqueness of the Taiwan model** lies in its combination of "SMEs (Small and Medium-sized Enterprises) + High-Tech OEM." In the 1980s, SMEs (with fewer than 200 employees) accounted for over 97% of all enterprises in Taiwan, serving as the core momentum for the "living room as a factory" era and the trade surplus. During the same period, the semiconductor and PC industries were nurtured by public research institutions (ITRI) and supported by state funds (National Development Fund) to transform into private high-tech companies. This dual engine of "flexible SME exports + strategic high-tech support"—compared to South Korea's _chaebol_ concentration, Singapore's government-led approach, and Hong Kong's financial services—established a more decentralized and resilient industrial structure. This proved to be the key factor in Taiwan's relative stability during the 1997 Asian Financial Crisis and the 2008 Global Financial Crisis.
 
 ## Core Transformation Challenges
 

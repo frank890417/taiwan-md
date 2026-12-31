@@ -19,10 +19,10 @@ featured: false
 lastVerified: 2026-03-28
 lastHumanReview: true
 translatedFrom: 'People/王小棣.md'
-sourceCommitSha: '20dcddf339'
-sourceContentHash: 'sha256:50eb815f9c92fea3'
-sourceBodyHash: 'sha256:1ab1bdb7f132ff60'
-translatedAt: '2026-11-25T04:20:07.355303+00:00'
+sourceCommitSha: '6ca1aeab3c'
+sourceContentHash: 'sha256:9dd0b55a3eae60c9'
+sourceBodyHash: 'sha256:79233fa4170ce479'
+translatedAt: '2026-12-30T15:43:44+00:00'
 ---
 
 > **30-Sekunden-Überblick:** Wang Shaudi ist einer der wichtigsten Fernsehregisseure Taiwans und hat über vier Jahrzehnte eine ganze Generation von Schauspielern und Drehbuchautoren geprägt. Sein Vater war General Wang Sheng, ein Schlüsselmann im politischen System während des Kriegsrechts; er selbst wählte jedoch den Weg, für die kleinen Leute zu sprechen. Von _Die gesamte Familie_ in den 1980er Jahren bis zur [Qseries-Drama-Platform](de/art/qseries-drama-platform/) im Jahr 2016 dokumentierte er die Würde der unteren Schichten der taiwanesischen Gesellschaft durch seine Kamera und bewies, dass Fernsehen eine soziale Bewegung ist. Im Jahr 2014 erhielt er den National Prize for Arts and Letters.
@@ -83,7 +83,7 @@ In den folgenden fünfzehn Jahren tauchte der Name „Wang Shaudi“ wiederholt 
 Im Jahr 2014 erhielt Wang Shaudi den **National Prize for Arts and Letters der 18. Klasse**, um seinen lebenslangen Beitrag zum taiwanesischen Film und Fernsehen zu würdigen.
 
 > **💡 Wussten Sie**
-> Im Jahr 1997 inszenierte Wang Shaudi den klassischen taiwanesischen Animationsfilm _Die Zauberhafte Oma_ – eine fantastische Abenteuergeschichte über eine Großmutter und ihren Enkel. Der Film gewann Preise beim Taipei Film Festival, dem Hong Kong International Film Festival und dem Vancouver International Film Festival. Im Jahr 2025 wird die Fortsetzung _Die Zauberhafte Oma 2: Die zauberhaften kleinen Bohnen_ nach 28 Jahren veröffentlicht.
+> 1998 kam der handgezeichnete Animationsfilm [„Magic Grandma“](/de/art/grandma-and-her-ghosts/) in die Kinos. Wang Shaudi führte Regie. Das Drehbuch schrieb Huang Liming, die mit Wang das Reisfeld Film Studio gegründet hatte. Der Film erzählt von den fantastischen Abenteuern einer Großmutter und ihres Enkels. Er war bei den Golden Horse Awards als bester Animationsfilm nominiert. Der Preis wurde in jenem Jahr nicht vergeben. Beim Taipei Film Festival gewann der Film den Preis als bester Film des Jahres, beim Chicago International Children’s Film Festival 1999 erhielt er eine lobende Auszeichnung für Animation. Bei den Festivals in Hongkong und Vancouver wurde er gezeigt ([offizielles Verzeichnis der Auszeichnungen und Vorführungen](https://mofaama.com/record)). Wang schrieb und inszenierte auch die Fortsetzung „魔法阿媽2：在很遠的地方找到你“, die das Internationale Filmfestival Rotterdam für 2027 auswählte. Der Kinostart in Taiwan war für die erste Jahreshälfte 2027 vorgesehen ([SET News, 22. Dezember 2026](https://www.setn.com/news/1959922)).
 
 ## Qseries-Drama-Platform: Die sanfte Revolution von Henne mit Küken
 

@@ -92,6 +92,25 @@ def test_lowercase_category_passes(tmp_path, fake_knowledge):
     assert violations == []
 
 
+def test_repository_article_paths_are_reported_without_rewriting(tmp_path, fake_knowledge):
+    body = (
+        "[二二八事件](/knowledge/History/二二八事件)\n"
+        "[台灣民主轉型](/knowledge/History/%E5%8F%B0%E7%81%A3%E6%B0%91%E4%B8%BB%E8%BD%89%E5%9E%8B#section)\n"
+        "[Qing Dynasty](/en/history/qing-dynasty/)\n"
+        "[Knowledge](/knowledge/)\n"
+        "[GitHub](https://github.com/example/repo/blob/main/knowledge/History/example.md)\n"
+    )
+    violations, target = _check(tmp_path, body)
+
+    assert [(v.severity, v.line) for v in violations] == [
+        (Severity.INFO, 1),
+        (Severity.INFO, 2),
+    ]
+    assert all(v.fix_suggestion is None for v in violations)
+    assert link_target.fix(target, {}) == 0
+    assert target.path.read_text(encoding="utf-8") == body
+
+
 def test_external_url_ignored(tmp_path, fake_knowledge):
     body = "See [GitHub](https://github.com/X/Y) and [API](/api/x).\n"
     violations, _ = _check(tmp_path, body)

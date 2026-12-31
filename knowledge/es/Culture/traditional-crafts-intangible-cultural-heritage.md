@@ -29,10 +29,10 @@ readingTime: 14
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Culture/台灣傳統工藝與無形文化資產.md'
-sourceCommitSha: 'be13f045'
-sourceContentHash: 'sha256:d8ceca8d969bbb7a'
-sourceBodyHash: 'sha256:8d311f99ab1ace9b'
-translatedAt: '2026-07-28T20:02:39.516253+00:00'
+sourceCommitSha: 'e0e53c906b'
+sourceContentHash: 'sha256:3cb7f9f5920a8fc0'
+sourceBodyHash: 'sha256:a3af1df1e992c4b3'
+translatedAt: '2026-12-22T22:28:48.752507+00:00'
 ---
 
 # Artesanía tradicional y patrimonio cultural inmaterial de Taiwán: llegó el reconocimiento institucional, pero ya no quedaban aprendices
@@ -216,31 +216,30 @@ La otra cara de esa frase es: lo que hoy no innova, mañana desaparece.
 
 ---
 
-## Abuelo y nieto aplicando cal blanca juntos
+## Abuelo y nieto juntos aplicando cal
 
-En diciembre de 2022, cuando Su Qingliang fue reconocido a los 87 años, su nieto Su Jianming acababa de obtener la calificación de maestro artesano tradicional del Ministerio de Cultura. Ese año, abuelo y nieto asumieron juntos la restauración de la parte superior de la torre del Museo de Historia de Kaohsiung. Su Qingliang, de 86 años, fue a la obra a dirigir; el joven Su Jianming aplicó cal blanca y reparó tejas.[^1]
+En diciembre de 2022, el año en que Su Ching-liang fue reconocido a los 87 años, su nieto Su Chien-ming acababa de obtener la calificación de artesano tradicional del Ministerio de Cultura. Ese año, abuelo y nieto asumieron juntos el proyecto de reparación de la cúpula del Museo de Historia de Kaohsiung. Su Ching-liang, de 86 años, acudió a la obra para guiar, mientras el joven Su Chien-ming aplicaba cal y reponía tejas.[^1]
 
-Wang Qingshuang, centenario —nacido en 1922 y aún vivo en 2025— crea entre cinco y seis horas al día. Sus hijos Wang Xianmin y Wang Xianzhi tomaron el relevo, y su nieto Wang Junwei es la tercera generación. Se trata de una de las pocas familias artesanas que no dejaron romper el sistema de aprendizaje. Wang Xianmin transmitió una frase de su padre:
+El centenario Wang Ching-shuang (nacido en 1922, aún vivo en 2025) crea 5-6 horas al día. Sus hijos Wang Hsien-min y Wang Hsien-chih tomaron el relevo, y su nieto Wang Chun-wei es la tercera generación. Las tres generaciones son de las pocas familias artesanales que no han dejado que el sistema de aprendizaje se rompa. Wang Hsien-min relata las palabras de su padre:
 
-> “Para hacer bien la laca, hay que vivir un poco más”.[^29]
+> «Para hacer bien el arte de la laca, hay que vivir más tiempo.»[^29]
 
-La versión taiwanesa de “para hacer bien la laca, hay que vivir un poco más” es: “para hacer bien el sistema, hay que hacerlo rápido”. Taiwán recién incorporó las técnicas de preservación a la Ley de Preservación del Patrimonio Cultural en 2005, 50 años después que Japón; recién en 2016 dividió el patrimonio cultural inmaterial en cinco grandes categorías, 13 años después de la Convención de la UNESCO de 2003. La ley existe, pero las personas vivas que aún saben hacer y aún pueden enseñar son limitadas. Su Qingliang murió medio año después de ser reconocido; Huang Tushan murió 10 años después de su reconocimiento. Ambos pertenecían a la generación nacida entre 1925 y 1935. ¿Y la generación nacida entre 1945 y 1965? Cuando el sistema de aprendizaje colapsó en la década de 1970, ellos estaban justo por empezar como aprendices; la mayoría cambió de oficio.
+La versión taiwanesa de «Para hacer bien el arte de la laca, hay que vivir más tiempo» es «Para hacer bien el sistema, hay que hacerlo rápido». Taiwán no incluyó la preservación de técnicas en la Ley de Bienes Culturales hasta 2005, 50 años después que Japón; no dividió el patrimonio cultural inmaterial en 5 categorías hasta 2016, 13 años después de la Convención de la UNESCO de 2003. La ley existe, pero las personas que aún viven, aún saben hacer y aún pueden enseñar son limitadas. Su Ching-liang falleció medio año después de ser reconocido, Huang Tu-shan falleció 10 años después de su reconocimiento; ambos pertenecían a la generación de 1925-35. ¿Y la generación de 1945-65? Cuando el sistema de aprendizaje colapsó en los años 70, ellos estaban listos para ser aprendices, pero la mayoría cambió de oficio.
 
-Los asentamientos siguen allí. La tierra sigue allí. Los alcanforeros volverán a crecer. Los bambúes seguirán echando brotes. Pero el sistema de aprendizaje necesita dos personas cara a cara: el maestro corrige los errores con sus propias manos. Cuando el nieto de Su Qingliang aplicó esa capa de cal blanca en lo alto de la torre, debajo de esa cal estaba una de las pocas cadenas de la artesanía tradicional taiwanesa que aún no se había roto.
+Los asentamientos siguen ahí. La tierra sigue ahí. La madera de alcanfor sigue creciendo. Los bambúes siguen brotando. Pero el aprendizaje requiere dos personas cara a cara, el maestro corrigiendo los errores mano a mano. Cuando el nieto de Su Ching-liang aplicó esa capa de cal en la cúpula, debajo de esa cal está una de las pocas cadenas de la artesanía tradicional taiwanesa que aún no se ha roto.
 
-Cuanto más larga es la lista, menos gente queda para enseñar. La próxima vez que uno entre en una tienda cultural y creativa y vea que detrás de cada producto aparece el nombre de algún tesoro nacional viviente, detrás de ese nombre quizá todavía haya alguien. O quizá ya no.
+Cuanto más larga la lista, menos gente puede enseñar. La próxima vez que entres en una tienda de industrias culturales y creativas, y veas detrás de cada producto el nombre de algún tesoro humano vivo, detrás de ese nombre puede que aún haya alguien, o puede que ya no quede nadie.
 
 ---
 
 **Lecturas complementarias**:
 
-- [Teñido índigo](/es/culture/taiwan-indigo-dyeing) — historia completa del teñido índigo, desde ser un producto de exportación estrella en la dinastía Qing hasta casi desaparecer en 1940, y su renacimiento actual en Sanxia, Miaoli, Taiping y Jingliao, cada uno a su manera
-- [Tela floreada taiwanesa](/es/culture/taiwan-floral-fabric) — viaje identitario de la tela roja floreada hakka, de producto fabril del periodo japonés a símbolo de cultura local
-- [Sombrilla de papel](/es/culture/taiwan-paper-umbrella) — trayectoria de transformación de las sombrillas de papel de Meinong, de objetos cotidianos para la lluvia a piezas artísticas
-- [Sombrero de junco](/es/culture/bamboo-hat-craft) — objeto representativo del tejido de junco y la artesanía rural taiwanesa
-- [Fiestas y celebraciones tradicionales](/es/culture/traditional-festivals-and-celebrations) — la artesanía como soporte material de las festividades: figuras de papel de los fuegos artificiales de Yanshui, palanquines divinos de la peregrinación de Mazu
-
----
+- [Añil](/es/culture/taiwan-indigo-dyeing) — Historia artesanal completa del añil, desde producto de exportación masiva en la dinastía Qing hasta su casi desaparición en 1940, y su actual renacimiento en Sanhsia, Miaoli, Taiping y Chingliao
+- [Tela floral de Taiwán](/es/culture/taiwan-floral-fabric) — El viaje de identidad de la tela floral roja hakka, desde producto de fábrica en la época colonial japonesa hasta símbolo cultural local
+- [Paraguas de papel](/es/culture/taiwan-paper-umbrella) — La ruta de transformación del paraguas de papel de Meinong, de artículo cotidiano para la lluvia a obra de arte
+- [Sombrero cónico](/es/culture/bamboo-hat-craft) — El tejido de junco y el objeto representativo de la artesanía rural taiwanesa
+- [Festivales y ceremonias tradicionales](/es/culture/traditional-festivals-and-celebrations) — La artesanía como soporte material de las festividades (papel picado de los cohetes de Yanshui, palanquines divinos de la procesión de Mazu)
+- [Azulejos florales de Taiwán](/es/culture/taiwan-flower-tiles) — Azulejos de cerámica esmaltada policromada que en la época colonial japonesa sustituyeron parcialmente al _chien-nien_ y la talla, y los cuadros de azulejos pintados a mano por maestros de _chien-nien_
 
 ## Fuentes de las imágenes
 

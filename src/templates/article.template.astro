@@ -1,4 +1,5 @@
 ---
+import { resolveStaticHref } from '../utils/staticRoutes';
 /**
  * article.template.astro — 統一 article page template (6 langs 共用)
  *
@@ -24,12 +25,24 @@ import ArticleSidebar from '../components/ArticleSidebar.astro';
 import ArticleCard from '../components/ArticleCard.astro';
 import ArticleProse from '../components/ArticleProse.astro';
 import Perspectives from '../components/Perspectives.astro';
+import TcmbCollection from '../components/TcmbCollection.astro';
+import { getTcmbCollection } from '../utils/tcmb-collection';
 import SporeFootprint from '../components/SporeFootprint.astro';
 import DiaryTeaser from '../components/DiaryTeaser.astro';
 import NewsroomTrail from '../components/NewsroomTrail.astro';
 import RelatedDiaries from '../components/RelatedDiaries.astro';
 import { CATEGORY_FOLDERS } from '../config/categories.mjs';
 import FootnoteCard from '../components/FootnoteCard.astro';
+import {
+  CITATION_SUMMARY_ID,
+  citationSidebarData,
+  getCitationEntry,
+  hasCitationData,
+  injectCitation,
+} from '../utils/citation-score';
+import type { CiteStatus } from '../components/cite-grade/cite-grade';
+// 來源等級共用元件的樣式（統計框、參考資料小標、hover 卡三處共用；規範見 /brand/#sources）
+import '../components/cite-grade/cite-grade.css';
 import { useTranslations } from '../i18n/utils';
 import { useEmbedT } from '../i18n/embed';
 import EmbedPopover from '../components/embed/EmbedPopover.astro';
@@ -109,6 +122,7 @@ const langUrlPrefix = lang === 'zh-TW' ? '' : `/${lang}`;
 // — restored 2026-05-04 after Tailwind migration silently flipped it to
 // Noto Serif TC. en/es/fr use Inter; ja/ko use Noto Serif JP/KR.
 const proseFontMap: Record<string, string> = {
+  th: "'Noto Sans Thai','Thonburi','Leelawadee UI',system-ui,sans-serif",
   'zh-TW': "'jf-jinxuanlatte','Noto Sans TC','Source Han Sans TC',sans-serif",
   en: "'Inter',system-ui,sans-serif",
   ja: "'Noto Serif JP',serif",
@@ -294,15 +308,70 @@ const { fullHtml, splitIndex, heroImageInBody } = renderArticleHtml(
   },
 );
 
+// 延伸館藏（國家文化記憶庫開放館藏，src/data/tcmb/collections.json）
+const tcmbItems = getTcmbCollection(lang, category as string, slug);
+
+// ── 專業引用分（B 案，reports/design-professional-citation-score-2026-12-30.md §九）──
+// 腳註區開頭一行「引用來源 N 筆：高／中／低｜專業引用分」，中文頁每條腳註前另加等級小標。
+// 譯文頁用 zh 來源那一篇的分數（腳註網址相同），只放總覽那一行。資料缺檔就不顯示。
+const _citeKey = (() => {
+  if (lang === 'zh-TW') return `${categoryMapping[category as string]}/${slug}`;
+  if (typeof frontmatter.translatedFrom === 'string')
+    return frontmatter.translatedFrom.replace(/\.md$/, '');
+  return '';
+})();
+const citationEntry = _citeKey ? getCitationEntry(_citeKey) : undefined;
+if (_citeKey)
+  recordJsonKey(
+    'src/data/citation-scores.json',
+    'articles',
+    _citeKey.normalize('NFC'),
+  );
+const _cite = (html: string) =>
+  injectCitation(
+    html,
+    citationEntry,
+    (k) => t(k as any),
+    lang,
+    lang === 'zh-TW',
+  );
+
 const hasSSoDT =
+  tcmbItems.length > 0 ||
   frontmatter.perspectives?.length > 0 ||
   frontmatter.sporeLinks?.length > 0 ||
   frontmatter.diaryLink;
-const contentBeforeReading =
-  splitIndex !== -1 && hasSSoDT ? fullHtml.slice(0, splitIndex) : fullHtml;
-const contentAfterReading =
-  splitIndex !== -1 && hasSSoDT ? fullHtml.slice(splitIndex) : '';
-const processedContent = fullHtml;
+const contentBeforeReading = _cite(
+  splitIndex !== -1 && hasSSoDT ? fullHtml.slice(0, splitIndex) : fullHtml,
+);
+const contentAfterReading = _cite(
+  splitIndex !== -1 && hasSSoDT ? fullHtml.slice(splitIndex) : '',
+);
+const processedContent = _cite(fullHtml);
+
+// ── 右側資訊欄：專業引用分＋文章狀態（2026-12-31，哲宇要放在日期與修訂次數之間）──
+// 分數與比例條用 components/cite-grade 的共用元件；有統計框（這頁有腳註區）才連過去。
+// 分數檔沒讀到（沒跑 prebuild 的 dev）整欄不放；讀到了但這篇沒有可計分腳註＝空狀態。
+const sidebarCitation = hasCitationData()
+  ? {
+      label: t('citation.score' as any),
+      data: citationSidebarData(citationEntry, (k) => t(k as any), lang),
+      href: processedContent.includes(`id="${CITATION_SUMMARY_ID}"`)
+        ? `#${CITATION_SUMMARY_ID}`
+        : '',
+      none: t('citation.none' as any),
+      noneHint: t('citation.noneHint' as any),
+    }
+  : undefined;
+const sidebarStatusKind: CiteStatus = pageCuration ?? 'standard';
+const sidebarStatus = {
+  label: t('curation.label' as any),
+  kind: sidebarStatusKind,
+  value:
+    sidebarStatusKind === 'incubating'
+      ? t(`curation.stage.incubating.${noticeKind}` as any)
+      : t(`curation.stage.${sidebarStatusKind}` as any),
+};
 
 // ── Estimate reading time if not in frontmatter ────────────────────────────────
 const estimatedReadingTime =
@@ -379,11 +448,12 @@ import { iconSvg } from '../icons/taiwan-icons.mjs';
          inside the tall wrapper.
     -->
     <div
+      data-article-grid
       class="mx-auto grid max-w-[var(--container-article)] grid-cols-[260px_1fr_250px] [grid-template-areas:'toc_body_sidebar'] gap-12 px-8 pb-20 pt-16 max-xl:grid-cols-[240px_1fr_230px] max-lg:grid-cols-1 max-lg:[grid-template-areas:'body'_'sidebar'] max-lg:gap-8 max-lg:px-6 max-lg:pb-16 max-lg:pt-10 max-[640px]:px-4 max-[640px]:pb-12 max-[640px]:pt-6"
     >
       <!-- Left: Table of Contents (h-full lets the wrapper inherit grid row height,
            giving the inner sticky nav room to scroll within) -->
-      <div class="h-full [grid-area:toc] max-lg:hidden">
+      <div data-article-toc class="h-full [grid-area:toc] max-lg:hidden">
         <TableOfContents content={processedContent} />
       </div>
 
@@ -477,12 +547,8 @@ import { iconSvg } from '../icons/taiwan-icons.mjs';
             )
         }
 
-        <!-- Hero image (if frontmatter declares one) — moved out of the
-             ArticleHero background and into the article body so its
-             credit/license info has visible context. Hero section above
-             becomes solid color when frontmatter.image is set; articles
-             without an explicit image still get the category default cover
-             behind the hero. 2026-05-04.
+        <!-- ArticleHero uses a dark background. An explicit cover appears here
+             with its credit and license. There is no category fallback.
 
              2026-07-27：正文自己已經放了同一張圖時（476 篇譯文含 80 篇中文
              源文都是這樣寫的）這裡讓位，畫面上只留作者自己擺的那張——判斷在
@@ -541,10 +607,12 @@ import { iconSvg } from '../icons/taiwan-icons.mjs';
                 <ArticleProse html={contentBeforeReading} lang={lang} />
               </div>
               {/* ── SSODT sections between article body and 延伸閱讀 ── */}
+              <TcmbCollection items={tcmbItems} />
               {frontmatter.perspectives &&
                 frontmatter.perspectives.length > 0 && (
                   <Perspectives
                     perspectives={frontmatter.perspectives}
+                    meta={frontmatter.perspectivesMeta}
                     lang={lang}
                   />
                 )}
@@ -582,6 +650,7 @@ import { iconSvg } from '../icons/taiwan-icons.mjs';
               <div class="prose">
                 <ArticleProse html={processedContent} lang={lang} />
               </div>
+              <TcmbCollection items={tcmbItems} />
               {/* 無 SSODT split 的文章（多數 About / 短文）footer 也要能掛日記 */}
               {frontmatter.relatedDiary &&
               frontmatter.relatedDiary.length > 0 ? (
@@ -688,7 +757,7 @@ import { iconSvg } from '../icons/taiwan-icons.mjs';
               <span>{embedLabel}</span>
             </a>
             <a
-              href={lang === 'zh-TW' ? '/contribute' : `/${lang}/contribute`}
+              href={resolveStaticHref(lang, '/contribute')}
               data-ga-section="article_signature"
               data-ga-label="contribute"
               class="inline-flex items-center gap-[0.4rem] rounded-full border border-[rgba(26,60,52,0.2)] bg-transparent px-[0.9rem] py-[0.45rem] font-['Inter',system-ui,sans-serif] text-[0.8rem] font-medium text-[#1a3c34] no-underline transition-all duration-200 hover:bg-[rgba(26,60,52,0.06)]"
@@ -876,7 +945,10 @@ import { iconSvg } from '../icons/taiwan-icons.mjs';
            need wrapper to fill grid row height so the inner sticky aside
            has scroll room.
       -->
-      <div class="h-full [grid-area:sidebar] max-lg:h-auto">
+      <div
+        data-article-sidebar
+        class="h-full [grid-area:sidebar] max-lg:h-auto"
+      >
         <ArticleSidebar
           title={title}
           tags={frontmatter.tags}
@@ -885,6 +957,8 @@ import { iconSvg } from '../icons/taiwan-icons.mjs';
           lastModified={lastModified || frontmatter.modified}
           commitHash={commitHash}
           revisionCount={revisionCount}
+          citation={sidebarCitation}
+          status={sidebarStatus}
           contributors={contributors}
           category={category}
           categoryName={categoryInfo.name}
@@ -927,6 +1001,7 @@ import { iconSvg } from '../icons/taiwan-icons.mjs';
                     density="premium"
                     href={`${langUrlPrefix}/${article.category}/${encodeURIComponent(article.slug)}`}
                     title={article.title}
+                    shortTitle={article.shortTitle}
                     description={article.description}
                     categoryLabel={relCat.name}
                     categoryColor={relCat.color}
@@ -945,8 +1020,8 @@ import { iconSvg } from '../icons/taiwan-icons.mjs';
                 href={`${langUrlPrefix}/${category}`}
                 data-ga-section="article_related"
                 data-ga-label="view_all_category"
-                class="inline-flex items-center gap-2 rounded-full border-[1.5px] px-6 py-[0.65rem] font-['Inter',system-ui,sans-serif] text-[0.88rem] font-medium no-underline transition-all duration-200 hover:bg-black/[0.04]"
-                style={`color:${categoryInfo.color}; border-color:${categoryInfo.color}30;`}
+                class="related-view-all inline-flex items-center gap-2 rounded-full border-[1.5px] px-6 py-[0.65rem] font-['Inter',system-ui,sans-serif] text-[0.88rem] font-medium no-underline transition-all duration-200 hover:bg-black/[0.04]"
+                style={`--card-cat:${categoryInfo.color}; color:var(--card-cat-ink, var(--card-cat)); border-color:${categoryInfo.color}30;`}
               >
                 {t('article.viewAll')} {categoryInfo.name}
                 <Fragment set:html={iconSvg('chevron')} />
@@ -1090,21 +1165,21 @@ import { iconSvg } from '../icons/taiwan-icons.mjs';
               var badge = card.querySelector('.article-card-badge');
               if (badge) {
                 badge.textContent = m.name;
-                badge.style.color = col;
+                badge.style.setProperty('--card-cat', col);
                 badge.style.background = col + '14';
                 badge.style.borderColor = col + '28';
               }
               var pdate = card.querySelector('.article-card-premdate');
               if (pdate) pdate.textContent = day;
               var title = card.querySelector('.article-card-title');
-              if (title) title.textContent = a.title;
+              if (title) title.textContent = a.shortTitle || a.title;
               var desc = card.querySelector('.article-card-desc');
               if (desc) {
                 if (a.desc) desc.textContent = a.desc;
                 else desc.remove();
               }
               var cta = card.querySelector('.article-card-cta');
-              if (cta) cta.style.color = col;
+              if (cta) cta.style.setProperty('--card-cat', col);
               var ctaLabel = card.querySelector('.article-card-cta-label');
               if (ctaLabel)
                 ctaLabel.textContent = a.readingTime
@@ -1348,6 +1423,19 @@ import { iconSvg } from '../icons/taiwan-icons.mjs';
     proseFont,
   }}
 >
+  /* Match max-lg: narrow layouts keep the sidebar below the article. */
+  @media (min-width: 64rem) {
+    :global(html[data-reader-focus]) [data-article-grid] {
+      grid-template-columns: minmax(0, 52rem);
+      grid-template-areas: 'body';
+      justify-content: center;
+    }
+    :global(html[data-reader-focus]) [data-article-toc],
+    :global(html[data-reader-focus]) [data-article-sidebar] {
+      display: none;
+    }
+  }
+
   /* ── Screenshot mode (?shot=1) global overrides moved to <style is:global>
      above the main <style> block — Astro scoped CSS doesn't cross
      component boundaries (ArticleHero section, Layout header/footer).
@@ -1582,6 +1670,43 @@ import { iconSvg } from '../icons/taiwan-icons.mjs';
     background: rgba(26, 60, 52, 0.02);
   }
 
+  /* 表格外包的捲動層：放得下就跟以前一樣，放不下在表格內橫向捲，不切字也不蓋側欄。
+     兩側陰影只在那一側還有內容時出現：前兩層底色跟著內容捲，捲到底才蓋住陰影。 */
+  .prose :global(.tw-table-scroll) {
+    margin: 2rem 0;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    background:
+      linear-gradient(var(--table-paper), var(--table-paper)) left / 1.5rem 100%
+        no-repeat local,
+      linear-gradient(var(--table-paper), var(--table-paper)) right / 1.5rem
+        100% no-repeat local,
+      linear-gradient(to right, var(--table-edge), transparent) left / 0.9rem
+        100% no-repeat scroll,
+      linear-gradient(to left, var(--table-edge), transparent) right / 0.9rem
+        100% no-repeat scroll;
+    /* 跟文章底色一致（<main class="article-page bg-[#f8f1e9]">），不是 --color-bg 的白 */
+    --table-paper: #f8f1e9;
+    --table-edge: rgba(26, 60, 52, 0.28);
+  }
+  :global(:root[data-theme='dark']) .prose :global(.tw-table-scroll) {
+    --table-paper: var(--color-bg);
+    --table-edge: rgba(0, 0, 0, 0.75);
+  }
+  .prose :global(.tw-table-scroll > table) {
+    margin: 0;
+  }
+  @media (max-width: 768px) {
+    .prose :global(.tw-table-multi > table:not(.tw-heatmap-table) th),
+    .prose :global(.tw-table-multi > table:not(.tw-heatmap-table) td) {
+      padding-inline: 0.5rem;
+    }
+    .prose :global(.tw-table-multi > table:not(.tw-heatmap-table) th) {
+      box-sizing: content-box;
+      min-width: var(--col-min);
+    }
+  }
+
   .prose :global(hr) {
     border: none;
     border-top: 1px solid rgba(26, 60, 52, 0.1);
@@ -1599,6 +1724,15 @@ import { iconSvg } from '../icons/taiwan-icons.mjs';
     line-height: 1.6;
     color: #6b7280;
   }
+  /* 緊接在〈參考資料〉標題下面時：標題自己已有底線，不再疊第二條框線和 4.5rem 空白
+     （2026-12-31 哲宇點名的那一大塊空白） */
+  .prose :global(h2 + .footnotes) {
+    margin-top: 1rem;
+    padding-top: 0;
+    border-top: 0;
+  }
+
+  /* 統計框與等級小標的樣式在 components/cite-grade/cite-grade.css（全域，hover 卡與 /brand/ 共用） */
 
   .prose :global(.footnotes ol) {
     padding-inline-start: 1.5rem;
@@ -1632,6 +1766,13 @@ import { iconSvg } from '../icons/taiwan-icons.mjs';
     line-height: 0; /* don't affect line-height */
     font-size: 0.75em;
     vertical-align: super;
+  }
+
+  /* 緊鄰的腳註編號之間留空隙（標記見 article-render.ts）。isolate 讓阿拉伯文裡的
+     兩個編號各自成段，空隙才會落在它們中間。 */
+  .prose :global(sup.fn-adj) {
+    margin-inline-start: 0.4em;
+    unicode-bidi: isolate;
   }
 
   .prose :global(.footnote-ref) {
@@ -1721,14 +1862,31 @@ import { iconSvg } from '../icons/taiwan-icons.mjs';
       padding: 0.5rem 0.3rem;
       margin: -0.5rem -0.3rem;
     }
+    /* 後一個編號的點擊區不往前伸，不然會蓋住前一個 */
+    .prose :global(.fn-adj .footnote-ref) {
+      padding-inline-start: 0.1rem;
+      margin-inline-start: -0.1rem;
+    }
+    /* 返回鍵的觸控區放在看不見的 ::after 上，不撐高行盒：
+       以前每個鍵是 44px 高的 inline-block，一條被引用十幾次的腳註會
+       拉出好幾行 44px 的空白（2026-12-31 修）。字本身照文字行高排，
+       鍵與鍵之間至少 32px 寬，觸控區上下延伸到 44px。 */
     .prose :global(.footnote-backref) {
-      padding: 0.5rem 0.4rem;
-      margin: -0.5rem -0.4rem;
+      position: relative;
       display: inline-block;
-      min-width: 44px;
-      min-height: 44px;
-      line-height: 44px;
+      min-width: 32px;
       text-align: center;
+    }
+    .prose :global(a.footnote-backref:has(sup)) {
+      margin-inline-start: 0;
+    }
+    .prose :global(.footnote-backref)::after {
+      content: '';
+      position: absolute;
+      inset-inline: 0;
+      top: 50%;
+      height: 44px;
+      transform: translateY(-50%);
     }
     .prose :global(.footnotes) {
       margin-inline: -0.25rem;

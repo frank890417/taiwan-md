@@ -1,0 +1,1309 @@
+{
+  "about": "Taiwan.md 引用來源分級名單（SOURCES.md §四 的機讀版）。判準與歸類的三個問題見 SOURCES.md §四 4.1；改這份檔就是改專業引用分的尺，站上分數跟著變。",
+  "weights": [
+    {
+      "grade": "高",
+      "weight": 1.0,
+      "criterion": "原件或原件的保存者：政府原始資料、國家級典藏與資料庫、博物館、研究機構、學術期刊與論文",
+      "examples": "國史館、國家文化記憶庫、法規與判決、官方統計、獎項主辦單位的歷屆紀錄、《臺灣史研究》、博碩士論文"
+    },
+    {
+      "grade": "中",
+      "weight": 0.6,
+      "criterion": "有編輯審核、會更正的轉述者：公共媒體、通訊社、主流媒體、調查報導、事實查核、當事人自述",
+      "examples": "公視、報導者、中央社、各大報與電視台新聞網、天下、遠見、台灣事實查核中心、當事人或機構自己的官方網站"
+    },
+    {
+      "grade": "低",
+      "weight": 0.2,
+      "criterion": "看不出誰負責、不會更正、或只是轉貼：個人部落格、內容農場、匿名轉貼、聚合站、維基",
+      "examples": "個人網誌與社群貼文、新聞聚合轉貼站、無作者的懶人包、維基百科（§五 第 2 條：只當找原件的索引，不當出處）"
+    }
+  ],
+  "domains": [
+    {
+      "domain": ".gov.tw",
+      "names": ["中華民國政府機關"],
+      "grade": "高",
+      "type": "政府原始資料",
+      "reason": "政府機關自己發布的公告、統計與法規，是原件。",
+      "updated": "2026-12-30"
+    },
+    {
+      "domain": ".gov",
+      "names": ["各國政府機關"],
+      "grade": "高",
+      "type": "政府原始資料",
+      "reason": "政府機關自己發布的公告、統計與法規，是原件。",
+      "updated": "2026-12-30"
+    },
+    {
+      "domain": ".mil.tw",
+      "names": ["國軍單位"],
+      "grade": "高",
+      "type": "政府原始資料",
+      "reason": "政府機關自己發布的公告、統計與法規，是原件。",
+      "updated": "2026-12-30"
+    },
+    {
+      "domain": ".edu.tw",
+      "names": ["大專院校與學術單位"],
+      "grade": "高",
+      "type": "研究機構",
+      "reason": "研究與教學機構發布的研究成果，是一手研究。",
+      "updated": "2026-12-30"
+    },
+    {
+      "domain": ".edu",
+      "names": ["外國大學"],
+      "grade": "高",
+      "type": "研究機構",
+      "reason": "研究與教學機構發布的研究成果，是一手研究。",
+      "updated": "2026-12-30"
+    },
+    {
+      "domain": ".gov.taipei",
+      "names": ["臺北市政府各機關"],
+      "grade": "高",
+      "type": "政府原始資料",
+      "reason": "政府機關自己發布的公告、統計與法規，是原件。",
+      "updated": "2026-12-30"
+    },
+    {
+      "domain": "gov.taipei",
+      "names": ["臺北市政府"],
+      "grade": "高",
+      "type": "政府原始資料",
+      "reason": "政府機關自己發布的公告、統計與法規，是原件。",
+      "updated": "2026-12-30"
+    },
+    {
+      "domain": ".go.jp",
+      "names": ["日本政府機關"],
+      "grade": "高",
+      "type": "政府原始資料",
+      "reason": "政府機關自己發布的公告、統計與法規，是原件。",
+      "updated": "2026-12-30"
+    },
+    {
+      "domain": ".gov.uk",
+      "names": ["英國政府機關"],
+      "grade": "高",
+      "type": "政府原始資料",
+      "reason": "政府機關自己發布的公告、統計與法規，是原件。",
+      "updated": "2026-12-30"
+    },
+    {
+      "domain": ".edu.hk",
+      "names": ["香港大專院校"],
+      "grade": "高",
+      "type": "研究機構",
+      "reason": "研究與教學機構發布的研究成果，是一手研究。",
+      "updated": "2026-12-30"
+    },
+    {
+      "domain": ".ac.jp",
+      "names": ["日本大專院校"],
+      "grade": "高",
+      "type": "研究機構",
+      "reason": "研究與教學機構發布的研究成果，是一手研究。",
+      "updated": "2026-12-30"
+    },
+    {
+      "domain": ".ac.uk",
+      "names": ["英國大專院校"],
+      "grade": "高",
+      "type": "研究機構",
+      "reason": "研究與教學機構發布的研究成果，是一手研究。",
+      "updated": "2026-12-30"
+    },
+    {
+      "domain": ".museum",
+      "names": ["博物館"],
+      "grade": "高",
+      "type": "國家級典藏",
+      "reason": "保存原件的典藏機構，館藏與資料庫是原件的保存者。",
+      "updated": "2026-12-30"
+    },
+    {
+      "domain": "sinica.edu.tw",
+      "names": ["中央研究院", "中研院"],
+      "grade": "高",
+      "type": "研究機構",
+      "reason": "研究與教學機構發布的研究成果，是一手研究。",
+      "updated": "2026-12-30"
+    },
+    {
+      "domain": "drnh.gov.tw",
+      "names": ["國史館"],
+      "grade": "高",
+      "type": "國家級典藏",
+      "reason": "保存原件的典藏機構，館藏與資料庫是原件的保存者。",
+      "updated": "2026-12-30"
+    },
+    {
+      "domain": "tcmb.culture.tw",
+      "names": ["國家文化記憶庫"],
+      "grade": "高",
+      "type": "國家級典藏",
+      "reason": "保存原件的典藏機構，館藏與資料庫是原件的保存者。",
+      "updated": "2026-12-30"
+    },
+    {
+      "domain": "nrch.culture.tw",
+      "names": ["國家文化資料庫", "台灣大百科全書"],
+      "grade": "高",
+      "type": "國家級典藏",
+      "reason": "保存原件的典藏機構，館藏與資料庫是原件的保存者。",
+      "updated": "2026-12-30"
+    },
+    {
+      "domain": "moc.gov.tw",
+      "names": ["文化部"],
+      "grade": "高",
+      "type": "政府原始資料",
+      "reason": "政府機關自己發布的公告、統計與法規，是原件。",
+      "updated": "2026-12-30"
+    },
+    {
+      "domain": "culture.tw",
+      "names": ["文化部資料網站"],
+      "grade": "高",
+      "type": "政府原始資料",
+      "reason": "政府機關自己發布的公告、統計與法規，是原件。",
+      "updated": "2026-12-30"
+    },
+    {
+      "domain": "digitalarchives.tw",
+      "names": ["典藏台灣"],
+      "grade": "高",
+      "type": "國家級典藏",
+      "reason": "保存原件的典藏機構，館藏與資料庫是原件的保存者。",
+      "updated": "2026-12-30"
+    },
+    {
+      "domain": "tm.ncl.edu.tw",
+      "names": ["國圖臺灣記憶"],
+      "grade": "高",
+      "type": "國家級典藏",
+      "reason": "保存原件的典藏機構，館藏與資料庫是原件的保存者。",
+      "updated": "2026-12-30"
+    },
+    {
+      "domain": "tfai.org.tw",
+      "names": ["國家電影及視聽文化中心", "國家影視聽中心", "影視聽中心"],
+      "grade": "高",
+      "type": "國家級典藏",
+      "reason": "保存原件的典藏機構，館藏與資料庫是原件的保存者。",
+      "updated": "2026-12-30"
+    },
+    {
+      "domain": "goldenhorse.org.tw",
+      "names": ["金馬獎", "金馬影展", "台北金馬影展", "TGHFF"],
+      "grade": "高",
+      "type": "獎項主辦單位紀錄",
+      "reason": "獎項主辦單位自己的歷屆紀錄，對「那屆誰得獎」是原件。",
+      "updated": "2026-12-30"
+    },
+    {
+      "domain": "ncafroc.org.tw",
+      "names": ["國家文化藝術基金會", "國藝會"],
+      "grade": "高",
+      "type": "政府捐助機構紀錄",
+      "reason": "政府捐助設立的機構記錄自己的業務，是原件。",
+      "updated": "2026-12-30"
+    },
+    {
+      "domain": "nhrm.gov.tw",
+      "names": ["國家人權博物館"],
+      "grade": "高",
+      "type": "國家級典藏",
+      "reason": "保存原件的典藏機構，館藏與資料庫是原件的保存者。",
+      "updated": "2026-12-30"
+    },
+    {
+      "domain": "twse.com.tw",
+      "names": ["臺灣證券交易所", "公開資訊觀測站"],
+      "grade": "高",
+      "type": "官方揭露",
+      "reason": "法定的公開揭露平台，公司公告與財報的原件。",
+      "updated": "2026-12-30"
+    },
+    {
+      "domain": "portal.taibif.tw",
+      "names": ["TaiBIF 台灣生物多樣性資訊機構"],
+      "grade": "高",
+      "type": "研究資料庫",
+      "reason": "研究單位維護的物種與觀測資料庫，是原始資料。",
+      "updated": "2026-12-30"
+    },
+    {
+      "domain": "tbn.org.tw",
+      "names": ["台灣生物多樣性網絡"],
+      "grade": "高",
+      "type": "研究資料庫",
+      "reason": "研究單位維護的物種與觀測資料庫，是原始資料。",
+      "updated": "2026-12-30"
+    },
+    {
+      "domain": "openmuseum.tw",
+      "names": ["開放博物館"],
+      "grade": "高",
+      "type": "國家級典藏",
+      "reason": "保存原件的典藏機構，館藏與資料庫是原件的保存者。",
+      "updated": "2026-12-30"
+    },
+    {
+      "domain": "taicol.tw",
+      "names": ["臺灣物種名錄", "TaiCOL"],
+      "grade": "高",
+      "type": "研究資料庫",
+      "reason": "研究單位維護的物種與觀測資料庫，是原始資料。",
+      "updated": "2026-12-30"
+    },
+    {
+      "domain": "e-dictionary.ilrdf.org.tw",
+      "names": ["原住民族語言線上詞典"],
+      "grade": "高",
+      "type": "官方辭典",
+      "reason": "官方編纂的辭典，本身是原件。",
+      "updated": "2026-12-30"
+    },
+    {
+      "domain": "taiwan.net.tw",
+      "names": ["觀光署"],
+      "grade": "高",
+      "type": "政府原始資料",
+      "reason": "政府機關自己發布的公告、統計與法規，是原件。",
+      "updated": "2026-12-30"
+    },
+    {
+      "domain": "openjournals.uwaterloo.ca",
+      "names": ["Kinema"],
+      "grade": "高",
+      "type": "學術期刊",
+      "reason": "收錄學術論文的期刊或資料庫，內容是論文原件。",
+      "updated": "2026-12-30"
+    },
+    {
+      "domain": "doi.org",
+      "names": ["DOI 論文"],
+      "grade": "高",
+      "type": "學術期刊",
+      "reason": "收錄學術論文的期刊或資料庫，內容是論文原件。",
+      "updated": "2026-12-30"
+    },
+    {
+      "domain": "jstor.org",
+      "names": ["JSTOR"],
+      "grade": "高",
+      "type": "學術期刊",
+      "reason": "收錄學術論文的期刊或資料庫，內容是論文原件。",
+      "updated": "2026-12-30"
+    },
+    {
+      "domain": "airitilibrary.com",
+      "names": ["華藝線上圖書館"],
+      "grade": "高",
+      "type": "學術期刊",
+      "reason": "收錄學術論文的期刊或資料庫，內容是論文原件。",
+      "updated": "2026-12-30"
+    },
+    {
+      "domain": "tfam.museum",
+      "names": ["臺北市立美術館", "北美館"],
+      "grade": "高",
+      "type": "國家級典藏",
+      "reason": "保存原件的典藏機構，館藏與資料庫是原件的保存者。",
+      "updated": "2026-12-30"
+    },
+    {
+      "domain": "npac-ntch.org",
+      "names": ["國家表演藝術中心", "國表藝"],
+      "grade": "高",
+      "type": "政府捐助機構紀錄",
+      "reason": "政府捐助設立的機構記錄自己的業務，是原件。",
+      "updated": "2026-12-30"
+    },
+    {
+      "domain": "228.org.tw",
+      "names": ["二二八事件紀念基金會"],
+      "grade": "高",
+      "type": "政府捐助機構紀錄",
+      "reason": "政府捐助設立的機構記錄自己的業務，是原件。",
+      "updated": "2026-12-30"
+    },
+    {
+      "domain": "sciencedirect.com",
+      "names": ["ScienceDirect"],
+      "grade": "高",
+      "type": "學術期刊",
+      "reason": "收錄學術論文的期刊或資料庫，內容是論文原件。",
+      "updated": "2026-12-30"
+    },
+    {
+      "domain": "rand.org",
+      "names": ["蘭德公司", "RAND"],
+      "grade": "高",
+      "type": "研究機構",
+      "reason": "研究機構，研究報告是一手研究；網域上也有評論文章，引用評論時關鍵事實仍要第二個來源。",
+      "updated": "2026-12-31"
+    },
+    {
+      "domain": "everycrsreport.com",
+      "names": ["EveryCRSReport"],
+      "grade": "高",
+      "type": "政府原件轉存",
+      "reason": "非營利組織 American Governance Institute 經營，轉存美國國會研究處（CRS）報告全文，內容就是政府原件，跟 `web.archive.org` 照原網址分級同一個道理；官方版在 `crsreports.congress.gov`（`.gov`，本來就是高），能找到官方版時優先引官方版。",
+      "updated": "2026-12-31"
+    },
+    {
+      "domain": "twreporter.org",
+      "names": ["報導者"],
+      "grade": "中",
+      "type": "調查報導",
+      "reason": "具名記者與編輯台、會公開更正的調查報導媒體，屬轉述者。",
+      "updated": "2026-12-30"
+    },
+    {
+      "domain": "pts.org.tw",
+      "names": ["公視", "公視新聞網", "公視台語台"],
+      "grade": "中",
+      "type": "公共媒體",
+      "reason": "公共媒體，具名編輯台、會公開更正，屬轉述者。",
+      "updated": "2026-12-30"
+    },
+    {
+      "domain": "readr.tw",
+      "names": ["READr"],
+      "grade": "中",
+      "type": "調查報導",
+      "reason": "具名記者與編輯台、會公開更正的調查報導媒體，屬轉述者。",
+      "updated": "2026-12-30"
+    },
+    {
+      "domain": "cna.com.tw",
+      "names": ["中央社", "中央通訊社"],
+      "grade": "中",
+      "type": "通訊社",
+      "reason": "通訊社，具名編輯台、會公開更正，屬轉述者。",
+      "updated": "2026-12-30"
+    },
+    {
+      "domain": "focustaiwan.tw",
+      "names": ["Focus Taiwan"],
+      "grade": "中",
+      "type": "通訊社",
+      "reason": "通訊社，具名編輯台、會公開更正，屬轉述者。",
+      "updated": "2026-12-30"
+    },
+    {
+      "domain": "taipeitimes.com",
+      "names": ["Taipei Times", "台北時報"],
+      "grade": "中",
+      "type": "主流媒體",
+      "reason": "具名編輯台、會公開更正的新聞媒體，屬轉述者。",
+      "updated": "2026-12-30"
+    },
+    {
+      "domain": "tfc-taiwan.org.tw",
+      "names": ["台灣事實查核中心"],
+      "grade": "中",
+      "type": "事實查核",
+      "reason": "事實查核機構，具名編輯台、公開查核方法並更正，屬轉述者。",
+      "updated": "2026-12-30"
+    },
+    {
+      "domain": "mygopen.com",
+      "names": ["MyGoPen"],
+      "grade": "中",
+      "type": "事實查核",
+      "reason": "事實查核機構，具名編輯台、公開查核方法並更正，屬轉述者。",
+      "updated": "2026-12-30"
+    },
+    {
+      "domain": "cofacts.tw",
+      "names": ["Cofacts 真的假的", "Cofacts"],
+      "grade": "低",
+      "type": "社群查核（回應由社群撰寫）",
+      "reason": "查核回應由社群使用者撰寫，看不出誰替內容負責。",
+      "updated": "2026-12-30"
+    },
+    {
+      "domain": "cw.com.tw",
+      "names": ["天下雜誌"],
+      "grade": "中",
+      "type": "主流媒體",
+      "reason": "具名編輯台、會公開更正的新聞媒體，屬轉述者。",
+      "updated": "2026-12-30"
+    },
+    {
+      "domain": "gvm.com.tw",
+      "names": ["遠見雜誌"],
+      "grade": "中",
+      "type": "主流媒體",
+      "reason": "具名編輯台、會公開更正的新聞媒體，屬轉述者。",
+      "updated": "2026-12-30"
+    },
+    {
+      "domain": "businessweekly.com.tw",
+      "names": ["商業周刊"],
+      "grade": "中",
+      "type": "主流媒體",
+      "reason": "具名編輯台、會公開更正的新聞媒體，屬轉述者。",
+      "updated": "2026-12-30"
+    },
+    {
+      "domain": "udn.com",
+      "names": ["聯合新聞網", "聯合報"],
+      "grade": "中",
+      "type": "主流媒體",
+      "reason": "具名編輯台、會公開更正的新聞媒體，屬轉述者。",
+      "updated": "2026-12-30"
+    },
+    {
+      "domain": "chinatimes.com",
+      "names": ["中時新聞網", "中國時報"],
+      "grade": "中",
+      "type": "主流媒體",
+      "reason": "具名編輯台、會公開更正的新聞媒體，屬轉述者。",
+      "updated": "2026-12-30"
+    },
+    {
+      "domain": "ltn.com.tw",
+      "names": ["自由時報"],
+      "grade": "中",
+      "type": "主流媒體",
+      "reason": "具名編輯台、會公開更正的新聞媒體，屬轉述者。",
+      "updated": "2026-12-30"
+    },
+    {
+      "domain": "setn.com",
+      "names": ["三立新聞網"],
+      "grade": "中",
+      "type": "主流媒體",
+      "reason": "具名編輯台、會公開更正的新聞媒體，屬轉述者。",
+      "updated": "2026-12-30"
+    },
+    {
+      "domain": "tvbs.com.tw",
+      "names": ["TVBS 新聞網", "TVBS"],
+      "grade": "中",
+      "type": "主流媒體",
+      "reason": "具名編輯台、會公開更正的新聞媒體，屬轉述者。",
+      "updated": "2026-12-30"
+    },
+    {
+      "domain": "ettoday.net",
+      "names": ["ETtoday 新聞雲", "ETtoday 星光雲", "ETtoday"],
+      "grade": "中",
+      "type": "主流媒體",
+      "reason": "具名編輯台、會公開更正的新聞媒體，屬轉述者。",
+      "updated": "2026-12-30"
+    },
+    {
+      "domain": "nownews.com",
+      "names": ["NOWnews 今日新聞", "NOWnews"],
+      "grade": "中",
+      "type": "主流媒體",
+      "reason": "具名編輯台、會公開更正的新聞媒體，屬轉述者。",
+      "updated": "2026-12-30"
+    },
+    {
+      "domain": "storm.mg",
+      "names": ["風傳媒"],
+      "grade": "中",
+      "type": "主流媒體",
+      "reason": "具名編輯台、會公開更正的新聞媒體，屬轉述者。",
+      "updated": "2026-12-30"
+    },
+    {
+      "domain": "thenewslens.com",
+      "names": ["關鍵評論網"],
+      "grade": "中",
+      "type": "主流媒體",
+      "reason": "具名編輯台、會公開更正的新聞媒體，屬轉述者。",
+      "updated": "2026-12-30"
+    },
+    {
+      "domain": "mirrormedia.mg",
+      "names": ["鏡週刊"],
+      "grade": "中",
+      "type": "主流媒體",
+      "reason": "具名編輯台、會公開更正的新聞媒體，屬轉述者。",
+      "updated": "2026-12-30"
+    },
+    {
+      "domain": "ftvnews.com.tw",
+      "names": ["民視新聞網"],
+      "grade": "中",
+      "type": "主流媒體",
+      "reason": "具名編輯台、會公開更正的新聞媒體，屬轉述者。",
+      "updated": "2026-12-30"
+    },
+    {
+      "domain": "newtalk.tw",
+      "names": ["新頭殼"],
+      "grade": "中",
+      "type": "主流媒體",
+      "reason": "具名編輯台、會公開更正的新聞媒體，屬轉述者。",
+      "updated": "2026-12-30"
+    },
+    {
+      "domain": "theinitium.com",
+      "names": ["端傳媒"],
+      "grade": "中",
+      "type": "主流媒體",
+      "reason": "具名編輯台、會公開更正的新聞媒體，屬轉述者。",
+      "updated": "2026-12-30"
+    },
+    {
+      "domain": "storystudio.tw",
+      "names": ["故事 StoryStudio"],
+      "grade": "中",
+      "type": "普及寫作（有編輯台）",
+      "reason": "有編輯台審稿的普及寫作，屬轉述者，不是原件。",
+      "updated": "2026-12-30"
+    },
+    {
+      "domain": "penghu.info",
+      "names": ["澎湖知識服務平台"],
+      "grade": "中",
+      "type": "縣市文史介紹",
+      "reason": "縣市文史介紹頁，多半沒有作者與出處，照 4.1 縣市政府規則放中。",
+      "updated": "2026-12-30"
+    },
+    {
+      "domain": "bbc.com",
+      "names": ["BBC"],
+      "grade": "中",
+      "type": "主流媒體",
+      "reason": "具名編輯台、會公開更正的新聞媒體，屬轉述者。",
+      "updated": "2026-12-30"
+    },
+    {
+      "domain": "nytimes.com",
+      "names": ["New York Times"],
+      "grade": "中",
+      "type": "主流媒體",
+      "reason": "具名編輯台、會公開更正的新聞媒體，屬轉述者。",
+      "updated": "2026-12-30"
+    },
+    {
+      "domain": "reuters.com",
+      "names": ["Reuters"],
+      "grade": "中",
+      "type": "通訊社",
+      "reason": "通訊社，具名編輯台、會公開更正，屬轉述者。",
+      "updated": "2026-12-30"
+    },
+    {
+      "domain": "apnews.com",
+      "names": ["AP"],
+      "grade": "中",
+      "type": "通訊社",
+      "reason": "通訊社，具名編輯台、會公開更正，屬轉述者。",
+      "updated": "2026-12-30"
+    },
+    {
+      "domain": "theguardian.com",
+      "names": ["The Guardian"],
+      "grade": "中",
+      "type": "主流媒體",
+      "reason": "具名編輯台、會公開更正的新聞媒體，屬轉述者。",
+      "updated": "2026-12-30"
+    },
+    {
+      "domain": "nhk.or.jp",
+      "names": ["NHK"],
+      "grade": "中",
+      "type": "公共媒體",
+      "reason": "公共媒體，具名編輯台、會公開更正，屬轉述者。",
+      "updated": "2026-12-30"
+    },
+    {
+      "domain": "ketagalanmedia.com",
+      "names": ["Ketagalan Media"],
+      "grade": "中",
+      "type": "主流媒體",
+      "reason": "具名編輯台、會公開更正的新聞媒體，屬轉述者。",
+      "updated": "2026-12-30"
+    },
+    {
+      "domain": "tatlerasia.com",
+      "names": ["Tatler Asia"],
+      "grade": "中",
+      "type": "主流媒體",
+      "reason": "具名編輯台、會公開更正的新聞媒體，屬轉述者。",
+      "updated": "2026-12-30"
+    },
+    {
+      "domain": "csmonitor.com",
+      "names": [
+        "The Christian Science Monitor",
+        "Christian Science Monitor",
+        "基督教科學箴言報"
+      ],
+      "grade": "中",
+      "type": "主流媒體（宗教團體擁有）",
+      "reason": "具名編輯台、會公開更正的新聞媒體，屬轉述者；由基督教科學教會擁有，涉及該教會或宗教議題時關鍵事實要第二個來源。2026-12-31 暫定，之後調整。",
+      "updated": "2026-12-31"
+    },
+    {
+      "domain": "scmp.com",
+      "names": ["South China Morning Post", "南華早報", "SCMP"],
+      "grade": "中",
+      "type": "主流媒體",
+      "reason": "香港英文報，具名編輯台、會公開更正，屬轉述者；2016 年起為阿里巴巴所有，兩岸與中國議題的關鍵事實要第二個來源。2026-12-31 暫定，之後調整。",
+      "updated": "2026-12-31"
+    },
+    {
+      "domain": "acas.world",
+      "names": ["ACAS", "Association for Chinese Animation Studies"],
+      "grade": "中",
+      "type": "學會網站文章（非同儕審查）",
+      "reason": "學會網站文章有編輯，但不走同儕審查，所以不放高。",
+      "updated": "2026-12-30"
+    },
+    {
+      "domain": "mofaama.com",
+      "names": ["魔法阿媽官方網站", "魔法阿媽官方"],
+      "grade": "中",
+      "type": "當事人官方網站",
+      "reason": "當事人自己的官方網站，是自己的事的一手說法，但有立場，關鍵事實要第二個來源。",
+      "updated": "2026-12-30"
+    },
+    {
+      "domain": "mfa.gov.cn",
+      "names": ["中華人民共和國外交部", "中國外交部"],
+      "grade": "中",
+      "type": "中國政府立場聲明",
+      "reason": "中國外交部的聲明與記者會紀錄，是中國政府立場的一手說法，照當事人官方網站規則放中：引述中國官方立場可用，涉及台灣的事實主張不採信、要另找來源。2026-12-31 暫定，之後調整。",
+      "updated": "2026-12-31"
+    },
+    {
+      "domain": "par.npac-ntch.org",
+      "names": ["PAR 表演藝術雜誌", "表演藝術雜誌"],
+      "grade": "中",
+      "type": "主流媒體",
+      "reason": "具名編輯台、會公開更正的新聞媒體，屬轉述者。",
+      "updated": "2026-12-30"
+    },
+    {
+      "domain": "rti.org.tw",
+      "names": ["中央廣播電臺", "央廣", "Rti"],
+      "grade": "中",
+      "type": "公共媒體",
+      "reason": "公共媒體，具名編輯台、會公開更正，屬轉述者。",
+      "updated": "2026-12-30"
+    },
+    {
+      "domain": "cts.com.tw",
+      "names": ["華視", "華視新聞"],
+      "grade": "中",
+      "type": "公共媒體",
+      "reason": "公共媒體，具名編輯台、會公開更正，屬轉述者。",
+      "updated": "2026-12-30"
+    },
+    {
+      "domain": "ipcf.org.tw",
+      "names": ["原住民族電視台", "原視"],
+      "grade": "中",
+      "type": "公共媒體",
+      "reason": "公共媒體，具名編輯台、會公開更正，屬轉述者。",
+      "updated": "2026-12-30"
+    },
+    {
+      "domain": "taiwan-panorama.com",
+      "names": ["台灣光華雜誌", "光華雜誌"],
+      "grade": "中",
+      "type": "主流媒體",
+      "reason": "具名編輯台、會公開更正的新聞媒體，屬轉述者。",
+      "updated": "2026-12-30"
+    },
+    {
+      "domain": "ocacnews.net",
+      "names": ["宏觀僑務新聞"],
+      "grade": "中",
+      "type": "主流媒體",
+      "reason": "具名編輯台、會公開更正的新聞媒體，屬轉述者。",
+      "updated": "2026-12-30"
+    },
+    {
+      "domain": "bnext.com.tw",
+      "names": ["數位時代"],
+      "grade": "中",
+      "type": "主流媒體",
+      "reason": "具名編輯台、會公開更正的新聞媒體，屬轉述者。",
+      "updated": "2026-12-30"
+    },
+    {
+      "domain": "businesstoday.com.tw",
+      "names": ["今周刊"],
+      "grade": "中",
+      "type": "主流媒體",
+      "reason": "具名編輯台、會公開更正的新聞媒體，屬轉述者。",
+      "updated": "2026-12-30"
+    },
+    {
+      "domain": "ctee.com.tw",
+      "names": ["工商時報"],
+      "grade": "中",
+      "type": "主流媒體",
+      "reason": "具名編輯台、會公開更正的新聞媒體，屬轉述者。",
+      "updated": "2026-12-30"
+    },
+    {
+      "domain": "cnyes.com",
+      "names": ["鉅亨網"],
+      "grade": "中",
+      "type": "主流媒體",
+      "reason": "具名編輯台、會公開更正的新聞媒體，屬轉述者。",
+      "updated": "2026-12-30"
+    },
+    {
+      "domain": "managertoday.com.tw",
+      "names": ["經理人"],
+      "grade": "中",
+      "type": "主流媒體",
+      "reason": "具名編輯台、會公開更正的新聞媒體，屬轉述者。",
+      "updated": "2026-12-30"
+    },
+    {
+      "domain": "technews.tw",
+      "names": ["科技新報"],
+      "grade": "中",
+      "type": "主流媒體",
+      "reason": "具名編輯台、會公開更正的新聞媒體，屬轉述者。",
+      "updated": "2026-12-30"
+    },
+    {
+      "domain": "ithome.com.tw",
+      "names": ["iThome"],
+      "grade": "中",
+      "type": "主流媒體",
+      "reason": "具名編輯台、會公開更正的新聞媒體，屬轉述者。",
+      "updated": "2026-12-30"
+    },
+    {
+      "domain": "inside.com.tw",
+      "names": ["INSIDE"],
+      "grade": "中",
+      "type": "主流媒體",
+      "reason": "具名編輯台、會公開更正的新聞媒體，屬轉述者。",
+      "updated": "2026-12-30"
+    },
+    {
+      "domain": "ebc.net.tw",
+      "names": ["東森新聞"],
+      "grade": "中",
+      "type": "主流媒體",
+      "reason": "具名編輯台、會公開更正的新聞媒體，屬轉述者。",
+      "updated": "2026-12-30"
+    },
+    {
+      "domain": "nextapple.com",
+      "names": ["壹蘋新聞網"],
+      "grade": "中",
+      "type": "主流媒體",
+      "reason": "具名編輯台、會公開更正的新聞媒體，屬轉述者。",
+      "updated": "2026-12-30"
+    },
+    {
+      "domain": "ctwant.com",
+      "names": ["CTWANT"],
+      "grade": "中",
+      "type": "主流媒體",
+      "reason": "具名編輯台、會公開更正的新聞媒體，屬轉述者。",
+      "updated": "2026-12-30"
+    },
+    {
+      "domain": "upmedia.mg",
+      "names": ["上報"],
+      "grade": "中",
+      "type": "主流媒體",
+      "reason": "具名編輯台、會公開更正的新聞媒體，屬轉述者。",
+      "updated": "2026-12-30"
+    },
+    {
+      "domain": "peoplenews.tw",
+      "names": ["民報"],
+      "grade": "中",
+      "type": "主流媒體",
+      "reason": "具名編輯台、會公開更正的新聞媒體，屬轉述者。",
+      "updated": "2026-12-30"
+    },
+    {
+      "domain": "worldjournal.com",
+      "names": ["世界日報"],
+      "grade": "中",
+      "type": "主流媒體",
+      "reason": "具名編輯台、會公開更正的新聞媒體，屬轉述者。",
+      "updated": "2026-12-30"
+    },
+    {
+      "domain": "hk01.com",
+      "names": ["香港01"],
+      "grade": "中",
+      "type": "主流媒體",
+      "reason": "具名編輯台、會公開更正的新聞媒體，屬轉述者。",
+      "updated": "2026-12-30"
+    },
+    {
+      "domain": "taiwannews.com.tw",
+      "names": ["Taiwan News", "台灣英文新聞"],
+      "grade": "中",
+      "type": "主流媒體",
+      "reason": "具名編輯台、會公開更正的新聞媒體，屬轉述者。",
+      "updated": "2026-12-30"
+    },
+    {
+      "domain": "nippon.com",
+      "names": ["nippon.com"],
+      "grade": "中",
+      "type": "主流媒體",
+      "reason": "具名編輯台、會公開更正的新聞媒體，屬轉述者。",
+      "updated": "2026-12-30"
+    },
+    {
+      "domain": "e-info.org.tw",
+      "names": ["環境資訊中心"],
+      "grade": "中",
+      "type": "調查報導",
+      "reason": "具名記者與編輯台、會公開更正的調查報導媒體，屬轉述者。",
+      "updated": "2026-12-30"
+    },
+    {
+      "domain": "newsmarket.com.tw",
+      "names": ["上下游"],
+      "grade": "中",
+      "type": "調查報導",
+      "reason": "具名記者與編輯台、會公開更正的調查報導媒體，屬轉述者。",
+      "updated": "2026-12-30"
+    },
+    {
+      "domain": "coolloud.org.tw",
+      "names": ["苦勞網"],
+      "grade": "中",
+      "type": "調查報導",
+      "reason": "具名記者與編輯台、會公開更正的調查報導媒體，屬轉述者。",
+      "updated": "2026-12-30"
+    },
+    {
+      "domain": "agriharvest.tw",
+      "names": ["農傳媒"],
+      "grade": "中",
+      "type": "主流媒體",
+      "reason": "具名編輯台、會公開更正的新聞媒體，屬轉述者。",
+      "updated": "2026-12-30"
+    },
+    {
+      "domain": "foodnext.net",
+      "names": ["食力"],
+      "grade": "中",
+      "type": "主流媒體",
+      "reason": "具名編輯台、會公開更正的新聞媒體，屬轉述者。",
+      "updated": "2026-12-30"
+    },
+    {
+      "domain": "pansci.asia",
+      "names": ["泛科學", "PanSci"],
+      "grade": "中",
+      "type": "普及寫作（有編輯台）",
+      "reason": "有編輯台審稿的普及寫作，屬轉述者，不是原件。",
+      "updated": "2026-12-30"
+    },
+    {
+      "domain": "verse.com.tw",
+      "names": ["VERSE"],
+      "grade": "中",
+      "type": "主流媒體",
+      "reason": "具名編輯台、會公開更正的新聞媒體，屬轉述者。",
+      "updated": "2026-12-30"
+    },
+    {
+      "domain": "blow.streetvoice.com",
+      "names": ["吹音樂", "BLOW"],
+      "grade": "中",
+      "type": "主流媒體",
+      "reason": "具名編輯台、會公開更正的新聞媒體，屬轉述者。",
+      "updated": "2026-12-30"
+    },
+    {
+      "domain": "artouch.com",
+      "names": ["典藏 ARTouch", "典藏雜誌"],
+      "grade": "中",
+      "type": "主流媒體",
+      "reason": "具名編輯台、會公開更正的新聞媒體，屬轉述者。",
+      "updated": "2026-12-30"
+    },
+    {
+      "domain": "openbook.org.tw",
+      "names": ["Openbook 閱讀誌"],
+      "grade": "中",
+      "type": "主流媒體",
+      "reason": "具名編輯台、會公開更正的新聞媒體，屬轉述者。",
+      "updated": "2026-12-30"
+    },
+    {
+      "domain": "biosmonthly.com",
+      "names": ["BIOS monthly"],
+      "grade": "中",
+      "type": "主流媒體",
+      "reason": "具名編輯台、會公開更正的新聞媒體，屬轉述者。",
+      "updated": "2026-12-30"
+    },
+    {
+      "domain": "marieclaire.com.tw",
+      "names": ["美麗佳人", "Marie Claire"],
+      "grade": "中",
+      "type": "主流媒體",
+      "reason": "具名編輯台、會公開更正的新聞媒體，屬轉述者。",
+      "updated": "2026-12-30"
+    },
+    {
+      "domain": "thinkingtaiwan.net",
+      "names": ["想想論壇"],
+      "grade": "中",
+      "type": "主流媒體",
+      "reason": "具名編輯台、會公開更正的新聞媒體，屬轉述者。",
+      "updated": "2026-12-30"
+    },
+    {
+      "domain": "taiwaninsight.org",
+      "names": ["Taiwan Insight"],
+      "grade": "中",
+      "type": "學會網站文章（非同儕審查）",
+      "reason": "學會網站文章有編輯，但不走同儕審查，所以不放高。",
+      "updated": "2026-12-30"
+    },
+    {
+      "domain": "hakkanews.tw",
+      "names": ["客家新聞"],
+      "grade": "中",
+      "type": "主流媒體",
+      "reason": "具名編輯台、會公開更正的新聞媒體，屬轉述者。",
+      "updated": "2026-12-30"
+    },
+    {
+      "domain": "guide.michelin.com",
+      "names": ["米其林指南"],
+      "grade": "中",
+      "type": "主流媒體",
+      "reason": "具名編輯台、會公開更正的新聞媒體，屬轉述者。",
+      "updated": "2026-12-30"
+    },
+    {
+      "domain": "pbs.org",
+      "names": ["PBS NewsHour", "PBS"],
+      "grade": "中",
+      "type": "公共媒體",
+      "reason": "美國公共電視網，NewsHour 是它的新聞節目，具名記者與編輯台，跟公視、NHK 同列公共媒體。",
+      "updated": "2026-12-31"
+    },
+    {
+      "domain": "npr.org",
+      "names": ["NPR"],
+      "grade": "中",
+      "type": "公共媒體",
+      "reason": "美國全國公共廣播電台的新聞網，具名記者與編輯台，公共媒體。",
+      "updated": "2026-12-31"
+    },
+    {
+      "domain": "cbsnews.com",
+      "names": ["CBS News"],
+      "grade": "中",
+      "type": "主流媒體",
+      "reason": "美國三大電視網的新聞部，具名記者與編輯台，主流媒體。",
+      "updated": "2026-12-31"
+    },
+    {
+      "domain": "cnbc.com",
+      "names": ["CNBC"],
+      "grade": "中",
+      "type": "主流媒體",
+      "reason": "NBC 環球旗下財經新聞台，具名記者與編輯台，主流媒體。",
+      "updated": "2026-12-31"
+    },
+    {
+      "domain": "defensenews.com",
+      "names": ["Defense News"],
+      "grade": "中",
+      "type": "專業媒體（國防）",
+      "reason": "國防產業的專業新聞媒體，具名記者、有編輯台；它轉述政府與廠商，不是原件。",
+      "updated": "2026-12-31"
+    },
+    {
+      "domain": "breakingdefense.com",
+      "names": ["Breaking Defense"],
+      "grade": "中",
+      "type": "專業媒體（國防）",
+      "reason": "同上，國防專業新聞媒體，具名記者與編輯。",
+      "updated": "2026-12-31"
+    },
+    {
+      "domain": "foreignaffairs.com",
+      "names": ["Foreign Affairs", "外交事務"],
+      "grade": "中",
+      "type": "評論期刊（非同儕審查）",
+      "reason": "外交關係協會出版的評論期刊，有編輯部審稿，但文章是作者觀點、不走同儕審查，所以不放高。",
+      "updated": "2026-12-31"
+    },
+    {
+      "domain": "foreignpolicy.com",
+      "names": ["Foreign Policy", "外交政策"],
+      "grade": "中",
+      "type": "評論期刊（非同儕審查）",
+      "reason": "外交評論雜誌，新聞與評論都有具名編輯台，主流媒體。",
+      "updated": "2026-12-31"
+    },
+    {
+      "domain": "warontherocks.com",
+      "names": ["War on the Rocks"],
+      "grade": "中",
+      "type": "評論網站（有編輯台）",
+      "reason": "國防與外交評論網站，有編輯部審稿，文章是作者觀點，不是原件。",
+      "updated": "2026-12-31"
+    },
+    {
+      "domain": "asianmoviepulse.com",
+      "names": ["Asian Movie Pulse"],
+      "grade": "低",
+      "type": "小型評論網站",
+      "reason": "小型評論網站，看不出編輯台與更正機制。",
+      "updated": "2026-12-30"
+    },
+    {
+      "domain": "n.yam.com",
+      "names": ["蕃新聞"],
+      "grade": "低",
+      "type": "新聞聚合轉貼",
+      "reason": "新聞聚合站，只是轉貼別家報導，引用要回原媒體。",
+      "updated": "2026-12-30"
+    },
+    {
+      "domain": "wikipedia.org",
+      "names": ["維基百科"],
+      "grade": "低",
+      "type": "維基",
+      "reason": "任何人都能改，只當找原件的索引，不當出處（§五 第 2 條）。",
+      "updated": "2026-12-30"
+    },
+    {
+      "domain": "tw.news.yahoo.com",
+      "names": ["Yahoo 奇摩新聞"],
+      "grade": "低",
+      "type": "新聞聚合轉貼",
+      "reason": "新聞聚合站，只是轉貼別家報導，引用要回原媒體。",
+      "updated": "2026-12-30"
+    },
+    {
+      "domain": "today.line.me",
+      "names": ["LINE TODAY"],
+      "grade": "低",
+      "type": "新聞聚合轉貼",
+      "reason": "新聞聚合站，只是轉貼別家報導，引用要回原媒體。",
+      "updated": "2026-12-30"
+    },
+    {
+      "domain": "news.pchome.com.tw",
+      "names": ["PChome 新聞"],
+      "grade": "低",
+      "type": "新聞聚合轉貼",
+      "reason": "新聞聚合站，只是轉貼別家報導，引用要回原媒體。",
+      "updated": "2026-12-30"
+    },
+    {
+      "domain": "commons.wikimedia.org",
+      "names": ["維基共享資源"],
+      "grade": "低",
+      "type": "維基",
+      "reason": "任何人都能改，只當找原件的索引，不當出處（§五 第 2 條）。",
+      "updated": "2026-12-30"
+    },
+    {
+      "domain": "wikisource.org",
+      "names": ["維基文庫"],
+      "grade": "低",
+      "type": "維基",
+      "reason": "任何人都能改，只當找原件的索引，不當出處（§五 第 2 條）。",
+      "updated": "2026-12-30"
+    },
+    {
+      "domain": "books.com.tw",
+      "names": ["博客來"],
+      "grade": "低",
+      "type": "書店商品頁",
+      "reason": "書店商品頁是賣場文案，沒有編輯台替內容負責。",
+      "updated": "2026-12-30"
+    },
+    {
+      "domain": "kingstone.com.tw",
+      "names": ["金石堂"],
+      "grade": "低",
+      "type": "書店商品頁",
+      "reason": "書店商品頁是賣場文案，沒有編輯台替內容負責。",
+      "updated": "2026-12-30"
+    },
+    {
+      "domain": "news.cn",
+      "names": ["新華網", "新華社", "Xinhua"],
+      "grade": "低",
+      "type": "中國官方媒體",
+      "reason": "新華社（中國官方通訊社）的網站，不是原件，也沒有獨立於政府的編輯台與公開更正，照第三個問題放低：引述中國官方立場可用，事實查核不採信。2026-12-31 暫定，之後調整。",
+      "updated": "2026-12-31"
+    },
+    {
+      "domain": "chinanews.com.cn",
+      "names": ["中國新聞網", "中新網", "中國新聞社"],
+      "grade": "低",
+      "type": "中國官方媒體",
+      "reason": "中國新聞社（中國官方通訊社）的網站，不是原件，也沒有獨立於政府的編輯台與公開更正，照第三個問題放低：引述中國官方立場可用，事實查核不採信。2026-12-31 暫定，之後調整。",
+      "updated": "2026-12-31"
+    },
+    {
+      "domain": "youtube.com",
+      "names": [],
+      "grade": "平台",
+      "type": "影音平台",
+      "reason": "平台本身不分級，照腳註標題開頭的發布者歸類；看不出發布者的算低。",
+      "updated": "2026-12-30"
+    },
+    {
+      "domain": "youtu.be",
+      "names": [],
+      "grade": "平台",
+      "type": "影音平台",
+      "reason": "平台本身不分級，照腳註標題開頭的發布者歸類；看不出發布者的算低。",
+      "updated": "2026-12-30"
+    },
+    {
+      "domain": "facebook.com",
+      "names": [],
+      "grade": "平台",
+      "type": "社群平台",
+      "reason": "平台本身不分級，照腳註標題開頭的發布者歸類；看不出發布者的算低。",
+      "updated": "2026-12-30"
+    },
+    {
+      "domain": "instagram.com",
+      "names": [],
+      "grade": "平台",
+      "type": "社群平台",
+      "reason": "平台本身不分級，照腳註標題開頭的發布者歸類；看不出發布者的算低。",
+      "updated": "2026-12-30"
+    },
+    {
+      "domain": "threads.net",
+      "names": [],
+      "grade": "平台",
+      "type": "社群平台",
+      "reason": "平台本身不分級，照腳註標題開頭的發布者歸類；看不出發布者的算低。",
+      "updated": "2026-12-30"
+    },
+    {
+      "domain": "x.com",
+      "names": [],
+      "grade": "平台",
+      "type": "社群平台",
+      "reason": "平台本身不分級，照腳註標題開頭的發布者歸類；看不出發布者的算低。",
+      "updated": "2026-12-30"
+    },
+    {
+      "domain": "twitter.com",
+      "names": [],
+      "grade": "平台",
+      "type": "社群平台",
+      "reason": "平台本身不分級，照腳註標題開頭的發布者歸類；看不出發布者的算低。",
+      "updated": "2026-12-30"
+    },
+    {
+      "domain": "medium.com",
+      "names": [],
+      "grade": "平台",
+      "type": "部落格平台",
+      "reason": "平台本身不分級，照腳註標題開頭的發布者歸類；看不出發布者的算低。",
+      "updated": "2026-12-30"
+    },
+    {
+      "domain": "vocus.cc",
+      "names": [],
+      "grade": "平台",
+      "type": "部落格平台",
+      "reason": "平台本身不分級，照腳註標題開頭的發布者歸類；看不出發布者的算低。",
+      "updated": "2026-12-30"
+    },
+    {
+      "domain": "blogspot.com",
+      "names": [],
+      "grade": "平台",
+      "type": "部落格平台",
+      "reason": "平台本身不分級，照腳註標題開頭的發布者歸類；看不出發布者的算低。",
+      "updated": "2026-12-30"
+    },
+    {
+      "domain": "ptt.cc",
+      "names": [],
+      "grade": "平台",
+      "type": "論壇",
+      "reason": "平台本身不分級，照腳註標題開頭的發布者歸類；看不出發布者的算低。",
+      "updated": "2026-12-30"
+    },
+    {
+      "domain": "threads.com",
+      "names": [],
+      "grade": "平台",
+      "type": "社群平台",
+      "reason": "平台本身不分級，照腳註標題開頭的發布者歸類；看不出發布者的算低。",
+      "updated": "2026-12-30"
+    },
+    {
+      "domain": "streetvoice.com",
+      "names": [],
+      "grade": "平台",
+      "type": "影音平台",
+      "reason": "平台本身不分級，照腳註標題開頭的發布者歸類；看不出發布者的算低。",
+      "updated": "2026-12-30"
+    },
+    {
+      "domain": "kkbox.com",
+      "names": [],
+      "grade": "平台",
+      "type": "影音平台",
+      "reason": "平台本身不分級，照腳註標題開頭的發布者歸類；看不出發布者的算低。",
+      "updated": "2026-12-30"
+    },
+    {
+      "domain": "spotify.com",
+      "names": [],
+      "grade": "平台",
+      "type": "影音平台",
+      "reason": "平台本身不分級，照腳註標題開頭的發布者歸類；看不出發布者的算低。",
+      "updated": "2026-12-30"
+    },
+    {
+      "domain": "podcasts.apple.com",
+      "names": [],
+      "grade": "平台",
+      "type": "影音平台",
+      "reason": "平台本身不分級，照腳註標題開頭的發布者歸類；看不出發布者的算低。",
+      "updated": "2026-12-30"
+    },
+    {
+      "domain": "github.com",
+      "names": [],
+      "grade": "平台",
+      "type": "程式碼平台",
+      "reason": "平台本身不分級，照腳註標題開頭的發布者歸類；看不出發布者的算低。",
+      "updated": "2026-12-30"
+    },
+    {
+      "domain": "peopo.org",
+      "names": [],
+      "grade": "平台",
+      "type": "公民新聞平台",
+      "reason": "平台本身不分級，照腳註標題開頭的發布者歸類；看不出發布者的算低。",
+      "updated": "2026-12-30"
+    }
+  ]
+}

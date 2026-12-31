@@ -4,6 +4,7 @@
  * data-hs-field 是 tool-ui.ts 讀寫的鍵；id 帶伺服端產生的字尾，同頁多實例不重複。
  */
 import { isShown } from '../../../utils/housing/tool-ui';
+import IncomeHelp from '../../income/IncomeHelp.astro';
 
 interface Option {
   value: string;
@@ -63,10 +64,21 @@ const disabled = disableWhen ? isShown(disableWhen, values) : false;
       </label>
     </div>
   ) : (
-    <div class="hst-field" data-hs-when={when} hidden={hidden}>
-      <label for={id} data-hs-out={labelOut}>
-        {label}
-      </label>
+    <div
+      class:list={['hst-field', { 'hst-field-wide': kind === 'select' }]}
+      data-hs-when={when}
+      hidden={hidden}
+    >
+      <div class="hst-label-row">
+        <label for={id} data-hs-out={labelOut}>
+          {label}
+        </label>
+        {help && (
+          <IncomeHelp label={label} id={`${id}-help`}>
+            <p class="hst-help">{help}</p>
+          </IncomeHelp>
+        )}
+      </div>
       {kind === 'select' ? (
         <select
           id={id}
@@ -94,11 +106,6 @@ const disabled = disableWhen ? isShown(disableWhen, values) : false;
           disabled={disabled}
           aria-describedby={help ? `${id}-help` : undefined}
         />
-      )}
-      {help && (
-        <p class="hst-help" id={`${id}-help`}>
-          {help}
-        </p>
       )}
     </div>
   )

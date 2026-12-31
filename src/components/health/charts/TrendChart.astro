@@ -15,6 +15,8 @@ import {
   estTextW,
   CHART_WIDTHS,
 } from '../../../utils/budgetViz';
+import { tx } from '../../../i18n/overlay';
+import { getLangFromUrl } from '../../../i18n/utils';
 
 export interface TSeries {
   id: string;
@@ -55,6 +57,7 @@ interface Props {
   /** 缺年是否連線（預設斷線）。只在序列單調、缺的是「沒收錄」而非「沒有資料」時才開 */
   connectGaps?: boolean;
 }
+const lang = getLangFromUrl(Astro.url);
 const {
   title,
   subtitle,
@@ -64,13 +67,13 @@ const {
   decimals = 1,
   yMax,
   projFrom,
-  projLabel = '推估',
+  projLabel = tx('projection', lang, '推估'),
   lines = [],
   annots = [],
   source,
   height = 330,
   id,
-  yearLabel = '年',
+  yearLabel = tx('Year', lang, '年'),
   connectGaps = false,
 } = Astro.props;
 
@@ -312,9 +315,16 @@ const variants = CHART_WIDTHS.map((c) => layout(c.W, c.key === 'narrow'));
       </svg>
     ))
   }
-  {source && <figcaption class="bg-chart-src">來源：{source}</figcaption>}
+  {
+    source && (
+      <figcaption class="bg-chart-src">
+        {tx('Source: ', lang, '來源：')}
+        {source}
+      </figcaption>
+    )
+  }
   <details class="bg-table">
-    <summary>資料表</summary>
+    <summary>{tx('Data table', lang, '資料表')}</summary>
     <div class="bg-table-wrap">
       <table>
         <thead>
@@ -343,7 +353,7 @@ const variants = CHART_WIDTHS.map((c) => layout(c.W, c.key === 'narrow'));
                 {series.map((s) => (
                   <td class="num">
                     {s.values[i] === null
-                      ? '沒有資料'
+                      ? tx('No data', lang, '沒有資料')
                       : `${fmtNum(s.values[i] as number)}${unit === '%' ? '%' : ''}`}
                   </td>
                 ))}

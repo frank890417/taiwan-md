@@ -37,10 +37,11 @@ rationale:
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Society/台灣的年級生世代.md'
-sourceCommitSha: 'be13f0452'
-sourceContentHash: 'sha256:944961172baec589'
-sourceBodyHash: 'sha256:a58d373686bc006c'
-translatedAt: '2026-11-18T22:33:17.809899+00:00'
+sourceCommitSha: 'd2f1431f2b'
+sourceContentHash: 'sha256:7b9ddc27e79cfff3'
+sourceBodyHash: 'sha256:c056dbb5b10849c1'
+translatedAt: '2026-12-27T15:13:29.810505+00:00'
+patchedBy: 'ollama:gemma4:26b'
 ---
 
 > **Resumen en 30 segundos:** En Taiwán, la gente se etiqueta según su "grado escolar", usando el último dígito del año de nacimiento en la era de la República de China: los de 5.º grado nacieron entre los años 50 y 59 (1961–1970), extendiéndose hasta los de 9.º grado (2001–2010). El término "Generación Fresa" (草莓族, _cǎoméi zú_), que se ha usado para insultar durante treinta años, cuando apareció por primera vez en 1993, se refería a los estudiantes de 5.º grado que entonces tenían veinte años y hoy tienen cincuenta[^1]; desde entonces, la etiqueta ha descendido hacia los grados 7.º, 8.º y 9.º. Las víctimas del insulto han cambiado varias veces, pero la etiqueta permanece intacta. Lo que realmente se ha desplazado entre estas cinco generaciones es la "escalera mecánica" de la meritocracia: esta comenzó a ralentizarse alrededor de 2002, cuando los salarios reales se desvincularon de la productividad[^2]; al mismo tiempo, la entrada a la escalera se volvió más costosa debido al precio de la vivienda (la relación entre el precio de la vivienda y los ingresos en Taipéi pasó de 6.4 veces en 2004 a 15.41 veces en 2025[^3]); finalmente, la escalera se dividió en dos: la que depende puramente del salario casi se ha detenido, mientras que la que cuenta con el capital de los padres sigue en movimiento. Este artículo busca desglosar esta etiqueta.
@@ -71,35 +72,35 @@ Además, este término tiene validez legal. El Tribunal Superior de Taiwán dete
 
 Devolviendo la pelota: cada persona que hoy quiera decir "los jóvenes de ahora son unos fresas", debería recordar que, muy probablemente, a esa persona también la llamaron así cuando tenía veinte años.
 
-## Sin una infancia común: de la tienda de barrio a TikTok
+## Sin una infancia compartida: de la tienda de ultramarinos a TikTok
 
-Si existe un muro entre las generaciones, ese muro está construido con la infancia. Si comparamos la niñez de las cinco generaciones, notarás algo muy silencioso: casi no comparten recuerdos comunes.
+Si realmente existe un muro entre las generaciones, ese muro está construido con recuerdos de la infancia. Al observar la niñez de las cinco generaciones, se descubre algo muy silencioso: casi no tienen nada en común que recuerden de la misma manera.
 
-La infancia de los de 5.º y 6.º grado transcurría en la tienda de barrio (_gānzǎi diàn_). El muñeco Tatung (大同寶寶), lanzado en 1969, se regalaba al comprar 10,000 nuevos dólares taiwaneses en electrodomésticos; ese pequeño muñeco rojo en el salón era el símbolo de una familia que ascendía de la clase trabajadora a la media[^7]. Yakult estableció su fábrica en Taiwán en 1964; por dos dólares taiwaneses, las "madres Yakult" entregaban las botellas casa por casa con sus neveras portátiles[^8]. En el camino de la escuela encontrabas fideos _Wangzi_, fideos _Kexue_, canicas y juegos tradicionales. Al encender la televisión, la obra de teatro de marionetas _Yunzhou Dàrúxiá_ (雲州大儒俠) de Huang Chun-hsiung se emitía en TTV desde 1970; con 583 episodios protagonizados por Shi Yen-wen, alcanzó un 97% de audiencia y fue tan popular que fue prohibida en 1974 bajo el pretexto de "interferir con las labores agrícolas"[^9].
+La infancia de los alumnos de quinto y sexto grado transcurrió en la _kan-zai-dian_ (tienda de ultramarinos). El muñeco Tatung, lanzado al mercado en 1969, solo se regalaba tras comprar NT$10,000 en electrodomésticos; ese pequeño muñeco de ropa roja en el salón era el símbolo de una familia que ascendía de la clase trabajadora a la media[^7]. Yakult estableció su fábrica en Taiwán en 1964; cada botella costaba dos yuanes y las «madres Yakult», con sus cajas térmicas a la espalda, las entregaban casa por casa[^8]. En el camino de vuelta de la escuela, lo habitual eran los fideos Wangzi, los _Kexue Mian_, los caramelos _Wanzai-biao_ o las canicas. Al encender la televisión, el [teatro de marionetas](/es/culture/taiwanese-glove-puppetry-budaixi/) de Huang Chun-hsiung, 《Yunzhou Daruxia》, se emitía en TTV desde 1970; Shi Yen-wen protagonizó 583 episodios, alcanzando un índice de audiencia del 97 %, y fue tan popular que fue prohibido en 1974 bajo el pretexto de «interferir con las labores agrícolas»[^9].
 
-![Cinco pequeñas botellas de plástico de Yakult alineadas; el envase rojo y blanco es una bebida de lactobacilos común en los refrigeradores de los hogares taiwaneses](/article-images/society/yakult-bottles.webp)
-_Cinco botellas de Yakult, bebida emblemática de las tiendas de barrio para los grados 5.º y 6.º. Foto: kxz Chen, CC BY-SA 2.0 vía Wikimedia Commons._
+![Cinco pequeñas botellas de plástico de Yakult alineadas; el envase rojo y blanco es una bebida de bacterias lácticas común en las neveras de los hogares taiwaneses](/article-images/society/yakult-bottles.webp)
+_Cinco botellas de Yakult, una bebida emblemática de las tiendas de ultramarinos y de comestibles para los alumnos de quinto y sexto grado. Photo: kxz Chen, CC BY-SA 2.0 via Wikimedia Commons._
 
 ```tw-versus
 Infancia de 5.º/6.º grado | Infancia de 9.º grado
-Canicas y juegos de tienda de barrio | Dcard y Xiaohongshu en el móvil
-Muñeco Tatung, Madres Yakult | Historias de IG, vídeos cortos de TikTok
-97% audiencia de marionetas de Huang Chun-hsiung | Algoritmos de desplazamiento infinito
-Toda una calle viendo la misma obra | Cada persona con un vídeo personalizado
-Fuente: Materiales históricos sobre Tatung, Yakult y "Yunzhou Dàrúxiá" (incluyendo emisión en TTV 1970, audiencia del 97% y prohibición) [^7][^8][^9]
+Caramelos Wanzai-biao y canicas en la tienda | Dcard y Xiaohongshu en el móvil
+Muñeco Tatung y las madres Yakult | Stories de IG y vídeos cortos de TikTok
+Teatro de marionetas de Huang Chun-hsiung (97% audiencia) | Scroll infinito alimentado por algoritmos
+Toda una calle viendo la misma obra | Una persona viendo vídeos personalizados
+Fuente: Datos históricos y reportajes sobre el muñeco Tatung, Yakult y 《Yunzhou Daruxia》 (incluyendo emisión en TTV en 1970, 97% de audiencia y prohibición) [^7][^8][^9]
 ```
 
-La juventud de los de 7.º grado cambió de interfaz. Los _beepers_ (BB Call) alcanzaron su apogeo en 1999 con más de cuatro millones de usuarios en Taiwán[^10]; las parejas se enviaban mensajes con números, como el "520" o "1314", parpadeando en pantallas diminutas. Tras la llegada de internet, el sonido "ding-dong" de Kimo Instant Messenger, el "tududú" de MSN y los blogs y álbumes de Wretch formaron un código secreto que solo ellos entendían[^4]. En 1997 llegaron las mascotas virtuales (_Tamagotchi_); en las tiendas departamentales de Kaohsiung se vendían por hasta NT$1,500 debido a la fiebre; los estudiantes pasaban clase alimentando a sus mascotas y hasta el entonces Ministro de Educación bromeó diciendo que quizás deberían instalar "gallineros" en las escuelas para criarlas juntos[^11].
+La juventud de los alumnos de séptimo grado cambió de interfaz. Los buscapersonas (BB Call) alcanzaron su apogeo en 1999 con más de cuatro millones de usuarios en todo el país[^10]; las parejas se enviaban mensajes de amor mediante códigos numéricos, como el 520 o el 1314, que parpadeaban en la pequeña pantalla. Tras la llegada de Internet, el sonido «ding-dong» de el chat de Yahoo! Kimo, el «ding-ding-ding» al conectarse a MSN y los blogs y álbumes de [Wimeng Xiaozhan](/es/culture/wretch/) formaron todo un código secreto que solo ellos conocían[^4]. En 1997 llegaron los juguetes electrónicos; en una tienda departamental de Kaohsiung, la demanda fue tal que uno se revendió por NT$1,500. Los estudiantes pasaban el tiempo en clase alimentando a sus mascotas virtuales, tanto que incluso el entonces ministro de Educación bromeó diciendo que quizás deberían instalar un «gallinero» en las escuelas para criarlas juntos[^11].
 
-![Un beeper digital azul de la década de 1990, con una pequeña pantalla metálica que muestra números; era el dispositivo de comunicación portátil de la era del BB Call](/article-images/society/bb-call-pager.webp)
-_Beeper digital (BB Call) de los años 90, herramienta utilizada por los estudiantes de 7.º grado para enviar mensajes como "520" o "1314". Foto: Solomon203, CC BY-SA 3.0 vía Wikimedia Commons._
+![Un buscapersonas digital azul de la década de 1990; su carcasa metálica y pequeña pantalla muestran números, siendo el dispositivo de comunicación portátil de la era del BB Call](/article-images/society/bb-call-pager.webp)
+_Un buscapersonas digital (BB Call) de los años 90, herramienta de comunicación que los alumnos de séptimo grado usaban para enviar mensajes como «520» o «1314». Photo: Solomon203, CC BY-SA 3.0 via Wikimedia Commons._
 
-Para los de 8.º grado, el escenario fue PTT y Facebook. En 2009, todo Taiwán preguntaba si habías "robado verduras" en _FarmVille_. Los de 9.º grado están sumergidos en algoritmos: IG, TikTok, Xiaohongshu, Dcard. No solo cambió la plataforma, sino la forma misma de consumir contenido: la generación de 5.º grado veía la misma obra de marionetas con toda su calle; la generación de 9.º grado ve vídeos cortos que un algoritmo le ofrece exclusivamente a él.
+Al llegar al octavo grado, el escenario fueron PTT y Facebook. En 2009, con FarmVille, todo Taiwán se preguntaba: «¿Has robado vegetales hoy?». Los de noveno grado, en cambio, están sumergidos en los algoritmos: IG, TikTok, Xiaohongshu y Dcard. No solo han cambiado las plataformas, sino la forma misma de consumir contenido: la generación de quinto grado veía la misma serie 《Yunzhou Daruxia》 por toda una calle; la generación de noveno grado desliza individualmente vídeos cortos que el algoritmo ha diseñado solo para ellos.
 
-> 📝 **Nota del editor**
-> Solemos usar la "diferencia de valores" para explicar la brecha generacional: una generación se esfuerza y la siguiente prefiere el descanso. Pero la verdad es más física: nunca han visto la misma pantalla al mismo tiempo. La memoria colectiva requiere el requisito de lo "colectivo", y en estos cuarenta años, desde las tiendas de barrio hasta los algoritmos segmentados, los medios en Taiwán han pasado de "todo un pueblo rodeando una televisión" a "cada persona con un móvil que solo le muestra lo que quiere ver". En última instancia, no crecieron en la misma habitación. Por eso la nostalgia es tan fragmentada: el servidor al que tú le das "me gusta" es inaccesible para los demás.
+> 📝 **Nota del curador**
+> Solemos usar la «diferencia de valores» para explicar la brecha generacional: la anterior amaba esforzarse, la actual prefiere descansar. Pero lo que más se acerca a la verdad es algo más físico: nunca han visto la misma imagen al mismo tiempo. La memoria colectiva requiere el requisito de lo «colectivo», y en estos cuarenta años, desde las tiendas de ultramarinos hasta los algoritmos segmentados, los medios en Taiwán han pasado de «todo un pueblo rodeando una televisión» a «cada persona con un móvil que solo le muestra lo que quiere ver». En última instancia, no crecieron en la misma habitación. Por eso, la nostalgia también es algo individual: el servidor donde tú das un «me gusta» es al que otros no pueden acceder.
 
-Por eso la nostalgia tiene tanto mercado en Taiwán, pero está tan segmentada. Una encuesta de 2018 sobre snacks nostálgicos recogió 1,523 cuestionarios; los participantes más activos fueron los de 7.º grado (38.2%). Los favoritos fueron caramelos de frutas en lata, caramelos de leche Morinaga, fideos _Wangzi_, fideos _Kexue_ y _Qiqi Milk_; cada uno corresponde con precisión al camino de la escuela de una generación específica[^12].
+Es por esto que la nostalgia tiene tanto mercado en Taiwán, pero es tan segmentada. Una encuesta sobre snacks nostálgicos realizada en 2018 recogió 1,523 cuestionarios; los que más invirtieron fueron los de séptimo grado, con un 38,2 %. Los primeros puestos de la votación fueron caramelos de frutas en lata, caramelos de leche Morinaga, fideos Wangzi, _Kexue Mian_ y los dulces _Chichī Rǔjiā_; cada uno corresponde con precisión al camino de vuelta de la escuela de una generación específica[^12].
 
 ## Cada generación es el ratón de laboratorio de la siguiente
 

@@ -30,17 +30,17 @@ rationale:
 readingTime: 10
 curation: 'incubating'
 translatedFrom: 'Food/茶葉蛋.md'
-sourceCommitSha: 'e974b4c9e'
-sourceContentHash: 'sha256:83d81cce2c438e4f'
-sourceBodyHash: 'sha256:dd4ad0be3d863dd2'
-translatedAt: '2026-09-25T15:47:27+08:00'
+sourceCommitSha: '37da4e01b'
+sourceContentHash: 'sha256:95f3c2000e51dce4'
+sourceBodyHash: 'sha256:9d1f5603ebd41620'
+translatedAt: '2026-12-25T05:29:41.371943+00:00'
 ---
 
 Teebegg: Ein zerbrochenes Ei, das zum Aroma der taiwanesischen Convenience Stores gebacken wurde
 
-> 30-Sekunden-Zusammenfassung: Im Jahr 1987 begann die 7-ELEVEN in Taiwan mit dem Verkauf von Teebeggs; erst drei Jahre später wurden Onigiri und Kantōni hinzugefügt. Die amerikanische Muttergesellschaft erwartete, dass die Filialen Kaffee, Sandwiches und Burger verkaufen würden, doch der Kaffee wurde nur ein Jahr lang angeboten, während die zerbrochenen Eier in Kochsud getaucht blieb. Es ist keine taiwanesische Erfindung, aber es ist ein konkretes Beispiel dafür, wie Taiwan das fremde Convenience-Store-Format in den Alltag integriert hat. Wer diesen Artikel liest, sieht, wie ein Ei Straßenessen, Lieferketten, Lebensmittelsicherheit, Preisgestaltung und lokale Marken miteinander verbindet.
+> 30-Sekunden-Zusammenfassung: Im Jahr 1987 begann die 7-ELEVEN in Taiwan mit dem Verkauf von Tee-Eiern; erst 1997 wurden Onigiri und Kantōni hinzugefügt. Die amerikanische Muttergesellschaft erwartete, dass die Filialen Kaffee, Sandwiches und Burger verkaufen würden, doch der Kaffee wurde nur ein Jahr lang angeboten, während die zerbrochenen Eier in Kochsud getaucht blieb. Es ist keine taiwanesische Erfindung, aber es ist ein konkretes Beispiel dafür, wie Taiwan das fremde Convenience-Store-Format in den Alltag integriert hat. Wer diesen Artikel liest, sieht, wie ein Ei Straßenessen, Lieferketten, Lebensmittelsicherheit, Preisgestaltung und lokale Marken miteinander verbindet.
 
-Im Jahr 1987 begann die 7-ELEVEN in Taiwan mit dem Verkauf von Teebeggs. Drei Jahre später wurden Onigiri und Kantōni zu ihrem Sortiment hinzugefügt. Damals wollte die amerikanische Muttergesellschaft, dass Taiwan Kaffee, Sandwiches und Burger verkauft, doch der Kaffee hielt nur ein Jahr durch, während die zerbrochenen Eier in dunklem Kochsud blieben.[^1] [^2]
+Im Jahr 1987 begann die 7-ELEVEN in Taiwan mit dem Verkauf von Tee-Eiern. 1997 wurden Onigiri und Kantōni zu ihrem Sortiment hinzugefügt. Als der Verkauf der Tee-Eier begann, wollte die amerikanische Muttergesellschaft, dass Taiwan Kaffee, Sandwiches und Burger verkauft, doch der Kaffee hielt nur ein Jahr durch, während die zerbrochenen Eier in dunklem Kochsud blieben.[^1] [^2]
 
 Heute ist das Erste, was man beim Betreten eines taiwanesischen Convenience Stores wahrnimmt, möglicherweise nicht das Schild, sondern der Dampf aus dem Warmhaltebehälter neben den Fertigspeisen – eine Mischung aus Tee, Sojasauce und Zimt. Teebegg ist kein in Taiwan erfundenes Lebensmittel; es gibt verschiedene Zubereitungsweisen und lokale Varianten in der chinesischen Esskultur. Doch Taiwan integrierte es in einen ursprünglich amerikanischen Einzelhandelsraum und machte ein Ei, das Zeit zum Einziehen braucht, zu einem alltäglichen, jederzeit verfügbaren Produkt.
 
@@ -53,7 +53,7 @@ _Bildunterschrift: Teebeggs im Warmhaltebehälter eines taiwanesischen Convenien
 
 Das Frühstück, das Amerika nicht kannte
 
-Die frühe Aufgabe der 7-ELEVEN in Taiwan war nicht die Erfindung eines neuen Snacks, sondern die Umwandlung des Convenience Stores von einem „Einkaufsort“ in einen „Sofortessort“. Xu Chongren (徐重仁) versuchte zunächst, dem Mutterkonzern zu folgen und Kaffee zu verkaufen. Doch die Essgewohnheiten, der Außer-Haus-Esskultur und das Szenario des amerikanischen Truckers unterschieden sich von denen in Taiwan. Der Kaffee fand keine Nachfrage, aber die Teebeggs wurden aufgrund ihrer Vertrautheit, ihres günstigen Preises und ihrer Wärme gekauft.[^1]
+Die frühe Aufgabe der 7-ELEVEN in Taiwan war nicht die Erfindung eines neuen Snacks, sondern die Umwandlung des Convenience Stores von einem „Einkaufsort“ in einen „Sofortessort“. Xu Chongren (徐重仁) führte zuerst die Tee-Eier ein und testete später auf Wunsch des US-amerikanischen Vorgesetzten den Verkauf von Kaffee. Doch die Essgewohnheiten, der Außer-Haus-Esskultur und das Szenario des amerikanischen Truckers unterschieden sich von denen in Taiwan. Der Kaffee fand keine Nachfrage, aber die Teebeggs wurden aufgrund ihrer Vertrautheit, ihres günstigen Preises und ihrer Wärme gekauft.[^1]
 
 Die Zubereitung von Teebegg scheint einfach: Zuerst wird die Schale eines gekochten Eis zerbrochen und das Ei dann langsam in einen Kochsud gegeben, der Tee, Sojasauce, Alkohol und Gewürze enthält. Unterschiedliche Läden verwenden getrocknete Blüten, Oolong-Tee, Schwarztee oder Pu-Erhai, und der Geschmack kann süßlich, salzig oder mit Zimt und Sternanis sein. Die Risse ermöglichen es dem Geschmack, in das Eiweiß einzudringen, und sorgen dafür, dass jedes Ei ein einzigartiges Muster hat.[^1] [^3]
 
@@ -79,7 +79,7 @@ Auch die Verkaufsform von Fertigessen wird oft übersehen. Die Kunden sehen norm
 
 Die „Lokalisierung“ eines Eis
 
-Xu Chongren (徐重仁) blickte später zurück: Die 7-ELEVEN in Taiwan kopierte nicht direkt amerikanische Produkte, sondern beobachtete, was die taiwanesischen Menschen tatsächlich im Laden kauften. Mit dem Hot Dog Monster Burger im Jahr 1990 und der Ergänzung von Onigiri und Kantōni im Jahr 1997 passte das Sortiment schrittweise an die Essgewohnheiten anz, die auf Reis- und warme Speisen ausgerichtet waren.[^1]
+Xu Chongren (徐重仁) blickte später zurück: Die 7-ELEVEN in Taiwan kopierte nicht direkt amerikanische Produkte, sondern beobachtete, was die taiwanesischen Menschen tatsächlich im Laden kauften. Mit dem Hotdog „大亨堡“ im Jahr 1990 und der Ergänzung von Onigiri und Kantōni im Jahr 1997 passte das Sortiment schrittweise an die Essgewohnheiten anz, die auf Reis- und warme Speisen ausgerichtet waren.[^1]
 
 [Bild: Teebegg von Wikimedia Commons]
 
@@ -118,7 +118,7 @@ Was die Lebensmittelsicherheit betrifft, so kann man sich bei alltäglichem Esse
 
 [Bild: Teebegg von Wikimedia Commons]
 
-_Bildunterschrift: Ein geschnittenes Teebegg zeigt das Muster, das durch den Sud und die zerbrochene Schale entsteht. Foto: NeoBatfreak, Wikimedia Commons, CC BY-SA 4.0, siehe [Datei](https://commons.wikimedia.org/wiki/File:Marble_Tea_Eggs_(%E8%8C%B6%E8%91%89%E8%9B%8B).jpg).\_
+_Bildunterschrift: Ein geschnittenes Teebegg zeigt das Muster, das durch den Sud und die zerbrochene Schale entsteht. Foto: NeoBatfreak, Wikimedia Commons, CC BY-SA 4.0, siehe [Datei](https://commons.wikimedia.org/wiki/File%3AMarble_Tea_Eggs_%28%E8%8C%B6%E8%91%89%E8%9B%8B%29.jpg).\_
 
 Auch das Muster auf der Schale hat eine zweite Bedeutung erlangt. Es entstand ursprünglich durch das Eindringen des Suds und wurde später zum Produktkennzeichen. Kunden können anhand des Aussehens feststellen, ob es Teebegg ist, aber sie können nicht allein anhand des Musters die Herkunft, den Prozess oder die Sicherheit beurteilen. Ein schönes Muster ist der Eingang, nicht die ganze Antwort.
 
@@ -171,6 +171,6 @@ Referenzen
 
 [^14]: [Datei: Teebeggs des FamilyMart Beijie Store 20190810.jpg](https://commons.wikimedia.org/wiki/File:Tea_eggs_of_FamilyMart_Beijie_Store_20190810.jpg) — siehe Originalquellenhinweis für weitere Details
 
-[^15]: [Datei: Marmorierte Teebeggs (Teebegg).jpg](https://commons.wikimedia.org/wiki/File:Marble_Tea_Eggs_(%E8%8C%B6%E8%91%B6%E8%9B%8B) — .jpg) — siehe Originalquellenhinweis für weitere Details
+[^15]: [File:Marble Tea Eggs (茶葉蛋).jpg](https://commons.wikimedia.org/wiki/File%3AMarble_Tea_Eggs_%28%E8%8C%B6%E8%91%89%E8%9B%8B%29.jpg) — NeoBatfreak, Wikimedia Commons, CC BY-SA 4.0.
 
 _Dieser Artikel ist ein kuratiertes Stück von Taiwan.md; alle faktischen Darstellungen wurden anhand der Referenzen überprüft, die Kuratorennotizen stellen eigene Ansichten dar._

@@ -20,21 +20,22 @@ readingTime: 16
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Geography/台灣板塊運動與地震活動.md'
-sourceCommitSha: '8eba24434a'
-sourceContentHash: 'sha256:e5a1373630fd1073'
-sourceBodyHash: 'sha256:6ce2095cf81ca454'
-translatedAt: '2026-12-16T07:56:10.600101+00:00'
+sourceCommitSha: '8fc12550ef'
+sourceContentHash: 'sha256:964ac905617f4b63'
+sourceBodyHash: 'sha256:9c46b578eae79408'
+translatedAt: '2026-12-28T13:29:50.520761+00:00'
+patchedBy: 'ollama:gemma4:26b'
 ---
 
 # Taiwans Plattenbewegungen und seismische Aktivität
 
 ## 30-Sekunden-Überblick
 
-Taiwan liegt an der konvergenten Grenze zwischen der Eurasischen Platte und der Philippinischen-Meeres-Platte. Die heftige Plattenkollision verursacht Taiwans einzigartige geologische Struktur und häufige Erdbebenaktivität. Über die ganze Insel verteilen sich 36 aktive Verwerfungen, wobei der westliche Erdbebengürtel flachere Hypozentren aufweist, aber dicht besiedelt ist, während der östliche Erdbebengürtel tiefere Hypozentren, aber häufigere Aktivität zeigt.
+Taiwan liegt an der Konvergenzzone zwischen der Eurasischen Platte und der Philippinischen Platte. Die heftige Kollision dieser Platten führt zu einer einzigartigen geologischen Struktur und häufiger seismischer Aktivität. Auf der gesamten Insel sind 36 aktive Verwerfungen verteilt; während die Erdbebenherde in der westlichen Erdbebenzone flacher liegen, ist dort die Bevölkerungsdichte hoch, wohingegen die Herde in der östlichen Zone tiefer liegen, dort jedoch die Aktivitäten häufiger sind.
 
-Das 921-Erdbeben von 1999 (Richter-Magnitude 7,3) war die schwerste Erdbebenkatastrophe Taiwans in der Neuzeit; die 2021 vom Zentrum für geologische Erkundung aktualisierte Verwerfungskarte bildet die Kernbasis für die aktuelle Katastrophenvorsorgeplanung. Taiwans Erdbebendichte gehört zu den höchsten weltweit, und die Insel ist auch ein bedeutender Forschungsstandort für Plattentektonik.
+Das 921-Erdbeben im September 1999 (Magnitude 7,3) war die schwerste Erdbebenkatastrophe in der jüngeren Geschichte Taiwans. Die Karte der Verteilung aktiver Verwerfungen, die 2021 aktualisiert und im Oktober 2025 überarbeitet wurde, bildet derzeit die zentrale Grundlage für die Katastrophenschutzplanung. Taiwan gehört weltweit zu den Regionen mit der höchsten Erdbebendichte und ist ein bedeutendes Forschungsgebiet der Plattentektonik.
 
-Schlüsselwörter: Plattenkonvergenz, aktive Verwerfungen, Erdbebengürtel, Chhelâng-poo-Verwerfung, Orogenese
+Schlüsselwörter: Plattenkonvergenz, aktive Verwerfung, Erdbebenzone, Chelongpu-Verwerfung, Orogenese
 
 ## Warum es wichtig ist
 
@@ -94,25 +95,25 @@ Die nordöstliche Region Taiwans, einschließlich des Großraums Taipeh, wird vo
 
 ### Aktueller Stand der aktiven Verwerfungen
 
-Taiwan hat derzeit 36 bestätigte aktive Verwerfungen (laut der neuesten Version 2021 des Zentrums für geologische Erkundung und Bergbaumanagement des Wirtschaftsministeriums[^2]), hauptsächlich einschließlich der Milun-Verwerfung, der Chishang-Verwerfung, der Chhelâng-poo-Verwerfung usw. Das frühere Klassifizierungssystem für Verwerfungsaktivität wurde einheitlich abgeschafft und durch einen Mechanismus zur Ausweisung geologisch sensibler Zonen ersetzt. Das potenzielle Erdbebenrisiko der einzelnen Verwerfungen variiert und bildet die Kernbasis für die Katastrophenvorsorgeplanung.
+Derzeit sind in Taiwan 36 aktive Verwerfungen bestätigt (gemäß der im Oktober 2025 veröffentlichten, auf der revidierten Fassung des Zentrums für geologische Untersuchung und Bergbauverwaltung aus dem Jahr 2021 basierenden Version[^2]), darunter hauptsächlich die Milun-Verwerfung, die Chishang-Verwerfung und die Chelunpu-Verwerfung. Das alte System zur Klassifizierung der Aktivität wurde einheitlich abgeschafft; stattdessen erfolgt die Verwaltung nun über einen Mechanismus zur Festlegung geologisch sensibler Zonen. Die potenziellen Bedrohungen durch Erdbeben variieren je nach Verwerfung und bilden die zentrale Grundlage für die Katastrophenschutzplanung.
 
 ### Baubeschränkungen in Verwerfungszonen
 
-Um Erdbebenschäden zu reduzieren, setzt die Regierung strenge Landnutzungsbeschränkungen für aktive Verwerfungen um. Innerhalb von 15 Metern auf beiden Seiten der Verwerfungsaustrittslinie (die sogenannte „Verwerfungszone“) ist auf öffentlichem Grund jegliches Bauen verboten, auf Privatgrund sind Gebäude auf zwei Stockwerke und 7 Meter Höhe beschränkt. Obwohl diese Vorschrift die Landentwicklung einschränkt, hat sie große Bedeutung für den Schutz von Menschenleben.
+Um Erdbebenschäden zu minimieren, setzt die Regierung strenge Landnutzungsbeschränkungen für aktive Verwerfungen durch. Innerhalb eines Bereichs von jeweils 15 Metern auf beiden Seiten der sichtbaren Verwerfungslinie (der sogenannten „Verwerfungszone“) ist das Bauen auf öffentlichem Grund streng untersagt; auf Privatgrund sind lediglich Gebäude mit maximal zwei Stockwerken und einer Höhe von unter 7 Metern zulässig. Obwohl diese Regelung die Landerschließung einschränkt, ist sie von entscheidender Bedeutung für den Schutz des Lebens der Bevölkerung.
 
-### Die Lehre der Chhelâng-poo-Verwerfung
+### Die Lehren aus der Chelunpu-Verwerfung
 
-Die Chhelâng-poo-Verwerfung war die Hauptbebenverwerfung des 921-Erdbebens von 1999. Sie ist etwa 105 Kilometer lang und erzeugte beim Beben eine maximale vertikale Verschiebung von 8 Metern, was direkt zu Oberflächenbrüchen und Gebäudeeinstürzen führte. Nachbebenforschungen zeigten, dass Gebäude im Bereich von 200 Metern am Hangenden und 100 Metern am Liegenden der Verwerfung am stärksten beschädigt wurden – dieser Befund beeinflusste direkt die spätere Überarbeitung der Bauvorschriften.
+Die Chelunpu-Verwerfung war die Hauptverwerfung des schweren Erdbebens vom 21. September 1999 (921-Erdbeben). Sie ist etwa 105 Kilometer lang und verursachte während des Bebens eine maximale vertikale Verschiebung von 8 Metern, was direkt zu Oberflächenbrüchen und dem Einsturz von Gebäuden führte. Untersuchungen nach dem Beben ergaben, dass die Gebäudeschäden im Bereich von 200 Metern oberhalb (Hang) und 100 Metern unterhalb (Fuß) der Verwerfung am schwersten waren – eine Erkenntnis, die die späteren Änderungen der Bauvorschriften unmittelbar beeinflusste.
 
-### Bedeutende Erdbebenereignisse der Neuzeit
+### Bedeutende Erdbebenereignisse der jüngeren Zeit
 
-**921-Chichi-Erdbeben (1999/9/21)**
+**Das große 921-Jichijich-Erdbeben (21.09.1999)**
 
-Am 21. September 1999 um 1:47 Uhr morgens ereignete sich in der Nähe der Stadt Jiji im Landkreis Nantou ein Erdbeben der Richter-Magnitude 7,3 mit maximaler Intensität 7. Dieses Beben forderte 2.415 Tote, 11.305 Verletzte, über 100.000 vollständig oder teilweise eingestürzte Gebäude, der direkte wirtschaftliche Schaden wurde auf über 300 Milliarden New Taiwan Dollar geschätzt – die schwerste Naturkatastrophe mit den meisten Opfern in Taiwan nach dem Krieg (das Hsinchu-Taichung-Erdbeben von 1935 mit 3.276 Toten bleibt das schwerste des 20. Jahrhunderts). Entlang der Chhelâng-poo-Verwerfung erstreckte sich der Oberflächenbruch über etwa 105 Kilometer, an manchen Stellen erreichte die vertikale Verschiebung 8 Meter. Das 921-Erdbeben veranlasste Taiwan zu einer umfassenden Überarbeitung der erdbebensicheren Bauvorschriften und stärkte die Erdbebeningenieurforschung massiv, was das Fundament für Taiwans modernes Erdbebenschutzsystem legte.[^5]
+Am 21. September 1999 um 01:47 Uhr morgens ereignete sich in der Nähe der Stadt Jiji im Landkreis Nantou ein Erdbeben der Magnitude 7,3 auf der Richter-Skala mit einer maximalen Intensität der Stufe 7. Das Beben forderte 2.415 Todesopfer, verletzte 11.305 Menschen und zerstörte über 100.000 Gebäude vollständig oder teilweise. Die direkten wirtschaftlichen Schäden werden auf über NT$300 Milliarden geschätzt. Es war die schwerste Naturkatastrophe mit Todesopfern im Taiwan der Nachkriegszeit (das Erdbeben von Hsinchu-Taichung im Jahr 1935 mit 3.276 Toten bleibt jedoch das schlimmste des 20. Jahrhunderts). Der Oberflächenbruch entlang der Chelunpu-Verwerfung erstreckte sich über etwa 105 Kilometer, wobei die vertikale Verschiebung an einigen Stellen 8 Meter erreichte. Das 921-Erdbeben veranlasste Taiwan zu einer umfassenden Überarbeitung der Erdbebensicherheitsnormen für Gebäude und zur massiven Stärkung der Kapazitäten in der erdbebentechnischen Forschung, was das Fundament für Taiwans modernes Erdbebenschutzsystem legte. [^5]
 
-**0403-Hualien-Erdbeben (2024/4/3)**
+**Das Hualien-Erdbeben vom 03.04. (03.04.2024)**
 
-Am 3. April 2024 um 7:58 Uhr morgens ereignete sich vor Taiwans Ostküste (vor Hualien) ein Erdbeben der Magnitude M_L 7,2 (Lokalmagnitude) / M_w 7,4 (Momentenmagnitude) – das stärkste seit dem 921-Erdbeben 1999. Das Beben forderte 18 Tote, 1.155 Verletzte; in Hualien-Stadt neigten sich mehrere Hochhäuser stark. Der Shakadang-Weg (Sandkabang) wurde durch großflächige, durch das Erdbeben ausgelöste Felsstürze verschüttet, mehrere Bergsteiger wurden verschüttet, die Such- und Rettungsaktionen dauerten mehrere Tage an. Die erste Meldung des Frühwarnsystems schätzte die Magnitude auf 6,2; für den Großraum Taipeh wurde die erwartete Intensität nicht die Schwelle von Stufe 4 erreicht, weshalb kein Alarm ausgelöst wurde – dies wurde zu einem wichtigen Prüfstein für die nachträgliche Evaluation des Frühwarnsystems.[^1][^10]
+Am 3. April 2024 um 07:58 Uhr morgens ereignete sich vor der Ostküste Taiwans (vor der Küste von Hualien) ein Erdbeben der Magnitude $M_L$ 7,2 (lokale Magnitude) / $M_w$ 7,4 (Momenten-Magnitude), das das stärkste seit dem 921-Erdbeben im Jahr 1999 war. Das Beben forderte 18 Todesopfer, verletzte 1.155 Menschen und führte dazu, dass mehrere Hochhäuser in der Stadt Hualien schwer geneigt wurden. Am Shakadang-Wanderweg löste das Beben massive Erdrutsche aus, unter denen mehrere Wanderer verschüttet wurden; die Rettungsmaßnahmen dauerten mehrere Tage an. Da die erste Meldung des Erdbeben-Frühwarnsystems die Magnitude auf 6,2 schätzte und die prognostizierte Intensität in der Metropolregion Taipeh (Taipei/New Taipei City) den Schwellenwert von Stufe 4 nicht erreichte, wurde kein Alarm ausgelöst. Dies wurde zu einem wichtigen Fall für die nachträgliche Überprüfung des Frühwarnsystems. [^1][^10]
 
 ## Erdbebenüberwachung und Frühwarnsysteme
 
@@ -160,22 +161,22 @@ Künstliche Intelligenz, Big-Data-Analyse, Internet der Dinge und andere neue Te
 
 ## Referenzen
 
-[^1]: [Einführung in die verschiedenen Beobachtungsnetze](https://scweb.cwa.gov.tw/zh-tw/page/observationnetwork) — Zentrales Wetteramt, Erdbebenmeldzentrum
+[^1]: [Einführung in die verschiedenen Beobachtungsnetze](https://scweb.cwa.gov.tw/zh-tw/page/observationnetwork) — Zentrales Meteorologisches Amt, Erdbeben-Informationszentrum
 
-[^2]: [Netz aktiver Verwerfungen des Zentrums für geologische Erkundung](https://fault.gsmma.gov.tw/) — Zentrum für geologische Erkundung und Bergbaumanagement des Wirtschaftsministeriums(neueste Version 2021, 36 aktive Verwerfungen).
+[^2]: [Geologisches Untersuchungszentrum – Netzwerk der aktiven Verwerfungen](https://fault.gsmma.gov.tw/) — Geologisches Untersuchungs- und Bergbaumanagementzentrum des Wirtschaftsministeriums(überarbeitete Fassung von 2021, revidiert und veröffentlicht im Oktober 2025; umfasst 36 aktive Verwerfungen; nach der Revision erfolgt keine Unterscheidung mehr zwischen Typ I und Typ II).
 
-[^3]: [Erdbebenaktivität Taiwans](http://www.gl.ntu.edu.tw/) — Institut für Geowissenschaften der Nationalen Universität Taiwan.
+[^3]: [Seismische Aktivitäten in Taiwan](http://www.gl.ntu.edu.tw/) — Geowissenschaftliches Institut der Nationalen Taiwan Universität.
 
-[^4]: [Forschung zu Erdbebenaktivität und Tektonik im Taiwan-Gebiet](https://www.earth.sinica.edu.tw/) — Institut für Erdsystemwissenschaften der Academia Sinica.
+[^4]: [Forschung zu seismischen Aktivitäten und Tektonik in der Region Taiwan](https://www.earth.sinica.edu.tw/) — Institut für Geowissenschaften der Academia Sinica.
 
-[^5]: [Nationales Zentrum für Erdbebeningenieurforschung](https://www.ncree.narl.org.tw/) — Nationale Institut für Experimentelle Forschung.
+[^5]: [Nationales Zentrum für Erdbebeningenieurwesen](https://www.ncree.narl.org.tw/) — Nationalen Forschungsinstitut.
 
-[^6]: [Informationen zu geologisch sensiblen Zonen aktiver Verwerfungen](https://www.nlma.gov.tw/) — Amt für Landesverwaltung des Innenministeriums.
+[^6]: [Informationen zu geologisch sensiblen Gebieten aktiver Verwerfungen](https://www.nlma.gov.tw/) — Landmanagementamt des Innenministeriums.
 
-[^7]: [Forschungsberichte zur Erdbebenwissenschaft](https://tec.earth.sinica.edu.tw/) — Taiwanesisches Erdbebenzentrum.
+[^7]: [Berichte zur Erdbebenforschung](https://tec.earth.sinica.edu.tw/) — Taiwan Center for Earthquake Science.
 
-[^8]: [Sammlung taiwanesischer geologischer Forschungsarbeiten](https://www.gst.org.tw/) — Geologische Gesellschaft der Republik China.
+[^8]: [Sammlung geologischer Forschungsarbeiten aus Taiwan](https://www.gst.org.tw/) — Geologische Gesellschaft der Republik China.
 
-[^9]: [Forschung zu Plattentektonik und Seismologie](https://www.gep.ncu.edu.tw/) — Institut für Geophysik der Nationalen Zentraluniversität.
+[^9]: [Forschung zu Plattentektonik und Seismologie](https://www.gep.ncu.edu.tw/) — Institut für Geophysik der Nationalen Chung-Hua Universität.
 
-[^10]: [Magnitude-7,2-Erdbeben vom 3. April in Hualien: 18 Tote, über 1000 Verletzte,逆衝斷層向北破裂 — The Reporter](https://www.twreporter.org/a/taiwan-0403earthquake) — Stand 25. April 2024: 18 Tote, 1.155 Verletzte; Frühwarnung erste Meldung schätzte Magnitude 6,2, Großraum Taipeh erreichte erwartete Intensität nicht Stufe 4, kein Alarm ausgelöst.
+[^10]: [Das 7,2-Magnitude-Erdbeben in Hualien am 3. April: 18 Tote, über tausend Verletzte, Überschiebung verläuft nach Norden — Reporter](https://www.twreporter.org/a/taiwan-0403earthquake) — Stand 25. April 2024: 18 Todesopfer und 1.155 Verletzte; die erste Warnmeldung schätzte die Magnitude auf 6,2; in den Gebieten Taipeh und New Taipei wurde keine Warnung ausgegeben, da die Intensität unter Stufe 4 lag.

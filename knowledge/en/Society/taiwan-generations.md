@@ -37,10 +37,11 @@ rationale:
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Society/台灣的年級生世代.md'
-sourceCommitSha: 'be13f0452'
-sourceContentHash: 'sha256:944961172baec589'
-sourceBodyHash: 'sha256:a58d373686bc006c'
-translatedAt: '2026-11-18T22:41:09.072729+00:00'
+sourceCommitSha: 'd2f1431f2b'
+sourceContentHash: 'sha256:7b9ddc27e79cfff3'
+sourceBodyHash: 'sha256:c056dbb5b10849c1'
+translatedAt: '2026-12-27T16:17:00.358127+00:00'
+patchedBy: 'ollama:gemma4:26b'
 ---
 
 > **30-Second Overview:** In Taiwan, people label themselves by "grade level," using the first two digits of their ROC birth year: 5th graders were born between ROC years 50 and 59 (1961–1970), extending through to 9th graders (2001–2010). The term "Strawberry Generation" (_caomei zu_), a slur used for thirty years, was first printed in 1993 to criticize those who were then in their twenties and are now in their fifties[^1]; since then, the target has shifted down to 7th, 8th, and 9th graders. While the people being criticized have changed several times, the label hasn't changed a single word. What has truly moved across these five generations is the "effort equals reward" escalator beneath their feet: it slowed down around 2002 as real wages decoupled from productivity[^2]; simultaneously, the entrance was raised by housing prices, with Taipei's house-price-to-income ratio rising from 6.4x in 2004 to 15.41x in 2025[^3]. The escalator has since split into two tracks: the one relying solely on salary has nearly stopped, while the one fueled by parental capital is still moving. This article seeks to deconstruct this label.
@@ -71,35 +72,35 @@ Furthermore, this term holds legal weight. In one lawsuit, the Taiwan High Court
 
 To throw the ball back: anyone today who wants to say "young people these days are just strawberries" should remember that the person this term originally insulted was likely themselves.
 
-## No Shared Childhood: From Sundry Shops to TikTok
+## No Shared Childhood: From Mom-and-Pop Stores to TikTok
 
-If there is a wall between generations, it is built of childhoods. If you lay out the childhoods of these five generations, you will notice something quiet: they almost have nothing in common.
+If there is truly a wall between generations, that wall is built from childhoods. When you lay out the childhoods of these five generations, you notice something quite quiet: they almost have nothing in common to remember.
 
-The childhood of 5th and 6th graders was in the _gan-zai-dian_ (traditional sundry shop). The _Tatung Baby_ released in 1969 was given as a gift only after purchasing NT$10,000 worth of appliances; that little red-clad doll sitting in the living room was a status symbol of a family climbing from the working class to the middle class[^7]. Yakult set up its factory in Taiwan in 1964; at NT$2 per bottle, it was delivered house-to-house by "Yakult Mothers" carrying insulated boxes[^8]. On the way home from school, there were _Wangzi Noodles_, _Kexue Noodles_, _Wāng-zǎi Biāo_ (brand snacks), and marbles. When the TV turned on, Huang Chun-hsiung's glove puppetry (_bùdài xì_) show _Yunzhou Dàrúxiá_ aired on TTV in 1970; Shi Yan-wen performed 583 episodes, hitting a 97% viewership rate, and remained so popular that it was banned in 1974 on the grounds of "interfering with agricultural rest"[^9].
+The childhood of those in the 5th and 6th grades was spent in _kan-zai-diàn_ (mom-and-pop stores). The Tatung Baby, released in 1969, was only given away with purchases of electrical appliances totaling NT$10,000; that little red-clothed doll sitting in the living room was a status symbol for a family climbing from the working class into the middle class[^7]. Yakult set up its factory in Taiwan in 1964, costing NT$2 per bottle, delivered house to house by "Yakult Mothers" carrying insulated coolers[^8]. The walk home from school featured _Wangzi Mian_ (Prince Noodles), _Kexue Mian_ (Science Noodles), _Wāng-á-biāo_ (brand snacks), and marbles. When the TV was turned on, Huang Chun-hsiung's [potehi](/en/culture/taiwanese-glove-puppetry-budaixi/) (puppet show) _Yunzhou Dàrúxiá_ aired on TTV in 1970; Shi Yan-wen performed 583 episodes, achieving a 97% viewership rating, and remained so popular that it was banned in 1974 on the grounds of "interfering with agricultural rest"[^9].
 
-![Five small plastic bottles of Yakult lined up; red and white Yakult packaging is a common probiotic drink in Taiwanese family refrigerators](/article-images/society/yakult-bottles.webp)
-_Five bottles of Yakult, an iconic drink for 5th and 6th graders in sundry shops and grocery stores. Photo: kxz Chen, CC BY-SA 2.0 via Wikimedia Commons._
+![Five small plastic bottles of Yakult lined up; the red and white packaging of Yakult is a common probiotic drink in Taiwanese family refrigerators](/article-images/society/yakult-bottles.webp)
+_Five bottles of Yakult, an iconic drink for 5th and 6th graders in mom-and-pop stores and grocery stores. Photo: kxz Chen, CC BY-SA 2.0 via Wikimedia Commons._
 
 ```tw-versus
-Childhood of 5th/6th Graders | Childhood of 9th Graders
-Wāng-zǎi Biāo snacks and marbles from sundry shops | Dcard, Xiaohongshu on smartphones
+5th/6th Grade Childhood | 9th Grade Childhood
+Wāng-á-biāo and marbles in mom-and-pop stores | Dcard and Xiaohongshu on smartphones
 Tatung Baby, Yakult Mothers | IG Stories, TikTok short videos
-Huang Chun-hsiung's glove puppetry (97% viewership) | Infinite scrolling fed by algorithms
-An entire street watching the same show | One person scrolling through videos tailored only to them
-Source: Historical records and reports regarding Tatung Baby, Yakult, and *Yunzhou Dàrúxiá* (including 1970 TTV broadcast, 97% viewership, and ban) [^7][^8][^9]
+Huang Chun-hsiung's potehi (97% rating) | Infinite scrolling fed by algorithms
+An entire street watching the same show | One person scrolling through videos meant only for them
+Source: Historical records and reports related to Tatung Baby, Yakult, and 《Yunzhou Dàrúxiá》 (including 1970 TTV broadcast, 97% rating, and ban) [^7][^8][^9]
 ```
 
-The youth of 7th graders had a different interface. Pagers (BB Call) peaked in usage in 1999 with over four million users across Taiwan[^10]; couples used numbers to express affection, with "520" and "1314" flashing on tiny screens. After the advent of the internet, the "ding-dong" of Kimo Instant Messenger, the "de-de-de" of MSN logging in, and the blogs and albums of Wretch formed a set of codes only they understood[^4]. In 1997, electronic pets (_diànzǐ jī_) arrived; in Kaohsiung department stores, they were scalped for NT$1,500; students spent class time feeding their digital pets, leading the then-Minister of Education to jokingly suggest setting up "chicken coops" in schools to raise them together[^11].
+The youth of the 7th grade saw a change in interface. Pagers (BB Calls) reached their peak in 1999, with over four million users across Taiwan[^10]; couples used numeric codes to express affection, with "520" and "1314" flashing on tiny screens. After the advent of the internet, the "ding-dong" of Yahoo! Kimo Instant Messenger, the "ding-ding-ding" of an MSN login, and the blogs and photo albums of [Wretch](/en/culture/wretch/) formed a set of secret codes known only to them[^4]. When electronic pets arrived in 1997, they were so sought after in Kaohsiung department stores that they were resold for a premium of NT$1,500; students spent class time tending to their digital pets, leading even the Minister of Education at the time to joke that perhaps schools should set up "chicken coops" so everyone could raise them together[^11].
 
-![A blue 1990s numeric pager with a metal casing and small screen displaying numbers, a portable communication device from the BB Call era](/article-images/society/bb-call-pager.webp)
+![A blue 1990s numeric pager with a small metal-cased screen displaying numbers, a portable communication device from the BB Call era](/article-images/society/bb-call-pager.webp)
 _A 1990s numeric pager (BB Call), a communication tool used by 7th graders to send "520" and "1314". Photo: Solomon203, CC BY-SA 3.0 via Wikimedia Commons._
 
-By the 8th grade, the stage was PTT and Facebook. In 2009, it was _FarmVille_, with all of Taiwan asking, "Did you steal vegetables today?" The 9th grade is immersed entirely in algorithms: IG, TikTok, Xiaohongshu, Dcard. It isn't just the platforms that have changed; the very way we consume has changed: for the 5th-grade generation, an entire street watched the same episode of _Yunzhou Dàrúxiá_ at night. For the 9th-grade generation, one person scrolls through short videos fed to them by an algorithm alone.
+By the time the 8th grade arrived, the stage was PTT and Facebook. In 2009, everyone in Taiwan was asking on FarmVille, "Did you steal any crops today?" The 9th grade, meanwhile, is entirely immersed in algorithms: IG, TikTok, Xiaohongshu, and Dcard. It isn't just the platforms that have changed, but the very way we consume content: for the generation of 5th graders, an entire street would watch the same episode of _Yunzhou Dàrúxiá_ in the evening. For the 9th grade generation, one person scrolls through short videos fed to them by an algorithm designed for just that individual.
 
 > 📝 **Curator's Note**
-> We are used to explaining generational gaps through "differences in values": the older generation loves to struggle, while the younger generation loves to lie flat. But the truth might be more physical: they have never watched the same screen together. Collective memory requires a "collective" premise, and over these forty years—from sundry shops to fragmented algorithms—Taiwan's media has shattered from "the whole village gathered around one TV" into "one phone per person, showing only what they want to see." Ultimately, they didn't grow up in the same room. Nostalgia is therefore also highly fragmented: the server you are liking is one others cannot access.
+> We are used to explaining generational gaps through "differences in values": the older generation loves to strive, while the younger generation loves to lie flat. But perhaps a truth closer to reality is something more physical: they have never watched the same screen together. Collective memory requires the premise of a "collective," and in the forty years from mom-and-pop stores to fragmented algorithms, Taiwan's media has splintered from "an entire village gathered around one TV" into "one smartphone per person, showing only what they want to see." Ultimately, they didn't grow up in the same room. Nostalgia, therefore, is also highly individualized: the server you are liking is one others cannot access.
 
-This is also why nostalgia has such a market in Taiwan, yet remains so segmented. A 2018 survey on nostalgic snacks collected 1,523 responses; the largest contributors were 7th graders at 38.2%. The top-voted items—tin-can fruit candies, Morinaga milk candies, _Wangzi Noodles_, _Kexue Noodles_, and _Qiqī Rǔjiā_ (milk candy)—each precisely correspond to a specific generation's path home from school[^12].
+This is also why nostalgia has such a massive market in Taiwan, yet remains so fragmented. A 2018 survey on nostalgic snacks collected 1,523 responses, with the highest participation coming from the 7th grade generation at 38.2%. The top voted items—tinned fruit candies, Morinaga milk candies, _Wangzi Mian_, _Kexue Mian_, and _Chichī Rǔjiā_ (milk candy)—each precisely correspond to a specific generation's walk home from school[^12].
 
 ## Every Generation is Someone Else's Guinea Pig
 

@@ -8,6 +8,7 @@
  *
  * 補翻完成後（13 語都有鍵），這支與 `t()` 結果相同，可以直接換回 `t()`。
  */
+import { tx, hasTx } from '../../i18n/overlay.ts';
 import { aboutUI } from '../../i18n/about';
 import type { Lang } from '../../types';
 
@@ -22,7 +23,10 @@ export function useAboutStrings(lang: Lang) {
     vars: Record<string, string | number> = {},
   ): string {
     const raw =
-      dict[lang]?.[key] ?? dict.en?.[key] ?? dict['zh-TW']?.[key] ?? '';
+      dict[lang]?.[key] ??
+      (dict.en?.[key]
+        ? tx(dict.en[key]!, lang, dict['zh-TW']?.[key])
+        : (dict['zh-TW']?.[key] ?? ''));
     return raw.replace(/\{(\w+)\}/g, (m, name) =>
       name in vars ? String(vars[name]) : m,
     );
@@ -40,7 +44,11 @@ export function isEnglishFallback(
   key: AboutKey = 'about.brief.title',
 ): boolean {
   if (lang === 'en' || lang === 'zh-TW') return false;
-  return dict[lang]?.[key] === undefined && dict.en?.[key] !== undefined;
+  return (
+    dict[lang]?.[key] === undefined &&
+    dict.en?.[key] !== undefined &&
+    !hasTx(dict.en[key]!, lang)
+  );
 }
 
 /** 數字照語言加千分位（1189 → 1,189）。 */

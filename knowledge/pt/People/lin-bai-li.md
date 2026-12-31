@@ -1,6 +1,6 @@
 ---
 title: 'Lin Baili: Xangai 1949, fundador da Quanta Computer e rei do OEM de notebooks com batalha de 20 anos contra o câncer'
-description: 'Rei do OEM de notebooks nascido em Xangai em 1949 e crescido em Taiwan, fundou a Quanta Computer em 1988 com C.C. Leung e outros, passando de placas-mãe para ODM de notebooks e tornando-se uma vez o maior fabricante mundial de notebooks graças à sua capacidade de integração de design; após ser diagnosticado com adenocarcinoma de pulmão em 2005, liderou a empresa doente por mais de 20 anos, criando um registro público sobre força de vontade. Em 2025, a receita da Quanta ultrapassou NT$2 trilhões, entrou para a Fortune 500 e tornou-se importante parceiro de servidores de IA da NVIDIA; em 2026 ainda atua como presidente do conselho, e a questão da sucessão continua a atrair atenção externa.'
+description: 'Rei do OEM de notebooks nascido em Xangai em 1949 e crescido em Taiwan, fundou a Quanta Computer em 1988 com C.C. Leung e outros, apostando em computadores portáteis desde o início e tornando-se uma vez o maior fabricante mundial de notebooks graças à sua capacidade de integração de design; após ser diagnosticado com adenocarcinoma de pulmão em 2005, liderou a empresa doente por mais de 20 anos, criando um registro público sobre força de vontade. Em 2025, a receita da Quanta ultrapassou NT$2 trilhões, entrou para a Fortune 500 e tornou-se importante parceiro de servidores de IA da NVIDIA; em 2026 ainda atua como presidente do conselho, e a questão da sucessão continua a atrair atenção externa.'
 date: 2026-03-19
 category: 'People'
 tags:
@@ -28,15 +28,15 @@ translatedAt: '2026-11-25T03:34:43.417688+00:00'
 
 # Lin Bai-li: Xangai 1949, fundador da Quanta Computer e rei da fabricação de notebooks que luta contra o câncer há 20 anos
 
-> **Visão geral em 30 segundos:** Lin Bai-li nasceu em 24 de abril de 1949 em Xangai, mudou-se para Taiwan com a família.[^1] Em 1988, fundou a Quanta Computer com Liang Ci-zhen e outros, inicialmente focada em placas-mãe e computadores industriais, depois voltando-se totalmente para ODM de notebooks.[^2] A Quanta tornou-se uma das maiores fabricantes de notebooks do mundo. Em 2005, Lin Bai-li foi diagnosticado com adenocarcinoma pulmonar, desde então falou publicamente sobre sua experiência contra o câncer, completando mais de 20 anos em 2026.[^3] Em 2025, a receita consolidada da Quanta ultrapassou 2 trilhões de novos dólares taiwaneses, tornando-se importante parceira de servidores de IA da NVIDIA, ingressando na Fortune 500.[^4] Em 2026, Lin Bai-li ainda atua como presidente do conselho da Quanta.[^5]
+> **Visão geral em 30 segundos:** Lin Bai-li nasceu em 24 de abril de 1949 em Xangai, mudou-se para Taiwan com a família.[^1] Em 1988, fundou a Quanta Computer com Liang Ci-zhen e outros, focada desde o início em computadores portáteis.[^2] A Quanta tornou-se uma das maiores fabricantes de notebooks do mundo. Em 2005, Lin Bai-li foi diagnosticado com adenocarcinoma pulmonar, desde então falou publicamente sobre sua experiência contra o câncer, completando mais de 20 anos em 2026.[^3] Em 2025, a receita consolidada da Quanta ultrapassou 2 trilhões de novos dólares taiwaneses, tornando-se importante parceira de servidores de IA da NVIDIA, ingressando na Fortune 500.[^4] Em 2026, Lin Bai-li ainda atua como presidente do conselho da Quanta.[^5]
 
 ## Nascido em Xangai, estudou e cresceu em Taiwan
 
 Lin Bai-li nasceu em 24 de abril de 1949 em Xangai, mudou-se para Taiwan com os pais, completou os estudos em Taiwan e entrou na indústria eletrônica, acumulando experiência em gestão de manufatura.[^1]
 
-## Fundação da Quanta Computer: da placa-mãe à virada para ODM de notebooks
+## Fundação da Quanta Computer: computadores portáteis desde o início
 
-Em 1988, aos 39 anos, Lin Bai-li fundou a Quanta Computer com Liang Ci-zhen e outros, inicialmente dedicada à fabricação de placas-mãe e computadores industriais.[^2] Nos anos 1990, Lin Bai-li anteviu a onda de demanda por notebooks e decidiu apostar totalmente no ODM (Original Design Manufacturing) de notebooks; essa virada estratégica foi a chave para a ascensão da Quanta.
+Em 1988, aos 39 anos, Lin Bai-li fundou a Quanta Computer com Liang Ci-zhen.[^6] Segundo uma reportagem de 1999 da revista Global Views, ele decidiu desde a fundação que a empresa faria computadores portáteis.[^2] O ODM (Original Design Manufacturing) de notebooks tornou-se depois a chave para a ascensão da Quanta.
 
 Graças à capacidade de engenharia e controle de custos, a Quanta conquistou sucessivamente pedidos de OEM de grandes marcas internacionais. No auge, a Quanta foi uma das maiores fabricantes de notebooks do mundo, com participação de mercado consistentemente entre as líderes do setor.
 
@@ -58,7 +58,7 @@ Diante do arrefecimento do crescimento do mercado de PC, a Quanta começou a se 
 
 O sistema de manufatura de precisão cultivado na era dos notebooks encontrou novo cenário de aplicação na era dos servidores de IA. A transformação da Quanta é uma migração de capacidade: transplantar o sistema de manufatura de precisão lapidado na era dos notebooks para a linha de produtos de servidores de IA, de maior valor unitário.
 
-A margem bruta dos servidores de IA é muito superior à dos notebooks; para a Quanta, isso é uma atualização estrutural. A mesma capacidade de manufatura de precisão, no campo de hardware de IA, pode ser convertida em maior valor agregado por unidade, o que também explica a reavaliação das ações da Quanta na onda de IA: o mercado vê não apenas aumento de pedidos, mas melhoria da estrutura de margens.
+Os servidores de IA aumentaram muito a receita da Quanta, mas a margem bruta não subiu junto. No terceiro trimestre de 2026 ela foi de 4,75%, abaixo do trimestre anterior, por causa do custo maior dos materiais de notebooks, da queda nas remessas de notebooks e do peso crescente dos racks de servidores de IA, de preço muito alto. A empresa afirma que esses racks diluem a margem do ponto de vista contábil, enquanto o lucro real continua a crescer.[^7]
 
 ## Questão da sucessão
 
@@ -68,7 +68,7 @@ No contexto de sucessão da indústria tecnológica de Taiwan, não é raro que 
 
 > 🎙️ **Nota do curador**: Lin Bai-li é figura representativa da evolução da indústria de OEM de Taiwan, da "manufatura de baixo custo" para a "integração de design". A competitividade da Quanta vem da integração de engenharia: trazer os desafios de design do cliente para dentro, fazendo os engenheiros da Quanta participarem da solução de especificações antes mesmo da etapa de fabricação. Esse modelo, replicado dos notebooks para servidores de IA, é uma migração de capacidade, não uma mudança de modelo de negócio.
 
-De fábrica de placas-mãe em 1988 a empresa de servidores de IA na Fortune 500 em 2025, Lin Bai-li usou 37 anos para fazer a Quanta encontrar seu lugar em cada onda do setor, ao mesmo tempo em que ocupou a cadeira de presidente do conselho por 20 anos convivendo com o diagnóstico de adenocarcinoma pulmonar.
+De fabricante de computadores portáteis em 1988 a empresa de servidores de IA na Fortune 500 em 2025, Lin Bai-li usou 37 anos para fazer a Quanta encontrar seu lugar em cada onda do setor, ao mesmo tempo em que ocupou a cadeira de presidente do conselho por 20 anos convivendo com o diagnóstico de adenocarcinoma pulmonar.
 
 **Leitura complementar**: [Lin Bai-li — Wikipédia](https://zh.wikipedia.org/wiki/林百里) ｜ [Site oficial da Quanta Computer](https://www.quantatw.com/)
 
@@ -76,10 +76,14 @@ De fábrica de placas-mãe em 1988 a empresa de servidores de IA na Fortune 500 
 
 [^1]: [Wikipédia: Lin Bai-li](https://zh.wikipedia.org/wiki/林百里) — Confirma nascido em 24 de abril de 1949 em Xangai, formação e experiência inicial.
 
-[^2]: [Grupo Quanta Computer: Apresentação dos fundadores](https://www.quantatw.com/tw/about/founder) — Confirma 1988 Lin Bai-li com Liang Ci-zhen e outros fundaram a Quanta Computer, início com placas-mãe e computadores industriais, virada para ODM de notebooks.
+[^2]: [遠見：林百里以十一年時間掙得筆記型電腦業代工冠軍](https://www.gvm.com.tw/article/6051) — Global Views Monthly, December 1999: Quanta was set up to make portable computers
 
 [^3]: [Harvard Business Review Taiwan: Transformação IA de Lin Bai-li](https://www.hbrtaiwan.com/article/23222/quanta-computer) — Inclui diagnóstico de adenocarcinoma pulmonar de Lin Bai-li (2005), menção pública de luta contra o câncer por mais de 20 anos.
 
 [^4]: [Digital Era: Balanço 2025 da Quanta](https://www.bnext.com.tw/) — Confirma 2025 receita consolidada da Quanta ultrapassa 2 trilhões de novos dólares taiwaneses, importante parceira de servidores de IA da NVIDIA, incluída na Fortune 500.
 
 [^5]: [ETtoday Finanças: Questão de sucessão da Quanta](https://finance.ettoday.net/news/2981088) — Reportagem sobre controvérsia de sucessão do filho de Lin Bai-li; 2026 Lin Bai-li ainda atua como presidente do conselho da Quanta (Fonte: udn.com).
+
+[^6]: [中央社：廣達林百里成台灣首富](https://www.cna.com.tw/news/afe/202307130338.aspx) — CNA, July 2023: Quanta co-founded with Liang Tzu-chen in 1988
+
+[^7]: [工商時報：廣達 2026 年第三季財報](https://www.ctee.com.tw/news/20261111701740-430503) — Commercial Times, November 2026: 4.75% gross margin and the reasons for the decline

@@ -1,0 +1,91 @@
+.extension-page {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: clamp(1rem, 4vw, 3rem);
+}
+
+.extension-hero {
+  border-radius: 1.25rem;
+  overflow: hidden;
+  padding: clamp(1.5rem, 6vw, 4rem);
+  padding-bottom: clamp(3.5rem, 8vw, 6rem);
+  color: #fffdf6;
+  background: #1a3c34 url('/images/footer-tiles.webp') bottom center / auto 26px
+    repeat-x;
+}
+
+.extension-hero p {
+  max-width: 40rem;
+  margin: 0.75rem 0 0;
+}
+
+/* 深綠底上的麵包屑與語言連結：global.css 的 main a:not(…) 連結色（權重 0,9,2）
+   在這裡幾乎看不見，只能用 !important 蓋過，範圍只限這個頁首 */
+.extension-hero a,
+.extension-hero a:hover {
+  color: #f3d58a !important;
+  border-bottom-color: color-mix(in srgb, #f3d58a 45%, transparent) !important;
+}
+
+.extension-hero h1 {
+  margin: 0.35rem 0 0;
+  font: 700 clamp(2rem, 5vw, 3.65rem) / 1.15 var(--font-heading, serif);
+}
+
+.extension-body {
+  max-width: 48rem;
+  margin: 2rem auto;
+  line-height: 1.8;
+}
+
+.extension-body h2 {
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin: 2.5rem 0 0.5rem;
+}
+
+.extension-body p,
+.extension-body li {
+  margin-block: 0.5rem;
+}
+
+.extension-body a {
+  text-decoration: underline;
+  text-underline-offset: 0.18em;
+}
+
+.extension-body ol {
+  list-style: decimal;
+  padding-inline-start: 1.5rem;
+}
+
+.extension-body ul {
+  list-style: disc;
+  padding-inline-start: 1.5rem;
+}
+
+.extension-downloads {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin: 1rem 0;
+}
+
+.extension-downloads a {
+  padding: 0.5rem 0.9rem;
+  border: 1px solid currentColor;
+  border-radius: 0.6rem;
+}
+
+.extension-example {
+  margin: 1.25rem 0;
+  padding: 0.9rem 1.15rem;
+  border-inline-start: 0.25rem solid #408775;
+}
+
+.extension-example mark {
+  padding-inline: 0.15em;
+  color: #233a2f;
+  background: #f6e4ac;
+  border-bottom: 2px solid #a46e13;
+}

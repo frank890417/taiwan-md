@@ -51,7 +51,7 @@ Hsieh Su-wei has won seven Grand Slam women's doubles titles:[^3]
 
 2013 Wimbledon (partner Peng Shuai), 2014 French Open, 2019 Wimbledon, 2021 Wimbledon (partner Elise Mertens), 2023 French Open (partner Wang Xinyu), 2023 Wimbledon, 2024 Australian Open (partner Mertens).
 
-(Note: The partner names for the 2014 French Open, 2019 Wimbledon, and 2023 Wimbledon are unconfirmed at P0 — pending verification.)
+
 
 Seven titles spanning eleven years (2013–2024). Sustaining elite-level women's doubles competitiveness across more than a decade within the same tour system requires more than technical consistency — it demands the ongoing ability to find partners whose games complement one's own. Hsieh has succeeded with Peng Shuai (2013 Wimbledon), Mertens (2021 Wimbledon, 2024 Australian Open), and Wang Xinyu (2023 French Open). Success across different partners demonstrates that her doubles adaptability is cross-partner, not dependent on a single collaborative chemistry.
 

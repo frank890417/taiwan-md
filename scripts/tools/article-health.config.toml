@@ -280,6 +280,21 @@ enabled = false
 [profiles.dashboard.options_overrides.law-citation]
 enabled = false
 
+# ── atom-provenance（2026-12-19，年份／數字／引語對回 researchReport，只報告）──
+# 判準 scripts/tools/lib/article_health/atom_provenance_lib.py；AP1 孤兒候選、AP2 錯綁候選，皆 INFO。
+# 新檢查，準確度還沒經真人判讀驗證：不進閘門（pre-commit 觸檔、ci-deploy 全站）、
+# 不改 dashboard 數字（dashboard 全站掃），三個 profile 顯性關掉。
+# release-pr（`--check=atom-provenance` 不帶 --profile 時的預設）照跑。
+# 全庫量測與抽樣：reports/research/2026-12/writing-loop/atom-provenance-sweep.md。
+[profiles.pre-commit.options_overrides.atom-provenance]
+enabled = false
+
+[profiles.ci-deploy.options_overrides.atom-provenance]
+enabled = false
+
+[profiles.dashboard.options_overrides.atom-provenance]
+enabled = false
+
 [profiles."memory-diary"]
 # memory/diary 專用 profile — 2026-07-16 新增，2026-09-05 哲宇拍板
 # OBSERVER-QUEUE #24 選 B 改版。

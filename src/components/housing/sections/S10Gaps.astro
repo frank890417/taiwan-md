@@ -6,6 +6,7 @@
  * 段落的比較數字全由 affordability 與 vacancy 兩表以縣市名串接算出；持有集中度沒有資料，只寫一句不畫圖。
  * 結尾給三個可以先做的入口（工具、制度文章），不販賣焦慮。
  */
+import { pickLoc } from '../../../i18n/overlay';
 import RankBands from '../charts/RankBands.astro';
 import TrendLine from '../charts/TrendLine.astro';
 import { housingHome } from '../../../i18n/housing-home';
@@ -34,7 +35,6 @@ const { lang } = Astro.props;
 const T = housingHome(lang);
 const S = T.s10;
 const zh = lang === 'zh-TW';
-const L = zh ? 'zh' : 'en';
 
 const low = getTable('vacancy', 'low-use-by-county-2025H2');
 const nat = low.rows.find((r: any) => r.key === '全國');
@@ -44,7 +44,7 @@ const sorted = [...counties].sort(
 );
 const top = sorted[0];
 const bottom = sorted[sorted.length - 1];
-const nm = (r: any) => r.name[L] ?? r.name.en ?? r.name.zh;
+const nm = (r: any) => pickLoc(r.name, lang);
 const rows = sorted.map((r: any) => ({
   id: r.key,
   label: nm(r),

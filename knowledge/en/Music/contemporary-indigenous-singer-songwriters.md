@@ -16,6 +16,10 @@ author: 'Taiwan.md'
 featured: true
 lastVerified: 2026-03-19
 lastHumanReview: false
+image: '/article-images/music/suming-amis-music-festival-2016.webp'
+imageCredit: 'HaeB / Wikimedia Commons'
+imageLicense: 'CC BY-SA 4.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:Suming_Rupi_at_Amis_Music_Festival_2016_IMF1784.jpg'
 difficulty: 'beginner'
 readingTime: 10
 relatedDiary: ['2026-09-07-164559-audit-upgrade']
@@ -26,10 +30,11 @@ evolveHistory:
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Music/當代原住民創作歌手.md'
-sourceCommitSha: 'b1a5fea00'
-sourceContentHash: 'sha256:3b3422dc3e5660c1'
-sourceBodyHash: 'sha256:c40d04f82db2ee2c'
-translatedAt: '2026-11-18T12:04:19.055483+00:00'
+sourceCommitSha: '2c1ee273ee'
+sourceContentHash: 'sha256:ba2b476a0fcc4167'
+sourceBodyHash: 'sha256:5e9a426841f491a2'
+translatedAt: '2026-12-25T15:33:14.605500+00:00'
+patchedBy: 'ollama:gemma4:26b'
 ---
 
 # Contemporary Indigenous Singers in Taiwan: From A-mei's "Sisters" to ABAO Winning Album of the Year with a Paiwan-Language Album
@@ -56,102 +61,103 @@ Ethnicity cannot replace personal understanding of works. Festival songs, family
 
 ---
 
-## Breaking into the Mandarin Market
+## Breakthrough in the Mandopop Market
 
-### aMEI: The Paiwan Voice of the Asian Queen
+### aMEI: The Voice of Puyuma, Asia's Diva
 
-**Ethnicity:** Paiwan
-**Debut:** 1996 album "Sisters"
-**Representative works:** "Sisters," "Listening to the Sea," "Holding Hands," "Can I Hold You?"
+![aMEI performing at the 2020 Taitung New Year's Eve Concert](/article-images/music/a-mei-taitung-new-year-concert-2020.webp)
+_aMEI performing at the Taitung New Year's Eve Concert, photographed December 31, 2020. Photo: [User160802 / Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Amei20201231.jpg), CC BY-SA 4.0_
 
-[aMEI](/en/people/a-mei/)'s emergence changed the ecology of Mandopop.[^5] With her astonishing vocal ability and stage charm, she not only became the most influential Mandarin female singer from the late 1990s to early 2000s, but also let the world see the musical talent of Taiwan's Indigenous people.
+**Ethnicity:** Puyuma
+**Debut:** 1996 album 《Sisters》 (姊妹)
+**Representative works:** "Sisters" (〈姊妹〉), "Listen to the Sea" (〈聽海〉), "Holding Hands" (〈牽手〉), "Can I Hug You?" (〈我可以抱你嗎〉)
 
-**Musical characteristics:**
+The emergence of [aMEI](/en/people/a-mei/) changed the landscape of Mandopop. [^5] With her incredible vocal prowess and stage presence, she became not only one of the most influential Mandopop female singers from the late 1990s to the early 2000s but also brought the musical talent of Taiwan's Indigenous peoples to the world's attention.
 
-- Switching between lyrical songs and rhythmically distinct works
-- Powerful vocals
-- Blending R&B, rock, pop, and other elements
-- Combining dance with band performances on stage
+**Musical Characteristics:**
 
-**Cultural significance:**
-aMEI's success broke the mainstream music industry's stereotypes about Indigenous people, proving that Indigenous musicians can not only sing traditional songs but also shine in modern pop music. Her existence inspired countless followers and paved the way for Indigenous music to develop in the mainstream market.
+- Seamlessly switching between ballads and rhythmically driven tracks
+- An explosive, powerful vocal range
+- A fusion of various elements including R&B, rock, and pop
+- Stage performances combining dance with live band arrangements
 
-### Power Station: Representative of Strong Vocals
+**Cultural Significance:**
+aMEI's success broke the mainstream music industry's stereotypes regarding Indigenous peoples, proving that Indigenous singers can excel not only in traditional folk songs but also shine within modern pop music. Her presence has inspired countless successors and paved the way for the development of Indigenous music in the mainstream market.
 
-**Members:** Yan Zhilin, You Qi-xing[^3]
+### Power Station: The Representative of Powerful Vocals
+
+**Members:** Yen Chih-lin, Yu Chiu-hsing[^3]
 **Debut:** 1997
-**Representative works:** "Being," "Walking Along Zhongxiao East Road Nine Times"
+**Representative works:** "When" (〈當〉), "Walking Zhongxiao East Road Nine Times" (〈忠孝東路走九遍〉)
 
-Power Station is known for their thick and powerful harmonies. The two voices complement each other extremely well, becoming a classic example of a male group. Their musical style leans toward lyrical rock, forming recognition with thick harmonies.
+Power Station is renowned for their thick, powerful harmonies. The two members' voices are highly complementary, making them a classic example of a male vocal group. Their musical style leans toward soft rock, characterized by distinctive, rich vocal harmonies.
 
----
+## Folk and Indigenous Language Composition
 
-## Folk and Mother-Tongue Creation
+### Chen Chien-yen: The Bpiniliang Chants of an Ocean Poet
 
-### Chen Chien-nien: The Paiwan Chanting of the Sea Poet
+**Ethnicity:** Pinuyumayan (Bpiniliang)
+**Debut:** 1999 with the album 《Ocean》
+**Key Works:** 〈Ocean〉, 〈Hometown Puyuma〉
 
-**Ethnicity:** Paiwan
-**Debut:** 1999 album "Ocean"
-**Representative works:** "Ocean," "Homeland Puyuma"
+[Chen Chien-yen](/en/people/chen-chien-nien/)'s musical style is warm and introspective, his voice carrying the depth of the ocean and the tranquility of the mountains. The album 《Ocean》 won Best Mandarin Male Singer at the 11th Golden Melody Awards [^4], establishing an important position for indigenous music at the Golden Melody Awards.
 
-[Chen Chien-nien](/en/people/chen-chien-nien/)'s musical style is warm and restrained, with a voice that carries the depth of the ocean and the tranquility of the mountains and forests. The "Ocean" album won the Best Mandarin Male Vocalist (King) at the 11th GMA.[^4] It created an important position for Indigenous music at the GMA.
-
-**Musical characteristics:**
+**Musical Characteristics:**
 
 - Simple folk style
-- Singing in Paiwan and Mandarin
-- Guitar-based accompaniment
-- Lyrics full of love for homeland and culture
+- Singing in both Pinuyumayan and Mandarin
+- Guitar-based accompaniment arrangements
+- Lyrics filled with deep affection for hometown and culture
 
-The liner notes of "Ocean" also remind listeners that the performer, lyricist, and producer each have different roles. The producer listed in the liner notes is Zheng Jiren, the language column simultaneously marked Paiwan and Mandarin, and the tracks include "We Are Brothers" and "Homeland Puyuma." Understanding a mother-tongue record, in addition to the artist's ethnicity, can also continue reading along the production list and the language used in the songs.[^1]
+The liner notes of 《Ocean》 also remind listeners that the performer, songwriter, and producer each play different roles. The producer listed by 角頭 (Kaotou) is Cheng Chieh-jen; the language column indicates both Pinuyumayan and Mandarin, and the tracks include 〈We Are Compatriots〉 and 〈Hometown Puyuma〉. When getting to know an indigenous language album, in addition to the singer's ethnicity, one can also continue reading through the production credits and the languages used in the songs. [^1]
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/zDjRtY0xqr0" title="Kajiwara Music: Chen Chien-nien Ocean Official Music Video" loading="lazy" allowfullscreen></iframe>
+<iframe width="560" height="315" style="width:100%;aspect-ratio:16/9;height:auto" src="https://www.youtube.com/embed/zDjRtY0xqr0" title="角頭音樂：陳建年海洋官方音樂錄影帶" loading="lazy" allowfullscreen></iframe>
 
-The official music video linked from Kajiwara's "Ocean" album page allows readers to compare the actual sound with the above album information.[^1]
+The official music video linked from the 角頭 《Ocean》 album page allows readers to compare the actual sound with the aforementioned liner notes. [^1]
 
-### Ji Xiaojun: Pure and Transparent Voice
+### Ji Hsiao-chun: A Pure and Transparent Voice
 
-**Ethnicity:** Paiwan
-**Listening entry point:** "The Sound of the Sun, Wind, and Grassland"—Ji Xiaojun won the Best New Artist at the 11th GMA with this album.[^gma11]
+**Ethnicity:** Pinuyumayan (Bpiniliang)
+**Listening Entry:** With the album 《Sounds of the Sun, Wind, and Grassland》, Ji Hsiao-chun won Best New Artist at the 11th Golden Melody Awards. [^gma11]
 
-Ji Xiaojun has an extremely pure and transparent voice. Her singing style is between tradition and modernity, maintaining the original beauty of Indigenous music while having the sophistication of modern music.
+Ji Hsiao-chun possesses an extremely pure and transparent voice. Her singing style sits between tradition and modernity, maintaining the primal beauty of indigenous music while possessing the sophistication of contemporary music.
 
-### Wang Hong-en: The Versatile Explorer of Creative Talent
+### Wang Hong-en: The Diverse Explorations of a Creative Talent
 
 **Ethnicity:** Bunun
-**Representative works:** "Moonlight"[^wang]
+**Key Works:** 〈Moonlight〉 [^wang]
 
-An interview published by Da Ye University connects "Moonlight" to Wang Hong-en's family memories: he talks about his grandmother weaving cloth, and explains that when singing this song, he thinks of that scene. This provides a concrete entry point for understanding the song. The audience can first get to know the work from one person's memory of his family, and then understand the Bunun living background, without having to classify all creations as traditional or modern first.[^wang]
+An interview published by Da Ye University connects 〈Moonlight〉 back to Wang Hong-en's family memories: he speaks of his grandmother weaving, explaining how that scene comes to mind when performing this song. This provides a concrete entry point for understanding the song; listeners can first get to know the work through an individual's memory of their family, and then understand the Bunun lifestyle background within it, without needing to categorize all compositions as strictly traditional or modern. [^wang]
 
 ---
 
-## The Intersection of Mother-Tongue and Contemporary Production
+## The Intersection of Indigenous Languages and Contemporary Production
 
-### Shuming: The New Song King of Dawu Tribe
+### Suming: The New King of Song from Dulan
 
-**Ethnicity:** Amis (Taitung Dawu)
-**First solo album:** 2010 "Suming"
-**Listening entry point:** "Our Appointment," "Beautiful Days," "Don't Give Up"[^suming][^suming-album]
+**Ethnicity:** Amis (Dulan, Taitung)
+**First solo album:** _Suming_ (2010)
+**Starting points for listening:** "Our Promise," "Beautiful Days," "Don't Give Up" [^suming][^suming-album]
 
-Shuming participated in the Totem Band and A-Capella, and also created as an individual. From band to solo works, it is not appropriate to take the year of the first solo album as the starting point of the entire musical career. He devoted himself to youth cultural education in Dawu, and promoted the "Amis Music Festival," connecting performances with daily learning in the tribe.[^suming]
+Suming has participated in Totem Band and Ekukus, and also creates as a solo artist. Moving from band work to solo projects, one should not treat the release year of his first solo album as the sole starting point of his entire musical career. He is involved in youth cultural education in Dulan and promotes the "Amis Music Festival," connecting performances with the daily learning processes within the tribe. [^suming]
 
-Many music records of this performance are accompanied by Dawu youth Sonlay Wu Yuan-kai and Hacoi Su Chuyu. The two participate in Shuming's cultural education activities, extending from tribal learning to music scenes. The performance page describes the "Children of the Beach" program, including going up the mountains and down the seas, learning traditional skills, guitar, and touring performances. This makes cultural inheritance not only stay in the lyrics theme, but also become a learning process that young people can actually participate in.[^suming]
+The performance recorded by Good Music features harmonies by Dulan youth Sonlay (Wu Yuan-kai) and Hacoi (Su Chu-yu). Both participate in Suming's cultural education activities, extending tribal learning into live musical settings. The "Children of the Sea" project described on the performance page includes going to the mountains and the sea, learning traditional skills, playing guitar, and touring. This ensures that cultural inheritance is not limited to lyrical themes but becomes a practical learning process for youth. [^suming]
 
-"Don't Give Up" is the theme song of the 2015 movie "The Way Back Home," not a song collected in the 2010 debut album. It won the Song of the Year at the 27th GMA in 2016. This route from film to mother-tongue songs also shows how music participates in the narrative of land and life.[^suming-song][^gma27]
+"Don't Give Up" is the theme song for the 2015 film _Children of the Sun_ and was not included in his 2010 debut album. It won Song of the Year at the 27th Golden Melody Awards in 2016. This trajectory—from film to indigenous language song—demonstrates how music engages with the narratives of land and life. [^suming-song][^gma27]
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/8Jhoom74-IM" title="Good Music: Shuming live session" loading="lazy" allowfullscreen></iframe>
+<iframe width="560" height="315" style="width:100%;aspect-ratio:16/9;height:auto" src="https://www.youtube.com/embed/8Jhoom74-IM" title="好多音樂：舒米恩 live session" loading="lazy" allowfullscreen></iframe>
 
-The video is provided by the Good Music performance page, including "Beautiful Days," "Ocean," and "Our Appointment," which can be compared with the creation and singing discussed in this article.[^suming]
+The video provided by the Good Music performance page includes "Beautiful Days," "Ocean," and "Our Promise," which can be used to compare the creation and performance discussed in this article. [^suming]
 
-### Sangpuy: The Paiwan Poetry of the Soul Singer
+### Sangpuy: The Soul Singer's Puyuma Psalms
 
-**Name:** Sangpuy (Lu Jie Xing)
-**Ethnicity:** Paiwan
-**Listening entry point:** "Twig," "Get Strength pulu’em"[^gma28][^sangpuy]
+**Name:** Sangpuy (Lu Chieh-hsing)
+**Ethnicity:** Puyuma
+**Starting points for listening:** _A-kan_, _Get Strength pulu’em_ [^gma28][^sangpuy]
 
-Sangpuy's works focus on the relationship between people and land, environment, and cultural memory. "Twig" won the Album of the Year at the 28th GMA, and Sangpuy also won the Best Indigenous Language Singer with this work. The album also won the Best Engineered Album. The three awards evaluate different objects, so they cannot be summarized as the Best Indigenous Language Album.[^gma28]
+Sangpuy's work focuses on the relationship between people, the land, the environment, and cultural memory. _A-kan_ won Album of the Year at the 28th Golden Melody Awards in 2017, and Sangpuy also won Best Indigenous Language Singer for this work. The album also won Best Recording Package. Because these three awards evaluate different criteria, they should not be collectively referred to as "Best Indigenous Language Album." [^gma28]
 
-The third solo album "Get Strength pulu’em" released in 2020 includes electronic, rock, and orchestral sounds in the arrangement, and is not a fixed guitar accompaniment form. This work won the Album of the Year at the 32nd GMA, and Sangpuy won the Best Indigenous Language Singer again.[^sangpuy][^gma32]
+Released in 2020, _Get Strength pulu’em_ is his third solo album. Its arrangements include electronic, rock, and orchestral sounds, rather than a fixed format of simple guitar accompaniment. This work won Album of the Year at the 32nd Golden Melody Awards, and Sangpuy also won Best Indigenous Language Singer. [^sangpuy][^gma32]
 
 ## Cross-Domain Production and New Audiences
 
@@ -174,32 +180,33 @@ These works allow listeners to enter first from rhythm and sound, and then under
 
 ---
 
-## The Contemporary Scene of Diversified Development
+## Contemporary Landscape of Diverse Development
 
-### Rise of Female Power
+### The Rise of Female Power
 
-#### Bana: The Social Voice of Protest Singers
+![Panai performing at the 2016 Presidential Concert](/article-images/music/panai-presidential-office-concert-2016.webp)
+_Panai performing at the "2016 Presidential Concert," photographed on November 19, 2016. Photo: [Presidential Office / Wikimedia Commons](<https://commons.wikimedia.org/wiki/File:11.19%5F%E5%B7%B4%E5%A5%88%E5%9C%A8%E3%80%8C2016%E7%B8%BD%E7%B5%B1%E5%BA%9C%E9%9F%B3%E6%A8%82%E6%9C%83%E3%80%8D%E6%BC%94%E5%87%BA%5F(30966483682).jpg>), CC BY 2.0_
 
-**Listening entry point:** "Wandering Record" in the album "Mud Doll"[^panai]
+#### Panai: The Social Voice of a Protest Singer
 
-Bana is known for her socially conscious creation. Her voice is filled with strong critical spirit and humanistic care, often speaking for Indigenous rights and social issues.
+**Where to start listening:** 〈Liulangji〉 (Record of Wandering) from the album 《Mud Doll》[^panai]
 
-#### Ilid Kaolo (Ilid Kaolo): The Inheritor of Ancient Ballads
+Panai is known for her deeply socially conscious compositions; her voice carries a strong spirit of critique and humanistic concern, frequently speaking out for Indigenous rights and social issues.
+
+#### Ilid Kaolo: A Preserver of Traditional Songs through New Interpretations
 
 **Ethnicity:** Amis
-**Listening entry point:** "Light Life"[^ilid]
+**Where to start listening:** 《Lighthearted Life》[^ilid]
 
-Ilid Kaolo's creation is connected with daily life. "Light Life" won the Best Indigenous Language Album at the 23rd GMA, and she also won the Best Indigenous Language Singer and Best New Artist. [^gma23]
+Ilid Kaolo's creations are closely connected to daily life. Her album 《Lighthearted Life》 won the Best Indigenous Language Album at the 23rd Golden Melody Awards, while she simultaneously won Best Indigenous Language Singer and Best New Artist. [^gma23]
 
-### Bands Are Also Entry Points
+### Bands as Entry Points
 
-The Totem Band participated in by Shuming, and the 22nd GMA Best Band Award winner MATZKA, provide listening routes beyond individual singers. MATZKA won the band award that year, not the new artist award.[^suming][^gma22]
+Totem, a band featuring Suming, and MATZKA, the winner of the Best Band Award at the 22nd GMA, provide listening routes beyond individual solo singers. In that year, MATZKA won the Band Award, not the New Artist award. [^suming][^gma22]
 
-### Cross-Border Cooperation and International Exchange
+### Crossover Collaborations and International Exchange
 
-The scope of cross-border cooperation of contemporary Indigenous musicians is quite extensive, covering cooperation projects with international musicians, performances at world music festivals, soundtracks for films and dramas, and collaborations with symphony orchestras.
-
----
+The scope of crossover collaborations for contemporary Indigenous singers has become quite extensive, covering collaborative projects with international musicians, performances at world music festivals, film and drama soundtracks, and joint performances with symphony orchestras.
 
 ## GMA and Musical Achievements
 

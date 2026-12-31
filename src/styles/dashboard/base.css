@@ -140,13 +140,19 @@
 .section-title {
   font-size: 1.5rem;
   margin-bottom: 0.3rem;
-  display: flex;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
   align-items: baseline;
-  justify-content: space-between;
-  gap: 1rem;
-  flex-wrap: wrap;
+  gap: 0.25rem 0.5rem;
+  overflow-wrap: anywhere;
+}
+/* The icon renderer places the leading SVG beside the title text. */
+.section-title:has(> .twmd-icon) {
+  grid-template-columns: auto minmax(0, 1fr) auto;
 }
 .section-timestamp {
+  grid-column: -2;
+  justify-self: end;
   font-size: 0.7rem;
   font-weight: normal;
   opacity: 0.45;
@@ -161,6 +167,11 @@
 .section-timestamp[data-source='analytics'] {
   /* 感知層（live fetched）稍微醒目 */
   opacity: 0.6;
+}
+@media (max-width: 480px) {
+  .section-timestamp {
+    grid-column: 1 / -1;
+  }
 }
 .section-subtitle {
   opacity: 0.6;

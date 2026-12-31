@@ -104,9 +104,32 @@ def _in(v: float, pool: list[float]) -> bool:
     return any(abs(v - p) <= max(1.0, p * 0.002) for p in pool)
 
 
+# frontmatter 裡的雜湊欄位（sourceCommitSha／sourceContentHash／sourceBodyHash，
+# 以及 rationale.source 底下的 commit）是十六進位字串，裡面常剛好有一段五位數以上
+# 的連續數字（`sha256:bc1981684ea96389` 裡的 1981684）。2026-12-19 全庫抽樣 10 筆，
+# 誤報 3 筆裡有 2 筆是這個形狀。只遮這幾個鍵、不遮整個 frontmatter：title、
+# description、rationale 都是翻過的文字，裡面的數字要照樣比。
+_FM_HASH_KEY = re.compile(r"^\s*(?:-\s*)?(?:[A-Za-z_][\w-]*)?(?:Hash|Sha|SHA|hash|sha|commit)\s*:")
+
+
+def mask_frontmatter_hashes(text: str) -> str:
+    """把 frontmatter 裡雜湊欄位那幾行換成空行（保留換行，行號不變）。沒有 frontmatter 就原樣回傳。"""
+    if not text.startswith("---"):
+        return text
+    lines = text.split("\n")
+    for i in range(1, len(lines)):
+        if lines[i].rstrip("\r") == "---":
+            break
+        if _FM_HASH_KEY.match(lines[i]):
+            lines[i] = ""
+    else:
+        return text                         # 找不到收尾的 ---，不當 frontmatter 處理
+    return "\n".join(lines)
+
+
 def check(zh_path: Path, out_path: Path, lang: str) -> list[str]:
-    zh = zh_path.read_text(encoding="utf-8", errors="ignore")
-    out = out_path.read_text(encoding="utf-8", errors="ignore")
+    zh = mask_frontmatter_hashes(zh_path.read_text(encoding="utf-8", errors="ignore"))
+    out = mask_frontmatter_hashes(out_path.read_text(encoding="utf-8", errors="ignore"))
     zh_pool = list(set(nmc.zh_values(zh)) | {float(x) for x in nmc.zh_integers(zh)})
     zh_pool = [v for v in zh_pool if v >= 1e4]
     if not zh_pool:

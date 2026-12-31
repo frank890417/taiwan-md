@@ -2,6 +2,10 @@
 title: 'MTV：在包廂裡，看電影從來不是重點'
 description: '1985 年台北「超感性MTV視聽中心」首創木板隔間，把電影院搬進一張沙發大小的房間。1988 年全台 600 多家，1992 年美國「特別 301」一刀劈下，太陽系 MTV 拉下鐵門。包廂留下的不是電影，是一整代台灣人對「私密空間」的第一次想像。'
 date: 2026-05-10
+image: '/article-images/lifestyle/wan-nian-building-u2-banners-2020.webp'
+imageCredit: 'Solomon203 / Wikimedia Commons'
+imageLicense: 'CC BY-SA 4.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:Wan%5FNian%5FCommercial%5FBuilding%5F20201213.jpg'
 category: 'Lifestyle'
 tags:
   [
@@ -72,6 +76,9 @@ curationReason: unverified
 
 就在太陽系拉下鐵門的同一個年代，另一個錄影帶店老闆做了相反的賭注。1989 年 3 月，原本經營錄影帶出租店的劉英，在台北市林森北路開出第一家「錢櫃」，採用「包廂式卡拉 OK」的全新型態[^16]。
 
+![錢櫃台北中華新館的正面外觀](/article-images/lifestyle/cashbox-partyworld-zhonghua-2024.webp)
+_錢櫃台北中華新館，2024 年 3 月攝於西門町。Photo: [Yu tptw / Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Cashbox%5FPartyworld%5Fximending%5F20240312.jpg), CC BY-SA 4.0_
+
 維基百科的條目把這層轉換寫得很清楚：1989 年「有廠商參考了在日本非常流行的卡拉 OK 之概念，結合卡拉 OK 的伴唱娛樂功能與 MTV 包廂的隱私特性，推出『KTV』這種嶄新的營業型態（KTV 這名詞原本就是結合了 Karaoke 與 MTV 兩個名詞而新創的）」[^1]。許多原本的 MTV 業者以既有的設備稍事改良後，改為 KTV 的營業型態[^1]。
 
 林森北路那家店紅得太快，到 1989 年底，錢櫃已經在台北展店到六家[^16]。劉英能站穩腳步，靠的是「出色的談判能力，幫助企業擴張時，可以有效控制租金、版權費等成本」[^3]——這正是 MTV 業者最致命的死穴。1994 年 12 月，錢櫃跨海在上海開出大陸第一家分店，把這套「MTV 隔間 + 卡拉 OK」的組合輸出到華語圈各大城市[^16]。同一年，錢櫃發行《錢櫃雜誌》，月發行量衝上 12 萬本，成為當時台灣娛樂類月刊的閱讀率冠軍之一[^3][^16]。《今周刊》2001 年的封面報導〈揭開錢櫃神祕賺大錢真相〉甚至直接把它寫成那一代台灣消費業裡「最會印鈔票」的案例[^15]。
@@ -81,6 +88,9 @@ curationReason: unverified
 ## 西門町那盞還亮著的燈
 
 進入 1990 年代後期，家用 LD 播放器普及、有線電視電影頻道興起，「越來越少顧客願意到 MTV 中消費」[^1]。到台灣藝術大學「台灣八O」研究計畫盤點 1980 年代媒體場景時，MTV 已被寫進「主流媒體與多元平台」的關鍵字研究檔案——一個需要被記錄的時代詞[^6]。
+
+![萬年商業大樓騎樓上方掛著瘋馬電影館與 U2 電影館的招牌](/article-images/lifestyle/wan-nian-building-mtv-signs-2008.webp)
+_2008 年 8 月的萬年商業大樓，騎樓上方掛著「瘋馬電影館　請上八樓」的招牌，右側是標著 24H、9F 的 U2 電影館招牌。Photo: [Tianmu peter / Wikimedia Commons](https://commons.wikimedia.org/wiki/File:%E8%A5%BF%E9%96%80%E7%94%BA%E8%B5%B0%E4%B8%80%E5%9C%88%5F-%5Fpanoramio%5F-%5FTianmu%5Fpeter%5F%28155%29.jpg), CC BY 3.0_
 
 商業周刊 alive 在〈從前，有個錄影帶店：台灣 MTV 的起落與興衰〉裡，把它定位為一段需要被收藏的青春[^7]。商周管理學則記錄了 U2 如何把腦筋動到觀光客、安親班，「戰勝電影網路化危機」——這是上一個世紀的包廂業者，在這個世紀重新長出皮膚的方式[^8]。
 

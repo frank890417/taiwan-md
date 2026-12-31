@@ -2,9 +2,7 @@
 title: 'Dadaocheng: 800 Meters, Three Centuries, from Formosa Tea to the First Shot of February 28'
 description: "Dihua Street is quiet at 5:30 in the morning. The Western-style building of Chen Tian-lai's Jinji Tea Company, opened on Guide Street in 1891, still stands in its original place, and the incense burner at Xia-Hai City God Temple has burned for 167 years. In 1851, several households opened shops here; in 1853, Tong'an people fled here for refuge; in 1869, the first 120,000 catties of Formosa Tea were shipped from Tamsui to New York; in 1885, Liu Mingchuan established Taiwan's first Western-style school here; in 1921, Chiang Wei-shui opened Da'an Hospital in Taipingcho, making it the political starting point of the Taiwan Cultural Association; and at dusk on February 27, 1947, a packet of contraband cigarettes outside Tianma Tea House ignited the February 28 Incident. A place that traded in tea, hosted a Western-style school, and became the site of postwar Taiwan's deepest wound: 800 meters hold three centuries."
 date: 2026-05-21
-author: 'Taiwan.md Contributors'
 category: 'Geography'
-subcategory: '歷史街區 / 台北市大同區'
 tags:
   [
     'Dadaocheng',
@@ -24,21 +22,25 @@ tags:
     'Formosa Tea',
     'Historic District Series',
   ]
-readingTime: 16
+subcategory: '歷史街區 / 台北市大同區'
+author: 'Taiwan.md Contributors'
+featured: false
 lastVerified: 2026-05-21
 lastHumanReview: false
-featured: false
+readingTime: 16
+researchReport: 'reports/research/2026-05/dadaocheng.md'
+series: '歷史街區系列（台北 batch 1, P0-1）'
+image: '/article-images/geography/dadaocheng-aerial-view-2010s.webp'
+imageCredit: 'Yu tptw'
+imageLicense: 'Attribution (CC)'
+imageSource: 'https://commons.wikimedia.org/wiki/File:Aerial_photographs_of_Dihua_Street.jpg'
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Geography/大稻埕.md'
-sourceCommitSha: 'be13f045'
-sourceContentHash: 'sha256:1aab357813ec41e3'
-sourceBodyHash: 'sha256:4f2293becc2b45da'
-translatedAt: '2026-06-16T17:03:25Z'
-image: /article-images/geography/dadaocheng-aerial-view-2010s.webp
-imageCredit: Yu tptw
-imageLicense: Attribution (CC)
-imageSource: https://commons.wikimedia.org/wiki/File:Aerial_photographs_of_Dihua_Street.jpg
+sourceCommitSha: 'f0c45a5998'
+sourceContentHash: 'sha256:144900cb6656b4fe'
+sourceBodyHash: 'sha256:a3093bc872a0feba'
+translatedAt: '2026-12-27T09:15:18+08:00'
 ---
 
 # Dadaocheng: 800 Meters, Three Centuries, from Formosa Tea to the First Shot of February 28
@@ -73,7 +75,7 @@ But what truly made Dadaocheng lively was an armed conflict that broke out in Ba
 
 In August 1853, the third year of the Xianfeng reign, Bangka saw the "Dingxia Jiaopin" conflict. The "upper guild" was a merchant association formed by people from the three Quanzhou counties of Jinjiang, Nan'an, and Hui'an, the same group that had jointly funded Bangka Longshan Temple in 1738. The "lower guild" was a merchant association formed by people from Tong'an, also in Quanzhou. The two sides fought over control of wharf trade, and the armed conflict continued into September. The Tong'an people were defeated. Their City God image, the center of their religious life, was carried by the devotee Chen Jinrong as they fled from Bajiazhuang in Bangka all the way to Dadaocheng[^8].
 
-The name "Xia-Hai" comes from the Tong'an people's ancestral place, **the seashore of Xiacheng in Zhangzhou, Fujian**. In 1859, the ninth year of the Xianfeng reign, the Tong'an people who had fled to Dadaocheng built **Xia-Hai City God Temple** next to Middle Street, at today's No. 61, Section 1, Dihua Street[^3]. From that day to 2026, the temple has stood in the same place for 167 years without moving.
+This City God was originally the patron deity of the residents of **Xiadian Township, Tong'an County, Quanzhou Prefecture, Fujian**. Xiadian Township was also known as "Xiacheng," and the earliest temple stood beside its "Linhai" gate[^40][^41]. In 1859, the ninth year of the Xianfeng reign, the Tong'an people who had fled to Dadaocheng built **Xia-Hai City God Temple** next to Middle Street, at today's No. 61, Section 1, Dihua Street[^3]. From that day to 2026, the temple has stood in the same place for 167 years without moving.
 
 > **📝 Curator's note:** Conventional tourism narratives describe Xia-Hai City God Temple as "the temple where the Matchmaker God is most efficacious" and stop there. But the reason this temple physically stands here is that an armed conflict forced a group of people onto this land. In the summer of 1853, the Tong'an people who fled Bangka carried the City God image roughly 3 kilometers to settle in Dadaocheng. People who go to the temple today to pray to the Matchmaker God are standing on a refugee route from 173 years ago. **Nearly every "old street" in Taipei has an armed conflict beneath it**: behind Bangka Longshan Temple is the 1738 joint funding by the three Quanzhou counties; behind Dadaocheng Xia-Hai City God Temple is the defeat and flight of the Tong'an people in 1853. The incense of one place is often the wound of another.
 
@@ -132,7 +134,7 @@ After the Japanese took over Taiwan in 1895, they began replanning Taipei as a m
 
 In 1916, the 25-year-old physician Chiang Wei-shui graduated from the Taiwan Governor-General's Medical School and interned at Yilan Hospital. In May 1916, he opened **Da'an Hospital** at **No. 199, Taipingcho 3-chome** in Dadaocheng, today's No. 31, Section 2, Yanping North Road[^5]. Chiang Wei-shui was 25 and had only recently obtained his medical license, but what he opened was not merely a clinic: Da'an Hospital later became the secret meeting place of the Taiwan Cultural Association.
 
-On October 17, 1921, the **Taiwan Cultural Association** was founded at **Jingxiu Girls' School** in Dadaocheng, today's Sacred Heart High School for Girls at No. 1 Horai-cho. Lin Hsien-tang served as president, and Chiang Wei-shui as executive director. The association's charter stated that its purpose was "to foster Taiwanese culture." **In a colonial context, the two characters for "culture" were politics that could pass censorship**[^5].
+On October 17, 1921, the **Taiwan Cultural Association** was founded at **Jingxiu Girls' School** in Dadaocheng, today's Blessed Imelda's School (Jingxiu High School) at No. 1 Horai-cho. Lin Hsien-tang served as president, and Chiang Wei-shui as executive director. The association's charter stated that its purpose was "to foster Taiwanese culture." **In a colonial context, the two characters for "culture" were politics that could pass censorship**[^5].
 
 Early on the morning of December 16, 1923, Taipei Prefecture police conducted large-scale searches of the residences of Cultural Association leaders. Chiang Wei-shui was taken into Taipei Prison. This was the **Public Security Police Incident**, the first collective political persecution of Taiwanese people under Japanese rule. Chiang was imprisoned for four months, then was released and put on a white suit before returning to the streets[^5].
 
@@ -143,7 +145,26 @@ Taipingcho was not only about politics. It also had music.
 In 1932, **"Longing for the Spring Breeze"** was produced by the Taiwan branch of **Columbia Records**, composed by **Teng Yu-hsien**, written by **Li Lin-chiu**, and sung by **Sun-sun**, whose real name was Liu Qingxiang. The recording took place in Columbia Records' Dadaocheng office, in the southern section of today's Dihua Street. After its release, "Longing for the Spring Breeze" became widely popular in 1930s Taiwan and was Taiwan's first pop song in the true sense[^18]. Teng Yu-hsien's later works, including **"Rainy Night Flower"** in 1934 and **"Sorrow on a Moonlit Night"** in 1933, also came out of this Dadaocheng office and are still covered today. **In the 1930s, Dadaocheng was not only a commercial center but also the birthplace of Taiwanese-language popular music**.
 
 ![The Chen Tian-lai Residence, the Western-style building of Jinji Tea Company, at No. 73 Guide Street in Dadaocheng. Built between 1920 and 1923, its Baroque-inspired facade has the two characters "Jinji" at the center. It was designated a Taipei City municipal historic site in 1985 and was restored and reopened in 2018.](/article-images/geography/dadaocheng-chen-tian-lai-residence-2014.webp)
-_Chen Tian-lai Residence, No. 73 Guide Street, reopened after restoration in 2018. Photo: Nisa yeh from Taipei, Taiwan, CC BY-SA 2.0 via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Chen_Tian-lai_Residence_(12303134604).jpg).\_
+_Chen Tian-lai Residence, No. 73 Guide Street, reopened after restoration in 2018. Photo: Nisa yeh from Taipei, Taiwan, CC BY-SA 2.0 via [Wikimedia Commons](<https://commons.wikimedia.org/wiki/File:Chen_Tian-lai_Residence_(12303134604).jpg>).\_
+
+## Looking at Dihua Street through "Festival on South Street": The 1930 Zhongyuan Festival Bustle in Kuo Hsueh-hu's Eyes
+
+In front of [Rice & Shine (Daoshe)](https://www.instagram.com/p/B7-699fHkdM/) at No. 329, Section 1, Dihua Street, a reproduction of _Festival on South Street_ (_Nanjie Yinzhen_) is on display, where passing tourists often stop to take photos. The original is a 1930 gouache painting on silk by Kuo Hsueh-hu[^38], held by the Taipei Fine Arts Museum, and it depicts this very street[^25][^26].
+
+At age 19, Kuo Hsueh-hu's _Cascade in a Valley of Pines_ was selected for the 1st Taiwan Fine Arts Exhibition (_Taiten_)[^39]. By today's standards, the Taiten can be thought of as a "national art exhibition." The following year, he won a Special Selection with _Scenery Near Yuan Shan_. In 1930, _Festival on South Street_ earned him the Taiten Prize at the 4th Taiwan Fine Arts Exhibition, when Kuo was 22 years old[^26][^27].
+
+"South Street" refers to the section of Dihua Street near Xia-Hai City God Temple, while the stretch extending north toward the Ten Consecutive Buildings (Shiliandong) is also known as "North Street"[^36][^37]. During the Qing dynasty, street names were even finer-grained: north of the City God Temple were several distinct sections including Middle Street, Middle North Street (Zhongbei Street), and Puyuan Street[^36].
+
+The word _inshin_ (殷賑; Mandarin _yīnzhèn_), used in Japanese to describe bustling prosperity, matches the scene in the painting[^33][^34][^35]. The season depicted is the seventh lunar month (Ghost Month): the area in front of Xia-Hai City God Temple is packed with people, shops hang banners reading "Zhongyuan Grand Sale" to attract customers, and a famous local specialty of the era, papaya candy, appears twice on the shop signs[^28][^29].
+
+Looking through old photographs from that era, both sides of Eirakucho-dori (now Dihua Street) were mostly two-story shophouses; in a 1931 photograph, only a few buildings stand taller. Kuo Hsueh-hu, however, painted the two-story shophouses as three stories, with signboards stacked layer upon layer. The composition combines worm's-eye and bird's-eye perspectives; stepping into the painting, one can feel the ornate, boisterous bustle of Dadaocheng during the festival[^28][^30][^31][^32].
+
+![Street view of Eirakucho-dori (now Dihua Street) published in 1934. Two-story shophouses stand in the foreground, with a taller building in the distance. Vertical signboards hang along both sides as pedestrians walk down the street.](/article-images/geography/dadaocheng-eirakucho-street-1934.webp)
+_Street view of Eirakucho-dori (now Dihua Street), from the 1934 publication "Collection of Photographs for Taiwan Teaching Materials," original page cropped. Public domain, [National Museum of Taiwan History collection](https://collections.nmth.gov.tw/CollectionContent.aspx?a=132&rno=2004.020.0107.0062)._
+
+The street, temple entrance, and shops form a microcosm of the South Street area in front of Xia-Hai City God Temple around 1930. Through his brushwork, the excitement of the Zhongyuan Festival is amplified. What the painting preserves is the street atmosphere as felt by a native son of Dadaocheng.
+
+On the right side of the painting stands a tall blue signboard reading "Chien Yuan Yuan-dan Main Store." Walking south from Rice & Shine along Dihua Street to No. 71, Section 1 brings you to the former site of Chien Yuan. This ginseng and herbal medicine shop left the building in 2021; its vertical signboard has been taken down, yet the ginseng relief beside the round window on the gable remains. Most of the shops in the painting have changed, but standing here, you can still match the painting to the street in front of you[^29].
 
 ## That Packet of Cigarettes: the Small Stone Plaque at No. 189 Nanjing West Road
 
@@ -199,38 +220,40 @@ Cross Huanhe North Road westward from Guide Street, walk out through Water Gate 
 
 From the southern end of Dihua Street, cross Nanjing West Road and you will arrive. **Most people walking along this street do not look up at that small stone plaque**: it is embedded in the side of a commercial building, roughly knee-high. It is engraved with "Lin Jiang-mai, Fu Xue-tong, Chen Wen-xi, 1947.2.27, origin site of the February 28 Incident." **This is not a national monument. There are no flowers, no guided interpretation, and no national holiday**. But for those who know what happened on that evening in 1947, the plaque's position is more direct than any central-level monument. Looking out from here, directly opposite is Fazhugong Temple, established during the Qing Xianfeng reign, around the 1850s, nearly a century before 1947. **On that evening in 1947, the investigators, Lin Jiang-mai, Fu Xue-tong, and Chen Wen-xi all passed under this temple's gaze**.
 
-## Eight Hundred Meters, Three Centuries
+## Three Centuries in 800 Meters
 
-From the first shop opened by Lin Lantian in 1851 to the tourists walking into Museum 207 on Dihua Street in 2026, this street holds 175 years of time. **Dihua Street is quiet at 5:30 in the morning**: the Western-style building of Jinji Tea Company, opened by Chen Tian-lai in 1891, still stands at its original site at No. 73 Guide Street; the incense burner in front of Xia-Hai City God Temple has burned for 167 years; and the Baroque facade of the 1917 Watson's Pharmacy still stands on Section 1, Dihua Street.
+From the first shop opened by Lin Lantian in 1851 to the tourists entering Museum 207 on Dihua Street in 2026, this street holds 175 years of time. **Dihua Street is very quiet at 5:30 in the morning**: the Western-style building of Jinji Tea Company, opened by Chen Tian-lai in 1891, still stands at its original location at No. 73 Guide Street; the incense burner in front of the Xia-Hai City God Temple has been burning for 167 years; and the Baroque facade of the Watson's Pharmacy from 1917 continues to stand on Section 1, Dihua Street.
 
-Five minutes south at No. 189 Nanjing West Road, that small stone plaque is embedded in the side of a commercial building. The names Lin Jiang-mai, Fu Xue-tong, and Chen Wen-xi have been engraved there for more than 30 years, and **most passersby do not stop to look**.
+Five minutes south at No. 189 Nanjing West Road, a small stone plaque is embedded in the side of a commercial building. The names Lin Jiang-mai, Fu Xue-tong, and Chen Wen-xi have been engraved there for over 30 years, yet **most passersby do not stop to look**.
 
-From the 1709 Dajiala reclamation association to the Tong'an refugees who arrived in 1853; from the 1869 export of Formosa Tea to New York to Liu Mingchuan's Western-style school in 1885; from Chiang Wei-shui's Da'an Hospital in 1921 to Sun-sun's "Longing for the Spring Breeze" in 1932; from that packet of cigarettes in 1947 to the 1996 anti-widening movement; from URS in 2010 to Museum 207 on Dihua Street in 2017, **an 800-meter street holds three centuries of Taiwan**.
+From the 1709 Dajiala reclamation permit to the arrival of refugees from Tong'an in 1853; from the 1869 "Formosa Tea" exports to New York to Liu Mingchuan's Western-style school in 1885; from Chiang Wei-shui's Da'an Hospital in 1921 to "Longing for the Spring Breeze," sung by Sun-sun (Liu Qingxiang), in 1932; from that pack of cigarettes in 1947 to the anti-widening movement in 1996; from the URS in 2010 to Museum 207 on Dihua Street in 2017, **this 800-meter street holds three centuries of Taiwan**.
 
-The next time you walk along Dihua Street, look up at the carved flowers and birds on those Western-style buildings from the 1910s, and remember that under your feet there is more than brick and tile.
+Next time you walk along Dihua Street, look up at the floral and bird reliefs on those 1910s Western-style buildings, and remember that what you are stepping on is more than just bricks and tiles.
 
 **Further Reading**:
 
-- [Taipei City: Three Times in One City, Longshan Temple of 1738 Watching Taipei 101 of 2004](/en/geography/taipei-city) — a panorama of Taipei's 12 districts, and Dadaocheng's position among the three urban settlements
-- [Taiwan's Old-Street Culture and Commercial Districts](/en/culture/taiwan-historic-streets-and-commercial-districts) — the master catalog for old streets, comparing Dihua Street with Lukang, Bangka, and Sanxia
-- [Taiwanese Tea Culture](/en/culture/taiwanese-tea-culture-and-living-aesthetics) — the full context of Formosa Tea and northern Taiwan's tea industry
-- [The February 28 Incident](/en/history/228-incident) — the incident ignited by that packet of cigarettes in 1947, the subsequent suppression, and transitional justice
-- [Social Movements in Taiwan under Japanese Rule](/en/history/social-movements-during-japanese-rule) — Chiang Wei-shui and the Cultural Association at No. 199 Taipingcho
-- [Taiwanese Folk Songs and Ballads](/en/music/taiwan-folk-music-and-songs) — "Longing for the Spring Breeze" in 1932 and Columbia Records in Taipingcho
-- [Bangka](/en/geography/bangka) — the Tong'an people defeated in the 1853 Dingxia Jiaopin conflict fled from Bajiazhuang in Bangka to Dadaocheng; the two streets were divergent results of the same armed conflict
-- [Ximending](/en/geography/ximending) — a sibling historic district in the same batch 1, comparing an entertainment district formed under Japanese rule in 1896 with a Qing-era commercial street in Dadaocheng, two different "moments of street formation"
-- [Dalongdong](/en/geography/dalongdong) — after the 1853 Dingxia Jiaopin defeat, Tong'an people first retreated to Dalongdong, using Bao'an Temple as a defensive center, before moving to Dadaocheng, an intermediary stop omitted from conventional Dadaocheng narratives
-- [Shilin](/en/geography/shilin) — the 1859 Zhangzhou-Quanzhou armed conflict and Bangka's 1853 Dingxia Jiaopin were two different conflicts; Shilin was another divergent outcome, rebuilt after Zhangzhou people had their street burned by Quanzhou people
+- [Taipei City: Three Times in One City, 1738 Longshan Temple Watching 2004's Taipei 101](/en/geography/taipei-city) — A panorama of Taipei's 12 districts and Dadaocheng's position within the three urban centers.
+- [Taiwan Old Street Culture and Commercial Districts](/en/culture/taiwan-historic-streets-and-commercial-districts) — A catalog of main old street thoroughfares, comparing Dihua Street with Lukang, Bangka, and Sanxia.
+- [Taiwan Tea Culture](/en/culture/taiwanese-tea-culture-and-living-aesthetics) — The complete context of Formosa Tea and the tea industry in Northern Taiwan.
+- [February 28 Incident](/en/history/228-incident) — The event ignited by that pack of cigarettes in 1947, followed by the subsequent suppression and transitional justice.
+- [Social Movements in Taiwan during the Japanese Colonial Period](/en/history/social-movements-during-japanese-rule) — Chiang Wei-shui and the Cultural Association at No. 199 Taipingcho.
+- [Taiwanese Folk Songs and Ballads](/en/music/taiwan-folk-music-and-songs) — The 1932 "Longing for the Spring Breeze" and Columbia Records in Taipingcho.
+- [Kuo Hsueh-hu](/people/郭雪湖) — A gouache painter who grew up in Dadaocheng; his works beyond _Festival on South Street_ and his years away from Taiwan (link in Chinese).
+- [Bangka](/en/geography/bangka) — After being defeated in the 1853 Dingxia Jiaopin conflict, the Tong'an people fled from Bangka's Bajiazhuang to Dadaocheng; these two streets are the divergent results of the same armed conflict.
+- [Ximending](/en/geography/ximending) — A sibling to the first batch of historical districts: 1896 Japanese colonial entertainment district vs. Dadaocheng's Qing-ruled commercial street, a comparison of two different "moments of urban formation."
+- [Dalongdong](/en/geography/dalongdong) — Following their defeat in the 1853 Dingxia Jiaopin conflict, the Tong'an people first retreated to Dalongdong, using Bao'an Temple as a defensive center, before migrating to Dadaocheng—a transitional station often omitted from the narrative of Dadaocheng's movement.
+- [Shilin](/en/geography/shilin) — The 1859 Zhangzhou-Quanzhou conflict and the 1853 Bangka Dingxia Jiaopin conflict were two different armed struggles; Shilin was another divergent result, rebuilt after Zhangzhou people saw their streets burned by Quanzhou people.
 
 ## Image Sources
 
-This article uses five CC / Attribution-licensed images (hero + 4 inline), all cached in `public/article-images/geography/` to avoid hotlinking from source servers:
+This article uses 6 CC / Attribution / Public Domain images (1 hero + 5 inline), all cached in `public/article-images/geography/` to avoid hotlinking to source servers:
 
 - [Aerial photographs of Dihua Street](https://commons.wikimedia.org/wiki/File:Aerial_photographs_of_Dihua_Street.jpg) — Photo: Yu tptw, Attribution
 - [Taipei Xia-Hai City God Temple 20180729](https://commons.wikimedia.org/wiki/File:Taipei_Xia-Hai_City_God_Temple_20180729.jpg) — Photo: Solomon203, CC BY-SA 4.0
 - [Chen Tian-lai Residence 12303134604](<https://commons.wikimedia.org/wiki/File:Chen_Tian-lai_Residence_(12303134604).jpg>) — Photo: Nisa yeh, CC BY-SA 2.0
 - [Watson's Pharmacy](https://commons.wikimedia.org/wiki/File:屈臣氏大藥房.jpg) — Photo: 寺人孟子, CC BY-SA 4.0
-- [Dihua Street Lunar New Year 20110203a](https://commons.wikimedia.org/wiki/File:Dihua_Street_Lunar_New_Year_20110203a.jpg) — Photo: 玄史生, CC BY-SA 3.0
+- [Dihua Street Lunar New Year 20110203a (Lunar New Year Shopping Street)](https://commons.wikimedia.org/wiki/File:Dihua_Street_Lunar_New_Year_20110203a.jpg) — Photo: 玄史生, CC BY-SA 3.0
+- [Taipingcho and Eirakucho-dori in Taipei's Taiwanese Residential Area](https://collections.nmth.gov.tw/CollectionContent.aspx?a=132&rno=2004.020.0107.0062) — Taiwan Education Association, _Collection of Photographs for Taiwan Teaching Materials_ (臺灣教材寫真集), 1934, National Museum of Taiwan History collection, Public Domain (cropped to show Eirakucho-dori)
 
 ## References
 
@@ -238,7 +261,7 @@ This article uses five CC / Attribution-licensed images (hero + 4 inline), all c
 
 [^2]: [Taipei City Department of Cultural Affairs: Chen Tian-lai Residence](https://www.heritage.gov.taipei/Default.aspx?lang=zh-tw) — The Chen Tian-lai Residence was designated a Taipei City municipal historic site in 1985. The central characters "Jinji" remain preserved today. After restoration was completed in 2018, it opened for reservation-based guided tours and stands as Dadaocheng's best-preserved representative tea-merchant Western-style building.
 
-[^3]: [Wikipedia: Taipei Xia-Hai City God Temple](https://zh.wikipedia.org/zh-tw/%E5%8F%B0%E5%8C%97%E9%9C%9E%E6%B5%B7%E5%9F%8E%E9%9A%8D%E5%BB%9F) — After the Tong'an people were defeated in the 1853 Dingxia Jiaopin conflict in Bangka, devotee Chen Jinrong carried the City God image and fled to Dadaocheng. In 1859, the ninth year of the Xianfeng reign, they built the temple beside Middle Street at No. 61, Section 1, Dihua Street. The name comes from "Xia-Hai," the seashore of Xiacheng in Zhangzhou, Fujian, the Tong'an people's ancestral place. As of 2026, the temple has remained in its original location for 167 years without moving.
+[^3]: [Wikipedia: Taipei Xia-Hai City God Temple](https://zh.wikipedia.org/zh-tw/%E5%8F%B0%E5%8C%97%E9%9C%9E%E6%B5%B7%E5%9F%8E%E9%9A%8D%E5%BB%9F) — After the Tong'an people were defeated in the 1853 Dingxia Jiaopin conflict in Bangka, devotee Chen Jinrong carried the City God image and fled to Dadaocheng. In 1859, the ninth year of the Xianfeng reign, they built the temple beside Middle Street at No. 61, Section 1, Dihua Street. As of 2026, the temple has remained in its original location for 167 years without moving.
 
 [^4]: [Wikipedia: Tianma Tea House](https://zh.wikipedia.org/zh-tw/%E5%A4%A9%E9%A6%AC%E8%8C%B6%E6%88%BF) — The cultural figure Zhan Tianma opened a cafe in 1934 at No. 189 Nanjing West Road, Dadaocheng, Taipei, opposite Fazhugong Temple. At dusk on February 27, 1947, Taiwan Provincial Monopoly Bureau investigators checking for contraband cigarettes outside the cafe struck the widow Lin Jiang-mai with a gunstock and wounded her, then fired and mistakenly killed the bystander Chen Wen-xi, triggering the February 28 Incident. The original site is now a commercial building but retains a small commemorative stone plaque.
 
@@ -281,3 +304,37 @@ This article uses five CC / Attribution-licensed images (hero + 4 inline), all c
 [^23]: [Museum 207 Official Website](https://www.museum207.org/) — Founded in 2017 by Lin Wen-lan, this private museum transformed a 1962 old Chinese medicine shophouse at No. 207, Section 1, Dihua Street into a museum displaying the everyday history of Dadaocheng. It is the most representative private preservation case outside the Taipei City Department of Cultural Affairs' URS, or Urban Regeneration Station, program, and together with URS 27, URS 44, URS 127, and other sites forms Dihua Street's cluster of cultural-creative revival.
 
 [^24]: [Wikipedia: Taipei Cisheng Temple](https://zh.wikipedia.org/zh-tw/%E5%A4%A7%E7%A8%BB%E5%9F%95%E6%85%88%E8%81%96%E5%AE%AE) — Built in 1864, the third year of the Tongzhi reign, by Tong'an people in Dadaocheng to worship Mazu, the temple is located between today's Lane 49, Bao'an Street and Section 2, Yanping North Road in Datong District. The temple square has more than ten food stalls operating from 5:30 a.m. to 2 p.m., with tables and chairs provided free of charge by the temple for vendors. It is a local food cluster used by residents at Dadaocheng's northern end, forming the north-south poles of Dadaocheng's temple life with Xia-Hai City God Temple at the southern end.
+
+[^25]: [Rice & Shine (Daoshe) Instagram: _Festival on South Street_ at the Shop Entrance](https://www.instagram.com/p/B7-699fHkdM/) — An official post from Rice & Shine on January 31, 2020, explaining that after obtaining authorization from the Kuo Hsueh-hu Foundation, this painting is exhibited at the shop entrance at No. 329, Section 1, Dihua Street, becoming a popular photo spot for customers and passersby.
+
+[^26]: [Taipei Fine Arts Museum Collection: _Festival on South Street_](https://www.tfam.museum/collection/CollectionDetail.aspx?ddlLang=zh-tw&CID=3175) — The museum's collection page, recording the work as a 1930 gouache on silk, depicting the festive scene at the entrance of Xia-Hai City God Temple on Dihua Street, Dadaocheng, and providing a brief biography of Kuo Hsueh-hu, an artist born in Dadaocheng, Taipei.
+
+[^27]: [Liang Gallery: Kuo Hsueh-hu Chronology](https://www.lianggallery.com/wp-content/uploads/1.%E9%83%AD%E9%9B%AA%E6%B9%96_%E5%B9%B4%E8%A1%A8_%E4%B8%AD_20240217.pdf) — A year-by-year compilation of Kuo Hsueh-hu's exhibition and award records, listing the selection of _Cascade in a Valley of Pines_ in 1927, the Special Selection of _Scenery Near Yuan Shan_ in 1928, and the Taiten Prize at the 4th Taiwan Fine Arts Exhibition for _Festival on South Street_ in 1930.
+
+[^28]: [CNA Culture+: The Height Secret of _Festival on South Street_](https://www.cna.com.tw/culture/article/20241104w002) — A feature during the 2024 gouache exhibition at the Taipei Fine Arts Museum, where curator Chen Yuan-chen explains how Kuo Hsueh-hu raised the height of the shophouses and layered the signboards, while introducing the Zhongyuan Festival promotional flags and the papaya candy signboard that appears twice in the painting.
+
+[^29]: [Taiwan Panorama: The Golden Years in Kuo Hsueh-hu's _Festival on South Street_](https://www.taiwan-panorama.com/Articles/Details?Guid=0e47f5d6-0a0d-4d50-ae33-4c803a88c5f5&CatId=10) — A feature comparing the painting with today's Dihua Street, recording that Chien Yuan Ginseng and Herbal Medicine Shop, located at No. 71 Dihua Street, closed in 2021 and removed its signboard, as well as the ginseng relief on the gable bull's-eye window of the original site.
+
+[^30]: [Open Museum: (Taipei) Eirakucho, Taiwanese Market Street](https://openmuseum.tw/muse/digi_object/53da9962aaa6383f776ce95281e53824) — A Japanese colonial period postcard archived in the Lafayette Digital Repository, dated 1918–1923, showing mostly two-story shophouses on both sides of the frame with decorative gables above.
+
+[^31]: [Taiwan Memory: Eirakucho-dori (now the beginning of Section 1, Dihua Street)](https://tm.ncl.edu.tw/article?u=005_001_0000358919) — A 1931 black-and-white photograph provided by the Taipei City Culture Committee and digitized by the National Central Library, showing the current start of Section 1, Dihua Street, with buildings taller than two stories visible on the left side of the frame.
+
+[^32]: [Sidoli: SIDOLI RADIO](https://sidoli.tw/stories/85) — An article introducing _Festival on South Street_, explaining how the composition combines multiple perspectives of looking up and bird's-eye views, and deliberately enlarges the proportions of figures and buildings to create a skyscraper-like visual effect.
+
+[^33]: [Wikisource: Rhapsody on the Western Capital](https://zh.wikisource.org/wiki/%E8%A5%BF%E4%BA%AC%E8%B3%A6) — _yīnzhèn_ (殷賑) was originally an ancient Chinese term meaning prosperous or abundant. An early usage can be found in "The Villages and Towns are Bustling" from Zhang Heng's _Rhapsody on the Western Capital_ during the Eastern Han dynasty.
+
+[^34]: [Wikisource: Kangxi Dictionary, Shell Radical, 7 Strokes](https://zh.wikisource.org/wiki/%E5%BA%B7%E7%86%99%E5%AD%97%E5%85%B8/%E8%B2%9D%E9%83%A8/%E4%B8%83%E7%95%AB) — The entry for the character _zhèn_ (賑) cites _Shuowen Jiezi_, _Erya_, and ancient commentaries, explaining _yīnzhèn_ as being wealthy and citing _Rhapsody on the Western Capital_ as an example.
+
+[^35]: [Weblio Dictionary: _inshin_ (殷賑)](https://www.weblio.jp/content/%E6%AE%B7%E8%B3%91) — An entry from the Japanese _Digital Daijisen_, pronounced _inshin_, defined as a state of being lively and bustling, i.e., prosperous.
+
+[^36]: [Wikipedia: Dihua Street](https://zh.wikipedia.org/zh-tw/%E8%BF%AA%E5%8C%96%E8%A1%97) — Lists the Qing dynasty street names for the current Section 1 of Dihua Street, such as South Street, Middle Street, Middle North Street, Puyuan Street, and Ducuo Street, and notes that Xia-Hai City God Temple is located between South Street and Middle Street.
+
+[^37]: [Yongle Elementary School Dadaocheng Theme Website: Shiliandong (Ten Consecutive Buildings)](https://sites.google.com/ylps.tp.edu.tw/dadaochen/%E8%B8%8F%E6%9F%A5%E6%99%AF%E9%BB%9E/%E5%8D%81%E9%80%A3%E6%A3%9F) — Introduces "Shiliandong," completed in 1912 and located in the northern section of Dihua Street (from Liangzhou Street to Taipei Bridge), noting that this area is referred to as "Dadaocheng North Street."
+
+[^38]: [Wikipedia: Gouache (Nihonga)](https://zh.wikipedia.org/zh-tw/%E8%86%A0%E5%BD%A9%E7%95%AB) — Gouache involves mixing mineral pigment powder with glue and water for painting; during the Japanese colonial period, this was known in Taiwan as _tōyōga_ ("Eastern-style painting").
+
+[^39]: [Wikipedia: Taiwan Fine Arts Exhibition](https://zh.wikipedia.org/zh-tw/%E8%87%BA%E7%81%A3%E7%BE%8E%E8%A1%93%E5%B1%95%E8%A6%BD%E6%9C%83) — The Taiwan Fine Arts Exhibition (_Taiten_) was an art competition supported by the Governor-General's Office during the Japanese colonial period, where works were first selected for inclusion and then winners were chosen from among them.
+
+[^40]: [Taiwan Cultural Memory Bank: Taipei Xia-Hai City God Temple May 13 Procession](https://tcmb.culture.tw/zh-tw/detail?indexCode=BOCH_CountryCulture_51&id=20100726000001) — Records that the Xia-Hai City God was originally the patron deity of the five villages of Haibiancuo in Xiadian Township, Tong'an County, Quanzhou Prefecture, Fujian; Xiadian Township was also known as "Xiacheng," and the temple stood beside its "Linhai" gate before Tong'an migrants brought the deity to Bajiazhuang in Bangka in 1821.
+
+[^41]: [Stone Stele "Brief History of Xia-Hai City God Temple" (Wikimedia Commons)](https://commons.wikimedia.org/wiki/File:The_development_of_Taipei_Xia-Hai_City_God_Temple_20200718.jpg) — Erected inside the temple in 1975 and authored by Yang Pao-fa, Chair of the Taipei City Historical Research Commission, stating that the Xia-Hai City God was originally the tutelary deity of the residents of the five villages of Xiadian, Tong'an, Quanzhou, Fujian.

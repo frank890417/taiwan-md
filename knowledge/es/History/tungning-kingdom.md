@@ -29,10 +29,10 @@ imageCredit: 'Nick-D / Wikimedia Commons'
 imageLicense: 'CC BY-SA 4.0'
 imageSource: 'https://commons.wikimedia.org/wiki/File:Exterior_of_Tainan_Confucius_Temple_in_November_2017.jpg'
 translatedFrom: 'History/東寧王國.md'
-sourceCommitSha: '5b88d3fb'
-sourceContentHash: 'sha256:1b5fb44c0c7cf6ec'
-sourceBodyHash: 'sha256:bccccfb9b28fc1c6'
-translatedAt: '2026-10-25T08:44:56+08:00'
+sourceCommitSha: 'c329256181'
+sourceContentHash: 'sha256:cf8c7237b9dcc33d'
+sourceBodyHash: 'sha256:774605b8563574f7'
+translatedAt: '2026-12-26T16:57:23.539556+00:00'
 ---
 
 # Reino de Dongning: veintiún años de una dinastía que incluyó a Taiwán en su nombre oficial
@@ -101,7 +101,9 @@ En 1673 estalló la Rebelión de los Tres Feudatarios, y Zheng Jing respondió a
 
 El 17 de marzo del año siguiente, Zheng Jing falleció a los cuarenta años debido a una lesión sufrida durante la caza. Antes de morir, encomendó el mando al regente Zheng Ke-zhang, pero los parientes del clan Zheng se aliaron con Feng Xifan y Liu Guoxuan para perpetrar un golpe de Estado; Zheng Ke-zhang fue asesinado y se proclamó a Zheng Kechang, de apenas doce años. [^1]
 
-En junio de 1683, Shi Lang partió hacia Taiwán por orden del emperador Kangxi. El 10 de julio, derrotó a la flota liderada por Liu Guoxuan en las aguas de Penghu y el día 16 ocupó la isla. [^1] En septiembre, tras consultar con sus ministros, Zheng Kechang presentó su rendición; el príncipe Zhu Shugui se suicidó vistiendo las ropas de la dinastía Ming. El 8 de octubre, Shi Lang entró en Taiwán para recibir la rendición oficial, marcando el fin de Dongning. [^1]
+En julio de 1683, las fuerzas Qing al mando de Shi Lang atacaron Penghu y sufrieron un revés en el primer combate, el 10 de julio. El 16 de julio derrotaron a la flota de Liu Guoxuan. Después, Penghu quedó bajo control Qing[^3].
+
+Al enterarse de la caída de Penghu, Zhu Shugui, príncipe de Ningjing, se quitó la vida. En septiembre, Zheng Keshuang envió emisarios con una petición de rendición. En octubre, Shi Lang llegó a Taiwán y más tarde aceptó la rendición. Así terminó el régimen de Tungning[^4].
 
 Desde la toma de Fort Zeelandia en febrero de 1662 hasta la rendición de Zheng Kechang ante los Qing en octubre de 1683 transcurrieron veintiún años; este es también el método de cálculo utilizado por el Museo Nacional de Historia de Taiwán. Posteriormente, la dinastía Qing trasladó masivamente a los miembros de la familia imperial Ming, al clan Zheng y a sus funcionarios civiles y militares hacia China continental, y las tumbas reales de Zheng Chenggong y Zheng Jing en Taiwán también fueron trasladadas. [^1] Un régimen que llevó el nombre de «Dongning» terminó sin dejar siquiera sus tumbas en la isla.
 
@@ -116,3 +118,7 @@ Desde la toma de Fort Zeelandia en febrero de 1662 hasta la rendición de Zheng 
 [^1]: [Periodo Ming Zheng en Taiwán (Wikipedia)](https://zh.wikipedia.org/zh-tw/臺灣明鄭時期) — La invasión de Taiwán y el desembarco en Luerhmen en 1661; la carta de rendición del 01-02-1662; la administración de una prefectura y dos condados frente a una prefectura, dos prefecturas y tres departamentos; el sistema de soldados-agricultores y los conflictos con los pueblos indígenas; el alcance real del control territorial; los seis departamentos y el Comisionado General de Dongning; el comercio con Japón y el Reino Unido; la expedición occidental de 1673–1680; la muerte de Zheng Jing en 1681 y el golpe de Estado; la batalla naval de Penghu en 1683 y la rendición ante los Qing; el traslado de restos por parte de la dinastía Qing. El artículo cita fuentes históricas como _Registros del Rey Precedente_, _Crónicas de Observaciones Marítimas_, _Resumen de las Crónicas del Mar de Fujian_ y _Crónicas Externas de Taiwán_.
 
 [^2]: [Chen Yonghua (Ming Zheng) (Wikipedia)](<https://zh.wikipedia.org/zh-tw/陳永華_(明鄭)>) — Nacido en 1634; nombre de estilo Fu-fu; su padre Chen Ding murió por lealtad al país; recomendado por Wang Zhongxiao en 1656; apoyo a la sucesión de Zheng Jing y consejero principal; gestión del Estado en 1664; políticas de cultivo militar, azúcar y sal; construcción del templo de Confucio y establecimiento de los exámenes imperiales en 1666; sistema de responsabilidad colectiva (Baojia); Comisionado General de Dongning en 1674; dimisión tras ser marginado y fallecimiento en 1680; nombre póstumo Wenzheng.
+
+[^3]: [Estudio sobre las fechas de los combates de Penghu](https://penghu.info/08_PDF/20/07/7d092adfd927a602b2204cc2645a39cd.pdf#page=10) · [Portal del Ministerio de Educación — Resultado de la batalla de Penghu](https://market.cloud.edu.tw/resources/web/1660498) — Las fuentes distinguen el primer combate del 10 de julio y la batalla decisiva del día 16, tras la cual los Qing se hicieron con Penghu.
+
+[^4]: [Shi Lang — Crónica de la pacificación de los mares, segundo volumen](https://www.shidianguji.com/zh/book/CADAL02080678/chapter/1l3j5zj3cs84a) · [Shi Wanshou — Estudio sobre el debate en torno a Taiwán](https://ws.th.gov.tw/002/TH/tjpdf20241015/var/www/html/new_site/05publish/03publishquery/02journal/tj/401053407.pdf#page=3) — Las fuentes relatan la muerte del príncipe tras la caída de Penghu, la petición de rendición, la llegada de Shi Lang y la aceptación de la rendición.

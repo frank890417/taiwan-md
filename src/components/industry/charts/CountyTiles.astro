@@ -1,4 +1,5 @@
 ---
+import { tx } from '../../../i18n/overlay';
 /**
  * CountyTiles — 22 縣市等大磚圖（graph.md §二「地理」）。語意 HTML 格線＋資料表，無 SVG 形狀。
  *
@@ -88,18 +89,18 @@ const tableRows = [...ordered].sort(
   {
     source && (
       <figcaption class="bg-chart-src">
-        {zh ? '來源：' : 'Source: '}
+        {zh ? '來源：' : tx('Source: ', lang, '來源：')}
         {source}
       </figcaption>
     )
   }
   <details class="bg-table">
-    <summary>{zh ? '資料表' : 'Data table'}</summary>
+    <summary>{zh ? '資料表' : tx('Data table', lang, '資料表')}</summary>
     <div class="bg-table-wrap">
       <table>
         <thead>
           <tr>
-            <th>{zh ? '縣市' : 'County / city'}</th>
+            <th>{zh ? '縣市' : tx('County / city', lang, '縣市')}</th>
             <th class="num">{valueLabel}</th>
             {noteLabel && <th>{noteLabel}</th>}
           </tr>

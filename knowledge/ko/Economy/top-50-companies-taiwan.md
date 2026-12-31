@@ -29,10 +29,11 @@ imageSource: 'https://commons.wikimedia.org/wiki/File:Tsmc_factory_hsinchu.JPG'
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Economy/台灣前50大企業.md'
-sourceCommitSha: 'be13f0452'
-sourceContentHash: 'sha256:b21ff410091f29bf'
-sourceBodyHash: 'sha256:eaa4c51c74a2903f'
-translatedAt: '2026-11-18T19:53:58.683825+00:00'
+sourceCommitSha: '269105f165'
+sourceContentHash: 'sha256:4def8bcd64aa70f8'
+sourceBodyHash: 'sha256:99c33f5484aedc06'
+translatedAt: '2026-12-25T13:53:14.344563+00:00'
+patchedBy: 'ollama:gemma4:26b'
 ---
 
 > **30초 개요:** 2026년 5월 19일 장 마감 후 TSMC의 시가총액은 57.18조 대만달러였다. 한 회사가 대만 가권지수의 31.51%, 대만 주식시장 총시가총액의 약 40%, 세계 파운드리 시장의 71%를 차지했다. 그 뒤의 49개 자리는 금융지주 12곳, 반도체 11곳, 전자 위탁생산 6곳, 전통 산업 노장 5곳이 나눠 가졌다. 이른바 전자·금융·전통 산업의 삼각 구도는 실제로는 전자 산업 한 다리가 몸의 절반을 떠받치는 구조다. AI 물결은 2024년부터 콴타, 위스트론, 위윈, 훙진을 중위권에서 끌어올렸고 집중도를 다시 높였다. 50대 기업 표를 읽는 일은 대만 경제의 신체 구조도를 읽는 일과 같다. 척추가 어디에 있는지, 단일 장애점이 어디에 있는지, 표 밖에 숨은 내장이 어디에 있는지를 읽는 것이다.
@@ -44,33 +45,33 @@ translatedAt: '2026-11-18T19:53:58.683825+00:00'
 > **📝 큐레이터 노트**
 > 50대 기업 표를 읽는 일은 지도를 읽는 일과 같다. 위에서 아래로 읽어 내려가면 반도체, 전자 위탁생산, 금융, 전통 산업, 통신이 각각 몇 자리를 차지하는지가 보인다. 그것은 대만이라는 섬의 산업 골격을 반영한다. 독자는 이 골격에서 세 가지를 볼 수 있다. 척추는 어느 뼈인지, 약한 갈비뼈는 어느 부분인지, 심장이 규칙적으로 뛰고 있는지 아닌지이다.
 
-## 지도 한 장에 국가를 박아 넣다
+## 지도 한 장으로 그려낸 국가의 모습
 
-2026년 5월 19일 종가 기준 순위는 다음과 같다[^4]: 1위 TSMC 시가총액 57.18조 대만달러([2330](/ko/economy/tsmc)), 2위 미디어텍 5.06조 대만달러(2454), 3위 Delta Electronics 4.97조 대만달러([2308](/ko/economy/delta-electronics-taiwan-power-giant)), 4위 폭스콘 3.43조 대만달러([2317](/ko/economy/foxconn-precision-industry)), 5위 ASE Technology 2.11조 대만달러(3711). 이 다섯 기업의 시가총액 합계만 해도 이미 7조 2천억 대만달러에 달하며, 이는 대만 주식시장 전체 시가총액의 절반을 넘어서는 규모다.
+2026년 5월 19일 장 마감 후 순위는 다음과 같다[^4]: 1위 TSMC 시가총액 57.18조 대만달러([2330](/ko/economy/tsmc)), 2위 미디어텍 5.06조 대만달러(2454), 3위Delta Electronics 4.97조 대만달러([2308](/ko/economy/delta-electronics-taiwan-power-giant)), 4위 폭스콘 3.43조 대만달러([2317](/ko/economy/foxconn-precision-industry)), 5위 ASE Technology 2.11조 대만달러(3711). 이 다섯 기업의 시가총액 합계만 약 72.75조 대만달러로, 타이완 주식시장 전체 시가총액의 절반을 넘어선다.
 
-6위부터 30위까지를 살펴보면 세 가지 계층을 더 확인할 수 있다. 반도체 진영에는 TSMC(聯電)([2303](/ko/economy/united-microelectronics-corporation)), MediaTek(創意, 3443), Winbond(華邦電, 2344), Nanya Technology(南亞科, 2408), Chihitek(致茂, 2360)이 있다. 금융 진영에는 富邦金([2881](/ko/economy/taiwan-enterprise-fubon-financial)), 國泰金([2882](/ko/economy/taiwan-enterprise-cathay-financial)), 中信金, 元大金, 兆豐金, 台新新光金, 玉山金([2884](/ko/economy/esun-financial-holding-digital-banking-pioneer))이 포진해 있다. 전자 위탁생산(EMS) 및 AI 주변기기 분야에는 廣達([2382](/ko/economy/taiwanese-companies-quanta-computer)), 智邦(2345), 緯穎(6669), 奇鋐(3017), 鴻勁(7769), 欣興(3037), 台光電(2383), 國巨(2327)이 있다. 전통 산업과 통신 분야는 中華電(2412)과 南亞([1303](/ko/economy/formosa-plastics-group))만이 간신히 30위권 내에 이름을 올렸다[^5].
+6위부터 30위까지를 살펴보면 세 가지 계층을 더 확인할 수 있다. 반도체 진영에는 TSMC(聯電, [2303](/ko/economy/united-microelectronics-corporation)), MediaTek(創意, 3443), Winbond(華邦電, 2344), Nanya Technology(南亞科, 2408), Chihitek(致茂, 2360)이 있다. 금융 진영에는 富邦金([2881](/ko/economy/taiwan-enterprise-fubon-financial)), 國泰金([2882](/ko/economy/taiwan-enterprise-cathay-financial)), 中信金, 元大金, 兆豐金, 台新新光金, 玉山金([2884](/ko/economy/esun-financial-holding-digital-banking-pioneer))이 포진해 있다. 전자 위탁생산(EMS) 및 AI 주변기기 분야에는 廣達([2382](/ko/economy/taiwanese-companies-quanta-computer)), 智邦(2345), 緯穎(6669), 奇鋐(3017), 鴻勁(7769), 欣興(3037), 台光電(2383), 國巨(2327)이 있다. 전통 산업과 통신 분야는 中華電(2412)과 南亞([1303](/ko/economy/formosa-plastics-group))만이 30위권 내에 이름을 올렸다[^5].
 
-31위에서 50위 사이의 자리는 더욱 치열하다. 中鋼([2002](/ko/economy/taiwan-companies-china-steel)), 台塑化(6505), 長榮海運([2603](/ko/economy/evergreen-marine)), 統一([1216](/ko/economy/taiwan-enterprise-uni-president)) 등 1970~80년대 경제 기적을 지탱했던 노병들이 후반부를 지키고 있다. 緯創([3231](/ko/economy/wistron-global-manufacturing-transformation-pioneer)), 華碩([2357](/ko/economy/asus-computer)), 光寶科, 研華(2395), 世芯-KY(3661) 등 전자 제조사와 금융 지주사들이 번갈아 가며 순위를 다투고 있는데, 이들의 시가총액은 모두 4,000억~5,000억 대만달러 구간에 머물러 있어 단 1%p 차이로도 순위가 뒤바뀐다[^6].
+31위에서 50위 사이는 더욱 치열하다. 中鋼([2002](/ko/economy/taiwan-companies-china-steel)), 台塑化(6505), 長榮海運([2603](/ko/economy/evergreen-marine)), 統一([1216](/ko/economy/taiwan-enterprise-uni-president)) 등 1970~80년대 경제 기적을 이끌었던 노장 기업들이 후방을 지키고 있다. 緯創([3231](/ko/economy/wistron-global-manufacturing-transformation-pioneer)), 華碩([2357](/ko/economy/asus-computer)), 光寶科, 研華(2395), 世芯-KY(3661)와 같은 전자 제조사와 금융 지주사들이 시가총액 4,000억~5,000억 대만달러 구간에서 1%p 차이로 순위를 다투며 번갈아 자리를 바꾼다[^6].
 
-![타이베이 101 빌딩 외관. 타이완 증권거래소 본부가 이 508m 높이의 랜드마크 건물 내에 위치하며, 대만 주식시장 50대 기업의 개장 종이 울리는 곳이다](/article-images/economy/taipei-101-twse-2023.webp)
+![타이베이 101 빌딩 외관. 타이완 증권거래소 본부가 이 508m 높이의 랜드마크 건물 내에 위치하며, 이곳에서 타이완 주식시장 상위 50대 기업의 개장 종이 울린다](/article-images/economy/taipei-101-twse-2023.webp)
 
-_타이베이 신이구 101 빌딩. 타이완 증권거래소 본부가 이 508m 높이의 랜드마크 내에 위치하며, 대만 주식시장의 매일 개장 종은 이곳에서 울린다. Photo: Anas1712, 2023-05-11. [CC BY 4.0 via Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Taipei_101_20230511_114624.jpg)._
+_타이베이 신이구 101 빌딩. 타이완 증권거래소 본부가 이 508m 높이의 랜드마크 내에 위치하며, 매일 타이완 주식시장의 개장 종이 이곳에서 울린다. Photo: Anas1712, 2023-05-11. [CC BY 4.0 via Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Taipei_101_20230511_114624.jpg)._
 
-50대 기업을 산업별로 분류하면 다음과 같다(元大台灣 50 및 元大高股息 두 ETF 제외):
+상위 50대 기업을 산업별로 분류하면 다음과 같다(元大台灣 50 및 元大高股息 ETF 제외):
 
 | 산업 분류                                           | 순위       | 비중 |
 | :-------------------------------------------------- | :--------- | :--- |
 | 반도체 (파운드리/IC 설계/패키징·테스트/메모리/장비) | 11개       | 23%  |
 | 금융 (금융지주)                                     | 12개       | 25%  |
 | 전자 위탁생산 (AI 서버, 브랜드 PC 포함)             | 6개        | 13%  |
-| PCB / ABF 기판 / 방열                               | 5개        | 10%  |
+| PCB / ABF 기판 / 방열 솔루션                        | 5개        | 10%  |
 | 전통 산업 (석유화학/철강/해운/식품)                 | 5개        | 10%  |
 | 통신 (텔레콤)                                       | 3개        | 6%   |
 | 네트워크 장비/산업용 PC/수동 소자/광학/테스트       | 7개        | 15%  |
 | 기타 (자동차 유통)                                  | 1개 (경계) | 2%   |
 
 > **💡 알고 계셨나요?**
-> 투자 업계에서는 오랫동안 '전자·금융·전통 산업'이라는 구호로 대만 주식시장의 삼각 구도를 설명해 왔다. 하지만 2026년의 50대 기업을 펼쳐보면 전자와 반도체가 이미 36%를 차지하고, 금융이 25%, 전통 산업은 10%까지 밀려났다. 사실상 삼각 구도가 아니라 한쪽 다리가 몸통의 절반을 지탱하고, 다른 쪽 다리(금융)가 4분의 1을 받치며, 남은 발가락들이 전통 산업, 통신, 수동 소자 등으로 나뉘어 있는 형국이다.
+> 투자 업계에서는 오랫동안 '전자·금융·전통 산업'이라는 구호로 타이완 주식시장의 삼각 구도를 설명해 왔다. 하지만 2026년 상위 50대 기업을 자세히 들여다보면, 전자와 반도체가 이미 36%의 비중을 차지하고 금융이 25%, 전통 산업은 10%까지 밀려나 있다. 삼각 구도라기보다는 사실 한쪽 다리(전자·반도체)가 몸통의 절반을 지탱하고, 다른 쪽 다리(금융)가 4분의 1을 받치고 있으며, 남은 발가락들이 전통 산업, 통신, 수동 소자 분야로 나뉘어 있는 형국이다.
 
 ## 호국신산의 두 얼굴
 

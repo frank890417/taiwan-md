@@ -29,7 +29,7 @@ translatedAt: '2026-11-27T02:38:17.848120+00:00'
 
 # Huang Chun-ming: Luodong 1935, de "Dias de Olhar o Mar" a "O Grande Boneco do Filho", o escritor dos pequenos personagens
 
-> **Visão geral em 30 segundos:** Huang Chun-ming nasceu a 13 de fevereiro de 1935 em Luodong, Yilan, com raízes profundas em Yilan, tendo os pequenos personagens das camadas mais baixas como núcleo da sua criação.[^1] "Dias de Olhar o Mar" publicado por volta de 1967 (P0⚠️ sugere-se confirmar o ano exato), "O Grande Boneco do Filho" publicado em 1969.[^1] Em 1977 eclodiu a controvérsia da literatura nativista, Huang Chun-ming foi um dos escritores principais em discussão.[^2] Venceu o Prémio Literário Wu San-lien e o Prémio Literário Nacional.[^1] Em 1983, Hou Hsiao-hsien realizou o filme homónimo.[^3] O segundo filho Huang Kuo-chun (escritor) faleceu por suicídio a 20 de junho de 2003.[^4] Em 2026, Huang Chun-ming continua vivo.
+> **Visão geral em 30 segundos:** Huang Chun-ming nasceu a 13 de fevereiro de 1935 em Luodong, Yilan, com raízes profundas em Yilan, tendo os pequenos personagens das camadas mais baixas como núcleo da sua criação.[^1] "Dias de Olhar o Mar" publicado por volta de 1967, "O Grande Boneco do Filho" publicado em 1969.[^1] Em 1977 eclodiu a controvérsia da literatura nativista, Huang Chun-ming foi um dos escritores principais em discussão.[^2] Venceu o Prémio Literário Wu San-lien e o Prémio Literário Nacional.[^1] Em 1983, Hou Hsiao-hsien realizou o filme homónimo.[^3] O segundo filho Huang Kuo-chun (escritor) faleceu por suicídio a 20 de junho de 2003.[^4] Em 2026, Huang Chun-ming continua vivo.
 
 ## Nascido em Luodong, o posto de observação de um professor do ensino primário
 

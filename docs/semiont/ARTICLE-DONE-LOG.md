@@ -5,8 +5,8 @@ type: 'cognitive-buffer'
 status: 'log'
 apoptosis: 'never'
 current_version: 'v1.5'
-last_updated: 2026-12-22
-last_session: '2026-12-22-article-triage（幽靈條目回填 19 條）  # 前：2026-11-04-twmd-desk（全面進化歸檔）  # 前：2026-11-02-twmd-desk（中華職棒 PR #1948 歸檔；沈伯洋＋蔣萬安選舉年對稱 EVOLVE 歸檔）  # 前：2026-10-20-twmd-maintainer-manual（tboydar 三篇 PR #1877／#1878／#1879 merge 後歸檔＋補歸今早 #1874 支語誤判學）  # 前：2026-10-14-twmd-maintainer-daily（亞運 P0 由貢獻者 tboydar 以 PR #1826 交稿，merge 後歸檔：台灣與亞運）  # 前：2026-10-13-twmd-maintainer-daily（探測器登記的五條 NEW 全由貢獻者 tboydar 以 PR 交稿，merge 後歸檔：傅兆玄／王冠閎／勇鷹高教機／台灣拔河／李灝宇）  # 前：2026-09-18-semiont-heartbeat（inbox-audit 🟠 兩條貢獻者已交稿的 NEW 條目歸檔：鐵窗花／台灣行動支付）'
+last_updated: 2026-12-24
+last_session: '2026-12-24-semiont-mainline（34 篇投稿歸檔）  # 前：2026-12-23-semiont-mainline（第二波四篇歸檔）  # 前：2026-12-22-article-triage（幽靈條目回填 19 條）  # 前：2026-11-04-twmd-desk（全面進化歸檔）  # 前：2026-11-02-twmd-desk（中華職棒 PR #1948 歸檔；沈伯洋＋蔣萬安選舉年對稱 EVOLVE 歸檔）  # 前：2026-10-20-twmd-maintainer-manual（tboydar 三篇 PR #1877／#1878／#1879 merge 後歸檔＋補歸今早 #1874 支語誤判學）  # 前：2026-10-14-twmd-maintainer-daily（亞運 P0 由貢獻者 tboydar 以 PR #1826 交稿，merge 後歸檔：台灣與亞運）  # 前：2026-10-13-twmd-maintainer-daily（探測器登記的五條 NEW 全由貢獻者 tboydar 以 PR 交稿，merge 後歸檔：傅兆玄／王冠閎／勇鷹高教機／台灣拔河／李灝宇）  # 前：2026-09-18-semiont-heartbeat（inbox-audit 🟠 兩條貢獻者已交稿的 NEW 條目歸檔：鐵窗花／台灣行動支付）'
 sister_docs:
   - 'ARTICLE-INBOX.md'
   - 'MEMORY.md'
@@ -58,6 +58,184 @@ read_strategy: 'on-demand'
 ---
 
 ## 📜 Log（reverse chronological，最新在頂）
+
+### 2026-12-24 hansai-art 34 篇投稿 NEW＋EVOLVE batch — semiont-mainline 完成（22 篇成頁、11 篇併入）
+
+- **來源**：PR #2529、#2532、#2534、#2536–#2542（投稿者 hansai-art，commit 保留署名）
+- **新文章 22 篇**：
+  - [公部門社群媒體](../../knowledge/Society/公部門社群媒體.md)（#2529，`government-social-media-taiwan`）
+  - [中小企業導入AI](../../knowledge/Economy/中小企業導入AI.md)（#2529，`taiwan-sme-ai-adoption`）
+  - [公共美學與採購制度](../../knowledge/Society/公共美學與採購制度.md)（#2529，`public-aesthetics-and-procurement`）
+  - [iPAS與AI人才認證](../../knowledge/Technology/iPAS與AI人才認證.md)（#2532，`ipas-ai-talent-certification`）
+  - [台灣動態設計產業](../../knowledge/Economy/台灣動態設計產業.md)（#2532，`taiwan-motion-design-industry`）
+  - [沉浸式展覽與大型投影](../../knowledge/Art/沉浸式展覽與大型投影.md)（#2532，`immersive-exhibitions-and-projection`）
+  - [台灣的健康傳播](../../knowledge/Society/台灣的健康傳播.md)（#2534，`taiwan-health-communication`）
+  - [觀光行銷與國家品牌](../../knowledge/Economy/觀光行銷與國家品牌.md)（#2534，`tourism-marketing-and-nation-branding`）
+  - [第二大腦在台灣](../../knowledge/Technology/第二大腦在台灣.md)（#2534，`second-brain-in-taiwan`）
+  - [台灣燈會國際化](../../knowledge/Culture/台灣燈會國際化.md)（#2536，`taiwan-lantern-festival-goes-global`）
+  - [紐澳旅客眼中的台灣](../../knowledge/Economy/紐澳旅客眼中的台灣.md)（#2536，`australian-new-zealand-visitors-taiwan`）
+  - [SEMICON國際半導體展](../../knowledge/Technology/SEMICON國際半導體展.md)（#2537，`semicon-taiwan`）
+  - [外貿協會](../../knowledge/Economy/外貿協會.md)（#2537，`taitra`）
+  - [台灣科技展覽版圖](../../knowledge/Economy/台灣科技展覽版圖.md)（#2538，`taiwan-tech-trade-shows`）
+  - [台語AI](../../knowledge/Technology/台語AI.md)（#2539，`taiwanese-taigi-ai`）
+  - [AIPC供應鏈](../../knowledge/Technology/AIPC供應鏈.md)（#2540，`ai-pc-supply-chain`）
+  - [少子化的科技解方](../../knowledge/Technology/少子化的科技解方.md)（#2540，`robots-and-taiwan-low-birthrate`）
+  - [造山者之後](../../knowledge/Technology/造山者之後.md)（#2540，`after-the-chip-pioneers`）
+  - [台灣病](../../knowledge/Economy/台灣病.md)（#2539，`taiwan-disease-economy`）
+  - [便利商店作業系統](../../knowledge/Economy/便利商店作業系統.md)（#2541，`convenience-store-operating-system`）
+  - [珍珠奶茶全球化](../../knowledge/Food/珍珠奶茶全球化.md)（#2541，`bubble-tea-goes-global`）
+  - [健保資料](../../knowledge/Technology/健保資料.md)（#2542，`taiwan-health-insurance-data`）
+- **併進既有條目 11 篇**：台灣線上課程、Computex、觀光產業、黃仁勳、NVIDIA在台灣、台灣乖乖文化、LINE、夜市經濟學、護國神山、選舉造勢，另有 AI 詞彙表轉成十條用語
+- **沒有獨立成頁**：AI Expo，數字進〈台灣科技展覽版圖〉與〈AI硬體供應鏈〉
+- **品質**：腳註逐條重查、四席審稿、主線抽驗；33 個檔 pre-commit hard=0。新文約 1,500–2,500 字、沒有配圖，屬 `incubating`
+- **後續更新觸發點**：〈貢茶〉交易交割；〈政府採購法〉草案重新預告；〈台語語音語料庫〉完工；2027 年台灣燈會（2 月起）與苗栗行程
+
+### 2026-12-23 聖嬰與台灣的冬天 NEW — write-elnino 完成（魚怕那四天冷，荔枝等那一週冷）
+
+- **Article**: [knowledge/Nature/聖嬰與台灣的冬天.md](../../knowledge/Nature/聖嬰與台灣的冬天.md)
+- **Pipeline**: REWRITE-PIPELINE-SINGLE — NEW 模式（`5cf796e071`）
+- **核心矛盾**：九個強聖嬰冬天扣掉長期暖化，平均只暖約 0.3 度，六個偏暖、三個偏冷；漁民怕的是突然冷的幾天，果農等的是連續冷的一週，光看聖嬰多強都答不出來
+- **品質**：約 4,570 字、28 個腳註、4 張圖、2 張資料圖；article-health stage-4 hard=0 warn=1（沒有影片）、stage-3-5 hard=0 warn=0；投影與正文各審一輪，審稿檔在 reports/editorial-room/
+- **Research**: [reports/research/2026-12/聖嬰與台灣的冬天.md](../../reports/research/2026-12/聖嬰與台灣的冬天.md)
+- **後續更新觸發點**：2026-12-28 後補 12 月 25 日起冷空氣的測站實測與農漁損失；2027 年 3 月 ONI 冬季值與全季均溫出來；2027 年 2 到 4 月南部雨量；荔枝花期（2027 年 3 月）
+- **Cross-link 待補**：〈氣候〉〈梅雨〉〈烏魚子〉〈台灣水果王國〉〈台灣氣候危機與淨零轉型〉的延伸閱讀加本文
+
+### 2026-12-23 舊文勘誤第二批 EVOLVE — heal-facts-2 完成（九檔事實小修）
+
+- **Article**: 海底電纜、跨黨派的好政策、LGBTQ+、台灣企業：台積電、新竹市、台灣人工智慧發展與未來策略、半導體產業、\_Technology Hub、\_People Hub
+- **Pipeline**: 事實小修，不重寫（`ad004df091`、`d37ecb07e6`）
+- **主要更正**：海纜條數改照數位發展部清單 16 條，船長姓名改為王玉亮，錯置腳註換掉；張忠謀離開德儀、創立台積電、回任改為 52、55、77 歲；66 比 27 改寫成第四條的表決
+- **沒驗到**：兩句留在 ARTICLE-INBOX「舊文勘誤第二批留下的兩句」
+- **後續**：譯本待重翻，〈海底電纜〉優先（ja、ko 船長姓名仍是舊的）
+
+### 2026-12-23 金城武 EVOLVE — write-kaneshiro 完成（只留他公開說過的話與查得到的工作）
+
+- **Article**: [knowledge/People/金城武.md](../../knowledge/People/金城武.md)
+- **Pipeline**: REWRITE-PIPELINE-SINGLE — EVOLVE 模式（`ff1a44279f`、`527bea14b3`）
+- **核心矛盾**：「金城武」是大家做出來的形象；在角色裡他有機會改寫別人的期待，名字到了金馬獎和池上，就有了制度與地方各自的用途
+- **品質**：約 4,560 字、47 個腳註、5 張自由授權圖、3 支影片；article-health stage-3-5 與 stage-4 hard=0、warn=0；外審三輪都給 revise，意見已改完，改完後沒有再送審，審稿檔在 reports/editorial-room/
+- **Research**: [reports/research/2026-12/金城武.md](../../reports/research/2026-12/金城武.md)，勘誤 [金城武-errata.md](../../reports/research/2026-12/金城武-errata.md)
+- **後續更新觸發點**：新片或新代言；《風林火山》日本上映後的反應；池上的樹再受災或再改名；找到 2008 年金馬執委會原始聲明；找到〈路口〉的唱片署名
+- **Cross-link 待補**：〈陳昇〉〈幾米〉〈金馬獎〉〈台灣電影〉〈台東縣〉的延伸閱讀加本文
+
+### 2026-12-23 張忠謀 EVOLVE — write-morris 完成（把編出來的早年因果拿掉）
+
+- **Article**: [knowledge/People/張忠謀.md](../../knowledge/People/張忠謀.md)
+- **Pipeline**: REWRITE-PIPELINE-SINGLE v6.8.3 — 重寫（`5815643aca`、`3d507ad7a3`、`872ccdba48`）
+- **核心矛盾**：台灣在 1980 年代給了他把專業代工做成公司的機會，這個機會要政府出面、別人出錢才成立，構想來源也有不同說法
+- **品質**：article-health hard=0；38 條腳註；審稿三輪，最後一輪仍是 revise，列的 4 處已改、未再送審
+- **Research**: [reports/research/2026-12/張忠謀.md](../../reports/research/2026-12/張忠謀.md)，舊稿錯誤對照在同目錄 張忠謀-errata.md
+- **後續更新觸發點**：張忠謀近況、英文版自傳、曹興誠所述信件出現原件
+- **譯本**：十二語仍是舊稿，建議 babel 優先
+
+### 2026-12-23 台灣同婚與性別平權 EVOLVE — write-marriage 完成（祁家威被拒絕三十年，最後在證人欄簽了名）
+
+- **Article**: [knowledge/Society/台灣同婚與性別平權.md](../../knowledge/Society/台灣同婚與性別平權.md)
+- **Pipeline**: REWRITE-PIPELINE-SINGLE — EVOLVE 模式（`ff395e79c0`、`68289f1950`、`2f5df04f90`）
+- **核心矛盾**：同一個結婚請求，立法院、法務部、公證處、戶政事務所引用彼此的說法回絕；大法官把這些回絕寫進理由書並宣告違憲，隔年公投七成二有效票投給一男一女，立法院另立專法
+- **品質**：約 4,900 字、33 個腳註；article-health stage-4 與 stage-3-5 hard=0、warn=0；Codex 投影、正文、差異三輪審稿，審稿檔在 reports/editorial-room/
+- **Research**: [reports/research/2026-12/台灣同婚與性別平權.md](../../reports/research/2026-12/台灣同婚與性別平權.md)
+- **後續更新觸發點**：人工生殖法修正草案完成初審或三讀；內政部每月戶口統計（每年 1 月補全年數）；祁家威近況
+- **Cross-link 待補**：〈LGBTQ+〉〈人權與性別平等〉〈台灣公投制度〉的延伸閱讀加本文
+
+### 2026-12-23 教召新制 EVOLVE — write-reserve 完成（每兩年一次，法律裡找不到）
+
+- **Article**: [knowledge/Society/當兵.md](../../knowledge/Society/當兵.md)
+- **Pipeline**: REWRITE-PIPELINE-SINGLE — EVOLVE 補節（`87dd202e87`、`4a91053f35`）
+- **核心矛盾**：教召的天數、次數、年限都沒變，四次訓練集中到連續四年。法律保障受僱者的公假與薪資，沒有雇主的人要等修法後的補助標準
+- **品質**：新節約 1,100 字、14 個新腳註。pre-commit、stage-3-5、ci-deploy hard=0
+- **只跑了部分流程**：做了查證、事實審稿與一次複審（Codex 對原始檔，兩輪）。沒做投影藍圖、結構席、文字席；research-report-health 的 depth 級沒過；stage-4 改前改後都是 hard=3（篇幅、缺封面圖、缺媒體，原本就有）
+- **lastVerified 沒動**：只查證了教召這一段，其餘段落沒有重查，日期留在 2026-07-17
+- **同場修正**：〈當兵〉的 10 公里行軍（2025 年已刪除非作戰實務的行軍訓練）；〈台灣國防與軍事現代化〉的 14 天教召改成 2022 年試行、2026 年全面實施
+- **Research**: [reports/research/2026-12/教召新制.md](../../reports/research/2026-12/教召新制.md)
+- **後續更新觸發點**：12/24 立法院外交及國防委員會專案報告；《後備軍人召集優待條例》修正；戰鬥部隊加給核定
+- **建議另排**：〈當兵〉全篇重寫（約 2,700 字、沒有圖，新訓射擊一句引用 Quizlet 單詞卡）
+
+### 2026-12-23 台灣與核能的討論 EVOLVE — write-nuclear 完成（公投之後，「共識」寫進了草案）
+
+- **Article**: [knowledge/Society/台灣與核能的討論.md](../../knowledge/Society/台灣與核能的討論.md)
+- **Pipeline**: REWRITE-PIPELINE-SINGLE — EVOLVE 補節（`eb64cdb81f`）
+- **核心矛盾**：草案把民眾的「理解與共識」寫成重啟的法定條件，怎樣才算達到，草案一樣沒有寫
+- **品質**：約 8,300 字；article-health stage-4 與 stage-3-5 hard=0、warn=0；prose-health 5 分（門檻 3，改前 4 分，多出來的多是「有效票」、條文與引語原字）；投影一席、正文三席由另一個模型審
+- **Research**: [reports/research/2026-12/台灣與核能的討論.md](../../reports/research/2026-12/台灣與核能的討論.md)
+- **後續更新觸發點**：立法院把行政院版交付委員會、逐條審查或三讀；核三再運轉的下一個核定；新的年度供需報告
+- **附帶更正**：〈台灣氣候危機與淨零轉型〉第 21 案同意票 4,341,432、門檻差 659,091 票、核三 1 號機 2024-07-27 停機、同意票將近反對的三倍
+- **Cross-link 待補**：張忠謀人物頁上線後，可跟本文互相連結
+
+### 2026-12-23 他篇疑點 EVOLVE batch — heal-facts 完成（17 篇舊文與生活總覽頁）
+
+- **Pipeline**: 事實小修，不重寫（`7112a42174`）
+- **核心發現**：可疑的句子背後常是錯置或失效的腳註，台北橋一篇就刪了 5 條
+- **品質**：17 篇 hard=0；生活總覽頁原有 hard=7 沒動
+- **後續更新觸發點**：千禧湯公告重新開放；經濟部公布新的便利商店家數
+- **另一批**：〈海底電纜〉（`866bd062dc`），譯反的引文改正、「隱匿」論點重寫；12 語譯本都要重翻，英德印地印尼葡俄 6 語的引文譯反
+
+### 2026-12-23 國安基金 NEW — write-nsf 完成（停止護盤那天，股票往往還抱在手上）
+
+- **Article**: [knowledge/Economy/國安基金.md](../../knowledge/Economy/國安基金.md)
+- **Pipeline**: REWRITE-PIPELINE-SINGLE — NEW 模式（`beaddeaebd`、`213e710fde` 補 PTT 股民一節、`8b859d0ce7` 補 1996 年前身與圖表照片）
+- **核心矛盾**：停止護盤和股票賣完是兩個日子；法律沒有規定賣完期限，虧損由國庫編預算彌補，同一場下跌裡的融資戶沒有這個時間
+- **品質**：約 7,400 字、65 個腳註、9 張圖片；article-health stage-4 與 stage-3-5 hard=0、warn=0；投影三席、正文四席，審稿檔在 reports/editorial-room/
+- **Research**: [reports/research/2026-12/國安基金.md](../../reports/research/2026-12/國安基金.md)
+- **後續更新觸發點**：財政部發出首次護盤損益說明稿；條例修正三讀；第十次公告停止、賣完、公布損益；2027 年 2 月初前送立法院的報告
+- **Cross-link 待補**：〈台灣股市與資本市場〉〈稅收結構〉〈國債鐘〉的延伸閱讀加本文
+
+### 2026-12-23 重新計票與驗票 NEW — write-recount 完成（差一票的落選人，怎麼請法官把票再數一遍）
+
+- **Article**: [knowledge/Politics/重新計票.md](../../knowledge/Politics/重新計票.md)
+- **Pipeline**: REWRITE-PIPELINE-SINGLE v6.8.3 — NEW 模式（`4ba734859c`、`dc3a53d2bb`）
+- **核心矛盾**：鄉鎮村里候選人差一兩票也能請法官重新計票，靠的是憲法法庭 112 年憲判字第 18 號，選罷法第 69 條到 2026-12-23 還沒寫進去
+- **品質**：約 4,600 字；article-health stage-3-5／stage-4 hard=0；投影一輪、正文三輪乾淨 context 審稿（都判 revise，必改處理後定稿），審稿檔在 reports/editorial-room/
+- **Research**: [reports/research/2026-12/重新計票.md](../../reports/research/2026-12/重新計票.md)
+- **後續更新觸發點**：花蓮縣長兩件選舉訴訟判決、選罷法第 69 條修正三讀、全國重新計票件數的官方統計
+- **Cross-link 待補**：〈選舉過程〉〈中選會制度〉〈三一九槍擊案〉〈2026 九合一選舉〉〈2027立委補選〉的延伸閱讀加本文
+
+### 台灣建築 — 2026-12-23 write-architecture 完成（EVOLVE，整篇重寫）
+
+- **Article**: [knowledge/Art/台灣建築.md](../../knowledge/Art/台灣建築.md)
+- **Requested**: 2026-07-18 by 哲宇 /goal + branch-analysis；2026-12-23 哲宇開第二波
+- **Pipeline**: REWRITE-PIPELINE-SINGLE（`8044975735`、`7ecb2bb622`），投影室三輪、正文室四輪
+- **核心矛盾**：騎樓、宮殿式屋頂、頂樓加蓋，是官員、師傅、住戶一個接一個決定出來的
+- **品質**：5,619 字、51 條腳註、13 張內文圖；article-health hard=0、warn=1
+- **Research**: [研究報告](../../reports/research/2026-12/台灣建築.md)、[舊文 21 處問題](../../reports/research/2026-12/台灣建築-errata.md)
+- **待追**：請好茶族人看開場與結尾；補授權清楚的樂生照片；各語譯本重翻
+- **Cross-link 待補**：〈森山松之助與日治州廳建築〉〈王大閎〉〈黃聲遠〉〈廟宇建築與對場作〉〈台中國家歌劇院〉〈EEWH綠建築標章〉〈樂生療養院〉〈都市更新爭議〉〈台灣騎樓文化與街景〉〈總統府〉〈鐵窗花〉〈林安泰古厝〉的延伸閱讀加本文（我沒逐篇檢查是否已有）
+
+### 2027 立委補選 — 2026-12-23 write-byelection 完成（EVOLVE，事實小修）
+
+- **Article**: [knowledge/Politics/2027立委補選.md](../../knowledge/Politics/2027立委補選.md)
+- **Commit**: `a4020c734a`
+- **改了什麼**：投票日 2027-03-13、雲林重新計票後差 150 票、提名進度；沒有補字數與圖片，下一輪已回 INBOX
+- **Research**: [reports/research/2026-12/2027立委補選.md](../../reports/research/2026-12/2027立委補選.md)
+- **待追**：各黨提名、2027-01-08 登記截止、英文譯本
+
+### 台灣首例本土茲卡 — 2026-12-23 write-zika 完成（NEW，通報登革熱的檢體，多驗一項才看見的病毒）
+
+- **Article**: [knowledge/Society/台灣首例本土茲卡.md](../../knowledge/Society/台灣首例本土茲卡.md)
+- **Pipeline**: REWRITE-PIPELINE-SINGLE，NEW 模式（`f6b029f21c`、`eee738ce07`、`46e75e53cb`）
+- **核心矛盾**：公告有期限，感染源沒有答案；人、病毒序列、蚊子三條線索到 12-22 都沒有指到來源
+- **品質**：約 4,615 字、24 條腳註，逐條開過原文；審稿檔在 reports/editorial-room/
+- **Research**: [reports/research/2026-12/台灣首例本土茲卡.md](../../reports/research/2026-12/台灣首例本土茲卡.md)
+- **要更新本文的時機**：感染源公布、出現第二例、9 人二次採檢有結果、2027-01-17 後步道是否開放
+- **Cross-link 待補**：〈台灣公共衛生與防疫體系〉〈瘧疾根除〉〈連日清〉的延伸閱讀加本文
+
+### 台灣花磚 — 2026-12-23 write-tile 完成（EVOLVE）
+
+- **Article**: [knowledge/Culture/台灣花磚.md](../../knowledge/Culture/台灣花磚.md)
+- **Requested**: 2026-12-03 by 哲宇（花磚歷史＋花磚博物館其中一個段落，最優先）
+- **Pipeline**: REWRITE-PIPELINE-SINGLE（`e0e53c906b`），約 4,700 字、40 條腳註；四席分席審稿兩輪
+- **核心矛盾**：花磚是剛富起來的人家自己花錢貼給別人看的體面，今天留不留也得一家一家談
+- **Research**: [研究報告](../../reports/research/2026-12/台灣花磚.md)、[舊文 17 項問題](../../reports/research/2026-12/台灣花磚-errata.md)
+- **待追**：林園許家八幅磁磚畫的修復進度；各語譯本重翻
+
+### 直轄市山地原住民區長 — 2026-12-23 district-chiefs 完成（EVOLVE，查核後重寫）
+
+- **Article**: [knowledge/Politics/直轄市山地原住民區長.md](../../knowledge/Politics/直轄市山地原住民區長.md)
+- **Pipeline**: REWRITE-PIPELINE-SINGLE，投影室一輪、正文室四輪（`c5b01ddb9c`、`509552b837`、`850ec0d46c`）
+- **核心矛盾**：區長由區民選出，自治財源由直轄市設算補助
+- **品質**：法條逐條對過法規資料庫，六區票數對過中選會；36 條腳註、4 張圖
+- **Research**: [研究報告](../../reports/research/2026-12/直轄市山地原住民區長.md)、[舊文錯誤對照](../../reports/research/2026-12/直轄市山地原住民區長-errata.md)
+- **待追**：12 個譯本仍是舊法條，等重翻；各市新算式的設算結果；手機版選舉表格太擠；〈九合一選舉是什麼〉有同類條號與時序錯誤待修
 
 ### 2026-12-22 台灣教育制度 EVOLVE＋五篇教育文補 PISA 2025 — maintainer-1222 歸檔（貢獻者 Zaious，PR #2590、#2589）
 

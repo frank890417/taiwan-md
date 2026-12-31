@@ -133,12 +133,12 @@ Toàn bộ sân khấu reo hò. Bảy phút này sau khi người xem tải lên
 
 ## Đọc mở rộng
 
-- [Âm nhạc độc lập Đài Loan](/vi/music/taiwanese-independent-music/) — bối cảnh âm nhạc độc lập nơi Fire EX tồn tại
-- [Lịch sử phát triển nhạc rock Đài Loan](/vi/music/taiwan-rock-history/) — từ thế hệ cấm hát đến Đại cảng mở ra
+- [Âm nhạc độc lập Đài Loan](/vi/music/indie-music-scene/) — bối cảnh âm nhạc độc lập nơi Fire EX tồn tại
+- [Lịch sử phát triển nhạc rock Đài Loan](/vi/music/taiwan-rock-from-underground-to-mainstream/) — từ thế hệ cấm hát đến Đại cảng mở ra
 - [Phong trào Hoa Hướng Dương](/vi/society/sunflower-movement/) — tháng ba nơi "Danh dân của Đảo" sinh ra
-- [Văn hóa lễ hội âm nhạc Đài Loan](/vi/music/taiwan-music-festivals/) — từ Gong Liao đến Lễ hội Lửa Cầu
-- [Trương Tuyên Và An Phổ](/vi/music/zhang-xuanyu-and-anpu/) — mặt khác của bảy phút Lễ hội Đảo Phòng
-- [Đục Nước Hạ Công Xã](/vi/music/turbid-river-public-association/) — sử dụng punk tiếng Mân Nam ghi lại thế kỷ, một thế hệ trước rock ngầm
+- [Văn hóa lễ hội âm nhạc Đài Loan](/vi/music/taiwan-music-festival-culture/) — từ Gong Liao đến Lễ hội Lửa Cầu
+- [Trương Tuyên Và An Phổ](/vi/music/deserts-chang-and-anpu/) — mặt khác của bảy phút Lễ hội Đảo Phòng
+- [Đục Nước Hạ Công Xã](/vi/music/loh-tsui-kang-commune/) — sử dụng punk tiếng Mân Nam ghi lại thế kỷ, một thế hệ trước rock ngầm
 
 ## Tham khảo
 

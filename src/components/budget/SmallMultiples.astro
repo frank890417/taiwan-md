@@ -5,7 +5,13 @@
  * v2：每格是獨立的 <svg> 放在 CSS grid 裡（桌機 4 欄、手機 2 欄自然回流），不再是一張 756 寬的大 SVG
  * 縮到 324px；標籤與終點值估寬會撞就分兩行（en 全名不再壓字）；表格 fallback 一張。
  */
-import { scaleLinear, linePath, areaPath, estTextW } from '../../utils/budgetViz';
+import { tx } from '../../i18n/overlay';
+import {
+  scaleLinear,
+  linePath,
+  areaPath,
+  estTextW,
+} from '../../utils/budgetViz';
 
 export interface Panel {
   id: string;
@@ -47,14 +53,18 @@ const {
   id,
 } = Astro.props;
 
-const allVals = panels.flatMap((p) => p.values.filter((v): v is number => v !== null));
+const allVals = panels.flatMap((p) =>
+  p.values.filter((v): v is number => v !== null),
+);
 const top = yMax ?? Math.max(...allVals) * 1.05;
 const pw = 180;
 const inner = { l: 8, r: 8, t: 22, b: 10 };
 const zh = lang === 'zh-TW';
 const uid =
   id ||
-  `sm-${Array.from(title).reduce((a, c) => (a * 31 + c.charCodeAt(0)) >>> 0, 7).toString(36)}`;
+  `sm-${Array.from(title)
+    .reduce((a, c) => (a * 31 + c.charCodeAt(0)) >>> 0, 7)
+    .toString(36)}`;
 const x = scaleLinear(years[0], years[years.length - 1], inner.l, pw - inner.r);
 // 標籤太長：先縮字（11.5 → 10），再不行就截尾加「…」（全名在 <title> 與資料表）
 const fitLabel = (label: string) => {
@@ -67,36 +77,91 @@ const fitLabel = (label: string) => {
 };
 const geo = panels.map((p) => {
   const lab = fitLabel(p.label);
-  const twoLine = estTextW(lab.text, lab.size, lab.size * 0.56) + estTextW(p.endText || '', 11, 6.2) + 22 > pw;
+  const twoLine =
+    estTextW(lab.text, lab.size, lab.size * 0.56) +
+      estTextW(p.endText || '', 11, 6.2) +
+      22 >
+    pw;
   const ph = twoLine ? 112 : 98;
   const headH = twoLine ? 38 : inner.t;
   const y = scaleLinear(yMin, top, ph - inner.b, headH);
   const pts = p.values
-    .map((v, k) => (v === null ? null : { x: x(years[k]), y: y(Math.min(v, top)) }))
+    .map((v, k) =>
+      v === null ? null : { x: x(years[k]), y: y(Math.min(v, top)) },
+    )
     .filter((q): q is { x: number; y: number } => q !== null);
   const last = pts[pts.length - 1];
-  return { p, lab, ph, twoLine, y, pts, last, base: y(Math.max(yMin, baseline ?? yMin)), baseY: baseline !== undefined && baseline >= yMin && baseline <= top ? y(baseline) : null };
+  return {
+    p,
+    lab,
+    ph,
+    twoLine,
+    y,
+    pts,
+    last,
+    base: y(Math.max(yMin, baseline ?? yMin)),
+    baseY:
+      baseline !== undefined && baseline >= yMin && baseline <= top
+        ? y(baseline)
+        : null,
+  };
 });
 ---
 
-<figure class="bg-chart bg-multiples" data-chart="multiples" id={uid} style={`--bg-cols:${cols}`}>
+<figure
+  class="bg-chart bg-multiples"
+  data-chart="multiples"
+  id={uid}
+  style={`--bg-cols:${cols}`}
+>
   <h4 class="bg-chart-title" id={`${uid}-h`}>{title}</h4>
   {subtitle && <p class="bg-chart-sub">{subtitle}</p>}
   <div class="bg-multi-grid" role="img" aria-labelledby={`${uid}-h`}>
     {
       geo.map(({ p, lab, ph, twoLine, pts, last, base, baseY }) => (
-        <svg viewBox={`0 0 ${pw} ${ph}`} class={`bg-panel ${p.highlight ? 'is-hi' : ''}`} data-id={p.id} preserveAspectRatio="xMidYMid meet">
+        <svg
+          viewBox={`0 0 ${pw} ${ph}`}
+          class={`bg-panel ${p.highlight ? 'is-hi' : ''}`}
+          data-id={p.id}
+          preserveAspectRatio="xMidYMid meet"
+        >
           <title>{`${p.label}${p.endText ? '：' + p.endText : ''}`}</title>
           <rect x={0} y={0} width={pw} height={ph} rx={8} class="bg-panel-bg" />
-          {baseY !== null && <line x1={inner.l} x2={pw - inner.r} y1={baseY} y2={baseY} class="bg-baseline" />}
-          {pts.length > 1 && <path d={areaPath(pts, pts.map((q) => ({ x: q.x, y: base })))} class="bg-area" />}
+          {baseY !== null && (
+            <line
+              x1={inner.l}
+              x2={pw - inner.r}
+              y1={baseY}
+              y2={baseY}
+              class="bg-baseline"
+            />
+          )}
+          {pts.length > 1 && (
+            <path
+              d={areaPath(
+                pts,
+                pts.map((q) => ({ x: q.x, y: base })),
+              )}
+              class="bg-area"
+            />
+          )}
           <path d={linePath(pts)} class="bg-line" fill="none" />
           {last && <circle cx={last.x} cy={last.y} r={2.6} class="bg-dot" />}
-          <text x={inner.l + 2} y={14} class="bg-panel-lab" style={`font-size:${lab.size}px`}>
+          <text
+            x={inner.l + 2}
+            y={14}
+            class="bg-panel-lab"
+            style={`font-size:${lab.size}px`}
+          >
             {lab.text}
           </text>
           {p.endText && (
-            <text x={pw - inner.r - 2} y={twoLine ? 30 : 14} text-anchor="end" class="bg-panel-end">
+            <text
+              x={pw - inner.r - 2}
+              y={twoLine ? 30 : 14}
+              text-anchor="end"
+              class="bg-panel-end"
+            >
               {p.endText}
             </text>
           )}
@@ -104,14 +169,21 @@ const geo = panels.map((p) => {
       ))
     }
   </div>
-  {source && <figcaption class="bg-chart-src">{zh ? '來源：' : 'Source: '}{source}</figcaption>}
+  {
+    source && (
+      <figcaption class="bg-chart-src">
+        {zh ? '來源：' : tx('Source: ', lang, '來源：')}
+        {source}
+      </figcaption>
+    )
+  }
   <details class="bg-table">
-    <summary>{zh ? '資料表' : 'Data table'}</summary>
+    <summary>{zh ? '資料表' : tx('Data table', lang, '資料表')}</summary>
     <div class="bg-table-wrap">
       <table>
         <thead>
           <tr>
-            <th>{zh ? '機關' : 'Agency'}</th>
+            <th>{zh ? '機關' : tx('Agency', lang, '機關')}</th>
             {years.map((yr) => <th class="num">{yr}</th>)}
           </tr>
         </thead>
@@ -119,9 +191,14 @@ const geo = panels.map((p) => {
           {
             panels.map((p) => (
               <tr>
-                <td>{p.label}{p.note && <small class="bg-note"> {p.note}</small>}</td>
+                <td>
+                  {p.label}
+                  {p.note && <small class="bg-note"> {p.note}</small>}
+                </td>
                 {p.values.map((v) => (
-                  <td class="num">{v === null ? '—' : Math.round(v).toLocaleString('en-US')}</td>
+                  <td class="num">
+                    {v === null ? '—' : Math.round(v).toLocaleString('en-US')}
+                  </td>
                 ))}
               </tr>
             ))

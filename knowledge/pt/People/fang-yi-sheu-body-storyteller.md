@@ -20,10 +20,10 @@ readingTime: 7
 curation: 'incubating'
 curationReason: 'thin'
 translatedFrom: 'People/許芳宜.md'
-sourceCommitSha: '630afb2b66'
-sourceContentHash: 'sha256:a31b5339a894147e'
-sourceBodyHash: 'sha256:e2e71f85bef4ed48'
-translatedAt: '2026-11-27T02:35:29.564379+00:00'
+sourceCommitSha: '758c26050b'
+sourceContentHash: 'sha256:33ff623fe49e8196'
+sourceBodyHash: 'sha256:59845f20a1234a84'
+translatedAt: '2026-12-25T05:07:04.549024+00:00'
 ---
 
 # Hsu Fang-yi: de Yilan 1971, primeira bailarina da Companhia Martha Graham ao dançarino do visual principal do Golden Horse 2024
@@ -38,15 +38,15 @@ Após formar-se, decidiu ir para Nova York, onde nos primeiros anos sobreviveu c
 
 Hsu Fang-yi referiu-se repetidamente em entrevistas a esse período, chamando-o de "processo necessário para conhecer o que eu era capaz de fazer". Esses anos de trabalho e audições deram-lhe, antes mesmo de ingressar oficialmente na Companhia Graham, uma consciência clara das suas capacidades físicas e da sua posição no mercado.
 
-## 1995: ingresso na companhia, 1999: primeira bailarina
+## Ingresso na companhia em 1995, primeira bailarina em 1999
 
-Em 1995, Hsu Fang-yi passou na audição e ingressou na Martha Graham Dance Company. [^1] Não foi promovida a primeira bailarina em 1995: começou como integrante do corpo de baile e só em 1999 ascendeu ao posto de primeira bailarina. [^1]
+Em 1995, Hsu Fang-yi passou no teste de audição e ingressou na Martha Graham Dance Company.[^1] Ela não se tornou primeira bailarina logo em 1995: começou como integrante do corpo de baile e só foi promovida a primeira bailarina em 1999.[^1]
 
-A própria audição da Companhia Graham já é uma primeira peneira: bailarinos do mundo todo disputam essas vagas. Quando Hsu passou, era uma das poucas bailarinas asiáticas a entrar nesse templo nos anos 1990; na cena da dança moderna nova-iorquina, a sua presença quebrou um preconceito geográfico não dito: o treino de alto nível em linguagem corporal não ocorre apenas na Europa e nos EUA.
+As audições da Martha Graham Dance Company são, por si só, o primeiro grande filtro: dançarinos do mundo inteiro lutam por essa posição. Quando Hsu Fang-yi passou no teste, ela era uma das poucas dançarinas asiáticas a entrar nesse templo na década de 1990. No cenário da dança moderna de Nova York, sua presença quebrou um preconceito geográfico implícito: o treinamento de linguagem corporal de alto nível não acontece apenas na Europa ou nos Estados Unidos.
 
-Durante o período na companhia, interpretou obras clássicas de Graham como _Diversion of Angels_ ("A Transferência dos Anjos") e _Night Journey_ ("Viagem Noturna"), sendo elogiada pela crítica de dança de Nova York. Em 2005, o _New York Times_ chamou-a de "uma das bailarinas mais cativantes" (termo exato da crítica carece de verificação adicional). [^1]
+Durante seu período na companhia, ela interpretou obras clássicas de Graham, como 《Diversion of Angels》 e 《Night Journey》, sendo elogiada pela crítica de dança de Nova York.[^1]
 
-O cerne da técnica Graham é a "contração e liberação" (_contraction and release_), uma linguagem de movimento centrada na coluna vertebral, que enfatiza a expressão de tensão emocional através do deslocamento do centro de gravidade do corpo. Hsu Fang-yi, dentro desse sistema, progrediu de integrante a primeira bailarina, o que demonstra que ela consegue usar o vocabulário Graham para contar a sua própria história; o domínio técnico é o bilhete de entrada, mas isso é o padrão de uma primeira bailarina.
+O cerne da técnica Graham é o "contraction and release" (contração e relaxamento), uma linguagem de movimento centrada na coluna vertebral que enfatiza a expressão da tensão emocional através da transferência do centro de gravidade do corpo. O fato de Hsu Fang-yi ter progredido de integrante a primeira bailarina dentro desse sistema demonstra sua capacidade de contar sua própria história utilizando o vocabulário de Graham; o domínio técnico é o ingresso para entrar, mas essa fluidez é o que define o padrão de uma primeira bailarina.
 
 ## Fundação da LAFA: regresso a Taiwan, educação em dança e experiências interdisciplinares
 

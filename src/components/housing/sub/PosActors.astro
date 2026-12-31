@@ -4,6 +4,7 @@
  * 說話者、日期、來源）；thin: true 的顯示「這一方的公開說法我們只找到這些」。政黨組只顯示資料檔已有的內容，不補。
  * 引語原文是中文；英文頁附本站翻譯（有對照的才附）。
  */
+import { pickLoc, tx } from '../../../i18n/overlay';
 import { housingSub, EN_DATA } from '../../../i18n/housing-sub';
 import { housingHome } from '../../../i18n/housing-home';
 import { fill } from '../../../utils/housing/format';
@@ -31,7 +32,7 @@ function translate(text: string): string | undefined {
   const k = Object.keys(trTable).find((key) =>
     t.startsWith(key.replace(/^q-/, '')),
   );
-  return k ? trTable[k] : undefined;
+  return k ? tx(trTable[k], lang, text) : undefined;
 }
 const byGroup = groups
   .filter((g) => g.id !== 'surveys')
@@ -75,9 +76,7 @@ const srcTag = (k: string) => (k === 'primary' ? L.primary : L.reported);
                       <ul class="hs-stance">
                         {a.stance.map((st: any) => (
                           <li>
-                            <span lang={zh ? 'zh-TW' : 'en'}>
-                              {loc(st, lang)}
-                            </span>
+                            <span lang={lang}>{loc(st, lang)}</span>
                             <span class="hs-stance-src">
                               {(st.sources ?? []).map((s: any) => (
                                 <a

@@ -33,10 +33,10 @@ relatedDiary: ['2026-06-07-153821-複雜生活節']
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Society/複雜生活節.md'
-sourceCommitSha: 'be13f045'
-sourceContentHash: 'sha256:a80f1c8939a4c258'
-sourceBodyHash: 'sha256:94ee6147a8f08b1e'
-translatedAt: '2026-10-13T01:03:34.588299+00:00'
+sourceCommitSha: '26d15dc492'
+sourceContentHash: 'sha256:8463b4d5ab14a7f3'
+sourceBodyHash: 'sha256:c3e2406b3ce2c7f3'
+translatedAt: '2026-12-27T14:04:01+00:00'
 ---
 
 **30-Sekunden-Übersicht:** Das Complex Life Festival (2016–2020, Taichung, fünf Ausgaben) wurde von zwei China-Medical-University-Kommilitonen gegründet, die eigentlich Ärzte werden sollten: TCM-Student Hsu Hao-ning und Medizinstudent Huang Yen-lin (Netzname: Huang Dou-ni). Der Name spielt ironisch auf Li Zongshengs „Simple Life Festival“ an, adressiert „Nicht-Erfolgreiche“ (je 200–300 Teilnehmende) und verbietet „Erfolg“ als Thema – nur „Wachstum“ zählt[^1]. Fünf Jahre später: Hsu Hao-ning blieb in Taichung als TCM-Arzt, eröffnete einen Buchladen, scheiterte bei der Stadtratswahl; Huang Dou-ni verließ die Medizin für Krypto und wurde 2025 Visiting Fellow am Allen Lab for Democracy Renovation der Harvard Kennedy School[^2]. Ein Anti-Erfolgs-Forum, dessen Macher und Gäste doch jeweils in Erfolg mündeten – seine schärfste Frage stellte Hsu Hao-ning auf der Bühne: „Wollt ihr mit Reue sterben oder lebendig aufgeben?“[^3]
@@ -282,7 +282,7 @@ Datenquelle: Offizielles Medium des Complex Life Festival, historische Daten des
 - [Sunflower Student Movement](/de/society/sunflower-movement) — Der zeitliche Hintergrund des Complex Life Festival: Wie sich die Bewegung von 2014 nach dem Ende der Straßenproteste in verschiedene Auswege für die Jugend aufteilte, wie New Power Party, g0v, Miscellaneous School und das Complex Life Festival.
 - [Miscellaneous School](/de/society/za-share) — Eine alternative Energie nach der 3/18-Bewegung, die jedoch einen entgegengesetzten Weg einschlug: Sie entwickelte sich zum größten Bildungskarnaval Asiens, was einen Kontrast in Skalierung und Intimität zum „bewusst klein gehaltenen“ Complex Life Festival darstellt.
 - [Taiwans Generation der Slashers](/de/society/taiwan-slash-generation-multi-job-economy) — Der strukturelle Hintergrund, warum Teilnehmer des Complex Life Festival sich selbst als „Workaholics“ bezeichnen: Wie das Medianeinkommen und der Überlebensdruck diese Generation dazu zwangen, mehrere Rollen gleichzeitig einzunehmen.
-- [FAB DAO und das Hundred Peaks Project](/art/FAB DAO與百岳計畫) — Wohin Huang Dou Ni nach dem Verlassen der Medizin ging: Ihr nächstes Werk, das den „Cyberpunk-Geist in die digitale Gesellschaft Taiwans integriert“.
+- [FAB DAO und das Hundred Peaks Project](/de/art/fab-dao/) — Wohin Huang Dou Ni nach dem Verlassen der Medizin ging: Ihr nächstes Werk, das den „Cyberpunk-Geist in die digitale Gesellschaft Taiwans integriert“.
 
 ## Bildquellen
 

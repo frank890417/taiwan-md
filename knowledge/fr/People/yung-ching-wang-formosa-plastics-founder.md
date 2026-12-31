@@ -66,7 +66,7 @@ Sa vision des institutions est tout aussi précise : « **De bonnes institutions
 
 > 📝 **Note du curateur** : Le récit courant veut que le succès de Wang Yung-ching repose sur « l'économie », mais la logique profonde est plus proche d'un « calcul mesurable et rigoureux » — le système de réunions d'analyse des coûts qu'il a mis en place oblige chaque unité à expliquer clairement où va chaque centime. L'économie n'est qu'un résultat ; « rendre la structure des coûts transparente » est la méthode. L'influence de cette pensée sur la culture d'entreprise taïwanaise est plus durable que les cheminées de la Sixième Raffinerie.
 
-Dans les années 1980, le groupe Formosa Plastics investit dans des usines pétrochimiques au Texas, aux États-Unis,[^1] devenant l'un des premiers cas d'investissement pétrochimique massif à l'étranger par un groupe taïwanais. (L'année exacte de l'investissement, 1980 ou 1986, fait l'objet de divergences selon les sources — P0⚠️ — il est recommandé de consulter les rapports annuels officiels pour confirmation.)
+Dans les années 1980, le groupe Formosa Plastics investit dans des usines pétrochimiques au Texas, aux États-Unis,[^1] devenant l'un des premiers cas d'investissement pétrochimique massif à l'étranger par un groupe taïwanais.
 
 ## Années 1980 : l'empire prend forme, la méthode reste la même
 

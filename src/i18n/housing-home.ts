@@ -9,6 +9,7 @@
  *   各在第一次出現處加一句解釋。
  * - 與 src/i18n/housing.ts（工具文案）互不引用。
  */
+import { txTree } from './overlay.ts';
 
 // 語言鍵包在 byLang 底下：check-ui-language.mjs 靠「'zh-TW': {」「en: {」這種行認語言區塊
 const dicts = {
@@ -1054,6 +1055,6 @@ const en: Dict = dicts.byLang.en;
 
 /** 其他語言回 en（ja、ko 也回 en）。 */
 export function housingHome(lang: string): Dict {
-  return lang === 'zh-TW' ? zh : en;
+  return lang === 'zh-TW' ? zh : txTree(en, lang, zh);
 }
 export type HousingHomeDict = Dict;

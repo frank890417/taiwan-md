@@ -23,10 +23,10 @@ imageSource: 'https://commons.wikimedia.org/wiki/File:Portrait_of_Chiang_Ching-k
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'People/蔣經國.md'
-sourceCommitSha: '67c4c72fc'
-sourceContentHash: 'sha256:f9a8cbc00c40313a'
-sourceBodyHash: 'sha256:6f49b2d59aaa9fe7'
-translatedAt: '2026-11-04T14:58:26.436359+00:00'
+sourceCommitSha: 'cfd6891f1d'
+sourceContentHash: 'sha256:9b5b555d0629dfb9'
+sourceBodyHash: 'sha256:4123386441503086'
+translatedAt: '2026-12-23T00:14:34.191089+00:00'
 ---
 
 **Aperçu en 30 secondes :** Chiang Ching-kuo devient président en 1978 ; le 15 juillet 1987, il annonce la levée de la loi martiale qui durait depuis 38 ans à Taïwan. Ces deux faits font de lui à la fois le timonier du régime autoritaire et l'artisan de l'ouverture politique. Cet article ne présente pas la démocratisation comme le don d'un seul homme, mais replace ses réformes, la violence d'État et la société qui a continué d'agir après l'incident de Meilidao dans une même chaîne causale.
@@ -41,15 +41,15 @@ _Image : Ado／Wikimedia Commons, CC BY-SA 4.0._
 > **📝 Note du commissaire**
 > La levée de la loi martiale mérite d'être rappelée, non pas parce qu'un homme fort serait soudain devenu bienveillant, mais parce que même un homme fort a dû faire face à une société qui avait déjà grandi.
 
-## Un successeur dans la crise
+## Un homme qui a pris la relève en pleine crise
 
-Tchang Kaï-chek succède à la présidence du Kuomintang (Parti nationaliste chinois) en 1975 et assume également la fonction de Premier ministre du Yuan exécutif ; il devient président en 1978. Les recherches de Wu Nai-te de l'Academia Sinica replacent la démocratisation des années 1980 dans le contexte de l'incident de l'Île du Beau Pays et des acteurs de masse et des mouvements d'opposition, rappelant au lecteur de ne pas attribuer la démocratisation uniquement au mérite de Tchang Kaï-chek. [^6]
+Chiang Ching-kuo devient Premier ministre en 1972, prend la présidence du Kuomintang en 1975, et accède à la présidence de la République en 1978.[^10] Les recherches de Wu Nai-te de l'Academia Sinica remettent la démocratisation des années 1980 dans le contexte de l'incident de l'Île du Beau Pays (Meilidao) et des participants aux mouvements populaires et d'opposition, rappelant au lecteur de ne pas attribuer excessivement la démocratisation à Chiang Ching-kuo seul.[^6]
 
-Ce contexte est important car il change le poids du mot « réforme ». Pour un dirigeant qui souhaite encore maintenir son pouvoir, la localisation, les élections, la construction sociale et l'ouverture politique ne signifient pas nécessairement l'abandon du pouvoir ; elles peuvent aussi être des moyens de faire survivre le régime. L'analyse de _Retrospect Journal_ sur ce tournant indique que, à la fin des années 1970, Taïwan perd la reconnaissance officielle des États-Unis et voit sa situation diplomatique se détériorer ; Tchang Kaï-chek ne faisait plus face à une simple gouvernance insulaire, mais à la question de la survie du régime dans les bouleversements de la guerre froide. [^8]
+Ce contexte est important, car il change le poids du mot « réforme ». Pour un dirigeant qui souhaite encore maintenir son régime, la taïwanisation, les élections, la construction sociale et l'ouverture politique n'équivalent pas nécessairement à un abandon du pouvoir ; elles peuvent aussi être des moyens de faire survivre le régime. L'analyse de Retrospect Journal sur ce tournant souligne qu'à la fin des années 1970, Taïwan a perdu la reconnaissance officielle des États-Unis et que sa situation diplomatique s'est détériorée ; Chiang Ching-kuo ne faisait plus face à une simple gouvernance insulaire, mais à la question de savoir si le régime pouvait continuer d'exister dans le bouleversement de la guerre froide.[^8]
 
-La page officielle des personnalités du Palais présidentiel résume son mandat avec un langage plus positif : il a promu les constructions locales, formé l'élite taïwanaise, réduit l'écart ville-campagne, et sur le plan politique, a poussé la restructuration du Congrès et la démocratisation ; en 1987, il lève le martial, permet ensuite la création de nouveaux journaux et de nouveaux partis politiques, et en novembre 1987, ouvre également la visite des résidents taïwanais en Chine continentale. [^1] Cette narration officielle fournit le squelette de la réforme, mais le squelette ne constitue pas l'ensemble du corps.
+La page officielle de la Présidence dresse un bilan plus positif de son mandat : il a promu le développement local, formé des élites taïwanaises, réduit l'écart entre villes et campagnes, et poussé sur le plan politique à la réorganisation parlementaire et à la démocratisation ; 1987 voit la levée de la loi martiale, suivie de l'autorisation de créer de nouveaux journaux et de nouveaux partis, et en novembre 1987, l'ouverture aux résidents de Taïwan pour se rendre en Chine continentale pour des visites familiales.[^1] Ce récit officiel fournit le squelette des réformes, mais le squelette n'est pas le corps entier.
 
-Car avant cela, l'espace politique taïwanais était encore constitué conjointement par le martial, l'interdiction des partis, l'interdiction de la presse, les restrictions de rassemblement et le système de renseignement. Ces institutions ne sont pas tombées du ciel un jour donné, ni ne disparaissent toutes avec un simple décret de levée du martial.
+Car avant cela, l'espace politique de Taïwan était encore constitué par la loi martiale, l'interdiction des partis, l'interdiction de la presse, les restrictions de réunion et le système de police politique. Ces institutions ne sont pas tombées du ciel un beau jour, et elles n'ont pas toutes disparu du seul fait d'un décret de levée de la loi martiale.
 
 ## Avant la levée du martial, la société parlait déjà
 
@@ -140,20 +140,22 @@ Voici l'héritage le plus difficile et le plus utile que Tchang Kaï-chek a lais
 
 ## Références
 
-[^1]: [Chiang Ching-kuo (6th - 7th terms) — Presidents since 1947](https://english.president.gov.tw/Page/85) — Page officielle des personnalités du Palais présidentiel, enregistrant le mandat de Tchang Kaï-chek, la levée du martial, l'ouverture de la presse et des partis, ainsi que la visite en Chine continentale.
+[^1]: [Chiang Ching-kuo (6e - 7e mandats) — Présidents depuis 1947](https://english.president.gov.tw/Page/85) — Page officielle du Bureau de la Présidence, recensant le mandat de Chiang Ching-kuo, la levée de la loi martiale, la levée de l'interdiction des journaux et des partis, ainsi que les visites en Chine continentale pour rendre visite à la famille.
 
-[^2]: [蔣經國與臺灣政治發展的歷史再評價](https://www.npf.org.tw/2/3855) — Xue Huayuan analyse les différences entre la levée du martial, la libéralisation et la démocratisation, ainsi que la responsabilité de Tchang Kaï-chek dans la gouvernance autoritaire et les atteintes aux droits humains.
+[^2]: [Réévaluation historique de Chiang Ching-kuo et du développement politique de Taïwan](https://www.npf.org.tw/2/3855) — Xue Huayuan analyse les différences entre la levée de la loi martiale, la libéralisation et la démocratisation, ainsi que la responsabilité de Chiang Ching-kuo dans le régime autoritaire et les violations des droits de l'homme.
 
-[^3]: [經國先生與臺灣民主化](http://www.cck.org.tw/life/life_taiwan.html) — Le site commémoratif du centenaire de la naissance de Tchang Kaï-chek conserve la version chinoise de la citation « L'époque change, l'environnement change, la tendance change » et la narration de la levée du martial.
+[^3]: [Monsieur Chiang Ching-kuo et la démocratisation de Taïwan](http://www.cck.org.tw/life/life_taiwan.html) — Le site commémoratif du centenaire de la naissance de Chiang Ching-kuo conserve la transcription chinoise de « les temps changent, l'environnement change, la tendance change aussi » ainsi que le récit de la levée de la loi martiale.
 
-[^4]: [江南案 — 國家人權記憶庫：事件](https://memory.nhrm.gov.tw/TopicExploration/Event/Detail/39) — La Banque de mémoire des droits humains de l'État retrace la chronologie de l'affaire Chiang Nan de 1984, l'implication du Bureau des renseignements, le traitement par Tchang Kaï-chek et la pression de l'enquête américaine.
+[^4]: [L'affaire Jiangnan — Archives nationales des droits de l'homme : événement](https://memory.nhrm.gov.tw/TopicExploration/Event/Detail/39) — Les Archives nationales des droits de l'homme ont établi une chronologie de l'affaire Jiangnan de 1984, de l'implication du Bureau de l'information, de la gestion par Chiang Ching-kuo et de la pression d'enquête américaine.
 
-[^5]: [總統接受美國「華盛頓郵報」專訪並以「台灣領導人推動公投以『台灣』名義加入聯合國」為題刊出](https://www.president.gov.tw/NEWS/11435) — Documents de mémoire conservés par le Palais présidentiel en 2007, reliant l'incident de l'Île du Beau Pays, la création du PDP et la révélation par Tchang Kaï-chek en 1986 de ses plans de levée du martial à Graham.
+[^5]: [Le président accepte une interview du « Washington Post » américain et publie sous le titre « Le dirigeant taïwanais promeut un référendum pour adhérer à l'ONU au nom de "Taïwan" »](https://www.president.gov.tw/NEWS/11435) — Documents de 2007 conservés par le Bureau de la Présidence, récapitulant l'incident de Formosa, la fondation du DPP et la relation avec la révélation par Chiang Ching-kuo à Graham en 1986 de son plan de levée de la loi martiale.
 
-[^6]: [人的精神理念在歷史變革中的作用——美麗島事件和台灣民主化](https://www.ios.sinica.edu.tw/people/personal/wnd/%E4%BA%BA%E7%9A%84%E7%B2%BE%E7%A5%9E%E7%90%86%E5%BF%B5%E5%9C%A8%E6%AD%B7%E5%8F%B2%E8%AE%8A%E9%9D%A9%E4%B8%AD%E7%9A%84%E4%BD%9C%E7%94%A8%EF%BC%9A%E7%BE%8E%E9%BA%97%E5%B3%B6%E4%BA%8B%E4%BB%B6%E5%92%8C%E5%8F%B0%E7%81%A3%E6%B0%91%E4%B8%BB%E5%8C%96.pdf) — Les recherches de Wu Nai-te de l'Academia Sinica sur l'incident de l'Île du Beau Pays, les masses et les mouvements d'opposition dans la démocratisation de Taïwan, et la critique des explications attribuant la démocratisation uniquement au mérite de Tchang Kaï-chek.
+[^6]: [Le rôle des idées spirituelles humaines dans les transformations historiques — L'incident de Formosa et la démocratisation de Taïwan](https://www.ios.sinica.edu.tw/people/personal/wnd/%E4%BA%BA%E7%9A%84%E7%B2%BE%E7%A5%9E%E7%90%86%E5%BF%B5%E5%9C%A8%E6%AD%B7%E5%8F%B2%E8%AE%8A%E9%9D%A9%E4%B8%AD%E7%9A%84%E4%BD%9C%E7%94%A8%EF%BC%9A%E7%BE%8E%E9%BA%97%E5%B3%B6%E4%BA%8B%E4%BB%B6%E5%92%8C%E5%8F%B0%E7%81%A3%E6%B0%91%E4%B8%BB%E5%8C%96.pdf) — Wu Naide de l'Académie sinica étudie l'incident de Formosa, le rôle des masses et des mouvements d'opposition dans la démocratisation de Taïwan, et examine l'interprétation qui attribue excessivement la démocratisation à Chiang Ching-kuo.
 
-[^7]: [The end of martial law: An important anniversary for Taiwan](https://www.lowyinstitute.org/the-interpreter/end-martial-law-important-anniversary-taiwan) — Le _Lowy Institute_ retrace la Loi sur la sécurité nationale, les réformes constitutionnelles, la mémoire publique et la poursuite des mouvements démocratiques après la levée du martial.
+[^7]: [La fin de la loi martiale : un anniversaire important pour Taïwan](https://www.lowyinstitute.org/the-interpreter/end-martial-law-important-anniversary-taiwan) — Le Lowy Institute revient sur la loi de sécurité nationale post-levée de la loi martiale, les réformes constitutionnelles, la mémoire publique et la continuité des mouvements démocratiques.
 
-[^8]: [The Autocratic Democrat: why did Chiang Ching-kuo dismantle Taiwan’s authoritarian regime?](https://retrospectjournal.com/2024/03/17/the-autocratic-democrat-why-did-chiang-ching-kuo-dismantle-taiwans-authoritarian-regime/) — Revue d'histoire de l'Université d'Édimbourg, analysant les motivations possibles de la réforme de Tchang Kaï-chek à partir de la crise diplomatique de la guerre froide et de la vague de démocratisation internationale.
+[^8]: [Le démocrate autocrate : pourquoi Chiang Ching-kuo a-t-il démantelé le régime autoritaire de Taïwan ?](https://retrospectjournal.com/2024/03/17/the-autocratic-democrat-why-did-chiang-ching-kuo-dismantle-taiwans-authoritarian-regime/) — La revue d'histoire de l'Université d'Édimbourg analyse, à partir de la crise diplomatique de la Guerre froide et de la vague internationale de démocratisation, les motivations possibles des réformes de Chiang Ching-kuo.
 
-[^9]: [開箱老照片》蔣經國總統宣布解嚴](https://www.cna.com.tw/news/ahel/202307135003.aspx) — L'agence de presse Central retrace la date du 7 juillet 1987 (résolution du Yuan législatif), le 14 juillet (décret présidentiel) et le 15 juillet (entrée en vigueur de la levée du martial), ainsi que les réformes ultérieures.
+[^9]: [Déballage de vieilles photos : le président Chiang Ching-kuo annonce la levée de la loi martiale](https://www.cna.com.tw/news/ahel/202307135003.aspx) — L'Agence centrale de presse récapitule les dates de la résolution du Yuan législatif du 7 juillet 1987, du décret présidentiel du 14 juillet et de l'entrée en vigueur de la levée de la loi martiale le 15 juillet, ainsi que les réformes ultérieures.
+
+[^10]: [Premiers ministres successifs de l'Yuan exécutif : Chiang Ching-kuo](https://www.ey.gov.tw/Page/A18BAA74355CBD8/0b6e9091-a390-4b35-b3f3-b06e96a983ad) — Tableau officiel de l'Yuan exécutif : Premier ministre de l'Yuan exécutif de l'an 61 à 67 de la République, président du Kuomintang de l'an 64 à 77, président de la République de l'an 67 à 77.

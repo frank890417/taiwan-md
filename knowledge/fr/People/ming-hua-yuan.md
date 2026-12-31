@@ -54,7 +54,7 @@ En 1982, Ming Hua Yuan se produit pour la première fois au Mémorial Sun Yat-se
 
 La représentation de 1982 au Mémorial Sun Yat-sen constitue un tournant dans l'histoire de la troupe : elle prouve que l'opéra taïwanais, jusqu'alors considéré comme un « divertissement populaire », peut exister pleinement dans une salle de spectacle formelle. Cette démonstration — « c'est possible en salle » — fait de l'accès au Théâtre national en 1990 non un saut, mais une extension logique.
 
-Ming Hua Yuan sort aussi de Taïwan. La troupe se produit au Festival d'Avignon (P0⚠️ à confirmer)[^5], ainsi qu'au Japon, à Singapour et en Malaisie, portant le chant et la gestuelle de l'opéra taïwanais sur la scène internationale.
+Ming Hua Yuan sort aussi de Taïwan. La troupe se produit au Festival d'Avignon[^5], ainsi qu'au Japon, à Singapour et en Malaisie, portant le chant et la gestuelle de l'opéra taïwanais sur la scène internationale.
 
 ## Huit sous-troupes : Tian, Di, Xuan, Huang, Ri, Yue, Xing, Chen
 

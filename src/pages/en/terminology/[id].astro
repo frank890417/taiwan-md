@@ -1,0 +1,303 @@
+---
+import { termTopic } from '../../../utils/terminology-index';
+import { getTermPaths, type TermProps } from '../../../utils/terminology-paths';
+import { useTranslations } from '../../../i18n/utils';
+import { termImage } from '../../../utils/term-share';
+import Layout from '../../../layouts/Layout.astro';
+import Icon from '../../../components/Icon.astro';
+import '../../../styles/term-page.css';
+import Comparison from '../../../components/terminology/Comparison.astro';
+import RegionIcon from '../../../components/terminology/RegionIcon.astro';
+import { useTerminologyT } from '../../../i18n/terminology';
+import { recordPropDeps, recordJsonKey } from '../../../utils/build-deps';
+import {
+  hasTermEtymology,
+  hasTermEvidence,
+  scrubTermField,
+  scrubTermNotes,
+  termWordingBucket,
+  termSourceLink,
+  termSourceLabel,
+} from '../../../utils/terminology-wording';
+
+export async function getStaticPaths() {
+  const { readFile } = await import('node:fs/promises');
+  const { resolve } = await import('node:path');
+  const dir = resolve('data/terminology');
+  const translations = JSON.parse(
+    await readFile(resolve(dir, '_i18n/en.json'), 'utf8'),
+  );
+  const paths = await getTermPaths();
+  return paths.map(({ params, props }) => ({
+    params,
+    props: { ...props, tr: translations[params.id] || {} },
+  }));
+}
+const p = Astro.props as TermProps & { tr: Record<string, any> };
+const { tr } = p;
+const topic = termTopic(p.category, p.subcategory);
+const topicLabel = useTranslations('en')(`contribute.form.category.${topic}`)
+  .replace(/[\p{Extended_Pictographic}\u{FE0F}→]/gu, '')
+  .trim();
+// 英文總覽目前只提供主題篩選，保留細分類參數並附上可用的主題。
+const categoryHref = p.subcategory
+  ? `/en/terminology/?subcat=${encodeURIComponent(p.subcategory)}&topic=${topic}`
+  : `/en/terminology/?topic=${topic}`;
+recordPropDeps(Astro.props);
+recordJsonKey('data/terminology/_i18n/en.json', p.id);
+const tt = useTerminologyT('en');
+const translated = (key: string) =>
+  String(tr[key] ?? '')
+    .trim()
+    .replace(/\$\\rightarrow\$/g, '→');
+const meaning = translated('gloss') || p.english;
+const fields = {
+  origin: scrubTermField(p.origin),
+  taiwanPath: scrubTermField(p.taiwanPath),
+  chinaPath: scrubTermField(p.chinaPath),
+  forkPoint: scrubTermField(p.forkPoint),
+  forkCause: scrubTermField(p.forkCause),
+  usageNote: scrubTermField(p.usageNote),
+  usageExample: scrubTermField(p.usageExample),
+};
+const unverified =
+  termWordingBucket(p.forkKey, hasTermEvidence(fields)) === 'unverified';
+const description = [
+  unverified && 'Reported usage, pending verification.',
+  `Taiwan: ${p.taiwan}. China: ${p.china}.`,
+  p.hongkong &&
+    !/^(?:—|–|-|N\/A)$/.test(p.hongkong) &&
+    `Hong Kong: ${p.hongkong}.`,
+  translated('origin').split(/(?<=\.)\s+/)[0] || meaning,
+]
+  .filter(Boolean)
+  .join(' ');
+const showFork =
+  p.forkKey && (hasTermEtymology(fields) || ['E', 'F'].includes(p.forkKey));
+const sections = [
+  [tt('expand.origin'), translated('origin'), fields.origin],
+  [tt('expand.taiwanPath'), translated('taiwan_path'), fields.taiwanPath, 'tw'],
+  [tt('expand.chinaPath'), translated('china_path'), fields.chinaPath, 'cn'],
+  [tt('popup.forkPoint'), '', fields.forkPoint],
+  [tt('expand.forkCause'), translated('fork_cause'), fields.forkCause],
+  ['Usage', translated('exceptions'), fields.usageNote],
+  ['Example', '', fields.usageExample],
+  ['Notes', scrubTermNotes(translated('notes')), scrubTermNotes(p.notes)],
+] as const;
+const original = tt('card.zhOriginal');
+const forkColor =
+  { A: '#e74c3c', B: '#3498db', C: '#9b59b6', D: '#27ae60', E: '#f39c12' }[
+    p.forkKey as string
+  ] || '#607d8b';
+const [, wordMain, wordNote] = p.taiwan.match(/^([^（(]+)([（(].*)$/) || [
+  ,
+  p.taiwan,
+  '',
+];
+const wordSize =
+  wordMain.length <= 5 ? 'lg' : wordMain.length <= 9 ? 'md' : 'sm';
+---
+
+<Layout
+  lang="en"
+  title={`${p.taiwan} · ${meaning || p.chinaRaw} | Terminology Preservation`}
+  image={termImage('en', p.id)}
+  description={description}
+  readerSettings={true}
+>
+  <main class="term-detail-page en-term">
+    <header class="td-head">
+      <div class="td-wrap">
+        <nav class="td-crumb" aria-label="Breadcrumb">
+          <a href="/en/terminology/"
+            ><span aria-hidden="true">←</span> Terminology</a
+          >
+          <span aria-hidden="true">/</span>
+          <a href={categoryHref}>{p.subcategory || topicLabel}</a>
+          <a
+            class="td-lang"
+            href={`/terminology/${encodeURIComponent(p.id)}/`}
+            hreflang="zh-TW">{original}</a
+          >
+        </nav>
+        <h1 class="td-title">
+          <span
+            class="td-word hero-title"
+            data-size={wordSize}
+            lang="zh-Hant-TW"
+            >{wordMain}{wordNote && <small>{wordNote}</small>}</span
+          >
+        </h1>
+        {meaning && <p class="td-meaning">{meaning}</p>}
+      </div>
+    </header>
+
+    <div class="td-wrap td-compare">
+      <Comparison term={p} en />
+    </div>
+
+    <div class="td-wrap td-grid">
+      <article class="td-main">
+        {
+          (showFork || !hasTermEvidence(fields)) && (
+            <div class="td-card td-lead">
+              <h2>Regional usage</h2>
+              {!hasTermEvidence(fields) && (
+                <p>This reported difference has not yet been verified.</p>
+              )}
+              {showFork && (
+                <p class="td-fork" style={`--fork:${forkColor}`}>
+                  <span class="td-fork-name">
+                    <span class="td-letter">{p.forkKey}</span>
+                    {tt(`fork.${p.forkKey}`).replace(/^[A-F]\s*/, '')}
+                  </span>
+                  {tt(`fork.${p.forkKey}.desc`)}
+                </p>
+              )}
+            </div>
+          )
+        }
+        {
+          sections.map(([label, en, zh, region]) => {
+            const text = en || zh;
+            const fallback = !en && /[\u3400-\u9fff]/.test(text);
+            return (
+              text && (
+                <section class="td-card td-sec">
+                  <h2>
+                    <RegionIcon region={region} />
+                    {label} {fallback && <small>{original}</small>}
+                  </h2>
+                  <p lang={fallback ? 'zh-Hant' : undefined}>{text}</p>
+                </section>
+              )
+            );
+          })
+        }
+        {
+          p.sources.length > 0 && (
+            <section class="td-card td-sec">
+              <h2>{tt('expand.sources')}</h2>
+              <ul class="td-src">
+                {p.sources.map((raw: string) => {
+                  const link = termSourceLink(raw);
+                  const tail = link ? link.label.slice(link.href.length) : raw;
+                  const source = link && termSourceLabel(link.href);
+                  return (
+                    <li>
+                      {link && source && (
+                        <a
+                          href={link.href}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                        >
+                          <span class="td-host">{source.host}</span>
+                          {source.path}
+                        </a>
+                      )}
+                      {tail &&
+                        (/[㐀-鿿]/.test(tail) ? (
+                          <Fragment>
+                            {' '}
+                            <small>{original}</small>{' '}
+                            <span lang="zh-Hant">{tail}</span>
+                          </Fragment>
+                        ) : (
+                          tail
+                        ))}
+                    </li>
+                  );
+                })}
+              </ul>
+            </section>
+          )
+        }
+      </article>
+
+      <div class="td-side">
+        <div class="td-card">
+          <form
+            class="td-find"
+            action="/en/terminology/"
+            method="get"
+            role="search"
+          >
+            <label for="td-q">{tt('search.aria')}</label>
+            <div>
+              <input id="td-q" name="q" type="search" required />
+              <button type="submit" aria-label={tt('search.aria')}>
+                <Icon name="search" />
+              </button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+    {
+      p.more.length > 0 && (
+        <nav class="td-wrap td-similar" aria-labelledby="td-more-title">
+          <h2 id="td-more-title">More terms in this category</h2>
+          <div class="td-pager">
+            {p.more.map((o: { id: string; taiwan: string; china: string }) => (
+              <a href={`/en/terminology/${encodeURIComponent(o.id)}/`}>
+                <span class="td-rel-tw" lang="zh-Hant">
+                  {o.taiwan.split('/')[0].trim()}
+                </span>
+                <span class="td-rel-cn">China: {o.china}</span>
+              </a>
+            ))}
+          </div>
+        </nav>
+      )
+    }
+  </main>
+</Layout>
+<style>
+  small {
+    display: inline-block;
+    font: 600 0.75rem/1.6 var(--font-interface);
+    color: var(--id-ink-2);
+    background: var(--id-paper-2);
+    border: 1px solid var(--id-line);
+    padding: 0.05em 0.6em;
+    border-radius: 2rem;
+  }
+  .td-word small {
+    display: block;
+    font-family: var(--font-title);
+    color: rgb(255 255 255 / 82%);
+    background: none;
+    border: 0;
+    padding: 0;
+  }
+</style>
+
+<style>
+  .td-head .td-crumb a {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35rem;
+    min-height: 44px;
+    box-sizing: border-box;
+    color: white;
+    text-decoration: underline;
+    text-decoration-color: rgb(255 255 255 / 55%);
+    text-underline-offset: 0.3em;
+  }
+  .td-head .td-crumb .td-lang {
+    padding-inline: 0.65rem;
+    text-decoration: none;
+  }
+  .td-similar h2 {
+    margin: 2rem 0 0;
+    font-size: 1.2rem;
+  }
+  .td-similar .td-pager {
+    margin-top: 0.75rem;
+  }
+  @media (min-width: 48rem) {
+    .td-similar .td-pager {
+      grid-template-columns: repeat(auto-fit, minmax(10rem, 1fr));
+    }
+  }
+</style>

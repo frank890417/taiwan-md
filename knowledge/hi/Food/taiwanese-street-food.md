@@ -177,7 +177,7 @@ imageSource: 'https://commons.wikimedia.org/wiki/File:East_Entrance_of_Raohe_Str
 
 - [臭豆腐：中國奇香](https://www.taiwan-panorama.com/Articles/Details?Guid=beb7ff70-9a54-42a4-8a57-49f402159aab&CatId=10) — ताइवान पैनोरमा पत्रिका, 1993
 - [台灣夜市文化：非浪漫傳奇](https://www.taiwan-panorama.com/Articles/Details?Guid=8c15ae35-f89b-461c-bed1-f481e2681fb7&CatId=10) — ताइवान पैनोरमा पत्रिका
-- [一杯珍奶 搖出台灣新經濟奇蹟](https://event.gvm.com.tw/201811_bubble-tea/) — कॉमनवेल्थ पत्रिका
+- [一杯珍奶 搖出台灣新經濟奇蹟](https://event.gvm.com.tw/201811_bubble-tea/) — Global Views Monthly
 - [台灣小吃](https://zh.wikipedia.org/zh-tw/%E5%8F%B0%E7%81%A3%E5%B0%8F%E5%90%83) — विकिपीडिया
 - [蚵仔煎是鄭成功發明的？這和三百年前的一場戰役有關？](https://today.line.me/tw/v2/article/YaYa5DQ) — यात्रा पठन पत्रिका, 2024
 - [攤販統計報告](https://www.moea.gov.tw/) — आर्थिक मामलों के मंत्रालय, केंद्रीय कार्यालय, 2023

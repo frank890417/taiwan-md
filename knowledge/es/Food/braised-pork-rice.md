@@ -1,16 +1,9 @@
 ---
 title: 'Arroz con cerdo estofado de Taiwán (Lu Rou Fan)'
-description: 'El arroz con cerdo estofado, que pasó de las cocinas de los antiguos asentamientos militares a convertirse en un plato nacional, es el núcleo de la memoria gastronópica popular de Taiwán. En el norte se le llama Lu Rou Fan y en el sur Rou Zao Fan; sus métodos de preparación, cortes y condimentos varían, reflejando una divergencia culinaria tras la disputa regional por su nombre. En 2011, la versión en inglés de la Guía Michelin lo tradujo erróneamente como originario de Shandong, lo que desencadenó un movimiento nacional para reivindicar su identidad, consolidando así el estatus de este auténtico plato popular.'
+description: 'El Lu Rou Fan, que pasó de ser un aperitivo callejero a una comida nacional, es el núcleo de la memoria gastronómica popular en Taiwán.'
 date: 2026-03-19
 category: 'Food'
-tags:
-  [
-    'Arroz con cerdo estofado',
-    'Arroz con carne picada',
-    'Cocina de asentamientos militares',
-    'Gastronomía nacional',
-    'Diferencias norte-sur',
-  ]
+tags: ['Lu Rou Fan', 'Rou Zao Fan', 'comida nacional', 'diferencias norte-sur']
 subcategory: '族群飲食'
 author: 'Taiwan.md'
 featured: true
@@ -21,83 +14,86 @@ imageAlt: 'Arroz con cerdo estofado en Taichung'
 imageCredit: 'Wikimedia Commons, CC BY-SA'
 readingTime: 8
 translatedFrom: 'Food/台灣滷肉飯.md'
-sourceCommitSha: 'dba1a13f6'
-sourceContentHash: 'sha256:6170c025ca20811f'
-sourceBodyHash: 'sha256:41cfdb3eed2dcde1'
-translatedAt: '2026-10-15T18:51:34.923946+00:00'
+sourceCommitSha: '7112a42174'
+sourceContentHash: 'sha256:5a36fc731bb1c77f'
+sourceBodyHash: 'sha256:f37c98b31389a204'
+translatedAt: '2026-12-24T22:18:09+08:00'
 ---
 
-# El arroz con cerdo estofado de Taiwán
+# Arroz con cerdo estofado de Taiwán
+
+> **Resumen en 30 segundos:** El Lu Rou Fan es el núcleo de la memoria gastronómica popular en Taiwán. En el norte se le llama «Lu Rou Fan» y en el sur «Rou Zao Fan»; sus métodos de preparación, cortes de carne y condimentos varían, revelando una divergencia en la técnica culinaria tras esta disputa de nombres entre el norte y el sur. En 2011, la edición en inglés de la Guía Michelin erróneamente afirmó que su origen era Shandong, China, lo que llevó al gobierno de la ciudad de Taipéi a promover su denominación correcta[^3].
 
 ![Arroz con cerdo estofado en Taichung](/images/food/braised-pork-rice.jpg)
 _Fuente de la imagen: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Braised_pork_rice_in_Taichung.jpg) | CC BY-SA | Fotógrafo desconocido_
 
-> **Resumen en 30 segundos:** El arroz con cerdo estofado es el principal vehículo de la memoria culinaria popular de Taiwán; nació en las cocinas de los barrios militares (眷村) tras 1949. En el norte se llama «滷肉飯» (arroz con cerdo estofado) y en el sur «肉燥飯» (arroz con carne picada); la preparación, el corte y el sazonado son distintos: detrás de una guerra norte-sur por el nombre hay dos ramas distintas de oficio culinario. En 2011, la edición en inglés de la Guía Michelin lo tradujo erróneamente como «Shandong-style», dando origen a una campaña popular de reivindicación; desde entonces, «el arroz con cerdo estofado es una auténtica comida popular taiwanesa» se ha convertido en un consenso internacional.
+Un cuenco de Lu Rou Fan es un vehículo de la memoria colectiva del pueblo taiwanés. Este plato, aparentemente sencillo, ha dejado una huella profunda en la historia culinaria de Taiwán. Se vende en establecimientos por todo el país, y hasta su nombre y preparación generan debates propios[^1].
 
-Un plato de arroz con cerdo estofado (滷肉飯) es un soporte de la memoria colectiva del pueblo llano taiwanés. Este platillo, aparentemente sencillo, ha dejado una huella profunda en la historia culinaria de la isla. Lo que comenzó como un sabor nostálgico en los barrios militares (眷村) tras 1949 se convirtió gradualmente en la comida nacional de toda la isla, desatando incluso una guerra norte-sur sobre su «legitimidad»[^1].
+## La guerra de nombres: Lu Rou Fan vs. Rou Zao Fan
 
-## La guerra de los nombres: 滷肉飯 vs. 肉燥飯
+Uno de los debates gastronómicos más curiosos de Taiwán es cómo debería llamarse este plato. Los habitantes del norte insisten en llamarlo «Lu Rou Fan», mientras que los del sur sostienen que es «Rou Zao Fan»[^2]. Tras esta diferencia terminológica se esconde una distinción fundamental en el método de cocina.
 
-Una de las controversias gastronómicas más fascinantes de Taiwán es cómo se debe llamar este plato. Los habitantes del norte insisten en llamarlo 滷肉飯 (arroz con cerdo estofado), mientras que los del sur sostienen que es 肉燥飯 (arroz con carne picada)[^2]. Detrás de esta diferencia terminológica hay una diferencia fundamental en la preparación.
+El Lu Rou Fan del norte suele utilizar panceta con piel cortada en trozos más grandes, cocinada a fuego lento con soja, azúcar de piedra y vino de arroz. La carne, con capas alternas de grasa y magro, libera una rica gelatina durante la larga cocción, creando una salsa espesa. Por el contrario, el Rou Zao Fan del sur prefiere cortar la carne mucho más fina, a veces incluso picada, con un sazón más ligero que pone énfasis en el aroma de la chalota.
 
-El arroz con cerdo estofado del norte suele emplear carne de cerdo con piel cortada en trozos grandes, cocida a fuego lento con salsa de soja, azúcar de caña y vino de arroz. Los trozos de carne, con sus vetas de grasa, liberan abundante colágeno durante la cocción prolongada, formando una salsa espesa y untuosa. En cambio, la versión del sur prefiere la carne picada más fina, a veces incluso molida, con un sazón más ligero y un mayor énfasis en el aroma de la cebolleta frita.
+Esta disputa entre el norte y el sur no tiene una respuesta estándar; más bien, sirve como el mejor ejemplo de la diversidad cultural culinaria de Taiwán. El «Concurso de Lu Rou Fan» organizado por el gobierno de la ciudad de Taipéi en 2011 fue una manifestación concreta de este orgullo regional.
 
-Esta guerra norte-sur no tiene una respuesta definitiva, sino que constituye la mejor prueba de la diversidad de la cultura culinaria taiwanesa. El "Concurso de Arroz con Cerdo Estofado" organizado por el Gobierno de la Ciudad de Taipéi en 2011 fue una manifestación concreta de este orgullo regional.
+## El error de la Guía Michelin de 2011 sobre el origen en Shandong
 
-## El error de la "teoría del origen shandongés" en la Guía Michelin de 2011
+En la historia del Lu Rou Fan, el episodio más famoso fue la controversia provocada por la edición en inglés de la _Guía Michelin: Green Guide Taiwan_ en 2011. En la página 42, se mencionaba el «Lu Rou Fan», pero la descripción afirmaba que su origen procedía de Shandong, China.[^3]
 
-En la historia del arroz con cerdo estofado, el episodio más conocido es la controversia suscitada por la edición en inglés de la _Guía Verde Michelin: Taiwán_ en 2011. En aquella ocasión, Michelin tradujo el plato como "Lu (Shandong-style) Meat Rice" y afirmó en su descripción que su origen se remontaba a la provincia china de Shandong.[^3]
+Este error pudo deberse a una confusión entre el carácter 「滷」(cocción lenta/estofado) y el carácter 「魯」(abreviatura de la cocina de Shandong). Debido a que 「魯」 es la abreviatura de la provincia de Shandong, el redactor realizó una asociación errónea. El entonces alcalde de Taipéi, Hau Lung-bin (郝龍斌), calificó esto como «un malentendido» y emprendió acciones para reivindicar el nombre correcto del plato, considerando incluso utilizar la pronunciación en taiwanés para la transliteración al inglés[^6].
 
-Este error se debió a la confusión entre el carácter 滷 (estofar) y el carácter coloquial 魯 (cocina lu, es decir, cocina de Shandong). Dado que 魯 es la abreviatura de la provincia de Shandong, los redactores establecieron una asociación errónea. El incidente provocó una fuerte reacción en la sociedad taiwanesa; el entonces alcalde de Taipéi, Hao Longbin, declaró públicamente que "el arroz con cerdo estofado es una auténtica comida popular taiwanesa" y exigió a Michelin que rectificara. Este episodio se convirtió en un hito importante para el establecimiento de la identidad culinaria propia de Taiwán.
+## Las mesas de los asentamientos militares y la memoria popular
 
-## Origen en los barrios militares y memoria popular
+No existen registros históricos fiables sobre el origen exacto del Lu Rou Fan. Tras 1949, una gran cantidad de familias militares se trasladó a Taiwán y, ante las dificultades económicas, debían preparar platos saciantes con los ingredientes más económicos. La carne de cerdo era relativamente barata y, combinada con arroz blanco, podía alimentar a familias enteras.
 
-El origen del arroz con cerdo estofado se remonta a la cultura de los barrios militares (眷村) surgida tras 1949. Cuando un gran número de familias militares llegó a Taiwán, ante las dificultades económicas, debían preparar comidas saciantes con los ingredientes más baratos. El cerdo era relativamente asequible, y acompañado de arroz blanco bastaba para alimentar a toda la familia.
+Las madres en los asentamientos militares (jun-cun) combinaron sus técnicas culinarias de origen con los ingredientes locales de Taiwán, desarrollando un método único para estofar la carne. Utilizaban la piel de cerdo para aumentar la gelatina, el azúcar de piedra para realzar el dulzor y fuego intenso para reducir la salsa y oscurecer su color. Estas técnicas, aparentemente simples, encierran una profunda sabiduría culinaria.
 
-Las madres de los barrios militares combinaron las técnicas culinarias de sus lugares de origen con los ingredientes locales taiwaneses, desarrollando una forma única de preparar el cerdo estofado. Utilizaban piel de cerdo para añadir colágeno, azúcar de caña para realzar el dulzor y fuego alto para reducir la salsa y oscurecer su color. Estas técnicas, aparentemente sencillas, encierran una profunda sabiduría culinaria.
+Con el desmantelamiento gradual de los asentamientos militares, estas habilidades se dispersaron por todo Taiwán. Por ejemplo, el Lu Rou Fan de la dueña del restaurante de fideos de ternera Liu Shan-dong en Taipéi conserva un marcado sabor de Shandong.
 
-A medida que los barrios militares fueron demolidos, estos conocimientos se dispersaron por toda la isla. Muchos de los establecimientos clásicos de arroz con cerdo estofado pueden rastrear sus raíces hasta los barrios militares. Por ejemplo, el arroz con cerdo estofado que sirve la esposa del dueño de Liu Shandong Beef Noodle en Taipéi conserva un marcado sabor shandongés.
+## La controversia del «Arroz Nacional» de 2011
 
-## La controversia del "plato nacional" de 2011
+En 2011, una discusión sobre cuál era el «Arroz Nacional de Taiwán» captó la atención de toda la isla. En aquel momento, varios medios lanzaron una votación en la que el Lu Rou Fan venció a competidores de peso como la [牛肉麵](/es/food/beef-noodle-soup/) y la [蚵仔煎](/es/food/oyster-omelet/), obteniendo el honor de ser llamado «el arroz nacional». El resultado provocó un intenso debate: sus defensores argumentaban que el Lu Rou Fan representaba mejor la cultura popular de Taiwán, mientras que los detractores cuestionaban su origen histórico.
 
-En 2011, un debate sobre el "plato nacional de Taiwán" captó la atención de toda la isla. Un medio de comunicación organizó una votación en la que el arroz con cerdo estofado se impuso a rivales de la talla del [sopa de fideos con carne](/es/food/beef-noodle-soup/) y las [tortitas de ostras](/es/food/oyster-omelet/), obteniendo el título honorífico de "plato nacional". Este resultado desató una intensa polémica: los partidarios consideraban que el arroz con cerdo estofado representaba mejor la cultura popular taiwanesa, mientras que los detractores cuestionaban su origen histórico.
+El núcleo de la controversia residía en la definición de «representatividad». Aunque el Lu Rou Fan tiene raíces entre los inmigrantes de otras provincias, tras décadas de localización se ha integrado profundamente en la vida cotidiana de los taiwaneses. Se puede encontrar en puestos callejeros, tiendas de conveniencia, restaurantes de lujo y mesas familiares. Esta ubicuidad y cercanía le otorgan, ciertamente, las características de una «comida nacional».
 
-El núcleo de la controversia radicaba en la definición de «representatividad». Aunque el arroz con cerdo estofado tiene su origen en la inmigración de fuera de la isla, tras décadas de adaptación local se ha integrado profundamente en la vida cotidiana de los taiwaneses. Su silueta aparece en los puestos callejeros, las tiendas de conveniencia, los restaurantes de alta cocina y la mesa familiar. Esta universalidad y cercanía al pueblo le confieren sin duda el carácter de «comida nacional».
+Al final, este debate no tuvo una respuesta definitiva, pero fomentó la reflexión de la sociedad taiwanesa sobre su identidad cultural gastronómica. ¿Qué es el sabor de Taiwán? ¿Es la cocina pura de los pueblos indígenas o es la cocina nueva que ha evolucionado mediante la fusión? El ejemplo del Lu Rou Fan nos enseña que la identidad cultural no suele ser una cuestión de blanco o negro.
 
-En definitiva, la controversia no tuvo una respuesta definitiva, pero impulsó a la sociedad taiwanesa a reflexionar sobre la identidad culinaria. ¿Qué es el sabor taiwanés? ¿Son los platos autóctonos de origen aborigen o las creaciones surgidas de la fusión? El ejemplo del arroz con cerdo estofado nos enseña que la identidad cultural rara vez es una cuestión de blanco o negro.
+## Globalización y exportación cultural
 
-## Globalización y proyección cultural
+En años recientes, el gobierno de Taiwán ha comenzado a promover el «Festival del Lu Rou Fan de Taiwán», con la esperanza de promocionar la cultura culinaria taiwanesa al mundo a través de este plato nacional[^5]. En restaurantes taiwaneses de Los Ángeles, Tokio, Singapur y Melbourne, el Lu Rou Fan está ganando popularidad entre la comunidad china en el extranjero.
 
-En los últimos años, el gobierno taiwanés ha comenzado a promover el «Festival del Arroz con Cerdo Estofado de Taiwán», con el objetivo de dar a conocer la cultura culinaria taiwanesa a través de este plato nacional[^5]. En los restaurantes taiwaneses de Los Ángeles, Tokio, Singapur y Melbourne, el arroz con cerdo estofado taiwanés ha ido ganando reconocimiento en las comunidades chinas de ultramar.
+Estos restaurantes suelen ofrecer el Lu Rou Fan como uno de sus platos estrella, vendiéndolo junto con otros aperitivos taiwaneses. Curiosamente, la disputa por la «autenticidad» en el extranjero no es tan intensa; los sabores del norte y del sur suelen coexistir, permitiendo que los clientes elijan libremente.[^4]
 
-Estos restaurantes taiwaneses en el extranjero suelen ofrecer el arroz con cerdo estofado como uno de sus platos estrella, acompañado de otros aperitivos taiwaneses. Curiosamente, la controversia sobre la "legitimidad" en el extranjero es mucho menos intensa: las versiones norte y sur suelen coexistir, dejando que el cliente elija libremente.[^4]
-
-La internacionalización del arroz con cerdo estofado también enfrenta el reto de la adaptación local. En Japón, algunos establecimientos añaden ralladura de yuzu; en Estados Unidos, algunos restaurantes ofrecen versiones vegetarianas. Estas variaciones, aunque se alejan de la "tradición", reflejan la inclusividad y capacidad de adaptación de la cultura culinaria taiwanesa.
+La internacionalización del Lu Rou Fan también enfrenta el reto de la localización. En Japón, algunos establecimientos añaden piel de yuzu para sazonar; en Estados Unidos, algunos restaurantes ofrecen versiones vegetarianas. Aunque estos cambios se alejan de lo «tradicional», reflejan la capacidad de inclusión y adaptación de la cultura culinaria de Taiwán.
 
 ## Evolución contemporánea e innovación
 
-El arroz con cerdo estofado de hoy dista mucho de limitarse a la preparación tradicional. Algunos restaurantes ofrecen versiones "premium" con ingredientes de alta calidad como carne wagyu o cerdo negro; otros apuestan por una línea más saludable, reduciendo la grasa y aumentando la proporción de verduras.
+Hoy en día, el Lu Rou Fan ya no se limita a la preparación tradicional. Algunos restaurantes han lanzado versiones «premium» utilizando ingredientes de alta gama como Wagyu o cerdo negro; otros optan por una línea saludable, reduciendo la grasa y aumentando la proporción de verduras.
 
-El arroz con cerdo estofado para microondas de las tiendas de conveniencia es todo un reflejo de la vida moderna. Aunque su sabor no puede compararse con el de una preparación artesanal, su practicidad constituye una ventaja insustituible. Este arroz con cerdo estofado industrializado ha ampliado, en cierta medida, la influencia de este platillo.
+El Lu Rou Fan precocinado de las tiendas de conveniencia es un reflejo de la vida moderna. Aunque su sabor no pueda compararse con el artesanal, su conveniencia es una ventaja insustituible. Este tipo de Lu Rou Fan industrializado ha expandido, en cierta medida, la influencia del plato.
 
-Lo más curioso es la aparición de la versión «hipster» del arroz con cerdo estofado. Algunos restaurantes emergentes lo reinventan con presentaciones cuidadas y una decoración de estética refinada, atrayendo a las generaciones más jóvenes. Aunque algunos critican esta tendencia como artificial, también ha permitido al plato tradicional encontrar nuevos consumidores.
+Lo más interesante es la aparición de la versión «hipster» (wen-qing). Algunos restaurantes emergentes han reinventado el Lu Rou Fan con presentaciones sofisticadas y decoraciones artísticas para atraer al público joven. Aunque algunos critican este enfoque por ser pretencioso, también ha permitido que un plato tradicional encuentre una nueva generación de consumidores.
 
-Desde la nostalgia de las abuelas de los barrios militares hasta el almuerzo reconfortante de los oficinistas, pasando por la primera experiencia taiwanesa de los turistas, cada plato de arroz con cerdo estofado lleva detrás una versión distinta del recuerdo. Este platillo, aparentemente sencillo, es en realidad un microcosmos de los cambios sociales de Taiwán y un vehículo concreto de identidad cultural.
+Desde el sabor a nostalgia de las abuelas en los asentamientos militares, hasta el almuerzo reconfortante de los trabajadores o la primera experiencia de los turistas en Taiwán, cada cuenco de Lu Rou Fan contiene una versión diferente de la memoria. Este plato, aparentemente simple, es en realidad un microcosmos de los cambios sociales en Taiwán y un vehículo tangible de su identidad cultural.
 
-## Lecturas complementarias
+## Lectura extendida
 
-- [Sopa de fideos con carne](/es/food/beef-noodle-soup) — Otra comida nacional traída a Taiwán por los inmigrantes de fuera de la isla en 1949, que comparte su origen en los barrios militares con el arroz con cerdo estofado
-- [Cultura del desayuno en Taiwán](/es/food/taiwan-breakfast-culture) — De los shaobing-youtiao a las hamburguesas y bolas de arroz: otra cara de la fusión culinaria taiwanesa
-- [El traslado del Gobierno Nacionalista a Taiwán y la reconstrucción de posguerra](/es/history/kmt-government-relocation-and-postwar-reconstruction) — El contexto histórico del nacimiento del arroz con cerdo estofado y la reorganización culinaria provocada por la migración de 1,2 millones de militares y civiles al sur
+- [Panorama de la gastronomía de Taiwán](/food/台灣美食總覽) — Un mapa completo desde los pueblos indígenas hasta la Guía Michelin: por qué el Lu Rou Fan es el punto de encuentro culinario de los taiwaneses.
+- [牛肉麵](/food/牛肉麵) — Otra comida nacional que suele asociarse con la memoria de los asentamientos militares.
+- [Cultura del desayuno en Taiwán](/food/台灣早餐文化) — Desde los _shaobing youtiao_ hasta el arroz con hamburguesa, otra faceta de la fusión culinaria taiwanesa.
+- [El traslado del Gobierno Nacional a Taiwán y la reconstrucción de posguerra](/history/國民政府遷台與戰後重建) — El contexto histórico del nacimiento del Lu Rou Fan: la reorganización alimentaria traída por el desplazamiento de 1,2 millones de militares y civiles.
 
 ## Referencias
 
-[^1]: [Wikipedia: Arroz con cerdo estofado](https://zh.wikipedia.org/zh-tw/%E6%BB%B7%E8%82%89%E9%A3%AF) — Recopila el contexto histórico del arroz con cerdo estofado (incluida la fusión entre la sociedad agrícola temprana y la cultura de los barrios militares).
+[^1]: [Rou Zao Fan — Wikipedia](https://zh.wikipedia.org/zh-tw/%E8%82%89%E8%87%8A%E9%A3%AF) — Entrada sobre el Rou Zao Fan, que registra su venta en todo Taiwán y las diferencias regionales de preparación.
 
-[^2]: [Wikipedia: Arroz con cerdo estofado](https://zh.wikipedia.org/zh-tw/%E6%BB%B7%E8%82%89%E9%A3%AF) — Documenta las diferencias de nombre y preparación entre el "arroz con cerdo estofado" del norte y el "arroz con carne picada" del sur de Taiwán.
+[^2]: [Rou Zao Fan — Wikipedia](https://zh.wikipedia.org/zh-tw/%E8%82%89%E8%87%8A%E9%A3%AF) — Diferencia entre el nombre en el norte («Lu Rou Fan») y el sur («Rou Zao Fan»), así como los distintos cortes de carne.
 
-[^3]: [Wikipedia: Arroz con cerdo estofado](https://zh.wikipedia.org/zh-tw/%E6%BB%B7%E8%82%89%E9%A3%AF) — Registra en detalle el error de la "teoría del origen shandongés" publicado en la _Guía Michelin_ de 2011.
+[^3]: [Michelin: La guía no se centra solo en la comida](https://web.archive.org/web/20231218152845/https://tw.news.yahoo.com/%E7%B1%B3%E5%85%B6%E6%9E%97-%E6%8C%87%E5%8D%97%E4%B8%8D%E8%81%9A%E7%84%A6%E7%BE%8E%E9%A3%9F-130316179.html) — Reportaje especial de la Central News Agency desde París el 21 de junio de 2011, sobre las descripciones en las ediciones en inglés y francés de la Green Guide (archivo web).
 
-[^4]: [CNN Travel: Los 40 mejores alimentos y bebidas de Taiwán](https://edition.cnn.com/travel/article/40-taiwan-food/index.html) — CNN seleccionó los 40 platos imprescindibles de Taiwán; el arroz con cerdo estofado encabezó la lista, confirmando su estatus internacional como comida nacional.
+[^4]: [CNN Travel: Taiwan’s 40 best foods and drinks](https://edition.cnn.com/travel/article/40-taiwan-food/index.html) — CNN selecciona los 40 mejores alimentos y bebidas de Taiwán; el Lu Rou Fan encabeza la lista, confirmando su estatus internacional como comida nacional.
 
-[^5]: [Ministerio de Asuntos Económicos, Departamento de Comercio: Festival del Arroz con Cerdo Estofado de Taiwán 2019 (YouTube)](https://www.youtube.com/watch?v=zkvOChbvzAQ) — Video promocional del "Festival del Arroz con Cerdo Estofado de Taiwán", organizado oficialmente; muestra cómo el gobierno usó el festival para llevar este plato nacional a la escena internacional.
+[^5]: [Departamento de Comercio del Ministerio de Economía: Festival del Lu Rou Fan de Taiwán 2019 (YouTube)](https://www.youtube.com/watch?v=zkvOChbvzAQ) — Vídeo promocional oficial del festival, que muestra el proceso del gobierno para promover este plato nacional en el escenario internacional.
+
+[^6]: [Reivindicación del nombre Lu Rou Fan: Este 'Lu' no es aquel 'Lu'](https://web.archive.org/web/20231218152347/https://tw.news.yahoo.com/%E6%BB%B7%E8%82%89%E9%A3%AF%E6%AD%A3%E5%90%8D-%E6%AD%A4%E6%BB%B7%E9%9D%9E%E5%BD%BC%E9%AD%AF-072543904.html) — Reportaje de la Central News Agency del 19 de junio de 2011 sobre la respuesta de Hau Lung-bin (archivo web).

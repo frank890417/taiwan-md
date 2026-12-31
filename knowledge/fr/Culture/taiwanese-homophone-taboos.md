@@ -47,7 +47,7 @@ Si l'on évite le « 4 » pour conjurer le sort, on recherche activement les chi
 
 Le plus prisé est le « 8888 », car le chiffre « huit » (bā) est proche du mot « s'enrichir » (_fā_). En 2017, un propriétaire a remporté la plaque « AMG-8888 » pour 889 000 TWD, établissant un record à l'époque. Les séries « 5888 » (signifiant « je vais m'enrichir, m'enrichir, m'enrichir ») ou « 9999 » (« éternité ») sont également très convoitées.
 
-Fait intéressant, la culture des homophones connaît aussi des évolutions générationnelles. Ces dernières années, le « 8787 » est devenu populaire car il peut être interprété comme « ne pas vouloir » (en dialecte minnan, _m̄-iàu m̄-iàu_), ce qui, dans certains contextes, devient un bon présage pour rejeter la malchance.
+Fait intéressant, la culture des homophones connaît aussi des évolutions générationnelles. « 87 » se prononce presque comme le mot taïwanais pour « idiot » (白癡, _pe̍h-tshi_) et sert souvent à taquiner les gens, mais certains apprécient les plaques « 8787 ».
 
 ## La numérologie des enveloppes rouges (_hongbao_)
 
@@ -87,6 +87,7 @@ Sur cette île imprégnée de tabous homophoniques, les chiffres ne sont pas que
 
 - [Les tabous du chiffre 4 - Wikipédia](https://zh.wikipedia.org/wiki/四的禁忌)
 - [Apprendre ! Les plaques d'immatriculation évoluent : le 8888 est démodé, le 8787 est à la mode](https://theme.udn.com/theme/story/6774/2816580)
+- [Le téléphone du bureau du district de Songshan, à Taipei, est le « 87878787 » : Internet s’en amuse](https://news.ltn.com.tw/news/Taipei/breakingnews/5386364) — Liberty Times, 29/03/2026 : « 87 » sonne comme « idiot » en taïwanais
 - [Combien mettre dans une enveloppe de mariage en 2026 ? Guide complet des tarifs, tabous et vœux](https://www.businessweekly.com.tw/focus/blog/3016539)
 - [Guishan est-il Linkou ? Les secrets de l'imbrication entre Taoyuan et Nouveau Taipei](https://www.chinatimes.com/realtimenews/20210123001049-260405)
 - [L'hôpital « Linkou Chang Gung » se situe en réalité à Guishan, Taoyuan](https://blog.udn.com/glwang/108403013)

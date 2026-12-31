@@ -2,9 +2,7 @@
 title: 'Sky Lanterns: A Signal of Peace in 1820, 326 Kilograms of Mountain Waste in 2019 — The Same Pingxi People Carrying Two Identities'
 description: 'In the 1820s, the Hu family released the first sky lantern in Shifenliao as a signal of peace. Two hundred years later, on the Lantern Festival of 2019, American volunteers collected 326 kilograms of sky lantern debris along the Pingxi railway in just two hours. Earning, paying, cleaning — the chairman of the Sky Lantern Association is surnamed Hu, and the victim whose house burned down is also surnamed Hu. Eighty-eight-year-old Mama Cai, a vendor on the Old Street, and Chen Chien-chih of the Keelung River Guardian Alliance drink from the same river. In 2025, the autonomous ordinance was passed on its third reading. The people of Pingxi are now trying a fourth path of festival transformation.'
 date: 2026-05-27
-author: 'Taiwan.md Contributors'
 category: 'Culture'
-subcategory: '節慶與禮俗'
 tags:
   [
     'Sky Lanterns',
@@ -15,17 +13,16 @@ tags:
     'Intangible Cultural Heritage',
     'Festival Transformation',
   ]
-readingTime: 18
+subcategory: '節慶與禮俗'
+author: 'Taiwan.md Contributors'
+featured: false
 lastVerified: 2026-05-27
 lastHumanReview: false
-featured: false
-curation: 'incubating'
-curationReason: 'unverified'
-translatedFrom: 'Culture/天燈.md'
-sourceCommitSha: 'be13f045'
-sourceContentHash: 'sha256:f8bd2efe9c0ce5ef'
-sourceBodyHash: 'sha256:1f654961432cc687'
-translatedAt: '2026-06-16T17:19:04Z'
+readingTime: 18
+image: '/article-images/culture/pingxi-lantern-festival-2014.webp'
+imageCredit: 'Jirka Matousek / Wikimedia Commons'
+imageLicense: 'CC BY 2.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:Pingxi_Sky_Lantern_Festival_2014_in_Taiwan.jpg'
 sporeLinks:
   - id: 113
     platform: 'threads'
@@ -35,10 +32,18 @@ sporeLinks:
     platform: 'x'
     date: '2026-06-03'
     url: 'https://x.com/taiwandotmd/status/2061992719715795224'
-image: '/article-images/culture/pingxi-lantern-festival-2014.webp'
-imageCredit: 'Jirka Matousek / Wikimedia Commons'
-imageLicense: 'CC BY 2.0'
-imageSource: 'https://commons.wikimedia.org/wiki/File:Pingxi_Sky_Lantern_Festival_2014_in_Taiwan.jpg'
+rationale:
+  why_this_hook: '從 2019 年美國志工 326 公斤垃圾事件切入，把 200 年弧線拉出來：1820 報平安 → 1988 觀光化 → 2019 環境災難標籤 → 2025 自治條例 → 2026 罰則生效。Hook 不是「天燈很美」也不是「天燈污染」二元，是「同一群平溪人扛兩個身分」D hypothesis。'
+  whats_excluded: '東部 / 中部其他放天燈地點（清境、菁桐溪南、九份）細節 — 平溪是 anchor，他處留給專文；天燈製作 step-by-step 完整工序（職人專業細節對讀者價值低，只在 林國和 anchor 點提及）；天燈圖樣 / 顏色文化符碼（單色五色十色含義不同，留給文化資產專文）；國際媒體 listicle 完整清單（CNN / Discovery / NHK / National Geographic 已 anchor 代表性 2-3 個）。'
+  where_it_hedges: 'Discovery Channel 「世界第二大節慶嘉年華」原始出處不易追溯（多家媒體援引但無 Discovery 原檔），文中用「Discovery 等國際媒體推薦」概括而非引述特定排名。「胡典熾家族 1795 拓墾」一段在 wiki vs havefunday 兩來源年份不一致（1778 vs 1795），文中用「清道光年間」+「胡氏家族」雙錨，不細究具體年份。'
+  whos_pushing_back: '在地產業派天燈協會理事長胡民樹（「外來者以環保之名傷害地方」）；受害者派 72 歲胡維銘（「錢是他們賺，苦是我們受」）；環團派基隆河守護聯盟陳建志（「必須總量管制」）；下一代派十分國小學生（「永續天燈也是天燈」）— 四方都有 footnote 引用。'
+curation: 'incubating'
+curationReason: 'unverified'
+translatedFrom: 'Culture/天燈.md'
+sourceCommitSha: '7112a42174'
+sourceContentHash: 'sha256:8470312b4c27dab8'
+sourceBodyHash: 'sha256:b3b8636ace4f1fd0'
+translatedAt: '2026-12-24T18:38:38.713533+00:00'
 ---
 
 > **30-Second Overview:**
@@ -54,19 +59,19 @@ That label was not created on the morning after the 2019 Lantern Festival. It ha
 
 And 326 kilograms is neither the beginning nor the end of this story.
 
-## The 1820s: A Lantern Signaling Peace
+## The 1820s: A Sky Lantern to Signal Safety
 
-The Pingxi sky lantern is not a continuation of Lantern Festival ritual — it is the evolution of a distress signal from 200 years ago.
+The Pingxi Sky Lantern Festival is not a continuation of Lantern Festival rituals, but an evolution of a refuge signal used 200 years ago.
 
-During the Daoguang reign of the Qing dynasty, the Hu Dian-ch'i family from Anxi County, Quanzhou Prefecture, arrived to settle in the Shifenliao area (present-day Shifen Village, Pingxi District, New Taipei City). One local document records the Hu Dian-ch'i family crossing to Taiwan in 1778, welcoming the Mazu statue back in 1788, and building a small stone shrine in 1790[^6]. Another local account states that in 1795, the four Hu brothers — Hu Dian-ch'i, Hu Dian-xie, Hu Dian-ao, and Hu Wen-xun — crossed from Quanzhou to Shifenliao to cultivate indigo (a blue dye plant), welcomed Mazu from Fujian in 1798, and transported stone from the mainland in 1800 to build a small stone shrine (the predecessor of Cheng'an Temple)[^7] [^8]. The two versions differ on exact dates, but both point to the same fact: the Hu family was the first generation to settle this valley as a human habitation.
+During the Daoguang era of the Qing Dynasty, the family of Hu Dian-chi from Anxi County, Quanzhou Prefecture, arrived to reclaim land in the Shifenliao area (present-day Shifen Village, Pingxi District, New Taipei City). One local document records that the Hu Dian-chi family crossed the sea to Taiwan in 1778, brought back the statue of the Empress of Heaven, Mazu, in 1788, and built a small stone temple in 1790[^6]. Another local account states that in 1795, four brothers—Hu Dian-chi, Hu Dian-xie, Hu Dian-ao, and Hu Wen-xun—crossed from Quanzhou to Shifenliao to cultivate _daqing_ (indigo dye plants); they invited Mazu from Fujian in 1798, and in 1800, transported stone from mainland China to build a small stone temple (the predecessor of Cheng'an Temple)[^7] [^8]. While the two versions differ slightly in their chronology, they both point to the same fact: the Hu family was the first generation to transform this valley into a human settlement.
 
-At the time, bandits plagued the mountainous areas of northern Taiwan. Whenever bandits struck, residents fled with their families into the mountains. **The able-bodied men remaining in the village released sky lanterns as a signal to their relatives in the hills that all was safe**[^9]. "The bandits are gone — you can come home" — the first lantern to rise over Shifenliao was not a prayer; the people in the village were waiting for their families to come home.
+There are several theories regarding the origin of sky lanterns here, one of which involves bandits: in the early years, bandits roamed the Shifen area, forcing residents to hide in the mountains. **Once the bandits had left, residents would release sky lanterns to signal that they were safe, notifying those in refuge that they could descend the mountain and return home**[^9]. According to this version, the meaning of a lantern ascending was "it is safe to come home"; praying for blessings was a later addition.
 
-This distress-signaling function was linked to the existing sky lantern–releasing tradition in the ancestral homeland of Huian and Anxi in Fujian (presumably used as a communication tool)[^9].
+This function as a refuge signal is also linked to their ancestral hometown: according to records compiled by the Ministry of the Interior, releasing sky lanterns was an old custom of ancestors from the Huian area in Fujian[^9].
 
-📝 **Curator's Note:** The first meaning of the Pingxi sky lantern 200 years ago was not romance — it was survival. The act of "signaling peace" was later simplified to "prayer," but the underlying emotional connection is the same — concern for the safety of one's family. When people write their wishes today, they write about exams, health, relationships, careers; what the Hu family men wrote in the 1820s was probably something as simple as "we are still here."
+📝 **Curator's Note:** The original meaning of the Pingxi Sky Lantern 200 years ago was not romance, but survival. The act of "signaling safety" was later simplified into "praying for blessings," but the underlying emotional connection remains the same—a concern for the safety of one's family. When modern people write their wishes, they write about academic success, health, relationships, or work; back then, the residents of Shifenliao likely just wanted to say a simple, "We are still here."
 
-In 1988 (ROC year 77), Pingxi held its first public sky lantern event — before that, this was purely a local custom[^9]. In 1998, the name "Pingxi Sky Lantern Festival" was formally proposed. In 2008, it was registered as an intangible cultural asset of New Taipei City[^9].
+In 1988, Pingxi held its first public sky lantern event—before that, it was purely a local custom[^9]. The name "Pingxi Sky Lantern Festival" was officially proposed in 1998. In 2008, it was registered as an intangible cultural heritage of New Taipei City[^9].
 
 ## From "South: Bee Rockets, North: Sky Lanterns" Brand to International Peak
 

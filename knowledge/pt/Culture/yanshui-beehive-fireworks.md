@@ -19,27 +19,20 @@ lastHumanReview: false
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'Culture/鹽水蜂炮.md'
-sourceCommitSha: 'e70aa70f00'
-sourceContentHash: 'sha256:2cedbbfcbfc952b5'
-sourceBodyHash: 'sha256:d7c1a96e25224b11'
-translatedAt: '2026-12-16T05:19:18.029324+00:00'
+sourceCommitSha: '7b3a1fbbb0'
+sourceContentHash: 'sha256:4cdac70013059ed5'
+sourceBodyHash: 'sha256:8abfc1f6218a0351'
+translatedAt: '2026-12-30T07:54:21.540965+00:00'
+patchedBy: 'ollama:gemma4:26b'
 ---
 
-[Imagem: o Yanshui Beehive Fireworks disparando contra a multidão na noite, com participantes usando equipamento de proteção visíveis em primeiro plano. Já incorporado no arquivo Markdown.]
+> **Resumo em 30 segundos:** O Yanshui Beehive Fireworks une a fé no Imperador Guan, o artesanato da "Cidade de Fogos" e as procissões do Festival dos Lanternas na mesma rua. A crença popular de que a tradição surgiu para afastar epidemias é apenas uma camada; hoje, o Beehive Fireworks enfrenta desafios como a preservação das técnicas artesanais, a turistificação, a segurança de aglomerações e a poluição do ar. Portanto, não é apenas um espetáculo de fogos de artifício, nem um ritual antigo que deva ser mantido estático.
 
-_Figura: cena do Yanshui Beehive Fireworks. Fonte da imagem: página de atividades festivas do Escritório do Distrito de Yanshui, Tainan, extraída de materiais oficiais do evento[^5]._
+Em 1885, a crise lendária na região de Yanshui não foi um show de fogos, mas sim o medo deixado pelo cólera e por epidemias prolongadas. Em 27 de junho de 2008, o Yanshui Beehive Fireworks foi registrado como patrimônio folclórico pela Administração de Patrimônio Cultural do Ministério da Cultura. Hoje, nas ruas de Yanshui durante o período do Festival dos Lanternas, a "Cidade de Fogos" ainda é empurrada diante do palanquim divino para que milhares de fogos de artifício sejam disparados simultaneamente ao céu. [^1] [^2]
 
-[Imagem: orientações de segurança e configuração de proteção do castelo de fogos do Yanshui Beehive Fireworks. Já incorporado no arquivo Markdown.]
+Aquela cena é facilmente capturada como um clarão laranja e vermelho: multidões usando capacetes, carregadores empurrando o palanquim em direção às chamas e os fogos do "ninho de abelhas" disparando de todas as direções da estrutura de madeira. Mas o que torna o Yanshui Beehive Fireworks verdadeiramente especial é justamente o fato de não ser apenas um "venham ver os fogos". Para os habitantes de Yanshui, a Cidade de Fogos é uma oferenda ao Imperador Guan (Guandi Ye), as explosões são parte integrante do ritual e as ruas servem como o local de reencontro da sociedade local.
 
-_Figura: castelo de fogos e configuração de proteção. Fonte da imagem: materiais oficiais de divulgação festiva do Escritório do Distrito de Yanshui, Tainan._
-
-> **Visão geral em 30 segundos:** o Yanshui Beehive Fireworks amarra a fé no Imperador Guan, a arte dos castelos de fogos e a procissão do Festival das Lanternas na mesma rua. A origem de expulsão de pestes amplamente aceita localmente é apenas uma camada; o beehive fireworks de hoje ainda precisa lidar com a transmissão da arte dos castelos, a turistificação, a segurança de aglomerações e a poluição do ar; por isso, não é apenas fogos de artifício, nem um ritual antigo que só pode ser preservado inalterado.
-
-Em 1885, a crise na lenda local de Yanshui não era um show de fogos, mas o medo deixado pelo cólera e por epidemias prolongadas. Em 27 de junho de 2008, o Yanshui Beehive Fireworks foi registrado como folclore pelo Bureau de Patrimônio Cultural do Ministério da Cultura. Hoje, nas ruas de Yanshui por ocasião do Festival das Lanternas, os castelos de fogos ainda são empurrados diante da liteira sagrada, fazendo milhares de foguetes dispararem simultaneamente.[^1] [^2]
-
-Aquela cena facilmente vira uma foto toda alaranjada: multidão de capacete, carregadores empurrando a liteira sagrada para dentro do fogo, foguetes saindo da estrutura de madeira em todas as direções. Mas o que torna o Yanshui Beehive Fireworks verdadeiramente especial é justamente não ser "todo mundo vem ver fogos". Para os moradores de Yanshui, o castelo de fogos é uma oferenda ao Senhor Guan, a explosão é parte do ritual, a rua é o lugar onde a sociedade local se reúne novamente.
-
-> **O mais contra-intuitivo no Yanshui Beehive Fireworks: turistas veem poder de fogo, moradores protegem as regras.**
+> **O aspecto mais contraintuitivo do Yanshui Beehive Fireworks: o que os turistas veem é o poder de fogo; o que os residentes protegem são as regras.**
 
 ## O castelo de fogos não é uma estrutura para fogos, é uma arte local concluída temporariamente
 
@@ -81,21 +74,17 @@ Portanto, a posição de observação não é o único problema. Quem pode tocar
 
 Descrever os carregadores apenas como "pessoas corajosas" deixa de fora o mais importante: eles não estão ali para provar à plateia que não têm medo, mas para assumir um papel entre a liteira sagrada e o lugar. Aquela roupa de proteção completa é ao mesmo tempo equipamento de segurança e aparência de identidade ritual.
 
-## Quando a fé local vira grande evento, quem responde para que continue
+## Quando as crenças locais se tornam grandes eventos, quem é responsável por mantê-las?
 
-O Yanshui Beehive Fireworks foi impulsionado como grande evento turístico por volta de 2000, ganhando visibilidade muito maior. Os motivos do registro de patrimônio cultural enfatizam sua localidade, periodicidade e internalização na vida dos moradores. As duas descrições não colidem necessariamente, mas puxam o evento para direções diferentes: o turismo precisa de um clímax observável, o ritual local precisa de uma ordem respeitada.[^1]
+Por volta do ano 2000, o Yanshui Beehive Fireworks foi impulsionado para se tornar um grande evento turístico, ganhando assim uma visibilidade mais ampla. Os motivos para o seu registro como patrimônio cultural enfatizam sua natureza local, a periodicidade das celebrações e a integração com a vida dos residentes. Essas duas descrições não são necessariamente conflitantes, mas podem empurrar o evento em direções diferentes: o turismo exige clímax visuais impactantes, enquanto os rituais locais exigem uma ordem que seja respeitada. [^1]
 
-A segurança pública, por isso, não é nota de rodapé adicionada no fim. Os pontos de orientação do Governo da Cidade de Tainan exigem que o Escritório do Distrito de Yanshui oriente o Templo Wu a solicitar permissão à autoridade competente 30 dias antes do evento, conforme regulamentos de gestão de segurança para grandes aglomerações. Isso significa que o beehive fireworks de hoje deve lidar ao mesmo tempo com divindades, moradores, turistas, bombeiros, trânsito e gestores administrativos.[^4]
+Por isso, a segurança pública não é apenas uma nota de rodapé adicionada ao final do texto. As diretrizes de orientação da Prefeitura de Tainan exigem que o escritório do distrito de Yanshui oriente o templo Wu Miao a solicitar permissão às autoridades competentes 30 dias antes do evento, de acordo com os regulamentos de gestão de segurança para grandes aglomerações. Isso significa que o Beehive Fireworks de hoje deve lidar simultaneamente com divindades, residentes, turistas, bombeiros, trânsito e gestores administrativos. [^4]
 
-O custo ambiental também não pode ser encoberto pelo brilho alaranjado. O resumo de pesquisa da Universidade Nacional Yang Ming Chiao Tung registra que, em horários específicos do beehive fireworks, a concentração média de 5 horas de poeira total no ambiente ao nível do solo foi de 443,9 μg/m³, hidrocarbonetos aromáticos policíclicos particulados de 33,9 ng/m³. A exposição total de poeira de participantes por 3,5 horas foi de 2865,9 μg/m³. São dados de período e amostra específicos daquele estudo, não se devendo inferir diretamente resultados de saúde para todos os anos ou todas as pessoas, mas bastam para mostrar que o "estímulo" também é exposição.[^6]
+O custo ambiental também não pode ser ofuscado pelo brilho das chamas alaranjadas. Um resumo de pesquisa da Universidade Nacional Yang Ming Chiao Tung registrou que, durante períodos específicos do Beehive Fireworks, a concentração média de poeira total no ambiente terrestre durante 5 horas foi de 443,9 μg/m³, com hidrocarbonetos aromáticos policíclicos particulados em 33,9 ng/m³. A exposição total à poeira para participantes durante 3,5 horas de experiência foi de 2865,9 μg/m³. Embora esses dados se refiram a períodos e amostras específicos do estudo e não devam ser usados para inferir diretamente os resultados de saúde de todos os anos ou de todas as pessoas, são suficientes para ilustrar que o "estímulo" é, ao mesmo tempo, uma exposição. [^6]
 
-Outro estudo da Universidade Nacional Cheng Kung analisou a composição dos poluentes atmosféricos liberados pelo beehive fireworks, apontando que íons potássio, íons magnésio e nitratos podem servir como componentes traçadores, e observou que a concentração de material particulado suspenso durante o beehive fireworks é cerca de duas vezes a normal. Relatórios de monitoramento anteriores do Ministério do Meio Ambiente também indicam que os valores horários instantâneos de material particulado nos picos de disparo do beehive fireworks superam em muito a média diária de fundo.[^7] [^8]
+Outro estudo da Universidade Nacional Cheng Kung analisou a composição dos poluentes atmosféricos liberados pelo Beehive Fireworks, indicando que íons de potássio, magnésio e nitrato podem servir como componentes de rastreamento, observando-se que a concentração de material particulado durante o evento é cerca de duas vezes maior do que o normal. Relatórios de monitoramento anteriores do Ministério do Meio Ambiente também apontaram que os valores instantâneos por hora de material particulado durante os picos de disparo do Beehive Fireworks são muito superiores ao nível médio diário de fundo. [^7] [^8]
 
-📝 Nota do curador: **Preservar o folclore não é defender riscos, mas dar às pessoas a capacidade de, sabendo o custo, decidirem como levá-lo adiante.**
-
-[Imagem: castelo principal do Yanshui Beehive Fireworks disparando à noite. Já incorporado no arquivo Markdown.]
-
-_Figura: cena de disparo do castelo principal. Fonte da imagem: materiais oficiais do evento Yanshui Beehive Fireworks do Governo da Cidade de Tainan._
+📝 Nota do Curador: **Preservar o folclore não é defender riscos, mas sim capacitar as pessoas para que, mesmo conhecendo os custos, elas possam decidir como continuar a tradição.**
 
 ## O que os moradores de Yanshui querem preservar, talvez não seja só aquela noite
 

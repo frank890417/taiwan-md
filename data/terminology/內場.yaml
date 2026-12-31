@@ -1,0 +1,31 @@
+id: 內場
+category: media
+fork_type: C
+auto_convert: false
+display:
+  taiwan: 搖滾區（站席）/ 特區（座席）
+  china: 內場
+english: floor seats / standing floor area
+etymology:
+  origin: 中國售票系統把演唱會票區分成內場與看台，內場是舞台正前方的地面區，看台是環繞的固定座椅。
+  taiwan_path: 台灣票面原本站席叫搖滾區、座席叫特區，場館文件與售票頁都這樣寫。
+  china_path: 中國大麥等售票體系的內場、看台分法，經 K-pop 與中國巡演粉絲討論進到台灣，台灣媒體預測票價已直接寫內場座位區。
+  fork_point: '~2010s'
+  fork_cause: 中國售票票區名經粉絲文化擴散，台灣原本用搖滾區與特區。
+usage:
+  example: 搖滾區的票最難搶，站整晚也甘願。
+  note: 這條只講演唱會票區義。台灣場館講內場指場地內部平面是字面義，跟票區名不同。
+  taiwan_formal: false
+  taiwan_casual: false
+status: shifting
+notes: |
+  觀察詞：2026-12-28 Taiwan.md 耳返篇 Threads 留言有人提搖滾區變內場，是去餐廳還是去演唱會。
+  誠信標註：依據是中國售票分區與台灣票面對照，不是辭典定性。
+  反方意見：內場、看台一組對照很直觀，跨國追星溝通方便。詞庫收的是台灣原本怎麼說，不是要禁止誰講話。
+sources:
+  - https://www.threads.net/t/Dhg-h4IEb96（2026-12-28 耳返篇留言指認內場）
+  - https://www.hk01.com/%E7%9C%BE%E6%A8%82%E8%BF%B7/60378134/%E6%9E%97%E5%AE%A5%E5%98%89%E6%BC%94%E5%94%B1%E6%9C%832026%E6%B7%B1%E5%9C%B3-%E9%96%80%E7%A5%A8%E6%94%BB%E7%95%A5-%E8%B3%BC%E7%A5%A8%E9%80%A3%E7%B5%90-%E5%BA%A7%E4%BD%8D%E8%A1%A8（中國售票用例：內場與看台分價）
+  - https://yololab.net/archives/taipei-music-center-concert-guide（台灣對照：北流 1F 叫搖滾區）
+  - https://www.popdaily.com.tw/forum/korea/1589956（台灣已被滲透用例：媒體寫內場座位區）
+added: '2026-12-29'
+updated: '2026-12-30'

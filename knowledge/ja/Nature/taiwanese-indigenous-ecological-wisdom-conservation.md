@@ -201,4 +201,4 @@ translatedAt: '2026-12-09T01:42:35.405124+00:00'
 
 ---
 
-_関連記事：[台湾原住民族の歴史と正名運動](/ja/history/indigenous-peoples-history-and-renaming/) · [台湾原住民族の土地正義と伝統的領域](/ja/society/indigenous-land-rights/) · [台湾原住民族16族の文化地図](/ja/culture/taiwan-indigenous-16-peoples-cultural-map/) · [台湾原住民の言語復興運動](/ja/culture/indigenous-language-revitalization/) · [台湾原住民の食文化](/ja/food/taiwan-indigenous-food-culture/) · [台湾原住民の現代アート](/ja/art/indigenous-contemporary-art/)_
+_関連記事：[台湾原住民族の歴史と正名運動](/ja/history/indigenous-peoples-history-and-naming-movement/) · [台湾原住民族の土地正義と伝統的領域](/ja/society/indigenous-land-justice-and-traditional-territories/) · [台湾原住民族16族の文化地図](/ja/culture/indigenous-peoples-16-tribes-cultural-map/) · [台湾原住民の言語復興運動](/ja/culture/indigenous-language-revitalization-movement/) · [台湾原住民の食文化](/ja/food/taiwan-indigenous-foodways/) · [台湾原住民の現代アート](/ja/art/contemporary-indigenous-art-taiwan/)_

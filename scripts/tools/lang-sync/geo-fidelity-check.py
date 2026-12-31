@@ -48,20 +48,20 @@ MARKERS = [
         # Universität")；84 篇既有 de 語料實測 11 檔使用「Peking」，此前完全
         # 沒被本檢查看見（regex 只認 Beijing）。
         "target": re.compile(
-            r"\bBắc Kinh\b|\bBeijing\b|\bPequim\b|\bPeking\b|बीजिंग|بكين|Пекин|北京", re.I
+            r"\bBắc Kinh\b|\bBeijing\b|\bPequim\b|\bPeking\b|बीजिंग|بكين|Пекин|ปักกิ่ง|北京", re.I
         ),
         # 譯文行本身是 Beijing/Peking opera（京劇）語境 → 該行合法（Tiananmen「Thiên An
         # Môn」等本就不被 target 命中，不需豁免）。de: Pekingoper/Peking-Oper（德文
         # 「歌劇」是 Oper 不含字尾 a，"opera" 抓不到，需另加）。
         "line_exempt": re.compile(
-            r"opera|ópera|ôpêra|kinh kịch|ओपेरा|أوبرا|опера|Pekingoper|Peking-Oper|京剧|京劇|京戲", re.I
+            r"opera|ópera|ôpêra|kinh kịch|ओपेरा|أوبرا|опера|Pekingoper|Peking-Oper|งิ้ว|京剧|京劇|京戲", re.I
         ),
     },
     {
         "name": "Shanghai 上海",
         "zh_terms": ["上海"],
         "target": re.compile(
-            r"\bThượng Hải\b|\bShanghai\b|\bXangai\b|शंघाई|شنغهاي|Шанхай|上海", re.I
+            r"\bThượng Hải\b|\bShanghai\b|\bXangai\b|शंघाई|شنغهاي|Шанхай|เซี่ยงไฮ้|上海", re.I
         ),
     },
     {
@@ -77,7 +77,7 @@ MARKERS = [
         # 實測 9 檔用 Festland／Festlandchina／vom Festland 等變形，此前無 target 覆蓋）
         "target": re.compile(
             r"Trung Quốc đại lục|Tiongkok daratan|China continental|"
-            r"चीन की मुख्य भूमि|الصين القارية|материковый Китай|Festland|"
+            r"चीन की मुख्य भूमि|الصين القارية|материковый Китай|Festland|จีนแผ่นดินใหญ่|"
             r"中國大陸|中国大陆",
             re.I,
         ),

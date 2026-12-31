@@ -24,10 +24,11 @@ imageCredit: '台灣人工智慧學校官方'
 imageLicense: 'Fair use editorial commentary on AIA founder portrait'
 imageSource: 'https://aiacademy.tw/swc/'
 translatedFrom: 'Technology/台灣人工智慧學校.md'
-sourceCommitSha: '072283df36'
-sourceContentHash: 'sha256:1921113ac2ad17ec'
-sourceBodyHash: 'sha256:bdeff04caa42531e'
-translatedAt: '2026-12-12T14:25:42.224447+00:00'
+sourceCommitSha: '10179c6a3a'
+sourceContentHash: 'sha256:b6f26bac64779f26'
+sourceBodyHash: 'sha256:67f72d10d39bdd7a'
+translatedAt: '2026-12-28T06:50:09.058055+00:00'
+patchedBy: 'ollama:gemma4:26b'
 ---
 
 # Escuela de Inteligencia Artificial de Taiwán: La llamada que quedó sin terminar y diez mil ingenieros de IA
@@ -91,33 +92,33 @@ En la Conferencia Anual de Inteligencia Artificial de 2017, el director Liao Chu
 
 Desde la frase dicha a su esposa en medio de la noche hasta el anuncio público del director, pasó aproximadamente cuatro años.
 
-## 16 mil millones en cinco años, frente a los 180 millones de seis empresas
+## 16.000 millones en cinco años frente a los 180 millones de seis empresas
 
-En agosto de 2017, el ministro de Ciencia y Tecnología, Chen Liang-chi, anunció la "Gran Estrategia Nacional de IA" en una conferencia de prensa, planeando invertir aproximadamente **NT$16 mil millones** en cinco años para formar talento en IA [^13].
+En agosto de 2017, el ministro del Ministerio de Ciencia y Tecnología, Chen Liang-chi, presentó ante el Executive Yuan una estrategia de investigación en IA impulsada por la mentalidad de «gran estrategia para un país pequeño»[^47]. El plan preveía una inversión de **aproximadamente NT$16.000 millones** en cinco años para cultivar talento en IA y establecer un entorno de investigación: NT$5.000 millones para construir plataformas de I+D en IA (servidores), NT$5.000 millones para establecer centros de investigación de innovación en IA, NT$2.000 millones para una base de innovación en robótica inteligente y NT$4.000 millones para el programa «Shooting for the Moon» de semiconductores[^13].
 
-Esta es la estrategia nacional de IA de Taiwán desde la perspectiva del **gobierno**.
+Esta es la **versión gubernamental** de la estrategia nacional de IA de Taiwán.
 
-Al mismo tiempo, Chen Sheng-wei llevó el plan de la Escuela de Inteligencia Artificial de Taiwán a diferentes direcciones: contactó a TSMC, Chemico, EverMedia, Yilong Electronics, MediaTek y AUO [^6].
+En ese mismo periodo, Chen Sheng-wei recorrió un camino distinto con el plan de la Escuela de Inteligencia Artificial de Taiwán: buscó a Formosa Plastics, Chimei, Inventec, YIT, MediaTek y AUO[^6].
 
-Seis empresas invirtieron NT$30 millones cada una.
+Seis empresas, cada una aportando NT$30 millones.
 
-El monto total fue de **NT$180 millones** [^6].
+Monto total: **NT$180 millones**[^6].
 
-Esta es la estrategia de talento en IA de Taiwán desde la perspectiva del **sector privado**.
+Esta es la **versión civil** de la estrategia de talento en IA de Taiwán.
 
-La tensión al poner ambos números uno al lado del otro supera con creces los números mismos. La proporción entre NT$180 millones y NT$16 mil millones es de una novena parte.
+La tensión que surge al comparar ambas cifras supera con creces los números en sí mismos. La proporción entre 180 millones y 16.000 millones es de aproximadamente uno a noventa.
 
-Pero las velocidades de ejecución de ambas estrategias son marcadamente diferentes. Para saber qué hizo el plan gubernamental, la "Gran Estrategia Nacional de IA", durante esos cinco años, hay que revisar los informes anuales del gobierno. La versión privada, AIA, comenzó en enero de 2018 con 530 estudiantes [^3].
+Sin embargo, la velocidad de ejecución de ambas estrategias fue radicalmente distinta. Para saber qué hizo la versión gubernamental del plan de cinco años de la «Gran estrategia de IA para un país pequeño», habría que revisar los informes anuales del gobierno para conocer cada caso concreto. En cambio, esta versión civil, la AIA, comenzó sus clases el 27 de enero de 2018 con 530 estudiantes en su primera promoción[^3].
 
-Desde el anuncio hasta el inicio, **menos de medio año**.
+Desde el anuncio hasta el inicio de las clases, pasaron **menos de seis meses**.
 
 > 📝 **Nota del curador**
 >
-> Un fenómeno puede leerse de dos maneras. Primera: la ineficacia gubernamental y la autogestión privada; la velocidad de mejora industrial de Taiwán siempre ha estado impulsada por la ansiedad. Segunda: el académico Chen Sheng-wei pensó durante cuatro años a partir del problema que surgió en medio de la noche en 2013 antes de actuar, por lo que la rápida puesta en marcha no es una agilidad innata del sector privado, sino el resultado de haber pensado durante mucho tiempo.
+> Un fenómeno puede leerse de dos maneras. Primera: el gobierno es ineficiente y la sociedad civil debe salvarse a sí misma; la velocidad de actualización industrial en Taiwán siempre ha sido impulsada por la ansiedad. Segunda: este académico, Chen Sheng-wei, reflexionó durante cuatro años desde aquel problema en mitad de la noche de 2013 antes de ponerse manos a la obra; por tanto, la rapidez del inicio de clases no se debe a una agilidad innata del sector civil, sino a que ya lo había pensado durante suficiente tiempo.
 >
-> Ambas lecturas son válidas. Pero solo al entrelazarlas se obtiene la imagen completa: la fractura institucional es el telón de fondo, y la asunción de responsabilidades por parte de individuos es el primer plano.
+> Ambas lecturas son válidas. Pero solo cuando se entrelazan forman el cuadro completo: la brecha institucional es el trasfondo (_backdrop_), y el coste de que un individuo asuma la responsabilidad es el primer plano.
 
-Después de que terminara la conferencia de prensa de Chen Liang-chi y se imprimiera el plan gubernamental, Chen Sheng-wei llamó a las empresas. Los dueños de las empresas le preguntaron qué nivel de compromiso debían firmar, qué contratos debían firmar y qué retorno esperaban. Él estableció condiciones directas: **la empresa no poseía la escuela, ni a los estudiantes, ni los datos. La escuela era una fundación legal, y los estudiantes eran libres después de graduarse.**
+Una vez terminada la rueda de prensa de Chen Liang-chi y tras imprimirse los documentos del plan gubernamental, Chen Sheng-wei llamó a las empresas. Los dueños de las compañías le preguntaron qué nivel de compromiso debía redactar, qué contrato debían firmar y qué retorno esperarían ver. Sus condiciones fueron directas: **las empresas no poseen la escuela, no poseen a los alumnos ni poseen los datos. La escuela es una entidad jurídica con forma de fundación y los alumnos tienen libertad de movimiento tras graduarse.**
 
 Las seis empresas aceptaron estas condiciones.
 
@@ -280,24 +281,24 @@ De 2018 a 2026, AIA tuvo ocho años. Chen Sheng-wei solo estuvo durante los tres
 
 Nadie escuchó la idea completa durante aquella llamada del 27 de marzo de 2020.
 
-Dos días después, Chen Sheng-wei sufrió una caída. Trece días después, falleció. La clase gratuita de programación para todo el mundo que quería impartir nunca llegó a realizarse.
+Dos días después, Chen Sheng-wei sufrió una caída. Trece días después, falleció. La clase gratuita de programación para todo el mundo que quería abrir nunca llegó a realizarse.
 
-Sin embargo, en mayo de 2024, el número de alumnos de AIA superó las diez mil personas. En la rueda de prensa, Cai Ming-shun ya no tuvo necesidad de mencionar esa frase que Chen Sheng-wei siempre repetía: «Si quieres que el mundo vea a Taiwán, piensa en la IA». En los últimos seis años, esa frase ha quedado grabada en los currículos de miles de ingenieros dentro del sector tecnológico de Taiwán.
+Sin embargo, en mayo de 2024, el número de alumnos de la AIA superó los diez mil. En la rueda de prensa, Cai Ming-shun ya no necesitó mencionar esa frase que Chen Sheng-wei siempre repetía: «Si quieres que el mundo vea a Taiwán, piensa en la IA». En los últimos seis años, esa frase ha quedado grabada en los currículos de miles de ingenieros dentro del sector tecnológico de Taiwán.
 
-AIA ha evolucionado desde un campamento intensivo de tiempo completo de 12 semanas por NT$48,000, hasta cursos cortos de LLM de 3 días y 21 horas por NT$17,000. Desde la formación de líderes técnicos hasta la democratización industrial; de ser una escuela a convertirse en una línea de producción de talento.
+La AIA pasó de un campamento intensivo de jornada completa de 12 semanas por NT$48,000 a un curso corto de LLM de 3 días y 21 horas por NT$17,000. De formar líderes técnicos a la democratización industrial. De ser una escuela a convertirse en una línea de producción de talento.
 
-La «clase gratuita de programación para todo el mundo» que Chen Sheng-wei deseaba no se llegó a hacer. Pero la otra cosa que buscaba —«que nadie se quede atrás por no encontrar talento en IA»— está ya a medio camino.
+La «clase gratuita de programación para todo el mundo» que Chen Sheng-wei deseaba no se llegó a hacer. Pero la otra cosa que quería —«que nadie se quede atrás por no encontrar talento en IA»— está ya a medio camino.
 
-Aquella llamada interrumpida dejó tras de sí un propósito inconcluso y a diez mil personas que alguna vez ocuparon un aula de AIA.
+Aquella llamada interrumpida dejó tras de sí un propósito inconcluso y a diez mil personas que alguna vez ocuparon un aula de la AIA.
 
 ---
 
 **Lecturas adicionales**:
 
-- [El auge de la nación isla de la IA: el marco de políticas de la inteligencia artificial en Taiwán](/es/technology/ai-development-in-taiwan) — Una visión panorámica del marco de políticas de IA en Taiwán, su despliegue industrial, los cinco campos estratégicos y la cooperación internacional.
-- [El día a día de la IA en Taiwán](/es/technology/taiwan-ai-in-daily-life) — La implementación práctica de la IA en escenarios cotidianos como tiendas de conveniencia, hospitales, campos agrícolas y aulas en Taiwán.
-- [La industria de los semiconductores](/es/technology/taiwan-semiconductor-industry) — Cómo los ingenieros de IA formados por AIA durante ocho años se integran en la cadena de valor de las TIC de esta potencia de los semiconductores.
-- [Por qué Taiwán necesita su propia base de conocimientos](/es/about/why-taiwan-needs-its-own-knowledge-base) — El director administrativo Cai Ming-shun afirma que la proporción de datos locales de Taiwán en el mundo digital es inferior al 0,1%; este artículo cuantifica esa brecha y analiza quién debería documentar estas versiones.
+- [La política de IA en Taiwán: los instrumentos llegan primero, las leyes ocho años después](/es/technology/ai-development-in-taiwan) — El lado gubernamental: capacidad de cómputo pública, los objetivos de talento de las dos fases del Plan de Acción de IA y la Ley Básica de Inteligencia Artificial que se espera sea aprobada a finales de 2025.
+- [El día a día de la IA en Taiwán](/es/technology/taiwan-ai-in-daily-life) — La implementación práctica de la IA en escenarios cotidianos de Taiwán, como tiendas de conveniencia, hospitales, campos agrícolas y aulas.
+- [La industria de los semiconductores](/es/technology/taiwan-semiconductor-industry) — Cómo los ingenieros de IA formados por la AIA durante ocho años se integran en la cadena de valor de las TIC de esta potencia de los semiconductores.
+- [Por qué Taiwán necesita su propia base de conocimientos](/es/about/why-taiwan-needs-its-own-knowledge-base) — El director administrativo Cai Ming-shun afirma que la proporción de datos locales de Taiwán en el mundo digital es inferior al 0,1%; este artículo cuantifica esa brecha y analiza quién debería documentar las versiones.
 
 ## Fuente de las imágenes
 
@@ -311,78 +312,80 @@ Este artículo utiliza 3 imágenes con licencia abierta, todas cacheadas en `pub
 
 ## Referencias
 
-[^1]: [Wikipedia: Chen Sheng-wei](https://zh.wikipedia.org/zh-tw/陳昇瑋) — Punto de partida para un artículo biográfico integrado, que contiene hechos básicos como su año de nacimiento en 1976 y la fecha de fallecimiento el 11/04/2020.
+[^1]: [Wikipedia: Chen Sheng-wei](https://zh.wikipedia.org/zh-tw/陳昇瑋) — Entrada biográfica integral que sirve como punto de partida para hechos básicos, incluyendo su año de nacimiento (1976), formación académica y profesional, y fecha de fallecimiento (11-04-2020).
 
-[^2]: [Associated Press: Fallece Chen Sheng-wei, director ejecutivo de la Escuela de Inteligencia Artificial de Taiwán](https://www.cna.com.tw/news/firstnews/202004135005.aspx) — Reporte fúnebre de la Associated Press del 13 de abril de 2020, que incluye detalles del fallecimiento (caída en silla de ruedas, desmayo durante el viaje a casa y muerte).
+[^2]: [CNA: Fallece Chen Sheng-wei, CEO de la Academia de Inteligencia Artificial de Taiwán](https://www.cna.com.tw/news/firstnews/202004135005.aspx) — Reporte de obituario de la Central News Agency del 13 de abril de 2020, que incluye detalles sobre su fallecimiento (caída en patines, pérdida del conocimiento mientras conducía a casa y posterior fallecimiento tras ser trasladado al hospital).
 
-[^3]: [iThome: La Escuela de Inteligencia Artificial de Taiwán abre hoy; 530 estudiantes asisten al entrenamiento intensivo de cuatro meses](https://www.ithome.com.tw/news/120906) — Reporte de iThome del 27 de enero de 2018, que incluye detalles de la ceremonia de apertura, el número de inscritos (530) y la estructura del primer grupo.
+[^3]: [iThome: La Academia de Inteligencia Artificial de Taiwán abre sus puertas hoy; 530 alumnos de la primera promoción asisten para recibir un entrenamiento intensivo de cuatro meses](https://www.ithome.com.tw/news/120906) — Reporte de iThome del 27 de enero de 2018, que incluye detalles sobre la ceremonia de apertura, el número de admitidos (530) y la estructura de la primera cohorte.
 
-[^4]: [AIA: Folleto de reclutamiento para el primer curso de capacitación de líderes técnicos](https://aiacademy.tw/admission-tech-tp1/) — Página oficial de reclutamiento de la Escuela de Inteligencia Artificial de Taiwán, que incluye detalles del curso como la matrícula de NT$48,000, 12 semanas a tiempo completo y 5 exámenes de ingreso.
+[^4]: [AIA: Folleto de inscripción para la primera promoción del Programa de Formación de Líderes Tecnológicos](https://aiacademy.tw/admission-tech-tp1/) — Página oficial de inscripción de la Academia de Inteligencia Artificial de Taiwán, que incluye detalles del curso como el costo de NT$48,000, 12 semanas a tiempo completo y un examen de ingreso de 5 materias.
 
-[^5]: [AIA: Folleto de reclutamiento para el primer curso de capacitación de gerentes durante el fin de semana](https://aiacademy.tw/admission-mgr-tp1/) — Página oficial de reclutamiento de la Escuela de Inteligencia Artificial de Taiwán, que incluye detalles del curso como la matrícula de NT$36,000, tiempo completo cada sábado y 470 inscritos con 320 admitidos.
+[^5]: [AIA: Folleto de inscripción para la primera promoción del Seminario de Fin de Semana para Gerentes](https://aiacademy.tw/admission-mgr-tp1/) — Página oficial de inscripción de la Academia de Inteligencia Artificial de Taiwán, que incluye detalles del curso como el costo de NT$36,000, todos los sábados a tiempo completo, y una cifra de 470 solicitantes con 320 admitidos.
 
-[^6]: [Página en inglés de la Escuela de Inteligencia Artificial de Taiwán](https://en.aiacademy.tw/about/) — Página oficial en inglés de AIA que incluye una lista de seis empresas patrocinadoras (TSMC, Chemico, EverMedia, Yilong Electronics, MediaTek, AUO) y el trasfondo de la fundación.
+[^6]: [Página 'About' en inglés de la Academia de Inteligencia Artificial de Taiwán](https://en.aiacademy.tw/about/) — Página oficial de introducción en inglés de la AIA, que incluye la lista de las seis empresas patrocinadoras (Formosa Plastics, Chimei, Inventec, YIT, MediaTek y AUO) y el trasfondo de su fundación.
 
-[^7]: [Ciudad del Futuro: ¿La IA es un salvavidas? Se funda la Escuela de Inteligencia Artificial de Taiwán con una inversión conjunta de seis empresas por 180 millones de dólares](https://futurecity.cw.com.tw/article/3368) — Reportaje en profundidad de Ciudad del Futuro del 2018, que incluye entrevistas con Kong Xiang, el caso de Hongyuan Industry y visitas a diez fábricas.
+[^7]: [天下未來城市: ¿La inteligencia artificial es la salvación? Seis empresas invierten NT$180 millones para fundar la Academia de Inteligencia Artificial de Taiwán](https://futurecity.cw.com.tw/article/3368) — Reporte profundo de天下未來城市 en 2018, que incluye una entrevista con Kung Hsiang-chung, el caso de Hung Yuan Industrial y el proceso de visitas a diez fábricas.
 
-[^8]: [Wikipedia: Chen Sheng-wei (párrafo adicional)](https://zh.wikipedia.org/zh-tw/陳昇瑋) — Mismo [^1], añadiendo registros sobre la Conferencia Anual de Ciencia de Datos de Taiwán en 2014 (con hasta 1,800 personas) y la fundación de la Asociación de Ciencia de Datos de Taiwán en 2016.
+[^8]: [Wikipedia: Chen Sheng-wei (párrafo complementario)](https://zh.wikipedia.org/zh-tw/陳昇瑋) — Igual que [^1], añade registros sobre la Conferencia de Ciencia de Datos de Taiwán de 2014 (con hasta 1,800 asistentes) y la fundación de la Asociación de Ciencia de Datos de Taiwán en 2016.
 
-[^9]: [United News Network: Huang Nan-zhou rinde homenaje a Chen Sheng-wei](https://udn.com/news/story/7239/4488787) — Artículo dedicado del gerente general de Yushan, Huang Nan-zhou, en abril de 2020, que incluye información sobre el cargo de Chen Sheng-wei como director tecnológico y líder del equipo de Big Data de CRV en 2018 (con una escala de 80 personas).
+[^9]: [UDN: Huang Nan-chou rinde homenaje a Chen Sheng-wei](https://udn.com/news/story/7239/4488787) — Artículo conmemorativo escrito por el gerente general de E.SUN Financial, Huang Nan-chou, en abril de 2020; incluye información sobre el nombramiento de Chen como CTO de E.SUN Financial y E.SUN Bank en 2018, y el tamaño del equipo de Big Data de CRV (80 personas).
 
-[^10]: [Books.com: La inteligencia artificial en Taiwán — Oportunidades y desafíos de la transformación industrial](https://www.books.com.tw/products/0010821934) — Escrito por Chen Sheng-wei y Wen Yi-ling, publicado por Asia Times el 3 de julio de 2019, un manifiesto escrito de la filosofía AIA.
+[^10]: [Books.com.tw: Inteligencia Artificial en Taiwán — Oportunidades y desafíos para la transformación industrial](https://www.books.com.tw/products/0010821934) — Escrito por Chen Sheng-wei y Wen Yi-ling, publicado por Commonwealth Magazine Publishing Group el 3 de julio de 2019; es el manifiesto escrito de la filosofía de la AIA.
 
-[^11]: [Canopi Canopy: ¿Cómo 'resolver sus propios problemas' la escuela de inteligencia artificial?](https://canopi.tw/tech-and-data/ai-academy/) — Entrevista en profundidad con Cai Ming-shun y Hou Yi-xiu en Canopi Life Magazine en 2024, que incluye datos recientes como más de 10,000 exalumnos en mayo de 2024 y más de 2,000 empresas colaboradoras.
+[^11]: [Canopi: ¿Cómo la Academia de Inteligencia Artificial logra que 'cada uno resuelva sus propios problemas'?](https://canopi.tw/tech-and-data/ai-academy/) — Entrevista profunda en la revista Canopi (2024) con Tsai Ming-shun y Hou Yi-hsiu, que incluye datos actualizados a mayo de 2024: más de 10,000 exalumnos y más de 2,000 empresas colaboradoras.
 
-[^12]: [AIA Anuncio: Reestructuración del fondo](https://aiacademy.tw/news-20200831/) — Anuncio oficial de AIA del 31 de agosto de 2020, que registra la reorganización corporativa después del fallecimiento de Chen Sheng-wei, con Cai Ming-shun como director ejecutivo interino y Liao Hongyuan como director ejecutivo interino del fondo.
+[^12]: [Anuncio de AIA: Reajuste de la estructura de la fundación](https://aiacademy.tw/news-20200831/) — Anuncio oficial de la AIA del 31 de agosto de 2020, que registra la reorganización de la estructura legal tras el fallecimiento de Chen Sheng-wei, con Tsai Ming-shun como director ejecutivo interino y Liao Hung-yuan como director de la fundación interino.
 
-[^13]: [Sitio web global del Executive Yuan: Estrategia nacional de IA](https://www.ey.gov.tw/Page/5A8A0CB5B41DA11E/50a08776-e33a-4be2-a07c-a6e523f5031b) — Página oficial de políticas del Executive Yuan donde el ministro de Ciencia y Tecnología, Chen Liang-ji, anunció el plan estratégico quinquenal de IA de Taiwán en agosto de 2017, incluyendo la escala presupuestaria y la estructura política.
+[^13]: [Sitio web oficial del Ejecutivo: Estrategia de un pequeño país para la IA](https://www.ey.gov.tw/Page/5A8A0CB5B41DA11E/50a08776-e33a-4be2-a07c-a6e523f5031b) — Página oficial de anuncios de políticas del Yuan Ejecutivo, publicada el 16 de octubre de 2018; detalla el objetivo de aproximadamente NT$16,000 millones en cinco años para la 'Estrategia de un pequeño país para la IA' y el presupuesto para sus cinco estrategias.
 
-[^14]: [TechNews: Próxima graduación del primer grupo de la Escuela de Inteligencia Artificial de Taiwán](https://technews.tw/2018/04/25/aiacademy-firdt-graduation-ceremony/) — Reporte de TechNews del 25 de abril de 2018, que incluye detalles de la preparación de la ceremonia de graduación y los resultados de la encuesta a los exalumnos del primer grupo (72% regresaron a su empresa, 15% buscaron un nuevo trabajo, 4% emprendieron).
+[^14]: [TechNews: La ceremonia de graduación de la primera promoción de la Academia de Inteligencia Artificial de Taiwán se aproxima](https://technews.tw/2018/04/25/aiacademy-firdt-graduation-ceremony/) — Reporte de TechNews del 25 de abril de 2018, que incluye detalles sobre la preparación de la ceremonia y los resultados de la encuesta a los primeros graduados (72% regresó a su empresa original, 15% buscó un nuevo empleo, 4% emprendió).
 
-[^15]: [Taipei Times: Graduados del primer lote de la Academia de IA](https://www.taipeitimes.com/News/taiwan/archives/2018/04/29/2003692197) — Reporte en inglés del Taipei Times del 29 de abril de 2018 sobre la ceremonia de graduación del primer grupo, que describe a empresas como MediaTek, AUO, EverMedia, Chunghwa Telecom y Cathay Bank asistiendo para reclutar.
+[^15]: [Taipei Times: First batch of AI Academy graduates](https://www.taipeitimes.com/News/taiwan/archives/2018/04/29/2003692197) — Reporte en inglés de Taipei Times del 29 de abril de 2018 sobre la ceremonia de graduación de la primera promoción, mencionando la presencia de empresas como MediaTek, AUO, Inventec, Chunghwa Telecom y Cathay Financial para reclutamiento.
 
-[^16]: [AIA: Folleto de reclutamiento del curso básico de implementación de modelos de lenguaje grandes](https://aiacademy.tw/admission-llma-tp/) — Página de reclutamiento para el curso básico LLM-A de la Escuela de Inteligencia Artificial de Taiwán en 2024, que incluye 3 días y 21 horas, una matrícula de NT$17,000 y contenido del curso (Gemini, ChatGPT, Ollama, Make, NotebookLM, Gamma, Suno, Line API).
+[^16]: [AIA: Folleto de inscripción para el curso básico de Implementación de Modelos de Lenguaje Extensos (LLM)](https://aiacademy.tw/admission-llma-tp/) — Página de inscripción de 2024 para el nivel básico LLM-A de la Academia de Inteligencia Artificial de Taiwán, que incluye 21 horas en 3 días, un costo de NT$17,000 y contenido del curso (Gemini, ChatGPT, Ollama, Make, NotebookLM, Gamma, Suno, Line API).
 
-[^17]: [AIA: Lanzamiento de la conferencia conmemorativa de Chen Shengwei el 08/10](https://aiacademy.tw/sw1008/) — Página oficial del evento de lanzamiento de la conferencia conmemorativa de Chen Shengwei en la Escuela de Inteligencia Artificial de Taiwán el 8 de octubre de 2021, que incluye discursos de He Jiazhen, Liao Hongyuan y Jian Lifeng y el tema de la primera charla.
+[^17]: [AIA: Se lanza la Conferencia Conmemorativa Chen Sheng-wei el 08/10](https://aiacademy.tw/sw1008/) — Página oficial de la ceremonia de lanzamiento de la conferencia conmemorativa de Chen Sheng-wei en la Academia de Inteligencia Artificial de Taiwán el 8 de octubre de 2021, que incluye discursos de He Chia-chen, Liao Hung-yuan y Chien Li-feng, así como el tema de la primera conferencia.
 
-[^18]: [AIA: Página de presentación personal del CEO Chen Shengwei](https://aiacademy.tw/swc/) — Página oficial de presentación de la Escuela de Inteligencia Artificial de Taiwán, que incluye su experiencia (CSU Tsinghua → PhD en Ingeniería Eléctrica en NTU → Investigador Asistente en IAC 2006-08 → Investigador Asociado 2011-01 → Investigador Titular 2015-03), más de 130 publicaciones y récords de premios.
+[^18]: [AIA: Página de perfil personal del CEO Chen Sheng-wei](https://aiacademy.tw/swc/) — Página oficial de presentación de la Academia de Inteligencia Artificial de Taiwán, que incluye su trayectoria académica (Ingeniería Informática en NCKU → Doctorado en Ingeniería Eléctrica en NTU → Investigador asistente en Academia Sinica 2006-08 → Investigador asociado 2011-01 → Investigador principal 2015-03), más de 130 publicaciones y registros de premios.
 
-[^19]: [AIA Conferencia Anual de Inteligencia Artificial en Taiwán 2024](https://aia.oen.tw/events/2kCHARAQm2ILhBKNrecvRZO2t8l) — Página del evento oficial de la Conferencia Anual de Inteligencia Artificial en Taiwán, celebrada en el IAC los días 27 y 28 de septiembre de 2024, que continúa la línea de la Conferencia de Ciencia de Datos de Taiwán fundada por Chen Shengwei en 2014.
+[^19]: [AIA: Conferencia Anual de Inteligencia Artificial de Taiwán 2024](https://aia.oen.tw/events/2kCHARAQm2ILhBKNrecvRZO2t8l) — Página oficial del evento de la Conferencia Anual de IA de Taiwán celebrada por la AIA en la Academia Sinica los días 27 y 28 de septiembre de 2024, continuando el legado de la Conferencia de Ciencia de Datos de Taiwán fundada por Chen Sheng-wei en 2014.
 
-[^20]: [AIA: Cai Ming-shun recibe el premio Manager 100MVP del año 2025](https://aiacademy.tw/2025-100mvp/) — Anuncio de la Escuela de Inteligencia Artificial de Taiwán en 2025 sobre que Cai Ming-shun recibió el premio 'Manager 100MVP' de la 18ª edición de _Manager Magazine_, incluyendo su trayectoria en SAP / Oracle / Teradata.
+[^20]: [AIA: Tsai Ming-shun es reconocido como uno de los '100 MVP Managers' de 2025](https://aiacademy.tw/2025-100mvp/) — Anuncio de la Academia de Inteligencia Artificial de Taiwán en 2025 sobre el reconocimiento de Tsai Ming-shun por parte de la revista 'Manager', incluyendo su trayectoria profesional en SAP, Oracle y Teradata.
 
-[^24]: [Asia Times: El impulsor de la IA de Taiwán, atado a un destino —dos días antes de su muerte dijo con cautela que quería hacer algo](https://www.cw.com.tw/article/5099846) — Reportaje conmemorativo de Asia Times en 2020, que registra los detalles de la llamada de Chen Shengwei al editor jefe de Asia Times dos días antes de su fallecimiento (el 27 de marzo) diciendo 'quiero hacer algo' (el título y el resumen del contenido se pueden obtener de resultados de búsqueda públicos; parte del texto está detrás de un muro de pago).
+[^24]: [Commonwealth Magazine: El impulsor de la IA que se preocupa por Taiwán — Dos días antes de su accidente, dijo con cautela que quería hacer algo](https://www.cw.com.tw/article/5099846) — Reporte especial conmemorativo de Commonwealth Magazine en 2020; registra los detalles de la llamada telefónica que Chen Sheng-wei hizo al editor jefe de Commonwealth el 27 de marzo (dos días antes de su fallecimiento) diciendo que 'quería hacer algo' (el título y resumen pueden obtenerse mediante búsqueda pública, el texto completo puede requerir suscripción).
 
-[^A2]: [Associated Press: Chen Shengwei impulsó la transformación industrial con IA](https://www.cna.com.tw/news/ait/202004130368.aspx) — Reportaje conmemorativo de Associated Press del 13 de abril de 2020, que cita la frase autorizada de Chen Shengwei en su libro _Inteligencia Artificial en Taiwán_: 'Los datos son el petróleo de la nueva era; la IA es la electricidad de la nueva era.'
+[^A2]: [CNA: Chen Sheng-wei impulsa la transformación industrial mediante la IA](https://www.cna.com.tw/news/ait/202004130368.aspx) — Especial conmemorativo de la Central News Agency del 13 de abril de 2020, que cita como fuente autorizada la frase célebre de Chen Sheng-wei en su libro 'Inteligencia Artificial en Taiwán': 'Los datos son el petróleo de la nueva era; la IA es la electricidad de la nueva era'.
 
-[^A3]: [Associated Press: El desarrollo de la IA impulsado por Chen Shengwei](https://www.cna.com.tw/news/firstnews/202004130323.aspx) — Reportaje conmemorativo de Associated Press del 13 de abril de 2020, que incluye la descripción personal de Chen Shengwei como 'científico de la computación mundano y misionero tecnológico.'
+[^A3]: [CNA: Chen Sheng-wei promueve el desarrollo de la IA](https://www.cna.com.tw/news/firstnews/202004130323.aspx) — Especial conmemorativo de la Central News Agency del 13 de abril de 2020, que incluye la autodescripción de Chen Sheng-wei como un 'científico de la computación comprometido con el mundo y un misionero tecnológico'.
 
-[^A4]: [Associated Press: El desarrollo de la IA impulsado por Chen Shengwei (Sección de responsabilidad académica)](https://www.cna.com.tw/news/firstnews/202004130323.aspx) — Mismo que [^A3], el reportaje conmemorativo de Associated Press del 13 de abril de 2020 incluye la visión de Chen Shengwei de 'los académicos solo deben estar dispuestos a dar un paso.'
+[^A4]: [CNA: Chen Sheng-wei promueve el desarrollo de la IA (Sección sobre la responsabilidad académica)](https://www.cna.com.tw/news/firstnews/202004130323.aspx) — Igual que [^A3], el especial conmemorativo de la Central News Agency en 2020 incluye la perspectiva personal de Chen Sheng-wei: 'Los académicos solo necesitan estar dispuestos a dar un paso adelante'.
 
-[^A5]: [Asia Times Future City: Recordando a Chen Shengwei](https://futurecity.cw.com.tw/article/1838) — Reportaje conmemorativo de Asia Times Future City en 2020, que incluye su visión repetida: 'Para que el mundo vea a Taiwán, piensa en la IA.'
+[^A5]: [天下未來城市: Recordando a Chen Sheng-wei](https://futurecity.cw.com.tw/article/1838) — Especial conmemorativo de Chen Sheng-wei en 2020 por parte de 天下未來城市, que recoge su visión repetida: 'Cuando el mundo piense en IA, debe pensar en Taiwán'.
 
-[^A6]: [Asia Times Future City: Recordando a Chen Shengwei y la comunidad científica de datos de Taiwán (Transcripción de He Jiazhen)](https://futurecity.cw.com.tw/article/1838) — Reportaje conmemorativo de Asia Times Future City en 2020, que transcribe lo que Chen Shengwei le dijo a ella en algún momento de la madrugada a finales de 2013 durante la conferencia de ciencia de datos.
+[^A6]: [天下未來城市: Recordando a Chen Sheng-wei y la comunidad de ciencia de datos de Taiwán (Relato de He Chia-chen)](https://futurecity.cw.com.tw/article/1838) — Especial conmemorativo de Chen Sheng-wei en 2020 por parte de 天下未來城市; He Chia-chen relata durante su discurso de clausura de la Conferencia de Ciencia de Datos de 2020 algo que Chen Sheng-wei le dijo una medianoche a finales de 2013.
 
-[^A7]: [Centro de Exalumnos del Tsinghua: Entrevista con Chen Shengwei](https://alumni.site.nthu.edu.tw/p/404-1346-174017.php) — Entrevista exclusiva del Centro de Exalumnos de la Universidad de Tsinghua, donde Chen Shengwei compartió sus sentimientos iniciales al asumir el cargo de director tecnológico de una gran compañía financiera en 2018 ('Para ser honesto, estaba un poco reacio').
+[^A7]: [Centro de Exalumnos de Tsing Hua: Entrevista con Chen Sheng-wei](https://alumni.site.nthu.edu.tw/p/404-1346-174017.php) — Entrevista del Centro de Exalumnos de la Universidad Nacional Tsing Hua; sobre el estado mental inicial de Chen Sheng-wei al aceptar el cargo de CTO de E.SUN Financial en 2018 ('Para ser honesto, tenía algo de resistencia').
 
-[^A8]: [Right Plus Good Governance: Yu Meng-shun recuerda a Chen Shengwei](https://rightplus.org/2020/04/14/59/) — Artículo conmemorativo del 14 de abril de 2020 del Asociación de Responsabilidad Social Right Plus, que registra el estilo directo y conciso al que Chen Shengwei traspasó la plataforma de responsabilidad social a Yu Meng-shun.
+[^A8]: [Right Plus: Yu Meng-hsun rinde homenaje a Chen Sheng-wei](https://rightplus.org/2020/04/14/59/) — Texto conmemorativo de la Asociación de Responsabilidad Social Right Plus del 14 de abril de 2020, que registra el estilo directo y decidido de Chen Sheng-wei al entregar la plataforma de responsabilidad social a Yu Meng-hsun.
 
-[^B1]: [View Magazine: Reportaje conmemorativo sobre la muerte de Chen Shengwei](https://www.gvm.com.tw/article/72282) — Reportaje conmemorativo del 21 de abril de 2020 de View Magazine, que incluye las palabras originales del director del IAC, Liao Junzhi, 'un talento excepcional que se puede ver una vez en cien años,' y el contexto de la reunión de recuerdo en línea.
+[^B1]: [Vista Today: Especial conmemorativo por el fallecimiento de Chen Sheng-wei](https://www.gvm.com.tw/article/72282) — Especial conmemorativo de Vista Today del 21 de abril de 2020, que incluye las palabras del presidente de Academia Sinica, Liao Chun-chih: 'Un talento excepcional que se ve una vez cada cien años', y el trasfondo de la reunión conmemorativa en línea.
 
-[^B2]: [View Magazine: Huang Nan-zhou habla sobre Chen Shengwei](https://www.gvm.com.tw/article/72284) — Reportaje conmemorativo del abril de 2020 de View Magazine, donde el gerente general de Yuanshan Financial, Huang Nan-zhou, transcribe un lema o frase habitual de Chen Shengwei.
+[^B2]: [Vista Today: Huang Nan-chou habla sobre Chen Sheng-wei](https://www.gvm.com.tw/article/72284) — Especial conmemorativo de Vista Today en abril de 2020; el gerente general de E.SUN Financial, Huang Nan-chou, relata las muletillas habituales de Chen Sheng-wei.
 
-[^B3]: [CNA: Mei-Ling Chen en memoria de Cheng Shih-Wei](https://www.cna.com.tw/news/ait/202004130368.aspx) — Serie conmemorativa de CNA de 2020, que incluye la opinión de Mei-Ling Chen, ex miembro del comité principal del Consejo Nacional de Desarrollo, en memoria de Cheng Shih-Wei: 'No esperaremos recursos del gobierno, sino que crearemos nuestros propios recursos'.
+[^B3]: [CNA: Chen Mei-ling rinde homenaje a Chen Sheng-wei](https://www.cna.com.tw/news/ait/202004130368.aspx) — Especial conmemorativo de la Central News Agency en 2020, que recoge el punto de vista de la ex presidenta del Consejo de Planificación y Desarrollo de Chen Mei-ling sobre Chen Sheng-wei: 'No espera a que el gobierno proporcione recursos, sino que crea sus propios recursos'.
 
-[^B4]: [Ciudades del Futuro: Entrevista con Kong Xiangchong (Macrovision Industry Segment)](https://futurecity.cw.com.tw/article/3368) — Igual que [^7], un reportaje en profundidad de Ciudades del Futuro de 2018 que registra los recuerdos de Kong Xiangchong sobre el punto de partida de la cooperación con Macrovision.
+[^B4]: [天下未來城市: Entrevista con Kung Hsiang-chung (Sección Hung Yuan Industrial)](https://futurecity.cw.com.tw/article/3368) — Igual que [^7], el reporte profundo de 天下未來城市 en 2018 registra los recuerdos de Kung Hsiang-chung sobre el inicio de la colaboración con Hung Yuan Industrial.
 
-[^B5]: [Página de Experiencias de Alumnos de AIA](https://aiacademy.tw/student/) — Página oficial de experiencias de alumnos de la Escuela de Inteligencia Artificial de Taiwán, que incluye la experiencia de Chen Yan-Chin (AT071039) del primer curso de formación de líderes tecnológicos, incluyendo la analogía 'escuela militar de la IA'.
+[^B5]: [Página de testimonios de alumnos de AIA](https://aiacademy.tw/student/) — Página oficial de testimonios de la Academia de Inteligencia Artificial de Taiwán, que incluye las reflexiones de graduación de Chen Yan-chin (AT071039), alumno del primer Programa de Formación de Líderes Tecnológicos, incluyendo la metáfora de 'la academia militar de la IA'.
 
-[^B6]: [PTT Soft_Job: Experiencias de Alumnos del Grupo AIA Taichung](https://www.ptt.cc/bbs/Soft_Job/M.1542379875.A.DE5.html) — Experiencia publicada por el usuario name0625 en el foro PTT Soft_Job el 16 de noviembre de 2018, que contiene críticas específicas sobre la integración del material didáctico, la calidad del video y los recursos de colocación laboral.
+[^B6]: [PTT Soft_Job: Testimonio de un alumno de la clase de AIA en Taichung](https://www.ptt.cc/bbs/Soft_Job/M.1542379875.A.DE5.html) — Publicación del usuario name0625 en el foro PTT Soft_Job el 16 de noviembre de 2018, con una crítica específica sobre la integración de los materiales didácticos, la calidad de los videos y los recursos de vinculación laboral de la clase de Taichung de AIA.
 
-[^B7]: [Ceremonia de Lanzamiento de Conferencias Conmemorativas de AIA: Discurso de He Jia-Chen](https://aiacademy.tw/sw1008/) — Igual que [^17], la página oficial de la ceremonia de lanzamiento de las conferencias conmemorativas de AIA incluye el texto del discurso de He Jia-Chen del 8 de octubre de 2021.
+[^B7]: [Ceremonia de lanzamiento de la conferencia conmemorativa de AIA: Discurso de He Chia-chen](https://aiacademy.tw/sw1008/) — Igual que [^17], la página oficial de la ceremonia de lanzamiento de la conferencia conmemorativa de la AIA incluye el texto íntegro del discurso de He Chia-chen el 8 de octubre de 2021.
 
-[^B8]: [CNA: Yan Ze-Ya en memoria de Cheng Shih-Wei](https://www.cna.com.tw/news/firstnews/202004130323.aspx) — Serie conmemorativa de CNA de 2020 que cita la observación de la escritora Yan Ze-Ya sobre Cheng Shih-Wei: 'Claramente podía ganar mucho dinero, pero quería hacer una diferencia'.
+[^B8]: [CNA: Yan Ze-ya rinde homenaje a Chen Sheng-wei](https://www.cna.com.tw/news/firstnews/202004130323.aspx) — El especial conmemorativo de la Central News Agency en 2020 cita la observación de la escritora Yan Ze-ya sobre Chen Sheng-wei: 'Claramente podía ganar mucho dinero, pero quería marcar la diferencia'.
 
-[^B9]: [CNA: Lin Yi-Ping habla de Cheng Shih-Wei](https://www.cna.com.tw/news/firstnews/202004130323.aspx) — Serie conmemorativa de CNA de 2020 que incluye el recuerdo del profesor Lin Yi-Ping (profesor de por vida de Ciencias de la Computación en la Universidad Nacional de Tsing Hua): 'Solo lo vi y discutí una colaboración la semana pasada'.
+[^B9]: [CNA: Lin Yi-ping habla sobre Chen Sheng-wei](https://www.cna.com.tw/news/firstnews/202004130323.aspx) — El especial conmemorativo de la Central News Agency en 2020 incluye el recuerdo del profesor Lin Yi-ping (profesor titular de Ingeniería Informática en NYCU): 'Me reuní con él apenas la semana pasada para discutir una colaboración'.
 
-[^46]: [Korea Herald: Corea del Sur apunta a formar 11,000 expertos en IA para 2027](https://www.koreaherald.com/article/10612847) — Reportaje de Korea Herald de 2024 que incluye el contexto político de la creación de libros de texto nacionales de IA y las 9 grandes acciones estratégicas de 2018, y los objetivos de formación de talento para 2027.
+[^46]: [Korea Herald: South Korea aims to nurture 11,000 AI experts by 2027](https://www.koreaherald.com/article/10612847) — Reporte de Korea Herald en 2024, que incluye el trasfondo de las políticas de Corea del Sur para completar la redacción de libros de texto nacionales de IA en 2018, sus 9 estrategias y 100 acciones, así como su objetivo de formación de talento para 2027.
+
+[^47]: [Newtalk: Chen Liang-chi presenta la estrategia de investigación científica en IA ante el Yuan Ejecutivo](https://newtalk.tw/news/view/2017-08-24/95783) — Reporte del 24 de agosto de 2017, que registra el informe de Chen Liang-chi ante la reunión del Yuan Ejecutivo y sus cinco estrategias principales.

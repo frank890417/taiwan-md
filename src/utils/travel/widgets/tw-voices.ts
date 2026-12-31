@@ -6,6 +6,7 @@
  * 引號是全頁唯一用九重葛色的地方（樣式在 src/styles/travel/voices.css）。
  * 字全部來自 scenes.json；sourceClause／footnote／checked 是查核用的，不顯示。
  */
+import { tx } from '../../../i18n/overlay.ts';
 import { esc, type TravelWidget } from '../render-core';
 import { SCENES_DATA, articleRef } from './tw-scenes';
 
@@ -25,13 +26,13 @@ const widget: TravelWidget = {
       if (!quote || !name) continue;
       const role = ctx.pick(v.role);
       const about = ctx.pick(v.context);
-      const ref = articleRef(v.article, ctx.zh);
+      const ref = articleRef(v.article, ctx.lang);
       let src = '';
       if (ref) {
         const a = `<a class="tv-voice-link" href="${esc(ref.href)}"${ref.full !== ref.title ? ` title="${esc(ref.full)}"` : ''}>${esc(ref.title)}</a>`;
         src = ctx.zh
           ? `<span class="tv-voice-src">引自 Taiwan.md〈${a}〉，原始出處見該文腳註</span>`
-          : `<span class="tv-voice-src">From the Taiwan.md article ${a}; the original source is in its footnotes.</span>`;
+          : `<span class="tv-voice-src">${tx('From the Taiwan.md article {a}; the original source is in its footnotes.', ctx.lang, '引自 Taiwan.md〈{a}〉，原始出處見該文腳註').replace('{a}', a)}</span>`;
       }
       items.push(
         `<li class="tv-voice" data-voice="${esc(v.id)}"><figure class="tv-voice-fig">` +

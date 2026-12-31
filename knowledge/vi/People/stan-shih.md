@@ -27,9 +27,9 @@ relatedDiary: ['2026-07-06-133221-施振榮-rewrite']
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'People/施振榮.md'
-sourceCommitSha: '8b1c9d0b01'
-sourceContentHash: 'sha256:c0c68a7d30d1ac37'
-sourceBodyHash: 'sha256:ff65be9cb90549d3'
+sourceCommitSha: '73b6583aa'
+sourceContentHash: 'sha256:215a55ae511690fa'
+sourceBodyHash: 'sha256:d7e43bab4d55a273'
 translatedAt: '2026-12-02T11:02:17.406167+00:00'
 ---
 
@@ -169,7 +169,7 @@ Một chỗ vô hình khác, là lĩnh vực vấn đề văn hóa dân gian. Ng
 
 Mà nói tới "giá trị vô hình", không thể tránh khỏi cái liên hệ của ông với TSMC. Năm 2000, Trương Trung Mưu mời Stan Shih làm thành viên hội đồng quản trị độc lập của TSMC, ông làm tới hai mươi mốt năm, cho tới năm 2021 mới thôi chức, lúc đó còn từng làm chủ tịch ủy ban tiền lương của TSMC. Lô cổ phiếu TSMC số lượng kinh người của ông, phần lớn là lúc bán Đức Kỳ cho TSMC đó mà đổi cổ phiếu được. Năm 2026, tại một dịp công khai, có người hỏi ông có bao nhiêu cổ phiếu TSMC, câu trả lời của ông rất có ưu điểm của ông: "Nhiều tới tôi chẳng biết có bao nhiêu."
 
-Nhưng ông không bao giờ coi những cổ phiếu này là tài sản để suy đoán kiếm lợi. Ông nói: "Tôi cảm thấy cổ phiếu là bất động sản, tôi không mua bán cổ phiếu, tôi toàn lấy cổ tức, nắm giữ lâu dài." Câu này không phải chỉ nói suông. Năm 2021, ông đã tặng năm trăm cổ phiếu TSMC, cổ tức năm năm cho Đại học Giao thông Dương Minh, rõ ràng nói chỉ tặng cổ tức, không động bộ tiền "mẹ", bằng lời nói của ông, là "không động dùng 'vốn mẹ'". Ngay cả tặng tiền, ông cũng đang thực hành cái logic "lấy ẩn hàm, để lâu dài" đó.
+Nhưng ông không bao giờ coi những cổ phiếu này là tài sản để suy đoán kiếm lợi. Ông nói: "Tôi cảm thấy cổ phiếu là bất động sản, tôi không mua bán cổ phiếu, tôi toàn lấy cổ tức, nắm giữ lâu dài." Câu này không phải chỉ nói suông. Năm 2021, ông ký thư bày tỏ ý định tặng khoản cổ tức bằng tiền mặt trong 5 năm từ 500.000 cổ phiếu TSMC để hỗ trợ Đại học Quốc gia Dương Minh Giao Thông. Ông nói rõ rằng ông sẽ giữ lại số cổ phiếu này, hay theo cách ông nói, “không đụng đến vốn gốc”[^62]. Ngay cả tặng tiền, ông cũng đang thực hành cái logic "lấy ẩn hàm, để lâu dài" đó.
 
 > 💡 **Bạn có biết không?** Stan Shih suốt cuộc đời cố gắng xây dựng thương hiệu, giá trị thị trường của Acer thực tế không bao giờ tính là rất lớn. Lấy ngày 6 tháng 7 năm 2026 làm tiêu chuẩn cùng ngày giao dịch: giá trị thị trường TSMC khoảng sáu mươi bốn tỷ ba mươi bốn tỷ đô la Đài Loan, Acer khoảng chín trăm chín mươi chín tỷ bảy trăm triệu — hai bên chênh nhau sáu trăm bốn mươi bốn tỷ lần. Điều thú vị là, Stan Shih không bao giờ tránh nhìn thẳng cái chênh lệch này. Ông từng nói thẳng bằng tiếng Anh: "Nếu nói tới kiếm tiền, chúng tôi không giỏi như TSMC." (If we are talking about making money, we are not good as TSMC.) Nhưng ông liền bổ sung phần tiếp: về đóng góp và ảnh hưởng tới ngành công nghệ cao, ông tin Acer đã đóng vai trò rất quan trọng. Ông sớm dùng cái khuôn khổ "rõ ràng vs ẩn hàm" của riêng ông, để tìm ra câu trả lời cho cái chênh lệch đó: kiếm tiền là rõ ràng, nhân tài và ảnh hưởng là ẩn hàm, và ông suốt đời, cược vào cái thứ sau.
 
@@ -326,7 +326,7 @@ Từ chiếc máy tính nhỏ nhắn đóng lại trông như một cuốn sách
 
 [^61]: [Báo Trung Quốc: Stan Shih nói về vốn TSMC](https://www.chinatimes.com/realtimenews/20260224002810-260404) — Báo Trung Quốc ghi chép Stan Shih "tôi cảm thấy cổ phiếu là bất động sản, tôi không mua bán cổ phiếu, tôi toàn lấy cổ tức, nắm giữ lâu dài".
 
-[^62]: [Tin tức Tự do Tài chính: Stan Shih tặng năm trăm cổ phiếu TSMC cổ tức năm năm cho Đại học Giao thông Dương Minh](https://ec.ltn.com.tw/article/breakingnews/3625184) — Tin tức Tự do Tài chính (2021-08-02) ghi chép Stan Shih tặng "cổ tức năm năm của năm trăm cổ phiếu TSMC", ghi chép rõ "không động dùng 'vốn mẹ'" (chỉ cổ phiếu gốc), chỉ tặng cổ tức không động bộ tiền gốc.
+[^62]: [Tin tức Tự do Tài chính: Stan Shih cam kết tặng cổ tức bằng tiền mặt trong 5 năm từ 500.000 cổ phiếu TSMC](https://ec.ltn.com.tw/article/breakingnews/3625184) — Tin tức Tự do Tài chính ngày 2 tháng 8 năm 2021 đưa tin Stan Shih ký thư bày tỏ ý định tặng khoản cổ tức bằng tiền mặt trong 5 năm từ 500.000 cổ phiếu TSMC để hỗ trợ Đại học Quốc gia Dương Minh Giao Thông. Ông nói sẽ giữ lại số cổ phiếu đó.
 
 [^63]: [Yahoo Chứng khoán: Giá trị vốn TSMC, Acer (2026-07-06)](https://tw.stock.yahoo.com/quote/2330.TW) — Tính toán tại ngày 6 tháng 7 năm 2026 cùng ngày giao dịch sử dụng giá cổ phiếu và lượng cổ phiếu đã phát hành chính xác: TSMC (2330) giá trị vốn khoảng sáu mươi bốn tỷ ba mươi bốn tỷ đô la Đài Loan, Acer (2353) khoảng chín trăm chín mươi chín tỷ bảy trăm triệu, chênh nhau khoảng sáu trăm bốn mươi bốn tỷ lần. Số liệu tài chính biến động theo giá cổ phiếu, phương pháp tính toán này dùng ngày hôm đó làm tiêu chuẩn.
 

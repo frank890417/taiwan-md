@@ -2,22 +2,28 @@ id: 啟用
 category: tech
 subcategory: 軟體與程式開發
 fork_type: C
-
 display:
-  taiwan: 啟用
+  taiwan: 啟用（美妝義：化開 / 軟化）
   china: 激活
-
 etymology:
-  origin: 軟體、會員資格或 SIM 卡的「activate」。兩邊都是 activate 的翻譯，中國取「激」（激發、啟動），台灣統一說「啟用」（開始使用）。
-
+  origin: 軟體、會員資格或 SIM 卡的 activate，中國取激，台灣統一說啟用。美妝義是中國品牌把同一動詞套到膏體上，遮瑕膏上妝前先激活，用手指溫度軟化。
+  taiwan_path: 台灣軟體帳號說啟用、啟動。遮瑕膏原本說用指腹溫度化開、軟化、融化、溫熱。
+  china_path: 軟體義是中國對 activate 的譯法，激活碼對台灣啟用碼。美妝義經中國遮瑕品牌文案與小紅書教學、電商商品頁進台灣，台灣論壇已有人寫指腹溫度激活。
+  fork_point: '~2010s'
+  fork_cause: 中國譯法與美妝文案擴散，台灣原本分啟用與化開。
 usage:
-  example: 新手機插卡後，要先到電信 App 啟用門號才能打電話。
-
-notes: ''
-
+  example: 新手機插卡後，要先到電信 App 啟用門號才能打電話。遮瑕膏先用指腹溫度化開再上臉。
+  note: 美妝義增補，2026-12-29 拔乾篇留言提遮瑕膏用手指溫度化開變激活。台灣寫美妝用化開、軟化最自然。
+  taiwan_formal: false
+  taiwan_casual: false
+status: shifting
+notes: |
+  增補美妝義：既有詞條只講軟體與門號，讀者查不到激活遮瑕膏。PTT MakeUp 板台灣使用者明講不喜歡激活這個說法，明明有融化、軟化、加溫可用。
 sources:
   - 'ThunderKO C2T / 《大陸用語檢索手冊》1997'
   - '教育部重編國語辭典：啟用'
-
+  - https://www.threads.net/t/DhhWQXKH-9a（2026-12-29 拔乾篇留言指認激活）
+  - https://www.ptt.cc/bbs/MakeUp/M.1710390544.A.190.html（台灣使用者反感激活遮瑕膏說法）
+  - https://www.cosme.net.tw:443/products/90756（台灣對照：用指腹溫度化開）
 added: '2026-03-30'
-updated: '2026-06-22'
+updated: '2026-12-29'

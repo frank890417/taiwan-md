@@ -28,11 +28,14 @@ evolveHistory:
   - date: 2026-11-04
     action: 'seo'
     reason: '照 ARTICLE-INBOX「彎彎 SEO 優化」條目。SC 28 天 7,059 曝光 108 點擊（1.53%），查詢「彎彎」4,627、「彎彎近況」428、「胡家瑋」252 曝光；title 把胡家瑋移到前段，description 第一句先講本名與圖文作家身分，帶 MSN、部落格、貼圖座標與現況，私人爭議不進 title／description'
+curation: 'incubating'
+curationReason: 'unverified'
 translatedFrom: 'People/彎彎.md'
-sourceCommitSha: '3b7782fae'
-sourceContentHash: 'sha256:6d7c4f0a7bc27360'
-sourceBodyHash: 'sha256:0ccf79c2a83c6e98'
-translatedAt: '2026-11-04T14:39:00.269706+00:00'
+sourceCommitSha: 'b353bb0d09'
+sourceContentHash: 'sha256:3463177ebe9fdca9'
+sourceBodyHash: 'sha256:d7c716083d44ab8d'
+translatedAt: '2026-12-27T03:45:26.749276+00:00'
+patchedBy: 'ollama:gemma4:26b'
 ---
 
 # Wanwan : le petit chauve dessiné par Hu Chia-wei pour la génération MSN, et la décision d'en faire un « personnage historique »
@@ -67,25 +70,25 @@ Voilà pourquoi Wanwan est devenue Wanwan. Elle ne dessinait pas à votre place 
 
 > 📝 **Note curatoriale** : Aujourd'hui, nous disposons d'une profusion de stickers pour parler à notre place ; il est donc difficile d'imaginer qu'un simple avatar ait pu être un exutoire émotionnel aussi rare. Mais c'est justement cette rareté qui compte. Lorsque l'on ne peut changer qu'un seul visage pour toute une journée, avec une seule phrase, ce visage doit exprimer l'état dans lequel on se trouve avec une précision extrême. Cette contrainte a fait émerger le plus grand talent de Wanwan : dessiner la fatigue la plus commune avec les lignes les plus simples. Elle n'était pas « le plus populaire parmi beaucoup de stickers » ; dans un monde où l'on ne pouvait avoir qu'un seul visage, elle fut celui qu'une génération entière a choisi comme porte-parole.
 
-## 9 000 dollars taïwanais par mois, et l'égarement sur les chantiers
+## Un salaire de 9 000 NT$, et l'errance sur les chantiers
 
-La personne qui a dessiné ce personnage chauve était elle-même coincée, à l'époque, dans la condition qu'elle représentait.
+La personne qui a dessiné ce personnage chauve se trouvait elle-même, à l'époque, coincée dans la situation qu'elle représentait.
 
-Hu Chia-wei est née en 1981 et a étudié les arts appliqués à la Taipei Fuxing Private School of Commerce and Industry. À la fin de ses études, ses proches l'ont encouragée à poursuivre à l'université. Elle ne l'a pas fait, et est entrée directement dans le monde du travail. Son premier emploi fut un poste d'assistante designer, payé 9 000 dollars taïwanais par mois. Ce chiffre a souvent été rappelé par la suite, en raison de l'écart considérable avec ce qu'elle allait devenir. Mais plus que le chiffre, la scène qu'elle a décrite possède une chaleur particulière : dans ce travail, il fallait « traîner tous les jours sur les chantiers, parfois même faire des courses pour les ouvriers », et durant cette période elle éprouvait « un égarement où elle ne voyait aucune issue pour elle-même »[^3].
+Hu Jia-wei est née en 1981 et a étudié le dessin industriel au Taipei Fu-Hsing Commercial & Vocational High School. À sa remise de diplôme, ses proches l'ont encouragée à poursuivre des études supérieures, mais elle a choisi d'entrer directement sur le marché du travail. Son premier emploi fut celui d'assistante de conception, avec un salaire mensuel de 9 000 NT$. Ce chiffre est souvent cité par la suite, car le contraste avec son destin ultérieur est immense. Mais au-delà du montant, c'est la scène qu'elle décrit qui est la plus humaine : ce travail l'obligeait à « rouler dans la poussière des chantiers chaque jour, et devait parfois même faire les courses pour les ouvriers » ; durant cette période, elle éprouvait « un sentiment de désorientation, sans voir d'issue pour elle-même »[^3].
 
-Après avoir changé plusieurs fois d'emploi, elle travaille dans une société de jeux vidéo. C'est là que naît le personnage chauve. Elle se souviendra plus tard de ce point de départ on ne peut plus ordinaire : « À l'époque, je travaillais dans une société de jeux vidéo, je m'ennuyais beaucoup, il faisait très chaud, alors j'ai créé moi-même quelques petites images qui correspondaient à mon humeur et je les ai mises sur MSN... Je ne m'attendais pas à ce qu'elles deviennent aussi populaires par accident et soient utilisées par tant de gens. »[^4]
+Après avoir occupé plusieurs emplois, elle a travaillé dans une entreprise de jeux vidéo. C'est précisément là qu'est né le personnage chauve. Elle se souvient plus tard de ce point de départ tout à fait banal : « À l'époque, je travaais dans une boîte de jeux vidéo, je m'ennuyais et il faisait très chaud, alors j'ai créé quelques petits dessins qui correspondaient à mon humeur du moment pour les mettre sur MSN... Je ne m'attendais pas à ce qu'ils connaissent un tel succès inattendu et soient utilisés par tant de gens. »[^4]
 
-La raison pour laquelle elle s'était inscrite sur Wretch, la plateforme de blogs alors dominante, était encore plus inattendue : elle voulait simplement suivre une célébrité. Ce qu'elle voulait lire, c'était les textes que l'écrivain en ligne Giddens Ko publiait alors en feuilleton sur le BBS de Wretch ; elle a donc « essayé au passage » la fonction blog de Wretch[^5]. Au début, le blog était vide. Ne sachant pas quoi y mettre, elle y a aussi déposé les petites images MSN qu'elle avait dessinées.
+Quant à la raison pour laquelle elle a demandé un compte sur [Worm (Wuming Xiaozhan)](/fr/culture/wretch/), elle est encore plus surprenante : c'était purement pour suivre une célébrité. Elle voulait lire les œuvres de l'écrivain en ligne Jiu Ba Dao, qui publiait alors des séries sur le BBS de Wuming, et n'a fait que « tester par la même occasion les fonctionnalités blog de Wuming »[^5]. Au début, son blog était vide ; ne sachant pas quoi y mettre, elle y a simplement posté ses petits dessins créés pour MSN.
 
-C'est ainsi qu'une route que personne n'avait prévue s'est ouverte. La manière dont elle la décrira plus tard est devenue une clé pour la comprendre : « Pour moi, dessiner est une route droite. »[^3] La phrase sonne comme un aphorisme motivant, mais replacée dans sa situation, son sens est en réalité très simple : au milieu de l'égarement des chantiers, elle n'avait pas de calcul prometteur sur son avenir ; dans un futur entièrement flou, elle a seulement découvert que le dessin était la seule chose claire, et que cette chose lui appartenait.
+C'est ainsi qu'un chemin que personne n'avait prédit s'est ouvert devant elle. Sa propre description de ce parcours est devenue, par la suite, la clé pour la comprendre : « Pour moi, le dessin est un chemin tout droit »[^3]. Cette phrase ressemble à une citation de développement personnel, mais replacée dans son contexte, son sens est en réalité très simple : au milieu de l'errance sur les chantiers, elle n'avait pas de grands plans pour un avenir radieux ; elle avait simplement découvert que, dans un futur flou, seul le dessin était clair et lui appartenait vraiment.
 
 ```tw-figure
-9 000 dollars taïwanais → une fortune de plusieurs dizaines de millions
-Assistante designer sur chantier payée 9 000 dollars taïwanais par mois, elle est décrite à 26 ans par les médias comme « possédant une fortune de plusieurs dizaines de millions »
-Global Views Monthly, 2007
+9 000 NT$ → une valeur de plusieurs millions
+Assistante de conception sur les chantiers avec un salaire de 9 000 NT$, décrite par les médias comme « ayant une valeur de plusieurs millions » à l'âge de 26 ans.
+Vision Magazine, 2007
 ```
 
-Cette formule de « fortune de plusieurs dizaines de millions » vient d'un entretien publié par le magazine Global Views en 2007. Elle avait alors 26 ans, et le journaliste écrivait qu'un projet qu'elle achevait « en moyenne en deux à trois jours ouvrés » équivalait au salaire mensuel d'un employé de bureau[^3]. Il faut préciser qu'il s'agit d'une observation et d'une estimation du journaliste, non d'une revendication de sa part ; quant à la formule circulant en ligne selon laquelle « sa valeur aurait été multipliée par mille », on n'en trouve aucune source médiatique. C'est un calcul de lecteurs qui ont multiplié les 9 000 dollars taïwanais. Mais quel que soit le chiffre exact, le contraste lui-même est réel : une jeune femme qui, quelques années plus tôt, faisait des courses pour des ouvriers sur des chantiers et ne voyait aucune issue est devenue l'un des noms les plus familiers de sa génération.
+L'expression « valeur de plusieurs millions » provient d'un entretien accordé au magazine 《Vision》 en 2007. Elle avait alors 26 ans, et le journaliste décrivait que « les projets qu'elle terminait en moyenne deux ou trois jours de travail équivalaient à un mois de salaire d'un employé de bureau »[^3]. Il convient de préciser qu'il s'agit de l'observation et de l'évaluation du journaliste, et non d'une affirmation de sa part ; l'idée circulant sur Internet selon laquelle « sa valeur a été multipliée par mille » ne repose sur aucune source médiatique précise, il s'agit simplement d'un calcul fait par des lecteurs en multipliant 9 000 NT$ par mille. Mais quel que soit le chiffre exact, le contraste est réel : une jeune femme qui faisait autrefois les courses pour les ouvriers sur les chantiers sans voir d'issue est devenue, quelques années plus tard, le nom le plus familier de sa génération.
 
 ## La pionnière : le premier blog de Taïwan à dépasser les cent millions de vues
 
@@ -124,26 +127,26 @@ Ce qui fait passer cette trajectoire commerciale à l'époque suivante, ce sont 
 
 ## De MSN à WEBTOON : elle a traversé chaque génération de plateformes
 
-En examinant les vingt années de carrière de Wanwan, on découvre une chose que peu de créateurs parviennent à accomplir : elle a presque toujours été présente à l'entrée de chaque plateforme de contenu visuel à Taïwan.
+En observant les vingt années de carrière de Wanwan, on découvre une chose que peu de créateurs parviennent à accomplir : elle a pratiquement franchi le seuil de chaque plateforme de contenu visuel à Taïwan.
 
 ```tw-timeline
-2002 | Avatar MSN | À l'époque précédant les stickers, le personnage chauve s'exprimait pour les employés de bureau
-2004 | Records sur Wretch | En voulant suivre Jiu Ba Dao, elle « teste par hasard » les blogs et devient accidentellement une pionnière du contenu visuel
-2013 | Stickers LINE (le même jour que cherng) | Passage de l'ère des blogs à l'ère des licences payantes sur les applications de messagerie mobile
+2002 | Avatars MSN | À l'époque précédant les stickers, le personnage chauve s'exprimait pour les employés de bureau
+2004 | Records sur Wretch | En « essayant par hasard » les blogs pour suivre Chiu Chih-to, elle devient accidentellement une pionnière du contenu illustré
+2013 | Stickers LINE et cherng le même jour | Passage de l'ère des blogs à l'ère de la licence payante sur les applications de messagerie mobile
 2020 | Retrait en douceur du personnage | « L'ancienne Wanwan est morte », laissant le personnage grandir en même temps qu'elle
-Source : Rapports sur les blogs, les publications et les licences de plateformes cités dans cet article (jalon du milliard de vues, magnets en supérettes, première vague de stickers LINE) [^6][^7][^10][^15]
+Source : Articles de blogs, d'édition et de licences de plateformes cités dans cet article (jalon du centième million, magnets de supérettes, première vague de stickers LINE) [^6][^7][^10][^15]
 ```
 
-Tout a commencé avec les avatars MSN (autour de 2002), suivi par l'âge d'or des blogs sur Wretch (_Wuming Xiaozhan_) et Pixnet (_Pikepan_) (à partir de 2004), puis l'essor des pages Facebook, l'ère payante des stickers LINE, pour arriver enfin au défilement vertical et aux algorithmes de WEBTOON et Instagram. La plateforme LINE WEBTOON la qualifie de « grande aînée du monde visuel » [^16]. En 2014, le magazine _Business Weekly_ publiait un article intitulé 〈Wanwan掰掰？不知道就落伍了！10 大網路最新爆紅插圖家〉[^17] (« Wanwan s'en va ? Si vous ne savez pas, vous êtes dépassé ! Les 10 illustrateurs qui explosent sur le web »), utilisant la question « Wanwan s'en va ? » pour introduire de nouveaux talents tels que Duncan, Baibai Jiujiu ou cherng. En d'autres termes, lorsque les médias veulent présenter la « nouvelle génération », ils doivent d'abord utiliser Wanwan comme point de référence. Elle est ce « avant ».
+Tout a commencé avec les avatars MSN (autour de 2002), suivi de l'âge d'or des blogs sur Wretch et [Pixnet](/fr/culture/pixnet/) (à partir de 2004), puis de l'essor des pages Facebook, de l'ère payante des stickers LINE, pour arriver enfin au défilement vertical et aux algorithmes de WEBTOON et Instagram. La plateforme LINE WEBTOON la qualifie de « grande aînée du monde de l'illustration » [^16]. En 2014, le magazine _Business Weekly_ publiait un article intitulé 〈Wanwan掰掰？不知道就落伍了！10 大網路最新爆紅插畫家〉[^17] (_Wanwan part-elle ? Si vous ne le savez pas, vous êtes dépassé ! Les 10 illustrateurs qui font sensation sur le web_). Ce titre utilisait « Wanwan掰掰 ? » (un jeu de mots avec son nom et l'expression pour dire au revoir) comme question pour introduire les nouvelles étoiles telles que Duncan, Baibaichiuqiu ou cherng. En d'autres termes, lorsque les médias veulent présenter la « nouvelle génération », ils doivent d'abord utiliser Wanwan comme point de référence. Elle est ce « avant ».
 
-![Stickers LINE de Wanwan « J'adore mon travail »](/article-images/people/wanwan-line-sticker.webp)
-_Des avatars MSN aux stickers LINE, le personnage chauve a changé de plateforme, mais sa réplique ironique reste la même : « J'adore mon travail » [^24]. — Fair use : œuvre de Wanwan (stickers LINE)_
+![Stickers LINE de Wanwan « J'aime mon travail »](/article-images/people/wanwan-line-sticker.webp)
+_Des avatars MSN aux stickers LINE, le personnage chauve a changé de plateforme, mais sa phrase ironique reste la même : « J'aime mon travail » [^24]. — Fair use : œuvre de Wanwan (stickers LINE)_
 
-Pour décrire cette transition de plateformes s'étalant sur vingt ans, Wanwan a proposé la meilleure métaphore que j'aie jamais entendue. Elle compare la différence entre l'ère des blogs et celle des réseaux sociaux : « Avant, le blog ressemblait à une bibliothèque ; vous construisiez votre espace, vous organisiez vos collections et vos œuvres, et les gens affluaient pour les consulter. Aujourd'hui, c'est plutôt comme distribuer des prospectus : vous devez les donner un par un, tout en espérant que les gens acceptent de les prendre. » [^18] Elle ajoute : « Je pense donc que même si les créateurs d'aujourd'hui ont beaucoup d'opportunités, leur travail est aussi plus difficile. » [^18]
+Pour décrire cette transition de plateformes s'étalant sur vingt ans, Wanwan elle-même a proposé la meilleure métaphore que j'aie jamais entendue. Elle compare la différence entre l'ère des blogs et celle des réseaux sociaux : « Avant, un blog ressemblait à une bibliothèque ; vous construisiez votre espace, vous organisiez vos collections et vos œuvres, et les gens affluaient pour les découvrir. Aujourd'hui, c'est comme distribuer des prospectus : vous devez en donner un par un, tout en espérant que les gens acceptent de les prendre. » [^18] Elle ajoute : « C'est pourquoi je pense que si les créateurs d'aujourd'hui ont beaucoup d'opportunités, leur travail est aussi plus difficile. » [^18]
 
-Cette métaphore est juste parce qu'elle a vécu les deux extrémités. Elle a construit cette « bibliothèque où les gens viennent d'eux-mêmes une fois terminée » — c'était l'âge d'or des blogs, l'époque où le milliard de vues arrivait naturellement. Elle a aussi survécu à l'ère des algorithmes où il faut « distribuer les prospectus un par un ». C'est parce qu'elle a traversé deux époques qu'elle peut proposer un contraste aussi empreint d'humanité.
+Si cette métaphore est si juste, c'est parce qu'elle a connu les deux extrémités. Elle a construit cette « bibliothèque » où « une fois terminée, les gens viennent d'eux-mêmes » — c'était l'âge d'or des blogs, l'époque où le centième million de vues arrivait naturellement. Elle a aussi vécu l'ère des algorithmes où il faut « distribuer les prospectus un par un ». Seule une personne ayant traversé deux époques peut proposer un contraste aussi empreint d'humanité.
 
-> 📝 **Note du conservateur** : L'opinion commune tend à classer Wanwan parmi les « larmes de l'ère Wretch », comme si elle était un nom appartenant au passé, éliminé par le temps. Mais ce cadre inverse la causalité. Elle n'est pas quelqu'un qui est resté coincé sur une plateforme pour couler avec elle ; au contraire, elle fait partie des rares personnes à être toujours présente à l'entrée de chaque changement de règne technologique — MSN, Wretch, LINE, WEBTOON, sans aucune absence. Ce qui a réellement créé une distance entre elle et le symbole « Wanwan », c'est son propre changement de vie : elle est passée du statut d'employée de bureau dans la vingtaine à celui de mère. Les plateformes deviennent obsolètes, mais la décision de faire retirer un personnage est un acte délibéré de l'humain.
+> 📝 **Note du commissaire** : L'opinion courante consiste souvent à classer Wanwan parmi les « larmes de l'ère Wretch », comme si elle était un nom laissé dans le passé, éliminé par le temps. Mais ce cadre inverse la causalité. Elle n'est pas quelqu'un qui a été piégé par une plateforme et qui a coulé avec elle ; au contraire, elle est l'une des rares à être restée présente à chaque changement de règne technologique — MSN, Wretch, LINE, WEBTOON, elle n'a manqué aucun rendez-vous. Ce qui a réellement créé une distance entre elle et le symbole « Wanwan », c'est son propre changement de vie : elle est passée du statut d'employée de bureau dans la vingtaine à celui de mère. Les plateformes deviennent obsolètes, mais la décision de faire retirer un personnage est un acte humain volontaire.
 
 ## Le personnage ne vieillit pas, celle qui le dessine oui
 

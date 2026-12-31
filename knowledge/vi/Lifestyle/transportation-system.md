@@ -1,17 +1,17 @@
 ---
 title: 'Hệ thống giao thông Đài Loan: Cách một hòn đảo tự nén mình trong 90 phút'
-description: 'Năm 1946, Đài Loan thay đổi từ tay lái trái sang tay lái phải chỉ sau một đêm. Dãy núi Trung ương chạy dọc 273 km chia cắt hòn đảo 36.000 km² thành hai nửa Đông - Tây. Sáu mươi năm sau, tàu cao tốc đã nén quãng đường 394 km xuống còn 90 phút, hầm Tuyết Sơn rút ngắn thời gian từ Đài Bắc đến Nghi Lan từ 2 giờ xuống 40 phút. Mười năm sau đó, 14 triệu xe máy lấp đầy mọi ngã tư. Câu chuyện giao thông của hòn đảo này chính là câu chuyện về bản sắc của nó.'
+description: 'Năm 1946, Đài Loan đã chuyển từ tay lái bên trái sang tay lái bên phải chỉ sau một đêm. Dãy núi Trung ương chạy dọc từ Bắc chí Nam, chia cắt hòn đảo rộng 36.000 km² thành hai nửa Đông - Tây. Sáu mươi năm sau, đường sắt cao tốc đã nén quãng đường 394 km xuống còn 90 phút, và hầm Tuyết Sơn đã rút ngắn thời gian đi từ Nghi Lan xuống còn 40 phút thay vì 2 giờ như trước. Mười năm sau đó, 14 triệu chiếc xe máy lấp đầy mọi ngã tư. Câu chuyện giao thông của hòn đảo này chính là câu chuyện về bản sắc của nó.'
 date: 2026-04-26
 category: 'Lifestyle'
 tags:
   [
     'Giao thông',
-    'Tàu cao tốc',
-    'MRT',
+    'Đường sắt cao tốc',
+    'Tàu điện ngầm',
     'Xe máy',
     'YouBike',
     'Gogoro',
-    'EasyCard',
+    'Thẻ EasyCard',
     'Hàng không',
     'Vận tải biển',
     'Hầm Tuyết Sơn',
@@ -42,10 +42,10 @@ datasets:
     why: '文中「2023 年死亡超過 3,000 人」是全國數字，這是同一條曲線的單一直轄市 24 年序列'
     verified: 2026-06-10
 translatedFrom: 'Lifestyle/台灣交通系統.md'
-sourceCommitSha: '43e4f0bd21'
-sourceContentHash: 'sha256:4d9178ed213c2c69'
-sourceBodyHash: 'sha256:6af5218200c9be2b'
-translatedAt: '2026-12-02T23:21:45+08:00'
+sourceCommitSha: '7112a42174'
+sourceContentHash: 'sha256:9d80f7c305c5c614'
+sourceBodyHash: 'sha256:747cb56177e76717'
+translatedAt: '2026-12-24T02:47:10.476665+00:00'
 ---
 
 # Hệ thống giao thông Đài Loan: Cách một hòn đảo tự nén mình trong 90 phút
@@ -58,28 +58,28 @@ Ngày hôm trước, hòn đảo này vẫn chạy bên trái theo quy tắc đ�
 
 Sự đảo ngược hình ảnh này là khoảnh khắc thô bạo nhất trong lịch sử giao thông Đài Loan. Nhưng nó cũng là một ẩn dụ: Hệ thống giao thông của hòn đảo này chưa bao giờ lớn lên một cách chậm rãi, mà được tái định hình qua hết quyết định này đến quyết định khác.
 
-## Dãy núi Trung ương: Bức tường chia cắt hòn đảo làm hai
+## Dãy núi Trung ương: Bức tường chia cắt hòn đảo làm hai nửa
 
-Để hiểu về giao thông Đài Loan, trước tiên phải hiểu hình dáng của hòn đảo này.
+Để hiểu về giao thông của Đài Loan, trước tiên cần phải hiểu được hình dáng của hòn đảo này.
 
-Dài 394 km, rộng 144 km, diện tích 36.193 km². Dãy núi Trung ương (中央山脈) chạy dọc từ Bắc xuống Nam khoảng 273 km với độ cao trung bình trên 2.000 mét, chia hòn đảo thành hai nửa hoàn toàn khác biệt[^21]. Phía Tây là hành lang đồng bằng dưới 100 mét so với mực nước biển, trải dài bằng phẳng từ Cơ Long đến Cao Hùng, nơi tập trung 90% dân số Đài Loan, 5 trên 6 đô thị lớn và tất cả các nhà máy quy trình tiên tiến của TSMC. Phía Đông là hai huyện Hoa Liên và Đài Đông, với tổng dân số chưa tới 600.000 người, duy trì liên lạc đối ngoại dựa vào một tuyến đường sắt (vòng Bắc/vòng Nam) và một tuyến quốc lộ (Tô Hoa/Nam Hồi).
+Đảo chính dài 394 km, rộng 144 km, diện tích 35.808 km²[^21]. Dãy núi Trung ương (Central Mountain Range) bắt đầu từ Tô Áo ở phía Bắc và kéo dài đến Ngỗng Loan Bi ở phía Nam, với khoảng cách đường thẳng khoảng 320 km, chia hòn đảo này thành hai nửa hoàn toàn khác biệt[^29]. Phía Tây là hành lang đồng bằng dưới 100 mét so với mực nước biển, trải dài bằng phẳng từ Cơ Long đến Cao Hùng, nơi tập trung 90% dân số Đài Loan, 5 trên tổng số 6 đô thị lớn, và tất cả các nhà máy quy trình tiên tiến của TSMC. Phía Đông là hai huyện Hoa Liên và Đài Đông, với tổng dân số chưa tới 600.000 người, duy trì liên lạc với bên ngoài chỉ dựa vào một tuyến đường sắt (tuyến Bắc Hồi / Nam Hồi) và một tuyến đường bộ (Tô Hoa / Nam Hồi).
 
-![Cửa hầm Tuyết Sơn trên Quốc lộ số 5, một chiếc xe đang tiến vào hầm, bên cạnh cửa hầm là các tòa nhà quản lý màu trắng đỏ và sườn núi](/article-images/lifestyle/hsuehshan-tunnel-portal-2008.webp)
+![Cửa hầm Tuyết Sơn thuộc Quốc lộ số 5, một chiếc xe đang tiến vào hầm, cạnh cửa hầm là tòa nhà quản lý màu trắng đỏ và sườn núi](/article-images/lifestyle/hsuehshan-tunnel-portal-2008.webp)
 
-_Cửa hầm Tuyết Sơn năm 2008, hai năm sau khi thông xe. Đoạn xuyên lòng núi dài 12,9 km đã biến quãng đường từ Đài Bắc đến Nghi Lan từ việc phải vượt núi thành xuyên núi. Photo: pacificmorningpost. [CC BY 2.0 via Wikimedia Commons](https://commons.wikimedia.org/wiki/File:June_25,_2008_Hsuehshan_Tunnel.jpg)._
+_Cửa hầm Tuyết Sơn năm 2008, hai năm sau khi thông xe. Với chiều dài 12,9 km xuyên qua lòng núi, con đường từ Đài Bắc đến Nghi Lan đã chuyển từ việc phải vượt núi sang xuyên núi. Photo: pacificmorningpost. [CC BY 2.0 via Wikimedia Commons](https://commons.wikimedia.org/wiki/File:June_25,_2008_Hsuehshan_Tunnel.jpg)._
 
-Bức tường địa lý này đã định hình thứ tự ưu tiên cho mọi công trình giao thông trọng điểm. Trước khi hầm Tuyết Sơn thông xe vào năm 2006, việc đi từ Đài Bắc đến Nghi Lan phải vòng qua đường cao tốc Bắc Nghi hoặc đi đường sắt vòng Bắc, mất gần 2 giờ lái xe. Hầm Tuyết Sơn dài 12,9 km, là hầm đường bộ dài thứ hai châu Á vào thời điểm đó, đã nén quãng đường này xuống còn 40 phút[^22]. Năm 2020, toàn tuyến Tô Hoa Cải (Suhua Highway cải tiến) thông xe, đoạn đường ven biển hiểm trở từ Tô Áo đến Sùng Đức được cắt ngắn và xây thêm hầm, rút ngắn thời gian từ 2,5 giờ xuống còn 1 giờ, nhưng đồng thời cũng gây ra tranh cãi về môi trường: không có sự đồng thuận về việc phải trả giá bao nhiêu cho thiên nhiên để đổi lấy sự tiện lợi giao thông[^23].
+Bức tường địa lý này đã định hình thứ tự ưu tiên cho tất cả các công trình giao thông trọng điểm. Trước khi hầm Tuyết Sơn thông xe vào năm 2006, việc di chuyển từ Đài Bắc đến Nghi Lan phải đi vòng qua đường cao tốc Bắc Nghi hoặc chạy theo tuyến đường sắt Bắc Hồi, mất gần 2 giờ đồng hồ. Hầm Tuyết Sơn dài 12,9 km — là đường hầm đường bộ dài thứ hai châu Á vào thời điểm đó — đã rút ngắn quãng đường này xuống còn 40 phút[^22]. Năm 2020, toàn tuyến dự án cải tạo đường Tô Hoa (Suhua Highway Improvement Project) chính thức thông xe, giúp đoạn đường ven biển hiểm trở từ Tô Áo đến Sùng Đức được cắt thẳng và bổ sung thêm các đường hầm, rút ngắn thời gian từ 2,5 giờ xuống còn 1 giờ. Tuy nhiên, điều này cũng gây ra những tranh cãi về môi trường: việc phải trả giá bao nhiêu cho thiên nhiên để đổi lấy sự thuận tiện trong giao thông vẫn là một vấn đề chưa có sự đồng thuận[^23].
 
 ```tw-slope
-Hầm Tuyết Sơn (2006) và Tô Hoa Cải (2020), mỗi công trình đều rút ngắn hơn 60% thời gian di chuyển (phút)
+Hầm Tuyết Sơn (2006) và Dự án cải tạo đường Tô Hoa (2020), mỗi dự án đều rút ngắn hơn 60% thời gian di chuyển (phút)
 Trước khi thông xe | Sau khi thông xe
 Đài Bắc → Nghi Lan | 120 | 40
 Tô Áo → Sùng Đức | 150 | 60
-Nguồn: Dữ liệu công trình hầm Tuyết Sơn Quốc lộ số 5, Tô Hoa Cải Quốc lộ số 9 (Tổng hợp từ Wikipedia)
+Nguồn: Dữ liệu công trình hầm Tuyết Sơn Quốc lộ số 5 và đường Tô Hoa Quốc lộ số 9 (Tổng hợp từ các mục Wikipedia)
 ```
 
 > **📝 Ghi chú của biên tập viên**
-> Dãy núi Trung ương là "tham số không thể thỏa hiệp" trong xây dựng giao thông Đài Loan. Độ khó của mỗi công trình hầm xuyên núi đều khiến chi phí xây dựng tăng gấp bội và thời gian thi công kéo dài hơn mười năm. Đó là lý do tàu cao tốc đi theo hành lang phía Tây (vùng đồng bằng), tốc độ Bắc-Nam nhanh hơn nhiều so với Đông-Tây, và đó cũng là lý do vì sao vùng Hoa Đông đến nay vẫn chưa có đường cao tốc. Địa lý quyết định sự phụ thuộc vào lộ trình.
+> Dãy núi Trung ương là "tham số không thể thỏa hiệp" trong xây dựng giao thông tại Đài Loan. Độ khó của mỗi công trình hầm xuyên núi đều khiến chi phí xây dựng tăng gấp bội và thời gian thi công kéo dài hơn mười năm. Đó là lý do tại sao tàu cao tốc chạy dọc hành lang phía Tây (vùng đồng bằng), tại sao tốc độ di chuyển Bắc-Nam nhanh hơn nhiều so với Đông-Tây, và tại sao cho đến nay khu vực Hoa Liên - Đài Đông vẫn chưa có đường cao tốc. Địa lý đã quyết định sự phụ thuộc vào lộ trình (path dependency).
 
 ## Tàu cao tốc: Một canh bạc chính trị chọn lựa Nhật Bản
 
@@ -246,58 +246,60 @@ Những dữ liệu mở từ chính phủ dưới đây có thể giúp bạn t
 
 ## Tài liệu tham khảo
 
-[^1]: [Left- and right-hand traffic — Wikipedia](https://en.wikipedia.org/wiki/Left-_and_right-hand_traffic) — Ngày 8 tháng 6 năm 1946, Đài Loan chuyển từ tay lái trái sang tay lái phải để phù hợp với quy định thống nhất của Chính phủ Quốc dân.
+[^1]: [Left- and right-hand traffic — Wikipedia](https://en.wikipedia.org/wiki/Left-_and_right-hand_traffic) — Vào ngày 8 tháng 6 năm 1946, Đài Loan đã chuyển đổi từ lái xe bên trái sang lái xe bên phải để phù hợp với quy định thống nhất của Chính phủ Quốc dân
 
-[^2]: [Tàu cao tốc Đài Loan — Wikipedia](https://zh.wikipedia.org/wiki/%E5%8F%B0%E7%81%A3%E9%AB%98%E9%90%B5) — Quá trình ra quyết định đổi từ hệ thống TGV Châu Âu sang Shinkansen Nhật Bản vào năm 2000.
+[^2]: [Đường sắt cao tốc Đài Loan — Wikipedia](https://zh.wikipedia.org/wiki/%E5%8F%B0%E7%81%A3%E9%AB%98%E9%90%B5) — Quá trình ra quyết định thay đổi từ hệ thống TGV của châu Âu sang Shinkansen của Nhật Bản vào năm 2000
 
-[^3]: [Kinh tế Nhật báo: Lượng vận tải tàu cao tốc bùng nổ, vượt mức đỉnh trước đại dịch](https://money.udn.com/money/story/8888/7723056) — Tổng lượt khách năm 2024 đạt 78,25 triệu lượt, trung bình 214.000 lượt/ngày.
+[^3]: [Economic Daily: Lượng hành khách đường sắt cao tốc bùng nổ, vượt mức đỉnh trước đại dịch](https://money.udn.com/money/story/8888/7723056) — Tổng lượt hành khách cả năm 2024 đạt 78,25 triệu lượt, trung bình mỗi ngày đạt 214.000 lượt
 
-[^4]: [Trang web chính thức của Tàu cao tốc Đài Loan: Thông tin doanh nghiệp](https://www.thsrc.com.tw/corp/9571df11-8524-4935-8a46-0d5a72e6bc7c) — Lũy kế hành khách gần 1 tỷ lượt (tính đến đầu năm 2026).
+[^4]: [Trang web chính thức của Đường sắt cao tốc Đài Loan: Thông tin doanh nghiệp](https://www.thsrc.com.tw/corp/9571df11-8524-4935-8a46-0d5a72e6bc7c) — Tổng lượng hành khách lũy kế đạt gần 1 tỷ lượt (tính đến đầu năm 2026)
 
-[^5]: [MRT Đài Bắc — Wikipedia](https://zh.wikipedia.org/zh-tw/%E8%87%BA%E5%8C%97%E6%8D%B7%E9%81%8B) — Tuyến Mộc Trạch bắt đầu vận hành vào ngày 28 tháng 3 năm 1996.
+[^5]: [Tàu điện ngầm Đài Bắc — Wikipedia](https://zh.wikipedia.org/zh-tw/%E8%87%BA%E5%8C%97%E6%8D%B7%E9%81%8B) — Tuyến Muzha thông xe vào ngày 28 tháng 3 năm 1996
 
-[^6]: [Trang web chính thức của Công ty MRT Đài Bắc](https://www.metro.taipei/) — 117 ga, 131,1 km, trung bình hơn 2 triệu lượt khách mỗi ngày.
+[^6]: [Trang web chính thức của Công ty MRT Đài Bắc](https://www.metro.taipei/) — Gồm 117 ga, chiều dài 131,1 km, lượng hành khách trung bình mỗi ngày vượt quá 2 triệu lượt
 
-[^7]: Quy định cấm ăn uống trên MRT Đài Bắc được thực hiện kể từ khi thông xe năm 1996, vi phạm sẽ bị phạt từ NT$1.500 đến NT$7.500. Đây là sự đồng thuận lâu dài trong xã hội Đài Loan.
+[^7]: Quy định cấm ăn uống trên tàu điện ngầm Đài Bắc được thực hiện kể từ khi thông xe vào năm 1996; người vi phạm sẽ bị phạt tiền từ NT$1.500 đến NT$7.500. Đây là sự đồng thuận lâu dài trong xã hội Đài Loan
 
-[^8]: [Đường sắt nhẹ Cao Hùng — Wikipedia](https://zh.wikipedia.org/wiki/%E9%AB%98%E9%9B%84%E8%BC%95%E8%BB%8C) — Tuyến đường sắt nhẹ vòng quanh và tình hình vận hành.
+[^8]: [Đường sắt nhẹ Cao Hùng — Wikipedia](https://zh.wikipedia.org/wiki/%E9%AB%98%E9%9B%84%E8%BC%95%E8%BB%8C) — Tuyến đường sắt nhẹ vòng cung và tình hình vận hành
 
-[^9]: Số lượng xe máy đăng ký tại Đài Loan khoảng 14 triệu chiếc, tương đương khoảng 678 xe trên mỗi 1.000 dân. Nguồn: Thống kê của Cục Đường bộ, Bộ Giao thông.
+[^9]: Số lượng xe máy đăng ký tại Đài Loan khoảng 14 triệu chiếc, tương đương khoảng 678 chiếc trên mỗi 1.000 dân. Nguồn dữ liệu: Cục Đường bộ thuộc Bộ Giao thông
 
-[^10]: "Thác nước xe máy" (scooter waterfall) là cách gọi phổ biến của du khách nước ngoài và mạng xã hội đối với dòng xe máy tại các ngã tư Đài Loan; các video liên quan được lan truyền rộng rãi trên YouTube.
+[^10]: “Thác xe máy” (scooter waterfall) là cách gọi phổ biến của khách du lịch nước ngoài và cộng đồng mạng đối với các dòng xe máy tại các giao lộ ở Đài Loan; các video liên quan được lan truyền rộng rãi trên YouTube
 
-[^11]: [Luật pháp bình dân: Chuyên đề quyền ưu tiên đường bộ của xe máy — Phá bỏ thiết quân luật xe máy?](https://opinion.udn.com/opinion/story/10043/6442871) — Phân tích bối cảnh lịch sử và tranh luận cải cách về các hạn chế quyền ưu tiên đường bộ của xe máy tại Đài Loan.
+[^11]: [Luật pháp bình dân: Chuyên đề quyền ưu tiên đường bộ của xe máy — Phá bỏ sự kiểm soát xe máy?](https://opinion.udn.com/opinion/story/10043/6442871) — Phân tích bối cảnh lịch sử và các cuộc tranh luận cải cách về hạn chế quyền ưu tiên đường bộ của xe máy tại Đài Loan
 
-[^12]: Năm 2023, số người tử vong do tai nạn giao thông tại Đài Loan khoảng 3.000 người, mức tương đối cao so với các quốc gia phát triển. Tai nạn xe máy chiếm tỷ trọng lớn. Con số cụ thể nên căn cứ theo trang tra cứu thông tin an toàn giao thông của Bộ Giao thông.
+[^12]: Năm 2023, số người tử vong do tai nạn giao thông tại Đài Loan khoảng 3.000 người, mức tương đối cao so với các quốc gia đã phát triển. Tai nạn xe máy chiếm đa số. Số liệu cụ thể nên căn cứ theo Trang tra cứu thông tin an toàn giao thông của Bộ Giao thông
 
-[^13]: [Trang web chính thức của Gogoro](https://www.gogoro.com/) — Giải thích về hệ thống đổi pin và thông tin triển khai GoStation.
+[^13]: [Trang web chính thức của Gogoro](https://www.gogoro.com/) — Giải thích về hệ thống đổi pin và thông tin triển khai GoStation
 
-[^14]: [Gogoro Investor Relations: Horace Luke](https://investor.gogoro.com/management/horace-luke) — Tiểu sử Lục Học Sâm: Nike → Microsoft Xbox → Giám đốc đổi mới HTC → Thành lập Gogoro năm 2011.
+[^14]: [Gogoro Investor Relations: Horace Luke](https://investor.gogoro.com/management/horace-luke) — Quá trình sự nghiệp của Lục Học Sâm (Horace Luke): Nike → Microsoft Xbox → Giám đốc đổi mới HTC → Thành lập Gogoro vào năm 2011
 
-[^15]: Số lượng trạm đổi pin Gogoro GoStation tính đến năm 2025 đã vượt quá 2.500 trạm. Nguồn: Dữ liệu chính thức của Gogoro.
+[^15]: Số lượng trạm đổi pin Gogoro GoStation tính đến năm 2025 đã vượt quá 2.500 trạm. Nguồn dữ liệu: Tài liệu chính thức của Gogoro
 
-[^16]: [Gogoro — Wikipedia](https://en.wikipedia.org/wiki/Gogoro) — Niêm yết trên Nasdaq (Mỹ) vào tháng 4 năm 2022, là startup kỳ lân đầu tiên của Đài Loan niêm yết tại Mỹ.
+[^16]: [Gogoro — Wikipedia](https://en.wikipedia.org/wiki/Gogoro) — Niêm yết trên sàn Nasdaq (Hoa Kỳ) vào tháng 4 năm 2022, là startup kỳ lân đầu tiên của Đài Loan niêm yết tại Mỹ
 
-[^17]: Thị phần xe máy điện tại Đài Loan khoảng 10% (ước tính năm 2024), Gogoro vẫn đang trong tình trạng thua lỗ theo báo cáo tài chính công khai.
+[^17]: Thị phần xe máy điện tại Đài Loan khoảng 10% (ước tính năm 2024); việc Gogoro tiếp tục thua lỗ là thông tin trong báo cáo tài chính công khai
 
-[^18]: [Trang web chính thức của YouBike](https://www.youbike.com.tw/) — Giới thiệu hệ thống và thông tin các trạm: Xem chi tiết trong liên kết gốc.
+[^18]: [Trang web chính thức của YouBike Smile Bike](https://www.youbike.com.tw/) — Giới thiệu hệ thống và thông tin trạm: Xem chi tiết trong nội dung liên kết gốc
 
-[^19]: [Kết quả vận hành YouBike](https://www.youbike.com.tw/region/taipei/operation/) — Số lượng trạm tại thành phố Đài Bắc tính đến tháng 3 năm 2026 là khoảng 1.745 trạm.
+[^19]: [Kết quả vận hành của YouBike](https://www.youbike.com.tw/region/taipei/operation/) — Số lượng trạm tại thành phố Đài Bắc tính đến tháng 3 năm 2026 là khoảng 1.745 trạm
 
-[^20]: [EasyCard — Wikipedia](https://zh.wikipedia.org/wiki/%E6%82%A0%E9%81%8A%E5%8D%A1) — Ra mắt năm 2002, tích hợp thanh toán đa dạng cho MRT, xe buýt, cửa hàng tiện lợi, v.v.
+[^20]: [EasyCard — Wikipedia](https://zh.wikipedia.org/wiki/%E6%82%A0%E9%81%8A%E5%8D%A1) — Ra mắt vào năm 2002, tích hợp thanh toán đa dạng cho tàu điện ngầm, xe buýt, cửa hàng tiện lợi, v.v.
 
-[^21]: [Đài Loan — Wikipedia](https://zh.wikipedia.org/wiki/%E8%87%BA%E7%81%A3) — Các dữ liệu địa lý cơ bản như chiều dài dãy núi Trung ương khoảng 273 km, diện tích 36.193 km², chiều rộng Đông-Tây khoảng 144 km.
+[^21]: [Geography of Taiwan — Wikipedia](https://en.wikipedia.org/wiki/Geography_of_Taiwan) — Đảo chính Đài Loan dài 394 km, rộng 144 km, diện tích 35.808 km²
 
-[^22]: [Hầm Tuyết Sơn — Wikipedia](https://zh.wikipedia.org/wiki/%E9%9B%AA%E5%B1%B1%E9%9A%A7%E9%81%93) — Dài 12,9 km, thông xe năm 2006, là công trình cốt lõi của Quốc lộ số 5 (Cao tốc Tưởng Vị Thủy), rút ngắn thời gian từ Đài Bắc đến Nghi Lan từ khoảng 2 giờ xuống còn 40 phút.
+[^22]: [Hầm Tuyết Sơn — Wikipedia](https://zh.wikipedia.org/wiki/%E9%9B%AA%E5%B1%B1%E9%9A%A7%E9%81%93) — Dài 12,9 km, thông xe vào năm 2006, là công trình cốt lõi của Đường cao tốc số 5 (Cao tốc Tưởng Vị Thủy), giúp rút ngắn thời gian di chuyển từ Đài Bắc đến Nghi Lan từ khoảng 2 giờ xuống còn 40 phút
 
-[^23]: [Tô Hoa Cải — Wikipedia](https://zh.wikipedia.org/wiki/%E5%8F%B0%E9%84%A89%E7%B7%9A%E8%98%87%E8%8A%B1%E5%85%AC%E8%B7%AF%E5%B1%B1%E5%8D%80%E8%B7%AF%E5%BB%8A%E6%94%B9%E5%96%84%E8%A8%88%E7%95%AB) — Thông xe toàn tuyến năm 2020, rút ngắn thời gian đoạn Tô Áo - Sùng Đức từ 2,5 giờ xuống 1 giờ, bao gồm cả các tranh cãi về môi trường trong quá trình thi công.
+[^23]: [Đường Suhua cải tiến — Wikipedia](https://zh.wikipedia.org/wiki/%E5%8F%B0%E9%84%A89%E7%B7%9A%E8%98%87%E8%8A%B1%E5%85%AC%E8%B7%AF%E5%B1%B1%E5%8D%80%E8%B7%AF%E5%BB%8A%E6%94%B9%E5%96%84%E8%A8%88%E7%95%AB) — Thông xe toàn tuyến vào năm 2020, rút ngắn thời gian di chuyển đoạn từ Tô Áo đến Sùng Đức từ 2,5 giờ xuống còn 1 giờ, bao gồm cả các tranh cãi về môi trường trong quá trình thi công
 
-[^24]: [Sân bay quốc tế Đào Viên — Wikipedia](https://zh.wikipedia.org/wiki/%E8%87%BA%E7%81%A3%E6%A1%83%E5%9C%92%E5%9C%8B%E9%9A%9B%E6%A9%9F%E5%A0%B4) — Năm 2024 lượng hành khách đạt khoảng 44 triệu lượt, là sân bay quốc tế lớn nhất Đài Loan.
+[^24]: [Sân bay Quốc tế Đào Viên — Wikipedia](https://zh.wikipedia.org/wiki/%E8%87%BA%E7%81%A3%E6%A1%83%E5%9C%92%E5%9C%8B%E9%9A%9B%E6%A9%9F%E5%A0%B4) — Lượng hành khách năm 2024 khoảng 44 triệu lượt, là sân bay quốc tế lớn nhất Đài Loan
 
-[^25]: [Nhà ga số 3 Sân bay quốc tế Đào Viên — Wikipedia](https://zh.wikipedia.org/wiki/%E8%87%BA%E7%81%A3%E6%A1%83%E5%9C%92%E5%9C%8B%E9%9A%9B%E6%A9%9F%E5%A0%B4%E7%AC%AC%E4%B8%89%E8%88%AA%E5%BB%88) — Bao gồm tiến độ công trình và quy hoạch nâng công suất sân bay lên 82 triệu lượt sau khi hoàn tất.
+[^25]: [Nhà ga số 3 Sân bay Quốc tế Đào Viên — Wikipedia](https://zh.wikipedia.org/wiki/%E8%87%BA%E7%81%A3%E6%A1%83%E5%9C%92%E5%9C%8B%E9%9A%9B%E6%A9%9F%E5%A0%B4%E7%AC%AC%E4%B8%89%E8%88%AA%E5%BB%88) — Bao gồm tiến độ thi công và quy hoạch nâng công suất sân bay lên 82 triệu lượt hành khách sau khi hoàn thành toàn bộ
 
-[^26]: [Cảng Cao Hùng — Wikipedia](https://zh.wikipedia.org/wiki/%E9%AB%98%E9%9B%84%E6%B8%AF) — Bao gồm lịch sử từng là cảng container lớn thứ ba thế giới trong giai đoạn 1980-2000.
+[^26]: [Cảng Cao Hùng — Wikipedia](https://zh.wikipedia.org/wiki/%E9%AB%98%E9%9B%84%E6%B8%AF) — Bao gồm các ghi chép lịch sử về việc từng là cảng container lớn thứ ba thế giới trong giai đoạn 1980-2000
 
-[^27]: [Lloyd's List Top 100 Container Ports 2024](https://lloydslist.com/) — Xếp hạng các cảng container toàn cầu, năm 2024 cảng Cao Hùng xếp thứ 18, sản lượng hàng hóa khoảng 9,43 triệu TEU (thứ hạng cụ thể căn cứ theo công bố chính thức).
+[^27]: [Lloyd's List Top 100 Container Ports 2024](https://lloydslist.com/) — Xếp hạng các cảng container toàn cầu, năm 2024 Cảng Cao Hùng đứng thứ 18, sản lượng thông qua hàng năm khoảng 9,43 triệu TEU (thứ hạng cụ thể theo từng năm căn cứ vào công bố chính thức)
 
-[^28]: [Cảng Cơ Long — Wikipedia](https://zh.wikipedia.org/wiki/%E5%9F%BA%E9%9A%86%E6%B8%AF) — Bao gồm chiến lược chuyển đổi thành cảng tàu du lịch và kỷ lục đón tàu du lịch quốc tế năm 2024.
+[^28]: [Cảng Cơ Long — Wikipedia](https://zh.wikipedia.org/wiki/%E5%9F%BA%E9%9A%86%E6%B8%AF) — Bao gồm chiến lược chuyển đổi thành cảng du thuyền và các kỷ lục tàu du lịch quốc tế cập cảng năm 2024
+
+[^29]: [Dãy núi Trung Ương — Wikipedia](https://zh.wikipedia.org/zh-tw/%E4%B8%AD%E5%A4%AE%E5%B1%B1%E8%84%88) — Phạm vi dãy núi và khoảng cách đường thẳng Bắc-Nam khoảng 320 km.

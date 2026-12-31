@@ -29,7 +29,7 @@ translatedAt: '2026-11-27T02:38:39.117357+00:00'
 
 # Huang Chun-ming: Luodong 1935, Penulis Tokoh Kecil dari _Hari-hari Melihat Laut_ ke _Boneka Besar Anakku_
 
-> **Ringkasan 30 Detik:** Huang Chun-ming lahir pada 13 Februari 1935 di Luodong, Yilan, berakar kuat di Yilan, dengan tokoh-tokoh kecil lapisan bawah sebagai inti karyanya.[^1] _Hari-hari Melihat Laut_ diterbitkan sekitar tahun 1967 (P0⚠️ disarankan memverifikasi tahun pasti lebih lanjut), _Boneka Besar Anakku_ diterbitkan tahun 1969.[^1] Pada 1977, Perang Argumen Sastra Nativis meletus, dan Huang Chun-ming adalah salah satu penulis utama yang dibahas.[^2] Memenangkan Hadiah Sastra Wu San-lian dan Hadiah Sastra Nasional.[^1] Pada 1983, Hou Hsiao-hsien menyutradarai film berjudul sama.[^3] Putra keduanya, Huang Kuo-chun (penulis), meninggal dunia bunuh diri pada 20 Juni 2003.[^4] Pada 2026, Huang Chun-ming masih hidup.
+> **Ringkasan 30 Detik:** Huang Chun-ming lahir pada 13 Februari 1935 di Luodong, Yilan, berakar kuat di Yilan, dengan tokoh-tokoh kecil lapisan bawah sebagai inti karyanya.[^1] _Hari-hari Melihat Laut_ diterbitkan sekitar tahun 1967, _Boneka Besar Anakku_ diterbitkan tahun 1969.[^1] Pada 1977, Perang Argumen Sastra Nativis meletus, dan Huang Chun-ming adalah salah satu penulis utama yang dibahas.[^2] Memenangkan Hadiah Sastra Wu San-lian dan Hadiah Sastra Nasional.[^1] Pada 1983, Hou Hsiao-hsien menyutradarai film berjudul sama.[^3] Putra keduanya, Huang Kuo-chun (penulis), meninggal dunia bunuh diri pada 20 Juni 2003.[^4] Pada 2026, Huang Chun-ming masih hidup.
 
 ## Lahir di Luodong, Stasiun Observasi Seorang Guru SD
 

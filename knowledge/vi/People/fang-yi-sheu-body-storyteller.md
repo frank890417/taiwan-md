@@ -44,7 +44,7 @@ Năm 1995, Hứa Phương Nghi qua thử vai, gia nhập Đoàn nhảy Martha Gr
 
 Cuộc thử vai của Đoàn nhảy Graham bản thân chính là vòng sàng lọc đầu tiên: vũ công khắp nơi trên thế giới đều tranh giành vị trí này. Khi Hứa Phương Nghi qua thử vai, nàng là một trong số ít vũ công châu Á những năm 1990 bước vào thánh địa này, tại giới vũ đạo hiện đại New York, sự hiện diện của nàng đã phá vỡ một định kiến địa lý ngầm hiểu: trình độ cao của ngôn ngữ động tác đào tạo, không chỉ xảy ra ở Âu Mỹ.
 
-Trong thời gian ở đoàn, nàng diễn giải các tác phẩm kinh điển của Graham như "Chuyển dịch của các thiên thần" (Diversion of Angels), "Hành trình về đêm" (Night Journey) v.v., được giới phê bình vũ đạo New York khen ngợi. Năm 2005, New York Times gọi nàng là "một trong những vũ công thu hút nhất" (cụm từ chính xác của bài phê bình chờ xác minh thêm). [^1]
+Trong thời gian ở đoàn, nàng diễn giải các tác phẩm kinh điển của Graham như "Chuyển dịch của các thiên thần" (Diversion of Angels), "Hành trình về đêm" (Night Journey) v.v., được giới phê bình vũ đạo New York khen ngợi. [^1]
 
 Cốt lõi kỹ thuật Graham là "co rút và giải phóng" (contraction and release), ngôn ngữ động tác lấy cột sống làm trục trung tâm, nhấn mạnh căng thẳng cảm xúc được biểu đạt qua sự chuyển dịch trọng tâm cơ thể. Hứa Phương Nghi trong hệ thống này từ thành viên đoàn làm đến vũ công chính, đại diện cho việc nàng có thể dùng từ vựng Graham nói câu chuyện của chính mình, khía cạnh kỹ thuật là vé vào cửa, mới là tiêu chuẩn của vũ công chính.
 

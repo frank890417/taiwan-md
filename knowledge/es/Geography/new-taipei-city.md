@@ -243,7 +243,7 @@ Si quieres ver la cultura contemporánea de Nuevo Taipéi, no vayas a Banqiao ni
 
 La playa de Fú Lóng se encuentra en el distrito de Gongliao, el extremo nororiental de Nuevo Taipéi, justo al lado del Pacífico. "El primer Festival Internacional de Música Marina se celebró en la playa de Fú Lóng, en la localidad de Gongliao, condado de Taiběi, el 15 de julio de 2000, y duró solo un día, con aproximadamente 8,000 participantes" [^31]. Este fue el punto de partida para lo que luego se convirtió en el "Festival Internacional de Música Marina de Gongliao", uno de los eventos anuales más importantes del circuito independiente de Taiwán.
 
-⚠️ El año de inicio correcto de este festival es 2000 (el registro Stage 0 anterior a Taiwan.md indicaba 1999, lo cual ha sido corregido aquí).
+⚠️ El año de inicio correcto de este festival es 2000.
 
 "El Festival de Música Marina fue iniciado en colaboración entre el gobierno del condado de Taiběi y la compañía independiente de música underground Jiǎotóu Music; los principales promotores fueron Zhang Sìsān, dueño de Jiǎotóu Music, y Liao Zhìjiān, director de la oficina de prensa del condado de Taiběi en ese momento" [^31]. "Hohaiyan (吼海洋) proviene de la lengua Amis, una de las lenguas indígenas de Taiwán, y es una onomatopeya relacionada con las olas" [^31]. El nombre del festival mismo representa un eje indígena.
 

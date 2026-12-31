@@ -1,328 +1,264 @@
 ---
-title: 'Indigenous District Chiefs in Special Municipalities: The Elected Autonomous Office Preserved by the 2014 Municipal Upgrade Amendment'
-description: "On December 25, 2014, the day Taoyuan was upgraded to a special municipality, the township mayor of Fuxing was about to lose elected status — a side effect of municipal upgrading is the erosion of indigenous self-governance. The Legislative Yuan fast-tracked an amendment to the Local Government Act, creating the new position of 'Mountain Indigenous District within a Special Municipality,' allowing all former mountain indigenous townships within the six special municipalities to continue electing their district chiefs and district representatives. There are six such districts nationwide, encompassing mountain and forest villages where Atayal, Bunun, Tsou, Rukai, Hakka, and Hoklo communities live side by side. This is the concrete implementation at the local governance level of the Additional Articles of the Constitution mandating the 'active preservation and development of indigenous cultures.'"
+title: 'Special Municipality Mountain Indigenous District Chiefs: Heads Elected by District Residents, Funds Allocated by the City Government'
+description: "Taiwan has six districts whose chiefs are elected by residents: Wulai, Fuxing, Heping, Maolin, Taoyuan, and Namasia. After the 2010 county/city reorganization, five districts had their chiefs appointed by the mayor; the law was amended in 2014 to restore elections, while Fuxing had an elected chief from the day of reorganization. The districts' autonomous affairs do not include taxation or public debt; the law was changed to have special municipalities calculate and provide subsidies for autonomous financial resources. The Legislative Yuan amended the subsidy formula in 2025; by the end of 2026, the new term of six district chiefs will take office with the new formula."
 date: 2026-05-27
-author: 'Taiwan.md'
 category: 'Politics'
+tags:
+  [
+    'Special Municipality Mountain Indigenous Districts',
+    'District Chiefs',
+    'Indigenous Peoples',
+    'Local Government Act',
+    'Local Autonomy',
+    'Electoral System',
+    '2026 Election',
+  ]
 subcategory: '選舉制度'
-tags: ['山地原住民區長', '原住民族自治', '地方制度法', '2014升格', '2026選舉']
-readingTime: 12
-lastVerified: 2026-05-27
-lastHumanReview: false
+author: 'Taiwan.md'
 featured: false
+readingTime: 14
+lastVerified: 2026-12-23
+lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
+rationale:
+  why_this_hook: '從 2012 年一位里長反問官派區長會不會帶族人抗議開場，因為「區長聽誰的」這個問題，比條號更快讓人懂得民選與任用的差別。'
+  whats_excluded: '不寫歷屆得票沿革、涉案的前區長與地方派系，也不評價 2026 年的六位當選人。'
+  where_it_hedges: '改制後補助變多或變少沒有統一計算，各方數字並列地區、年度與口徑。新算式的實際增額還沒有公布的結果。'
+  whos_pushing_back: '主張補助逐年增加的財政部、擔心重複補助的直轄市政府，以及認為身分限制違憲的非山地原住民參選人。'
+viewpoint_formed: true
+researchReport: 'reports/research/2026-12/直轄市山地原住民區長.md'
+image: '/article-images/politics/fuxing-township-office-2008.webp'
+imageAlt: 'An administrative building bearing the signs of Fuxing Township Office and Fuxing Township Council, 2008'
+imageCredit: 'Mnb（Chinese Wikipedia）'
+imageLicense: 'CC BY-SA 3.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:Fusing_Township_Administration_Building_20080601.jpg'
 translatedFrom: 'Politics/直轄市山地原住民區長.md'
-sourceCommitSha: 'be13f045'
-sourceContentHash: 'sha256:529adc4e4a8cd340'
-sourceBodyHash: 'sha256:4dad7b27d2c04ae8'
-translatedAt: '2026-05-28T05:08:33+08:00'
+sourceCommitSha: '850ec0d46c'
+sourceContentHash: 'sha256:fa0240fa05a6fad2'
+sourceBodyHash: 'sha256:e0ca809b78af183b'
+translatedAt: '2026-12-22T22:42:42.265571+00:00'
 ---
 
-# Indigenous District Chiefs in Special Municipalities: The Elected Autonomous Office Preserved by the 2014 Municipal Upgrade Amendment
+> **30-Second Overview:** In most special municipalities, district chiefs are appointed by the mayor; in six districts—Wulai, Fuxing, Heping, Maolin, Taoyuan, and Namasia—the district chief is directly elected by district residents. These six districts were originally mountain indigenous townships; five of them halted elections after the 2010 reorganization and only restored them through a 2014 legislative amendment, while Fuxing had a directly elected district chief from the day of reorganization. Districts have their own councils, yet their autonomous affairs lack the taxes and public debt authority listed for townships; their autonomous financial resources come from formula-based subsidies allocated by the special municipality. In 2025 the Legislative Yuan revised the subsidy formula, but the money still comes from the city government.
 
-> **At a glance in 30 seconds:** On December 25, 2014, the day Taoyuan County was upgraded to Taoyuan Special Municipality, the township mayor of Fuxing Township was about to lose elected status — when a township is reclassified as a district, the Local Government Act originally required the chief to be appointed rather than elected. But Fuxing is a mountain indigenous township home to Atayal communities, and the upgrade effectively stripped indigenous peoples of their right to self-governance. The Legislative Yuan fast-tracked a third reading of the Local Government Act amendment, adding Articles 83-1 through 83-12, creating the new status of "Mountain Indigenous District within a Special Municipality" — ensuring that all districts formerly classified as mountain indigenous townships within the six special municipalities would **continue to elect their district chiefs and district representatives**. There are six such districts nationwide: Wulai District (New Taipei City), Fuxing District (Taoyuan City), Heping District (Taichung City), Namasia District (Kaohsiung City), Taoyuan District (Kaohsiung City), and Maolin District (Kaohsiung City). This is the concrete implementation at the local governance level of Article 10 of the Additional Articles of the Republic of China Constitution, which mandates the "active preservation and development of indigenous languages and cultures." It is also one of the least discussed yet most consequential institutional designs in Taiwan's electoral system.
+On July 2, 2012, Lai Wen-de, village chief of Gaojhong Village in Kaohsiung's Taoyuan District, gave an interview in which he spoke of indigenous rights needing to be fought for by the people themselves. This Bunun village chief rhetorically asked: "Would the current district chief here be willing to lead us in a protest?"
 
----
+He then envisioned the consequences for the district chief: "If he really led us to protest at the Kaohsiung City Government, he wouldn't be in that position tomorrow, because he's an appointed official and naturally leans toward the city government's side."[^1]
 
-## That Day: December 25, 2014
+Lai was speaking hypothetically; he did not cite any district chief who had actually lost their post for this reason. Yet who decides Taoyuan's chief had indeed just changed. A year and a half earlier, this place was still Taoyuan Township, the township chief was elected by township residents, and the township had its own council.
 
-On December 25, 2014, Taoyuan County was officially upgraded to Taoyuan City — the Republic of China's sixth special municipality[^1]. The upgrade ceremony was held in the plaza in front of Taoyuan City Hall, complete with firecrackers, lion dances, the inaugural mayoral address, and handshakes with representatives from each township. News cameras focused on the swearing-in of the first directly elected mayor of the new special municipality.
+## Chiefs of Five Mountain Indigenous Townships Now Appointed by Mayors
 
-But on that same day, inside the Fuxing Township Office, the status of the elected township mayor was being quietly redefined by a line of legal logic.
+On December 14, 2010, Indigenous representatives from across Taiwan gathered in front of the Legislative Yuan. In eleven days, Taipei County would become New Taipei City, Taichung County and City would merge, Kaohsiung County and City would merge, and the five mountain indigenous townships of Wulai, Heping, Maolin, Taoyuan, and Namasia would together become districts of special municipalities. Maolin leader Hsieh Chih-yung worried that after incorporation into special municipalities, Indigenous rights, welfare, land, and traditional territories would all disappear. Speaker Pa-shang at the same event worried about decision-making power: township residents could originally elect their township chief and had their own representative council, and township assets were held locally; after becoming districts, matters concerning [land](/en/society/indigenous-land-justice-and-traditional-territories) would have to be decided by the city council. Protesters demanded the Legislative Yuan quickly amend the law to keep mountain indigenous townships outside the scope of restructuring[^2].
 
-Under the original Article 58 of the Local Government Act, districts within a special municipality are dispatched agencies of the city government, and **district chiefs are appointed by the mayor, not elected**[^2]. Taoyuan's upgrade meant that the 12 previously elected township and city mayors (including the Fuxing Township mayor) would lose their elected status on that day and become mayoral appointees.
+This amendment did not pass in time for the restructuring; starting December 25, the five townships became districts under city governments, with the Ministry of the Interior stating they would "no longer implement self-governance in accordance with the law"[^3]. District chiefs are appointed by mayors in accordance with the law; township chiefs still in office before restructuring could be retained as district chiefs for four years by mayors as political appointees, except those who had already served two terms, were indicted for specific offenses, or were merely acting township chiefs in accordance with the law[^4]. Township representative councils ceased operation, with former representatives reappointed as district administration advisory committees, unpaid, with the authority to provide consultation and suggestions for innovation on district administration[^5]. The law retained one identity restriction: for districts restructured from mountain indigenous townships, the district chief must still be a mountain Indigenous person[^4].
 
-For the other 11 townships and cities, this was an administrative technicality — the township mayor became a district chief, elected became appointed, and the office continued to function.
+Lai Wen-te mentioned in the same interview that after restructuring, localities had "no interpellation stage and no oversight mechanism." Previously townships could directly allocate budgets; after merger, budget proposals had to be sent to relevant city government departments for joint processing, and he said "many proposed budgets were cut"[^1].
 
-But Fuxing was different. Fuxing is one of Taiwan's 30 mountain indigenous townships, home to Atayal tribal communities[^3]. Under Article 57 of the Local Government Act, candidates for township mayor must be of indigenous identity; township affairs involve tribal councils, traditional territories, indigenous language preservation, and the interface between customary practices and modern law. If the district chief became a mayoral appointment after the upgrade, it would mean that **the mayor of the special municipality could appoint someone who was neither elected nor necessarily of indigenous identity to govern these Atayal communities**.
+Yu Te-fang of the Donar tribe in Maolin was then a member of the Kaohsiung City Indigenous Peoples Commission; in a July 2012 interview she compared road repairs: previously after wind disasters, the township office could survey and award contracts; "now everything depends on the city government's benevolence, with layer upon layer of control, efficiency greatly reduced"[^6].
 
-This was not a technical detail. This was **the municipal upgrade stripping indigenous peoples of their right to self-governance**.
+Taoyuan District Museum curator Kao Yu had a different take. He said restructuring had pros and cons, but on balance more benefits, because the township era "was all contractor politics," while post-restructuring electronic official documents have time limits[^7]. Chen Yu-mei, formerly a Namasia representative, said administratively it was "generally satisfactory," but also felt the district chief's power had diminished, making it difficult to get things done[^8].
 
-The controversy had already surfaced in the second half of 2014[^4]. Indigenous groups, legislators (particularly indigenous legislators), scholars, and local tribal leaders all raised strong questions about the governance structure of Fuxing after the upgrade. The Legislative Yuan's Internal Administration Committee fast-tracked review of the Local Government Act amendment, which passed its third reading on January 14, 2014. The amendment added Articles 83-1 through 83-12, creating an entirely new status: the "**Mountain Indigenous District within a Special Municipality**"[^5].
+Yu Te-fang also acknowledged elections leave disputes locally, but was unwilling to give up voting because of it: "Township chiefs and representatives are channels for Indigenous local public opinion; although elections bring disputes, we cannot stop eating for fear of choking."[^6]
 
-The core logic of this status is a single sentence: **indigenous districts within special municipalities are recognized as local autonomous bodies, and their district chiefs and district representatives are elected by district residents in accordance with the law**[^5].
+![高雄市桃源區的桃源部落（Ngani），2023年12月](/article-images/politics/ngani-taoyuan-kaohsiung-2023.webp)
+_Taoyuan Tribe (Ngani) in Taoyuan District, Kaohsiung City, December 2023. Photo: Taiwankengo, CC BY 4.0._
 
-In other words — the side effects of municipal upgrading were caught at the legislative level.
+## 2014 Amendment: Six Districts Elect Their Own District Chiefs
 
----
+On January 14, 2014, the Legislative Yuan passed the amendment to the Local Government Act on third reading, adding a chapter on "Special Municipality Mountain Indigenous Districts"[^3]. The new system took effect on May 28, stipulating that districts converted from mountain indigenous townships are local self-governing bodies, with district offices and district citizens' representative councils, and many provisions applied mutatis mutandis to townships and county-administered cities[^9].
 
-## The Six Mountain Indigenous Districts Nationwide
+Fuxing Township in Taoyuan County was also listed in this chapter, but its experience differed from the other five districts. Taoyuan did not upgrade to a special municipality until December 25, 2014; on that day Fuxing changed from a township to a district, without going through four years of mayor-appointed district chiefs. Under the new system's design, all six districts became self-governing bodies on that day, and district chiefs and district representatives had to be elected in advance[^10].
 
-Following the passage of the amendment, a total of six districts nationwide qualified for "Mountain Indigenous District within a Special Municipality" status, spread across four special municipalities[^6]:
+Taiwan has thirty mountain indigenous townships and districts, of which twenty-four are townships administered by counties, while the other six are these districts located in special municipalities[^11]. After the amendment, residents on both sides vote for their chiefs; the district chief's term is also four years, same as a township chief, and they may serve one consecutive term[^12]. The difference is not visible from addresses—Taoyuan District, Taoyuan City and Fuxing District, Taoyuan City are written the same way, but the two district chiefs' origins are completely different.
 
-| Special Municipality | District | Primary Indigenous Peoples           | Upgrade Date |
-| -------------------- | -------- | ------------------------------------ | ------------ |
-| New Taipei City      | Wulai    | Atayal                               | 2010-12-25   |
-| Taoyuan City         | Fuxing   | Atayal                               | 2014-12-25   |
-| Taichung City        | Heping   | Atayal (with Hakka and Hoklo mix)    | 2010-12-25   |
-| Kaohsiung City       | Namasia  | Bunun, Tsou                          | 2010-12-25   |
-| Kaohsiung City       | Taoyuan  | Bunun                                | 2010-12-25   |
-| Kaohsiung City       | Maolin   | Rukai, Bunun (including Xia San She) | 2010-12-25   |
+```tw-versus
+Both Called "District", but Fuxing and Taoyuan District Chiefs Have Different Origins
+Regular District | Mountain Indigenous District
+Mayor appoints district chief per law | District citizens elect district chief by vote, four-year term, may serve one consecutive term
+No district citizens' representative council | Has district citizens' representative council
+Is an administrative district under the city government | Is a local self-governing body, has its own autonomous affairs
+Examples: Taoyuan District, Zhongli District | Wulai, Fuxing, Heping, Maolin, Taoyuan, Namasia
+Source: Local Government Act Articles 5, 57, 58, 83-2, December 3, 2025 version
+```
 
-The geographic coverage of these six districts is actually enormous. Wulai District spans 321 square kilometers — nearly 1.2 times the total area of Taipei City[^7]. Heping District covers 1,037 square kilometers, making it the largest administrative district in Taichung City, exceeding one-quarter of the city's total area[^8]. Kaohsiung's three districts (Namasia, Taoyuan, and Maolin) together cover approximately 1,500 square kilometers, encompassing nearly all of Kaohsiung's mountainous terrain[^9].
+The scope of voters and candidates is not the same. District citizens who meet voter qualifications, regardless of ethnicity, can vote for district chief, but district chief candidates must be mountain indigenous people. In Taichung City's Heping District, indigenous people account for about 42% of the population[^13]. On September 3, 2026, local district representative Wu Tien-yu registered at the district office to run for district chief. Wu Tien-yu does not possess mountain indigenous status, argued the identity restriction is unconstitutional, and also contended that Article 83-8 has already excluded the application of Article 58, so the original restriction is lifted[^14].
 
-But population figures are grossly disproportionate to land area. Heping District has only about 11,000 residents; Namasia District only about 3,000; Taoyuan District about 4,300; and Maolin District only about 1,800[^10]. Wulai District also has only about 6,000 residents. A single district chief may govern a geographic area spanning multiple mountain ridges and river valleys, but the electorate numbers only in the thousands.
+The Taichung City Election Commission cited the Ministry of the Interior's July official correspondence, stating that district chiefs are still limited to mountain indigenous people[^14]. The basis lies in two other articles: Article 83-2 applies township/county-administered city provisions to these six districts mutatis mutandis, and Article 57 stipulates that mountain township chiefs are limited to mountain indigenous people[^9][^12]. The 2014 legislative intent also states that Article 83-8 excludes the old provision because the method of selecting district chiefs already applies Article 57 mutatis mutandis[^15]. The Central Election Commission's final announced Heping District chief candidates numbered five; Wu Tien-yu was not among them[^16].
 
-This structure of "**vast area, small population, high elevation, cross-ethnic**" is a shared governance characteristic of all six districts.
+> **📝 Curator's Note**
+>
+> District chief elections and ethnic autonomy are two different things. Article 83-2 grants autonomous status to an administrative district; non-indigenous residents in the district also vote. Article 4 of the Indigenous Peoples Basic Law speaks of "implementing indigenous autonomy," with the ethnic group as the subject[^17], and the scope need not coincide with the boundaries of the six districts. Electing a district chief only answers the former.
 
----
+![Lishan, Heping District, Taichung City, July 2018](/article-images/politics/lishan-heping-taichung-2018.webp)
+_Lishan, Heping District, Taichung City, July 2018. Photo: De-Shao Liu (Terry850324), CC BY-SA 4.0._
 
-## Core of the Amendment: Four Inherited Elected Structures
+## The Six Districts' Autonomous Affairs Lack Taxation and Public Debt
 
-Articles 83-1 through 83-12 of the Local Government Act comprise 12 articles whose overall logic is to "**relocate the entire autonomous structure of former mountain indigenous townships under the special municipality framework**"[^5]. There are four core inheritances:
+The elected district chiefs have no small portfolio of responsibilities. Article 83-3 of the Local Government Act lists social welfare, roads, funeral facilities, garbage collection, tourism, and disaster prevention and relief — items nearly identical to those of townships and county-administered cities. Comparing item by item against the township/city list in Article 20, two items are missing under finance: taxation and public debt.[^18][^19]
 
-**Inheritance One: Elected District Chief, Candidates Must Be of Indigenous Identity**
+The Executive Yuan's 2014 amendment explanation gave the reason: "To avoid Indigenous districts affecting special municipalities' tax revenue sharing and centrally allocated tax revenue, Indigenous districts shall not apply the provisions of the Act Governing the Allocation of Government Revenues and Expenditures related to tax and borrowing income, nor the Central Government Allocation of Centrally Allocated Tax Revenue Measures."[^15] So-called centrally allocated tax revenue is money collected by the central government and then distributed to local governments according to prescribed formulas.
 
-Article 83-4 stipulates that a Mountain Indigenous District within a special municipality shall have one district chief, elected by district residents in accordance with the law, serving a four-year term with the possibility of one consecutive re-election[^5]. Article 83-5 requires that district chief candidates **must be of indigenous identity**.
+Legislator Wu Li-hua Saidhai Tahovecahe, whose family home is in Maolin, offered a different explanation eleven years later. At a June 2025 joint committee meeting, she thanked the legislators of that time for restoring the districts' juridical person status, then said: "At the time there was a serious oversight: they forgot to restore fiscal autonomy."[^20] The Executive Yuan's wording shows the proposing agency knew these two items were excluded when drafting the bill.
 
-This forms a structural contrast with the other five non-indigenous district chiefs (appointed, no identity restriction) — both are called "district chief," but their legal status is entirely different.
+Proposals to add the two items back also appeared in 2025. Wu Li-hua, Kao Chin Su-mei, and Lu Hsien-yi each spearheaded proposals to write taxation and public debt into the six districts' autonomous affairs. In a May written report, the Ministry of the Interior said this would affect special municipalities' financial resources and borrowing capacity; some special municipality governments also worried that if districts could levy their own taxes and borrow money while still receiving city government subsidies, money would be given twice.[^21] At the meeting, the Ministry of Finance suggested handling only the subsidy provisions and not discussing Article 83-3 for now; Kao Chin Su-mei agreed on the condition that the subsidy provisions cover the original demands.[^21]
 
-**Inheritance Two: Elected District Representative Council**
+The source of funds is separately written in Article 83-7, with subsidies calculated and provided by special municipalities. The 2014 provisions required special municipalities to consider three categories of factors: what affairs the district must handle, the average tax revenue of the three years before reorganization, and other relevant factors. Subsidies must also maintain the level of centrally allocated financial resources that the mountain Indigenous townships received before reorganization.[^22] Wu Li-hua later criticized that under this formulation, annual funding increases yet "forever stays in the three years before reorganization."[^20] During committee review, someone proposed having the central government make up the shortfall; this sentence was not written into the third-reading provisions.[^15]
 
-Article 83-2 stipulates that each Mountain Indigenous District within a special municipality shall have a district representative council, with 7 to 11 district representatives depending on population size[^5]. District representatives are elected by district residents. This structure inherits from the former township representative councils of mountain indigenous townships.
+In January 2025, Namasia District Chief Kung Hsien-chieh calculated the district office's budget for Indigenous Television: "Eighty million — after deducting personnel costs only thirty-some million remains, and we have to do social welfare, civil affairs, and culture." At the time, Taoyuan District Chief Tu Szu-wei said, "These funds can only be used for patching things up."[^23]
 
-The total number of district representatives across all six districts is approximately 50, with 49 actually elected in the 2022 nine-in-one elections[^11]. Women's reserved seats, in accordance with Article 33 of the Local Government Act, mandate that **at least one out of every four seats shall be held by a woman**[^12]. For these small constituencies of 7 to 11 members, this means a minimum of one to three seats reserved for female candidates.
+## Kao Chin Su-mei and the Ministry of Finance, Measuring Subsidies with Two Different Yardsticks
 
-**Inheritance Three: District Office Has an Independent Budget**
+Whether the subsidies are sufficient has been questioned in the Legislative Yuan since January 2025. At the joint committee meeting on May 19, Legislator Kao Chin Su-mei said that six district chiefs jointly petitioned indigenous legislators, hoping to recover the autonomous districts' rightful finances[^21]. She compared expenditures before and after the restructuring — that is, how much the district offices budgeted for spending in a full year — with the starting point being fiscal year 2010. By the plenary session in November, she said that after Kaohsiung's restructuring, the three indigenous districts' budgets had decreased by NT$1.09 billion, "leaving only one-quarter of the original amount"[^24].
 
-Article 83-7 stipulates that Mountain Indigenous Districts within special municipalities are local autonomous bodies **with the status of a public legal person**[^5]. This means the district office is not merely a dispatched agency of the special municipality government, but an autonomous entity with independent budgetary authority.
+At the May meeting, Ministry of Finance Deputy Minister Juan Ching-hua explained that Kao Chin Su-mei used expenditures, while the Ministry of Finance "calculates based on tax revenue, we calculate according to the law." The legal provisions at the time indeed specified tax revenue, and the Ministry's table started from fiscal year 2015, after the new system took effect[^21].
 
-In practice, district office funding still primarily relies on subsidies allocated by the special municipality government, but each district has its own budget book, its own revenue and expenditure accounts, and its own audit process[^13]. This differs from the structure of other appointed districts, whose budgets are fully consolidated into the special municipality's overall budget.
+Legislator Wu Szu-yao calculated on the spot using the Ministry of Finance's table. From fiscal years 2015 to 2023, autonomous financial resources plus other subsidies all increased for Wulai, Heping, Maolin, Taoyuan, and Namasia; only Fuxing decreased by approximately NT$70 million. Legislator Cheng Tien-tsai Sra Kacaw then pointed out that the table lacked fiscal year 2010, making it impossible to see the difference before and after restructuring[^21]. This table can compare subsidies between 2015 and 2023, but cannot determine how much they increased or decreased before and after restructuring.
 
-**Inheritance Four: Autonomous Ordinance-Making Authority**
+Legislator Lu Hsien-yi used a different comparison, contrasting with mountain indigenous townships in counties. Lu Hsien-yi said that Taitung County's Jinfeng Township has annual revenue and expenditure of about NT$300 million, while Kaohsiung's Taoyuan District has only NT$200 million, and Namasia District has less than NT$100 million, without specifying which fiscal year's figures these were[^21].
 
-Article 83-9 stipulates that Mountain Indigenous Districts within special municipalities may enact autonomous ordinances covering indigenous traditional customs, land management, cultural transmission, education and language, tribal council operations, and more[^5].
+At another meeting on June 2, Juan Ching-hua explained why fiscal year 2010 was unsuitable as a starting point. That year, according to Juan Ching-hua, there was the special factor of Typhoon Morakot, making expenditures higher than usual. "If we compare with fiscal year 98, almost every special municipality shows an increase"[^20]. Fiscal year 98 of the Republic of China corresponds to 2009.
 
-In practice, all six districts have successively drafted relevant autonomous ordinances — for example, Wulai's traditional territory autonomous ordinance, Namasia's tribal council operations ordinance, and Taoyuan District's traditional cultural transmission ordinance — but **there is a gap between drafting and actual legally enforceable implementation**. Many autonomous ordinances, once drafted, are difficult to implement because of unclear jurisdictional boundaries with central legislation (the Indigenous Peoples Basic Act, the Wildlife Conservation Act, the Forestry Act)[^14].
+The city governments' opinions were relayed by central officials at these two meetings. Minister of the Interior Liu Shih-fang said that when consulting on other legislators' proposals earlier, all six district offices expressed no objection or support, while the four city governments of New Taipei, Taoyuan, Taichung, and Kaohsiung took a reserved stance, mostly mentioning avoiding duplicate subsidies. Juan Ching-hua mentioned that Kaohsiung City has already taken over the district's preschools, and Taoyuan's road improvement projects have also been undertaken by the city government[^21]. Some functions have already been transferred to the city government, so the district office budgets for the two periods are not for the same set of operations. Cheng Tien-tsai's view is that once subsidies increase, the city government will return these functions to the district offices[^21].
 
-Taken together, these four inheritances compose a structurally equivalent autonomous body — a Mountain Indigenous District within a special municipality is **legally equivalent to a mountain indigenous township outside a special municipality**; only the parent entity above it has changed.
+## Legislative Yuan Amended the Formula, but the City Government Still Pays
 
----
+On November 21, 2025, the Legislative Yuan passed the amendment to Article 83-7 on the third reading, and it was promulgated and took effect on December 3[^25][^26]. The subsidy basis was changed from the average tax revenue of the three years before reorganization to the average total budget expenditure for the same period. Expenditure cannot be calculated in full; the average of additional subsidies from higher-level governments must be deducted, as well as the operating expenses for affairs transferred to the special municipality after reorganization[^26].
 
-## Comparison with Non-Special-Municipality Indigenous Townships
+Switching the starting point to expenditure makes a difference because mountain indigenous townships originally collected very little tax. The explanatory notes for the proposal by Lu Hsien-yi and others stated that the annual revenue of each mountain indigenous township before reorganization was already dire; if only tax revenue were averaged, the subsidy for the districts would have "no substantive benefit"[^27]. In May, the Ministry of the Interior expressed reservations about the original proposal, noting that other townships and county-administered cities and the pre-reorganization mountain indigenous townships lacked similar guarantee mechanisms[^21]. On the day of the third reading, the Ministry of the Interior's press release said the new provisions would give mountain indigenous districts more resources[^25].
 
-To understand the significance of this position, one must compare it with the structure of all 30 mountain indigenous townships nationwide[^15]:
+In June, Wu Li-hua also fought for a stricter wording. She wanted the main text of the article to directly stipulate that the subsidy "shall not be lower than" the average expenditure of the three years before reorganization minus additional subsidies, making it a fixed floor[^20]. The third-reading text did not write it this way; the expenditure average is only one of four factors the special municipality must consider in its calculation, and only the pre-reorganization general grant financial resource level is written as a floor[^26].
 
-| Category                                     | Count | Legal Source    | Head Identity         | Elected / Appointed |
-| -------------------------------------------- | ----- | --------------- | --------------------- | ------------------- |
-| Mountain Indigenous Districts (Special Mun.) | 6     | LGA §83-1–83-12 | District Chief (Ind.) | Elected             |
-| Mountain Indigenous Townships (Non-Special)  | 17    | LGA §57         | Township Mayor (Ind.) | Elected             |
-| Plain Indigenous Townships (Non-Special)     | 7     | LGA §57         | Township Mayor (Ind.) | Elected             |
-| Non-Indigenous Districts (Special Mun.)      | ~170  | LGA §58         | District Chief (Open) | Appointed           |
+The new provisions also factor in additional money the special municipality later receives. If the actual general statutory grants the central government distributes to the special municipality are higher than the originally notified amount, the special municipality should "appropriately increase" subsidies to the six districts in the next fiscal year or subsequent years, based on the increase ratio[^26].
 
-This table reveals two things:
+In May, Kao Chin-su-mei also proposed an amendment, likewise using expenditure as the basis. According to her remarks at the meeting, the wording on both expenditure and statutory grants was adopted from the Ministry of Finance's draft. Regarding what to do when statutory grants increase, Ruan Ching-hua considered writing "increase" as a mandatory requirement and suggested using "appropriately increase" to preserve the special municipality's room for overall consideration. The amendment also wanted to entrust subsidy details to the central competent financial authority, but the Ministry of Finance insisted this falls under local autonomy and should remain subject to negotiation between the special municipality and the districts[^21]. The final passed version was jointly proposed by the KMT caucus and the TPP caucus, and no one objected during the second reading[^24].
 
-**First**, the heads of all original indigenous townships nationwide (regardless of whether they were upgraded) are elected — structural parity has been preserved.
+In June, Kao Chin-su-mei followed up: if the Kaohsiung City Government still fails to make up the shortfall, what can the central government do? Ruan Ching-hua replied: "Because this is a local autonomy issue."[^20] Following the Ministry of Finance's recommendation, the third-reading text stipulates that subsidy items, procedures, and methods are still "determined through negotiation between the special municipality and the mountain indigenous districts." Article 83-3 was not amended accordingly; taxes and public debt remain excluded from the list[^18][^26].
 
-**Second**, **the technical act of "upgrading" would have originally destroyed this parity**. Without the 2014 legislative remedy, the mayor of Fuxing in Taoyuan would have become an appointed district chief, and indigenous self-governance within the special municipality would have been stripped away. The existence of the amendment means that at Taiwan's legislative level, **a consensus was reached that "upgrading must not come at the cost of indigenous self-governance."**
+The provisions specify the reference standard for appropriate increases: the ratio by which statutory grants exceed the original amount. How much each district actually increases, how much transferred affairs must be deducted — the provisions do not specify amounts; it depends on how the special municipality calculates and the results of negotiations between both sides.
 
-This consensus did not appear out of thin air. It is rooted in Article 10 of the Additional Articles of the Republic of China Constitution, passed in 1991: "**The state affirms cultural pluralism and shall actively preserve and develop indigenous languages and cultures**" and "**The state shall, in accordance with the will of the peoples, safeguard the status and political participation of indigenous peoples**"[^16].
+```tw-versus
+Subsidy starting point changed from tax revenue to expenditure; subsidy details still negotiated by special municipality
+2014 Version | 2025 Version
+Average tax revenue of three years before reorganization | Average total budget expenditure of three years before reorganization, minus additional subsidies and transferred affair expenses
+No provision for when statutory grants increase | When actual allocation exceeds notified amount, special municipality should appropriately increase subsidies by ratio
+Maintain pre-reorganization statutory grant financial resource level | Same, maintain this level
+Determined through negotiation between special municipality and mountain indigenous districts | Still determined through negotiation between special municipality and mountain indigenous districts
+Source: Local Government Act Article 83-7, versions promulgated January 29, 2014 and December 3, 2025
+```
 
-From the constitutional commitment, to the framework of the Indigenous Peoples Basic Act (2005), to the concrete implementation in Articles 83-1 through 83-12 of the Local Government Act, this is a 23-year institutional trajectory.
+![View of Maolin District, Kaohsiung valley and settlements from Weiliao Mountain, February 2024](/article-images/politics/maolin-from-weiliao-2024.webp)
+_View of Maolin District, Kaohsiung from Weiliao Mountain, February 2024. Photo: Tiouraren (Y.-C. Tsai), CC BY-SA 4.0._
 
----
+## Six District Chiefs Take Office on December 25 Under the New Formula
 
-## 1999 to 2014: A Historical Timeline of Upgrade Side Effects
+In the [November 28, 2026 nine-in-one elections](/en/politics/2026-local-elections-taiwan), six districts elected their fourth district chiefs since the restructuring, with all winners running as independents[^16][^28][^29][^30][^31][^32]. Fuxing, Maolin, and Namasia each had only one candidate. In Taoyuan, Chen Te-fu won by just 2 votes over the runner-up; after a recount by the Ciaotou District Court, the vote count remained unchanged[^33].
 
-Understanding Mountain Indigenous Districts within special municipalities requires placing them in the timeline of Taiwan's local governance history[^17]:
+| District (Special Municipality) | Population (Nov 2026) | Indigenous % | Elected District Chief | Votes                    |
+| ------------------------------- | --------------------- | ------------ | ---------------------- | ------------------------ |
+| Wulai (New Taipei)              | 6,133                 | 49.4%        | Shih Chun-hsiung       | 1,986[^28]               |
+| Fuxing (Taoyuan)                | 13,287                | 73.1%        | Su Tso-hsi             | 6,571 (uncontested)[^29] |
+| Heping (Taichung)               | 10,382                | 42.0%        | Chen Wen-shu           | 2,931[^16]               |
+| Maolin (Kaohsiung)              | 1,893                 | 95.4%        | Lo Wei-chih            | 1,272 (uncontested)[^30] |
+| Taoyuan (Kaohsiung)             | 4,155                 | 92.9%        | Chen Te-fu             | 737[^31]                 |
+| Namasia (Kaohsiung)             | 3,087                 | 87.1%        | Kung Hsien-chieh       | 1,778 (uncontested)[^32] |
 
-**January 1999**: The Local Government Act was enacted. At the time, Taiwan had only two special municipalities (Taipei and Kaohsiung); all others were counties. The autonomous structure of mountain indigenous townships was housed in Article 57 (elected township mayor, indigenous identity required) — a clean structure.
+_Population and Indigenous percentage source: Department of Household Registration, Ministry of the Interior, November 2026[^13]._
 
-**December 25, 2010**: The first wave of five-municipality upgrades. Taipei County was upgraded to New Taipei City; Taichung County and City merged and upgraded to Taichung City; Tainan County and City merged and upgraded to Tainan City; Kaohsiung County and City merged and upgraded to Kaohsiung City; along with the original Taipei and Kaohsiung, this made five special municipalities[^18].
+The combined population of the six districts is under 39,000, with wide disparities between districts — Fuxing has over 13,000 people while Maolin has fewer than 2,000. The allocation factors under Article 83-7 do not separately list population and area[^26]; whether cities include these two items and how they are reflected in subsidy calculations depends on each city's formula and negotiation results.
 
-This upgrade first triggered the controversy over "**mountain indigenous townships becoming appointed districts**." Wulai Township (Atayal) in New Taipei, Heping Township (Atayal/Hakka/Hoklo mix) in Taichung, Namasia Township (Bunun/Tsou), Taoyuan Township (Bunun), and Maolin Township (Rukai/Bunun) in Kaohsiung — a total of five mountain indigenous townships were reclassified as districts due to the upgrade, and their elected township mayors lost their elected status[^19].
+On the same day, the six districts also elected 50 district representatives — 11 seats each for Fuxing and Heping, 7 seats each for the other four districts[^34]. Under the applicable provisions, the district representative councils have the power to approve district budgets[^35]. Among them, five districts' representative councils had been suspended since the 2010 restructuring.
 
-At the time, indigenous groups and legislators proposed legislative amendments, but due to time pressure, bill complexity, and political priorities, **the amendment was not completed before the 2010 upgrade took effect**. From late 2010 to late 2014, these five districts effectively went through nearly four years of a "appointed district chief" transition period.
+The six winners take office on December 25 for four-year terms; under current law, this will be the first full term in which the new formula applies from day one. City budgets will list subsidies to each district, but how much comes from the new formula remains to be seen pending each city's published allocation results.
 
-**January 14, 2014**: The Legislative Yuan passed the third reading of the Local Government Act amendment, adding Articles 83-1 through 83-12, creating the "Mountain Indigenous District within a Special Municipality" system[^5].
+In January 2025, before the formula had changed, Maolin District Chief Lo Wei-chih told Indigenous Television about the difficulties of seeking funds from higher authorities: "Sometimes we have to ask for money and read their faces; this is a political predicament where we have no choice but to bow our heads."[^23]
 
-**December 25, 2014**: Taoyuan was upgraded to a special municipality, and Taoyuan's Fuxing District simultaneously became a Mountain Indigenous District within a special municipality under the new law. On the same day, New Taipei's Wulai District, Taichung's Heping District, and Kaohsiung's three districts (Namasia, Taoyuan, and Maolin) also formally restored their elected status.
+Lo Wei-chih was re-elected in 2026, chosen by Maolin's residents. In 2012, Lai Wen-te said district chiefs were centrally appointed, so leaning toward the city government was only natural. That provision for mayor-appointed district chiefs no longer applies to these six districts[^36]. When district offices seek next year's subsidies, they still have to negotiate with the Kaohsiung City Government.
 
-**November 29, 2014**: On the eve of the upgrade taking effect, the six Mountain Indigenous Districts within special municipalities held their first elections for district chief and district representatives under the new law[^20]. This was the **first election** for the "Mountain Indigenous District within a Special Municipality" status.
+**Further Reading**:
 
-**2018, 2022, 2026**: The second, third, and fourth rounds of elections.
+- [What Are the Nine-in-One Elections?](/en/politics/nine-in-one-elections-explained) — Mountain indigenous district chiefs and district representatives are two of the nine types of local public offices elected on the same day.
+- [Councilor System](/en/politics/city-councilor-system-taiwan) — The powers, seats, and oversight of special municipality and county/city councilors over city governments.
+- [Indigenous Peoples' Rectification of Names](/en/politics/indigenous-name-rectification) — From "mountain compatriots" to "indigenous peoples" written into the Constitution, the process by which indigenous people fought for their designation and collective rights.
 
-From 1999 to 2014, this timeline shows one thing — **the law can be broken by upgrading and repaired by amendment**. The 2014 amendment was not pre-designed but a post-hoc remedy; it was not proactively driven by the central government but was the product of years of advocacy by indigenous groups and indigenous legislators[^21].
+## References
 
----
+## Image Sources
 
-## Wulai: The First Mountain Indigenous District Upgraded
+- [Former Administrative Building of Fuxing Township Office](https://commons.wikimedia.org/wiki/File:Fusing_Township_Administration_Building_20080601.jpg)：Mnb (Chinese Wikipedia), June 1, 2008, CC BY-SA 3.0
+- [Taoyuan Tribe](https://commons.wikimedia.org/wiki/File:2023_Ngani,_Taoyuan_District,_Kaohsiung,_Taiwan_D.jpg)：Taiwankengo, December 8, 2023, CC BY 4.0
+- [Lishan, Heping District](https://commons.wikimedia.org/wiki/File:台中市和平區梨山-01.jpg)：De-Shao Liu (Terry850324), July 13, 2018, CC BY-SA 4.0
+- [View of Maolin from Weiliao Mountain](https://commons.wikimedia.org/wiki/File:Maolin_viewed_from_Mount_Weiliao_February_2024.jpg)：Tiouraren (Y.-C. Tsai), February 28, 2024, CC BY-SA 4.0
 
-To make the abstract legal concept of "Mountain Indigenous District within a Special Municipality" concrete, one can look at Wulai.
+[^1]: [Impact Assessment Study on the Establishment of "Indigenous Autonomous Districts" for Kaohsiung City](https://research.kcg.gov.tw/upload/RelFile/Research/929/634913386307170490.pdf) — Commissioned study by the Kaohsiung City Research, Development and Evaluation Commission, October 2012; appendix includes interview with Lai Wen-de, printed pages 197–199, interviewed on July 2, 2012.
 
-Wulai is located at the southernmost tip of New Taipei City, bordering Taoyuan's Fuxing District and Yilan's Datong Township, entirely situated on ridgelines of the Xueshan Range[^22]. Elevations range from 150 meters in the Nanshi River valley to over 1,500 meters in the Lala Mountain system, a drop exceeding 1,300 meters. Within its boundaries are tribal communities of the Qushe, Fuxin, Xianxian, Zhongzhi, and Wulai — part of the six major Atayal tribal groups.
+[^2]: [Environmental Information Center: Indigenous Groups Oppose Merger of Five Mountain Indigenous Townships into Special Municipalities](https://e-info.org.tw/node/61931) — Reported on December 15, 2010, covering the demands made the previous day in front of the Legislative Yuan, listing the five mountain indigenous townships and statements by Xue Zhi-yong.
 
-Wulai was reclassified from Wulai Township to Wulai District on December 25, 2010, and under the then-existing Local Government Act, the district chief became an appointed position. During the four years from 2010 to 2014, the Wulai district chief was appointed by the mayor of New Taipei City. Although the appointed district chief still had Atayal identity (a political choice by the New Taipei City government at the time), **the structural power of "being elected" had already been taken away**.
+[^3]: [Ministry of the Interior Press Release: Partial Amendments to the Local Government Act Pass Third Reading](https://www.moi.gov.tw/News_Content.aspx?n=11421&s=138585) — Released on January 14, 2014, explaining the status of the five mountain indigenous townships after their 2010 restructuring and the content of newly added chapters.
 
-On December 25, 2014, Wulai was restored to the "Mountain Indigenous District within a Special Municipality" status, and the district chief and district representatives were once again elected[^23]. The first district chief election was held on November 29, 2014.
+[^4]: [Local Government Act Article 58](https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0040003&flno=58) — National Laws and Regulations Database; stipulates that district chiefs are appointed by the mayor, conditions for incumbent township chiefs to be hired as political appointees, and mountain indigenous identity restrictions.
 
-The Wulai District Representative Council has 7 district representatives, with at least 1 women's reserved seat under Article 33 of the Local Government Act[^24]. The party competition in successive elections has shown a distinct pattern — **a high proportion of independent candidates**, similar to but more extreme than the village chief election ecosystem. Factions within indigenous tribes (different communities, different churches, different chiefly lineages) carry far more influence than modern political parties.
+[^5]: [Local Government Act Article 58-1](https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0040003&flno=58-1) — National Laws and Regulations Database; provides for pre-restructuring township representatives to be appointed as district advisory committee members, and specifies that the positions are unpaid.
 
-In August 2015, Wulai was devastated by Typhoon Soudelor. The Nanshi River surged, destroying most external roads and the commercial district. The district office served as the frontline command center for disaster response[^25]. This disaster highlighted the role of the district chief and district representatives in modern crisis governance — not just traditional tribal affairs, but also disaster response coordination, tourism recovery, budget advocacy, and cross-ethnic coordination.
+[^6]: [Impact Assessment Study on the Establishment of "Indigenous Autonomous Districts" for Kaohsiung City: Interview with Yu De-fang](https://research.kcg.gov.tw/upload/RelFile/Research/929/634913386307170490.pdf) — Appendix of the same commissioned study, printed page 209, interviewed on July 10, 2012, discussing road maintenance and elected representatives.
 
-The Wulai case demonstrates one thing — the district chief of a Mountain Indigenous District within a special municipality must simultaneously be a **tribal representative, a local administrative head, and a cross-ethnic coordinator**. Three roles stacked into a single position.
+[^7]: [Impact Assessment Study on the Establishment of "Indigenous Autonomous Districts" for Kaohsiung City: Interview with Kao Yu](https://research.kcg.gov.tw/upload/RelFile/Research/929/634913386307170490.pdf) — Appendix of the same commissioned study, printed page 191, interviewed on July 3, 2012, discussing contractor politics and electronic official documents.
 
----
+[^8]: [Impact Assessment Study on the Establishment of "Indigenous Autonomous Districts" for Kaohsiung City: Interview with Chen Yu-mei](https://research.kcg.gov.tw/upload/RelFile/Research/929/634913386307170490.pdf) — Appendix of the same commissioned study, printed page 205, interviewed on July 15, 2012, discussing administrative satisfaction and district chief powers.
 
-## Namasia: Bunun Communities Reborn After Typhoon Morakot
+[^9]: [Local Government Act Article 83-2](https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0040003&flno=83-2) — National Laws and Regulations Database; mountain indigenous districts are local self-governing bodies, establishing district councils and district offices, applying township/city provisions mutatis mutandis.
 
-If Wulai represents the legal problem of municipal upgrading, Namasia represents the double challenge of upgrading compounded by disaster.
+[^10]: [Local Government Act Article 83-4](https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0040003&flno=83-4) — National Laws and Regulations Database; sets the restructuring date as the expiration date of the incumbent special municipality mayor's term, and stipulates the deadline for the first election.
 
-Namasia is located in the mountainous northeastern part of Kaohsiung City, composed of three villages — Maya, Dakanuwa, and Nansalu — with Bunun and Tsou as the primary residents[^26]. It was originally Sanmin Township (named in honor of Sun Yat-sen's "Three Principles of the People"), and was renamed Namasia Township in 2008, taking the Bunun-language name for the local Nanzixian River — "Namasia" — the name of a young Bunun man who, according to legend, sacrificed himself to save his people[^27].
+[^11]: [Ministry of Health and Welfare: List of Mountain Indigenous Townships and Plains Indigenous Townships](https://www.mohw.gov.tw/dl-43099-1e66c710-951e-492c-afed-55b00d4ce67b.html) — Attachment to subsidy guidelines, listing individually thirty mountain and twenty-five plains indigenous townships/cities/districts; the six special municipality mountain indigenous districts are included in the mountain list.
 
-On August 8, 2009, Typhoon Morakot devastated southern Taiwan. Xiaolin Village (which belonged to Xianxian Township, not Namasia, but was geographically nearby) was nearly entirely destroyed; Namasia itself also experienced massive landslides, with Nansalu Village nearly wiped out[^28]. This disaster transformed Namasia's population structure, settlement patterns, and livelihood models.
+[^12]: [Local Government Act Article 57](https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0040003&flno=57) — National Laws and Regulations Database; township/city mayors are elected by residents, four-year term, may be re-elected for one additional term; mountain township chiefs must be mountain indigenous persons.
 
-On December 25, 2010, Namasia Township was upgraded to Namasia District of Kaohsiung City along with the Kaohsiung County-City merger. Communities that had just begun recovering from disaster were subjected to another dramatic administrative change — the township mayor became an appointed district chief, the budget system was restructured, and administrative procedures shifted to follow Kaohsiung City Government.
+[^13]: [Ministry of the Interior Department of Household Registration Open Data: Village/Neighborhood Household Counts and Single-Year Age Population](https://www.ris.gov.tw/rs-opendata/api/v1/datastore/ODRP013/11511) — Population and indigenous population by village/neighborhood for November 2026; figures for the six districts are calculated by aggregating village/neighborhood data and computing proportions.
 
-On November 29, 2014, Namasia held its first district chief election as a Mountain Indigenous District within a special municipality[^29]. For Namasia residents, the significance of this election went far beyond administrative technicalities — **decision-making power over post-disaster reconstruction returned to the tribe itself**.
+[^14]: [Liberty Times: Heping District Plains Indigenous Representative Registers to Run for District Chief](https://news.ltn.com.tw/news/politics/breakingnews/5561486) — Reported on September 3, 2026, also citing Wu Tien-yu's position and the Ministry of the Interior directive referenced by the Taichung City Election Commission.
 
-Namasia's District Representative Council has 7 representatives, spanning both the Bunun and Tsou ethnic groups. Inter-ethnic coordination is a routine part of district governance — for example, the language used in tribal council meetings, the delineation of traditional territories, and language choices in education policy (Bunun, Tsou, and Mandarin trilingual) all require cross-ethnic negotiation between the district chief and district representatives[^30].
+[^15]: [Legislative Yuan Internal Administration Committee Review Report: Local Government Act Amendment Bill](https://v2.ly.govapi.tw/bills/1030107070300100/doc_html) — January 2014 review report, containing the Executive Yuan's proposal explanation, committee motions, and review proceedings.
 
-The Namasia case shows that the governance tensions of Mountain Indigenous Districts within special municipalities are not only about "coordinating with the special municipality government" but about "**cross-ethnic, cross-generational, post-disaster-trauma**" comprehensive coordination.
+[^16]: [Central Election Commission: 2026 Taichung City Heping District Chief Election Results](https://vote.cec.gov.tw/2026-local/zh-TW/TD/66000002900000000.html) — Vote counts and vote rates of five candidates; Chen Wen-shu received 2,931 votes, vote rate 46.68%.
 
----
+[^17]: [Indigenous Peoples Basic Law Article 4](https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0130003&flno=4) — National Laws and Regulations Database; the government shall, in accordance with the wishes of indigenous peoples, guarantee equal status and autonomous development, and implement indigenous self-governance.
 
-## Structural Tensions
+[^18]: [Local Government Act Article 83-3](https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0040003&flno=83-3) — National Laws and Regulations Database; autonomous affairs of mountain indigenous districts, under finance: financial revenue and expenditure management and property management and disposal.
 
-Twelve years into the implementation of the Mountain Indigenous District within a special municipality system, several structural tensions remain unresolved[^31]:
+[^19]: [Local Government Act Article 20](https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0040003&flno=20) — National Laws and Regulations Database; autonomous affairs of townships/cities, under finance: separately listed taxes and public debt.
 
-**Conflict Between Urban and Tribal Life**: The district chief must balance "the modern administrative logic of the special municipality government" with "the traditional customary logic of tribal councils." District offices hold meetings using PowerPoint and Excel for budget reports; tribal councils use indigenous languages, follow ritualistic procedures, and reach decisions according to ethnic customs. A district chief must be fluent in both language systems simultaneously.
+[^20]: [Legislative Yuan Gazette: June 2, 2025 Joint Committee Meeting Record](https://v2.ly.govapi.tw/gazette_agenda_doc/1145601_00003/txt) — Record of statements by Wu Li-hua, Kao Chin Su-mei, and Ministry of Finance Deputy Minister Ruan Ching-hua regarding Article 83-7.
 
-**Jurisdictional Ambiguity Between the Council of Indigenous Peoples and the Special Municipality Government**: Some indigenous affairs fall under the jurisdiction of the central Council of Indigenous Peoples (traditional territory delineation, cultural subsidies, language promotion), some under the special municipality government (infrastructure, social welfare, education), and some under the district office itself (tribal councils, traditional customs). Boundaries are frequently blurred — the same issue may have three agencies with a voice but none with final decision-making authority[^32].
+[^21]: [Legislative Yuan Gazette: May 19, 2025 Joint Committee Meeting Record](https://v2.ly.govapi.tw/gazette_agenda_doc/1145001_00009/txt) — Record of discussion by Kao Chin Su-mei, Wu Szu-yao, Cheng Tien-tsai, Ruan Ching-hua, and Liu Shih-fang on subsidy data scope and article wording.
 
-**The Gap in Effectiveness of Autonomous Ordinances**: All six districts have drafted multiple autonomous ordinances, but few are actually legally enforceable and implementable. Reasons include: jurisdictional conflicts with the Wildlife Conservation Act, the Forestry Act, and the National Park Act; lack of enforcement personnel; insufficient budgets; and the lower legal rank of autonomous ordinances when they conflict with central legislation[^14].
+[^22]: [Local Government Act January 2014 Amendment Version](https://v2.ly.govapi.tw/law_contents?版本編號=04818:2014-01-14-修正) — Historical version of Legislative Yuan legal data, showing the subsidy factors before the amendment of Article 83-7.
 
-**Population Loss and the Return-to-Home Gap**: All six districts face the common problem of youth outmigration. Maolin District's population has declined from about 2,000 at the time of the upgrade to about 1,800 in 2024; Namasia about 3,000; Taoyuan about 4,300[^10]. Youth outmigration means the candidate pool for district chief and district representative elections shrinks year by year, and the intergenerational transmission of tribal council participation also faces challenges.
+[^23]: [Indigenous Television: Three Mountain Indigenous District Chiefs Discuss Financial Resources](https://news.ipcf.org.tw/153322) — January 14, 2025 report, featuring statements by Lo Wei-chih, Kung Hsien-chieh, and Tu Szu-wei.
 
-**The Substantive Significance of Women's Reserved Seats**: Under Article 33 of the Local Government Act, at least one out of every four district representative seats must be held by a woman[^12]. A district with 7 representatives should have at least 1 female seat; one with 11 should have at least 2–3. In practice, women's reserved seats often meet the statutory minimum exactly, and there is still distance to go before reaching "substantive representation."
+[^24]: [Legislative Yuan Gazette: November 21, 2025 Plenary Session Record](https://v2.ly.govapi.tw/gazette_agenda_doc/1149701_00004/txt) — Kao Chin Su-mei's extensive discussion remarks, and the Article 83-7 second and third reading texts and procedures.
 
-These tensions will not disappear because of perfect institutional design — they are structural products of the three-layered overlay of "upgrade side effects + indigenous self-governance + modern administration."
+[^25]: [Ministry of the Interior Press Release: Local Government Act Amendment](https://www.moi.gov.tw/News_Content.aspx?n=4&s=333628) — 2025 amendment explanation, including adjustments to the mountain indigenous districts' financial resource calculation subsidies.
 
----
+[^26]: [Local Government Act Article 83-7](https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0040003&flno=83-7) — National Laws and Regulations Database; current article promulgated December 3, 2025, listing four categories of calculation factors and negotiation provisions.
 
-## Observation Points for 2026
+[^27]: [Proposal by Lu Hsien-yi and 17 Others: Draft Amendment to Partial Articles of the Local Government Act](https://v2.ly.govapi.tw/bills/202110080350000/doc_html) — Legislative Yuan bill-related document; the explanation column for Article 83-7 states the issue of calculating the average using only tax revenue.
 
-With six months remaining before the November 28, 2026 nine-in-one elections, several indicators in Mountain Indigenous District elections merit attention:
+[^28]: [Central Election Commission: 2026 New Taipei City Wulai District Chief Election Results](https://vote.cec.gov.tw/2026-local/zh-TW/TD/65000002900000000.html) — Vote counts and vote rates of each candidate; Shih Chun-hsiung received 1,986 votes, vote rate 55.77%.
 
-**Six District Chief Elections**: Under Article 83-4 of the Local Government Act, district chiefs may be re-elected once. Many incumbent district chiefs are at a critical juncture regarding whether they can run again. The electoral strategies, party affiliations, and generational backgrounds of the six district chiefs of Wulai, Fuxing, Heping, Namasia, Taoyuan, and Maolin, taken together, will reflect the overall state of indigenous grassroots politics.
+[^29]: [Central Election Commission: 2026 Taoyuan City Fuxing District Chief Election Results](https://vote.cec.gov.tw/2026-local/zh-TW/TD/68000001300000000.html) — Uncontested election; sole candidate Su Tso-hsi received 6,571 votes, recommended party column listed as independent.
 
-**Approximately 50 District Representative Elections**: The number has remained around 49–50 in successive elections. Women's proportion, party color, proportion of independents, and generational distribution are concrete indicators to observe.
+[^30]: [Central Election Commission: 2026 Kaohsiung City Maolin District Chief Election Results](https://vote.cec.gov.tw/2026-local/zh-TW/TD/64000003600000000.html) — Uncontested election; sole candidate Lo Wei-chih received 1,272 votes, recommended party column listed as independent.
 
-**Party Competition Across Districts**: The pattern observed in successive elections — independents dominant, the Democratic Progressive Party with a certain grassroots presence on indigenous issues, the Kuomintang with traditional support among some ethnic groups (such as mountain indigenous communities), and newer parties (New Power Party, Taiwan People's Party) making scattered inroads among younger indigenous voters[^33]. Will 2026 break or continue this pattern?
+[^31]: [Central Election Commission: 2026 Kaohsiung City Taoyuan District Chief Election Results](https://vote.cec.gov.tw/2026-local/zh-TW/TD/64000003700000000.html) — Records Chen De-fu with 737 votes, Zhang Zhi-cheng with 735 votes, a 2-vote margin.
 
-**Women's Representation**: Women's reserved seats are a statutory minimum. Whether the actual proportion can break through to higher levels (particularly at the district chief level, where the proportion of women among the current six district chiefs remains low) is worth tracking.
+[^32]: [Central Election Commission: 2026 Kaohsiung City Namasia District Chief Election Results](https://vote.cec.gov.tw/2026-local/zh-TW/TD/64000003800000000.html) — Uncontested election; sole candidate Kong Xian-jie received 1,778 votes, recommended party listed as independent.
 
-**Indigenous Youth Returning Home to Enter Elections**: A new trend observed in recent years — indigenous youth who have received higher education in cities and have social movement or NGO experience are gradually returning home to run for district chief or district representative[^34]. These candidates are typically in their 30s to 40s, with electoral styles different from the traditional 50-to-60-year-old generation (using social media, emphasizing traditional knowledge revitalization, cross-ethnic connections, and collaboration with environmental groups). Will 2026 see more of these returning youth winning elections?
+[^33]: [Central News Agency: Kaohsiung Taoyuan District Chief Vote Verification Results Released](https://www.cna.com.tw/news/aloc/202612070260.aspx) — Reported on December 7, 2026, Qiaotou District Court completed recount; Chen De-fu still won by a 2-vote margin.
 
-**The Relationship Between Tribal Councils and Election Voting**: In many districts, tribal councils discuss candidate consensus before elections. This informal mechanism has a substantive impact on election results but exists outside the law. Will academic and tribal discussions on the relationship between "**tribal council consensus vs. individual voting autonomy**" see new developments in 2026?
+[^34]: [Central Election Commission: 2026 Fuxing District Councilor Electoral District 1 Vote Counting Results](https://vote.cec.gov.tw/2026-local/zh-TW/T6/68000011300000000.html) — District councilors announced by electoral district across 16 districts in six areas; this page covers Fuxing District Electoral District 1 with 5 seats elected, totaling 50 seats across all pages.
 
-These observation points will not make headlines. Mountain Indigenous District elections involve only tens of thousands of total votes, span four special municipalities, and cross five indigenous ethnic systems (Atayal, Bunun, Tsou, Rukai, plus the multi-ethnic mix of Heping District). The signals are subtle, but for the long-term trajectory of indigenous self-governance in Taiwan, they are critical measurement points.
+[^35]: [Full Text of the Local Government Act](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=A0040003) — National Regulations Database; Article 33 sets the upper limit for representative seats calculated by population, Article 37 provides that township/city councils deliberate budgets, applied mutatis mutandis to mountain indigenous districts.
 
----
-
-## Conclusion: The Side Effects of Upgrading, the Legislative Response
-
-The existence of the Mountain Indigenous District within a special municipality position is essentially **a legislative remedy for the "side effects of municipal upgrading."**
-
-During the first wave of five-municipality upgrades in 2010, five indigenous townships became appointed districts, and their right to self-governance was technically stripped away. On the eve of the sixth municipality's upgrade (Taoyuan) in 2014, the Legislative Yuan fast-tracked an amendment adding Articles 83-1 through 83-12, restoring this elected autonomous structure. From the 2010 oversight to the 2014 remedy, the intervening four years involved political maneuvering, indigenous group advocacy, and legislative negotiation.
-
-After the amendment, the district chiefs and district representatives of the six districts were once again elected — Wulai (Atayal), Fuxing (Atayal), Heping (Atayal/Hakka/Hoklo mix), Namasia (Bunun/Tsou), Taoyuan (Bunun), and Maolin (Rukai/Bunun). Fifty positions, approximately 50,000 voters, four special municipalities, five indigenous ethnic systems — this is the least discussed but structurally most critical piece of Taiwan's electoral landscape.
-
-Its significance lies not in scale, but in principle — **"upgrading must not come at the cost of indigenous self-governance" has been concretely written into law at the legislative level**.
-
-Article 10 of the Additional Articles of the Republic of China Constitution states that "the state affirms cultural pluralism and shall actively preserve and develop indigenous languages and cultures" and "shall safeguard the status and political participation of indigenous peoples"[^16]. For constitutional commitments to land at the local governance level, what is needed is not just declarations, but concrete provisions like Articles 83-1 through 83-12.
-
-On November 28, 2026, the six district chiefs and 50 district representatives will once again face the judgment of tribal voters. Most Taiwanese will not notice this election — it is not in the media spotlight, not at large rallies, not in political talk show debates.
-
-But this election is the concrete practice of indigenous self-governance in Taiwan, of "upgrading must not equal dispossession," and the most peripheral nerve ending of the constitutional commitment to cultural pluralism.
-
-It has been operating for twelve years. 2026 is the beginning of the next four-year cycle.
-
----
-
-## Further Reading
-
-- [Politics Hub](/politics) — Taiwan.md's central knowledge hub for politics and elections
-- [2026 Nine-in-One Elections](/politics/2026 九合一選舉) — Complete system and timeline
-- [What Are the Nine-in-One Elections](/en/politics/nine-in-one-elections-explained) — A breakdown of the nine elected offices in the "nine-in-one"
-- [Village Chief System](/en/politics/village-chief-system) — 7,748 elected chiefs, the most grassroots political unit
-- [Councilor System](/en/politics/city-councilor-system-taiwan) — The statutory powers and actual operations of special municipality and county/city councilors
-- [Central Election Commission System](/en/politics/central-election-commission) — The institutional design of election administration
-- [Democratization](/en/history/taiwan-democratization-history) — Taiwan's journey from authoritarianism to democracy
-
----
-
-## Footnotes
-
-[^1]: [Gazette Online, Executive Yuan — Announcement of Taoyuan County's Upgrade to Special Municipality](https://gazette.nat.gov.tw/) — On December 25, 2014, Taoyuan County was upgraded to Taoyuan City, bringing the total number of special municipalities nationwide to six.
-
-[^2]: [Laws and Regulations Database — Local Government Act, Article 58](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=A0040003) — District offices within special municipalities and cities are dispatched agencies of the city government, with one district chief appointed by the mayor in accordance with the law.
-
-[^3]: [Council of Indigenous Peoples — Introduction to Indigenous Administrative Districts](https://www.cip.gov.tw/) — Distribution and ethnic composition of the 30 indigenous townships, cities, and districts nationwide.
-
-[^4]: [Legislative Yuan — Review Records of the Internal Administration Committee, 8th Term, 6th Session](https://www.ly.gov.tw/) — The review process of the Local Government Act amendment and records of indigenous group petitions during 2013–2014.
-
-[^5]: [Laws and Regulations Database — Local Government Act, Articles 83-1 through 83-12](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=A0040003) — Legal status of Mountain Indigenous Districts within special municipalities, district chief elections, district representative councils, autonomous ordinance-making authority, and related provisions.
-
-[^6]: [Ministry of the Interior — Overview of Mountain Indigenous Districts within Special Municipalities](https://www.moi.gov.tw/) — Administrative district data for all 6 Mountain Indigenous Districts within special municipalities nationwide.
-
-[^7]: [Wulai District Office, New Taipei City — District Profile](https://www.wulai.ntpc.gov.tw/) — Basic data on Wulai District including area of 321.13 square kilometers, population, and geographic location.
-
-[^8]: [Heping District Office, Taichung City — District Profile](https://www.heping.taichung.gov.tw/) — Heping District covers 1,037 square kilometers, making it the largest administrative district in Taichung City.
-
-[^9]: [Kaohsiung City Government — Administrative Districts](https://www.kcg.gov.tw/) — Area data for Kaohsiung City's 38 administrative districts, including the three Mountain Indigenous Districts.
-
-[^10]: [Department of Household Registration, Ministry of the Interior — Monthly Population Statistics by Township and District](https://www.ris.gov.tw/) — Population statistics for each Mountain Indigenous District within special municipalities as of the end of 2024.
-
-[^11]: [Central Election Commission — 2022 Local Official Election Data](https://www.cec.gov.tw/) — Results of the third round of Mountain Indigenous District within special municipality district chief and district representative elections.
-
-[^12]: [Laws and Regulations Database — Local Government Act, Article 33](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=A0040003) — Women's reserved seat provisions for elected representative bodies at all levels.
-
-[^13]: [National Audit Office — Local Government Budget and Final Account Audit Reports](https://www.audit.gov.tw/) — Audit cases and structures of Mountain Indigenous District within special municipality office budgets.
-
-[^14]: [Council of Indigenous Peoples — Research Report on Indigenous Autonomous Ordinances](https://www.cip.gov.tw/) — Analysis of the status of autonomous ordinance enactment and implementation gaps across the six Mountain Indigenous Districts within special municipalities.
-
-[^15]: [Council of Indigenous Peoples — Overview of Indigenous Townships, Cities, and Districts](https://www.cip.gov.tw/) — Aggregate statistics for all 30 indigenous townships, cities, and districts nationwide (including 6 Mountain Indigenous Districts within special municipalities, 17 non-special-municipality mountain indigenous townships, and 7 plain indigenous townships).
-
-[^16]: [Laws and Regulations Database — Additional Articles of the Constitution of the Republic of China, Article 10](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=A0000002) — Fundamental provisions on cultural pluralism, indigenous languages and cultures, and indigenous political participation.
-
-[^17]: [Ministry of the Interior — Legislative History of the Local Government Act](https://www.moi.gov.tw/) — Historical timeline of the 1999 enactment, 2010 five-municipality upgrade, and 2014 Taoyuan upgrade with the Article 83-1 amendment.
-
-[^18]: [Ministry of the Interior — Five-Municipality Upgrade Data](https://www.moi.gov.tw/) — Content of administrative district restructuring for the December 25, 2010 five-municipality upgrade.
-
-[^19]: [Indigenous Cultural Development Association of the ROC — Assessment of the Impact of Upgrade Policy on Indigenous Townships](https://www.tipd.org.tw/) — Social impact analysis of the conversion of five mountain indigenous townships to appointed districts during the 2010 upgrade.
-
-[^20]: [Central Election Commission — 2014 Local Official Election Data](https://www.cec.gov.tw/) — Results of the first Mountain Indigenous District within special municipality district chief and district representative elections (November 29, 2014).
-
-[^21]: [Legislative Yuan — Records of Indigenous Legislators' Parliamentary Questions](https://www.ly.gov.tw/) — Records of proposals and speeches by indigenous legislators including Kao Chin Su-mei, Liao Kuo-tung, and Kong Wen-chi regarding the Local Government Act amendment during 2013–2014.
-
-[^22]: [Wikipedia — Wulai District](https://zh.wikipedia.org/wiki/%E7%83%8F%E4%BE%86%E5%8D%80) — Comprehensive data on Wulai District's geography, history, population, and ethnic composition.
-
-[^23]: [Wulai District Office, New Taipei City — Successive District Chiefs](https://www.wulai.ntpc.gov.tw/) — Records of district chief transitions in Wulai from the upgrade to the restoration of elected status.
-
-[^24]: [Department of Civil Affairs, New Taipei City Government — District Representative Council Data](https://www.cab.ntpc.gov.tw/) — Seat allocation and women's reserved seats for the Wulai District Representative Council.
-
-[^25]: [Central Weather Administration — Typhoon Soudelor Records](https://www.cwa.gov.tw/) — Meteorological and disaster records of Typhoon Soudelor's devastation of Wulai in 2015.
-
-[^26]: [Namasia District Office, Kaohsiung City — District Profile](https://namasia.kcg.gov.tw/) — Basic data on Namasia District including history, ethnic groups (Bunun, Tsou), and geographic location.
-
-[^27]: [Council of Indigenous Peoples — Announcement of the Renaming of Sanmin Township to Namasia Township](https://www.cip.gov.tw/) — History of the 2008 renaming of Namasia Township and the Bunun legend background.
-
-[^28]: [Executive Yuan Post-Disaster Reconstruction Commission for Typhoon Morakot — Namasia Post-Disaster Reconstruction Records](https://www.morakot.ndc.gov.tw/) — Namasia disaster conditions and reconstruction plans from Typhoon Morakot in 2009.
-
-[^29]: [Department of Civil Affairs, Kaohsiung City Government — Mountain Indigenous District within Special Municipality Data](https://cabu.kcg.gov.tw/) — Administrative and election data for Kaohsiung's three Mountain Indigenous Districts (Namasia, Taoyuan, and Maolin).
-
-[^30]: [Namasia District Office — Tribal Council Operations Guidelines](https://namasia.kcg.gov.tw/) — Tribal council operations mechanisms spanning the Bunun and Tsou ethnic groups in Namasia.
-
-[^31]: [Taiwan Indigenous Research Quarterly — Ten-Year Operational Assessment of Mountain Indigenous Districts within Special Municipalities](https://www.airitilibrary.com/) — Academic assessment of the institutional operations of the six Mountain Indigenous Districts within special municipalities from 2014 to 2024.
-
-[^32]: [Council of Indigenous Peoples — Study on Jurisdictional Boundaries Between the Indigenous Peoples Basic Act and the Local Government Act](https://www.cip.gov.tw/) — Discussion of jurisdictional boundaries among the three tiers of central government, special municipality, and district office.
-
-[^33]: [Central Election Commission — Statistics from Successive Local Official Elections](https://www.cec.gov.tw/) — Party competition and vote distribution in successive Mountain Indigenous District within special municipality elections.
-
-[^34]: [Indigenous Youth Front — Survey on Returning Youth Participation in Local Politics](https://www.facebook.com/IndigenousYouthFront/) — Observational report on the recent trend of indigenous youth returning home to run for district chief and district representative elections.
-
----
-
-_Last updated: 2026-05-27 — Part of the 2026 Nine-in-One Elections series_
+[^36]: [Article 83-8 of the Local Government Act](https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0040003&flno=83-8) — National Regulations Database; provisions of Articles 58 and 58-1 do not apply in mountain indigenous districts.

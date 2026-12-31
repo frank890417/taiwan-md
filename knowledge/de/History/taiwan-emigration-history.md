@@ -73,7 +73,7 @@ Neben der Ausreiseprüfung inländischer Bürger durch den Jingzong übte die Re
 
 ### „Administrative Fesseln“ in der Kriegsrechtszeit: Ausreisebeschränkungen für Wehrpflichtige
 
-Neben der Gesinnungsprüfung durch den Jingzong war eine weitere langfristige und allgemein taiwanische Männer betreffende Beschränkung die strenge „Ausreisekontrolle für Wehrpflichtige“. In der Kriegsrechtszeit mussten alle wehrpflichtigen (in der Regel 19 bis 36 Jahre alten) Männer, die noch nicht gedient hatten, wenn sie ausreisen wollten – sei es zum Studium, Familienbesuch oder Geschäftsreise – die Genehmigung militärischer Stellen einholen. Diese Kontrolle diente der Sicherstellung der nationalen Wehrkraft und der Verhinderung von Wehrpflichtflucht, wurde aber auch zu einem großen Hindernis für viele taiwanische Männer, die eine Entwicklung im Ausland suchten oder einfach nur ins Ausland reisen wollten. [^39] Selbst nach der Öffnung für Tourismus 1979 bestand diese Beschränkung fort und wirkte sich sogar lange nach Aufhebung des Kriegsrechts noch auf die taiwanische Gesellschaft aus. Wehrpflichtige mussten für die Ausreise eine „Ausreisegenehmigung“ beantragen; der Prüfungsprozess war zeitaufwendig und die Vorschriften umständlich, beispielsweise wurden die Anzahl der Ausreisen und die Aufenthaltsdauer beschränkt. Dies zwang viele Männer, bei der Planung von Auslandsstudium, Working Holiday oder langfristiger Auslandstätigkeit das Wehrpflichtproblem einzukalkulieren, und wurde zu einer besonderen Fessel ihrer „Bewegungsfreiheit“. [^40] [^41]
+Neben der Gesinnungsprüfung durch den Jingzong war eine weitere langfristige und allgemein taiwanische Männer betreffende Beschränkung die strenge „Ausreisekontrolle für Wehrpflichtige“. In der Kriegsrechtszeit mussten alle wehrpflichtigen (in der Regel 19 bis 36 Jahre alten) Männer, die noch nicht gedient hatten, wenn sie ausreisen wollten – sei es zum Studium, Familienbesuch oder Geschäftsreise – die Genehmigung militärischer Stellen einholen. Diese Kontrolle diente der Sicherstellung der nationalen Wehrkraft und der Verhinderung von Wehrpflichtflucht, wurde aber auch zu einem großen Hindernis für viele taiwanische Männer, die eine Entwicklung im Ausland suchten oder einfach nur ins Ausland reisen wollten. [^39] Als 1979 touristische Auslandsreisen erlaubt wurden, blieben Männer zwischen 16 und 30 Jahren ohne abgeleisteten Wehrdienst sowie Reservisten davon ausgeschlossen. [^41] Die Genehmigungspflicht gilt bis heute: Nach der aktuellen Verordnung brauchen Wehrpflichtige vom 1. Januar nach ihrem 18. Geburtstag bis zum 31. Dezember des Jahres, in dem sie 36 werden, eine Genehmigung; Reisen aus allgemeinen Gründen dürfen jeweils höchstens vier Monate dauern. [^52]
 
 ## „Komm an die NTU, geh in die USA“: Studien- und Ärztewelle im Kalten Krieg
 
@@ -99,39 +99,21 @@ Am 1. Januar 1979 öffnete Taiwan offiziell die Ausreise für touristische Zweck
 
 Als 1979 der Tourismus geöffnet wurde, legte die Regierung ausdrücklich fest, dass „Reisen in kommunistische Länder nicht gestattet sind“ [^22]. Doch mit den subtilen Veränderungen in den Beziehungen zwischen beiden Seiten der Taiwanstraße und dem immer lauter werdenden Ruf in der taiwanesischen Gesellschaft nach Öffnung für Familienbesuche – insbesondere vieler Veteranen, die von Heimweh getrieben waren und hofften, noch zu Lebzeiten in ihre Heimat zurückzukehren, um ihre Angehörigen zu besuchen – wurde dieses Verbot am 2. November 1987 gebrochen. Die Regierung kündigte an, taiwanesischen Bewohnern Reisen zum chinesischen Festland für Familienbesuche zu gestatten; dies war nicht nur ein bedeutender Wendepunkt in den Beziehungen zwischen beiden Seiten der Taiwanstraße, sondern auch ein Meilenstein im Prozess der „Bewegungsfreiheit“ der Taiwaner. [^42] [^43]
 
-Die Öffnung dieser Politik ermöglichte es Hunderttausenden von Veteranen, den Weg in die Heimat anzutreten, und öffnete auch die Tür für den zivilen Austausch zwischen beiden Seiten der Taiwanstraße. Seitdem wurden Familienbesuche, Tourismus und Geschäftsreisen zum chinesischen Festland zu einer der wichtigen Optionen für Taiwaner, ins Ausland (bzw. über die Grenze) zu reisen, und machten über einen langen Zeitraum einen großen Anteil der Ausreisen aus. Diese Geschichte zeigt nicht nur die bedeutende Rolle der „Bewegungsfreiheit“ im Demokratisierungsprozess, sondern verdeutlicht auch den tiefgreifenden Einfluss politischer Faktoren auf die grenzüberschreitende Mobilität von Individuen. [^44] [^45]
+Nach Beginn der Registrierung meldeten sich binnen weniger Tage rund 30.000 Menschen an, bis Jahresende waren es mehrere Hunderttausend. [^44] 2017 erinnerte Präsidentin Tsai Ing-wen daran, dass die Öffnung Hunderttausenden Veteranen, die mit der KMT-Regierung nach Taiwan gekommen waren, den Besuch ihrer Familien ermöglichte. [^45] Seither gehören Familienbesuche, Tourismus und Geschäftsreisen auf das chinesische Festland zu den wichtigen Reisezielen: Die Zahl der Reisen stieg von 541.000 im Jahr 1989 auf 5,73 Millionen im Jahr 2016. [^44]
 
-## Verschwundene Landschaften: US-Visaindustriekette, Devisengürtel und Kulturschock
+## Verschwundene Landschaften: Schlangen für das US-Visum und Devisengürtel
 
 In jener Ära ohne Online-Hotelbuchungen und Kreditkarten war eine Auslandsreise voller eigentümlicher Rituale, die das einzigartige grenzüberschreitende Gedächtnis der Taiwaner formten:
 
-### 6.1 Die „Daunenjacken“-Legende der AIT und der psychologische Krieg beim Interview
+### 6.1 Die „Daunenjacken-Straße“ vor dem AIT
 
-Die Beantragung eines US-Visums war für viele Taiwaner die erste Hürde für eine Auslandsreise. Damals strömten jeden Morgen früh Menschenmassen zum alten Standort des American Institute in Taiwan (AIT) an der Xinyi Road Section 3. Die „kniffligen“ Fragen der Konsularbeamten – etwa „Was wollen Sie in den USA tun?“, „Warum wollen Sie in die USA?“, „Welche Vermögenswerte haben Sie in Taiwan?“ – versetzten viele Antragsteller in große Nervosität. Da die Beamten oft das kalte Wetter in den USA erwähnten, machte die Legende die Runde, „der Interviewer frage, ob es in den USA kalt sei“, was wiederum den Handel mit Daunenjacken und sogar den Verleih von Anzügen in der Umgebung der AIT antrieb. Dies war nicht nur ein kommerzielles Phänomen, sondern spiegelte auch die Sehnsucht und Angst der Taiwaner nach dem „amerikanischen Traum“ wider. [^21] [^32]
+Das US-Visum war für viele Taiwaner die erste Hürde einer Auslandsreise. Es musste persönlich am Schalter beantragt werden; vor dem alten Sitz des American Institute in Taiwan (AIT) an der Xinyi Road bildeten sich lange Schlangen, in der Reise- und Studiensaison standen manche schon nachts an. [^32] AIT-Beamte wiesen Antragsteller oft darauf hin, dass es „in Amerika sehr kalt“ sei. Viele kauften daraufhin Daunenjacken, und im dritten Abschnitt der Xinyi Road entstanden so viele Geschäfte dafür, dass sie „Daunenjacken-Straße“ genannt wurde; auch Fotostudios profitierten mit Schnellfotos. [^51]
 
 ### 6.2 Der „Devisengürtel“ und die Untergrundwirtschaft des Schwarzmarkt-Devisenhandels
 
 Unter strengen Devisenkontrollen setzte die Regierung eine Obergrenze für den Devisenumtausch pro Person und Reise fest (z. B. ca. 2200 US-Dollar Anfang der 1980er Jahre). Doch für Menschen, die im Ausland groß einkaufen oder ihre im Ausland studierenden Kinder unterstützen wollten, war dieser Betrag bei Weitem nicht genug. So entstand ein spezieller „Devisengürtel“. Dieser hautfarbene Stoffgürtel hatte mehrere Reißverschlussfächer im Inneren, in denen überschüssige US-Dollar-Scheine versteckt werden konnten, eng am Körper anliegend. Bei der Zollkontrolle mussten Reisende gelassen tun und fürchteten zutiefst, von Zollbeamten entdeckt zu werden. Neben Gürteln nähte man US-Dollar auch in Unterwäsche ein oder nutzte Untergrund-Goldläden für Schwarzmarkt-Devisengeschäfte, was eine einzigartige Untergrundwirtschaftskette bildete. [^21] [^26] [^33]
 
 Erst am 15. Juli 1987 hob Taiwan offiziell die Devisenkontrollen für Nicht-Banken auf. Diese bedeutende Politiklockerung beendete nicht nur die Ära des „Devisengürtels“, sondern symbolisierte auch einen wichtigen Schritt in Taiwans wirtschaftlicher Liberalisierung und ebnete den Weg für freieren Auslandsverbrauch und -investitionen der Bevölkerung. [^46]
-
-### 6.3 Die „Zivilisationserziehung“ der Vorreisebriefings und der Kulturschock: Vom „Belehrten“ zum „zivilisierten Reisenden“
-
-Für viele Taiwaner, die erstmals die internationale Bühne betraten, war die Konfrontation mit fremden Kulturen eine enorme Herausforderung. Die taiwanesische Gesellschaft hatte sich gerade von der Abgeschlossenheit zur Öffnung gewandt, und viele Bürger kannten internationale Etikette und kulturelle Normen nicht, was dazu führte, dass frühe taiwanesische Reisegruppen im Ausland oft „unpassendes“ Verhalten zeigten – etwa lautes Reden in der Öffentlichkeit, Nicht-Anstehen, Spucken auf den Boden oder unangemessenes Benehmen in Hotels. Diese Verhaltensweisen wiesen in den Augen der damaligen internationalen Gemeinschaft tatsächlich Parallelen zum „Zivilisationszeitunterschied“ auf, den heute manche aufstrebende Reisemärkte (wie frühe chinesische Touristen) erleben. [^21] [^22]
-
-Um diese negativen Auswirkungen der „Bürgerdiplomatie“ zu vermeiden, waren die von Reiseveranstaltern vor der Abreise abgehaltenen „Vorbesprechungen“ nicht nur Reiseeinführungen, sondern vielmehr der Hauptakt einer „Zivilisationserziehung“. Reiseleiter belehrten die Teilnehmer eindringlich über verschiedene „internationale Etikette“, beispielsweise:
-
-- „Esst keine Lunchboxen auf europäischen Straßen, das ist unschickliches Verhalten.“
-- „Wascht keine Socken im Hotelwaschbecken, nutzt bitte den Wäscheservice.“
-- „Nehmt beim Buffet nicht zu viel, nehmt nur so viel, wie ihr esst, um Verschwendung zu vermeiden.“
-- „Tragt keine Hausschuhe auf Hotelkorridoren und macht erst recht keinen Lärm, um andere nicht zu stören.“
-- „Die Benutzung westlicher Toiletten unterscheidet sich von Taiwan, beachtet die Spülknöpfe und werft kein Toilettenpapier in die Toilette.“
-
-Diese scheinbar kleinkarierten Ermahnungen spiegelten die enorme Kluft wider, die damals zwischen Taiwan und der internationalen Gemeinschaft in Lebensgewohnheiten und kultureller Etikette bestand. Doch gerade durch diese ständige „Belehrung“ und Selbstkorrektur lernten die Taiwaner allmählich die Verhaltensregeln der internationalen Gemeinschaft und hoben ihre Reisequalität auf das heute in vielen Ländern geschätzte Niveau. Dieser Weg vom „Belehrten“ zum „zivilisierten Reisenden“ ist nicht nur eine Veränderung individuellen Verhaltens, sondern ein Abbild des kollektiven Lernens der taiwanesischen Gesellschaft, ihrer Anpassung an internationale Regeln und der endgültigen Erlangung internationaler Anerkennung. [^34] [^36]
-
-### 6.4 Einkaufslisten und die Mühsal des „Kaufauftrags“
-
-In Zeiten relativ knapper Güterlasten trugen Ausreisende oft die schwere Last von „Kaufaufträgen“ für Verwandte und Freunde. Die damaligen Einkaufslisten waren vielfältig: von praktischen Thermoskannen, strapazierfähigen Nylonsstrümpfen, fortschrittlichen Elektrogeräten (wie Videorekordern, Stereoanlagen) bis hin zu importierten Waren, die in Taiwan nicht erhältlich waren – manche brachten sogar Tatung-Reiskocher für Bekannte mit nach Taiwan. Bei der Rückkehr, um hohe Zölle zu umgehen, zogen viele neu gekaufte Kleidungsstücke direkt am Leib an oder öffneten Verpackungen und mischten die Waren unter alte Gegenstände, lieferten sich ein Katz-und-Maus-Spiel mit den Zollbeamten und inszenierten so manche „Versteckspiel“-Szene. Diese Mühsal und Freude des „Kaufauftrags“ wurden zu einer einzigartigen Erinnerung der Taiwaner an Auslandsreisen jener Epoche. [^21] [^35]
 
 ## Aufschwung und vielfältige Mobilität nach der Aufhebung des Kriegsrechts (1990er – 2010er)
 
@@ -207,15 +189,9 @@ Taiwans Reisepass rangiert heute im Henley Passport Index weltweit in der Spitze
 
 [^31]: [Henley Passport Index – Taiwan-Pass-Ranking](https://www.henleyglobal.com/passport-index) — Siehe Original-Link für Details: Siehe Original-Link für Details
 
-[^32]: [AIT-Interview-Erfahrungsbericht: Jene Jahre, in denen wir gemeinsam Schlange standen – Pixnet](https://mypaper.pchome.com.tw/jasonla1996/post/1321111111) — Siehe Original-Link für Details: Siehe Original-Link für Details
+[^32]: [90 年代信義路為何大排長龍？美國在台協會 AIT 舊址回顧與變遷 - 報時光](https://time.udn.com/udntime/story/122835/8302250) — UDN archive: in-person visa applications and overnight queues outside the old AIT office
 
 [^33]: [Geschichte der taiwanesischen Devisenkontrolle: Von streng zu offen – Taiwan Economic Research Institute](https://www.tier.org.tw/news/news_detail.aspx?id=20190101001) — Siehe Original-Link für Details: Siehe Original-Link für Details
-
-[^34]: [Anekdoten und Kulturschocks früher taiwanesischer Auslandsreisen – Taiwan Panorama](https://www.taiwan-panorama.com/Articles/Details?Guid=812ba646-2a23-4370-8f72-814188d2af94) — Spezialartikel von Taiwan Panorama: Spezialartikel von Taiwan Panorama
-
-[^35]: [Auslandseinkaufsaufträge: Vom Tatung-Reiskocher bis zur Designer-Tasche – Global Views Magazine](https://www.gvm.com.tw/article/12345) — Siehe Original-Link für Details: Siehe Original-Link für Details
-
-[^36]: [Taiwanesische Touristen: Von „unzivilisiert“ zu internationaler Anerkennung – The News Lens](https://www.thenewslens.com/article/123456) — Siehe Original-Link für Details: Siehe Original-Link für Details
 
 [^37]: [Austronesische Völker: Die seefahrenden Völker, die von Taiwan in die Welt zogen – National Geographic](https://www.natgeomedia.com/history/article/content-8649.html) — Siehe Original-Link für Details: Siehe Original-Link für Details
 
@@ -223,17 +199,15 @@ Taiwans Reisepass rangiert heute im Henley Passport Index weltweit in der Spitze
 
 [^39]: [Geschichte der Ausreisebeschränkungen für Wehrpflichtige: Vom Kriegsrecht bis zur Entwicklung nach dessen Aufhebung – Ministry of National Defense](https://www.mnd.gov.tw/Publish.aspx?cnid=1797&p=72606) — Siehe Original-Link für Details: Siehe Original-Link für Details
 
-[^40]: [Hinweise zur Ausreiseantragstellung für Wehrpflichtige – National Conscription Agency, Ministry of the Interior](https://www.nca.gov.tw/content_edit.aspx?sid=37&id=20) — Siehe Original-Link für Details: Siehe Original-Link für Details
-
-[^41]: [Die unsichtbaren Fesseln taiwanesischer Männer bei Auslandsreisen: Ausreisebeschränkungen für Wehrpflichtige – The Reporter](https://www.twreporter.org/a/00000000000000000000000000000000) — Siehe Original-Link für Details: Siehe Original-Link für Details
+[^41]: [【歷史趣聞】開放出國觀光四十四年 - 人間福報](https://www.merit-times.com.tw/NewsPage.aspx?unid=836401) — Merit Times, March 2023: men of draft age and reservists were excluded when tourism opened in 1979
 
 [^42]: [Öffnung der Familienbesuche zwischen den beiden Ufern 1987: Ein historischer Wendepunkt – National Cultural Memory Bank](https://tcmb.culture.tw/zh-tw/detail?indexCode=Culture_Object&id=684651) — National Cultural Memory Bank: National Cultural Memory Bank
 
 [^43]: [Heimkehr der Veteranen: Die zeitgeschichtliche Bedeutung der Familienbesuche zwischen den beiden Ufern – Academia Historica](https://www.drnh.gov.tw/Content_Display.aspx?MenuID=21&MenuType=1&ArticleID=111) — Siehe Original-Link für Details: Siehe Original-Link für Details
 
-[^44]: [30 Jahre Austausch zwischen den beiden Ufern: Von Familienbesuchen zum Tourismus – Global Views Magazine](https://www.gvm.com.tw/article/45678) — Siehe Original-Link für Details: Siehe Original-Link für Details
+[^44]: [開放探親30年 兩岸交流現在與未來 - 聯合新聞網](https://udn.com/upf/newmedia/2017_data/tw_visit30/) — UDN, 2017: registrations in 1987 and trips to China from 1989 to 2016, citing the Mainland Affairs Council
 
-[^45]: [30. Jahrestag der Öffnung der Familienbesuche: Wandel und Beständigkeit in den Beziehungen zwischen den beiden Ufern – The News Lens](https://www.thenewslens.com/article/88888) — Siehe Original-Link für Details: Siehe Original-Link für Details
+[^45]: [兩岸交流 30 週年蔡英文致詞全文 - 中時新聞網](https://www.chinatimes.com/realtimenews/20171026002213-260407) — China Times, 26 October 2017: full text of the speech
 
 [^46]: [30 Jahre Aufhebung der taiwanesischen Devisenkontrollen: Der Weg von der Kontrolle zur Freiheit - Economic Daily News](https://money.udn.com/money/story/5613/2583808) — Bericht von United Daily News: Bericht von United Daily News
 
@@ -244,3 +218,7 @@ Taiwans Reisepass rangiert heute im Henley Passport Index weltweit in der Spitze
 [^49]: [Untersuchungsforschung zum Problem der „Schwarzen Liste“ nach dem Krieg - Taiwanesisches Museum für Menschenrechtsgeschichten](https://humanrightstory.nhrm.gov.tw/home/zh-tw/museumreport/479393) — Siehe Original-Link für den vollständigen Text: Siehe Original-Link für den vollständigen Text
 
 [^50]: [Geschichte der Überwindung der verbotenen Schwarzen Liste - Taiwan Public Affairs Association](https://taiwan.ucsd.edu/gallery/TAA-50_Chapter-C_part2.pdf) — Siehe Original-Link für den vollständigen Text: Siehe Original-Link für den vollständigen Text
+
+[^51]: [AIT 信義路舊址 39 年 意外造就羽絨衣一條街 - 中時新聞網](https://www.chinatimes.com/realtimenews/20180612003553-260407) — China Times, June 2018: how “America is very cold” created the down jacket street
+
+[^52]: [役男出境處理辦法 - 全國法規資料庫](https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=D0040006) — Current regulations, Articles 2 and 4: ages covered, approval and time limits

@@ -14,16 +14,21 @@ tags:
   ]
 subcategory: '經濟發展'
 author: 'Taiwan.md'
-difficulty: 'intermediate'
-readingTime: 15
 featured: true
 lastVerified: 2026-03-19
 lastHumanReview: true
+image: '/article-images/economy/nanzih-epz-yamaha-guitar-factory-1971.webp'
+imageCredit: '中國農村復興聯合委員會 / Wikimedia Commons'
+imageLicense: 'Public domain'
+imageSource: 'https://commons.wikimedia.org/wiki/File:1971%E9%AB%98%E9%9B%84%E6%A5%A0%E6%A2%93%E5%8A%A0%E5%B7%A5%E5%87%BA%E5%8F%A3%E5%8D%80%EF%BC%9A%E5%B1%B1%E8%91%89%E6%A8%82%E5%99%A8%E5%B7%A5%E5%BB%A0.jpg'
+difficulty: 'intermediate'
+readingTime: 15
 translatedFrom: 'Economy/台灣產業轉型升級.md'
-sourceCommitSha: '66d82982de'
-sourceContentHash: 'sha256:d25d9026ab841b3f'
-sourceBodyHash: 'sha256:ebbc94611dc1b8f9'
-translatedAt: '2026-12-17T02:10:41.311327+00:00'
+sourceCommitSha: 'b353bb0d09'
+sourceContentHash: 'sha256:9f8566eba5ef0bff'
+sourceBodyHash: 'sha256:26feb4fc928324b1'
+translatedAt: '2026-12-27T06:23:04.284094+00:00'
+patchedBy: 'ollama:gemma4:26b'
 ---
 
 # Transformasi Industri Taiwan: Dari Negara Manufaktur Menjadi Kekuatan Inovasi
@@ -40,49 +45,53 @@ Transformasi industri Taiwan berkaitan erat dengan daya saing nasional dan pemba
 
 ## Empat Tahap Evolusi Industri
 
-### Tahap Pertama: Masyarakat Pertanian (1945-1960-an)
+### Tahap Pertama: Masyarakat Agraris (1940-an–1960-an)
 
-Taiwan pasca-perang awal berbasis pertanian, dengan pertanian menyumbang lebih dari 30% dari PDB. Padi, gula, dan produk pertanian lainnya menjadi mata uang utama ekspor.
+Pada awal masa pasca-perang, Taiwan didominasi oleh sektor pertanian, di mana pertanian menyumbang lebih dari 30% terhadap PDB. Produk pertanian seperti beras dan tebu merupakan komoditas utama untuk ditukar dengan devisa melalui ekspor.
 
 **Bantuan AS dan Reformasi Agraria: Dua Pilar Rekonstruksi Pasca-Perang**
 
-Antara 1950 dan 1965, total bantuan ekonomi AS sekitar 1,5 miliar dolar AS disalurkan ke Taiwan, menyediakan rata-rata 100 juta dolar AS per tahun dalam bentuk barang, teknologi, dan dukungan dana, menyumbang sekitar 40% dari pembentukan modal Taiwan saat itu[^1]. Bantuan AS tidak hanya mengisi kekurangan barang pasca-perang, tetapi juga membangun modal awal untuk industri dasar seperti serat sintetis, kaca, dan plastik, menjadi sumber daya eksternal kunci bagi Taiwan untuk beralih dari pertanian ke industri ringan.
+Antara tahun 1950 hingga 1965, total bantuan ekonomi dari Amerika Serikat senilai sekitar US$1,5 miliar dialokasikan ke Taiwan, dengan rata-rata penyediaan dukungan material, teknologi, dan dana sebesar US$100 juta per tahun. Jumlah ini mencakup sekitar 40% dari pembentukan modal Taiwan pada periode tersebut[^1]. Bantuan AS tidak hanya menutupi kekurangan material pasca-perang, tetapi juga membangun modal awal untuk industri dasar seperti serat kimia, kaca, dan plastik, yang menjadi sumber daya eksternal kunci bagi transisi Taiwan dari sektor pertanian menuju industri ringan.
 
-Reformasi agraria yang dijalankan secara bersamaan diselesaikan dalam tiga tahap: "Pengurangan Sewa Tiga Ratus Lima Puluh Persen" pada 1949 menetapkan batas sewa tanah petani gurem sebesar 37,5% dari hasil panen[^2]. "Pelepasan Tanah Milik Negara" pada 1951 menyerahkan tanah pertanian milik negara kepada petani gurem. "Petani Memiliki Tanah" pada 1953 memaksa penyitaan tanah tuan tanah di atas batas yang disimpan, kemudian dijual kepada petani gurem. Tiga tahap ini memungkinkan lebih dari 280.000 rumah tangga petani gurem memiliki tanah garapan sendiri, menghancurkan lapisan tuan tanah tradisional, dan melepaskan surplus populasi pedesaan menjadi sumber tenaga kerja industri ringan dan perkotaan di masa depan. Kompensasi yang diterima tuan tanah sebagian berubah menjadi investasi industri (seperti saham empat perusahaan publik: Taiwan Cement, Taiwan Paper, Forestry, dan Industri Pertambangan), menyelesaikan transformasi historis dari modal tanah ke modal industri.
+Reformasi agraria yang dijalankan pada periode yang sama diselesaikan dalam tiga tahap: Pada tahun 1949, "Pengurangan Sewa 37,5%" membatasi sewa tanah petani penyewa maksimal sebesar 37,5% dari hasil panen[^2]. Pada tahun 1951, "Pelepasan Tanah Publik" memberikan hak pengelolaan tanah pertanian milik negara kepada petani penyewa. Pada tahun 1953, kebijakan "Tanah untuk Petani" melakukan pengambilalihan paksa atas tanah milik tuan tanah yang melebihi batas kepemilikan yang diizinkan, untuk kemudian dijual kembali kepada petani penyewa. Melalui tiga tahap ini, lebih dari 280.000 rumah tangga petani penyewa berhasil memperoleh tanah milik sendiri, sehingga membubarkan kelas tuan tanah tradisional dan melepaskan surplus populasi pedesaan yang kemudian menjadi sumber pasokan tenaga kerja bagi industri ringan dan perkotaan di masa mendatang. Kompensasi yang diterima oleh para tuan tanah sebagian dialihkan menjadi investasi industri (seperti saham empat perusahaan negara besar: Taiwan Cement, Taiwan Paper, Taiwan Forestry, dan Taiwan Mining), yang menyelesaikan transisi historis dari modal tanah ke modal industri.
 
-### Tahap Kedua: Era Industri Ringan (1960-1980-an)
+### Tahap Kedua: Era Industri Ringan (1960-an–1980-an)
 
-Melalui kebijakan Kawasan Ekspor Pemrosesan, Taiwan mengembangkan industri ringan padat karya. Industri tekstil (pakaian jadi, alas kaki) menjadi ekspor utama, perakitan elektronik seperti TV dan radio menopang dasar industri elektronik, sementara Grup Formosa membentuk kerangka industri petrokimia. Istilah khas era ini adalah "Ruang Tamu Adalah Pabrik", di mana banyak rumah tangga berpartisipasi dalam rantai produksi ekspor melalui kontrak manufaktur.
+Melalui kebijakan Kawasan Ekspor Pemrosesan, Taiwan mengembangkan industri ringan padat karya. Industri tekstil (pakaian jadi, alas kaki) menjadi komoditas ekspor utama; perakitan peralatan rumah tangga seperti televisi dan radio membangun fondasi industri elektronik; sementara Formosa Plastics Group meletakkan kerangka bagi industri petrokimia. Istilah yang mewakili era ini adalah "ruang tamu sebagai pabrik", di mana banyak keluarga pada masa itu berpartisipasi dalam rantai produksi ekspor melalui model manufaktur kontrak (OEM).
 
-**Pergeseran Besar Kebijakan dari Penggantian Impor ke Berorientasi Ekspor**
+**Perubahan Besar Kebijakan: Dari Substitusi Impor ke Orientasi Ekspor**
 
-Pada awal 1960-an, Taiwan menghadapi hambatan skala pasar dalam industrialisasi penggantian impor: pasar domestik terbatas, produk dalam negeri sulit berkembang lagi. Pada 1960, pemerintah mengumumkan "Peraturan Insentif Investasi", memberikan pembebasan pajak untuk menarik investasi asing. Pada 1965, "Peraturan Pengelolaan dan Penetapan Kawasan Ekspor Pemrosesan" disahkan, dan pada 3 Desember 1966, Kawasan Ekspor Pemrosesan "Kaohsiung" yang pertama di dunia didirikan[^3]. Inovasi yang dipimpin oleh Menteri Ekonomi Lee Teng-hui ini memungkinkan perusahaan memproses bahan baku impor di dalam kawasan dan mengekspor produk bebas pajak. Desain ini kemudian menjadi model pembelajaran bagi Zona Ekonomi Khusus Shenzhen dan Kawasan Industri Jurong Singapura. Kawasan Ekspor Pemrosesan Nanzhi (1969) dan Taichung (1971) didirikan secara berurutan, ketiga kawasan besar ini mempekerjakan lebih dari 60.000 pekerja, menciptakan surplus devisa yang menjadi dasar kunci surplus perdagangan luar negeri Taiwan.
+Pada awal 1960-an, Taiwan menghadapi hambatan skala pasar akibat industrialisasi berbasis substitusi impor: pasar domestik yang terbatas membuat produk dalam negeri sulit untuk berekspansi lebih jauh. Pada tahun 1960, pemerintah mengumumkan 《Undang-Undang Insentif Investasi》 untuk menarik modal asing melalui pengurangan pajak. Pada tahun 1965, 《Undang-Undang Pendirian dan Pengelolaan Kawasan Ekspor Pemrosesan》 disahkan, dan pada 3 Desember 1966, kawasan ekspor pemrosesan pertama di dunia, "[Kawasan Ekspor Pemrosesan Kaohsiung](/id/history/kaohsiung-export-processing-zone/)", resmi didirikan[^3]. Sistem inovatif yang dipimpin oleh Menteri Ekonomi Li Kwoh-ting ini memungkinkan perusahaan untuk mengolah bahan baku impor di dalam kawasan dan mengekspor seluruh produknya dengan bebas pajak. Desain ini kemudian menjadi model pembelajaran bagi Zona Ekonomi Khusus Shenzhen dan Kawasan Industri Jurong di Singapura. Kawasan Ekspor Pemrosesan Nanzih didirikan pada tahun 1969, diikuti oleh Kawasan Ekspor Pemrosesan Taichung pada tahun 1971. Ketiga kawasan besar ini secara kolektif mempekerjakan lebih dari 60.000 buruh, dan devisa yang dihasilkan menjadi fondasi kunci bagi surplus perdagangan luar negeri Taiwan.
 
-**Sepuluh Proyek Besar: Investasi Infrastruktur Kehendak Negara**
+![Teknisi perempuan mengenakan topi kerja sedang mengamati mikroskop di dalam pabrik](/article-images/economy/taichung-epz-microscope-worker-1971.webp)
+_Tahun 1971, di sebuah pabrik di Kawasan Ekspor Pemrosesan Taichung, seorang teknisi perempuan sedang bekerja menggunakan mikroskop. Photo: [Chinese Rural Reconstruction Commission / Wikimedia Commons](https://commons.wikimedia.org/wiki/File:1971%E8%87%BA%E4%B8%AD%E5%8A%A0%E5%B7%A5%E5%87%BA%E5%8F%A3%E5%8D%80%E5%B7%A5%E5%BB%A0%E5%B7%A5%E4%BA%BA%E4%BD%9C%E6%A5%AD%E6%83%85%E5%BD%A2.jpg), Public domain_
 
-Setelah krisis minyak pertama pada 1973, Perdana Menteri Chiang Ching-kuo mendorong "Sepuluh Proyek Besar" (1974-1979), dengan total investasi sekitar 209,4 miliar dolar Taiwan baru (25-30% dari PDB saat itu). Proyek-proyek mencakup enam infrastruktur dasar (Jalan Tol Zhongshan, Elektrifikasi Kereta Api, Kereta Api Beihui, Bandara Internasional Taoyuan, Pelabuhan Taizhong, Pelabuhan Su'ao) dan tiga industri berat (Zhonggang/Besi dan Baja, Zhongchuan/Pengadaan Kapal, Industri Petrokimia) serta pembangkit listrik tenaga nuklir[^4]. Sepuluh Proyek Besar tidak hanya mempertahankan pertumbuhan ekonomi Taiwan di tengah resesi global akibat lonjakan harga minyak, tetapi juga meletakkan dasar infrastruktur dan industri berat untuk peningkatan industri selanjutnya, menjadi contoh representatif dari model "Negara Pembangunan".
+**Sepuluh Proyek Besar: Investasi Infrastruktur sebagai Kehendak Negara**
 
-### Tahap Ketiga: Industri Berat dan Teknologi Tinggi (1980-2000-an)
+Setelah krisis minyak pertama pada tahun 1973, Perdana Menteri Chiang Ching-kuo mendorong "[Sepuluh Proyek Besar](/id/history/ten-major-construction-projects/)" (1974-1979) dengan total investasi sekitar NT$209,4 miliar (sekitar 25-30% dari PDB saat itu). Proyek ini mencakup enam infrastruktur dasar (Jalan Tol Zhongshan, elektrifikasi kereta api, Jalur Kereta Api Utara, Bandara Internasional Taoyuan, Pelabuhan Taichung, dan Pelabuhan Suao), tiga industri berat (Taiwan Steel, Taiwan Shipbuilding, dan industri petrokimia), serta pembangkit listrik tenaga nuklir[^4]. Sepuluh Proyek Besar tidak hanya menjaga pertumbuhan ekonomi Taiwan di tengah resesi global akibat lonjakan harga minyak, tetapi juga meletakkan fondasi infrastruktur dan industri berat untuk peningkatan industri selanjutnya, menjadikannya contoh representatif dari model "negara pembangunan" (developmental state).
 
-Setelah mendorong Sepuluh Proyek Besar, industri berat dan teknologi tinggi berjalan bersamaan. Dalam petrokimia, konstruksi Liujun (Enam Ring) selesai; industri baja dipimpin oleh Zhonggang; industri semikonduktor meletakkan dasar manufaktur wafer kontrak dengan pendirian TSMC pada 1987; rantai industri PC juga dibangun secara lengkap pada era ini.
+### Tahap Ketiga: Industri Berat dan Teknologi Tinggi (1980-an–2000-an)
 
-**Taman Sains Hsinchu dan Industri Semikonduktor: Tempat Lahir Teknologi Tinggi**
+Setelah dorongan Sepuluh Proyek Besar, industri berat dan teknologi tinggi berkembang secara beriringan. Di sektor petrokimia, pembangunan kompleks "Six Sixth" (Sixth Naphtha Cracker) selesai; industri baja ditopang oleh Taiwan Steel; sementara sektor semikonduktor meletakkan fondasi manufaktur wafer melalui pendirian TSMC pada tahun 1987, dan rantai industri PC juga terbentuk sepenuhnya pada era ini.
 
-Pada 15 Desember 1980, Taman Sains Hsinchu resmi didirikan, merupakan taman teknologi pertama di Taiwan, direncanakan dan dipimpin oleh Komisi Nasional Sains (NSC), mengadopsi model Taman Industri Stanford Silicon Valley AS (kolaborasi simbiotik antara universitas dan perusahaan)[^5]. Taman Hsinchu awal menarik wewarganegara AS dan akademisi yang kembali dari studi luar negeri untuk memulai bisnis. Seiring dengan培育 aktif teknologi semikonduktor oleh Institut Teknologi Industri (ITRI), taman ini menjadi pusat kluster industri semikonduktor Taiwan pada akhir 1980-an.
+**Taman Sains Hsinchu dan Industri Semikonduktor: Tempat Lahirnya Teknologi Tinggi**
 
-Sejarah dasar industri semikonduktor dapat ditelusuri kembali ke pendirian Departemen Elektronik ITRI pada 1973. Pada 1976, lisensi teknologi semikonduktor RCA diperoleh, mengirimkan 19 insinyur ke AS untuk pelatihan (termasuk Tsao Hsing-cheng, Shih Chin-tai, dll.), yang menjadi tulang punggung teknologi perusahaan seperti United Microelectronics Corporation (UMC), TSMC, dan World Semiconductor di masa depan[^6]. UMC didirikan pada 1980, TSMC didirikan oleh Morris Chang pada 1987, dan UMC berinvestasi 160 juta dolar AS untuk membangun pabrik wafer 8 inci pada 1994. Dalam 14 tahun ini, Taiwan membangun rantai industri semikonduktor lengkap dari nol; pada 2024, pangsa pasar manufaktur wafer global TSMC melebihi 60%[^7], menjadi asal usul julukan "Gunung Dewa Pelindung".
+Pada 15 Desember 1980, Taman Sains Hsinchu resmi didirikan sebagai taman teknologi pertama di Taiwan. Taman ini direncanakan oleh National Science Council dengan mengadopsi model Stanford Research Park di Silicon Valley, Amerika Serikat (di mana taman menggabungkan simbiosis antara universitas dan perusahaan)[^5]. Pada masa awal, Taman Hsinchu menarik para diaspora Tionghoa dari AS dan akademisi yang kembali dari luar negeri untuk berwirausaha. Seiring dengan upaya aktif ITRI dalam membina teknologi semikonduktor, pada akhir 1980-an kawasan ini menjadi pusat klaster [industri semikonduktor](/id/technology/taiwan-semiconductor-industry/) di Taiwan.
 
-### Tahap Keempat: Era Ekonomi Pengetahuan (2000-sekarang)
+![Pilar berwarna bata merah di gerbang utama Taman Sains Hsinchu di Jalan Guangfu](/article-images/technology/hsinchu-science-park-main-gate-2025.webp)
+_Pilar gerbang di persimpangan Jalan Guangfu Seksi 1 dan Jalan Guangfu 1, Taman Sains Hsinchu, Desember 2025. Photo: [T Gordon Cheng / Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Hsinchu%5FScience%5FPark%5F%E5%85%89%E5%BE%A9%E8%B7%AF%E5%9C%92%E5%8D%80%E5%A4%A7%E9%96%80%E7%AB%8B%E6%9F%B1%5F2025-12-02.jpg), CC BY-SA 4.0_
 
-Taiwan beralih ke struktur industri padat pengetahuan dan berorientasi teknologi. Semikonduktor menduduki posisi terdekan manufaktur wafer global; mesin presisi berkembang dari mesin alat ke peralatan otomatisasi pabrik lengkap; biomedis memasuki kontrak manufaktur obat dan peralatan; teknologi energi hijau membangun posisi rantai pasok tahap awal dalam tenaga surya dan pembangkitan angin.
+Sejarah peletakan batu pertama industri semikonduktor dapat ditelusuri kembali ke pendirian Institut Elektronika ITRI pada tahun 1973. Pada tahun 1976, setelah memperoleh lisensi teknologi semikonduktor dari RCA, sebanyak 19 insinyur dikirim ke Amerika Serikat untuk pelatihan (termasu Cao Hsing-cheng, Shih Chin-tai, dan lainnya). Kelompok ini menjadi tulang punggung teknis bagi perusahaan-perusahaan seperti UMC, TSMC, dan Vanguard International Semiconductor di kemudian hari[^6]. Pada tahun 1980 UMC didirikan; pada tahun 1987 TSMC didirikan oleh Morris Chang; dan pada tahun 1994, UMC menginvestasikan US$160 juta untuk membangun pabrik wafer 8 inci. Dalam kurun waktu 14 tahun tersebut, Taiwan membangun rantai industri semikonduktor yang lengkap dari nol. Pada tahun 2024, pangsa pasar manufaktur wafer global TSMC telah melampaui 60%[^7], yang menjadi asal mula julukan "Gunung Pelindung Negara" (Guardian Mountain).
 
-**Perbandingan Empat Naga Asia: Keunikan Model Taiwan**
+### Tahap Keempat: Era Ekonomi Pengetahuan (2000-an hingga sekarang)
 
-Pada 1960-1990-an, Empat Naga Asia (Taiwan, Korea Selatan, Hong Kong, Singapura) diposisikan sebagai ekonomi terindustrialisasi baru, masing-masing menempuh jalur perkembangan yang berbeda. **Model Korea Selatan** dipimpin oleh _chaebol_ (konglomerat) dalam industri berat skala besar; grup _chaebol_ seperti Samsung, LG, dan Hyundai mengembangkan besi dan baja, kapal, mobil, dan elektronik dengan dukungan pemerintah. **Model Singapura** dipimpin oleh pemerintah kuat untuk menarik perusahaan multinasional mendirikan pabrik, membangun pusat perdagangan transshipment dan layanan keuangan. **Model Hong Kong** membangun hub keuangan dan perdagangan melalui pasar laissez-faire dan sistem hukum Inggris, kekurangan dasar manufaktur yang lengkap.
+Taiwan beralih ke struktur industri yang intensif pengetahuan dan berorientasi teknologi. Semikonduktor memegang posisi pemimpin global dalam manufaktur wafer; mesin presisi meluas dari mesin perkakas hingga peralatan otomatisasi pabrik secara keseluruhan; sektor bioteknologi medis memasuki bidang manufaktur kontrak obat-obatan dan peralatan; sementara teknologi energi hijau membangun posisi rantai pasokan bertahap dalam tenaga surya dan angin.
 
-**Keunikan Model Taiwan** terletak pada kombinasi "UMK + Kontrak Teknologi Tinggi": pada 1980-an, UMK (dengan kurang dari 200 karyawan) menyumbang lebih dari 97% dari total perusahaan, menjadi energi inti "Ruang Tamu Adalah Pabrik" dan surplus devisa ekspor. Pada masa yang sama, industri semikonduktor dan PC ditransformasikan dari lembaga penelitian publik (ITRI) dan dana negara (DFA) menjadi perusahaan teknologi tinggi swasta. "Ekspor UMKM Fleksibel + Dukungan Strategis Teknologi Tinggi" dual-engine ini, dibandingkan dengan konsentrasi _chaebol_ Korea, dominasi pemerintah Singapura, dan layanan keuangan Hong Kong, membangun struktur industri yang lebih tersebar dan tahan banting, menjadi kunci stabilitas relatif Taiwan selama Krisis Keuangan Asia 1997 dan Krisis Keuangan Global 2008.
+**Perbandingan Empat Macan Asia: Karakteristik Model Taiwan**
 
----
+Pada periode 1960-1990, Empat Macan Asia (Taiwan, Korea Selatan, Hong Kong, dan Singapura) sejajar sebagai ekonomi industrialisasi baru, namun masing-masing menempuh jalur pembangunan yang berbeda. **Model Korea Selatan** didominasi oleh _Chaebol_ (konglomerat) dalam industri berat skala besar; grup seperti Samsung, LG, dan Hyundai berkembang di sektor baja, perkapalan, otomotif, dan elektronik dengan dukungan pemerintah. **Model Singapura** menggunakan pemerintahan yang kuat untuk menarik perusahaan multinasional membangun pabrik, serta membangun pusat perdagangan transito dan layanan keuangan. **Model Hong Kong** mengandalkan pasar bebas dan sistem hukum Inggris untuk membangun pusat keuangan dan perdagangan, namun kurang memiliki basis manufaktur yang lengkap.
+
+**Keunikan Model Taiwan** terletak pada kombinasi "UKM + Manufaktur Kontrak Teknologi Tinggi": Pada tahun 1980-an, UKM di Taiwan (dengan karyawan di bawah 200 orang) mencakup lebih dari 97% total perusahaan, menjadi penggerak inti bagi model "ruang tamu sebagai pabrik" dan surplus perdagangan. Pada periode yang sama, industri semikonduktor dan PC dibina oleh lembaga penelitian milik negara (ITRI) dan didukung oleh pendanaan negara (National Development Fund) untuk bertransformasi menjadi perusahaan teknologi tinggi swasta. Mesin ganda berupa "ekspor UKM yang fleksibel + dukungan strategis teknologi tinggi" ini, dibandingkan dengan konsentrasi _Chaebol_ di Korea, dominasi pemerintah di Singapura, atau layanan keuangan di Hong Kong, telah membangun struktur industri yang lebih tersebar dan tangguh. Hal inilah yang menjadi kunci stabilitas relatif Taiwan selama Krisis Keuangan Asia tahun 1997 dan Krisis Keuangan Global tahun 2008.
 
 ## Tantangan Transformasi Inti
 

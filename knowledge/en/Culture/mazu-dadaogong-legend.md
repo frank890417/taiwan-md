@@ -30,7 +30,7 @@ In Taiwan, there is a long-standing weather proverb: "Da Dao Gong's wind, Mazu's
 
 ## The Origins of the Two Deities
 
-Mazu, born Lin Mo-niang (林默娘), was a woman from Meizhou during the Song Dynasty who became a deity after drowning while attempting a rescue; she is revered as the goddess of the sea. Da Dao Gong (大道公), born Wu Ben (吳夲) with the courtesy name Hua-ji (華基), was a man from Quanzhou, Tong'<0xC2>an in the Northern Song Dynasty. A master of medicine, he is known as Baosheng Dadi (保生大帝) and is a vital medical deity in Taiwanese folk belief.
+Mazu, born Lin Mo-niang (林默娘), was a woman from Meizhou during the Song Dynasty who became a deity after drowning while attempting a rescue; she is revered as the goddess of the sea. Da Dao Gong (大道公), born Wu Ben (吳夲) with the courtesy name Hua-ji (華基), was a man from Quanzhou, Tong'an in the Northern Song Dynasty. A master of medicine, he is known as Baosheng Dadi (保生大帝) and is a vital medical deity in Taiwanese folk belief.
 
 Both deities originate from Southern Fujian (Minnan) and hold significant positions in Taiwan's folk religion. Mazu protects fishermen on their voyages, while Da Dao Gong heals the sick; originally, they each performed their respective duties without interference. However, folk imagination has woven for them a love story that transcends the realms of the living and the dead.
 

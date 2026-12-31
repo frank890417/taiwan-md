@@ -16,6 +16,8 @@ import { readdirSync, readFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
+import { ENABLED_LANGUAGE_CODES } from '../src/config/languages.mjs';
+
 import {
   buildTopics,
   flattenTools,
@@ -134,11 +136,12 @@ test('pickText：該語言自己的字 → en → zh（zh-TW 讀 zh）', () => {
   assert.equal(pickText(text, 'zh-TW'), '居住');
   assert.equal(pickText(text, 'en'), 'Housing');
   assert.equal(pickText(text, 'ja'), '住まい');
-  assert.equal(pickText(text, 'fr'), 'Housing');
-  // v1.1：ja、ko 缺字時讀英文，不再讀中文
-  assert.equal(pickText({ zh: '居住', en: 'Housing' }, 'ja'), 'Housing');
-  assert.equal(pickText({ zh: '居住', en: 'Housing' }, 'ko'), 'Housing');
-  assert.equal(pickText({ zh: '居住', en: 'Housing' }, 'ar'), 'Housing');
+  // 沒有自己的欄位時走譯文疊層，疊層也沒有才讀英文（用一句不會有譯文的話驗）
+  const odd = { zh: '測試專用句', en: 'Overlay test only sentence' };
+  for (const lang of ENABLED_LANGUAGE_CODES.filter(
+    (c) => !['zh-TW', 'en'].includes(c),
+  ))
+    assert.equal(pickText(odd, lang), 'Overlay test only sentence');
   // en 是空的才退到 zh
   assert.equal(pickText({ zh: '居住', en: '' }, 'ko'), '居住');
   assert.equal(pickText('純字串', 'en'), '純字串');
@@ -150,7 +153,10 @@ test('hasOwnText：有沒有該語言自己的字', () => {
   assert.equal(hasOwnText(text, 'zh-TW'), true);
   assert.equal(hasOwnText(text, 'en'), true);
   assert.equal(hasOwnText(text, 'ja'), true);
-  assert.equal(hasOwnText(text, 'ar'), false);
+  assert.equal(
+    hasOwnText({ zh: '測試專用句', en: 'Overlay test only sentence' }, 'ar'),
+    false,
+  );
   assert.equal(hasOwnText({ ...text, ar: 'السكن' }, 'ar'), true);
   assert.equal(hasOwnText('純字串', 'ar'), true);
 });
@@ -248,17 +254,15 @@ test('topics i18n fallback：有自己的用自己的，否則 en，不再退到
     'vi',
     'id',
   ]) {
-    assert.equal(
-      useTopicsT(code)('tool.section.faq'),
-      'Frequently asked questions',
-      code,
-    );
-    assert.equal(topicsUiLang(code), 'en');
+    // 走譯文疊層，補到之前回英文；兩種情況都不能是空的或中文
+    const faq = useTopicsT(code)('tool.section.faq');
+    assert.ok(faq && !/[\u4e00-\u9fff]/.test(faq), `${code}: ${faq}`);
+    assert.ok([code, 'en'].includes(topicsUiLang(code)), code);
   }
   for (const code of ['zh-TW', 'en', 'ja']) {
     assert.equal(topicsUiLang(code), code);
   }
-  assert.equal(useTopicsT('ko')('topics.card.tools', { n: 3 }), 'Tools: 3');
+  assert.match(useTopicsT('ko')('topics.card.tools', { n: 3 }), /3/);
 });
 
 test('topics i18n：計算方式的預設小標是中性的說法', () => {

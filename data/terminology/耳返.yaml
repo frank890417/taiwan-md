@@ -1,0 +1,36 @@
+id: 耳返
+category: media
+fork_type: C
+display:
+  taiwan: 監聽耳機 / 入耳式監聽（IEM）
+  china: 耳返（耳機返送、耳機返聽）
+english: in-ear monitor (IEM)
+etymology:
+  origin: 「耳返」是耳機返送、耳機返聽的簡稱，指把歌手自己的聲音、伴奏與節拍訊號送回表演者耳中的舞台監聽系統。中國綜藝與粉絲討論常直接拿它指歌手戴的那副入耳式監聽耳機。
+  taiwan_path: 台灣舞台與音響圈講硬體多半說監聽耳機、入耳式監聽，或直接說 IEM，現場口頭也叫 ear mo（ear monitor 的簡稱）。台灣新聞寫中國歌手演出時也用監聽耳機、監聽設備描述同一件事。
+  china_path: 中國選秀、綜藝與演唱會粉絲文化把返送系統簡稱為耳返，再由系統名轉指耳機本身，例如摘耳返、耳返沒聲音。
+  fork_point: '~2010s'
+  fork_cause: 中國綜藝與粉絲平台用語擴散，台灣專業圈保留監聽耳機與 IEM 的講法。
+usage:
+  example: 歌手在台上把一邊監聽耳機拿下來，聽台下合唱。
+  note: 嚴格講監聽耳機是硬體，耳返是返送訊號與系統，兩者不是完全同義。台灣寫舞台設備時用監聽耳機或 IEM 比較準。
+  taiwan_formal: false
+  taiwan_casual: false
+status: shifting
+notes: |
+  觀察詞：2026-12 支語海巡第四期回報。12 月 21 日 Threads 熱門貼文留言把耳返列為中國平台帶進來的詞，該文 4,200 個讚、120 則留言。
+  誠信標註：教育部《重編國語辭典修訂本》與《兩岸常用詞典》都查不到耳返詞目。這一條的依據是台灣專業用語對照與中國綜藝粉絲用例，不是辭典定性。
+  口頭叫法：ear mo 的依據是 2026-12-28 至 29 Threads 讀者留言，劇場與商演三十年、相關產業二十年以上、唱片業二十幾年、節目幕後各有一位這樣說，屬從業者自述，還沒找到書面出處。
+  更正：2026-12-30 前，來源欄把聯合新聞網那篇標成台灣新聞用例，實際是轉載香港媒體，已改正。
+  反方意見：也有人認為只要聽得懂就能用，耳返兩個字比入耳式監聽短。詞庫收的是台灣原本怎麼說，不是要禁止誰講話。
+sources:
+  - https://www.threads.com/@drum_of_ho/post/DhfhS1Yh3lN（讀者自述從事劇場與商演三十年，跟前輩叫 ear mo）
+  - https://www.threads.com/@mycatgoesinstead/post/Dhg5apTksqG（讀者自述入行超過二十年，叫監聽、IEM、監聽耳機、ear mo）
+  - https://www.threads.com/@boolittle88/post/DhhkJ1NP_rT（讀者自述唱片業二十幾年，叫 ear mo 或耳機）
+  - https://www.threads.com/@zitarcheng/post/DhiBjuNI2ky（讀者自述曾任節目幕後，廠商與現場都叫 ear-mo）
+  - https://uptogo.com.tw/%e7%a7%91%e6%8a%80/3c%e9%9b%bb%e5%ad%90/%e8%80%b3%e6%a9%9f/%e7%9b%a3%e8%81%bd%e8%80%b3%e6%a9%9f/%e7%9b%a3%e8%81%bd%e8%80%b3%e6%a9%9f%e6%98%af%e8%80%b3%e8%bf%94%e5%97%8e%ef%bc%9f/（台灣用語對照：專業圈說 IEM、監聽耳機，耳返是中國慣用語）
+  - https://udn.com/news/story/7332/9924315?from=udn-relatednews_ch2（聯合新聞網轉載《香港01》，寫中國歌手在江西贛州的演唱會：舞台監聽系統；又稱耳返／耳機返聽系統。香港媒體用例，不是台灣記者的寫法）
+  - https://m5.news.ebc.net.tw/star/article/504489?font=l&lan=tw（台灣新聞用例：多次摘下監聽耳機確認）
+  - https://www.threads.com/@evelyn.1001_/post/DhNh0Q6kzhL（2026-12-21 台灣網友指認討論）
+added: '2026-12-28'
+updated: '2026-12-30'

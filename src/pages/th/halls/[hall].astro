@@ -1,0 +1,20 @@
+---
+import { getLanguage } from '../../../config/languages';
+import HallTemplate from '../../../templates/hall.template.astro';
+import { HALL_IDS, type HallId } from '../../../data/halls';
+
+export function getStaticPaths() {
+  if (!getLanguage('th')?.enabled) return [];
+  return HALL_IDS.map((id) => ({
+    params: { hall: String(id) },
+    props: { hall: id },
+  }));
+}
+
+interface Props {
+  hall: HallId;
+}
+const { hall } = Astro.props;
+---
+
+<HallTemplate hall={hall} />

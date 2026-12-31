@@ -3,6 +3,7 @@
  * QinganRate：5.3 利率與補貼怎麼算。基準利率、加碼、補貼階梯（StepRate 圖）、一行公式。
  * 全部讀 qingan.json 的 rate；原貸款利率 = 基準 + 加碼，build 時核對資料檔的 baseRatePct。
  */
+import { tx } from '../../../i18n/overlay';
 import StepRate from '../charts/StepRate.astro';
 import SrcLine from '../sections/SrcLine.astro';
 import { housingSub, EN_DATA } from '../../../i18n/housing-sub';
@@ -56,7 +57,7 @@ const items = steps.map((s) => {
 });
 const vars = {
   bench: trimNum(bench.pct, 3),
-  benchName: isZh(lang) ? bench.name : EN_DATA.benchName,
+  benchName: isZh(lang) ? bench.name : tx(EN_DATA.benchName, lang, bench.name),
   since: fmtPeriod(bench.since, lang),
   spread: trimNum(r.spreadPct, 3),
   base: trimNum(base, 3),
@@ -108,8 +109,8 @@ const benchSrc = qinganSrc(bench.source);
     </p>
     <p class="hs-fine">
       <strong>{S.note}</strong>{isZh(lang) ? '：' : ': '}
-      <span lang={isZh(lang) ? 'zh-TW' : 'en'}>
-        {isZh(lang) ? r.note : EN_DATA.rateNote}
+      <span lang={lang}>
+        {isZh(lang) ? r.note : tx(EN_DATA.rateNote, lang, r.note)}
       </span>
     </p>
     <SrcLine lang={lang} sources={[baseSrc, benchSrc]} />

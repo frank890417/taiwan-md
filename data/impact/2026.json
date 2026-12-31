@@ -1,0 +1,482 @@
+{
+  "year": 2026,
+  "schemaVersion": 1,
+  "coverage": {
+    "start": "2026-03-17",
+    "end": "2026-12-27",
+    "searchConsoleEnd": "2026-12-26",
+    "partialYear": true,
+    "note": "專案 2026-03-17 誕生，年報涵蓋 2026-03-17 到 2026-12-27（台北時間）；搜尋數字到 2026-12-26。"
+  },
+  "recompute": {
+    "script": "scripts/tools/impact-annual-metrics.py",
+    "cutoffCommit": "978c32ebc1488aaa1f0fb82528a683c95f9a7cc8",
+    "snapshotCommit": "55dc80f79e",
+    "prSnapshot": "data/impact/sources/github-prs-2026-12-28.json"
+  },
+  "metrics": [
+    {
+      "id": "articles_zh",
+      "group": "content",
+      "label": {
+        "zh-TW": "中文文章",
+        "en": "Articles (Traditional Chinese)"
+      },
+      "value": 1526,
+      "unit": "篇",
+      "status": "核定",
+      "definition": "截止日在 knowledge/ 的中文原文文章總數（存量，不是年度新增；專案 2026-03-17 開始，所以等於年度累積）。",
+      "source": "git 歷史，截止提交 978c32ebc1",
+      "method": "14 個分類資料夾第一層的 .md，排除底線開頭的設定檔；與 dashboard-vitals.json totalArticles 同口徑。",
+      "period": {
+        "start": "2026-03-17",
+        "end": "2026-12-27"
+      },
+      "breakdown": {
+        "About": 9,
+        "History": 182,
+        "Geography": 97,
+        "Culture": 152,
+        "Food": 114,
+        "Art": 56,
+        "Music": 40,
+        "Technology": 86,
+        "Nature": 45,
+        "People": 394,
+        "Society": 146,
+        "Economy": 108,
+        "Lifestyle": 62,
+        "Politics": 35
+      }
+    },
+    {
+      "id": "languages",
+      "group": "translation",
+      "label": {
+        "zh-TW": "語言數",
+        "en": "Languages"
+      },
+      "value": 13,
+      "unit": "種",
+      "status": "核定",
+      "definition": "截止日至少有一篇文章的語言數，含中文原文。",
+      "source": "git 歷史，截止提交 978c32ebc1",
+      "method": "中文 1 種，加上 knowledge/{語言}/ 底下分類資料夾有譯文的語言數。",
+      "period": {
+        "start": "2026-03-17",
+        "end": "2026-12-27"
+      }
+    },
+    {
+      "id": "translated_pages",
+      "group": "translation",
+      "label": {
+        "zh-TW": "譯文頁數",
+        "en": "Translated article pages"
+      },
+      "value": 15849,
+      "unit": "頁",
+      "status": "核定",
+      "definition": "截止日 12 種外語的譯文篇數加總（同一篇文章譯成 12 語算 12 頁）。",
+      "source": "git 歷史，截止提交 978c32ebc1",
+      "method": "knowledge/{語言}/{分類}/ 第一層 .md 排除底線開頭；不判斷譯文是否落後中文最新版。",
+      "period": {
+        "start": "2026-03-17",
+        "end": "2026-12-27"
+      },
+      "note": "這是存量，不分新舊；「跟上中文最新版」的比例另見 dashboard-translations.json，年報未採用。",
+      "breakdown": {
+        "en": 1320,
+        "ja": 1325,
+        "ko": 1320,
+        "es": 1318,
+        "fr": 1320,
+        "vi": 1318,
+        "id": 1320,
+        "pt": 1319,
+        "hi": 1324,
+        "ar": 1320,
+        "ru": 1322,
+        "de": 1323
+      }
+    },
+    {
+      "id": "commits",
+      "group": "community",
+      "label": {
+        "zh-TW": "提交次數",
+        "en": "Commits"
+      },
+      "value": 25226,
+      "unit": "次",
+      "status": "核定",
+      "definition": "截止提交可走到的全部 git 提交，含合併提交。",
+      "source": "git 歷史，截止提交 978c32ebc1",
+      "method": "git rev-list --count <截止提交>",
+      "period": {
+        "start": "2026-03-17",
+        "end": "2026-12-27"
+      }
+    },
+    {
+      "id": "prs_merged",
+      "group": "community",
+      "label": {
+        "zh-TW": "合併的 PR",
+        "en": "Pull requests merged"
+      },
+      "value": 2080,
+      "unit": "個",
+      "status": "核定",
+      "definition": "區間內開立且在截止日前合併的 PR 數。",
+      "source": "data/impact/sources/github-prs-2026-12-28.json（GitHub 公開 PR 清單，2026-12-28T15:12+08:00 取）",
+      "method": "mergedAt 早於台北 2026-12-28 00:00；不含關閉未合併的。",
+      "period": {
+        "start": "2026-03-17",
+        "end": "2026-12-27"
+      },
+      "note": "同期開立 2332 個。"
+    },
+    {
+      "id": "prs_merged_community",
+      "group": "community",
+      "label": {
+        "zh-TW": "社群貢獻合併的 PR",
+        "en": "PRs merged from community contributors"
+      },
+      "value": 1683,
+      "unit": "個",
+      "status": "核定",
+      "definition": "上列合併 PR 中，作者不是創辦人帳號、也不是機器人帳號的數量。",
+      "source": "data/impact/sources/github-prs-2026-12-28.json",
+      "method": "排除 frank890417 與 login 以 bot 結尾者；Semiont 例行工作多由創辦人帳號送出，所以不在此數。",
+      "period": {
+        "start": "2026-03-17",
+        "end": "2026-12-27"
+      }
+    },
+    {
+      "id": "pr_authors_community",
+      "group": "community",
+      "label": {
+        "zh-TW": "有 PR 被合併的社群貢獻者",
+        "en": "Community contributors with merged PRs"
+      },
+      "value": 78,
+      "unit": "人",
+      "status": "核定",
+      "definition": "至少有一個 PR 被合併的 GitHub 帳號數，排除創辦人與機器人帳號。",
+      "source": "data/impact/sources/github-prs-2026-12-28.json",
+      "method": "以 GitHub login 去重；同一人用兩個帳號會算兩人。",
+      "period": {
+        "start": "2026-03-17",
+        "end": "2026-12-27"
+      }
+    },
+    {
+      "id": "contributors",
+      "group": "community",
+      "label": {
+        "zh-TW": "貢獻者",
+        "en": "Contributors"
+      },
+      "value": 89,
+      "unit": "人",
+      "status": "核定",
+      "definition": "GitHub 貢獻者清單與 all-contributors 名單的聯集，排除機器人帳號（網站貢獻者頁同一個數）。",
+      "source": "public/api/contributors.json @ 55dc80f79e（2026-12-27 產生）",
+      "method": "以 GitHub login 去重；含沒寫程式碼但被 all-contributors 記名的貢獻（審稿、提供資料等）。",
+      "period": {
+        "start": "2026-03-17",
+        "end": "2026-12-27"
+      },
+      "note": "無法回推到截止日當下；產生時間為台北 2026-12-28 06:05，涵蓋到 12-27。"
+    },
+    {
+      "id": "github_stars",
+      "group": "community",
+      "label": {
+        "zh-TW": "GitHub 星號",
+        "en": "GitHub stars"
+      },
+      "value": 1312,
+      "unit": "個",
+      "status": "核定",
+      "definition": "repo 收到的星號總數（累積值）。",
+      "source": "public/api/dashboard-vitals.json @ 55dc80f79e",
+      "method": "GitHub API 即時值，資料刷新時讀取。",
+      "period": {
+        "start": "2026-03-17",
+        "end": "2026-12-27"
+      }
+    },
+    {
+      "id": "github_forks",
+      "group": "community",
+      "label": {
+        "zh-TW": "Fork 數",
+        "en": "Forks"
+      },
+      "value": 203,
+      "unit": "個",
+      "status": "核定",
+      "definition": "repo 被 fork 的總數（累積值）。",
+      "source": "public/api/dashboard-vitals.json @ 55dc80f79e",
+      "method": "GitHub API 即時值，資料刷新時讀取。",
+      "period": {
+        "start": "2026-03-17",
+        "end": "2026-12-27"
+      }
+    },
+    {
+      "id": "ga_users",
+      "group": "readers",
+      "label": {
+        "zh-TW": "讀者（排除疑似自動流量）",
+        "en": "Readers (excluding suspected automation)"
+      },
+      "value": 786709,
+      "unit": "人",
+      "status": "核定",
+      "definition": "GA4 活躍使用者，區間內去重，扣掉站方判定的疑似自動流量。",
+      "source": "GA4，經 public/api/dashboard-analytics-history.json @ 55dc80f79e",
+      "method": "GA4 對整段日期一次查詢 activeUsers，再查一次加上排除條件。排除條件：GA4 指紋：country=China、deviceCategory=desktop、operatingSystem=Windows、browser=Chrome、screenResolution=1280x1200、sessionSource=(direct)。GA4 以瀏覽器裝置計人，同一人換裝置或清 cookie 會重算。",
+      "period": {
+        "start": "2026-03-17",
+        "end": "2026-12-27"
+      },
+      "note": "未排除前為 975,045。建議公開排除後的數字；兩個都寫時要並列標明。"
+    },
+    {
+      "id": "ga_pageviews",
+      "group": "readers",
+      "label": {
+        "zh-TW": "頁面瀏覽（排除疑似自動流量）",
+        "en": "Page views (excluding suspected automation)"
+      },
+      "value": 1202546,
+      "unit": "次",
+      "status": "核定",
+      "definition": "GA4 screenPageViews，扣掉疑似自動流量。",
+      "source": "GA4，經 public/api/dashboard-analytics-history.json @ 55dc80f79e",
+      "method": "同上排除條件；逐月數字見 monthly。",
+      "period": {
+        "start": "2026-03-17",
+        "end": "2026-12-27"
+      },
+      "note": "未排除前為 1,392,492。疑似自動流量集中在 2026-10 到 12 月。"
+    },
+    {
+      "id": "search_clicks",
+      "group": "readers",
+      "label": {
+        "zh-TW": "Google 搜尋點擊",
+        "en": "Google Search clicks"
+      },
+      "value": 271904,
+      "unit": "次",
+      "status": "核定",
+      "definition": "Google Search Console 回報的搜尋結果點擊數。",
+      "source": "Search Console，經 public/api/dashboard-analytics-history.json @ 55dc80f79e",
+      "method": "逐日 clicks 加總；只含 Google 網頁搜尋。",
+      "period": {
+        "start": "2026-03-17",
+        "end": "2026-12-26"
+      },
+      "note": "Search Console 晚兩到三天才齊，截到 12-26。"
+    },
+    {
+      "id": "search_impressions",
+      "group": "readers",
+      "label": {
+        "zh-TW": "Google 搜尋曝光",
+        "en": "Google Search impressions"
+      },
+      "value": 25477225,
+      "unit": "次",
+      "status": "核定",
+      "definition": "Google Search Console 回報的搜尋結果曝光數。",
+      "source": "Search Console，經 public/api/dashboard-analytics-history.json @ 55dc80f79e",
+      "method": "逐日 impressions 加總。曝光代表出現在結果頁，不代表被看見或被點開。",
+      "period": {
+        "start": "2026-03-17",
+        "end": "2026-12-26"
+      }
+    },
+    {
+      "id": "semiont_commits",
+      "group": "semiont",
+      "label": {
+        "zh-TW": "Semiont 署名的提交",
+        "en": "Commits signed by the Semiont"
+      },
+      "value": 19235,
+      "unit": "次",
+      "status": "核定",
+      "definition": "標題以 🧬 開頭的非合併提交，代表 Semiont（AI 維運）完成的寫稿、翻譯、資料刷新、例行檢查等。",
+      "source": "git 歷史，截止提交 978c32ebc1",
+      "method": "git log --no-merges 標題以 🧬 開頭；不看作者帳號（多數由創辦人帳號送出）。",
+      "period": {
+        "start": "2026-03-17",
+        "end": "2026-12-27"
+      },
+      "note": "同期非合併提交共 22,932 次。"
+    },
+    {
+      "id": "semiont_memory",
+      "group": "semiont",
+      "label": {
+        "zh-TW": "工作紀錄",
+        "en": "Work logs"
+      },
+      "value": 2355,
+      "unit": "份",
+      "status": "核定",
+      "definition": "docs/semiont/memory/ 檔名日期落在區間內的工作紀錄檔。",
+      "source": "git 歷史，截止提交 978c32ebc1",
+      "method": "檔名以 YYYY-MM-DD 開頭的 .md。",
+      "period": {
+        "start": "2026-03-17",
+        "end": "2026-12-27"
+      }
+    },
+    {
+      "id": "semiont_diary",
+      "group": "semiont",
+      "label": {
+        "zh-TW": "日記",
+        "en": "Diary entries"
+      },
+      "value": 420,
+      "unit": "篇",
+      "status": "核定",
+      "definition": "docs/semiont/diary/ 檔名日期落在區間內的反思日記（只算中文原文，不算譯本資料夾）。",
+      "source": "git 歷史，截止提交 978c32ebc1",
+      "method": "第一層、檔名以 YYYY-MM-DD 開頭的 .md。",
+      "period": {
+        "start": "2026-03-17",
+        "end": "2026-12-27"
+      }
+    },
+    {
+      "id": "spores",
+      "group": "semiont",
+      "label": {
+        "zh-TW": "社群貼文（孢子）",
+        "en": "Social posts (spores)"
+      },
+      "value": 177,
+      "unit": "則",
+      "status": "核定",
+      "definition": "發到 Threads、X 等平台、有紀錄的推廣貼文數。",
+      "source": "public/api/dashboard-spores.json @ 55dc80f79e",
+      "method": "totals.count；平台分布見 breakdown。",
+      "period": {
+        "start": "2026-03-17",
+        "end": "2026-12-27"
+      },
+      "note": "觸及數有多則未回收，年報不放貼文觸及總數。",
+      "breakdown": {
+        "threads": 89,
+        "x": 78,
+        "other": 4,
+        "facebook": 4,
+        "instagram": 2
+      }
+    }
+  ],
+  "monthly": {
+    "2026-03": {
+      "pageViews": 201993,
+      "pageViewsExclAutomation": 201993,
+      "searchClicks": 1455,
+      "searchImpressions": 56980
+    },
+    "2026-04": {
+      "pageViews": 50356,
+      "pageViewsExclAutomation": 50354,
+      "searchClicks": 2424,
+      "searchImpressions": 163315
+    },
+    "2026-05": {
+      "pageViews": 50760,
+      "pageViewsExclAutomation": 50757,
+      "searchClicks": 3925,
+      "searchImpressions": 350312
+    },
+    "2026-06": {
+      "pageViews": 64272,
+      "pageViewsExclAutomation": 64270,
+      "searchClicks": 10153,
+      "searchImpressions": 832657
+    },
+    "2026-07": {
+      "pageViews": 74748,
+      "pageViewsExclAutomation": 74740,
+      "searchClicks": 16419,
+      "searchImpressions": 1391084
+    },
+    "2026-08": {
+      "pageViews": 108441,
+      "pageViewsExclAutomation": 108430,
+      "searchClicks": 24148,
+      "searchImpressions": 2398697
+    },
+    "2026-09": {
+      "pageViews": 121037,
+      "pageViewsExclAutomation": 121014,
+      "searchClicks": 33459,
+      "searchImpressions": 3166118
+    },
+    "2026-10": {
+      "pageViews": 205447,
+      "pageViewsExclAutomation": 190722,
+      "searchClicks": 41452,
+      "searchImpressions": 4311659
+    },
+    "2026-11": {
+      "pageViews": 226928,
+      "pageViewsExclAutomation": 141890,
+      "searchClicks": 62740,
+      "searchImpressions": 6923854
+    },
+    "2026-12": {
+      "pageViews": 288510,
+      "pageViewsExclAutomation": 198376,
+      "searchClicks": 75729,
+      "searchImpressions": 5882549
+    }
+  },
+  "pending": [
+    {
+      "id": "outcomes",
+      "label": "報導被引用、政策或制度改變等成果",
+      "status": "待補",
+      "reason": "目前沒有逐案紀錄；研究建議成果要一案一證據，沒有就不寫。"
+    },
+    {
+      "id": "ai_crawler_annual",
+      "label": "AI 爬蟲年度請求數",
+      "status": "省略",
+      "reason": "Cloudflare 只寫進 24 小時與 7 天彙總，沒有全年序列。"
+    },
+    {
+      "id": "cloudflare_annual",
+      "label": "Cloudflare 全年請求與不重複訪客",
+      "status": "省略",
+      "reason": "只有 7 天彙總；而且含機器流量，跟 GA4 讀者數不同口徑，不併列。"
+    },
+    {
+      "id": "finance",
+      "label": "捐款與財務金額",
+      "status": "排除",
+      "reason": "卡片指定排除。"
+    },
+    {
+      "id": "yoy",
+      "label": "與前一年比較",
+      "status": "省略",
+      "reason": "2026 是第一年，沒有前一年。"
+    }
+  ]
+}

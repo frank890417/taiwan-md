@@ -4,6 +4,7 @@ import { z } from 'astro/zod';
 // 定義通用的 content collection schema
 const baseContentSchema = z.object({
   title: z.string(),
+  shortTitle: z.string().optional(), // 列表與卡片用的短標題，見 src/content/config.ts
   description: z.string(),
   date: z.coerce.date(),
   tags: z.array(z.string()).default([]),

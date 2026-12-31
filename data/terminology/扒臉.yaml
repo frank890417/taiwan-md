@@ -1,0 +1,31 @@
+id: 扒臉
+category: daily
+subcategory: 美妝
+fork_type: C
+display:
+  taiwan: 服貼 / 貼妝
+  china: 扒臉
+english: long-wearing, skin-hugging foundation
+etymology:
+  origin: 中國粉底測評形容底妝牢牢貼在臉上、不花妝叫扒臉，均勻扒臉、牢牢扒臉不花妝。
+  taiwan_path: 台灣原本分開講，貼合叫服貼、貼妝，撐得久叫持妝、不易脫妝。
+  china_path: 小紅書化妝師與中國品牌文案帶進台灣，台灣美妝站與論壇已用扒臉底妝、扒臉超牢。
+  fork_point: '~2010s'
+  fork_cause: 中國美妝測評用語擴散，台灣原本用服貼、貼妝、持妝分開講。
+usage:
+  example: 這瓶粉底很服貼，持妝一整天也不太脫妝。
+  note: 扒臉比服貼多一層抓得牢、抗摩擦的意思，不是完全等義。台灣寫底妝用服貼加持妝分開講比較清楚。
+  taiwan_formal: false
+  taiwan_casual: false
+status: shifting
+notes: |
+  觀察詞：2026-12-29 Taiwan.md 拔乾篇 Threads 留言有人提扒在臉上，服貼不好嗎，也有人列扒臉。
+  誠信標註：兩岸同品牌官網用詞對照，中國站寫均勻扒臉，台灣站寫輕盈服貼、持妝服貼。
+  反方意見：扒臉動感強，一詞講完貼合加持妝。詞庫收的是台灣原本怎麼說，不是要禁止誰講話。
+sources:
+  - https://www.threads.net/t/DhhU-vin3nH（2026-12-29 拔乾篇留言指認扒臉）
+  - https://www.lancome.com.cn/product/LAN00071/（中國用例：均勻扒臉）
+  - https://www.lancome.com.tw/o-blog/tiukit.html（台灣對照：輕盈服貼、持妝服貼）
+  - https://www.beauty321.com/post/58543（台灣已被滲透用例：扒臉底妝，引小紅書化妝師）
+added: '2026-12-29'
+updated: '2026-12-30'

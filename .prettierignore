@@ -25,3 +25,6 @@ deck/slides/
 # SC 逐頁月彙總（2026-12-13 fetch-sc-pages.py）：刻意一篇一行；prettier 會把它展開成
 # 五萬多行（十月份 2,489 → 53,783 行、1.0 → 1.7 MB），diff 就看不出是哪幾篇變了。
 data/search-console/
+
+# 章節對齊的回歸樣本（issue #2160）：當時的真檔，要跟 git 裡那一版逐位元組一致。
+tests/fixtures/golden-horse-fr/

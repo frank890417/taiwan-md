@@ -91,7 +91,7 @@ En 2016, le rappeur Yan Guanxi (JY) a échantillonné cette chanson pour créer 
 
 En 2001, le documentaire _Tête de merde_ (_Lan Tou Ke_) est achevé, documentant l’année la plus tourmentée de Loh Tsui Kang Commune.[^8] Ce film est devenu depuis l’un des documents importants de l’histoire de la musique underground taïwanaise.
 
-Durant les années 2000 et 2010, Loh Tsui Kang Commune est un habitué des salles underground de Taïpei. Underworld est un nœud central de la scène de [[musique indépendante taïwanaise]] depuis trente ans ; en 2013, face à la menace de fermeture, des musiciens indépendants comme [[Fire EX.]], Mayday et 1976 se mobilisent en sa faveur — cet épisode fait prendre conscience à toute une génération de musiciens la fragilité des espaces de concert underground.
+Durant les années 2000 et 2010, Loh Tsui Kang Commune est un habitué des salles underground de Taïpei. Underworld est un nœud central de la scène de [musique indépendante taïwanaise](/fr/music/indie-music-scene/) depuis trente ans ; en 2013, face à la menace de fermeture, des musiciens indépendants comme [Fire EX.](/fr/music/fire-ex/), Mayday et 1976 se mobilisent en sa faveur — cet épisode fait prendre conscience à toute une génération de musiciens la fragilité des espaces de concert underground.
 
 📝 **Note du commissaire :** Comment un groupe jamais apparu dans les médias dominants se transmet-il ? Par des gens qui portent la musique dans chaque manifestation, chaque concert underground, chaque partage privé. Cette diffusion n’a pas d’algorithme, seulement des êtres humains.
 
@@ -121,10 +121,10 @@ On peut appeler cela une tragédie. On peut aussi en faire la fin la plus punk q
 
 ## Pour aller plus loin
 
-- [Musique indépendante taïwanaise](/fr/music/indie-music/) — De Crystal Records à Underworld à l’ère du streaming, trente ans de scène musicale indépendante taïwanaise
+- [Musique indépendante taïwanaise](/fr/music/indie-music-scene/) — De Crystal Records à Underworld à l’ère du streaming, trente ans de scène musicale indépendante taïwanaise
 - [Fire EX.](/fr/music/fire-ex/) — Même punk en taïwanais pour documenter une époque, vingt-cinq ans depuis le sud de Taïwan, Kaohsiung
-- [Histoire du rock taïwanais](/fr/music/rock-history/) — Du underground à la lumière, l’histoire complète du rock taïwanais
-- [Musique populaire et Golden Melody Awards](/fr/music/golden-melody/) — Quarante ans de Golden Melody Awards, miroir annuel de l’industrie musicale taïwanaise
+- [Histoire du rock taïwanais](/fr/music/taiwan-rock-from-underground-to-mainstream/) — Du underground à la lumière, l’histoire complète du rock taïwanais
+- [Musique populaire et Golden Melody Awards](/fr/music/pop-music-and-golden-melody-awards/) — Le fonctionnement du prix du meilleur album en taïwanais
 
 ## Références
 

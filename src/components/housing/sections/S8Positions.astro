@@ -6,6 +6,7 @@
  * 不放政黨、不放任何候選人，不連 /housing/positions/（該子頁選前不公開）。
  * 英文頁的引語附本站翻譯（原文為中文）。
  */
+import { pickLoc } from '../../../i18n/overlay';
 import { housingHome } from '../../../i18n/housing-home';
 import { DATA, fmtPeriod } from '../../../utils/housing/data';
 import { pickHubQuotes } from '../../../utils/housing/quotes';
@@ -22,10 +23,12 @@ const pos: any = DATA.positions;
 const quotes = pickHubQuotes();
 const groups = ['government', 'advocacy'].map((g) => ({
   id: g,
-  title: pos.groups.find((x: any) => x.id === g)?.title[L] ?? g,
+  title: pos.groups.find((x: any) => x.id === g)
+    ? pickLoc(pos.groups.find((x: any) => x.id === g).title, lang)
+    : g,
   list: quotes.filter((x) => x.group === g),
 }));
-const coverage: string = pos.coverageNote[L] ?? pos.coverageNote.en;
+const coverage: string = pickLoc(pos.coverageNote, lang);
 const tr = (k: string) => (T.quotesEn as Record<string, string>)[k];
 ---
 
@@ -77,7 +80,7 @@ const tr = (k: string) => (T.quotesEn as Record<string, string>)[k];
     </div>
     <details class="hs-limits">
       <summary>{S.limits}</summary>
-      <p lang={zh ? 'zh-TW' : 'en'}>{coverage}</p>
+      <p lang={lang}>{coverage}</p>
     </details>
     <p class="hs-fine">{S.foot}</p>
   </div>

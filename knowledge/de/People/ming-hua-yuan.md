@@ -54,7 +54,7 @@ Der Modernisierungsprozess war zugleich ein Wiederaufbau des Publikums: Traditio
 
 Der Auftritt in der Sun-Yat-sen-Gedenkhalle 1982 ist in der Truppengeschichte ein Scheidewasser: Er bewies, dass die Taiwan-Oper – ursprünglich als „volkstümliche Unterhaltung“ betrachtet – in offiziellen Aufführungshäusern bestehen kann. Dieses Argument „in die Häuser zu kommen“ machte den Weg ins Nationaltheater 1990 nicht zu einem Sprung, sondern zur logischen Fortsetzung.
 
-Ming Hwa Yuan verließ auch Taiwan. Die Truppe trat beim Festival d'Avignon in Frankreich auf (P0⚠️ noch zu bestätigen)[^5] sowie bei Tourneen in Japan, Singapur und Malaysia – die Stimme und Körpersprache der Taiwan-Oper erschien auf internationalen Bühnen.
+Ming Hwa Yuan verließ auch Taiwan. Die Truppe trat beim Festival d'Avignon in Frankreich auf[^5] sowie bei Tourneen in Japan, Singapur und Malaysia – die Stimme und Körpersprache der Taiwan-Oper erschien auf internationalen Bühnen.
 
 ## Acht Unterensembles: Himmel, Erde, Mystik, Gelb, Sonne, Mond, Sterne, Drachen
 

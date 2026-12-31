@@ -1,6 +1,6 @@
 ---
 title: 'Tong Zixian: Vom Taipei Institute of Technology zum größten Apple-Fertigungspartner Pegatron'
-description: 'Der taiwanesische Elektronikunternehmer, Absolvent der Elektronikabteilung des Taipei Institute of Technology und nicht der Elektrotechnik der Nationalen Taiwan-Universität, trat 1988 in ASUS ein. Am 1. Januar 2008 leitete er die Abspaltung von Marke und Fertigung, gründete Pegatron und machte das Unternehmen zum Auftragsfertiger für Marken wie Apple, Sony und Nintendo. 2019 beteiligte er sich an der Eslite-Buchhandelskette mit der Überzeugung: „Eine Gesellschaft braucht Buchhandlungen genauso wie Krankenhäuser“. Er gehört zu den Tech-Unternehmern, die sich am offensten zur Energiepolitik äußern, und setzt sich langfristig für die Koexistenz von Kernkraft und grüner Energie ein.'
+description: 'Der taiwanesische Elektronikunternehmer, Absolvent der Elektronikabteilung des Taipei Institute of Technology und nicht der Elektrotechnik der Nationalen Taiwan-Universität, gründete 1989 ASUS mit. Am 1. Januar 2008 leitete er die Abspaltung von Marke und Fertigung, gründete Pegatron und machte das Unternehmen zum Auftragsfertiger für Marken wie Apple und Sony. 2019 beteiligte er sich an der Eslite-Buchhandelskette mit der Überzeugung: „Eine Gesellschaft braucht Buchhandlungen genauso wie Krankenhäuser“. Er gehört zu den Tech-Unternehmern, die sich am offensten zur Energiepolitik äußern, und setzt sich langfristig für die Koexistenz von Kernkraft und grüner Energie ein.'
 date: 2026-03-19
 category: 'People'
 tags:
@@ -26,7 +26,7 @@ translatedAt: '2026-11-27T01:50:39.333168+00:00'
 
 # Tong Tzu-hsien: Von der Taipei Institute of Technology zu Apples größtem Zulieferer
 
-> **30-Sekunden-Zusammenfassung:** Tong Tzu-hsien wurde am 25. Juni 1960 geboren[^1]. Er absolvierte das Studium der Elektronik an der Taipei Institute of Technology (heute National Taipei University of Technology) und erwarb später einen Masterabschluss in Computer Communication Engineering an der NTUT, sein Abschluss ist nicht der Elektrotechnik der National Taiwan University[^2]. 1988 trat er bei Wistec ein, und am 1. Januar 2008 leitete er die Spaltung von Marke und Fertigung und gründete Pegatron, einen Auftragsfertiger für Marken wie Apple, Sony und Nintendo[^1]. Im Jahr 2019 investierte er in das Bookstore Chunghwa. Bis heute vertritt er die Energieanforderung „Kern-Grün-Koexistenz“[^3].
+> **30-Sekunden-Zusammenfassung:** Tong Tzu-hsien wurde am 25. Juni 1960 geboren[^1]. Er absolvierte das Studium der Elektronik an der Taipei Institute of Technology (heute National Taipei University of Technology) und erwarb später einen Masterabschluss in Computer Communication Engineering an der NTUT, sein Abschluss ist nicht der Elektrotechnik der National Taiwan University[^2]. 1989 gründete er ASUS mit, und am 1. Januar 2008 leitete er die Spaltung von Marke und Fertigung und gründete Pegatron, einen Auftragsfertiger für Marken wie Apple und Sony[^1][^7]. Im Jahr 2019 investierte er in das Bookstore Chunghwa. Bis heute vertritt er die Energieanforderung „Kern-Grün-Koexistenz“[^3].
 
 ## Der Techniker aus der Taipei Institute of Technology
 
@@ -36,11 +36,11 @@ Die Absolventen der Taipei Institute of Technology waren in den 1980er und 1990e
 
 Der Unterschied zwischen dem Studium an der Taipei Institute of Technology (heute NTUT) und der Elektrotechnik der National Taiwan University in jener Ära lag nicht in der Tiefe der technischen Ausbildung, sondern im Ressourcennetzwerk und dem Markeneffekt. Der Weg von Tong Tzu-hsien (von Ingenieur zu Unternehmensgründer bis hin zum politischen Aktivisten) zeigt, dass sein Abschluss an dieser Hochschule ein Ausgangspunkt, aber kein Endpunkt war. Die Kombination aus technischem Können und Managementblick hängt nicht vom Namen der Schule ab.
 
-## 1988 bei Wistec: Ingenieur für Hauptplatinen
+## 1989 Mitgründer von ASUS: Ingenieur für Hauptplatinen
 
-Nach seinem Eintritt bei Wistec Computer war Tong Tzu-hsien an der frühen Entwicklung von Hauptplatinen und Produkten des Unternehmens beteiligt. Wistec erlangte in den 1990er Jahren durch seine Hauptplatinen einen internationalen Ruf, und er sammelte in diesem schnell wachsenden Umfeld umfassende Erfahrungen vom Ingenieur bis zum Manager.
+Nachdem er 1989 mit drei Kollegen von Acer ASUS gegründet hatte[^6], war Tong Tzu-hsien an der frühen Entwicklung von Hauptplatinen und Produkten des Unternehmens beteiligt. ASUS erlangte in den 1990er Jahren durch seine Hauptplatinen einen internationalen Ruf, und er sammelte in diesem schnell wachsenden Umfeld umfassende Erfahrungen vom Ingenieur bis zum Manager.
 
-Das Geschäft mit Hauptplatinen bei Wistec in den 1990er Jahren ist ein frühes Beispiel für die Transformation der taiwanesischen Elektronikindustrie von der Auftragsfertigung zur Markenautonomie. Tong Tzu-hsien arbeitete zwei Jahrzehnte an dieser Schnittstelle des Wandels und erlebte und nahm am entscheidenden Übergang der taiwanesischen Elektronikindustrie vom „Auftragsfertigen“ hin zum „Design-Dominanz“ teil. Dies ist der Grund, warum er später bei der Spaltung von Pegatron die Fähigkeit hatte, präzise zu beurteilen, dass „Marke“ und „Fertigung“ getrennt entwickelt werden mussten.
+Das Geschäft mit Hauptplatinen bei ASUS in den 1990er Jahren ist ein frühes Beispiel für die Transformation der taiwanesischen Elektronikindustrie von der Auftragsfertigung zur Markenautonomie. Tong Tzu-hsien arbeitete zwei Jahrzehnte an dieser Schnittstelle des Wandels und erlebte und nahm am entscheidenden Übergang der taiwanesischen Elektronikindustrie vom „Auftragsfertigen“ hin zum „Design-Dominanz“ teil. Dies ist der Grund, warum er später bei der Spaltung von Pegatron die Fähigkeit hatte, präzise zu beurteilen, dass „Marke“ und „Fertigung“ getrennt entwickelt werden mussten.
 
 ## Neujahr 2008: Die saubere Trennung von Marke und Fertigung
 
@@ -48,9 +48,9 @@ Am 1. Januar 2008 leitete Tong Tzu-hsien die Spaltung der Marken- und Fertigungs
 
 Der Konflikt zwischen Marke und Fertigung ist ein langfristiges strukturelles Problem der taiwanesischen Elektronikindustrie: Die Markenhersteller müssen gegenüber dem Verbraucher verantwortlich sein (Design, Marketing, Kundendienst), während die Auftragsfertiger gegenüber dem Kunden verantwortlich sind (Qualitätsherstellung, Liefertermine, Kosten). Ihre KPIs und kulturellen Logiken unterscheiden sich grundlegend. Die Trennung von Tong Tzu-hsien im Jahr 2008 war ein sauberer Schnitt in diesen Konflikt.
 
-Unter seiner Leitung wurde Pegatron zu einem wichtigen globalen Elektronikauftragsfertiger mit bekannten Kunden wie Apple, Sony und Nintendo. Die Produkte umfassen Laptops, Smartphones, Spielkonsolen und tragbare Geräte.
+Unter seiner Leitung wurde Pegatron zu einem wichtigen globalen Elektronikauftragsfertiger mit bekannten Kunden wie Apple und Sony[^7]. Die Produkte umfassen Laptops, Smartphones und Spielkonsolen.
 
-Die Auftragsbeziehung zwischen Pegatron und Apple ist eine der wichtigsten bilateralen Beziehungen in der globalen Konsumgüterlieferkette. Pegatron war für die Montage einiger iPhones und MacBooks verantwortlich und bot somit eine weitere große Montagetruppe neben Foxconn. Diese Beziehung gab Taiwan einen unverzichtbaren Platz in Apples Lieferkettenstrategie: selbst im Kontext von Apples Bemühungen zur Risikodiversifizierung blieb der taiwanesische Auftragsfertiger ein Kernstück.
+Die Auftragsbeziehung zwischen Pegatron und Apple ist eine der wichtigsten bilateralen Beziehungen in der globalen Konsumgüterlieferkette. Pegatron war für die Montage einiger iPhones verantwortlich und bot somit eine weitere große Montagetruppe neben Foxconn. Diese Beziehung gab Taiwan einen unverzichtbaren Platz in Apples Lieferkettenstrategie: selbst im Kontext von Apples Bemühungen zur Risikodiversifizierung blieb der taiwanesische Auftragsfertiger ein Kernstück.
 
 ## Investition in Chunghwa Bookstore: „Ein Buchladen ist Infrastruktur einer Stadt“
 
@@ -84,7 +84,7 @@ Von der Elektronik an der Taipei Institute of Technology bis zum Vorstandsvorsit
 
 Seine drei Bereiche (Auftragsfertigungsgeschäft, kulturelle Investition, Energieanforderung) scheinen getrennt zu sein, aber sie teilen eine gemeinsame logische Grundlage: Er hat ein konsistentes Rahmenverständnis dafür, „wie ein System langfristig überleben kann“. Marke und Fertigung müssen getrennt sein, um gesund zu wachsen; Buchläden benötigen externe Unterstützung, um am Markt zu existieren; das Stromnetz benötigt Grundlaststrom für die stabile Versorgung. Diese drei Urteile sind auf Systemebene getroffen, nicht als Reaktion auf einzelne Ereignisse.
 
-Die Diversifizierung der Kundenbasis von Pegatron mit Apple, Sony und Nintendo ermöglichte es ihm, relativ stabil profitabel zu bleiben, unabhängig von den Schwankungen eines einzelnen Markenherstellers; Tong Tzu-hsien integrierte diese Diversifikation in die Geschäftsstruktur von Pegatron, was zeigt, dass seine Auftragsfertigungslogik von Anfang an „Risikomanagement-Auftragsfertigung“ und nicht nur „auftragserfüllende Fertigung“ war.
+Von einem Großkunden unabhängig ist Pegatron allerdings nicht geworden. Im vierten Quartal 2025 stammten 62 % des Umsatzes aus Kommunikationsprodukten, vor allem aus der iPhone-Montage für Apple.[^8]
 
 **Weiterführende Lektüre**: [Tong Tzu-hsien — Wikipedia](https://zh.wikipedia.org/wiki/童子賢) ｜ [Pegatron Unternehmenswebsite](https://www.pegatroncorp.com/)
 
@@ -99,3 +99,9 @@ Die Diversifizierung der Kundenbasis von Pegatron mit Apple, Sony und Nintendo e
 [^4]: [Bookstore Chunghwa: Vorstellung des Vorstands](https://www.eslite.com/about/board-members) — – Offizielle Vorstandsinformationen von Chunghwa, einschließlich der Beteiligung von Tong Tzu-hsien
 
 [^5]: [Pegatron Unternehmenswebsite: Unternehmensvorstellung](https://www.pegatroncorp.com/about) — – Offizielle Daten von Pegatron, einschließlich des Fertigungsumfangs und der Hauptkunden
+
+[^6]: [遠見雜誌：告別宏碁，發展利基－華碩電腦](https://www.gvm.com.tw/article/4284) — Global Views Monthly, June 1996: four Acer engineers, including Tung, left in 1989 to found ASUS
+
+[^7]: [數位時代：和碩上市後首場法說會](https://www.bnext.com.tw/article/15847/BN-ARTICLE-15847) — Business Next, August 2010: Pegatron orders for the CDMA iPhone, Sony PS3 and notebooks
+
+[^8]: [今周刊：和碩 AI 伺服器大躍進](https://www.businesstoday.com.tw/article/category/183015/post/202603310083/) — Business Today, March 2026: 62% of Q4 2025 revenue came from communications, mainly iPhone assembly

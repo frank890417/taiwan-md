@@ -32,7 +32,7 @@ translatedAt: '2026-12-18T15:12:32.773318+00:00'
 
 ## Un giro histórico: De la estrategia de tierra quemada al comercio social
 
-El mercado del comercio electrónico en Taiwán en 2017 atravesaba una guerra de "tierra quemada" que la posteridad ha denominado la "guerra de los envíos gratuitos". En aquel entonces, el líder local PChome aún disfrutaba del prestigio de sus entregas en 24 horas, sin advertir que Shopee, proveniente de Singapur, estaba capturando rápidamente la atención de los jóvenes mediante una interfaz nativa para móviles (_mobile-<0xC2>íirst_) y subsidios masivos de "envío gratuito en todo el sitio" [^1].
+El mercado del comercio electrónico en Taiwán en 2017 atravesaba una guerra de "tierra quemada" que la posteridad ha denominado la "guerra de los envíos gratuitos". En aquel entonces, el líder local PChome aún disfrutaba del prestigio de sus entregas en 24 horas, sin advertir que Shopee, proveniente de Singapur, estaba capturando rápidamente la atención de los jóvenes mediante una interfaz nativa para móviles (_mobile-first_) y subsidios masivos de "envío gratuito en todo el sitio" [^1].
 
 Tras alcanzar el techo del crecimiento por tráfico, Shopee comenzó a desplazar su campo de batalla hacia el "comercio social" después de 2020. Según las estadísticas, Shopee Live atrajo un promedio mensual de hasta 350 millones de visualizaciones en 2024; mediante un modelo de interacción en tiempo real tipo "+1", logró transformar la utilidad de compra en una experiencia de entretenimiento [^2]. Esta transformación no solo mantuvo la fidelidad del usuario, sino que permitió a Shopee mantener su posición como el primer comercio electrónico de Taiwán frente a la competencia transfronteriza de Meta (Facebook/Instagram) y TikTok.
 

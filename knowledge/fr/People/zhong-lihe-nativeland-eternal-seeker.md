@@ -99,7 +99,7 @@ Du village hakka de Meinong à la dérive dans le Nord-Est, de la terre de Meino
 
 [^2]: [China Times : Lai Ho, père de la nouvelle littérature taïwanaise](https://www.chinatimes.com/realtimenews/20200519005648-260405) — Confirme que le titre de « père de la nouvelle littérature taïwanaise » appartient à Lai Ho, Chung Li-ho étant généralement appelé « père de la littérature nativiste taïwanaise » (titre lui aussi controversé).
 
-[^3]: [Fondation culturelle Chung Li-ho](http://www.jhong-li-ho.org.tw) — Biographie, esprit littéraire et œuvres de Chung Li-ho, incluant les mentions de « Je veux achever d'écrire ma vie, puis mourir » (source primaire à confirmer).
+[^3]: [Fondation culturelle Chung Li-ho](http://www.jhong-li-ho.org.tw) — 
 
 [^4]: [Musée national de la littérature de Taïwan : Archives numériques Chung Li-ho](https://www.nmtl.gov.tw/) — Archives des œuvres et données biographiques de Chung Li-ho, incluant les dates de création et les notes sur _Les Gens de la terre natale_.
 

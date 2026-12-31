@@ -113,7 +113,8 @@ case "$CMD" in
     # 推之前把要推的 commit 全列出來：worktree 若是從本地 main 開的，這裡會看到別人的 commit
     SHIP_COUNT="$(git rev-list --count origin/main..HEAD)"
     echo "📤 即將推上 origin/main 的 commit：${SHIP_COUNT} 個"
-    git log --format='   %h %an  %s' origin/main..HEAD | head -20
+    # 用 -20 不接 head：超過 20 個時 head 先關管線，pipefail 會讓腳本停在推送之前
+    git log -20 --format='   %h %an  %s' origin/main..HEAD
     git push origin HEAD:main
     cd "${ROOT}"
     git worktree remove "${CURRENT}" --force

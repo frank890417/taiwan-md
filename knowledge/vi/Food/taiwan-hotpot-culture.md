@@ -1,9 +1,9 @@
 ---
-title: 'Lẩu Đài Loan: Lịch sử tiến hóa vị giác của hòn đảo qua từng nồi lẩu'
-description: 'Món ăn quốc dân mang lại hương vị trọn vẹn trong một nồi lẩu, với giá trị sản lượng hàng năm lên tới hàng chục tỷ Đài tệ. Năm 1926, Du Thủy Thắng (Yu Shuishèng) tại Cao Hùng đã dùng đòn gánh rao bán thịt dê, mở ra Đại Tân Dương Nhục Lô (Daxin Lamb Hotpot) - một trong những tiệm lẩu kiểu Đài sớm nhất còn tồn tại; thời kỳ Nhật thuộc, hình thức nướng than (suoshao) trở thành trào lưu và được xem là "ẩm thực văn minh"; sau năm 1949, dòng người di cư từ các tỉnh mang theo lẩu cay và lẩu Đả Biên (dabian), trong khi sốt Sa trà Triều Châu qua quá trình "địa phương hóa" đã trở thành loại nước chấm linh hồn. Năm 1979, Tưởng Lục Ninh (Jiang Luning) - đầu bếp riêng của Tưởng Giới Thạch đã mở tiệm lẩu cay đầu tiên tại Đài Loan mang tên "Ninh Ký"; năm 1981, Thiên Hỷ (Tianxi) Mini Hotpot đã mở ra kỷ nguyên lẩu cá nhân. Sự tiến hóa của lẩu chính là hình ảnh thu nhỏ của sự biến đổi xã hội và sự giao thoa văn hóa sắc tộc trên hòn đảo này.'
+title: 'Lẩu Đài Loan: Lịch sử tiến hóa của vị giác trên đảo quốc qua từng nồi lẩu "nhập hồn"'
+description: 'Món ăn quốc dân với giá trị sản xuất hàng chục tỷ NT$. Từ tiệm lẩu cừu Đại Tân thành lập năm 1926, đến sự du nhập của lẩu cay và sốt sa tế sau năm 1949. Lịch sử lẩu Đài Loan là hình ảnh thu nhỏ của sự biến đổi xã hội và giao thoa văn hóa tộc người.'
 date: 2026-04-18
 category: 'Food'
-tags: ['Lẩu', 'Ẩm thực Đài Loan', 'Sốt Sa trà', 'Văn hóa ẩm thực']
+tags: ['Lẩu', 'Ẩm thực Đài Loan', 'Sốt sa tế', 'Văn hóa ẩm thực']
 subcategory: '經典小吃'
 author: 'Taiwan.md Contributors'
 featured: false
@@ -13,72 +13,77 @@ readingTime: 8
 curation: 'incubating'
 curationReason: 'thin'
 translatedFrom: 'Food/台灣火鍋.md'
-sourceCommitSha: '994ab45f81'
-sourceContentHash: 'sha256:94b3cc7ad435a8c7'
-sourceBodyHash: 'sha256:e301e6416dd3bfb4'
-translatedAt: '2026-12-16T10:53:46.538131+00:00'
+sourceCommitSha: '33750c149b'
+sourceContentHash: 'sha256:78066737739b9706'
+sourceBodyHash: 'sha256:37c0f652426e7017'
+translatedAt: '2026-12-28T07:22:06+08:00'
+translatedBy: 'ollama:gemma4:26b'
 ---
 
-> **30 giây tóm tắt:** Thị trường nồi hấp của Đài Loan có giá trị sản xuất hàng năm lên tới hàng chục tỷ Đài tệ, không chỉ là món ăn nổi bật vào mùa đông để ấm lòng, mà còn là văn hóa ăn uống phù hợp trong bốn mùa. Từ "cày nồi" thời kỳ nhật ảnh hưởng đến các loại nồi mang theo di sản di cư sau chiến tranh, đến ngày nay với nồi hấp cá nhân và nồi hấp sang trọng, lịch sử biến đổi của nồi hấp tại Đài Loan phản ánh sự thay đổi xã hội và giao nhập dân tộc của hòn đảo, cuối cùng đã nấu nướng nên hương vị độc đáo của "Đài Loan".
+> **Tóm tắt trong 30 giây:** Thị trường lẩu Đài Loan có giá trị sản xuất hàng năm lên tới hàng chục tỷ NT$, không chỉ là món ăn quốc dân giúp làm ấm người vào mùa đông mà còn là một nét văn hóa ẩm thực phù hợp cho cả bốn mùa. Từ món "Sukiyaki" thời kỳ Nhật thuộc đến sự đa dạng của các loại nồi lẩu do dòng người di cư mang đến sau chiến tranh, và cho đến các loại lẩu cá nhân hay lẩu cao cấp ngày nay, lịch sử tiến hóa của lẩu Đài Loan phản chiếu những biến đổi xã hội và sự giao thoa tộc người trên hòn đảo này, cuối cùng ninh nấu nên một "vị Đài" độc nhất vô nhị.
 
-Vào năm 1926, tại phố Ngũ Hành của Kỳ Quốc, Ngư Tường Thành với một chiếc xe bán rau cắt thịt bò tươi sống, đã khai sinh truyền thuyết "Nồi hấp thịt bò đầu tiên" kéo suốt một thế kỷ [^1]. Đây không chỉ là một trong những quán nồi hấp kiểu Đài Loan cổ xuống nhất hiện tại, mà còn đánh dấu điểm khởi đầu của quá trình biến đổi dài kỳ và phong phú của văn hóa nồi hấp tại Đài Loan. Bánh nướng nóng hổi ấy, làm sao từ hương vị quê nhà khác bạn bè, dần nấu nướng thành một phần không thể thiếu trên bàn ăn của người Đài Loan?
+Năm 1926, tại Gangshan (Cương Sơn), Cao Hùng, ông Dư Thủy Thắng (Yu Shui-sheng) đã dùng đòn gánh rao bán các món thịt cừu, mở đầu cho huyền thoại trăm năm của "Lẩu cừu Đại Tân" [^1]. Đây không chỉ là một trong những tiệm lẩu kiểu Đài lâu đời nhất còn tồn tại, mà còn đánh dấu điểm khởi đầu cho quá trình tiến hóa dài lâu và phong phú của văn hóa lẩu Đài Loan. Làm thế nào mà hương vị nóng hổi này, từ một mùi vị xa lạ, đã từng bước được ninh nấu thành một phần không thể thiếu trên bàn ăn của người dân Đài Loan?
 
-### Thời kỳ thực dân: "Thức ăn văn minh" và kỷ niệm nồi hấp sau chiến tranh của người di cư
+### "Món ăn văn minh" thời thuộc địa và "ký ức nước dùng" của dòng người di cư sau chiến tranh
 
-Lịch sử của nồi hấp không phải nổi lên một cách đột ngột, mà được xây dựng qua nhiều thế kỷ qua quan niệm ăn uống, di cư dân tộc và thay đổi xã hội. Vào thời kỳ nhật ảnh hưởng, dưới sự ảnh hưởng của triết lý "phong kiến hoá hóa" của Nhật Bản, việc nếm thử cá thịt bò "cày nồi" (Sukiyaki) đã lan tỏa trong giới nhà triết học Đài Loan, trở thành món ăn cao cấp trong bữa tiệc thời đó [^2]. Thời đó, nồi hấp được xem như một "thức ăn văn minh", biểu tượng của sự Tây hóa và tiến bộ.
+Lịch sử lẩu Đài Loan không hình thành trong một sớm một chiều, mà được nhào nặn dần qua quan niệm ẩm thực, sự di cư của các tộc người và những biến đổi xã hội ở các thời đại khác nhau. Trong thời kỳ Nhật thuộc, chịu ảnh hưởng bởi tư tưởng "Văn minh khai hóa" của Nhật Bản, món ăn thưởng thức thịt bò mang tên "Sukiyaki" (thủ tiêu sào - 鋤燒) đã trở thành trào lưu trong giới trí thức Đài Loan, là món ăn cao cấp trong các bữa tiệc thời bấy giờ [^2]. Giai đoạn này, lẩu được xem là một loại "món ăn văn minh", biểu tượng cho sự Tây hóa và tiến bộ.
 
-Sau năm 1949, chính phủ Quốc gia di cư tới Đài Loan, đưa về nhiều công thức nồi hấp từ các tỉnh miền Trung vào đất nước như nồi hấp cay Sichuan, nồi hấp xoái Yunnan, nồi hấp đất Zheng và bánh hấp đường Cantonese, đều đặn hòa nhập và phát triển tại Đài Loan [^3]. Những loại nồi này không chỉ là niềm vui vận động và nhớ nhung về quê hương, mà còn là phản chiếu của bản sắc dân tộc. Trong đó, văn hóa sốt sốt của người Chăm xuất khẩu đã ảnh hưởng sâu rộng đến nồi hấp tại Đài Loan.
+Sau năm 1949, khi Chính phủ Quốc dân di cư sang Đài Loan, lượng lớn người di cư đã mang theo các món lẩu từ khắp các tỉnh của Trung Quốc vào Đài Loan, như lẩu cay Tứ Xuyên, lẩu canh chua Vân Nam, các món nồi đất Giang Triết và lẩu Đả Biên Lô (打邊爐) của Quảng Đông, giúp chúng bén rễ tại Đài Loan [^3]. Những món lẩu này không chỉ là nơi gửi gắm sự no ấm và nỗi nhớ quê hương, mà còn trở thành sự phản chiếu bản sắc tộc người. Trong đó, văn hóa "sa tế" do người di cư Triều Châu mang đến đã tạo ra ảnh hưởng sâu sắc đến lẩu Đài Loan.
 
-📝 Ghi chú của người dẫn chương: Nồi hấp không chỉ là thức ăn, mà còn là một hộp chứa đựng lịch sử và ký ức. Mỗi nồi bát nước dùng có thể kể về một chương trình di cư và hòa nhập khác nhau.
+📝 Ghi chú của người giám tuyển: Lẩu không chỉ là thức ăn, mà còn là vật chứa đựng lịch sử và ký ức. Mỗi nồi nước dùng đều có thể kể về một câu chuyện di cư và hòa hợp.
 
-### Sốt sốt: Từ "sốt" đường kinh đô về "sốt" nước gọi gũi của dân tộc
+### Sốt sa tế: Từ Satay Nam Dương đến "tái địa phương hóa" thành loại sốt chấm quốc dân
 
-Khi nói về nồi hấp tại Đài Loan, không thể không nhắc đến văn hóa sốt sốt độc đáo của nó, đặc biệt là "sốt sốt". Nguyên thân của sốt sốt là "sốt" đường kinh đô (Satay), được điều chỉnh lại bởi người Chăm rồi theo đuổi người di cư Chăm đến Đài Loan sau chiến tranh [^4]. Tại Đài Loan, sốt sốt đã được "hóa học lại" (re-localization), dần phát triển thành hương vị đậm đà có phần năng, tỏi và tôm, trở thành linh hồn không thể thiếu của nồi hấp tại Đài Loan [^5].
+Nói đến lẩu Đài Loan, không thể không nhắc đến văn hóa chấm độc đáo, đặc biệt là "sốt sa tế" (shacha sauce). Tiền thân của sốt sa tế là món "Satay" của Đông Nam Á, sau khi được cải tiến qua vùng Triều Châu đã theo chân người di cư Triều Châu đến Đài Loan sau chiến tranh [^4]. Tại Đài Loan, sốt sa tế đã trải qua quá trình "tái địa phương hóa" (re-localization), dần phát triển nên hương vị đậm đà với mùi thơm của đậu phộng, tỏi và tôm khô, trở thành loại sốt chấm linh hồn không thể thiếu của lẩu Đài Loan [^5].
 
-Vào năm 1973, báo Tự Lực Tối Mai dẫn tin, các quán nồi hấp sốt sốt gần như xuất hiện khắp nội thành, cho thấy mức độ phổ biến của chúng [^3]. Khi bốn thiên đồ chính thức của ngôi nhà — tủ lạnh, máy cắt thịt, bếp ga và máy lạnh — được lan tỏa rộng rãi, nồi hấp đã thoát khỏi giới hạn mùa đông, có thể vận hành trong bốn mùa, tạo điều kiện cho các quán chuyên nghiệp về nồi hấp xuất hiện như nho năng sau mưa, khai sinh thời kỳ cá nhân hóa của nồi hấp.
+Năm 1973, tờ _Tự Lập Vãn Báo_ (Liberty Times) đưa tin rằng các tiệm lẩu sa tế có thể bắt gặp ở khắp nơi trong khu vực thành thị, cho thấy mức độ phổ biến của nó [^3]. Sự phổ biến của "tứ đại kim cương" đồ gia dụng thời đó — tủ lạnh, máy thái thịt, bếp gas và máy điều hòa — càng giúp lẩu thoát khỏi sự hạn chế về mùa vụ, có thể kinh doanh quanh năm, thúc đẩy các cửa hàng chuyên về lẩu mọc lên như nấm sau mưa.
 
-### Nồi hấp đá: Nhiệt hồn đậm chất Đài Loan
+### Lẩu đá: Sự nhiệt huyết kiểu Đài được đánh thức bởi hương thơm
 
-Vào thập niên 1960, nồi hấp đá bắt đầu lan tỏa tại Đài Loan. Vào năm 1962, Sim Ji Tuyết đặt chân tại Đài Loan, thành lập "Nồi hấp sốt sốt đầu tiên" trên vòng quanh, sau đó học hỏi cách nấu nồi hấp đá từ chủ quán "Ali Lang" của Hàn Quốc trên phố West Gate, vào năm 1976 đã thành lập một thương hiệu nổi tiếng "Đệ Nhất Nồi hấp" [^3] [^6]. Chìa khóa của nồi hấp đá là "phát hương" — sử dụng hành tây, tỏi, sốt sốt và thịt cắt xéo trong nồi đá, kích thích hương vị đậm đà rồi đổ vào nước dùng, cách ăn này đầy nghĩa tính và hương vị, nhanh chóng chiếm lòng tim người Đài Loan.
+Vào thập niên 1960, lẩu đá bắt đầu trở nên phổ biến tại Đài Loan. Năm 1962, Giản Dật Nhật (Jian Ji-ri) đã thành lập "Lẩu sa tế thứ nhất" tại khu vực Viên Hoàn, Đài Bắc; sau đó ông học hỏi cách chế biến lẩu đá từ chủ tiệm món Hàn "Arirang" ở Tây Môn Đinh, và đến năm 1976 đã thành lập nên thương hiệu "Lẩu Đế Nhất" (Di Yi Hotpot) gây tiếng vang lớn [^3] [^6]. Tinh túy của lẩu đá nằm ở kỹ thuật "bùng hương" (爆香) — sử dụng hành tây, tỏi, sa tế và các lát thịt xào trong nồi đá để kích hoạt mùi thơm đậm đà trước khi đổ nước dùng vào. Cách ăn đầy tính nghi thức và ngập tràn hương thơm này đã nhanh chóng chinh phục trái tim người Đài Loan.
 
-"Thời đó thì vòng quanh là mùi thịt bò sốt sốt," một người ăn uống trải nghiệm chia sẻ, "khi nồi hấp đá nó chảy xuống, toàn bộ con phố cảm nhận được mùi hương." (Lời nói trong phỏng vấn của tạp chí Du Học) [^6]
+"Hồi đó quanh khu vực Viên Hoàn đâu đâu cũng là mùi bò sa tế," một thực khách lâu năm hồi tưởng, "lẩu đá vừa xào xuống là cả con phố đều ngửi thấy." (Trích từ bản ghi phỏng vấn _Lữ Độc_) [^6]
 
-### Nồi hấp cay: Từ món ăn riêng tư của đầu bếp riêng tới làn sóng dân gian
+### Lẩu cay: Từ món ăn riêng của đầu bếp hoàng gia đến cơn sốt toàn dân
 
-Vào năm 1979, quán nồi hấp cay đầu tiên tại Đài Loan "Nhing Giá" đã mở cửa tại ngã tư Anh Hòa và đường Tự Họa, trên con hẻm lánh phố [^7]. Người sáng lập Giang Lục Ninh gốc Sichuan, trước đây là đầu bếp riêng của Tưởng Giới Thạch, ban đầu chỉ bán món ăn bò tái cháo, trong lúc rảnh rỗi họ nấu nồi hấp cay mang theo hương vị quê nhà cho bạn bè thân thiết, nhưng may mắn thu hút được nhiều ý kiến tích cực, dần mở ra làn sóng nồi hấp cay tại Đài Loan [^8].
+Năm 1979, tiệm lẩu cay đầu tiên của Đài Loan mang tên "Ninh Ký" (Ning Ji) đã khai trương trong một con ngõ tại đường An Hòa và phố Thông Hóa, Đài Bắc [^7]. Người sáng lập là Tưởng Lục Ninh (Jiang Lu-ning), vốn là "ngự trù" (đầu bếp riêng) của Tưởng Giới Thạch (Chiang Kai-shek). Đến từ Tứ Xuyên, ban đầu ông chỉ bán mì bò kho, lúc rảnh rỗi thường nấu lẩu cay hương vị quê nhà để đãi bạn bè, không ngờ lại được đón nhận nồng nhiệt, từ đó mở ra làn sóng lẩu cay tại Đài Loan [^8].
 
-Thành công của Nhing Giá đã thúc đẩy sự xuất hiện của các quán nồi hấp cay như "Blue Note" khác, khiến nồi hấp cay chuyển từ hương vị quê nhà của ít người, trở thành xu hướng chính thống của thị trường nồi hấp tại Đài Loan.
+Sự thành công của Ninh Ký đã thúc đẩy sự trỗi dậy của các tiệm lẩu cay sau này như "Lam Ký" (Lan Ji), đồng thời đưa lẩu cay từ hương vị quê hương của một số ít người trở thành dòng chảy chính trên thị trường lẩu Đài Loan ngày nay.
 
-📝 Ghi chú của người dẫn chương: Từ món ăn riêng tư của đầu bếp riêng tới các quán chuỗi trên khắp con phố, sự phổ biến của nồi hấp cay chính là minh chứng cho sức mạnh sống mãnh mânh của văn hóa ăn uống tại Đài Loan.
+📝 Ghi chú của người giám tuyển: Từ món ăn riêng của ngự trù đến các chuỗi cửa hàng khắp phố phường, sự phổ biến của lẩu cay chính là minh chứng cho sức sống mãnh liệt của văn hóa ẩm thực Đài Loan.
 
-### Từ "lò đồng" đến "một người một nồi": Biến đổi xã hội của nồi hấp
+### Từ "quây quần bên lò" đến "mỗi người một nồi": Sự thay đổi tính xã hội của lẩu
 
-Truyền thống, người Đài Loan gọi "lò đồng" là khi ngồi quanh lò ấm để ấm lòng, không nhất thiết chỉ chỉ nồi hấp [^3]. Tuy nhiên, theo dõi sự phát triển của văn hóa nồi hấp, việc ăn nồi hấp vào ngày Tết đã trở thành thói quen chung của gia đình Đài Loan. Xã hội hóa của nồi hấp cũng từ giai đoạn chia sẻ nồi lớn, dần chuyển sang dạng cá nhân hóa.
+Theo truyền thống, việc người Đài Loan "quây quanh lò" (围炉 - wéilú) dùng để chỉ việc quây quần quanh bếp lửa để sưởi ấm, chứ không đặc biệt chỉ lẩu [^3]. Tuy nhiên, cùng với sự tiến hóa của văn hóa lẩu, việc ăn lẩu trong bữa cơm đoàn viên đêm giao thừa đã trở thành một sự ngầm hiểu chung của các gia đình Đài Loan. Tính xã hội của lẩu cũng chuyển dịch từ hình thức dùng chung nồi lớn sang xu hướng cá nhân hóa.
 
-Vào năm 1981, một quán "Tình Thân Minh Nồi hấp nhỏ" gần chợ đêm Ninh Hạ trong khu vực Đài Bắc, tuyên bố là quán nồi hấp cá nhân đầu tiên trên toàn quốc, giảm kích thước của chế độ chia sẻ truyền thống thành kích thước cá nhân, cung cấp dụng cụ và lựa chọn nồi hấp riêng cho từng người [^9]. Điều này không chỉ đáp ứng được nhu cầu khác nhau về vị giác và vệ sinh sinh hoạt của người tiêu dùng, mà còn phản ánh sự bùng nổ của thị trường ăn ngoài của người đi làm và phụ nữ đô thị thời đó, mở đường cho nhiều thương hiệu nồi hấp cá nhân khác của Đài Loan sau này, khai sinh kỷ nguyên nồi hấp cá nhân. Vào năm 1998, sự xuất hiện của "Ba Mẹ Nồi hấp Ngu Ngu" đã đẩy mạnh giá thành rẻ của nồi hấp cá nhân, thay đổi bản sắc xã hội của nồi hấp, khiến "ăn một nồi cho mình" trở thành biểu tượng quan trọng của văn hóa ăn ngoài tại Đài Loan [^9].
+Năm 1981, tiệm "Lẩu mini Thiên Hỷ" (Tian Xi Mini Hotpot) gần chợ đêm Ninh Hạ, Đài Bắc được mệnh danh là tiệm lẩu nhỏ đầu tiên tại Đài Loan, đã thu nhỏ mô hình dùng chung truyền thống thành kích thước cá nhân, cung cấp nồi và lựa chọn nước dùng riêng biệt [^9]. Điều này không chỉ đáp ứng sự khác biệt về khẩu vị và nhu cầu vệ sinh của người tiêu dùng, mà còn hưởng ứng sự trỗi dậy của tầng lớp nhân viên văn phòng đô thị và thị trường ăn ngoài của phụ nữ thời bấy giờ, mở đường cho nhiều thương hiệu lẩu nhỏ sau này và khởi đầu kỷ nguyên lẩu cá nhân. Năm 1998, sự xuất hiện của "Tam Ma Xú Xú Quô" (San Ma Stinky Pot) đã đưa dòng lẩu cá nhân giá rẻ lên đỉnh cao, thay đổi thuộc tính xã hội của lẩu, khiến việc "tự ăn một nồi" trở thành một biểu tượng quan trọng trong văn hóa ăn ngoài tại Đài Loan [^9].
 
-### Kết luận: Một nồi vào nhớ, phản ánh hương vị của Đài Loan
+### Kết luận: Một nồi nhập hồn, hình ảnh thu nhỏ của vị Đài
 
-Văn hóa nồi hấp tại Đài Loan là một cuộc tiểu thuyết được xây dựng từ lịch sử, dân tộc, xã hội và vị giác. Nó không chỉ là một phương pháp nấu ăn, mà còn là một phần của cuộc sống, mang theo khoảng khắc ấm áp của gia đình họp tụ và bạn bè vui vẻ. Từ một nồi thịt bò nóng hổi, đến một nồi hấp cay hương vị đậm đà, mỗi loại nồi hấp đều kể về câu chuyện riêng biệt của Đài Loan, đồng thời phản ánh tinh thần hòa hợp và không ngừng đổi mới của hòn đảo này.
+Văn hóa lẩu Đài Loan là một bản anh hùng ca được dệt nên bởi lịch sử, tộc người, xã hội và vị giác. Nó không chỉ đơn thuần là một phương thức nấu nướng, mà còn là một phần trong đời sống của người dân Đài Loan, mang theo những khoảnh khắc ấm áp của sự đoàn tụ gia đình và tụ họp bạn bè. Từ một bát lẩu cừu nóng hổi đến một nồi lẩu cay nồng đầy kích thích, mỗi loại lẩu đều kể một câu chuyện riêng biệt của Đài Loan, đồng thời phản ánh tinh thần bao dung và không ngừng đổi mới của hòn đảo này.
 
 ---
+
+**Đọc thêm**:
+
+- [Gừng mẹt vịt và việc bồi bổ mùa đông](/vi/food/ginger-duck) — Làm thế nào gừng già, vịt và rượu gạo từ món ăn bồi bổ tại gia lại trở thành món lẩu chỉ bán vào mùa đông dưới những mái hiên.
 
 ## Tài liệu tham khảo
 
-[^1]: [https://cparty.com.tw/archives/85863](https://cparty.com.tw/archives/85863) — CParty. (2025). 《Tiểu sử đêm tối kinh nghiệm: Lịch sử biến đổi của nồi hấp kéo suốt một thế kỷ tại Đài Loan》
+[^1]: [https://cparty.com.tw/archives/85863](https://cparty.com.tw/archives/85863) — CParty. (2025). 《Danh mục ăn đêm kinh điển | Sự tiến hóa của lẩu trăm năm Đài Loan》
 
-[^2]: [https://orstyle.net/article-c0192/](https://orstyle.net/article-c0192/) — orstyle.net. (2025). 《Nồi hấp này làm sao trở thành "kiểu Đài Loan"? Con đường chậm chạp của lịch sử nồi hấp》
+[^2]: [https://orstyle.net/article-c0192/](https://orstyle.net/article-c0192/) — orstyle.net. (2025). 《Làm thế nào để nồi này trở thành "kiểu Đài"? Con đường ninh nấu chậm của hòn đảo lẩu》
 
-[^3]: [https://www.verse.com.tw/article/hotpot-yufu](https://www.verse.com.tw/article/hotpot-yufu) — VERSE. (2022). 《Nông dân: Hãy nói về nồi hấp qua lò ấm!》
+[^3]: [https://www.verse.com.tw/article/hotpot-yufu](https://www.verse.com.tw/article/hotpot-yufu) — VERSE. (2022). 《Ngư Phu: Đến quây quần bên lò nói chuyện lẩu nào!》
 
-[^4]: [https://opinion.udn.com/opinion/story/11664/5121026](https://opinion.udn.com/opinion/story/11664/5121026) — Nhân Tử. (2020). 《Sốt sốt gốc từ "thứ ăn xuất khẩu"? Các nguồn gốc và sự phát triển của sốt sốt tại Đài Loan》
+[^4]: [https://opinion.udn.com/opinion/story/11664/5121026](https://opinion.udn.com/opinion/story/11664/5121026) — Minh Nhân Đường. (2020). 《Sốt sa tế vốn là "hàng ngoại nhập"? Tiền thân và hậu thế của sốt sa tế Đài Loan》
 
-[^5]: [https://www.taiwan-panorama.com/Articles/Details?Guid=ca6f0a3d-08d7-4b1a-b293-0bc23dee7fb6&CatId=10&postname=%E5%8F%B0%E7%81%A3%E6%B2%99%E8%8C%B6%20%20%20%20-%E8%A8%98%E9%8C%84%E7%A7%BB%E6%B0%91%E8%BB%8C%E8%B7%A1%E7%9A%84%E7%B4%9B%E5%B1%95%E6%BB%8B%E5%91%B3&srsltid=AfmBOopBWGroW8_qKDKkfT4bjJMQE_DsHaYnnZz_Kn_eQF45p3nV6wu2](https://www.taiwan-panorama.com/Articles/Details?Guid=ca6f0a3d-08d7-4b1a-b293-0bc23dee7fb6&CatId=10&postname=%E5%8F%B0%E7%81%A3%E6%B2%99%E8%8C%B6%20%20%20%20-%E8%A8%98%E9%8C%84%E7%A7%BB%E6%B0%91%E8%BB%8C%E8%B7%A1%E7%9A%84%E7%B4%9B%E5%B1%95%E6%BB%8B%E5%91%B3&srsltid=AfmBOopBWGroW8_qKDKkfT4bjJMQE_DsHaYnnZz_Kn_eQF45p3nV6wu2) — Tạp chí Hoa Kiếu Đài Loan. (Không rõ). 《Ghi chép hương vị di cư: Văn hóa sốt sốt và di sản văn hóa ẩm thực tại Đài Loan》
+[^5]: [https://www.taiwan-panorama.com/Articles/Details?Guid=ca6f0a3d-08d7-4b1a-b293-0bc23dee7fb6&CatId=10&postname=%E5%8F%B0%E7%81%A3%E6%B2%99%E8%8C%B6%20%20%20%20-%E8%A8%98%E9%8C%84%E7%A7%BB%E6%B0%91%E8%BB%8C%E8%B7%A1%E7%9A%84%E7%B4%9B%E5%B1%95%E6%BB%8B%E5%91%B3&srsltid=AfmBOopBWGroW8_qKDKkfT4bjJMQE_DsHaYnnZz_Kn_eQF45p3nV6wu2](https://www.taiwan-panorama.com/Articles/Details?Guid=ca6f0a3d-08d7-4b1a-b293-0bc23dee7fb6&CatId=10&postname=%E5%8F%B0%E7%81%A3%E6%B2%99%E8%8C%B6%20%20%20%20-%E8%A8%98%E9%8C%84%E7%A7%BB%E6%B0%91%E8%BB%8C%E8%B7%A1%E7%9A%84%E7%B4%9B%E5%B1%95%E6%BB%8B%E5%91%B3&srsltid=AfmBOopBWGroW8_qKDKkfT4bjJMQE_DsHaYnnZz_Kn_eQF45p3nV6wu2) — Tạp chí Quang Hoa Đài Loan. (Không rõ năm). 《Ghi chép về sa tế Đài Loan: Những hương vị đa dạng ghi dấu vết di cư》
 
-[^6]: [https://www.upmedia.mg/tw/lifestyle/information/106834](https://www.upmedia.mg/tw/lifestyle/information/106834) — Báo Up Media. (2021). 《"Đệ Nhất Nồi hấp" kéo dài hơn một thế kỷ, hành trình lịch sử!》
+[^6]: [https://www.upmedia.mg/tw/lifestyle/information/106834](https://www.upmedia.mg/tw/lifestyle/information/106834) — Up Media. (2021). 《"Lẩu Đế Nhất" kinh doanh hơn nửa thế kỷ đã đi vào lịch sử!》
 
-[^7]: [https://www.facebook.com/everylittled/posts/1278393264306029/](https://www.facebook.com/everylittled/posts/1278393264306029/) — Every Little D. (Không rõ). 《Năm 1948, quán nồi hấp cay đầu tiên tại Đài Loan "Nhing Giá" mở cửa tại ngã tư Anh Hòa và đường Tự Họa》
+[^7]: [https://www.facebook.com/everylittled/posts/1278393264306029/](https://www.facebook.com/everylittled/posts/1278393264306029/) — Every Little D. (Không rõ năm). 《Năm Dân Quốc thứ 68, tiệm lẩu cay đầu tiên tại Đài Bắc "Ninh Ký"》
 
-[^8]: [https://www.ytower.com.tw/prj/prj_260/p1.asp?srsltid=AfmBOoq0DSLuj4U0PCPtdSXD55XfN2NSXfn-qf6sBqpVXG9Ey2Ex-3Hl](https://www.ytower.com.tw/prj/prj_260/p1.asp?srsltid=AfmBOoq0DSLuj4U0PCPtdSXD55XfN2NSXfn-qf6sBqpVXG9Ey2Ex-3Hl) — Mạng lưới ẩm thực Yang Tao. (Không rõ). 《Món ăn phổ biến từ bạn bè quê nhà Sichuan — Nồi hấp cay》
+[^8]: [https://www.ytower.com.tw/prj/prj_260/p1.asp?srsltid=AfmBOoq0DSLuj4U0PCPtdSXD55XfN2NSXfn-qf6sBqpVXG9Ey2Ex-3Hl](https://www.ytower.com.tw/prj/prj_260/p1.asp?srsltid=AfmBOoq0DSLuj4U0PCPtdSXD55XfN2NSXfn-qf6sBqpVXG9Ey2Ex-3Hl) — Mạng ẩm thực Dương Đào. (Không rõ năm). 《Đặc sản bình dân đến từ Tứ Xuyên — Lẩu cay》
 
-[^9]: [https://cparty.com.tw/archives/85863](https://cparty.com.tw/archives/85863) — CParty. (2025). 《Tiểu sử đêm tối kinh nghiệm: Lịch sử biến đổi của nồi hấp kéo suốt một thế kỷ tại Đài Loan》
+[^9]: [https://cparty.com.tw/archives/85863](https://cparty.com.tw/archives/85863) — CParty. (2025). 《Danh mục ăn đêm kinh điển | Sự tiến hóa của lẩu trăm năm Đài Loan》

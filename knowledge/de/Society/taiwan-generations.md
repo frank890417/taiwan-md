@@ -37,10 +37,11 @@ rationale:
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Society/台灣的年級生世代.md'
-sourceCommitSha: 'be13f0452'
-sourceContentHash: 'sha256:944961172baec589'
-sourceBodyHash: 'sha256:a58d373686bc006c'
-translatedAt: '2026-11-18T20:45:35.312313+00:00'
+sourceCommitSha: 'd2f1431f2b'
+sourceContentHash: 'sha256:7b9ddc27e79cfff3'
+sourceBodyHash: 'sha256:c056dbb5b10849c1'
+translatedAt: '2026-12-27T04:10:12.938510+00:00'
+patchedBy: 'ollama:gemma4:26b'
 ---
 
 > **30-Sekunden-Überblick:** Taiwaner bezeichnen sich selbst als «X-Klässler», wobei die Zehnerstelle des Geburtsjahres im Minguo-Kalender genommen wird: Fünftklässler sind Jahrgänge Minguo 50–59 (1961–1970), fortlaufend bis zu den Neuntklässlern (2001–2010). Der seit dreissig Jahren verwendete Schimpfbegriff «Erdbeer-Generation» erschien 1993 erstmals in Print und zielte auf die damals Zwanzigjährigen – also die heutigen Fünfzigjährigen, die Fünftklässler[^1]; anschliessend wanderte er weiter zu den Siebt-, Acht- und Neuntklässlern. Die Gescholtenen wechselten mehrmals, das Etikett blieb buchstabengetreu gleich. Was sich tatsächlich zwischen den fünf Generationen bewegte, ist die Rolltreppe unter ihren Füssen, auf der «Anstrengung wird belohnt» stand: Sie verlangsamte sich um 2002 herum, als Reallöhne und Produktivität auseinanderklafften[^2]; gleichzeitig wurde der Einstieg durch Immobilienpreise verteuert – das Preis-Einkommens-Verhältnis in Taipeh stieg von 6,4-fach (2004) auf 15,41-fach (2025)[^3]; schliesslich spaltete sie sich in zwei Stränge: der reine Lohn-Strang kam nahezu zum Stillstand, der mit Elternkapital (Anzahlung) finanzierte läuft noch.
@@ -71,35 +72,35 @@ Auch rechtlich hält das Wort stand. Das Taiwaner Oberste Gericht erkannte in ei
 
 Den Ball zurückspielen: Jeder, der jetzt «die Jugend von heute ist eben die Erdbeer-Generation» sagen will, soll sich erinnern – die ersten, die damit gescholten wurden, sind womöglich er selbst.
 
-## Keine gemeinsame Kindheit: Vom Gemischtwarenladen zu TikTok
+## Keine gemeinsame Kindheit: Vom Tante-Emma-Laden bis zu TikTok
 
-Wenn es zwischen den Generationen wirklich eine Mauer gibt, dann ist sie aus Kindheit gebaut. Breitet man die Kindheiten der fünf Generationen aus, entdeckt man eine stille Tatsache: Sie erinnern sich an fast nichts Gemeinsames.
+Wenn es zwischen den Generationen wirklich eine Mauer gibt, dann wurde diese Mauer aus der Kindheit gemauert. Betrachtet man die Kindheiten der fünf Generationen nebeneinander, stellt man eine sehr stille Tatsache fest: Es gibt kaum etwas, an das sie sich gleichermaßen erinnern.
 
-Die Kindheit der fünften und sechsten Generation spielte sich im Gemischtwarenladen ab. Das 1969 auf den Markt gekommene Tatung-Baby – damals gab es die rot gekleidete Puppe nur als Gratiszugabe beim Kauf von Elektrogeräten im Wert von NT$10.000 – stand im Wohnzimmer als Identitätsnachweis dafür, dass eine Familie es vom Arbeiter- in den Mittelstand geschafft hatte[^7]. Yakult errichtete 1964 ein Werk in Taiwan, eine Flasche kostete NT$2, zugestellt von Tür zu Tür von den „Yakult-Müttern“ mit ihren Kühlboxen auf dem Rücken[^8]. Nach der Schule gab es Prince-Nudeln (王子麵), Science-Nudeln (科學麵), Kreisel (尪仔標) und Murmeln. Schaltete man den Fernseher ein, lief Huang Junxiongs Handpuppenspiel 《雲州大儒俠》 – 1970 auf TTV ausgestrahlt, kämpfte Shi Yanwen 583 Folgen lang, erreichte 97 % Einschaltquote und wurde 1974 mit der Begründung „Behinderung der landwirtschaftlichen Arbeit und Erholung“ verboten[^9].
+Die Kindheit der fünften und sechsten Generation fand im Tante-Emma-Laden (_kanzai-dian_) statt. Die 1969 auf den Markt gebrachte Tatung-Baby-Puppe wurde damals erst als Geschenk beim Kauf von Elektrogeräten im Wert von mindestens NT$10.000 vergeben; diese kleine rote Puppe im Wohnzimmer war das Statussymbol einer Familie, die es von der Arbeiterklasse in den Mittelstand geschafft hatte[^7]. Yakult errichtete 1964 eine Fabrik in Taiwan; eine Flasche kostete zwei NT$, und sie wurde von „Yakult-Müttern“, die Kühlboxen auf dem Rücken trugen, von Haus zu Haus geliefert[^8]. Auf dem Schulweg gab es Wangzi-Nudeln, Science-Nudeln, Wa-Jai-Biao-Snacks und Murmeln. Wenn der Fernseher anging, lief 1970 in der TTV die [Puppenspielkunst](/de/culture/taiwanese-glove-puppetry-budaixi/) (_bu-dai-xi_) „Yunzhou Daxiu Xia“; Shi Yanwen spielte über 583 Episoden, was eine Einschaltquote von 97 % erreichte, bevor sie 1974 mit der Begründung, den „landwirtschaftlichen Arbeitsrhythmus zu stören“, verboten wurde[^9].
 
-![五瓶塑膠小瓶裝養樂多並排，紅白包裝的養樂多是台灣家庭冰箱常見的乳酸菌飲料](/article-images/society/yakult-bottles.webp)
-_Fünf-Flaschen-Yakult, das ikonische Getränk der Gemischtwarenläden und Tante-Emma-Läden der fünften und sechsten Generation. Foto: kxz Chen, CC BY-SA 2.0 via Wikimedia Commons._
+![Fünf kleine Plastikflaschen Yakult nebeneinander; die rot-weiße Verpackung von Yakult ist ein in taiwanischen Haushalten weit verbreitetes Probiotikum.](/article-images/society/yakult-bottles.webp)
+_Fünf Flaschen Yakult, ein ikonisches Getränk für die fünfte und sechste Generation in Tante-Emma-Läden und Lebensmittelgeschäften. Foto: kxz Chen, CC BY-SA 2.0 via Wikimedia Commons._
 
 ```tw-versus
-Kindheit der 5. & 6. Generation | Kindheit der 9. Generation
-Kreisel und Murmeln im Gemischtwarenladen | Dcard und Xiaohongshu im Handy
-Tatung-Baby, Yakult-Mütter | IG Stories, TikTok-Kurzvideos
-Huang Junxiongs Puppenspiel 97 % Einschaltquote | Algorithmisches endloses Scrollen
-Eine ganze Straße schaut dieselbe Show | Eine Person wischt ein Video, das nur für sie gemacht ist
-Quelle: Historische Unterlagen und Berichte zu Tatung-Baby, Yakult und 《雲州大儒俠》 (einschließlich 1970 TTV-Ausstrahlung, 97 % Einschaltquote und Verbot)[^7][^8][^9]
+Kindheit der 5./6. Generation | Kindheit der 9. Generation
+Wa-Jai-Biao & Murmeln im Tante-Emma-Laden | Dcard & Xiaohongshu auf dem Smartphone
+Tatung-Baby & Yakult-Mütter | IG-Stories & TikTok-Kurzvideos
+97 % Einschaltquote bei Huang Junxiongs Puppenspiel | Endloses Scrollen durch Algorithmen
+Eine ganze Straße schaut dieselbe Serie | Eine Person scrollt durch Videos, die nur für sie bestimmt sind
+Quelle: Historische Materialien und Berichte zu Tatung-Baby, Yakult und „Yunzhou Daxiu Xia“ (einschließlich der TTV-Ausstrahlung 1970, der 97 % Einschaltquote und des Verbots) [^7][^8][^9]
 ```
 
-Die Jugend der siebten Generation wechselte die Benutzeroberfläche. Pager (BB Call) erreichten 1999 ihren Höhepunkt mit über vier Millionen Haushalten in ganz Taiwan[^10], Liebespaare übermittelten Gefühle per Zifferncode – 520, 1314 blinkten auf den winzigen Bildschirmen. Mit dem Internetzugang kamen die „Ding-dong“-Geräusche von Yahoo! Kimo Instant Messenger, das „Tudelü“ beim MSN-Login, die Blogs und Fotoalben von Wretch.cc – sie bildeten ein ganzes Zeichensystem, das nur sie verstanden[^4]. 1997 kam das Tamagotchi auf den Markt, in Kaohsiung wurden die Geräte in Kaufhäusern so stark nachgefragt, dass der Schwarzmarktpreis auf NT$1.500 pro Stück stieg; Schüler fütterten ihre digitalen Haustiere im Unterricht, sodass sogar der damalige Bildungsminister halb im Scherz vorschlug, die Schule möge doch einen „Hühnerhof“ einrichten, um sie gemeinsam zu betreuen[^11].
+Die Jugend der siebten Generation erhielt ein neues Interface. Der Pager (BB Call) erreichte 1999 seinen Höhepunkt mit über vier Millionen Haushalten in ganz Taiwan[^10]; Paare kommunizierten mit Zahlen-Codes, wobei „520“ oder „1314“ auf den winzigen Bildschirmen aufleuchteten. Nach dem Einzug des Internets bildeten der „Ding-Dong“-Ton von Yahoo Kimo Messenger, das „Ding-Ding-Ding“ beim Onlinegehen von MSN sowie die Blogs und Alben von [Womii](/de/culture/wretch/) ein ganzes System aus Geheimcodes, die nur sie verstanden[^4]. 1997 kamen digitale Haustiere auf den Markt; in einem Kaufhaus in Kaohsiung wurden sie so heiß gehandelt, dass der Wiederverkaufspreis um NT$1.500 stieg. Schüler kümmerten sich im Unterricht mehr um das Füttern ihrer digitalen Haustiere, dass sogar der damalige Bildungsminister scherzhaft vorschlug, man könne in den Schulen vielleicht einen „Hühnerstall“ einrichten, um sie gemeinsam zu halten[^11].
 
-![一台 1990 年代藍色數字傳呼機，金屬外殼小螢幕顯示數字，是 BB Call 時代的隨身聯絡裝置](/article-images/society/bb-call-pager.webp)
-_Digitales Pager der 1990er (BB Call), das Kommunikationsmittel der 7. Generation für „520“, „1314“. Foto: Solomon203, CC BY-SA 3.0 via Wikimedia Commons._
+![Ein blauer digitaler Pager aus den 1990er Jahren mit Metallgehäuse und kleinem Display; ein mobiles Kommunikationsgerät aus der Ära des BB Call.](/article-images/society/bb-call-pager.webp)
+_Ein digitaler Pager (BB Call) aus den 1990er Jahren, ein Kommunikationswerkzeug der siebten Generation, um „520“ oder „1314“ zu übermitteln. Foto: Solomon203, CC BY-SA 3.0 via Wikimedia Commons._
 
-Bei der achten Generation war die Bühne PTT und Facebook. 2009 spielte ganz Taiwan „Happy Farm“ – überall hieß es: „Hast du heute schon Gemüse gestohlen?“. Die neunte Generation taucht komplett im Algorithmus ab: Instagram, TikTok, Xiaohongshu, Dcard. Ausgetauscht wurde nicht nur die Plattform, sondern die Art des Sehens selbst: Die fünfte Generation versammelte sich abends als ganze Straße vor derselben Folge 《雲州大儒俠》. Die neunte Generation wischt allein durch Kurzvideos, die der Algorithmus exklusiv für sie zusammenstellt.
+In der achten Generation wurden PTT und Facebook zur Bühne. 2009 fragte ganz Taiwan bei _FarmVille_: „Hast du heute schon Gemüse gestohlen?“. Die neunte Generation hingegen ist komplett in Algorithmen eingetaucht: IG, TikTok, Xiaohongshu, Dcard. Nicht nur die Plattformen haben sich geändert, sondern auch die Art des Konsums: Die Generation der fünften und sechsten Generation schaute abends mit der ganzen Straße dieselbe Serie wie „Yunzhou Daxiu Xia“. Die neunte Generation scrollt individuell durch Kurzvideos, die ein Algorithmus nur für sie persönlich zusammengestellt hat.
 
-> 📝 **Kuratorinnen-Notiz**
-> Wir gewöhnen uns daran, „Werteunterschiede“ zur Erklärung des Generationengrabens heranzuziehen: Die ältere Generation liebt den Kampf, die jüngere liebt das Liegenbleiben. Doch näher an der Wahrheit ist vielleicht etwas Physischeres: Sie haben nie gemeinsam denselben Bildschirm angesehen. Kollektives Gedächtnis braucht das „Kollektiv“ als Voraussetzung, und in diesen vierzig Jahren vom Gemischtwarenladen zum fragmentierten Algorithmus sind Taiwans Medien von „das ganze Dorf versammelt sich um einen Fernseher“ zu „jeder hat ein Handy, das nur ihm Videos zeigt“ zersplittert. Am Ende sind sie gar nicht im selben Zimmer aufgewachsen. Nostalgie ist daher auch je eigene: Der Server, den du likst, lässt sich von anderen nicht betreten.
+> 📝 **Anmerkung des Kurators**
+> Wir gewöhnen uns daran, den Generationenkonflikt über „unterschiedliche Werte“ zu erklären: Die ältere Generation liebt den Kampfgeist (_pi-pan_), die jüngere das „Liegenbleiben“ (_tang-ping_). Doch die Wahrheit liegt vielleicht in etwas Physischerem: Sie haben nie gemeinsam dasselbe Bild gesehen. Kollektives Gedächtnis setzt ein „Kollektiv“ voraus, und in diesen vierzig Jahren vom Tante-Emma-Laden bis zum segmentierten Algorithmus hat sich die taiwanische Medienlandschaft von „das ganze Dorf versammelt sich um einen Fernseher“ zu „jeder besitzt ein Smartphone, das nur für ihn selbst bestimmt ist“ fragmentiert. Letzten Endes sind sie gar nicht im selben Raum aufgewachsen. Nostalgie ist daher auch eine sehr individuelle Angelegenheit: Der Server, den du mit einem „Like“ versiehst, ist für andere gar nicht erreichbar.
 
-Das ist auch der Grund, warum Nostalgie in Taiwan so großen Markt hat – und doch so fragmentiert ist. Eine 2018 durchgeführte Umfrage zu nostalgischen Snacks sammelte 1.523 Fragebögen; die größte Beteiligung kam von der siebten Generation mit 38,2 %. Die gewählten Spitzenplätze – Fruchtbonbons in Blechdosen, Morinaga-Milchbonbons, Prince-Nudeln, Science-Nudeln, 77 Yujia – entsprechen jeweils präzise dem Nachschulweg einer bestimmten Generation[^12].
+Dies erklärt auch, warum Nostalgie in Taiwan einen so großen Markt hat, aber gleichzeitig so stark fragmentiert ist. Eine Umfrage zu nostalgischen Snacks aus dem Jahr 2018 mit 1.523 Teilnehmern ergab, dass die siebte Generation mit 38,2 % am stärksten vertreten war. Die Spitzenreiter der Abstimmung – Fruchtbonbons in Blechdosen, Morinaga-Milchbonbons, Wangzi-Nudeln, Science-Nudeln und Chichichu-Milchbonbons – entsprachen jeweils präzise dem Schulweg einer bestimmten Generation[^12].
 
 ## Jede Generation ist die weiße Maus eines anderen
 

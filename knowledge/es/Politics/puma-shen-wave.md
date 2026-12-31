@@ -23,17 +23,17 @@ curation: 'incubating'
 lastVerified: 2026-12-13
 lastHumanReview: false
 translatedFrom: 'Politics/洋流.md'
-sourceCommitSha: '3b4352ab85'
-sourceContentHash: 'sha256:33da7345fe861dcc'
-sourceBodyHash: 'sha256:dfe49c6553080825'
-translatedAt: '2026-12-13T01:30:17.159131+00:00'
+sourceCommitSha: '98c236336e'
+sourceContentHash: 'sha256:807175f209ad4178'
+sourceBodyHash: 'sha256:c6e143892d440427'
+translatedAt: '2026-12-27T14:00:21+00:00'
 ---
 
 > **30 秒概覽：** La "corriente de Shen" (洋流) es el nombre con que los seguidores del candidato del Partido Democrático Progresista a la alcaldía de Taipéi de 2026, Shen Bo-yang, se identifican y que sirve de lema de campaña. Shen partió con una gran desventaja en las encuestas cuando fue designado por el DPP en mayo; tras sus recorridos por los mercados nocturnos de Ningxia en agosto y de Gongguan en septiembre, el término explotó en Threads. Los seguidores se llamaron a sí mismos «gotas de agua», y cintas flotantes, pequeños objetos y el «barrido» de coches con escobas llevaron ese fervor a las calles. El 28 de noviembre obtuvo 664.586 votos, el 45,69 %, el segundo mayor número de votos de la historia de las elecciones a la alcaldía de Taipéi por el DPP, pero perdió por 117.079 votos frente al alcalde reelegido Chiang Wan-an. La corriente deja una pregunta: cómo convertir el volumen en redes, las propuestas políticas y los votos.
 
 El 18 de agosto de 2026 por la noche, Shen Bo-yang hizo un recorrido por el mercado nocturno de Ningxia para pedir el voto, y un seguidor levantó una pancarta casera con el lema «corriente de Shen»; la imagen apareció en los medios y este momento se considera generalmente el verdadero punto de partida de la explosión del término.[^5] Según datos de QSearch citados por Radio Central de Taiwán, a partir de entonces el volumen de publicaciones en Threads que mencionaban la corriente creció unas 60 veces. Un mes después, el recorrido por el mercado nocturno de Gongguan elevó el volumen aproximadamente 6 veces más.[^1]
 
-Este artículo trata sobre el fenómeno de la corriente: cómo lo moldearon seguidores, plataformas, el equipo de campaña y los rivales, y por qué logró disparar el volumen sin ganar la elección. La investigación criminológica de Shen Bo-yang, la Academia del Oso Negro y la causa abierta contra él por las autoridades chinas se tratan en el perfil de [Shen Bo-yang](/es/people/puma-shen) del sitio; los resultados electorales y el análisis por distritos están en [Elecciones a la alcaldía de Taipéi 2026](/politics/2026 台北市長選舉).
+Este artículo trata sobre el fenómeno de la corriente: cómo lo moldearon seguidores, plataformas, el equipo de campaña y los rivales, y por qué logró disparar el volumen sin ganar la elección. La investigación criminológica de Shen Bo-yang, la Academia del Oso Negro y la causa abierta contra él por las autoridades chinas se tratan en el perfil de [Shen Bo-yang](/es/people/puma-shen) del sitio; los resultados electorales y el análisis por distritos están en [Elecciones a la alcaldía de Taipéi 2026](/es/politics/2026-taipei-mayoral-election/).
 
 ## Una candidatura que se daba por perdida, primero bautizada como «corriente»
 
@@ -166,7 +166,7 @@ Un candidato que muchos daban por perdido, con mercados nocturnos, cintas ondean
 
 - [Shen Bo-yang](/es/people/puma-shen) — Perfil de la persona: criminología, Black Bear Academy, la investigación penal iniciada por China y su candidatura en 2026
 - [Chiang Wan-an](/es/people/chiang-wan-an) — Alcalde de Taipéi reelegido en 2026
-- [Elección a la alcaldía de Taipéi de 2026](/politics/2026 台北市長選舉) — Datos de escrutinio de la Comisión Electoral Central, distritos administrativos y participación
+- [Elección a la alcaldía de Taipéi de 2026](/es/politics/2026-taipei-mayoral-election/) — Datos de escrutinio de la Comisión Electoral Central, distritos administrativos y participación
 - [Elecciones locales de 2026](/es/politics/2026-local-elections-taiwan) — Panorama nacional de los comicios celebrados el mismo día
 - [Fenómeno Han](/politics/韓流) — Corriente política surgida en 2018 entre los simpatizantes de Han Kuo-yu
 - [Mítines electorales](/es/politics/taiwan-campaign-rallies) — Cultura de los mítines de campaña en Taiwán

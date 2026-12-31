@@ -24,10 +24,14 @@ imageCredit: 'Jirka Matousek / Wikimedia Commons'
 imageLicense: 'CC BY 2.0'
 imageSource: 'https://commons.wikimedia.org/wiki/File:Pingxi_Sky_Lantern_Festival_2014_in_Taiwan.jpg'
 sporeLinks:
-  [
-    "{'id': 113, 'platform': 'threads', 'date': '2026-06-03', 'url': 'https://www.threads.com/@taiwandotmd/post/DZGziGaEwgz'}",
-    "{'id': 114, 'platform': 'x', 'date': '2026-06-03', 'url': 'https://x.com/taiwandotmd/status/2061992719715795224'}",
-  ]
+  - id: 113
+    platform: 'threads'
+    date: '2026-06-03'
+    url: 'https://www.threads.com/@taiwandotmd/post/DZGziGaEwgz'
+  - id: 114
+    platform: 'x'
+    date: '2026-06-03'
+    url: 'https://x.com/taiwandotmd/status/2061992719715795224'
 rationale:
   why_this_hook: '從 2019 年美國志工 326 公斤垃圾事件切入，把 200 年弧線拉出來：1820 報平安 → 1988 觀光化 → 2019 環境災難標籤 → 2025 自治條例 → 2026 罰則生效。Hook 不是「天燈很美」也不是「天燈污染」二元，是「同一群平溪人扛兩個身分」D hypothesis。'
   whats_excluded: '東部 / 中部其他放天燈地點（清境、菁桐溪南、九份）細節 — 平溪是 anchor，他處留給專文；天燈製作 step-by-step 完整工序（職人專業細節對讀者價值低，只在 林國和 anchor 點提及）；天燈圖樣 / 顏色文化符碼（單色五色十色含義不同，留給文化資產專文）；國際媒體 listicle 完整清單（CNN / Discovery / NHK / National Geographic 已 anchor 代表性 2-3 個）。'
@@ -36,10 +40,10 @@ rationale:
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Culture/天燈.md'
-sourceCommitSha: 'be13f045'
-sourceContentHash: 'sha256:f8bd2efe9c0ce5ef'
-sourceBodyHash: 'sha256:1f654961432cc687'
-translatedAt: '2026-07-26T23:43:20+08:00'
+sourceCommitSha: '7112a42174'
+sourceContentHash: 'sha256:8470312b4c27dab8'
+sourceBodyHash: 'sha256:b3b8636ace4f1fd0'
+translatedAt: '2026-12-24T01:54:33.448500+00:00'
 ---
 
 > **Resumo em 30 segundos:**
@@ -55,19 +59,19 @@ Essa etiqueta não foi fixada apenas no dia seguinte ao Festival de Yuanxiao de 
 
 E 326 kg não são o início nem o fim desta história.
 
-## Anos 1820, uma lanterna do céu para avisar "tudo bem"
+## Década de 1820: uma lanterna para anunciar que se está bem
 
-As lanternas do céu de Pingxi não são uma continuação do ritual do Festival de Yuanxiao, mas uma evolução de um sinal de refúgio há 200 anos.
+As lanternas de Pingxi não são uma continuação dos rituais do Festival de Lanternas (Yuanxiao), mas sim a evolução de um sinal de refúgio de 200 anos atrás.
 
-Durante o reinado do Imperador Daoguang da Dinastia Qing, a família Hu Dianchi, de Xian, Quanzhou, chegou à área de Shifenliao (atual Shifen, Distrito de Pingxi, Nova Taipei) para colonizar. Um documento local registra que a família Hu Dianchi cruzou o mar para Taiwan em 1778, trouxe a imagem da Deusa Tianhou (Mazu) em 1788 e construiu um pequeno templo de pedra em 1790[^6]. Outra versão local indica que em 1795, os quatro irmãos Hu Dianchi, Hu Dianxie, Hu Dian'ao e Hu Wenxun cruzaram o mar de Quanzhou para Shifenliao para cultivar _Qing_ (planta de tinta azul), trouxeram Mazu de Fujian em 1798 e transportaram pedra do continente para construir o pequeno templo de pedra (antecessor do Templo Cheng'an) em 1800[^7] [^8]. Embora haja divergências nas datas, ambas as versões apontam para o mesmo fato: a família Hu foi a primeira a transformar este vale em um assentamento habitável.
+Durante o reinado do Imperador Daoguang, na dinastia Qing, a família de Hu Dian-chi, vinda do condado de Anxi, prefeitura de Quanzhou, chegou à região de Shifenliao (atualmente Shifen, distrito de Pingxi, cidade de Nova Taipei) para desbravar terras. Um documento local registra que a família de Hu Dian-chi atravessou o mar para Taiwan em 1778, trouxe de volta a estátua da Deusa Mazu em 1788 e construiu um pequeno templo de pedra em 1790[^6]. Outro registro local afirma que, em 1795, os quatro irmãos Hu Dian-chi, Hu Dian-xie, Hu Dian-ao e Hu Wen-xun atravessaram o mar de Quanzhou para Shifenliao para cultivar o _daqing_ (uma planta usada para corante índigo); em 1798, trouxeram Mazu de Fujian e, em 1800, transportaram pedras da China continental para construir o pequeno templo de pedra (precursor do Templo Cheng'an)^[^7] [^8]. Embora as duas versões divirjam nas datas, ambas apontam para o mesmo fato: a família Hu foi a primeira geração a transformar este vale em um assentamento humano.
 
-Na época, a região montanhosa do norte de Taiwan era assolada por bandidos. Sempre que os bandidos atacavam, os moradores fugiam com suas famílias para as montanhas. **Os homens fortes que ficavam na aldeia soltavam lanternas do céu como sinal para avisar aos familiares nas montanhas que estava tudo bem**[^9]. "Os bandidos foram embora, podem voltar para casa" — a primeira lanterna do céu a subir em Shifenliao não era para fazer pedidos, mas para esperar que a família voltasse.
+Existem várias teorias sobre a origem das lanternas neste local, e uma delas está relacionada a bandidos: nos primeiros anos, bandidos circulavam pela área de Shifen, forçando os residentes a se esconderem nas montanhas. **Após a partida dos bandidos, os moradores lançavam lanternas para anunciar que estavam bem, notificando aqueles que estavam refugiados de que podiam descer a montanha e voltar para casa**[^9]. De acordo com essa versão, o significado do lançamento da lanterna era "podemos voltar para casa"; as orações por bênçãos foram uma adição posterior.
 
-Essa função de sinal de refúgio está ligada ao costume local de soltar lanternas do céu na região de Hui'an e Xian, em Fujian (provavelmente usado como ferramenta de comunicação)[^9].
+A função deste sinal de refúgio também tem relação com a terra de origem: segundo compilações do Ministério do Interior, o lançamento de lanternas era originalmente um costume dos antepassados da região de Huian, em Fujian[^9].
 
-📝 **Nota da Curadoria:** O primeiro significado das lanternas do céu de Pingxi há 200 anos não era romântico, era de sobrevivência. A ação de "avisar que está tudo bem" foi posteriormente simplificada para "fazer pedidos", mas a conexão emocional subjacente permanece a mesma — a preocupação com a segurança da família. Ao escrever um pedido de bênção, os modernos escrevem sobre educação, saúde, relacionamentos e trabalho; em 1820, os homens da família Hu podem ter escrito apenas um simples "ainda estamos aqui".
+📝 **Nota do Curador:** O primeiro significado das lanternas de Pingxi há 200 anos não era o romantismo, mas a sobrevivência. O ato de "anunciar que se está bem" foi posteriormente simplificado para "pedir bênçãos", mas a conexão emocional subjacente é a mesma — a preocupação com a segurança da família. No momento em que escrevem votos, as pessoas modernas escrevem sobre estudos, saúde, relacionamentos ou trabalho; o que os residentes de Shifenliao queriam dizer naquela época era, provavelmente, um simples "estamos bem".
 
-Em 1988 (77º ano da República da China), Pingxi realizou sua primeira atividade externa de lanternas do céu — antes disso, era um costume puramente local[^9]. Em 1998, o nome "Festival de Lanternas do Céu de Pingxi" foi formalmente proposto. Em 2008, foi registrado como Patrimônio Cultural Imaterial do Distrito de Pingxi[^9].
+Em 1988 (ano 77 da República da China), Pingxi realizou pela primeira vez um evento de lanternas aberto ao público — antes disso, era puramente um costume local[^9]. Em 1998, o nome "Festival de Lanternas de Pingxi" foi oficialmente proposto. Em 2008, foi registrado como Patrimônio Cultural Imaterial da cidade de Nova Taipei[^9].
 
 ## Da construção da marca "Fogos de Artifício ao Sul, Lanternas ao Norte" ao pico de internacionalização
 

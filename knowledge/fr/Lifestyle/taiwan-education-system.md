@@ -1,191 +1,299 @@
 ---
-title: "Le système éducatif de Taïwan : expérience insulaire entre l'enfer des concours et le labyrinthe du multivers"
-description: "Taïwan a passé 30 ans à tenter de démanteler le système basé sur les examens uniques ; les classes de rattrapage de Nanping sont passées de 48 à 3, mais les cours privés ont augmenté de 960 après l'introduction du nouveau curriculum. Comment une île mène-t-elle des expériences sociales répétitives entre la pression de l'enseignement supérieur et l'équité éducative ?"
+title: "Le système éducatif taïwanais : les examens changent sans cesse, mais c'est une règle de quota qui a transformé l'accès à l'Université nationale de Taiwan"
+description: "À Sanxia, un chauffeur de taxi a modifié le choix d'école de sa fille pour celle la plus proche de chez eux. Trois ans plus tard, grâce à une nouvelle méthode consistant en des « quotas identiques pour chaque lycée », elle a réussi à intégrer l'Université nationale Tsing Hua. Du concours commun des quatre universités de 1954 et de l'examen d'entrée sans épreuve, jusqu'aux trois voies actuelles (recommandation par étoiles, admission sur dossier et affectation), le système d'examen taïwanais a connu plusieurs réformes. Cet article passe en revue le système actuel pour comprendre quelle réforme a réellement changé le profil des étudiants admis, et pourquoi les centres de soutien scolaire (buxiban) sont toujours là."
 date: 2026-03-23
 category: 'Lifestyle'
 tags:
   [
     'Éducation',
-    'examen national (Shuoxu)',
-    "concours d'entrée universitaire",
-    'cours privés',
-    'éducation nationale 12 ans',
-    'Nanping',
+    "Examen de l'université (GSAT)",
+    'Examen commun',
+    'Centres de soutien scolaire',
+    'Enseignement obligatoire de 12 ans',
+    'Recommandation par étoiles',
+    "Examen d'entrée au secondaire (CAP)",
     'PISA',
-    "système d'admission supérieure",
+    'Système de promotion scolaire',
   ]
 subcategory: '教育'
 author: 'Taiwan.md'
 featured: true
-lastVerified: 2026-10-09
+lastVerified: 2026-12-22
 lastHumanReview: false
-readingTime: 12
+researchReport: 'reports/research/2026-12/台灣教育制度.md'
+image: '/article-images/lifestyle/edu-geography-class-taiwan-1950.webp'
+imageCredit: '國立臺灣師範大學附屬高級中學校友會'
+imageLicense: 'Public domain'
+imageSource: 'https://commons.wikimedia.org/wiki/File:Geography_Class_in_the_Affiliated_High_School_of_Taiwan_Provincial_Normal_School.jpg'
 curation: 'incubating'
 curationReason: 'unverified'
+rationale:
+  why_this_hook: '從一張被父親改掉的志願表切入，因為讀者最想知道的是「制度改了這麼多次，到底有沒有用」，而這一家人剛好站在唯一量得到效果的那次改動上。'
+  whats_excluded: '師資培育、實驗教育、數位學習與終身學習不寫（篇幅，且原稿這幾節幾乎沒有出處）；會考等第、學測級分、補習班產業各有專文，只留銜接。'
+  where_it_hedges: '台大來源變化寫明 2007 年前已開始、桃園也有自己的走勢；中山大學調查標明作者自己不推廣到所有大學；兒盟調查標明是問卷；PISA 生活滿意度不下因果。'
+  whos_pushing_back: '主張考試最公平的家長與教師、認為繁星變成學校衝榜單工具的教授，以及指出「鄉下高中不等於窮人家」的社會學者，三方都在文中有位置。'
+  which_framing: '以名額規則（每校上限）對照考試形式，框架來自駱明慶〈誰是台大學生？〉與葉高華〈大學多元入學是否有利「家境好」的學生？〉的對話。'
 translatedFrom: 'Lifestyle/台灣教育制度.md'
-sourceCommitSha: 'b1a5fea0'
-sourceContentHash: 'sha256:f31b05f6ec817e0e'
-sourceBodyHash: 'sha256:1a4718788413b7be'
-translatedAt: '2026-10-09T03:21:05+08:00'
+sourceCommitSha: 'c945399463'
+sourceContentHash: 'sha256:fd1211ef4358ccf2'
+sourceBodyHash: 'sha256:dce0017cb957510a'
+translatedAt: '2026-12-22T16:54:28.235615+00:00'
 ---
 
-> **Aperçu de 30 secondes :** En 1981, le quartier de Nanping et Roosevelt à Taipei comptait 48 classes de rattrapage pour l'université et plus de 100 000 étudiants ; en 2023, il ne reste que 3 avec environ 2 500 personnes. Taïwan a passé 30 ans à réformer son enseignement pour briser le mythe du « seul examen détermine toute une vie », et les classes de rattrapage ont disparu, mais les cours privés non : cinq ans après l'introduction du nouveau curriculum, 960 écoles privées sont apparues dans tout le pays. Derrière ce cycle se cache la dialectique répétée d'une île sur la définition de « l'équité ».
+> **Résumé en 30 secondes :** À Taïwan, les enfants suivent six années d'école primaire, trois années de collège et trois années de lycée. Les élèves de troisième année de collège passent l'examen de fin de cycle (_huìkǎo_), puis les élèves de terminale accèdent à l'université via trois voies : le programme _fánxīng_ (admission par recommandation d'excellence), la candidature directe ou l'affectation par examen. En soixante-dix ans, les modalités d'examen ont été réformées à plusieurs reprises, mais le nombre de centres de soutien scolaire (_bǔxíbān_) n'a pas diminué, tandis que la provenance des étudiants de l'Université Nationale de Taiwan (NTU) s'est véritablement diversifiée : la part des cinq lycées les plus importants est passée de 46,6 % à 39,7 %, et le nombre de lycées ayant envoyé des diplômés à la NTU est passé de 183 à 298. Le facteur ayant le plus contribué à ce changement est une règle limitant le nombre de places allouées à chaque lycée.
 
-En novembre 2023, des journalistes de CCTV ont visité Nanping, à Taipei. Sur cette rue surnommée « la rue des cours privés » pendant des décennies, on peut encore voir les enseignes des classes de soutien pour le service civil, mais il y a surtout des boutiques de boissons artisanales et des petits restaurants. L'Association des Cours Privées estime qu'il ne reste que 3 classes de rattrapage universitaires dans toute la rue[^1].
+Un chauffeur de taxi de Sanxia est entré dans le bureau d'orientation du collège de sa fille pour récupérer son formulaire de vœux pour le lycée, déjà rempli.
 
-La disparition des classes de rattrapage semble être une victoire de la réforme éducative. Pourtant, au cours des cinq années suivant l'introduction du nouveau curriculum, le nombre de cours privés (littérature et sciences) à l'échelle nationale a augmenté de 960[^2]. Nous avons passé 30 ans à essayer de nous libérer du système des examens uniques ; pourquoi les cours privés n'ont-ils pas disparu avec eux ?
+Sa fille, Ma Yi-man, avait obtenu 270 points à l'examen de fin de cycle du collège (_jīcè_), ce qui lui permettait d'intégrer le lycée de Banqiao. Mais son père calculait autre chose : faire l'aller-retour en bus chaque jour prendrait deux ou trois heures, un temps qu'il valait mieux consacrer aux études. Les vœux ont été modifiés pour rester à Sanxia, au lycée Mingde, où une note de 220 points suffit pour être admis[^1].
 
-La réponse se cache dans une expérience insulaire sur la notion d'« équité ».
+Lors des séances d'étude du soir au collège, un professeur avait dit aux élèves : « Si votre objectif est d'intégrer le lycée Mingde, il est tout à fait inutile de rester pour les cours du soir[^1] ».
 
-## L'ère des examens uniques : la loi implacable « un seul examen pour toute une vie » (1954-2002)
+Durant ses trois années de lycée, Ma Yi-man a figuré parmi les trois meilleures élèves de son établissement. Elle a obtenu un score de 66 points à l'examen d'entrée à l'université (_xuécè_) et a intégré le département de génie informatique de l'Université Tsing Hua[^1]. Cette année-là, l'Université Tsing Hua avait ajouté une nouvelle méthode de recrutement : chaque lycée pouvait recommander son meilleur diplômé, qu'il soit célèbre ou non, avec un nombre de places limité de la même manière.
 
-En 1954, Taïwan a établi le système de recrutement universitaire unifié. Tous les candidats passaient l'examen le même jour et étaient affectés à différentes facultés universitaires en fonction de leur classement par score. Ce système a fonctionné pendant 48 ans, façonnant les souvenirs juvéniles de deux générations post-guerre à Taïwan.
+Taïwan a modifié ses examens de nombreuses fois — examens conjoints, _jīcè_, _huìkǎo_, _xuécè_ — et chaque génération retient des noms différents. Pourtant, ce qui a permis à cette étudiante de Sanxia de s'asseoir dans une salle de classe de l'Université Tsing Hua, c'est une règle de répartition des places. Pour comprendre à quoi ressemble ce système aujourd'hui, quelles réformes ont réellement changé le profil des nouveaux étudiants et pourquoi les centres de soutien scolaire sont toujours là, il faut remonter le parcours d'un enfant à travers chaque étape de son éducation.
 
-La logique des examens uniques était extrêmement simple : l'équité équivalait à une norme unifiée, et l'opportunité équivalait au niveau du score. Peu importe si vous veniez du quartier de Xinyi à Taipei ou d'une zone rurale isolée à Pingtung, en passant dans la même salle d'examen avec le même examen, on savait après l'examen quelle école on pouvait intégrer. Il n'y avait ni favoritisme, ni arrangements secrets, seulement une confrontation entre l'effort et le talent.
+## 180 000 personnes entrent en salle d'examen en mai
 
-Mais cette « équité » a eu un coût terrible. En 1996, _Taiwan Guanghua Magazine_ (台灣光華雜誌) citait un rapport consultatif du Comité de réforme éducative du Conseil exécutif, qui indiquait que les examens uniques « évaluaient la capacité des candidats avec seulement quelques matières », et que le principe « un seul examen pour toute une vie » faisait en sorte que les étudiants « privilégiaient l'intelligence au détriment de la culture et de l'art », et qu'ils « perdaient leur liberté spirituelle individuelle »[^3]. Plus crucial encore, ce système a engendré une culture unique des cours privés à Taïwan.
+L'école primaire à six ans et le collège à douze ans constituent, depuis l'année scolaire 1968, neuf années d'éducation obligatoire[^2]. La loi définit trois conditions : sans examen, sans frais de scolarité et obligation de scolarisation. En 2014, trois années de lycée ont été ajoutées pour former les douze années d'éducation de base nationale, bien que la partie consacrée au lycée mentionne une « admission volontaire » privilégiant l'examen[^3].
 
-### La légende de Nanping : le contingent de 100 000 étudiants en rattrapage
+Pour l'année scolaire 2025, Taïwan compte 1,165 million d'élèves du primaire, 605 000 élèves du collège et 532 000 lycéens, répartis dans 505 établissements d'enseignement secondaire supérieur[^2]. Les lycées se divisent en quatre types : général, technique, polyvalent et spécialisé[^3] ; le choix de l'un de ces types détermine globalement si l'élève s'orientera vers des disciplines académiques ou vers l'apprentissage d'une technique. Parmi les diplômés du secondaire supérieur de l'année scolaire 111, la filière technique représentait 46,4 %, contre 53,9 % quatre ans auparavant[^4].
 
-Selon l'estimation de l'Association des Cours Privées de Taipei, en 1981, les quartiers de Nanping et Roosevelt à Taipei concentraient 48 classes de soutien pour l'université avec plus de 100 000 étudiants[^1]. Ce chiffre, dans le contexte d'une population inférieure à 20 millions à Taïwan à l'époque, signifiait qu'il y avait un étudiant en rattrapage pour environ 200 personnes.
+Les termes « sans examen » prêtent souvent à confusion pour les lecteurs étrangers. Les élèves de troisième année de collège doivent tout de même passer l'examen de fin de collège (_Capacité d'examen du collège_) chaque année en mai ; en 2026, 182 000 personnes y seront candidates[^5]. Cette mesure sert lorsque le nombre de places est insuffisant : si le nombre d'inscriptions dépasse la capacité d'un lycée, un système de classement est utilisé pour établir l'ordre de priorité. Les résultats de cet examen peuvent être pris en compte, mais la réglementation limite leur poids à un tiers de la note totale ; les notes scolaires en langues, mathématiques, sciences sociales et sciences naturelles ne peuvent absolument pas être utilisées[^6].
 
-> **📝 Note de curateur**
-> Qu'est-ce que le concept des 100 000 étudiants en rattrapage ? C'est à peu près la population d'une partie du district de Tamsui aujourd'hui[^4], tous convergeant vers les deux rues près de la gare de Taipei.
+L'été de cette année-là, quinze zones scolaires à travers Taïwan ont ouvert un total de 153 595 places sans examen, dont 60 % dans des écoles publiques[^7]. Les frais de scolarité ne constituent plus une barrière non plus. Depuis février 2024, les frais de scolarité sont intégralement exonérés pour tous les lycées et centres professionnels, quel que soit le revenu familial ; le seuil de richesse, qui limitait auparavant l'exonération aux foyers dont le revenu annuel était inférieur à NT$1,48 million, a été supprimé[^8]. Les frais annexes et autres coûts restent toutefois à la charge des familles[^9].
 
-La raison pour laquelle Nanping est devenu un lieu saint des cours privés réside dans le fait que les maîtres célèbres en matière de rattrapage étaient à Taipei dans les années 60 et 70, obligeant les étudiants du sud et du centre à venir à Taïwan pour étudier. En plus d'être proche de la gare de Taipei, ce qui facilitait les déplacements, cela a créé un « pèlerinage » pour les candidats en rattrapage : prendre le train → descendre à la gare de Taipei → se diriger directement vers Nanping pour chercher des cours privés → louer une chambre pendant un an → et passer un autre examen.
+Arrivé en dernière année de lycée, trois voies s'offrent pour entrer à l'université, chacune ayant ses propres critères. La recommandation par étoiles (_Star Program_) se base d'abord sur le pourcentage du classement de l'élève au sein de son établissement. L'admission sur dossier examine d'abord les résultats de l'examen de l'université (_GSAT_), puis les départements universitaires analysent le dossier ou procèdent à des entretiens. L'admission par affectation est la dernière option, utilisant les notes d'examen pour remplir les vœux. Pour la promotion entrant en 2026, ces trois voies totalisent 86 466 places autorisées, l'admission sur dossier représentant près de 60 %[^10].
 
-Zhang Hao-ran, secrétaire général de l'Association des Cours Privées de Taipei, a rappelé : « Il y avait 40 ou plus de classes privées à Nanping à l'époque, les unes après les autres, et les étudiants pouvaient se comparer »[^1]. Toute la rue était imprégnée d'un mélange d'excitation juvénile et d'anxiété — des restaurants de _bento_, des librairies de location, des photocopieurs, tout gravitait autour d'un objectif : réussir à entrer dans une bonne université l'année suivante.
+```tw-waffle
+Les trois voies pour entrer à l'université, l'admission sur dossier est la plus large (nombre de places autorisées pour l'année scolaire 115, %)
+Admission sur dossier | 58.3
+Admission par affectation | 23.7
+Recommandation par étoiles | 18.0
+Source : Fédération des comités d'admission universitaire, 2025
+```
 
-## Le lancement de la réforme éducative : l'idéal du multivers (1994-2019)
+> **💡 Saviez-vous que...**
+>
+> Pour comprendre comment sont attribués les niveaux de performance à l'examen du collège ou les scores de l'examen de l'université (_GSAT_), vous pouvez consulter ces deux articles dédiés : [Examen du collège](/fr/society/cap-exam-taiwan) et [Examen de l'université (GSAT)](/fr/society/gsat-taiwan).
 
-En 1994, la réforme a commencé à promouvoir le « multivers » (diversité des admissions). La sélection par recommandation, les admissions sur dossier, les tests de capacité académique (_Xuesec_), et les examens spécifiques d'admission universitaire (_Zhikai_) — tous ces canaux ont permis aux étudiants de ne pas avoir une seule chance.
+## Quatre établissements unis pour un seul examen
 
-Le concept central de cette réforme était : chaque enfant a des talents différents et ne devrait pas être défini par ses seuls scores d'examen. Ceux qui savaient dessiner allaient dans les départements d'art, ceux qui jouaient au sport passaient le concours spécial pour le sport, et ceux qui programmaient démontraient leur capacité à travers leurs dossiers de candidature. Une société plus équitable devait offrir une scène à chaque talent.
+Avant de se diviser en trois voies, il n'existait qu'un seul chemin pour entrer à l'université. En 1954, l'Université Nationale de Taiwan, le Collège Normal Provincial, l'Institut d'Agriculture de Taichung et l'Institut de Technologie de Tainan décidèrent de ne plus organiser leurs propres examens séparément, mais de co-organiser une session d'admission unique : c'était le début de l'Examen Conjoint des Universités (大學聯考) [^11]. Le même jour, les mêmes sujets, et seuls les scores comptaient ; peu importait qui était le père du candidat. Dans un article rétrospectif publié en 1996, la revue 《光華》 écrivait que l'examen ne tenait pas compte de l'origine sociale et offrait les mêmes chances à tous [^11].
 
-Les données montrent que la réforme a effectivement fonctionné.
+![Vieille photo en noir et blanc : dans une salle de classe du début des années 1950, un professeur tenant une baguette pointe un grand globe terrestre ; le tableau porte l'inscription « Chapitre 4 : Ryūkyū », tandis que quelques élèves écoutent le cours, dos à l'objectif](/article-images/lifestyle/edu-geography-class-taiwan-1950.webp)
+_Entre 1950 et 1951, cours de géographie au lycée attaché au Collège Normal ; le tableau indique « Chapitre 4 : Ryūkyū ». L'examen conjoint des universités ne commencera qu'en 1954. Photo : Association des anciens élèves du lycée attaché à l'Université Nationale Normale de Taiwan. [Domaine public via Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Geography_Class_in_the_Affiliated_High_School_of_Taiwan_Provincial_Normal_School.jpg)._
 
-| Ère des examens uniques (1981)                        | Ère du multivers (2023)                                    |
-| :---------------------------------------------------- | :--------------------------------------------------------- |
-| 48 classes de rattrapage à Nanping, 100 000 étudiants | Seulement 3 classes de rattrapage, environ 2 500 étudiants |
+Le prix de cette équité fut qu'il ne restait plus qu'un seul type de question dans les salles de classe. Jiang Xun, professeur au département d'art de l'Université Tunghai, qui enseigne l'esthétique, a remarqué que les étudiants attendaient toujours la réponse standard : « Ils n'arrêtent pas de vous demander : "Professeur, est-ce que cela fera partie de l'examen ?" » [^11]. Ce n'est qu'en 1993 que 100 % des nouveaux étudiants admis à l'université provenaient de l'admission conjointe [^12].
 
-Le nombre d'étudiants en rattrapage a diminué de 97,5 % en 40 ans ; il y a plus de restaurants artisanaux et de petits restaurants à Nanping qu'il n'y a de classes privées[^1]. À première vue, Taïwan semble être passée de « l'enfer des examens uniques » au « paradis du multivers ».
+Le 10 avril 1994, adultes et enfants sont descendus dans la rue, portant des banderoles où était inscrit « En mémoire du scientisme scolaire » (悼升學主義). La manifestation formulait quatre revendications majeures : la mise en œuvre de classes et d'écoles à effectifs réduits, l'expansion des lycées et des universités, la promotion de la modernisation de l'éducation et l'élaboration de la 《Loi fondamentale sur l'éducation》. En septembre de la même année, le Conseil de révision de la réforme de l'éducation fut créé par le Conseil exécutif sous la direction de Li Yuan-zhe [^13]. C'est également cette année-là que la première promotion de 1 105 étudiants a intégré l'université sans passer par l'examen conjoint, grâce à un système de sélection sur recommandation [^12].
 
-Mais la réalité est plus complexe.
+Au cours des vingt années suivantes, le chemin de l'examen s'est progressivement rétréci. En 2002, l'admission diversifiée (多元入學) a officiellement été mise en place, reléguant l'examen conjoint au passé. En 2014, les nouveaux étudiants admis à l'université par voie d'examen ne représentaient plus qu'environ 38 % [^12].
 
-## La génération du nouveau curriculum : le multivers devient un fardeau multiple
+```tw-bars
+En vingt ans, l'admission par examen est passée de l'unique voie à l'une des voies possibles (en % du nombre total d'admissions universitaires)
+1993 | 100
+2001 | 85.0
+2007 | 73.4
+2011 | 58.9
+*2014 | 37.6
+Source : Luo Ming-qing (2018) Tableau 1, données originales de l'Éducation statistique de la République de Chine du Ministère de l'Éducation
+```
 
-En 2019, le nouveau curriculum a été introduit, appelé « Curriculum 108 » ou « curriculum axé sur les compétences ». Son idée était de passer de la « mémorisation des connaissances » à l'« application des compétences », et du « résultat standard » à la « pensée critique ».
+Les voies se sont multipliées, mais les profils des étudiants franchissant le seuil des universités ont-ils changé ? Luo Ming-qing, professeur au département d'économie de l'Université Nationale de Taiwan, a comparé les étudiants de l'université entre 2001 et 2014. Durant les trois premières années suivant la mise en œuvre du plan d'amélioration de l'admission diversifiée, les cinq lycées ayant envoyé le plus grand nombre d'étudiants représentaient 46,0 %, soit presque autant que les 46,6 % précédents ; le nombre de lycées dont les diplômés intégraient l'Université Nationale de Taiwan est même passé de 183 à 175 [^12].
 
-Le système _Xuesec_ a également été ajusté : il a intégré des formats mixtes pour tester les capacités de réflexion avancée ; il a mis l'accent sur les compétences, évaluant non seulement les connaissances mais aussi leur application. Ces changements reflètent une transformation fondamentale de la philosophie éducative.
+> **📝 Note du conservateur**
+>
+> Les chiffres des premières années laissent un indice. À cette époque, la voie de la « recommandation par l'établissement » existait déjà : chaque lycée pouvait recommander deux à trois étudiants pour chaque département, une méthode qui ressemble beaucoup au programme _Star Program_ (繁星) mis en place plus tard. La différence réside dans le dénominateur : calculé par département, un lycée d'élite pouvait recommander des dizaines de départements simultanément, sans presque jamais atteindre le plafond des places disponibles.
 
-Mais en 2022, les premiers candidats au nouveau curriculum ont été confrontés à un dilemme inattendu. Les examens spécialisés (qui remplacent _Zhikai_) n'évaluaient pas la littérature chinoise, l'anglais ou le mathématiques B, forçant de nombreuses facultés à revenir en arrière et à utiliser les résultats du _Xuesec_ pour l'affectation des étudiants. Le système, initialement conçu pour « réduire la pression », a au contraire fait supporter une plus grande pression aux étudiants.
+## Le président de l'Université Tsing Hua ne voulait pas se contenter d'une seule copie
 
-> **⚠️ Point de vue controversé**
-> Hu Yu-shan, présidente de l'Association des Parents de Taipei, explique pourquoi les parents font encore beaucoup d'efforts : « Puisque c'est le déclin démographique, la planification de l'élite, est-ce que je fais tout mon possible pour un seul événement, en voyant ce dont l'enfant a besoin ? »[^2].
+L'ancien président de l'Université Tsing Hua, Hsu Chia-sheng, était un astronome. Son successeur, Kao Wei-yuan, a rapporté une phrase de Hsu Chia-sheng lors de sa cérémonie commémorative : « On ne peut pas choisir les étudiants en se basant uniquement sur une seule copie d'examen[^14]. »
 
-Le rattrapage n'a pas disparu, il s'est simplement rétréci. En 2023, des maîtres privés ont déclaré à CCTV que beaucoup de ceux qui se préparaient encore étaient en vue d'intégrer les départements médicaux ou informatiques des universités nationales[^1]. À une époque où le taux d'admission universitaire approchait les cent pour cent, le rattrapage visait ces quelques départements.
+En 2006, sous la présidence de Chen Wen-tsun, l'Université Tsing Hua a lancé un projet pilote unique nommé « Star Program » (_Fanxing_). Chaque lycée pouvait recommander un étudiant en année de terminale, à condition que ses résultats scolaires et ses scores au Test d'aptitude universitaire (GSAT) atteignent les critères fixés par l'université ; la sélection se faisait ensuite sur classement, sans entretien. L'année suivante, le programme a été étendu à douze universités partenaires, incluant l'Université Nationale de Taiwan (NTU), l'Université Nationale de Cheng Kung (NCKU) et l'Université Nationale de Chengchi (NCCU). En principe, chaque université ne pouvait accepter qu'un seul étudiant provenant du même lycée[^12].
 
-## La culture des cours privés : un système éducatif parallèle qui ne meurt jamais
+Une fois ce plafond fixé, le calcul changeait : peu importe le nombre d'élèves brillants au lycée Chien-kuo, un seul pouvait intégrer une université spécifique via cette voie, tout comme pour le lycée Ming-de de Sanxia. Lors de la publication des résultats en 2007, 162 étudiants issus de 117 lycées différents ont intégré ces douze universités, ce qui représentait une première pour ces établissements en trois ans[^12].
 
-Même si le nombre d'étudiants en rattrapage a diminué, la culture des cours privés à Taïwan reste florissante. Pendant la pandémie de COVID-19, près de 2 600 écoles privées ont fermé à l'échelle nationale, mais elles se sont lentement redressées après la crise ; cinq ans après le nouveau curriculum, le nombre total d'écoles privées a augmenté de 293, dont 960 dans les domaines littéraire et scientifique. Le ministère de l'Éducation explique cela par le déclin démographique, les parents étant prêts à consacrer plus d'efforts aux études de leurs enfants[^2].
+![L'entrée du lycée secondaire Chien-kuo de Taipei, avec des piliers en briques rouges soutenant une traverse blanche, devant des bâtiments scolaires en briques rouges et une route déserte](/article-images/lifestyle/edu-jianguo-high-school-gate-2013.webp)
+_L'entrée du lycée Chien-kuo en 2013. Le plafond de places du programme Star Program s'appliquait de la même manière à cet établissement qu'au lycée Ming-de de Sanxia. Photo : Chiang Ming-hsiung. [CC0 via Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Taipei_Municipal_Jianguo_High_School_main_entrance_20130129a.jpg)._
 
-Ce phénomène ne reflète pas seulement la pression de l'enseignement supérieur, mais aussi une anxiété profonde de la société taïwanaise concernant l'éducation. Les familles à double revenu ont besoin de services de garde, le multivers nécessite la création de dossiers, et le Curriculum 108 exige un développement des compétences — chaque réforme a créé une nouvelle opportunité commerciale pour les cours privés.
+À l'époque, l'Université Tsing Hua faisait face à une vague d'opposition non négligeable. Le vice-président Chou Huai-po s'est rendu auprès des directeurs de département muni de données, expliquant d'abord que les scores GSAT de ces étudiants pourraient être inférieurs de cinq niveaux à ceux des autres, avant de les inviter à essayer l'expérience. Chou Huai-po a également prévenu la première promotion d'étudiants du programme Star : ne pensez pas avoir profité indûment des autres. « L'argent de Tsing Hua provient de l'ensemble des contribuables et doit bénéficier à tout Taïwan, et pas seulement au district de Da'an à Taipei[^15]. »
 
-Les cours privés modernes se sont transformés en un « écosystème éducatif » :
+Lorsque les résultats de la première promotion sont tombés, les étudiants du programme Star se classaient en moyenne dans les 39,56 % premiers de l'université ; sur les 28 lauréats du prix d'excellence académique, 12 étaient issus de ce programme. Sur la période allant des années scolaires 99 à 103, les étudiants du programme Star se classaient en moyenne dans les 44,53 % premiers, ceux admis par dossier dans les 47,93 % premiers, et ceux admis par examen dans les 54,38 % premiers[^15].
 
-- **Cours privés axés sur l'apprentissage** : Mathématiques, anglais, physique et chimie traditionnels
-- **Cours privés artistiques** : Musique, art, danse, programmation
-- **Cours privés basés sur les dossiers** : spécialisés dans le conseil pour la création de dossiers de candidature, techniques d'entretien
-- **Cours privés axés sur les compétences** : se présentant comme développant les « compétences du Curriculum 108 »
+En 2011, le ministère de l'Éducation a étendu ce système à l'échelle nationale sous le nom de « Recommandation Star » (_Fanxing tuijian_), en assouplissant la limite : chaque lycée pouvait désormais recommander jusqu'à deux étudiants par groupe disciplinaire pour une même université[^12]. Cependant, une phrase avait disparu des objectifs initiaux : si la version de l'époque de Tsing Hua mentionnait le soutien aux plus défavorisés et l'équilibre régional, la version nationale ne conservait que l'homogénéisation des lycées et l'équilibre régional, car ceux qui obtenaient la recommandation restaient les meilleurs élèves de chaque établissement[^12].
 
-Zhang Hao-ran, secrétaire général de l'Association des Cours Privées de Taipei, a observé que beaucoup de cours privés suivent désormais une approche « tout-en-un », allant même jusqu'au soutien scolaire pour le collège et le lycée, en plus des cours, ils s'occupent du quotidien des enfants[^2]. Le travail des cours privés est passé de l'enseignement des examens au soin quotidien des enfants.
+## 92 lycées supplémentaires ont désormais des élèves sur le campus de NTU
 
-## Lumière et ombre des résultats PISA : excellents scores mais un écart plus grand que les autres
+Les chiffres de Lo Ming-ching commencent par là. Entre 2007 et 2010, les cinq lycées les plus représentés comptaient pour 43,3 % des étudiants de l'Université Nationale de Taiwan (NTU). Entre 2011 et 2014, ce chiffre est tombé à 39,7 %. Le nombre de lycées dont les diplômés intègrent la NTU a d'abord augmenté pour atteindre 206, puis, avec la mise en place du programme _Star Program_ (recommandation par étoiles), il a bondi de 92 établissements pour atteindre 298. La thèse qualifie cela de « preuve concrète de la diversification des sources d'étudiants » [^12].
 
-Sur la scène internationale, les étudiants taïwanais ont effectivement montré d'excellentes performances. Les résultats PISA de 2022 montraient que Taïwan était classé 3e en mathématiques avec 547 points, 4e en sciences avec 537 points et 5e en lecture avec 515 points, tous bien au-dessus de la moyenne de l'OCDE[^5]. Dans le cycle le plus récent de 2025, Taïwan a obtenu 546 points en mathématiques, 508 en lecture et 540 en sciences, sans changement statistiquement significatif par rapport à 2022[^6].
+```tw-line
+Après le lancement du Star Program, la part des cinq premiers lycées à la NTU a commencé à chuter de manière significative (%)
+Année d'admission | Part des cinq premiers lycées
+2001–03 | 46,6
+2004–06 | 46,0
+2007–10 | 43,3
+2011–14 | 39,7
+Source : Lo Ming-ching (2018), Tableau 10
+```
 
-Le ministère de l'Éducation a souligné que la performance moyenne des étudiants issus des milieux socio-économiques les plus défavorisés était comparable à la moyenne de l'OCDE, et que l'écart en mathématiques expliqué par le statut socio-économique est passé de 17,9 % en 2012 à 15,7 %, grâce aux programmes d'aide à l'apprentissage et aux plateformes d'enseignement numérique[^7]. Le rapport national de l'OCDE a cependant rappelé une autre réalité : les étudiants des quartiles socio-économiques les plus favorisés et les moins favorisés avaient un écart de 119 points en mathématiques, supérieur au déficit moyen de 93 points de l'OCDE, et cet écart ne s'est pas réduit entre 2012 et 2022[^8].
+Durant la même période, les profils des étudiants admis via les trois voies d'admission étaient très différents. Parmi les étudiants admis à la NTU par le système de répartition par examen, 53,3 % résidaient dans les municipalités de Taipei et de New Taipei à l'époque ; pour l'admission sur dossier (application), ce chiffre était de 48,9 %, tandis qu'il n'était que de 33,7 % pour le _Star Program_. Si l'on considère le revenu moyen selon le lieu de résidence, les étudiants provenant de la moitié inférieure des zones urbaines et rurales représentaient 11,56 % des étudiants du _Star Program_, 5,05 % de ceux admis par examen et 4,33 % de ceux admis sur dossier [^12].
 
-Une autre affirmation courante est que « les étudiants taïwanais ont de bons résultats mais ne sont pas heureux ». Le questionnaire PISA 2022 n'a pas montré cela : 87 % des étudiants taïwanais se sentaient appartenir à leur école (contre 75 % en moyenne dans l'OCDE), et le taux d'insatisfaction avec la vie était de 15 %, inférieur aux 19 % de 2018 et à la moyenne de l'OCDE de 18 %[^8]. Le manque plus net se situe au niveau de la motivation à apprendre : dans le cycle de 2025, seulement 58,6 % des étudiants taïwanais disaient aimer apprendre de nouvelles choses à l'école, contre 68,8 % en moyenne dans l'OCDE[^6].
+```tw-bars
+Pour une admission à la NTU, l'examen est très concentré à Taipei, tandis que le Star Program est plus dispersé (Part des étudiants de Taipei et New Taipei %, 2011–2014)
+Répartition par examen | 53,30
+Demande individuelle | 48,91
+*Star Program | 33,71
+Source : Lo Ming-ching (2018), Tableau 14
+```
 
-Ceci présente un autre défi pour l'éducation taïwanaise : comment faire en sorte que les étudiants aient envie d'apprendre tout en maintenant la performance ?
+Beaucoup pensent intuitivement que l'examen est le système le plus équitable pour les enfants issus de milieux modestes, mais les chiffres apportent une réponse plus complexe. Ji Hung-wei, responsable de l'orientation au lycée de filles de Hualien, a confié à 《風傳媒》 son avis sur cette étape des examens : « C'est du capital accumulé. » De nombreux élèves ne suivent pas de cours particuliers à l'école ; certains disent que le salaire mensuel d'une mère suffit à peine à payer un seul cours [^16].
 
-## La réalité double de l'éducation technique et professionnelle
+Cependant, la baisse de la part des étudiants de Taipei et New Taipei à la NTU, passant de 57,24 % à 49,97 %, s'explique en partie par l'augmentation du nombre d'étudiants venant de Taoyuan, et cette diminution avait déjà commencé avant le _Star Program_. La probabilité pour un jeune de 18 ans résidant à Taipei de devenir étudiant à la NTU est de 3,39 %, contre 3,41 % il y a dix ans, soit une quasi-stagnation ; en revanche, dans le comté de Taitung, elle est passée de 0,16 % à 0,26 % [^12]. Bien que les portes se soient légèrement plus ouvertes, l'écart entre les lignes de départ persiste.
 
-Le système d'éducation technique et professionnelle à Taïwan est très complet, allant des collèges techniques aux universités technologiques. Cependant, le nombre d'étudiants choisissant cette voie diminue : parmi les diplômés du secondaire et de la formation professionnelle de l'année scolaire 111, les groupes techniques représentaient 46,4 %, contre 53,9 % il y a quatre ans[^9]. Taïwan s'est distinguée lors des compétitions internationales de compétences (WorldSkills Competition) : en 2022, elle a remporté 6 médailles d'or, 13 d'argent et 6 de bronze dans une compétition spéciale organisée dans 15 pays, se classant 3e sur les 57 pays participants ; lors du concours de Lyon en 2024, 58 participants ont ramené 2 médailles d'or, 3 d'argent, 10 de bronze et 28 prix[^10].
+## Dans les lycées ruraux, il y a aussi des enfants issus de milieux aisés
 
-> **✦** La caractéristique de l'éducation technique à Taïwan est le « faire par l'apprentissage » (_zuò zhōng xué_) et la « coopération industrie-université » : les étudiants participent non seulement aux cours théoriques, mais aussi aux stages, aux projets spéciaux et aux examens de compétences. De nombreuses universités technologiques ont également établi des partenariats avec le secteur industriel.
+Yeh Kao-hua, du département de sociologie de l'Université National Sun Yat-sen, soulève une question concernant ces recherches : les données utilisées se basent sur le lieu d'enregistrement du domicile des étudiants, mais personne ne demande quel est le métier de leurs parents. Habiter dans un comté pauvre ne signifie pas nécessairement être pauvre ; le nombre de ménages à faibles revenus dans la ville de Taipei est supérieur à celui des six comtés de Nantou, Yunlin, Chiayi, Taitung, Hualien et Penghu réunis[^17].
 
-Cependant, l'éducation technique fait face à un défi dans la perception sociale. L'idée que « tout est inférieur sauf les études » (_wàn bān jiē xià pǐn, wéi yǒu dúshū gāo_) est profondément enracinée, et l'éducation technique est souvent considérée comme une « option secondaire » par rapport à l'enseignement académique. Le gouvernement promeut la politique de « réinvention professionnelle », tentant de corriger ce stéréotype, mais le changement des valeurs sociales prend du temps.
+En mai 2016, Yeh Kao-hua a chargé 36 étudiants d'agir comme enquêteurs pour mener des entretiens en face à face avec 341 étudiants de troisième année de l'Université National Sun Yat-sen. Les résultats sont ambivalents. Ceux qui tirent le plus grand avantage des deux voies que sont le programme _Star Program_ (admission par recommandation d'excellence) et l'admission sur dossier sont les enfants de familles à statut socio-économique élevé vivant en zone rurale, car la compétition académique y est moins forte dans les lycées, ce qui permet aux enfants issus de milieux aisés d'intégrer plus facilement le haut du classement de l'établissement. En revanche, dans les zones urbaines, le _Star Program_ offre effectivement plus d'opportunités aux familles à faible statut socio-économique[^17].
 
-## La formation des enseignants : derrière la course pour devenir enseignant
+Dans cette même enquête, 61,6 % des étudiants admis via la procédure sur dossier proviennent de familles où l'un des parents occupe un poste de cadre ou une profession libérale ; pour ceux admis par voie d'examen, ce taux est de 56,4 %. Pourtant, au sein de la population du même âge, ces familles ne représentent qu'environ 18,7 %[^17]. Yeh Kao-hua rappelle que les conclusions de l'Université National Sun Yat-sen ne peuvent être généralisées à toutes les universités et soutient que chaque établissement devrait mener ses propres enquêtes et en rendre les résultats publics[^17].
 
-Le statut social des enseignants à Taïwan est élevé et leur salaire est stable, ce qui en fait une profession recherchée par de nombreux jeunes depuis de nombreuses années. En 2024 (année scolaire 113), 10 377 personnes se sont inscrites au concours de qualification d'enseignant, et parmi les 9 620 personnes qualifiées et présentes à l'examen, 5 022 ont réussi, un taux de réussite de 52,2 %, près de la moitié n'ayant pas réussi[^11].
+> **⚠️ Points de controverse**
+>
+> Parmi les critiques du _Star Program_, on compte de nombreux professeurs d'université. Su Wen-yu, de l'Université Nationale Cheng Kung, qui a participé aux premières discussions, a souligné que certains élèves transfèrent leur dossier d'un lycée de haut rang vers un lycée de rang inférieur afin de faire remonter le classement de leur établissement d'origine[^18]. Yuan Hsiao-wei, ancien directeur du département de foresterie de l'Université Nationale de Taiwan, affirme que certaines écoles utilisent le _Star Program_ comme une stratégie pour grimper dans les classements, et qu'il arrive fréquemment que des étudiants, une fois admis, ne parviennent pas à suivre le rythme ou ne trouvent pas leurs intérêts en adéquation avec la formation[^19].
 
-Ce niveau de concurrence reflète l'estime que la société taïwanaise porte au métier d'enseignant, mais il révèle également des problèmes structurels : le déclin démographique réduit les besoins en enseignants, la réforme éducative augmente la charge de travail, et les attentes des parents augmentent la pression professionnelle.
+Les départements les plus prisés permettent de mieux visualiser les limites de cette règle. Une étude comparant le nombre d'admissions en médecine la première année du _Star Program_ par rapport à l'année précédente a identifié 25 lycées bénéficiaires ; parmi eux, 16 sont des écoles privées aux ressources limitées, tandis que les établissements situés dans des régions défavorisées n'ont pas bénéficié du programme[^20].
 
-Après avoir réussi l'examen professionnel, il y a encore le processus de sélection des enseignants ; beaucoup d'étudiants formés doivent passer plusieurs années à jongler entre les cours suppléants, les stages et les examens avant de s'établir sur le terrain éducatif.
+Les critères d'admission laissent également des places vacantes. Lors de la publication des résultats du _Star Program_ en 2026, 14 401 personnes ont été admises dans les sept premiers groupes disciplinaires, mais il reste encore 922 places vacantes, le chiffre le plus bas depuis quatre ans[^21]. Un éditorial du _Taipei Times_ a spécifiquement mentionné que le département de génie informatique de l'Université Nationale Tsing Hua exige des résultats « top » dans trois matières et « excellent » dans une autre ; un tel seuil laisse 37 places non pourvues dans les universités d'élite[^22]. Kuo Hung-chi, qui était alors doyen de l'Université Nationale de Taiwan, avait formulé une position nuancée : « Le _Star Program_ a une signification positive, mais on ne peut pas le considérer comme l'unique solution[^19]. »
 
-## La double épée de la participation parentale
+## Les centres de soutien scolaire où les gens font la queue dès 22 heures la veille
 
-La participation des parents taïwanais à l'éducation est rare au niveau mondial, allant des réunions de parents aux bénévoles éducatifs, en passant par l'éducation parentale et l'accompagnement scolaire. Mais cette « attention élevée » peut aussi se transformer en « ingérence excessive ».
+Au début de l'été 2014, la première session de l'examen d'entrée au collège (_huikao_) sous le régime des douze années d'éducation obligatoire venait de s'achever. Un parent, souhaitant inscrire son enfant à un cours intensif pour intégrer un lycée prestigieux, s'est présenté à cinq heures du matin pour prendre un ticket ; la foule était déjà immense. Un grand-père en tête de file a confié être arrivé dès vingt-deux heures la veille. Ce parent a déclaré à 《今周刊》 : « La plus grande contribution des douze années d'éducation obligatoire est d'avoir fait gonfler le gâteau des centres de soutien scolaire[^23]. »
 
-Le choix éducatif est le sujet qui préoccupe le plus les parents taïwanais. Le système de zone scolaire fait grimper les prix immobiliers autour des écoles prestigieuses, les écoles privées offrent une éducation différenciée, et l'éducation expérimentale répond aux besoins individuels — chaque choix reflète l'anxiété des parents à rechercher une éducation de qualité.
+Parmi les près de 270 000 candidats de cette promotion, Hsu Jen-yu, un élève de troisième à Taipei, se souvient avoir été ravi lorsqu'il a entendu parler du nouveau système, pensant qu'il n'y aurait plus d'examens. Cependant, à mesure que les règles tombaient une à une — comparaison des activités extra-scolaires, des certificats, puis finalement de la rédaction —, ses camarades ont commencé à écrire trois rédactions par semaine pour les faire corriger par leurs professeurs. Même le choix des vœux est devenu « une guerre psychologique ; on a l'impression que si l'on se trompe de lycée, notre vie est finie[^23] ».
 
-Mais le choix éducatif exacerbe aussi les inégalités éducatives. Les familles aisées peuvent choisir des écoles privées ou déménager dans des zones scolaires prestigieuses, tandis que les familles défavorisées ne peuvent faire qu'avec les ressources existantes. Comment garantir la liberté de choix tout en assurant l'équité éducative est un problème éternel pour les décideurs politiques.
+![Deux spécimens côte à côte de bulletins de résultats de l'examen de base du collège (jichi) : à gauche, les scores et le total pour le chinois, les mathématiques, l'anglais, les sciences sociales, les sciences naturelles et la rédaction ; à droite, les notes d'attention et les enregistrements des réponses par question](/article-images/lifestyle/edu-bctest-transcript-2010.webp)
+_Spécimen de bulletin de résultats de l'examen de base du collège (jichi) de 2010, où le score total et le percentile figurent sur la même feuille. À partir de 2014, l'examen d'entrée au collège (huikao) utilise des niveaux de performance. Photo : Lin Yung-chih. [CC BY-SA 3.0 TW via Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Basic_Competence_Test_for_Junior_High_School_Students_transcripts_20100603b.jpg)._
 
-## Les leçons du numérique à la COVID
+Le visage du [soutien scolaire](/fr/society/taiwan-cram-school-culture) a en réalité changé. En 1981, les secteurs de la rue Nanyang et de Roosevelt à Taipei comptaient 48 classes de préparation aux examens d'entrée à l'université pour les redoublants, regroupant plus de 100 000 étudiants ; en 2023, il n'en reste que trois, pour environ 2 500 personnes[^24]. À l'inverse, un autre type de centre de soutien est en pleine expansion : cinq ans après la mise en œuvre du programme scolaire 108, le nombre de centres de soutien académique à Taïwan a augmenté de 960 établissements. Chang Hao-ran, secrétaire général de l'Association des enseignants de Taipei, explique que de nombreux centres proposent désormais un service complet, « allant même jusqu'à la garde périscolaire pour les collégiens et les lycéens »[^25].
 
-Pendant la pandémie de COVID-19, la capacité d'enseignement en ligne de Taïwan a attiré l'attention internationale. Le ministère de l'Éducation avait investi massivement dans la construction d'un environnement d'apprentissage numérique, chaque école disposant d'une salle informatique et d'un réseau sans fil, des infrastructures qui ont joué un rôle clé pendant la pandémie.
+Le programme 108 visait initialement à intégrer le processus d'apprentissage des trois années de lycée dans l'évaluation. En 2022, la première promotion ayant suivi ce nouveau programme a postulé à l'université en soumettant pour la première fois un « dossier de parcours d'apprentissage » (_xuexi licheng dang'an_). Dans un questionnaire adressé au département de sociologie de l'Université Nationale de Taiwan (NTU), 92 % des professeurs universitaires ont affirmé qu'ils accordaient de l'importance aux résultats de l'apprentissage durant l'examen des dossiers[^26]. Le lancement de ce dossier ne s'est pas fait sans heurts. En septembre de l'année précédente, une erreur de configuration du système responsable, combinée à une absence de sauvegarde, avait entraîné la perte de 25 210 dossiers appartenant à 81 écoles et 7 854 élèves ; le Conseil de l'Inspection a dû intervenir pour corriger le ministère de l'Éducation[^27].
 
-Le nouveau curriculum de 2019 a inclus « la technologie » comme matière obligatoire au secondaire, transformant l'éducation en programmation du codage visuel (Scratch) à la programmation textuelle Python pour développer la pensée computationnelle. L'éducation par IA est également devenue un point clé ; le ministère de l'Éducation subventionne les écoles primaires et secondaires pour offrir des cours liés à l'intelligence artificielle, promouvant ainsi l'enracinement de l'IA dans l'enseignement.
+Deux ans plus tard, interrogés à nouveau, 78 % des étudiants affirmaient que le temps consacré à la préparation des examens restait supérieur au temps passé sur leurs acquis d'apprentissage[^28]. Les enquêtes de l'Alliance pour la protection des droits de l'enfant montrent également une fatigue croissante : la proportion de collégiens souffrant de « fatigue d'apprentissage sévère » est passée de 15,3 % en 2011 à 19,2 % selon les données publiées en 2026[^29].
 
-Mais l'apprentissage numérique a également révélé la fracture numérique : les étudiants des zones rurales manquent d'équipement, les familles défavorisées n'ont pas de connexion Internet stable, et l'écart entre ville et campagne risque de s'élargir à l'ère numérique.
+Le nom de l'examen a changé, mais les parents font face au même dilemme. Hsiao Tung-yuan, président de la Fédération des associations de parents d'élèves, souligne que malgré les multiples réformes du système d'examen, le mythe de la course vers les écoles « d'élite » persiste[^30]. Lin Ming-yu, alors vice-ministre de l'Éducation, déclarait également lors du trentième anniversaire de la réforme de l'éducation que tant qu'il existera des lycées prestigieux, la pression scolaire sera difficile à réduire[^31].
 
-## L'éducation expérimentale : une alternative
+## Les scores en sciences sont les 4e meilleurs au monde, mais moins de 60 % aiment apprendre de nouvelles choses
 
-L'éducation expérimentale à Taïwan se développe florissante : en année scolaire 112 (2023), 132 écoles ayant approuvé des projets d'éducation expérimentale, avec 11 360 étudiants non scolaires (auto-apprentissage) et près de 26 000 étudiants participant à l'éducation expérimentale au total, ce qui représente une augmentation de plus de 10 000 personnes par rapport au déclin démographique[^9]. L'éducation Waldorf, Montessori et les groupes d'auto-apprentissage offrent des choix diversifiés en dehors de l'enseignement traditionnel.
+Si l'on compare à l'échelle internationale, le bulletin des résultats du PISA 2025 publié en septembre 2026 est très impressionnant : les élèves taïwanais de quinze ans ont obtenu 540 points en sciences et 546 points en mathématiques, se classant tous deux au quatrième rang mondial. En lecture, ils ont obtenu 508 points, se classant troisième, ce qui constitue leur meilleur classement historique[^32]. Par ailleurs, 32 % des élèves ont atteint les deux niveaux supérieurs en mathématiques, contre une moyenne de l'OCDE de 8 %[^33].
 
-Mais l'éducation expérimentale fait face à des défis : qualité inégale, manque de formation du personnel enseignant, difficultés de transition vers l'enseignement supérieur. Le gouvernement a établi un mécanisme normatif avec le « Règlement sur l'éducation expérimentale » pour garantir la qualité, mais trouver un équilibre entre innovation et qualité reste un défi constant.
+Derrière ces belles moyennes, on note que 17,9 % des élèves n'ont pas atteint le niveau de base en lecture, un chiffre légèrement supérieur aux 15,8 % enregistrés en 2022[^34]. L'influence du milieu familial persiste également : l'écart de score moyen en sciences entre les étudiants issus des milieux socio-économiques les plus favorisés et ceux des milieux les plus défavorisés est de 91 points (chaque groupe représentant un quart des effectifs), ce qui est proche de la moyenne de l'OCDE qui est de 85 points. Cet écart est resté globalement inchangé entre 2015 et 2025[^33].
 
-## L'apprentissage tout au long de la vie et l'éducation des adultes
+Les autres colonnes de données procurent un sentiment différent :
 
-L'esprit d'apprentissage continu est répandu à Taïwan ; les universités communautaires, les universités seniors (_Le-ling_), la formation professionnelle et les cours en ligne permettent aux gens d'apprendre et de grandir continuellement. Près de 90 universités communautaires dans tout le pays accueillent des centaines de milliers d'étudiants chaque année, offrant des cours allant des connaissances académiques aux compétences de vie pour répondre à différents besoins d'apprentissage.
+```tw-stat
+58,6 % | Aiment apprendre de nouvelles choses à l'école | Moyenne OCDE 68,8 %
+62,6 % | Pensent que leurs camarades les apprécient | Moyenne OCDE 83,1 %
+11 %   | Victimes de harcèlement plusieurs fois par mois | Parmi les taux les plus bas des pays participants
+Source : OECD Education GPS, PISA 2025
+```
 
-Les plateformes d'apprentissage numérique se développent rapidement. La demande de cours en ligne a explosé pendant la pandémie, stimulant l'industrie de l'apprentissage numérique. Les plateformes éducatives taïwanaises comme Hahow et PressPlay Academy offrent divers contenus d'apprentissage, transformant le slogan « apprendre jusqu'à la vieillesse » en réalité.
+Ces enfants attribuent une note de 6,72 à leur propre vie, ce qui les place au 74e rang sur les 83 pays et économies disposant de données. Dans le même rapport, la proportion d'élèves taïwanais victimes de harcèlement est l'une des plus faibles[^35]. Les résultats scolaires sont excellents et le harcèlement en milieu scolaire est limité, mais 40 % des élèves ne disent pas aimer apprendre de nouvelles choses sur place. Ce point précis ne peut être mesuré par un questionnaire d'examen, et changer simplement de type de test ne suffira probablement pas à résoudre le problème.
 
-## De l'enfer des examens uniques au labyrinthe du multivers : qu'avons-nous appris ?
+## Gagner du temps grâce à Sanxia
 
-Revenons à la question posée au début de l'article : pourquoi Taïwan a passé 30 ans à réformer son enseignement, les classes de rattrapage ont disparu, mais les cours privés non ?
+Ma Yi-man n'a mis que trois ans et demi pour valider 140 crédits à l'Université nationale Tsing Hua, entamant directement son master au second semestre de sa quatrième année. Au premier semestre de sa quatrième année, Ma Yi-man et cinq camarades de classe se sont envolés pour la Nouvelle-Orléans, aux États-Unis, pour participer à une compétition d'informatique en grappes (_cluster computing_). Après avoir affronté des étudiants du monde entier pendant 46,5 heures, ils ont remporté le championnat. Le jour de la cérémonie de remise des diplômes, en juin 2011, Ma Yi-man s'est rendue au laboratoire comme d'habitude[^1].
 
-La réponse est que nous avons sous-estimé la complexité de la définition de « l'équité ». L'équité de l'ère des examens uniques était l'« égalité des chances » — tout le monde passait le même examen. L'équité de l'ère du multivers est le « développement adapté » — donner à chaque talent une chance. Mais dans la pratique, le multivers a pu élargir les inégalités de classe : les familles riches peuvent investir plus de ressources pour préparer tous les canaux, tandis que les familles pauvres ne peuvent faire que des efforts basés sur les scores.
+Un autre lauréat du prix d'excellence de la même promotion, Li Chih-hsuan, est originaire de Guoxing, dans le comté de Nantou. Ses parents, agriculteurs, lui avaient conseillé d'étudier au lycée Wuyu, proche de chez lui. Il s'agissait alors d'un établissement nouvellement créé, dont le professeur principal, ancien doctorant en mathématiques de l'Université nationale de Taiwan, les a accompagnés pendant trois ans. Li Chih-hsuan a déclaré plus tard : « Avec le recul, choisir Wuyu à l'époque m'a permis de découvrir le plaisir des mathématiques[^1]. »
 
-Du contingent de 100 000 étudiants en rattrapage à Nanping aux 2 500 en 2023, puis aux 960 cours privés supplémentaires après l'introduction du nouveau curriculum, ce cycle nous enseigne que la réforme éducative n'est pas seulement un problème de conception systémique, mais un défi fondamental des valeurs sociales. Tant que le mythe des « bonnes universités » et des « départements populaires » existe, tant que la société maintient une définition étroite du succès, tout système éducatif risque de devenir une nouvelle « scène de compétition ».
+L'Université Tsing Hua a ultérieurement dénombré 3 948 étudiants ayant emprunté la voie du programme _Star Program_[^14]. Les règles continuent d'évoluer ; chaque année, dans les brochures d'admission, le fait qu'un département exige des notes maximales dans certaines matières est un choix laissé à la discrétion de l'université, qui peut en décider autrement l'année suivante.
 
-> **✦** « La véritable équité éducative n'est peut-être pas de donner à chaque enfant le même point de départ, mais de permettre à chaque enfant de trouver sa propre piste — même si cette piste mène à une destination différente des autres. »
+Chaque été, les familles des élèves de troisième année de collège déploient une nouvelle liste de vœux d'orientation. La question que ce chauffeur de taxi avait posée à l'époque est toujours aussi pertinente aujourd'hui : dans quelle école l'enfant pourra-t-il consacrer toute son énergie aux études et en passer le moins possible sur la route ?
 
-L'expérience éducative de Taïwan continue. Chaque réforme est une dialectique sociale, et chaque génération d'étudiants est participante à cette expérience. Nous cherchons toujours ce système éducatif qui concilie l'équité, l'efficacité et le bonheur — si un tel système existe réellement.
+## Lectures complémentaires
+
+- [Examen d'entrée au collège (CAP)](/fr/society/cap-exam-taiwan) : trois niveaux de performance, une rédaction ; comment fonctionne cet examen national à l'ère des admissions sans examen.
+- [Examen de l'enseignement secondaire supérieur (GSAT)](/fr/society/gsat-taiwan) : trois jours en janvier, comment les notes de six matières deviennent un ticket d'entrée pour postuler à l'université.
+- [La culture des écoles de soutien à Taïwan](/fr/society/taiwan-cram-school-culture) : de la rue Nanyang aux classes de garde après l'école au coin de la rue, une autre forme de scolarité après les cours.
+- [Enseignement technique et professionnel](/fr/society/technical-and-vocational-education) : la voie empruntée par près de la moitié des diplômés des lycées et centres professionnels.
+- [Pauvreté éducative](/fr/society/learning-poverty-in-taiwan) : sous la moyenne des scores, ce groupe d'enfants qui n'arrive pas à suivre le rythme.
 
 ## Références
 
-[^1]: [Diminution de 40 fois des étudiants en rattrapage sur les 40 ans : Nanping, la rue des cours privés, n'est plus ce qu'elle était](https://news.pts.org.tw/article/666505) — CCTV News, 2023-11-13 ; Estimation de l'Association des Cours Privées : 48 classes à Nanping et Roosevelt en 1981 avec plus de 100 000 personnes, contre 3 avec environ 2 500 aujourd'hui, suite aux entretiens avec Zhang Hao-ran et les maîtres privés.
+## Sources des images
 
-[^2]: [Augmentation de 960 cours privés après cinq ans du nouveau curriculum : Ministère de l'Éducation : les parents se soucient davantage en raison du déclin démographique](https://news.pts.org.tw/article/718934) — CCTV News, 2024-10-11 ; Fermeture de près de 2 600 pendant la pandémie, augmentation de 293 à l'échelle nationale après le nouveau curriculum, et 960 dans les domaines littéraire et scientifique, suite aux entretiens avec Hu Yu-shan et Zhang Hao-ran.
+Cet article utilise 3 images sous licence domaine public ou Creative Commons, toutes stockées dans `public/article-images/lifestyle/` :
 
-[^3]: [La lutte des examens uniques — impossible de savoir si elle doit être brisée ou non](https://www.taiwan-panorama.com/Articles/Details?Guid=adb5c601-15e9-44b8-b55a-f0eb892a995d&CatId=11) — Taiwan Guanghua Magazine, décembre 1996 ; Critique des examens uniques citée dans le premier rapport consultatif du Comité de réforme éducative du Conseil exécutif.
+- [Geography Class in the Affiliated High School of Taiwan Provincial Normal School](https://commons.wikimedia.org/wiki/File:Geography_Class_in_the_Affiliated_High_School_of_Taiwan_Provincial_Normal_School.jpg) — Photo : 國立臺灣師範大學附屬高級中學校友會, 1950–1951, domaine public
+- [Taipei Municipal Jianguo High School main entrance 20130129a](https://commons.wikimedia.org/wiki/File:Taipei_Municipal_Jianguo_High_School_main_entrance_20130129a.jpg) — Photo : Jiang Ming-hsiung, 2013-01-29, CC0
+- [Basic Competence Test for Junior High School Students transcripts 20100603b](https://commons.wikimedia.org/wiki/File:Basic_Competence_Test_for_Junior_High_School_Students_transcripts_20100603b.jpg) — Photo : Lin Yung-chih, 2010-07-31, CC BY-SA 3.0 TW
 
-[^4]: [Avantage démographique du cercle résidentiel Keelung-Taipei-Taoyuan : qui en bénéficie ? La croissance nette de Tamsui atteint 3,6 %](https://money.udn.com/money/story/5621/9259908) — Economic Daily, 2026-01-12 ; Population totale du district de Tamsui en décembre 2025 est de 208 000.
+[^1]: [Les enfants des zones rurales brillent grâce au programme « Starry Sky »](https://www.cw.com.tw/article/5013208) — Magazine Common Wealth, numéro 474, 14-06-2011, par Wang Shih-chi et Ma Yi-man ; le parcours de Li Zhi-xuan, qui a obtenu un score de 270, a modifié ses vœux pour étudier au lycée Mingde à Sanxia, a validé 140 crédits en trois ans et demi et a participé à une compétition à La Nouvelle-Orléans, avec des citations sur son choix du lycée Wuyue à Nantou.
 
-[^5]: [Résultats PISA : la moyenne des pays de l'OCDE recule, notre pays connaît une croissance inverse](https://udn.com/news/story/6885/7620400) — United News Network, 2023-12-05 ; Taïwan classé 3e en mathématiques, 5e en lecture et 4e en sciences par rapport à la moyenne de l'OCDE.
+[^2]: [Education in Taiwan 2026–2027](https://stats.moe.gov.tw/files/ebook/Education_in_Taiwan/2026-2027_Education_in_Taiwan.pdf) — Aperçu de l'éducation en version anglaise par le Ministère de l'Éducation ; l'enseignement obligatoire de neuf ans est mis en œuvre depuis l'année scolaire 1968. Pour l'année scolaire 2025, on compte 1 165 258 élèves à l'école primaire, 605 348 au collège, 532 256 au lycée et 505 établissements d'enseignement secondaire supérieur.
 
-[^6]: [Education GPS — Chinese Taipei : performance des étudiants (PISA 2025)](https://gpseducation.oecd.org/CountryProfile?primaryCountry=TWN&treshold=10&topic=PI) — OCDE ; En 2025, 546 points en mathématiques, 508 en lecture et 540 en sciences, sans changement significatif par rapport à 2022 ; 58,6 % des étudiants aiment apprendre de nouvelles choses à l'école (contre 68,8 % en moyenne dans l'OCDE).
+[^3]: [Loi sur l'enseignement secondaire supérieur](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=H0060043) — Base de données législatives nationale ; l'article 2 définit les douze années d'éducation de base nationale et stipule que « l'admission volontaire » et « l'admission sans examen » sont prédominantes, tandis que l'article 5 énumère quatre types de lycées : général, technique, polyvalent et spécialisé.
 
-[^7]: [Présentation des résultats PISA 2022 de Taïwan](https://www.1111.com.tw/news/jobns/154156) — Reçu du communiqué de presse du ministère de l'Éducation par 1111 Industry News, 2023-12-07 ; L'explication socio-économique est passée de 17,9 % à 15,7 %, et la performance moyenne des étudiants les plus défavorisés est comparable à celle de l'OCDE.
+[^4]: [Aperçu de la formation professionnelle, de l'éducation dans les zones reculées, de l'éducation expérimentale et du taux de scolarisation pour l'année scolaire 112](https://stats.moe.gov.tw/files/analysis/113professional.pdf) — Bureau des statistiques du Ministère de l'Éducation ; les diplômés de l'enseignement secondaire supérieur de la filière technique et professionnelle représentaient 46,4 % lors de l'année scolaire 111, contre 53,9 % lors de l'année scolaire 107.
 
-[^8]: [Résultats PISA 2022 (Volume I et II) — Notes pays : Chinese Taipei](https://www.oecd.org/en/publications/pisa-2022-results-volume-i-and-ii-country-notes_ed6fbcc5-en/chinese-taipei_ebda1f30-en.html) — OCDE ; Écart en mathématiques entre les 25 % socio-économiques les plus favorisés et les moins favorisés est de 119 points (contre 93 points en moyenne à l'OCDE), 87 % des étudiants ont un sentiment d'appartenance scolaire, 15 % sont insatisfaits de leur vie (contre 18 % en moyenne dans l'OCDE).
+[^5]: [Résultats de l'examen d'entrée au collège publiés ; le centre d'évaluation psychométrique a publié les données statistiques ce matin](https://money.udn.com/money/story/7307/9547205) — Article de la CNA, publié dans l'Economic Daily le 05-06-2026 ; l'examen de l'année 115 s'est tenu les 16 et 17 mai, concernant l'admission de 182 000 candidats, suivi par l'admission sans examen dans 15 zones scolaires.
 
-[^9]: [Aperçu de la formation professionnelle pour l'année scolaire 112, éducation rurale et taux d'inscription à l'éducation expérimentale](https://stats.moe.gov.tw/files/analysis/113professional.pdf) — Bureau des statistiques du ministère de l'Éducation ; Les groupes techniques représentaient 46,4 % des diplômés du secondaire et de la formation professionnelle de l'année scolaire 111 (53,9 % en année scolaire 107), 132 écoles expérimentales et 11 360 étudiants non scolaires en année scolaire 112.
+[^6]: [Méthodes d'admission diversifiée pour les établissements d'enseignement secondaire supérieur](https://edu.law.moe.gov.tw/LawContent.aspx?id=GL001163) — Système réglementaire du Ministère de l'Éducation ; l'article 6 stipule qu'en cas de dépassement des capacités, l'admission se fait par classement, le poids de l'examen d'entrée ne pouvant excéder un tiers du score total, et les résultats scolaires en langues, mathématiques, sciences sociales et sciences naturelles ne peuvent être pris en compte.
 
-[^10]: [Chinese Taipei remporte 2 médailles d'or, 3 d'argent et 10 de bronze lors des compétitions mondiales de compétences 2024](https://wsc.wda.gov.tw/News_Content.aspx?n=30258915F57EB2DC&sms=3E86285D7FF55C61&s=958C7DDCCA35FB73) — Site Web du WorldSkills Competition de l'Agence de développement des ressources humaines ; 6 or, 13 argent, 6 bronze en compétition spéciale en 2022 (3e sur 57 pays), et 2 or, 3 argent, 10 bronze et 28 prix à Lyon en 2024.
+[^7]: [Publication du nombre réel de places pour l'admission sans examen au lycée ; les écoles publiques représentent 60 %](https://www.cna.com.tw/news/ahel/202606180182.aspx) — CNA, 18-06-2026 ; pour l'année scolaire 115, le nombre réel de places d'admission sans examen dans 15 zones scolaires est de 153 595, contre 157 504 l'année précédente.
 
-[^11]: [Taux de réussite du concours de qualification d'enseignant pour l'année scolaire 113 : 52 %, 5 022 personnes obtiennent un billet de stage](https://flipedu.parenting.com.tw/article/009426) — Renversement Éducation Parentale, 29-07-2024 ; Selon le ministère de l'Éducation (Direction de la formation des enseignants et de l'éducation artistique), 10 377 inscriptions, 9 620 personnes qualifiées et présentes à l'examen, 5 022 réussis, un taux de réussite de 52,2 %.
+[^8]: [Exonération totale des frais de scolarité pour les lycées et centres professionnels ; la jeunesse demande une surveillance stricte des frais supplémentaires dans les écoles privées](https://www.cna.com.tw/news/ahel/202306290231.aspx) — CNA, 29-06-2023 ; le Conseil exécutif a approuvé l'exonération totale des frais de scolarité pour les lycées et centres professionnels à partir de février 2024, supprimant la clause de richesse basée sur un revenu familial annuel de NT$1,48 million.
+
+[^9]: [C'est la rentrée ! Subventions de 35 000 NT$ pour les frais universitaires privés et mise en place de l'exonération des frais de scolarité au lycée ; FAQ sur les demandes](https://www.nownews.com/news/6364839) — NOWnews, février 2024 ; explique que le nouveau système exonère uniquement les frais de scolarité, les frais divers et autres coûts de scolarité restant à la charge de l'élève, et que cela ne s'applique pas aux étudiants redoublants ni aux étudiants admis uniquement dans des écoles privées.
+
+[^10]: [Communiqué de presse sur l'annonce simultanée des brochures pour les trois principaux canaux d'admission universitaire de l'année scolaire 115](https://www.chgsh.chc.edu.tw/wp-content/uploads/sites/46/2025/11/20251104大學招聯會公布三管道簡章新聞稿.pdf) — Communiqué de presse de la Fédération des comités d'admission universitaire, 04-11-2025 ; 15 554 places via le programme « Starry Sky », 50 450 via les candidatures, et 20 462 places confirmées par affectation, les pourcentages étant calculés sur la base de ces trois chiffres.
+
+[^11]: [La bataille des examens conjoints : briser ou non le seuil des dix millions](https://www.taiwan-panorama.com/Articles/Details?Guid=adb5c601-15e9-44b8-b55a-f0eb892a995d&CatId=11) — Magazine Taiwan Guanghua, décembre 1996 ; le processus du début des admissions conjointes entre quatre universités en 1954, l'évaluation de l'équité de la forme de l'examen conjoint, et les citations de Chiang Hsun sur l'interrogation des étudiants : « Est-ce que cela vaut la peine de passer cet examen ? ».
+
+[^12]: [Qui sont les étudiants de l'Université Nationale de Taiwan ? (2001–2014) : L'impact de l'admission diversifiée](https://econ.ntu.edu.tw/ter/new/data/new/TER46-1/TER461-2.pdf) — Luo Ming-ching, 《Economic Papers》 46:1, 2018 ; Tableau 1 sur le nombre d'admis par canal, Tableau 10 sur la concentration des lycées, Tableaux 13 à 15 sur la distribution par comté et probabilité, Tableau 20 sur le revenu du lieu de résidence, ainsi qu'un récapitulatif des quotas annuels du programme « Starry Sky ».
+
+[^13]: [Il y a 30 ans, lancement de la grande marche pour la réforme de l'éducation du 10 avril ; Humanisme : l'étudiant doit rester le sujet de l'apprentissage](https://news.pts.org.tw/article/689557) — PTS News, 09-04-2024 ; les slogans et les quatre revendications principales de la manifestation du 10 avril 1994, ainsi que la création par le Conseil exécutif en septembre de la même année de la Commission de réforme de l'éducation, convoquée par Li Yuan-che.
+
+[^14]: [Illuminer la nuit avec les étoiles : l'Université Tsing Hua rend hommage au regretté président Hsu Chia-sheng](https://www.nthu.edu.tw/pdf/pdf_168698995470.pdf) — Communiqué de presse de l'Université Nationale Tsing Hua ; Gao Wei-yuan rapporte les paroles de Hsu Chia-sheng : « On ne peut pas choisir un étudiant uniquement sur la base d'une copie d'examen », et explique que le programme « Starry Sky » a influencé 3 948 étudiants de Tsing Hua à ce jour.
+
+[^15]: [Université Tsing Hua : rechercher les talents que les examens ne peuvent mesurer](https://www.cw.com.tw/article/5077456) — Magazine Common Wealth, numéro 602, 19-07-2016, par Lin Xing-fei et Cheng Yan-ling ; Zhou Huai-pu discute de l'intention initiale du programme « Starry Sky » et des voix d'opposition au sein de l'université, du nombre de lauréats du prix de l'excellence académique de la première promotion, ainsi que des performances académiques moyennes par canal pour les années scolaires 99 à 103.
+
+[^16]: [Admission diversifiée ou admission par l'argent ? L'étude indique qu'il n'y a pas de favoritisme pour les riches, mais les enseignants des zones rurales soupirent : les examens sont le produit de l'accumulation de capital](https://www.storm.mg/article/1356822) — Windup Media, 10-06-2019, Wu Shangxuan ; synthèse de trois études de NTU, NCCU et NCCU, avec un entretien avec Ji Hongwei, directeur du conseil d'orientation du lycée de filles de Hualien.
+
+[^17]: [L'admission diversifiée à l'université favorise-t-elle les étudiants issus de « milieux aisés » ?](https://www.tsatw.org.tw/up_photo/moon-system/images/20190715093244_6687.pdf) — Yeh Gao-hua, 《Taiwan Journal of Sociology》 64, 2018 ; entretiens par échantillonnage aléatoire avec 341 étudiants de l'Université National Sun Yat-sen pour comparer le statut socio-économique des familles selon trois types de voies d'admission, précisant que les conclusions ne sont pas généralisables à toutes les universités.
+
+[^18]: [【Chronique de Su Wen-yu】Les classes pour élèves doués aident-elles à la réussite scolaire ?](https://www.cw.com.tw/article/5089946) — Chronique sur le site de United Daily News, 16-05-2018, Su Wen-yu ; l'auteur relate sa participation aux premières discussions sur le programme Star Program, décrivant la pratique des étudiants qui transfèrent vers des lycées moins bien classés pour obtenir des places via ce programme.
+
+[^19]: [Le programme Star Program a-t-il changé NTU ? Les étudiants de Taipei et New Taipei occupent 50 %, l'écart ville-campagne persiste](https://www.gvm.com.tw/article/34095) — Repris du site de Vision Magazine par United News Agency, 22-08-2016 ; évaluations du doyen de l'enseignement de NTU Guo Hong-ji et du professeur de foresterie Yuan Xiao-wei sur les recommandations Star Program, ainsi que les chiffres clés de l'étude de Luo Ming-qing.
+
+[^20]: [Égalité ou qualité ? Utiliser les classements internes pour admettre des étudiants en médecine défavorisés](https://www.emerald.com/jarhe/article/10/2/140/189656/) — Mei-Shiu Chiu, Journal of Applied Research in Higher Education 10(2), 2018 ; 25 lycées ont bénéficié de l'admission en médecine, tandis que les écoles des régions défavorisées n'en ont pas bénéficié.
+
+[^21]: [Taux d'admission du programme Star Program à l'université de 62,7 %, le nombre de places vacantes est au plus bas depuis 4 ans avec 922 postes](https://www.cna.com.tw/news/ahel/202603180052.aspx) — CNA, 18-03-2026 ; pour les catégories 1 à 7 (15 322 places), 22 967 candidats ont postulé, et 14 401 étudiants ordinaires ont été admis, soit 224 places de moins que l'année précédente.
+
+[^22]: [Repenser l'admission universitaire](https://taipeitimes.com/News/editorials/archives/2026/03/31/2003854743) — Éditorial du Taipei Times, 31-03-2026 ; sur 64 universités, seules 19 ont rempli leurs quotas, les universités de premier plan affichant 37 places vacantes, citant l'exemple du seuil d'admission du département de génie informatique de la NCKU.
+
+[^23]: [Comment résoudre la crise des 12 années d'éducation obligatoire ? Ne vous laissez pas kidnapper par les lycées d'élite !](https://www.businesstoday.com.tw/article/category/80392/post/201406190037/) — 今周刊 (Current Weekly), juin 2014 ; entretien avec le candidat Xu Ren-you et ses parents, décrivant l'instabilité des règles de classement et les files d'attente nocturnes pour les cours de rédaction et les classes de préparation aux examens spéciaux.
+
+[^24]: [Le nombre de candidats redoublants a chuté 40 fois en 40 ans : la « rue des cours particuliers » Nanyang n'est plus ce qu'elle était](https://news.pts.org.tw/article/666505) — PTS News, 13-11-2023 ; l'association des centres de formation estime qu'en 1981, il y avait 48 classes de redoublants pour plus de 100 000 étudiants, contre seulement 3 classes et environ 2 500 étudiants en 2023.
+
+[^25]: [5 ans après la mise en œuvre du nouveau programme scolaire, le nombre de centres de formation a augmenté de 960](https://news.pts.org.tw/article/718934) — PTS News, octobre 2024 ; statistiques du ministère de l'Éducation au 11 octobre, et propos de Zhang Hao-ran, secrétaire général de l'association des centres de formation de Taipei, sur le modèle « tout-en-un » et la transformation des centres en services de garde périscolaire.
+
+[^26]: [Enquête sur le portfolio d'apprentissage au lycée : 87 % des professeurs d'université estiment qu'il n'est pas nécessaire de le faire pour chaque matière](https://www.cna.com.tw/news/ahel/202202080206.aspx) — CNA, 08-02-2022 ; questionnaire post-réunion de l'équipe de Lin Guo-ming du département de sociologie de NTU après 50 sessions de délibération, concernant la première utilisation des portfolios d'apprentissage pour les admissions universitaires de l'année scolaire 111.
+
+[^27]: [Rapport de correction du Conseil de l'Inspection : perte de portfolios d'apprentissage](https://cybsbox.cy.gov.tw/CYBSBoxSSL/edoc/download/59094) — Contrôleur de l'État (Control Yuan) ; indique que 25 210 dossiers téléchargés entre le 5 et le 22 septembre 2021 par 7 854 étudiants de 81 écoles ont été perdus et ne peuvent être récupérés via des sauvegardes.
+
+[^28]: [Enquête sur les portfolios d'apprentissage : Le ministère de l'Éducation note que 70 % des enseignants de lycée ne sont pas sûrs de l'importance accordée par les universités](https://udn.com/news/story/6885/8247433) — United Daily News, 24-09-2024, Xu Wei-ning ; enquête de l'équipe de Lin Guo-ming montrant que 78 % des étudiants passent plus de temps à préparer les examens qu'à produire des résultats d'apprentissage, et 69 % des enseignants ne savent pas si les professeurs accordent de l'importance à ces dossiers.
+
+[^29]: [1 élève sur 5 au collège souffre de « surmenage lié à l'apprentissage » ; les élèves des écoles privées ont un rythme de vie déséquilibré et plus de stress](https://udn.com/news/story/6898/9354487) — United Daily News, 2026, Su Jian-zhong ; enquête de l'Alliance pour la protection de l'enfance réalisée auprès de plus de deux mille collégiens, montrant que la proportion de fatigue d'apprentissage sévère est passée de 15,3 % en 2011 à 19,2 % en 2026.
+
+[^30]: [Cram school boom continues, despite birthrate drop](https://www.taipeitimes.com/News/taiwan/archives/2025/07/08/2003839936) — Taipei Times, 08-07-2025 ; au 26 juin 2025, on dénombre 17 710 centres de formation à travers Taïwan, citant les propos de Xiao Dong-yuan, président d'un groupe de parents, sur le mythe des écoles d'élite.
+
+[^31]: [Discussion sur 30 ans de réforme de l'éducation, le vice-ministre de l'Éducation : la présence d'écoles d'élite rend difficile la réduction de la pression scolaire](https://udn.com/news/story/6885/7890482) — United Daily News, 2024-04-10, Dong Yujia ; le vice-ministre de l'Éducation Lin Ming-yu a répondu aux interrogations au Parlement concernant les trente années de réforme de l'éducation et a mentionné la nécessité de convoquer une conférence nationale sur l'éducation.
+
+[^32]: [Les étudiants taïwanais se classent 4e mondialement en sciences et 3e en lecture : PISA 2025](https://focustaiwan.tw/culture/202609080028) — Focus Taiwan (version anglaise de Central News Agency), 2026-09-08 ; 540 points en sciences (4e), 546 points en mathématiques (4e), 508 points en lecture (3e), ce dernier classement étant le meilleur de l'histoire.
+
+[^33]: [Résultats PISA 2025 (Volume I) — Notes par pays : Chinese Taipei](https://www.oecd.org/en/publications/pisa-2025-results-volume-i-country-notes_2d4ff9ea-en/chinese-taipei_84f6c873-en.html) — OCDE, septembre 2026 ; 32 % des élèves atteignent le niveau 5 ou plus en mathématiques, l'écart de score en sciences entre les 25 % d'élèves les plus favorisés et les moins favorisés socio-économiquement est de 91 points, un écart qui est resté stable de 2015 à 2025.
+
+[^34]: [Présentation de la conférence de presse PISA 2025 — Centre national de recherche PISA de Taïwan](https://pr.ntnu.edu.tw/archive/file/PISA%2025%E8%A8%98%E8%80%85%E6%9C%83%E7%B0%A1%E5%A0%B1.pdf) — Université nationale normale de Taïwan, septembre 2026 ; la page 22 énumère la proportion d'étudiants taïwanais dont la compétence en lecture n'atteint pas le niveau 2, soit 15,8 % en 2022 et 17,9 % en 2025.
+
+[^35]: [Education GPS : Chinese Taipei, PISA 2025](https://gpseducation.oecd.org/CountryProfile?primaryCountry=TWN&treshold=10&topic=PI) — OCDE ; 58,6 % des élèves aiment apprendre de nouvelles choses à l'école, 62,6 % pensent que leurs camarades les apprécient, satisfaction de vie de 6,72 (74e sur 83), taux de harcèlement de 11 % (86e sur 89).

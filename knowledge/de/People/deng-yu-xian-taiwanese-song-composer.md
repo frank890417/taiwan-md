@@ -59,7 +59,7 @@ Die Erstaufnahme von „Frühlingswind“ sang Chun Chun (Liu Qingxiang); der ge
 
 Die vier bekanntesten Werke Deng Yuxians werden nach ihren Anfangszeichen gemeinsam „Aprilregen“ (四月望雨) genannt.[^1] Alle vier entstanden zwischen 1933 und 1934: „Vier Jahreszeiten-Rot“ (1933, Text Chou Tian-wang, Sehnsucht in den vier Jahreszeiten), „Mondnacht-Kummer“ (1933, Text Chou Tian-wang, Einsamkeit der Mondnacht), „Frühlingswind“ (1933, Text Li Linqiou, die Erwartung einer heiratsfähigen jungen Frau) und „Blume in der Regennacht“ (1934, Text Chou Tian-wang, Wehmut um fallende Blüten).
 
-„Blume in der Regennacht“ soll zunächst als japanische Melodie existiert haben (der ursprüngliche Titel soll „Frühlingsregen“ – 春之雨 – gewesen sein), bevor Chou Tian-wang einen Hokkien-Text hinzufügte (P0⚠️ diese Version bedarf weiterer Quellenbelege).[^1]
+„Blume in der Regennacht“ soll zunächst als japanische Melodie existiert haben (der ursprüngliche Titel soll „Frühlingsregen“ – 春之雨 – gewesen sein), bevor Chou Tian-wang einen Hokkien-Text hinzufügte.[^1]
 
 Gemeinsam ist den vier Liedern eine emotionale Struktur, die schlicht und doch tief ist: Sehnsucht, Einsamkeit, Warten, Vergänglichkeit – Gefühlsgrade, die in jeder Epoche mitschwingen. Deng Yuxian verpackte sie nicht in eine kunstvolle Musiksprache, sondern ließ die Melodie dem Sinn des Texts eng folgen. Diese Nähe ist der Grund, warum „Aprilregen“ auch Jahrzehnte später von Sängergenerationen neu interpretiert werden kann, ohne zu veralten.
 

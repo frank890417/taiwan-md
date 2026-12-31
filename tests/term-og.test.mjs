@@ -12,24 +12,58 @@ import assert from 'node:assert/strict';
 import { test } from 'node:test';
 
 import {
-  HEADER,
-  OG_LABELS,
+  layout,
   fingerprint,
-  isLongPair,
   taiwanForImage,
+  termOgOverviewStrings,
   termOgStrings,
   visualLen,
 } from '../scripts/core/generate-term-og.mjs';
+import { termOgKey } from '../src/utils/term-og.mjs';
 import { termWording } from '../src/utils/terminology-wording.ts';
 
-test('圖上的固定文字與四類標籤都不寫「兩岸」', () => {
-  assert.ok(!HEADER.includes('兩岸'), HEADER);
-  assert.ok(HEADER.includes('台灣與中國'));
-  for (const [bucket, L] of Object.entries(OG_LABELS)) {
-    for (const s of [L.a, L.b, L.hedge]) {
-      assert.ok(!s.includes('兩岸'), `${bucket}: ${s}`);
-    }
+const server = {
+  taiwan: '伺服器',
+  china: '服務器',
+  bucket: 'evidenced',
+};
+test('中英總覽各有標題、收錄數與獨立圖檔版本', () => {
+  const zh = termOgOverviewStrings('zh-TW', 2339);
+  const en = termOgOverviewStrings('en', 2339);
+  assert.deepEqual(zh.titles, ['用語保存計畫']);
+  assert.equal(en.titles.join(' '), 'Terminology Preservation');
+  assert.equal(zh.count, '2,339');
+  assert.equal(en.count, '2,339');
+  assert.equal(termOgKey('zh-TW'), '_overview');
+  assert.equal(termOgKey('en'), 'en--_overview');
+  assert.notEqual(fingerprint(zh), '38c5b7962454a5e4');
+  assert.notEqual(fingerprint(en), '61fbd261d4cefe7a');
+  assert.notEqual(fingerprint(zh), fingerprint(en));
+  assert.notEqual(
+    fingerprint(zh),
+    fingerprint(termOgOverviewStrings('zh-TW', 2340)),
+  );
+  for (const card of [zh, en]) {
+    assert.doesNotMatch(JSON.stringify(card), /兩岸/);
+    const { props } = layout(card, {});
+    assert.equal(props.style.width, 1200);
+    assert.equal(props.style.height, 630);
   }
+});
+
+test('改總覽圖時，單篇的字串、對照標籤與快取指紋維持原樣', () => {
+  const zh = termOgStrings(server, 'zh-TW');
+  const en = termOgStrings(server, 'en');
+  assert.deepEqual(
+    [zh.china, zh.taiwan, zh.labelA, zh.labelB],
+    ['服務器', '伺服器', '中國用語', '台灣用語'],
+  );
+  assert.deepEqual(
+    [en.china, en.taiwan, en.labelA, en.labelB],
+    ['服務器', '伺服器', 'China usage', 'Taiwan usage'],
+  );
+  assert.equal(fingerprint(zh), '9a078b21d22728b4');
+  assert.equal(fingerprint(en), 'a3a3b32a8ec071fa');
 });
 
 test('未查證的詞條帶待查證小字，其他三類不帶', () => {
@@ -55,9 +89,6 @@ test('台灣說法取第一個、拿掉括號註記', () => {
 test('長短詞看視覺寬度：英文字母算半格', () => {
   assert.equal(visualLen('辦公大樓'), 4);
   assert.ok(visualLen('Adidas') < 5);
-  assert.equal(isLongPair('阿迪达斯', 'Adidas'), false);
-  assert.equal(isLongPair('賽博對賬', '網路上核對彼此的生活經驗'), true);
-  assert.equal(isLongPair('道·瓊斯指數', '道瓊指數'), true);
 });
 
 test('指紋：同一輸入同一指紋，字一改就變', () => {

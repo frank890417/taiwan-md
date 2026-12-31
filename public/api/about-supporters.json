@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-21T22:04:32.841Z",
-  "last_fetched": "2026-12-20T17:15:30Z",
-  "supporter_count": 17,
+  "last_updated": "2026-12-31T11:49:06.669Z",
+  "last_fetched": "2026-12-31T11:49:06Z",
+  "supporter_count": 14,
   "tier_counts": {
     "canopy": 0,
-    "grove": 4,
-    "sprout": 13
+    "grove": 6,
+    "sprout": 8
   },
   "tier_config": [
     {
@@ -37,45 +37,30 @@
       "anonymous": false,
       "first_date": "2026-04-19",
       "last_date": "2026-12-15",
-      "transaction_count": 7,
+      "transaction_count": 9,
       "active_monthly": true,
       "messages": [
         {
           "date": "2026-04-19",
           "text": "謝謝！",
           "type": "monthly"
-        },
-        {
-          "date": "2026-05-19",
-          "text": "無",
-          "type": "monthly"
-        },
-        {
-          "date": "2026-06-18",
-          "text": "無",
-          "type": "monthly"
-        },
-        {
-          "date": "2026-07-18",
-          "text": "無",
-          "type": "monthly"
-        },
-        {
-          "date": "2026-10-16",
-          "text": "無",
-          "type": "monthly"
-        },
-        {
-          "date": "2026-11-15",
-          "text": "無",
-          "type": "monthly"
-        },
-        {
-          "date": "2026-12-15",
-          "text": "無",
-          "type": "monthly"
         }
       ],
+      "tier": {
+        "id": "grove",
+        "emoji": "🌿",
+        "label": "小樹",
+        "label_en": "Grove"
+      }
+    },
+    {
+      "display_name": "匿名支持者",
+      "anonymous": true,
+      "first_date": "2026-06-16",
+      "last_date": "2026-12-13",
+      "transaction_count": 7,
+      "active_monthly": true,
+      "messages": [],
       "tier": {
         "id": "grove",
         "emoji": "🌿",
@@ -107,17 +92,32 @@
     {
       "display_name": "匿名支持者",
       "anonymous": true,
+      "first_date": "2026-04-19",
+      "last_date": "2026-06-18",
+      "transaction_count": 3,
+      "active_monthly": true,
+      "messages": [
+        {
+          "date": "2026-04-19",
+          "text": "雖然看完介紹還似懂非懂，但感覺好佩服好厲害，也好感謝有這樣的發想且願意付出的您們",
+          "type": "monthly"
+        }
+      ],
+      "tier": {
+        "id": "grove",
+        "emoji": "🌿",
+        "label": "小樹",
+        "label_en": "Grove"
+      }
+    },
+    {
+      "display_name": "匿名支持者",
+      "anonymous": true,
       "first_date": "2026-06-14",
       "last_date": "2026-06-14",
       "transaction_count": 1,
       "active_monthly": false,
-      "messages": [
-        {
-          "date": "2026-06-14",
-          "text": "無",
-          "type": "one-time"
-        }
-      ],
+      "messages": [],
       "tier": {
         "id": "grove",
         "emoji": "🌿",
@@ -147,16 +147,16 @@
       }
     },
     {
-      "display_name": "匿名支持者",
-      "anonymous": true,
-      "first_date": "2026-12-13",
-      "last_date": "2026-12-13",
+      "display_name": "Rita",
+      "anonymous": false,
+      "first_date": "2026-12-30",
+      "last_date": "2026-12-30",
       "transaction_count": 1,
       "active_monthly": true,
       "messages": [
         {
-          "date": "2026-12-13",
-          "text": "無",
+          "date": "2026-12-30",
+          "text": "謝謝你們",
           "type": "monthly"
         }
       ],
@@ -168,17 +168,17 @@
       }
     },
     {
-      "display_name": "匿名支持者",
-      "anonymous": true,
-      "first_date": "2026-11-13",
-      "last_date": "2026-11-13",
+      "display_name": "寒霆",
+      "anonymous": false,
+      "first_date": "2026-12-29",
+      "last_date": "2026-12-29",
       "transaction_count": 1,
-      "active_monthly": true,
+      "active_monthly": false,
       "messages": [
         {
-          "date": "2026-11-13",
-          "text": "無",
-          "type": "monthly"
+          "date": "2026-12-29",
+          "text": "加油",
+          "type": "one-time"
         }
       ],
       "tier": {
@@ -193,18 +193,13 @@
       "anonymous": false,
       "first_date": "2026-07-14",
       "last_date": "2026-11-11",
-      "transaction_count": 2,
+      "transaction_count": 5,
       "active_monthly": true,
       "messages": [
         {
           "date": "2026-07-14",
           "text": "用一點點的力氣讓自己生活島嶼被記憶",
           "type": "monthly"
-        },
-        {
-          "date": "2026-11-11",
-          "text": "無",
-          "type": "monthly"
         }
       ],
       "tier": {
@@ -215,40 +210,13 @@
       }
     },
     {
-      "display_name": "匿名支持者",
-      "anonymous": true,
-      "first_date": "2026-10-14",
-      "last_date": "2026-10-14",
+      "display_name": "瀅瀅",
+      "anonymous": false,
+      "first_date": "2026-09-01",
+      "last_date": "2026-09-01",
       "transaction_count": 1,
-      "active_monthly": true,
-      "messages": [
-        {
-          "date": "2026-10-14",
-          "text": "無",
-          "type": "monthly"
-        }
-      ],
-      "tier": {
-        "id": "sprout",
-        "emoji": "🌱",
-        "label": "新芽",
-        "label_en": "Sprout"
-      }
-    },
-    {
-      "display_name": "匿名支持者",
-      "anonymous": true,
-      "first_date": "2026-07-16",
-      "last_date": "2026-07-16",
-      "transaction_count": 1,
-      "active_monthly": true,
-      "messages": [
-        {
-          "date": "2026-07-16",
-          "text": "無",
-          "type": "monthly"
-        }
-      ],
+      "active_monthly": false,
+      "messages": [],
       "tier": {
         "id": "sprout",
         "emoji": "🌱",
@@ -301,48 +269,6 @@
     {
       "display_name": "匿名支持者",
       "anonymous": true,
-      "first_date": "2026-06-18",
-      "last_date": "2026-06-18",
-      "transaction_count": 1,
-      "active_monthly": true,
-      "messages": [
-        {
-          "date": "2026-06-18",
-          "text": "無",
-          "type": "monthly"
-        }
-      ],
-      "tier": {
-        "id": "sprout",
-        "emoji": "🌱",
-        "label": "新芽",
-        "label_en": "Sprout"
-      }
-    },
-    {
-      "display_name": "匿名支持者",
-      "anonymous": true,
-      "first_date": "2026-06-16",
-      "last_date": "2026-06-16",
-      "transaction_count": 1,
-      "active_monthly": true,
-      "messages": [
-        {
-          "date": "2026-06-16",
-          "text": "無",
-          "type": "monthly"
-        }
-      ],
-      "tier": {
-        "id": "sprout",
-        "emoji": "🌱",
-        "label": "新芽",
-        "label_en": "Sprout"
-      }
-    },
-    {
-      "display_name": "匿名支持者",
-      "anonymous": true,
       "first_date": "2026-06-14",
       "last_date": "2026-06-14",
       "transaction_count": 1,
@@ -368,55 +294,7 @@
       "last_date": "2026-06-13",
       "transaction_count": 1,
       "active_monthly": false,
-      "messages": [
-        {
-          "date": "2026-06-13",
-          "text": "無",
-          "type": "one-time"
-        }
-      ],
-      "tier": {
-        "id": "sprout",
-        "emoji": "🌱",
-        "label": "新芽",
-        "label_en": "Sprout"
-      }
-    },
-    {
-      "display_name": "匿名支持者",
-      "anonymous": true,
-      "first_date": "2026-05-19",
-      "last_date": "2026-05-19",
-      "transaction_count": 1,
-      "active_monthly": true,
-      "messages": [
-        {
-          "date": "2026-05-19",
-          "text": "無",
-          "type": "monthly"
-        }
-      ],
-      "tier": {
-        "id": "sprout",
-        "emoji": "🌱",
-        "label": "新芽",
-        "label_en": "Sprout"
-      }
-    },
-    {
-      "display_name": "匿名支持者",
-      "anonymous": true,
-      "first_date": "2026-04-19",
-      "last_date": "2026-04-19",
-      "transaction_count": 1,
-      "active_monthly": true,
-      "messages": [
-        {
-          "date": "2026-04-19",
-          "text": "雖然看完介紹還似懂非懂，但感覺好佩服好厲害，也好感謝有這樣的發想且願意付出的您們",
-          "type": "monthly"
-        }
-      ],
+      "messages": [],
       "tier": {
         "id": "sprout",
         "emoji": "🌱",

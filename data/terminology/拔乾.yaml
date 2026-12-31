@@ -1,0 +1,30 @@
+id: 拔乾
+category: daily
+subcategory: 美妝
+fork_type: C
+display:
+  taiwan: 粉底太乾 / 乾到卡粉、浮粉
+  china: 拔乾（簡體拔干）
+english: drying / cakey foundation
+etymology:
+  origin: 中國美妝圈形容粉底、氣墊上臉後把皮膚水分吸走、變乾緊繃，連帶卡粉、起皮、顯紋。常見說法是不拔乾、拔乾卡粉。
+  taiwan_path: 台灣美妝討論原本分開講原因與結果，粉底太乾、皮膚太乾造成卡粉，粉體浮在表面叫浮粉，整體撐不住叫脫妝。
+  china_path: 中國短影音與小紅書式粉底測評把乾燥感壓縮成拔乾一個詞，再跟著台灣美妝 YouTuber 與短影音進到台灣。
+  fork_point: '~2010s'
+  fork_cause: 中國美妝平台測評用語擴散，台灣原本用卡粉、浮粉、太乾描述同一現象。
+usage:
+  example: 這瓶粉底對乾肌太乾，上臉沒多久就卡粉。
+  note: 講中國產品測評原文時拔乾是原詞。台灣寫底妝問題，寫粉底太乾、乾到卡粉比較清楚，也分得出是產品乾還是皮膚乾。
+  taiwan_formal: false
+  taiwan_casual: false
+status: shifting
+notes: |
+  觀察詞：2024-07-23 Threads 有台灣網友說拔乾很難理解，簡體拔干更難理解，很多台灣美妝 YouTuber 卻用得很開心。2026-12-28 Taiwan.md 耳返篇留言也有人提保養品拔乾、到底拔啥。
+  誠信標註：這一條依據是中國美妝用例與台灣卡粉、浮粉對照，不是辭典定性。拔乾在台灣美妝圈已經有人用，狀態標 shifting。
+  反方意見：拔乾兩個字能同時講乾與緊繃感，測評裡很方便。詞庫收的是台灣原本怎麼說，不是要禁止誰講話。
+sources:
+  - https://www.threads.com/@fantasy_oli/post/C9ygKX8vjvZ（2024-07-23 台灣網友指認拔乾）
+  - https://www.ydtgop.cn/news/tong-yang-shi-fen-di-ye-wei-shen-me-you-ren-yong-zhe-fu-tie-you-ren-ka-fen-ban-bo-zhi-di-xuan-dui-bi.html（中國用例：乾皮用覺得拔干卡粉）
+  - https://uptogo.com.tw/%E6%99%82%E5%B0%9A/%E7%BE%8E%E5%A6%9D%E4%BF%9D%E9%A4%8A/%E5%8C%96%E5%A6%9D%E6%B5%AE%E7%B2%89/（台灣用例：太乾導致卡粉、出油導致浮粉）
+added: '2026-12-29'
+updated: '2026-12-29'

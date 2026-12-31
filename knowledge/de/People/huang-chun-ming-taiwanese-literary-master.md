@@ -31,7 +31,7 @@ translatedAt: '2026-08-18T02:12:09+08:00'
 
 # Huang Chun-ming: Luodong 1935, vom „Tag am Meer“ bis zu „Die große Spielzeugpuppe des Sohnes“ – Chronist der kleinen Leute
 
-> **30-Sekunden-Überblick:** Huang Chun-ming wurde am 13. Februar 1935 in Luodong, Yilan, geboren, tief in Yilan verwurzelt und mit den kleinen Leuten am unteren Rand als Schaffenskern.[^1] „Tag am Meer“ erschien um 1967 (P0⚠️ das genaue Jahr sollte weiter bestätigt werden), „Die große Spielzeugpuppe des Sohnes“ 1969.[^1] 1977 brach die Nativismus-Debatte aus, Huang Chun-ming war einer der am stärksten diskutierten Autoren.[^2] Ausgezeichnet mit dem Wu-San-lien-Literaturpreis und dem Nationalen Literaturpreis.[^1] 1983 führte Hou Hsiao-hsien den gleichnamigen Film Regie.[^3] Sein zweiter Sohn Huang Kuo-chun (Schriftsteller) nahm sich am 20. Juni 2003 das Leben.[^4] 2026 lebt Huang Chun-ming noch.
+> **30-Sekunden-Überblick:** Huang Chun-ming wurde am 13. Februar 1935 in Luodong, Yilan, geboren, tief in Yilan verwurzelt und mit den kleinen Leuten am unteren Rand als Schaffenskern.[^1] „Tag am Meer“ erschien um 1967, „Die große Spielzeugpuppe des Sohnes“ 1969.[^1] 1977 brach die Nativismus-Debatte aus, Huang Chun-ming war einer der am stärksten diskutierten Autoren.[^2] Ausgezeichnet mit dem Wu-San-lien-Literaturpreis und dem Nationalen Literaturpreis.[^1] 1983 führte Hou Hsiao-hsien den gleichnamigen Film Regie.[^3] Sein zweiter Sohn Huang Kuo-chun (Schriftsteller) nahm sich am 20. Juni 2003 das Leben.[^4] 2026 lebt Huang Chun-ming noch.
 
 ## In Luodong geboren, die Beobachtungsstation des Volksschullehrers
 

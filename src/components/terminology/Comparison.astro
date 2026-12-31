@@ -1,0 +1,84 @@
+---
+import RegionIcon from './RegionIcon.astro';
+interface Props {
+  term: { taiwan: string; chinaRaw: string; hongkong: string; english: string };
+  en?: boolean;
+}
+const { term, en = false } = Astro.props;
+const rows = [
+  { region: 'tw', label: en ? 'Taiwan' : '台灣', value: term.taiwan },
+  { region: 'cn', label: en ? 'China' : '中國', value: term.chinaRaw },
+  { region: 'hk', label: en ? 'Hong Kong' : '香港', value: term.hongkong },
+  { region: undefined, label: '英文', value: en ? '' : term.english },
+] as const;
+---
+
+<dl class="comparison">
+  {
+    rows.map(
+      ({ region, label, value }) =>
+        value &&
+        !/^(?:—|–|-|N\/A)$/.test(value) && (
+          <div data-region={region || 'en'}>
+            <dt>
+              <RegionIcon region={region} />
+              {label}
+            </dt>
+            <dd lang={region ? 'zh-Hant' : 'en'}>{value}</dd>
+          </div>
+        ),
+    )
+  }
+</dl>
+<style>
+  .comparison {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1px;
+    margin: 0;
+    background: var(--id-line);
+    border: 1px solid var(--id-line);
+    border-radius: 1rem;
+    overflow: hidden;
+    box-shadow: 0 16px 40px -18px rgb(9 30 24 / 45%);
+  }
+  .comparison div {
+    flex: 1 1 9rem;
+    min-width: 0;
+    padding: 1rem 1.25rem 1.1rem;
+    background: var(--tp-card, var(--id-paper));
+  }
+  .comparison div[data-region='tw'] {
+    flex: 1.4 1 100%;
+    background: var(--id-brand-soft);
+    box-shadow: inset 0 3px 0 var(--id-brand);
+  }
+  dt {
+    display: flex;
+    align-items: center;
+    font-size: 0.85rem;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    color: var(--id-ink-2);
+  }
+  dt :global(img.term-region) {
+    width: 1.5rem;
+    height: 1rem;
+    margin-inline-end: 0.45rem;
+  }
+  dd {
+    margin: 0.45rem 0 0;
+    font: 700 1.25rem/1.55 var(--font-title);
+    color: var(--id-ink-1);
+    overflow-wrap: anywhere;
+  }
+  div[data-region='tw'] dd {
+    font-size: 1.45rem;
+    color: var(--id-brand-strong);
+  }
+  @media (min-width: 640px) {
+    .comparison div[data-region='tw'] {
+      flex-basis: 14rem;
+    }
+  }
+</style>

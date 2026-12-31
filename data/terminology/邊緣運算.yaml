@@ -1,0 +1,32 @@
+id: '邊緣運算'
+category: tech
+subcategory: 人工智慧
+fork_type: C
+
+display:
+  taiwan: '邊緣運算'
+  china: '邊緣計算'
+
+english: 'edge computing'
+
+etymology:
+  origin: '把運算放在靠近資料產生處的設備上進行，不必全部送回雲端。'
+  taiwan_path: '樂詞網的地理資訊系統名詞收「邊緣運算」，電機工程名詞收「邊緣計算」，同一領域的 mobile edge computing 又寫「行動邊緣運算」。'
+  china_path: '中國信息通信研究院的報告寫「邊緣計算系統」。'
+  fork_cause: 'computing 的譯法不同，跟「雲端運算／雲計算」是同一組分歧。'
+
+usage:
+  taiwan_formal: true
+  taiwan_casual: true
+  exceptions: '台灣電機工程名詞也收「邊緣計算」。'
+
+status: 'stable'
+
+notes: ''
+
+sources:
+  - '國家教育研究院樂詞網：edge computing，https://terms.naer.edu.tw/search/?match_type=phrase&query_op=&query_field=title&query_term=edge+computing'
+  - '中國信息通信研究院《大模型推理優化關鍵技術及應用實踐研究報告（2026 年）》（簡體原文），https://www.caict.ac.cn/kxyj/qwfb/ztbg/202604/P020260415615308750699.pdf'
+
+added: '2026-12-24'
+updated: '2026-12-24'

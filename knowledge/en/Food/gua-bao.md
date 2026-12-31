@@ -17,10 +17,11 @@ imageSource: 'https://commons.wikimedia.org/wiki/File:Gua-bao_by_the_Yuan_Fang_G
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Food/刈包.md'
-sourceCommitSha: 'b1a5fea0'
-sourceContentHash: 'sha256:6fe952ad9ad0a5fa'
+sourceCommitSha: 'dd0d184273'
+sourceContentHash: 'sha256:d12f413eb4566914'
 sourceBodyHash: 'sha256:6b2255cbc29cf54c'
-translatedAt: '2026-11-18T17:12:25.075802+00:00'
+translatedAt: '2026-12-28T10:44:37.182894+00:00'
+patchedBy: 'ollama:gemma4:26b'
 ---
 
 ![Yuan Fang Guabao on Huaxi Street: a semicircular folded wheat bun filled with braised pork belly, pickled mustard greens, peanut powder, and cilantro, one of Taipei’s most representative traditional gua bao](/article-images/food/gua-bao-yuanfang-2023.webp)
@@ -143,11 +144,12 @@ To eat a gua bao is to eat four centuries of Fuzhou migrant sea routes, one cent
 
 ## Further Reading
 
-- [Taiwanese Snacks](/en/food/taiwanese-street-food) — The wider ecology of street snacks, within which gua bao is a key lineage
-- [Night Market Culture](/en/food/night-market-culture) — The history of gua bao’s movement out of the weiya setting and into the night market
-- [Taiwanese Bando Banquet Culture](/en/food/taiwan-banquet-culture) — The ritual logic of weiya and bando banquets, chicken-head direction, and tiger bites pig
-- [Taiwanese Rice Food Culture](/en/food/taiwan-rice-cuisine-culture) — Gua bao’s wheat-food lineage and Taiwan’s dual rice-and-wheat dietary structure
-- [Taiwanese Popcorn Chicken](/en/food/taiwanese-popcorn-chicken-redux) — Another popular snack that traveled from Taiwan into CNN’s international frame
+- [Taiwanese Snacks](/en/food/taiwanese-street-food) — The overall ecosystem of street food, with _gua bao_ being a key thread.
+- [Night Market Culture](/en/food/night-market-culture) — The history of how _gua bao_ moved from _weiya_ banquets into night markets.
+- [Taiwanese _ban-tō_ Culture](/en/food/taiwan-banquet-culture) — The ritual logic of _weiya_ and _ban-tō_, including the chicken head orientation and "tiger bites pig."
+- [Taiwan's _weiya_](/culture/台灣的尾牙) — Ritual offerings, chicken head legends, and the _weiya_ for the underprivileged: the table where _gua bao_ made its appearance.
+- [Taiwanese Rice Culture](/en/food/taiwan-rice-cuisine-culture) — The wheat-based context of _gua bao_ and Taiwan's dual dietary structure of rice and flour.
+- [Taiwanese _yan-su-chi_](/en/food/taiwanese-popcorn-chicken-redux) — Another popular snack that has moved from Taiwan to the international spotlight on CNN.
 
 ## Image Sources
 

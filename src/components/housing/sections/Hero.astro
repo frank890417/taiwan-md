@@ -3,6 +3,7 @@
  * Hero — 專題第一屏：標題、一句帶數字與截止日的引子、三個最有力的數字、往下走的理由。
  * 三個數字：全國房價所得比、全國房貸負擔率、青安 3.0 前三年利率，全部讀自資料檔。
  */
+import { pickLoc } from '../../../i18n/overlay';
 import PageHero from '../../PageHero.astro';
 import { housingHome } from '../../../i18n/housing-home';
 import { homeFacts } from '../../../utils/housing/home-facts';
@@ -23,7 +24,7 @@ const T = housingHome(lang);
 const H = T.hero;
 const f = homeFacts(lang);
 const zh = lang === 'zh-TW';
-const lvl = zh ? f.level.label.zh : f.level.label.en;
+const lvl = pickLoc(f.level.label, lang);
 const vars = {
   period: f.period,
   pti: f.pti.v.toFixed(2),

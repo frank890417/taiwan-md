@@ -1,6 +1,7 @@
 import type { Lang } from '../config/languages';
 export const readingPathLabels: Record<Lang, [string, string]> = {
   'zh-TW': ['短程閱讀', '展開完整路徑'],
+  th: ['เส้นทางอ่านฉบับย่อ', 'ดูเส้นทางทั้งหมด'],
   en: ['Short reading path', 'Show the full path'],
   ja: ['短い読書コース', '全コースを表示'],
   ko: ['짧은 읽기 코스', '전체 코스 보기'],

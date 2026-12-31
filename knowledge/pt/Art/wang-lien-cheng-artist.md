@@ -37,7 +37,7 @@ translatedAt: '2026-07-26T23:53:49+08:00'
 
 ---
 
-Entrar no pavilhão PostCity do Festival Ars Electronica de Linz, Áustria, em setembro de 2017, era deparar-se com uma sala onde 23 máquinas estavam alinhadas. Cada uma segurava um exemplar dos «Analectos», equipada com um servomotor, um chip IC, uma luz LED. À hora certa, as 23 máquinas viravam a página em uníssono e liam «Estudar e praticar o que se aprendeu, não é também um prazer?» com vozes sintetizadas. A sala inteira parecia uma sala de aula virtual com o botão de play pressionado[^3].
+Entrar no pavilhão PostCity do Festival Ars Electronica de Linz, Áustria, em setembro de 2017, era deparar-se com uma sala onde 23 máquinas estavam alinhadas. Cada uma segurava um exemplar dos «Analectos», equipada com um servomotor, um chip IC, uma luz LED. Quando os visitantes entram na sala, as máquinas começam a virar as páginas automaticamente e leem passagens dos _Analectos_ com vozes de alunos do ensino primário.[^18] A sala inteira parecia uma sala de aula virtual com o botão de play pressionado[^3].
 
 A obra chama-se «Plano de Leitura» (Reading Plan). O autor era o artista taiwanês Wang Lian-cheng, então com 32 anos. Três meses depois, ele subia ao palco da Somerset House em Londres para receber um dos prémios mais importantes de arte digital do mundo: o primeiro lugar na categoria Escultura do Lumen Prize[^1].
 
@@ -170,3 +170,5 @@ Das 23 máquinas a virar páginas em uníssono em Linz, setembro de 2017, às es
 [^16]: [C-LAB Sound Lab Technical Specifications: 49.4-channel Immersive Sound Theater](https://www.soundlab.tw/) — Página oficial de especificações técnicas do Laboratório de Som do C-LAB, regista a construção em 2018 em parceria com o IRCAM francês (Instituto de Investigação e Coordenação Acústica/Música), equipado com matriz de 49.4 canais, primeiro teatro de som imersivo de Taiwan.
 
 [^17]: [Tokyo Arts and Space: Lien-Cheng Wang Artist Profile](https://www.tokyoartsandspace.jp/en/creator/index/W/1040.html) — Página oficial de artista do Tokyo Arts and Space, recolhe o registo completo de exposições internacionais de Wang Lian-cheng (Prémio de Nova Arte Tecnológica da Bélgica, Festival MADATAC de Arte Audiovisual Contemporânea de Espanha, Centro Nacional de Música GRAME de Lyon, Espaço Music Hackspace da Somerset House em Londres, Residência Artística Internacional de Baozangyan em Taipé).
+
+[^18]: [Catálogo da Ars Electronica 2017 — Reading Plan](https://ars.electronica.art/aeblog/files/2017/08/FEkatalog2017_KERN_web-DS.pdf#page=18) — Descreve como a entrada do público ativa a viragem das páginas e a leitura com vozes de alunos do ensino primário.

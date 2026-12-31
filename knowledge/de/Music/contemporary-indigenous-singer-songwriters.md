@@ -16,6 +16,10 @@ author: 'Taiwan.md'
 featured: true
 lastVerified: 2026-03-19
 lastHumanReview: false
+image: '/article-images/music/suming-amis-music-festival-2016.webp'
+imageCredit: 'HaeB / Wikimedia Commons'
+imageLicense: 'CC BY-SA 4.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:Suming_Rupi_at_Amis_Music_Festival_2016_IMF1784.jpg'
 difficulty: 'beginner'
 readingTime: 10
 relatedDiary: ['2026-09-07-164559-audit-upgrade']
@@ -26,10 +30,10 @@ evolveHistory:
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Music/當代原住民創作歌手.md'
-sourceCommitSha: 'b1a5fea00'
-sourceContentHash: 'sha256:3b3422dc3e5660c1'
-sourceBodyHash: 'sha256:c40d04f82db2ee2c'
-translatedAt: '2026-11-18T10:46:20.727112+00:00'
+sourceCommitSha: '2c1ee273ee'
+sourceContentHash: 'sha256:ba2b476a0fcc4167'
+sourceBodyHash: 'sha256:5e9a426841f491a2'
+translatedAt: '2026-12-25T02:05:56.521128+00:00'
 ---
 
 # Zeitgenössische indigene Sänger Taiwans: Von A-meis „Schwestern“ bis ABAO, der mit einem Paiwan-Album den Golden Melody Award für das Album des Jahres gewann
@@ -58,102 +62,101 @@ Die ethnische Zugehörigkeit kann das Verständnis eines Werkes nicht ersetzen. 
 
 ---
 
-## Der Durchbruch im chinesischsprachigen Markt
+## Durchbruch auf dem chinesischsprachigen Markt
 
-### A-mei: Die puyuma-stämmige Stimme der asiatischen Diva
+### A-mei: Die Stimme von Beinan als Asiens „Queen“
 
-**Ethnie:** Puyuma
-**Debüt:** 1996 Album „Schwestern“
-**Repräsentative Werke:** 〈Schwestern〉、〈Meer hören〉、〈Händchenhalten〉、〈Darf ich dich umarmen?〉
+![A-mei bei einem Auftritt beim Taitung Silvesterkonzert 2020](/article-images/music/a-mei-taitung-new-year-concert-2020.webp)
+_A-mei bei einem Auftritt beim Taitung Silvesterkonzert, aufgenommen am 31. Dezember 2020. Foto: [User160802 / Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Amei20201231.jpg), CC BY-SA 4.0_
 
-[A-mei](/de/people/a-mei/) veränderte die Ökologie der chinesischsprachigen Popmusik.[^5] Mit erstaunlicher Gesangsstärke und Bühnenausstrahlung wurde sie nicht nur zur einflussreichsten chinesischsprachigen Sängerin vom Ende der 1990er bis Anfang der 2000er, sondern ließ die Welt auch Taiwans indigenes musikalisches Talent sehen.
+**Ethnie:** Amis
+**Debüt:** 1996 mit dem Album 《姊妹》 (Schwestern)
+**Repräsentative Werke:** 〈姊妹〉, 〈聽海〉, 〈牽手〉, 〈我可以抱你嗎〉
+
+Das Erscheinen von [A-mei](/de/people/a-mei/) (aMEI) veränderte das Ökosystem der chinesischsprachigen Popmusik. [^5] Mit ihrer beeindruckenden Gesangsstärke und Bühnenpräsenz wurde sie nicht nur zu einer der einflussreichsten chinesischsprachigen Sängerinnen von den späten 1990er bis zu den frühen 2000er Jahren, sondern zeigte der Welt auch das musikalische Talent der indigenen Bevölkerung Taiwans.
 
 **Musikalische Merkmale:**
 
-- Wechsel zwischen Balladen und rhythmisch prägnanten Stücken
-- Explosive Stimmkraft
-- Fusion von R&B, Rock, Pop und weiteren Elementen
-- Bühnendarbietung, die Tanz und Band kombiniert
+- Wechsel zwischen Balladen und rhythmisch markanten Werken
+- Eine Stimme voller Ausdruckskraft und Dynamik
+- Verschmelzung verschiedener Elemente wie R&B, Rock und Pop
+- Bühnenperformances, die Tanz und Live-Band kombinieren
 
 **Kulturelle Bedeutung:**
-A-meis Erfolg brach das Stereotyp der Mainstream-Musikszene gegenüber Indigenen und bewies, dass indigene Sänger nicht nur traditionelle Lieder singen, sondern auch in der modernen Popmusik strahlen können. Ihre Existenz ermutigte unzählige Nachfolgende und ebnete den Weg für die Entwicklung indigener Musik im Mainstream-Markt.
+Der Erfolg von A-mei brach die Stereotypen des Mainstream-Musikgeschäfts gegenüber den indigenen Völkern auf. Sie bewies, dass indigene Sänger nicht nur traditionelle Volkslieder singen können, sondern auch in der modernen Popmusik glänzen können. Ihre Präsenz hat unzählige Nachwuchskünstler inspiriert und den Weg für die Entwicklung indigener Musik auf dem Mainstream-Markt geebnet.
 
-### Power Station: Vertreter kraftvoller Gesangsstimmen
+### Power Station: Repräsentanten kraftvoller Gesänge
 
 **Mitglieder:** Yen Chih-lin, Yu Chiu-hsing[^3]
 **Debüt:** 1997
-**Repräsentative Werke:** 〈Dang〉、〈Neunmal die Zhongxiao-Oststraße entlang〉
+**Repräsentative Werke:** 〈當〉, 〈忠孝東路走九遍〉
 
-Power Station ist für ihren dichten, kraftvollen Chorgesang bekannt; die beiden Stimmen ergänzen sich extrem stark und bilden ein klassisches Beispiel für männliche Duos. Ihr Musikstil tendiert zu emotionalem Rock, mit dichtem Chorgesang als Wiedererkennungsmerkmal.
+Power Station ist bekannt für ihre kräftigen und vollen Harmonien. Die Stimmen der beiden ergänzen sich hervorragend, was die Gruppe zu einem klassischen Beispiel für ein Männerduo macht. Ihr Musikstil tendiert zum Soft-Rock, wobei die markanten Harmonien ihr charakteristisches Erkennungsmerkmal bilden.
 
----
+## Volkslied- und indigene Sprachkompositionen
 
-## Volkslied und Sprachschaffen
+### Chen Chien-년: Der Gesang der Bpinil-Poeten des Meeres
 
-### Chen Chien-nien: Der Meerespoet und sein puyuma-Gesang
+**Ethnie:** Pinuyumara (Bpinil)
+**Debüt:** 1999 mit dem Album 《Ozean》
+**Hauptwerke:** 〈Ozean〉, 〈Heimat Puyuma〉
 
-**Ethnie:** Puyuma
-**Debüt:** 1999 Album „Ozean“
-**Repräsentative Werke:** 〈Ozean〉、〈Heimat Puyuma〉
-
-[Chen Chien-nien](/de/people/chen-chien-nien/) pflegt einen warmen, nach innen gekehrten Musikstil; seine Stimme trägt die Tiefe des Ozeans und die Stille der Bergwälder. Das Album „Ozean“ gewann bei den 11. Golden Melody Awards den Preis für den besten männlichen Mandarin-Sänger (Sängerkönig)[^4] und begründete die bedeutende Stellung indigener Musik bei den Golden Melody Awards.
+Der Musikstil von [Chen Chien-년](/de/people/chen-chien-nien/) ist warm und zurückhaltend; seine Stimme trägt die Tiefe des Ozeans und die Stille der Wälder in sich. Das Album 《Ozean》 gewann den Preis für den besten Mandarin-Sänger beim 11. Golden Melody Award[^4] und ebnete der indigenen Musik damit einen wichtigen Weg zum Golden Melody Award.
 
 **Musikalische Merkmale:**
 
-- Schlichter Volksliedstil
-- Gesang in Puyuma und Mandarin
-- Gitarrenbegleitung als Hauptarrangement
-- Texte voller tiefer Zuneigung zu Heimat und Kultur
+- Schlichter Folk-Stil
+- Gesang in Bpinil und Mandarin
+- Gitarrenbasierte Begleitarrangements
+- Songtexte voller tiefer Verbundenheit mit der Heimat und der Kultur
 
-Die Albeninformationen von „Ozean“ erinnern die Hörer auch daran, dass Interpret, Texter/Komponist und Produzent unterschiedliche Rollen haben. Der Produzent ist als Cheng Chieh-jen ausgewiesen, die Sprachspalte verzeichnet gleichzeitig Puyuma und Mandarin, die Titelliste enthält 〈Wir sind Landsleute〉 und 〈Heimat Puyuma〉. Um ein Sprachalbum kennenzulernen, kann man neben der Ethnie des Sängers auch der Produktionsliste und den verwendeten Sprachen der Songs folgen.[^1]
+Die CD-Informationen von 《Ozean》 weisen die Zuhörer zudem darauf hin, dass Interpret, Komponist und Produzent jeweils unterschiedliche Rollen einnehmen. Als Produzent wird in den Angaben von Jiao Tou Music Zheng Jie aufgeführt; die Sprachspalte gibt sowohl Bpinil als auch Mandarin an, und die Titelliste umfasst unter anderem 〈Wir sind Landsleute〉 und 〈Heimat Puyuma〉. Wenn man sich mit einer indigenen Tonträgeraufnahme vertraut macht, sollte man neben der Ethnie des Sängers auch den Produktionsnamen und die verwendeten Sprachen berücksichtigen, um tiefer in das Werk einzutauchen. [^1]
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/zDjRtY0xqr0" title="Jiao Tou Music: Chen Chien-niens Ozean offizielles Musikvideo" loading="lazy" allowfullscreen></iframe>
+<iframe width="560" height="315" style="width:100%;aspect-ratio:16/9;height:auto" src="https://www.youtube.com/embed/zDjRtY0xqr0" title="角頭音樂：陳建年海洋官方音樂錄影帶" loading="lazy" allowfullscreen></iframe>
 
-Das offizielle Musikvideo, verlinkt auf der Jiao-Tou-Music-Albumseite „Ozean“, lässt Leser die oben genannten Albeninformationen am tatsächlichen Klang abgleichen.[^1]
+Das offizielle Musikvideo, verlinkt auf der Albumseite von Jiao Tou Music für 《Ozean》, ermöglicht es den Lesern, die oben genannten CD-Informationen mit dem tatsächlichen Klang abzugleichen. [^1]
 
-### Chi Hsiao-chun: Reine, transparente Stimmfarbe
+### Ji Hsiao-chun: Eine reine und transparente Stimme
 
-**Ethnie:** Puyuma
-**Höreinstieg:** 《Die Stimme von Sonne, Wind und Grasland》, Chi Hsiao-chun erhielt dafür bei den 11. Golden Melody Awards den Preis für die beste Newcomerin.[^gma11]
+**Ethnie:** Bpinil
+**Einstiegshilfe:** Mit dem Album 《Stimmen von Sonne, Wind und Steppe》 gewann Ji Hsiao-chun den Preis für den besten Newcomer beim 11. Golden Melody Award. [^gma11]
 
-Chi Hsiao-chun verfügt über eine extrem reine, transparente Stimme; ihr Gesangsstil liegt zwischen Tradition und Moderne, bewahrt die ursprüngliche Ästhetik indigener Musik und besitzt zugleich die Raffinesse moderner Musik.
+Ji Hsiao-chun besitzt eine äußerst reine und transparente Stimme. Ihr Gesangsstil bewegt sich zwischen Tradition und Moderne; sie bewahrt die ursprüngliche Ästhetik indigener Musik und verbindet sie mit der Raffinesse moderner Musikproduktion.
 
-### Wang Hung-en: Schöpferisches Talent mit vielfältiger Erkundung
+### Wang Hung-en: Die vielfältigen Erkundungen eines kreativen Talents
 
 **Ethnie:** Bunun
-**Repräsentatives Werk:** 〈Mondlicht〉[^wang]
+**Hauptwerk:** 〈Mondlicht〉[^wang]
 
-Ein Interview der Dayeh-Universität verknüpft 〈Mondlicht〉 mit Wang Hung-ens Familienerinnerung: Er spricht von der Weberei der Großmutter und erklärt, dass er beim Singen dieses Lieds an jene Szene denkt. Dies bietet einen konkreten Einstieg zum Verständnis des Songs; Hörer können das Werk zunächst über einen persönlichen Familienbezug erfassen, dann den bunun-kulturellen Lebenshintergrund verstehen, ohne alle Schöpfungen vorab als traditionell oder modern zu kategorisieren.[^wang]
+Ein in der Dayeh-Universität veröffentlichtes Interview stellt eine Verbindung zwischen dem Lied 〈Mondlicht〉 und den familiären Erinnerungen von Wang Hung-en her: Er spricht über das Weben seiner Großmutter und erklärt, dass er beim Singen dieses Liedes an diese Szene denkt. Dies bietet einen konkreten Zugang zum Verständnis des Liedes; Zuhörer können das Werk zunächst durch die persönlichen Erinnerungen eines Einzelnen an seine Familie kennenlernen und anschließend den kulturellen Hintergrund des Lebens der Bunun verstehen, ohne alle Schöpfungen vorab strikt in „traditionell“ oder „modern“ einteilen zu müssen. [^wang]
 
----
+## Schnittpunkt zwischen indigener Sprache und zeitgenössischer Produktion
 
-## Die Begegnung von Indigenensprache und zeitgenössischer Produktion
+### Suming: Der neue Musikstar des Dulan-Stammes
 
-### Suming: Der neue Sängerkönig des Dulan-Dorfs
+**Ethnie:** Amis (Dulan, Taitung)
+**Erstes Soloalbum:** 《Suming》 (2010)
+**Einstiegshörbeispiele:** 〈Unsere Verabredung〉, 〈Schöne Tage〉, 〈Gib nicht auf〉[^suming][^suming-album]
 
-**Ethnie:** Amis (Taitung Dulan)
-**Erstes Soloalbum:** 2010 „Suming“
-**Höreinstieg:** 〈Unser Versprechen〉、〈Schöne Tage〉、〈Nicht aufgeben〉[^suming][^suming-album]
+Suming war Mitglied der Totem Band und bei Akukus aktiv und schafft zudem Musik als Solokünstler. Vom Bandprojekt bis hin zu seinen Soloarbeiten sollte das Jahr seines ersten Soloalbums nicht fälschlicherweise als der alleinige Beginn seiner gesamten musikalischen Karriere betrachtet werden. Er engagiert sich in Dulan in der kulturellen Bildung von Jugendlichen und treibt das „Amis Music Festival“ voran, um Auftritte mit dem alltäglichen Lernen im Stamm zu verknüpfen. [^suming]
 
-Suming wirkte bei der Totem-Band und A-Cappella mit und schafft auch als Solist. Vom Bandprojekt zum Soloalbum: Man sollte das Jahr des ersten Soloalbums nicht als Anfang der gesamten musikalischen Laufbahn betrachten. In Dulan engagiert er sich in der Jugenkulturarbeit und treibt das „Amis Music Festival“ voran, wodurch Aufführung und dörfliches Alltagslernen verbunden werden.[^suming]
+Die von How Many Music dokumentierte Performance wurde von den jungen Dulan-Sängern Sonlay (Wu Yuan-kai) und Hacoi (Su Chu-yu) mit Harmonien begleitet. Beide nehmen an Sumings kulturellen Bildungsaktivitäten teil, wodurch sich das Lernen im Stamm bis auf die Musikbühne ausweitet. Das in der Performance-Beschreibung erwähnte Projekt „Kinder am Meer“ umfasst Aktivitäten in den Bergen und am Meer, das Erlernen traditioneller Fertigkeiten sowie Gitarrenspiel und Tourneen. Dies stellt sicher, dass die kulturelle Weitergabe nicht nur in den Liedtexten verhaftet bleibt, sondern zu einem Lernprozess wird, an dem Jugendliche aktiv teilhaben können. [^suming]
 
-Bei dem von How Many Music dokumentierten Auftritt übernahmen die Dulan-Jugendlichen Sonlay Wu Yuan-kai und Hacoi Su Chu-yu die Harmoniestimmen. Beide beteiligen sich an Sumings Kulturerziehungsaktivitäten, vom Dorflernen bis zur Musikbühne. Das im Auftritt beschriebene Projekt „Kinder am Meer“ umfasst Berg- und Meeresgänge, Erlernen traditioneller Handwerke, Gitarre und Tourneen. Damit wird Kulturerbe nicht nur zum Liedthema, sondern zu einem tatsächlichen Lernprozess, an dem Jugendliche teilhaben können.[^suming]
+〈Gib nicht auf〉 ist der Titelsong des Films 《Sonne der Kinder》 aus dem Jahr 2015 und war nicht auf seinem ersten Album von 2010 enthalten. Das Lied gewann 2016 bei den 27. Golden Melody Awards die Auszeichnung als Song des Jahres. Dieser Weg vom Film hin zum Lied in indigener Sprache zeigt, wie Musik zur Erzählung über das Land und das Leben beiträgt. [^suming-song][^gma27]
 
-〈Nicht aufgeben〉 ist das Titellied des Films „Kinder der Sonne“ (2015) und nicht auf dem 2010er Debütalbum enthalten. Es gewann 2016 bei den 27. Golden Melody Awards den Preis für das Lied des Jahres. Dieser Pfad vom Film zum Sprachlied zeigt auch, wie Musik an Land- und Lebenserzählungen teilhat.[^suming-song][^gma27]
+<iframe width="560" height="315" style="width:100%;aspect-ratio:16/9;height:auto" src="https://www.youtube.com/embed/8Jhoom74-IM" title="How Many Music: Suming live session" loading="lazy" allowfullscreen></iframe>
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/8Jhoom74-IM" title="How Many Music: Suming Live Session" loading="lazy" allowfullscreen></iframe>
+Das Video wurde von der Performance-Seite von How Many Music bereitgestellt und enthält 〈Schöne Tage〉, 〈Fernes Meer〉 und 〈Unsere Verabredung〉, was einen direkten Vergleich mit den hier besprochenen Kompositionen und Interpretationen ermöglicht. [^suming]
 
-Das Video stammt von der How-Many-Music-Auftrittsseite und enthält 〈Schöne Tage〉、〈Hoher See〉 und 〈Unser Versprechen〉, die mit den im Text besprochenen Schöpfungen und Darbietungen abgeglichen werden können.[^suming]
-
-### Sangpuy: Der Seelensänger und seine puyuma-Poesie
+### Sangpuy: Die Psalmen eines Seelen-Sängers der Puyuma
 
 **Name:** Sangpuy (Lu Chieh-hsing)
 **Ethnie:** Puyuma
-**Höreinstieg:** 《Ziqan》, 《Deliyang pulu'em》[^gma28][^sangpuy]
+**Einstiegshörbeispiele:** 《Ā-kan》, 《Deliyang pulu'em》[^gma28][^sangpuy]
 
-Sangpuys Werke thematisieren das Verhältnis von Mensch und Land, Umwelt sowie kulturellem Gedächtnis. 《Ziqan》 erhielt 2017 bei den 28. Golden Melody Awards den Preis für das Album des Jahres, Sangpuy dafür den Preis für den besten indigenen Sprachsänger. Das Album gewann zudem den Preis für das beste Gesangsaufnahme-Album. Die drei Preise bewerten unterschiedliche Objekte und dürfen nicht pauschal als bestes indigenes Sprachalbum bezeichnet werden.[^gma28]
+Sangpuys Werke befassen sich mit der Beziehung zwischen Mensch und Land, der Umwelt und dem kulturellen Gedächtnis. 《Ā-kan》 gewann 2017 bei den 28. Golden Melody Awards die Auszeichnung als Album des Jahres, wobei Sangpuy für dieses Werk zudem als bester indigener Sänger ausgezeichnet wurde. Das Album erhielt gleichzeitig den Preis für das beste aufgezeichnete Album. Da sich diese drei Kategorien auf unterschiedliche Kriterien beziehen, dürfen sie nicht pauschal als „bestes indigenes Album“ zusammengefasst werden. [^gma28]
 
-2020 erschien mit 《Deliyang pulu'em》 sein drittes Soloalbum; das Arrangement umfasst elektronische, Rock- und Orchesterklänge und ist nicht auf die feste Form einer Gitarrenbegleitung beschränkt. Dieses Werk erhielt bei den 32. Golden Melody Awards den Preis für das Album des Jahres, Sangpuy erneut den Preis für den besten indigenen Sprachsänger.[^sangpuy][^gma32]
+Das 2020 erschienene 《Deliyang pulu'em》 ist sein drittes Soloalbum. Die Arrangements umfassen Klänge aus den Bereichen Elektronik, Rock und Orchestermusik und beschränken sich nicht auf eine einfache Begleitung durch eine Gitarre. Dieses Werk gewann bei den 32. Golden Melody Awards die Auszeichnung als Album des Jahres, und Sangpuy wurde erneut als bester indigener Sänger ausgezeichnet. [^sangpuy][^gma32]
 
 ## Grenzüberschreitende Produktion und neue Hörerschaften
 
@@ -176,32 +179,33 @@ Diese Werke lassen Hörer zunächst über Rhythmus und Klang eintreten, dann üb
 
 ---
 
-## Das vielfältige zeitgenössische Bild
+## Zeitgenössische Vielfalt der Entwicklung
 
-### Weibliche Kraft im Aufwind
+### Der Aufstieg weiblicher Stimmen
 
-#### Panai: Die Protestsängerin und soziale Stimme
+![Panai bei einem Auftritt beim Konzert im Präsidialamt 2016](/article-images/music/panai-presidential-office-concert-2016.webp)
+_Panai bei einem Auftritt beim „Konzert im Präsidialamt 2016“, aufgenommen am 19. November 2016. Foto: [Präsidialamt / Wikimedia Commons](<https://commons.wikimedia.org/wiki/File:11.19%5F%E5%B7%B4%E5%A5%88%E5%9C%A8%E3%80%8C2016%E7%B8%BD%E7%B5%B1%E5%BA%9C%E9%9F%B3%E6%A8%82%E6%9C%83%E3%80%8D%E6%BC%94%E5%87%BA%5F(30966483682).jpg>), CC BY 2.0_
 
-**Höreinstieg:** 〈Wanderbericht〉 aus 《Lehmfigur》[^panai]
+#### Panai: Die gesellschaftliche Stimme einer Protestsängerin
 
-Panai ist für ihr stark gesellschaftsbewusstes Schaffen bekannt; ihre Stimme trägt starken kritischen Geist und humanistische Sorge, sie erhebt sich oft für indigene Rechte und gesellschaftliche Themen.
+**Einstieg zum Hören:** 〈Liulangji〉 aus dem Album 《Ni Wa Wa》[^panai]
+
+Panai ist bekannt für ihre gesellschaftskritischen Kompositionen; ihre Stimme trägt einen starken Geist der Kritik und menschlicher Fürsorge in sich, wobei sie häufig die Rechte der indigenen Völker sowie soziale Themen vertritt.
 
 #### Ilid Kaolo: Bewahrerin alter Lieder in neuem Gewand
 
-**Ethnie:** Amis
-**Höreinstieg:** 《Leichtes Leben》[^ilid]
+**Ethnische Gruppe:** Amis
+**Einstieg zum Hören:** 《Qingkuai de Shenghuo》[^ilid]
 
-Ilid Kaolos Schaffen ist mit dem Alltag verbunden. 《Leichtes Leben》 erhielt bei den 23. Golden Melody Awards den Preis für das beste indigene Sprachalbum, sie selbst die Preise für die beste indigene Sprachsängerin und die beste Newcomerin.[^gma23]
+Die Werke von Ilid Kaolo sind eng mit dem täglichen Leben verbunden. Das Album 《Qingkuai de Shenghuo》 gewann bei den 23. Golden Melody Awards die Auszeichnung für das beste indigene Sprach-Popgesangsalbum, wobei sie gleichzeitig als beste indigene Sängerin und als Newcomer des Jahres ausgezeichnet wurde. [^gma23]
 
-### Bands als weiterer Einstieg
+### Bands als weiterer Zugang
 
-Sumings Mitwirken bei der Totem-Band sowie der 22. Golden-Melody-Gewinner für die beste Band, MATZKA, bieten Hörpfade jenseits Einzelsänger. MATZKA erhielt damals den Bandpreis, nicht den Newcomerpreis.[^suming][^gma22]
+Die Totem Band, an der Suming mitwirkt, sowie MATZKA, die Gewinner der Auszeichnung für die beste Band bei den 22. Golden Melody Awards, bieten alternative Hörwege abseits von Solokünstlern. MATZKA erhielt damals den Bandpreis und nicht den Newcomer-Preis. [^suming][^gma22]
 
-### Grenzüberschreitende Kooperation und internationaler Austausch
+### Genreübergreifende Kooperationen und internationaler Austausch
 
-Das Spektrum grenzüberschreitender Kooperationen zeitgenössischer indigener Sänger ist bereits recht breit und umfasst Kooperationsprojekte mit internationalen Musikern, Auftritte bei Weltmusikfestivals, Filmmusik und Theaterkompositionen sowie gemeinsame Auftritte mit Symphonieorchestern.
-
----
+Der Bereich der genreübergreifenden Zusammenarbeit zeitgenössischer indigener Sänger ist bereits sehr weit gefasst. Er umfasst Kooperationsprojekte mit internationalen Musikern, Auftritte auf World-Music-Festivals, Filmmusik und Theaterkompositionen sowie gemeinsame Konzerte mit Sinfonieorchestern.
 
 ## Golden Melody Awards und musikalische Leistungen
 

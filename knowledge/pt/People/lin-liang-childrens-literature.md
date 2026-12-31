@@ -186,7 +186,7 @@ Escrevendo até a última semana. Escrevendo até que a **menor filha** voltasse
 
 📝 **Notas do curador:** A Fundação Nacional para a Cultura e Artes escreveu, na 16ª edição do Prêmio Nacional de Cultura e Artes em 2012, um elogio muito preciso[^37]：「Criar por mais de 60 anos, com obras que destacam-se tanto pela excelência quanto pela acumulação de conquistas; contribuição inovadora e original para a literatura infantil. A linguagem das obras é livre e animada, com uma estética única de linguagem simples, criando um estilo artístico harmonioso e acolhedor.」Essas palavras soam como se fossem escritas para Lin Liang, e também como se fossem escritas para toda a era pós-guerra em que a literatura infantil em Taiwan nasceu do nada.
 
-🧬 \_Este artigo EVOLVE da primeira edição de idlccp de 27 de março de 2026, reescrito com a pesquisa completa do Estágio 1 (22 WebSearch + 11 WebFetch, [relatório de pesquisa](../../reports/research/2026-04/林良.md))。As cenas às margens do rio Yangtze, as citações literais sobre a arte da linguagem simples, a cena da filha copiando, e o último poema "O Corvo Passa o Inverno" foram todos adicionados nesta pesquisa.
+
 
 **Leituras recomendadas**：
 

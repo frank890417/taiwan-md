@@ -4,6 +4,7 @@
  * 桌面是表格；手機每一項展開成三行（CSS 堆疊），不需橫向捲動、不溢出頁面。
  * 資料檔的格子只有中文，英文版用 EN_DATA.generations 的對照翻譯。
  */
+import { tx } from '../../../i18n/overlay';
 import SrcLine from '../sections/SrcLine.astro';
 import { housingSub, EN_DATA } from '../../../i18n/housing-sub';
 import { DATA, qinganSrc } from '../../../utils/housing/data';
@@ -18,7 +19,7 @@ const S = T.qa.gens;
 const q: any = DATA.qingan;
 const gens = q.generations as any[];
 const cell = (g: any, k: string): string =>
-  isZh(lang) ? g[k] : (EN_DATA.generations[g.id]?.[k] ?? g[k]);
+  isZh(lang) ? g[k] : tx(EN_DATA.generations[g.id]?.[k] ?? g[k], lang, g[k]);
 const rows = Object.keys(S.rows) as (keyof typeof S.rows)[];
 ---
 

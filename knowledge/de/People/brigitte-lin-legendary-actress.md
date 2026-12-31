@@ -19,15 +19,13 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'People/林青霞.md'
-sourceCommitSha: 'be13f045'
-sourceContentHash: 'sha256:d7565a0caf0e78ad'
-sourceBodyHash: 'sha256:c4c5c6f387033995'
-translatedAt: '2026-10-22T05:34:36.131932+00:00'
+sourceCommitSha: '2c1ee273ee'
+sourceContentHash: 'sha256:0dd8893fb4d598f3'
+sourceBodyHash: 'sha256:01619b5e1069e964'
+translatedAt: '2026-12-25T03:42:51.635853+00:00'
 ---
 
-# Brigitte Lin: Von der Filmgöttin der Qiongyao-Ära zur Wuxia-Legende
-
-Brigitte Lin überspannt die beiden Epochen der Qiongyao-Literaturfilme und der Tsui-Hark-Wuxia-Filme und ist eine der repräsentativsten Schauspielerinnen des chinesischsprachigen Kinos. In den 1970er Jahren wurde sie mit ihrem reinen Image zur zentralen Figur der Qiongyao-Filme, Ende der 1980er Jahre gelang ihr die erfolgreiche Transformation, und in «The Swordsman II» schuf sie ein subversives Rollenbild. Ihre Schauspielkarriere zeugt vom goldenen Zeitalter des chinesischsprachigen Films.
+Brigitte Lin überschritt die Ära der Qiong Yao-Literaturverfilmungen und die Ära der Wuxia-Filme von Tsui Hark; sie ist eine der repräsentativsten Schauspielerinnen der chinesischsprachigen Filmwelt. In den 1970er Jahren wurde sie durch ihr unschuldiges Image zur zentralen Figur in den Filmen nach den Werken von Qiong Yao, in den späten 1980er Jahren gelang ihr eine erfolgreiche Transformation, als sie in 《東方不敗》 eine subversive Rollenfigur schuf. Ihre Karriere ist ein Zeugnis des goldenen Zeitalters des chinesischsprachigen Kinos.
 
 ## Der Weg der Star-Girl aus dem Militärdorf
 
@@ -121,13 +119,16 @@ Ihr Engagement für Rollen und ihre professionelle Haltung wurden zum Vorbild f�
 
 Viele zeitgenössische weibliche Stars geben an, von Brigitte Lin beeinflusst und inspiriert worden zu sein; sie setzte einen wichtigen Massstab für Schauspielerinnen im chinesischsprachigen Film.
 
-## Stellung in der chinesischsprachigen Filmgeschichte
+## Bedeutung in der Geschichte des chinesischsprachigen Films
 
-Brigitte Lin gilt als eine der wichtigsten weiblichen Stars der chinesischsprachigen Filmgeschichte. Ihr Werk überspannt Literaturfilm, Wuxia-Film, Kunstfilm und andere Genres und zeigt ein erstaunliches schauspielerisches Spektrum.
+Brigitte Lin wird als eine der bedeutendsten Schauspielerinnen in der Geschichte des chinesischsprachigen Films gefeiert. Ihr Werk umfasst verschiedene Genres wie Arthouse-Filme, Wuxia-Filme und Kunstfilme, wobei sie ein beeindruckendes schauspielerisches Spektrum demonstrierte.
 
-Sie arbeitete mit wichtigen Regisseuren verschiedener Epochen zusammen und hinterliess zahlreiche Klassiker. Diese Werke waren nicht nur kommerziell erfolgreich, sondern besitzen auch wichtigen künstlerischen Wert.
+![Eine metallene Sternplakette, die im Boden eingelassen ist und Lin Qingxias Namen in chinesischen und englischen Schriftzeichen trägt, neben einem Handabdruck und einer Signatur](/article-images/people/brigitte-lin-avenue-of-stars-handprints-2007.webp)
+_Brigitte Lins Stern, Handabdruck und Signatur auf dem Avenue of Stars in Hongkong, aufgenommen im Mai 2007. Foto: [BrokenSphere / Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Brigitte%5FLin,%5FAvenue%5Fof%5FStars.JPG), CC BY-SA 3.0_
 
-Filmhistoriker sind der Ansicht, dass Brigitte Lins Schauspielkarriere die Entwicklungsgeschichte des chinesischsprachigen Films widerspiegelt; sie ist wichtige Zeugin und Teilnehmerin des goldenen Zeitalters des chinesischsprachigen Films.
+Sie arbeitete mit bedeutenden Regisseuren verschiedener Epochen zusammen und hinterliess zahlreiche Klassiker. Diese Werke waren nicht nur kommerziell erfolgreich, sondern besitzen auch einen hohen künstlerischen Wert.
+
+Filmhistoriker sind der Ansicht, dass Brigitte Lins Karriere den Entwicklungsprozess des chinesischsprachigen Films widerspiegelt; sie war eine wichtige Zeugin und Akteurin des goldenen Zeitalters des chinesischsprachigen Kinos.
 
 ## Ewiger Klassiker-Status
 

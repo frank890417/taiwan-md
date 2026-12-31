@@ -65,9 +65,9 @@ Thus, the locality of _Ming Zhan Lu_ appears not only in character names. It app
 This entry point connects with three background articles on this site. Readers first understand Wei Tsung-cheng through the publishing and media context of Taiwanese manga, then understand the position of Mazu’s faith through Taiwan’s religious and temple culture, and finally contrast how _Ming Zhan Lu_ enters traditional performing arts via the gezaixi article. These three nodes are not a list of works, but different sides of the same question: How does a character change meaning between manga, faith, and the stage?
 
 ```tw-article
-art/Taiwanese manga | Understand Wei Tsung-cheng's creative position through the industry and media context of Taiwanese manga
-culture/Taiwanese religion and temple culture | Understand the cultural background of Mazu and folk faith, avoiding viewing Lin Moniang solely as a moe character
-art/Gezaixi | Contrast how *Ming Zhan Lu* translates into the performance language of gezaixi
+art/台灣漫畫 | Understand Wei Tsung-cheng's creative position through the industry and media context of Taiwanese manga
+culture/台灣宗教與寺廟文化 | Understand the cultural background of Mazu and folk faith, avoiding viewing Lin Moniang solely as a moe character
+art/歌仔戲 | Contrast how *Ming Zhan Lu* translates into the performance language of gezaixi
 ```
 
 ## Starting with _Emperor Ma Descends_: Jokes as a Method of Observation

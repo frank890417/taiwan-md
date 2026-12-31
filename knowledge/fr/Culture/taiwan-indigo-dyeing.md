@@ -2,34 +2,38 @@
 title: "La teinture à l'indigo : deux cents ans plus tard, cultiver à nouveau la même plante de *Strobilanthes cusia*"
 description: "En août 1999, Chen Ching-lin a guidé l'atelier de teinture de Sanxia pour produire le premier foulard indigo en plus de soixante-dix ans. De marchandise d'exportation majeure sous la dynastie Qing à seulement dix familles survivantes en 1940, cet art qui exige d'attendre l'action de micro-organismes vivants trouve aujourd'hui à Sanxia, au Zhuoye Cabin de Miaoli, au Bleu de Taiping de Taichung et à Jingliao de Tainan des réponses distinctes. L'objectif de la revitalisation est-il de retrouver une couleur vivante dans une cuve, ou de construire une marque commercialisable ?"
 date: 2026-07-05
-author: 'Taiwan.md'
 category: 'Culture'
-subcategory: '工藝與美學'
 tags:
-  - "teinture à l'indigo"
-  - 'Sanxia'
-  - 'Zhuoye Cabin'
-  - 'Bleu de Taiping'
-  - '*Strobilanthes cusia*'
-  - 'indigo'
-  - 'Jingliao'
-  - 'vêtement bleu hakka'
-  - 'Chen Ching-lin'
-  - 'Cheng Mei-shu'
+  [
+    "teinture à l'indigo",
+    'Sanxia',
+    'Zhuoye Cabin',
+    'Bleu de Taiping',
+    '*Strobilanthes cusia*',
+    'indigo',
+    'Jingliao',
+    'vêtement bleu hakka',
+    'Chen Ching-lin',
+    'Cheng Mei-shu',
+  ]
+subcategory: '工藝與美學'
+author: 'Taiwan.md'
+featured: false
 lastVerified: 2026-07-05
 lastHumanReview: false
-featured: false
-curation: 'incubating'
-curationReason: 'unverified'
-translatedFrom: 'Culture/藍染.md'
-sourceCommitSha: 'be13f045'
-sourceContentHash: 'sha256:1670373f1f6c3b4a'
-sourceBodyHash: 'sha256:e04eb558f9b5295b'
-translatedAt: '2026-07-07T00:38:22+08:00'
+researchReport: 'reports/research/2026-07/藍染.md'
 image: '/article-images/culture/sanxia-indigo-tiedye-2020.webp'
 imageCredit: '總統府（Kenny Mori 攝）'
 imageLicense: 'CC BY 2.0'
 imageSource: 'https://commons.wikimedia.org/wiki/File:2020._08.24_%E7%B8%BD%E7%B5%B1%E5%8F%83%E8%A7%80%E3%80%8C%E4%B8%89%E5%B3%BD%E8%97%8D%E6%9F%93%E9%81%8A%E5%AE%A2%E6%9C%8D%E5%8B%99%E4%B8%AD%E5%BF%83%E3%80%8D_(50261214293).jpg'
+curation: 'incubating'
+curationReason: 'unverified'
+translatedFrom: 'Culture/藍染.md'
+sourceCommitSha: 'b353bb0d09'
+sourceContentHash: 'sha256:796071d658e54938'
+sourceBodyHash: 'sha256:dc50ad2759951553'
+translatedAt: '2026-12-27T01:46:58.477441+00:00'
+patchedBy: 'ollama:gemma4:26b'
 ---
 
 ![Gros plan sur un tissu teint à l'indigo de Sanxia aux motifs de nuages en tie-dye, aux nuances d'indigo variables]
@@ -140,21 +144,21 @@ Cette question rhétorique émane d'une praticienne du milieu artisanal s'interr
 
 La marque japonaise BUAISOU, de Tokushima, a pris une position claire sur cette question : elle insiste sur l'utilisation de la méthode ancestrale de « l'enfer de teinture » (地獄建) pour préparer ses colorants, refuse l'usage du dithionite et de la soude caustique comme substituts, et maintient l'utilisation d'eau de cendres de bois, de cendres de coquillages et de son de blé[^34]. À l'apogée de l'indigo Awa (阿波藍) de Tokushima, les terres agricoles atteignaient 15 000 hectares et comptaient plus de 2 000 familles d'agriculteurs ; il n'en reste plus que six producteurs commerciaux et environ 70 acres, soit une évaporation de surface de plus de 99 %[^35]. Le climat de Taïwan permet des récoltes multiples d'herbe à indigo par an, offrant un avantage concret et vérifiable dans la cartographie mondiale de la teinture à l'indigo face au Japon, où le climat ne permet qu'une seule récolte annuelle[^36]. Cet avantage ne résout toutefois pas la question plus fondamentale de « quelle méthode de réduction adopter ? ».
 
-## De quel bleu s'agit-il ?
+## À qui appartient le bleu ?
 
-La teinture à l'indigo est souvent étiquetée « artisanat hakka », mais cette étiquette mérite d'être déconstruite.
+La teinture à l'indigo est souvent étiquetée comme un « artisanat Hakka », mais cette étiquette mérite d'être examinée de plus près.
 
-L'artisanat de la teinture à l'indigo du nord fut introduit dans les montagnes autour du bassin de Taipei par des migrants de Quanzhou et Anxi, qui y cultivaient le grand indigo ; il ne s'agit pas d'une technique exclusive à un seul groupe ethnique[^37]. Les groupes Minnan et hakka ont tous deux massivement utilisé cet art historiquement. Le vêtement bleu hakka (大襟衫, grand col) du sud, autour de Liudui, constitue un système à part. Traditionnellement teint avec du petit indigo (木藍), il repose sur une plante d'une famille différente du grand indigo de Sanxia, et les méthodes de teinture diffèrent légèrement ; il faut souvent « teindre huit fois pour obtenir une telle profondeur[^38] ». Le col montant du vêtement est assemblé à la main avec sept épaisseurs de tissu. Cette structure physique, durable et résistante, porte un double sens symbolique de « tête dure » (硬頸) : il désigne à la fois la rigidité physique du col montant, et incarne la caractère hakka de droiture et de ténacité[^39]. Ce terme, initialement péjoratif, est devenu un symbole positif d'auto-identification hakka.
+L'artisanat de la teinture à l'indigo dans le nord de Taïwan a été introduit dans les zones montagneuses entourant le bassin de Taipei durant la dynastie Qing par des personnes originaires d'Anxi, à Quanzhou, pour la culture du _ma lan_ (indigofera tinctoria) ; il ne s'agit pas de la technique d'un groupe ethnique unique[^37]. Historiquement, les groupes Minnan et Hakka ont tous deux massivement utilisé cet artisanat. Dans la région des Six Dui au sud, le vêtement bleu Hakka (_dajin shan_) constitue un système distinct : il utilise traditionnellement l'indigo de bois (_mu lan_), une plante d'une famille différente du _ma lan_ de Sanxia dans le nord, et les méthodes de teinture diffèrent légèrement ; il faut souvent « teindre un tissu huit fois pour obtenir une couleur aussi profonde[^38] ». Le col montant des chemises bleues est cousu entièrement à la main avec sept couches de tissu. Cette structure, intrinsèquement résistante et durable, se voit attribuer une double signification liée au concept de _yingjing_ (le « cou rigide ») : elle représente à la fois la rigidité physique du col et symbolise le caractère intègre et persévérant des Hakka[^39]. Ce terme, qui portait initialement une connotation péjorative, est devenu par la suite un symbole positif d'identité pour les Hakka.
 
-![Vêtement bleu hakka traditionnel (grand col) exposé au Musée Hakka de Meinong]
-_Vêtement bleu hakka (grand col), traditionnellement teint avec du petit indigo dans la région de Liudui. Les bordures décoratives des cols et des manches constituent des caractères de reconnaissance importants. Photo : WEI, WAN-CHEN, CC BY-SA 4.0._
+![Exposition de vêtements bleus Hakka (dajin shan) au Musée des reliques culturelles Hakka de Meinong](/article-images/culture/hakka-blueshirt-meinong-2023.webp)
+_Vêtement bleu Hakka (dajin shan), traditionnellement teint avec de l'indigo de bois dans la région des Six Dui au sud ; les bordures décoratives au col et aux poignets sont des caractéristiques d'identification importantes. Photo: WEI, WAN-CHEN, CC BY-SA 4.0._
 
-Hsieh Ching-lai de la Maison Jin Xing Xing à Meinong a appris son métier auprès d'un maître à Fuzhou à l'âge de seize ans, a fondé son entreprise dans la vieille rue de Yong'an à Meinong en 1932, et a pu couper les tissus de ses propres mains jusqu'à ses 102 ans. Surnommé « maître national de référence pour les vêtements bleus hakka », la Maison Jin Xing Xing reste aujourd'hui le seul atelier de Meinong à produire encore des vêtements bleus hakka traditionnels[^40]. La chercheuse Wang Hui-ling, craignant la disparition des techniques de couture du vêtement bleu hakka, a interviewé les anciens maîtres, croisé les documents et identifié la méthode de couture la plus traditionnelle, publiant des monographies telles que _Le vêtement bleu hakka et la couture féminine_[^41].
+Hsieh Ching-lai, de l'atelier « Jin Xing Hang » à Meinong, est parti à Fuzhou à l'âge de 16 ans pour apprendre le métier auprès d'un maître. Il a fondé son entreprise en 1932 dans la vieille rue de Yong'an à Meinong et a continué à couper le tissu lui-même jusqu'à son décès à l'âge de 102 ans. Considéré comme un « maître de la chemise bleue de niveau trésor national », Jin Xing Hang est aujourd'hui encore le seul établissement de Meinong qui fabrique toujours des chemises bleues traditionnelles[^40]. La chercheuse Wang Hui-ling, craignant que l'art de la couture des chemises bleues ne se perde, a mené des entretiens avec des maîtres artisans et comparé divers documents pour retrouver les méthodes de couture les plus traditionnelles, publiant des ouvrages tels que 《藍衫與女紅》 (La chemise bleue et la couture) [^41].
 
-La question des traditions de teinture à l'indigo chez les peuples autochtones nécessite une analyse nuancée et honnête, sans simplification. Les preuves pour le peuple Atayal sont relativement solides : la Banque nationale de la mémoire culturelle du ministère de la Culture indique explicitement que les plantes de teinture traditionnelles Atayal de couleur bleue incluent le petit indigo, l'indigo des montagnes et le bougainvillier[^42]. Il s'agit d'un archivage officiel du patrimoine culturel, d'une force probante moyenne à forte, mais aucune procédure de teinture spécifique ou article académique ne vient actuellement étayer cette affirmation. Les preuves pour le peuple Bunun sont bien plus ténues : les couleurs traditionnelles de leurs vêtements incluent effectivement le bleu-noir, mais aucune source ne précise la plante colorante exacte. La situation des peuples de la plaine (平埔族) est encore plus fragile : la majorité des mentions de « bleu » se réfèrent à la couleur des fils de broderie sur les vêtements, et non à un processus indépendant de teinture de tissu. La force probante de ces groupes n'est pas égale et ne saurait être présentée comme une énumération parallèle de même intensité.
+Quant à savoir si les populations autochtones possèdent également une tradition de teinture à l'indigo, il s'agit d'une question qui nécessite une analyse honnête et nuancée, et non une affirmation simpliste. Les preuves concernant les Atayal ([泰雅族](/fr/culture/atayal-people/)) sont relativement solides : la [Mémoire culturelle nationale](/fr/technology/national-cultural-memory-bank/) du ministère de la Culture stipule clairement que parmi les plantes utilisées traditionnellement par les Atayal pour le tissage et la teinture, les teintes bleues incluent l'indigo de bois, l'indigo des montagnes et le _longchuanhua_[^42]. Il s'agit d'un enregistrement officiel du patrimoine culturel, ce qui confère une preuve de force moyenne à élevée, bien qu'aucune procédure de teinture spécifique ou article académique ne vienne actuellement corroborer ces faits. Les preuves concernant les Bunun sont beaucoup plus faibles : si leurs vêtements traditionnels comportent effectivement des teintes bleu-noir, aucune donnée ne précise explicitement quelles plantes tinctoriales étaient utilisées. La situation des peuples Pingpu est encore plus ténue : la plupart des mentions du « bleu » font référence à la couleur des fils de broderie sur les vêtements, et non à un procédé indépendant de teinture de tissu. La force des preuves varie selon ces groupes ; ils ne peuvent donc pas être présentés dans un récit suggérant une importance égale.
 
-> 📝 **Note du commissaire d'exposition**
-> La préface d'un rapport de recherche de la Commission des Affaires Hakka cite une hypothèse du chercheur continental Hsieh Chong-guang (1999) : les femmes hakka « cultivant l'indigo pour teindre les tissus » auraient peut-être appris cette technique au She (畬族) dans le sud de la Chine continentale avant de l'apporter à Taïwan, et non pas une technique native han[^43]. Cette affirmation relève d'une hypothèse académique interne, non d'un consensus. Mais croisée avec le fait de l'introduction du grand indigo par les migrants de Quanzhou et Anxi et le partage de l'artisanat entre Minnan et hakka, elle pointe vers une même réalité : la question « de quel groupe ethnique cet artisanat relève-t-il ? » n'a jamais eu une réponse univoque.
+> 📝 **Note du commissaire**
+> Dans la préface d'un rapport de recherche de la Commission pour les affaires Hakka, une étude de l'universitaire chinois Xie Zhongguang (1999) est citée : les femmes Hakka « cultivaient des plantes pour teindre le tissu », une technique qu'elles auraient peut-être apprise des Yao dans leur région d'origine en Chine du Sud, plutôt que de l'avoir apportée nativement de Chine en tant que Han[^43]. Cette affirmation relève d'un point de vue académique et non d'une conclusion définitive, mais lorsqu'on la place à côté du fait que les habitants d'Anxi (Quanzhou) ont introduit le _ma lan_ et que les Minnan et les Hakka partagent cet artisanat, elle pointe vers la même réalité : la question de savoir « à qui appartient cet artisanat » n'a jamais eu une réponse limitée à un seul groupe ethnique.
 
 ## Les résidus de teinture peuvent-ils retourner aux champs ? Le « naturel » est-il nécessairement écologique ?
 

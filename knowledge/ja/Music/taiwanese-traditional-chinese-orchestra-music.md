@@ -177,7 +177,7 @@ TCOはドイツ、フランス、米国に巡演しました[^37]。国際的な
 - [台灣樂器製造](/ja/music/taiwan-instrument-making-from-houli-saxophones-to-global-music-factories) — 后里のサックスから国楽器まで、台湾はいかに「使用者」から「製造者」になったか
 - [台灣民歌運動](/ja/music/taiwan-campus-folk-song-movement) — 1970年代「自分の歌を歌おう」運動。国楽の本土化と同じ時代精神を共有する
 - [台灣聲音地景](/ja/music/taiwan-soundscape) — 島の音響環境はいかに作曲家の耳に染み込むか
-- [台灣民謠與歌謠](/ja/music/Taiwan Folk Music and Songs) — 南管、北管、台湾語の歌謡。国楽が海を渡る前から島にあった音の伝統
+- [台灣民謠與歌謠](/ja/music/taiwan-folk-music-and-songs/) — 南管、北管、台湾語の歌謡。国楽が海を渡る前から島にあった音の伝統
 
 ## 参考資料
 

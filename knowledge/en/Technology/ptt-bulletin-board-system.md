@@ -1,7 +1,12 @@
 ---
 title: "PTT Bulletin Board System: Taiwan's Most Stubborn Public Square"
-description: 'A public square that grew from a dormitory. In 1995, Du Yi-chin set up PTT using a single 486 computer in Male Dormitory No. 8. For thirty years, it has maintained student autonomy, non-profit status, and an ad-free environment, accumulating over 1.5 million registered accounts and 20,000 boards. It implemented a real-name system earlier than Reddit''s voting mechanism and became the information and mobilization hub for the 2014 Sunflower Student Movement. Terms like "Xiangmin" (netizens) and "Dai Feng Xiang" (steering public opinion) have seeped into Taiwan''s daily language, and journalists frequently use it as a source for news topics. In 2018, due to fake accounts being involved in fake news, the review of new accounts was suspended, effectively closing the door on the younger generation; with the rise of Threads, the first instinct for "checking the trends" has already shifted.'
+description: 'A public square that grew from a dormitory; in 1995, Du Yi-chin set up PTT using a single 486 computer in Male Dormitory 8. Through thirty years of student autonomy, non-profit operation, and an absence of advertising, it has accumulated over 1.5 million registered accounts and 20,000 boards. It implemented a real-name system earlier than Reddit''s voting mechanism and became the information and mobilization hub for the 2014 Sunflower Student Movement. Terms like "Xiangmin" (netizens) and "Dai Feng Xiang" (steering public opinion) have seeped into Taiwan''s daily language, and journalists frequently use it as a source for news topics. In 2018, due to fake accounts involving fake news, the platform suspended new account reviews, effectively closing the door on the younger generation; following the rise of Threads, the first instinct for "checking the wind" (gauging public opinion) has already shifted.'
 date: 2026-03-21
+image: '/article-images/technology/ptt-taichung-service-desk-sunflower-2014.webp'
+imageCredit: '中岑 范姜 / Wikimedia Commons（裁切）'
+imageLicense: 'CC BY-SA 2.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:2014臺灣太陽花學運期間的批踢踢臺中鄉民服務台_Taichung_Service_Desk_of_BBS_Ptt.cc_during_the_Sunflower_Movement_of_TAIWAN.jpg'
+imageAlt: 'During the 2014 Sunflower Student Movement, a yellow sign hanging on a tent reads "Ptt.cc Taichung Xiangmin Service Station" in handwriting.'
 category: 'Technology'
 tags:
   [
@@ -20,10 +25,10 @@ lastHumanReview: true
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'Technology/PTT批踢踢.md'
-sourceCommitSha: '2456494561'
-sourceContentHash: 'sha256:60611b82daa63ad0'
-sourceBodyHash: 'sha256:e00cdf61ff38750d'
-translatedAt: '2026-12-16T10:39:21.644112+00:00'
+sourceCommitSha: '4c754912f1'
+sourceContentHash: 'sha256:b2f73125db26b1fa'
+sourceBodyHash: 'sha256:a6ab79059ee4ef53'
+translatedAt: '2026-12-25T03:13:36.056263+00:00'
 ---
 
 # PTT: Taiwan's Most Stubborn Public Square
@@ -44,13 +49,14 @@ By January 1997, PTT had only 581 registered users[^3]. But as broadband interne
 
 ---
 
-## Push, Boo, →: A Unique Evaluation System
+## Push, Boo, and →: A Unique Evaluation System
 
-PTT's most recognizable design is its "push/boo" system. Every user can respond to a post in three ways: "push" (positive, displayed in red), "boo" (negative, displayed in blue), "→" (neutral, gray arrow). Pushes and boos appear directly below the post, forming real-time crowd evaluation.
+PTT's most recognizable feature is its "push/boo" system. Each user can respond to a post in three ways: "Push" (positive, displayed in white), "Boo" (negative, displayed in red), or "→" (neutral, a red arrow)[^9][^10]. These reactions are displayed directly below the article, forming an instantaneous crowd-sourced evaluation.
 
-This system was one of the earliest implementations in Chinese-language BBSes, predating Reddit's upvote/downvote. Unlike Reddit, PTT's pushes and boos carry user IDs — everyone can see what you booed, and a mistaken boo gets "counter-booed." This real-name mechanism turns the push/boo itself into another discussion layer — sometimes the push comments are more brilliant than the original post.
+![PTT black background text screen, a long row of comments listing "Push" or arrows, account IDs, messages, and timestamps](/article-images/technology/ptt-push-comments-example-2012.webp)
+_PTT comment interface, where netizens queue up to leave messages in similar patterns. Photo: [Pingveno.huang / Wikimedia Commons](https://commons.wikimedia.org/wiki/File:PTT「推齊」.png), Public domain_
 
----
+This system was one of the earliest implementations in Chinese-language BBSs, predating Reddit's upvote/downvote system. Unlike Reddit, PTT's pushes and boos are tied to a user ID; everyone can see what you "boo," and if you boo incorrectly, you might face a "counter-boo." This attributed system turns the reactions themselves into another layer of discussion—sometimes, the comments are even more exciting than the original post.
 
 ## Gossiping Board: The Barometer of Contemporary Taiwan Public Opinion
 
@@ -118,18 +124,22 @@ Ethan Tu left Microsoft in 2017 to return to Taiwan and found Taiwan AI Labs[^8]
 
 ## References
 
-[^1]: [PTT Bulletin Board System — Wikipedia](https://zh.wikipedia.org/zh-tw/%E6%89%B9%E8%B8%A2%E8%B8%A2) — Chinese Wikipedia compilation of PTT's founding background, development history, and site governance system
+[^1]: [Ptt Bulletin Board System — Wikipedia](https://zh.wikipedia.org/zh-tw/%E6%89%B9%E8%B8%A2%E8%B8%A2) — A summary by Chinese Wikipedia regarding the background, development history, and station management systems of PTT
 
-[^2]: [The Founding of PTT — PTT Villager Encyclopedia](https://pttpedia.fandom.com/zh/wiki/PTT%E7%9A%84%E6%88%90%E7%AB%8B) — Villager Encyclopedia records PTT's founding origins and principles of student self-governance and non-profit operation
+[^2]: [The Founding of PTT — PTT Citizen Encyclopedia](https://pttpedia.fandom.com/zh/wiki/PTT%E7%9A%84%E6%88%90%E7%AB%8B) — The Citizen Encyclopedia records the origins of PTT's founding and its principles of student autonomy and non-profit operation
 
-[^3]: [PTT Bulletin Board System — Wikipedia](https://en.wikipedia.org/wiki/PTT_Bulletin_Board_System) — English Wikipedia includes PTT's early registered user count and technical architecture and other site administration data
+[^3]: [PTT Bulletin Board System — Wikipedia](https://en.wikipedia.org/wiki/PTT_Bulletin_Board_System) — English Wikipedia includes station management data such as early registration user counts and technical architecture of PTT
 
-[^4]: [Gossiping Board — PTT Villager Encyclopedia](<https://pttpedia.fandom.com/zh/wiki/Gossiping%E6%9D%BF_(%E5%85%AB%E5%8D%A6%E6%9D%BF)>) — Villager Encyclopedia entry documenting the Gossiping Board's founding process and board culture
+[^4]: [Gossiping Board — PTT Citizen Encyclopedia](<https://pttpedia.fandom.com/zh/wiki/Gossiping%E6%9D%BF_(%E5%85%AB%E5%8D%A6%E6%9D%BF)>) — The Citizen Encyclopedia's entry regarding the establishment process and board culture of the Gossiping board
 
-[^5]: [PTT's Legendary "Villager Culture" — Taiwan Panorama](https://www.taiwan-panorama.com/en/Articles/Details?Guid=10c09fef-775f-4745-8971-4b1f8c7c726d&CatId=7) — Taiwan Panorama English edition feature article introducing the formation and influence of PTT villager culture
+[^5]: [PTT's Legendary "Villager Culture" — Taiwan Panorama](https://www.taiwan-panorama.com/en/Articles/Details?Guid=10c09fef-775f-4745-8971-4b1f8c7c726d&CatId=7) — A feature article from the English edition of Taiwan Panorama introducing the formation and influence of PTT's 'villager culture'
 
-[^6]: [PTT refuses new users after fake news incident — Taipei Times (2018)](https://www.taipeitimes.com/News/taiwan/archives/2018/09/17/2003700586) — Taipei Times English report on PTT's decision to suspend new account registration due to fake news incident
+[^6]: [PTT refuses new users after fake news incident — Taipei Times (2018)](https://www.taipeitimes.com/News/taiwan/archives/2018/09/17/2003700586) — Taipei Times English report on PTT's decision to suspend new account reviews due to a fake news incident
 
-[^7]: [PTT Bulletin Board System Official Website](https://www.ptt.cc/) — PTT official site, accumulating tens of thousands of boards and thirty years of article database
+[^7]: [PTT Bulletin Board System Official Website](https://www.ptt.cc/) — The official PTT site, accumulating tens of thousands of boards and thirty years of article databases
 
-[^8]: [Taiwan AI Labs](https://ailabs.tw/) — Official website of the AI research institution founded by Ethan Tu after leaving Microsoft and returning to Taiwan in 2017
+[^8]: [Taiwan AI Labs](https://ailabs.tw/) — Official website of the AI research institute founded by Yi-Chin Du after leaving Microsoft to return to Taiwan in 2017
+
+[^9]: [Red is Obvious — PTT Citizen Encyclopedia (Pixnet)](https://pttpedia.pixnet.net/blog/post/13586555) — Explains that within the push/boo system, "push comments are white and boo comments are red"
+
+[^10]: [pttbbs source code comments.c — GitHub](https://github.com/ptt/pttbbs/blob/master/mbbsd/comments.c) — PTT station-released source code; the "classic highlight" style sets "Push" to bright white and "→" to bright red

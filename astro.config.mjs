@@ -634,6 +634,36 @@ export default defineConfig({
     '/id/food/taiwan-soy-milk-and-breakfast-shops': '/food/台灣早餐文化/',
     '/ru/food/taiwan-soy-milk-and-breakfast-shops': '/food/台灣早餐文化/',
     '/vi/food/taiwan-soy-milk-and-breakfast-shops': '/food/台灣早餐文化/',
+    // 2026-12-25: 戰後台灣現代主義建築群像.md 由 台灣戰後現代主義建築群像.md 取代。舊篇主軸
+    // （五位建築師都在 1967 年金鼎獎名單上）不成立：漢寶德、王秋華不在名單，得獎十位非七位。
+    // 刪源＋12 語譯文；新篇目前只有中文，各語舊網址先接到中文版。
+    '/art/戰後台灣現代主義建築群像': '/art/台灣戰後現代主義建築群像/',
+    '/art/postwar-taiwan-modernist-architects':
+      '/art/台灣戰後現代主義建築群像/',
+    '/ar/art/postwar-taiwan-modernist-architects':
+      '/art/台灣戰後現代主義建築群像/',
+    '/de/art/postwar-taiwan-modernist-architects':
+      '/art/台灣戰後現代主義建築群像/',
+    '/en/art/postwar-taiwan-modernist-architects':
+      '/art/台灣戰後現代主義建築群像/',
+    '/es/art/postwar-taiwan-modernist-architects':
+      '/art/台灣戰後現代主義建築群像/',
+    '/fr/art/postwar-taiwan-modernist-architects':
+      '/art/台灣戰後現代主義建築群像/',
+    '/hi/art/postwar-taiwan-modernist-architects':
+      '/art/台灣戰後現代主義建築群像/',
+    '/id/art/postwar-taiwan-modernist-architects':
+      '/art/台灣戰後現代主義建築群像/',
+    '/ja/art/postwar-taiwan-modernist-architects':
+      '/art/台灣戰後現代主義建築群像/',
+    '/ko/art/postwar-taiwan-modernist-architects':
+      '/art/台灣戰後現代主義建築群像/',
+    '/pt/art/postwar-taiwan-modernist-architects':
+      '/art/台灣戰後現代主義建築群像/',
+    '/ru/art/postwar-taiwan-modernist-architects':
+      '/art/台灣戰後現代主義建築群像/',
+    '/vi/art/postwar-taiwan-modernist-architects':
+      '/art/台灣戰後現代主義建築群像/',
     // 2026-06-19: 立蛋.md Merge 進 端午節.md（idlccp1984 #1167/#1168 同日初稿，
     // 立蛋「迷信 vs 科學」吸納為端午節對比模組）。立蛋為當日新建 zh-TW only，1 lang redirect。
     '/culture/立蛋': '/culture/端午節/',

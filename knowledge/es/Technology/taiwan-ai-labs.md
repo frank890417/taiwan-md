@@ -28,13 +28,13 @@ translatedAt: '2026-12-12T12:12:20.083501+00:00'
 
 # Laboratorio de Inteligencia Artificial de Taiwán (Taiwan AI Labs)
 
-> **Resumen en 30 segundos:** Taiwan AI Labs fue fundado en marzo de 2017 por Du Yijin, «padre de PTT», convirtiéndose en la primera institución de investigación de IA sin fines de lucro de Asia.[^1] Trayectoria de Du Yijin: en 1995, durante su segundo año de universidad, creó PTT en una computadora 486 desde su dormitorio; se unió a Microsoft en 2006 e ingresó a la división de inteligencia artificial de Microsoft en 2012 (véase P0⚠️ para la descripción del cargo en Asia-Pacífico).[^2] Modelo de lenguaje: en colaboración con el socio estratégico Yating Intelligence, desarrolló el **FedGPT** de nivel empresarial, entrenado con un corpus de más de 60 000 millones de tokens en chino tradicional.[^3] Áreas principales: medicina inteligente, defensa contra la guerra cognitiva, aplicación de distanciamiento social para COVID-19 (Bluetooth descentralizado).[^4]
+> **Resumen en 30 segundos:** Taiwan AI Labs fue fundado en marzo de 2017 por Du Yijin, «padre de PTT», convirtiéndose en la primera institución de investigación de IA sin fines de lucro de Asia.[^1] Trayectoria de Du Yijin: en 1995, durante su segundo año de universidad, creó PTT en una computadora 486 desde su dormitorio; se unió a Microsoft en 2006 e ingresó a la división de inteligencia artificial de Microsoft en 2012.[^2] Modelo de lenguaje: en colaboración con el socio estratégico Yating Intelligence, desarrolló el **FedGPT** de nivel empresarial, entrenado con un corpus de más de 60 000 millones de tokens en chino tradicional.[^3] Áreas principales: medicina inteligente, defensa contra la guerra cognitiva, aplicación de distanciamiento social para COVID-19 (Bluetooth descentralizado).[^4]
 
 ## Contexto de fundación y filosofía central
 
 Taiwan AI Labs fue fundado en marzo de 2017 por Du Yijin.[^1] En aquel momento, el desarrollo global de la IA estaba dominado principalmente por grandes corporaciones tecnológicas multinacionales. Du Yijin identificó las ventajas únicas de Taiwán en hardware de semiconductores, talento en software y la base de datos del seguro médico nacional, y decidió regresar a Taiwán para establecer el laboratorio.
 
-Cargo de Du Yijin: según comunicados de prensa de TSMC y algunos medios, aparece como "exdirector de investigación en inteligencia artificial de Microsoft para Asia-Pacífico", pero Wikipedia lo registra como "departamento de inteligencia artificial de Microsoft". Existe una discrepancia en la descripción exacta del cargo (P0⚠️); se recomienda consultar el perfil oficial de LinkedIn o los anuncios del sitio web de Taiwan AI Labs.[^2]
+Cargo de Du Yijin: según comunicados de prensa de TSMC y algunos medios, aparece como "exdirector de investigación en inteligencia artificial de Microsoft para Asia-Pacífico", pero Wikipedia lo registra como "departamento de inteligencia artificial de Microsoft". Existe una discrepancia en la descripción exacta del cargo; se recomienda consultar el perfil oficial de LinkedIn o los anuncios del sitio web de Taiwan AI Labs.[^2]
 
 Filosofía central: "Tecnología para el bien (Tech for Good)" y "espíritu de código abierto" — no perseguir únicamente el interés comercial, centrarse en los problemas sociales y compartir los resultados de la investigación de forma abierta o colaborativa con la industria, el gobierno y la academia.
 
@@ -86,7 +86,7 @@ _Este artículo fue escrito por el contribuidor de la comunidad @idlccp02, actua
 
 [^1]: [Taiwan AI Labs: Acerca de nosotros](https://ailabs.tw/zh/關於我們/) — Confirma que Du Yijin lo fundó en marzo de 2017, posicionándolo como la primera institución de investigación de IA sin fines de lucro en Asia.
 
-[^2]: [Wikipedia: Du Yijin](https://zh.wikipedia.org/zh-tw/杜奕瑾) — Confirma que en 1995, en su segundo año de universidad, creó PTT con una computadora 486 en el dormitorio; ingresó a Microsoft en 2006; ingresó al departamento de inteligencia artificial de Microsoft en 2012 (el título exacto 'Director de Investigación de Asia-Pacífico' tiene diferencias en la descripción P0⚠️).
+[^2]: [Wikipedia: Du Yijin](https://zh.wikipedia.org/zh-tw/杜奕瑾) — Confirma que en 1995, en su segundo año de universidad, creó PTT con una computadora 486 en el dormitorio; ingresó a Microsoft en 2006; ingresó al departamento de inteligencia artificial de Microsoft en 2012.
 
 [^3]: [Laboratorio de Inteligencia Artificial de Taiwán: Acerca de nosotros](https://ailabs.tw/zh/%E9%97%9C%E6%96%BC%E6%88%91%E5%80%91/) — El hito del sitio web oficial registra que FedGPT fue entrenado con un corpus de chino tradicional de más de 60 mil millones de tokens, desarrollado por el socio estratégico Yating Intelligence, y que Du Yijin compartió en la AI Expo de EE. UU. los modelos de lenguaje de código abierto desarrollados por Taiwán, TAIDE y TAME.
 

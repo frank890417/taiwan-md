@@ -104,23 +104,75 @@ def test_repo_client_signals_is_fired_declared_and_audit_clean():
 
 
 # ── 疑似自動化：定義與儀表板欄位 ───────────────────────────────────────────
-def test_definition_is_the_ga4_fingerprint_until_client_signals_switched_on():
-    d = SA.definition()
-    assert d["id"] == "ga4-fingerprint-v1" and d["clientSignals"] is None
-    assert d["ga4Fingerprint"] == {
-        "country": "China",
-        "deviceCategory": "desktop",
-        "operatingSystem": "Windows",
-        "browser": "Chrome",
-        "screenResolution": "1280x1200",
-        "sessionSource": "(direct)",
-    }
+_CN_WIN_CHROME_DIRECT = {
+    "country": "China",
+    "deviceCategory": "desktop",
+    "operatingSystem": "Windows",
+    "browser": "Chrome",
+    "sessionSource": "(direct)",
+}
+
+
+def test_definition_v2_has_both_fingerprints_and_client_signals_is_on():
+    # 2026-12-31 起預設打開 client_signals
+    assert SA.USE_CLIENT_SIGNALS is True
+    assert SA.definition()["id"] == "ga4-fingerprint-v2+client-signals"
+    d = SA.definition(use_client_signals=False)
+    assert d["id"] == "ga4-fingerprint-v2" and d["clientSignals"] is None
+    fps = {fp["id"]: fp for fp in d["ga4Fingerprints"]}
+    assert set(fps) == {"A", "B"}
+    assert fps["A"]["exact"] == {**_CN_WIN_CHROME_DIRECT, "screenResolution": "1280x1200"}
+    assert fps["A"]["beginsWith"] == {}
+    # 2026-12-31 第二支：1920x1080，Chrome 154.0.8037.* 小版號輪換
+    assert fps["B"]["exact"] == {**_CN_WIN_CHROME_DIRECT, "screenResolution": "1920x1080"}
+    assert fps["B"]["beginsWith"] == {"browserVersion": "154.0.8037."}
+    for fp in fps.values():
+        assert fp["label"] and fp["labelEn"]
+    # 說明文字兩個指紋都要列出來，前綴條件帶 *
+    assert "指紋 A" in d["text"] and "指紋 B" in d["text"]
+    assert "screenResolution=1280x1200" in d["text"]
+    assert "browserVersion=154.0.8037.*" in d["text"]
     on = SA.definition(use_client_signals=True)
+    assert on == SA.definition()
     assert on["id"] != d["id"] and on["clientSignals"] == list(SA.CLIENT_SIGNALS_FLAGS)
     # 旗標名要跟 Layout.astro 送的一致
     layout = (ROOT / "src" / "layouts" / "Layout.astro").read_text(encoding="utf-8")
     for flag in SA.CLIENT_SIGNALS_FLAGS:
         assert f"sig.push('{flag}')" in layout
+
+
+def _flatten(expr):
+    """FilterExpression → nested tuples, so the tests can read its shape."""
+    kind = expr._pb.WhichOneof("expr")
+    if kind == "and_group":
+        return ("and", [_flatten(e) for e in expr.and_group.expressions])
+    if kind == "or_group":
+        return ("or", [_flatten(e) for e in expr.or_group.expressions])
+    if kind == "not_expression":
+        return ("not", _flatten(expr.not_expression))
+    f = expr.filter
+    return (f.field_name, f.string_filter.match_type.name, f.string_filter.value)
+
+
+def test_suspected_filter_ors_the_fingerprints_and_b_matches_version_prefix():
+    pytest = __import__("pytest")
+    pytest.importorskip("google.analytics.data_v1beta")
+    kind, groups = _flatten(SA.suspected_filter(use_client_signals=False))
+    assert kind == "or" and len(groups) == 2
+    a, b = groups
+    assert a[0] == "and" and b[0] == "and"
+    assert ("screenResolution", "EXACT", "1280x1200") in a[1]
+    assert ("screenResolution", "EXACT", "1920x1080") in b[1]
+    assert ("browserVersion", "BEGINS_WITH", "154.0.8037.") in b[1]
+    assert not any(c[0] == "browserVersion" for c in a[1])
+    for field, value in _CN_WIN_CHROME_DIRECT.items():
+        assert (field, "EXACT", value) in a[1] and (field, "EXACT", value) in b[1]
+    # client_signals 打開：多一個 OR 分支，兩個指紋都還在
+    kind_on, groups_on = _flatten(SA.suspected_filter(use_client_signals=True))
+    assert kind_on == "or" and len(groups_on) == 3 and groups_on[:2] == groups
+    assert groups_on[2][0] == SA.CLIENT_SIGNALS_DIMENSION
+    # 扣掉後 = NOT(疑似)，同一個運算式
+    assert _flatten(SA.excluding_filter(use_client_signals=False)) == ("not", (kind, groups))
 
 
 def test_share_handles_zero_and_missing():
@@ -159,7 +211,29 @@ def test_generator_keeps_raw_totals_and_adds_excluding_and_share():
     assert [p["path"] for p in ga["topPagesExcludingSuspectedAutomation"]] == ["/"]
     sa = ga["suspectedAutomation"]
     assert sa["shareOfPageViews"] == 0.3 and sa["shareOfActiveUsers"] == 0.4
-    assert sa["shareOfEvents"] == 0.4 and sa["definition"]["id"] == "ga4-fingerprint-v1"
+    assert sa["shareOfEvents"] == 0.4 and sa["definition"]["id"] == SA.definition_id()
+    assert sa["byFingerprint"] == []  # 快取沒有逐指紋報告時是空的，不是缺
+
+
+def test_generator_adds_each_fingerprints_size_and_behaviour():
+    ga_raw = {
+        "period": {"start": "2026-12-03", "end": "2026-12-31", "days": 28},
+        "overall": _overall(1000, 800, 5000, 0.4),
+        "top_pages": [],
+        "overall_suspected_automation": _overall(400, 420, 2500, 0.1),
+        "overall_excluding_suspected_automation": _overall(600, 380, 2500, 0.6),
+        "top_pages_excluding_suspected_automation": [],
+        "overall_suspected_automation_by_fingerprint": {
+            "A": _overall(300, 310, 2000, 0.065),
+            "B": _overall(100, 110, 500, 0.324),
+        },
+        "suspected_automation_definition": SA.definition(),
+    }
+    sa = GEN.build_ga_section(ga_raw)["suspectedAutomation"]
+    by = {f["id"]: f for f in sa["byFingerprint"]}
+    assert by["A"]["screenPageViews"] == 300 and by["A"]["shareOfPageViews"] == 0.3
+    assert by["B"]["screenPageViews"] == 100 and by["B"]["shareOfPageViews"] == 0.1
+    assert by["B"]["engagementRate"] == 0.324 and by["B"]["avgEngagementSeconds"] == 10.0
 
 
 def test_generator_reads_old_cache_without_the_split():
@@ -179,4 +253,4 @@ def test_history_adds_excluding_fields_next_to_raw():
     assert d11["screenPageViews"] == 7 and d11["screenPageViewsExcludingSuspectedAutomation"] == 4
     assert d12["activeUsersExcludingSuspectedAutomation"] == 0  # 扣完沒有列 = 0，不是缺
     assert section["totals"]["screenPageViewsExcludingSuspectedAutomation"] == 4
-    assert section["suspectedAutomationDefinition"]["id"] == "ga4-fingerprint-v1"
+    assert section["suspectedAutomationDefinition"]["id"] == SA.definition_id()

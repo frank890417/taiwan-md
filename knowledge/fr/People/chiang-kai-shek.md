@@ -93,7 +93,7 @@ Après le 228, la terreur ne s'arrête pas.
 
 Dans les cinq premières années des années 1950, 4 000 à 5 000 personnes sont exécutées à Taïwan, plus de 8 000 condamnées à 10 ans de prison à la perpétuité. Les victimes ont de 17 à 84 ans, environ 60 % de benshengren, 40 % de waishengren (Chinois arrivés après 1945) — la proportion de waishengren est plus élevée, alors qu'ils ne représentent que 15 % de la population totale de l'époque. (Source : article Wikipédia « Période de la Terreur blanche à Taïwan », citant les statistiques de la « Fondation d'indemnisation pour les procès injustes de rébellion et d'espionnage pendant la période de loi martiale »)[^2]
 
-Le forum « Penser Taïwan » souligne que Chiang Kai-shek a joué le rôle de « juge suprême » dans les procès politiques[^15] — les services secrets remontaient les dossiers, et c'était souvent lui qui tranchait vie ou mort. Il gèle la Constitution par les « Dispositions temporaires » de 1948, puis use de la « Loi martiale », de la « Loi de répression de la rébellion », de la « Loi d'épuration des espions communistes pendant la période de répression de la rébellion » comme armes, érigeant un appareil de terreur au nom de l'« anticommunisme ».
+— les services secrets remontaient les dossiers, et c'était souvent lui qui tranchait vie ou mort. Il gèle la Constitution par les « Dispositions temporaires » de 1948, puis use de la « Loi martiale », de la « Loi de répression de la rébellion », de la « Loi d'épuration des espions communistes pendant la période de répression de la rébellion » comme armes, érigeant un appareil de terreur au nom de l'« anticommunisme ».
 
 Les deux derniers prisonniers politiques à vie des années 1950, Lin Shu-yang et Li Chin-mu, après avoir purgé plus de 34 ans et 6 mois, ne sont libérés qu'en 1984.[^11]
 
@@ -264,4 +264,3 @@ Ses statues sont en train d'être démontées. Mais les routes qu'il a laissées
 
 [^14]: [Comment le passé autoritaire de Taïwan façonne sa politique de sécurité aujourd'hui](https://thediplomat.com/2024/11/how-taiwans-authoritarian-past-shapes-its-security-politics-today/) — (The Diplomat, 2024)
 
-[^15]: Source à compléter (lien original du forum « Penser Taïwan »)
