@@ -547,10 +547,12 @@ const faqLD = {
                 data-ga-section="term_related_articles"
               >
                 <h2 id="td-reading">延伸閱讀</h2>
-                <ul class="td-src">
+                <ul class="td-src td-reading-list">
                   {relatedArticles.map(({ title, href }) => (
                     <li>
-                      <a href={href}>{title}</a>
+                      <a href={href}>
+                        <span class="td-reading-title">{title}</span>
+                      </a>
                     </li>
                   ))}
                 </ul>

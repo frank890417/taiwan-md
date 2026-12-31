@@ -62,19 +62,7 @@
   --rz-accent: var(--rz-c5);
 }
 
-/* ── 頁首 ───────────────────────────────────────────────── */
-.rz-hero {
-  position: relative;
-  padding: clamp(1.25rem, 4vw, 3rem) 0 0;
-  background:
-    radial-gradient(
-      circle at 85% 20%,
-      color-mix(in srgb, var(--id-brand) 12%, transparent) 0,
-      transparent 42%
-    ),
-    linear-gradient(180deg, var(--color-bg-soft), var(--color-bg) 92%);
-  border-bottom: 1px solid var(--color-border);
-}
+/* ── 頁首共用字級（頁首本身與七問在檔尾）────────────────── */
 .rz-hero-grid {
   display: grid;
   grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr);
@@ -208,37 +196,6 @@
   font-size: 17px;
   font-weight: 800;
   fill: var(--color-ink);
-}
-
-.rz-jump {
-  margin-top: clamp(1.5rem, 4vw, 3rem);
-}
-.rz-jump ul {
-  display: flex;
-  gap: 0.35rem;
-  margin: 0;
-  padding: 0 0 0.9rem;
-  list-style: none;
-  overflow-x: auto;
-  scrollbar-width: thin;
-}
-.rz-jump li {
-  flex: 0 0 auto;
-}
-.rz .rz-jump a {
-  display: inline-block;
-  padding: 0.45rem 0.95rem;
-  border: 1px solid var(--color-border);
-  border-radius: 999px;
-  background: var(--color-surface);
-  color: var(--color-ink);
-  font-size: 0.9rem;
-  font-weight: 600;
-  text-decoration: none;
-  white-space: nowrap;
-}
-.rz .rz-jump a:hover {
-  border-color: var(--id-brand);
 }
 
 /* ── 區塊共通 ───────────────────────────────────────────── */
@@ -946,8 +903,64 @@
   font-size: 11px;
 }
 
-/* 七問用原生錨點，列印和停用腳本時仍保留全文。 */
-/* 共用頁首已在 html 預留捲動距離。 */
+/* ── 頁首（2026-12-31 改版）──────────────────────────────────
+ * 跟主題頁 header 同一套：社會類花磚牆鋪底，上面放一張紙卡
+ * （category-hub.template.astro 的 .hub-band／.hub-card）。
+ * 識別手冊 §版面：直角、細線、留白；卡片 8 px 以內、照片不加圓角。 */
+.rz-hero {
+  padding: clamp(1.75rem, 5vw, 4rem) 0;
+  background-color: var(--cat-society);
+  background-image: url('/brand/tile/render/hub-society.webp');
+  background-repeat: repeat;
+  background-position: center top;
+  background-size: 800px auto;
+  border-bottom: 2px solid var(--cat-society);
+}
+.rz-hero-card {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  grid-template-areas:
+    'tile eyebrow'
+    'tile title'
+    'lede lede'
+    'alert alert';
+  column-gap: 1.5rem;
+  max-width: 50rem;
+  padding: clamp(1.4rem, 3.5vw, 2.5rem) clamp(1.25rem, 4vw, 3rem);
+  border-radius: 2px;
+  background: var(--color-surface);
+  box-shadow:
+    0 1px 2px rgb(0 0 0 / 0.12),
+    0 22px 44px -22px rgb(0 0 0 / 0.5);
+}
+.rz .rz-hero-tile {
+  grid-area: tile;
+  align-self: start;
+  width: 5.25rem;
+  height: auto;
+  max-height: none;
+  aspect-ratio: 1;
+  margin: 0.2rem 0 0;
+  border-radius: 3px;
+  box-shadow:
+    0 1px 1px rgb(0 0 0 / 0.08),
+    0 8px 16px -8px rgb(0 0 0 / 0.4);
+}
+.rz-hero-card .rz-eyebrow {
+  grid-area: eyebrow;
+  align-self: end;
+  margin-bottom: 0.4rem;
+}
+.rz-hero-card .rz-title {
+  grid-area: title;
+  margin-bottom: 1.25rem;
+  font-size: clamp(1.9rem, 4.4vw, 3.1rem);
+}
+.rz-hero-card .rz-lede {
+  grid-area: lede;
+  margin-bottom: 1.4rem;
+  font-size: clamp(1.05rem, 1.5vw, 1.2rem);
+}
 .rz-title:lang(zh),
 .rz-answer h2:lang(zh) {
   word-break: auto-phrase;
@@ -955,64 +968,276 @@
 .rz-title span {
   display: block;
 }
-.rz-menu {
-  background: var(--color-surface);
-  border: 1px solid var(--color-border);
-  border-radius: var(--rz-radius);
-  padding: 0 1.2rem;
-}
-.rz .rz-menu a {
-  display: grid;
-  grid-template-columns: auto 1fr auto;
-  gap: 1rem;
-  align-items: center;
-  min-height: 3.6rem;
-  padding: 0.65rem 0;
-  text-decoration: none;
-  font-weight: 700;
-  color: var(--color-ink);
-  line-height: 1.4;
-}
-.rz-menu a + a {
+.rz .rz-alert {
+  grid-area: alert;
+  display: flex;
+  align-items: flex-start;
+  gap: 0.6rem;
+  padding-top: 1rem;
+  padding-bottom: 0;
   border-top: 1px solid var(--color-border);
+  border-bottom: 0;
+  font-family: var(--font-interface);
+  font-size: 0.95rem;
+  font-weight: 700;
+  line-height: 1.5;
+  text-decoration: none;
 }
-.rz-menu b,
-.rz-menu span:last-child,
-.rz-action h3 {
-  color: var(--id-brand-strong);
+.rz .rz-alert span:last-child {
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
 }
-.rz-menu b {
+.rz-alert .twmd-icon {
+  width: 1.3em;
+  height: 1.3em;
+  vertical-align: 0;
+}
+
+/* ── 生活七問：照片索引 ─────────────────────────────────────
+ * 說明格＋七題＝八格，桌機四欄兩列剛好排滿；手機改成左圖右字的清單。 */
+.rz-qs {
+  padding-block: clamp(1.75rem, 4vw, 3rem) 0;
+}
+.rz-menu {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: clamp(0.75rem, 1.6vw, 1.25rem);
+  scroll-margin-top: 4.5rem;
+}
+.rz-menu-intro {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: 1.25rem;
+  border-radius: 8px;
+  background: var(--id-brand);
+  color: var(--id-on-brand);
+}
+.rz-menu-intro .rz-kicker {
+  margin: 0 0 0.6rem;
+  color: inherit;
+  opacity: 0.85;
+}
+.rz-menu-intro p:last-child {
+  margin: 0;
+  font-family: var(--font-title);
+  font-size: clamp(1.1rem, 1.6vw, 1.3rem);
+  font-weight: 700;
+  line-height: 1.5;
+}
+.rz .rz-qcard {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  border: 1px solid var(--color-border);
+  border-radius: 8px;
+  background: var(--color-surface);
+  color: var(--color-ink);
+  text-decoration: none;
+  transition: border-color 0.15s ease;
+}
+.rz .rz-qcard:hover {
+  border-color: var(--id-brand);
+}
+.rz-qcard-media {
+  position: relative;
+  display: block;
+  aspect-ratio: 16 / 10;
+  background: var(--color-bg-soft);
+}
+.rz .rz-qcard-media img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  max-height: none;
+  object-fit: cover;
+  border-radius: 0;
+}
+.rz-qcard-media b {
+  position: absolute;
+  left: 0;
+  top: 0;
+  padding: 0.3rem 0.6rem;
+  background: var(--color-ink);
+  color: var(--color-bg);
+  font-family: var(--font-interface);
   font-size: 0.85rem;
+  font-weight: 800;
+  line-height: 1.2;
   font-variant-numeric: tabular-nums;
 }
-.rz-menu a:hover span:first-of-type {
+.rz-qcard-text {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: 0.4rem;
+  padding: 0.85rem 1rem 1rem;
+}
+.rz-qcard-topic,
+.rz-answer-topic {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  font-family: var(--font-interface);
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  color: var(--id-brand-strong);
+}
+.rz-qcard-q {
+  font-family: var(--font-interface);
+  font-size: 1rem;
+  font-weight: 700;
+  line-height: 1.5;
+}
+.rz .rz-qcard:hover .rz-qcard-q {
   text-decoration: underline;
   text-underline-offset: 0.22em;
 }
-.rz-alert {
+
+.rz-jump {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin-top: clamp(1.5rem, 3vw, 2.25rem);
+  padding-bottom: 0.5rem;
+}
+.rz-jump-label {
+  flex: 0 0 auto;
+  margin: 0;
+  font-size: 0.85rem;
   font-weight: 700;
-  font-size: 0.94rem;
+  color: var(--color-ink-soft);
+}
+.rz-jump ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.rz .rz-jump a {
+  display: inline-block;
+  padding: 0.35rem 0.85rem;
+  border: 1px solid var(--color-border);
+  border-radius: 16px;
+  background: var(--color-surface);
+  color: var(--color-ink);
+  font-size: 0.88rem;
+  font-weight: 600;
+  text-decoration: none;
+  white-space: nowrap;
+}
+.rz .rz-jump a:hover {
+  border-color: var(--id-brand);
+}
+
+/* ── 答題區 ─────────────────────────────────────────────────
+ * 桌機：題目橫跨兩欄；左欄簡答、數字與出處、說明，右欄照片與行動。
+ * 手機：題目 → 照片 → 簡答 → 數字 → 說明 → 行動。 */
+.rz-answers {
+  margin-top: clamp(1.5rem, 3vw, 2.5rem);
+  border-top: 1px solid var(--color-border);
 }
 .rz-answer,
 .rz-overview {
   display: grid;
   grid-template-columns: minmax(0, 1.8fr) minmax(0, 1fr);
   gap: 1rem clamp(2rem, 5vw, 5rem);
-  padding-block: clamp(2rem, 4vw, 4rem);
+  padding-block: clamp(2.5rem, 5vw, 4.5rem);
   border-bottom: 1px solid var(--color-border);
 }
 .rz-answer {
+  grid-template-areas:
+    'head head'
+    'body fig'
+    'body action'
+    'ret ret';
+  grid-template-rows: auto auto 1fr auto;
   align-items: start;
+  row-gap: 1.25rem;
   font-family: var(--font-reading);
-  line-height: 1.8;
+  line-height: 1.85;
   font-size: 1.06rem;
+}
+.rz-answer-head {
+  grid-area: head;
+}
+.rz-answer-head .rz-kicker {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.4rem 1rem;
+  font-family: var(--font-interface);
+}
+.rz-answer-no {
+  font-variant-numeric: tabular-nums;
+  color: var(--color-ink-soft);
+}
+.rz-answer-head .rz-h2 {
+  max-width: 28em;
+  margin-bottom: 0;
+}
+.rz-answer-body {
+  grid-area: body;
+  max-width: 40em;
 }
 .rz-answer p {
   margin: 0 0 0.9em;
 }
+.rz-label {
+  font-family: var(--font-interface);
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  color: var(--id-brand-strong);
+}
+.rz-answer .rz-label {
+  margin: 0 0 0.35rem;
+}
+.rz-direct-box {
+  margin-bottom: 1.5rem;
+  padding: 1rem 1.25rem 0.15rem;
+  border-left: 4px solid var(--id-brand);
+  background: color-mix(in srgb, var(--id-brand) 7%, var(--color-bg));
+}
 .rz-answer .rz-direct {
-  font-size: 1.12em;
+  font-size: 1.14em;
   font-weight: 650;
+  line-height: 1.75;
+}
+.rz-fact {
+  margin-bottom: 1.5rem;
+  padding: 1rem 1.25rem 0.25rem;
+  border: 1px solid var(--color-border);
+  border-radius: 8px;
+}
+.rz-impact {
+  color: var(--color-ink-soft);
+}
+.rz-answer-fig {
+  grid-area: fig;
+  margin: 0;
+}
+.rz .rz-answer-fig img {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: none;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+  border-radius: 0;
+}
+.rz-answer-fig figcaption {
+  margin-top: 0.4rem;
+  font-family: var(--font-interface);
+  font-size: 0.75rem;
+  line-height: 1.5;
+  color: var(--color-ink-soft);
+}
+.rz .rz-answer-fig figcaption a {
+  color: inherit;
 }
 .rz-action,
 .rz-links,
@@ -1020,64 +1245,137 @@
   font-family: var(--font-interface);
 }
 .rz-action {
+  grid-area: action;
+  padding: 1.25rem 1.35rem;
+  border-radius: 8px;
   background: var(--color-bg-soft);
-  padding: 1.35rem;
-  border-radius: var(--rz-radius);
+  border: 1px solid var(--color-border);
 }
 .rz-action h3 {
-  font-size: 1rem;
   margin: 0 0 0.35rem;
+  font-size: 0.95rem;
+  color: var(--id-brand-strong);
+}
+.rz-action p {
+  font-size: 0.98rem;
+  line-height: 1.75;
+}
+.rz-action h3 + a {
+  border-top: 1px solid var(--color-border);
 }
 .rz-action a {
   display: block;
-  padding: 0.28rem 0;
+  padding: 0.4rem 0;
+  border-bottom: 1px solid var(--color-border);
   line-height: 1.5;
-  font-size: 0.96rem;
+  font-size: 0.95rem;
+}
+.rz-action a:last-child {
+  border-bottom: 0;
 }
 .rz-links {
   display: flex;
   flex-wrap: wrap;
+  align-items: baseline;
   gap: 0.25rem 1rem;
-  font-size: 0.9rem;
-  margin-bottom: 1rem;
+  margin: 0 0 1rem;
+  font-size: 0.88rem;
+  line-height: 1.6;
 }
-.rz-answer a,
-.rz-alert {
+.rz-links strong {
+  color: var(--color-ink-soft);
+}
+.rz-answer a {
   text-decoration: underline;
 }
 .rz-return {
-  font-size: 0.95rem;
+  grid-area: ret;
+  font-size: 0.92rem;
   justify-self: start;
 }
+
+@media (max-width: 1023px) {
+  .rz-qcard-q {
+    font-size: 0.95rem;
+  }
+}
 @media (max-width: 719px) {
-  .rz-answer,
-  .rz-overview {
+  .rz-hero {
+    padding-block: 1rem;
+    background-size: 560px auto;
+  }
+  .rz-hero-card {
+    column-gap: 0.9rem;
+    padding: 1.2rem 1.1rem 1.1rem;
+  }
+  .rz .rz-hero-tile {
+    width: 3.75rem;
+  }
+  .rz-hero-card .rz-title {
+    font-size: 1.7rem;
+    margin-bottom: 0.8rem;
+  }
+  .rz-hero-card .rz-lede {
+    font-size: 1rem;
+    line-height: 1.7;
+    margin-bottom: 0.9rem;
+  }
+  .rz .rz-alert {
+    padding-top: 0.8rem;
+    font-size: 0.9rem;
+  }
+  .rz-qs {
+    padding-top: 1.25rem;
+  }
+  .rz-menu {
     grid-template-columns: minmax(0, 1fr);
+    gap: 0.6rem;
+  }
+  .rz-menu-intro {
+    padding: 0.9rem 1rem;
+  }
+  .rz-menu-intro .rz-kicker {
+    margin-bottom: 0.3rem;
+  }
+  .rz-menu-intro p:last-child {
+    font-size: 1rem;
+  }
+  .rz .rz-qcard {
+    flex-direction: row;
+    align-items: stretch;
+  }
+  .rz-qcard-media {
+    flex: 0 0 6.25rem;
+    aspect-ratio: auto;
+    min-height: 5.25rem;
+  }
+  .rz-qcard-text {
+    justify-content: center;
+    gap: 0.2rem;
+    padding: 0.6rem 0.85rem;
+  }
+  .rz-qcard-q {
+    font-size: 0.98rem;
+  }
+  .rz-jump {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.5rem;
   }
   .rz-hero-grid {
     gap: 1rem;
   }
-  .rz-title {
-    font-size: 1.85rem;
-    margin-bottom: 0.7rem;
-  }
-  .rz-hero .rz-lede {
-    font-size: 1rem;
-    line-height: 1.55;
-    margin-bottom: 0.5rem;
-  }
-  .rz-menu {
-    padding-inline: 0.8rem;
-  }
-  .rz .rz-menu a {
-    min-height: 3rem;
-    gap: 0.6rem;
-    font-size: 0.96rem;
+  .rz-answer,
+  .rz-overview {
+    grid-template-columns: minmax(0, 1fr);
   }
   .rz-answer {
+    grid-template-areas: 'head' 'fig' 'body' 'action' 'ret';
+    grid-template-rows: none;
     font-size: 1rem;
   }
-  .rz-jump ul {
-    flex-wrap: wrap;
+  .rz-direct-box,
+  .rz-fact {
+    padding-inline: 1rem;
   }
 }

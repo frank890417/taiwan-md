@@ -61,8 +61,97 @@ def test_site_code_u_and_four_counts():
     assert cli.GRADE_CODE["低"] == "l"
 
 
-def test_held_domains_stay_off_the_table():
-    # 立場判斷等哲宇決定：不列表（照「未列」計）
-    _w, d, _l = cs.registry()
-    for host in ("scmp.com", "chinanews.com.cn", "news.cn", "mfa.gov.cn", "csmonitor.com"):
-        assert cs.match_domain(host, d) is None, host
+def test_decided_domains_score_at_their_grade():
+    # 2026-12-31 哲宇決定給暫定等級：中國官方與官媒「引述官方立場可用、事實查核不採信」
+    w, d, l = cs.registry()
+    for host, grade in {"csmonitor.com": "中", "scmp.com": "中", "mfa.gov.cn": "中",
+                        "news.cn": "低", "chinanews.com.cn": "低"}.items():
+        c = cs.classify({"ref": "1", "title": "", "url": f"https://www.{host}/a"}, w, d, l)
+        assert c["grade"] == grade, host
+
+
+# ── CI 模式（--github）：engineering-checks.yml 的 citation job，2026-12-31 ──
+import os  # noqa: E402
+import subprocess  # noqa: E402
+import tempfile  # noqa: E402
+
+
+def test_site_key_only_zh_articles():
+    assert cli.site_key(ROOT / "knowledge/People/伍佰.md") == "People/伍佰"
+    assert cli.site_key(ROOT / "knowledge/en/People/wu-bai.md") is None  # 譯文
+    assert cli.site_key(ROOT / "knowledge/People/_index.md") is None  # 分類首頁
+    assert cli.site_key(ROOT / "README.md") is None
+    assert cli.site_key("/tmp/elsewhere/knowledge/People/x.md") is None  # 不在 repo 裡
+
+
+def test_gh_escape():
+    assert cli._gh("a%b\nc") == "a%25b%0Ac"
+    assert cli._gh("x:y,z", prop=True) == "x%3Ay%2Cz"
+
+
+def test_footnote_lines():
+    assert cli.footnote_lines(BODY) == {"1": 3, "2": 4, "3": 5, "4": 6}
+
+
+def _report(rel, body):
+    """在 knowledge/ 底下放一篇暫時的文章跑 github_report，跑完就移走。"""
+    p = ROOT / rel
+    assert not p.exists()
+    p.write_text(body, encoding="utf-8")
+    try:
+        return cli.github_report([str(p), str(ROOT / "README.md")], *cs.registry())
+    finally:
+        p.unlink()
+
+
+def test_github_report_warns_once_per_host_on_its_line():
+    body = BODY + "[^5]: [某站二](https://unlisted-example.invalid/b)\n"
+    body = body.replace("丁[^4]", "丁[^4]戊[^5]")
+    n_art, n_warn, lines = _report("knowledge/People/zz-ci-test-tmp.md", body)
+    assert (n_art, n_warn) == (1, 1)  # README 不算；同網域兩筆合成一則
+    warn = [ln for ln in lines if ln.startswith("::warning ")]
+    assert len(warn) == 1
+    assert "file=knowledge/People/zz-ci-test-tmp.md,line=5," in warn[0]
+    assert "[^3]、[^5]" in warn[0] and "unlisted-example.invalid" in warn[0]
+    assert lines[-1].startswith("查了 1 篇，未列網域 1 則")
+
+
+def test_github_report_caps_annotations():
+    refs = "".join(f"[^{i}]" for i in range(1, 13))
+    defs = "".join(f"[^{i}]: [站{i}](https://u{i}.unlisted-example.invalid/a)\n" for i in range(1, 13))
+    _n, n_warn, lines = _report("knowledge/People/zz-ci-test-tmp.md", f"甲{refs}。\n\n{defs}")
+    assert n_warn == 12
+    assert sum(ln.startswith("::warning ") for ln in lines) == cli.GH_WARN_CAP
+    assert sum(ln.startswith("⚠️ ") for ln in lines) == 2
+
+
+def test_github_report_no_articles():
+    n_art, n_warn, lines = cli.github_report([str(ROOT / "README.md")], *cs.registry())
+    assert (n_art, n_warn) == (0, 0) and "不查分" in lines[-1]
+
+
+def _git(cwd, *args):
+    return subprocess.run(["git", *args], cwd=cwd, check=True, capture_output=True, text=True).stdout
+
+
+def test_changed_files_script():
+    """scripts/ci/changed-files.sh：中文路徑不轉義；push 用 before..HEAD，before 全零時退回 HEAD^1。"""
+    script = ROOT / "scripts/ci/changed-files.sh"
+    with tempfile.TemporaryDirectory() as d:
+        _git(d, "init", "-q")
+        _git(d, "config", "user.email", "t@example.invalid")
+        _git(d, "config", "user.name", "t")
+        for i, name in enumerate(["a.txt", "b.txt", "伍佰.md"]):
+            Path(d, name).write_text(str(i), encoding="utf-8")
+            _git(d, "add", name)
+            _git(d, "commit", "-qm", name)
+        first = _git(d, "rev-list", "--max-parents=0", "HEAD").strip()
+
+        def run(**env):
+            out = subprocess.run(["bash", str(script)], cwd=d, check=True, capture_output=True, text=True,
+                                 env={**os.environ, **env})
+            return out.stdout.split()
+
+        assert run(GITHUB_EVENT_NAME="pull_request") == ["伍佰.md"]
+        assert run(GITHUB_EVENT_NAME="push", EVENT_BEFORE=first) == ["b.txt", "伍佰.md"]
+        assert run(GITHUB_EVENT_NAME="push", EVENT_BEFORE="0" * 40) == ["伍佰.md"]

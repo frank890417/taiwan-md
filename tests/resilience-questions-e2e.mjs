@@ -1,9 +1,10 @@
-// BASE 指向本機靜態站。可選 SHOTS 保存首屏與通勤題截圖。
+// BASE 指向本機靜態站。可選 SHOTS 保存首屏與通勤題截圖；CHROMIUM_PATH 可指定瀏覽器。
 import assert from 'node:assert/strict';
 import { mkdirSync } from 'node:fs';
 import { createRequire } from 'node:module';
 import { hubFor } from '../src/data/resilience/hub.ts';
 import { QUESTIONS } from '../src/data/resilience/questions.ts';
+import { introFor, INTRO_SOURCES } from '../src/data/resilience/intro.ts';
 const { chromium } = createRequire(import.meta.url)(
   process.env.PLAYWRIGHT || 'playwright',
 );
@@ -15,7 +16,9 @@ const legacy =
   'top axes axes-h numbers numbers-h timeline timeline-h regions regions-h articles articles-h reading reading-h foot-h axis-people axis-supplies axis-energy axis-care axis-network axis-transport chart-exports chart-power chart-food chart-microwave chart-volunteers chart-factcheck chart-defence region-islands region-north region-central region-south region-east region-abroad part-overview part-services part-defence-economy part-history part-abroad part-information'.split(
     ' ',
   );
-const browser = await chromium.launch();
+const browser = await chromium.launch({
+  executablePath: process.env.CHROMIUM_PATH,
+});
 try {
   for (const en of [false, true]) {
     const lang = en ? 'en' : 'zh';
@@ -61,7 +64,34 @@ try {
       await shot('menu');
       const menu = page.locator('.rz-menu a');
       assert.equal(await menu.count(), 7);
-      assert.ok((await menu.first().boundingBox()).y < height);
+      // 頁首之後先是專題開場，再接七問：開場標題在第一屏，橋接連結指向七問。
+      const intro = introFor(en ? 'en' : 'zh-TW');
+      assert.ok(
+        (await page.locator('#rz-open-title').boundingBox()).y < height,
+      );
+      assert.equal(
+        (await page.locator('#rz-open-title').innerText()).trim(),
+        intro.title,
+      );
+      assert.equal(
+        await page.locator('.rz-open-go').getAttribute('href'),
+        '#questions',
+      );
+      assert.deepEqual(
+        await page.evaluate(() =>
+          ['.rz-eyebrow', '#intro', '#questions'].map((sel, i, all) =>
+            i === 0
+              ? true
+              : !!(
+                  document
+                    .querySelector(all[i - 1])
+                    .compareDocumentPosition(document.querySelector(sel)) &
+                  Node.DOCUMENT_POSITION_FOLLOWING
+                ),
+          ),
+        ),
+        [true, true, true],
+      );
       const broken = await page.evaluate(() =>
         [...document.querySelectorAll('.rz a[href^="#"]')]
           .filter((a) => !document.getElementById(a.hash.slice(1)))
@@ -71,7 +101,7 @@ try {
       const overflow = await page.evaluate(() =>
         [
           ...document.querySelectorAll(
-            'html,.rz-menu,.rz-answer,.rz-action,.rz-answer>div',
+            'html,.rz-open-cards,.rz-open-bridge,.rz-open-sources,.rz-menu,.rz-answer,.rz-action,.rz-answer>div',
           ),
         ]
           .filter((el) => el.scrollWidth > el.clientWidth + 1)
@@ -106,6 +136,10 @@ try {
           '.rz-notes li': 5,
           '.rz-extras a': en ? 8 : 9,
           '.rz-sources a': 18,
+          '.rz-answer-fig img': 7,
+          '.rz-qcard img': 7,
+          '.rz-open-card': 4,
+          '.rz-open-sources li': INTRO_SOURCES.length,
         }))
           assert.equal(await page.locator(sel).count(), count, sel);
         if (!en)
@@ -160,6 +194,13 @@ try {
             .evaluateAll((as) => as.map((a) => a.getAttribute('href'))),
           q.sources.map((s) => s.url),
         );
+        // 配圖的出處連到 Commons 原頁，授權寫在圖說裡
+        const caption = target.locator('.rz-answer-fig figcaption');
+        assert.equal(
+          await caption.locator('a').getAttribute('href'),
+          q.photo.url,
+        );
+        assert.ok((await caption.innerText()).includes(q.photo.license));
         const related = await target
           .locator('.rz-action a')
           .evaluateAll((as) => as.map((a) => a.getAttribute('href')));

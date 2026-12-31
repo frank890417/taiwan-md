@@ -8,7 +8,9 @@
  * 規劃：docs/planning/defence-and-societal-resilience.md
  * 內容資料：src/data/resilience/hub.ts（篇目、六軸指標、時間軸、區域彙總、圖表）
  * 樣式：src/styles/resilience.css（class 前綴 rz-，只用 tokens，深色自動跟上）
- * 封面小圖：scripts/tools/resilience-covers.mjs → public/resilience/covers/
+ * 封面小圖與七問配圖：scripts/tools/resilience-covers.mjs → public/resilience/covers/、questions/
+ * 專題開場：src/components/resilience/ResilienceIntro.astro（文字在 src/data/resilience/intro.ts）
+ * 頁首：跟主題頁同一套花磚牆加紙卡（社會類的牆與磚），見 category-hub.template.astro
  *
  * 跟 /civil-defense/ 的分工：那一頁是「警報響了現在怎麼做」的行動指引（可存離線、
  * 可列印）；這一頁是「為什麼、做到哪裡、還缺什麼」的研究專題入口。兩頁互連，
@@ -23,6 +25,9 @@ import { existsSync, readFileSync } from 'node:fs';
 import { join, basename } from 'node:path';
 import matter from 'gray-matter';
 import Layout from '../layouts/Layout.astro';
+import Icon from '../components/Icon.astro';
+import ResilienceIntro from '../components/resilience/ResilienceIntro.astro';
+import type { icons } from '../icons/taiwan-icons.mjs';
 import { CATEGORY_FOLDERS } from '../config/categories.mjs';
 import { renderVizBlock } from '../utils/article-render';
 import { getLangFromUrl } from '../i18n/utils';
@@ -173,7 +178,33 @@ const related: Record<string, string[][]> = {
     ],
   ],
 };
-const questions = QUESTIONS.map((q) => ({ ...q, ...q[en ? 'en' : 'zh'] }));
+// 七問配圖：scripts/tools/resilience-covers.mjs 裁好 480／960 兩種寬度，
+// 小圖不在就退回原圖。出處與授權在 questions.ts 的 photo，答題區照那裡標。
+function questionPic(photo: (typeof QUESTIONS)[number]['photo']) {
+  const base = `/resilience/questions/${basename(photo.image).replace(/\.\w+$/, '')}`;
+  const has = (w: number) =>
+    existsSync(join(ROOT, 'public', `${base}-${w}.webp`));
+  return {
+    small: has(480) ? `${base}-480.webp` : photo.image,
+    large: has(960) ? `${base}-960.webp` : photo.image,
+    alt: en ? photo.en : photo.zh,
+  };
+}
+const questions = QUESTIONS.map((q) => ({
+  ...q,
+  ...q[en ? 'en' : 'zh'],
+  pic: questionPic(q.photo),
+}));
+// 七問的主題標籤與圖示（src/icons/taiwan-icons.mjs 行線圖示）。
+const TOPICS: Record<string, { icon: keyof typeof icons; label: string }> = {
+  rice: { icon: 'bowl', label: t('糧食', 'Food') },
+  power: { icon: 'plug', label: t('電力', 'Power') },
+  bus: { icon: 'train', label: t('通勤', 'Commute') },
+  shelter: { icon: 'shield', label: t('避難', 'Shelter') },
+  cables: { icon: 'antenna', label: t('通訊', 'Connections') },
+  video: { icon: 'comment', label: t('訊息', 'Information') },
+  help: { icon: 'heart', label: t('照顧', 'Care') },
+};
 const jump = [
   ['axes', t('六項任務', 'Six tasks')],
   ['numbers', t('數字', 'Numbers')],
@@ -225,8 +256,16 @@ const description = t(
 >
   <main class="rz" id="top">
     <header class="rz-hero">
-      <div class="rz-wrap rz-hero-grid">
-        <div class="rz-hero-text">
+      <div class="rz-wrap">
+        <div class="rz-hero-card">
+          <img
+            class="rz-hero-tile"
+            src="/brand/tile/render/cat-society-256.webp"
+            width="256"
+            height="256"
+            alt=""
+            decoding="async"
+          />
           <p class="rz-eyebrow">
             {
               t(
@@ -249,52 +288,89 @@ const description = t(
           <p class="rz-lede">
             {
               t(
-                '打開米桶，還夠煮幾餐？挑一件今天會做的事，看看萬一中斷，還能找誰。',
+                '打開米桶，還夠煮幾餐？挑一件今天會做的事，看看萬一出了狀況，還能找誰。',
                 'How many meals are left in the rice bin? Choose a question to see what could change and where to turn.',
               )
             }
           </p>
-          <a class="rz-alert" href={L('/civil-defense/#alert')}
-            >{
-              t(
-                '防空警報響起，先就近避難。看民防指引 →',
-                'Air raid alert? Take shelter nearby. See the guide →',
-              )
-            }</a
-          >
+          <a class="rz-alert" href={L('/civil-defense/#alert')}>
+            <Icon name="alert" class="rz-alert-icon" />
+            <span
+              >{
+                t(
+                  '防空警報響起，先就近避難。看民防指引 →',
+                  'Air raid alert? Take shelter nearby. See the guide →',
+                )
+              }</span
+            >
+          </a>
         </div>
+      </div>
+    </header>
+
+    {
+      /* 專題開場：先講兩種韌性、為什麼、誰在做、平時與緊急時，再接七問。文字在 intro.ts */
+    }
+    <ResilienceIntro lang={lang} />
+
+    <section class="rz-qs" aria-label={t('生活七問', 'Seven questions')}>
+      <div class="rz-wrap">
         <nav
           class="rz-menu"
           id="questions"
           aria-label={t('生活七問', 'Seven questions')}
         >
+          <div class="rz-menu-intro">
+            <p class="rz-kicker">{t('生活七問', 'Seven questions')}</p>
+            <p>
+              {
+                t(
+                  '每題先回答，再附數字和出處，最後是今天可以做的事。',
+                  'Each one starts with a short answer, then the figures, the sources, and something you can do today.',
+                )
+              }
+            </p>
+          </div>
           {
             questions.map((q, i) => (
-              <a href={'#ask-' + q.id}>
-                <>
+              <a href={'#ask-' + q.id} class="rz-qcard">
+                <span class="rz-qcard-media">
+                  <img
+                    src={q.pic.small}
+                    alt=""
+                    width="480"
+                    height="300"
+                    decoding="async"
+                  />
                   <b>{no2(i + 1)}</b>
-                  <span>{q.short}</span>
-                  <span aria-hidden="true">↓</span>
-                </>
+                </span>
+                <span class="rz-qcard-text">
+                  <span class="rz-qcard-topic">
+                    <Icon name={TOPICS[q.id].icon} />
+                    {TOPICS[q.id].label}
+                  </span>
+                  <span class="rz-qcard-q">{q.short}</span>
+                </span>
               </a>
             ))
           }
         </nav>
+        <nav class="rz-jump" aria-label={t('本頁目錄', 'On this page')}>
+          <p class="rz-jump-label">{t('往下還有', 'Further down')}</p>
+          <ul>
+            {
+              jump.map(([id, label]) => (
+                <li>
+                  <a href={`#${id}`}>{label}</a>
+                </li>
+              ))
+            }
+          </ul>
+        </nav>
       </div>
-      <nav class="rz-wrap rz-jump" aria-label={t('本頁目錄', 'On this page')}>
-        <ul>
-          {
-            jump.map(([id, label]) => (
-              <li>
-                <a href={`#${id}`}>{label}</a>
-              </li>
-            ))
-          }
-        </ul>
-      </nav>
-    </header>
+    </section>
 
-    <div class="rz-wrap">
+    <div class="rz-wrap rz-answers">
       {
         questions.map((q, i) => (
           <article
@@ -302,20 +378,54 @@ const description = t(
             class="rz-answer"
             aria-labelledby={'q-' + q.id}
           >
-            <div>
-              <p class="rz-kicker">{no2(i + 1)} / 07</p>
+            <header class="rz-answer-head">
+              <p class="rz-kicker">
+                <span class="rz-answer-no">{no2(i + 1)} / 07</span>
+                <span class="rz-answer-topic">
+                  <Icon name={TOPICS[q.id].icon} />
+                  {TOPICS[q.id].label}
+                </span>
+              </p>
               <h2 class="rz-h2" id={'q-' + q.id}>
                 {q.question}
               </h2>
-              <p class="rz-direct">{q.answer}</p>
-              <p>{q.fact}</p>
-              <div class="rz-links rz-sources">
-                <strong>{t('出處', 'Sources')}</strong>
-                {q.sources.map((source) => (
-                  <a href={source.url}>{t(source.zh, source.en)}</a>
-                ))}
+            </header>
+            <figure class="rz-answer-fig">
+              <img
+                src={q.pic.large}
+                srcset={`${q.pic.small} 480w, ${q.pic.large} 960w`}
+                sizes="(max-width: 719px) 100vw, 380px"
+                alt={q.pic.alt}
+                width="960"
+                height="600"
+                loading="lazy"
+                decoding="async"
+              />
+              <figcaption>
+                {/* 同一個運算式輸出，避免換行變成標點前的空格 */}
+                {[
+                  t('照片：', 'Photo: ') + q.photo.credit + t('／', ' / '),
+                  <a href={q.photo.url}>Wikimedia Commons</a>,
+                  t('，', ', ') + q.photo.license,
+                ]}
+              </figcaption>
+            </figure>
+            <div class="rz-answer-body">
+              <div class="rz-direct-box">
+                <p class="rz-label">{t('簡答', 'Short answer')}</p>
+                <p class="rz-direct">{q.answer}</p>
               </div>
-              <p>{q.impact}</p>
+              <div class="rz-fact">
+                <p class="rz-label">{t('數字', 'The figures')}</p>
+                <p>{q.fact}</p>
+                <div class="rz-links rz-sources">
+                  <strong>{t('出處', 'Sources')}</strong>
+                  {q.sources.map((source) => (
+                    <a href={source.url}>{t(source.zh, source.en)}</a>
+                  ))}
+                </div>
+              </div>
+              <p class="rz-impact">{q.impact}</p>
             </div>
             <div class="rz-action">
               <h3>{t('今天可以做的事', 'What you can do today')}</h3>

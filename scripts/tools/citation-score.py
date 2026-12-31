@@ -38,6 +38,9 @@ reports/design-professional-citation-score-2026-12-30.md。這支只量、不改
     # 寫稿時查單一網址：等級、比中名單哪一列、理由（平台網址要給 --title 才看得出發布者）
   python3 scripts/tools/citation-score.py --unlisted [--top 50]
     # 掃全站，依出現次數列出名單上沒有的網域與用到它的文章，給人補判
+  python3 scripts/tools/citation-score.py --github --files-from changed.txt
+    # CI 用（engineering-checks.yml 的 citation job）：只看清單裡網站顯示分數的中文文章，
+    # 未列網域每筆印一條 GitHub ::warning 標在腳註那一行；只報警告、不擋上線
 
 計算核心在 scripts/tools/lib/citation_score.py；普查 B 級（可轉正）的門檻（A 案）也 import 那一份。
 
@@ -46,6 +49,7 @@ exit: 0（量測不是閘門）／2（讀不到名單、名單格式不對、讀
 import argparse
 import bisect
 import json
+import os
 import sys
 from datetime import date
 from pathlib import Path
@@ -53,7 +57,7 @@ from urllib.parse import urlparse
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from lib.citation_score import (  # noqa: E402
-    PER_UNIT_CAP, PRIOR_EMPTY, REGISTRY, ROOT, SELF_HOSTS, UNLISTED, RegistryError, classify,
+    FOOTNOTE_RE, PER_UNIT_CAP, PRIOR_EMPTY, REGISTRY, ROOT, SELF_HOSTS, UNLISTED, RegistryError, classify,
     is_listed, load_registry, match_domain, match_publisher, norm_host, score_file, unwrap_archive,
 )
 
@@ -188,6 +192,92 @@ def print_unlisted(hosts, top):
         print(f"（只列前 {top} 個；全部用 --top 0 或 --json）")
 
 
+def site_key(path):
+    """knowledge/{分類}/{檔名}.md → `分類/檔名`（網站顯示分數的中文文章）；譯文、分類首頁、別的檔回 None。"""
+    sys.path.insert(0, str(ROOT / "scripts" / "tools" / "lib"))
+    from categories import FOLDER_NAMES  # noqa: E402
+    try:
+        rel = Path(path).resolve().relative_to(ROOT)
+    except ValueError:
+        return None
+    parts = rel.parts
+    if (len(parts) != 3 or parts[0] != "knowledge" or parts[1] not in FOLDER_NAMES
+            or parts[2].startswith("_") or not parts[2].endswith(".md")):
+        return None
+    return f"{parts[1]}/{Path(parts[2]).stem}"
+
+
+def _gh(value, prop=False):
+    """GitHub workflow 指令的跳脫（訊息跳 % \\r \\n；屬性另外跳 : 與 ,）。"""
+    s = str(value).replace("%", "%25").replace("\r", "%0D").replace("\n", "%0A")
+    return s.replace(":", "%3A").replace(",", "%2C") if prop else s
+
+
+def footnote_lines(text):
+    """腳註 label → 定義行的行號（從 1 起算），讓 warning 標在那一條腳註上。"""
+    out = {}
+    for i, ln in enumerate(text.splitlines(), 1):
+        m = FOOTNOTE_RE.match(ln)
+        if m:
+            out.setdefault(m.group(1), i)
+    return out
+
+
+GH_WARN_CAP = 10  # GitHub 一個步驟最多顯示 10 則 warning 註記，多的直接不見
+
+
+def github_report(files, weights, domains, listed):
+    """CI 用：只看網站顯示分數的中文文章；未列網域每篇每個網域一條 GitHub `::warning`，
+    標在第一條用到它的腳註那一行。超過 GH_WARN_CAP 則的改印一般文字，不讓它被 GitHub 吃掉。
+
+    只報警告、不擋上線（exit 0）：補判是寫稿流程的事（REWRITE-PIPELINE-SINGLE Step 3.6），
+    這一步只負責讓上線時看得見。回傳 (文章篇數, 未列網域則數, 報告行)。
+    """
+    lines, n_art, n_warn, summary = [], 0, 0, []
+    for f in files:
+        p = Path(f)
+        key = site_key(p) if p.is_file() else None
+        if key is None:
+            continue
+        rel = p.resolve().relative_to(ROOT).as_posix()
+        text = p.read_text(encoding="utf-8")
+        res = score_file(p, False, weights, domains, listed, text=text, quiet=True)
+        n_art += 1
+        g = res["grades"]
+        lines.append(f"{rel}：專業引用分 {res['score']}，計入 {res['counted']} 筆"
+                     f"（高 {g['高']}／中 {g['中']}／低 {g['低']}／未列 {g[UNLISTED]}）")
+        by_host = {}
+        for r in res["rows"]:
+            if r.get("unlisted"):
+                by_host.setdefault(r["host"], []).append(r)
+        summary.append(f"| {rel} | {res['score']} | {res['counted']} | {'、'.join(by_host) or '—'} |")
+        at = footnote_lines(text)
+        for host, rs in by_host.items():
+            n_warn += 1
+            refs = "、".join(f"[^{x}]" for r in rs for x in [r["ref"], *r["dups"]])
+            msg = (f"腳註 {refs} 的網域 {host} 不在來源名單上，網站顯示「未分級」、權重照低算。"
+                   f"照 SOURCES.md §四 4.1 補判進 {REGISTRY.relative_to(ROOT)}，或在研究稿記下原因。"
+                   f"查單一網址：python3 scripts/tools/citation-score.py --url {rs[0]['url']}")
+            line = min((at[r["ref"]] for r in rs if r["ref"] in at), default=None)
+            if n_warn <= GH_WARN_CAP:
+                loc = f"file={_gh(rel, True)}" + (f",line={line}" if line else "")
+                lines.append(f"::warning {loc},title={_gh('來源未分級：' + host, True)}::{_gh(msg)}")
+            else:
+                lines.append(f"⚠️ {rel}" + (f":{line}" if line else "") + f"　{msg}")
+    if n_art == 0:
+        lines.append("這次沒有改到網站顯示分數的中文文章，不查分。")
+    else:
+        more = (f"；前 {GH_WARN_CAP} 則標在檔案上，其餘印在上方" if n_warn > GH_WARN_CAP else "")
+        lines.append(f"查了 {n_art} 篇，未列網域 {n_warn} 則（只報警告，不擋上線{more}）。")
+    step = os.environ.get("GITHUB_STEP_SUMMARY")
+    if step and n_art:
+        with open(step, "a", encoding="utf-8") as fh:
+            fh.write("### 專業引用分（這次改到的文章）\n\n| 文章 | 分數 | 計入筆數 | 未列網域 |\n"
+                     "| --- | --- | --- | --- |\n" + "\n".join(summary) + "\n\n"
+                     "未列網域只報警告、不擋上線；補判照 SOURCES.md §四 4.1。\n")
+    return n_art, n_warn, lines
+
+
 def print_detail(res):
     print(f"# {res['file']}（{'腳註' if res['mode'] == 'footnote' else '研究稿【來源】行'}）")
     print()
@@ -227,7 +317,12 @@ def main():
     ap.add_argument("--title", help="搭配 --url：腳註標題（平台網址照標題開頭的發布者分級）")
     ap.add_argument("--unlisted", action="store_true", help="掃全站，依出現次數列出名單上沒有的網域")
     ap.add_argument("--top", type=int, default=50, help="搭配 --unlisted：只列前 N 個網域（0＝全部，預設 50）")
+    ap.add_argument("--github", action="store_true",
+                    help="CI 用：只看網站顯示分數的中文文章，未列網域印成 GitHub ::warning（不擋上線）")
+    ap.add_argument("--files-from", help="搭配 --github：從這個檔讀路徑（一行一個；讀不存在的檔就略過）")
     a = ap.parse_args()
+    if a.files_from and not a.github:
+        ap.error("--files-from 要搭配 --github")
     if a.title and not a.url:
         ap.error("--title 要搭配 --url")
     try:
@@ -248,6 +343,15 @@ def main():
             print(json.dumps(hosts, ensure_ascii=False, indent=2))
         else:
             print_unlisted(hosts, a.top or None)
+        return
+    if a.github:
+        files = list(a.files)
+        if a.files_from:
+            src = Path(a.files_from)
+            if src.is_file():
+                files += [ln.strip() for ln in src.read_text(encoding="utf-8").splitlines() if ln.strip()]
+        _n, _w, lines = github_report(files, weights, domains, listed)
+        print("\n".join(lines))
         return
     if a.site_out:
         data = build_site_data(weights, domains, listed)
