@@ -34,6 +34,8 @@ import RelatedDiaries from '../components/RelatedDiaries.astro';
 import { CATEGORY_FOLDERS } from '../config/categories.mjs';
 import FootnoteCard from '../components/FootnoteCard.astro';
 import { getCitationEntry, injectCitation } from '../utils/citation-score';
+// 來源等級共用元件的樣式（統計框、參考資料小標、hover 卡三處共用；規範見 /brand/#sources）
+import '../components/cite-grade/cite-grade.css';
 import { useTranslations } from '../i18n/utils';
 import { useEmbedT } from '../i18n/embed';
 import EmbedPopover from '../components/embed/EmbedPopover.astro';
@@ -1689,73 +1691,15 @@ import { iconSvg } from '../icons/taiwan-icons.mjs';
     line-height: 1.6;
     color: #6b7280;
   }
+  /* 緊接在〈參考資料〉標題下面時：標題自己已有底線，不再疊第二條框線和 4.5rem 空白
+     （2026-12-31 哲宇點名的那一大塊空白） */
+  .prose :global(h2 + .footnotes) {
+    margin-top: 1rem;
+    padding-top: 0;
+    border-top: 0;
+  }
 
-  /* 專業引用分（src/utils/citation-score.ts）：腳註區開頭的總覽與每條腳註的等級小標 */
-  .prose :global(.citation-summary) {
-    margin: 0 0 1rem;
-    padding: 0.7rem 0.9rem;
-    border-radius: 0.6rem;
-    background: rgba(26, 60, 52, 0.04);
-    color: #4b5563;
-  }
-  .prose :global(.citation-summary-line) {
-    margin: 0;
-    line-height: 1.7;
-  }
-  .prose :global(.citation-summary-label) {
-    font-weight: 600;
-    color: #1a3c34;
-  }
-  .prose :global(.citation-summary-score) {
-    color: #1a3c34;
-    font-size: 1.05em;
-  }
-  .prose :global(.citation-summary-sep) {
-    color: #9ca3af;
-  }
-  .prose :global(.citation-summary-how) {
-    margin-top: 0.35rem;
-  }
-  .prose :global(.citation-summary-how summary) {
-    cursor: pointer;
-    color: #6b7280;
-    width: fit-content;
-  }
-  .prose :global(.citation-summary-how p) {
-    margin: 0.4rem 0 0;
-  }
-  .prose :global(.cite-grade) {
-    white-space: nowrap;
-  }
-  .prose :global(.cite-tag) {
-    display: inline-block;
-    margin-inline-end: 0.4em;
-    padding: 0 0.35em;
-    border-radius: 0.3em;
-    font-size: 0.78em;
-    line-height: 1.5;
-    vertical-align: 0.05em;
-  }
-  .prose :global(.cite-tag.cite-grade-h) {
-    background: rgba(26, 60, 52, 0.14);
-    color: #1a3c34;
-  }
-  .prose :global(.cite-tag.cite-grade-m) {
-    background: rgba(107, 114, 128, 0.14);
-    color: #374151;
-  }
-  .prose :global(.cite-tag.cite-grade-l) {
-    background: transparent;
-    color: #6b7280;
-    box-shadow: inset 0 0 0 1px rgba(107, 114, 128, 0.35);
-  }
-  /* 未分級（4.2 表上沒有的網域）：虛線框跟「低」區分；正式視覺規範由來源等級規範那張卡定 */
-  .prose :global(.cite-tag.cite-grade-u) {
-    background: transparent;
-    color: #6b7280;
-    outline: 1px dashed rgba(107, 114, 128, 0.5);
-    outline-offset: -1px;
-  }
+  /* 統計框與等級小標的樣式在 components/cite-grade/cite-grade.css（全域，hover 卡與 /brand/ 共用） */
 
   .prose :global(.footnotes ol) {
     padding-inline-start: 1.5rem;

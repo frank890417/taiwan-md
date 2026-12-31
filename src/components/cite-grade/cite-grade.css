@@ -1,0 +1,237 @@
+/*
+ * 來源等級元件與統計框（cite-grade.ts）。全域樣式：等級小標會出現在文章 .prose 裡、
+ * .prose 外的 hover 卡、/brand/ 的樣張，三處同一份。
+ *
+ * 色值的 SSOT 在這裡；cite-grade.ts 的 CITE_GRADE_COLORS 只是 /brand/ 印色票用的副本，
+ * tests/cite-grade.test.mjs 比對兩邊。
+ * 文字一律用墨色（--cg-ink*），等級色只上在符號與比例條，所以文字對比不受等級色影響。
+ */
+:root {
+  --cg-h: #00463a;
+  --cg-m: #1f8571;
+  --cg-l: #a3b1af;
+  --cg-u: #7f8d8c;
+  --cg-track: #dce3e1;
+  --cg-ink: #13222a;
+  --cg-ink-2: #435258;
+  --cg-ink-3: #5d6c71;
+  --cg-line: #dce3e1;
+  --cg-surface: rgba(255, 255, 255, 0.72);
+}
+:root[data-theme='dark'] {
+  --cg-h: #a6e6d9;
+  --cg-m: #3ea592;
+  --cg-l: #56696d;
+  --cg-u: #8d9d9e;
+  --cg-track: #26383e;
+  --cg-ink: #e9f0ee;
+  --cg-ink-2: #b9c6c5;
+  --cg-ink-3: #8d9d9e;
+  --cg-line: #26383e;
+  --cg-surface: rgba(21, 36, 41, 0.72);
+}
+
+/* ── 一顆等級標：符號＋文字 ─────────────────────────────────────────── */
+.cg {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3em;
+  color: var(--cg-ink-2);
+  white-space: nowrap;
+  font-weight: 500;
+  line-height: 1.4;
+  vertical-align: baseline;
+}
+.cg-glyph {
+  flex: none;
+  width: 1.05em;
+  height: 0.97em;
+  overflow: visible;
+}
+.cg-glyph rect.cg-off {
+  fill: var(--cg-track);
+}
+.cg-h .cg-on {
+  fill: var(--cg-h);
+}
+.cg-m .cg-on {
+  fill: var(--cg-m);
+}
+.cg-l .cg-on {
+  fill: var(--cg-l);
+}
+/* 未分級：三格都是空框（不是「零分」，是還沒判） */
+.cg-u .cg-glyph rect {
+  fill: none;
+  stroke: var(--cg-u);
+  stroke-width: 1;
+}
+.cg-n {
+  margin-inline-start: 0.15em;
+  color: var(--cg-ink);
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+
+/* 外框小標（腳註清單、hover 卡） */
+.cg-chip {
+  padding: 0.05em 0.45em 0.05em 0.35em;
+  border: 1px solid var(--cg-line);
+  border-radius: 0.35em;
+  background: var(--cg-surface);
+  font-size: 0.78em;
+}
+.cg-chip.cg-u {
+  border-style: dashed;
+  border-color: var(--cg-u);
+}
+/* 腳註清單：小標在 li 開頭，跟來源標題隔開 */
+.cite-tag {
+  margin-inline-end: 0.45em;
+  vertical-align: 0.08em;
+}
+
+/* ── 統計框：主視覺分數＋比例條＋分級說明 ──────────────────────────── */
+.citation-summary {
+  margin: 0 0 1.25rem;
+  padding: 1rem 1.15rem 0.85rem;
+  border: 1px solid var(--cg-line);
+  border-radius: 0.75rem;
+  background: var(--cg-surface);
+  color: var(--cg-ink-2);
+  font-size: 0.85rem;
+  line-height: 1.55;
+}
+.cs-head {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  gap: 0.9rem 1.6rem;
+  align-items: center;
+}
+.cs-score {
+  display: flex;
+  flex-direction: column;
+  min-width: 7.5rem;
+}
+.cs-score-label {
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--cg-ink-2);
+}
+.cs-score-num {
+  display: flex;
+  align-items: baseline;
+  margin: 0.1rem 0 0.2rem;
+  color: var(--cg-ink);
+  font-size: 2.75rem;
+  font-weight: 700;
+  line-height: 1;
+  letter-spacing: -0.02em;
+  font-variant-numeric: tabular-nums;
+}
+.cs-score-max {
+  margin-inline-start: 0.2rem;
+  color: var(--cg-ink-3);
+  font-size: 0.9rem;
+  font-weight: 500;
+  letter-spacing: 0;
+}
+.cs-score-pct {
+  color: var(--cg-ink-3);
+  font-size: 0.78rem;
+}
+.cs-mix-label {
+  display: block;
+  margin-bottom: 0.45rem;
+  color: var(--cg-ink);
+  font-weight: 600;
+}
+.cs-bar {
+  display: flex;
+  gap: 2px;
+  height: 0.7rem;
+  overflow: hidden;
+  border-radius: 999px;
+  background: var(--cg-track);
+}
+.cs-seg {
+  min-width: 4px;
+}
+.cs-seg-h {
+  background: var(--cg-h);
+}
+.cs-seg-m {
+  background: var(--cg-m);
+}
+.cs-seg-l {
+  background: var(--cg-l);
+}
+.cs-seg-u {
+  background: repeating-linear-gradient(
+    135deg,
+    var(--cg-u) 0 2px,
+    transparent 2px 5px
+  );
+  box-shadow: inset 0 0 0 1px var(--cg-u);
+}
+.cs-counts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.3rem 1rem;
+  margin-top: 0.55rem;
+}
+
+.citation-summary .citation-summary-how {
+  margin-top: 0.85rem;
+  padding-top: 0.6rem;
+  border-top: 1px solid var(--cg-line);
+}
+.citation-summary .citation-summary-how summary {
+  width: fit-content;
+  color: var(--cg-ink-2);
+  font-weight: 600;
+  cursor: pointer;
+}
+.cs-legend {
+  display: grid;
+  grid-template-columns: max-content minmax(0, 1fr);
+  gap: 0.45rem 0.9rem;
+  margin: 0.7rem 0 0.6rem;
+}
+.cs-legend > .cg {
+  align-self: start;
+  margin-top: 0.1em;
+}
+.cs-def {
+  color: var(--cg-ink);
+}
+.cs-fine {
+  display: block;
+  color: var(--cg-ink-3);
+  font-size: 0.75rem;
+}
+.cs-fine + .cs-fine {
+  margin-top: 0.3rem;
+}
+.cs-fine a {
+  color: inherit;
+  text-decoration: underline;
+}
+
+@media (max-width: 540px) {
+  .cs-head {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .cs-score {
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr);
+    align-items: end;
+    column-gap: 0.75rem;
+  }
+  .cs-score-label {
+    grid-column: 1 / -1;
+  }
+  .cs-score-pct {
+    padding-bottom: 0.3rem;
+  }
+}

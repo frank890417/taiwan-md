@@ -22,6 +22,15 @@ import { emojiIcons, icons, iconGroups } from '../icons/taiwan-icons.mjs';
 import type { Lang } from '../types';
 import { brandT } from '../i18n/brand';
 import { useTranslations } from '../i18n/utils';
+// 來源等級共用元件：/brand/#sources 的樣張直接用文章頁同一份（不另畫）
+import {
+  CITE_GRADES,
+  CITE_GRADE_COLORS,
+  citeGradeHtml,
+  type CiteGrade,
+} from '../components/cite-grade/cite-grade.ts';
+import '../components/cite-grade/cite-grade.css';
+import { citationSummaryHtml } from '../utils/citation-score';
 
 export interface Props {
   lang?: Lang;
@@ -365,6 +374,7 @@ const chapters = (
     'graphics',
     'categories',
     'layout',
+    'sources',
     'apps',
     'use',
     'downloads',
@@ -566,6 +576,64 @@ const misuses = [
     cls: 'is-busy',
     t: t('brand.use.misuse.photo.title'),
     d: t('brand.use.misuse.photo.desc'),
+  },
+];
+
+// ── 來源等級與專業引用分（#sources）──────────────────────────────────
+// 等級名稱與一句定義跟文章頁同源（ui.ts 的 citation.*），這裡不另寫一份。
+const cgLabel = (g: CiteGrade) =>
+  ui(
+    (
+      {
+        h: 'citation.high',
+        m: 'citation.mid',
+        l: 'citation.low',
+        u: 'citation.unrated',
+      } as const
+    )[g],
+  );
+const cgRows = CITE_GRADES.map((g) => ({
+  g,
+  chip: citeGradeHtml(g, cgLabel(g)),
+  glyph: t(`brand.sources.glyph.${g}`),
+  light: CITE_GRADE_COLORS.light[g],
+  dark: CITE_GRADE_COLORS.dark[g],
+  def: ui(`citation.def.${g}` as Parameters<typeof ui>[0]),
+}));
+// 統計框樣張：數字是示意，不是任何一篇文章的分數
+const cgSample = citationSummaryHtml(
+  { s: 63, n: 53, g: [18, 24, 5, 6], p: 88, fn: {} },
+  (k) => ui(k as Parameters<typeof ui>[0]),
+  lang,
+).replace(
+  '<details class="citation-summary-how">',
+  '<details class="citation-summary-how" open>',
+);
+const cgDonts = [
+  {
+    html: CITE_GRADES.slice(0, 3)
+      .map(
+        (g) =>
+          `<span class="b-cgx-dot" style="background:var(--cg-${g})"></span>`,
+      )
+      .join(''),
+    t: t('brand.sources.dont.color.title'),
+    d: t('brand.sources.dont.color.desc'),
+  },
+  {
+    html: '<span class="b-cgx-score" style="color:#b3261e">41</span><span class="b-cgx-score" style="color:#2f7a3e">88</span>',
+    t: t('brand.sources.dont.traffic.title'),
+    d: t('brand.sources.dont.traffic.desc'),
+  },
+  {
+    html: `<span class="b-cgx-bare">${cgLabel('l')}PBS NewsHour</span>`,
+    t: t('brand.sources.dont.bare.title'),
+    d: t('brand.sources.dont.bare.desc'),
+  },
+  {
+    html: `<span class="b-cgx-alarm">! ${cgLabel('u')}</span>`,
+    t: t('brand.sources.dont.alarm.title'),
+    d: t('brand.sources.dont.alarm.desc'),
   },
 ];
 
@@ -2129,6 +2197,132 @@ const dlGroups: { title: string; note?: string; files: Dl[] }[] = [
                 <span class="b-label is-no">{t('brand.layout.voice.no')}</span>
                 <p>{t('brand.layout.voice.no.2')}</p>
               </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 來源等級與專業引用分 -->
+      <section id="sources" class="b-ch">
+        <header class="b-ch-head">
+          <span class="b-ch-no">{no('sources')}</span>
+          <div>
+            <h2>{t('brand.ch.sources')}</h2>
+            <p class="b-ch-lede">{t('brand.sources.lede')}</p>
+          </div>
+        </header>
+
+        <div class="b-blk">
+          <div class="b-blk-label">
+            <h3>{t('brand.sources.grades.title')}</h3>
+            <p>{t('brand.sources.grades.desc')}</p>
+          </div>
+          <div class="b-blk-body">
+            <div class="b-cgt" role="table">
+              <div class="b-cgt-row b-cgt-head" role="row">
+                <span role="columnheader">{t('brand.sources.col.sample')}</span>
+                <span role="columnheader">{t('brand.sources.col.glyph')}</span>
+                <span role="columnheader">{t('brand.sources.col.color')}</span>
+                <span role="columnheader">{t('brand.sources.col.def')}</span>
+              </div>
+              {
+                cgRows.map((r) => (
+                  <div class="b-cgt-row" role="row">
+                    <span role="cell" class="b-cgt-chip" set:html={r.chip} />
+                    <span role="cell" class="b-cgt-glyph">
+                      {r.glyph}
+                    </span>
+                    <span role="cell" class="b-cgt-sw">
+                      <span>
+                        <i
+                          style={`background:${r.light}`}
+                          class={r.g === 'u' ? 'is-u' : ''}
+                        />
+                        <code>{r.light}</code>
+                      </span>
+                      <span class="is-dark">
+                        <i
+                          style={`background:${r.dark}`}
+                          class={r.g === 'u' ? 'is-u' : ''}
+                        />
+                        <code>{r.dark}</code>
+                      </span>
+                    </span>
+                    <span role="cell" class="b-cgt-def">
+                      {r.def}
+                    </span>
+                  </div>
+                ))
+              }
+            </div>
+          </div>
+        </div>
+
+        <div class="b-blk">
+          <div class="b-blk-label">
+            <h3>{t('brand.sources.unrated.title')}</h3>
+          </div>
+          <div class="b-blk-body">
+            <div class="b-cg-pair">
+              <span set:html={citeGradeHtml('l', cgLabel('l'))} />
+              <span set:html={citeGradeHtml('u', cgLabel('u'))} />
+            </div>
+            <p class="b-p">{t('brand.sources.unrated.desc')}</p>
+          </div>
+        </div>
+
+        <div class="b-blk">
+          <div class="b-blk-label">
+            <h3>{t('brand.sources.score.title')}</h3>
+            <p>{t('brand.sources.score.desc')}</p>
+          </div>
+          <div class="b-blk-body">
+            <div class="b-cg-sample" set:html={cgSample} />
+            <p class="b-p">{t('brand.sources.score.color')}</p>
+          </div>
+        </div>
+
+        <div class="b-blk">
+          <div class="b-blk-label">
+            <h3>{t('brand.sources.use.title')}</h3>
+          </div>
+          <div class="b-blk-body">
+            <ul class="b-cg-use">
+              <li>{t('brand.sources.use.1')}</li>
+              <li>{t('brand.sources.use.2')}</li>
+              <li>{t('brand.sources.use.3')}</li>
+            </ul>
+            <p class="b-p">
+              {t('brand.sources.use.code.before')}<code
+                >src/components/cite-grade/</code
+              >{t('brand.sources.use.code.after')}
+            </p>
+          </div>
+        </div>
+
+        <div class="b-blk">
+          <div class="b-blk-label">
+            <h3>{t('brand.sources.dont.title')}</h3>
+          </div>
+          <div class="b-blk-body">
+            <div class="b-misuse b-cg-donts">
+              {
+                cgDonts.map((m) => (
+                  <figure>
+                    <div class="b-mis">
+                      <span
+                        class="b-mis-x"
+                        set:html={iconSvgInline('close', 16)}
+                      />
+                      <span class="b-mis-art" set:html={m.html} />
+                    </div>
+                    <figcaption>
+                      <b>{m.t}</b>
+                      {m.d}
+                    </figcaption>
+                  </figure>
+                ))
+              }
             </div>
           </div>
         </div>
@@ -4510,6 +4704,111 @@ const dlGroups: { title: string; note?: string; files: Dl[] }[] = [
     }
     .b-colophon dl {
       grid-template-columns: 1fr;
+    }
+  }
+
+  /* 來源等級與專業引用分（#sources）：元件本身的樣式在 cite-grade.css，這裡只排版樣張 */
+  .b-cgt {
+    border-top: 1px solid var(--b-line);
+  }
+  .b-cgt-row {
+    display: grid;
+    grid-template-columns: 9rem 9rem 13rem minmax(0, 1fr);
+    gap: 0.5rem 1.25rem;
+    align-items: center;
+    padding: 0.85rem 0;
+    border-bottom: 1px solid var(--b-line);
+    font-size: 0.9rem;
+    color: var(--b-ink-2);
+  }
+  .b-cgt-head {
+    padding: 0.55rem 0;
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: var(--b-ink-3);
+  }
+  .b-cgt-chip {
+    font-size: 1.25rem;
+  }
+  .b-cgt-sw {
+    display: flex;
+    gap: 0.75rem;
+  }
+  .b-cgt-sw > span {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35rem;
+  }
+  .b-cgt-sw i {
+    width: 1.1rem;
+    height: 1.1rem;
+    border: 1px solid var(--b-line);
+  }
+  .b-cgt-sw .is-dark i {
+    outline: 3px solid #0f1b1f;
+    outline-offset: -1px;
+  }
+  .b-cgt-sw i.is-u {
+    background: transparent !important;
+    border: 1px dashed currentColor;
+  }
+  .b-cgt-sw code {
+    font-size: 0.75rem;
+  }
+  .b-cgt-def {
+    color: var(--b-ink-1);
+    line-height: 1.6;
+  }
+  .b-cg-pair {
+    display: flex;
+    gap: 1.25rem;
+    font-size: 1.6rem;
+  }
+  .b-cg-sample {
+    max-width: 46rem;
+  }
+  .b-cg-use {
+    margin: 0;
+    padding-inline-start: 1.2rem;
+    line-height: 1.8;
+    color: var(--b-ink-2);
+  }
+  .b-cg-donts .b-mis-art {
+    height: auto;
+    flex-wrap: wrap;
+  }
+  .b-cg-donts :global(.b-cgx-dot) {
+    width: 1.1rem;
+    height: 1.1rem;
+    border-radius: 50%;
+  }
+  .b-cg-donts :global(.b-cgx-score) {
+    font-size: 2rem;
+    font-weight: 700;
+    margin: 0 0.3rem;
+  }
+  .b-cg-donts :global(.b-cgx-bare) {
+    font-size: 0.95rem;
+    color: var(--b-ink-2);
+  }
+  .b-cg-donts :global(.b-cgx-alarm) {
+    padding: 0.15rem 0.5rem;
+    border-radius: 0.3rem;
+    background: #b3261e;
+    color: #fff;
+    font-weight: 700;
+    font-size: 0.9rem;
+  }
+  @media (max-width: 900px) {
+    .b-cgt-head {
+      display: none;
+    }
+    .b-cgt-row {
+      grid-template-columns: auto minmax(0, 1fr);
+    }
+    .b-cgt-sw,
+    .b-cgt-def {
+      grid-column: 1 / -1;
     }
   }
 </style>

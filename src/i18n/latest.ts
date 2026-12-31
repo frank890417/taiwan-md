@@ -58,8 +58,16 @@ export const latestUI = {
     'citation.score': 'คะแนนแหล่งอ้างอิง',
     'citation.percentile': 'สูงกว่าบทความ {p}% ในเว็บไซต์นี้',
     'citation.how': 'วิธีจัดระดับแหล่งอ้างอิง',
-    'citation.legend':
-      'สูง: เอกสารต้นฉบับ หอจดหมายเหตุและแหล่งเก็บรักษาระดับชาติ สถาบันวิจัย และวารสารวิชาการ กลาง: สื่อและหน่วยตรวจสอบข้อเท็จจริงที่มีกองบรรณาธิการระบุชัดและเผยแพร่คำแก้ไข รวมถึงเว็บไซต์ทางการของบุคคลหรือองค์กรที่บทความกล่าวถึง ต่ำ: บล็อกส่วนตัว การโพสต์ซ้ำ และเว็บไซต์ที่ไม่รู้ว่าใครรับผิดชอบ แต่ละ URL นับครั้งเดียว แหล่งเดียวกันนับได้ไม่เกิน 5 รายการ และบทความที่มีแหล่งอ้างอิงน้อยมากจะได้คะแนนสูงไม่ได้ ยังไม่จัดระดับ: เว็บไซต์ที่ยังไม่อยู่ในตารางจัดระดับ ระหว่างนี้คิดน้ำหนักเท่ากับระดับต่ำ',
+    'citation.def.h':
+      'เอกสารต้นฉบับ หอจดหมายเหตุและแหล่งเก็บรักษาระดับชาติ สถาบันวิจัย และวารสารวิชาการ',
+    'citation.def.m':
+      'สื่อและหน่วยตรวจสอบข้อเท็จจริงที่มีกองบรรณาธิการระบุชัดและเผยแพร่คำแก้ไข รวมถึงเว็บไซต์ทางการของบุคคลหรือองค์กรที่บทความกล่าวถึง',
+    'citation.def.l':
+      'บล็อกส่วนตัว การโพสต์ซ้ำ และเว็บไซต์ที่ไม่รู้ว่าใครรับผิดชอบ',
+    'citation.def.u':
+      'เว็บไซต์ที่ยังไม่อยู่ในตารางจัดระดับ ระหว่างนี้คิดน้ำหนักเท่ากับระดับต่ำ',
+    'citation.counting':
+      'แต่ละ URL นับครั้งเดียว แหล่งเดียวกันนับได้ไม่เกิน 5 รายการ และบทความที่มีแหล่งอ้างอิงน้อยมากจะได้คะแนนสูงไม่ได้',
     'citation.caveat':
       'คะแนนนี้บอกว่าบทความอ้างอิงแหล่งข้อมูลประเภทใด ไม่ได้หมายความว่าทุกประโยคผ่านการตรวจสอบแล้ว สถานะการตรวจสอบดูได้จากป้ายที่ต้นบทความ',
     'citation.rules': 'ตารางจัดระดับฉบับเต็ม',
@@ -108,8 +116,16 @@ export const latestUI = {
     'citation.score': 'Source quality score',
     'citation.percentile': 'higher than {p}% of articles on this site',
     'citation.how': 'How sources are graded',
-    'citation.legend':
-      'High: original documents, national archives and collections, research institutes and academic journals. Mid: media and fact-checkers with a named editorial desk that publishes corrections, plus the subject’s own official site. Low: personal blogs, reposts and sites where no one is accountable. Each URL counts once, one source counts at most 5 times, and articles with very few sources cannot score high. Unrated: sites not yet in the grading table; for now they are weighted the same as Low.',
+    'citation.def.h':
+      'Original documents, national archives and collections, research institutes and academic journals.',
+    'citation.def.m':
+      "Media and fact-checkers with a named editorial desk that publishes corrections, plus the subject's own official site.",
+    'citation.def.l':
+      'Personal blogs, reposts and sites where no one is accountable.',
+    'citation.def.u':
+      'Sites not yet in the grading table; for now they are weighted the same as Low.',
+    'citation.counting':
+      'Each URL counts once, one source counts at most 5 times, and articles with very few sources cannot score high.',
     'citation.caveat':
       'This score reflects what kinds of sources the article cites. It does not mean every sentence has been fact-checked; the label at the top of the article shows fact-check status.',
     'citation.rules': 'Full grading table',
@@ -156,8 +172,14 @@ export const latestUI = {
     'citation.score': '出典スコア',
     'citation.percentile': '本サイトの記事の {p}% より高い',
     'citation.how': '等級の見かた',
-    'citation.legend':
-      '高：一次資料、国の公文書館・収蔵機関、研究機関、学術誌。中：編集責任者がいて訂正を出すメディアやファクトチェック機関、当事者の公式サイト。低：個人ブログ、転載、責任の所在がわからないサイト。同じURLは1回だけ、同じ出典は最大5件まで数え、出典が少ない記事は高得点になりません。未評価：まだ等級表に載っていないサイト。当面は「低」と同じ重みで数えます。',
+    'citation.def.h': '一次資料、国の公文書館・収蔵機関、研究機関、学術誌。',
+    'citation.def.m':
+      '編集責任者がいて訂正を出すメディアやファクトチェック機関、当事者の公式サイト。',
+    'citation.def.l': '個人ブログ、転載、責任の所在がわからないサイト。',
+    'citation.def.u':
+      'まだ等級表に載っていないサイト。当面は「低」と同じ重みで数えます。',
+    'citation.counting':
+      '同じURLは1回だけ、同じ出典は最大5件まで数え、出典が少ない記事は高得点になりません。',
     'citation.caveat':
       'このスコアは記事がどの種類の出典を引いているかを示すもので、すべての文が検証済みという意味ではありません。検証の状況は記事冒頭の表示をご覧ください。',
     'citation.rules': '等級表の全文',
@@ -204,8 +226,14 @@ export const latestUI = {
     'citation.score': '출처 신뢰 점수',
     'citation.percentile': '이 사이트 기사의 {p}%보다 높음',
     'citation.how': '등급 보는 법',
-    'citation.legend':
-      '높음: 원본 문서, 국가 기록·소장 기관, 연구 기관, 학술지. 중간: 책임 편집진이 있고 정정 보도를 내는 언론과 팩트체크 기관, 당사자의 공식 사이트. 낮음: 개인 블로그, 퍼온 글, 책임 주체를 알 수 없는 사이트. 같은 URL은 한 번만, 같은 출처는 최대 5건까지 계산하며 출처가 너무 적은 기사는 높은 점수를 받을 수 없습니다. 미분류: 아직 등급표에 없는 사이트로, 당분간 낮음과 같은 가중치로 계산합니다.',
+    'citation.def.h': '원본 문서, 국가 기록·소장 기관, 연구 기관, 학술지.',
+    'citation.def.m':
+      '책임 편집진이 있고 정정 보도를 내는 언론과 팩트체크 기관, 당사자의 공식 사이트.',
+    'citation.def.l': '개인 블로그, 퍼온 글, 책임 주체를 알 수 없는 사이트.',
+    'citation.def.u':
+      '아직 등급표에 없는 사이트로, 당분간 낮음과 같은 가중치로 계산합니다.',
+    'citation.counting':
+      '같은 URL은 한 번만, 같은 출처는 최대 5건까지 계산하며 출처가 너무 적은 기사는 높은 점수를 받을 수 없습니다.',
     'citation.caveat':
       '이 점수는 기사가 어떤 종류의 출처를 인용했는지를 보여 줄 뿐, 모든 문장이 검증되었다는 뜻은 아닙니다. 검증 상태는 기사 첫머리의 표시를 보세요.',
     'citation.rules': '전체 등급표',
@@ -256,8 +284,16 @@ export const latestUI = {
     'citation.score': 'Puntuación de fuentes',
     'citation.percentile': 'superior al {p}% de los artículos del sitio',
     'citation.how': 'Cómo se clasifican las fuentes',
-    'citation.legend':
-      'Alta: documentos originales, archivos y colecciones nacionales, institutos de investigación y revistas académicas. Media: medios y verificadores con una redacción identificable que publica correcciones, además del sitio oficial de la persona o entidad tratada. Baja: blogs personales, reproducciones y sitios sin responsable visible. Cada URL cuenta una vez, cada fuente cuenta como máximo 5 veces y los artículos con muy pocas fuentes no pueden puntuar alto. Sin clasificar: sitios que aún no están en la tabla; por ahora pesan igual que Baja.',
+    'citation.def.h':
+      'Documentos originales, archivos y colecciones nacionales, institutos de investigación y revistas académicas.',
+    'citation.def.m':
+      'Medios y verificadores con una redacción identificable que publica correcciones, además del sitio oficial de la persona o entidad tratada.',
+    'citation.def.l':
+      'Blogs personales, reproducciones y sitios sin responsable visible.',
+    'citation.def.u':
+      'Sitios que aún no están en la tabla; por ahora pesan igual que Baja.',
+    'citation.counting':
+      'Cada URL cuenta una vez, cada fuente cuenta como máximo 5 veces y los artículos con muy pocas fuentes no pueden puntuar alto.',
     'citation.caveat':
       'Esta puntuación muestra qué tipo de fuentes cita el artículo. No significa que cada frase esté verificada; el estado de verificación aparece al inicio del artículo.',
     'citation.rules': 'Tabla completa',
@@ -308,8 +344,16 @@ export const latestUI = {
     'citation.score': 'Score des sources',
     'citation.percentile': 'supérieur à {p} % des articles du site',
     'citation.how': 'Comment les sources sont classées',
-    'citation.legend':
-      'Élevé : documents originaux, archives et collections nationales, instituts de recherche et revues académiques. Moyen : médias et vérificateurs dotés d’une rédaction identifiée qui publie des rectificatifs, ainsi que le site officiel de la personne ou de l’entité concernée. Faible : blogs personnels, reprises et sites sans responsable identifiable. Chaque URL compte une fois, une même source au plus 5 fois, et un article avec très peu de sources ne peut pas obtenir un score élevé. Non classé : sites pas encore inscrits au tableau ; pour l’instant, ils comptent comme Faible.',
+    'citation.def.h':
+      'Documents originaux, archives et collections nationales, instituts de recherche et revues académiques.',
+    'citation.def.m':
+      "Médias et vérificateurs dotés d'une rédaction identifiée qui publie des rectificatifs, ainsi que le site officiel de la personne ou de l'entité concernée.",
+    'citation.def.l':
+      'Blogs personnels, reprises et sites sans responsable identifiable.',
+    'citation.def.u':
+      "Sites pas encore inscrits au tableau ; pour l'instant, ils comptent comme Faible.",
+    'citation.counting':
+      'Chaque URL compte une fois, une même source au plus 5 fois, et un article avec très peu de sources ne peut pas obtenir un score élevé.',
     'citation.caveat':
       'Ce score indique quels types de sources l’article cite. Il ne signifie pas que chaque phrase a été vérifiée ; l’état de vérification figure en tête de l’article.',
     'citation.rules': 'Tableau complet',
@@ -359,8 +403,16 @@ export const latestUI = {
     'citation.score': 'Điểm nguồn tham khảo',
     'citation.percentile': 'cao hơn {p}% bài viết trên trang',
     'citation.how': 'Cách xếp hạng nguồn',
-    'citation.legend':
-      'Cao: tài liệu gốc, cơ quan lưu trữ và sưu tập cấp quốc gia, viện nghiên cứu và tạp chí học thuật. Trung bình: báo chí và tổ chức kiểm chứng có ban biên tập rõ ràng và có đính chính, cùng trang chính thức của chính đối tượng được viết. Thấp: blog cá nhân, bài đăng lại và trang không rõ ai chịu trách nhiệm. Mỗi URL chỉ tính một lần, mỗi nguồn tính tối đa 5 lần, và bài có quá ít nguồn không thể đạt điểm cao. Chưa xếp hạng: trang chưa có trong bảng xếp hạng; tạm tính trọng số như mức Thấp.',
+    'citation.def.h':
+      'Tài liệu gốc, cơ quan lưu trữ và sưu tập cấp quốc gia, viện nghiên cứu và tạp chí học thuật.',
+    'citation.def.m':
+      'Báo chí và tổ chức kiểm chứng có ban biên tập rõ ràng và có đính chính, cùng trang chính thức của chính đối tượng được viết.',
+    'citation.def.l':
+      'Blog cá nhân, bài đăng lại và trang không rõ ai chịu trách nhiệm.',
+    'citation.def.u':
+      'Trang chưa có trong bảng xếp hạng; tạm tính trọng số như mức Thấp.',
+    'citation.counting':
+      'Mỗi URL chỉ tính một lần, mỗi nguồn tính tối đa 5 lần, và bài có quá ít nguồn không thể đạt điểm cao.',
     'citation.caveat':
       'Điểm này cho biết bài viết trích dẫn những loại nguồn nào, không có nghĩa mọi câu đã được kiểm chứng; trạng thái kiểm chứng ghi ở đầu bài.',
     'citation.rules': 'Bảng xếp hạng đầy đủ',
@@ -411,8 +463,16 @@ export const latestUI = {
     'citation.score': 'Skor sumber',
     'citation.percentile': 'lebih tinggi dari {p}% artikel di situs ini',
     'citation.how': 'Cara sumber dinilai',
-    'citation.legend':
-      'Tinggi: dokumen asli, arsip dan koleksi nasional, lembaga riset, dan jurnal akademik. Sedang: media dan pemeriksa fakta dengan redaksi yang jelas dan memuat ralat, serta situs resmi pihak yang dibahas. Rendah: blog pribadi, unggahan ulang, dan situs tanpa penanggung jawab yang jelas. Setiap URL dihitung sekali, satu sumber paling banyak 5 kali, dan artikel dengan sangat sedikit sumber tidak bisa mendapat skor tinggi. Belum dinilai: situs yang belum masuk tabel penilaian; untuk sementara bobotnya sama dengan Rendah.',
+    'citation.def.h':
+      'Dokumen asli, arsip dan koleksi nasional, lembaga riset, dan jurnal akademik.',
+    'citation.def.m':
+      'Media dan pemeriksa fakta dengan redaksi yang jelas dan memuat ralat, serta situs resmi pihak yang dibahas.',
+    'citation.def.l':
+      'Blog pribadi, unggahan ulang, dan situs tanpa penanggung jawab yang jelas.',
+    'citation.def.u':
+      'Situs yang belum masuk tabel penilaian; untuk sementara bobotnya sama dengan Rendah.',
+    'citation.counting':
+      'Setiap URL dihitung sekali, satu sumber paling banyak 5 kali, dan artikel dengan sangat sedikit sumber tidak bisa mendapat skor tinggi.',
     'citation.caveat':
       'Skor ini menunjukkan jenis sumber yang dikutip artikel, bukan bahwa setiap kalimat sudah diverifikasi; status pemeriksaan fakta ada di bagian atas artikel.',
     'citation.rules': 'Tabel lengkap',
@@ -464,8 +524,16 @@ export const latestUI = {
     'citation.score': 'Pontuação das fontes',
     'citation.percentile': 'acima de {p}% dos artigos do site',
     'citation.how': 'Como as fontes são classificadas',
-    'citation.legend':
-      'Alta: documentos originais, arquivos e acervos nacionais, institutos de pesquisa e periódicos acadêmicos. Média: veículos e checadores com redação identificada que publicam correções, além do site oficial da pessoa ou entidade tratada. Baixa: blogs pessoais, republicações e sites sem responsável visível. Cada URL conta uma vez, cada fonte no máximo 5 vezes, e artigos com pouquíssimas fontes não chegam a uma pontuação alta. Sem classificação: sites que ainda não estão na tabela; por enquanto pesam como Baixa.',
+    'citation.def.h':
+      'Documentos originais, arquivos e acervos nacionais, institutos de pesquisa e periódicos acadêmicos.',
+    'citation.def.m':
+      'Veículos e checadores com redação identificada que publicam correções, além do site oficial da pessoa ou entidade tratada.',
+    'citation.def.l':
+      'Blogs pessoais, republicações e sites sem responsável visível.',
+    'citation.def.u':
+      'Sites que ainda não estão na tabela; por enquanto pesam como Baixa.',
+    'citation.counting':
+      'Cada URL conta uma vez, cada fonte no máximo 5 vezes, e artigos com pouquíssimas fontes não chegam a uma pontuação alta.',
     'citation.caveat':
       'Esta pontuação mostra que tipo de fonte o artigo cita. Não significa que cada frase foi verificada; o estado da checagem aparece no início do artigo.',
     'citation.rules': 'Tabela completa',
@@ -515,8 +583,16 @@ export const latestUI = {
     'citation.score': 'स्रोत गुणवत्ता अंक',
     'citation.percentile': 'इस साइट के {p}% लेखों से अधिक',
     'citation.how': 'स्रोतों का वर्गीकरण कैसे होता है',
-    'citation.legend':
-      'उच्च: मूल दस्तावेज़, राष्ट्रीय अभिलेखागार और संग्रह, शोध संस्थान और अकादमिक पत्रिकाएँ। मध्यम: नामित संपादकीय टीम वाले और सुधार प्रकाशित करने वाले मीडिया व तथ्य-जाँच संस्थान, साथ ही संबंधित व्यक्ति या संस्था की आधिकारिक साइट। निम्न: निजी ब्लॉग, दोबारा पोस्ट की गई सामग्री और ऐसी साइटें जिनका ज़िम्मेदार स्पष्ट नहीं। हर URL एक बार गिना जाता है, एक स्रोत अधिकतम 5 बार, और बहुत कम स्रोतों वाले लेख ऊँचे अंक नहीं पा सकते। अवर्गीकृत: वे साइटें जो अभी वर्गीकरण तालिका में नहीं हैं; फ़िलहाल इन्हें निम्न के बराबर गिना जाता है।',
+    'citation.def.h':
+      'मूल दस्तावेज़, राष्ट्रीय अभिलेखागार और संग्रह, शोध संस्थान और अकादमिक पत्रिकाएँ।',
+    'citation.def.m':
+      'नामित संपादकीय टीम वाले और सुधार प्रकाशित करने वाले मीडिया व तथ्य-जाँच संस्थान, साथ ही संबंधित व्यक्ति या संस्था की आधिकारिक साइट।',
+    'citation.def.l':
+      'निजी ब्लॉग, दोबारा पोस्ट की गई सामग्री और ऐसी साइटें जिनका ज़िम्मेदार स्पष्ट नहीं।',
+    'citation.def.u':
+      'वे साइटें जो अभी वर्गीकरण तालिका में नहीं हैं; फ़िलहाल इन्हें निम्न के बराबर गिना जाता है।',
+    'citation.counting':
+      'हर URL एक बार गिना जाता है, एक स्रोत अधिकतम 5 बार, और बहुत कम स्रोतों वाले लेख ऊँचे अंक नहीं पा सकते।',
     'citation.caveat':
       'यह अंक बताता है कि लेख किस तरह के स्रोत उद्धृत करता है; इसका अर्थ यह नहीं कि हर वाक्य जाँचा जा चुका है। तथ्य-जाँच की स्थिति लेख की शुरुआत में दिखती है।',
     'citation.rules': 'पूरी वर्गीकरण तालिका',
@@ -566,8 +642,16 @@ export const latestUI = {
     'citation.score': 'مؤشر جودة المصادر',
     'citation.percentile': 'أعلى من {p}% من مقالات الموقع',
     'citation.how': 'كيف تُصنَّف المصادر',
-    'citation.legend':
-      'مرتفع: الوثائق الأصلية، والأرشيفات والمجموعات الوطنية، ومعاهد البحث، والمجلات الأكاديمية. متوسط: وسائل الإعلام وجهات تدقيق الحقائق التي لها هيئة تحرير معروفة وتنشر التصحيحات، إضافة إلى الموقع الرسمي للشخص أو الجهة موضوع المقال. منخفض: المدونات الشخصية وإعادة النشر والمواقع التي لا يُعرف المسؤول عنها. يُحتسب كل رابط مرة واحدة، والمصدر الواحد 5 مرات على الأكثر، ولا يمكن لمقال قليل المصادر أن يحصل على مؤشر مرتفع. غير مصنف: مواقع لم تُدرج بعد في جدول التصنيف، وتُحتسب مؤقتًا بوزن المستوى المنخفض.',
+    'citation.def.h':
+      'الوثائق الأصلية، والأرشيفات والمجموعات الوطنية، ومعاهد البحث، والمجلات الأكاديمية.',
+    'citation.def.m':
+      'وسائل الإعلام وجهات تدقيق الحقائق التي لها هيئة تحرير معروفة وتنشر التصحيحات، إضافة إلى الموقع الرسمي للشخص أو الجهة موضوع المقال.',
+    'citation.def.l':
+      'المدونات الشخصية وإعادة النشر والمواقع التي لا يُعرف المسؤول عنها.',
+    'citation.def.u':
+      'مواقع لم تُدرج بعد في جدول التصنيف، وتُحتسب مؤقتًا بوزن المستوى المنخفض.',
+    'citation.counting':
+      'يُحتسب كل رابط مرة واحدة، والمصدر الواحد 5 مرات على الأكثر، ولا يمكن لمقال قليل المصادر أن يحصل على مؤشر مرتفع.',
     'citation.caveat':
       'يبيّن هذا المؤشر أنواع المصادر التي يستشهد بها المقال، ولا يعني أن كل جملة قد دُققت؛ تظهر حالة التدقيق في أعلى المقال.',
     'citation.rules': 'جدول التصنيف الكامل',
@@ -617,8 +701,16 @@ export const latestUI = {
     'citation.score': 'Оценка источников',
     'citation.percentile': 'выше, чем у {p}% статей сайта',
     'citation.how': 'Как оцениваются источники',
-    'citation.legend':
-      'Высокий: первичные документы, национальные архивы и собрания, научные институты и академические журналы. Средний: СМИ и фактчекеры с указанной редакцией, публикующие исправления, а также официальный сайт самого героя статьи. Низкий: личные блоги, перепечатки и сайты без видимого ответственного. Каждый URL учитывается один раз, один источник — не более 5 раз, а статья с очень малым числом источников не может получить высокую оценку. Без оценки: сайты, которых ещё нет в таблице; пока они учитываются с весом уровня «Низкий».',
+    'citation.def.h':
+      'Первичные документы, национальные архивы и собрания, научные институты и академические журналы.',
+    'citation.def.m':
+      'СМИ и фактчекеры с указанной редакцией, публикующие исправления, а также официальный сайт самого героя статьи.',
+    'citation.def.l':
+      'Личные блоги, перепечатки и сайты без видимого ответственного.',
+    'citation.def.u':
+      'Сайты, которых ещё нет в таблице; пока они учитываются с весом уровня «Низкий».',
+    'citation.counting':
+      'Каждый URL учитывается один раз, один источник — не более 5 раз, а статья с очень малым числом источников не может получить высокую оценку.',
     'citation.caveat':
       'Оценка показывает, на какие типы источников ссылается статья. Она не означает, что каждое предложение проверено; статус проверки указан в начале статьи.',
     'citation.rules': 'Полная таблица',
@@ -669,8 +761,16 @@ export const latestUI = {
     'citation.score': 'Quellenwert',
     'citation.percentile': 'höher als {p} % der Artikel auf dieser Website',
     'citation.how': 'Wie Quellen eingestuft werden',
-    'citation.legend':
-      'Hoch: Originaldokumente, nationale Archive und Sammlungen, Forschungsinstitute und Fachzeitschriften. Mittel: Medien und Faktenchecker mit benannter Redaktion, die Korrekturen veröffentlichen, sowie die offizielle Website der behandelten Person oder Organisation. Niedrig: private Blogs, Weiterverbreitungen und Websites ohne erkennbare Verantwortliche. Jede URL zählt einmal, eine Quelle höchstens fünfmal, und Artikel mit sehr wenigen Quellen können keinen hohen Wert erreichen. Nicht eingestuft: Websites, die noch nicht in der Tabelle stehen; vorerst zählen sie wie Niedrig.',
+    'citation.def.h':
+      'Originaldokumente, nationale Archive und Sammlungen, Forschungsinstitute und Fachzeitschriften.',
+    'citation.def.m':
+      'Medien und Faktenchecker mit benannter Redaktion, die Korrekturen veröffentlichen, sowie die offizielle Website der behandelten Person oder Organisation.',
+    'citation.def.l':
+      'Private Blogs, Weiterverbreitungen und Websites ohne erkennbare Verantwortliche.',
+    'citation.def.u':
+      'Websites, die noch nicht in der Tabelle stehen; vorerst zählen sie wie Niedrig.',
+    'citation.counting':
+      'Jede URL zählt einmal, eine Quelle höchstens fünfmal, und Artikel mit sehr wenigen Quellen können keinen hohen Wert erreichen.',
     'citation.caveat':
       'Dieser Wert zeigt, welche Art von Quellen der Artikel zitiert. Er bedeutet nicht, dass jeder Satz geprüft wurde; der Prüfstatus steht am Anfang des Artikels.',
     'citation.rules': 'Vollständige Tabelle',
@@ -718,8 +818,13 @@ export const latestUI = {
     'citation.score': '專業引用分',
     'citation.percentile': '高於本站 {p}% 的文章',
     'citation.how': '分級怎麼看',
-    'citation.legend':
-      '高：原始文件、國家級典藏、研究機構與學術期刊。中：有具名編輯台、會更正的媒體與查核機構，以及當事人自己的官方網站。低：個人部落格、轉貼，以及看不出誰負責的網站。同一個網址只算一次，同一個來源最多算 5 筆，來源太少的文章拿不到高分。未分級：分級表還沒收的網站，暫時照低的權重算。',
+    'citation.def.h': '原始文件、國家級典藏、研究機構與學術期刊。',
+    'citation.def.m':
+      '有具名編輯台、會更正的媒體與查核機構，以及當事人自己的官方網站。',
+    'citation.def.l': '個人部落格、轉貼，以及看不出誰負責的網站。',
+    'citation.def.u': '分級表還沒收的網站，暫時照低的權重算。',
+    'citation.counting':
+      '同一個網址只算一次，同一個來源最多算 5 筆，來源太少的文章拿不到高分。',
     'citation.caveat':
       '這個分數看的是文章引用了哪一類來源，不代表每一句都已逐條查證；查證進度看文章開頭的標示。',
     'citation.rules': '完整分級表',
