@@ -39,15 +39,15 @@ export const CITE_GRADE_BARS: Record<CiteGrade, number> = {
 export const CITE_GRADE_COLORS = {
   light: {
     h: '#00463a',
-    m: '#1f8571',
-    l: '#a3b1af',
+    m: '#197663',
+    l: '#829190',
     u: '#7f8d8c',
     track: '#dce3e1',
   },
   dark: {
     h: '#a6e6d9',
-    m: '#3ea592',
-    l: '#56696d',
+    m: '#46ad9a',
+    l: '#627579',
     u: '#8d9d9e',
     track: '#26383e',
   },

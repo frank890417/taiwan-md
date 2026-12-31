@@ -585,7 +585,7 @@ def build_row(
 
 
 def citation_summary(body: str) -> dict[str, Any]:
-    """專業引用分（SOURCES.md §四）。SOURCES.md 讀不到時回 None 分數，B 級就不判。"""
+    """專業引用分（SOURCES.md §四；名單 data/sources/registry.json）。名單或 SOURCES.md 讀不到、名單格式不對時回 None 分數，B 級就不判。"""
     try:
         r = _citation_score_text(body)
     except Exception as e:  # noqa: BLE001 — 讀不到尺就不判，不讓整份普查掛掉
@@ -599,7 +599,7 @@ def citation_gate(row: dict[str, Any], score_key: str, counted_key: str,
     c = row.get("citation") or {}
     score, counted = c.get("score"), c.get("counted") or 0
     if score is None:
-        return "專業引用分算不出來（SOURCES.md 讀不到）"
+        return "專業引用分算不出來（來源名單或 SOURCES.md 讀不到）"
     if score < t[score_key] or counted < t[counted_key]:
         return (f"專業引用分 {score}（門檻 {t[score_key]}）、計入來源 {counted} 筆"
                 f"（門檻 {t[counted_key]}）")
