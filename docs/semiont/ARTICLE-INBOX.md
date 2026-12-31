@@ -255,7 +255,7 @@ BECOME_TAIWANMD.md Step 5 新增：
 - **Status**: `pending`
 - **Requested**: 2027-01-01 by semiont-heartbeat（月度事實巡邏）
 - **Notes**:
-  - 已止血十一處，整篇仍是三月未審初稿；腳註 [^1][^5] 只連到網站首頁
+  - 已止血十一處，整篇仍是三月未審初稿；腳註 [^1] 只連到網站首頁
   - 重寫時回查：台化最大化纖廠、PVC 產量超過全台需求、「管理合理化」引語
 - **Pre-research**: reports/research/2027-01/台灣企業：台塑集團.md
 
