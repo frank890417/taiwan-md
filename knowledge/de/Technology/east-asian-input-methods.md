@@ -20,14 +20,19 @@ author: 'Taiwan.md'
 featured: true
 lastVerified: 2026-03-19
 lastHumanReview: false
+image: '/article-images/technology/zhuyin-mechanical-keyboard-taiwan-2017.webp'
+imageCredit: 'Sinchen.Lin / Wikimedia Commons'
+imageLicense: 'CC BY 2.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:2017_Taiwan_Keyboard_Party_(38237147534).jpg'
 readingTime: 15
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Technology/東亞文字輸入法.md'
-sourceCommitSha: 'c6a935a7c4'
-sourceContentHash: 'sha256:90551a3865db4ef0'
-sourceBodyHash: 'sha256:2cf976c21e3add32'
-translatedAt: '2026-12-18T15:42:06.875371+00:00'
+sourceCommitSha: 'f6a4893888'
+sourceContentHash: 'sha256:17b8a468e65140a7'
+sourceBodyHash: 'sha256:ffca95eca4fe4f46'
+translatedAt: '2026-12-31T21:11:31.456826+00:00'
+patchedBy: 'ollama:gemma4:26b'
 ---
 
 # Tastaturzivilisationskonflikt: Hundert Jahre Entwicklung ostasiatischer Eingabemethoden
@@ -48,101 +53,97 @@ Jede Zivilisation gab eine radikal unterschiedliche Antwort, und diese Antworten
 
 ---
 
-## 🇹🇼 Taiwan: Zhuyin-Fuhao (Zeichen über „Aussprache“ finden)
+## 🇹🇼 Taiwan: Zhuyin-Fuchao (Zeichen über die „Aussprache“ finden)
 
-### Historische Wurzeln von Zhuyin
+### Die historischen Wurzeln von Zhuyin
 
-Taiwans Hauptmethode ist die **Zhuyin-Eingabe**, die 37 Zhuyin-Symbole (ㄅㄆㄇㄈ⋯) zur Lautnotation verwendet. Will man „Taiwan“ eingeben, drückt man `ㄊㄞˊ ㄨㄢ`, das System listet Homophone zur Auswahl auf.
+Die in Taiwan am weitesten verbreitete Eingabemethode ist die **Zhuyin-Eingabe**, die 37 Zhuyin-Symbole (ㄅㄆㄇㄈ...) verwendet, um die Aussprache zu markieren. Wenn man „Taiwan“ (台灣) schreiben möchte, tippt man `ㄊㄞˊ ㄨㄢ`, woraufhin das System alle gleichklingenden Schriftzeichen auflistet, aus denen man wählen kann.
 
-Zhuyin hieß ursprünglich „Zhuyin Zimu“, 1913 berief das Bildungsministerium die „Konferenz zur Vereinheitlichung der Aussprache“, basierend auf Zhang Taiyans aus alten chinesischen Radikalen vereinfachten „Niǔwén“ und „Yùnwén“; 1918 wurde sie offiziell verkündet[^7]. Es ist ein **vollständig vom lateinischen Alphabet unabhängiges Lautsystem** – das ist entscheidend.
+Die Zhuyin-Symbole wurden ursprünglich als „Zhuyin-Alphabet“ bezeichnet. Sie wurden auf der Grundlage von „Niwen“ und „Yunwen“ – vereinfachten Formen, die Zhang Taiyan aus den Radikalen antiker chinesischer Schriftzeichen abgeleitet hatte – auf einer Konferenz zur Vereinheitlichung der Aussprache des Bildungsministeriums im Jahr 1913 beschlossen und 1918 offiziell veröffentlicht[^7]. Es ist ein **phonetisches System, das völlig unabhängig vom lateinischen Alphabet existiert**; dies ist ein entscheidender Punkt.
 
-### Warum Taiwan an Zhuyin festhält
+### Warum hält Taiwan an Zhuyin fest?
 
-Taiwans Festhalten an Zhuyin hat vier sich gegenseitig verstärkende Gründe. Das Bildungssystem ist die Basis: In den ersten zehn Wochen der Grundschule wird Zhuyin intensiv gelehrt; es ist das tiefste Verwurzelungswerkzeug jedes Taiwaners, die Umstellungskosten wären zu hoch. Kulturelle Identität ist der Antrieb: Zhuyin-Symbole sind ein dem traditionellen Chinesisch eigenes Notationssystem, sie nutzen keine lateinischen Buchstaben und gelten als Fortführung der chinesischen Kulturtradition. Technisch kann Zhuyin die vier Töne und den Neutralton des Mandarin präzise notieren. Schließlich sind Taiwans Tastaturen an jedem lateinischen Buchstaben mit dem entsprechenden Zhuyin-Symbol bedruckt – eine doppelte Beschriftung, die das System auch auf Hardware-Ebene verankert.
+Das Festhalten an Zhuyin in Taiwan wird durch vier sich gegenseitig verstärkende Gründe gestützt. Das Bildungssystem bildet das Fundament: In den ersten zehn Wochen der ersten Klasse der Grundschule wird intensiv Zhuyin unterrichtet. Es ist das tief verwurzelte Werkzeug zur Alphabetisierung eines jeden Taiwaners, und die Kosten für eine Umstellung wären zu hoch. Die kulturelle Identität ist der Antrieb: Die Zhuyin-Symbole sind ein Markierungssystem, das spezifisch für die Welt des traditionellen Chinesisch ist; da sie keine lateinischen Buchstaben verwenden, werden sie als Fortführung der chinesischen Kulturtradition betrachtet. Technisch gesehen kann Zhuyin die vier Töne und den neutralen Ton des Mandarin präzise markieren. Schließlich sind auf taiwanischen Tastaturen neben jedem englischen Buchstaben das entsprechende Zhuyin-Symbol eingeprägt, was eine duale Kennzeichnung schafft und das System auch auf Hardware-Ebene fest verankert.
 
-### Zhuyins Limitationen
+### Die Einschränkungen von Zhuyin
 
-Zhuyins größtes Problem sind **zu viele Homophone**. Mandarin hat nur etwa 1.300 verschiedene Silben, muss aber Zehntausende Zeichen abdecken. Tippt man `ㄕˋ`, erscheinen „是、事、式、室、市、試、視、適、勢、世⋯⋯“ Dutzende Zeichen. Der Nutzer muss aus der Kandidatenliste wählen, was die Eingabe verlangsamt.
+Das größte Problem von Zhuyin ist die **Vielzahl an Homophonen** (gleichklingenden Zeichen). Das Mandarin verfügt nur über etwa 1.300 verschiedene Silben, die jedoch zehntausenden Schriftzeichen entsprechen müssen. Wenn man „ㄕˋ“ tippt, können Dutzende Zeichen erscheinen, wie etwa „是 (sein), 事 (Angelegenheit), 式 (Art/Stil), 室 (Zimmer), 市 (Stadt), 試 (versuchen), 視 (sehen), 適 (angemessen), 勢 (Macht/Tendenz), 世 (Welt) ...“. Der Benutzer muss das gewünschte Zeichen aus einer Liste von Kandidaten auswählen, was die Eingabegeschwindigkeit verlangsamt.
 
-In jüngster Zeit haben intelligente Zhuyin-Methoden (wie Microsoft New Zhuyin, RIME) durch KI-Kontextvorhersage die Trefferquote stark erhöht, doch das grundlegende Auswahlproblem bleibt.
+In den letzten Jahren haben intelligente Zhuyin-Eingabemethoden (wie Microsoft New Zhuyin oder RIME) durch KI-basierte Kontextvorhersagen die Genauigkeit erheblich gesteigert, doch das grundlegende Problem der Zeichenauswahl bleibt bestehen.
 
 ### Cangjie: Ein anderer Weg
 
-1976 erfand **Zhu Bangfu** (朱邦復), der als „Vater der chinesischen Computertechnik“ gilt, die **Cangjie-Eingabemethode**, die völlig ohne Aussprache auskommt und stattdessen **Zeichenformen zerlegt**. Jedes chinesische Zeichen wird in 1–5 „Wurzelelemente“ zerlegt, die auf 25 Tasten (A bis Y, ohne Z[^2]) abgebildet sind.
+Im Jahr 1976 erfand **Chau Bang-fu**, der als „Vater des chinesischen Computers“ gilt, die **Cangjie-Eingabemethode**. Dies ist ein Verfahren, das sich nicht auf die Aussprache stützt, sondern auf die **Zerlegung der Schriftzeichenform**. Jedes Schriftzeichen wird in 1 bis 5 „Radikale“ (Wurzeln) zerlegt, die den 25 Tasten der Tastatur entsprechen (A bis Y, wobei die Z-Taste weggelassen wird[^2]).
 
-Beispiel: „明“ = 日 + 月 = `A` + `B`.
+Zum Beispiel: „明“ (hell) = 日 (Sonne) + 月 (Mond) = `A` + `B`.
 
-Cangjies Vorteil ist die niedrigste Homophonrate unter chinesischen Eingabemethoden[^2]; Geübte müssen kaum noch Zeichen auswählen. Erfahrene Cangjie-Nutzer sind schneller als Zhuyin-Nutzer. 1984 veröffentlichte Zhu Bangfu eine Zeitungsanzeige, in der er auf die Patentrechte an Cangjie verzichtete[^2], sodass jedermann sie frei nutzen und einbauen konnte – mehr als ein Jahrzehnt bevor der Begriff „Open Source“ (1998) aufkam.
+Der Vorteil von Cangjie ist, dass es die niedrigste Rate an Mehrdeutigkeiten unter den chinesischen Eingabemethoden aufweist[^2]; erfahrene Nutzer müssen kaum Zeichen auswählen. Die Geschwindigkeit versierter Cangjie-Anwender kann die von Zhuyin übertreffen. Im Jahr 1982 gab Chau Bang-fu durch eine Zeitungsanzeige öffentlich auf, das Patent für die Cangjie-Eingabemethode zu halten[^2], wodurch sie für jeden kostenlos nutzbar und integrierbar wurde – dies geschah mehr als zehn Jahre vor der Popularisierung des Begriffs „Open Source“ (1998).
 
-In Hongkong ist Cangjie extrem verbreitet (über die Hälfte der Computernutzer), in Taiwan blieb es jedoch eine Minderheitenmethode, Hauptgrund: steile Lernkurve.
+Cangjie ist eine der am häufigsten verwendeten Eingabemethoden in Hongkong, in Taiwan jedoch aufgrund der steilen Lernkurve stets eine Minderheitenmethode geblieben.
 
-### Hanglie-Eingabemethode
+### Bopomofo-Eingabe (Hanglie)
 
-Die von **Liao Mingde** (廖明德) erfundene **Hanglie-Eingabemethode** ist eine weitere taiwanische Eigenentwicklung; sie zerlegt Zeichen nach der „Zeile“ und „Spalte“ der Wurzelelemente auf der Tastatur. Frühere Versionen nutzten die oberste Ziffernreihe, insgesamt 40 Codes, genannt „Hanglie 40“; die heutige „Hanglie 30“ verwendet nur die drei Buchstabenreihen[^8]. Sie steht für Taiwans kontinuierliche Innovation im Eingabemethodenbereich.
+Die von Liao Ming-de entwickelte **Hanglie-Eingabemethode** stellt eine weitere lokale Lösung aus Taiwan dar. Sie zerlegt die Schriftzeichenform basierend auf der Position der Radikale in „Zeilen“ (Rows) und „Spalten“ (Columns) der Tastatur. Frühe Versionen nutzten die oberste Zahlenreihe und umfassten insgesamt 40 Codes, bekannt als „Hanglie 40“; die aktuelle „Hanglie 30“-Version verwendet nur drei Buchstabenreihen[^8]. Sie repräsentiert die kontinuierliche Innovation Taiwans im Bereich der Eingabemethoden.
 
----
+## 🇨🇳 China: Hanyu Pinyin (Chinesische Sprache mit lateinischen Buchstaben)
 
-## 🇨🇳 China: Hanyu Pinyin (Chinesisch mit lateinischen Buchstaben buchstabieren)
+### Die Wahl des Pinyins
 
-### Die Wahl von Pinyin
+Die gängigste Eingabemethode auf dem chinesischen Festland ist das **Hanyu-Pinyin-Eingabesystem**, bei dem die 26 lateinischen Buchstaben direkt verwendet werden, um die Aussprache der Schriftzeichen darzustellen. Um beispielsweise „Taiwan“ einzugeben, tippt man `taiwan`, und das System wandelt dies in vereinfachte chinesische Schriftzeichen um.
 
-Chinas Hauptmethode ist die **Hanyu-Pinyin-Eingabe**, die direkt die 26 englischen Buchstaben nutzt, um die Aussprache chinesischer Zeichen zu buchstabieren. Für „Taiwan“ tippt man `taiwan`, das System wandelt in vereinfachte Zeichen um.
+Diese Entscheidung hat einen tiefgreifenden historischen Hintergrund:
 
-Diese Wahl hat tiefen historischen Hintergrund:
+1. **Verkündung des Hanyu-Pinyin-Schemas 1958**: Es ersetzte die zuvor verwendeten Zhuyin-Zeichen (ab 1930 als „Zhuyin Fuhao“ bezeichnet) und die Wade-Giles-Umschrift.
+2. **Reform der vereinfachten Schriftzeichen**: Seit 1956 wurden vereinfachte Schriftzeichen eingeführt, die sich mit dem Pinyin ergänzen – man lernt das Pinyin $\rightarrow$ nutzt Pinyin zum Tippen $\rightarrow$ gibt vereinfachte Schriftzeichen aus.
+3. **Internationalisierungsaspekte**: Da Pinyin lateinische Buchstaben verwendet, erleichtert es Ausländern das Erlernen des Chinesischen und ermöglicht es chinesischsprachigen Nutzern, auf jeder Standardtastatur zu schreiben.
 
-1. **1958 Verkündung des Hanyu-Pinyin-Schemas**: Ersetzte das vorherige Zhuyin Zimu (in China „Zhuyin Fuhao“ genannt) und die Wade-Giles-Umschrift.
-2. **Vereinfachte-Schrift-Reform**: Ab 1956 Förderung vereinfachter Zeichen, die mit Pinyin-Eingabe eine Symbiose bilden – Pinyin lernen → mit Pinyin tippen → vereinfachte Zeichen erhalten.
-3. **Internationalisierungsüberlegungen**: Pinyin nutzt lateinische Buchstaben, erleichtert Ausländern das Chinesischlernen und Chinesen die Eingabe auf jeder Standardtastatur.
+### Pinyin vs. Zhuyin: Eine kulturelle Diskrepanz, die man leicht übersieht
 
-### Pinyin vs. Zhuyin: Ein kultureller Graben, den man vielleicht übersehen hat
+Oberflächlich betrachtet dienen sowohl Zhuyin als auch Pinyin dazu, „Schriftzeichen über ihre Aussprache zu finden“. Die tieferliegenden Unterschiede sind jedoch enorm:
 
-Oberflächlich nutzen beide „Aussprache zum Zeichenfinden“. Die tiefere Kluft ist jedoch enorm:
+|                        | Taiwan Zhuyin                               | China Pinyin                                      |
+| ---------------------- | ------------------------------------------- | ------------------------------------------------- |
+| Zeichensystem          | Unabhängige Symbole (ㄅㄆㄇ)                | Lateinische Buchstaben (bpmf)                     |
+| Kulturelle Wurzeln     | Abgeleitet von Radikalen der Schriftzeichen | Abgeleitet von der Latinisierung                  |
+| Lernvoraussetzung      | Kein Englisch-Vorkenntnis nötig             | Kenntnis der lateinischen Buchstaben erforderlich |
+| Tastatur-Anforderung   | Tastatur mit Zhuyin-Beschriftung            | Jede Standard-Englisch-Tastatur                   |
+| Verhältnis zur Schrift | „Beschreibung der Aussprache“               | „Transliteration in lateinische Buchstaben“       |
 
-|                        | Taiwan Zhuyin                         | China Pinyin                         |
-| ---------------------- | ------------------------------------- | ------------------------------------ |
-| Zeichensystem          | Unabhängige Symbole (ㄅㄆㄇ)          | Lateinische Buchstaben (bpmf)        |
-| Kultureller Ursprung   | Aus chinesischen Radikalen abgeleitet | Aus Latinisierungsbewegung           |
-| Lernvoraussetzung      | Kein Englisch nötig                   | Lateinische Buchstabenkenntnis nötig |
-| Tastaturanforderung    | Tastatur mit Zhuyin-Beschriftung      | Jede englische Tastatur              |
-| Verhältnis zur Schrift | „Beschreibt Aussprache“               | „Übersetzt in Lateinbuchstaben“      |
+Dieser Unterschied ist nicht nur technischer Natur, sondern spiegelt auch die grundlegenden Differenzen zwischen beiden Seiten der Taiwanstraße darüber wider, „wie das Chinesische mit dem internationalen Standard in Verbindung treten sollte“. Während Taiwan sich dazu entschied, ein unabhängiges, vom Westen losgelöstes Zeichensystem beizubehalten, wählte China den Weg der Latinisierung.
 
-Dieser Unterschied ist nicht nur technisch, er spiegelt den fundamentalen Dissens beider Seiten wider, wie Chinesisch sich international verknüpfen soll. Taiwan bewahrt ein vom Westen unabhängiges Symbolsystem, China umarmt die Latinisierung.
+### Wubi-Eingabemethode: Chinas Äquivalent zu „Cangjie“
 
-### Wubi: Chinas „Cangjie“
-
-Erwähnenswert: China hat auch eine formenbasierte Methode, das **Wubi Zixing** (Wang Yongmin, 1983). Die Logik ähnelt Cangjie: Zeichen werden in Striche zerlegt und auf Tasten abgebildet. In den 1990er Jahren war Wubi in chinesischen Büros allgegenwärtig, doch mit der Intelligenterwerdung der Pinyin-Eingabe und der Smartphone-Verbreitung stürzte die Nutzungsrate ab. Heute nutzt die große Mehrheit in China Pinyin.
+Es ist erwähnenswert, dass es in China ebenfalls eine Form der grafischen Eingabe gibt, repräsentiert durch die **Wubi-Eingabemethode** (entwickelt von Wang Yongmin, 1983). Ihre Logik ähnelt der Cangjie-Methode, indem sie chinesische Schriftzeichen in Striche zerlegt und diese den Tasten zuordnet. Wubi war in chinesischen Büros in den 1990er Jahren äußerst verbreitet, doch mit der zunehmenden Intelligenz der Pinyin-Eingabemethoden und der Verbreitung von Smartphones sank die Nutzungsrate drastisch. Heute verwenden die meisten Nutzer in China das Pinyin-System.
 
 ---
 
-## 🇯🇵 Japan: Romaji → Kana → Kanji – Dreistufige Metamorphose
+## 🇯🇵 Japan: Die dreistufige Transformation von Romaji zu Kana und Kanji
 
-### Japans einzigartige Herausforderung
+### Die besonderen Herausforderungen der japanischen Eingabe
 
-Japanisch gehört zu den komplexesten Schriftsystemen der Welt und nutzt gleichzeitig drei Schriften:
+Das Japanische gehört zu den komplexesten Schriftsystemen der Welt, da es drei verschiedene Zeichensätze gleichzeitig verwendet:
 
-- **Hiragana** (ひらがな): 46 grundlegende Silbensymbole
-- **Katakana** (カタカナ): 46 Symbole, hauptsächlich für Lehnwörter
-- **Kanji** (漢字): ca. 2.000–3.000 im täglichen Gebrauch
+- **Hiragana** (ひらがな): 46 Basissilbenzeichen
+- **Katakana** (カタカナ): 46 Zeichen, die hauptsächlich für Fremdwörter verwendet werden
+- **Kanji** (漢字): Etwa 2.000 bis 3.000 gebräuchliche Schriftzeichen
 
-Der Standard japanischer Eingabe ist die **„Romaji-Eingabe“** (ローマ字入力):
+Der Standard für die japanische Eingabe ist die „**Romaji-Eingabe**“ (ローマ字入力):
 
-1. Lateinische Buchstaben tippen → automatische Umwandlung in Hiragana: `ka` → `か`, `n` → `ん`
-2. Weiter tippen, System fügt zu Wörtern zusammen: `kanji` → `かんじ`
-3. Leertaste drücken → Umwandlung in Kanji: `かんじ` → `漢字`
+1. Eingabe lateinischer Buchstaben → automatische Umwandlung in Hiragana: `ka` → `か`, `n` → `ん`
+2. Fortlaufende Eingabe, das System setzt Wörter zusammen: `kanji` → `かんじ`
+3. Drücken der Leertaste, um in Kanji umzuwandeln: `かんじ` → `漢字`
 
-Das ist ein **dreischichtiger Konvertierungsprozess**: Lateinbuchstaben → Kana → Kanji, jede Stufe erfordert Nutzerentscheidungen.
+Dies ist ein **dreistufiger Transformationsprozess**: lateinische Buchstaben → Kana → Kanji, wobei jede Ebene eine Entscheidung des Nutzers erfordert.
 
-### Warum Japan Romaji statt direkter Kana-Eingabe nutzt?
+### Warum nutzt Japan Romaji statt der direkten Kana-Eingabe?
 
-Japan hat tatsächlich die **direkte Kana-Eingabe** (かな入力) als Option; jede Taste entspricht einem Kana. Doch man muss 50+ Tastenpositionen auswendig kennen, und da Japans Englischunterricht bereits Romaji lehrt, empfinden die meisten die lateinische Eingabe als bequemer.
+Japan bietet zwar die Option der „**direkten Kana-Eingabe**“ (かな入力) an, bei der jede Taste auf der Tastatur einem bestimmten Kana entspricht. Dies erfordert jedoch das Auswendiglernen von über 50 Tastenpositionen. Da zudem im japanischen Sprachunterricht in der Grundschule bereits Romaji gelehrt wird, empfinden die meisten Menschen die Eingabe mit lateinischen Buchstaben als praktischer.
 
-Am Computer nutzen die allermeisten Japaner Romaji-Eingabe, direkte Kana-Eingabe ist zur Minderheit geworden. Auf Smartphones ist es umgekehrt: Direkte Kana-Auswahl wird weit verbreitet genutzt[^6].
+Am Computer nutzt die überwältigende Mehrheit der japanischen Nutzer die Romaji-Eingabe; die direkte Kana-Eingabe ist mittlerweile eine Minderheitenmethode. Auf Smartphones verhält es sich umgekehrt: Dort wird die direkte Auswahl von Kana-Eingabemethoden weit verbreitet genutzt[^6].
 
-### Kulturelle Bedeutung japanischer Eingabe
+### Die kulturelle Bedeutung der japanischen Eingabe
 
-Die Kanji-Konvertierung hat einen interessanten kulturellen Effekt: Junge Japaner **vergessen, wie man Kanji von Hand schreibt**. Da die Eingabemethode automatisch das richtige Kanji anzeigt, muss man nur wissen, „wie es ausgesprochen wird“, nicht „wie es geschrieben wird“. Japaner machen oft selbstironisch: Nach langem Tippen kann man Kanji noch lesen, aber beim Schreiben mit dem Stift ist das Gedächtnis weg.
-
----
+Die Umwandlung von Kanji beim Tippen hat einen interessanten kulturellen Effekt: Jüngere Generationen beginnen, **das handschriftliche Schreiben von Kanji zu vergessen**. Da die Eingabemethode automatisch die korrekten Kanji anzeigt, müssen die Nutzer nur noch wissen, „wie man es ausspricht“, nicht aber, „wie man es schreibt“. Japaner scherzen oft darüber, dass sie zwar fließend tippen können, aber beim Versuch, ein erkanntes Kanji von Hand zu schreiben, plötzlich vergessen, wie es aussieht.
 
 ## 🇰🇷 Korea: Dubeolsik (Das eleganteste Tastaturdesign)
 
@@ -169,21 +170,22 @@ Weil Koreanisch selbst für „leichtes Lernen“ entworfen wurde. Das 1446 verk
 
 ---
 
-## 🇹🇭 Thailand: Kedmanee (Ein Layout aus der Schreibmaschinenära)
+## 🇹🇭 Thailand: Kedmanee (ein Layout aus der Ära der Schreibmaschinen)
 
-### Thais Herausforderung: 44 Konsonanten + Tonzeichen
+### Die Herausforderung des Thailändischen: 44 Konsonanten + Tonzeichen
 
-Thai hat 44 Konsonantensymbole, 16 Vokalsymbole (kombinierbar zu mindestens 32 Vokalformen), 4 Tonzeichen – zusammen über 60 Zeichen, weit mehr als Standardtasten[^10].
+Die thailändische Schrift umfasst 44 Konsonanten, 16 Vokalzeichen (die mindestens 32 verschiedene Vokallformen bilden können) und 4 Tonzeichen. Zusammen ergibt dies über 60 Zeichen, was die Anzahl der Tasten auf einer Standardtastatur bei weitem übersteigt[^10].
 
-Die Lösung ist das **Kedmanee-Layout** (เกษมณี), das auf thailändische Schreibmaschinen der 1920er Jahre zurückgeht, lange „traditionelles Layout“ genannt, erst in den 1970ern nach dem legendären Designer Suwanprasert Ketmanee benannt[^4]. Es platziert die häufigsten Zeichen auf der unshifteten Ebene, seltenere auf der Shift-Ebene.
+Die Lösung ist das **Kedmanee-Layout** (เกษมณี), das ursprünglich von den in den 1920er Jahren eingeführten thailändischen Schreibmaschinen stammt. Es wurde lange Zeit als „traditionelles Layout“ bezeichnet und erst in den 1970er Jahren nach der legendären Designerin Suwanprasert Ketmanee benannt[^4]. Dabei werden die am häufigsten verwendeten Zeichen an Positionen platziert, die keine Umschalttaste (Shift) erfordern, während seltener genutzte Zeichen auf der Shift-Ebene liegen.
 
-### Besonderheiten thailändischer Eingabe
+![Tastatur eines silbernen Laptops, auf deren Tasten sowohl lateinische Buchstaben als auch thailändische Schriftzeichen aufgedruckt sind](/article-images/technology/macbook-pro-thai-kedmanee-keyboard.webp)
+_Die Tastatur eines MacBook Pro, auf der sowohl lateinische Buchstaben als auch Zeichen des thailändischen Kedmanee-Layouts aufgedruckt sind. Foto: [Angkun-ane / Wikimedia Commons](https://commons.wikimedia.org/wiki/File:MacBook%5FPro%5FLate%5F2006%5Fkeyboard,%5FThai%5FKedmanee%5Flayout.jpg), CC BY-SA 4.0_
 
-Thai ist eine **Lautschrift**, doch ihre Schreibregeln sind extrem komplex: Vokale können vor, nach, über oder unter dem Konsonanten stehen. Beispiel: เ (e) wird vor dem Konsonanten geschrieben, aber nach ihm ausgesprochen. Das bedeutet: Tipp-Reihenfolge und Lesereihenfolge stimmen nicht immer überein; Nutzer müssen sich an „erst Vokal, dann Konsonant“ in manchen Fällen gewöhnen.
+### Besonderheiten der thailändischen Eingabe
 
-Thai-Eingabe braucht keine Zeichenauswahl (wie Koreanisch), aber man muss zwei Ebenen (Normal + Shift) beherrschen.
+Thailändisch ist eine **phonetische Schrift**, aber ihre Schreibregeln sind äußerst komplex: Vokale können vor, nach, über oder unter einem Konsonanten stehen. Zum Beispiel wird das Zeichen เ (e) vor dem Konsonanten geschrieben, aber beim Sprechen folgt es diesem. Das bedeutet, dass die Tippreihenfolge nicht zwangsläufig mit der Lesereihenfolge übereinstimmt; Benutzer müssen sich daran gewöhnen, in bestimmten Fällen „zuerst den Vokal und dann den Konsonanten“ einzutippen.
 
----
+Die thailändische Eingabe erfordert keine Zeichenauswahl (ähnlich wie das Koreanische), aber man muss sich die Positionen auf zwei Ebenen (Standard + Shift) merken.
 
 ## 🇲🇲 Myanmar: Der Unicode-Krieg
 

@@ -1,16 +1,16 @@
 ---
-title: 'Taiwanesische Eisenfensterblumen: Wie ein Fenstergitter zur Autobiografie eines Haushalts wird'
-description: 'Von den 1950er bis zu den 1970er Jahren verbreiteten sich Eisenfensterblumen (Tiechuanghua) parallel zum Wohnungsbau und der Stahlversorgung in Taiwan. Ursprünglich als Diebstahlschutz gedacht, hielten sie später Beruf, Glauben, Reisen und Familienerinnerungen an der Fassade fest.'
+title: 'Taiwanische Eisenfensterblumen: Wie aus einem Diebstahlschutz ein Familienporträt geschweißt wurde'
+description: 'In den 1950er bis 1970er Jahren verbreiteten sich Eisenfensterblumen (Tiechuanghua) parallel zum Wohnungsbau und der Stahlversorgung in Taiwan. Ursprünglich als Diebstahlschutz gedacht, hielten sie später den Beruf, den Glauben, die Reisen und die Familienerinnerungen der Hausbesitzer an der Straßenfassade fest. Von den 48 Fenstergittern des Provinzparlaments von Taiwan im Jahr 1958 über Wohnhausfenster in Beitun, Taichung, bis hin zum Stadtbild alter Häuser in Lukang und Anping – diese Eisenarbeiten zeigen, wie alte Häuser das Leben gleichzeitig schützten und der Straße sowie späteren Betrachtern präsentierten, und verdeutlichen das Spannungsfeld zwischen Erhaltung und Nutzung.'
 date: 2026-08-20
 category: 'Culture'
 tags:
   [
     'Eisenfensterblumen',
     'Architektur',
-    'Altbauten',
+    'Altbau',
     'Handwerk',
-    'Stadtgedächtnis',
-    'japanische Kolonialzeit',
+    'Stadterinnerung',
+    'Japanische Kolonialzeit',
   ]
 subcategory: '工藝與美學'
 author: 'Taiwan.md Contributors'
@@ -30,10 +30,11 @@ readingTime: 8
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Culture/鐵窗花.md'
-sourceCommitSha: 'cc8c43d5f9'
-sourceContentHash: 'sha256:aba76ea5609c1379'
-sourceBodyHash: 'sha256:fc143e859b0c1c51'
-translatedAt: '2026-12-05T23:47:59.155964+00:00'
+sourceCommitSha: '77814eb531'
+sourceContentHash: 'sha256:4beda9cef3c9ff8f'
+sourceBodyHash: 'sha256:5c74ac1cc58c020e'
+translatedAt: '2026-12-31T21:42:52.844956+00:00'
+patchedBy: 'ollama:gemma4:26b'
 ---
 
 > **30-Sekunden-Überblick:** Eisenfensterblumen (Tiechuanghua) tauchten bereits während der japanischen Kolonialzeit in der taiwanischen Architektur auf, wurden jedoch durch die Metallbeschaffung im Krieg unterbrochen. Von den späten 1960er bis zu den 1970er Jahren verbreiteten sie sich mit dem Wohnungsbau und der Stahlversorgung. Sie dienten als Diebstahlschutz, Lichtquelle und Dekoration und hielten gleichzeitig Beruf, Glauben und Familienerinnerungen der Bewohner an der Straße fest. Dieser Artikel beschreibt anhand von Beispielen – von den 48 Fenstern des Legislativ-Yuans 1958 über die Feldstudien von „Lao Yu Yan“ bis hin zur Erhaltung historischer Gebäude in Lukang – warum diese anonymen Eisenarbeiten zu einer Geschichte des alltäglichen Lebens wurden.
@@ -78,38 +79,38 @@ Dies verändert auch unsere Sicht auf alte Häuser. Immobilienmakler bezeichnen 
 > **📝 Kuratorenhinweis**
 > Der kostbarste Teil der Eisenfensterblumen ist oft nicht die Schönheit der Schweißnähte, sondern dass sie den Besitzer dazu bringen, fünf Minuten länger über sein Zuhause zu erzählen.
 
-## Die 48 Gitter des Legislativ-Yuans: Warum jedes anders ist
+## Die 48 Felder des Provinzparlaments von Taiwan: Warum jedes Feld anders ist
 
-Das Parlamentsgebäude der ehemaligen Provinz Taiwan bietet einen Vergleich in Form eines öffentlichen Gebäudes. Das Gebäude wurde 1958 fertiggestellt und nutzt großflächige Eisenfensterblumen, die sowohl als Schutz als auch als Dekoration dienen. Die Vorderseite besteht aus 30 Gittern, die Seiten jeweils aus 8, insgesamt also 48 Gitter mit unterschiedlichen Designs. [^1]
+Das Sitzungsgebäude des Provinzparlaments von Taiwan bietet eine öffentliche Version dieses Vergleichs. Das Gebäude wurde 1958 fertiggestellt; die Fenster nutzen großflächige Eisenfensterblumen, die gleichzeitig als Diebstahlschutz und Dekoration dienen. Die Fassade besteht aus 30 Feldern, ergänzt durch jeweils 8 Felder an den linken und rechten Seiten, was insgesamt 48 Felder ergibt – wobei jedes Feld eine andere Form aufweist. [^1]
 
-Dokumente weisen darauf hin, dass in den Mustern Formen zu sehen sind, die an westliche Schwerter erinnern. Eine lokale Interpretation besagt, dass dies symbolisch für die Debatten der Provinzparlamentarier steht, die im Saal mit Beamten oder anderen Abgeordneten „mit Worten kämpfen“. Da die ursprüngliche Designabsicht nicht mehr belegbar ist, eignet sich diese Erklärung eher als lokales Gedächtnis des Gebäudes denn als gesichertes kunsthistorisches Fazit. [^1]
+In den Dokumentationsunterlagen wird darauf hingewiesen, dass in den Fensterblumen Formen zu erkennen sind, die an westliche Schwerter erinnern. Lokal kursiert eine Interpretation, wonach die Provinzparlamentsmitglieder im Sitzungssaal als Sprachrohr des Volkes fungierten und mit Beamten oder anderen Abgeordneten in rhetorische Wortgefechte verwickelt waren; daher wurde das Bild des Schwertkampfes in die Fensterblumen integriert. Da die ursprüngliche Designabsicht hinter dieser Theorie nicht mehr belegbar ist, eignet sie sich eher als lokales architektonisches Gedächtnis denn als gesicherte kunsthistorische Schlussfolgerung. [^1]
 
-Dieses Beispiel ist wichtig, nicht weil es beweist, dass jedes Muster einen Code hat, sondern weil es uns daran erinnert, dass Eisenfensterblumen in Taiwan nicht nur im privaten Maßstab existieren. Sie können ein kleines Gitter neben einer Küche sein oder eine ganze Reihe architektonischer Elemente an der Fassade eines öffentlichen Instituts. Funktion und Symbolik waren von Anfang an untrennbar miteinander verbunden.
+Dieses Beispiel ist wichtig, nicht weil es beweist, dass jede einzelne Blume einen Code besitzt. Es erinnert uns vielmehr daran, dass Eisenfensterblumen in Taiwan nie nur im Maßstab privater Wohnhäuser existierten. Sie können ein kleines Fenstergitter neben einer Küche sein oder die gesamte architektonische Formensprache der Fassade einer öffentlichen Institution darstellen. Funktion und Symbolik waren von Anfang an untrennbar miteinander verbunden.
 
-## Wer dokumentiert diese anonymen Werke?
+## Wer diese unbenannten Werke dokumentiert
 
-Die Schöpfer der Eisenfensterblumen haben meist keine Namen hinterlassen. Handwerker arbeiteten oft nur nach einer Anweisung wie „etwas Blumiges“ oder einer handgezeichneten Skizze. Sobald das Haus fertig war, wurde das Werk Teil der Architektur. Es gibt keinen Ausstellungstitel wie bei einer Skulptur und keine Signatur wie bei einem Gemälde; meist wissen nur die Bewohner, warum es so aussieht.
+Die meisten Schöpfer der Eisenfensterblumen haben keine Namen hinterlassen. Handwerker arbeiteten oft nur nach einem Satz des Hausbesitzers wie „es soll etwas verspielter sein“ oder nach einer handgezeichneten Skizze; sobald das Haus fertiggestellt war, wurde das Werk zu einem integralen Bestandteil der Architektur. Es gibt keinen Ausstellungstitel wie bei einer Skulptur und keine Signatur wie bei einem Gemälde – meist wissen nur die Bewohner, warum sie diese Form haben.
 
-Das 2013 gegründete „Lao Yu Yan“-Atelier hat dazu beigetragen, dass diese anonymen Straßenansichten erstmals in großem Umfang dokumentiert und geteilt wurden. Laut der Taipeh City Library begannen Xin Yongsheng und Yang Chaojing mit dem Teilen von Fotos im Internet, bauten eine Community auf, veröffentlichten Bücher und machten die Eisenfensterblumen von „gewöhnlichen Dingen an alten Häusern“ zu einem schützenswerten Element der taiwanischen Kultur. [^4]
+Das 2013 gegründete Studio „Lao Yu Yan“ (Gesichter alter Häuser) hat dazu beigetragen, dass diese unbenannten Straßenszenen zum ersten Mal in großem Umfang dokumentiert und geteilt wurden. Laut den Aufzeichnungen der Taipeh City Library begannen Hsin Yung-sheng und Yang Chao-ching damit, Fotos im Internet zu teilen, bauten schrittweise eine Community auf und veröffentlichten Bücher. Dadurch wandelten sich die Eisenfensterblumen von „etwas ganz Gewöhnlichem an alten Häusern“ zu einem bewahrenswerten Element Taiwans. [^4]
 
-Die Themenseite des National Taiwan Art Museum dokumentiert zudem, dass die Künstlerin Wu Qian-yi seit 2015 die Eisenfensterblumen als Thema für ihre Kreationen und Forschungen nutzt. Wenn sie in den künstlerischen Kontext rücken, sind sie nicht mehr nur Beiwerk alter Häuser, sondern ein Medium, um das kollektive Gedächtnis neu zu betrachten. [^6]
+Die Themenseite des National Taiwan Art Museum dokumentiert zudem, wie die Künstlerin Wu Qian-yi seit 2015 die Eisenfensterblumen zum Thema ihrer künstlerischen Arbeit und Forschung gemacht hat. Wenn Eisenfensterblumen in den Bereich der Kunstproduktion einfließen, sind sie nicht mehr nur ein Beigeschmack alter Häuser, sondern werden zu einem Medium, durch das das kollektive Gedächtnis neu betrachtet werden kann. [^6]
 
-Im Jahr 2026 organisierte das Yuejin Art Museum in Tainan einen Vortrag über Yang Chaojings „Dokumentation der taiwanischen Eisenfensterblumen“, was zeigt, dass das Thema von der privaten Fotografie zur öffentlichen Diskussion in lokalen Kulturinstitutionen avanciert ist. [^7]
+Im Jahr 2021 organisierte das Yuejin Art Museum in Tainan einen Vortrag basierend auf Yang Chao-jings „Dokumentation der taiwanischen Eisenfensterblumen“, was zeigt, dass sich dieses Thema von der privaten Fotografie hin zu öffentlichen Diskussionen in lokalen Kulturinstitutionen entwickelt hat. [^7]
 
-Dieser Wandel birgt einen Widerspruch. Die Eisenfensterblumen sind deshalb so bewegend, weil sie ursprünglich nicht darauf ausgelegt waren, gesehen zu werden. Wenn sie kuratiert, veröffentlicht und ausgestellt werden, beginnt Taiwan zwar, seinen eigenen Alltag wahrzunehmen, muss aber aufpassen, die Lebensgeschichten der Bewohner nicht als konsumierbaren Retro-Stil zu verpacken.
+Dieser Wandel birgt eine gewisse Widersprüchlichkeit. Der Grund, warum die Eisenfensterblumen so berührend sind, liegt gerade darin, dass sie ursprünglich nicht darauf ausgelegt waren, gesehen zu werden. Wenn sie dokumentiert, veröffentlicht und ausgestellt werden, beginnt Taiwan, seinen eigenen Alltag wahrzunehmen – man muss jedoch vorsichtig sein, die Lebensgeschichten der Hausbesitzer nicht übermäßig als konsumierbaren Retro-Stil zu verpacken.
 
-## Erhaltung bedeutet nicht, jedes Fenster zum Exponat zu machen
+## Erhaltung bedeutet nicht, jedes Fenster in ein Ausstellungsstück zu verwandeln
 
-Die Schwierigkeit bei der Erhaltung alter Häuser liegt darin, dass Gebäude gleichzeitig Sicherheit, Licht, Belüftung und neue Nutzungsmöglichkeiten benötigen. Der Austausch alter Gitter gegen Aluminiumfenster ist schnell erledigt und entspricht modernen Anforderungen. Das Beibehalten der Eisenfenster erfordert hingegen Wissen über deren Struktur, Korrosionsgrad, Befestigung und den ursprünglichen Nutzungskontext.
+Die Schwierigkeit bei der Erhaltung alter Häuser ergibt sich meist daraus, dass Gebäude gleichzeitig Sicherheit, Licht, Belüftung und neue Nutzungsmöglichkeiten benötigen. Das Entfernen alter Fenster und der Einbau von Aluminiumfenstern geht schnell und entspricht leicht den modernen Anforderungen. Bleiben die Eisenfenster erhalten, muss man hingegen deren Struktur, den Grad der Korrosion, die Befestigungsart und den ursprünglichen Nutzungskontext verstehen.
 
-Die Seite für historische Gebäude des Kulturamtes von Hualien führt „Eisenfensterblumen und weiße Wände“ als eines der erkennbaren Merkmale der ehemaligen Unterkünfte des Forstministeriums auf. Auch die Regierung von Pingtung erwähnte im Rahmen des Erhaltungsprojekts des Shengli Star Village, dass 120 historische Gebäude die alten Eisenfensterblumen, Zementfliesen und Buntglasfenster bewahren. Diese Fälle zeigen, dass der Fokus der Erhaltung nicht darin liegt, Dekoration isoliert in ein Museum zu bringen, sondern sie so weit wie möglich in ihrer ursprünglichen baulichen Beziehung zu lassen. [^8] [^9]
+Bei der Vorstellung des Erhaltungsprojekts für das Shengli Star Village in Pingtung erwähnte die Regierung des Landkreises Pingtung, dass bei 120 historischen Gebäuden die alten Eisenfensterverzierungen, Zementfliesen und Buntglasfenster bewahrt werden. Dieses Beispiel verdeutlicht, dass der Schwerpunkt der Erhaltung nicht darin liegt, Dekorationen isoliert in ein Museum zu bringen, sondern sie nach Möglichkeit in ihrer ursprünglichen baulichen Beziehung zum Haus zu belassen. [^9]
 
-Das Handbuch zur Renovierung alter Häuser in Kaohsiung bietet einen anderen Ansatz: Alte Häuser können neu genutzt werden, und Eisenfensterblumen können als Material in neuen Räumen dienen – vorausgesetzt, man versteht die ursprüngliche Handwerkstechnik und die Proportionen, anstatt nur ein „retro aussehendes“ Muster zu kopieren. [^3]
+Das Handbuch zur Renovierung alter Häuser der Stadt Kaohsiung bietet eine weitere Perspektive. Alte Häuser können neu genutzt werden, und auch die Eisenfensterverzierungen können als Material in neuen Räumen dienen – vorausgesetzt, man versteht die ursprüngliche Handwerkstechnik und die Proportionen, anstatt nur ein Muster zu kopieren, das lediglich „retro“ aussieht. [^3]
 
-Ein Bericht des Departements für Journalismus der Shih Hsin University schreibt, dass Eisenfensterblumen zunehmend in kreative Handwerkskunst umgewandelt werden. Dieser Weg kann alten Techniken neue Einnahmequellen verschaffen, birgt aber die Gefahr, den komplexen Lebenskontext auf ein bloßes Produktmuster zu reduzieren. Was es wirklich zu bewahren gilt, sind nicht nur Blumen, Schmetterlinge oder geometrische Linien, sondern auch das „Wie“ des Handwerks, das „Warum“ der Besitzer und die Art des Lebens, mit der diese Muster einst verbunden waren. [^10]
+Ein Bericht des Journalismus-Fachbereichs der Shih Hsin University schreibt, dass Eisenfensterverzierungen zunehmend in kreative Handwerkskunst transformiert werden. Dieser Weg kann alten Handwerkstechniken neue Einkommensquellen erschließen, birgt aber auch die Gefahr, den ursprünglich komplexen Lebenskontext zu einem bloßen kommerziellen Muster zu reduzieren. Was es wirklich wert ist zu bewahren, sind nicht nur Blumen, Schmetterlinge oder geometrische Gitterlinien, sondern auch das Wissen darüber, wie die Handwerker sie fertigten, warum die Hausbesitzer sich dafür entschieden haben und mit welcher Art von Lebensführung diese Muster einst verbunden waren. [^10]
 
-> **📝 Kuratorenhinweis**
-> Der Mindeststandard für die Erhaltung von Eisenfensterblumen ist, dass sie nach dem Reinigen nicht das Haus verlieren, das sie ursprünglich schützen, beleuchten und Geschichten erzählen sollte.
+> **📝 Notizen der Kuratoren**
+> Der Mindeststandard für die Erhaltung von Eisenfensterverzierungen besteht darin, dass sie auch nach dem Polieren nicht das Haus verlieren dürfen, das sie ursprünglich schützen, belichten und mit Geschichten füllen sollten.
 
 ## Was wir heute sehen, ist vielleicht nur die letzte Schicht Lack
 
@@ -139,24 +140,22 @@ Eine weitere, ebenfalls in die Fassaden alter Häuser eingelassene Verzierung, d
 
 ## Referenzen
 
-[^1]: [Legislativ-Yuan Demokratischer Parlamentsbereich, 〈Eisenfensterblumen〉](https://daap.ly.gov.tw/tw/daap/6-5857.html) — Details siehe ergänzende Informationen im Originallink
+[^1]: [Legislativ-Yuan Demokratischer Parlamentarischer Park, „Tiechuanghua“ (Fenstergitter-Blumen)](https://daap.ly.gov.tw/tw/daap/6-5857.html) — Weitere Informationen siehe ergänzende Daten im Original-Link
 
-[^2]: [Taiwan Guanghua Magazin, 〈Verborgene Landschaften in den Gassen: Ein Gruß an die freien Eisenfensterblumen〉](https://www.taiwan-panorama.com/Articles/Details?Guid=5df5d9b4-0870-486a-b156-1ad71d4705ae&CatId=10&postname=%E5%B7%B7%E5%BC%84%E8%A3%A1%E7%9A%84%E9%9A%B1%E7%89%88%E9%A2%A8%E6%99%AF%20%20%20%20-%E6%95%AC%EF%BC%8C%E8%87%AA%E7%94%B1%E5%A5%94%E6%94%BE%E7%9A%84%E9%90%B5%E7%AA%97%E8%8A%B1) — Fachartikel des Taiwan Guanghua Magazins
+[^2]: [Taiwan Guanghua Magazine, „Verborgene Landschaften in den Gassen: Ein Tribut an die freien und unbeschwerten Tiechuanghua“](https://www.taiwan-panorama.com/Articles/Details?Guid=5df5d9b4-0870-486a-b156-1ad71d4705ae&CatId=10&postname=%E5%B7%B7%E5%BC%84%E8%A3%A1%E7%9A%84%E9%9A%B1%E7%89%88%E9%A2%A8%E6%99%AF%20%20%20%20-%E6%95%AC%EF%BC%8C%E8%87%AA%E7%94%B1%E5%A5%94%E6%94%BE%E7%9A%84%E9%90%B5%E7%AA%97%E8%8A%B1) — Fachartikel des Taiwan Guanghua Magazine
 
-[^3]: [Stadtentwicklungsamt Kaohsiung, 〈Handbuch zur Renovierung alter Häuser〉](https://urban-web.kcg.gov.tw/KDA/web_page/KDA020103.jsp?PK01=KDA080200001008) — Details siehe ergänzende Informationen im Originallink
+[^3]: [Stadtentwicklungamt Kaohsiung, „Handbuch zur Renovierung alter Häuser“](https://urban-web.kcg.gov.tw/KDA/web_page/KDA020103.jsp?PK01=KDA080200001008) — Weitere Informationen siehe ergänzende Daten im Original-Link
 
-[^4]: [Taipeh City Library, 〈Lao Yu Yan und Eisenfensterblumen: Das vergessene „Element Taiwans“〉](https://tpml.gov.taipei/News_Content.aspx?n=D4B1C88D10A4B867&sms=E9AF1FF62921019B&s=BE671C6EC0F9313D) — Details siehe ergänzende Informationen im Originallink
+[^4]: [Taipeh Stadtbibliothek, „Das Gesicht alter Häuser und Tiechuanghua: Das vergessene ‚Taiwan-Element‘“](https://tpml.gov.taipei/News_Content.aspx?n=D4B1C88D10A4B867&sms=E9AF1FF62921019B&s=BE671C6EC0F9313D) — Weitere Informationen siehe ergänzende Daten im Original-Link
 
-[^5]: [Readmoo Reading Frontline, 〈Der Alltag in den Eisenfensterblumen ist die kostbarste Sammlung alter Häuser〉](https://news.readmoo.com/2020/10/16/window-grilles-interview/) — Details siehe ergänzende Informationen im Originallink
+[^5]: [Readmoo Reading Frontline, „Der Alltag in den Tiechuanghua ist die wertvollste Sammlung in alten Häusern“](https://news.readmoo.com/2020/10/16/window-grilles-interview/) — Weitere Informationen siehe ergänzende Daten im Original-Link
 
-[^6]: [National Taiwan Art Museum, 〈Themenblick Ausgabe 009 I〉](https://www.ntmofa.gov.tw/News_Content2.aspx?n=3215&s=103906) — Details siehe ergänzende Informationen im Originallink
+[^6]: [National Taiwan Museum of Fine Arts, „Themenfokus Ausgabe 009 I“](https://www.ntmofa.gov.tw/News_Content2.aspx?n=3215&s=103906) — Weitere Informationen siehe ergänzende Daten im Original-Link
 
-[^7]: [Yuejin Art Museum, 〈Salon Februar-Serie Salon #01 Yang Chaojing: Dokumentation der taiwanischen Eisenfensterblumen〉](https://yuejinartmuseum.tainan.gov.tw/index.php?modify=news&nc=3&id=98) — Details siehe ergänzende Informationen im Originallink
+[^7]: [Yuejin Art Museum, „Salon Februar-Serie Salon #01 Yang Chao-ching: Dokumentation der taiwanischen Tiechuanghua“](https://yuejinartmuseum.tainan.gov.tw/index.php?modify=news&nc=3&id=98) — Weitere Informationen siehe ergänzende Daten im Original-Link
 
-[^8]: [Kulturamt Hualien, 〈Unterkunft des Forstministeriums, Jinghua Street Nr. 33 und 33-2〉](https://www.hccc.gov.tw/zh-tw/CulturalHeritage/Detail/44) — Details siehe ergänzende Informationen im Originallink
+[^9]: [Landesregierung Pingtung, „Der schönste Park der Nation in Pingtung schafft einen neuen Fotospot für das Shengli Star Village“](https://www.pthg.gov.tw/plantou/News_Content.aspx?n=3D7FE3A6F999D6C2&sms=6B402F30807E7BB3&s=3DF603634459FA70) — Weitere Informationen siehe ergänzende Daten im Original-Link
 
-[^9]: [Regierung von Pingtung, 〈Der schönste Park der Nation in Pingtung bereichert Shengli Star Village um eine neue Sehenswürdigkeit〉](https://www.pthg.gov.tw/plantou/News_Content.aspx?n=3D7FE3A6F999D6C2&sms=6B402F30807E7BB3&s=3DF603634459FA70) — Details siehe ergänzende Informationen im Originallink
+[^10]: [Shih Hsin University Journalismus, „Miniatur der Erinnerung: Die Transformation von Tiechuanghua zu kreativem Kunsthandwerk“](https://shuj.shu.edu.tw/blog/2024/12/22/%E8%A8%98%E6%86%B6%E7%9A%84%E7%B8%AE%E5%BD%B1-%E9%90%B5%E7%AA%97%E8%8A%B1%E8%BD%89%E5%9E%8B%E6%96%87%E5%89%B5%E5%B7%A5%E8%97%9D/) — Weitere Informationen siehe ergänzende Daten im Original-Link
 
-[^10]: [Shih Hsin University Journalismus, 〈Eisenfensterblumen als Mikrokosmos des Gedächtnisses transformieren sich zu kreativem Handwerk〉](https://shuj.shu.edu.tw/blog/2024/12/22/%E8%A8%98%E6%86%B6%E7%9A%84%E7%B8%AE%E5%BD%B1-%E9%90%B5%E7%AA%97%E8%8A%B1%E8%BD%89%E5%9E%8B%E6%96%87%E5%89%B5%E5%B7%A5%E8%97%9D/) — Details siehe ergänzende Informationen im Originallink
-
-[^11]: [NGO-Website des Außenministeriums, 〈Verborgene Landschaften in den Gassen: Ein Gruß an die freien Eisenfensterbl Blumen〉](https://taiwanngo.tw/Post/82664) — Details siehe ergänzende Informationen im Originallink
+[^11]: [Bilingualer NGO-Website des Außenministeriums, „Verborgene Landschaften in den Gassen: Ein Tribut an die freien und unbeschwerten Tiechuanghua“](https://taiwanngo.tw/Post/82664) — Weitere Informationen siehe ergänzende Daten im Original-Link
