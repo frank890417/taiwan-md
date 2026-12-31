@@ -1,6 +1,6 @@
 ---
-title: 'Aiyu: A Jelly Made by Hand-Washing, and a Bee That Works Only for It'
-description: 'Aiyu jelly requires no boiling or coagulants; just seeds, water, and two minutes of hand-washing. This article connects the 200-year-old legend in the "General History of Taiwan" to modern laboratory science regarding ions, enzymes, and the tiny bee essential for its growth.'
+title: 'Aiyu: Jelly Washed by Hand and Its Only Pollinating Bee'
+description: 'Aiyu jelly requires no boiling and no added coagulants; one gram of seeds mixed with forty to eighty times its weight in water, hand-washed or stirred at low speed for two minutes, then left to sit for ten minutes, will gelatinize. While the "History of Taiwan" records a story from the early Daoguang era about a man from Tong''an and his daughter Aiyu, modern laboratories have measured how calcium ions and enzymes turn water into jelly, and discovered that these seeds rely on a single pollinating insect—a tiny bee—to grow. This article connects these two worlds.'
 rationale:
   why_this_hook: '開場放農業部教材裡那份十分鐘食譜，讓讀者先看到「沒有火、沒有凝固劑」這個反直覺的事實，再回頭講連橫怎麼記載、實驗室怎麼量、種籽又是怎麼長出來的。'
   whats_excluded: '不寫愛玉冰的店家名單與排名，不寫各家配料與價格。日本與東南亞的消費不寫，手上沒有可掛腳註的一手來源。愛玉子的醫藥與保健功效不寫。'
@@ -11,13 +11,13 @@ category: 'Food'
 tags:
   [
     'Aiyu',
-    'Aiyu seeds',
+    'Aiyu seed',
     'Aiyu jelly',
-    'Aiyu small bee',
-    'creeping fig',
+    'Aiyu bee',
+    'Ficus pumila',
     'Chiayi',
-    'pectin',
-    'General History of Taiwan',
+    'Pectin',
+    'History of Taiwan',
   ]
 subcategory: '經典小吃'
 author: 'Taiwan.md Contributors'
@@ -31,20 +31,21 @@ imageLicense: 'CC BY 2.0'
 imageSource: 'https://commons.wikimedia.org/wiki/File:Making_aiyu_jelly_in_the_bucket.jpg'
 curation: 'incubating'
 translatedFrom: 'Food/愛玉.md'
-sourceCommitSha: '9d2957096d'
-sourceContentHash: 'sha256:5f892d97eb093a4a'
-sourceBodyHash: 'sha256:5fee3e8672eae145'
-translatedAt: '2026-11-23T11:07:34+08:00'
+sourceCommitSha: 'e68fab6574'
+sourceContentHash: 'sha256:97d5fb2bb839886c'
+sourceBodyHash: 'sha256:25358421d40964e6'
+translatedAt: '2026-12-31T21:44:16.775751+00:00'
+patchedBy: 'ollama:gemma4:26b'
 ---
 
 ![Two hands wearing plastic gloves rubbing a cloth bag containing aiyu seeds in a white bucket; the water in the bucket is light brown](/article-images/food/aiyu-washing-bucket-2005.webp)
-_Hand-washing aiyu seeds in a bucket, photographed at Bao-lai 36 Aiyu Ice Shop, October 2005. Photo: Ah Kun Wang kun hung, CC BY 2.0._
+_Hand-washing aiyu seeds in a bucket, taken at Baolai 36 Aiyu Ice Shop, October 2005. Photo: 阿坤 Wang kun hung, CC BY 2.0._
 
-> **30-Second Overview:** Aiyu jelly is formed by rubbing aiyu seeds in water, allowing the pectin and enzymes within the seeds to react with divalent ions in the water at room temperature to create a gel. It requires no boiling and no added coagulants[^1][^4]. The most widely circulated written account is found in Lian Heng's _General History of Taiwan_ (_Taiwan Tongshi_), which states that during the early Daoguang era, a man from Tong'an discovered it by a stream in Hou-dapu, Chiayi; his daughter was named Aiyu[^3]. The seeds of the aiyu plant rely on a specific tiny bee, the aiyu small bee, for pollination to grow[^2]. As wild harvesting has declined annually, the Miaoli District Agricultural Improvement Station introduced two new varieties in 2012 and 2013 that yield approximately three times as much as wild species[^6].
+> **30-Second Overview:** _Aiyu_ jelly is a gelatinous substance formed by rubbing aiyu seeds in water, allowing the pectin and enzymes within the seeds to react with divalent ions in the water at room temperature. It requires no cooking and no added coagulants[^1][^4]. The most widely circulated written account is found in Lian Heng's _General History of Taiwan_, which states that during the early Daoguang era, a man from Tongan discovered it by a stream in Houdaipu, Chiayi; his daughter was named Aiyu[^3]. The aiyu seeds themselves rely on their only pollinator, the _Aiyu_ bee, to grow[^2]. As wild harvesting has decreased year by year, the Miaoli District Agricultural Improvement Station introduced two new varieties in 2012 and 2013 that yield approximately three times as much as wild species[^6].
 
-An educational resource titled "Aiyu" published by the Biodiversity Research Institute of the Ministry of Agriculture in September 2024 includes a "blender version" recipe: combine one gram of aiyu seeds with 40 to 80 times the volume of boiled, cooled water or mineral water; stir at low speed for about two minutes, taking care not to break the seeds. Pour the slurry into a container lined with a cotton cloth bag and squeeze it out; let it sit for ten minutes, and it will fully set into aiyu jelly[^1].
+The educational material "Aiyu," published by the Biodiversity Research Institute, Ministry of Agriculture, in September 2024, includes a blender-based recipe: combine one gram of aiyu seeds with 40 to 80 times their weight in boiled, cooled water or mineral water. Stir at low speed for about two minutes, taking care not to break the seeds. Pour the slurry into a container fitted with a cotton bag and squeeze it out; let it sit for ten minutes, and it will fully set into _aiyu_ jelly[^1].
 
-This recipe involves no fire, no sugar, and no gelatin or agar. Water poured in is liquid, but ten minutes later, it becomes jelly. While most fruit pectins require heating, sugar, and acid to set, aiyu gel forms simply by adding water at room temperature[^4]. How the jelly forms lies hidden within that bag of rubbed seeds.
+This recipe uses no fire, no sugar, and no gelatin or agar. Water is poured in as a liquid, and ten minutes later, it has become a jelly. While most fruit pectin requires heating, sugar, and acid to set, aiyu's gelation only requires the addition of water to form at room temperature[^4]. How the jelly forms? The answer lies within that bag of rubbed seeds.
 
 ## Enzymes Released from a Handful of Seeds
 

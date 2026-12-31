@@ -1,16 +1,16 @@
 ---
-title: "Taiwan's Iron Window Grilles: How a Security Window Welds a Family's Autobiography"
-description: "From the 1950s to 1970s, iron window grilles spread across Taiwan alongside residential construction and steel supply. Originally meant for theft prevention, they came to inscribe homeowners' occupations, beliefs, travels, and family memories onto street facades. From the Legislative Yuan's 48 grille panels in 1958, to residential window grilles in Taichung's Beitun, to the street contexts of historic homes in Lukang and Anping, these iron pieces reveal how old houses simultaneously protect life and display it to the street and later readers, illuminating the tension between preservation and use."
+title: 'Taiwanese Iron Window Flowers: How a Security Window Welds the Autobiography of a Household'
+description: "From the 1950s to the 1970s, iron window flowers became widespread alongside the rise of residential housing and steel supplies in Taiwan. Originally designed for security, they evolved into a medium that preserves the homeowner's occupation, beliefs, travels, and family memories on the street facade. From the 48-grid window patterns of the Taiwan Provincial Assembly in 1958 and residential window grids in Beitun, Taichung, to the urban fabric of old houses in Lukang and Anping, these ironworks reveal how old houses simultaneously protect life and display it to the streets and future readers, illustrating the tension between preservation and utility."
 date: 2026-08-20
 category: 'Culture'
 tags:
   [
-    'Iron window grilles',
+    'Iron Window Flowers',
     'Architecture',
-    'Old houses',
-    'Craft',
-    'Urban memory',
-    'Japanese colonial period',
+    'Old Houses',
+    'Craftsmanship',
+    'Urban Memory',
+    'Japanese Colonial Period',
   ]
 subcategory: '工藝與美學'
 author: 'Taiwan.md Contributors'
@@ -30,10 +30,11 @@ readingTime: 8
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Culture/鐵窗花.md'
-sourceCommitSha: 'cc8c43d5f9'
-sourceContentHash: 'sha256:aba76ea5609c1379'
-sourceBodyHash: 'sha256:fc143e859b0c1c51'
-translatedAt: '2026-12-05T23:48:17.185147+00:00'
+sourceCommitSha: '77814eb531'
+sourceContentHash: 'sha256:4beda9cef3c9ff8f'
+sourceBodyHash: 'sha256:5c74ac1cc58c020e'
+translatedAt: '2026-12-31T21:14:37.524822+00:00'
+patchedBy: 'ollama:gemma4:26b'
 ---
 
 > **30-second overview:** Iron window grilles appeared in Taiwanese architecture during the Japanese colonial period; wartime metal recycling interrupted their use; from the late 1960s through the 1970s they proliferated alongside housing and steel supply. They combined anti-theft, daylighting, and decorative functions, while also inscribing homeowners' occupations, beliefs, and family memories onto the street. This article traces a path from the 1958 Taiwan Provincial Assembly's 48 grille panels, through Lao-wu-yan Studio's field records, to historic preservation in Lukang and Anping, explaining how an unsigned iron component became a history of ordinary people's lives.
@@ -78,38 +79,38 @@ This also changes how we look at old houses. Real estate agents call houses "pro
 > **📝 Curator's Note**
 > The most precious part of an iron window grille is often not how beautifully it is welded, but that it makes the homeowner willing to spend five more minutes talking about their home.
 
-## The Legislative Yuan's 48 Panels: Why Is Every Panel Different?
+## The 48 Grids of the Taiwan Provincial Assembly: Why Every Grid Is Different
 
-The Taiwan Provincial Assembly building offers a public architecture counterpart. Completed in 1958, this building used large-area iron window grilles that simultaneously bore anti-theft and decorative functions. The front had 30 panels, the left and right sides 8 each, totaling 48, and every panel had a different design.[^1]
+The Taiwan Provincial Assembly building provides a public-architecture version for comparison. Completed in 1958, this building utilizes large-scale iron window grilles that serve both security and decorative functions. There are 30 grids on the front facade and 8 grids on each side, totaling 48 grids, each with a different design. [^1]
 
-The reference page notes that shapes resembling Western swords can be seen in the grilles. A local interpretation holds that provincial legislators served as the people's voice in the chamber, engaging in verbal duels with officials or other legislators, so the sword-fighting imagery was placed in the window grilles. The original design intent of this account cannot be verified, so it is better treated as the building's local memory rather than a definitive design history conclusion.[^1]
+Data pages note that shapes resembling Western swords can be seen within the window grilles. A local explanation suggests that because provincial assembly members act as spokespeople for the people in the assembly hall—engaging in fierce verbal battles with officials or other members—the imagery of dueling swords was incorporated into the grilles. The original design intent behind this theory is no longer verifiable; therefore, it is more appropriate to treat it as a piece of local architectural memory rather than a definitive conclusion in design history. [^1]
 
-This example matters not because it proves every flower has a code. It reminds us that iron window grilles in Taiwan were never limited to the scale of private residences. They can be a small grille outside a kitchen, or an entire row of architectural vocabulary on a public institution's facade. Function and symbol have been stuck together from the start.
+This example is important, not because it proves that every flower contains a code. Rather, it reminds us that iron window grilles in Taiwan have never been limited to the scale of private residences. They can be a small pane outside a kitchen, or they can serve as an entire row of architectural vocabulary on the facade of a public institution. From the very beginning, function and symbolism have been inextricably linked.
 
 ## Who Is Recording These Unsigned Works
 
-The creators of iron window grilles mostly left no names. Artisans might work only from a homeowner's "make it a bit floral" or a hand-drawn sketch; once the house was complete, the work became part of the architecture. Unlike sculpture with exhibition titles or paintings with signatures, usually only the people living inside know why it looks that way.
+Most creators of iron window grilles did not leave their names behind. A craftsman might have worked based solely on a homeowner's request for "something with a bit of pattern" or a hand-drawn sketch; once the house was completed, the work became an integral part of the architecture. Unlike sculptures with exhibition titles or paintings with signatures, usually only the people living inside know why they look the way they do.
 
-Lao-wu-yan Studio, founded in 2013, brought this unsigned streetscape into large-scale organization and sharing for the first time. The Taipei Public Library records that Hsin Yung-sheng and Yang Chao-ching began by sharing photos online, gradually building a community, publishing books, and turning iron window grilles from "something very ordinary on old houses" into a Taiwanese element worth preserving.[^4]
+Established in 2013, Lao-wu-yan Studio has allowed these unsigned streetscapes to be organized and shared extensively for the first time. According to the Taipei Public Library, Hsin Yung-sheng and Yang Chao-ching began by sharing photos online and gradually built a community and published books, transforming iron window grilles from "ordinary things on old houses" into a Taiwanese element worth preserving. [^4]
 
-The National Taiwan Museum of Fine Arts' special topic page documents artist Wu Chien-yi's use of iron window grilles as a creative and research subject since 2015. When iron window grilles enter artistic creation, they cease to be mere old house appendages and become a medium for re-viewing collective memory.[^6]
+The National Taiwan Museum of Fine Arts' special topic page records how artist Wu Chien-yi has used iron window grilles as a theme for creation and research since 2015. When iron window grilles are incorporated into artistic creation, they are no longer just appendages to old houses, but become a medium through which collective memory can be re-examined. [^6]
 
-In 2026, Tainan's Yuejin Art Museum hosted a lecture on Yang Chao-ching's "Taiwan Iron Window Grille Records" as part of its salon series, showing this topic has moved from personal photography to public discussion at local cultural institutions.[^7]
+In 2021, the Yuejin Art Museum in Tainan organized a lecture titled "Taiwan Iron Window Grille Records" by Yang Chao-ching, demonstrating that this subject has moved from individual photography to public discussion within local cultural institutions. [^7]
 
-This shift carries a contradiction. Iron window grilles move us precisely because they were not originally made to be seen. As they are organized, published, and exhibited, Taiwan begins to see its own daily life, but must also take care not to over-package homeowners' life stories into consumable retro aesthetics.
+This transformation carries a slight contradiction. The reason iron window grilles are moving is precisely because they were not originally intended to be seen. As they are organized, published, and exhibited, Taiwan begins to see its own daily life, but care must be taken not to over-package the life stories of homeowners into a consumable retro style.
 
 ## Preservation Does Not Mean Turning Every Window into an Exhibit
 
-The difficulty of old house preservation usually stems from buildings simultaneously needing safety, daylighting, ventilation, and new uses. Removing old windows for aluminum ones is fast and easily meets modern demands. Retaining iron windows requires understanding their structure, rust condition, fixing methods, and original use context.
+The difficulty of preserving old houses usually stems from the fact that a building simultaneously requires security, lighting, ventilation, and new ways of being used. Removing old windows to replace them with aluminum ones is fast and easily meets modern needs. Keeping iron window grilles, however, requires understanding their structure, degree of corrosion, method of fixation, and original usage context.
 
-The Hualien County Cultural Affairs Bureau's historic building reference page lists "iron window grilles and white walls" as one of the recognizable features of Forestry Bureau dormitory architecture. When the Pingtung County Government introduced the Victory New Village preservation plan, it noted that 120 historic households retained old-style iron window grilles, cement flower bricks, and colored glass windows. These cases illustrate that preservation's focus is not moving decoration alone into museums, but keeping it within its original architectural relationships as much as possible.[^8] [^9]
+When the Pingtung County Government introduced the preservation plan for Victory New Village, it mentioned that 120 historical buildings would retain their old-fashioned iron window grilles, cement tiles, and stained glass windows. This case illustrates that the focus of preservation is not to move decorations into a museum in isolation, but rather to keep them within their original architectural relationships as much as possible. [^9]
 
-Kaohsiung's old house renovation manual offers another direction. Old houses can be reused, and iron window grilles can become materials in new spaces, but the premise is understanding the original techniques and proportions, not merely copying a pattern that "looks retro."[^3]
+The Kaohsiung City Old House Renovation Manual provides another direction. Old houses can be repurposed, and iron window grilles can become materials within new spaces; however, the prerequisite is understanding the original craftsmanship and proportions, rather than merely replicating a pattern that simply looks "retro." [^3]
 
-A report from Shih Hsin University's Journalism Department writes that iron window grilles are being transformed into cultural creative crafts. This path can give old techniques new income sources, but may also flatten the originally complex life contexts into commodity patterns. What is truly worth preserving includes not only flowers, butterflies, or geometric grids, but also how artisans made them, why homeowners chose them, and what kind of life these patterns once clung to.[^10]
+A report from Shih Hsin University's Journalism Department noted that iron window grilles are being transformed into cultural and creative crafts. While this path can provide new sources of income for traditional craftsmanship, it also risks flattening complex original life contexts into mere commercial patterns. What is truly worth preserving includes not just the flowers, butterflies, or geometric grids, but also how the craftsmen made them, why the homeowners chose them, and what kind of lifestyle these patterns were once intertwined with. [^10]
 
 > **📝 Curator's Note**
-> The minimum standard for preserving iron window grilles: after polishing, they must not lose the house they originally protected, lit, and told stories for.
+> The minimum standard for preserving iron window grilles is to ensure that, even after being polished, they do not cause the house—which they were meant to protect, illuminate, and tell stories for—to be lost.
 
 ## What We See Today May Be the Last Layer of Iron Paint
 
@@ -139,24 +140,22 @@ For another type of decoration embedded in the facades of old houses that speaks
 
 ## References
 
-[^1]: [Legislative Yuan Democracy and Politics Park, 〈Iron Window Grilles〉](https://daap.ly.gov.tw/tw/daap/6-5857.html) — See original link for supplementary textual data
+[^1]: [Legislative Yuan Democratic Parliamentary Park, "Iron Window Flowers"](https://daap.ly.gov.tw/tw/daap/6-5857.html) — See original link for supplementary information
 
-[^2]: [Taiwan Panorama, 〈Hidden Scenery in the Alleys: Respect, the Free-Spirited Iron Window Grilles〉](https://www.taiwan-panorama.com/Articles/Details?Guid=5df5d9b4-0870-486a-b156-1ad71d4705ae&CatId=10&postname=%E5%B7%B7%E5%BC%84%E8%A3%A1%E7%9A%84%E9%9A%B1%E7%89%88%E9%A2%A8%E6%99%AF%20%20%20%20-%E6%95%AC%EF%BC%8C%E8%87%AA%E7%94%B1%E5%A5%94%E6%94%BE%E7%9A%84%E9%90%B5%E7%AA%97%E8%8A%B1) — Taiwan Panorama feature article
+[^2]: [Taiwan Glory Magazine, "Hidden Landscapes in the Alleys: Respect to the Free and Uninhibited Iron Window Flowers"](https://www.taiwan-panorama.com/Articles/Details?Guid=5df5d9b4-0870-486a-b156-1ad71d4705ae&CatId=10&postname=%E5%B7%B7%E5%BC%84%E8%A3%A1%E7%9A%84%E9%9A%B1%E7%89%88%E9%A2%A8%E6%99%AF%20%20%20%20-%E6%95%AC%EF%BC%8C%E8%87%AA%E7%94%B1%E5%A5%94%E6%94%BE%E7%9A%84%E9%90%B5%E7%AA%97%E8%8A%B1) — Special feature from Taiwan Glory Magazine
 
-[^3]: [Kaohsiung City Urban Development Bureau, 〈Old House Renovation Manual〉](https://urban-web.kcg.gov.tw/KDA/web_page/KDA020103.jsp?PK01=KDA080200001008) — See original link for supplementary textual data
+[^3]: [Kaohsiung City Urban Development Bureau, "Old House Renovation Manual"](https://urban-web.kcg.gov.tw/KDA/web_page/KDA020103.jsp?PK01=KDA080200001008) — See original link for supplementary information
 
-[^4]: [Taipei Public Library, 〈Lao-wu-yan and Iron Window Grilles: The Forgotten "Taiwanese Element"〉](https://tpml.gov.taipei/News_Content.aspx?n=D4B1C88D10A4B867&sms=E9AF1FF62921019B&s=BE671C6EC0F9313D) — See original link for supplementary textual data
+[^4]: [Taipei Public Library, "The Colors of Old Houses and Iron Window Flowers: The Forgotten 'Taiwanese Elements'"](https://tpml.gov.taipei/News_Content.aspx?n=D4B1C88D10A4B867&sms=E9AF1FF62921019B&s=BE671C6EC0F9313D) — See original link for supplementary information
 
-[^5]: [Readmoo Frontline, 〈The Daily Life Inside Iron Window Grilles, the Most Precious Collection in Old Houses〉](https://news.readmoo.com/2020/10/16/window-grilles-interview/) — See original link for supplementary textual data
+[^5]: [Readmoo Reading Frontline, "Daily Life Within Iron Window Flowers: The Most Precious Collection in an Old House"](https://news.readmoo.com/2020/10/16/window-grilles-interview/) — See original link for supplementary information
 
-[^6]: [National Taiwan Museum of Fine Arts, 〈Special Topic Vision I, Issue 009〉](https://www.ntmofa.gov.tw/News_Content2.aspx?n=3215&s=103906) — See original link for supplementary textual data
+[^6]: [National Taiwan Museum of Fine Arts, "Issue 009 Special Vision I"](https://www.ntmofa.gov.tw/News_Content2.aspx?n=3215&s=103906) — See original link for supplementary information
 
-[^7]: [Yuejin Art Museum, 〈Salon February Series #01 Yang Chao-ching: Taiwan Iron Window Grille Records〉](https://yuejinartmuseum.tainan.gov.tw/index.php?modify=news&nc=3&id=98) — See original link for supplementary textual data
+[^7]: [Yuejin Art Museum, "Salon February Series Salon #01 Yang Chao-ching: Documentation of Taiwanese Iron Window Flowers"](https://yuejinartmuseum.tainan.gov.tw/index.php?modify=news&nc=3&id=98) — See original link for supplementary information
 
-[^8]: [Hualien County Cultural Affairs Bureau, 〈Forestry Bureau Dormitories, 33 and 33-2 Jinghua Street〉](https://www.hccc.gov.tw/zh-tw/CulturalHeritage/Detail/44) — See original link for supplementary textual data
+[^9]: [Pingtung County Government, "The Most Beautiful Heritage Park in Taiwan Adds a New Check-in Spot to Shengli Star Village in Pingtung"](https://www.pthg.gov.tw/plantou/News_Content.aspx?n=3D7FE3A6F999D6C2&sms=6B402F30807E7BB3&s=3DF603634459FA70) — See original link for supplementary information
 
-[^9]: [Pingtung County Government, 〈Nation's Most Beautiful Heritage Park in Pingtung Adds Check-in Spot for Victory New Village〉](https://www.pthg.gov.tw/plantou/News_Content.aspx?n=3D7FE3A6F999D6C2&sms=6B402F30807E7BB3&s=3DF603634459FA70) — See original link for supplementary textual data
+[^10]: [Shih Hsin University Department of Journalism, "Iron Window Flowers: A Miniature of Memory Transforming into Cultural and Creative Crafts"](https://shuj.shu.edu.tw/blog/2024/12/22/%E8%A8%98%E6%86%B6%E7%9A%84%E7%B8%AE%E5%BD%B1-%E9%90%B5%E7%AA%97%E8%8A%B1%E8%BD%89%E5%9E%8B%E6%96%87%E5%89%B5%E5%B7%A5%E8%97%9D/) — See original link for supplementary information
 
-[^10]: [Shih Hsin University Journalism Department, 〈Memory's Microcosm: Iron Window Grilles Transform into Cultural Creative Crafts〉](https://shuj.shu.edu.tw/blog/2024/12/22/%E8%A8%98%E6%86%B6%E7%9A%84%E7%B8%AE%E5%BD%B1-%E9%90%B5%E7%AA%97%E8%8A%B1%E8%BD%89%E5%9E%8B%E6%96%87%E5%89%B5%E5%B7%A5%E8%97%9D/) — See original link for supplementary textual data
-
-[^11]: [Ministry of Foreign Affairs NGO Bilingual Website, 〈Hidden Scenery in the Alleys: Respect, the Free-Spirited Iron Window Grilles〉](https://taiwanngo.tw/Post/82664) — See original link for supplementary textual data
+[^11]: [Ministry of Foreign Affairs NGO Bilingual Website, "Hidden Landscapes in the Alleys: Respect to the Free and Uninhibited Iron Window Flowers"](https://taiwanngo.tw/Post/82664) — See original link for supplementary information
