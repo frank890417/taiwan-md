@@ -150,7 +150,7 @@ Stefanie Sun's rise is a microcosm of Taiwan's pop music industry during its pea
 - [Pop Music and the Golden Melody Awards](/en/music/pop-music-and-golden-melody-awards/) — How the Golden Melody evolved from an awards mechanism into a cultural taste-setter
 - [Jay Chou](/en/people/jay-chou/) — Same 12th Golden Melody cohort; the other lane defining Mandopop
 - [KTV Culture in Taiwan](/en/music/ktv-culture/) — Why Stefanie Sun's songs endure on KTV playlists
-- [Tanya Chua](/people/tanya-chua/) — Fellow Singaporean Mandopop singer of the same era; Tanya Chua co-wrote "Sixth Sense" for Stefanie Sun (2003)
+- [Tanya Chua](/en/people/tanya-chua-singer/) — Fellow Singaporean Mandopop singer of the same era; Tanya Chua composed "Sixth Sense" for Stefanie Sun (2003)
 
 ## References
 
