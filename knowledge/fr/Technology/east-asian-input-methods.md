@@ -20,14 +20,19 @@ author: 'Taiwan.md'
 featured: true
 lastVerified: 2026-03-19
 lastHumanReview: false
+image: '/article-images/technology/zhuyin-mechanical-keyboard-taiwan-2017.webp'
+imageCredit: 'Sinchen.Lin / Wikimedia Commons'
+imageLicense: 'CC BY 2.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:2017_Taiwan_Keyboard_Party_(38237147534).jpg'
 readingTime: 15
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Technology/東亞文字輸入法.md'
-sourceCommitSha: 'c6a935a7c4'
-sourceContentHash: 'sha256:90551a3865db4ef0'
-sourceBodyHash: 'sha256:2cf976c21e3add32'
-translatedAt: '2026-12-18T16:50:56.496772+00:00'
+sourceCommitSha: 'f6a4893888'
+sourceContentHash: 'sha256:17b8a468e65140a7'
+sourceBodyHash: 'sha256:ffca95eca4fe4f46'
+translatedAt: '2026-12-31T21:22:42.570410+00:00'
+patchedBy: 'ollama:gemma4:26b'
 ---
 
 # Conflit civilisationnel sur le clavier : l'évolution centenaire des méthodes de saisie en Asie de l'Est
@@ -48,101 +53,97 @@ Chaque civilisation a donné une réponse radicalement différente, et ces répo
 
 ---
 
-## 🇹🇼 Taïwan : le Zhuyin (trouver le caractère par la « prononciation »)
+## 🇹🇼 Taïwan : Zhuyin (trouver les caractères par la « prononciation »)
 
 ### Les racines historiques du Zhuyin
 
-La méthode de saisie dominante à Taïwan est le **Zhuyin** (注音), qui utilise 37 symboles phonétiques (ㄅㄆㄇㄈ...) pour marquer la prononciation. Si vous voulez taper « Taïwan », vous appuyez sur `ㄊㄞˊ ㄨㄢ`, et le système affiche des caractères homophones pour que vous en choisissiez un.
+La méthode de saisie dominante à Taïwan est la **saisie Zhuyin** (注音輸入法), qui utilise 37 symboles (_ㄅㄆㄇㄈ..._) pour marquer la prononciation. Si vous voulez taper « Taïwan » (台灣), vous appuyez sur `ㄊㄞˊ ㄨㄢ`, et le système affiche une liste de caractères homophones parmi lesquels choisir.
 
-Les symboles Zhuyin, nommés initialement lettres Zhuyin, ont été codifiés par la réunion du Ministère de l'Éducation en 1913, basée sur les « Niuwen » (紐文) et « Yunwen » (韻文) dérivés des composants anciens des caractères chinois par Chang Tai-yan, et officiellement publiés en 1918[^7]. C'est un **système phonétique entièrement indépendant de l'alphabet latin**, ce qui est crucial.
+Le Zhuyin, à l'origine appelé alphabet Zhuyin, a été délibéré lors d'une « Conférence sur l'unification de la prononciation » organisée par le ministère de l'Éducation en 1913. Il s'est basé sur les systèmes _Niúwén_ (紐文) et _Yùnwén_ (韻文), simplifiés à partir des radicaux de caractères chinois anciens par Zhang Taiyan, avant d'être officiellement publié en 1918[^7]. Il s'agit d'un **système phonétique totalement indépendant de l'alphabet latin**, ce qui est un point crucial.
 
-### Pourquoi Taïwan maintient le Zhuyin ?
+### Pourquoi Taïwan s'obstine-t-il à utiliser le Zhuyin ?
 
-Il y a quatre raisons interdépendantes pour lesquelles Taïwan défend le Zhuyin. Le système éducatif est la base : les dix premières semaines de première année scolaire sont consacrées à l'apprentissage du Zhuyin, c'est l'outil d'alphabétisation le plus enraciné chez chaque Taïwanais ; le coût du remplacement est trop élevé. L'identité culturelle est le moteur : les symboles Zhuyin constituent un système de marquage propre au monde des caractères traditionnels et ne s'appuyant pas sur l'alphabet latin, il est perçu comme une continuation de la tradition culturelle chinoise. Techniquement, le Zhuyin permet de marquer avec précision les quatre tons du Mandarain et les tons légers. Enfin, les claviers taïwanais portent des symboles Zhuyin correspondants à côté de chaque lettre latine, formant un marquage double qui ancre ce système au niveau matériel.
+Le maintien du Zhuyin à Taïwan repose sur quatre raisons qui se renforcent mutuellement. Le système éducatif en est le fondement : durant les dix premières semaines de la première année d'école primaire, l'enseignement est entièrement consacré au Zhuyin ; c'est l'outil d'alphabétisation le plus profondément ancré pour chaque Taïwanais, et le coût de son remplacement serait trop élevé. L'identité culturelle en est le moteur : le Zhuyin est un système de marquage propre au monde du chinois traditionnel qui n'utilise pas l'alphabet latin, ce qui est perçu comme une continuité de la tradition culturelle chinoise. Sur le plan technique, le Zhuyin permet de marquer avec précision les quatre tons et le ton neutre du mandarin. Enfin, les claviers à Taïwan comportent les symboles Zhuyin correspondants à côté de chaque lettre latine, créant un marquage double qui enracine solidement ce système au niveau matériel.
 
 ### Les limites du Zhuyin
 
-Le plus grand problème du Zhuyin est le **grand nombre d'homophones**. Le Mandarain n'a qu'environ 1 300 syllabes différentes, mais il doit correspondre à des dizaines de milliers de caractères. Taper « shí » peut faire apparaître des dizaines de caractères comme « shì, shì, shì, shì, shì... ». L'utilisateur doit sélectionner un caractère dans la liste de suggestions, ce qui ralentit la vitesse de saisie.
+Le principal problème du Zhuyin est le **trop grand nombre de caractères homophones**. Le mandarin ne compte qu'environ 1 300 syllabes différentes, mais celles-ci doivent correspondre à des dizaines de milliers de caractères chinois. Taper `ㄕˋ` peut faire apparaître des dizaines de caractères tels que « 是, 事, 式, 室, 市, 試, 視, 適, 勢, 世... ». L'utilisateur doit alors choisir le caractère dans une liste de candidats, ce qui ralentit la vitesse de saisie.
 
-Ces dernières années, les méthodes de saisie Zhuyin intelligentes (comme Microsoft New Zhuyin ou RIME) ont considérablement amélioré la précision grâce à la prédiction contextuelle par IA, mais le problème fondamental du choix reste présent.
+Ces dernières années, les méthodes de saisie Zhuyin intelligentes (telles que Microsoft New Zhuyin ou RIME) ont considérablement amélioré la précision grâce à la prédiction contextuelle par IA, mais le problème fondamental du choix des caractères persiste.
 
 ### Cangjie : une autre voie
 
-En 1976, **Chu Pang-fu** (朱邦復), considéré comme le « père de l'ordinateur chinois », a inventé la méthode de saisie **Cangjie** (倉頡), qui ne repose pas sur la prononciation mais sur la **décomposition des formes des caractères**. Chaque caractère est décomposé en 1 à 5 « racines de caractères » (字根), correspondant aux 25 touches du clavier (de A à Y, sans la touche Z[^2]).
+En 1976, **Zhu Bangfu**, surnommé le « père de l'informatique chinoise », a inventé la **saisie Cangjie** (倉頡輸入法), une méthode qui ne repose pas du tout sur la prononciation, mais sur la **décomposition de la forme des caractères**. Chaque caractère chinois est décomposé en 1 à 5 « racines de caractères » (_zìgēn_), correspondant aux 25 touches du clavier (de A à Y, en excluant la touche Z[^2]).
 
-Par exemple, « Ming » = 日 + 月 = `A` + `B`.
+Par exemple, « 明 » = 日 + 月 = `A` + `B`.
 
-L'avantage de Cangjie est qu'il présente le taux d'erreur le plus bas parmi les méthodes de saisie chinoises[^2] ; un utilisateur expérimenté n'a presque pas besoin de choisir des caractères. La vitesse d'un utilisateur de Cangjie compétent peut dépasser celle du Zhuyin. En 1982, Chu Pang-fu a rendu public son abandon des droits de brevet sur Cangjie[^2], permettant à quiconque de l'utiliser gratuitement et l'intégrant dans le système, dix ans avant que le concept d'« open source » n'apparaisse (en 1998).
+L'avantage du Cangjie est qu'il présente le taux de répétition le plus bas parmi les méthodes de saisie chinoises[^2], et une personne expérimentée n'a presque pas besoin de choisir dans une liste. Un utilisateur aguerri de Cangjie peut atteindre une vitesse de saisie supérieure au Zhuyin. En 1982, Zhu Bangfu a publié une annonce dans les journaux pour renoncer publiquement aux droits de brevet de la méthode Cangjie[^2], permettant à quiconque de l'utiliser et de l'intégrer gratuitement, soit plus de dix ans avant l'apparition du concept d'« open source » (1998).
 
-Cangjie est extrêmement populaire à Hong Kong (plus de la moitié des utilisateurs d'ordinateurs), mais il est resté une minorité à Taïwan en raison de sa courbe d'apprentissage abrupte.
+Le Cangjie est l'une des méthodes de saisie les plus utilisées à Hong Kong, mais il est resté minoritaire à Taïwan, principalement en raison de sa courbe d'apprentissage abrupte.
 
-### La méthode Hanjie (行列)
+### La méthode Hángliè
 
-La **méthode Hanjie** (行列, _Hángliè_), inventée par Liao Ming-te (廖明德), est une autre solution locale taïwanaise qui décompose les formes des caractères en fonction de la position « ligne » et « colonne » sur le clavier. Les premières versions utilisaient les touches numériques du haut pour un total de 40 codes, appelées « Hanjie 40 » ; la version actuelle, « Hanjie 30 », n'utilise que trois rangées de lettres[^8]. Elle représente l'innovation continue de Taïwan dans le domaine des méthodes de saisie.
+La **méthode Hángliè** (行列輸入法), inventée par Liao Ming-de, est une autre solution locale taïwanaise qui décompose la forme des caractères selon leur position en « lignes » (_háng_) et « colonnes » (_liè_) sur le clavier. Les premières versions utilisaient la rangée supérieure des touches numériques pour un total de 40 codes, appelée « Hángliè 40 » ; la version actuelle, le « Hángliè 30 », n'utilise que trois rangées de lettres[^8]. Elle représente l'innovation continue de Taïwan dans le domaine des méthodes de saisie.
 
----
-
-## 🇨🇳 Chine : Pinyin (utiliser les lettres latines pour épeler le chinois)
+## 🇨🇳 Chine : le Hanyu Pinyin (transcription du chinois en lettres latines)
 
 ### Le choix du Pinyin
 
-La méthode de saisie dominante en Chine continentale est le **Pinyin** (漢語拼音), qui utilise directement les 26 lettres latines pour épeler la prononciation des caractères. Pour taper « Taïwan », on entre `taiwan`, et le système convertit en chinois simplifié.
+La méthode de saisie dominante en Chine continentale est la **méthode de saisie Hanyu Pinyin**, qui utilise directement les 26 lettres de l'alphabet latin pour transcrire la prononciation des caractères chinois. Pour taper « Taïwan », on saisit `taiwan`, et le système le convertit en chinois simplifié.
 
-Ce choix a un fond historique profond :
+Ce choix repose sur un contexte historique profond :
 
-1. **L'adoption du plan Pinyin en 1958** : il a remplacé les anciennes lettres Zhuyin (appelées « symboles Zhuyin » en Chine) et la méthode de Wade-Giles.
-2. **La réforme des caractères simplifiés** : à partir de 1956, les caractères simplifiés ont été promus, complétant le Pinyin — apprendre le Pinyin $\rightarrow$ taper avec le Pinyin $\rightarrow$ obtenir le caractère simplifié.
-3. **Considérations internationales** : le Pinyin utilise l'alphabet latin, ce qui facilite l'apprentissage du chinois pour les étrangers et permet aux utilisateurs chinois de saisir sur n'importe quel clavier standard.
+1. **Promulgation du schéma Hanyu Pinyin en 1958** : il a remplacé les anciens symboles _Zhuyin_ (renommés « Zhuyin Fuhao » en 1930) et le système Wade-Giles.
+2. **Réforme des caractères simplifiés** : la mise en œuvre des caractères simplifiés à partir de 1956 a créé une complémentarité avec le Pinyin — apprendre le Pinyin $\rightarrow$ taper avec le Pinyin $\rightarrow$ produire des caractères simplifiés.
+3. **Considérations d'internationalisation** : l'utilisation de l'alphabet latin facilite l'apprentissage du chinois par les étrangers et permet aux locuteurs chinois de saisir du texte sur n'importe quel clavier standard.
 
-### Pinyin contre Zhuyin : une divergence culturelle que vous avez peut-être manquée
+### Pinyin vs Zhuyin : une divergence culturelle souvent ignorée
 
-En apparence, le Zhuyin et le Pinyin sont tous deux des méthodes « trouver le caractère par la prononciation ». Mais les différences profondes sont immenses :
+En apparence, le _Zhuyin_ et le Pinyin consistent tous deux à « trouver un caractère via sa prononciation ». Cependant, les différences profondes sont majeures :
 
-|                            | Zhuyin Taïwanais                                    | Pinyin Chinois                             |
-| :------------------------- | :-------------------------------------------------- | :----------------------------------------- |
-| Système de symboles        | Symboles indépendants (ㄅㄆㄇ)                      | Lettres latines (bpmf)                     |
-| Racines culturelles        | Dérivé des composants chinois                       | Issu du mouvement latinisation             |
-| Prérequis d'apprentissage  | Ne nécessite pas d'apprendre l'anglais au préalable | Nécessite de connaître les lettres latines |
-| Exigence clavier           | Nécessite un clavier marqué avec le Zhuyin          | N'importe quel clavier anglais             |
-| Relation avec le caractère | « Décrit la prononciation »                         | « Traduit en alphabet latin »              |
+|                           | Zhuyin (Taïwan)                   | Pinyin (Chine)                                |
+| ------------------------- | --------------------------------- | --------------------------------------------- |
+| Système de symboles       | Symboles indépendants (ㄅㄆㄇ)    | Lettres latines (bpmf)                        |
+| Origine culturelle        | Dérivé des radicaux de caractères | Issu du mouvement de latinisation             |
+| Prérequis d'apprentissage | Ne nécessite pas l'anglais        | Nécessite la connaissance de l'alphabet latin |
+| Besoin en clavier         | Clavier avec marquage Zhuyin      | N'importe quel clavier QWERTY                 |
+| Relation au texte         | « Décrit la prononciation »       | « Traduit en lettres latines »                |
 
-Cette différence n'est pas seulement technique ; elle reflète une divergence fondamentale entre les deux rives sur la question de **« comment le chinois doit s'aligner sur la scène internationale »**. Taïwan a choisi de conserver un système de symboles indépendant de l'Occident, tandis que la Chine a opté pour l'adoption du latin.
+Cette différence n'est pas seulement technique ; elle reflète une divergence fondamentale entre les deux rives du détroit sur la question de savoir « comment le chinois doit s'intégrer au monde ». Taïwan a choisi de conserver un système de symboles indépendant de l'Occident, tandis que la Chine a choisi d'embrasser la latinisation.
 
-### Les caractères à cinq traits : le « Cangjie » chinois
+### Wubi : le « Cangjie » chinois
 
-Il est digne de mentionner que la Chine possède également une méthode de saisie basée sur les formes des caractères, représentée par **Wǔbǐ zìxíng** (五筆字型) (Wang Yongmin, 1983). Sa logique est similaire à celle de Cangjie, décomposant les caractères en traits pour les associer aux touches du clavier. Wǔbǐ était très populaire dans les bureaux chinois des années 1990, mais son taux d'utilisation a chuté drastiquement avec l'intelligence croissante du Pinyin et la popularité des téléphones mobiles. Aujourd'hui, la majorité des utilisateurs en Chine utilisent le Pinyin.
+Il est intéressant de noter que la Chine possède également une méthode de saisie basée sur la forme des caractères, représentée par le **Wubi** (créé par Wang Yongmin en 1983). Sa logique est similaire au _Cangjie_ : elle décompose les caractères chinois en traits correspondant aux touches du clavier. Le Wubi était extrêmement répandu dans les bureaux chinois durant les années 1990, mais son taux d'utilisation a chuté drastiquement avec l'intelligence croissante des méthodes de saisie Pinyin et la généralisation des smartphones. Aujourd'hui, la grande majorité des utilisateurs en Chine utilisent le Pinyin.
 
 ---
 
-## 🇯🇵 Japon : la transformation en trois étapes (Romaji $\rightarrow$ Kana $\rightarrow$ Kanji)
+## 🇯🇵 Japon : La triple transformation Romaji → Kana → Kanji
 
 ### Le défi unique de la saisie japonaise
 
-Le japonais est l'un des systèmes d'écriture les plus complexes au monde, utilisant simultanément trois ensembles de caractères :
+Le japonais est l'un des systèmes d'écriture les plus complexes au monde, utilisant simultanément trois types de caractères :
 
-- **Hiragana** (ひらがな) : 46 symboles phonétiques de base
-- **Katakana** (カタカナ) : 46 symboles, principalement utilisés pour les mots étrangers
-- **Kanji** (漢字) : environ 2 000 à 3 000 caractères couramment utilisés
+- **Hiragana** (ひらがな) : 46 syllabes de base.
+- **Katakana** (カタカナ) : 46 syllabes, principalement utilisées pour les mots d'origine étrangère.
+- **Kanji** (漢字) : environ 2 000 à 3 000 caractères courants.
 
-La méthode standard de saisie japonaise est la « **saisie Romaji** » (ローマ字入力) :
+La méthode standard pour la saisie japonaise est l'« **entrée Romaji** » (ローマ字入力) :
 
-1. Taper des lettres latines $\rightarrow$ conversion automatique en Hiragana : `ka` $\rightarrow$ `か`, `n` $\rightarrow$ `ん`.
-2. Continuer à taper, le système compose un mot : `kanji` $\rightarrow$ `かんじ`.
-3. Appuyer sur la barre d'espace pour convertir en Kanji : `かんじ` $\rightarrow$ `漢字`.
+1. Saisie de lettres latines → conversion automatique en hiragana : `ka` → `か`, `n` → `ん`.
+2. Poursuite de la saisie, le système compose les mots : `kanji` → `かんじ`.
+3. Appui sur la barre d'espace pour convertir en kanji : `かんじ` → `漢字`.
 
-C'est un processus de **trois niveaux de conversion** : lettres latines $\rightarrow$ Kana $\rightarrow$ Kanji, chaque étape nécessitant le jugement de l'utilisateur.
+Il s'agit d'un processus de **triple conversion** : lettres latines → kana → kanji, où chaque étape nécessite un jugement de l'utilisateur.
 
-### Pourquoi le Japon utilise-t-il le Romaji au lieu d'entrer directement en Kana ?
+### Pourquoi le Japon utilise-t-il le Romaji plutôt que la saisie directe en kana ?
 
-Le Japon dispose effectivement de la **saisie directe en Kana** (かな入力), où chaque touche correspond à un kana. Mais cela exige de mémoriser plus de 50 positions, et comme le système éducatif japonais enseigne déjà le Romaji dans l'apprentissage de l'anglais, beaucoup trouvent plus pratique d'utiliser les lettres latines.
+Le Japon dispose effectivement d'une option de « **saisie directe en kana** » (かな入力), où chaque touche du clavier correspond à un kana. Cependant, cela nécessite de mémoriser plus de 50 emplacements de touches. De plus, comme le Romaji est enseigné dès l'école primaire japonaise lors des cours de langue nationale, la plupart des gens trouvent l'utilisation des lettres latines plus pratique.
 
-Sur ordinateur, la grande majorité des utilisateurs japonais utilisent la saisie Romaji ; la saisie directe en Kana est minoritaire. Sur mobile, c'est l'inverse : la méthode de sélection directe du kana est largement utilisée[^6].
+Sur ordinateur, la grande majorité des utilisateurs japonais privilégient l'entrée Romaji, la saisie directe en kana étant devenue minoritaire. Sur smartphone, la tendance est inverse : les méthodes de saisie permettant de sélectionner directement les kana sont largement utilisées[^6].
 
-### L'implication culturelle de la saisie japonaise
+### Implications culturelles de la saisie japonaise
 
-La conversion Kanji au Japon a un effet culturel amusant : les jeunes commencent à **oublier comment écrire les caractères manuellement**. Parce que la méthode de saisie affiche automatiquement le caractère correct, l'utilisateur n'a besoin de savoir « comment il se prononce », pas nécessairement « comment il s'écrit ». Les Japonais plaisantent souvent en disant qu'après avoir beaucoup tapé, ils comprennent les Kanji mais oublient immédiatement leur écriture.
-
----
+La conversion des kanji en japonais produit un effet culturel intéressant : les jeunes commencent à **oublier comment écrire les kanji à la main**. Comme le système de saisie affiche automatiquement le bon kanji, l'utilisateur a seulement besoin de savoir « comment cela se prononce » sans avoir à mémoriser « comment cela s'écrit ». Les Japonais plaisantent souvent sur le fait qu'à force de taper au clavier, ils peuvent lire les kanji, mais les oublient dès qu'ils doivent prendre un stylo.
 
 ## 🇰🇷 Corée : Dubeolsik (la conception de clavier la plus élégante)
 
@@ -171,17 +172,20 @@ Parce que le Hangul a été conçu pour être « facile à apprendre ». Les vin
 
 ## 🇹🇭 Thaïlande : Kedmanee (une disposition héritée de l'ère des machines à écrire)
 
-### Le défi du thaï : 44 consonnes + symboles de ton
+### Le défi du thaï : 44 consonnes + signes tonaux
 
-Le thaï possède 44 symboles consonantiques, 16 symboles voyelles (qui peuvent former au moins 32 formes de voyelles), et 4 symboles de tonalité, ce qui fait plus de 60 caractères, dépassant largement le nombre de touches d'un clavier standard[^10].
+Le thaï comprend 44 symboles de consonnes, 16 symboles de voyelles (pouvant être combinés pour former au moins 32 formes vocaliques différentes) et 4 signes tonaux, soit un total de plus de 60 caractères, ce qui dépasse largement le nombre de touches d'un clavier standard[^10].
 
-La solution est la **disposition Kedmanee** (เกษมณี), dérivée des machines à écrire thaïes introduites en 1920. Elle a été appelée « disposition traditionnelle » jusqu'en tant qu'elle n'a été nommée en référence au légendaire concepteur Suwanprasert Ketmanee dans les années 1970[^4]. Elle place les caractères les plus utilisés aux positions qui ne nécessitent pas de Majuscule (Shift), et ceux moins courants sur le niveau Shift.
+La solution est la **disposition Kedmanee** (เกษมณี), issue des machines à écrire thaïlandaises introduites dans les années 1920. Longtemps appelée « disposition traditionnelle », elle n'a été nommée d'après sa légendaire conceptrice, Suwanprasert Ketmanee, que dans les années 1970[^4]. Elle place les caractères les plus fréquemment utilisés sur des touches ne nécessitant pas la touche Maj (_Shift_), tandis que les moins courants sont placés sur la couche _Shift_.
 
-### La particularité de la saisie thaïe
+![Clavier d'un ordinateur portable argenté, avec des lettres anglaises et des caractères thaïlandais imprimés simultanément sur les touches](/article-images/technology/macbook-pro-thai-kedmanee-keyboard.webp)
+_Le clavier d'un MacBook Pro, où les touches affichent à la fois des lettres anglaises et des caractères de la disposition thaïlandaise Kedmanee. Photo : [Angkun-ane / Wikimedia Commons](https://commons.wikimedia.org/wiki/File:MacBook%5FPro%5FLate%5F2006%5Fkeyboard,%5FThai%5FKedmanee%5Flayout.jpg), CC BY-SA 4.0_
 
-Le thaï est un **système phonétique**, mais ses règles d'écriture sont extrêmement complexes : les voyelles peuvent apparaître avant, après, au-dessus ou en dessous des consonnes. Par exemple, เ (e) s'écrit devant une consonne, mais se prononce à la fin. Cela signifie que l'ordre de frappe et l'ordre de lecture ne sont pas toujours identiques ; l'utilisateur doit s'habituer à certaines situations où il faut « taper d'abord la voyelle puis la consonne ».
+### Les particularités de la saisie en thaï
 
-La saisie thaïe ne nécessite pas de sélection de caractères (similaire au coréen), mais elle exige de mémoriser deux niveaux (normal + Shift).
+Le thaï est un **système d'écriture alphabétique**, mais ses règles d'écriture sont extrêmement complexes : les voyelles peuvent apparaître avant, après, au-dessus ou en dessous de la consonne. Par exemple, le เ (e) s'écrit devant la consonne, mais se prononce après celle-ci. Cela signifie que l'ordre de frappe et l'ordre de lecture ne sont pas nécessairement identiques ; les utilisateurs doivent donc s'habituer à certains cas où il faut « taper la voyelle avant la consonne ».
+
+La saisie en thaï ne nécessite pas de sélection de caractères (similairement au coréen), mais exige de mémoriser deux couches de touches (normale + _Shift_).
 
 ---
 

@@ -1,15 +1,15 @@
 ---
-title: 'Le petit bonhomme vert : du compte à rebours aux limites des signaux de circulation'
-description: "En 1998, Taipei a intégré un compte à rebours et une animation humanoïde aux feux piétons, faisant varier le pas de la silhouette verte initialement immobile selon le temps de passage ; lorsque le compte à rebours descend en dessous de 10 secondes, le petit bonhomme vert accélère le pas. Ce signal humanoïde provient du design de Karl Peglau en Allemagne de l'Est en 1961, et la version animée de Taipei a rendu le compte à rebours abstrait visible, passant de l'innovation technique à la mémoire collective, tout en suscitant des variantes locales, des légendes urbaines et des débats sur la sécurité, jusqu'au retrait officiel de l'animation de marche rapide en 2026."
+title: 'Le petit bonhomme vert : de la fin du compte à rebours aux limites des signaux de circulation'
+description: "En 1998, Taipei a intégré un compte à rebours et une animation humaine dans les feux de signalisation pour piétons, permettant au personnage vert, auparavant statique, de modifier son allure en fonction du temps restant. Lorsque le décompte est inférieur à 10 secondes, le petit bonhomme vert accélère le pas. Ce signal anthropomorphe provient d'une conception de Karl Peglau en Allemagne de l'Est en 1961. La version animée de Taipei a rendu visible le compte à rebours abstrait, passant de l'innovation technique à la mémoire collective, tout en suscitant des variantes locales, des légendes urbaines et des débats sur la sécurité, jusqu'à ce que le ministère des Transports annonce en 2026 l'annulation de l'animation de marche rapide."
 date: 2026-03-24
 category: 'Lifestyle'
 tags:
   [
-    'Petit bonhomme vert',
-    'Feux piétons',
-    'Design des transports',
-    'Culture taïwanaise',
-    'Design urbain',
+    'petit bonhomme vert',
+    'signalisation piétonne',
+    'design de transport',
+    'culture taïwanaise',
+    'urbanisme',
   ]
 subcategory: '都市文化'
 author: 'Taiwan.md Contributors'
@@ -19,10 +19,11 @@ lastVerified: 2026-08-14
 lastHumanReview: false
 curation: 'incubating'
 translatedFrom: 'Lifestyle/小綠人.md'
-sourceCommitSha: '1955c074c9'
-sourceContentHash: 'sha256:f214b9d9d05db4dc'
-sourceBodyHash: 'sha256:ab70eee97a6c20a9'
-translatedAt: '2026-12-05T05:57:13.784414+00:00'
+sourceCommitSha: 'f6a4893888'
+sourceContentHash: 'sha256:3596da4c4f286539'
+sourceBodyHash: 'sha256:21891805821f96eb'
+translatedAt: '2026-12-31T19:54:06.219008+00:00'
+patchedBy: 'ollama:gemma4:26b'
 ---
 
 ## D'abord, le compte à rebours au carrefour
@@ -109,15 +110,15 @@ Ce n'est pas un débat esthétique abstrait. La méthode de Chiayi d'avoir chois
 
 La critique des animations rapides est encore plus directe. Wu Yiqian, présidente du conseil de la _Taipei Times_, a cité dans un article que l'accélération soudaine d'un piéton sur la traversée perturbe les attentes des conducteurs concernant la vitesse du piéton, et le piéton lui-même est plus susceptible d'ignorer son environnement. Cet article résume le signal clignotant comme un « avertissement de sécurité, pas une sirène de départ ».[^13] Ce point de vue ne nie pas la créativité de l'animation en soi, mais rappelle un fait plus fondamental : le signal de transport n'est pas un court métrage qu'il faut décoder, mais une indication qui permet une décision de sécurité immédiate.
 
-## Le départ de l'animation rapide
+## La fin prochaine de l'animation « marche rapide »
 
-Le 11 mars 2026, le Ministère des Transports et le Ministère de l'Intérieur ont révisé l'Article 207 du Règlement sur les panneaux, marquages et signaux routiers.[^14] La réglementation actuelle stipule qu'un signal vert stable « piéton en marche » indique que la traversée est autorisée. Lorsque le feu vert clignote, cela signifie qu'il reste peu de temps au feu vert, et ceux qui ne sont pas encore sur la route doivent éviter d'y entrer ; ceux qui y sont déjà doivent traverser rapidement ou s'arrêter sur l'îlot central.[^14]
+Le 11 mars 2026, le ministère des Transports et le ministère de l'Intérieur ont conjointement révisé l'article 207 du _Règlement sur l'installation des panneaux, marquages et signaux routiers_. La réglementation actuelle stipule que l'affichage stable du signal vert « piéton marcheur » indique qu'il est possible de traverser la chaussée. Lorsque le feu vert clignote, cela signifie que le temps restant est limité ; ceux qui n'ont pas encore engagé la traversée doivent éviter de s'avancer, tandis que ceux qui sont déjà sur la chaussée doivent traverser au plus vite ou s'arrêter sur un îlot de circulation. [^14]
 
-La réglementation traite du sens du « clignotement », tandis que l'animation rapide est une autre couche de conception matérielle et logicielle. Dans la déclaration politique du lendemain, le Ministère des Transports a indiqué qu'il supprimerait l'animation de course rapide à la fin du compte à rebours du petit homme vert, mais conserverait l'indication clignotante pour éviter que les piétons ne comprennent mal le signal comme une « dernière chance d'accélération ».[^15] Le Ministère des Transports a également indiqué à l'époque que le programme de certains signaux dans certaines villes devait être modifié et qu'il collaborerait avec les gouvernements locaux, avec un objectif fixé à 2026. Parmi les 19 villes mentionnées par CNA, toutes avaient des signaux piétons avec animation rapide.[^15]
+Si la réglementation traite de la signification du « clignotement », l'animation de marche rapide relève d'un autre aspect : celui du matériel et de la programmation. Lors d'une présentation de politique le lendemain, le ministère des Transports a déclaré qu'il supprimerait l'animation de marche rapide lors de la phase finale du compte à rebours, tout en conservant l'avertissement par clignotement, afin d'éviter que les piétons ne comprennent le signal comme une « dernière chance pour un sprint ». [^15] Le ministère a également précisé à l'époque que la programmation des signaux dans certaines municipalités nécessitait des modifications et qu'il coordonnerait ces changements avec les gouvernements locaux, avec pour objectif une uniformisation au cours de l'année 2026. Parmi les 19 comtés et villes énumérés par la CNA, tous disposaient de signaux piétons dotés d'une animation de marche rapide. [^15]
 
-Ce n'était pas le premier ajustement pour réduire l'implication de la course. Un report local en 2026 a indiqué que Taipei avait réduit la fréquence du cycle de l'animation de course rapide de 3 à 4 cycles par seconde à 2 cycles par seconde depuis 2021. Les chiffres d'enquête fournis par le bureau des transports de Taipei montrent que le taux de piétons courant a diminué de 1,56 % avant l'ajustement à 1,12 %.[^16] Ces données ne suffisent pas pour prouver tous les effets de sécurité, mais elles présentent une direction : la vitesse du mouvement du signal lui-même peut effectivement influencer la manière dont le piéton comprend le temps restant à l'intersection.
+Ce n'est pas le premier ajustement visant à réduire l'incitation au sprint. Des reportages locaux du _United Daily News_ en 2026 indiquent que la ville de Taipei a, depuis 2021, réduit la fréquence de cycle de l'animation de course rapide, passant de 3 à 4 cycles par seconde à 2 cycles par seconde. Les chiffres d'enquête fournis par le Bureau de l'ingénierie des transports de Taipei dans ce reportage montrent que le taux de piétons traversant la route en courant est passé de 1,56 % avant l'ajustement à 1,12 %. [^16] Bien que ces données ne soient pas suffisantes pour prouver à elles seules tous les effets sur la sécurité, elles indiquent une tendance : la vitesse de mouvement du signal lui-même peut effectivement influencer la manière dont les piétons interprètent le temps restant à l'intersection.
 
-Cet ajustement a ajouté un point final moins romantique, mais plus important, à l'histoire du petit homme vert. Il y a plus de vingt ans, l'animation rendait visible le compte à rebours abstrait. Plus de deux décennies plus tard, la pensée sécuritaire exige que le signal dise moins, donnant aux piétons plus de temps pour regarder la route et permettant aux conducteurs d'anticiper plus facilement. La signification du petit homme vert ne sera pas déterminée uniquement par sa vitesse de course ; le problème de conception qu'il laisse est : l'espace public peut-il conserver son identité locale sans que le signal de sécurité le plus important soit éclipsé par une histoire ?
+Cet ajustement apporte un point final moins romantique, mais plus important, à l'histoire du petit homme vert. Il y a plus de vingt ans, l'animation rendait visible l'abstraction du compte à rebours. Plus de vingt ans après, la pensée sécuritaire exige que le signal en dise moins, pour laisser aux piétons plus de temps pour observer la route et permettre aux conducteurs de mieux prévoir leurs trajectoires. Le sens du petit homme vert ne sera pas défini uniquement par sa vitesse de course ; le problème de conception qu'il laisse derrière lui est de savoir si l'espace public peut conserver sa personnalité locale sans que les signaux de sécurité les plus critiques ne soient éclipsés par une narration.
 
 ## Lecture complémentaire
 
