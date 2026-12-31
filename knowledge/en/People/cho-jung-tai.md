@@ -13,8 +13,8 @@ featured: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: People/卓榮泰.md
-sourceCommitSha: 'be13f045'
-sourceContentHash: 'sha256:1274f9fb56a6cca0'
+sourceCommitSha: '38650c24'
+sourceContentHash: 'sha256:e24bf61e1e0559e1'
 sourceBodyHash: 'sha256:98226e940e464d18'
 translatedAt: 2026-05-03T23:14:05+08:00
 difficulty: 'intermediate'
