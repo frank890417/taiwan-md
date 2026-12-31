@@ -264,3 +264,4 @@ data/terminology/_i18n/_failures.tsv
 
 # 專業引用分（prebuild:citation 從 knowledge/ 與 SOURCES.md 重生；reports/design-professional-citation-score-2026-12-30.md）
 src/data/citation-scores.json
+src/data/terminology-articles.json

@@ -28,6 +28,7 @@ import { useTranslations } from '../../i18n/utils';
  *   Keep it that way — do not add per-page fs reads or O(N) scans here.
  */
 import { recordJsonKey, recordPropDeps } from '../../utils/build-deps';
+import termArticles from '../../data/terminology-articles.json';
 // 詞條清單與每頁 props 住 src/utils/terminology-paths.ts（英文詞條頁共用；分片建置時
 // 英文那份看不到這個資料夾，不能從英文頁 import 這一頁）。
 import { getTermPaths, type TermProps } from '../../utils/terminology-paths';
@@ -146,6 +147,13 @@ const categoryHref = p.subcategory
   ? `/terminology/?subcat=${encodeURIComponent(p.subcategory)}`
   : `/terminology/?topic=${topic}`;
 recordPropDeps(Astro.props);
+const reading = termArticles as Record<
+  string,
+  { title: string; href: string }[]
+>;
+const relatedArticles = Object.hasOwn(reading, p.id) ? reading[p.id] : [];
+if (!p.aliasOf) recordJsonKey('src/data/terminology-articles.json', p.id);
+
 if (p.aliasOf) {
   recordJsonKey('config/terminology-aliases.json', `terminology/${p.aliasOf}`);
 }
@@ -527,6 +535,25 @@ const faqLD = {
                     ))}
                   </details>
                 )}
+              </section>
+            )
+          }
+
+          {
+            relatedArticles.length > 0 && (
+              <section
+                class="td-card td-sec"
+                aria-labelledby="td-reading"
+                data-ga-section="term_related_articles"
+              >
+                <h2 id="td-reading">延伸閱讀</h2>
+                <ul class="td-src">
+                  {relatedArticles.map(({ title, href }) => (
+                    <li>
+                      <a href={href}>{title}</a>
+                    </li>
+                  ))}
+                </ul>
               </section>
             )
           }
