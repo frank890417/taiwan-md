@@ -28,10 +28,10 @@ rationale:
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'Geography/台中捷運.md'
-sourceCommitSha: '28abca0209'
-sourceContentHash: 'sha256:9851afbe3b082508'
-sourceBodyHash: 'sha256:9e4ce2561244c6a9'
-translatedAt: '2026-11-28T22:38:05.436607+00:00'
+sourceCommitSha: 'ac04938207'
+sourceContentHash: 'sha256:d9ed5fef296cbd74'
+sourceBodyHash: 'sha256:fdffa2781578e089'
+translatedAt: '2026-12-31T10:56:47+08:00'
 ---
 
 **30 秒概覽：** Pada 2020, rel pertama MRT Taichung berhenti karena kerusakan konektor pada hari ke-6 uji coba operasional, dan baru resmi beroperasi tahun berikutnya. Lintasan terapung sepanjang 16,7 km menghubungkan Beitun, Jalan Wuri-Xin, dan Stasiun Kereta Api Taichung Tinggi, membawa sebuah kota yang selama ini bergantung pada bus, sepeda motor, dan mobil ke dalam era rel yang menuntut diskusi tentang transfer, keselamatan, dan berjalan kaki. Yang benar-benar berubah bukanlah di mana orang naik, tetapi bagaimana Taichung mulai memahami jaraknya melalui "stasiun berikutnya".
@@ -57,7 +57,7 @@ Waktu ini sangat lama, lama hingga nama sebuah rute, unit pembangunan, dan imaji
 > **📝 Catatan Kurator**
 > Keanehan Garis Hijau Taichung tidak terletak pada ia lebih cepat dari kota lain, melainkan ia mengubah perdebatan "apakah Taichung butuh MRT" jadi masalah kehidupan yang bisa diverifikasi sendiri setiap pagi.
 
-Skala konstruksi juga mudah tertutupi oleh satu kata "resmi beroperasi". Railway Gazette melaporkan, pembangunan Garis Hijau dimulai 2009, panjang rute sekitar 16,7 km, total biaya sekitar 59,3 miliar Dollar Taiwan Baru, di mana pemerintah pusat menanggung sekitar 32,8 miliar. Kereta mengadopsi sistem tanpa awak, armada terdiri dari 36 rangkaian kereta dua gerbong. [^5]
+Skala konstruksi juga mudah tertutupi oleh satu kata "resmi beroperasi". Railway Gazette melaporkan, pembangunan Garis Hijau dimulai 2009, panjang rute sekitar 16,7 km, total biaya sekitar 59,3 miliar Dollar Taiwan Baru, di mana pemerintah pusat menanggung sekitar 32,8 miliar. Menurut biro rekayasa angkutan cepat Kota Taichung, armada Jalur Hijau terdiri atas 18 rangkaian kereta tanpa masinis. Setiap rangkaian terdiri dari dua kereta, sehingga jumlahnya 36 kereta. [^5]
 
 Proyek yang sama juga harus dibangun di atas kawasan padat. Catatan proyek penyedia alat angkat dan eskalator Otis menyebutkan, proyek mencakup 117 unit eskalator berat dan 59 unit lift, sebagian area konstruksi stasiun hanya berjarak sekitar 5 hingga 6 meter dari bangunan sekitar. Angka-angka ini bukan sekadar daftar peralatan, ia menjelaskan mengapa Garis Hijau Taichung selalu seperti operasi bedah yang berjalan beriringan dengan jalan raya yang sudah ada. [^6]
 
@@ -207,7 +207,7 @@ Ujungnya bukan Stasiun HSR Taichung, juga bukan warna berikutnya di peta jaringa
 
 [^4]: [Biro Proyek MRT Pemerintah Kota Taichung: Jaringan Rel Keseluruhan](https://tcrt.taichung.gov.tw/content/index?Parser=1,6,44) — Pemerintah Kota Taichung menjelaskan sejarah perencanaan MRT, rute prioritas Garis Hijau, perpanjangan Garis Hijau, serta arah jaringan keseluruhan Garis Biru, Oranye, Ungu, Merah.
 
-[^5]: [Railway Gazette: Taichung Green Line ready to open](https://www.railwaygazette.com/metro-metro-categories/2020/11/11/taichung-green-line-ready-to-open/) — Media profesional rel internasional merangkum panjang, biaya, stasiun, kereta tanpa awak, ujung rute, dan konfigurasi tinggi Garis Hijau pra-uji coba, menyediakan sumber silang bahasa Inggris.
+[^5]: [Railway Gazette: Taichung Green Line ready to open](https://www.railwaygazette.com/metro-metro-categories/2020/11/11/taichung-green-line-ready-to-open/) — Media profesional rel internasional merangkum panjang, biaya, stasiun, kereta tanpa awak, ujung rute, dan konfigurasi tinggi Garis Hijau pra-uji coba, menyediakan sumber silang bahasa Inggris. [Biro rekayasa angkutan cepat Kota Taichung: Jalur Hijau](https://tcrt.taichung.gov.tw/form/index?Parser=2%2C6%2C45%2C%2C%2C%2C%2C%2C2)
 
 [^6]: [Otis Global Projects: Taichung MRT](https://www.otis.com/en/us/our-company/global-projects/taichung-mrt) — Halaman proyek penyedia eskalator dan lift mencatat 18 stasiun Garis Hijau, 117 unit eskalator berat, 59 unit lift, dan koordinasi konstruksi kawasan padat, melengkapi skala peralatan lapangan proyek.
 

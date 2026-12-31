@@ -22,10 +22,10 @@ rationale:
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'Geography/台中捷運.md'
-sourceCommitSha: '28abca0209'
-sourceContentHash: 'sha256:9851afbe3b082508'
-sourceBodyHash: 'sha256:9e4ce2561244c6a9'
-translatedAt: '2026-11-28T22:39:19.086946+00:00'
+sourceCommitSha: 'ac04938207'
+sourceContentHash: 'sha256:d9ed5fef296cbd74'
+sourceBodyHash: 'sha256:fdffa2781578e089'
+translatedAt: '2026-12-31T10:56:47+08:00'
 ---
 
 > **30-second overview:** In 2020, Taichung's first MRT Green Line was suspended due to a coupler fault just six days into its trial run, and did not officially open until the following year. This 16.7-kilometer elevated line connects Beitun, Xinxing Road, and the THSR Taichung Station, ushering a city long dependent on buses, scooters, and cars into an era where transfers, safety, and walking must be discussed. What truly changed was not just where people boarded, but how Taichung began to reimagine its own distances through the lens of "the next stop."
@@ -51,7 +51,7 @@ This period was long, long enough for the line’s name, construction units, and
 > **📝 Curator’s Note**
 > The counter-intuitive nature of the Taichung Green Line lies not in it being faster than other cities, but in turning the debate "Does Taichung need an MRT?" into a daily life question that can be personally verified every morning.
 
-The scale of the project is also easily obscured by the word "opening." _Railway Gazette_ reported that Green Line construction began in 2009, with a route length of approximately 16.7 km and total costs of approximately NT$59.3 billion, of which the central government bore about NT$32.8 billion. The trains use an unmanned driving system, with a fleet consisting of 36 sets of two-car trains. [^5]
+The scale of the project is also easily obscured by the word "opening." _Railway Gazette_ reported that Green Line construction began in 2009, with a route length of approximately 16.7 km and total costs of approximately NT$59.3 billion, of which the central government bore about NT$32.8 billion. According to Taichung’s Rapid Transit Engineering Bureau, the Green Line fleet consists of 18 driverless trains with two cars each, for a total of 36 cars. [^5]
 
 The same project required construction above dense urban blocks. Project records from escalator and elevator supplier Otis mention that the project included 117 heavy-duty escalators and 59 elevators, with some station construction spaces only about 5 to 6 meters from surrounding buildings. These numbers are not just equipment lists; they explain why the Taichung Green Line has always felt like a surgery running parallel to existing streets. [^6]
 
@@ -201,7 +201,7 @@ The destination is not Taichung HSR Station, nor the next color on the future ne
 
 [^4]: [Taichung City Government MRT Engineering Bureau: Overall Rail Network](https://tcrt.taichung.gov.tw/content/index?Parser=1,6,44) — The Taichung City Government explains the MRT planning history, the Green Line priority route and extension, and the overall network direction including the Blue, Orange, Purple, and Red Lines.
 
-[^5]: [Railway Gazette: Taichung Green Line ready to open](https://www.railwaygazette.com/metro-metro-categories/2020/11/11/taichung-green-line-ready-to-open/) — International railway professional media compiled the Green Line’s length, costs, stations, unmanned trains, route endpoints, and elevated configuration before trial operations, providing an English cross-source.
+[^5]: [Railway Gazette: Taichung Green Line ready to open](https://www.railwaygazette.com/metro-metro-categories/2020/11/11/taichung-green-line-ready-to-open/) — International railway professional media compiled the Green Line’s length, costs, stations, unmanned trains, route endpoints, and elevated configuration before trial operations, providing an English cross-source. [Taichung Rapid Transit Engineering Bureau: Green Line](https://tcrt.taichung.gov.tw/form/index?Parser=2%2C6%2C45%2C%2C%2C%2C%2C%2C2)
 
 [^6]: [Otis Global Projects: Taichung MRT](https://www.otis.com/en/us/our-company/global-projects/taichung-mrt) — The escalator and elevator supplier’s project page records the Green Line’s 18 stations, 117 heavy-duty escalators, 59 elevators, and coordination in dense urban construction, supplementing the equipment scale of the engineering site.
 

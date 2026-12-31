@@ -21,10 +21,10 @@ rationale:
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'Geography/台中捷運.md'
-sourceCommitSha: '28abca0209'
-sourceContentHash: 'sha256:9851afbe3b082508'
-sourceBodyHash: 'sha256:9e4ce2561244c6a9'
-translatedAt: '2026-11-28T22:45:44.261489+00:00'
+sourceCommitSha: 'ac04938207'
+sourceContentHash: 'sha256:d9ed5fef296cbd74'
+sourceBodyHash: 'sha256:fdffa2781578e089'
+translatedAt: '2026-12-31T10:56:47+08:00'
 ---
 
 > **30-Sekunden-Zusammenfassung:** Im Jahr 2020 fiel die erste grüne Metro-Linie in Taichung am sechsten Tag des Probebetriebs wegen eines Ausfalls der Verbindungsgelenke aus. Erst im Folgejahr wurde sie offiziell eröffnet. Die 16,7 km lange Hochbahnlinie verbindet Beitun, Wenxin Road und den HSR Taichung Bahnhof und bringt eine Stadt, die lange auf Busse, Motorräder und Autos angewiesen war, in das Zeitalter der Schiene, in dem Umsteigen, Sicherheit und Fußgängerverkehr diskutiert werden müssen. Was sie wirklich verändert hat, ist nicht nur, wo die Menschen einsteigen, sondern wie Taichung begann, seine Distanzen neu zu definieren – mit „nächster Halt“.
@@ -50,7 +50,7 @@ Dies war eine lange Zeit, in der sich Name einer Linie, Baufirmen und städtisch
 > **📝 Kuratorentipp**
 > Die Gegenintuitive Natur der Taichung grünen Linie liegt nicht darin, dass sie schneller als andere Städte war, sondern darin, dass sie die Debatte „Braucht Taichung eine U-Bahn?“ zu einem alltäglichen Problem gemacht hat, das man jeden Morgen selbst überprüfen kann.
 
-Die Größe des Bauvorhabens wurde leicht durch die „Eröffnung“ verschleiert. Der Railway Gazette berichtete, dass der Bau der grünen Linie ab 2009 begann, die Strecke etwa 16,7 km lang ist und die Gesamtkosten bei rund 59,3 Milliarden NTD liegen, wobei der Zentralstaat etwa 32,8 Milliarden NTD trägt. Die Züge verwenden ein fahrerloses System und bestehen aus 36 zweiwagenigen Zugkompositionen.[^5]
+Die Größe des Bauvorhabens wurde leicht durch die „Eröffnung“ verschleiert. Der Railway Gazette berichtete, dass der Bau der grünen Linie ab 2009 begann, die Strecke etwa 16,7 km lang ist und die Gesamtkosten bei rund 59,3 Milliarden NTD liegen, wobei der Zentralstaat etwa 32,8 Milliarden NTD trägt. Nach Angaben der für den U-Bahn-Bau zuständigen Behörde der Stadt Taichung besteht die Flotte der Grünen Linie aus 18 fahrerlosen Zügen mit je zwei Wagen, also insgesamt 36 Wagen.[^5]
 
 Am selben Baugebiet wurden auch dicht bebaute Stadtviertel durchquert. Die Projektunterlagen des Aufzugs- und Fahrzeughraberanbieters Otis erwähnen, dass das Projekt 117 Schwerlastaufzüge und 59 Aufzüge umfasste, wobei die Baustellengrenzen zu umliegenden Gebäuden nur etwa 5 bis 6 Meter betrugen. Diese Zahlen sind nicht nur eine Geräteauflistung; sie zeigen, warum die Taichung grüne Linie immer wie eine Operation neben der bestehenden Straße wirkte.[^6]
 
@@ -200,7 +200,7 @@ Das Ziel ist weder der HSR Taichung Bahnhof noch eine weitere Farbe auf der zuk�
 
 [^4]: [Taichung Metro Engineering Bureau: Gesamtnetz](https://tcrt.taichung.gov.tw/content/index?Parser=1,6,44) — Die Stadtverwaltung von Taichung erläutert die Entwicklung der U-Bahnplanung, die Priorität der grünen Linie und die Gesamtnetzkonzepte für die grüne, blaue, orange, violette und rote Linien.
 
-[^5]: [Railway Gazette: Taichung Green Line ready to open](https://www.railwaygazette.com/metro-metro-categories/2020/11/11/taichung-green-line-ready-to-open/) — Ein Fachmedium für Eisenbahnwesen, das vor der Probebetrieb die Länge, Kosten, Stationen, fahrerlose Züge und Hochbahnanordnung der grünen Linie zusammenfasste und eine englische Quellquelle liefert.
+[^5]: [Railway Gazette: Taichung Green Line ready to open](https://www.railwaygazette.com/metro-metro-categories/2020/11/11/taichung-green-line-ready-to-open/) — Ein Fachmedium für Eisenbahnwesen, das vor der Probebetrieb die Länge, Kosten, Stationen, fahrerlose Züge und Hochbahnanordnung der grünen Linie zusammenfasste und eine englische Quellquelle liefert. [Stadt Taichung: Projekt Grüne Linie](https://tcrt.taichung.gov.tw/form/index?Parser=2%2C6%2C45%2C%2C%2C%2C%2C%2C2)
 
 [^6]: [Otis Global Projects: Taichung MRT](https://www.otis.com/en/us/our-company/global-projects/taichung-mrt) — Die Projektseite des Aufzugsherstellers dokumentiert die 18 Stationen, die 117 Schwerlastaufzüge und 59 Aufzüge der grünen Linie sowie die Koordination beim Bau in dicht bebauten Gebieten und ergänzt die technische Skala vor Ort.
 

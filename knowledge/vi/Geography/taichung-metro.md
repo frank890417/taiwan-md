@@ -22,10 +22,10 @@ rationale:
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'Geography/台中捷運.md'
-sourceCommitSha: '28abca0209'
-sourceContentHash: 'sha256:9851afbe3b082508'
-sourceBodyHash: 'sha256:9e4ce2561244c6a9'
-translatedAt: '2026-11-28T21:58:10.918374+00:00'
+sourceCommitSha: 'ac04938207'
+sourceContentHash: 'sha256:d9ed5fef296cbd74'
+sourceBodyHash: 'sha256:fdffa2781578e089'
+translatedAt: '2026-12-31T10:56:47+08:00'
 ---
 
 > **30 giây tổng quan:** Năm 2020, tuyến MRT đầu tiên của Đài Trung — Tuyến Xanh — ngừng chạy ngay ngày thứ 6 của giai đoạn thử vận hành do hỏng bộ liên kết, đến năm sau mới chính thức khai trương. Đoạn cao架 dài 16,7 km này nối Bắc Tuân, đường Văn Tâm và Ga Cao Tốc Đài Trung, đưa một thành phố lâu nay chỉ dựa vào xe buýt, xe máy và ô tô bước vào kỷ nguyên đường sắt buộc phải đối mặt với vấn đề chuyển tuyến, an toàn và người đi bộ. Điều nó thực sự thay đổi không chỉ là nơi mọi người lên xe, mà là Đài Trung bắt đầu dùng khái niệm "ga tiếp theo" để hiểu lại khoảng cách của chính mình.
@@ -51,7 +51,7 @@ Khoảng thời gian này rất dài, đủ để tên tuyến, đơn vị thi c
 > **📝 Ghi chú của Người biên tập**
 > Sự phản trực giác của Tuyến Xanh Đài Trung không nằm ở chỗ nó nhanh hơn các thành phố khác, mà là vì nó đã biến cuộc tranh luận "Đài Trung có cần MRT không" thành một vấn đề sinh hoạt mà người dân có thể tự mình kiểm chứng mỗi buổi sáng.
 
-Quy mô công trình cũng dễ bị che lấp bởi sự kiện "khai trương". Báo cáo của Railway Gazette cho biết, việc xây dựng Tuyến Xanh bắt đầu từ năm 2009, với chiều dài khoảng 16,7 km và tổng kinh phí khoảng 59,3 tỷ Đài tệ, trong đó chính phủ trung ương chi trả khoảng 32,8 tỷ Đài tệ. Tàu sử dụng hệ thống không người lái, với đội xe gồm 36 bộ toa kép.[^5]
+Quy mô công trình cũng dễ bị che lấp bởi sự kiện "khai trương". Báo cáo của Railway Gazette cho biết, việc xây dựng Tuyến Xanh bắt đầu từ năm 2009, với chiều dài khoảng 16,7 km và tổng kinh phí khoảng 59,3 tỷ Đài tệ, trong đó chính phủ trung ương chi trả khoảng 32,8 tỷ Đài tệ. Theo cơ quan kỹ thuật đường sắt đô thị Đài Trung, đội tàu Tuyến Xanh có 18 đoàn tàu không người lái, mỗi đoàn hai toa, tổng cộng 36 toa.[^5]
 
 Cùng một dự án còn phải thi công trên các khu dân cư dày đặc. Hồ sơ của nhà cung cấp thang cuốn và thang máy Otis đề cập rằng dự án bao gồm 117 chiếc thang cuốn tải nặng và 59 chiếc thang máy, trong đó không gian thi công của một số nhà ga chỉ cách các tòa nhà xung quanh khoảng 5 đến 6 mét. Những con số này không chỉ là danh sách thiết bị, chúng cho thấy tại sao Tuyến Xanh Đài Trung luôn giống như một ca phẫu thuật song song với đường phố hiện hữu.[^6]
 
@@ -200,7 +200,7 @@ Sự cố vào tháng 11 năm 2020 đã khiến Đài Trung biết rằng một 
 
 [^4]: [Cục Kỹ thuật MRT Thành phố Đài Trung: Mạng lưới đường sắt tổng thể](https://tcrt.taichung.gov.tw/content/index?Parser=1,6,44) — Văn phòng Thành phố Đài Trung giải thích quá trình phát triển quy hoạch MRT, tuyến ưu tiên Tuyến Xanh và định hướng mạng lưới tổng thể bao gồm các tuyến Xanh Lam, Cam, Tử, Đỏ.
 
-[^5]: [Railway Gazette: Taichung Green Line ready to open](https://www.railwaygazette.com/metro-metro-categories/2020/11/11/taichung-green-line-ready-to-open/) — Phương tiện truyền thông chuyên nghiệp về đường sắt quốc tế đã tổng hợp chiều dài Tuyến Xanh, kinh phí, nhà ga, tàu không người lái và cấu hình trên cao trước khi vận hành thử nghiệm, cung cấp nguồn tham khảo tiếng Anh chéo.
+[^5]: [Railway Gazette: Taichung Green Line ready to open](https://www.railwaygazette.com/metro-metro-categories/2020/11/11/taichung-green-line-ready-to-open/) — Phương tiện truyền thông chuyên nghiệp về đường sắt quốc tế đã tổng hợp chiều dài Tuyến Xanh, kinh phí, nhà ga, tàu không người lái và cấu hình trên cao trước khi vận hành thử nghiệm, cung cấp nguồn tham khảo tiếng Anh chéo. [Cơ quan kỹ thuật đường sắt đô thị Đài Trung: Tuyến Xanh](https://tcrt.taichung.gov.tw/form/index?Parser=2%2C6%2C45%2C%2C%2C%2C%2C%2C2)
 
 [^6]: [Otis Global Projects: Taichung MRT](https://www.otis.com/en/us/our-company/global-projects/taichung-mrt) — Trang dự án của nhà cung cấp thang cuốn và thang máy ghi lại 18 nhà ga của Tuyến Xanh, 117 chiếc thang cuốn tải nặng, 59 chiếc thang máy và sự phối hợp thi công trong các khu dân cư dày đặc, bổ sung về quy mô thiết bị tại hiện trường.
 
