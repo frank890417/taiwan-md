@@ -23,7 +23,7 @@ lastVerified: 2026-12-13
 lastHumanReview: false
 image: '/article-images/people/peng-ming-min-book-signing-2017.webp'
 imageCredit: '臺中市政府新聞局 / Wikimedia Commons'
-imageLicense: 'Attribution'
+imageLicense: '政府網站資料開放宣告（需標示來源）'
 imageSource: 'https://commons.wikimedia.org/wiki/File:%E5%BD%AD%E6%98%8E%E6%95%8F%E5%87%BA%E5%B8%AD%E8%91%97%E4%BD%9C%E7%B0%BD%E6%9B%B8%E5%88%86%E4%BA%AB%E6%9C%83.jpg'
 curation: 'incubating'
 rationale:
@@ -32,10 +32,10 @@ rationale:
   where_it_hedges: '逃亡由誰策劃，宗像隆幸說是他策劃營救，自由時報社論寫由彭明敏本人策劃、多位外國友人與國際特赦組織協助，兩說並列。宣言正式名稱在不同版本間有差異（台灣自救運動宣言、台灣人民自救運動宣言），本文採後者。'
   whos_pushing_back: '把彭明敏寫成叛亂犯的軍法判決敘事、把他寫成台獨教父的運動紀念敘事，以及把他晚年公開信寫成派系操作的政黨敘事，三種說法都各自剪掉他作為國際法學者的一半。'
 translatedFrom: 'People/彭明敏.md'
-sourceCommitSha: '682ac0eca2'
-sourceContentHash: 'sha256:f998e826e36ec9dc'
-sourceBodyHash: 'sha256:aba637f2b1c36d4d'
-translatedAt: '2026-12-14T01:07:40+08:00'
+sourceCommitSha: '58692dd62e'
+sourceContentHash: 'sha256:27b10e17837a31bd'
+sourceBodyHash: 'sha256:7395a9cbba3df14e'
+translatedAt: '2026-12-30T16:01:39+08:00'
 ---
 
 > **30秒概観：** 彭明敏（1923–2022）は大甲生まれ、1945年に日本で米軍空襲を受け左腕を失い、1954年にパリ大学法学博士を取得、38歳で台湾大学政治学科主任、兼国連代表団顧問に就任。1964年、学生の謝聰敏・魏廷朝と台湾人民自救運動宣言を起草、「一つの中国、一つの台湾」を主張し、懲役8年の判決後に特赦で軟禁となる。1970年、偽造パスポートでスウェーデンへ逃亡、その後アメリカへ渡り、22年間の海外亡命生活を送る。1992年帰台、1996年民進党公認で初の総統直接選挙に立候補、得票率21.13%。2022年逝去、享壽98歳。[^1][^2]
@@ -53,7 +53,7 @@ translatedAt: '2026-12-14T01:07:40+08:00'
 この逃亡者は、10年足らず前まで中華民国駐国連代表団顧問であり、国民党政権が育成に値すると見なした台湾のエリートだった。顧問から叛乱犯へ、さらに軟禁の邸宅からストックホルムへ、彭明敏は6年でこの距離を歩み、その起点はまだ配布されていない一通の宣言だった。
 
 ![彭明敏が著書サイン会に出席、2017年](/article-images/people/peng-ming-min-book-signing-2017.webp)
-_2017年5月、94歳の彭明敏が著書サイン会に出席。写真：台中市政府新聞局、Attribution、Wikimedia Commons_
+_2017年5月、94歳の彭明敏が著書サイン会に出席。写真：台中市政府新聞局、政府ウェブサイトデータ公開宣言、Wikimedia Commons_
 
 ## 長崎外海の船、空いた袖口を残して
 
@@ -150,7 +150,7 @@ _1954年、彭明敏（中央）がパリ大学博士号取得後帰台し教鞭
 
 ## 画像出典
 
-- 彭明敏が著書サイン会に出席（2017）：台中市政府新聞局、Attribution、Wikimedia Commons、https://commons.wikimedia.org/wiki/File:%E5%BD%AD%E6%98%8E%E6%95%8F%E5%87%BA%E5%B8%AD%E8%91%97%E4%BD%9C%E7%B0%BD%E6%9B%B8%E5%88%86%E4%BA%AB%E6%9C%83.jpg
+- 彭明敏が著書サイン会に出席（2017）：台中市政府新聞局、[政府ウェブサイトデータ公開宣言](https://www.taichung.gov.tw/13599/post)、Wikimedia Commons、https://commons.wikimedia.org/wiki/File:%E5%BD%AD%E6%98%8E%E6%95%8F%E5%87%BA%E5%B8%AD%E8%91%97%E4%BD%9C%E7%B0%BD%E6%9B%B8%E5%88%86%E4%BA%AB%E6%9C%83.jpg
 - 1954年彭明敏と台湾大学同僚の合影：佚名、パブリックドメイン、Wikimedia Commons、https://commons.wikimedia.org/wiki/File:%E5%BD%AD%E6%98%8E%E6%95%8F(%E4%B8%AD)%E8%88%87%E5%8A%89%E6%85%B6%E7%91%9E(%E5%B7%A6%E4%B8%80)_Peng_Ming-min_(center)_with_colleagues_at_National_Taiwan_University_in_1954.jpg
 
 ## 参考資料

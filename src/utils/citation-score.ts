@@ -12,6 +12,7 @@
  */
 import { readFileSync } from 'fs';
 import { resolve } from 'path';
+import { untracked } from './build-deps.ts';
 
 export type CitationEntry = {
   /** 專業引用分（0–100，一位小數） */
@@ -30,18 +31,26 @@ let _cache: Record<string, CitationEntry> | null = null;
 
 function loadAll(): Record<string, CitationEntry> {
   if (_cache) return _cache;
-  try {
-    const raw = readFileSync(
-      resolve(process.cwd(), 'src/data/citation-scores.json'),
-      'utf-8',
-    );
-    _cache =
-      (JSON.parse(raw) as { articles?: Record<string, CitationEntry> })
-        .articles || {};
-  } catch {
-    _cache = {};
-  }
-  return _cache;
+  // 整檔不記到第一個觸發載入的頁：文章模板逐筆記自己那一篇（recordJsonKey）
+  _cache = untracked(
+    'citation-scores',
+    () => {
+      try {
+        const raw = readFileSync(
+          resolve(process.cwd(), 'src/data/citation-scores.json'),
+          'utf-8',
+        );
+        return (
+          (JSON.parse(raw) as { articles?: Record<string, CitationEntry> })
+            .articles || {}
+        );
+      } catch {
+        return {};
+      }
+    },
+    { silentFileReads: true },
+  );
+  return _cache!;
 }
 
 /** key ＝ `{knowledge 資料夾}/{檔名不含 .md}`，例：`Art/魔法阿媽`。 */

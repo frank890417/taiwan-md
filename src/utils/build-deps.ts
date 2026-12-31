@@ -57,6 +57,8 @@ interface Ledger {
   patched: boolean;
   /** astro.config.mjs（另一個模組實例）靠它取帳，不必 import 本檔。 */
   snapshot: () => Record<string, unknown>;
+  /** 給不能 import 本檔的模組（overlay.ts 會進瀏覽器打包）記一筆 repo 相對路徑。 */
+  note: (dep: string) => void;
 }
 
 const G = globalThis as unknown as { __twmdDeps?: Ledger };
@@ -74,6 +76,7 @@ function ledger(): Ledger {
       root: m ? m[1] : cwd,
       patched: false,
       snapshot: snapshotLedger,
+      note,
     };
   }
   return G.__twmdDeps;

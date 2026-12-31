@@ -19,10 +19,10 @@ featured: false
 lastVerified: 2026-03-28
 lastHumanReview: true
 translatedFrom: 'People/王小棣.md'
-sourceCommitSha: '20dcddf339'
-sourceContentHash: 'sha256:50eb815f9c92fea3'
-sourceBodyHash: 'sha256:1ab1bdb7f132ff60'
-translatedAt: '2026-11-25T09:21:43.912887+00:00'
+sourceCommitSha: '6ca1aeab3c'
+sourceContentHash: 'sha256:9dd0b55a3eae60c9'
+sourceBodyHash: 'sha256:79233fa4170ce479'
+translatedAt: '2026-12-30T15:43:44+00:00'
 ---
 
 > **En 30 secondes :** Wang Hsiao-ti est l'une des réalisatrices de télévision les plus importantes de Taïwan. En quatre décennies, elle a formé toute une génération d'acteurs et de scénaristes. Son père, le général Wang Sheng, était l'un des piliers du régime de la loi martiale — et pourtant, elle a choisi de donner une voix aux gens ordinaires. Des années 1980 avec _Toute la famille_ jusqu'à la plateforme expérimentale _Phui Theater_ en 2016, son objectif est constant : filmer la dignité des gens du bas de l'échelle et faire de la télévision un acte militant. Prix national des Arts en 2014.
@@ -83,7 +83,7 @@ Au cours des quinze années suivantes, le nom de Wang Hsiao-ti revient réguliè
 En 2014, elle reçoit le **18e Prix national des Arts**, en reconnaissance de l'ensemble de sa contribution à l'audiovisuel taïwanais.
 
 > **💡 Le saviez-vous ?**
-> En 1997, Wang Hsiao-ti réalise le long métrage d'animation _Grandma and Her Ghosts_ — une aventure fantastique entre une grand-mère et son petit-fils. Le film est récompensé au Festival du film de Taipei, au Festival international du film de Hong Kong et au Festival international du film de Vancouver. En 2025, soit 28 ans plus tard, la suite _Grandma and Her Ghosts 2 : The Magic Seedling_ sort enfin en salles.
+> En 1998 sort [« Magic Grandma »](/fr/art/grandma-and-her-ghosts/), un long métrage d’animation dessiné à la main réalisé par Wang Hsiao-ti. Huang Li-ming, avec qui Wang a cofondé le studio Ricefilm, en signe le scénario. Le film raconte les aventures fantastiques d’une grand-mère et de son petit-fils. Nommé au Golden Horse du meilleur film d’animation, dont le prix reste vacant cette année-là, il remporte le prix du meilleur film de l’année au Festival du film de Taipei et reçoit une mention spéciale pour l’animation au Festival international du film pour enfants de Chicago en 1999. Il est aussi projeté aux festivals de Hong Kong et de Vancouver ([palmarès et projections officiels](https://mofaama.com/record)). Wang écrit et réalise la suite, « 魔法阿媽2：在很遠的地方找到你 », sélectionnée au Festival international du film de Rotterdam en 2027. Sa sortie à Taïwan est prévue au premier semestre 2027 ([SET News, 22 décembre 2026](https://www.setn.com/news/1959922)).
 
 ## Phui Theater : la douce révolution de la poule aux poussins
 

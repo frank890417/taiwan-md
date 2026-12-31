@@ -110,7 +110,7 @@ Together, these two axes form the complete picture of Taiwan's anime and manga e
 ## Further Reading
 
 - [Taiwanese Comics](/en/art/taiwanese-comics-and-illustration) — The creative side of manga: the complete lineage of creators such as Chiang Wen, Ts'ai Chih-chung, Liu Hsing-chin, Ao You-hsiang, and the CCC Creative Collection.
-- [_Magic Mamá_](/art/魔法阿媽) — An original animated feature film from 1998; its VHS releases and television reruns made it a shared cartoon memory for many Taiwanese children.
+- _[Grandma and Her Ghosts](/en/art/grandma-and-her-ghosts/)_ — An original animated feature film from 1998; its VHS releases and television reruns made it a shared cartoon memory for many Taiwanese children.
 - [The Migration History of Taiwan's Online Communities](/en/technology/taiwan-online-community-migration) — The migration axis of anime fans across BBS, Wavenet, Facebook, and Discord.
 - [Threads in Taiwan](/en/technology/threads-in-taiwan) — How the ACG (anime, comics, and games) community gathers on new platforms.
 

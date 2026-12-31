@@ -180,7 +180,7 @@ This is not an isolated event. In February 2025, Lai Ching-te had already privat
 
 This binds all advanced processes even more tightly to American soil.
 
-Progress in Arizona is faster than expected. The second phase 3nm plant, originally planned for mass production in 2028, will now begin equipment installation in Q3 2026 and is expected to mass produce in 2027—one year ahead of schedule[^8]. The third phase N2/A16 class has already begun construction in April 2025. In February 2025, Apple announced it would purchase "over 100 million" chips manufactured in Phoenix in 2026[^10].
+In 2024, TSMC announced that its second Arizona fab would begin production in 2028. The company has since moved its target for N3 volume production up to the second half of 2027. Construction of the third fab, planned for the N2 and A16 processes, began in April 2025[^8]. On February 24, 2026, Apple said it expected its 2026 purchases of advanced chips made by TSMC in Arizona to exceed 100 million[^10].
 
 This is the flip side of the "Silicon Shield" theory. KMT Legislator Ko Chih-en told the _Taipei Times_ in March 2025, verbatim English[^29]:
 
@@ -280,11 +280,11 @@ This article uses 2 images, all cached at `public/article-images/economy/` to av
 
 [^7]: [American Presidency Project: Trump-Wei 2025-03-03 White House transcript](https://www.presidency.ucsb.edu/documents/remarks-semiconductor-manufacturing-investment-and-exchange-with-reporters) — Verbatim transcript from the U.S. Presidential Projects website, recording Trump's announcement at the White House on 2025-03-03 regarding TSMC increasing investment by $100 billion, total investment reaching $165 billion, including verbatim English statements: "Right now, he's the most important man in the room" and C.C. Wei's "In Phoenix, Arizona, with 3,000 employees."
 
-[^8]: [TrendForce: TSMC accelerates Arizona 2nd fab](https://www.trendforce.com/news/2025/12/18/news-tsmc-reportedly-accelerates-arizona-2nd-fab-eyes-3q26-tool-install-2027-3nm-production/) — Recording Arizona Phase 2 (3nm) equipment installation starting in 2026-Q3 and mass production in 2027 (one year early); Phase 3 N2/A16 class construction began in 2025-04.
+[^8]: [TSMC, 2024-04-08](https://pr.tsmc.com/english/news/3122) · [TSMC Arizona: Key Milestones](https://www.tsmc.com/static/abouttsmcaz/index.htm) — The 2024 announcement gives 2028 as the planned production start for the second fab. The Arizona milestones give the second half of 2027 as the N3 volume production target and April 2025 as the third fab’s groundbreaking date.
 
 [^9]: [White House Fact Sheet: Section 232 Semiconductor Tariffs 2026-01](https://www.whitehouse.gov/fact-sheets/2026/01/fact-sheet-president-donald-j-trump-takes-action-on-certain-advanced-computing-chips-to-protect-americas-economic-and-national-security/) — Official White House fact sheet (2026-01-14), recording Trump's signing of Section 232 25% semiconductor tariffs, with an exemption clause for TSMC's US investments based on "2.5x planned capacity."
 
-[^10]: [Wikipedia: TSMC Arizona](https://en.wikipedia.org/wiki/TSMC_Arizona) — Wikipedia entry for TSMC Arizona, recording Apple's February 2025 announcement to purchase over 100 million chips manufactured in Arizona in 2026; progress of Phases 1-3 and employee structure.
+[^10]: [Apple Newsroom, 2026-02-24](https://www.apple.com/newsroom/2026/02/apple-accelerates-us-manufacturing-with-mac-mini-production/) — On February 24, 2026, Apple said it expected its 2026 purchases of advanced chips made by TSMC in Arizona to exceed 100 million.
 
 [^11]: [DigiTimes: TSMC employee count reached 84,512 as of 2024-12](https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000690785_T8Z6HY3S99B4JU4FMVK8H) — Chinese semiconductor industry media statistics from early 2025, recording TSMC's employee count at 84,512 (as of 2024-12), with an estimate exceeding 90,000 in 2025.
 

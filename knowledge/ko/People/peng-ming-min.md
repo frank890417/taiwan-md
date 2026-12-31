@@ -23,7 +23,7 @@ lastVerified: 2026-12-13
 lastHumanReview: false
 image: '/article-images/people/peng-ming-min-book-signing-2017.webp'
 imageCredit: '臺中市政府新聞局 / Wikimedia Commons'
-imageLicense: 'Attribution'
+imageLicense: '政府網站資料開放宣告（需標示來源）'
 imageSource: 'https://commons.wikimedia.org/wiki/File:%E5%BD%AD%E6%98%8E%E6%95%8F%E5%87%BA%E5%B8%AD%E8%91%97%E4%BD%9C%E7%B0%BD%E6%9B%B8%E5%88%86%E4%BA%AB%E6%9C%83.jpg'
 curation: 'incubating'
 rationale:
@@ -32,10 +32,10 @@ rationale:
   where_it_hedges: '逃亡由誰策劃，宗像隆幸說是他策劃營救，自由時報社論寫由彭明敏本人策劃、多位外國友人與國際特赦組織協助，兩說並列。宣言正式名稱在不同版本間有差異（台灣自救運動宣言、台灣人民自救運動宣言），本文採後者。'
   whos_pushing_back: '把彭明敏寫成叛亂犯的軍法判決敘事、把他寫成台獨教父的運動紀念敘事，以及把他晚年公開信寫成派系操作的政黨敘事，三種說法都各自剪掉他作為國際法學者的一半。'
 translatedFrom: 'People/彭明敏.md'
-sourceCommitSha: '682ac0eca2'
-sourceContentHash: 'sha256:f998e826e36ec9dc'
-sourceBodyHash: 'sha256:aba637f2b1c36d4d'
-translatedAt: '2026-12-14T01:07:42+08:00'
+sourceCommitSha: '58692dd62e'
+sourceContentHash: 'sha256:27b10e17837a31bd'
+sourceBodyHash: 'sha256:7395a9cbba3df14e'
+translatedAt: '2026-12-30T16:01:39+08:00'
 ---
 
 > **30초 요약:** 펑밍민(1923–2022)은 다자에서 태어났다. 1945년 일본에서 미군의 폭격을 받아 왼쪽 팔을 잃었으며, 1954년 파리 대학교 법학 박사 학위를 취득했다. 38세에 타이완 국립대학교 정치학과 학과장을 맡았고 유엔 대표단 고문을 겸임했다. 1964년 그는 학생인 셰충민, 웨이팅차오와 함께 '타이완 인민 자구 운동 선언'을 초안하여 '하나의 중국, 하나의 타이완'을 주장했다가 8년형을 선고받은 후 특사로 가택 연금되었다. 1970년 변조된 여권을 들고 스웨덴으로 탈출한 뒤 미국으로 건너가 22년간 해외 망명 생활을 했다. 1992년 타이완으로 돌아온 그는 1996년 민진당 후보로 제1대 대통령 직선제 선거에 출마하여 21.13%의 득표율을 기록했다. 2022년 향년 98세로 별세했다. [^1][^2]
@@ -53,7 +53,7 @@ translatedAt: '2026-12-14T01:07:42+08:00'
 이 탈출자는 불과 10년 전만 해도 중화민국 유엔 대표단 고문이었으며, 국민당 정권의 눈에는 육성할 가치가 있는 타이완의 엘리트였다. 고문에서 반란범으로, 다시 가택 연금된 거처에서 스톡홀름까지, 펑밍민은 6년 만에 이 거리를 이동했다. 그 시작점은 미처 배포되지 못한 하나의 선언문이었다.
 
 ![펑밍민의 저서 출판 기념회 참석, 2017년](/article-images/people/peng-ming-min-book-signing-2017.webp)
-_2017년 5월, 94세의 펑밍민이 저서 출판 기념회에 참석하고 있다. 사진: 타이중 시정부 신문국, Attribution, Wikimedia Commons_
+_2017년 5월, 94세의 펑밍민이 저서 출판 기념회에 참석하고 있다. 사진: 타이중 시정부 신문국, 정부 웹사이트 자료 공개 선언, Wikimedia Commons_
 
 ## 나가사키 앞바다의 배, 남겨진 빈 소매
 
@@ -150,7 +150,7 @@ _1954년, 파리 대학교 박사 학위 취득 후 타이완으로 돌아와 �
 
 ## 이미지 출처
 
-- 펑밍민의 저서 출판 기념회 참석 (2017): 타이중 시정부 신문국, Attribution, Wikimedia Commons, https://commons.wikimedia.org/wiki/File:%E5%BD%AD%E6%98%8E%E6%95%8F%E5%87%BA%E5%B8%AD%E8%91%97%E4%BD%9C%E7%B0%BD%E6%9B%B8%E5%88%86%E4%BA%AB%E6%9C%83.jpg
+- 펑밍민의 저서 출판 기념회 참석 (2017): 타이중 시정부 신문국, [정부 웹사이트 자료 공개 선언](https://www.taichung.gov.tw/13599/post), Wikimedia Commons, https://commons.wikimedia.org/wiki/File:%E5%BD%AD%E6%98%8E%E6%95%8F%E5%87%BA%E5%B8%AD%E8%91%97%E4%BD%9C%E7%B0%BD%E6%9B%B8%E5%88%86%E4%BA%AB%E6%9C%83.jpg
 - 1954년 펑밍민과 타이완 국립대 동료들의 기념사진: 미상, 퍼블릭 도메인, Wikimedia Commons, https://commons.wikimedia.org/wiki/File:%E5%BD%AD%E6%98%8E%E6%95%8F(%E4%B8%AD)%E8%88%87%E5%8A%89%E6%85%B6%E7%91%9E(%E5%B7%A6%E4%B8%80)_Peng_Ming-min_(center)_with_colleagues_at_National_Taiwan_University_in_1954.jpg
 
 ## 참고 자료

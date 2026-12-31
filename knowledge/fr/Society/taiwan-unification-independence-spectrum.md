@@ -223,7 +223,7 @@ Le spectre a été redessiné, mais personne ne l'a officiellement annoncé. Les
 - [Résolution sur l'avenir de Taïwan](/fr/history/resolution-on-taiwans-future/) — L'ancre académique décisive du discours pro-Chine en 1999, le point de départ des deux mots « actuellement » par Lin Zhuo-shui
 - [Tsai Ing-wen](/fr/people/tsai-ing-wen) — Proposatrice du concept de travail « Taïwan (République de Chine) », représentante du sous-spectre pro-ROC
 - [Lai Ching-te](/fr/people/lai-ching-te) — Exécutant du discours pro-Chine sur la « non subordonnation des deux rives », personnage principal de la déclaration des trois noms le 20/05
-- [Élections et politique partisane à Taïwan](/history/taiwans-elections-et-politique-partisane) — Le contexte plus large dans lequel le spectre unité/indépendance remodèle les lignes bleu et verte en fonction des élections
-- [Transition démocratique de Taïwan](/history/taiwans-transition-democratique) — Contexte historique de l'émergence du spectre unité/indépendance : du régime à parti unique aux élections compétitives
-- [Crise trans-détroit et développement des relations sino-taïwanaises](/history/crise-trans-detroit-et-developpement-des-relations-sino-taiwanaises) — La trajectoire à long terme sous la pression constante des forces extérieures du spectre unité/indépendance
-- [Pays invisible](/art/pays-invisible) — Le contexte dans lequel Tsai Ing-wen a dit que « Taïwan était déjà un État indépendant » dans ce documentaire.
+- [Élections et politique partisane à Taïwan](/fr/history/taiwan-elections-and-party-politics/) — Le contexte plus large dans lequel le spectre unité/indépendance remodèle les lignes bleu et verte en fonction des élections
+- [Transition démocratique de Taïwan](/fr/history/taiwan-democratization/) — Contexte historique de l'émergence du spectre unité/indépendance : du régime à parti unique aux élections compétitives
+- [Crise trans-détroit et développement des relations sino-taïwanaises](/fr/history/taiwan-strait-crises-and-cross-strait-relations/) — La trajectoire à long terme sous la pression constante des forces extérieures du spectre unité/indépendance
+- [Pays invisible](/fr/art/invisible-nation/) — Le contexte dans lequel Tsai Ing-wen a dit que « Taïwan était déjà un État indépendant » dans ce documentaire.

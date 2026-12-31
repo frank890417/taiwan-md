@@ -49,7 +49,7 @@ The 1980s and 1990s marked the peak of Taiwan's animation outsourcing. Wang Film
 
 ### Transformation Challenges: The Gap Under the Digital Wave
 
-After 2000, with the rise of 3D/CG technology and lower labor costs in China, traditional 2D outsourcing orders decreased significantly. The Taiwanese industry experienced a talent gap and a contraction in production capacity. However, this crisis also forced a transformation: many artists shifted toward local original content (an earlier example being the 1998 film [《魔法阿媽》](/art/魔法阿媽), which employed artists from Wang Film Productions to work alongside Korean animation companies under tight deadlines) and collaborations with Japanese animation[^7][^8].
+After 2000, with the rise of 3D/CG technology and lower labor costs in China, traditional 2D outsourcing orders decreased significantly. The Taiwanese industry experienced a talent gap and a contraction in production capacity. However, this crisis also forced a transformation: many artists shifted toward local original content (an earlier example being the 1998 film _[Grandma and Her Ghosts](/en/art/grandma-and-her-ghosts/)_, which employed artists from Wang Film Productions to work alongside Korean animation companies under tight deadlines) and collaborations with Japanese animation[^7][^8].
 
 ### Contemporary Rebirth: Returning to the International Stage through Key Animation
 
@@ -81,7 +81,7 @@ Taiwanese animation outsourcing is more than just an economic story; it is a mod
 
 **Further Reading**:
 
-- [Magic Mom](/art/魔法阿媽) — A rare original animated feature film from the outsourcing era: featuring artists from Hung Guang and the South Korean company Plus One Animation, with a one-year production cycle.
+- _[Grandma and Her Ghosts](/en/art/grandma-and-her-ghosts/)_ — A rare original animated feature film from the outsourcing era: featuring artists from Hung Guang and the South Korean company Plus One Animation, under a one-year production deadline.
 
 ## References
 

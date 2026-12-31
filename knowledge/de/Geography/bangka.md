@@ -38,10 +38,10 @@ imageSource: 'https://commons.wikimedia.org/wiki/File:Longshan_Temple,_Taipei_01
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Geography/艋舺.md'
-sourceCommitSha: 'eb970ef90'
-sourceContentHash: 'sha256:8537b35264c53b12'
-sourceBodyHash: 'sha256:a8d735328dd9dad4'
-translatedAt: '2026-12-29T17:53:41+08:00'
+sourceCommitSha: '059fbbbd2'
+sourceContentHash: 'sha256:7a619eef5e0cf5a5'
+sourceBodyHash: 'sha256:686127f7749216ca'
+translatedAt: '2026-12-30T23:41:36+08:00'
 ---
 
 # Manka: Das lebhafteste Viertel unter der Qing-Dynastie, heute das Viertel mit dem höchsten Durchschnittsalter in Taipeh
@@ -219,9 +219,9 @@ Der letzte Abschnitt sollte über den Manka-Park schreiben, genau gegenüber dem
 
 Tagsüber versammeln sich in dem Park ältere Menschen, die plaudern, Schach spielen oder sich dehnen, während sie aus den nahen Gassen kommen; die meisten von ihnen leben ihr ganzes Leben in diesem Bezirk. Nach Einbruch der Dunkelheit nutzen obdachlose Menschen Kartons als Matratzen und schlafen auf den Parkbänken durch[^32]. Nach Abschluss der landschaftlichen Umgestaltung wurde der Manka-Park am 17. Oktober 2026 wiedereröffnet[^33].
 
-Vom 13. bis 21. Juni 2024 befragte das Bündnis für wohnungslose Menschen Parknutzerinnen und Parknutzer. Die 168 ausgefüllten Fragebögen stammten von 74 Personen aus der Allgemeinbevölkerung und 94 wohnungslosen Menschen. Hinzu kamen 33 separate Fragebögen von umliegenden Geschäften. Von den 70 Befragten, die im Park übernachteten, wollten 60 % nicht in einer Unterkunft wohnen, unter anderem wegen Ausgangssperren, der Entfernung zum Arbeitsplatz und der getrennten Unterbringung von Paaren. 58 % der befragten Geschäfte befürworteten die Einrichtung eines betreuten Ortes für wohnungslose Menschen im Viertel[^34]. Die Abgeordnete des Parlaments für den Bezirk Wanhua, Wu Pei-yi, sagte in einem Interview im Jahr 2024, dass sie mit zentralen Behörden koordiniert, um dem Sozialhilfegesetz ein spezielles Kapitel über Obdachlose hinzuzufügen[^32].
+Vom 13. bis 21. Juni 2024 befragte das Bündnis für wohnungslose Menschen Parknutzerinnen und Parknutzer. Die 168 ausgefüllten Fragebögen stammten von 74 Personen aus der Allgemeinbevölkerung und 94 wohnungslosen Menschen. Hinzu kamen 33 separate Fragebögen von umliegenden Geschäften. Von den 70 Befragten, die im Park übernachteten, wollten 60 % nicht in einer Unterkunft wohnen, unter anderem wegen Ausgangssperren, der Entfernung zum Arbeitsplatz und der getrennten Unterbringung von Paaren. 58 % der befragten Geschäfte befürworteten die Einrichtung eines betreuten Ortes für wohnungslose Menschen im Viertel[^34]. In einem Bericht von CTWANT aus dem November 2024 sagte Wu Pei-yi, die Abgeordnete für Wanhua, sie stimme sich mit den Zentralbehörden ab, um das _Sozialhilfegesetz_ um ein Kapitel über wohnungslose Menschen zu ergänzen[^35].
 
-Ein weiteres Ergebnis der Studie lautet: **„Die Vertreibung hat sich als ineffektiv erwiesen“**[^32].
+Die Befragung kam außerdem zu dem Schluss, dass es unrealistisch sei, wohnungslose Menschen einfach zu vertreiben. Die meisten Ladeninhaber wussten, dass die Menschen nach dem Verlassen des Parks zuerst zu den überdachten Gehwegen vor ihren eigenen Geschäften gehen würden[^34].
 
 Obdachlose, Tempelgläubige und die älteren Menschen, die auf dem Platz Schach spielen, teilen sich den gleichen viereckigen Raum seit mindestens 20 Jahren. Die Touristen kommen und gehen, doch sie bleiben weiterhin dort.
 
@@ -332,8 +332,10 @@ Dieser Artikel verwendet 5 lizenzfreie Bilder von Wikimedia Commons unter der CC
 
 [^31]: [Snake Alley (Taipei) — Wikipedia](<https://en.wikipedia.org/wiki/Snake_Alley_(Taipei)>) — Eintrag der deutschen Wikipedia zu Huaxi Street (Snake Alley), der den vollständigen Transformationsprozess des Huaxi Street Touristen-Nachtmarkts von der Blütezeit der Schlangengeschäfte in den 1990er Jahren über den Aufstieg der Tierschutzbewegung in den 2000er Jahren, den Wandel der Kundschaft nach der Schließung der Bordellen bis hin zur Neuausrichtung des gesamten Nachtmarkts auf Straßenessen dokumentiert.
 
-[^32]: [【Stadtleben im Wandel 1-3】Umgestaltung des Parks in Manka: Stufenweise Bauarbeiten, Laubengänge reduzieren Auswirkungen auf obdachlose Menschen, mehr als die Hälfte der Nutzer hatte zuvor ein Zuhause — Right Plus, 4. September 2024](https://rightplus.org/2024/09/04/mongapark1/) — Right Plus berichtete im September 2024 über die Umbaupläne und die Nutzung des Parks und führte ein Gespräch mit der Abgeordneten.
+[^32]: [„Stadtleben im Wandel 1“: schrittweiser Umbau des Manka-Parks, verkürzte Laubengänge mit Folgen für wohnungslose Menschen und mehr als die Hälfte der Parkbesucher mit eigener Unterkunft — Right Plus, 4. September 2024](https://rightplus.org/2024/09/04/mongapark1/) — Bericht über die Umbaupläne und die Nutzung des Parks bei Tag und Nacht.
 
 [^33]: [Stadtverwaltung Taipeh: Der Manka-Park in neuem Gewand](https://www.gov.taipei/News_Content.aspx?n=F0DDAF49B89E9413&s=A6DCB6E31067539F&sms=72544237BBE4C5F6) — Die Mitteilung vom 31. Oktober 2026 bestätigt den Abschluss der Umgestaltung und die Wiedereröffnung am 17. Oktober.
 
 [^34]: [Erhebung zum Bedarf der Nutzerinnen und Nutzer des Manka-Parks](https://docs.google.com/document/d/1NrvcYmavqxF2PAwY6wFWfXgfOrNKMCnP2jO6EFpwQLc/edit?usp=drive_link) — Originalbericht des Bündnisses, insbesondere zur Methodik, zu Wohnalternativen und zu Tabelle 9.
+
+[^35]: [Der Umbau des Manka-Parks eröffnet neue Möglichkeiten, doch Anwohner sind besorgt — CTWANT, 24. November 2024](https://www.ctwant.com/article/378238/) — Die Abgeordnete Wu Pei-yi berichtet über ihre Abstimmung mit den Zentralbehörden zu einem Kapitel über wohnungslose Menschen im Sozialhilfegesetz.

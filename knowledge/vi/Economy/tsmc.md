@@ -46,10 +46,10 @@ sporeLinks:
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Economy/台灣企業：台積電.md'
-sourceCommitSha: 'fea644822'
-sourceContentHash: 'sha256:f77c4bf0f577f487'
-sourceBodyHash: 'sha256:f2b23ad29667c42e'
-translatedAt: '2026-12-29T18:17:53+08:00'
+sourceCommitSha: 'db1c512e6'
+sourceContentHash: 'sha256:ea4f51e59288c51a'
+sourceBodyHash: 'sha256:e716691d15fd1868'
+translatedAt: '2026-12-30T08:02:14+00:00'
 ---
 
 # Doanh nghiệp Đài Loan: TSMC
@@ -180,7 +180,7 @@ Cường Ngụy lên sân khấu để thuyết minh về kế hoạch, và câu
 
 Điều này đã trói chặt tất cả các quy trình sản xuất tiên tiến nhất vào đất Mỹ.
 
-Tiến độ tại Arizona đang nhanh hơn dự kiến. Nhà máy 3nm giai đoạn hai vốn được lên kế hoạch sản xuất hàng loạt vào năm 2028, nhưng hiện tại sẽ bắt đầu lắp đặt thiết bị vào quý 3 năm 2026 và dự kiến sản xuất hàng loạt vào năm 2027, sớm hơn một năm so với kế hoạch[^8]. Giai đoạn ba với quy trình N2/A16 cũng đã khởi công vào tháng 4 năm 2025. Vào tháng 2 năm 2025, Apple thông báo sẽ mua "hơn 100 triệu" con chip được sản xuất tại Phoenix vào năm 2026[^10].
+Năm 2024, TSMC công bố kế hoạch đưa nhà máy thứ hai tại Arizona vào sản xuất năm 2028. Sau đó, hãng đẩy mục tiêu sản xuất hàng loạt bằng quy trình N3 lên nửa cuối năm 2027. Nhà máy thứ ba, dự kiến sử dụng các quy trình N2 và A16, khởi công vào tháng 4 năm 2025[^8]. Ngày 24 tháng 2 năm 2026, Apple cho biết dự kiến trong năm đó sẽ mua hơn 100 triệu chip tiên tiến do TSMC sản xuất tại Arizona[^10].
 
 Đây chính là mặt trái của lý thuyết "Lá chắn Silicon". Lập pháp viên Quốc dân đảng Kha Chí Ân (Ko Chih-en) đã nói với tờ _Taipei Times_ một câu bằng tiếng Anh nguyên văn vào tháng 3 năm 2025[^29]:
 
@@ -280,11 +280,11 @@ Bài viết này sử dụng 2 hình ảnh, tất cả đã được lưu cache 
 
 [^7]: [Dự án Lịch sử Tổng thống Hoa Kỳ: Bản ghi chép cuộc gặp Trump-Ngụy ngày 03-03-2025 tại Nhà Trắng](https://www.presidency.ucsb.edu/documents/remarks-semiconductor-manufacturing-investment-and-exchange-with-reporters) — Bản ghi chép nguyên văn từ trang web dự án lịch sử chế độ tổng thống Hoa Kỳ, ghi lại việc ông Trump tuyên bố tại Nhà Trắng vào ngày 03-03-2025 về việc TSMC tăng vốn đầu tư thêm 100 tỷ USD, nâng tổng mức đầu tư lên hơn 165 tỷ USD; bao gồm nguyên văn phát biểu tiếng Anh: "Right now, he's the most important man in the room" và lời của Ngụy Triết Gia: "In Phoenix, Arizona, with 3,000 employees".
 
-[^8]: [TrendForce: TSMC đẩy nhanh tiến độ nhà máy thứ hai tại Arizona](https://www.trendforce.com/news/2025/12/18/news-tsmc-reportedly-accelerates-arizona-2nd-fab-eyes-3q26-tool-install-2027-3nm-production/) — Ghi nhận Giai đoạn 2 (3nm) tại Arizona sẽ bắt đầu lắp đặt thiết bị vào quý 3 năm 2026 và sản xuất hàng loạt vào năm 2027 (sớm hơn 1 năm); Giai đoạn 3 cho các quy trình cấp độ N2/A16 sẽ khởi công vào tháng 04-2025.
+[^8]: [TSMC, 2024-04-08](https://pr.tsmc.com/english/news/3122) · [TSMC Arizona: Key Milestones](https://www.tsmc.com/static/abouttsmcaz/index.htm) — Thông cáo năm 2024 nêu kế hoạch đưa nhà máy thứ hai vào sản xuất năm 2028. Trang các mốc ở Arizona ghi mục tiêu sản xuất hàng loạt N3 vào nửa cuối năm 2027 và thời điểm khởi công nhà máy thứ ba vào tháng 4 năm 2025.
 
 [^9]: [Bản tóm tắt của Nhà Trắng: Thuế quan bán dẫn theo Mục 232, tháng 01-2026](https://www.whitehouse.gov/fact-sheets/2026/01/fact-sheet-president-donald-j-trump-takes-action-on-certain-advanced-computing-chips-to-protect-americas-economic-and-national-security/) — Bản tóm tắt chính thức từ Nhà Trắng ngày 14-01-2026, ghi nhận việc ông Trump ký sắc lệnh thuế quan 25% đối với bán dẫn theo Mục 232; TSMC được hưởng điều khoản miễn trừ "quy mô công suất quy hoạch gấp 2,5 lần" khi đầu tư vào Hoa Kỳ.
 
-[^10]: [Wikipedia: TSMC Arizona](https://en.wikipedia.org/wiki/TSMC_Arizona) — Mục từ Wikipedia về TSMC tại Arizona, ghi nhận việc Apple tuyên bố vào tháng 02-2025 rằng sẽ mua hơn 100 triệu chip được sản xuất tại Arizona vào năm 2026; tiến độ các Giai đoạn 1-3 và cơ cấu nhân viên.
+[^10]: [Apple Newsroom, 2026-02-24](https://www.apple.com/newsroom/2026/02/apple-accelerates-us-manufacturing-with-mac-mini-production/) — Ngày 24 tháng 2 năm 2026, Apple cho biết dự kiến trong năm đó mua hơn 100 triệu chip tiên tiến do TSMC sản xuất tại Arizona.
 
 [^11]: [DigiTimes: Số lượng nhân viên TSMC đạt 84.512 người vào tháng 12-2024](https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000690785_T8Z6HY3S99B4JU4FMVK8H) — Thống kê từ truyền thông ngành bán dẫn tiếng Hoa đầu năm 2025, ghi nhận số lượng nhân viên của TSMC đạt 84.512 người (tính đến tháng 12-2024) và ước tính sẽ vượt quá 90.000 người vào năm 2025.
 

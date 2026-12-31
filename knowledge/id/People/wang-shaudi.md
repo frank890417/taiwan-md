@@ -22,7 +22,7 @@ translatedFrom: 'People/王小棣.md'
 sourceCommitSha: '6ca1aeab3c'
 sourceContentHash: 'sha256:9dd0b55a3eae60c9'
 sourceBodyHash: 'sha256:79233fa4170ce479'
-translatedAt: '2026-12-30T09:32:14+08:00'
+translatedAt: '2026-12-30T15:43:44+00:00'
 translatedBy: 'ollama:gemma4:26b'
 ---
 
@@ -84,7 +84,7 @@ Selama lima belas tahun berikutnya, nama "Wang Shaudi" berulang kali muncul dala
 Pada tahun 2014, Wang Shaudi dianugerahi **Penghargaan Seni Nasional ke-18**, sebagai penghargaan atas kontribusi seumur hidupnya terhadap industri film dan televisi Taiwan.
 
 > **💡 Tahukah Anda?**
-> Pada tahun 1998, film animasi panjang karya sutradara Wang Shaudi, [_Magic Grandma_](/art/魔法阿媽), dirilis dengan skenario oleh Huang Li-ming, mitra pendiri Studio Film Daotian; film ini mengisahkan petualangan fantasi antara seorang nenek dan cucunya. Film ini masuk nominasi Animasi Terbaik Golden Horse (tahun itu kategori tersebut tidak ada pemenang), memenangkan Film Terbaik Tahunan di Taipei Film Festival serta penghargaan animasi terbaik di Chicago International Children's Film Festival 1999, dan ditayangkan di berbagai festival film seperti Hong Kong dan Vancouver ([Catatan resmi penghargaan dan partisipasi](https://mofaama.com/record)). Sekuelnya, _Magic Grandma 2: Finding You in a Faraway Place_, disutradarai dan ditulis oleh Wang Shaudi, terpilih dalam Rotterdam International Film Festival 2027, dan dijadwalkan tayang di Taiwan pada paruh pertama tahun 2027 ([Sinyet News 2026-12-22](https://www.setn.com/news/1959922)).
+> Film animasi panjang yang digambar dengan tangan [Magic Grandma](/id/art/grandma-and-her-ghosts/) dirilis pada 1998. Wang Shaudi menyutradarai film tersebut, sementara Huang Li-ming, yang bersama Wang mendirikan Studio Film Daotian, menulis skenarionya. Film ini berkisah tentang petualangan fantastis seorang nenek dan cucunya. Film ini masuk nominasi Film Animasi Terbaik di Golden Horse Awards, yang tahun itu tidak memiliki pemenang. Film ini meraih penghargaan Film Terbaik Tahun Ini di Festival Film Taipei serta sertifikat penghargaan untuk animasi di Festival Film Anak Internasional Chicago pada 1999. Film ini juga diputar di festival film Hong Kong dan Vancouver ([catatan resmi penghargaan dan pemutaran](https://mofaama.com/record)). Sekuelnya, «魔法阿媽2：在很遠的地方找到你», ditulis dan disutradarai oleh Wang dan terpilih untuk Festival Film Internasional Rotterdam 2027. Penayangannya di Taiwan direncanakan pada paruh pertama 2027 ([SET News, 22 Desember 2026](https://www.setn.com/news/1959922)).
 
 ## Z-Series: Revolusi Lembut "Mother Hen and Her Chicks"
 
