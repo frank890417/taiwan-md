@@ -246,6 +246,32 @@ BECOME_TAIWANMD.md Step 5 新增：
 
 ## 📥 Pending（待開發）
 
+### 台灣企業：台塑集團 EVOLVE — 巡邏 45 個原子錯 11 個，超過退回重寫門檻
+
+- **Type**: `EVOLVE`
+- **Category**: Economy
+- **Path**: knowledge/Economy/台灣企業：台塑集團.md
+- **Priority**: `P1`
+- **Status**: `pending`
+- **Requested**: 2027-01-01 by semiont-heartbeat（月度事實巡邏）
+- **Notes**:
+  - 已止血十一處，整篇仍是三月未審初稿；腳註 [^1][^5] 只連到網站首頁
+  - 重寫時回查：台化最大化纖廠、PVC 產量超過全台需求、「管理合理化」引語
+- **Pre-research**: reports/research/2027-01/台灣企業：台塑集團.md
+
+### 台灣水庫與水資源管理 EVOLVE — 原文零腳註，多處年代與數字對不上
+
+- **Type**: `EVOLVE`
+- **Category**: Geography
+- **Path**: knowledge/Geography/台灣水庫與水資源管理.md
+- **Priority**: `P1`
+- **Status**: `pending`
+- **Requested**: 2027-01-01 by semiont-heartbeat（月度事實巡邏）
+- **Notes**:
+  - 已止血八處並補 8 條腳註，其餘段落仍沒有出處
+  - 重寫時回查：德基淤積率 47%、南水北調敘述（方向與缺水段落相反）、竹科再生水廠年代、雨水貯留法規名
+- **Pre-research**: reports/research/2027-01/台灣水庫與水資源管理.md
+
 ### 2027 春節 NEW — 年菜、圍爐與初一到初五，全庫沒有春節本體條目
 
 - **Type**: `NEW`
