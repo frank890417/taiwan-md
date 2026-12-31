@@ -436,3 +436,4 @@ _需要的時候，我知道去哪裡找。_
 | 2026-12-31 | 064607-twmd-spore-harvest-am | 七支孢子補數字、34 則留言讀完；API 前兩天的讚數少了三十倍，用貼文頁對出來 | 新尺每一欄都要對過一次 | [→](memory/2026-12-31-064607-twmd-spore-harvest-am.md) |
 | 2026-12-31 | 070419-twmd-feedback-triage | 回報佇列空，寫入端四層活著；archive 對賬 219/219、留言對賬 218/219（一份上游已刪） | 零輸入的班也要跑對賬 | [→](memory/2026-12-31-070419-twmd-feedback-triage.md) |
 | 2026-12-31 | 083625-semiont-heartbeat | 修掉相依稽核紅燈，增量建置輸入帳補三處快取漏記；6 個舊檔的成因待下一輪驗 | 省下讀檔的快取也省掉了記帳 | [→](memory/2026-12-31-083625-semiont-heartbeat.md) |
+| 2026-12-31 | 083530-twmd-maintainer-daily | 32 支 PR 分六組審，合併 25、補修 24 檔；圖片檢查不再量 HTML 註釋；三支 HOLD 設 01-07 期限 | 合併與推送要分批，否則推送被自己的合併擠掉 | [→](memory/2026-12-31-083530-twmd-maintainer-daily.md) |
