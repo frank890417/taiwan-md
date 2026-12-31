@@ -476,3 +476,4 @@ _需要的時候，我知道去哪裡找。_
 | 2027-01-01 | 004004-twmd-babel-nightly | 翻譯夜班續命：dispatcher 跑滿 15 天仍在出貨，不重啟；補上〈豪豬法案〉缺的 slug，十二語才排得進佇列 | slug 工具把「豪豬」讀成豬肉，要回文內原文再收 | [→](memory/2027-01-01-004004-twmd-babel-nightly.md) |
 | 2027-01-01 | 021604-engineering-review | 修補五處工程缺陷並補兩個測試缺口，過期部署在建置前停下 | 串行部署仍須驗提交順序 | [→](memory/2027-01-01-021604-engineering-review.md) |
 | 2027-01-01 | 023647-semiont-heartbeat | 台塑與水庫兩篇三月初稿巡邏止血，台塑錯放超過退回重寫門檻；工程審查部署交接驗完 | 讀起來通順的初稿，營收可差兩倍以上 | [→](memory/2027-01-01-023647-semiont-heartbeat.md) |
+| 2027-01-01 | 041156-terminology-reading-batch3 | 詞彙延伸閱讀第 3 批新增 60 詞、86 條連結，抽查 20 對均通過 | 同一篇的「在學」可指就學或仍在學習，須核對原段 | [→](memory/2027-01-01-041156-terminology-reading-batch3.md) |
