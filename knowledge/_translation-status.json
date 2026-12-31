@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-31T16:27:47+08:00",
-    "zhCommitHead": "5afa83d154",
+    "lastUpdated": "2026-12-31T17:09:32+08:00",
+    "zhCommitHead": "cb2789a551",
     "totalZh": 1564,
     "activeLanguages": [
       "en",
@@ -21,8 +21,8 @@
     "summary": {
       "en": {
         "total_zh": 1564,
-        "fresh": 1072,
-        "stale": 256,
+        "fresh": 1073,
+        "stale": 255,
         "metadata_stale": 30,
         "missing": 206,
         "orphan": 0
@@ -77,42 +77,42 @@
       },
       "pt": {
         "total_zh": 1564,
-        "fresh": 1063,
+        "fresh": 1064,
         "stale": 264,
         "metadata_stale": 29,
-        "missing": 208,
+        "missing": 207,
         "orphan": 0
       },
       "hi": {
         "total_zh": 1564,
-        "fresh": 1019,
+        "fresh": 1020,
         "stale": 294,
         "metadata_stale": 35,
-        "missing": 216,
+        "missing": 215,
         "orphan": 0
       },
       "ar": {
         "total_zh": 1564,
-        "fresh": 1018,
+        "fresh": 1019,
         "stale": 305,
         "metadata_stale": 28,
-        "missing": 213,
+        "missing": 212,
         "orphan": 0
       },
       "ru": {
         "total_zh": 1564,
-        "fresh": 1041,
+        "fresh": 1042,
         "stale": 286,
         "metadata_stale": 28,
-        "missing": 209,
+        "missing": 208,
         "orphan": 0
       },
       "de": {
         "total_zh": 1564,
-        "fresh": 1004,
+        "fresh": 1005,
         "stale": 289,
         "metadata_stale": 60,
-        "missing": 211,
+        "missing": 210,
         "orphan": 0
       },
       "th": {
@@ -36069,8 +36069,8 @@
           "sourceContentHash": "sha256:7205134c9995ec0a",
           "sourceBodyHash": "sha256:f7b5f4393c21183a",
           "translatedAt": "2026-12-31T06:47:04.620957+00:00",
-          "translationLastCommit": "a68e18e1",
-          "translationLastModified": "2026-12-16T15:59:48+08:00",
+          "translationLastCommit": "cb2789a5",
+          "translationLastModified": "2026-12-31T16:27:47+08:00",
           "inferred": false,
           "footnoteDefs": 69,
           "bytes": 94631,
@@ -48369,19 +48369,19 @@
         "en": {
           "path": "en/Technology/submarine-cables-taiwan-lifeline.md",
           "translatedFrom": "Technology/海底電纜.md",
-          "sourceCommitSha": "d37ecb07e6",
-          "sourceContentHash": "sha256:121953198bcb8a9e",
-          "sourceBodyHash": "sha256:3d42c74e703bf4e0",
-          "translatedAt": "2026-12-24T12:17:43.735248+00:00",
+          "sourceCommitSha": "f8531d6419",
+          "sourceContentHash": "sha256:cbe42b0da4290113",
+          "sourceBodyHash": "sha256:16ec0020047f62de",
+          "translatedAt": "2026-12-31T09:01:39.648594+00:00",
           "translationLastCommit": "17125dc6",
           "translationLastModified": "2026-12-24T21:55:51+08:00",
           "inferred": false,
-          "footnoteDefs": 51,
-          "bytes": 44318,
+          "footnoteDefs": 52,
+          "bytes": 45272,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "footnote-loss (52→51)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ja": {
           "path": "ja/Technology/submarine-cables-taiwan-lifeline.md",
@@ -86830,19 +86830,75 @@
           "reason": "same-commit"
         },
         "pt": {
-          "status": "missing"
+          "path": "pt/Society/taiwan-electricity-and-imported-energy.md",
+          "translatedFrom": "Society/台灣的電與進口能源.md",
+          "sourceCommitSha": "40e03a3063",
+          "sourceContentHash": "sha256:0b5a72cb1492532b",
+          "sourceBodyHash": "sha256:c4fc05f5337f2de7",
+          "translatedAt": "2026-12-31T13:41:55+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 28,
+          "bytes": 41549,
+          "armorResidue": 0,
+          "hexEscape": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "hi": {
-          "status": "missing"
+          "path": "hi/Society/taiwan-electricity-and-imported-energy.md",
+          "translatedFrom": "Society/台灣的電與進口能源.md",
+          "sourceCommitSha": "40e03a3063",
+          "sourceContentHash": "sha256:0b5a72cb1492532b",
+          "sourceBodyHash": "sha256:c4fc05f5337f2de7",
+          "translatedAt": "2026-12-31T13:41:59+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 28,
+          "bytes": 88905,
+          "armorResidue": 0,
+          "hexEscape": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ar": {
           "status": "missing"
         },
         "ru": {
-          "status": "missing"
+          "path": "ru/Society/taiwan-electricity-and-imported-energy.md",
+          "translatedFrom": "Society/台灣的電與進口能源.md",
+          "sourceCommitSha": "40e03a3063",
+          "sourceContentHash": "sha256:0b5a72cb1492532b",
+          "sourceBodyHash": "sha256:c4fc05f5337f2de7",
+          "translatedAt": "2026-12-31T13:42:06+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 28,
+          "bytes": 63708,
+          "armorResidue": 0,
+          "hexEscape": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "de": {
-          "status": "missing"
+          "path": "de/Society/taiwan-electricity-and-imported-energy.md",
+          "translatedFrom": "Society/台灣的電與進口能源.md",
+          "sourceCommitSha": "40e03a3063",
+          "sourceContentHash": "sha256:0b5a72cb1492532b",
+          "sourceBodyHash": "sha256:c4fc05f5337f2de7",
+          "translatedAt": "2026-12-31T13:42:09+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 28,
+          "bytes": 48225,
+          "armorResidue": 0,
+          "hexEscape": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "th": {
           "status": "missing"
@@ -106894,7 +106950,21 @@
           "status": "missing"
         },
         "ar": {
-          "status": "missing"
+          "path": "ar/Society/taiwan-economic-resilience.md",
+          "translatedFrom": "Society/台灣經濟韌性.md",
+          "sourceCommitSha": "37c88cf74f",
+          "sourceContentHash": "sha256:baecdce072b89821",
+          "sourceBodyHash": "sha256:1f22cee4b1d6950c",
+          "translatedAt": "2026-12-31T13:42:02+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 28,
+          "bytes": 66497,
+          "armorResidue": 0,
+          "hexEscape": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ru": {
           "status": "missing"
