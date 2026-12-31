@@ -373,6 +373,21 @@
   text-decoration: underline;
   text-underline-offset: 0.25em;
 }
+/* 延伸閱讀整行都是站內連結；不像來源有網域粗體可認，手機又沒有 hover，
+   所以平時就要看得出能點：品牌色、細底線。顏色放在內層 span，跟 .td-host
+   同法，因為全站 main a:not(…) 的顏色規則權重高過這裡的 a 選擇器。 */
+.term-detail-page .td-reading-list a {
+  text-decoration: underline;
+  text-decoration-color: var(--id-line);
+  text-underline-offset: 0.25em;
+}
+.term-detail-page .td-reading-title {
+  font-weight: 600;
+  color: var(--id-brand-strong);
+}
+.term-detail-page .td-reading-list a:hover {
+  text-decoration-color: var(--id-brand-strong);
+}
 .term-detail-page .td-host {
   font-weight: 700;
   color: var(--id-brand);
