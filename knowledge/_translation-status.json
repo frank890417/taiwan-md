@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-31T19:05:08+08:00",
-    "zhCommitHead": "68acd59381",
+    "lastUpdated": "2026-12-31T20:48:39+08:00",
+    "zhCommitHead": "11c9cf2527",
     "totalZh": 1565,
     "activeLanguages": [
       "en",
@@ -53,42 +53,42 @@
       },
       "fr": {
         "total_zh": 1565,
-        "fresh": 1022,
+        "fresh": 1024,
         "stale": 295,
         "metadata_stale": 33,
-        "missing": 215,
+        "missing": 213,
         "orphan": 0
       },
       "vi": {
         "total_zh": 1565,
-        "fresh": 1043,
+        "fresh": 1044,
         "stale": 284,
         "metadata_stale": 28,
-        "missing": 210,
+        "missing": 209,
         "orphan": 0
       },
       "id": {
         "total_zh": 1565,
-        "fresh": 1033,
+        "fresh": 1034,
         "stale": 287,
         "metadata_stale": 39,
-        "missing": 206,
+        "missing": 205,
         "orphan": 0
       },
       "pt": {
         "total_zh": 1565,
-        "fresh": 1054,
+        "fresh": 1055,
         "stale": 274,
         "metadata_stale": 30,
-        "missing": 207,
+        "missing": 206,
         "orphan": 0
       },
       "hi": {
         "total_zh": 1565,
-        "fresh": 1010,
+        "fresh": 1011,
         "stale": 304,
         "metadata_stale": 36,
-        "missing": 215,
+        "missing": 214,
         "orphan": 0
       },
       "ar": {
@@ -101,18 +101,18 @@
       },
       "ru": {
         "total_zh": 1565,
-        "fresh": 1031,
+        "fresh": 1032,
         "stale": 297,
         "metadata_stale": 29,
-        "missing": 208,
+        "missing": 207,
         "orphan": 0
       },
       "de": {
         "total_zh": 1565,
-        "fresh": 996,
+        "fresh": 997,
         "stale": 300,
         "metadata_stale": 59,
-        "missing": 210,
+        "missing": 209,
         "orphan": 0
       },
       "th": {
@@ -81971,36 +81971,40 @@
         "ko": {
           "path": "ko/Society/whole-of-society-defense-resilience.md",
           "translatedFrom": "Society/全社會防衛韌性.md",
-          "sourceCommitSha": "3cde84550",
-          "sourceContentHash": "sha256:e3c3e7869d3e91e4",
-          "sourceBodyHash": "sha256:71d5e3eb23a0c63b",
-          "translatedAt": "2026-10-21T00:46:47+08:00",
+          "sourceCommitSha": "9d03733423",
+          "sourceContentHash": "sha256:a87d5f3993d24cb1",
+          "sourceBodyHash": "sha256:33fdebb85347a3a8",
+          "translatedAt": "2026-12-31T13:41:38+08:00",
           "translationLastCommit": "a5f71a3d",
           "translationLastModified": "2026-10-21T01:11:14+08:00",
           "inferred": false,
-          "footnoteDefs": 2,
-          "bytes": 10318,
+          "footnoteDefs": 25,
+          "bytes": 44354,
           "armorResidue": 0,
           "hexEscape": 0,
           "status": "stale",
-          "reason": "footnote-loss (25→2)"
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -0"
         },
         "es": {
           "path": "es/Society/whole-of-society-defense-resilience.md",
           "translatedFrom": "Society/全社會防衛韌性.md",
-          "sourceCommitSha": "3cde84550",
-          "sourceContentHash": "sha256:e3c3e7869d3e91e4",
-          "sourceBodyHash": "sha256:71d5e3eb23a0c63b",
-          "translatedAt": "2026-10-21T00:46:48+08:00",
+          "sourceCommitSha": "9d03733423",
+          "sourceContentHash": "sha256:a87d5f3993d24cb1",
+          "sourceBodyHash": "sha256:33fdebb85347a3a8",
+          "translatedAt": "2026-12-31T13:41:41+08:00",
           "translationLastCommit": "f810c9a1",
           "translationLastModified": "2026-10-21T01:11:03+08:00",
           "inferred": false,
-          "footnoteDefs": 2,
-          "bytes": 12772,
+          "footnoteDefs": 25,
+          "bytes": 44739,
           "armorResidue": 0,
           "hexEscape": 0,
           "status": "stale",
-          "reason": "footnote-loss (25→2)"
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -0"
         },
         "fr": {
           "path": "fr/Society/whole-of-society-defense-resilience.md",
@@ -82022,19 +82026,21 @@
         "vi": {
           "path": "vi/Society/whole-of-society-defense-resilience.md",
           "translatedFrom": "Society/全社會防衛韌性.md",
-          "sourceCommitSha": "3cde84550",
-          "sourceContentHash": "sha256:e3c3e7869d3e91e4",
-          "sourceBodyHash": "sha256:71d5e3eb23a0c63b",
-          "translatedAt": "2026-10-21T00:46:50+08:00",
+          "sourceCommitSha": "9d03733423",
+          "sourceContentHash": "sha256:a87d5f3993d24cb1",
+          "sourceBodyHash": "sha256:33fdebb85347a3a8",
+          "translatedAt": "2026-12-31T13:41:48+08:00",
           "translationLastCommit": "22e7f0a6",
           "translationLastModified": "2026-10-21T01:12:56+08:00",
           "inferred": false,
-          "footnoteDefs": 2,
-          "bytes": 13860,
+          "footnoteDefs": 25,
+          "bytes": 57768,
           "armorResidue": 0,
           "hexEscape": 0,
           "status": "stale",
-          "reason": "footnote-loss (25→2)"
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -0"
         },
         "id": {
           "path": "id/Society/whole-of-society-defense-resilience.md",
@@ -82092,19 +82098,21 @@
         "ar": {
           "path": "ar/Society/whole-of-society-defense-resilience.md",
           "translatedFrom": "Society/全社會防衛韌性.md",
-          "sourceCommitSha": "3cde84550",
-          "sourceContentHash": "sha256:e3c3e7869d3e91e4",
-          "sourceBodyHash": "sha256:71d5e3eb23a0c63b",
-          "translatedAt": "2026-10-21T00:46:54+08:00",
+          "sourceCommitSha": "9d03733423",
+          "sourceContentHash": "sha256:a87d5f3993d24cb1",
+          "sourceBodyHash": "sha256:33fdebb85347a3a8",
+          "translatedAt": "2026-12-31T13:42:02+08:00",
           "translationLastCommit": "1125f178",
           "translationLastModified": "2026-10-21T01:13:08+08:00",
           "inferred": false,
-          "footnoteDefs": 2,
-          "bytes": 15244,
+          "footnoteDefs": 25,
+          "bytes": 61399,
           "armorResidue": 0,
           "hexEscape": 0,
           "status": "stale",
-          "reason": "footnote-loss (25→2)"
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -0"
         },
         "ru": {
           "path": "ru/Society/whole-of-society-defense-resilience.md",
@@ -105244,8 +105252,8 @@
           "sourceContentHash": "sha256:20255db65b811d98",
           "sourceBodyHash": "sha256:37f6779bb11d324f",
           "translatedAt": "2026-12-31T13:41:41+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "11c9cf25",
+          "translationLastModified": "2026-12-31T19:05:09+08:00",
           "inferred": false,
           "footnoteDefs": 23,
           "bytes": 43408,
@@ -105255,19 +105263,89 @@
           "reason": "same-commit"
         },
         "fr": {
-          "status": "missing"
+          "path": "fr/Society/how-to-fact-check-a-message.md",
+          "translatedFrom": "Society/一則訊息怎麼查.md",
+          "sourceCommitSha": "da4410bb16",
+          "sourceContentHash": "sha256:20255db65b811d98",
+          "sourceBodyHash": "sha256:37f6779bb11d324f",
+          "translatedAt": "2026-12-31T13:41:45+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 23,
+          "bytes": 44618,
+          "armorResidue": 0,
+          "hexEscape": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "vi": {
-          "status": "missing"
+          "path": "vi/Society/how-to-fact-check-a-message.md",
+          "translatedFrom": "Society/一則訊息怎麼查.md",
+          "sourceCommitSha": "da4410bb16",
+          "sourceContentHash": "sha256:20255db65b811d98",
+          "sourceBodyHash": "sha256:37f6779bb11d324f",
+          "translatedAt": "2026-12-31T13:41:48+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 23,
+          "bytes": 57820,
+          "armorResidue": 0,
+          "hexEscape": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "id": {
-          "status": "missing"
+          "path": "id/Society/how-to-fact-check-a-message.md",
+          "translatedFrom": "Society/一則訊息怎麼查.md",
+          "sourceCommitSha": "da4410bb16",
+          "sourceContentHash": "sha256:20255db65b811d98",
+          "sourceBodyHash": "sha256:37f6779bb11d324f",
+          "translatedAt": "2026-12-31T13:41:52+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 23,
+          "bytes": 45654,
+          "armorResidue": 0,
+          "hexEscape": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "pt": {
-          "status": "missing"
+          "path": "pt/Society/how-to-fact-check-a-message.md",
+          "translatedFrom": "Society/一則訊息怎麼查.md",
+          "sourceCommitSha": "da4410bb16",
+          "sourceContentHash": "sha256:20255db65b811d98",
+          "sourceBodyHash": "sha256:37f6779bb11d324f",
+          "translatedAt": "2026-12-31T13:41:55+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 23,
+          "bytes": 40926,
+          "armorResidue": 0,
+          "hexEscape": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "hi": {
-          "status": "missing"
+          "path": "hi/Society/how-to-fact-check-a-message.md",
+          "translatedFrom": "Society/一則訊息怎麼查.md",
+          "sourceCommitSha": "da4410bb16",
+          "sourceContentHash": "sha256:20255db65b811d98",
+          "sourceBodyHash": "sha256:37f6779bb11d324f",
+          "translatedAt": "2026-12-31T13:41:59+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 23,
+          "bytes": 88571,
+          "armorResidue": 0,
+          "hexEscape": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ar": {
           "path": "ar/Society/how-to-fact-check-a-message.md",
@@ -105287,10 +105365,38 @@
           "reason": "same-commit"
         },
         "ru": {
-          "status": "missing"
+          "path": "ru/Society/how-to-fact-check-a-message.md",
+          "translatedFrom": "Society/一則訊息怎麼查.md",
+          "sourceCommitSha": "da4410bb16",
+          "sourceContentHash": "sha256:20255db65b811d98",
+          "sourceBodyHash": "sha256:37f6779bb11d324f",
+          "translatedAt": "2026-12-31T13:42:06+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 23,
+          "bytes": 65279,
+          "armorResidue": 0,
+          "hexEscape": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "de": {
-          "status": "missing"
+          "path": "de/Society/how-to-fact-check-a-message.md",
+          "translatedFrom": "Society/一則訊息怎麼查.md",
+          "sourceCommitSha": "da4410bb16",
+          "sourceContentHash": "sha256:20255db65b811d98",
+          "sourceBodyHash": "sha256:37f6779bb11d324f",
+          "translatedAt": "2026-12-31T13:42:09+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 23,
+          "bytes": 44511,
+          "armorResidue": 0,
+          "hexEscape": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "th": {
           "status": "missing"
@@ -107097,8 +107203,8 @@
           "sourceContentHash": "sha256:baecdce072b89821",
           "sourceBodyHash": "sha256:1f22cee4b1d6950c",
           "translatedAt": "2026-12-31T13:41:41+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "11c9cf25",
+          "translationLastModified": "2026-12-31T19:05:09+08:00",
           "inferred": false,
           "footnoteDefs": 28,
           "bytes": 51887,
@@ -107108,7 +107214,21 @@
           "reason": "same-commit"
         },
         "fr": {
-          "status": "missing"
+          "path": "fr/Society/taiwan-economic-resilience.md",
+          "translatedFrom": "Society/台灣經濟韌性.md",
+          "sourceCommitSha": "37c88cf74f",
+          "sourceContentHash": "sha256:baecdce072b89821",
+          "sourceBodyHash": "sha256:1f22cee4b1d6950c",
+          "translatedAt": "2026-12-31T13:41:45+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 28,
+          "bytes": 53440,
+          "armorResidue": 0,
+          "hexEscape": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "vi": {
           "path": "vi/Society/taiwan-economic-resilience.md",
