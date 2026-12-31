@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2027-01-01T06:05:47+08:00",
-    "zhCommitHead": "71ed8cba28",
+    "lastUpdated": "2027-01-01T06:20:38+08:00",
+    "zhCommitHead": "2d23ea0fb6",
     "totalZh": 1565,
     "activeLanguages": [
       "en",
@@ -22,24 +22,24 @@
       "en": {
         "total_zh": 1565,
         "fresh": 1050,
-        "stale": 279,
-        "metadata_stale": 31,
+        "stale": 278,
+        "metadata_stale": 32,
         "missing": 205,
         "orphan": 0
       },
       "ja": {
         "total_zh": 1565,
         "fresh": 1035,
-        "stale": 290,
-        "metadata_stale": 39,
+        "stale": 289,
+        "metadata_stale": 40,
         "missing": 201,
         "orphan": 0
       },
       "ko": {
         "total_zh": 1565,
-        "fresh": 1033,
+        "fresh": 1032,
         "stale": 293,
-        "metadata_stale": 35,
+        "metadata_stale": 36,
         "missing": 204,
         "orphan": 0
       },
@@ -53,65 +53,65 @@
       },
       "fr": {
         "total_zh": 1565,
-        "fresh": 1011,
+        "fresh": 1010,
         "stale": 309,
-        "metadata_stale": 33,
+        "metadata_stale": 34,
         "missing": 212,
         "orphan": 0
       },
       "vi": {
         "total_zh": 1565,
-        "fresh": 1031,
+        "fresh": 1030,
         "stale": 298,
-        "metadata_stale": 28,
+        "metadata_stale": 29,
         "missing": 208,
         "orphan": 0
       },
       "id": {
         "total_zh": 1565,
-        "fresh": 1025,
+        "fresh": 1024,
         "stale": 300,
-        "metadata_stale": 37,
+        "metadata_stale": 38,
         "missing": 203,
         "orphan": 0
       },
       "pt": {
         "total_zh": 1565,
-        "fresh": 1043,
+        "fresh": 1042,
         "stale": 287,
-        "metadata_stale": 30,
+        "metadata_stale": 31,
         "missing": 205,
         "orphan": 0
       },
       "hi": {
         "total_zh": 1565,
         "fresh": 998,
-        "stale": 320,
-        "metadata_stale": 34,
+        "stale": 319,
+        "metadata_stale": 35,
         "missing": 213,
         "orphan": 0
       },
       "ar": {
         "total_zh": 1565,
         "fresh": 994,
-        "stale": 331,
-        "metadata_stale": 29,
+        "stale": 330,
+        "metadata_stale": 30,
         "missing": 211,
         "orphan": 0
       },
       "ru": {
         "total_zh": 1565,
         "fresh": 1019,
-        "stale": 311,
-        "metadata_stale": 29,
+        "stale": 310,
+        "metadata_stale": 30,
         "missing": 206,
         "orphan": 0
       },
       "de": {
         "total_zh": 1565,
         "fresh": 986,
-        "stale": 313,
-        "metadata_stale": 58,
+        "stale": 312,
+        "metadata_stale": 59,
         "missing": 208,
         "orphan": 0
       },
@@ -25946,19 +25946,19 @@
         "de": {
           "path": "de/Economy/night-market-economics.md",
           "translatedFrom": "Economy/夜市經濟學.md",
-          "sourceCommitSha": "8eba24434a",
-          "sourceContentHash": "sha256:da244b88fbe07468",
-          "sourceBodyHash": "sha256:98c5fe7951ec5d9d",
-          "translatedAt": "2026-12-16T08:00:04.036732+00:00",
+          "sourceCommitSha": "659be399d4",
+          "sourceContentHash": "sha256:5c63f65360c84a48",
+          "sourceBodyHash": "sha256:a7a20957266f1021",
+          "translatedAt": "2027-01-01T01:56:47+08:00",
           "translationLastCommit": "2668f0dd",
           "translationLastModified": "2026-12-16T16:15:21+08:00",
           "inferred": false,
-          "footnoteDefs": 4,
-          "bytes": 17651,
+          "footnoteDefs": 13,
+          "bytes": 22587,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "footnote-loss (13→4)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "th": {
           "status": "missing"
@@ -54103,8 +54103,8 @@
     },
     "Art/魔法阿媽.md": {
       "zh": {
-        "lastCommit": "25d734f1",
-        "lastModified": "2026-12-30T09:47:59+08:00",
+        "lastCommit": "013f19ae",
+        "lastModified": "2027-01-01T06:08:16+08:00",
         "contentHash": "sha256:a80e761658c408a3",
         "bodyHash": "sha256:9cfb30cd55a9850d"
       },
@@ -54123,8 +54123,10 @@
           "bytes": 58120,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+5 -0"
         },
         "ja": {
           "path": "ja/Art/grandma-and-her-ghosts.md",
@@ -54140,8 +54142,10 @@
           "bytes": 69198,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+5 -0"
         },
         "ko": {
           "path": "ko/Art/grandma-and-her-ghosts.md",
@@ -54157,8 +54161,10 @@
           "bytes": 62841,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+5 -0"
         },
         "es": {
           "status": "missing"
@@ -54177,8 +54183,10 @@
           "bytes": 64996,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+5 -0"
         },
         "vi": {
           "path": "vi/Art/grandma-and-her-ghosts.md",
@@ -54194,8 +54202,10 @@
           "bytes": 72798,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+5 -0"
         },
         "id": {
           "path": "id/Art/grandma-and-her-ghosts.md",
@@ -54211,8 +54221,10 @@
           "bytes": 61289,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+5 -0"
         },
         "pt": {
           "path": "pt/Art/grandma-and-her-ghosts.md",
@@ -54228,8 +54240,10 @@
           "bytes": 60117,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+5 -0"
         },
         "hi": {
           "path": "hi/Art/grandma-and-her-ghosts.md",
@@ -54245,8 +54259,10 @@
           "bytes": 121188,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+5 -0"
         },
         "ar": {
           "path": "ar/Art/grandma-and-her-ghosts.md",
@@ -54262,8 +54278,10 @@
           "bytes": 84633,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+5 -0"
         },
         "ru": {
           "path": "ru/Art/grandma-and-her-ghosts.md",
@@ -54279,8 +54297,10 @@
           "bytes": 94801,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+5 -0"
         },
         "de": {
           "path": "de/Art/grandma-and-her-ghosts.md",
@@ -54296,8 +54316,10 @@
           "bytes": 63809,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+5 -0"
         },
         "th": {
           "status": "missing"
@@ -205358,36 +205380,36 @@
         "en": {
           "path": "en/Food/chiayi-turkey-rice.md",
           "translatedFrom": "Food/嘉義火雞肉飯.md",
-          "sourceCommitSha": "504ca79ad3",
-          "sourceContentHash": "sha256:b4a75ac70f58469c",
-          "sourceBodyHash": "sha256:585533d05d06c77d",
-          "translatedAt": "2026-11-29T13:35:51+08:00",
+          "sourceCommitSha": "e68fab6574",
+          "sourceContentHash": "sha256:fcb125a1f20b423d",
+          "sourceBodyHash": "sha256:fe7cd414394373d8",
+          "translatedAt": "2027-01-01T01:55:45+08:00",
           "translationLastCommit": "3bef6c4e",
           "translationLastModified": "2026-11-30T04:57:23+08:00",
           "inferred": false,
-          "footnoteDefs": 14,
-          "bytes": 15365,
+          "footnoteDefs": 17,
+          "bytes": 18024,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "footnote-loss (17→14)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ja": {
           "path": "ja/Food/chiayi-turkey-rice.md",
           "translatedFrom": "Food/嘉義火雞肉飯.md",
-          "sourceCommitSha": "504ca79ad3",
-          "sourceContentHash": "sha256:b4a75ac70f58469c",
-          "sourceBodyHash": "sha256:585533d05d06c77d",
-          "translatedAt": "2026-11-29T13:35:53+08:00",
+          "sourceCommitSha": "e68fab6574",
+          "sourceContentHash": "sha256:fcb125a1f20b423d",
+          "sourceBodyHash": "sha256:fe7cd414394373d8",
+          "translatedAt": "2027-01-01T01:55:51+08:00",
           "translationLastCommit": "f92607cd",
           "translationLastModified": "2026-11-30T03:31:47+08:00",
           "inferred": false,
-          "footnoteDefs": 14,
-          "bytes": 19209,
+          "footnoteDefs": 17,
+          "bytes": 21274,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "footnote-loss (17→14)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ko": {
           "path": "ko/Food/chiayi-turkey-rice.md",
@@ -205494,36 +205516,36 @@
         "hi": {
           "path": "hi/Food/chiayi-turkey-rice.md",
           "translatedFrom": "Food/嘉義火雞肉飯.md",
-          "sourceCommitSha": "504ca79ad3",
-          "sourceContentHash": "sha256:b4a75ac70f58469c",
-          "sourceBodyHash": "sha256:585533d05d06c77d",
-          "translatedAt": "2026-11-29T13:36:06+08:00",
+          "sourceCommitSha": "e68fab6574",
+          "sourceContentHash": "sha256:fcb125a1f20b423d",
+          "sourceBodyHash": "sha256:fe7cd414394373d8",
+          "translatedAt": "2027-01-01T01:56:30+08:00",
           "translationLastCommit": "cde682a4",
           "translationLastModified": "2026-11-30T04:57:09+08:00",
           "inferred": false,
-          "footnoteDefs": 14,
-          "bytes": 37530,
+          "footnoteDefs": 17,
+          "bytes": 40645,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "footnote-loss (17→14)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ar": {
           "path": "ar/Food/chiayi-turkey-rice.md",
           "translatedFrom": "Food/嘉義火雞肉飯.md",
-          "sourceCommitSha": "504ca79ad3",
-          "sourceContentHash": "sha256:b4a75ac70f58469c",
-          "sourceBodyHash": "sha256:585533d05d06c77d",
-          "translatedAt": "2026-11-29T13:36:08+08:00",
+          "sourceCommitSha": "e68fab6574",
+          "sourceContentHash": "sha256:fcb125a1f20b423d",
+          "sourceBodyHash": "sha256:fe7cd414394373d8",
+          "translatedAt": "2027-01-01T01:56:35+08:00",
           "translationLastCommit": "6b413694",
           "translationLastModified": "2026-11-30T05:11:53+08:00",
           "inferred": false,
-          "footnoteDefs": 14,
-          "bytes": 24598,
+          "footnoteDefs": 17,
+          "bytes": 27095,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "footnote-loss (17→14)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ru": {
           "path": "ru/Food/chiayi-turkey-rice.md",
@@ -210366,21 +210388,19 @@
         "ru": {
           "path": "ru/Food/aiyu.md",
           "translatedFrom": "Food/愛玉.md",
-          "sourceCommitSha": "9d2957096d",
-          "sourceContentHash": "sha256:5f892d97eb093a4a",
-          "sourceBodyHash": "sha256:5fee3e8672eae145",
-          "translatedAt": "2026-11-23T11:07:43+08:00",
+          "sourceCommitSha": "e68fab6574",
+          "sourceContentHash": "sha256:97d5fb2bb839886c",
+          "sourceBodyHash": "sha256:25358421d40964e6",
+          "translatedAt": "2026-12-31T22:10:15.248536+00:00",
           "translationLastCommit": "d9fc884d",
           "translationLastModified": "2026-11-23T13:45:01+08:00",
           "inferred": false,
           "footnoteDefs": 8,
-          "bytes": 32396,
+          "bytes": 33474,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+3 -3"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "de": {
           "path": "de/Food/aiyu.md",
