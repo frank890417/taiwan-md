@@ -1749,6 +1749,13 @@ import { iconSvg } from '../icons/taiwan-icons.mjs';
     color: #6b7280;
     box-shadow: inset 0 0 0 1px rgba(107, 114, 128, 0.35);
   }
+  /* 未分級（4.2 表上沒有的網域）：虛線框跟「低」區分；正式視覺規範由來源等級規範那張卡定 */
+  .prose :global(.cite-tag.cite-grade-u) {
+    background: transparent;
+    color: #6b7280;
+    outline: 1px dashed rgba(107, 114, 128, 0.5);
+    outline-offset: -1px;
+  }
 
   .prose :global(.footnotes ol) {
     padding-inline-start: 1.5rem;
