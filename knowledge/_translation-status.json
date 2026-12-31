@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2027-01-01T01:30:57+08:00",
-    "zhCommitHead": "940f91fb38",
+    "lastUpdated": "2027-01-01T02:04:44+08:00",
+    "zhCommitHead": "768c1331c9",
     "totalZh": 1565,
     "activeLanguages": [
       "en",
@@ -21,8 +21,8 @@
     "summary": {
       "en": {
         "total_zh": 1565,
-        "fresh": 1046,
-        "stale": 283,
+        "fresh": 1048,
+        "stale": 281,
         "metadata_stale": 31,
         "missing": 205,
         "orphan": 0
@@ -30,57 +30,57 @@
       "ja": {
         "total_zh": 1565,
         "fresh": 1033,
-        "stale": 291,
+        "stale": 292,
         "metadata_stale": 39,
-        "missing": 202,
+        "missing": 201,
         "orphan": 0
       },
       "ko": {
         "total_zh": 1565,
         "fresh": 1030,
-        "stale": 295,
+        "stale": 296,
         "metadata_stale": 35,
-        "missing": 205,
+        "missing": 204,
         "orphan": 0
       },
       "es": {
         "total_zh": 1565,
         "fresh": 1017,
-        "stale": 306,
+        "stale": 307,
         "metadata_stale": 31,
-        "missing": 211,
+        "missing": 210,
         "orphan": 0
       },
       "fr": {
         "total_zh": 1565,
         "fresh": 1008,
-        "stale": 311,
+        "stale": 312,
         "metadata_stale": 33,
-        "missing": 213,
+        "missing": 212,
         "orphan": 0
       },
       "vi": {
         "total_zh": 1565,
         "fresh": 1028,
-        "stale": 300,
+        "stale": 301,
         "metadata_stale": 28,
-        "missing": 209,
+        "missing": 208,
         "orphan": 0
       },
       "id": {
         "total_zh": 1565,
         "fresh": 1022,
-        "stale": 301,
+        "stale": 302,
         "metadata_stale": 38,
-        "missing": 204,
+        "missing": 203,
         "orphan": 0
       },
       "pt": {
         "total_zh": 1565,
         "fresh": 1040,
-        "stale": 289,
+        "stale": 290,
         "metadata_stale": 30,
-        "missing": 206,
+        "missing": 205,
         "orphan": 0
       },
       "hi": {
@@ -102,17 +102,17 @@
       "ru": {
         "total_zh": 1565,
         "fresh": 1017,
-        "stale": 312,
+        "stale": 313,
         "metadata_stale": 29,
-        "missing": 207,
+        "missing": 206,
         "orphan": 0
       },
       "de": {
         "total_zh": 1565,
-        "fresh": 983,
+        "fresh": 984,
         "stale": 315,
         "metadata_stale": 58,
-        "missing": 209,
+        "missing": 208,
         "orphan": 0
       },
       "th": {
@@ -76335,8 +76335,8 @@
           "sourceContentHash": "sha256:23f0857124ec46cb",
           "sourceBodyHash": "sha256:72b984e45939e00e",
           "translatedAt": "2026-12-31T13:41:45+08:00",
-          "translationLastCommit": "41a7fd98",
-          "translationLastModified": "2026-12-12T14:49:27+08:00",
+          "translationLastCommit": "768c1331",
+          "translationLastModified": "2027-01-01T01:30:58+08:00",
           "inferred": false,
           "footnoteDefs": 9,
           "bytes": 36085,
@@ -117197,25 +117197,137 @@
           "diffSummary": "+3 -2"
         },
         "ja": {
-          "status": "missing"
+          "path": "ja/Nature/taiwan-purple-crow-butterflies.md",
+          "translatedFrom": "Nature/台灣的紫斑蝶.md",
+          "sourceCommitSha": "1e037d1a2c",
+          "sourceContentHash": "sha256:78908e033760c205",
+          "sourceBodyHash": "sha256:c5d2f4d3d9af7e87",
+          "translatedAt": "2026-12-31T13:41:34+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 11,
+          "bytes": 20981,
+          "armorResidue": 0,
+          "hexEscape": 0,
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+3 -2"
         },
         "ko": {
-          "status": "missing"
+          "path": "ko/Nature/taiwan-purple-crow-butterflies.md",
+          "translatedFrom": "Nature/台灣的紫斑蝶.md",
+          "sourceCommitSha": "1e037d1a2c",
+          "sourceContentHash": "sha256:78908e033760c205",
+          "sourceBodyHash": "sha256:c5d2f4d3d9af7e87",
+          "translatedAt": "2026-12-31T13:41:38+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 11,
+          "bytes": 20111,
+          "armorResidue": 0,
+          "hexEscape": 0,
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+3 -2"
         },
         "es": {
-          "status": "missing"
+          "path": "es/Nature/taiwan-purple-crow-butterflies.md",
+          "translatedFrom": "Nature/台灣的紫斑蝶.md",
+          "sourceCommitSha": "1e037d1a2c",
+          "sourceContentHash": "sha256:78908e033760c205",
+          "sourceBodyHash": "sha256:c5d2f4d3d9af7e87",
+          "translatedAt": "2026-12-31T13:41:41+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 11,
+          "bytes": 18991,
+          "armorResidue": 0,
+          "hexEscape": 0,
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+3 -2"
         },
         "fr": {
-          "status": "missing"
+          "path": "fr/Nature/taiwan-purple-crow-butterflies.md",
+          "translatedFrom": "Nature/台灣的紫斑蝶.md",
+          "sourceCommitSha": "1e037d1a2c",
+          "sourceContentHash": "sha256:78908e033760c205",
+          "sourceBodyHash": "sha256:c5d2f4d3d9af7e87",
+          "translatedAt": "2026-12-31T13:41:45+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 11,
+          "bytes": 18165,
+          "armorResidue": 0,
+          "hexEscape": 0,
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+3 -2"
         },
         "vi": {
-          "status": "missing"
+          "path": "vi/Nature/taiwan-purple-crow-butterflies.md",
+          "translatedFrom": "Nature/台灣的紫斑蝶.md",
+          "sourceCommitSha": "1e037d1a2c",
+          "sourceContentHash": "sha256:78908e033760c205",
+          "sourceBodyHash": "sha256:c5d2f4d3d9af7e87",
+          "translatedAt": "2026-12-31T13:41:48+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 11,
+          "bytes": 23686,
+          "armorResidue": 0,
+          "hexEscape": 0,
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+3 -2"
         },
         "id": {
-          "status": "missing"
+          "path": "id/Nature/taiwan-purple-crow-butterflies.md",
+          "translatedFrom": "Nature/台灣的紫斑蝶.md",
+          "sourceCommitSha": "1e037d1a2c",
+          "sourceContentHash": "sha256:78908e033760c205",
+          "sourceBodyHash": "sha256:c5d2f4d3d9af7e87",
+          "translatedAt": "2026-12-31T13:41:52+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 11,
+          "bytes": 19912,
+          "armorResidue": 0,
+          "hexEscape": 0,
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+3 -2"
         },
         "pt": {
-          "status": "missing"
+          "path": "pt/Nature/taiwan-purple-crow-butterflies.md",
+          "translatedFrom": "Nature/台灣的紫斑蝶.md",
+          "sourceCommitSha": "1e037d1a2c",
+          "sourceContentHash": "sha256:78908e033760c205",
+          "sourceBodyHash": "sha256:c5d2f4d3d9af7e87",
+          "translatedAt": "2026-12-31T13:41:55+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 11,
+          "bytes": 19067,
+          "armorResidue": 0,
+          "hexEscape": 0,
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+3 -2"
         },
         "hi": {
           "path": "hi/Nature/taiwan-purple-crow-butterflies.md",
@@ -117256,10 +117368,42 @@
           "diffSummary": "+3 -2"
         },
         "ru": {
-          "status": "missing"
+          "path": "ru/Nature/taiwan-purple-crow-butterflies.md",
+          "translatedFrom": "Nature/台灣的紫斑蝶.md",
+          "sourceCommitSha": "1e037d1a2c",
+          "sourceContentHash": "sha256:78908e033760c205",
+          "sourceBodyHash": "sha256:c5d2f4d3d9af7e87",
+          "translatedAt": "2026-12-31T13:42:06+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 11,
+          "bytes": 28533,
+          "armorResidue": 0,
+          "hexEscape": 0,
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+3 -2"
         },
         "de": {
-          "status": "missing"
+          "path": "de/Nature/taiwan-purple-crow-butterflies.md",
+          "translatedFrom": "Nature/台灣的紫斑蝶.md",
+          "sourceCommitSha": "1e037d1a2c",
+          "sourceContentHash": "sha256:78908e033760c205",
+          "sourceBodyHash": "sha256:c5d2f4d3d9af7e87",
+          "translatedAt": "2026-12-31T13:42:09+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 11,
+          "bytes": 20041,
+          "armorResidue": 0,
+          "hexEscape": 0,
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+3 -2"
         },
         "th": {
           "status": "missing"
@@ -123135,21 +123279,19 @@
         "de": {
           "path": "de/Politics/2026-taipei-mayoral-election.md",
           "translatedFrom": "Politics/2026 台北市長選舉.md",
-          "sourceCommitSha": "585ff6641f",
-          "sourceContentHash": "sha256:5ee08ef5ece0c6f2",
-          "sourceBodyHash": "sha256:e251eb6f5210e07d",
-          "translatedAt": "2026-12-13T12:54:05.523054+00:00",
+          "sourceCommitSha": "129f9fe0f7",
+          "sourceContentHash": "sha256:ea49fb5a29bf42f8",
+          "sourceBodyHash": "sha256:5df47ca6d4d6b685",
+          "translatedAt": "2026-12-31T17:54:57.208097+00:00",
           "translationLastCommit": "cf315147",
           "translationLastModified": "2026-12-28T12:31:35+08:00",
           "inferred": false,
           "footnoteDefs": 7,
-          "bytes": 13773,
+          "bytes": 13903,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "th": {
           "status": "missing"
@@ -162530,19 +162672,19 @@
         "en": {
           "path": "en/People/park-min-seo.md",
           "translatedFrom": "People/朴旻曙.md",
-          "sourceCommitSha": "1553701c77",
-          "sourceContentHash": "sha256:9b7fc7c2dcfd2ba4",
-          "sourceBodyHash": "sha256:88c017dc32e26447",
-          "translatedAt": "2026-12-16T11:45:07.147198+00:00",
+          "sourceCommitSha": "98b1dca84e",
+          "sourceContentHash": "sha256:c32f2ca7992e342d",
+          "sourceBodyHash": "sha256:5db5d35c343c8df5",
+          "translatedAt": "2026-12-31T13:41:30+08:00",
           "translationLastCommit": "2934e5fe",
           "translationLastModified": "2026-12-16T19:45:39+08:00",
           "inferred": false,
-          "footnoteDefs": 1,
-          "bytes": 4356,
+          "footnoteDefs": 4,
+          "bytes": 4245,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "footnote-loss (4→1)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ja": {
           "path": "ja/People/park-min-seo.md",
@@ -274963,19 +275105,19 @@
         "en": {
           "path": "en/Geography/houtong-cat-village.md",
           "translatedFrom": "Geography/猴硐.md",
-          "sourceCommitSha": "be13f045",
-          "sourceContentHash": "sha256:da37ca4aa7f65da7",
-          "sourceBodyHash": "sha256:e86f8f550c13eab0",
-          "translatedAt": "2026-06-22T00:30:00+08:00",
+          "sourceCommitSha": "77814eb531",
+          "sourceContentHash": "sha256:d1a66215a6c10abd",
+          "sourceBodyHash": "sha256:ff996b6796a61f5a",
+          "translatedAt": "2026-12-31T17:57:15.421754+00:00",
           "translationLastCommit": "b0337d93",
           "translationLastModified": "2026-11-19T01:15:49+08:00",
           "inferred": false,
-          "footnoteDefs": 36,
-          "bytes": 39246,
+          "footnoteDefs": 39,
+          "bytes": 44123,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "footnote-loss (39→36)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ja": {
           "path": "ja/Geography/houtong-cat-village.md",
