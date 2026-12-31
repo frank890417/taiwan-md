@@ -9,6 +9,7 @@
  * 內容資料：src/data/resilience/hub.ts（篇目、六軸指標、時間軸、區域彙總、圖表）
  * 樣式：src/styles/resilience.css（class 前綴 rz-，只用 tokens，深色自動跟上）
  * 封面小圖與七問配圖：scripts/tools/resilience-covers.mjs → public/resilience/covers/、questions/
+ * 專題開場：src/components/resilience/ResilienceIntro.astro（文字在 src/data/resilience/intro.ts）
  * 頁首：跟主題頁同一套花磚牆加紙卡（社會類的牆與磚），見 category-hub.template.astro
  *
  * 跟 /civil-defense/ 的分工：那一頁是「警報響了現在怎麼做」的行動指引（可存離線、
@@ -25,6 +26,7 @@ import { join, basename } from 'node:path';
 import matter from 'gray-matter';
 import Layout from '../layouts/Layout.astro';
 import Icon from '../components/Icon.astro';
+import ResilienceIntro from '../components/resilience/ResilienceIntro.astro';
 import type { icons } from '../icons/taiwan-icons.mjs';
 import { CATEGORY_FOLDERS } from '../config/categories.mjs';
 import { renderVizBlock } from '../utils/article-render';
@@ -305,6 +307,11 @@ const description = t(
         </div>
       </div>
     </header>
+
+    {
+      /* 專題開場：先講兩種韌性、為什麼、誰在做、平時與緊急時，再接七問。文字在 intro.ts */
+    }
+    <ResilienceIntro lang={lang} />
 
     <section class="rz-qs" aria-label={t('生活七問', 'Seven questions')}>
       <div class="rz-wrap">

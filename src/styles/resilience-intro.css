@@ -1,0 +1,212 @@
+/* ═══════════════════════════════════════════════════════════════════════
+ * resilience-intro.css — 國防韌性專題總頁的專題開場（ResilienceIntro.astro）。
+ *
+ * class 前綴 rz-open-，掛在 .rz 底下，沿用 resilience.css 的 .rz-wrap、
+ * .rz-kicker 與 tokens.css 的 --color-*／--id-*，深色模式自動跟上。
+ * 識別手冊 §版面：直角、細線、留白；卡片圓角 8 px 以內。
+ * ═══════════════════════════════════════════════════════════════════════ */
+
+.rz-open {
+  padding-block: clamp(1.75rem, 4vw, 3rem) 0;
+  scroll-margin-top: 4.5rem;
+}
+.rz-open-head {
+  max-width: 46rem;
+}
+.rz-open-title {
+  margin: 0 0 0.9rem;
+  font-family: var(--font-title);
+  font-size: clamp(1.55rem, 3.2vw, 2.3rem);
+  font-weight: 800;
+  line-height: 1.3;
+  color: var(--color-ink);
+  text-wrap: balance;
+}
+.rz-open-title:lang(zh),
+.rz-open-card-title:lang(zh) {
+  word-break: auto-phrase;
+}
+.rz-open-lede {
+  margin: 0 0 1.5rem;
+  font-family: var(--font-reading);
+  font-size: clamp(1.02rem, 1.4vw, 1.14rem);
+  line-height: 1.85;
+  color: var(--color-ink);
+}
+
+.rz-open-cite {
+  margin-left: 0.1em;
+  font-family: var(--font-interface);
+  font-size: 0.72em;
+  line-height: 0;
+}
+.rz .rz-open-cite a {
+  text-decoration: none;
+}
+.rz .rz-open-cite a:hover {
+  text-decoration: underline;
+}
+
+/* ── 四張小卡：桌機與平板兩欄兩列、手機一欄 ───────────────
+ * 英文小標較長，四欄會把卡片拉得很高，所以桌機也排兩欄。 */
+.rz-open-cards {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(0.75rem, 1.6vw, 1.25rem);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.rz-open-card {
+  display: flex;
+  flex-direction: column;
+  padding: 1.1rem 1.15rem 1rem;
+  border: 1px solid var(--color-border);
+  border-top: 3px solid var(--id-brand);
+  border-radius: 4px;
+  background: var(--color-surface);
+  scroll-margin-top: 4.5rem;
+}
+.rz-open-card-title {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.5rem;
+  margin: 0 0 0.6rem;
+  font-family: var(--font-title);
+  font-size: 1.06rem;
+  font-weight: 800;
+  line-height: 1.45;
+  color: var(--color-ink);
+  text-wrap: balance;
+}
+.rz-open-icon {
+  flex: none;
+  margin-top: 0.12em;
+  color: var(--id-brand-strong);
+}
+.rz-open-icon .twmd-icon {
+  width: 1.25em;
+  height: 1.25em;
+}
+.rz-open-card-short {
+  flex: 1;
+  margin: 0 0 0.75rem;
+  font-family: var(--font-reading);
+  font-size: 0.97rem;
+  line-height: 1.75;
+  color: var(--color-ink-soft);
+}
+.rz-open-more {
+  border-top: 1px solid var(--color-border);
+  padding-top: 0.6rem;
+}
+.rz-open-more summary {
+  cursor: pointer;
+  font-size: 0.88rem;
+  font-weight: 700;
+  color: var(--id-brand-strong);
+}
+.rz-open-more p {
+  margin: 0.6rem 0 0;
+  font-family: var(--font-reading);
+  font-size: 0.95rem;
+  line-height: 1.8;
+  color: var(--color-ink);
+}
+
+/* ── 怎麼讀＋接到七問 ─────────────────────────────────────── */
+.rz-open-bridge {
+  display: grid;
+  grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr);
+  gap: clamp(1rem, 3vw, 2.5rem);
+  align-items: center;
+  margin-top: clamp(0.75rem, 1.6vw, 1.25rem);
+  padding: clamp(1.1rem, 2.5vw, 1.6rem) clamp(1.1rem, 3vw, 2rem);
+  border-radius: 4px;
+  background: var(--color-bg-soft);
+  border: 1px solid var(--color-border);
+}
+.rz-open-bridge p {
+  margin: 0;
+  font-family: var(--font-reading);
+  font-size: 0.97rem;
+  line-height: 1.8;
+  color: var(--color-ink-soft);
+}
+.rz .rz-open-go {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  padding: 1rem 1.2rem;
+  border-radius: 4px;
+  background: var(--id-brand);
+  color: var(--id-on-brand);
+  text-decoration: none;
+}
+.rz .rz-open-go:hover {
+  background: var(--id-brand-strong);
+}
+.rz-open-go-text {
+  font-size: 0.88rem;
+  opacity: 0.9;
+}
+.rz-open-go-label {
+  font-family: var(--font-title);
+  font-size: 1.15rem;
+  font-weight: 800;
+}
+
+/* ── 開場出處 ─────────────────────────────────────────────── */
+.rz-open-sources {
+  margin-top: 1rem;
+  font-size: 0.82rem;
+  line-height: 1.6;
+  color: var(--color-ink-soft);
+}
+.rz-open-sources-label {
+  margin: 0 0 0.3rem;
+  font-weight: 700;
+}
+.rz-open-sources ol {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.15rem 2rem;
+  margin: 0;
+  padding-left: 1.6em;
+}
+.rz-open-sources li {
+  scroll-margin-top: 4.5rem;
+}
+.rz-open-sources li:target {
+  background: var(--color-bg-soft);
+  outline: 2px solid var(--id-brand);
+  outline-offset: 2px;
+}
+.rz .rz-open-sources a {
+  color: var(--color-ink-soft);
+  overflow-wrap: anywhere;
+}
+
+@media (max-width: 719px) {
+  .rz-open {
+    padding-top: 1.25rem;
+  }
+  .rz-open-lede {
+    font-size: 1rem;
+    line-height: 1.75;
+    margin-bottom: 1rem;
+  }
+  .rz-open-cards {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0.6rem;
+  }
+  .rz-open-card {
+    padding: 0.9rem 1rem 0.8rem;
+  }
+  .rz-open-bridge {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .rz-open-sources ol {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

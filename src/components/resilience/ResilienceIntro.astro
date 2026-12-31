@@ -1,0 +1,132 @@
+---
+/**
+ * ResilienceIntro.astro — 國防韌性專題總頁（/resilience/、/en/resilience/）的專題開場。
+ *
+ * 文字在 src/data/resilience/intro.ts（introFor(lang)），這裡只管版面：
+ * 開場標題與導言 → 四張小卡（是什麼／為什麼／誰在做／平時與緊急時）→
+ * 「怎麼讀」接到七問選單（#questions）→ 開場的出處清單。
+ *
+ * 小卡先只露 card 那一句短版，完整段落收在 <details> 裡（文字都在 DOM，
+ * 螢幕閱讀器與爬蟲讀得到）。段落的 cites 渲染成上標，連到本區最下方的出處。
+ *
+ * 樣式：src/styles/resilience-intro.css（class 前綴 rz-open-），跟頁首改版的
+ * resilience.css 分開放，兩邊改版互不覆蓋。
+ */
+import '../../styles/resilience-intro.css';
+import Icon from '../Icon.astro';
+import type { icons } from '../../icons/taiwan-icons.mjs';
+import {
+  introFor,
+  INTRO_SOURCES,
+  type IntroBlock,
+} from '../../data/resilience/intro';
+
+interface Props {
+  lang: 'zh-TW' | 'en';
+}
+const { lang } = Astro.props;
+const en = lang === 'en';
+const t = (zh: string, english: string) => (en ? english : zh);
+const intro = introFor(lang);
+
+const ICONS: Record<IntroBlock['id'], keyof typeof icons> = {
+  what: 'shield',
+  why: 'alert',
+  who: 'community',
+  when: 'calendar',
+  read: 'book',
+};
+const cards = intro.blocks.filter((b) => b.id !== 'read');
+const read = intro.blocks.find((b) => b.id === 'read');
+
+// 出處只列段落真的引到的那幾筆，照編號排。
+const cited = new Set([
+  ...intro.lede.cites,
+  ...intro.blocks.flatMap((b) => b.body.flatMap((p) => p.cites)),
+]);
+const sources = INTRO_SOURCES.filter((s) => cited.has(s.n));
+const srcId = (n: number) => `rz-open-src-${n}`;
+---
+
+<section class="rz-open" id="intro" aria-labelledby="rz-open-title">
+  <div class="rz-wrap">
+    <div class="rz-open-head">
+      <p class="rz-kicker">{intro.kicker}</p>
+      <h2 class="rz-open-title" id="rz-open-title">{intro.title}</h2>
+      <p class="rz-open-lede">
+        {intro.lede.text}
+        {
+          intro.lede.cites.map((n) => (
+            <sup class="rz-open-cite">
+              <a href={'#' + srcId(n)}>{n}</a>
+            </sup>
+          ))
+        }
+      </p>
+    </div>
+
+    <ol class="rz-open-cards">
+      {
+        cards.map((b) => (
+          <li class="rz-open-card" id={'intro-' + b.id}>
+            <h3 class="rz-open-card-title">
+              <Icon name={ICONS[b.id]} class="rz-open-icon" />
+              <span>{b.title}</span>
+            </h3>
+            <p class="rz-open-card-short">{b.card}</p>
+            <details class="rz-open-more">
+              <summary>{t('多讀一點', 'Read more')}</summary>
+              {b.body.map((p) => (
+                <p>
+                  {p.text}
+                  {p.cites.map((n) => (
+                    <sup class="rz-open-cite">
+                      <a href={'#' + srcId(n)}>{n}</a>
+                    </sup>
+                  ))}
+                </p>
+              ))}
+            </details>
+          </li>
+        ))
+      }
+    </ol>
+
+    {
+      read && (
+        <div class="rz-open-bridge">
+          <div>
+            <h3 class="rz-open-card-title">
+              <Icon name={ICONS.read} class="rz-open-icon" />
+              <span>{read.title}</span>
+            </h3>
+            {read.body.map((p) => (
+              <p>{p.text}</p>
+            ))}
+          </div>
+          <a class="rz-open-go" href={intro.bridge.href}>
+            <span class="rz-open-go-text">{intro.bridge.text}</span>
+            <span class="rz-open-go-label">{intro.bridge.label}</span>
+          </a>
+        </div>
+      )
+    }
+
+    <div class="rz-open-sources">
+      <p class="rz-open-sources-label">
+        {t('開場的出處', 'Sources for this introduction')}
+      </p>
+      <ol>
+        {
+          sources.map((s) => (
+            <li id={srcId(s.n)} value={s.n}>
+              <a href={s.url} rel="noopener">
+                {en ? s.en : s.zh}
+              </a>
+            </li>
+          ))
+        }
+      </ol>
+    </div>
+  </div>
+</section>

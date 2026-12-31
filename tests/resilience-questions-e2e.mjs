@@ -4,6 +4,7 @@ import { mkdirSync } from 'node:fs';
 import { createRequire } from 'node:module';
 import { hubFor } from '../src/data/resilience/hub.ts';
 import { QUESTIONS } from '../src/data/resilience/questions.ts';
+import { introFor, INTRO_SOURCES } from '../src/data/resilience/intro.ts';
 const { chromium } = createRequire(import.meta.url)(
   process.env.PLAYWRIGHT || 'playwright',
 );
@@ -63,7 +64,34 @@ try {
       await shot('menu');
       const menu = page.locator('.rz-menu a');
       assert.equal(await menu.count(), 7);
-      assert.ok((await menu.first().boundingBox()).y < height);
+      // 頁首之後先是專題開場，再接七問：開場標題在第一屏，橋接連結指向七問。
+      const intro = introFor(en ? 'en' : 'zh-TW');
+      assert.ok(
+        (await page.locator('#rz-open-title').boundingBox()).y < height,
+      );
+      assert.equal(
+        (await page.locator('#rz-open-title').innerText()).trim(),
+        intro.title,
+      );
+      assert.equal(
+        await page.locator('.rz-open-go').getAttribute('href'),
+        '#questions',
+      );
+      assert.deepEqual(
+        await page.evaluate(() =>
+          ['.rz-eyebrow', '#intro', '#questions'].map((sel, i, all) =>
+            i === 0
+              ? true
+              : !!(
+                  document
+                    .querySelector(all[i - 1])
+                    .compareDocumentPosition(document.querySelector(sel)) &
+                  Node.DOCUMENT_POSITION_FOLLOWING
+                ),
+          ),
+        ),
+        [true, true, true],
+      );
       const broken = await page.evaluate(() =>
         [...document.querySelectorAll('.rz a[href^="#"]')]
           .filter((a) => !document.getElementById(a.hash.slice(1)))
@@ -73,7 +101,7 @@ try {
       const overflow = await page.evaluate(() =>
         [
           ...document.querySelectorAll(
-            'html,.rz-menu,.rz-answer,.rz-action,.rz-answer>div',
+            'html,.rz-open-cards,.rz-open-bridge,.rz-open-sources,.rz-menu,.rz-answer,.rz-action,.rz-answer>div',
           ),
         ]
           .filter((el) => el.scrollWidth > el.clientWidth + 1)
@@ -110,6 +138,8 @@ try {
           '.rz-sources a': 18,
           '.rz-answer-fig img': 7,
           '.rz-qcard img': 7,
+          '.rz-open-card': 4,
+          '.rz-open-sources li': INTRO_SOURCES.length,
         }))
           assert.equal(await page.locator(sel).count(), count, sel);
         if (!en)
