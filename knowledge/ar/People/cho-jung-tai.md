@@ -21,8 +21,8 @@ featured: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'People/卓榮泰.md'
-sourceCommitSha: 'be13f045'
-sourceContentHash: 'sha256:1274f9fb56a6cca0'
+sourceCommitSha: '38650c24'
+sourceContentHash: 'sha256:e24bf61e1e0559e1'
 sourceBodyHash: 'sha256:98226e940e464d18'
 translatedAt: '2026-07-25T15:39:23+08:00'
 difficulty: 'intermediate'
@@ -250,7 +250,7 @@ difficulty: 'intermediate'
 
 [^12]: [Premier guarantees Taiwan's minimum wage to exceed NT$30,000 next year - Focus Taiwan](https://focustaiwan.tw/society/202604290022) — نسخة وكالة الأنباء المركزية الإنجليزية Focus Taiwan 29 أبريل 2026، تسجل تشو رونغ-تاي في حفل تكريم العمال النموذجي بوزارة العمل يتعهد "I can guarantee to everyone that [the monthly minimum wage] will exceed NT$30,000 next year" (الإعلام الصيني TVBS ويونايتد ديلي نيوز أوردا بالتوازي "أستطيع أن أضمن، العام المقبل الحد الأدنى للأجور سيتجاوز بالتأكيد 30,000")، وشرح آلية لجنة مراجعة الحد الأدنى للأجور القانونية.
 
-[^13]: [President Lai announces NT$1.25 trillion in special defense spending - Taiwan Today](https://taiwantoday.tw/Politics/Top-News/278281/President-Lai-announces-NT$1.25-trillion-in-special-defense-spending) — تقرير تايوان توداي الرسمي الحكومي الإنجليزي نوفمبر 2025، يسجل الرئيس لاي تشينغ تي يعلن شخصياً 1.25 تريليون دولار تايواني جديد (نحو 40 مليار دولار أمريكي) لـ 8 سنوات "مشروع قانون خاص لتعزيز مرونة الدفاع وقدرات القتال غير المتكافئ"، متوقعاً 2026 ميزانية دفاع تايوان تصل 3.3% من الناتج المحلي الإجمالي.
+[^13]: [President Lai announces NT$1.25 trillion in special defense spending - Taiwan Today](https://taiwantoday.tw/Politics/Top-News/278281/President-Lai-announces-NT$1.25-trillion-in-special-defense-spending) — تقرير تايوان توداي الرسمي الحكومي الإنجليزي نوفمبر 2025، يسجل الرئيس لاي تشينغ تي يعلن شخصياً 1.25 تريليون دولار تايواني جديد (نحو 40 مليار دولار أمريكي) لـ 8 سنوات "مشروع قانون خاص لتعزيز مرونة الدفاع وقدرات القتال غير المتكافئ"، متوقعاً 2026 ميزانية دفاع تايوان تصل 3.3% من الناتج المحلي الإجمالي ([نسخة مؤرشفة](https://github.com/frank890417/taiwan-md/blob/main/reports/taiwantoday-archive/278281/content.json)).
 
 [^14]: [الأزرق والأبيض يتحدان بأغلبية عددية المرة الرابعة يحجبان قانون الدفاع الخاص بـ 1.25 تريليون - وكالة الأنباء المركزية](https://www.cna.com.tw/news/aipl/202512230177.aspx) — تقرير وكالة الأنباء المركزية 23 ديسمبر 2025، يسجل لجنة إجراءات المجلس التشريعي بأغلبية النواب الزرقاء-البيضاء، المرة الرابعة تحجب إدراج ميزانية الدفاع الخاصة بـ 1.25 تريليون؛ يشمل حجة النائب عن الحزب الوطني لو تشي-تشيانغ "من يعيق القضية حقاً هو الرئيس لاي تشينغ تي⋯⋯ هو الرئيس لاي نفسه من يعيق المشتريات العسكرية" ورد النائب عن الحزب الديمقراطي التقدمي وانغ يي-تشوان "الحزب الوطني من جهة يقول يريد تعزيز دفاع جمهورية الصين، فعلياً لا يجرؤ على إدراج القضية، مضحك جداً" بالنص الأصلي.
 

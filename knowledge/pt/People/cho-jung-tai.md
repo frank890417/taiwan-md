@@ -21,8 +21,8 @@ featured: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'People/卓榮泰.md'
-sourceCommitSha: 'be13f045'
-sourceContentHash: 'sha256:1274f9fb56a6cca0'
+sourceCommitSha: '38650c24'
+sourceContentHash: 'sha256:e24bf61e1e0559e1'
 sourceBodyHash: 'sha256:98226e940e464d18'
 translatedAt: '2026-07-25T12:45:42+08:00'
 difficulty: 'intermediate'
@@ -250,7 +250,7 @@ E a maioria KMT-TPP no Legislativo não derrubou o gabinete de fato. Cho Jung-ta
 
 [^12]: [Premier Garante que Salário Mínimo de Taiwan Ultrapassará NT$30.000 no Próximo Ano - Focus Taiwan](https://focustaiwan.tw/society/202604290022) — Focus Taiwan (versão inglesa da CNA), 29 de abril de 2026; Cho Jung-tai em cerimônia do Ministério do Trabalho: "I can guarantee to everyone that [the monthly minimum wage] will exceed NT$30,000 next year" (mídia chinesa TVBS e United Daily News: "Posso garantir, no ano que vem o salário mínimo certamente ultrapassará 30 mil"); e explicação do mecanismo legal da Comissão de Deliberação do Salário Mínimo.
 
-[^13]: [President Lai Announces NT$1.25 Trillion in Special Defense Spending - Taiwan Today](https://taiwantoday.tw/Politics/Top-News/278281/President-Lai-announces-NT$1.25-trillion-in-special-defense-spending) — Taiwan Today (mídia oficial em inglês), novembro de 2025; Presidente Lai Ching-te anuncia pessoalmente 1,25 trilhão de novos dólares taiwaneses (cerca de 40 bilhões de USD) em 8 anos "Lei Especial para Aquisição de Fortalecimento da Resiliência de Defesa e Poder de Combate Assimétrico"; projeta que 2026 fará orçamento de defesa atingir 3,3% do PIB.
+[^13]: [President Lai Announces NT$1.25 Trillion in Special Defense Spending - Taiwan Today](https://taiwantoday.tw/Politics/Top-News/278281/President-Lai-announces-NT$1.25-trillion-in-special-defense-spending) — Taiwan Today (mídia oficial em inglês), novembro de 2025; Presidente Lai Ching-te anuncia pessoalmente 1,25 trilhão de novos dólares taiwaneses (cerca de 40 bilhões de USD) em 8 anos "Lei Especial para Aquisição de Fortalecimento da Resiliência de Defesa e Poder de Combate Assimétrico"; projeta que 2026 fará orçamento de defesa atingir 3,3% do PIB ([arquivado](https://github.com/frank890417/taiwan-md/blob/main/reports/taiwantoday-archive/278281/content.json)).
 
 [^14]: [KMT-TPP Juntas com Maioria Numérica Bloqueiam Pela 4.ª Vez Lei Especial de Defesa de 1,25 Trilhão - CNA](https://www.cna.com.tw/news/aipl/202512230177.aspx) — CNA, 23 de dezembro de 2025; Comissão de Procedimentos do Legislativo, com maioria KMT-TPP, 4.º bloqueio ao orçamento especial de defesa de 1,25 trilhão; inclui falas de Lo Chih-chiang ("Quem realmente trava é o Presidente Lai Ching-te... é o próprio Presidente que está travando a compra de armas") e Wang Yi-chuan ("O KMT diz que quer fortalecer a defesa nacional da República da China, mas na prática não ousa pautar, é de rir").
 
