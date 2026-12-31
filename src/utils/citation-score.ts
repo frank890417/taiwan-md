@@ -16,6 +16,7 @@ import { untracked } from './build-deps.ts';
 import {
   CITE_GRADES,
   citeGradeHtml,
+  citeMixBarHtml,
   type CiteGrade,
 } from '../components/cite-grade/cite-grade.ts';
 
@@ -61,6 +62,14 @@ function loadAll(): Record<string, CitationEntry> {
   return _cache!;
 }
 
+/**
+ * 這次建置有沒有讀到分數檔。沒跑 prebuild 的 `astro dev` 讀不到，右側資訊欄就整欄不放，
+ * 不把每一篇都標成「尚未計分」。
+ */
+export function hasCitationData(): boolean {
+  return Object.keys(loadAll()).length > 0;
+}
+
 /** key ＝ `{knowledge 資料夾}/{檔名不含 .md}`，例：`Art/魔法阿媽`。 */
 export function getCitationEntry(key: string): CitationEntry | undefined {
   return loadAll()[key.normalize('NFC')];
@@ -83,30 +92,50 @@ type T = (key: string) => string;
  * 「分級怎麼看」展開後每級一列（等級標＋一句定義），計算規則與但書放最後的小字。
  * 等級標一律用 components/cite-grade 的共用元件；規範在 /brand/#sources。
  */
-export function citationSummaryHtml(
-  entry: CitationEntry,
-  t: T,
-  lang: string,
-): string {
-  // 中日文用全形標點，其他語言用半形
+/** 四格筆數、要畫的等級、比例條的 aria 文字（統計框與右側資訊欄共用）。 */
+function gradeMix(entry: CitationEntry, t: T, lang: string) {
   const cjk = lang === 'zh-TW' || lang === 'ja';
-  const [open, close] = cjk ? ['（', '）'] : [' (', ')'];
   const [h, m, l, u = 0] = entry.g;
   const count: Record<CiteGrade, number> = { h, m, l, u };
-  const total = h + m + l + u;
   const label = gradeLabels(t);
   // 未分級是 2026-12-31 才有的第四格：這篇沒有未分級來源就不佔位置
   const shown = CITE_GRADES.filter((g) => g !== 'u' || u > 0);
   const aria = shown
     .map((g) => `${label[g]} ${count[g]}`)
     .join(cjk ? '、' : ', ');
-  const segs = shown
-    .filter((g) => count[g] > 0)
-    .map(
-      (g) =>
-        `<span class="cs-seg cs-seg-${g}" style="flex-grow:${count[g]}"></span>`,
-    )
-    .join('');
+  return { cjk, count, total: h + m + l + u, label, shown, aria };
+}
+
+/**
+ * 右側資訊欄「專業引用分」那一欄：分數（墨色，不分色）與同一條比例條。
+ * 沒有分數（零條可計分腳註，資料檔裡沒有這篇）回 undefined，由資訊欄放空狀態。
+ */
+export function citationSidebarData(
+  entry: CitationEntry | undefined,
+  t: T,
+  lang: string,
+): { score: number; barHtml: string; aria: string } | undefined {
+  if (!entry || !entry.n) return undefined;
+  const { count, aria, shown } = gradeMix(entry, t, lang);
+  return {
+    score: Math.round(entry.s),
+    barHtml: citeMixBarHtml(count, aria, shown),
+    aria,
+  };
+}
+
+/** 文章頁統計框的錨點，右側資訊欄的分數連到這裡。 */
+export const CITATION_SUMMARY_ID = 'citation-summary';
+
+export function citationSummaryHtml(
+  entry: CitationEntry,
+  t: T,
+  lang: string,
+  id = '',
+): string {
+  // 中日文用全形標點，其他語言用半形
+  const { cjk, count, total, label, shown, aria } = gradeMix(entry, t, lang);
+  const [open, close] = cjk ? ['（', '）'] : [' (', ')'];
   const counts = shown
     .map((g) => citeGradeHtml(g, label[g], { chip: false, count: count[g] }))
     .join('');
@@ -115,7 +144,7 @@ export function citationSummaryHtml(
       `${citeGradeHtml(g, label[g])}<span class="cs-def">${esc(t(`citation.def.${g}`))}</span>`,
   ).join('');
   return (
-    `<div class="citation-summary" data-citation-score="${entry.s}">` +
+    `<div class="citation-summary"${id ? ` id="${esc(id)}"` : ''} data-citation-score="${entry.s}">` +
     `<div class="cs-head">` +
     `<div class="cs-score">` +
     `<span class="cs-score-label">${esc(t('citation.score'))}</span>` +
@@ -124,7 +153,7 @@ export function citationSummaryHtml(
     `</div>` +
     `<div class="cs-mix">` +
     `<span class="cs-mix-label">${esc(t('citation.label'))}${open}${esc(t('citation.count').replace('{n}', String(total)))}${close}</span>` +
-    `<div class="cs-bar" role="img" aria-label="${esc(aria)}">${segs}</div>` +
+    citeMixBarHtml(count, aria, shown) +
     `<div class="cs-counts">${counts}</div>` +
     `</div>` +
     `</div>` +
@@ -158,7 +187,7 @@ export function injectCitation(
     return html;
   let out = html.replace(
     /(<section class="footnotes"[^>]*>)/,
-    (m) => `${m}${citationSummaryHtml(entry, t, lang)}`,
+    (m) => `${m}${citationSummaryHtml(entry, t, lang, CITATION_SUMMARY_ID)}`,
   );
   if (withTags) {
     const label = gradeLabels(t);

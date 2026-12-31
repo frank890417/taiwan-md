@@ -59,6 +59,29 @@ test('高、中、低三色亮度依序拉開（色盲靠明暗也分得出來�
   }
 });
 
+// 符號要自己看得出格數：亮起的格子對底、對空格都要拉得開。2026-12-31 正式站實測舊的「低」
+// 對底只有 2.2／2.8、對空格 1.7，一格實心看起來跟三格空灰一樣，符號等於沒傳出去。
+// 底色取兩個模式裡最接近等級色的那一種（淺色的米白頁底、深色的卡片底）。
+test('每一級亮起的格子對底至少 3:1（WCAG 非文字對比），對空格至少 2:1', () => {
+  for (const [mode, bgs] of [
+    ['light', ['#ffffff', '#f7f5f0']],
+    ['dark', ['#0f1b1f', '#152429']],
+  ]) {
+    const c = CITE_GRADE_COLORS[mode];
+    for (const g of ['h', 'm', 'l', 'u']) {
+      for (const bg of bgs)
+        assert.ok(
+          contrast(c[g], bg) >= 3,
+          `${mode} ${g} 對 ${bg} ${contrast(c[g], bg).toFixed(2)}`,
+        );
+      assert.ok(
+        contrast(c[g], c.track) >= 2,
+        `${mode} ${g} 對空格 ${contrast(c[g], c.track).toFixed(2)}`,
+      );
+    }
+  }
+});
+
 test('每一級的符號格數不同，未分級三格都是空框', () => {
   assert.deepEqual(
     CITE_GRADES.map((g) => CITE_GRADE_BARS[g]),
@@ -76,4 +99,17 @@ test('文字標籤與說明會跳脫 HTML', () => {
   const h = citeGradeHtml('h', '<b>', { title: '"x' });
   assert.match(h, /<span class="cg-label">&lt;b&gt;<\/span>/);
   assert.match(h, /title="&quot;x"/);
+});
+
+test('文章狀態小標：外框沿用等級小標，進化中用未分級的虛線框，不帶三格符號', async () => {
+  const { citeStatusHtml } =
+    await import('../src/components/cite-grade/cite-grade.ts');
+  const inc = citeStatusHtml('incubating', '進化中 · 待查證');
+  assert.equal(
+    inc,
+    '<span class="cg cg-chip cg-status cg-u" data-curation="incubating"><span class="cg-label">進化中 · 待查證</span></span>',
+  );
+  assert.doesNotMatch(inc, /<svg/);
+  assert.doesNotMatch(citeStatusHtml('verified', '深度策展'), /cg-u/);
+  assert.match(citeStatusHtml('standard', '<b>'), /&lt;b&gt;/);
 });

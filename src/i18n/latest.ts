@@ -72,6 +72,9 @@ export const latestUI = {
       'คะแนนนี้บอกว่าบทความอ้างอิงแหล่งข้อมูลประเภทใด ไม่ได้หมายความว่าทุกประโยคผ่านการตรวจสอบแล้ว สถานะการตรวจสอบดูได้จากป้ายที่ต้นบทความ',
     'citation.rules': 'ตารางจัดระดับฉบับเต็ม',
     'citation.tag': 'ระดับแหล่งอ้างอิง',
+    'curation.label': 'สถานะบทความ',
+    'citation.none': 'ยังไม่มีคะแนน',
+    'citation.noneHint': 'บทความนี้ยังไม่มีแหล่งอ้างอิงในเชิงอรรถให้คิดคะแนน',
   },
   en: {
     'nav.latest': 'Latest',
@@ -130,6 +133,9 @@ export const latestUI = {
       'This score reflects what kinds of sources the article cites. It does not mean every sentence has been fact-checked; the label at the top of the article shows fact-check status.',
     'citation.rules': 'Full grading table',
     'citation.tag': 'Source grade',
+    'curation.label': 'Article status',
+    'citation.none': 'Not scored',
+    'citation.noneHint': 'This article has no footnoted sources to score yet',
   },
   ja: {
     'nav.latest': '最新の記事',
@@ -184,6 +190,9 @@ export const latestUI = {
       'このスコアは記事がどの種類の出典を引いているかを示すもので、すべての文が検証済みという意味ではありません。検証の状況は記事冒頭の表示をご覧ください。',
     'citation.rules': '等級表の全文',
     'citation.tag': '出典の等級',
+    'curation.label': '記事の状態',
+    'citation.none': '未採点',
+    'citation.noneHint': 'この記事には採点できる脚注の出典がまだありません',
   },
   ko: {
     'nav.latest': '최신 글',
@@ -238,6 +247,9 @@ export const latestUI = {
       '이 점수는 기사가 어떤 종류의 출처를 인용했는지를 보여 줄 뿐, 모든 문장이 검증되었다는 뜻은 아닙니다. 검증 상태는 기사 첫머리의 표시를 보세요.',
     'citation.rules': '전체 등급표',
     'citation.tag': '출처 등급',
+    'curation.label': '문서 상태',
+    'citation.none': '점수 없음',
+    'citation.noneHint': '이 글에는 아직 점수를 매길 각주 출처가 없습니다',
   },
   es: {
     'nav.latest': 'Recientes',
@@ -298,27 +310,31 @@ export const latestUI = {
       'Esta puntuación muestra qué tipo de fuentes cita el artículo. No significa que cada frase esté verificada; el estado de verificación aparece al inicio del artículo.',
     'citation.rules': 'Tabla completa',
     'citation.tag': 'Nivel de la fuente',
+    'curation.label': 'Estado del artículo',
+    'citation.none': 'Sin puntuar',
+    'citation.noneHint':
+      'Este artículo aún no tiene fuentes en notas al pie que puntuar',
   },
   fr: {
     'nav.latest': 'Récents',
     'latest.meta.title': 'Derniers articles',
     'latest.meta.description':
-      'Récemment écrits par l’IA et les contributeurs, du plus récent au plus ancien.',
+      "Récemment écrits par l'IA et les contributeurs, du plus récent au plus ancien.",
     'latest.eyebrow': 'RÉCENT',
     'latest.title': 'Derniers articles',
     'latest.subtitle':
-      'Récemment écrits par l’IA et les contributeurs, du plus récent au plus ancien.',
+      "Récemment écrits par l'IA et les contributeurs, du plus récent au plus ancien.",
     'latest.filterAll': 'Tout',
     'latest.empty': 'Rien pour le moment.',
     'latest.changelogCta':
-      'Toute l’activité de mise à jour de l’IA → Journal des modifications',
+      "Toute l'activité de mise à jour de l'IA → Journal des modifications",
     'latest.railHeading': 'Les plus récents',
     'latest.railViewAll': 'Voir tous les récents',
     'latest.exploreSub': 'Publiés récemment',
     'latest.exploreSeeAll': 'Voir tout →',
     'latest.minRead': 'min',
     'latest.dayCount': 'articles',
-    'latest.today': 'Aujourd’hui',
+    'latest.today': "Aujourd'hui",
     'curation.stage.incubating': 'En évolution',
     'curation.stage.verified': 'Curation approfondie',
     'curation.stage.standard': 'Article standard',
@@ -355,9 +371,13 @@ export const latestUI = {
     'citation.counting':
       'Chaque URL compte une fois, une même source au plus 5 fois, et un article avec très peu de sources ne peut pas obtenir un score élevé.',
     'citation.caveat':
-      'Ce score indique quels types de sources l’article cite. Il ne signifie pas que chaque phrase a été vérifiée ; l’état de vérification figure en tête de l’article.',
+      "Ce score indique quels types de sources l'article cite. Il ne signifie pas que chaque phrase a été vérifiée ; l'état de vérification figure en tête de l'article.",
     'citation.rules': 'Tableau complet',
     'citation.tag': 'Niveau de la source',
+    'curation.label': "État de l'article",
+    'citation.none': 'Non noté',
+    'citation.noneHint':
+      "Cet article n'a pas encore de sources en notes de bas de page à évaluer",
   },
   vi: {
     'nav.latest': 'Bài viết mới nhất',
@@ -417,6 +437,9 @@ export const latestUI = {
       'Điểm này cho biết bài viết trích dẫn những loại nguồn nào, không có nghĩa mọi câu đã được kiểm chứng; trạng thái kiểm chứng ghi ở đầu bài.',
     'citation.rules': 'Bảng xếp hạng đầy đủ',
     'citation.tag': 'Hạng nguồn',
+    'curation.label': 'Trạng thái bài viết',
+    'citation.none': 'Chưa chấm điểm',
+    'citation.noneHint': 'Bài viết này chưa có nguồn chú thích để chấm điểm',
   },
   id: {
     'nav.latest': 'Artikel terbaru',
@@ -477,6 +500,10 @@ export const latestUI = {
       'Skor ini menunjukkan jenis sumber yang dikutip artikel, bukan bahwa setiap kalimat sudah diverifikasi; status pemeriksaan fakta ada di bagian atas artikel.',
     'citation.rules': 'Tabel lengkap',
     'citation.tag': 'Tingkat sumber',
+    'curation.label': 'Status artikel',
+    'citation.none': 'Belum dinilai',
+    'citation.noneHint':
+      'Artikel ini belum memiliki sumber catatan kaki untuk dinilai',
   },
   pt: {
     'nav.latest': 'Artigos mais recentes',
@@ -538,6 +565,10 @@ export const latestUI = {
       'Esta pontuação mostra que tipo de fonte o artigo cita. Não significa que cada frase foi verificada; o estado da checagem aparece no início do artigo.',
     'citation.rules': 'Tabela completa',
     'citation.tag': 'Nível da fonte',
+    'curation.label': 'Estado do artigo',
+    'citation.none': 'Sem pontuação',
+    'citation.noneHint':
+      'Este artigo ainda não tem fontes em notas de rodapé para pontuar',
   },
   hi: {
     'nav.latest': 'नवीनतम लेख',
@@ -597,6 +628,9 @@ export const latestUI = {
       'यह अंक बताता है कि लेख किस तरह के स्रोत उद्धृत करता है; इसका अर्थ यह नहीं कि हर वाक्य जाँचा जा चुका है। तथ्य-जाँच की स्थिति लेख की शुरुआत में दिखती है।',
     'citation.rules': 'पूरी वर्गीकरण तालिका',
     'citation.tag': 'स्रोत स्तर',
+    'curation.label': 'लेख की स्थिति',
+    'citation.none': 'अंक नहीं',
+    'citation.noneHint': 'इस लेख में अभी अंक देने लायक फ़ुटनोट स्रोत नहीं हैं',
   },
   ar: {
     'nav.latest': 'أحدث المقالات',
@@ -656,6 +690,9 @@ export const latestUI = {
       'يبيّن هذا المؤشر أنواع المصادر التي يستشهد بها المقال، ولا يعني أن كل جملة قد دُققت؛ تظهر حالة التدقيق في أعلى المقال.',
     'citation.rules': 'جدول التصنيف الكامل',
     'citation.tag': 'مستوى المصدر',
+    'curation.label': 'حالة المقال',
+    'citation.none': 'بلا تقييم',
+    'citation.noneHint': 'لا توجد في هذا المقال بعد مصادر في الحواشي لتقييمها',
   },
   ru: {
     'nav.latest': 'Последние материалы',
@@ -715,6 +752,10 @@ export const latestUI = {
       'Оценка показывает, на какие типы источников ссылается статья. Она не означает, что каждое предложение проверено; статус проверки указан в начале статьи.',
     'citation.rules': 'Полная таблица',
     'citation.tag': 'Уровень источника',
+    'curation.label': 'Статус статьи',
+    'citation.none': 'Без оценки',
+    'citation.noneHint':
+      'В этой статье пока нет источников в сносках для оценки',
   },
   de: {
     'nav.latest': 'Neueste Artikel',
@@ -775,6 +816,10 @@ export const latestUI = {
       'Dieser Wert zeigt, welche Art von Quellen der Artikel zitiert. Er bedeutet nicht, dass jeder Satz geprüft wurde; der Prüfstatus steht am Anfang des Artikels.',
     'citation.rules': 'Vollständige Tabelle',
     'citation.tag': 'Quellenstufe',
+    'curation.label': 'Artikelstatus',
+    'citation.none': 'Nicht bewertet',
+    'citation.noneHint':
+      'Dieser Artikel hat noch keine Fußnotenquellen zum Bewerten',
   },
   'zh-TW': {
     'nav.latest': '最新文章',
@@ -829,5 +874,8 @@ export const latestUI = {
       '這個分數看的是文章引用了哪一類來源，不代表每一句都已逐條查證；查證進度看文章開頭的標示。',
     'citation.rules': '完整分級表',
     'citation.tag': '來源等級',
+    'curation.label': '文章狀態',
+    'citation.none': '尚未計分',
+    'citation.noneHint': '這篇還沒有可計分的腳註來源',
   },
 };

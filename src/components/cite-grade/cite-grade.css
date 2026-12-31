@@ -8,8 +8,8 @@
  */
 :root {
   --cg-h: #00463a;
-  --cg-m: #1f8571;
-  --cg-l: #a3b1af;
+  --cg-m: #197663;
+  --cg-l: #829190;
   --cg-u: #7f8d8c;
   --cg-track: #dce3e1;
   --cg-ink: #13222a;
@@ -20,8 +20,8 @@
 }
 :root[data-theme='dark'] {
   --cg-h: #a6e6d9;
-  --cg-m: #3ea592;
-  --cg-l: #56696d;
+  --cg-m: #46ad9a;
+  --cg-l: #627579;
   --cg-u: #8d9d9e;
   --cg-track: #26383e;
   --cg-ink: #e9f0ee;
