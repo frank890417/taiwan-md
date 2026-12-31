@@ -13,9 +13,9 @@ readingTime: 8
 curation: 'incubating'
 curationReason: 'thin'
 translatedFrom: 'Geography/野柳.md'
-sourceCommitSha: '22286539e'
-sourceContentHash: 'sha256:061c7b5484113eed'
-sourceBodyHash: 'sha256:e080c9e068d13667'
+sourceCommitSha: '9b529b791'
+sourceContentHash: 'sha256:f3ff8d8975cb1b66'
+sourceBodyHash: 'sha256:e3274096a50d40af'
 translatedAt: '2026-11-05T06:39:52.113769+00:00'
 ---
 
@@ -28,7 +28,7 @@ Aujourd'hui, en visitant le Géopark de Yehliu, les visiteurs qui cherchent la T
 
 ### Du « cap du Diable » à la « tortue de Yehliu »
 
-À l'époque des grandes explorations maritimes, les cartes de navigation espagnoles désignaient ce cap proéminent sous le nom de « Punto Diablos », c'est-à-dire « cap du Diable ».[^2] Les navires longeant les côtes nord de Taïwan faisaient souvent naufrage à cause des courants traîtres et des récifs affleurants qui rendaient ces eaux périlleuses, inspirant une profonde crainte aux marins. Fait intéressant, les habitants locaux, ne comprenant pas l'espagnol, déformèrent « Diablos » (diable) en « ia-los », une prononciation qui évolua au fil du temps pour devenir « Yehliu » (野柳, _ia-liu_) en taïwanais.[^3]
+À l’époque des grandes explorations maritimes, les navigateurs espagnols appelaient ce promontoire « Punto Diablos », c’est-à-dire « cap du Diable ». Ce nom figure aussi sur une carte ancienne de la région de Taipei dressée par des Néerlandais.[^2] Les navires longeant les côtes nord de Taïwan faisaient souvent naufrage à cause des courants traîtres et des récifs affleurants qui rendaient ces eaux périlleuses, inspirant une profonde crainte aux marins. Fait intéressant, les habitants locaux, ne comprenant pas l'espagnol, déformèrent « Diablos » (diable) en « ia-los », une prononciation qui évolua au fil du temps pour devenir « Yehliu » (野柳, _ia-liu_) en taïwanais.[^3]
 
 Vu d'en haut, ce cap long d'environ 1 700 mètres ressemble à une gigantesque tortue plongeant dans la mer, ce qui lui vaut aussi le surnom local de « tortue de Yehliu ». La formation de cette « tortue géante » remonte aux grès de la formation Daliao, vieux de 22 millions d'années, soulevés et plissés il y a 6 millions d'années lors de l'orogenèse de Penglai.[^4] Yehliu est un cuesta incliné de 20 degrés vers le sud-est, que les géologues décrivent comme « l'endroit sur terre qui ressemble le plus à Mars », une richesse paysagère comparable à un musée à ciel ouvert.
 
@@ -52,7 +52,7 @@ Le débat de fond allait plus loin : devrions-nous intervenir dans le cours natu
 
 ### Le protecteur venu des eaux et du feu
 
-Au-delà des curiosités géologiques, l'âme de Yehliu s'exprime aussi dans sa culture religieuse unique. Chaque année, lors de la Fête des Lanternes (元宵節), le temple Bao'an de Yehliu accueille la seule cérémonie de « purification du port par les divinités » (神明淨港) de tout Taïwan. Cette tradition remonte à 1820 (25ᵉ année du règne de Jiaqing sous la dynastie Qing), lorsqu'une voile sans équipage portant une statue de l'Empereur fondateur Zhang (開漳聖王) dériva jusqu'à l'entrée du port de Yehliu. Après que les habitants eurent ramené la statue, une épidémie cessa comme par miracle.[^8]
+Au-delà des curiosités géologiques, l'âme de Yehliu s'exprime aussi dans sa culture religieuse unique. Chaque année, lors de la Fête des Lanternes (元宵節), le temple Bao'an de Yehliu accueille la seule cérémonie de « purification du port par les divinités » (神明淨港) de tout Taïwan. D’après la tradition locale, en 1820 (25ᵉ année du règne de Jiaqing, sous la dynastie Qing), un navire sans équipage transportant une statue de Kaizhang Shengwang et des matériaux de construction dériva au large du port de Yehliu. Les habitants ramenèrent la statue à terre et bâtirent un temple pour l’y vénérer. Une autre légende fait remonter le rite de purification du port à un naufrage survenu à la fin de la dynastie Qing. Sur les instructions de la divinité, les habitants portèrent un palanquin sacré dans l’eau lors de la Fête des Lanternes pour inspecter le port.[^8]
 
 Lors de la cérémonie, des hommes robustes plongent dans les eaux froides du port en portant le palanquin divin (淨港), puis traversent pieds nus des braises incandescentes (過火), symbolisant « venir de l'eau, passer par le feu », afin d'invoquer des voyages en mer sans danger et des pêches abondantes.[^9] Ce rituel vigoureux et débordant de vitalité forme un contraste saisissant avec la Tête de reine, silencieusement en train de s'effriter sur la côte.
 

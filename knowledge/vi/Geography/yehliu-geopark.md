@@ -14,9 +14,9 @@ readingTime: 8
 curation: 'incubating'
 curationReason: 'thin'
 translatedFrom: 'Geography/野柳.md'
-sourceCommitSha: '22286539e'
-sourceContentHash: 'sha256:061c7b5484113eed'
-sourceBodyHash: 'sha256:e080c9e068d13667'
+sourceCommitSha: '9b529b791'
+sourceContentHash: 'sha256:f3ff8d8975cb1b66'
+sourceBodyHash: 'sha256:e3274096a50d40af'
 translatedAt: '2026-11-05T05:44:11.179316+00:00'
 ---
 
@@ -29,7 +29,7 @@ Ngày nay bước vào Công viên địa chất Dã Liu, du khách trên đư�
 
 ### Từ "Mũi đất Quỷ" đến "Rùa Dã Liu"
 
-Thời đại đại hàng hải, trên bản đồ hàng hải của người Tây Ban Nha, mũi đất nhô ra này được ghi là "Punto Diablos", nghĩa là "Mũi đất Quỷ".[^2] Lúc bấy giờ tàu thuyền qua vùng biển Bắc Đài Loan, thường gặp nạn do dòng chảy ngầm hiểm ác và暗礁 (ngầm đá) rải rác, thủy thủ đối với nơi đây đầy sợ hãi. Thú vị là, dân địa phương không hiểu tiếng Tây Ban Nha, nghe lầm "Diablos" (Quỷ) thành "ia-los", âm đọc dần biến thành "Dã Liu" (野柳) theo tiếng Đài Loan ngày nay.[^3]
+Trong thời đại hàng hải, các thủy thủ Tây Ban Nha gọi mũi đất này là “Punto Diablos”, nghĩa là “Mũi đất Quỷ”. Tên này cũng xuất hiện trên một bản đồ cổ vùng Đại Đài Bắc do người Hà Lan vẽ.[^2] Lúc bấy giờ tàu thuyền qua vùng biển Bắc Đài Loan, thường gặp nạn do dòng chảy ngầm hiểm ác và暗礁 (ngầm đá) rải rác, thủy thủ đối với nơi đây đầy sợ hãi. Thú vị là, dân địa phương không hiểu tiếng Tây Ban Nha, nghe lầm "Diablos" (Quỷ) thành "ia-los", âm đọc dần biến thành "Dã Liu" (野柳) theo tiếng Đài Loan ngày nay.[^3]
 
 Nhìn từ trên cao, đoạn mũi đất dài khoảng 1.700 m này giống như một con rùa khổng lồ đắm mình vào biển, nên dân địa phương cũng gọi là "Rùa Dã Liu". Hình thành "con rùa khổng lồ" này có thể truy nguyên về 22 triệu năm trước ở tầng Đại Liêu sỏi đá, và được đẩy nâng lên 6 triệu năm trước trong vận động tạo núi Bồng Lai.[^4] Cả khu vực Dã Liu là một núi đơn diện nghiêng 20 độ về đông nam, nhà địa chất học ca ngợi đây là nơi "giống Sao Hỏa nhất trên cạn", độ phong phú địa cảnh xứng đáng là bảo tàng thiên nhiên.
 
@@ -53,7 +53,7 @@ Vấn đề sâu xa hơn là: chúng ta có nên can thiệp vào tự nhiên? M
 
 ### Thần linh "từ nước ra, từ lửa vào" bảo hộ
 
-Ngoài kỳ quan địa chất, linh hồn Dã Liu còn thể hiện qua văn hóa tín ngưỡng độc đáo. Mỗi năm Tết Nguyên Tiêu, Đình Bảo An Cung Dã Liu tổ chức nghi thức "Thần minh Tịnh cảng" duy nhất toàn Đài Loan. Truyền thống này bắt nguồn năm 1820 (Gia Khánh 25), khi một con tàu buồm không người lái chở thần tượng Khai Chương Thánh Vương trôi đến cảng Dã Liu, dân làng đón về, dịch bệnh kỳ diệu biến mất.[^8]
+Ngoài kỳ quan địa chất, linh hồn Dã Liu còn thể hiện qua văn hóa tín ngưỡng độc đáo. Mỗi năm Tết Nguyên Tiêu, Đình Bảo An Cung Dã Liu tổ chức nghi thức "Thần minh Tịnh cảng" duy nhất toàn Đài Loan. Theo truyền thuyết địa phương, năm 1820 (năm Gia Khánh thứ 25 đời Thanh), một chiếc thuyền không người lái chở tượng Khai Chương Thánh Vương và vật liệu xây dựng trôi dạt đến ngoài cảng Dã Liu. Dân làng đưa tượng vào bờ và dựng đền thờ. Một truyền thuyết khác kể rằng nghi lễ tịnh cảng bắt nguồn từ một vụ đắm tàu cuối thời Thanh. Theo lời chỉ dẫn của Khai Chương Thánh Vương, dân làng khiêng kiệu thần xuống nước vào dịp Tết Nguyên Tiêu để tuần tra bến cảng.[^8]
 
 Trong nghi thức, các tráng sĩ khiêng kiệu nhảy xuống nước cảng lạnh giá (Tịnh cảng), sau đó đi chân trần trên than lửa sôi (Qua lửa), biểu tượng cho "từ nước ra, từ lửa vào", cầu nguyện ra khơi bình an, đánh cá sung túc.[^9] Lễ hội mạnh mẽ, tràn đầy sức sống này tạo nên đối比 mạnh mẽ với Đầu Nữ hoàng im lặng tàn phai bên bờ.
 
