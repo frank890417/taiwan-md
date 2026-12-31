@@ -1,224 +1,235 @@
 ---
-title: 'Comunidad de código abierto y g0v'
-description: 'El 6 de febrero de 2020, el gobierno anunció la apertura de los datos de inventario de mascarillas de 13,000 farmacias asociadas en todo el país; dos días después se lanzó el primer mapa de mascarillas y al día siguiente ya existían más de 100 versiones. La historia comienza en octubre de 2012, cuando Kao Chia-liang, cada vez más indignado al ver los videos promocionales del gobierno que costaron más de NT$40 millones, cambió la «o» de gov.tw por un «0». g0v, sin jefes, sin presupuesto y sin oficina, pasó desde la visualización de presupuestos de más de 500 páginas hasta las transmisiones en vivo ininterrumpidas durante los 24 días del Movimiento de los 318. La conclusión de este experimento es: hacer un fork del gobierno no es derrocarlo, sino demostrar que existen mejores posibilidades.'
+title: 'Comunidades de código abierto y g0v'
+description: 'El 2 de febrero de 2020, el ingeniero Wu Chan-wei lanzó el mapa de mascarillas en tiendas de conveniencia; el 6 de febrero comenzó el sistema de registro nominal y se lanzó el mapa de farmacias, con más de 140 versiones posteriores. Todo empezó en octubre de 2012, cuando Kao Chia-liang, indignado por un vídeo promocional del gobierno que costó más de NT$40 millones, cambió la "o" de gov.tw por un "0". Sin jefes, presupuesto ni oficina, g0v pasó de visualizar presupuestos de 500 páginas a realizar transmisiones en directo ininterrumpidas durante los 24 días del movimiento estudiantil del 318. La conclusión de este experimento es: hacer un *fork* al gobierno no es derrocarlo, sino demostrar que existen mejores posibilidades.'
 date: 2026-03-23
 category: 'Technology'
 tags:
-  ['Tecnología', 'Comunidad de código abierto', 'g0v', 'Tecnología ciudadana']
+  ['Tecnología', 'Comunidades de código abierto', 'g0v', 'Tecnología ciudadana']
 subcategory: '開源社群'
 author: 'Taiwan.md'
 featured: false
-lastVerified: 2026-03-23
+lastVerified: 2026-12-30
 lastHumanReview: true
 readingTime: 8
 translatedFrom: 'Technology/開源社群與g0v.md'
-sourceCommitSha: 'fbc4a394b2'
-sourceContentHash: 'sha256:49bc798dac7c0848'
-sourceBodyHash: 'sha256:3eab141a44932c8b'
-translatedAt: '2026-12-07T04:09:32.049052+00:00'
+sourceCommitSha: '1b8aee2ab6'
+sourceContentHash: 'sha256:f8a81f63a14fbffb'
+sourceBodyHash: 'sha256:0247040afa5d5a23'
+translatedAt: '2026-12-31T13:41:41+08:00'
+translatedBy: 'ollama:gemma4:26b'
 ---
 
-# Comunidad de código abierto y g0v
+# Comunidades de código abierto y g0v
 
-> **Resumen en 30 segundos:** En 2012, porque el gobierno gastó una fortuna en un anuncio sin contenido, un grupo de ingenieros decidió «hacer fork al gobierno» —cambió gov.tw por g0v.tw y rediseñó cómo debería ser el gobierno. Ocho años después, al estallar la pandemia de COVID-19, estos programadores «aficionados» construyeron en 72 horas el mapa de mascarillas, permitiendo a toda la población de Taiwán consultar en tiempo real el stock de 13 000 farmacias. No es un logro gubernamental, es una victoria ciudadana.
+> **Resumen en 30 segundos:** En 2012, debido a que el gobierno gastó una gran suma de dinero en un anuncio sin contenido, un grupo de ingenieros decidió hacer un "fork al gobierno": cambiaron gov.tw por g0v.tw para rediseñar cómo debería ser el Estado. Ocho años después, con la explosión de la pandemia de COVID-19, este grupo de programadores "aficionados" construyó un mapa de mascarillas en solo 72 horas, permitiendo que todos los habitantes de Taiwán consultaran en tiempo real el inventario de mascarillas en las farmacias locales. Esto no fue un logro gubernamental, sino una victoria ciudadana.
 
-En una noche de octubre de 2012, Kao Chia-liang (高嘉良) estaba frente al ordenador viendo el anuncio del «Plan de impulso del dinamismo económico» del gobierno, y cuanto más lo veía, más indignado se sentía. El gobierno había gastado más de 40 millones de dólares taiwaneses en producir un vídeo promocional, pero el contenido era tan vacuo que hacía dudar: ¿no habría sido más útil tirar ese dinero a la cloaca?
+Una noche de octubre de 2012, Kao Chia-liang (高嘉良) estaba sentado frente al ordenador viendo un anuncio del "Plan de Impulso del Dinamismo Económico" del gobierno, y cada vez se sentía más indignado. El gobierno había gastado más de NT$40 millones en producir ese vídeo promocional, pero el contenido era tan vacío que hacía dudar: ¿no sería más útil tirar ese dinero directamente a la basura?
 
-Esa noche tomó una decisión que cambiaría Taiwán: **si el gobierno no lo hace bien, lo hacemos nosotros.**
+Esa noche, tomó una decisión que cambiaría Taiwán: **si el gobierno no lo hace bien, lo haremos nosotros.**
 
-Cambió la «o» del nombre de dominio gubernamental gov.tw por un «0», creando g0v.tw[^1]. Este simple juego tipográfico simbolizaba un concepto totalmente nuevo: **fork the government**. Igual que en el software de código abierto, si la versión original tiene problemas, haces un fork —creas una rama paralela— y reescribes una versión mejor.
+Cambió la "o" del dominio gubernamental gov.tw por un "0", convirtiéndolo en g0v.tw[^1]. Este sencillo juego de palabras simbolizaba un concepto totalmente nuevo: **fork the government** (hacer un _fork_ al gobierno). Al igual que con el software de código abierto, si la versión original tiene problemas, se crea una bifurcación (_fork_) para escribir una versión mejor por cuenta propia.
 
-## Fork al gobierno: un experimento ciudadano en la era digital
+## Hacer un _fork_ al gobierno: un experimento ciudadano en la era digital
 
-g0v no busca derrocar al gobierno, sino «paralelizarlo» —usar la colaboración de código abierto para reimaginar cómo deberían ser los servicios públicos.
+g0v no busca derrocar al gobierno, sino crear un gobierno "paralelo": utilizar la colaboración de código abierto para reimaginar cómo deberían ser los servicios públicos.
 
-**Diciembre de 2012**, se celebró el «hackathon cero» de g0v (la primera maratón de programación) en la Academia Sinica (中研院), con la participación de unas 40 personas. El primer proyecto fue rescatar el «Presupuesto general del gobierno central» del infierno de los PDF y convertirlo en un sitio web de visualización interactiva.
+En **diciembre de 2012**, se celebró el primer _hackathon_ de g0v en la Academia Sinica, con la participación de más de 40 personas. El primer proyecto consistió en rescatar el "Presupuesto General del Gobierno Central" del "infierno de los PDF" para convertirlo en un sitio web de visualización interactiva.
 
-Originalmente, el presupuesto gubernamental era un PDF de más de 500 páginas, lleno de cifras y tablas densísimas, incomprensible para la gente común. Los voluntarios de g0v reorganizaron esos datos y crearon gráficos interactivos: **con un clic podías ver en qué se gastaba el gobierno el dinero de tus impuestos.**
+Originalmente, el presupuesto gubernamental era un PDF de más de 500 páginas, lleno de números y tablas densas que el ciudadano común no podía entender. Los voluntarios de g0v reorganizaron estos datos y crearon gráficos interactivos: **con un solo clic, podías ver exactamente en qué se gastaba tu dinero de los impuestos.**
 
-> **📝 Nota del comisario**
-> Que el primer proyecto de g0v fuera la visualización del presupuesto no fue casualidad. El presupuesto es el núcleo de la política democrática: el pueblo tiene derecho a saber en qué gasta el gobierno su dinero. Pero los presupuestos tradicionales están diseñados precisamente para que no se entiendan. g0v usó la tecnología para romper esa «opacidad intencionada».
+> **📝 Nota del curador**
+> No fue coincidencia que el primer proyecto de g0v fuera la visualización del presupuesto gubernamental. El presupuesto es el núcleo de la política democrática: el pueblo tiene derecho a saber en qué utiliza el gobierno su dinero. Sin embargo, los documentos presupuestarios tradicionales están diseñados precisamente para que no se entiendan. g0v utilizó la tecnología para romper esa "opacidad deliberada".
 
-Este pequeño experimento demostró una cosa: **que el gobierno no lo haga no significa que no se pueda hacer. Solo que nadie lo había hecho.**
+Este pequeño experimento demostró una cosa: **que el gobierno no lo haga no significa que sea imposible; simplemente es que nadie lo estaba haciendo.**
 
-## El Movimiento del Girasol (318): demostración de fuerza de la tecnología cívica
+## El movimiento 318: una exhibición de tecnología ciudadana
 
-La noche del 18 de marzo de 2014, estudiantes ocuparon el Yuan Legislativo (立法院). A la mañana siguiente, los voluntarios de g0v aparecieron en el lugar, no para protestar, sino para «construir infraestructura».
+La noche del 18 de marzo de 2014, los estudiantes ocuparon el Legislativo. A la mañana siguiente, los voluntarios de g0v ya estaban allí, no para protestar, sino para "instalar infraestructura".
 
-**Nadie organizó, nadie dio órdenes.** Los participantes de la comunidad g0v actuaron espontáneamente e hicieron lo siguiente:
+**Sin organizadores ni mandos.** Los participantes de la comunidad g0v actuaron de forma espontánea realizando lo siguiente:
 
-- **Transmisión en directo en tiempo real**: montaron un sistema multi-cámara para que todo el mundo pudiera ver lo que ocurría en el hemiciclo.
-- **Integración de información**: crearon carpetas colaborativas en hackfoldr[^2] para recopilar, organizar y verificar al instante la información que circulaba en la red.
-- **Colaboración masiva**: establecieron un sistema de escritura colaborativa (etherpad) para que la ciudadanía no presente pudiera participar en la recopilación de datos y la verificación de hechos.
-- **Enlace internacional**: ofrecieron traducción instantánea multilingüe para que los medios internacionales entendieran al momento las demandas de la protesta.
+- **Transmisiones en directo**: Instalación de sistemas de streaming con múltiples cámaras para que el mundo entero pudiera ver lo que ocurría dentro del parlamento.
+- **Integración de información**: Creación de carpetas _hackfoldr_[^2] para recopilar, organizar y verificar información de la red en tiempo real.
+- **Colaboración masiva**: Implementación de sistemas de edición colaborativa para que los ciudadanos que no estaban presentes pudieran participar en la recogida de datos y la verificación de hechos (_fact-checking_).
+- **Conexión internacional**: Traducción simultánea en varios idiomas para que los medios internacionales comprendieran las demandas de la protesta al instante.
 
-**Durante los 24 días de ocupación, la transmisión en alta definición no se cortó ni una vez.** En 2014 era un logro técnico impensable. Facebook Live aún no existía, YouTube Live no estaba generalizado, pero los voluntarios de g0v construyeron con herramientas de código abierto un sistema de streaming más estable que el de los medios profesionales.
+**Durante los 24 días de ocupación, hubo transmisiones en alta definición sin interrupciones.** En 2014, esto era un logro técnico increíble. Facebook Live aún no existía y las transmisiones en YouTube no eran comunes, pero los voluntarios de g0v construyeron con herramientas de código abierto un sistema de streaming más estable que el de los medios profesionales.
 
-Aún más importante: demostraron el poder de la «transparencia». Gracias al directo, cualquiera podía ver lo que ocurría dentro, y al gobierno le resultó imposible tergiversar los hechos. Este modelo de «usar la tecnología para fiscalizar al gobierno» fue visto en el extranjero como un referente posible, y surgieron comunidades de tecnología cívica similares en Corea del Sur, Tailandia, Japón y Alemania[^3].
+Más importante aún, demostraron el poder de la "transparencia". Gracias a la transmisión en directo, todos podían ver lo que ocurría dentro del parlamento, haciendo imposible que el gobierno distorsionara la realidad. Este modelo de "usar la tecnología para supervisar al gobierno" fue visto posteriormente en el extranjero como un posible referente; países como Corea del Sur, Tailandia, Japón y Alemania desarrollaron comunidades de tecnología ciudadana con características similares[^3].
 
-## El mapa de mascarillas: el milagro de las 72 horas
+## El mapa de mascarillas: un milagro de 72 horas
 
-A principios de febrero de 2020, la pandemia de COVID-19 estalló en Taiwán. El gobierno anunció el sistema de racionamiento de mascarillas con nombre real: cada persona podía comprar 2 mascarillas por semana. El problema era: ¿dónde comprarlas? ¿Qué farmacia tenía stock?
+A principios de febrero de 2020, estalló la pandemia de COVID-19 en Taiwán. El gobierno anunció una política de registro nominal para las mascarillas, permitiendo la compra de dos unidades por persona a la semana. El problema era: ¿dónde comprarlas? ¿Qué farmacias tenían existencias?
 
-**El 6 de febrero**, la ministra sin cartera Audrey Tang (唐鳳), miembro fundadora de g0v, anunció que el gobierno abriría los datos de inventario de las 13 000 farmacias concertadas de toda la isla, con actualizaciones cada 30 minutos[^4].
+El **2 de febrero**, el ingeniero Wu Chan-wei lanzó el mapa de mascarillas en tiendas de conveniencia[^9], basado en los informes manuales de los usuarios sobre el inventario[^10].
 
-**El 8 de febrero**, el primer mapa de mascarillas salió a la red.
-**El 9 de febrero**, aparecieron más de 100 versiones distintas del mapa.
+El **3 de febrero**, la ministra sin rango Audrey Tang (唐鳳) contactó con Wu Chan-wei y anunció en la plataforma de g0v que el gobierno liberaría datos sobre el mapa de farmacias del seguro de salud, la distribución de mascarillas y las cantidades en stock, esperando que la sociedad civil ayudara a desarrollar nuevas versiones del mapa[^4].
 
-No era un proyecto adjudicado por el gobierno a una empresa informática, sino el resultado de la «horas extra voluntarias» de programadores de todo Taiwán. **Todos querían aportar su granito de arena a la prevención epidémica, y lo que sabían hacer los programadores era escribir código.**
+A las 10:00 AM del **6 de febrero**, se lanzó el mapa de mascarillas para farmacias, con más de 140 versiones diferentes posteriormente[^4].
 
-Las versiones más populares incluían:
+Este no fue un proyecto adjudicado por el gobierno a una empresa de informática; fue el resultado de programadores de todo Taiwán "trabajando horas extra voluntariamente". **Cada persona quería contribuir a la prevención, y lo que los programadores podían hacer era escribir código.**
 
-- **Mapa de mascarillas de Taiwán** (台灣口罩地圖) de Howard Wu: interfaz de mapa clara y concisa.
-- **¿Quedan mascarillas?** (還有口罩嗎) del usuario kiang: integraba reseñas y horarios de farmacias.
-- **¿Dónde comprar mascarillas?** (口罩哪裡買) de Finjon Kiang: con función de consulta por voz.
+Las versiones más populares incluyeron:
 
-En 72 horas, Taiwán tenía el sistema de consulta de inventario de mascarillas más completo del mundo[^5]. **Mientras en otros países la gente hacía cola para comprarlas a ciegas, en Taiwán ya se podía mirar en el móvil cuántas mascarillas quedaban en la farmacia más cercana.**
+- **Taiwan Mask Map** por Howard Wu: una interfaz de mapa sencilla y clara.
+- **¿Quedan mascarillas? (還有口罩嗎)** por el usuario kiang: integraba reseñas de farmacias e información de horarios.
+- **¿Dónde comprar mascarillas? (口罩哪裡買)** por Finjon Kiang: con soporte para consultas por voz.
+
+En 72 horas, Taiwán contaba con el sistema de consulta de existencias de mascarillas más completo del mundo[^5]. **Mientras los ciudadanos de otros países hacían cola para intentar comprarlas, los taiwaneses ya podían consultar en su móvil cuántas mascarillas quedaban en la farmacia más cercana.**
 
 > **⚠️ Punto de controversia**
-> Algunos criticaron al gobierno por «externalizar la responsabilidad a voluntarios», dejando que la sociedad civil hiciera gratis el trabajo del Estado. La respuesta de la comunidad g0v fue directa: no nos están usando, elegimos activamente devolver a la sociedad nuestra experiencia profesional. Además, los mapas de código abierto resultaron más útiles, más innovadores y más ajustados a las necesidades de los usuarios que el sistema que el propio gobierno habría hecho.
+> Algunos criticaron al gobierno por "externalizar su responsabilidad a los voluntarios", dejando que la sociedad civil hiciera sistemas gratuitos para el Estado. La respuesta de la comunidad g0v fue directa: no estamos siendo utilizados por el gobierno; hemos elegido activamente aportar nuestra profesionalidad a la sociedad. Además, los mapas de mascarillas de código abierto resultaron ser más útiles, innovadores y adaptados a las necesidades del usuario que los sistemas desarrollados por el propio gobierno.
 
-## La magia de la colaboración de código abierto
+## La magia de la colaboración abierta
 
-El modelo de funcionamiento de g0v es muy simple: **no hay jefes, no hay empleados, no hay presupuesto, no hay oficina.** Solo hay un grupo de personas dispuestas a usar la tecnología para resolver problemas sociales, y una cultura de colaboración abierta.
+El modelo de funcionamiento de g0v es muy simple: **sin jefes, sin empleados, sin presupuesto y sin oficina.** Solo hay un grupo de personas dispuestas a usar la tecnología para resolver problemas sociales y una cultura de colaboración de código abierto.
 
-### Cultura de hackathon
+### Cultura de _hackathon_
 
-Cada dos meses organizan un «gran hackathon» (大松), donde los participantes proponen ideas in situ, forman equipos y desarrollan prototipos. El proceso es:
+Cada dos meses se celebra un "Gran Hack" (un _hackathon_ de gran escala), donde los participantes proponen ideas, forman equipos y ejecutan proyectos en el acto[^11]. El proceso es:
 
-1. **Propuesta de tres minutos**: cualquiera puede subir al escenario a presentar su idea.
-2. **Formación libre de equipos**: quien tenga interés se une al proyecto.
-3. **Desarrollo in situ**: ese mismo día se empieza a programar.
-4. **Presentación de resultados**: por la tarde se comparte el avance del día.
+1. **Propuesta de tres minutos**: Cualquier persona puede subir al escenario a presentar una idea.
+2. **Formación libre de equipos**: Los interesados pueden unirse al proyecto.
+3. **Implementación inmediata**: Se empieza a trabajar ese mismo día.
+4. **Presentación de resultados**: Por la tarde se comparten los avances logrados.
 
-**Nadie es rechazado, ninguna idea se descarta.** El único requisito: el proyecto debe ser de código abierto para que otros puedan continuarlo y mejorarlo.
+**Nadie es rechazado y ninguna idea es invalidada.** El único requisito es que el proyecto debe ser de código abierto para que otros puedan continuar mejorándolo.
 
 ### Herramientas de colaboración
 
-- **Canales de Slack**: discusión diaria e intercambio de información.
-- **GitHub**: gestión de código y control de versiones[^6].
-- **HackMD**: documentos colaborativos y actas de reuniones.
-- **Trello**: gestión de proyectos y seguimiento del progreso.
+- **Canales de Slack**: Para discusiones diarias e intercambio de información.
+- **GitHub**: Gestión de código y control de versiones[^6].
+- **HackMD**: Documentación colaborativa y actas de reuniones.
+- **Trello**: Gestión de proyectos y seguimiento de progreso.
 
-### Tres espíritus fundamentales
+### Tres principios fundamentales
 
-1. **Código abierto**: todo el código, datos y documentación de los proyectos son públicos.
-2. **Descentralizado**: no hay jerarquía directiva, cualquiera puede iniciar un proyecto.
-3. **Primacía de la implementación**: «Talk is cheap, show me the code» (Las palabras sobran, enséñame el código).
+1. **Código abierto**: El código, los datos y la documentación de todos los proyectos son públicos.
+2. **Descentralización**: No hay jerarquías; cualquier persona puede iniciar un proyecto.
+3. **Primacía de la acción**: "_Talk is cheap, show me the code_" (Hablar es barato, muéstrame el código).
 
-## Proyectos destacados e impacto social
+> **💡 ¿Sabías que...?**
+> En el círculo de g0v, "松" (_song_) es la abreviatura de _hackathon_. Los grandes eventos bimestrales organizados por grupos de convocatoria se llaman "Gran Hack"; tras el evento, los participantes suelen organizar sus propios "Pequeños Hack" de menor escala para seguir trabajando en los proyectos[^11]. Para quienes quieran participar por primera vez pero no sepan por dónde empezar, el sitio web oficial tiene una guía para principiantes[^1].
 
-En ocho años, la comunidad g0v ha producido cientos de proyectos, muchos de los cuales han influido directamente en políticas gubernamentales y en el funcionamiento social.
+## Proyectos importantes e impacto social
 
-### Transparencia del Yuan Legislativo
+En 8 años, la comunidad g0v ha producido cientos de proyectos, muchos de los cuales han influido directamente en las políticas gubernamentales y el funcionamiento social.
 
-Antes, el **Diario de sesiones del Yuan Legislativo** solo existía en versión textual, y la ciudadanía apenas podía enterarse de qué hacían realmente los legisladores. Los voluntarios de g0v crearon la plataforma «Transparencia legislativa», que ofrece:
+### Transparencia parlamentaria del Legislativo
 
-- **Directo en tiempo real**: streaming de las sesiones parlamentarias.
-- **Registro de intervenciones**: estadísticas y búsqueda del contenido de cada legislador.
-- **Registro de votaciones**: resultados de las votaciones en proyectos de ley importantes.
-- **Seguimiento de propuestas**: proceso completo desde la presentación hasta la tercera lectura.
+Anteriormente, las actas del **Legislativo** solo existían en formato de texto, lo que dificultaba que el ciudadano común entendiera qué hacían realmente sus legisladores. Los voluntarios de g0v crearon la plataforma de "Transparencia Parlamentaria", que ofrece:
 
-El resultado: **los legisladores empezaron a preocuparse por sus «datos»**. Tasas de asistencia, número de interpelaciones, cantidad de propuestas —cifras que antes a nadie importaban— ahora hay webs que las calculan automáticamente. Los representantes descubrieron que cada movimiento suyo era vigilado, y su comportamiento empezó a cambiar.
+- **Transmisión en directo**: Streaming de las sesiones del Legislativo.
+- **Registro de intervenciones**: Estadísticas y búsqueda de contenido de los discursos de cada legislador.
+- **Registro de votaciones**: Resultados de las votaciones en leyes importantes.
+- **Seguimiento de propuestas**: El proceso completo desde la presentación de una ley hasta su tercera lectura.
+
+El resultado fue que: **los legisladores empezaron a preocuparse por sus "datos".** La tasa de asistencia, el número de interpelaciones y la cantidad de propuestas —cifras que antes no interesaban a nadie— ahora están recopiladas en un sitio web. Al notar que cada uno de sus movimientos estaba siendo supervisado, el comportamiento de los representantes empezó a cambiar.
 
 ### vTaiwan: experimento de democracia digital
 
-En 2014, g0v y el gobierno lanzaron conjuntamente la plataforma vTaiwan[^7], permitiendo a la ciudadanía participar en la formulación de políticas. El caso más famoso es la controversia de Uber:
+En 2014, g0v colaboró con el gobierno para lanzar la plataforma vTaiwan[^7], permitiendo que la ciudadanía participara en el proceso de formulación de políticas. El caso más famoso fue la controversia de Uber:
 
-**En 2015**, la operación de Uber en Taiwán provocó protestas del sector del taxi. La vía tradicional era una decisión unilateral del gobierno, pero vTaiwan abrió una tercera vía: reunir a todas las partes interesadas en una plataforma en línea para dialogar y buscar una solución ganar-ganar.
+En **2015**, la operación de Uber en Taiwán provocó protestas de los taxistas. La forma tradicional de gestionarlo habría sido una decisión unilateral del gobierno, pero vTaiwan ofreció una tercera vía: permitir que todas las partes interesadas dialogaran en una plataforma en línea para encontrar una solución de beneficio mutuo.
 
-Tras meses de debate en línea y talleres presenciales, se llegó a la política de «taxis diversos», que protege los derechos de los taxistas tradicionales y permite la coexistencia de modelos de servicio innovadores.
+Tras meses de debate digital y talleres presenciales, se formuló la política de "Taxis Diversos", que protegía los derechos de los taxistas tradicionales y permitía la existencia de modelos de servicio innovadores.
 
-**Fue la primera vez que Taiwán usó la «democracia digital» para resolver una disputa de política pública.**
+**Fue la primera vez que Taiwán utilizó la "democracia digital" para resolver una disputa de políticas públicas.**
 
-### Impulsor del gobierno abierto
+### Impulsores del gobierno abierto
 
-Las iniciativas de g0v influyeron directamente en políticas gubernamentales:
+La incidencia de g0v influyó directamente en las políticas estatales:
 
-- **2012**: el proyecto de visualización presupuestaria impulsó la apertura de datos presupuestarios.
-- **2013**: el proyecto de transparencia legislativa llevó al streaming de las sesiones parlamentarias.
-- **2014**: tras el Movimiento del Girasol, el gobierno se comprometió a modificar la «Ley de divulgación de información gubernamental».
-- **2015**: vTaiwan se convirtió en canal oficial de participación política.
-- **2016**: Audrey Tang asumió como ministra sin cartera para asuntos digitales, llevando la experiencia de g0v al interior del gobierno.
+- **2012**: Los proyectos de visualización presupuestaria impulsaron al gobierno a abrir los datos de sus presupuestos.
+- **2013**: El proyecto de transparencia parlamentaria promovió la transmisión en directo de las sesiones legislativas.
+- **2014**: Tras el movimiento estudiantil, el gobierno se comprometió a promover la reforma de la _Ley de Acceso a la Información Gubernamental_.
+- **2015**: La plataforma vTaiwan se convirtió en un canal oficial de participación política del gobierno.
+- **2016**: Audrey Tang asumió el cargo de ministra sin rango, llevando la experiencia de g0v al seno del gobierno.
 
 ## Influencia y conexiones internacionales
 
-La experiencia de g0v no solo impacta Taiwán, sino que inspira al movimiento global de tecnología cívica.
+La experiencia de g0v no solo ha afectado a Taiwán, sino que ha inspirado movimientos de tecnología ciudadana en todo el mundo.
 
 ### Red Code for All
 
-g0v es miembro fundador de la red internacional **Code for All**[^8], colaborando estrechamente con Code for Japan (Japón), Code for Korea (Corea del Sur), Code for America (EE. UU.) y otras organizaciones.
+g0v es miembro fundador de la red internacional **Code for All**[^8], colaborando estrechamente con organizaciones como Code for Japan, Code for Korea y Code for America.
 
-**En 2019**, se celebró el g0v summit en Taipéi, reuniendo a comunidades de tecnología cívica de más de 30 países para compartir experiencias y tecnologías.
+En **2019**, se celebró la cumbre g0v en Taipéi, donde comunidades de tecnología ciudadana de más de 30 países se reunieron para compartir experiencias y técnicas.
 
 ### Cooperación internacional durante la pandemia
 
-En 2020, la experiencia del mapa de mascarillas de g0v fue adoptada por otros países:
+Durante la crisis de 2020, otros países aprendieron de la experiencia del mapa de mascarillas de g0v:
 
-- **Italia**: versión Roma del mapa de mascarillas.
-- **Alemania**: versión Berlín del mapa de mascarillas.
-- **EE. UU.**: mapa de EPP (equipos de protección personal).
-- **Corea del Sur**: 마스크맵 (mask map).
+- **Italia**: Versión romana del mapa de mascarillas.
+- **Alemania**: Versión berlinesa del mapa de mascarillas.
+- **EE. UU.**: Mapa de EPP (Equipos de Protección Personal).
+- **Corea del Sur**: 마스크맵 (_mask map_).
 
-Voluntarios de g0v también ayudaron activamente a otros países a montar sistemas similares, compartiendo con el mundo la experiencia tecnológica taiwanesa contra la pandemia.
+Los voluntarios de g0v también ayudaron proactivamente a otros países a construir sistemas similares, compartiendo la experiencia tecnológica de Taiwán en la prevención de la pandemia con el mundo entero.
 
-## Retos y futuro
+## Desafíos y futuro
 
-Como «organización sin jefes», g0v enfrenta los desafíos típicos de toda comunidad de código abierto.
+Como "organización sin jefes", g0v enfrenta los mismos retos que cualquier comunidad de código abierto.
 
 ### Sostenibilidad de los proyectos
 
-Muchos proyectos de g0v nacen «por impulso momentáneo» y carecen de mantenimiento a largo plazo. El mapa de mascarillas fue muy activo durante la pandemia, pero tras su finalización fue decayendo. **Cómo hacer que los buenos proyectos sigan funcionando es el mayor reto de g0v.**
+Muchos proyectos de g0v nacen de un "impulso momentáneo" y carecen de mantenimiento a largo plazo. El mapa de mascarillas fue muy activo durante la pandemia, pero tras el fin de la misma, su mantenimiento decayó. **Lograr que los buenos proyectos sigan funcionando es el mayor desafío de g0v.**
 
-### Agotamiento de los participantes
+### Fatiga de los participantes
 
-Ocho años de participación voluntaria de alta intensidad han cansado a algunos contribuyentes pioneros. Cómo atraer savia nueva y hacer la participación más sostenible son cuestiones que la comunidad debe afrontar.
+Ocho años de participación voluntaria intensiva han provocado fatiga en algunos de los contribuyentes originales. Cómo atraer sangre nueva y cómo hacer que la participación sea sostenible son problemas que la comunidad debe afrontar.
 
 ### Relación con el gobierno
 
-La relación de g0v con el gobierno es sutil: a la vez cooperación y fiscalización. Cuando el gobierno abraza activamente el código abierto y la democracia digital, el rol «antagónico» de g0v se difumina. **Cómo mantener la independencia y el espíritu crítico mientras se colabora** es un desafío constante.
+La relación entre g0v y el gobierno es delicada: colaboran y supervisan al mismo tiempo. Cuando el gobierno abraza proactivamente el código abierto y la democracia digital, el papel de "oposición" de g0v se vuelve difuso. Mantener la independencia y el espíritu crítico dentro de la colaboración es un reto constante.
 
 ### Desinformación y guerra de información
 
-En la era de la guerra informativa, los principios de apertura y transparencia también pueden ser abusados. **Cómo preservar la apertura sin convertirse en canal de difusión de bulos** es un reto nuevo.
+En la era de la guerra de información, los principios de apertura y transparencia también pueden ser abusados. Cómo evitar convertirse en un canal de propagación de noticias falsas mientras se mantiene la apertura es un nuevo desafío.
 
 ## Un experimento que continúa
 
-En 2012, cuando Kao Chia-liang cambió gov.tw por g0v.tw, solo quería expresar su frustración contra el gobierno. Doce años después, g0v se ha convertido en parte de la democracia taiwanesa y en una fuerza importante del movimiento global de tecnología cívica.
+En 2012, cuando Kao Chia-liang cambió gov.tw por g0v.tw, solo quería expresar su descontento con el gobierno. Doce años después, g0v se ha convertido en parte de la democracia de Taiwán y en una fuerza importante para el movimiento global de tecnología ciudadana.
 
 Este experimento ha demostrado varias cosas:
 
-1. **La tecnología puede ser herramienta de participación ciudadana**, no solo medio de lucro comercial.
+1. **La tecnología puede ser una herramienta de participación ciudadana**, no solo un medio para el beneficio comercial.
 2. **La apertura y la transparencia son más importantes que la eficiencia gubernamental**, porque la transparencia genera eficiencia.
-3. **Una pequeña indignación puede cambiar el mundo**, si estás dispuesto a actuar.
-4. **Hacer fork al gobierno no es derrocarlo**, sino demostrar que existe una posibilidad mejor.
+3. **Una pequeña indignación puede cambiar el mundo**, siempre que estés dispuesto a actuar.
+4. **Hacer un _fork_ al gobierno no es derrocarlo**, sino demostrar que existen mejores posibilidades.
 
-En una época de retroceso democrático, g0v nos recuerda: **la ciudadanía no son usuarias del gobierno, sino co-creadoras.** Lo que el gobierno hace mal, podemos hacerlo nosotras. Lo que hace bien, podemos ayudar a hacerlo mejor.
+En esta era de retroceso democrático, g0v nos recuerda: **los ciudadanos no son usuarios del gobierno, sino co-creadores.** Lo que el gobierno no hace bien, podemos hacerlo nosotros. Lo que el gobierno hace bien, podemos ayudar a mejorarlo.
 
-No es una revolución terminada, sino un experimento continuo. Cada hackathon, cada nuevo proyecto, cada línea de código responde a la misma pregunta: en la era digital, ¿qué forma puede tener la democracia?
+Esta no es una revolución que ha terminado, sino un experimento continuo. Cada _hackathon_, cada nuevo proyecto y cada línea de código responde a la misma pregunta: en la era digital, ¿cómo puede ser la democracia?
 
-La respuesta sigue escribiéndose, y cada persona dispuesta a contribuir es autora de esa respuesta.
+La respuesta se sigue escribiendo, y cada persona dispuesta a contribuir es autor de esa respuesta.
 
 ## Referencias
 
-[^1]: [Web oficial de g0v cero gobierno](https://g0v.tw/) — Portal de la comunidad g0v, presenta actividades de hackathon y modos de operación de los proyectos
+[^1]: [Sitio web oficial de g0v (Gobierno de Tiempo Cero)](https://g0v.tw/) — Portal de la comunidad g0v que presenta los _hackathons_ y los modelos de funcionamiento de sus proyectos.
 
-[^2]: [Carpetas colaborativas hackfoldr de g0v](https://beta.hackfoldr.org/) — Plataforma de documentos colaborativos y colaboración de datos usada habitualmente por la comunidad g0v
+[^2]: [Carpeta colaborativa hackfoldr de g0v](https://beta.hackfoldr.org/) — Plataforma de colaboración de documentos y datos utilizada a largo plazo por la comunidad g0v.
 
-[^3]: [A Guide to Win Democracy Back: Civic Tech Project and Community Handbook (Friedrich Naumann Foundation, 2025-06-09)](https://www.freiheit.org/fr/node/49973) — Manual de tecnología cívica escrito con la participación de la comunidad g0v, publicado por la Fundación Friedrich Naumann de Alemania, que califica a g0v como una de las fuerzas más importantes de la democracia digital taiwanesa y posible modelo mundial; el manual recoge casos de Corea del Sur, Tailandia, Japón y Alemania
+[^3]: [A Guide to Win Democracy Back: Civic Tech Project and Community Handbook (Friedrich Naumann Foundation, 2025-06-09)](https://www.freiheit.org/fr/node/49973) — Manual de tecnología ciudadana elaborado con la participación de la comunidad g0v para la Fundación Friedrich Naumann de Alemania. Describe a g0v como una de las fuerzas más importantes de la democracia digital en Taiwán y un posible modelo mundial, incluyendo casos de Corea del Sur, Tailandia, Japón y Alemania.
 
-[^4]: [How digital innovation can fight pandemics and strengthen democracy (Audrey Tang, TED2020)](https://www.ted.com/talks/audrey_tang_how_digital_innovation_can_fight_pandemics_and_strengthen_democracy) — Charla de Audrey Tang en TED sobre cómo Taiwán evitó el confinamiento en early 2020 gracias a herramientas digitales, incluido el mapa de mascarillas
+[^4]: [Manager: "¡No tomo decisiones ni doy órdenes!" Audrey Tang: Cuando el equipo es progresista y transparente, aparece la mejor solución](https://www.managertoday.com.tw/articles/view/62063) — Registro del proceso de desarrollo del mapa de farmacias para mascarillas entre el 3 y el 6 de febrero de 2020, y sus versiones posteriores.
 
-[^5]: [Entrevista a desarrolladores del mapa de mascarillas](https://www.ithome.com.tw/news/136038) — Entrevista de iThome a los desarrolladores del mapa de mascarillas, documenta su implicación en el proyecto anti-epidémico
+[^5]: [Entrevista al desarrollador del mapa de mascarillas](https://www.ithome.com.tw/news/136038) — Entrevista de iThome al desarrollador del mapa, registrando su trayectoria en el proyecto de prevención.
 
-[^6]: [Organización g0v en GitHub](https://github.com/g0v) — Repositorios de código abierto y registros de colaboración de los proyectos de la comunidad g0v
+[^6]: [Organización GitHub de g0v](https://github.com/g0v) — Repositorios de código y registros de colaboración de los proyectos de código abierto de la comunidad g0v.
 
-[^7]: [Plataforma de democracia digital vTaiwan](https://vtaiwan.tw/) — Plataforma en línea de debate político y construcción de consensos, fruto de la colaboración entre g0v y el gobierno
+[^7]: [Plataforma de democracia digital vTaiwan](https://vtaiwan.tw/) — Plataforma de discusión de políticas en línea y consenso creada por g0v en colaboración con el gobierno.
 
-[^8]: [Red internacional Code for All](https://codeforall.org/) — Web oficial de la red internacional Code for All que conecta organizaciones de tecnología cívica en todo el mundo
+[^8]: [Red internacional Code for All](https://codeforall.org/) — Sitio web oficial de la red internacional que conecta organizaciones de tecnología ciudadana de todo el mundo.
+
+[^9]: [Feng Media: Antes de que se completara el mapa de mascarillas, existía esta conmovedora historia](https://www.storm.mg/lifestyle/3159648) — Publicado el 30 de octubre de 2020; narra cómo Wu Chan-wei subió el mapa de tiendas de conveniencia a su propio sitio a las diez de la mañana del 2 de febrero.
+
+[^10]: [TechNews: Entre bastidores del primer día del registro nominal de mascarillas](https://technews.tw/2020/02/08/behind-the-scenes-of-mask-real-name-system/) — Reportaje del 8 de febrero de 2020, explicando que la versión de tiendas de conveniencia se basó en informes manuales de usuarios.
+
+[^11]: [Hackathon de g0v (Grupo de convocatoria de g0v)](https://jothon.g0v.tw/) — Página de actividades del grupo; explica que los _hackathons_ se celebran una vez cada dos meses, duran un día, con propuestas de tres minutos y reportes de resultados de cinco minutos. Tras el evento, los participantes suelen organizar "Pequeños Hack" de forma abierta. Para principiantes, el sitio oficial tiene una guía para novatos[^1].
 
 ## Temas relacionados
 
-- [Fundación para la Cultura Abierta](/es/technology/open-culture-foundation): la entidad que está detrás de g0v, lleva la contabilidad, emite facturas, asume la carga administrativa de la comunidad, y cómo pasó de un segundo plano a convertirse en guardiana de los derechos digitales
-- [Industria de semiconductores](/es/technology/taiwan-semiconductor-industry): base del poder tecnológico de Taiwán
-- [Mini Taiwan Pulse](/es/technology/mini-taiwan-pulse-civic-tech): implementación personal de código abierto en tecnología cívica 2026 — usa datos abiertos TDX + Three.js para dibujar Taiwán como trayectorias de luz 3D
+- [Open Knowledge Foundation](/es/technology/open-culture-foundation): La fundación que respalda a g0v, encargada de la administración y facturación para la comunidad, y su historia de convertirse en un vigilante de los derechos digitales.
+- [Industria de semiconductores](/es/technology/taiwan-semiconductor-industry): La base del poder tecnológico de Taiwán.
+- [Mini Taiwan Pulse](/es/technology/mini-taiwan-pulse-civic-tech): Implementación personal de código abierto de tecnología ciudadana en 2026 — usando datos abiertos de TDX + Three.js para dibujar a Taiwán como una trayectoria de luz en 3D.
