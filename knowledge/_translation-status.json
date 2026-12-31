@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-31T09:10:34+08:00",
-    "zhCommitHead": "06263f0a10",
+    "lastUpdated": "2026-12-31T09:24:26+08:00",
+    "zhCommitHead": "0a0ca4c3c8",
     "totalZh": 1564,
     "activeLanguages": [
       "en",
@@ -29,10 +29,10 @@
       },
       "ja": {
         "total_zh": 1564,
-        "fresh": 1056,
+        "fresh": 1057,
         "stale": 265,
         "metadata_stale": 38,
-        "missing": 205,
+        "missing": 204,
         "orphan": 0
       },
       "ko": {
@@ -77584,7 +77584,21 @@
           "reason": "same-commit"
         },
         "ja": {
-          "status": "missing"
+          "path": "ja/Society/from-921-earthquake-to-covid-19.md",
+          "translatedFrom": "Society/從九二一到新冠疫情.md",
+          "sourceCommitSha": "1713e2d88f",
+          "sourceContentHash": "sha256:46b63e3bab63d4c3",
+          "sourceBodyHash": "sha256:f2e006bdef0cfec1",
+          "translatedAt": "2026-12-30T19:26:27+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 21,
+          "bytes": 45199,
+          "armorResidue": 0,
+          "hexEscape": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ko": {
           "status": "missing"
@@ -79035,8 +79049,8 @@
           "sourceContentHash": "sha256:193dd7f5a2964590",
           "sourceBodyHash": "sha256:f41a2b4e05b739cb",
           "translatedAt": "2026-12-30T23:31:21.108692+00:00",
-          "translationLastCommit": "9632c8af",
-          "translationLastModified": "2026-12-24T11:16:00+08:00",
+          "translationLastCommit": "31866b81",
+          "translationLastModified": "2026-12-31T09:10:35+08:00",
           "inferred": false,
           "footnoteDefs": 30,
           "bytes": 45820,
