@@ -23,7 +23,8 @@ fetch-analytics-history.py — 抓 GA4 + Search Console 過去 365 天「逐日�
       （screenPageViewsExcludingSuspectedAutomation / activeUsersExcludingSuspectedAutomation），
       原本的 screenPageViews / activeUsers 不動。定義見 scripts/tools/lib/suspected_automation.py，
       也寫進輸出的 ga.suspectedAutomationDefinition。這兩份報告失敗只少這兩個欄位。
-      2026-12-31 起定義是 ga4-fingerprint-v2（指紋 A 或 B），整年逐日都用同一把尺重算。
+      2026-12-31 起定義是 ga4-fingerprint-v2+client-signals（指紋 A 或 B，或 client_signals 帶旗標），
+      整年逐日都用同一把尺重算；12-13 以前沒有 client_signals，那幾天只靠指紋。
 """
 import json
 import os

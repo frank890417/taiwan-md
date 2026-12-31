@@ -17,6 +17,9 @@
      「扣掉後」仍含 B。
   3. client_signals 帶任何旗標（webdriver / headless_ua / screen_1280x1200）：
      Layout.astro 2026-12-13 起送，USE_CLIENT_SIGNALS 打開才算進來。
+     2026-12-31 打開：GA Admin 已註冊、instrumentation-audit --live 無漂移，12-13 起每天都有值，
+     (not set) 從第一天 11.7% 降到 12-15 之後 1.5% 以下。12-13 以前的日子沒有這個維度，
+     那幾天只靠指紋 A／B 扣除。定義 id 隨之變成 ga4-fingerprint-v2+client-signals。
 
 GA4 指紋之間是 OR；每個指紋裡面的條件是 AND。exact 是完全相同，beginsWith 是前綴
 （GA4 Data API StringFilter BEGINS_WITH）。加指紋或改條件就換 DEFINITION_VERSION，
@@ -60,7 +63,7 @@ GA4_FINGERPRINTS = (
 
 CLIENT_SIGNALS_DIMENSION = "customEvent:client_signals"
 CLIENT_SIGNALS_FLAGS = ("webdriver", "headless_ua", "screen_1280x1200")
-USE_CLIENT_SIGNALS = False
+USE_CLIENT_SIGNALS = True
 
 
 def _use_signals(use_client_signals):

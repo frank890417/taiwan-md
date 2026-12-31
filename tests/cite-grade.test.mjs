@@ -59,6 +59,29 @@ test('高、中、低三色亮度依序拉開（色盲靠明暗也分得出來�
   }
 });
 
+// 符號要自己看得出格數：亮起的格子對底、對空格都要拉得開。2026-12-31 正式站實測舊的「低」
+// 對底只有 2.2／2.8、對空格 1.7，一格實心看起來跟三格空灰一樣，符號等於沒傳出去。
+// 底色取兩個模式裡最接近等級色的那一種（淺色的米白頁底、深色的卡片底）。
+test('每一級亮起的格子對底至少 3:1（WCAG 非文字對比），對空格至少 2:1', () => {
+  for (const [mode, bgs] of [
+    ['light', ['#ffffff', '#f7f5f0']],
+    ['dark', ['#0f1b1f', '#152429']],
+  ]) {
+    const c = CITE_GRADE_COLORS[mode];
+    for (const g of ['h', 'm', 'l', 'u']) {
+      for (const bg of bgs)
+        assert.ok(
+          contrast(c[g], bg) >= 3,
+          `${mode} ${g} 對 ${bg} ${contrast(c[g], bg).toFixed(2)}`,
+        );
+      assert.ok(
+        contrast(c[g], c.track) >= 2,
+        `${mode} ${g} 對空格 ${contrast(c[g], c.track).toFixed(2)}`,
+      );
+    }
+  }
+});
+
 test('每一級的符號格數不同，未分級三格都是空框', () => {
   assert.deepEqual(
     CITE_GRADES.map((g) => CITE_GRADE_BARS[g]),
