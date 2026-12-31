@@ -2,6 +2,7 @@
 import Layout from '../layouts/Layout.astro';
 import css from '../styles/civil-defense.css?raw';
 import { getLangFromUrl } from '../i18n/utils';
+import HelpCard from '../components/HelpCard.astro';
 
 const lang = getLangFromUrl(Astro.url);
 const en = lang === 'en';
@@ -14,6 +15,7 @@ const chapters = [
   ['alert', t('防空警報', 'Air raid')],
   ['map', t('避難地圖', 'Shelters')],
   ['aid', t('緊急救護', 'First aid')],
+  ['help', t('求助電話', 'Helplines')],
   ['radio', t('停電斷網', 'Blackouts')],
   ['family', t('家人聯繫', 'Family')],
   ['pack', t('平時準備', 'Supplies')],
@@ -275,6 +277,17 @@ const links = [
             } ↗</a
           >
         </section>
+        <section id="help">
+          <h2>
+            {
+              t(
+                '不會說中文，要打哪支電話？',
+                'Who to call if you do not speak Chinese',
+              )
+            }
+          </h2>
+          <HelpCard lang={lang} id="cd-help" heading={false} />
+        </section>
         <section id="radio">
           <h2>
             {t('停電斷網，打開收音機', 'No power or internet? Use a radio.')}
@@ -405,6 +418,13 @@ const links = [
             {t('資料核對', 'Checked')} 2026-12-28
           </p>
           {links.map(([url, label]) => <a href={url}>{label} ↗</a>)}
+          {
+            !en && (
+              <a href="/resilience/" data-cd-online>
+                想知道這些準備做到哪裡、還缺什麼：國防韌性專題 →
+              </a>
+            )
+          }
         </section>
         <a href="#guide">↑ {t('回到防空指引', 'Back to air raid guidance')}</a>
       </div>
@@ -417,6 +437,8 @@ const links = [
     if (guide && save && print) {
       const copy = guide.cloneNode(true) as HTMLElement;
       copy.querySelector('.cd-controls')?.remove();
+      // 站內連結在存下來的離線檔裡打不開，離線版不放。
+      copy.querySelectorAll('[data-cd-online]').forEach((el) => el.remove());
       const css = document.getElementById('cd-style')?.textContent;
       const html = `<!doctype html><html lang="${document.documentElement.lang}"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Taiwan.md · ${guide.querySelector('h1')?.textContent}</title><style>${css}</style><body>${copy.outerHTML}</body></html>`;
       save.href = URL.createObjectURL(

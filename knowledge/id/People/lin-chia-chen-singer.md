@@ -10,9 +10,9 @@ featured: false
 lastVerified: 2026-08-21
 lastHumanReview: false
 image: '/article-images/people/ozone-taoyuan-youth-month-2024.webp'
-imageCredit: '桃園市政府新聞聯繫科 / Wikimedia Commons'
+imageCredit: '桃園市政府（著作權人）／桃園市政府新聞聯繫科（作者）'
 imageLicense: 'Attribution'
-imageSource: 'https://commons.wikimedia.org/wiki/File:Taiwan.nch.ntnu.apo-hsu.2005-10a.altonthompson.jpg'
+imageSource: 'https://commons.wikimedia.org/wiki/File:Ozone%402024%E6%A1%83%E5%9C%92%E9%9D%92%E5%B9%B4%E6%9C%88.jpg'
 readingTime: 6
 rationale:
   why_this_hook: '以早餐店舞步、房間 Demo 與不插電演出串起林佳辰從團體成員到個人創作者的轉向。'
@@ -166,7 +166,7 @@ Gambar yang dipakai artikel ini semuanya bukan milik Lin Chia-chen sendiri atau 
 
 [^9]: [MTV Music Channel: Lin Chia-chen Fan Concert Pribadi Pertama Sold Out Sukses](https://www.mtv.com.tw/news/newsdetail/13750) — Liputan pasca-pertunjukan Agustus 2026, mencatat dua sold out, penampilan unplugged, tarian girl group, tamu undangan anggota Ozone, kenangan wajib militer, dan penutup surat tangan.
 
-[^10]: [Wikimedia Commons: Foto Pertunjukan Gedung Konser Nasional Taipei](https://commons.wikimedia.org/wiki/File:Taiwan.nch.ntnu.apo-hsu.2005-10a.altonthompson.jpg) — Foto Alton Thompson pertunjukan 2005 Gedung Konser Nasional Taipei, halaman jelas mencantumkan lisensi CC BY-SA 3.0 dan CC BY 2.5, artikel hanya sebagai konteks visual budaya pertunjukan langsung Taiwan.
+[^10]: [Wikimedia Commons: Ozone di Bulan Pemuda Taoyuan 2024](https://commons.wikimedia.org/wiki/File:Ozone%402024%E6%A1%83%E5%9C%92%E9%9D%92%E5%B9%B4%E6%9C%88.jpg) — Halaman berkas mencantumkan Seksi Penghubung Pers Pemerintah Kota Taoyuan sebagai pembuat; Pemerintah Kota Taoyuan wajib disebut sebagai pemegang hak cipta. Tentang acaranya: [siaran pers Pemerintah Kota Taoyuan](https://news.tycg.gov.tw/News_Content.aspx?n=5016&s=1258044).
 
 [^11]: [Wikipedia: Ozone (Grup Taiwan)](https://zh.wikipedia.org/zh-tw/Ozone_%28%E5%8F%B0%E7%81%A3%E5%9C%98%E9%AB%94%29) — Entri merangkum asal acara, anggota, dan waktu debut resmi 13 September 2022 Ozone, artikel hanya untuk verifikasi data dasar grup, tidak dijadikan sumber sudut pandang tokoh.
 

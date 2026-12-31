@@ -38,10 +38,10 @@ imageSource: 'https://commons.wikimedia.org/wiki/File:Longshan_Temple,_Taipei_01
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Geography/艋舺.md'
-sourceCommitSha: 'eb970ef90'
-sourceContentHash: 'sha256:8537b35264c53b12'
-sourceBodyHash: 'sha256:a8d735328dd9dad4'
-translatedAt: '2026-12-29T17:53:41+08:00'
+sourceCommitSha: '059fbbbd2'
+sourceContentHash: 'sha256:7a619eef5e0cf5a5'
+sourceBodyHash: 'sha256:686127f7749216ca'
+translatedAt: '2026-12-30T23:41:36+08:00'
 ---
 
 # Bangka : le lieu le plus animé du Taipei sous les Qing est aujourd'hui le district dont l'âge moyen est le plus élevé à Taipei
@@ -205,9 +205,9 @@ Le dernier passage que je veux écrire concerne le parc Bangka, la place carrée
 
 Le jour, des personnes âgées s'y rassemblent pour bavarder, jouer aux échecs, faire des exercices et des étirements[^32]. Elles viennent des ruelles voisines, et la plupart ont vécu toute leur vie dans ce district. La nuit, les personnes sans domicile utilisent des cartons comme matelas et passent la nuit près des bancs[^32]. Le parc Bangka a rouvert le 17 octobre 2026, après l’achèvement des travaux de réaménagement paysager[^33].
 
-La coalition de soutien aux personnes sans domicile a mené son enquête du 13 au 21 juin 2024. Sur les 168 questionnaires recueillis auprès des usagers du parc, 74 provenaient du grand public et 94 de personnes sans domicile. Les commerces du quartier ont répondu séparément à 33 questionnaires. Parmi les 70 répondants qui dormaient dans le parc, 60 % ne souhaitaient pas vivre dans un centre d’hébergement, notamment à cause du couvre-feu, de l’éloignement du travail et de l’impossibilité pour les couples de rester ensemble. Par ailleurs, 58 % des commerces interrogés soutenaient la création d’un lieu dédié et encadré dans le quartier pour les personnes sans abri[^34]. Dans un entretien de 2024, Wu Pei-yi, députée du district de Wanhua, a déclaré coordonner avec les autorités centrales l'ajout d'un « chapitre sur les personnes sans domicile » à la Loi sur l'assistance sociale[^32].
+La coalition de soutien aux personnes sans domicile a mené son enquête du 13 au 21 juin 2024. Sur les 168 questionnaires recueillis auprès des usagers du parc, 74 provenaient du grand public et 94 de personnes sans domicile. Les commerces du quartier ont répondu séparément à 33 questionnaires. Parmi les 70 répondants qui dormaient dans le parc, 60 % ne souhaitaient pas vivre dans un centre d’hébergement, notamment à cause du couvre-feu, de l’éloignement du travail et de l’impossibilité pour les couples de rester ensemble. Par ailleurs, 58 % des commerces interrogés soutenaient la création d’un lieu dédié et encadré dans le quartier pour les personnes sans abri[^34]. Dans un reportage de CTWANT publié en novembre 2024, Wu Pei-yi, députée de la circonscription de Wanhua, a déclaré qu’elle coordonnait avec les autorités centrales l’ajout d’un chapitre consacré aux personnes sans domicile dans la _Loi sur l’assistance sociale_[^35].
 
-« L'expulsion s'est avérée inefficace » : c'est une autre conclusion de l'enquête[^32].
+L’enquête a également conclu qu’il était irréaliste de se contenter de chasser les personnes sans domicile. La plupart des commerçants interrogés savaient que les personnes qui quitteraient le parc iraient d’abord sous les galeries couvertes devant les boutiques de ces mêmes commerçants[^34].
 
 Les sans-abri, les fidèles du temple, les personnes âgées qui jouent aux échecs sur la place partagent le même espace carré depuis au moins 20 ans. Les touristes passent ; eux restent là.
 
@@ -316,8 +316,10 @@ Cet article utilise cinq images Wikimedia Commons sous licence CC BY-SA, toutes 
 
 [^31]: [Snake Alley (Taipei) — Wikipedia](<https://en.wikipedia.org/wiki/Snake_Alley_(Taipei)>) — Article en anglais sur Huaxi Street, la « ruelle des serpents », décrivant l'évolution complète du marché de nuit touristique de Huaxi Street depuis l'apogée des boutiques de serpents dans les années 1990 jusqu'à l'essor de la protection animale après 2000, le changement de clientèle après l'abolition de la prostitution réglementée et la transformation du marché de nuit en lieu principalement gastronomique.
 
-[^32]: [« Coexistence urbaine 1-3 » : réaménagement du parc Bangka, travaux par phases, réduction des galeries affectant les sans-abri, plus de la moitié des usagers ont en fait « un chez-soi » — Right Plus, 2024-09-04](https://rightplus.org/2024/09/04/mongapark1/) — Reportage de Right Plus de septembre 2024 sur les projets de rénovation, les usages du parc et un entretien avec la députée.
+[^32]: [« Coexistence urbaine 1 » : réaménagement par étapes du parc Bangka, réduction des galeries qui touche les personnes sans domicile et plus de la moitié des usagers ayant un logement — Right Plus, 4 septembre 2024](https://rightplus.org/2024/09/04/mongapark1/) — Reportage sur le projet de réaménagement et les usages du parc de jour comme de nuit.
 
 [^33]: [Ville de Taipei : réouverture du parc Bangka après réaménagement](https://www.gov.taipei/News_Content.aspx?n=F0DDAF49B89E9413&s=A6DCB6E31067539F&sms=72544237BBE4C5F6) — Le communiqué du 31 octobre 2026 confirme la fin des travaux et la réouverture du 17 octobre.
 
 [^34]: [Enquête sur les besoins des usagers du parc Bangka](https://docs.google.com/document/d/1NrvcYmavqxF2PAwY6wFWfXgfOrNKMCnP2jO6EFpwQLc/edit?usp=drive_link) — Rapport original de la coalition, notamment la méthodologie, les solutions d’hébergement et le tableau 9.
+
+[^35]: [Le réaménagement du parc Bangka ouvre de nouvelles perspectives, mais les riverains s’inquiètent — CTWANT, 24 novembre 2024](https://www.ctwant.com/article/378238/) — La députée Wu Pei-yi évoque sa coordination avec les autorités centrales au sujet d’un chapitre consacré aux personnes sans domicile dans la Loi sur l’assistance sociale.

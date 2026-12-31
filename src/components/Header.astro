@@ -143,6 +143,7 @@ const navConfig = [
       currentPath.startsWith(mcpPath) ||
       currentPath.startsWith('/embed') ||
       underPath('/civil-defense') ||
+      underPath('/resilience') ||
       isToolsArea;
   }
   // 2026-06-10: /opendata（OpenData 策展）lives under 數據 subnav.
@@ -203,6 +204,16 @@ const mobileSubLinks: Record<
           {
             href: navHref('/civil-defense'),
             label: lang === 'zh-TW' ? '民防' : 'Civil defense',
+          },
+        ]
+      : []),
+    // 國防韌性專題總頁（2026-12-30 哲宇：放在資源裡民防下面）；十五篇只有中英版，其他語言不出這條
+    ...(lang === 'zh-TW' || lang === 'en'
+      ? [
+          {
+            // 直接寫有結尾斜線的網址：沒斜線的在正式站會多一次轉址
+            href: lang === 'zh-TW' ? '/resilience/' : '/en/resilience/',
+            label: lang === 'zh-TW' ? '國防韌性' : 'Defense Resilience',
           },
         ]
       : []),

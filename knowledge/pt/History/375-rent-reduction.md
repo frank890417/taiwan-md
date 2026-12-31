@@ -32,8 +32,8 @@ rationale:
   where_it_hedges: '受益戶數與訂約面積採台灣省地政局統計經後續研究轉引的數字，44.5% 是占全省農戶的比例，31.4% 是占耕地總面積的比例，兩者分母不同。37.5% 的由來有二五減租與生產成本平分兩種算法，本文並列。立法院通過條例的確切日期各來源記載不一，本文只寫 1951 年立法、6 月 7 日公布。'
   whos_pushing_back: '官方成功敘事把減租寫成扶植自耕農與安定農村的起點，徐世榮等批判研究指出行政命令先行、戒嚴威嚇與地主財產權受限，廖彥豪與瞿宛文則提醒地主並非全盤弱勢，改革是兼顧地主的妥協。三種說法在本文並列具名。'
 translatedFrom: 'History/三七五減租.md'
-sourceCommitSha: 'c1912d438d'
-sourceContentHash: 'sha256:db79400482211c72'
+sourceCommitSha: 'f8dc558b'
+sourceContentHash: 'sha256:dde4e778c3da83db'
 sourceBodyHash: 'sha256:c96fb5d59893732e'
 translatedAt: '2026-12-14T09:24:22+08:00'
 ---
@@ -185,7 +185,7 @@ A próxima vez que você vir um pedido de registro de contrato "375" no balcão 
 
 [^3]: [Você sabe o que é a Redução de Aluguel "375"?](https://land.gov.taipei/Content_List.aspx?n=325C729356D80EC3) — Texto do "Museu Digital de Terras" do Departamento de Terras de Taipé (republicado de livro didático); lógica da redução 25 e condições pré-reforma.
 
-[^4]: [Land-to-the-tiller program transformed Taiwan](https://taiwantoday.tw/AMP/society/top-news/15716/land-to-the-tiller-program-transformed-taiwan) — Reportagem de 28 de agosto de 2009 do site _Taiwan Today_ (MOFA); lógica de divisão de custos de 37,5%, base de colheita média e fases da distribuição de terras públicas.
+[^4]: [Land-to-the-tiller program transformed Taiwan](https://taiwantoday.tw/AMP/society/top-news/15716/land-to-the-tiller-program-transformed-taiwan) — Reportagem de 28 de agosto de 2009 do site _Taiwan Today_ (MOFA); lógica de divisão de custos de 37,5%, base de colheita média e fases da distribuição de terras públicas ([arquivado](https://web.archive.org/web/20260608015440/https://taiwantoday.tw/AMP/society/top-news/15716/land-to-the-tiller-program-transformed-taiwan)).
 
 [^5]: [Reforma agrária que considerou os proprietários: o processo histórico em Taiwan](https://web.archive.org/web/20221225042041/https://idv.sinica.edu.tw/wwchu/TS%20pdf/TS%2098%20wwchu%20middle.pdf) — Liao Yen-hao, Qu Yu-wen, _Taiwan Social Science Quarterly_ nº 98 (março de 2015), pp. 69–145; PDF original no site pessoal de Qu Yu-wen (arquivo da Internet Archive). Detalha a renovação de contratos em 1949 e o processo de avaliação de colheita sob estado de quase guerra.
 

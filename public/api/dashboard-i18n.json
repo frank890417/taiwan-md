@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-29T22:06:01Z",
-  "max_total": 2542,
+  "generated": "2026-12-30T22:05:54Z",
+  "max_total": 2543,
   "modules": [
     {
       "name": "home",
@@ -24,8 +24,8 @@
     {
       "name": "about",
       "langs": {
-        "zh-TW": 345,
-        "en": 345,
+        "zh-TW": 346,
+        "en": 346,
         "ja": 286,
         "ko": 286,
         "es": 280,
@@ -232,19 +232,19 @@
     }
   ],
   "lang_totals": {
-    "zh-TW": { "keys": 2542, "coverage_pct": 100.0 },
-    "en": { "keys": 2542, "coverage_pct": 100.0 },
-    "ja": { "keys": 2474, "coverage_pct": 97.32 },
-    "ko": { "keys": 2474, "coverage_pct": 97.32 },
-    "es": { "keys": 2468, "coverage_pct": 97.09 },
-    "fr": { "keys": 2467, "coverage_pct": 97.05 },
-    "vi": { "keys": 2467, "coverage_pct": 97.05 },
-    "id": { "keys": 2467, "coverage_pct": 97.05 },
-    "pt": { "keys": 2467, "coverage_pct": 97.05 },
-    "hi": { "keys": 2467, "coverage_pct": 97.05 },
-    "ar": { "keys": 2467, "coverage_pct": 97.05 },
-    "ru": { "keys": 2467, "coverage_pct": 97.05 },
-    "de": { "keys": 2483, "coverage_pct": 97.68 },
-    "th": { "keys": 275, "coverage_pct": 10.82 }
+    "zh-TW": { "keys": 2543, "coverage_pct": 100.0 },
+    "en": { "keys": 2543, "coverage_pct": 100.0 },
+    "ja": { "keys": 2474, "coverage_pct": 97.29 },
+    "ko": { "keys": 2474, "coverage_pct": 97.29 },
+    "es": { "keys": 2468, "coverage_pct": 97.05 },
+    "fr": { "keys": 2467, "coverage_pct": 97.01 },
+    "vi": { "keys": 2467, "coverage_pct": 97.01 },
+    "id": { "keys": 2467, "coverage_pct": 97.01 },
+    "pt": { "keys": 2467, "coverage_pct": 97.01 },
+    "hi": { "keys": 2467, "coverage_pct": 97.01 },
+    "ar": { "keys": 2467, "coverage_pct": 97.01 },
+    "ru": { "keys": 2467, "coverage_pct": 97.01 },
+    "de": { "keys": 2483, "coverage_pct": 97.64 },
+    "th": { "keys": 275, "coverage_pct": 10.81 }
   }
 }

@@ -19,10 +19,10 @@ featured: false
 lastVerified: 2026-03-28
 lastHumanReview: true
 translatedFrom: 'People/王小棣.md'
-sourceCommitSha: '20dcddf339'
-sourceContentHash: 'sha256:50eb815f9c92fea3'
-sourceBodyHash: 'sha256:1ab1bdb7f132ff60'
-translatedAt: '2026-11-25T05:23:34.506682+00:00'
+sourceCommitSha: '6ca1aeab3c'
+sourceContentHash: 'sha256:9dd0b55a3eae60c9'
+sourceBodyHash: 'sha256:79233fa4170ce479'
+translatedAt: '2026-12-30T15:43:44+00:00'
 ---
 
 > **Visão geral de 30 segundos:** Wang Hsiao-ti é um dos mais importantes realizadores de dramas de televisão de Taiwan; ao longo de quarenta anos, formou toda uma geração de actores e argumentistas. O pai era o general Wang Sheng, chefe do aparato de inteligência e guerra política durante a lei marcial; ele, contudo, trilhou o caminho de dar voz aos pequenos. Desde os anos 1980 com _Retrato de Família_ até 2016 com o [Teatro Plantar](/pt/art/qseries-drama-platform/), usou a câmara para registar a dignidade das camadas sociais de Taiwan e provou com acções que fazer televisão é um movimento social. Em 2014 recebeu o Prémio Nacional de Artes e Literatura.
@@ -83,7 +83,7 @@ Nos quinze anos seguintes, o nome «Wang Hsiao-ti» repete-se nas listas dos Pr�
 2014, Wang Hsiao-ti recebe o **18.º Prémio Nacional de Artes e Literatura**, pelo contributo vitalício ao audiovisual de Taiwan.
 
 > **💡 Sabia que**
-> 1997, Wang Hsiao-ti realizou a longa-metragem de animação clássica de Taiwan _A Avó Mágica_ — aventura fantástica de uma avó e do neto. O filme ganhou prémios no Festival de Cinema de Taipé, Festival Internacional de Cinema de Hong Kong, Festival Internacional de Cinema de Vancouver. 2025, 28 anos depois, a sequela _A Avó Mágica 2: O Pequeno Broto Mágico_ estreia oficialmente.
+> Em 1998, estreou a longa-metragem de animação desenhada à mão [A Vovó Mágica](/pt/art/grandma-and-her-ghosts/), realizada por Wang Hsiao-ti. O argumento foi escrito por Huang Li-ming, que cofundou com Wang o Estúdio Arrozal. O filme narra as aventuras fantásticas de uma avó e do seu neto. Foi nomeado para o prémio de melhor filme de animação nos Golden Horse Awards, que ficou por atribuir nesse ano. Ganhou o prémio de melhor filme do ano no Festival de Cinema de Taipé e recebeu uma menção honrosa de animação no Festival Internacional de Cinema Infantil de Chicago de 1999. Foi também exibido nos festivais de Hong Kong e Vancouver ([registo oficial de prémios e exibições](https://mofaama.com/record)). A sequela «魔法阿媽2：在很遠的地方找到你», escrita e realizada por Wang, foi selecionada para o Festival Internacional de Cinema de Roterdão de 2027. A estreia em Taiwan estava prevista para o primeiro semestre de 2027 ([SET News, 22 de dezembro de 2026](https://www.setn.com/news/1959922)).
 
 ## Teatro Plantar: a revolução gentil da galinha que leva os patinhos
 

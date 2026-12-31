@@ -18,8 +18,8 @@ rationale:
   where_it_hedges: '日治與戰後糖業統計常依公司、年度與產量口徑不同，正文保留來源差異，不把單一公司敘述當成全時期唯一答案。'
   whos_pushing_back: '糖業帶來工業化與交通，也伴隨殖民資本、契作控制與勞動階序。文化保存若只留下甜味，便會漏掉生產者的工時、土地與生活。'
 translatedFrom: 'Economy/台灣糖業.md'
-sourceCommitSha: '92ecf85ea'
-sourceContentHash: 'sha256:df3537706e58c616'
+sourceCommitSha: 'f8dc558b'
+sourceContentHash: 'sha256:16c719456021860f'
 sourceBodyHash: 'sha256:8b037e5204101e2f'
 translatedAt: '2026-09-16T11:57:23+08:00'
 ---
@@ -170,12 +170,12 @@ _画像提供：SuinegMai〈File:Ciaotou Sugar Refinery 01.jpg〉, Wikimedia Com
 
 - [橋仔頭製糖所](https://nchdb.boch.gov.tw/assets/overview/monument/20201124000003)
 - [台湾の古い街並みと商業地区](https://taiwan.md/culture/%E5%8F%B0%E7%81%A3%E8%80%81%E8%A1%97%E6%96%87%E5%8C%96%E8%88%87%E5%95%86%E6%A5%AD%E8%A1%97%E5%8D%80)
-- [文化部〈製糖業の過去と現在〉](https://opendata.culture.tw/frontsite/sugar)
+- [文化部〈製糖業の過去と現在〉](https://opendata.culture.tw/frontsite/sugar)（[アーカイブ](https://web.archive.org/web/20240622231759/https://opendata.culture.tw/frontsite/sugar)）
 - [国家文化資産網〈橋仔頭製糖所〉](https://nchdb.boch.gov.tw/assets/overview/monument/20201124000003)
 
 ## 参考文献
 
-[^1]: [文化部文化資料開放サービス網〈製糖業の過去と現在〉](https://opendata.culture.tw/frontsite/sugar) — 溪湖製糖所の五分駅、虎尾製糖所の鉄橋、橋仔頭製糖所の芸術村などの製糖文化資産に関する具体的な資料を収録しています。
+[^1]: [文化部文化資料開放サービス網〈製糖業の過去と現在〉](https://opendata.culture.tw/frontsite/sugar) — 溪湖製糖所の五分駅、虎尾製糖所の鉄橋、橋仔頭製糖所の芸術村などの製糖文化資産に関する具体的な資料を収録しています（[アーカイブ](https://web.archive.org/web/20240622231759/https://opendata.culture.tw/frontsite/sugar)）。
 
 [^2]: [Han Cheung, “Taiwan in Time: The sugar express,” _Taipei Times_](https://www.taipeitimes.com/News/feat/archives/2024/09/08/2003823428) — 1907年の製糖鉄道の稼働、762mm軌間、営業線と地域の旅客運送の文脈について具体的に照合しています。
 

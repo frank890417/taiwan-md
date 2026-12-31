@@ -113,7 +113,7 @@ Fire EX has been banned in China since "Island Sunrise." They are entirely cut o
 
 ## 2024: Seven Minutes at Takao Festival
 
-In early October 2024, three artists — Anpu (Chang Hsien), Mayday, and Wu Kang-jen — drew criticism from Taiwanese audiences for posting National Day congratulatory messages on Weibo. On October 12 and 13, Takao Festival drew approximately 100,000 people to Kaohsiung over two days. [Anpu performed on the 12th](/music/deserts-chang-anpu/), facing an audience holding whale flags and Yushan flags, and said: "At events I perform, you will always be free and safe."
+In early October 2024, three artists — Anpu (formerly known as Deserts Chang), Mayday, and Wu Kang-jen — drew criticism from Taiwanese audiences for posting National Day congratulatory messages on Weibo. On October 12 and 13, Takao Festival drew approximately 100,000 people to Kaohsiung over two days. [Anpu performed on the 12th](/en/music/deserts-chang-and-anpu/), facing an audience holding whale flags and Yushan flags, and said: "At events I perform, you will always be free and safe."
 
 The following day, October 13, Fire EX headlined. Yang Dajheng stopped in the middle of the set at the National Kaohsiung Center for the Arts stage and spent nearly seven minutes addressing what had happened.[^19]
 
@@ -137,7 +137,7 @@ The crowd erupted. After the seven-minute clip was uploaded by audience members 
 - [Taiwan Rock: From Underground to Mainstream](/en/music/taiwan-rock-from-underground-to-mainstream/) — From the banned-song era to the Spring Scream festival
 - [Sunflower Movement](/en/society/sunflower-movement/) — The March that gave birth to "Island Sunrise"
 - [Taiwan Music Festival Culture](/en/music/taiwan-music-festival-culture/) — From Hohaiyan to Fireball Festival
-- [Chang Hsien and Anpu](/music/deserts-chang-anpu/) — The other side of Takao Festival's seven minutes
+- [From Deserts Chang to Anpu](/en/music/deserts-chang-and-anpu/) — The other side of Takao Festival's seven minutes
 - [Chthonic](/en/music/chthonic) — A generation earlier, using Taiwanese black metal to document the era from the underground
 
 ## References

@@ -10,9 +10,9 @@ featured: false
 lastVerified: 2026-08-21
 lastHumanReview: false
 image: '/article-images/people/ozone-taoyuan-youth-month-2024.webp'
-imageCredit: '桃園市政府新聞聯繫科 / Wikimedia Commons'
+imageCredit: '桃園市政府（著作權人）／桃園市政府新聞聯繫科（作者）'
 imageLicense: 'Attribution'
-imageSource: 'https://commons.wikimedia.org/wiki/File:Taiwan.nch.ntnu.apo-hsu.2005-10a.altonthompson.jpg'
+imageSource: 'https://commons.wikimedia.org/wiki/File:Ozone%402024%E6%A1%83%E5%9C%92%E9%9D%92%E5%B9%B4%E6%9C%88.jpg'
 readingTime: 6
 rationale:
   why_this_hook: '以早餐店舞步、房間 Demo 與不插電演出串起林佳辰從團體成員到個人創作者的轉向。'
@@ -166,7 +166,7 @@ _사진 설명: Fred Hsu가 촬영한 타이베이 국립희극원, 위키미디
 
 [^9]: [MTV 음악 채널: 린자천 첫 개인 FAN CONCERT 매진 성공](https://www.mtv.com.tw/news/newsdetail/13750) — 2026년 8월 공연 후 보도, 두 차례 매진, 어쿠스틱 공연, 여배우 그룹 춤, Ozone 멤버 게스트, 복무 기억 및 친필 편지 결말을 기록한다.
 
-[^10]: [위키미디어 커먼즈: 타이베이 국립음악청 공연 사진](https://commons.wikimedia.org/wiki/File:Taiwan.nch.ntnu.apo-hsu.2005-10a.altonthompson.jpg) — Alton Thompson이 촬영한 2005년 타이베이 국립음악청 공연 사진, 페이지는 CC BY-SA 3.0 및 CC BY 2.5 라이선스를 명시하며, 본 문서는 대만 라이브 공연 문화의 시각적 맥락示意로만 사용한다.
+[^10]: [위키미디어 커먼즈: 2024 타오위안 청년의 달 무대의 Ozone](https://commons.wikimedia.org/wiki/File:Ozone%402024%E6%A1%83%E5%9C%92%E9%9D%92%E5%B9%B4%E6%9C%88.jpg) — 파일 페이지의 저작자는 타오위안시 정부 언론연락과이며, 사용 시 저작권자인 타오위안시 정부를 표시해야 한다. 공연 관련: [타오위안시 정부 보도자료](https://news.tycg.gov.tw/News_Content.aspx?n=5016&s=1258044).
 
 [^11]: [위키백과: Ozone (대만 그룹)](https://zh.wikipedia.org/zh-tw/Ozone_%28%E5%8F%B0%E7%81%A3%E5%9C%98%E9%AB%94%29) — 항목은 Ozone의 프로그램 출처, 멤버 및 2022년 9월 13일 공식 데뷔 시점을 정리하며, 본 문서는 단지 그룹 기본 자료를核对하는 데 사용되며, 인물 관점 출처로 사용하지 않는다.
 

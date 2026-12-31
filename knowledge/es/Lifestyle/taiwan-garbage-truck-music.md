@@ -25,10 +25,10 @@ imageSource: 'https://commons.wikimedia.org/wiki/File:DEPCT_Waste_Collection_Tru
 readingTime: 18
 curation: 'incubating'
 translatedFrom: 'Lifestyle/台灣垃圾車音樂.md'
-sourceCommitSha: '9b1c78ba36'
-sourceContentHash: 'sha256:2cf0e839f64a79e3'
-sourceBodyHash: 'sha256:ed8c90787b516ef4'
-translatedAt: '2026-12-25T12:09:37+08:00'
+sourceCommitSha: '7b3a1fbbb'
+sourceContentHash: 'sha256:d84afed14a853a26'
+sourceBodyHash: 'sha256:27bb64133802ca71'
+translatedAt: '2026-12-30T23:56:21+08:00'
 ---
 
 > **Resumen en 30 segundos:** Al atardecer, cuando suena «Para Elisa» de Beethoven o «La plegaria de una virgen» de Tekla Bądarzewska, los vecinos salen a la esquina con la basura separada. Taipéi compró sus primeros camiones musicales de basura en Japón en 1967. Entraron en servicio a principios de 1968. Esperar el camión en el punto de recogida se convirtió en una cita diaria entre vecinos.[^17]
@@ -62,7 +62,7 @@ _Camión amarillo del servicio municipal de limpieza de Taichung junto al jardí
 
 ## El experimento de Pavlov en Taiwán: cuando la música clásica se convierte en condicionamiento colectivo
 
-Desde la perspectiva de la psicología conductista, la música de los camiones de basura en Taiwán ha creado sin duda uno de los experimentos de condicionamiento conductual a mayor escala de la historia humana. 23 millones de personas, varias veces por semana y durante casi medio siglo, han desarrollado una respuesta refleja de querer tirar la basura al escuchar "Para Elisa" o "La oración de una doncella"[^16].
+Desde la psicología conductual, la música de los camiones de basura de Taiwán ha creado lo que quizá sea el mayor experimento de condicionamiento de la historia humana. Para 23 millones de personas, varias veces por semana y durante casi sesenta años, el reflejo de querer sacar la basura al oír «Para Elisa» o «La plegaria de una virgen» se ha vuelto parte de la vida cotidiana en Taiwán[^16][^17].
 
 Los medios extranjeros suelen describir este fenómeno con asombro. _The Guardian_ describe que los camiones amarillos que emiten música clásica provocan una "respuesta pavloviana" (_Pavlovian response_)[^16], y el _New York Times_ también ha escrito que la gente sale reflexivamente a tirar la basura al oír "Para Elisa"[^6]. La profundidad de este condicionamiento incluso trasciende las barreras profesionales; un trabajador de limpieza de 32 años entrevistado por _The Guardian_ comentó que, cada vez que escucha "Para Elisa", siente que él también debe ir a tirar la basura[^16].
 

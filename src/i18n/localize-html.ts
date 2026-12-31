@@ -18,6 +18,7 @@ import { parseFragment } from 'parse5';
 import { existsSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { lookup, tx, txBlock } from './overlay.ts';
+import { recordJsonKey, untracked } from '../utils/build-deps.ts';
 import { LANGUAGES } from '../config/languages.mjs';
 
 export type SourceLang = 'zh' | 'en';
@@ -66,7 +67,9 @@ export function tzTree<T>(v: T, lang: string): T {
   return v;
 }
 
-const PREFIXES = LANGUAGES.filter((l) => l.enabled).map((l) => l.code).filter((c) => c !== 'zh-TW');
+const PREFIXES = LANGUAGES.filter((l) => l.enabled)
+  .map((l) => l.code)
+  .filter((c) => c !== 'zh-TW');
 const pagesRoot = join(process.cwd(), 'src/pages');
 const pageExists = (lang: string, path: string) => {
   if (lang === 'th') return hasThaiPage(path);
@@ -83,16 +86,28 @@ type Registry = Record<
   { toZh: Record<string, string>; fromZh: Record<string, string> }
 >;
 let registry: Registry | undefined;
+const SWITCH_MAP = 'public/api/lang-switch-map.json';
 /** 文章網址（中文或任一語言）→ 該語言的同一篇；沒有譯文回 undefined。 */
 function articlePath(path: string, lang: string): string | undefined {
-  registry ??= existsSync('public/api/lang-switch-map.json')
-    ? (JSON.parse(readFileSync('public/api/lang-switch-map.json', 'utf8'))
-        .registry as Registry)
-    : {};
+  registry ??= untracked(
+    'lang-switch-registry',
+    () =>
+      existsSync(SWITCH_MAP)
+        ? (JSON.parse(readFileSync(SWITCH_MAP, 'utf8')).registry as Registry)
+        : {},
+    { silentFileReads: true },
+  );
   const key = safeDecode(path).replace(/(.)\/$/, '$1');
   const seg = key.split('/')[1];
-  const zh = PREFIXES.includes(seg) ? registry[seg]?.toZh[key] : key;
-  return zh ? registry[lang]?.fromZh[zh] : undefined;
+  // 頁面輸入帳逐筆記：這張表每批翻譯都改，整檔記會讓每一頁都要重產
+  let zh: string | undefined = key;
+  if (PREFIXES.includes(seg)) {
+    recordJsonKey(SWITCH_MAP, 'registry', seg, 'toZh', key);
+    zh = registry[seg]?.toZh[key];
+  }
+  if (!zh) return undefined;
+  recordJsonKey(SWITCH_MAP, 'registry', lang, 'fromZh', zh);
+  return registry[lang]?.fromZh[zh];
 }
 const safeDecode = (s: string) => {
   try {

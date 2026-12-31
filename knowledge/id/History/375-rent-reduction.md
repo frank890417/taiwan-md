@@ -32,8 +32,8 @@ rationale:
   where_it_hedges: '受益戶數與訂約面積採台灣省地政局統計經後續研究轉引的數字，44.5% 是占全省農戶的比例，31.4% 是占耕地總面積的比例，兩者分母不同。37.5% 的由來有二五減租與生產成本平分兩種算法，本文並列。立法院通過條例的確切日期各來源記載不一，本文只寫 1951 年立法、6 月 7 日公布。'
   whos_pushing_back: '官方成功敘事把減租寫成扶植自耕農與安定農村的起點，徐世榮等批判研究指出行政命令先行、戒嚴威嚇與地主財產權受限，廖彥豪與瞿宛文則提醒地主並非全盤弱勢，改革是兼顧地主的妥協。三種說法在本文並列具名。'
 translatedFrom: 'History/三七五減租.md'
-sourceCommitSha: 'c1912d438d'
-sourceContentHash: 'sha256:db79400482211c72'
+sourceCommitSha: 'f8dc558b'
+sourceContentHash: 'sha256:dde4e778c3da83db'
 sourceBodyHash: 'sha256:c96fb5d59893732e'
 translatedAt: '2026-12-14T09:24:19+08:00'
 ---
@@ -185,7 +185,7 @@ Kali berikutnya di loket pertanahan kantor kecamatan lihat permohonan pendaftara
 
 [^3]: [Tahu Apa Itu "Tiga Tujuh Lima" Pengurangan Sewa Tanah Garap](https://land.gov.taipei/Content_List.aspx?n=325C729356D80EC3) — Dinas Pertanahan Kota Taipei "Galeri E-Pertanahan" tulisan pendek (halaman catat diterbitkan ulang dari buku teks SMA Teknik Lungteng bahasa Tiongkok), algoritma Dua Lima Pengurangan Sewa dan kondisi sewa & masa sewa sebelum reformasi.
 
-[^4]: [Program Tanah untuk Petani Garap Mengubah Taiwan](https://taiwantoday.tw/AMP/society/top-news/15716/land-to-the-tiller-program-transformed-taiwan) — Situs berbahasa Inggris Kementerian Luar Negeri Taiwan Today laporan 28 Agustus 2009, algoritma bagi rata biaya 37,5%, dasar rata-rata panen dua tahun sebelumnya dan pelepasan tanah negara 1951–1975 sembilan tahap.
+[^4]: [Program Tanah untuk Petani Garap Mengubah Taiwan](https://taiwantoday.tw/AMP/society/top-news/15716/land-to-the-tiller-program-transformed-taiwan) — Situs berbahasa Inggris Kementerian Luar Negeri Taiwan Today laporan 28 Agustus 2009, algoritma bagi rata biaya 37,5%, dasar rata-rata panen dua tahun sebelumnya dan pelepasan tanah negara 1951–1975 sembilan tahap ([arsip](https://web.archive.org/web/20260608015440/https://taiwantoday.tw/AMP/society/top-news/15716/land-to-the-tiller-program-transformed-taiwan)).
 
 [^5]: [Reformasi Tanah yang Memperhatikan Pemilik Tanah: Proses Sejarah Pelaksanaan Durahak Garap di Taiwan](https://web.archive.org/web/20221225042041/https://idv.sinica.edu.tw/wwchu/TS%20pdf/TS%2098%20wwchu%20middle.pdf) — Liao Yen-hao, Chiu Wan-wen, _Majalah Penelitian Masyarakat Taiwan_ Edisi 98 (Maret 2015), hlm 69–145; PDF asli di situs pribadi Chiu Wan-wen Akademia Sinica, ini arsip Internet Archive. Catat 1949 ganti kontrak menduduki 44,5% rumah tangga pertanian, petani setengah sewa & petani sewa 74,7%, penetapan standar panen dan proses pelaksanaan di bawah keadaan persiapan perang.
 

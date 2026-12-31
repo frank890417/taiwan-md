@@ -40,12 +40,20 @@ const nodeFs = (): typeof import('node:fs') | undefined =>
   (globalThis as any).process?.getBuiltinModule?.('node:fs');
 
 const tables = new Map<string, Table>();
+const fileOf = (lang: string) => `data/page-i18n/${lang}.json`;
+/**
+ * 增量建置的頁面輸入帳（build-deps.ts）：下面兩層快取讓第二頁起不再讀檔，
+ * 所以每次查表都要自己記一筆。沒開記帳時帳本不存在，這行什麼都不做。
+ */
+const noteUse = (lang: string) =>
+  (globalThis as any).__twmdDeps?.note(fileOf(lang));
 function tableOf(lang: string): Table {
+  noteUse(lang);
   let t = tables.get(lang);
   if (t) return t;
   t = {};
   const fs = nodeFs();
-  const file = `data/page-i18n/${lang}.json`;
+  const file = fileOf(lang);
   if (fs?.existsSync(file)) t = JSON.parse(fs.readFileSync(file, 'utf8'));
   tables.set(lang, t!);
   return t!;
@@ -137,6 +145,8 @@ const cache = new WeakMap<object, Map<string, unknown>>();
  */
 export function txTree<T>(en: T, lang: string, zh?: unknown): T {
   if (isBase(lang)) return en;
+  // 整棵樹命中快取時不會走到 tableOf
+  noteUse(lang);
   if (en && typeof en === 'object') {
     let per = cache.get(en as object);
     if (!per) cache.set(en as object, (per = new Map()));

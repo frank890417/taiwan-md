@@ -1,0 +1,229 @@
+{
+  "_about": "文章「延伸館藏」的 SSOT。策展欄（id / indexCode / subject / imageIndex / imageName / alt / note）人工填寫；其餘欄位由 scripts/tools/tcmb-collection.mjs 從國家文化記憶庫開放資料集與單筆頁抓取後重寫。授權以單筆頁為準，只收 CC0、PDM、CC BY、CC BY-SA、政府資料開放授權條款。",
+  "source": {
+    "name": "國家文化記憶庫（文化部）",
+    "dataset": "https://tcmbdata.culture.tw/opendata/dataSet/culture",
+    "license": "https://tcmb.culture.tw/zh-tw/license"
+  },
+  "updatedAt": "2026-12-30",
+  "articles": {
+    "culture/中元節": {
+      "article": "knowledge/Culture/中元節.md",
+      "items": [
+        {
+          "id": "302477",
+          "indexCode": "Culture_Object",
+          "subject": "CULTURE_AND_RELIGION",
+          "imageIndex": 0,
+          "imageName": "tcmb-302477-keelung-zhongyuan-procession-japanese-era",
+          "alt": "日治時期基隆義重街（今義二路）上的雞籠中元祭神明遶境隊伍，路邊小坡上是久寶寺",
+          "note": "日治時期的雞籠中元祭神明遶境，隊伍走在當時的義重街（今基隆義二路），照片小坡上是曹洞宗久寶寺。",
+          "title": "日治時期「雞籠中元祭神明遶境」",
+          "createDept": "基隆市政府文化局",
+          "creator": "謝志成(提供)",
+          "tcmbUrl": "https://tcmb.culture.tw/zh-tw/detail?indexCode=Culture_Object&id=302477",
+          "originalUrl": "https://cmsdb.culture.tw/object/06CFE597-83D1-424C-91C8-7D7424F03C6A",
+          "originalImageUrl": "https://dcm.s3.hicloud.net.tw/new/excel/object/2020-02-12/03e45f39-ce0b-40b2-997f-6161ddbdeb12/collection/fa4ccdd3-9b74-4114-af19-ede2cebf7344/604b36e7-9bc6-4502-95bf-4279836fd977.jpg",
+          "imageLicense": {
+            "raw": "公眾領域標章(PDM)",
+            "code": "PDM",
+            "name": "公眾領域標章",
+            "version": "1.0",
+            "versionNote": "單筆頁未寫版本；公眾領域標章只有 1.0 版",
+            "url": "https://creativecommons.org/publicdomain/mark/1.0/deed.zh-hant"
+          },
+          "contentLicense": {
+            "raw": "政府資料開放授權條款-第1版(OGDL 1.0)",
+            "code": "OGDL 1.0",
+            "name": "政府資料開放授權條款-第1版",
+            "version": "1.0",
+            "url": "https://data.gov.tw/license"
+          },
+          "citation": "日治時期「雞籠中元祭神明遶境」 / 創作者：謝志成(提供) / 數位物件授權：PDM / 建檔單位：基隆市政府文化局 @ 國家文化記憶庫 http://tcmb.culture.tw/zh-tw/detail?indexCode=Culture_Object&id=302477",
+          "checkedAt": "2026-12-30",
+          "image": {
+            "src": "/article-images/culture/tcmb-302477-keelung-zhongyuan-procession-japanese-era.webp",
+            "width": 1024,
+            "height": 614
+          },
+          "modified": true,
+          "modifications": [
+            "轉存為 WebP 並移除 EXIF 中繼資料",
+            "未裁切、未調色"
+          ]
+        },
+        {
+          "id": "326316",
+          "indexCode": "Culture_Place",
+          "subject": "SPACE_AND_GEOGRAPHY",
+          "imageIndex": 0,
+          "imageName": "tcmb-326316-waipu-youyinggong-temple",
+          "alt": "台中外埔土城一帶的有應公廟，門楣掛著「靈光顯赫」匾額",
+          "note": "台中外埔土城的有應公廟。明治 34 年（1901）的土地申告書記載，嘉慶二十年間墾戶王調瑞獻地，收葬庄內死後無嗣者的遺骨，後來成了有應公廟。",
+          "title": "有應公廟",
+          "createDept": "國立彰化師範大學",
+          "creator": "",
+          "tcmbUrl": "https://tcmb.culture.tw/zh-tw/detail?indexCode=Culture_Place&id=326316",
+          "originalUrl": "https://cmsdb.culture.tw/place/841DC4B4-BE1F-4D7F-BA93-5A3985CBBDD6",
+          "originalImageUrl": "https://dcm.s3.hicloud.net.tw/new/collection/2020-04-07/296f4ceb-3439-4164-a8b4-ebb22dd1b994/23bf9949-3b04-48c3-b3f4-982b9d6001b4.jpg",
+          "imageLicense": {
+            "raw": "公眾領域貢獻宣告(CC0)",
+            "code": "CC0",
+            "name": "公眾領域貢獻宣告",
+            "version": "1.0",
+            "versionNote": "單筆頁未寫版本；CC0 只有 1.0 版",
+            "url": "https://creativecommons.org/publicdomain/zero/1.0/deed.zh-hant"
+          },
+          "contentLicense": {
+            "raw": "公眾領域貢獻宣告(CC0)",
+            "code": "CC0",
+            "name": "公眾領域貢獻宣告",
+            "version": "1.0",
+            "versionNote": "單筆頁未寫版本；CC0 只有 1.0 版",
+            "url": "https://creativecommons.org/publicdomain/zero/1.0/deed.zh-hant"
+          },
+          "citation": "有應公廟 / 數位物件授權：CC0 / 建檔單位：國立彰化師範大學 @ 國家文化記憶庫 http://tcmb.culture.tw/zh-tw/detail?indexCode=Culture_Place&id=326316",
+          "checkedAt": "2026-12-30",
+          "image": {
+            "src": "/article-images/culture/tcmb-326316-waipu-youyinggong-temple.webp",
+            "width": 778,
+            "height": 1037
+          },
+          "modified": true,
+          "modifications": [
+            "轉存為 WebP 並移除 EXIF 中繼資料",
+            "未裁切、未調色"
+          ]
+        },
+        {
+          "id": "603109",
+          "indexCode": "Culture_Event",
+          "subject": "CULTURE_AND_RELIGION",
+          "imageIndex": 0,
+          "imageName": "tcmb-603109-toucheng-qianggu-guzhan",
+          "alt": "頭城搶孤夜晚，竹編孤棧立在孤棚頂上，掛滿紅燈籠與布條",
+          "note": "頭城搶孤的孤棧。早年把竹子剖成四等分象徵四季，再加八根輔助竹子代表十二個月，七月尾綁上供品運到搶孤會場。",
+          "title": "頭城搶孤",
+          "createDept": "宜蘭縣政府文化局",
+          "creator": "",
+          "tcmbUrl": "https://tcmb.culture.tw/zh-tw/detail?indexCode=Culture_Event&id=603109",
+          "originalUrl": "https://cmsdb.culture.tw/event/68B77535-51A7-4399-A8C6-69B832269E68",
+          "originalImageUrl": "https://dcm.s3.hicloud.net.tw/new/excel/event/2020-11-12/9c1745e2-03a4-4a7d-a18f-795a769c07d2/collection/9c9c6a92-15d7-4a31-89db-5b374f99180c/bf7e1a38-597d-4c7f-a809-d2993e70cac6.jpg",
+          "imageLicense": {
+            "raw": "公眾領域貢獻宣告(CC0)",
+            "code": "CC0",
+            "name": "公眾領域貢獻宣告",
+            "version": "1.0",
+            "versionNote": "單筆頁未寫版本；CC0 只有 1.0 版",
+            "url": "https://creativecommons.org/publicdomain/zero/1.0/deed.zh-hant"
+          },
+          "contentLicense": {
+            "raw": "公眾領域貢獻宣告(CC0)",
+            "code": "CC0",
+            "name": "公眾領域貢獻宣告",
+            "version": "1.0",
+            "versionNote": "單筆頁未寫版本；CC0 只有 1.0 版",
+            "url": "https://creativecommons.org/publicdomain/zero/1.0/deed.zh-hant"
+          },
+          "citation": "頭城搶孤 / 數位物件授權：CC0 / 建檔單位：宜蘭縣政府文化局 @ 國家文化記憶庫 http://tcmb.culture.tw/zh-tw/detail?indexCode=Culture_Event&id=603109",
+          "checkedAt": "2026-12-30",
+          "image": {
+            "src": "/article-images/culture/tcmb-603109-toucheng-qianggu-guzhan.webp",
+            "width": 1600,
+            "height": 2133
+          },
+          "modified": true,
+          "modifications": [
+            "等比例縮小為 1600×2133（原圖 3072×4096）",
+            "轉存為 WebP 並移除 EXIF 中繼資料",
+            "未裁切、未調色"
+          ]
+        },
+        {
+          "id": "281657",
+          "indexCode": "Culture_Object",
+          "subject": "CULTURE_AND_RELIGION",
+          "imageIndex": 0,
+          "imageName": "tcmb-281657-hengchun-qianggu-poles-2015",
+          "alt": "2015 年恆春搶孤夜間，燈光照亮孤棚與一排孤柱，觀眾穿雨衣在場邊觀賽",
+          "note": "2015 年恆春搶孤的孤柱。早期只豎四根原木，現在增加到 36 根，其中 4 根淨空留給「好兄弟」攀爬。",
+          "title": "2015恆春搶孤：孤柱",
+          "createDept": "屏東縣政府文化處",
+          "creator": "尤松文",
+          "tcmbUrl": "https://tcmb.culture.tw/zh-tw/detail?indexCode=Culture_Object&id=281657",
+          "originalUrl": "https://cmsdb.culture.tw/object/89683264-8F5F-4D7E-8075-97C3B37E7A02",
+          "originalImageUrl": "https://dcm.s3.hicloud.net.tw/new/excel/object/2020-02-04/4edd1d3a-faf6-42d9-97fc-fc193585a41a/collection/a15b3899-eba8-43fe-9231-86fdeb7246fe/1d692d98-94bf-4f47-b617-f6d3754472fe.jpg",
+          "imageLicense": {
+            "raw": "創用CC姓名標示 3.0 台灣及其後版本(CC BY 3.0 TW +)",
+            "code": "CC BY 3.0 TW",
+            "name": "創用CC姓名標示 3.0 台灣及其後版本",
+            "version": "3.0 台灣（及其後版本）",
+            "url": "https://creativecommons.org/licenses/by/3.0/tw/"
+          },
+          "contentLicense": {
+            "raw": "創用CC姓名標示 3.0 台灣及其後版本(CC BY 3.0 TW +)",
+            "code": "CC BY 3.0 TW",
+            "name": "創用CC姓名標示 3.0 台灣及其後版本",
+            "version": "3.0 台灣（及其後版本）",
+            "url": "https://creativecommons.org/licenses/by/3.0/tw/"
+          },
+          "citation": "2015恆春搶孤：孤柱 / 創作者：尤松文 / 數位物件授權：CC BY 3.0 TW + / 建檔單位：屏東縣政府文化處 @ 國家文化記憶庫 http://tcmb.culture.tw/zh-tw/detail?indexCode=Culture_Object&id=281657",
+          "checkedAt": "2026-12-30",
+          "image": {
+            "src": "/article-images/culture/tcmb-281657-hengchun-qianggu-poles-2015.webp",
+            "width": 1600,
+            "height": 1067
+          },
+          "modified": true,
+          "modifications": [
+            "等比例縮小為 1600×1067（原圖 1620×1080）",
+            "轉存為 WebP 並移除 EXIF 中繼資料",
+            "未裁切、未調色"
+          ]
+        },
+        {
+          "id": "282252",
+          "indexCode": "Culture_Invisible",
+          "subject": "CULTURE_AND_RELIGION",
+          "imageIndex": 1,
+          "imageName": "tcmb-282252-yuanshan-pudu-banquet-2019",
+          "alt": "2019 年宜蘭員山新城埔大眾廟普度宴，長桌上排滿西瓜、哈密瓜等供品",
+          "note": "宜蘭員山新城埔四大庄每年農曆七月二十七日在大眾廟前搭主普壇辦普度宴；宴桌菜餚講究看相，傳統稱為「看桌」或「看牲」。",
+          "title": "員山新城埔大眾廟2019年中元普度－普度宴",
+          "createDept": "宜蘭縣政府文化局",
+          "creator": "",
+          "tcmbUrl": "https://tcmb.culture.tw/zh-tw/detail?indexCode=Culture_Invisible&id=282252",
+          "originalUrl": "https://cmsdb.culture.tw/invisible/E87D73DD-861E-4C30-A4C9-C0CE146662AA",
+          "originalImageUrl": "https://dcm.s3.hicloud.net.tw/new/excel/invisible/2020-02-24/a0ac1fef-ad22-4f40-aa7e-ae2f2df82bdd/collection/cc21def3-8400-49b9-9f15-ee68d412ec59/55763c13-e43e-43f3-b5f9-b3c4ef9c0c65.jpg",
+          "imageLicense": {
+            "raw": "創用CC姓名標示 3.0 台灣及其後版本(CC BY 3.0 TW +)",
+            "code": "CC BY 3.0 TW",
+            "name": "創用CC姓名標示 3.0 台灣及其後版本",
+            "version": "3.0 台灣（及其後版本）",
+            "url": "https://creativecommons.org/licenses/by/3.0/tw/"
+          },
+          "contentLicense": {
+            "raw": "創用CC姓名標示 3.0 台灣及其後版本(CC BY 3.0 TW +)",
+            "code": "CC BY 3.0 TW",
+            "name": "創用CC姓名標示 3.0 台灣及其後版本",
+            "version": "3.0 台灣（及其後版本）",
+            "url": "https://creativecommons.org/licenses/by/3.0/tw/"
+          },
+          "citation": "員山新城埔大眾廟2019年中元普度－普度宴 / 數位物件授權：CC BY 3.0 TW + / 建檔單位：宜蘭縣政府文化局 @ 國家文化記憶庫 http://tcmb.culture.tw/zh-tw/detail?indexCode=Culture_Invisible&id=282252",
+          "checkedAt": "2026-12-30",
+          "image": {
+            "src": "/article-images/culture/tcmb-282252-yuanshan-pudu-banquet-2019.webp",
+            "width": 1600,
+            "height": 1200
+          },
+          "modified": true,
+          "modifications": [
+            "等比例縮小為 1600×1200（原圖 1920×1440）",
+            "轉存為 WebP 並移除 EXIF 中繼資料",
+            "未裁切、未調色"
+          ]
+        }
+      ]
+    }
+  }
+}

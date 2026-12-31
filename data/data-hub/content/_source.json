@@ -16,8 +16,8 @@
     "en": "people"
   },
   "indicators/indicators/population/period": {
-    "zh-TW": "2026 年 9 月底",
-    "en": "end of September 2026"
+    "zh-TW": "2026 年 11 月底",
+    "en": "end of November 2026"
   },
   "indicators/indicators/population/compare/period": {
     "zh-TW": "2019 年底高點",
@@ -28,8 +28,8 @@
     "en": "Department of Household Registration, MOI"
   },
   "indicators/indicators/population/insight": {
-    "zh-TW": "2019 年底到頂之後起伏往下，比高點少了大約 39 萬人。",
-    "en": "Past its peak at the end of 2019 and drifting down since, about 390,000 below the high."
+    "zh-TW": "2019 年底到頂之後起伏往下，比高點少了大約 41 萬人。",
+    "en": "Past its peak at the end of 2019 and drifting down since, about 410,000 below the high."
   },
   "indicators/indicators/population/why": {
     "zh-TW": "2015 到 2025 年，總人口只少了 19 萬人，組成換得更兇：15 到 64 歲的人少了 142 萬，65 歲以上多了 173 萬。繳稅、繳保費的人變少，需要照顧的人變多。",
@@ -124,8 +124,8 @@
     "en": "Share of population aged 65+"
   },
   "indicators/indicators/aged-65-share/period": {
-    "zh-TW": "2026 年 9 月底",
-    "en": "end of September 2026"
+    "zh-TW": "2026 年 11 月底",
+    "en": "end of November 2026"
   },
   "indicators/indicators/aged-65-share/compare/period": {
     "zh-TW": "2015 年底",
@@ -136,8 +136,8 @@
     "en": "Department of Household Registration, MOI"
   },
   "indicators/indicators/aged-65-share/insight": {
-    "zh-TW": "2025 年 12 月底跨過 20%，台灣進入超高齡社會；14 歲以下只剩 11.2%。",
-    "en": "It crossed 20% at the end of December 2025, making Taiwan a super-aged society; under-15s are down to 11.2%."
+    "zh-TW": "2025 年 12 月底跨過 20%，台灣進入超高齡社會；14 歲以下只剩 11.1%。",
+    "en": "It crossed 20% at the end of December 2025, making Taiwan a super-aged society; under-15s are down to 11.1%."
   },
   "indicators/indicators/aged-65-share/why": {
     "zh-TW": "超過兩成，代表每 5 個人就有 1 位 65 歲以上，照顧、醫療與年金的支出跟著墊高。2025 年 4 月，照顧台灣長輩的外籍看護已有 21.5 萬人。",
@@ -232,8 +232,8 @@
     "en": "couples"
   },
   "indicators/indicators/same-sex-marriages/period": {
-    "zh-TW": "2019 年 5 月 24 日至 2026 年 9 月底",
-    "en": "24 May 2019 to end of September 2026"
+    "zh-TW": "2019 年 5 月 24 日至 2026 年 11 月底",
+    "en": "24 May 2019 to end of November 2026"
   },
   "indicators/indicators/same-sex-marriages/source/agency": {
     "zh-TW": "內政部戶政司",
@@ -256,8 +256,8 @@
     "en": "people"
   },
   "indicators/indicators/spouses-new-residents/period": {
-    "zh-TW": "2026 年 8 月底",
-    "en": "end of August 2026"
+    "zh-TW": "2026 年 11 月底",
+    "en": "end of November 2026"
   },
   "indicators/indicators/spouses-new-residents/compare/period": {
     "zh-TW": "2016 年底",
@@ -268,12 +268,12 @@
     "en": "National Immigration Agency"
   },
   "indicators/indicators/spouses-new-residents/insight": {
-    "zh-TW": "陸港澳配偶 39.4 萬人、外籍配偶 22.9 萬人，以女性為多；陸港澳部分計的是申請證件人數。",
-    "en": "393,700 from China, Hong Kong and Macau and 229,000 from other countries, mostly women; the mainland figure counts permit applicants."
+    "zh-TW": "陸港澳配偶 39.4 萬人、外籍配偶 23.1 萬人，以女性為多；陸港澳部分計的是申請證件人數。",
+    "en": "394,100 from China, Hong Kong and Macau and 230,800 from other countries, mostly women; the mainland figure counts permit applicants."
   },
   "indicators/indicators/spouses-new-residents/why": {
     "zh-TW": "62 萬名配偶與他們的孩子，讓台灣有不少家庭一開始就是跨國的。2025 年每 100 對新人，就有 18.5 對有一方是外籍或陸港澳配偶。",
-    "en": "622,000 spouses and their children mean many Taiwanese families are transnational from the start. In 2025, 18.5 of every 100 marrying couples included a foreign or mainland, Hong Kong or Macau spouse."
+    "en": "625,000 spouses and their children mean many Taiwanese families are transnational from the start. In 2025, 18.5 of every 100 marrying couples included a foreign or mainland, Hong Kong or Macau spouse."
   },
   "indicators/indicators/migrant-workers/title": {
     "zh-TW": "產業及社福移工",
@@ -412,20 +412,20 @@
     "en": "Mortgage burden ratio"
   },
   "indicators/indicators/mortgage-burden/period": {
-    "zh-TW": "2025 年第 2 季",
-    "en": "Q2 2025"
+    "zh-TW": "2026 年第 2 季",
+    "en": "Q2 2026"
   },
   "indicators/indicators/mortgage-burden/source/agency": {
-    "zh-TW": "內政部地政司",
-    "en": "Department of Land Administration, MOI"
+    "zh-TW": "內政部不動產資訊平台",
+    "en": "Real Estate Information Platform, MOI"
   },
   "indicators/indicators/mortgage-burden/insight": {
-    "zh-TW": "中位數所得的家庭買一間中位數住宅（980 萬元），每月要拿可支配所得的四成三繳房貸。",
-    "en": "A median-income household buying a median home (NT$9.8 million) would spend 43% of disposable income on the mortgage each month."
+    "zh-TW": "中位數所得的家庭買一間中位數住宅（1,000 萬元），每月要拿可支配所得的四成二繳房貸；上季中位數房價是 966 萬元。",
+    "en": "A median-income household buying a median home (NT$10 million) would spend 42% of disposable income on the mortgage each month; last quarter's median home was NT$9.66 million."
   },
   "indicators/indicators/mortgage-burden/why": {
-    "zh-TW": "中位數所得的家庭買一間中位數住宅，每賺 100 元有 43 元先拿去繳房貸。這個比例決定一個家庭還剩多少錢養孩子、存退休金。",
-    "en": "A median-income family buying a median home spends 43 of every 100 dollars of disposable income on the mortgage. That share decides how much is left for raising children and saving for retirement."
+    "zh-TW": "中位數所得的家庭買一間中位數住宅，每賺 100 元有 42 元先拿去繳房貸。這個比例決定一個家庭還剩多少錢養孩子、存退休金。",
+    "en": "A median-income family buying a median home spends 42 of every 100 dollars of disposable income on the mortgage. That share decides how much is left for raising children and saving for retirement."
   },
   "indicators/indicators/income-gap/title": {
     "zh-TW": "家庭所得五等分位差距",
@@ -460,8 +460,8 @@
     "en": "Unemployment rate"
   },
   "indicators/indicators/unemployment/period": {
-    "zh-TW": "2026 年 9 月",
-    "en": "September 2026"
+    "zh-TW": "2026 年 11 月",
+    "en": "November 2026"
   },
   "indicators/indicators/unemployment/compare/period": {
     "zh-TW": "2025 年平均",
@@ -472,12 +472,12 @@
     "en": "DGBAS, Executive Yuan"
   },
   "indicators/indicators/unemployment/insight": {
-    "zh-TW": "失業 40.5 萬人，就業 1,164 萬人，勞動力參與率 59.59%。",
-    "en": "405,000 unemployed and 11.64 million employed, with labour force participation at 59.59%."
+    "zh-TW": "失業 39.8 萬人，就業 1,163.4 萬人，勞動力參與率 59.56%。",
+    "en": "398,000 unemployed and 11.63 million employed, with labour force participation at 59.56%."
   },
   "indicators/indicators/unemployment/why": {
-    "zh-TW": "失業率低，只說明想工作的人大多找得到工作。勞動力參與率 59.59% 是另一半：退休、照顧家人、在學這些沒在找工作的人，不算進失業。",
-    "en": "A low rate only says that most people looking for work find it. The participation rate of 59.59% is the other half: people who are retired, caring for family or studying are not looking, so they are not counted."
+    "zh-TW": "失業率低，只說明想工作的人大多找得到工作。勞動力參與率 59.56% 是另一半：退休、照顧家人、在學這些沒在找工作的人，不算進失業。",
+    "en": "A low rate only says that most people looking for work find it. The participation rate of 59.56% is the other half: people who are retired, caring for family or studying are not looking, so they are not counted."
   },
   "indicators/indicators/median-earnings/title": {
     "zh-TW": "全年總薪資中位數",
@@ -492,20 +492,20 @@
     "en": ""
   },
   "indicators/indicators/median-earnings/period": {
-    "zh-TW": "2024 年",
-    "en": "2024"
+    "zh-TW": "2025 年",
+    "en": "2025"
   },
   "indicators/indicators/median-earnings/compare/period": {
-    "zh-TW": "2023 年",
-    "en": "2023"
+    "zh-TW": "2024 年",
+    "en": "2024"
   },
   "indicators/indicators/median-earnings/source/agency": {
     "zh-TW": "行政院主計總處",
     "en": "DGBAS, Executive Yuan"
   },
   "indicators/indicators/median-earnings/insight": {
-    "zh-TW": "一半的受僱者一年領不到 54.6 萬元，平均每月約 4.55 萬；女性 51.2 萬、男性 58.5 萬。2025 年的數字 11 月底發布。",
-    "en": "Half of employees earn less than NT$546,000 a year, about NT$45,500 a month; women NT$512,000, men NT$585,000. The 2025 figure is due in late November."
+    "zh-TW": "一半的受僱者一年領不到 56.6 萬元，平均每月約 4.72 萬，比前一年多 3.6%（含本國籍全時、部分工時與產業移工），女性 52.9 萬、男性 60.1 萬；只算本國籍全時員工是 60.2 萬。",
+    "en": "Half of employees earn less than NT$566,000 a year, about NT$47,200 a month, up 3.6% on the year (counting full-time nationals, part-timers and migrant workers), with women at NT$529,000 and men at NT$601,000; for full-time nationals alone the median is NT$602,000."
   },
   "indicators/indicators/median-earnings/why": {
     "zh-TW": "中位數比平均數更接近一般人的薪水。2016 到 2024 年最低工資漲了三成七，中位數只漲一成八，薪資底部和中間的距離在縮小。",
@@ -832,8 +832,8 @@
     "en": ""
   },
   "indicators/indicators/fx-reserves/period": {
-    "zh-TW": "2026 年 9 月底",
-    "en": "end of September 2026"
+    "zh-TW": "2026 年 11 月底",
+    "en": "end of November 2026"
   },
   "indicators/indicators/fx-reserves/compare/period": {
     "zh-TW": "2020 年 9 月底",
@@ -844,12 +844,12 @@
     "en": "Central Bank"
   },
   "indicators/indicators/fx-reserves/insight": {
-    "zh-TW": "同一則公告註明，外資持有的台灣股票、債券與新臺幣存款折合 19,272 億美元，約是外匯存底的 3.2 倍。",
-    "en": "The same release notes that foreign holdings of Taiwanese stocks, bonds and NT dollar deposits equal US$1.93 trillion, about 3.2 times the reserves."
+    "zh-TW": "同一則公告註明，外資持有的台灣股票、債券與新臺幣存款折合 15,527 億美元，約是外匯存底的 2.6 倍。",
+    "en": "The same release notes that foreign holdings of Taiwanese stocks, bonds and NT dollar deposits equal US$1.55 trillion, about 2.6 times the reserves."
   },
   "indicators/indicators/fx-reserves/why": {
-    "zh-TW": "外匯存底是央行穩住新臺幣的彈藥。外資在台的股票、債券與存款是它的 3.2 倍，外資大進大出時，匯率與股市會一起晃。",
-    "en": "Foreign-exchange reserves are the central bank's ammunition for steadying the New Taiwan dollar. Foreign holdings of Taiwanese stocks, bonds and deposits are 3.2 times larger, so when foreign money moves, the currency and the stock market move together."
+    "zh-TW": "外匯存底是央行穩住新臺幣的彈藥。外資在台的股票、債券與存款是它的 2.6 倍，外資大進大出時，匯率與股市會一起晃。",
+    "en": "Foreign-exchange reserves are the central bank's ammunition for steadying the New Taiwan dollar. Foreign holdings of Taiwanese stocks, bonds and deposits are 2.6 times larger, so when foreign money moves, the currency and the stock market move together."
   },
   "indicators/indicators/twse-market-cap/title": {
     "zh-TW": "上市公司總市值",
@@ -2862,6 +2862,134 @@
   "sources/pitfalls/7/body": {
     "zh-TW": "世界銀行、WHO、UNESCO、UNDP 都沒有台灣這一列。用它們做國際比較時，台灣那一格要改用台灣官方統計，並註明來源不同。",
     "en": "The World Bank, WHO, UNESCO and UNDP have no Taiwan row. When comparing with them, fill Taiwan's cell from Taiwan's official statistics and note the different source."
+  },
+  "sources/tags/git 封存": {
+    "zh-TW": "git 封存",
+    "en": "git archive"
+  },
+  "sources/tags/互動圖表": {
+    "zh-TW": "互動圖表",
+    "en": "interactive charts"
+  },
+  "sources/tags/互動地圖": {
+    "zh-TW": "互動地圖",
+    "en": "interactive map"
+  },
+  "sources/tags/互動專題": {
+    "zh-TW": "互動專題",
+    "en": "interactive features"
+  },
+  "sources/tags/免費＋付費": {
+    "zh-TW": "免費＋付費",
+    "en": "free + paid"
+  },
+  "sources/tags/免金鑰": {
+    "zh-TW": "免金鑰",
+    "en": "no key"
+  },
+  "sources/tags/典藏": {
+    "zh-TW": "典藏",
+    "en": "collections"
+  },
+  "sources/tags/即時": {
+    "zh-TW": "即時",
+    "en": "real-time"
+  },
+  "sources/tags/圖資": {
+    "zh-TW": "圖資",
+    "en": "map data"
+  },
+  "sources/tags/新聞稿": {
+    "zh-TW": "新聞稿",
+    "en": "press releases"
+  },
+  "sources/tags/日更": {
+    "zh-TW": "日更",
+    "en": "daily"
+  },
+  "sources/tags/查詢系統": {
+    "zh-TW": "查詢系統",
+    "en": "query system"
+  },
+  "sources/tags/機構授權": {
+    "zh-TW": "機構授權",
+    "en": "institutional licence"
+  },
+  "sources/tags/每 5 年": {
+    "zh-TW": "每 5 年",
+    "en": "every 5 years"
+  },
+  "sources/tags/每年": {
+    "zh-TW": "每年",
+    "en": "annual"
+  },
+  "sources/tags/每日至每月": {
+    "zh-TW": "每日至每月",
+    "en": "daily to monthly"
+  },
+  "sources/tags/每月": {
+    "zh-TW": "每月",
+    "en": "monthly"
+  },
+  "sources/tags/深度報導": {
+    "zh-TW": "深度報導",
+    "en": "in-depth reporting"
+  },
+  "sources/tags/清冊 CSV": {
+    "zh-TW": "清冊 CSV",
+    "en": "inventory CSV"
+  },
+  "sources/tags/目錄下載": {
+    "zh-TW": "目錄下載",
+    "en": "catalogue download"
+  },
+  "sources/tags/社群": {
+    "zh-TW": "社群",
+    "en": "community"
+  },
+  "sources/tags/網頁": {
+    "zh-TW": "網頁",
+    "en": "web pages"
+  },
+  "sources/tags/表格": {
+    "zh-TW": "表格",
+    "en": "tables"
+  },
+  "sources/tags/視覺化": {
+    "zh-TW": "視覺化",
+    "en": "visualisation"
+  },
+  "sources/tags/視覺敘事": {
+    "zh-TW": "視覺敘事",
+    "en": "visual stories"
+  },
+  "sources/tags/訂閱制": {
+    "zh-TW": "訂閱制",
+    "en": "subscription"
+  },
+  "sources/tags/趨勢圖": {
+    "zh-TW": "趨勢圖",
+    "en": "trend charts"
+  },
+  "sources/tags/開放資料": {
+    "zh-TW": "開放資料",
+    "en": "open data"
+  },
+  "sources/tags/開源": {
+    "zh-TW": "開源",
+    "en": "open source"
+  },
+  "sources/tags/需授權碼": {
+    "zh-TW": "需授權碼",
+    "en": "key required"
+  },
+  "sources/tags/需申請": {
+    "zh-TW": "需申請",
+    "en": "application required"
+  },
+  "sources/tags/需登入": {
+    "zh-TW": "需登入",
+    "en": "login required"
   },
   "intl/rows/0/note": {
     "zh-TW": "國家列表 296 筆沒有台灣；中國那一欄註明「不含 Taiwan, China」，世界銀行請讀者改看台灣政府網站",

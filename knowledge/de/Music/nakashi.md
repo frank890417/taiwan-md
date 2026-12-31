@@ -127,7 +127,7 @@ Damit meint sie das Wesen des Nakashi. Diese Kunst war nie dazu gedacht, für ei
 
 ## Weiterführende Literatur
 
-- [Entwicklung der taiwanischen Lieder](/music/taiwanese-hokkien-song-evolution/): Die bestehende Erzählung über Nakashi als Nährboden für taiwanische Lieder, von der Straßenmusik bis zur zeitgenössischen Musik.
+- [Entwicklung der taiwanischen Lieder](/de/music/taiwanese-hokkien-song-evolution/): Die bestehende Erzählung über Nakashi als Nährboden für taiwanische Lieder, von der Straßenmusik bis zur zeitgenössischen Musik.
 - [Jody Chiang](/de/people/jody-chiang/): Wie die mit zehn Jahren als Straßenmusikerin in Beitou begann, zur „Millionen-Diva“ wurde.
 - [Taiwanische KTV-Kultur](/de/music/ktv-culture/): Wie Karaoke und KTV den Markt übernommen haben, den die Live-Begleitung hinterlassen hat.
 - [Taiwanische Popmusik](/de/music/golden-melodies-legacy-taiwan-pop-music/): Vom Aufstieg und Fall der Plattenindustrie bis hin zu der Zensur unter dem Kriegsrecht.

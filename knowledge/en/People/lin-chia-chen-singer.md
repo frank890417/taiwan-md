@@ -11,9 +11,9 @@ featured: false
 lastVerified: 2026-08-21
 lastHumanReview: false
 image: '/article-images/people/ozone-taoyuan-youth-month-2024.webp'
-imageCredit: '桃園市政府新聞聯繫科 / Wikimedia Commons'
+imageCredit: '桃園市政府（著作權人）／桃園市政府新聞聯繫科（作者）'
 imageLicense: 'Attribution'
-imageSource: 'https://commons.wikimedia.org/wiki/File:Taiwan.nch.ntnu.apo-hsu.2005-10a.altonthompson.jpg'
+imageSource: 'https://commons.wikimedia.org/wiki/File:Ozone%402024%E6%A1%83%E5%9C%92%E9%9D%92%E5%B9%B4%E6%9C%88.jpg'
 readingTime: 6
 rationale:
   why_this_hook: '以早餐店舞步、房間 Demo 與不插電演出串起林佳辰從團體成員到個人創作者的轉向。'
@@ -167,7 +167,7 @@ The images used in this article are not of Lin Jia-chen himself or his performan
 
 [^9]: [MTV Music Channel: Lin Jia-chen’s First Solo FAN CONCERT Sells Out Successfully](https://www.mtv.com.tw/news/newsdetail/13750) — A post-August 2026 performance report that records the two sold-out shows, acoustic performances, girl group dance, Ozone member guests, military service memories, and the handwritten letter ending.
 
-[^10]: [Wikimedia Commons: Taipei National Concert Hall Performance Photos](https://commons.wikimedia.org/wiki/File:Taiwan.nch.ntnu.apo-hsu.2005-10a.altonthompson.jpg) — Photos from a 2005 performance at the National Concert Hall taken by Alton Thompson, clearly marked with CC BY-SA 3.0 and CC BY 2.5 licenses; this article only uses it to illustrate the visual context of live performances in Taiwan.
+[^10]: [Wikimedia Commons: Ozone performing at Taoyuan Youth Month 2024](https://commons.wikimedia.org/wiki/File:Ozone%402024%E6%A1%83%E5%9C%92%E9%9D%92%E5%B9%B4%E6%9C%88.jpg) — The file page lists the Taoyuan City Government News Liaison Section as author; credit the Taoyuan City Government as copyright holder. Event: [Taoyuan City Government press release](https://news.tycg.gov.tw/News_Content.aspx?n=5016&s=1258044).
 
 [^11]: [Wikipedia: Ozone (Taiwan Group)](https://zh.wikipedia.org/zh-tw/Ozone_%28%E5%8F%B0%E7%81%A3%E5%9C%98%E9%AB%94%29) — The entry organizes Ozone's program source, members, and the official debut date of September 13, 2022; this article only uses it to verify basic group information and not as a source for personal views.
 

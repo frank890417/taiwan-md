@@ -134,8 +134,8 @@ Ella habla de la esencia del Nakashi. Este oficio nunca fue para ser escuchado p
 
 ## Lecturas complementarias
 
-- [Evolución de las canciones en taiwanés](/music/taiwanese-hokkien-song-evolution/): El relato existente sobre el Nakashi como caldo de cultivo de la canción en taiwanés, desde la cultura itinerante hasta la contemporánea.
-- [Jody Chiang](/people/jody-chiang/): Cómo pasó de cantar de forma itinerante a los diez años en Beitou a convertirse en la "Reina del Pop".
+- [Evolución de las canciones en taiwanés](/es/music/taiwanese-hokkien-song-evolution/): El relato existente sobre el Nakashi como caldo de cultivo de la canción en taiwanés, desde la cultura itinerante hasta la contemporánea.
+- [Jody Chiang](/es/people/jody-chiang/): Cómo pasó de cantar de forma itinerante a los diez años en Beitou a convertirse en una figura destacada de la canción en taiwanés.
 - [Cultura KTV de Taiwán](/es/music/ktv-culture/): Cómo el karaoke y el KTV tomaron el mercado dejado por el acompañamiento en vivo.
 - [Música pop de Taiwán](/es/music/golden-melodies-legacy-taiwan-pop-music/): Desde el auge y caída de la industria del disco hasta la censura durante la ley marcial, viendo cómo la música pop fuera de los reservados llegó al presente.
 - [Música para cine y televisión de Taiwán](/es/music/taiwan-screen-scoring-from-cinema-to-games/): El ejemplo contemporáneo de Lin Sheng-hsiang integrando el espíritu del Nakashi en la banda sonora de _The Great Buddha +_.

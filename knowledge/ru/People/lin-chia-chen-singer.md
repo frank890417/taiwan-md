@@ -17,9 +17,9 @@ featured: false
 lastVerified: 2026-08-21
 lastHumanReview: false
 image: '/article-images/people/ozone-taoyuan-youth-month-2024.webp'
-imageCredit: '桃園市政府新聞聯繫科 / Wikimedia Commons'
+imageCredit: '桃園市政府（著作權人）／桃園市政府新聞聯繫科（作者）'
 imageLicense: 'Attribution'
-imageSource: 'https://commons.wikimedia.org/wiki/File:Taiwan.nch.ntnu.apo-hsu.2005-10a.altonthompson.jpg'
+imageSource: 'https://commons.wikimedia.org/wiki/File:Ozone%402024%E6%A1%83%E5%9C%92%E9%9D%92%E5%B9%B4%E6%9C%88.jpg'
 readingTime: 6
 rationale:
   why_this_hook: '以早餐店舞步、房間 Demo 與不插電演出串起林佳辰從團體成員到個人創作者的轉向。'
@@ -173,7 +173,7 @@ _Описание фото: Национальный театр Тайбэя, а
 
 [^9]: [MTV Music Channel: Первый личный фан-концерт Лин Цзячэня — полный успех](https://www.mtv.com.tw/news/newsdetail/13750) — Пострепортаж августа 2026 года, фиксирует два распроданных шоу, акустическое выступление, танец женской группы, гостевые выходы участников Ozone, воспоминания о службе и финал с рукописным письмом.
 
-[^10]: [Wikimedia Commons: Фото выступления в Национальном концертном зале Тайбэя](https://commons.wikimedia.org/wiki/File:Taiwan.nch.ntnu.apo-hsu.2005-10a.altonthompson.jpg) — Съёмка Алтона Томпсона 2005 года, на странице явно указаны лицензии CC BY-SA 3.0 и CC BY 2.5, в статье используется только для визуального контекста культуры живых выступлений на Тайване.
+[^10]: [Wikimedia Commons: Ozone на Месяце молодёжи Таоюаня 2024](https://commons.wikimedia.org/wiki/File:Ozone%402024%E6%A1%83%E5%9C%92%E9%9D%92%E5%B9%B4%E6%9C%88.jpg) — На странице файла автором указан отдел по связям с прессой правительства города Таоюань; правообладателем следует указывать правительство города Таоюань. О мероприятии: [пресс-релиз правительства города Таоюань](https://news.tycg.gov.tw/News_Content.aspx?n=5016&s=1258044).
 
 [^11]: [Википедия: Ozone (тайваньская группа)](https://zh.wikipedia.org/zh-tw/Ozone_%28%E5%8F%B0%E7%81%A3%E5%9C%98%E9%AB%94%29) — Статья систематизирует источник группы из шоу, состав и дату официального дебюта 13 сентября 2022 года, в статье используется только для проверки базовых данных группы, не как источник точек зрения личности.
 

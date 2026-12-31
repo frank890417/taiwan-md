@@ -105,9 +105,6 @@ A cada dois meses realiza-se um grande hackathon, onde participantes propõem id
 2. **Descentralizado**: sem hierarquia de liderança, qualquer pessoa pode iniciar um projeto
 3. **Implementação acima de tudo**: "Talk is cheap, show me the code"
 
-> **💡 Você sabia?**
-> A comunidade g0v tem uma tradição: em cada hackathon preparam adesivos de "pequeno esquilo". Se você está participando pela primeira vez, ganha um adesivo de pequeno esquilo. Esse design sugere: mesmo que você seja novato, é bem-vindo a contribuir com um pouquinho de força, como esquilos coletando bolotas, cada pequena contribuição é importante.
-
 ## Projetos importantes e impacto social
 
 Ao longo de 8 anos, a comunidade g0v produziu centenas de projetos, muitos dos quais influenciaram diretamente políticas governamentais e o funcionamento da sociedade.

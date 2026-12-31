@@ -91,9 +91,10 @@ export async function resolveArticleEmbeds(
 
   const parts: ProsePart[] = [];
   let last = 0;
-  CONTAINER_RE.lastIndex = 0;
-  let m: RegExpExecArray | null;
-  while ((m = CONTAINER_RE.exec(html)) !== null) {
+  // 比對結果要在第一個 await 之前取完。CONTAINER_RE／SLOT_RE 是模組共用的 /g regex，
+  // astro 同時渲染多頁（concurrency 8），邊 exec 邊 await 會被別頁改掉 lastIndex，
+  // 結果是同一張卡吐兩次、或整段跳過。matchAll 用的是複本，不碰共用狀態。
+  for (const m of [...html.matchAll(CONTAINER_RE)]) {
     const before = html.slice(last, m.index);
     if (before) parts.push({ kind: 'html', html: before });
     last = m.index + m[0].length;
@@ -101,9 +102,7 @@ export async function resolveArticleEmbeds(
     const inner = m[1];
     const cards: EmbedCard[] = [];
     const unresolved: string[] = [];
-    SLOT_RE.lastIndex = 0;
-    let sm: RegExpExecArray | null;
-    while ((sm = SLOT_RE.exec(inner)) !== null) {
+    for (const sm of [...inner.matchAll(SLOT_RE)]) {
       const cat = _unesc(sm[1]);
       const slug = _unesc(sm[2]);
       const note = sm[3] ? _unesc(sm[3]) : undefined;

@@ -46,10 +46,10 @@ sporeLinks:
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Economy/台灣企業：台積電.md'
-sourceCommitSha: 'fea644822'
-sourceContentHash: 'sha256:f77c4bf0f577f487'
-sourceBodyHash: 'sha256:f2b23ad29667c42e'
-translatedAt: '2026-12-29T18:17:53+08:00'
+sourceCommitSha: 'db1c512e6'
+sourceContentHash: 'sha256:ea4f51e59288c51a'
+sourceBodyHash: 'sha256:e716691d15fd1868'
+translatedAt: '2026-12-30T08:02:14+00:00'
 ---
 
 # Taiwanische Unternehmen: TSMC
@@ -180,7 +180,7 @@ Dies ist kein Einzelfall. Im Februar 2025 hatte Lai Ching-te bereits Morris Chan
 
 Dies bindet alle fortschrittlichen Fertigungsprozesse noch fester an den Boden der USA.
 
-Der Fortschritt in Arizona ist schneller als erwartet. Die zweite Phase, eine 3-nm-Fabrik, die ursprünglich für die Massenproduktion im Jahr 2028 geplant war, soll nun bereits im dritten Quartal 2026 mit der Installation der Ausrüstung beginnen, wobei die Massenproduktion für 2027 erwartet wird – ein Jahr früher als geplant[^8]. Die dritte Phase (N2/A16-Klasse) hat bereits im April 2025 begonnen. Im Februar 2025 kündigte Apple an, im Jahr 2026 „über 100 Millionen“ in Phoenix hergestellte Chips zu kaufen[^10].
+TSMC hatte 2024 angekündigt, dass sein zweites Werk in Arizona 2028 die Produktion aufnehmen sollte. Inzwischen hat das Unternehmen den angestrebten Beginn der N3-Serienproduktion auf die zweite Hälfte des Jahres 2027 vorgezogen. Der Bau des dritten Werks, das für die Verfahren N2 und A16 vorgesehen ist, begann im April 2025[^8]. Am 24. Februar 2026 teilte Apple mit, dass es in diesem Jahr voraussichtlich mehr als 100 Millionen fortschrittliche Chips aus der TSMC-Produktion in Arizona kaufen werde[^10].
 
 Dies ist die Kehrseite der „Silicon Shield“-Theorie (Silizium-Schild). Der KMT-Abgeordnete Ko Chih-en sagte im März 2025 gegenüber dem Taipei Times im Original auf Englisch[^29]:
 
@@ -280,11 +280,11 @@ Dieser Artikel verwendet 2 Bilder, die alle unter `public/article-images/economy
 
 [^7]: [American Presidency Project: Transkript der Trump-Wei-Konferenz vom 03.03.2025 im Weißen Haus](https://www.presidency.ucsb.edu/documents/remarks-semiconductor-manufacturing-investment-and-exchange-with-reporters) — Wörtliches Transkript der Website des American Presidency Project; dokumentiert Trumps Ankündigung im Weißen Haus am 03.03.2025 über eine Aufstockung der TSMC-Investitionen um 100 Mrd. USD auf insgesamt über 165 Mrd. USD, einschließlich der wörtlichen englischen Aussagen „Right now, he's the most important man in the room“ und von C.C. Wei: „In Phoenix, Arizona, with 3,000 employees“.
 
-[^8]: [TrendForce: TSMC beschleunigt zweite Fab in Arizona](https://www.trendforce.com/news/2025/12/18/news-tsmc-reportedly-accelerates-arizona-2nd-fab-eyes-3q26-tool-install-2027-3nm-production/) — Dokumentiert den Beginn der Installation der Ausrüstung für Phase 2 (3 nm) in Arizona im 3. Quartal 2026 mit Massenproduktion im Jahr 2027 (ein Jahr früher) sowie den Baubeginn der N2/A16-Klasse (Phase 3) im April 2025.
+[^8]: [TSMC, 2024-04-08](https://pr.tsmc.com/english/news/3122) · [TSMC Arizona: Key Milestones](https://www.tsmc.com/static/abouttsmcaz/index.htm) — Die Mitteilung von 2024 nennt 2028 als damaligen Produktionsbeginn des zweiten Werks. Die Arizona-Übersicht nennt die zweite Jahreshälfte 2027 als Ziel für die N3-Serienproduktion und April 2025 als Baubeginn des dritten Werks.
 
 [^9]: [White House Fact Sheet: Section 232 Halbleiterzölle Januar 2026](https://www.whitehouse.gov/fact-sheets/2026/01/fact-sheet-president-donald-j-trump-takes-action-on-certain-advanced-computing-chips-to-protect-americas-economic-and-national-security/) — Offizielles Fact Sheet des Weißen Hauses vom 14.01.2026; dokumentiert die Unterzeichnung von 25 % Halbleiterzöllen gemäß Section 232 durch Trump, wobei TSMC-Investitionen in den USA eine Ausnahmeregelung für „2,5-fache geplante Kapazität“ genießen.
 
-[^10]: [Wikipedia: TSMC Arizona](https://en.wikipedia.org/wiki/TSMC_Arizona) — Wikipedia-Eintrag zu TSMC Arizona; dokumentiert die Ankündigung von Apple im Februar 2025, im Jahr 2026 über 100 Millionen in Arizona gefertigte Chips zu kaufen, sowie den Fortschritt der Phasen 1–3 und die Mitarbeiterstruktur.
+[^10]: [Apple Newsroom, 2026-02-24](https://www.apple.com/newsroom/2026/02/apple-accelerates-us-manufacturing-with-mac-mini-production/) — Am 24. Februar 2026 stellte Apple für dieses Jahr den Kauf von mehr als 100 Millionen fortschrittlichen Chips aus der TSMC-Produktion in Arizona in Aussicht.
 
 [^11]: [DigiTimes: TSMC-Mitarbeiterzahl erreicht im Dezember 2024 84.512 Personen](https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000690785_T8Z6HY3S99B4JU4FMVK8H) — Statistik eines chinesischsprachigen Halbleiter-Branchenmediums Anfang 2025; dokumentiert, dass die Mitarbeiterzahl von TSMC im Dezember 2024 bei 84.512 lag und für 2025 ein Wert von über 90.000 prognostiziert wird.
 

@@ -17,9 +17,9 @@ featured: false
 lastVerified: 2026-08-21
 lastHumanReview: false
 image: '/article-images/people/ozone-taoyuan-youth-month-2024.webp'
-imageCredit: '桃園市政府新聞聯繫科 / Wikimedia Commons'
+imageCredit: '桃園市政府（著作權人）／桃園市政府新聞聯繫科（作者）'
 imageLicense: 'Attribution'
-imageSource: 'https://commons.wikimedia.org/wiki/File:Taiwan.nch.ntnu.apo-hsu.2005-10a.altonthompson.jpg'
+imageSource: 'https://commons.wikimedia.org/wiki/File:Ozone%402024%E6%A1%83%E5%9C%92%E9%9D%92%E5%B9%B4%E6%9C%88.jpg'
 readingTime: 6
 rationale:
   why_this_hook: '以早餐店舞步、房間 Demo 與不插電演出串起林佳辰從團體成員到個人創作者的轉向。'
@@ -173,7 +173,7 @@ _توضيح الصورة: قاعة الدراما الوطنية في تايبي
 
 [^9]: [قناة إم تي في الموسيقية: أول حفلة معجبين شخصية للين جيا تشن تنجح بامتلاء كامل](https://www.mtv.com.tw/news/newsdetail/13750) — تقرير بعد العرض أغسطس 2026، يسجل امتلاء العرضين، العروض غير الموصولة، رقص فرق الفتيات، ضيوف أعضاء أوزون، ذكرى الخدمة، وختام الرسالة بخط اليد.
 
-[^10]: [ويكيميديا كومنز: صورة عرض في قاعة الحفلات الوطنية في تايبيه](https://commons.wikimedia.org/wiki/File:Taiwan.nch.ntnu.apo-hsu.2005-10a.altonthompson.jpg) — صورة عرض 2005 في قاعة الحفلات الوطنية في تايبيه التقطها ألتون طومسون، الصفحة تحمل بوضوح ترخيص CC BY-SA 3.0 وCC BY 2.5، يستخدمها المقال فقط كإشارة بصرية لثقافة العروض الحية في تايوان.
+[^10]: [ويكيميديا كومنز: فرقة Ozone في شهر الشباب بتاويوان 2024](https://commons.wikimedia.org/wiki/File:Ozone%402024%E6%A1%83%E5%9C%92%E9%9D%92%E5%B9%B4%E6%9C%88.jpg) — تذكر صفحة الملف قسم الاتصال الصحفي في حكومة مدينة تاويوان مؤلفًا، ويجب ذكر حكومة مدينة تاويوان بصفتها صاحبة حقوق النشر. عن الفعالية: [بيان صحفي لحكومة مدينة تاويوان](https://news.tycg.gov.tw/News_Content.aspx?n=5016&s=1258044).
 
 [^11]: [ويكيبيديا: أوزون (فريق تايواني)](https://zh.wikipedia.org/zh-tw/Ozone_%28%E5%8F%B0%E7%81%A3%E5%9C%98%E9%AB%94%29) — الدخول ينظم مصدر برنامج أوزون، الأعضاء، ووقت الانطلاق الرسمي 13 سبتمبر 2022، يستخدمه المقال فقط للتحقق من بيانات الفريق الأساسية، ولا يعتمده كمصدر لآراء الشخصية.
 

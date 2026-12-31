@@ -38,10 +38,10 @@ imageSource: 'https://commons.wikimedia.org/wiki/File:Longshan_Temple,_Taipei_01
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Geography/艋舺.md'
-sourceCommitSha: 'eb970ef90'
-sourceContentHash: 'sha256:8537b35264c53b12'
-sourceBodyHash: 'sha256:a8d735328dd9dad4'
-translatedAt: '2026-12-29T17:53:41+08:00'
+sourceCommitSha: '059fbbbd2'
+sourceContentHash: 'sha256:7a619eef5e0cf5a5'
+sourceBodyHash: 'sha256:686127f7749216ca'
+translatedAt: '2026-12-30T23:41:36+08:00'
 ---
 
 # Mengjia: el lugar más bullicioso de Taipéi durante la época Qing, ahora el distrito con la edad promedio más alta de Taipéi
@@ -217,9 +217,9 @@ Tras concluir las obras de mejora paisajística, el parque Mengjia reabrió el 1
 
 La coalición de apoyo a las personas sin hogar realizó el trabajo de campo del 13 al 21 de junio de 2024. Recogió 168 cuestionarios de usuarios del parque, 74 del público general y 94 de personas sin hogar. Los comercios cercanos contestaron otros 33 cuestionarios por separado. De las 70 personas encuestadas que dormían en el parque, el 60 % dijo que no deseaba alojarse en un albergue, por motivos como los toques de queda, la distancia al trabajo y las restricciones que impiden alojarse juntos a los miembros de una pareja. El 58 % de los comercios encuestados apoyó la creación de un espacio específico y gestionado en el barrio para personas sin hogar[^34].
 
-La legisladora del distrito Wanhua, Wu Pei-yi, dijo en una entrevista de 2024 que está coordinando con agencias centrales para añadir un «capítulo específico para personas sin hogar» a la _Ley de Asistencia Social_[^32].
+En un reportaje de CTWANT de noviembre de 2024, Wu Pei-yi, legisladora por el distrito de Wanhua, dijo que estaba coordinando con los organismos del Gobierno central la incorporación de un capítulo sobre las personas sin hogar a la _Ley de Asistencia Social_[^35].
 
-«Los desalojos han demostrado ser ineficaces», esta es otra conclusión de la encuesta[^32].
+La encuesta también concluyó que limitarse a expulsar a las personas sin hogar era poco realista. La mayoría de los comerciantes encuestados sabía que, al salir del parque, estas personas irían primero a los soportales frente a los establecimientos de esos mismos comerciantes[^34].
 
 Personas sin hogar, fieles del templo y personas mayores que juegan al ajedrez en la plaza: estos tres grupos comparten el mismo espacio cuadrado desde hace al menos 20 años.
 
@@ -332,8 +332,10 @@ Este artículo utiliza 5 imágenes con licencia CC BY-SA de Wikimedia Commons, t
 
 [^31]: [Calle de las Serpientes (Taipei) — Wikipedia](<https://en.wikipedia.org/wiki/Snake_Alley_(Taipei)>) — Entrada de la Wikipedia en inglés sobre Huaxi Street (蛇巷), que documenta la transformación completa del mercado nocturno turístico de la calle Huaxi: desde la época de esplendor de las tiendas de serpientes en los años 90, hasta el auge de la protección animal después de 2000, el cambio de clientela tras la abolición de la prostitución, y la reconversión del mercado nocturno en uno centrado principalmente en aperitivos.
 
-[^32]: [【Simbiosis urbana 1-3】Reconstrucción del parque Mengjia: construcción por fases, reducción de corredores para mitigar el impacto en las personas sin hogar, más de la mitad de los usuarios originalmente «tenían hogar» — Right Plus 多多益善 2024-09-04](https://rightplus.org/2024/09/04/mongapark1/) — Reportaje de Right Plus de septiembre de 2024 sobre los planes de reforma, el uso del parque y una entrevista con la legisladora.
+[^32]: [«Convivencia urbana 1»: reforma por fases del parque Mengjia, reducción de los soportales que afecta a las personas sin hogar y más de la mitad de los usuarios con vivienda — Right Plus, 4 de septiembre de 2024](https://rightplus.org/2024/09/04/mongapark1/) — Reportaje sobre los planes de reforma y el uso del parque de día y de noche.
 
 [^33]: [Gobierno municipal de Taipéi: el parque Mengjia reabre tras la remodelación](https://www.gov.taipei/News_Content.aspx?n=F0DDAF49B89E9413&s=A6DCB6E31067539F&sms=72544237BBE4C5F6) — El comunicado del 31 de octubre de 2026 confirma el fin de las obras y la reapertura el 17 de octubre.
 
 [^34]: [Encuesta sobre las necesidades de los usuarios del parque Mengjia](https://docs.google.com/document/d/1NrvcYmavqxF2PAwY6wFWfXgfOrNKMCnP2jO6EFpwQLc/edit?usp=drive_link) — Informe original de la coalición, en particular la metodología, las alternativas de alojamiento y la tabla 9.
+
+[^35]: [La reforma del parque Mengjia abre nuevas posibilidades, pero preocupa a los vecinos — CTWANT, 24 de noviembre de 2024](https://www.ctwant.com/article/378238/) — La legisladora Wu Pei-yi explica que coordina con los organismos centrales la incorporación de un capítulo sobre las personas sin hogar a la Ley de Asistencia Social.

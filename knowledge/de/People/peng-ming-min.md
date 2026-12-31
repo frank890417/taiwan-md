@@ -23,7 +23,7 @@ lastVerified: 2026-12-13
 lastHumanReview: false
 image: '/article-images/people/peng-ming-min-book-signing-2017.webp'
 imageCredit: '臺中市政府新聞局 / Wikimedia Commons'
-imageLicense: 'Attribution'
+imageLicense: '政府網站資料開放宣告（需標示來源）'
 imageSource: 'https://commons.wikimedia.org/wiki/File:%E5%BD%AD%E6%98%8E%E6%95%8F%E5%87%BA%E5%B8%AD%E8%91%97%E4%BD%9C%E7%B0%BD%E6%9B%B8%E5%88%86%E4%BA%AB%E6%9C%83.jpg'
 curation: 'incubating'
 rationale:
@@ -32,10 +32,10 @@ rationale:
   where_it_hedges: '逃亡由誰策劃，宗像隆幸說是他策劃營救，自由時報社論寫由彭明敏本人策劃、多位外國友人與國際特赦組織協助，兩說並列。宣言正式名稱在不同版本間有差異（台灣自救運動宣言、台灣人民自救運動宣言），本文採後者。'
   whos_pushing_back: '把彭明敏寫成叛亂犯的軍法判決敘事、把他寫成台獨教父的運動紀念敘事，以及把他晚年公開信寫成派系操作的政黨敘事，三種說法都各自剪掉他作為國際法學者的一半。'
 translatedFrom: 'People/彭明敏.md'
-sourceCommitSha: '682ac0eca2'
-sourceContentHash: 'sha256:f998e826e36ec9dc'
-sourceBodyHash: 'sha256:aba637f2b1c36d4d'
-translatedAt: '2026-12-14T01:08:03+08:00'
+sourceCommitSha: '58692dd62e'
+sourceContentHash: 'sha256:27b10e17837a31bd'
+sourceBodyHash: 'sha256:7395a9cbba3df14e'
+translatedAt: '2026-12-30T16:01:39+08:00'
 ---
 
 > **30-Sekunden-Überblick:** Peng Ming-min (1923–2022) wird in Dajia geboren, verliert 1945 in Japan bei einem US-Luftangriff seinen linken Arm, promoviert 1954 an der Universität Paris in Rechtswissenschaften, wird 1961 mit 38 Jahren Leiter des Politikdepartements der Nationaluniversität Taiwan und Berater der UN-Delegation der Republik China. 1964 verfasst er mit den Studenten Hsieh Tsung-min und Wei Ting-chao das Manifest zur Selbstrettung des taiwanesischen Volkes, das „Ein China, ein Taiwan“ fordert, wird zu 8 Jahren Haft verurteilt und nach Begnadigung unter Hausarrest gestellt. 1970 flieht er mit einem gefälschten Pass nach Schweden, dann in die USA, lebt 22 Jahre im Exil, kehrt 1992 nach Taiwan zurück, tritt 1996 als Kandidat der DPP zur ersten Direktwahl des Präsidenten an und erhält 21,13 %. Er stirbt 2022 im Alter von 98 Jahren. [^1][^2]
@@ -53,7 +53,7 @@ Am 3. Januar 1970 steht an der Ausreiseschalter des Flughafens Songshan in Taipe
 Dieser Flüchtling war noch vor weniger als zehn Jahren Berater der UN-Delegation der Republik China (Taiwan), ein taiwanesisches Talent, das das KMT-Regime für förderungswürdig hielt. Vom Berater zum Aufrührer, vom Hausarrest nach Stockholm – Peng Ming-min brauchte sechs Jahre für diesen Weg, der Ausgangspunkt war ein Manifest, das noch nicht verbreitet werden konnte.
 
 ![彭明敏出席著作簽書分享會，2017 年](/article-images/people/peng-ming-min-book-signing-2017.webp)
-_Mai 2017: Der 94-jährige Peng Ming-min bei einer Buchsignierstunde. Foto: Nachrichtenamt der Stadt Taichung, Attribution, Wikimedia Commons_
+_Mai 2017: Der 94-jährige Peng Ming-min bei einer Buchsignierstunde. Foto: Nachrichtenamt der Stadt Taichung, Erklärung zur offenen Nutzung von Informationen auf Regierungswebsites, Wikimedia Commons_
 
 ## Das Schiff vor Nagasaki, der leere Ärmel
 
@@ -150,7 +150,7 @@ Seine Bibliografie ist ebenfalls eine Zeitlinie. 《自由的滋味》 erscheint
 
 ## Bildquellen
 
-- Peng Ming-min bei Buchsignierstunde (2017): Nachrichtenamt der Stadt Taichung, Attribution, Wikimedia Commons, https://commons.wikimedia.org/wiki/File:%E5%BD%AD%E6%98%8E%E6%95%8F%E5%87%BA%E5%B8%AD%E8%91%97%E4%BD%9C%E7%B0%BD%E6%9B%B8%E5%88%86%E4%BA%AB%E6%9C%83.jpg
+- Peng Ming-min bei Buchsignierstunde (2017): Nachrichtenamt der Stadt Taichung, [Erklärung zur offenen Nutzung von Informationen auf Regierungswebsites](https://www.taichung.gov.tw/13599/post), Wikimedia Commons, https://commons.wikimedia.org/wiki/File:%E5%BD%AD%E6%98%8E%E6%95%8F%E5%87%BA%E5%B8%AD%E8%91%97%E4%BD%9C%E7%B0%BD%E6%9B%B8%E5%88%86%E4%BA%AB%E6%9C%83.jpg
 - Peng Ming-min mit NTU-Kollegen 1954: Unbekannt, Public Domain, Wikimedia Commons, https://commons.wikimedia.org/wiki/File:%E5%BD%AD%E6%98%8E%E6%95%8F(%E4%B8%AD)%E8%88%87%E5%8A%89%E6%85%B6%E7%91%9E(%E5%B7%A6%E4%B8%80)_Peng_Ming-min_(center)_with_colleagues_at_National_Taiwan_University_in_1954.jpg
 
 ## 参考資料

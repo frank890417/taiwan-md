@@ -32,8 +32,8 @@ rationale:
   where_it_hedges: '受益戶數與訂約面積採台灣省地政局統計經後續研究轉引的數字，44.5% 是占全省農戶的比例，31.4% 是占耕地總面積的比例，兩者分母不同。37.5% 的由來有二五減租與生產成本平分兩種算法，本文並列。立法院通過條例的確切日期各來源記載不一，本文只寫 1951 年立法、6 月 7 日公布。'
   whos_pushing_back: '官方成功敘事把減租寫成扶植自耕農與安定農村的起點，徐世榮等批判研究指出行政命令先行、戒嚴威嚇與地主財產權受限，廖彥豪與瞿宛文則提醒地主並非全盤弱勢，改革是兼顧地主的妥協。三種說法在本文並列具名。'
 translatedFrom: 'History/三七五減租.md'
-sourceCommitSha: 'c1912d438d'
-sourceContentHash: 'sha256:db79400482211c72'
+sourceCommitSha: 'f8dc558b'
+sourceContentHash: 'sha256:dde4e778c3da83db'
 sourceBodyHash: 'sha256:c96fb5d59893732e'
 translatedAt: '2026-12-15T08:55:16+08:00'
 ---
@@ -185,7 +185,7 @@ _1949年5月に公布された台湾省戒厳令。三七五減租の契約切�
 
 [^3]: [耕地の「三七五」減租とは何かを知っていますか](https://land.gov.taipei/Content_List.aspx?n=325C729356D80EC3) — 台北市政府地政局「地政E博館」短文（龍騰版技術高中国文教科書からの転載と注記あり）。二五減租の計算方法、改革前の賃料および契約期間の状態について。
 
-[^4]: [Land-to-the-tiller program transformed Taiwan](https://taiwantoday.tw/AMP/society/top-news/15716/land-to-the-tiller-program-transformed-taiwan) — 外交部英語サイト『Taiwan Today』2009年8月28日報道。37.5%のコスト折半計算、過去2年間の平均収穫に基づく基準、および1951年から1975年にかけて9期に分けて実施された公地放領について。
+[^4]: [Land-to-the-tiller program transformed Taiwan](https://taiwantoday.tw/AMP/society/top-news/15716/land-to-the-tiller-program-transformed-taiwan) — 外交部英語サイト『Taiwan Today』2009年8月28日報道。37.5%のコスト折半計算、過去2年間の平均収穫に基づく基準、および1951年から1975年にかけて9期に分けて実施された公地放領について（[アーカイブ](https://web.archive.org/web/20260608015440/https://taiwantoday.tw/AMP/society/top-news/15716/land-to-the-tiller-program-transformed-taiwan)）。
 
 [^5]: [地主にも配慮した土地改革：台湾における耕者有其田の歴史的プロセス](https://web.archive.org/web/20221225042041/https://idv.sinica.edu.tw/wwchu/TS%20pdf/TS%2098%20wwchu%20middle.pdf) — 廖彥豪、瞿宛文、『台湾社会研究季刊』第98期（2015年3月）、69–145頁。全文PDFは瞿宛文氏の政研院個人ウェブサイトに置かれていたが、現在はインターネットアーカイブによる保存。1949年の契約切り替えが農家の44.5%を占めたこと、半自耕農および小作農の74.7%、標準収穫量の評定、および準戦争状態下での推進プロセスについて記載。
 

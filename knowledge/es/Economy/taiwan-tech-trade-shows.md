@@ -101,7 +101,7 @@ _Declaración de intereses: el autor ha colaborado con COMPUTEX y TAITRA en la p
 
 - [COMPUTEX](/es/technology/computex/) — Cómo la feria para socios que empezó en 1981 sobrevivió al enfriamiento del mercado informático hasta la llegada de los servidores de IA.
 - [SEMICON Taiwan](/technology/SEMICON國際半導體展/) (en chino) — Ya en su primera edición, la falta de espacio obligó a rechazar más de 200 solicitudes de puestos.
-- [TAITRA](/economy/外貿協會/) (en chino) — La organización semioficial que coorganiza COMPUTEX y gestiona el Centro de Exposiciones de Nangang.
+- [TAITRA](/es/economy/taitra/) — La organización semioficial que coorganiza COMPUTEX y gestiona el Centro de Exposiciones de Nangang.
 - [NVIDIA en Taiwán](/es/technology/nvidia-in-taiwan/) — Por qué la empresa decidió celebrar su conferencia en Taipéi.
 
 ## Referencias

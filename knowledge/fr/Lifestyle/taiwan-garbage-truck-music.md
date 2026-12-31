@@ -25,10 +25,10 @@ imageSource: 'https://commons.wikimedia.org/wiki/File:DEPCT_Waste_Collection_Tru
 readingTime: 18
 curation: 'incubating'
 translatedFrom: 'Lifestyle/台灣垃圾車音樂.md'
-sourceCommitSha: '9b1c78ba36'
-sourceContentHash: 'sha256:2cf0e839f64a79e3'
-sourceBodyHash: 'sha256:ed8c90787b516ef4'
-translatedAt: '2026-12-25T12:09:37+08:00'
+sourceCommitSha: '7b3a1fbbb'
+sourceContentHash: 'sha256:d84afed14a853a26'
+sourceBodyHash: 'sha256:27bb64133802ca71'
+translatedAt: '2026-12-30T23:56:21+08:00'
 ---
 
 > **Aperçu en 30 secondes :** Le soir, aux premières notes de la « Lettre à Élise » de Beethoven ou de « La Prière d’une vierge » de Tekla Bądarzewska, les voisins sortent avec leurs déchets triés. Taipei a acheté ses premiers camions-poubelles musicaux au Japon en 1967. Ils ont pris la route début 1968. Attendre le camion au coin de la rue est devenu un rendez-vous quotidien entre voisins.[^17]
@@ -62,7 +62,7 @@ _Camion jaune du service municipal de collecte de Taichung près du jardin botan
 
 ## L'expérience pavlovienne taïwanaise : quand la musique classique devient un conditionnement collectif
 
-Du point de vue de la psychologie comportementale, la musique des camions-poubelles à Taïwan a indéniablement créé l'une des plus grandes expériences de conditionnement comportemental de l'histoire humaine. 23 millions de personnes, plusieurs fois par semaine, depuis près d'un demi-siècle, ont développé un réflexe pavlovien : entendre « Für Elise » ou « A Maiden's Prayer » déclenche l'envie immédiate de sortir les déchets[^16].
+Du point de vue de la psychologie comportementale, la musique des camions-poubelles de Taïwan a créé ce qui est peut-être la plus vaste expérience de conditionnement de l’histoire humaine. Pour 23 millions de personnes, plusieurs fois par semaine et depuis près de soixante ans, le réflexe de vouloir sortir les poubelles en entendant « Lettre à Élise » ou « La Prière d’une vierge » fait désormais partie du quotidien à Taïwan[^16][^17].
 
 Les médias étrangers décrivent souvent ce phénomène avec étonnement. _The Guardian_ décrit ces camions jaunes diffusant de la musique classique comme provoquant une « réponse pavlovienne » (_Pavlovian response_)[^16], tandis que le _New York Times_ note que les gens sortent instinctivement jeter leurs déchets dès qu'ils entendent « Für Elise »[^6]. Ce conditionnement traverse même les barrières professionnelles : un agent de propreté de 32 ans interrogé par _The Guardian_ a confié que chaque fois qu'il entendait la mélodie, il ressentait lui aussi le besoin d'aller jeter ses poubelles[^16].
 

@@ -1,0 +1,313 @@
+{
+  "_doc": "多語求助卡的唯一資料源（HelpCard.astro 讀它，/travel 與 /civil-defense 共用）。只收官方來源；官方頁沒寫的欄位填 null，畫面顯示「官方頁未列」，不推測。anchor 是官方頁上的逐字句，重核時 Ctrl-F 它還在不在。檢查：python3 scripts/tools/help-lines-check.py（結構、號碼、逾期）。",
+  "checkedAt": "2026-12-30",
+  "lines": [
+    {
+      "id": "119",
+      "number": "119",
+      "tel": "119",
+      "name": {
+        "zh": "119 緊急報案專線",
+        "en": "119 Fire and ambulance"
+      },
+      "who": {
+        "zh": "火警、緊急救護、急難救助",
+        "en": "Fire, ambulance, rescue"
+      },
+      "languages": null,
+      "hours": {
+        "zh": "24 小時",
+        "en": "24 hours"
+      },
+      "abroad": null,
+      "note": {
+        "zh": "手機沒訊號時可撥 112 按 9，轉接所在地 119。",
+        "en": "With no mobile signal, dial 112 and press 9 to reach the local 119."
+      },
+      "sources": [
+        {
+          "url": "https://www.nfa.gov.tw/cht/index.php?code=list&ids=66",
+          "name": {
+            "zh": "內政部消防署",
+            "en": "National Fire Agency"
+          },
+          "anchor": "119專線提供24小時服務。",
+          "pageUpdated": null
+        },
+        {
+          "url": "https://www.taiwan.net.tw/m1.aspx?sNo=0001064",
+          "name": {
+            "zh": "交通部觀光署",
+            "en": "Tourism Administration"
+          },
+          "pageUpdated": "2026-12-04",
+          "anchor": "火警、緊急救護"
+        }
+      ],
+      "verifiedAt": "2026-12-30",
+      "verifiedBy": "agent"
+    },
+    {
+      "id": "110",
+      "number": "110",
+      "tel": "110",
+      "name": {
+        "zh": "110 報案專線",
+        "en": "110 Police"
+      },
+      "who": {
+        "zh": "報案、交通事故",
+        "en": "Crime or traffic accident"
+      },
+      "languages": {
+        "zh": "中文。語言不通時，員警可撥 1955 或 1990 建立三方通話，由通譯協助",
+        "en": "Chinese. If language is a barrier, officers can set up a three-way call with an interpreter from 1955 or 1990"
+      },
+      "hours": null,
+      "abroad": null,
+      "note": null,
+      "sources": [
+        {
+          "url": "https://www.taiwan.net.tw/m1.aspx?sNo=0001064",
+          "name": {
+            "zh": "交通部觀光署",
+            "en": "Tourism Administration"
+          },
+          "pageUpdated": "2026-12-04",
+          "anchor": "報案、交通事故"
+        },
+        {
+          "url": "https://www.npa.gov.tw/ch/app/data/view?module=wg036&id=19146&serno=97fe77b6-c153-443d-94bc-196a8d4447b2",
+          "name": {
+            "zh": "內政部警政署",
+            "en": "National Police Agency"
+          },
+          "anchor": "輪值同仁將協助撥打勞動部勞動力發展署1955或內政部移民署1990專線並建立三方通話",
+          "pageUpdated": "2026-05-22"
+        }
+      ],
+      "verifiedAt": "2026-12-30",
+      "verifiedBy": "agent"
+    },
+    {
+      "id": "112",
+      "number": "112",
+      "tel": "112",
+      "name": {
+        "zh": "112 緊急救難專線",
+        "en": "112 Emergency (poor signal)"
+      },
+      "who": {
+        "zh": "手機收訊不佳、110 和 119 都撥不通時",
+        "en": "When 110 and 119 will not connect because of poor mobile signal"
+      },
+      "languages": {
+        "zh": "中、英文語音引導；按 0 轉 110，按 9 轉 119",
+        "en": "Chinese and English voice menu; press 0 for 110, 9 for 119"
+      },
+      "hours": null,
+      "abroad": null,
+      "note": null,
+      "sources": [
+        {
+          "url": "https://www.nfa.gov.tw/cht/index.php?code=list&ids=66",
+          "name": {
+            "zh": "內政部消防署",
+            "en": "National Fire Agency"
+          },
+          "anchor": "『112』有中、英文語音說明",
+          "pageUpdated": null
+        }
+      ],
+      "verifiedAt": "2026-12-30",
+      "verifiedBy": "agent"
+    },
+    {
+      "id": "1990",
+      "number": "1990",
+      "tel": "1990",
+      "name": {
+        "zh": "1990 外來人士在臺生活諮詢服務熱線",
+        "en": "1990 Foreign residents hotline"
+      },
+      "who": {
+        "zh": "外國人、新住民：簽證、居留、工作、健保、醫療、法律等在臺生活問題",
+        "en": "Foreign residents and new immigrants: visas, residence, work, health insurance, medical care, legal and daily-life questions"
+      },
+      "languages": {
+        "zh": "中、英、日、越南、印尼、泰國、柬埔寨語",
+        "en": "Chinese, English, Japanese, Vietnamese, Indonesian, Thai, Khmer"
+      },
+      "hours": {
+        "zh": "中、英、日語 24 小時全年無休；越、印、泰、柬語週一至週五 9:00–17:00（國定例假日與其他休息日除外）",
+        "en": "Chinese, English, Japanese: 24 hours, every day. Vietnamese, Indonesian, Thai, Khmer: Mon–Fri 9:00–17:00, except public holidays"
+      },
+      "abroad": {
+        "number": "886-800-001990",
+        "tel": "+886800001990"
+      },
+      "note": null,
+      "sources": [
+        {
+          "url": "https://www.immigration.gov.tw/5382/5385/7445/7910/204893/",
+          "name": {
+            "zh": "內政部移民署",
+            "en": "National Immigration Agency"
+          },
+          "anchor": "國內 1990 國外 886-800-001990",
+          "pageUpdated": "2026-12-29"
+        }
+      ],
+      "verifiedAt": "2026-12-30",
+      "verifiedBy": "agent"
+    },
+    {
+      "id": "1955",
+      "number": "1955",
+      "tel": "1955",
+      "name": {
+        "zh": "1955 勞工諮詢申訴專線",
+        "en": "1955 Workers’ hotline"
+      },
+      "who": {
+        "zh": "移工、雇主、仲介：勞動契約、工資、工時、職災、申訴，就醫洽公也可線上通譯",
+        "en": "Migrant workers, employers and agencies: contracts, wages, hours, injuries, complaints, plus live interpreting for clinics and offices"
+      },
+      "languages": {
+        "zh": "中、英、泰國、印尼、越南語",
+        "en": "Chinese, English, Thai, Indonesian, Vietnamese"
+      },
+      "hours": {
+        "zh": "24 小時全年無休，免付費（手機、市話、公共電話都可撥）",
+        "en": "24 hours, every day. Free from mobile, landline or payphone"
+      },
+      "abroad": null,
+      "note": null,
+      "sources": [
+        {
+          "url": "https://fw.wda.gov.tw/wda-employer/home/lazypg/index",
+          "name": {
+            "zh": "勞動部勞動力發展署・外國人勞動權益網",
+            "en": "Workforce Development Agency, Ministry of Labor"
+          },
+          "anchor": "我們的接聽人員除了中文外，並提供英語、泰國語、印尼語、越南語的諮詢服務。",
+          "pageUpdated": null
+        },
+        {
+          "url": "https://www.wda.gov.tw/News_Content.aspx?n=277&s=18960",
+          "name": {
+            "zh": "勞動部勞動力發展署",
+            "en": "Workforce Development Agency"
+          },
+          "anchor": "24小時全年無休服務",
+          "pageUpdated": "2026-12-07"
+        }
+      ],
+      "verifiedAt": "2026-12-30",
+      "verifiedBy": "agent"
+    },
+    {
+      "id": "tourism",
+      "number": "0800-011-765",
+      "tel": "0800011765",
+      "name": {
+        "zh": "觀光署旅遊諮詢熱線",
+        "en": "Tourism Administration travel hotline"
+      },
+      "who": {
+        "zh": "國內外旅客：旅遊諮詢",
+        "en": "Visitors: travel information"
+      },
+      "languages": {
+        "zh": "華語、英語、日語、韓語",
+        "en": "Mandarin, English, Japanese, Korean"
+      },
+      "hours": {
+        "zh": "24 小時，免付費",
+        "en": "24 hours, toll-free"
+      },
+      "abroad": null,
+      "note": null,
+      "sources": [
+        {
+          "url": "https://admin.taiwan.net.tw/Service/Articles?a=165",
+          "name": {
+            "zh": "交通部觀光署",
+            "en": "Tourism Administration"
+          },
+          "anchor": "為國內外旅客提供華語、英語、日語、韓語旅遊諮詢服務",
+          "pageUpdated": "2023-01-12"
+        },
+        {
+          "url": "https://admin.taiwan.net.tw/english/Introduction/Articles?a=1291",
+          "name": {
+            "zh": "交通部觀光署（英文站）",
+            "en": "Tourism Administration (English)"
+          },
+          "anchor": "24Hr Toll-free Travel Consultation Hotline",
+          "pageUpdated": "2025-12-09"
+        }
+      ],
+      "verifiedAt": "2026-12-30",
+      "verifiedBy": "agent"
+    }
+  ],
+  "resources": [
+    {
+      "id": "nfa-app",
+      "name": {
+        "zh": "消防防災 e 點通 APP",
+        "en": "NFA disaster app (消防防災e點通)"
+      },
+      "body": {
+        "zh": "推播颱風、地震等災害警報，查避難收容處所、防空避難所與急救醫院。",
+        "en": "Pushes typhoon and earthquake alerts and maps shelters, air-raid shelters and emergency hospitals."
+      },
+      "languages": {
+        "zh": "中文加 16 種語言：英、日、韓、越、印尼、泰、緬、德、法、西、馬來、菲律賓、印度、南非、俄、荷",
+        "en": "Chinese plus 16: English, Japanese, Korean, Vietnamese, Indonesian, Thai, Burmese, German, French, Spanish, Malay, Filipino, Hindi, Afrikaans, Russian, Dutch"
+      },
+      "sources": [
+        {
+          "url": "https://www.moi.gov.tw/News_Content.aspx?n=4&s=326939",
+          "name": {
+            "zh": "內政部（消防署發布）",
+            "en": "Ministry of the Interior"
+          },
+          "anchor": "等16種語言翻譯，以利在臺外籍人士獲取防災資訊",
+          "pageUpdated": "2025-04-02"
+        }
+      ],
+      "verifiedAt": "2026-12-30",
+      "verifiedBy": "agent"
+    },
+    {
+      "id": "mnd-guide",
+      "name": {
+        "zh": "臺灣全民安全指引（PDF）",
+        "en": "Taiwan’s National Public Safety Guide (PDF)"
+      },
+      "body": {
+        "zh": "全民防衛動員署的官方手冊，可先下載，斷網時離線讀。",
+        "en": "The official handbook from the All-out Defense Mobilization Agency. Download it ahead to read offline."
+      },
+      "languages": {
+        "zh": "中文、英文、泰文",
+        "en": "Chinese, English, Thai"
+      },
+      "sources": [
+        {
+          "url": "https://prepare.mnd.gov.tw/download-pdf",
+          "name": {
+            "zh": "國防部全民防衛動員署",
+            "en": "All-out Defense Mobilization Agency"
+          },
+          "anchor": "Taiwan's National Public Safety Guide PDF",
+          "pageUpdated": null
+        }
+      ],
+      "verifiedAt": "2026-12-30",
+      "verifiedBy": "agent"
+    }
+  ]
+}

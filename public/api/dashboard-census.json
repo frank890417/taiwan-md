@@ -1,9 +1,9 @@
 {
-  "generated": "2026-12-30",
+  "generated": "2026-12-31",
   "generator": "scripts/tools/article-census.py",
-  "head": "e320abe60",
+  "head": "c72392af9",
   "scope": "knowledge/{Category}/*.md（中文 SSOT；不含 knowledge/{lang}/ 譯文與 _ hub）",
-  "n": 1546,
+  "n": 1560,
   "thresholds": {
     "a_fn_floor": 5,
     "a_cjk_floor": 2000,
@@ -13,8 +13,11 @@
     "d_para_median": 55,
     "d_para_count": 8,
     "d_min_weak_axes": 3,
-    "b_fn": 11,
     "b_cjk": 3000,
+    "b_cite_score": 45,
+    "b_cite_counted": 10,
+    "verified_cite_score": 60,
+    "verified_cite_counted": 10,
     "modern_pipeline_since": "2026-04-24",
     "heal_rule_since": "2026-08-04"
   },
@@ -24,8 +27,8 @@
   "traffic_sources": {
     "ga": {
       "file": "public/api/dashboard-analytics.json:ga.topArticles7d",
-      "start": "2026-12-02",
-      "end": "2026-12-30",
+      "start": "2026-12-03",
+      "end": "2026-12-31",
       "days": 28,
       "rows": 20,
       "metric": "views",
@@ -38,74 +41,74 @@
     "C": "沒有可用封面圖",
     "D": "內文簡陋（該進 REWRITE），依流量排序"
   },
-  "tier_counts": { "A": 12, "B": 35, "C": 723, "D": 159 },
-  "curation_counts": { "none": 162, "incubating": 1381, "verified": 3 },
-  "curation_reason_counts": { "none": 644, "unverified": 640, "thin": 97 },
-  "cover_counts": { "local": 823, "none": 723 },
-  "c_subtypes": { "C3": 605, "C2": 99, "C1": 19 },
+  "tier_counts": { "A": 12, "B": 27, "C": 721, "D": 158 },
+  "curation_counts": { "none": 163, "incubating": 1394, "verified": 3 },
+  "curation_reason_counts": { "none": 645, "unverified": 652, "thin": 97 },
+  "cover_counts": { "local": 839, "none": 721 },
+  "c_subtypes": { "C3": 603, "C2": 99, "C1": 19 },
   "distribution": {
     "all": {
-      "n": 1537,
+      "n": 1551,
       "cjk": {
-        "p5": 1357,
-        "p10": 1630,
-        "p25": 2476,
-        "p33": 2959,
-        "p50": 4205,
-        "p75": 4913,
-        "p90": 5869,
-        "n": 1537,
-        "mean": 3936.2
+        "p5": 1363,
+        "p10": 1631,
+        "p25": 2490,
+        "p33": 3002,
+        "p50": 4222,
+        "p75": 4940,
+        "p90": 5908,
+        "n": 1551,
+        "mean": 3956.1
       },
       "fn_defs": {
         "p5": 0,
         "p10": 4,
         "p25": 9,
         "p33": 11,
-        "p50": 14,
+        "p50": 15,
         "p75": 26,
         "p90": 47,
-        "n": 1537,
-        "mean": 20.5
+        "n": 1551,
+        "mean": 20.6
       }
     },
     "walked_rewrite": {
-      "n": 526,
+      "n": 539,
       "cjk": {
-        "p5": 1913,
-        "p10": 2533,
-        "p25": 4386,
-        "p33": 4614,
-        "p50": 4852,
-        "p75": 5570,
-        "p90": 7147,
-        "n": 526,
-        "mean": 4967.7
+        "p5": 1957,
+        "p10": 2556,
+        "p25": 4432,
+        "p33": 4632,
+        "p50": 4859,
+        "p75": 5573,
+        "p90": 7243,
+        "n": 539,
+        "mean": 4986.9
       },
       "fn_defs": {
         "p5": 8,
         "p10": 10,
         "p25": 17,
         "p33": 22,
-        "p50": 33,
+        "p50": 32,
         "p75": 48,
-        "p90": 63,
-        "n": 526,
-        "mean": 35.6
+        "p90": 62,
+        "n": 539,
+        "mean": 35.4
       }
     },
     "no_evidence": {
-      "n": 819,
+      "n": 822,
       "cjk": {
         "p5": 1279,
         "p10": 1510,
-        "p25": 2128,
-        "p33": 2626,
-        "p50": 3539,
+        "p25": 2136,
+        "p33": 2627,
+        "p50": 3544,
         "p75": 4652,
-        "p90": 5239,
-        "n": 819,
-        "mean": 3507.9
+        "p90": 5334,
+        "n": 822,
+        "mean": 3515.9
       },
       "fn_defs": {
         "p5": 0,
@@ -114,59 +117,59 @@
         "p33": 10,
         "p50": 12,
         "p75": 16,
-        "p90": 22,
-        "n": 819,
-        "mean": 13.4
+        "p90": 23,
+        "n": 822,
+        "mean": 13.5
       }
     },
     "incubating": {
-      "n": 1381,
+      "n": 1394,
       "cjk": {
         "p5": 1331,
-        "p10": 1601,
-        "p25": 2461,
-        "p33": 3007,
-        "p50": 4261,
-        "p75": 4927,
-        "p90": 5908,
-        "n": 1381,
-        "mean": 3950.4
+        "p10": 1610,
+        "p25": 2476,
+        "p33": 3028,
+        "p50": 4283,
+        "p75": 4962,
+        "p90": 5956,
+        "n": 1394,
+        "mean": 3971.6
       },
       "fn_defs": {
         "p5": 0,
-        "p10": 3,
+        "p10": 4,
         "p25": 10,
         "p33": 11,
-        "p50": 14,
+        "p50": 15,
         "p75": 25,
         "p90": 46,
-        "n": 1381,
-        "mean": 20.3
+        "n": 1394,
+        "mean": 20.4
       }
     },
     "recent_45d": {
-      "n": 366,
+      "n": 381,
       "cjk": {
-        "p5": 1867,
-        "p10": 2373,
-        "p25": 4205,
-        "p33": 4363,
-        "p50": 4666,
-        "p75": 5041,
-        "p90": 5654,
-        "n": 366,
-        "mean": 4489.9
+        "p5": 1931,
+        "p10": 2482,
+        "p25": 4234,
+        "p33": 4397,
+        "p50": 4696,
+        "p75": 5122,
+        "p90": 5719,
+        "n": 381,
+        "mean": 4539.8
       },
       "fn_defs": {
         "p5": 8,
         "p10": 11,
-        "p25": 13,
+        "p25": 14,
         "p33": 14,
         "p50": 16,
-        "p75": 20,
+        "p75": 21,
         "p90": 40,
-        "n": 366,
-        "mean": 20.1
+        "n": 381,
+        "mean": 20.4
       }
     }
   },
@@ -312,7 +315,7 @@
         "category": "Art",
         "curation": "incubating",
         "curationReason": "unverified",
-        "reason": "標記於 2026-11-17 之後走過 REWRITE 2026-12-04；腳註 100、字數 6362",
+        "reason": "標記於 2026-11-17 之後走過 REWRITE 2026-12-04；腳註 100、字數 6362、專業引用分 54.4",
         "cover": "local",
         "cjk": 6362,
         "fn": 100
@@ -323,7 +326,7 @@
         "category": "Art",
         "curation": "incubating",
         "curationReason": null,
-        "reason": "標記於 2026-08-05 之後走過 REWRITE 2026-08-06；腳註 49、字數 7833",
+        "reason": "標記於 2026-08-05 之後走過 REWRITE 2026-08-06；腳註 49、字數 7833、專業引用分 48.2",
         "cover": "local",
         "cjk": 7833,
         "fn": 49
@@ -334,7 +337,7 @@
         "category": "Culture",
         "curation": "incubating",
         "curationReason": null,
-        "reason": "標記於 2026-08-07 之後走過 REWRITE 2026-12-25、FACTCHECK 2026-12-25；腳註 79、字數 4919",
+        "reason": "標記於 2026-08-07 之後走過 REWRITE 2026-12-25、FACTCHECK 2026-12-25；腳註 79、字數 4919、專業引用分 55.0",
         "cover": "local",
         "cjk": 4919,
         "fn": 79
@@ -345,7 +348,7 @@
         "category": "Culture",
         "curation": "incubating",
         "curationReason": null,
-        "reason": "標記於 2026-12-13 之後走過 FACTCHECK 2026-12-14；腳註 17、字數 6115",
+        "reason": "標記於 2026-12-13 之後走過 FACTCHECK 2026-12-14；腳註 17、字數 6115、專業引用分 67.0",
         "cover": "local",
         "cjk": 6115,
         "fn": 17
@@ -356,7 +359,7 @@
         "category": "Culture",
         "curation": "incubating",
         "curationReason": null,
-        "reason": "標記於 2026-12-13 之後走過 FACTCHECK 2026-12-14；腳註 21、字數 4945",
+        "reason": "標記於 2026-12-13 之後走過 FACTCHECK 2026-12-14；腳註 21、字數 4945、專業引用分 77.5",
         "cover": "local",
         "cjk": 4945,
         "fn": 21
@@ -367,7 +370,7 @@
         "category": "Culture",
         "curation": "incubating",
         "curationReason": null,
-        "reason": "標記於 2026-12-17 之後走過 FACTCHECK 2026-12-20；腳註 16、字數 4625",
+        "reason": "標記於 2026-12-17 之後走過 FACTCHECK 2026-12-20；腳註 16、字數 4625、專業引用分 63.2",
         "cover": "local",
         "cjk": 4625,
         "fn": 16
@@ -378,32 +381,10 @@
         "category": "Economy",
         "curation": "incubating",
         "curationReason": "unverified",
-        "reason": "標記於 2026-11-17 之後走過 REWRITE 2026-12-25、FACTCHECK 2026-12-25；腳註 49、字數 4608",
+        "reason": "標記於 2026-11-17 之後走過 REWRITE 2026-12-25、FACTCHECK 2026-12-25；腳註 49、字數 4608、專業引用分 50.2",
         "cover": "local",
         "cjk": 4608,
         "fn": 49
-      },
-      {
-        "path": "knowledge/Economy/台灣企業：華碩.md",
-        "title": "華碩電腦：四個宏碁工程師做主機板，做成全球第五大電腦品牌",
-        "category": "Economy",
-        "curation": "incubating",
-        "curationReason": "unverified",
-        "reason": "標記於 2026-11-17 之後走過 REWRITE 2026-12-25、FACTCHECK 2026-12-25；腳註 42、字數 5048",
-        "cover": "local",
-        "cjk": 5048,
-        "fn": 42
-      },
-      {
-        "path": "knowledge/Geography/西門町.md",
-        "title": "西門町：日本人 1896 蓋的娛樂街，130 年後還是台北最年輕的街",
-        "category": "Geography",
-        "curation": "incubating",
-        "curationReason": "unverified",
-        "reason": "標記於 2026-11-17 之後走過 FACTCHECK 2026-12-14；腳註 33、字數 7301",
-        "cover": "local",
-        "cjk": 7301,
-        "fn": 33
       },
       {
         "path": "knowledge/History/八堡圳.md",
@@ -411,7 +392,7 @@
         "category": "History",
         "curation": "incubating",
         "curationReason": null,
-        "reason": "標記於 2026-12-17 之後走過 FACTCHECK 2026-12-20；腳註 16、字數 5333",
+        "reason": "標記於 2026-12-17 之後走過 FACTCHECK 2026-12-20；腳註 16、字數 5333、專業引用分 73.7",
         "cover": "local",
         "cjk": 5333,
         "fn": 16
@@ -422,7 +403,7 @@
         "category": "History",
         "curation": "incubating",
         "curationReason": null,
-        "reason": "標記於 2026-12-13 之後走過 FACTCHECK 2026-12-14；腳註 23、字數 5607",
+        "reason": "標記於 2026-12-13 之後走過 FACTCHECK 2026-12-14；腳註 23、字數 5607、專業引用分 76.2",
         "cover": "local",
         "cjk": 5607,
         "fn": 23
@@ -433,7 +414,7 @@
         "category": "History",
         "curation": "incubating",
         "curationReason": null,
-        "reason": "標記於 2026-12-17 之後走過 REWRITE 2026-12-19；腳註 11、字數 5187",
+        "reason": "標記於 2026-12-17 之後走過 REWRITE 2026-12-19；腳註 11、字數 5187、專業引用分 50.0",
         "cover": "local",
         "cjk": 5187,
         "fn": 11
@@ -444,21 +425,10 @@
         "category": "Lifestyle",
         "curation": "incubating",
         "curationReason": null,
-        "reason": "標記於 2026-08-21 之後走過 REWRITE 2026-12-25、FACTCHECK 2026-12-25；腳註 48、字數 5128",
+        "reason": "標記於 2026-08-21 之後走過 REWRITE 2026-12-25、FACTCHECK 2026-12-25；腳註 48、字數 5128、專業引用分 63.9",
         "cover": "local",
         "cjk": 5128,
         "fn": 48
-      },
-      {
-        "path": "knowledge/Music/交工樂隊.md",
-        "title": "交工樂隊：替王爺慶生被噓下台之後，他們把嗩吶請進搖滾樂",
-        "category": "Music",
-        "curation": "incubating",
-        "curationReason": "unverified",
-        "reason": "標記於 2026-11-17 之後走過 REWRITE 2026-12-25、FACTCHECK 2026-12-25；腳註 67、字數 4780",
-        "cover": "local",
-        "cjk": 4780,
-        "fn": 67
       },
       {
         "path": "knowledge/Nature/台灣黑熊.md",
@@ -466,21 +436,10 @@
         "category": "Nature",
         "curation": "incubating",
         "curationReason": null,
-        "reason": "標記於 2026-08-23 之後走過 FACTCHECK 2026-09-21；腳註 11、字數 5413",
+        "reason": "標記於 2026-08-23 之後走過 FACTCHECK 2026-09-21；腳註 11、字數 5413、專業引用分 64.3",
         "cover": "local",
         "cjk": 5413,
         "fn": 11
-      },
-      {
-        "path": "knowledge/People/伍佰.md",
-        "title": "伍佰：歌給全場一起唱，台語字自己一個一個查",
-        "category": "People",
-        "curation": "incubating",
-        "curationReason": "unverified",
-        "reason": "標記於 2026-11-04 之後走過 REWRITE 2026-12-25、FACTCHECK 2026-12-25；腳註 94、字數 4741",
-        "cover": "local",
-        "cjk": 4741,
-        "fn": 94
       },
       {
         "path": "knowledge/People/侯孝賢.md",
@@ -488,7 +447,7 @@
         "category": "People",
         "curation": "incubating",
         "curationReason": "unverified",
-        "reason": "標記於 2026-11-17 之後走過 REWRITE 2026-12-25、FACTCHECK 2026-12-25；腳註 91、字數 5172",
+        "reason": "標記於 2026-11-17 之後走過 REWRITE 2026-12-25、FACTCHECK 2026-12-25；腳註 91、字數 5172、專業引用分 49.0",
         "cover": "local",
         "cjk": 5172,
         "fn": 91
@@ -499,32 +458,10 @@
         "category": "People",
         "curation": "incubating",
         "curationReason": null,
-        "reason": "標記於 2026-12-17 之後走過 FACTCHECK 2026-12-18；腳註 14、字數 4267",
+        "reason": "標記於 2026-12-17 之後走過 FACTCHECK 2026-12-18；腳註 14、字數 4267、專業引用分 61.2",
         "cover": "local",
         "cjk": 4267,
         "fn": 14
-      },
-      {
-        "path": "knowledge/People/張俊宏.md",
-        "title": "張俊宏：從國民黨黨工到美麗島總編輯，地方包圍中央的設計者",
-        "category": "People",
-        "curation": "incubating",
-        "curationReason": null,
-        "reason": "標記於 2026-12-17 之後走過 FACTCHECK 2026-12-18；腳註 15、字數 3995",
-        "cover": "local",
-        "cjk": 3995,
-        "fn": 15
-      },
-      {
-        "path": "knowledge/People/張忠謀.md",
-        "title": "張忠謀：想當作家的學生，54 歲接下工研院",
-        "category": "People",
-        "curation": "incubating",
-        "curationReason": "unverified",
-        "reason": "標記於 2026-11-17 之後走過 REWRITE 2026-12-23；腳註 38、字數 5586",
-        "cover": "local",
-        "cjk": 5586,
-        "fn": 38
       },
       {
         "path": "knowledge/People/張惠妹.md",
@@ -532,7 +469,7 @@
         "category": "People",
         "curation": "incubating",
         "curationReason": "thin",
-        "reason": "標記於 2026-11-04 之後走過 REWRITE 2026-12-25、FACTCHECK 2026-12-25；腳註 57、字數 4809",
+        "reason": "標記於 2026-11-04 之後走過 REWRITE 2026-12-25、FACTCHECK 2026-12-25；腳註 57、字數 4809、專業引用分 54.1",
         "cover": "local",
         "cjk": 4809,
         "fn": 57
@@ -543,7 +480,7 @@
         "category": "People",
         "curation": "incubating",
         "curationReason": null,
-        "reason": "標記於 2026-12-17 之後走過 FACTCHECK 2026-12-19；腳註 19、字數 5008",
+        "reason": "標記於 2026-12-17 之後走過 FACTCHECK 2026-12-19；腳註 19、字數 5008、專業引用分 57.1",
         "cover": "local",
         "cjk": 5008,
         "fn": 19
@@ -554,7 +491,7 @@
         "category": "People",
         "curation": "incubating",
         "curationReason": null,
-        "reason": "標記於 2026-12-17 之後走過 FACTCHECK 2026-12-18；腳註 11、字數 4281",
+        "reason": "標記於 2026-12-17 之後走過 FACTCHECK 2026-12-18；腳註 11、字數 4281、專業引用分 47.1",
         "cover": "local",
         "cjk": 4281,
         "fn": 11
@@ -565,7 +502,7 @@
         "category": "People",
         "curation": "incubating",
         "curationReason": null,
-        "reason": "標記於 2026-08-14 之後走過 REWRITE 2026-12-25、FACTCHECK 2026-12-25；腳註 52、字數 4920",
+        "reason": "標記於 2026-08-14 之後走過 REWRITE 2026-12-25、FACTCHECK 2026-12-25；腳註 52、字數 4920、專業引用分 45.2",
         "cover": "local",
         "cjk": 4920,
         "fn": 52
@@ -576,7 +513,7 @@
         "category": "People",
         "curation": "incubating",
         "curationReason": null,
-        "reason": "標記於 2026-12-17 之後走過 FACTCHECK 2026-12-18；腳註 14、字數 4142",
+        "reason": "標記於 2026-12-17 之後走過 FACTCHECK 2026-12-18；腳註 14、字數 4142、專業引用分 51.8",
         "cover": "local",
         "cjk": 4142,
         "fn": 14
@@ -587,7 +524,7 @@
         "category": "People",
         "curation": "incubating",
         "curationReason": "unverified",
-        "reason": "標記於 2026-11-04 之後走過 REWRITE 2026-11-10；腳註 37、字數 5989",
+        "reason": "標記於 2026-11-04 之後走過 REWRITE 2026-11-10；腳註 37、字數 5989、專業引用分 60.5",
         "cover": "local",
         "cjk": 5989,
         "fn": 37
@@ -598,21 +535,10 @@
         "category": "People",
         "curation": "incubating",
         "curationReason": null,
-        "reason": "標記於 2026-12-17 之後走過 FACTCHECK 2026-12-18；腳註 22、字數 4826",
+        "reason": "標記於 2026-12-17 之後走過 FACTCHECK 2026-12-18；腳註 22、字數 4826、專業引用分 46.4",
         "cover": "local",
         "cjk": 4826,
         "fn": 22
-      },
-      {
-        "path": "knowledge/People/許信良.md",
-        "title": "許信良：被開除黨籍的縣長候選人，燒出黨外運動的第一把火",
-        "category": "People",
-        "curation": "incubating",
-        "curationReason": null,
-        "reason": "標記於 2026-12-17 之後走過 FACTCHECK 2026-12-18；腳註 13、字數 5583",
-        "cover": "local",
-        "cjk": 5583,
-        "fn": 13
       },
       {
         "path": "knowledge/People/謝長廷.md",
@@ -620,7 +546,7 @@
         "category": "People",
         "curation": "incubating",
         "curationReason": null,
-        "reason": "標記於 2026-12-17 之後走過 FACTCHECK 2026-12-18；腳註 21、字數 4843",
+        "reason": "標記於 2026-12-17 之後走過 FACTCHECK 2026-12-18；腳註 21、字數 4843、專業引用分 62.5",
         "cover": "local",
         "cjk": 4843,
         "fn": 21
@@ -631,7 +557,7 @@
         "category": "People",
         "curation": "incubating",
         "curationReason": null,
-        "reason": "標記於 2026-12-17 之後走過 FACTCHECK 2026-12-20；腳註 14、字數 4716",
+        "reason": "標記於 2026-12-17 之後走過 FACTCHECK 2026-12-20；腳註 14、字數 4716、專業引用分 51.8",
         "cover": "local",
         "cjk": 4716,
         "fn": 14
@@ -642,10 +568,21 @@
         "category": "Politics",
         "curation": "incubating",
         "curationReason": "unverified",
-        "reason": "標記於 2026-11-17 之後走過 REWRITE 2026-12-23；腳註 36、字數 4561",
+        "reason": "標記於 2026-11-17 之後走過 REWRITE 2026-12-23；腳註 36、字數 4561、專業引用分 68.1",
         "cover": "local",
         "cjk": 4561,
         "fn": 36
+      },
+      {
+        "path": "knowledge/Society/全社會防衛韌性.md",
+        "title": "全社會防衛韌性：馬祖斷纜時通信沒斷，光復鄉的警報卻被發電機蓋過",
+        "category": "Society",
+        "curation": "incubating",
+        "curationReason": "unverified",
+        "reason": "標記於 2026-10-20 之後走過 REWRITE 2026-12-30；腳註 25、字數 5313、專業引用分 59.2",
+        "cover": "local",
+        "cjk": 5313,
+        "fn": 25
       },
       {
         "path": "knowledge/Society/台灣同婚與性別平權.md",
@@ -653,7 +590,7 @@
         "category": "Society",
         "curation": "incubating",
         "curationReason": "unverified",
-        "reason": "標記於 2026-11-17 之後走過 REWRITE 2026-12-23；腳註 33、字數 4903",
+        "reason": "標記於 2026-11-17 之後走過 REWRITE 2026-12-23；腳註 33、字數 4903、專業引用分 67.2",
         "cover": "local",
         "cjk": 4903,
         "fn": 33
@@ -664,32 +601,10 @@
         "category": "Society",
         "curation": "incubating",
         "curationReason": "unverified",
-        "reason": "標記於 2026-11-17 之後走過 REWRITE 2026-12-25、FACTCHECK 2026-12-25；腳註 56、字數 5542",
+        "reason": "標記於 2026-11-17 之後走過 REWRITE 2026-12-25、FACTCHECK 2026-12-25；腳註 56、字數 5542、專業引用分 59.6",
         "cover": "local",
         "cjk": 5542,
         "fn": 56
-      },
-      {
-        "path": "knowledge/Technology/海底電纜.md",
-        "title": "海底電纜：矽盾頂上看得到，命脈底下看不見",
-        "category": "Technology",
-        "curation": "incubating",
-        "curationReason": "unverified",
-        "reason": "標記於 2026-11-17 之後走過 REWRITE 2026-12-23；腳註 52、字數 4557",
-        "cover": "none",
-        "cjk": 4557,
-        "fn": 52
-      },
-      {
-        "path": "knowledge/Technology/赤燭遊戲.md",
-        "title": "赤燭遊戲：一張忘了換掉的符咒之後，他們把道家做成賣出 80 萬套的《九日》",
-        "category": "Technology",
-        "curation": "incubating",
-        "curationReason": "unverified",
-        "reason": "標記於 2026-11-17 之後走過 REWRITE 2026-12-25、FACTCHECK 2026-12-25；腳註 47、字數 5061",
-        "cover": "local",
-        "cjk": 5061,
-        "fn": 47
       }
     ],
     "D": [
@@ -703,17 +618,6 @@
         "cover": "local",
         "cjk": 2266,
         "fn": 6
-      },
-      {
-        "path": "knowledge/People/林義雄.md",
-        "title": "林義雄：從台灣省議員到反核四的道德象徵",
-        "category": "People",
-        "curation": "incubating",
-        "curationReason": "thin",
-        "reason": "3 軸弱：字數 1797、腳註 7、零媒體",
-        "cover": "none",
-        "cjk": 1797,
-        "fn": 7
       },
       {
         "path": "knowledge/Art/EEWH綠建築標章.md",
@@ -1772,6 +1676,17 @@
         "fn": 0
       },
       {
+        "path": "knowledge/People/林義雄.md",
+        "title": "林義雄：從台灣省議員到反核四的道德象徵",
+        "category": "People",
+        "curation": "incubating",
+        "curationReason": "thin",
+        "reason": "3 軸弱：字數 1797、腳註 7、零媒體",
+        "cover": "none",
+        "cjk": 1797,
+        "fn": 7
+      },
+      {
         "path": "knowledge/People/楊右任.md",
         "title": "楊右任",
         "category": "People",
@@ -1843,9 +1758,9 @@
         "category": "People",
         "curation": "incubating",
         "curationReason": null,
-        "reason": "3 軸弱：字數 772、腳註 3、零媒體",
+        "reason": "3 軸弱：字數 767、腳註 3、零媒體",
         "cover": "none",
-        "cjk": 772,
+        "cjk": 767,
         "fn": 3
       },
       {
@@ -2188,17 +2103,6 @@
         "cover": "none",
         "cjk": 2013,
         "fn": 7
-      },
-      {
-        "path": "knowledge/Society/全社會防衛韌性.md",
-        "title": "全社會防衛韌性：一本送到九百八十萬戶的手冊",
-        "category": "Society",
-        "curation": "incubating",
-        "curationReason": null,
-        "reason": "3 軸弱：字數 1502、腳註 2、零媒體",
-        "cover": "none",
-        "cjk": 1502,
-        "fn": 2
       },
       {
         "path": "knowledge/Society/公共政策網路參與平臺.md",
@@ -2566,8 +2470,8 @@
     "knowledge/People/許美華.md",
     "knowledge/Culture/生活詞彙地圖.md",
     "knowledge/Food/會客菜.md",
+    "knowledge/Society/揮汗有禮.md",
     "knowledge/Politics/議員制度.md",
-    "knowledge/People/林義雄.md",
     "knowledge/About/台灣官方網站資源.md",
     "knowledge/About/文章如何誕生.md",
     "knowledge/About/看見台灣引言集.md",
@@ -2964,6 +2868,7 @@
     "knowledge/People/林書豪.md",
     "knowledge/People/林百里.md",
     "knowledge/People/林義傑.md",
+    "knowledge/People/林義雄.md",
     "knowledge/People/楊丞琳.md",
     "knowledge/People/楊勇緯.md",
     "knowledge/People/楊右任.md",
@@ -3064,7 +2969,6 @@
     "knowledge/Society/TikTok.md",
     "knowledge/Society/人權與性別平等.md",
     "knowledge/Society/偏遠地區學校教育發展條例全解.md",
-    "knowledge/Society/全社會防衛韌性.md",
     "knowledge/Society/公共政策網路參與平臺.md",
     "knowledge/Society/公共美學與採購制度.md",
     "knowledge/Society/公部門社群媒體.md",
@@ -3077,7 +2981,6 @@
     "knowledge/Society/台灣原住民族土地正義與傳統領域.md",
     "knowledge/Society/台灣原住民族教育與語言復振的交界.md",
     "knowledge/Society/台灣司法改革與預防性羈押制度.md",
-    "knowledge/Society/台灣國防與軍事現代化.md",
     "knowledge/Society/台灣在國際標準中的標示問題.md",
     "knowledge/Society/台灣學校輔導室的前世今生.md",
     "knowledge/Society/台灣少子化危機.md",
@@ -3111,7 +3014,6 @@
     "knowledge/Society/想想論壇.md",
     "knowledge/Society/技職教育.md",
     "knowledge/Society/換中國身分證.md",
-    "knowledge/Society/揮汗有禮.md",
     "knowledge/Society/教育制度與升學文化.md",
     "knowledge/Society/早餐店阿姨與社區情報網.md",
     "knowledge/Society/校事會議.md",
@@ -8900,6 +8802,16 @@
       "d": 0,
       "f": 0
     },
+    "knowledge/History/八二三砲戰與1996年飛彈危機.md": {
+      "c": "local",
+      "cr": true,
+      "i": 5,
+      "il": 5,
+      "ir": 0,
+      "m": 4,
+      "d": 4,
+      "f": 0
+    },
     "knowledge/History/八仙塵爆.md": {
       "c": "none",
       "cr": false,
@@ -11696,6 +11608,16 @@
       "i": 4,
       "il": 0,
       "ir": 4,
+      "m": 0,
+      "d": 0,
+      "f": 0
+    },
+    "knowledge/Nature/台灣的梅花.md": {
+      "c": "local",
+      "cr": true,
+      "i": 3,
+      "il": 3,
+      "ir": 0,
       "m": 0,
       "d": 0,
       "f": 0
@@ -15033,11 +14955,11 @@
     "knowledge/People/郭雪湖.md": {
       "c": "local",
       "cr": true,
-      "i": 1,
-      "il": 1,
+      "i": 5,
+      "il": 5,
       "ir": 0,
-      "m": 4,
-      "d": 3,
+      "m": 5,
+      "d": 2,
       "f": 0
     },
     "knowledge/People/鄧雨賢.md": {
@@ -16340,6 +16262,26 @@
       "d": 0,
       "f": 0
     },
+    "knowledge/Society/一則訊息怎麼查.md": {
+      "c": "local",
+      "cr": true,
+      "i": 4,
+      "il": 4,
+      "ir": 0,
+      "m": 4,
+      "d": 3,
+      "f": 0
+    },
+    "knowledge/Society/中國對台認知戰敘事索引.md": {
+      "c": "local",
+      "cr": true,
+      "i": 5,
+      "il": 5,
+      "ir": 0,
+      "m": 4,
+      "d": 4,
+      "f": 0
+    },
     "knowledge/Society/中央研究院.md": {
       "c": "local",
       "cr": true,
@@ -16352,7 +16294,7 @@
     },
     "knowledge/Society/中華台北.md": {
       "c": "local",
-      "cr": false,
+      "cr": true,
       "i": 4,
       "il": 4,
       "ir": 0,
@@ -16381,13 +16323,13 @@
       "f": 0
     },
     "knowledge/Society/全社會防衛韌性.md": {
-      "c": "none",
-      "cr": false,
-      "i": 0,
-      "il": 0,
+      "c": "local",
+      "cr": true,
+      "i": 4,
+      "il": 4,
       "ir": 0,
-      "m": 0,
-      "d": 0,
+      "m": 3,
+      "d": 2,
       "f": 0
     },
     "knowledge/Society/公共政策網路參與平臺.md": {
@@ -16601,13 +16543,13 @@
       "f": 0
     },
     "knowledge/Society/台灣國防與軍事現代化.md": {
-      "c": "none",
-      "cr": false,
-      "i": 0,
-      "il": 0,
+      "c": "local",
+      "cr": true,
+      "i": 2,
+      "il": 2,
       "ir": 0,
-      "m": 0,
-      "d": 0,
+      "m": 4,
+      "d": 4,
       "f": 0
     },
     "knowledge/Society/台灣在國際標準中的標示問題.md": {
@@ -16880,6 +16822,16 @@
       "d": 0,
       "f": 0
     },
+    "knowledge/Society/台灣的電與進口能源.md": {
+      "c": "local",
+      "cr": true,
+      "i": 3,
+      "il": 3,
+      "ir": 0,
+      "m": 4,
+      "d": 4,
+      "f": 1
+    },
     "knowledge/Society/台灣省籍矛盾.md": {
       "c": "none",
       "cr": false,
@@ -16918,6 +16870,16 @@
       "ir": 0,
       "m": 0,
       "d": 0,
+      "f": 0
+    },
+    "knowledge/Society/台灣經濟韌性.md": {
+      "c": "local",
+      "cr": true,
+      "i": 4,
+      "il": 4,
+      "ir": 0,
+      "m": 4,
+      "d": 2,
       "f": 0
     },
     "knowledge/Society/台灣與亞運.md": {
@@ -17210,6 +17172,16 @@
       "d": 0,
       "f": 0
     },
+    "knowledge/Society/對立議題的真問題.md": {
+      "c": "local",
+      "cr": true,
+      "i": 4,
+      "il": 4,
+      "ir": 0,
+      "m": 4,
+      "d": 2,
+      "f": 0
+    },
     "knowledge/Society/居住正義.md": {
       "c": "local",
       "cr": false,
@@ -17228,6 +17200,16 @@
       "ir": 0,
       "m": 0,
       "d": 0,
+      "f": 0
+    },
+    "knowledge/Society/從九二一到新冠疫情.md": {
+      "c": "local",
+      "cr": true,
+      "i": 5,
+      "il": 5,
+      "ir": 0,
+      "m": 4,
+      "d": 3,
       "f": 0
     },
     "knowledge/Society/心理健康與自殺防治.md": {
@@ -17400,6 +17382,16 @@
       "d": 0,
       "f": 0
     },
+    "knowledge/Society/民防與社區協作.md": {
+      "c": "local",
+      "cr": true,
+      "i": 5,
+      "il": 5,
+      "ir": 0,
+      "m": 2,
+      "d": 2,
+      "f": 0
+    },
     "knowledge/Society/水道頭.md": {
       "c": "local",
       "cr": false,
@@ -17440,6 +17432,16 @@
       "d": 0,
       "f": 1
     },
+    "knowledge/Society/波羅的海三國的民生韌性.md": {
+      "c": "local",
+      "cr": true,
+      "i": 4,
+      "il": 4,
+      "ir": 0,
+      "m": 2,
+      "d": 2,
+      "f": 0
+    },
     "knowledge/Society/為台灣而教TFT.md": {
       "c": "none",
       "cr": false,
@@ -17448,6 +17450,16 @@
       "ir": 0,
       "m": 0,
       "d": 0,
+      "f": 0
+    },
+    "knowledge/Society/烏克蘭芬蘭以色列的民防經驗.md": {
+      "c": "local",
+      "cr": true,
+      "i": 4,
+      "il": 4,
+      "ir": 0,
+      "m": 4,
+      "d": 2,
       "f": 0
     },
     "knowledge/Society/環保與永續發展.md": {
@@ -17538,6 +17550,16 @@
       "ir": 0,
       "m": 0,
       "d": 0,
+      "f": 0
+    },
+    "knowledge/Society/糧食配送與交通韌性.md": {
+      "c": "local",
+      "cr": true,
+      "i": 5,
+      "il": 5,
+      "ir": 0,
+      "m": 4,
+      "d": 3,
       "f": 0
     },
     "knowledge/Society/統戰團.md": {
@@ -17670,6 +17692,16 @@
       "d": 7,
       "f": 1
     },
+    "knowledge/Society/醫療社福與避難收容.md": {
+      "c": "local",
+      "cr": true,
+      "i": 3,
+      "il": 3,
+      "ir": 0,
+      "m": 3,
+      "d": 2,
+      "f": 0
+    },
     "knowledge/Society/野百合學運.md": {
       "c": "local",
       "cr": true,
@@ -17738,6 +17770,16 @@
       "ir": 0,
       "m": 0,
       "d": 0,
+      "f": 0
+    },
+    "knowledge/Society/馬祖海纜斷線與修復.md": {
+      "c": "local",
+      "cr": true,
+      "i": 3,
+      "il": 3,
+      "ir": 0,
+      "m": 3,
+      "d": 3,
       "f": 0
     },
     "knowledge/Society/馬英九迷因.md": {

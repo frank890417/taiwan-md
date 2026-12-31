@@ -1,6 +1,7 @@
 id: 內場
 category: media
 fork_type: C
+auto_convert: false
 display:
   taiwan: 搖滾區（站席）/ 特區（座席）
   china: 內場
@@ -27,4 +28,4 @@ sources:
   - https://yololab.net/archives/taipei-music-center-concert-guide（台灣對照：北流 1F 叫搖滾區）
   - https://www.popdaily.com.tw/forum/korea/1589956（台灣已被滲透用例：媒體寫內場座位區）
 added: '2026-12-29'
-updated: '2026-12-29'
+updated: '2026-12-30'

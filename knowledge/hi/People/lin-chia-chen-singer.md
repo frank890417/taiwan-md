@@ -11,9 +11,9 @@ featured: false
 lastVerified: 2026-08-21
 lastHumanReview: false
 image: '/article-images/people/ozone-taoyuan-youth-month-2024.webp'
-imageCredit: '桃園市政府新聞聯繫科 / Wikimedia Commons'
+imageCredit: '桃園市政府（著作權人）／桃園市政府新聞聯繫科（作者）'
 imageLicense: 'Attribution'
-imageSource: 'https://commons.wikimedia.org/wiki/File:Taiwan.nch.ntnu.apo-hsu.2005-10a.altonthompson.jpg'
+imageSource: 'https://commons.wikimedia.org/wiki/File:Ozone%402024%E6%A1%83%E5%9C%92%E9%9D%92%E5%B9%B4%E6%9C%88.jpg'
 readingTime: 6
 rationale:
   why_this_hook: '以早餐店舞步、房間 Demo 與不插電演出串起林佳辰從團體成員到個人創作者的轉向。'
@@ -167,7 +167,7 @@ _चित्र विवरण: फ्रेड शू (Fred Hsu) द्वा
 
 [^9]: [MTV संगीत चैनल: लिन जियाचेन का पहला व्यक्तिगत फैन कॉन्सर्ट सफलतापूर्वक भरा](https://www.mtv.com.tw/news/newsdetail/13750) — 2026 की अगस्त की प्रदर्शन रिपोर्ट, जिसमें दो शो बिकने, बिना बिजली के प्रदर्शन, गर्ल ग्रुप डांस, ओजोन सदस्य मेहमानों, सेवा अवधि की याद और हस्तलिखित पत्र के निष्कर्ष को दर्ज किया गया है।
 
-[^10]: [Wikimedia Commons: ताइपे नेशनल कॉन्सर्ट हॉल प्रदर्शन फोटो](https://commons.wikimedia.org/wiki/File:Taiwan.nch.ntnu.apo-hsu.2005-10a.altonthompson.jpg) — Alton Thompson द्वारा 2005 में शूट किए गए ताइपे नेशनल कॉन्सर्ट हॉल प्रदर्शन फोटो, जो CC BY-SA 3.0 और CC BY 2.5 लाइसेंस को स्पष्ट रूप से दर्शाते हैं; यह केवल ताइवान के लाइव प्रदर्शन संस्कृति का एक दृश्य संदर्भ है।
+[^10]: [Wikimedia Commons: 2024 ताओयुआन युवा माह में Ozone का प्रदर्शन](https://commons.wikimedia.org/wiki/File:Ozone%402024%E6%A1%83%E5%9C%92%E9%9D%92%E5%B9%B4%E6%9C%88.jpg) — फ़ाइल पेज पर लेखक ताओयुआन नगर सरकार का प्रेस संपर्क अनुभाग दर्ज है; उपयोग करते समय कॉपीराइट धारक के रूप में ताओयुआन नगर सरकार का उल्लेख ज़रूरी है। कार्यक्रम के बारे में: [ताओयुआन नगर सरकार की प्रेस विज्ञप्ति](https://news.tycg.gov.tw/News_Content.aspx?n=5016&s=1258044).
 
 [^11]: [विकिपीडिया: ओजोन (ताइवान समूह)](https://zh.wikipedia.org/zh-tw/Ozone_%28%E5%8F%B0%E7%81%A3%E5%9C%98%E9%AB%94%29) — प्रविष्टि जो ओजोन के शो स्रोत, सदस्यों और 13 सितंबर 2022 की आधिकारिक डेब्यू तिथि को संकलित करती है; इसका उपयोग केवल समूह के बुनियादी डेटा की पुष्टि के लिए किया गया है, न कि चरित्र के दृष्टिकोण के रूप में।
 

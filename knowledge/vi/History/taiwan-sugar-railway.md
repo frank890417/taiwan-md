@@ -23,8 +23,8 @@ difficulty: 'beginner'
 readingTime: 10
 curation: 'incubating'
 translatedFrom: 'History/台灣糖業鐵路.md'
-sourceCommitSha: '9f64c386b'
-sourceContentHash: 'sha256:e6b87ed9f332b973'
+sourceCommitSha: 'f8dc558b'
+sourceContentHash: 'sha256:08b160265491fdd0'
 sourceBodyHash: 'sha256:618dd92cacb51567'
 translatedAt: '2026-09-14T14:50:01+08:00'
 ---
@@ -117,7 +117,7 @@ Vì vậy, điều đáng nhớ nhất về xe năm phần không phải là nó
 
 [^2]: [Quỹ Văn hóa Nghệ thuật Quốc gia: Giữ lại vị ngọt văn hóa — Phỏng vấn Thái Đường](https://anb.ncafroc.org.tw/story_detail?id=402888227887cfe90178ca7960a4008a) — Ghi nhận quan điểm thực tế của nhân viên công tác văn hóa Thái Đường, ghi chép về quãng đường gần ba nghìn km của đường sắt, đỉnh cao vận chuyển hành khách từ năm 1957 đến 1958, kỹ thuật bảo tồn và sự chuyển đổi du lịch.
 
-[^3]: [Trang dịch vụ mở tài liệu văn hóa: Quá khứ và hiện tại của ngành mía](https://opendata.culture.tw/frontsite/sugar) — Bộ Văn hóa tổng hợp sự trỗi dậy của ngành mía, quá trình chuyển đổi công nghiệp, đường sắt nhà máy và các trường hợp tái sử dụng tài sản văn hóa, cung cấp bối cảnh lịch sử dài hạn.
+[^3]: [Trang dịch vụ mở tài liệu văn hóa: Quá khứ và hiện tại của ngành mía](https://opendata.culture.tw/frontsite/sugar) — Bộ Văn hóa tổng hợp sự trỗi dậy của ngành mía, quá trình chuyển đổi công nghiệp, đường sắt nhà máy và các trường hợp tái sử dụng tài sản văn hóa, cung cấp bối cảnh lịch sử dài hạn ([bản lưu trữ](https://web.archive.org/web/20240622231759/https://opendata.culture.tw/frontsite/sugar)).
 
 [^4]: [Thái Đường: Phong ba xe năm phần Toán Đầu (2) — Năm khu du lịch đường sắt; tập lịch sử](https://www.taisugar.com.tw/monthly/CPN.aspx?ms=1488&p=13388966&s=13388977) — Khu chuyên mục của Thái Đường phân biệt tuyến nguyên liệu, tuyến thương mại và tuyến dự phòng song song Bắc-Nam, đồng thời giải thích về tuyến tàu sản xuất đầu tiên năm 1907 và sự tiêu chuẩn hóa sau chiến tranh.
 

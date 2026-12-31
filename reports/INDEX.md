@@ -1,7 +1,7 @@
 ---
 title: 'reports/ INDEX — auto-generated'
 description: '頂層 *.md 按 9 type bucket × 月份 雙軸索引 + 子目錄 status summary'
-last_generated: 2026-12-30 06:07
+last_generated: 2026-12-31 06:07
 generator: scripts/tools/generate-reports-index.py
 ssot: reports/reports-archival-audit-2026-05-27.md §4 Layer 3
 type: auto-index
@@ -12,19 +12,19 @@ type: auto-index
 > **本 file 由 `scripts/tools/generate-reports-index.py` 完全 overwrite**。
 > 不要人工編輯（會被下一次 cron 覆蓋）。
 >
-> Last generated: **2026-12-30 06:07** · 頂層 \*.md 共 **381** files · SSOT: [reports-archival-audit-2026-05-27.md §4 Layer 3](reports-archival-audit-2026-05-27.md)
+> Last generated: **2026-12-31 06:07** · 頂層 \*.md 共 **383** files · SSOT: [reports-archival-audit-2026-05-27.md §4 Layer 3](reports-archival-audit-2026-05-27.md)
 
 ## 📦 子目錄 status
 
 | Subdir                           | Files | Size     | 用途                                                 |
 | -------------------------------- | ----: | -------- | ---------------------------------------------------- |
-| `research/`                      |  2291 | 74.9 MB  | REWRITE-PIPELINE Stage 1 canonical (year-month 分槽) |
+| `research/`                      |  2296 | 75.2 MB  | REWRITE-PIPELINE Stage 1 canonical (year-month 分槽) |
 | `staging/`                       |   283 | 4.6 MB   | —                                                    |
 | `assets/`                        |   187 | 16.0 MB  | —                                                    |
 | `evaluation/`                    |   173 | 4.9 MB   | —                                                    |
 | `impact-2026/`                   |   156 | 17.1 MB  | —                                                    |
 | `editorial-room/`                |   144 | 1.2 MB   | —                                                    |
-| `article-projection/`            |    63 | 951.4 KB | —                                                    |
+| `article-projection/`            |    76 | 1.1 MB   | —                                                    |
 | `weekly/`                        |    56 | 14.1 MB  | Self-evolve weekly digest                            |
 | `routine-prompt-drift/`          |    47 | 155.8 KB | —                                                    |
 | `factcheck/`                     |    46 | 2.2 MB   | —                                                    |
@@ -40,6 +40,7 @@ type: auto-index
 | `news-lens/`                     |    13 | 256.7 KB | —                                                    |
 | `cover-image-health/`            |    10 | 895.1 KB | —                                                    |
 | `article-census/`                |     9 | 3.3 MB   | —                                                    |
+| `maintainer-2026-12-30/`         |     9 | 110.9 KB | —                                                    |
 | `pr-review-2026-12-12/`          |     9 | 157.9 KB | —                                                    |
 | `ab-tests/`                      |     8 | 182.9 KB | Editorial v6 A/B test                                |
 | `babel-tier4/`                   |     8 | 5.5 KB   | —                                                    |
@@ -59,12 +60,12 @@ type: auto-index
 | `music-media-audit/`             |     4 | 115.5 KB | Music 條目 media audit (json + md)                   |
 | `og-tile-share-2026-12-06/`      |     4 | 431.1 KB | —                                                    |
 | `terminology-trends/`            |     4 | 45.0 KB  | —                                                    |
-| `404-monitor/`                   |     2 | 213.5 KB | —                                                    |
+| `404-monitor/`                   |     2 | 231.3 KB | —                                                    |
 | `article-staging/`               |     2 | 104.9 KB | —                                                    |
 | `audit/`                         |     2 | 50.6 KB  | —                                                    |
 | `fork-census/`                   |     2 | 40.1 KB  | —                                                    |
 | `harvest/`                       |     2 | 14.3 KB  | Harvest engine 紀錄                                  |
-| `newsroom/`                      |     2 | 193.1 KB | —                                                    |
+| `newsroom/`                      |     2 | 197.8 KB | —                                                    |
 | `orphan-rescue/`                 |     1 | 52.5 KB  | —                                                    |
 | `visual/`                        |     1 | 5.7 KB   | Visual smoke test 基線 (partial gitignored)          |
 
@@ -289,8 +290,10 @@ type: auto-index
 - `2026-04-12` [NMTH-overseas-semiont-analysis-2026-04-12](NMTH-overseas-semiont-analysis-2026-04-12.md)
 - `2026-04-11` [TFT-semiont-analysis-2026-04-11](TFT-semiont-analysis-2026-04-11.md)
 
-### ops (191)
+### ops (193)
 
+- `2026-12-30` [design-professional-citation-score-2026-12-30](design-professional-citation-score-2026-12-30.md) — Design: 專業引用分（來源信任等級加權）
+- `2026-12-30` [taiwantoday-archive-2026-12-30](taiwantoday-archive-2026-12-30.md)
 - `2026-12-28` [civil-defense-2026-12-28](civil-defense-2026-12-28.md)
 - `2026-12-25` [babel-chapter-align-2026-12-25](babel-chapter-align-2026-12-25.md)
 - `2026-12-25` [design-gallery-page-2026-12-25](design-gallery-page-2026-12-25.md)
@@ -492,9 +495,11 @@ type: auto-index
   - `????` [impact-2026-data-sources](impact-2026-data-sources.md)
   - `????` [punct-cleanup-dispatch-prompts](punct-cleanup-dispatch-prompts.md)
 
-### 2026-12 (45 files)
+### 2026-12 (47 files)
 
-- Type breakdown: ops: 38 / audit-routine: 4 / design: 1 / audit: 1 / evolution: 1
+- Type breakdown: ops: 40 / audit-routine: 4 / design: 1 / audit: 1 / evolution: 1
+  - `2026-12-30` [design-professional-citation-score-2026-12-30](design-professional-citation-score-2026-12-30.md)
+  - `2026-12-30` [taiwantoday-archive-2026-12-30](taiwantoday-archive-2026-12-30.md)
   - `2026-12-28` [civil-defense-2026-12-28](civil-defense-2026-12-28.md)
   - `2026-12-27` [routine-audit-2026-12-27](routine-audit-2026-12-27.md)
   - `2026-12-25` [babel-chapter-align-2026-12-25](babel-chapter-align-2026-12-25.md)

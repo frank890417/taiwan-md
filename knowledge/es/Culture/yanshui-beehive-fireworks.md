@@ -19,27 +19,20 @@ lastHumanReview: false
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'Culture/鹽水蜂炮.md'
-sourceCommitSha: 'e70aa70f00'
-sourceContentHash: 'sha256:2cedbbfcbfc952b5'
-sourceBodyHash: 'sha256:d7c1a96e25224b11'
-translatedAt: '2026-12-16T05:28:19.971981+00:00'
+sourceCommitSha: '7b3a1fbbb0'
+sourceContentHash: 'sha256:4cdac70013059ed5'
+sourceBodyHash: 'sha256:8abfc1f6218a0351'
+translatedAt: '2026-12-30T08:10:20.117421+00:00'
+patchedBy: 'ollama:gemma4:26b'
 ---
 
-[Imagen: El Feng Pao de Yan Shui se despliega hacia la multitud en la oscuridad de la noche; en primer plano se observan participantes con equipo de protección. Incrustado en el archivo Markdown]
+> **Resumen en 30 segundos:** El Yanshui Beehive Cannon (Yanshui Fengpao) entrelaza la fe en el Dios Guandi, la artesanía de la «ciudad de cañones» y las procesiones del Festival de las Linternas en una misma calle. La creencia popular de que su origen reside en la expulsión de epidemias es solo una capa; hoy, el Beehive Cannon debe lidiar con la transmisión de la tradición de la ciudad de cañones, la comercialización turística, la seguridad ante aglomeraciones y la contaminación del aire. Por tanto, no es simplemente un espectáculo de fuegos artificiales, ni tampoco un ritual antiguo que deba preservarse inalterable.
 
-_Foto: Escena del Feng Pao de Yan Shui. Fuente de la imagen: Página de actividades festivas de la Oficina de Distrito de Yan Shui, Tainan, tomada de los datos oficiales de la actividad [^5]._
+En 1885, la crisis que enfrentaba la localidad de Yanshui según las leyendas locales no era un espectáculo de fuegos artificiales, sino el miedo dejado por el cólera y las epidemias prolongadas. El 27 de junio de 2008, el Yanshui Beehive Cannon fue registrado como patrimonio folclórico por la Administración de Patrimonio Cultural del Ministerio de Cultura. Hoy en día, en las calles de Yanshui durante los días cercanos al Festival de las Linternas, la estructura de la ciudad de cañones sigue siendo empujada frente a la litera divina para que miles de cohetes salgan disparados simultáneamente hacia el cielo. [^1] [^2]
 
-[Imagen: Divulgación de seguridad y configuración de protección del Feng Pao de Yan Shui. Incrustado en el archivo Markdown]
+Esa escena es fácilmente capturada como un resplandor naranja rojizo: la multitud con cascos de seguridad, los cargadores empujando la litera hacia las llamas y los cohetes del Beehive Cannon saliendo disparados en todas direcciones desde la estructura de madera. Sin embargo, lo que hace que el Yanshui Beehive Cannon sea verdaderamente especial es precisamente que no se trata de un «vengan a ver los fuegos artificiales». Para los habitantes de Yanshui, la ciudad de cañones es una ofrenda para el Dios Guandi, las explosiones son parte del ritual y las calles son el lugar donde la sociedad local se reúne de nuevo.
 
-_Foto: Configuración de la "ciudad de cañones" y protección. Fuente: Materiales oficiales de divulgación de festividades de la Oficina de Distrito de Yan Shui, Tainan._
-
-> **Resumen en 30 segundos:** El Feng Pao de Yan Shui vincula la fe en el Dios Guan, la artesanía de las "ciudades de cañones" y el recorrido ritual (raojing) en una misma calle. El origen comúnmente aceptado por la localidad como una驱疫 (expulsión de plagas) es solo una capa; hoy, el Feng Pao también debe enfrentar la transmisión de la artesanía de las "ciudades de cañones", la turistificación, la seguridad de las aglomeraciones y la contaminación del aire; por lo tanto, no es solo fuegos artificiales simples, ni tampoco un ritual antiguo que deba conservarse intacto.
-
-En 1885, la crisis en la leyenda local de Yan Shui no fue un espectáculo de fuegos artificiales, sino el miedo dejado por el cólera y las enfermedades epidémicas de larga data. El 27 de junio de 2008, el Feng Pao de Yan Shui fue registrado como patrimonio folclórico por la Oficina de Patrimonio Cultural del Ministerio de Cultura. Hasta hoy, en las calles de Yan Shui alrededor del Festival de los Linternas, las "ciudades de cañones" (pao cheng) siguen siendo empujadas frente al palanquín divino, haciendo que miles de cohetes ascendentes (chongtian pao) se disparen simultáneamente. [^1] [^2]
-
-Esa imagen se presta fácilmente a ser fotografiada como un mar de color naranja rojizo: la multitud lleva cascos de seguridad, los portadores del palanquín empujan el palanquín divino hacia las llamas, y los cohetes del Feng Pao brotan desde todas las direcciones de los andamios de madera. Pero lo verdaderamente especial del Feng Pao de Yan Shui radica precisamente en que no es "todos vienen a ver fuegos artificiales". Para los habitantes de Yan Shui, la "ciudad de cañones" es una ofrenda al Dios Guan (Guan Di Ye), la explosión es parte del ritual, y las calles son el lugar donde la sociedad local se reúne nuevamente.
-
-> **Lo más contraintuitivo del Feng Pao de Yan Shui: los turistas ven la potencia de fuego, los residentes protegen las reglas.**
+> **Lo más contraintuitivo del Yanshui Beehive Cannon: lo que ven los turistas es potencia de fuego; lo que protegen los residentes son las reglas.**
 
 ## La "ciudad de cañones" no es un andamio de fuegos artificiales, es una artesanía local temporal
 
@@ -81,21 +74,17 @@ Por lo tanto, la posición de observación no es el único problema. Quién pued
 
 Escribir a los portadores del palanquín solo como "personas valientes" omite una parte más importante: no lo hacen para demostrar al público que no tienen miedo, sino para asumir un rol entre el palanquín divino y la localidad. Ese traje completamente blindado es simultáneamente equipo de protección y la apariencia de la identidad ritual.
 
-## Cuando la fe local se convierte en un gran evento, ¿quién es responsable de que continúe?
+## Cuando las creencias locales se convierten en grandes eventos, ¿quién se encarga de que continúen?
 
-El Feng Pao de Yan Shui fue impulsado como una gran actividad turística alrededor del año 2000, obteniendo así una visibilidad más amplia. Las razones del registro de patrimonio cultural enfatizan su carácter local, su realización periódica y su internalización en la vida de los residentes. Las dos descripciones no están necesariamente en conflicto, pero empujan la actividad en diferentes direcciones: el turismo necesita un clímax observable, el ritual local necesita un orden respetado. [^1]
+Alrededor del año 2000, el Feng Pao de Yan Shui fue impulsado como un gran evento turístico, lo que le otorgó una visibilidad mucho más amplia. Los motivos para su registro como patrimonio cultural enfatizan su carácter local, su periodicidad y cómo está integrado en la vida de los residentes. Estas dos descripciones no son necesariamente contradictorias, pero pueden empujar el evento en direcciones distintas: el turismo requiere clímax visuales impactantes, mientras que el ritual local requiere un orden respetado. [^1]
 
-La seguridad pública, por lo tanto, no es una nota al pie añadida solo al final del artículo. Los puntos de orientación de la administración del gobierno municipal de Tainan requieren que la Oficina de Distrito de Yan Shui guíe al Templo Wu (Wu Miao) a solicitar permiso a las autoridades competentes 30 días antes de la actividad, de acuerdo con las regulaciones de seguridad de gestión de aglomeraciones de gran escala. Esto representa que el Feng Pao de hoy debe enfrentar simultáneamente a los dioses, residentes, turistas, bomberos, tráfico y administradores. [^4]
+Por ello, la seguridad pública no es una nota añadida al final del artículo. Los puntos de orientación del gobierno municipal de Tainan exigen que la oficina del distrito de Yan Shui asesore al templo Wu Miao para que, 30 días antes del evento, solicite los permisos pertinentes a las autoridades competentes siguiendo las normativas de gestión de seguridad para eventos de grandes concentraciones. Esto significa que el Feng Pao actual debe lidar simultáneamente con las deidades, los residentes, los turistas, los servicios de bomberos, el tráfico y los administradores gubernamentales. [^4]
 
-El costo ambiental tampoco puede ser ocultado por la luz naranja de las llamas. El resumen de la investigación de la Universidad Nacional Yang Ming Chiao Tung registra que, durante el período específico del Feng Pao, la concentración promedio de 5 horas de polvo total ambiental en el suelo fue de 443.9 μg/m³, y los hidrocarburos aromáticos policíclicos particulados fueron de 33.9 ng/m³. La exposición total al polvo total de los participantes durante 3.5 horas fue de 2865.9 μg/m³. Estos son períodos específicos y muestras de esa investigación, no deben inferirse directamente los resultados de salud de todos los años o todas las personas, pero son suficientes para demostrar que la "estimulación" es también una exposición. [^6]
+El coste ambiental tampoco puede quedar oculto tras el resplandor de las llamas naranjas. Según un resumen de investigación de la Universidad Nacional Yang Ming Chiao Tung, durante periodos específicos del Feng Pao, la concentración media de polvo total en el ambiente terrestre durante 5 horas fue de 443,9 μg/m³, y los hidrocarburos aromáticos policíclicos particulados fueron de 33,9 ng/m³. La exposición total al polvo para un participante durante 3,5 horas fue de 2865,9 μg/m³. Estos datos corresponden a periodos y muestras específicos del estudio y no deben usarse para inferir directamente los resultados de salud de todos los años o de todas las personas, pero son suficientes para ilustrar que la «estimulación» es, al mismo tiempo, una exposición. [^6]
 
-Otra investigación de la Universidad Nacional Cheng Kung analizó la composición de los contaminantes del aire liberados por el Feng Pao, indicando que los iones de potasio, iones de magnesio y nitratos pueden servir como componentes de seguimiento, y observaron que la concentración de partículas suspendidas durante el Feng Pao fue aproximadamente el doble de lo normal. Los informes de monitoreo anteriores del Ministerio del Medio Ambiente también indicaron que los valores instantáneos por hora de partículas suspendidas en el pico de disparo del Feng Pao son muy superiores al fondo promedio diario. [^7] [^8]
+Otro estudio de la Universidad Nacional Cheng Kung analizó la composición de los contaminantes atmosféricos liberados durante el Feng Pao, señalando que iones de potasio, magnesio y nitratos pueden servir como componentes de seguimiento, y observó que la concentración de partículas en suspensión durante el evento es aproximadamente el doble que en condiciones normales. Informes de monitoreo previos del Ministerio del Medio Ambiente también indicaron que los valores instantáneos por hora de las partículas en suspensión durante los picos de lanzamiento del Feng Pao son mucho más altos que el promedio diario de fondo. [^7] [^8]
 
-📝 Nota del curador: **Preservar la tradición folclórica no es defender los riesgos, sino dar a las personas la capacidad de decidir cómo continuar haciéndolo después de conocer el costo.**
-
-[Imagen: La "ciudad de cañones" principal del Feng Pao de Yan Shui se dispara en la noche. Incrustado en el archivo Markdown]
-
-_Foto: Escena de disparo de la "ciudad de cañones" principal. Fuente: Materiales oficiales de la actividad del Feng Pao de Yan Shui del gobierno municipal de Tainan._
+📝 Nota del curador: **Preservar las costumbres folclóricas no consiste en justificar los riesgos, sino en permitir que la gente sea capaz de decidir cómo continuar con ellas tras conocer su coste.**
 
 ## Lo que los habitantes de Yan Shui pueden querer preservar es más que esa noche
 

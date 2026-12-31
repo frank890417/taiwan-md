@@ -12,7 +12,7 @@ tags:
     'शेनझू',
     'लोक विश्वास',
   ]
-subcategory: '民俗信仰'
+subcategory: '宗教與民俗'
 author: '林思翰'
 featured: false
 lastVerified: 2026-12-28
@@ -24,7 +24,7 @@ imageCredit: 'Outlookxp / Wikimedia Commons'
 imageLicense: 'CC BY-SA 4.0'
 imageSource: 'https://commons.wikimedia.org/wiki/File:%E8%A4%92%E5%BF%A0%E4%BA%AD%E7%BE%A9%E6%B0%91%E5%BB%9F%E6%AD%A3%E9%9D%A2%E7%85%A7.jpg'
 translatedFrom: 'Culture/義民祭客家信仰如何動員一座城.md'
-sourceCommitSha: '160fabca43'
+sourceCommitSha: '99d02966'
 sourceContentHash: 'sha256:e76245cd29f29e63'
 sourceBodyHash: 'sha256:e7324a0e98d85835'
 translatedAt: '2026-12-29T22:46:39.757644+00:00'
