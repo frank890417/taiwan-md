@@ -1,6 +1,6 @@
 ---
-title: "Aiyu : une gelée lavée à la main et l'abeille qui ne travaille que pour elle"
-description: "La gelée d'aiyu ne nécessite ni cuisson ni coagulant ; un mélange de graines, d'eau et d'enzymes suffit. Entre récits historiques et découvertes scientifiques, découvrez le lien entre une légende du XIXe siècle et la biologie complexe de cette spécialité taïwanaise."
+title: 'Aiyu : une gelée lavée à la main et son unique petite abeille pollinisatrice'
+description: "La gelée d'Aiyu ne nécessite ni cuisson ni agent coagulant ; il suffit de mélanger un gramme de graines avec quarante à quatre-vingts fois son volume en eau, de laver à la main ou de remuer à faible vitesse pendant deux minutes, puis de laisser reposer dix minutes pour que le mélange coagule. Alors que l'Histoire générale de Taïwan relate l'histoire d'un homme de Tong'an et de sa fille Aiyu au début de la dynastie Daoguang, des expériences en laboratoire menées deux cents ans plus tard ont mesuré comment les ions calcium et les enzymes transforment l'eau en gelée. De plus, les graines dépendent de l'unique insecte pollinisateur de l'Aiyu, une petite abeille, pour pouvoir se développer. Cet article crée un pont entre ces deux époques."
 rationale:
   why_this_hook: '開場放農業部教材裡那份十分鐘食譜，讓讀者先看到「沒有火、沒有凝固劑」這個反直覺的事實，再回頭講連橫怎麼記載、實驗室怎麼量、種籽又是怎麼長出來的。'
   whats_excluded: '不寫愛玉冰的店家名單與排名，不寫各家配料與價格。日本與東南亞的消費不寫，手上沒有可掛腳註的一手來源。愛玉子的醫藥與保健功效不寫。'
@@ -11,12 +11,12 @@ category: 'Food'
 tags:
   [
     'Aiyu',
-    "graines d'aiyu",
-    "gelée d'aiyu",
-    "abeille d'aiyu",
-    'ficus pumila',
+    "Graine d'Aiyu",
+    "Gelée d'Aiyu",
+    "Petite abeille de l'Aiyu",
+    'Ficus pumila',
     'Chiayi',
-    'pectine',
+    'Pectine',
     'Histoire générale de Taïwan',
   ]
 subcategory: '經典小吃'
@@ -31,20 +31,21 @@ imageLicense: 'CC BY 2.0'
 imageSource: 'https://commons.wikimedia.org/wiki/File:Making_aiyu_jelly_in_the_bucket.jpg'
 curation: 'incubating'
 translatedFrom: 'Food/愛玉.md'
-sourceCommitSha: '9d2957096d'
-sourceContentHash: 'sha256:5f892d97eb093a4a'
-sourceBodyHash: 'sha256:5fee3e8672eae145'
-translatedAt: '2026-11-23T11:07:37+08:00'
+sourceCommitSha: 'e68fab6574'
+sourceContentHash: 'sha256:97d5fb2bb839886c'
+sourceBodyHash: 'sha256:25358421d40964e6'
+translatedAt: '2026-12-31T21:52:01.827319+00:00'
+patchedBy: 'ollama:gemma4:26b'
 ---
 
-![Deux mains portant des gants en plastique frottent un sac en tissu contenant des graines d'aiyu dans un seau d'eau blanche ; l'eau est de couleur brun clair](/article-images/food/aiyu-washing-bucket-2005.webp)
-_Lavage manuel des graines d'aiyu dans un seau, photographié à la boutique Aiyu Ice, Bao-lai 36, en octobre 2005. Photo : Ah Kun Wang kun hung, CC BY 2.0._
+![Deux mains portant des gants en plastique frottent un sac en tissu contenant des graines d'aiyu dans un seau blanc, l'eau du seau est de couleur brun clair](/article-images/food/aiyu-washing-bucket-2005.webp)
+_Lavage manuel des graines d'aiyu dans un seau, pris à la boutique de glace Aiyu 36 Baolai, en octobre 2005. Photo : 阿坤 Wang kun hung, CC BY 2.0._
 
-> **Aperçu en 30 secondes :** La gelée d'aiyu est obtenue en frottant des graines d'aiyu dans l'eau, permettant à la pectine, aux enzymes et aux ions divalents de l'eau de coaguler à température ambiante sans cuisson ni ajout de coagulant[^1][^4]. Le récit écrit le plus célèbre se trouve dans l'_Histoire générale de Taïwan_ (臺灣通史) de Lian Heng, qui raconte qu'au début de l'ère Daoguang, un homme originaire de Tong'an découvrit cette substance près d'un ruisseau à Hou-dapu, dans la région de Chiayi ; sa fille s'appelait Aiyu[^3]. Les graines d'aiyu ne peuvent pousser que grâce à une petite abeille qui ne pollinise que cette plante[^2]. Face à la diminution de la collecte sauvage, la station de perfectionnement agricole de la région de Miaoli a lancé en 2012 et 2013 deux nouvelles variétés dont le rendement est environ trois fois supérieur à celui des espèces sauvages[^6].
+> **Aperçu en 30 secondes :** La gelée d'aiyu est une gelée obtenue en frottant les graines d'aiyu dans l'eau, permettant à la pectine et aux enzymes contenues dans les graines de coaguler avec les ions divalents de l'eau à température ambiante ; elle ne nécessite ni cuisson, ni ajout d'agent gélifiant[^1][^4]. Le récit écrit le plus répandu se trouve dans le 《臺灣通史》 (_Lian Heng, Histoire générale de Taïwan_), qui raconte qu'au début de l'ère Daoguang, un habitant de Tong'an découvrit cette substance au bord d'un ruisseau à Hou-da-pu, Chiayi, et que sa fille s'appelait Aiyu[^3]. Les graines d'aiyu ne peuvent se développer que grâce à leur unique insecte pollinisateur, l'abeille d'aiyu (_aiyu xiao feng_)[^2]. Face à la diminution annuelle de la collecte sauvage, la station de perfectionnement agricole de Miaoli a lancé en 2012 et 2013 deux nouvelles variétés dont le rendement est environ trois fois supérieur à celui des espèces sauvages[^6].
 
-Le matériel pédagogique intitulé « Aiyu », publié en septembre 2024 par l'Institut de la biodiversité du ministère de l'Agriculture, propose une recette version mixeur : mélangez un gramme de graines d'aiyu avec quarante à quatre-vingts fois son volume d'eau bouillie refroidie ou d'eau minérale. Mélangez à faible vitesse pendant environ deux minutes, en veillant à ne pas briser les graines. Versez la pulpe dans un récipient muni d'un sac en coton pour l'essorer, puis laissez reposer dix minutes ; une fois complètement coagulée, vous obtenez la gelée d'aiyu[^1].
+Le matériel pédagogique sur l'« Aiyu », publié en septembre 2024 par l'Institut de la biodiversité du ministère de l'Agriculture, propose une recette version mixeur : mélangez un gramme de graines d'aiyu avec quarante à quatre-vingts fois son volume d'eau bouillie refroidie ou d'eau minérale, et mélangez à basse vitesse pendant environ deux minutes en veillant à ne pas briser les graines. Versez la pulpe dans un récipient muni d'un sac en coton pour l'en presser, laissez reposer dix minutes, et une fois complètement coagulée, vous obtenez la gelée d'aiyu[^1].
 
-Cette recette ne nécessite ni feu, ni sucre, ni gélatine, ni agar-agar. L'eau versée est liquide, et dix minutes plus tard, elle est devenue une gelée. Alors que la pectine de la plupart des fruits nécessite de la chaleur, du sucre et de l'acidité pour coaguler, le gel d'aiyu se forme simplement avec de l'eau à température ambiante[^4]. Comment cette gelée apparaît-elle ? La réponse se cache dans ce sac de graines frottées.
+Cette recette ne nécessite ni feu, ni sucre, ni gélatine, ni agar-agar. L'eau versée est liquide, mais dix minutes plus tard, elle est devenue une gelée. Alors que la pectine des fruits classiques nécessite généralement de la chaleur, du sucre et de l'acidité pour coaguler, le gel d'aiyu se forme simplement par l'ajout d'eau à température ambiante[^4]. Comment cette gelée apparaît-elle ? La réponse est cachée dans ce sac de graines que l'on frotte.
 
 ## Une enzyme extraite par le lavage des graines
 
