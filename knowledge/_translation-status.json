@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-31T15:26:58+08:00",
-    "zhCommitHead": "6a60ebc320",
+    "lastUpdated": "2026-12-31T15:34:36+08:00",
+    "zhCommitHead": "08751c4402",
     "totalZh": 1564,
     "activeLanguages": [
       "en",
@@ -29,10 +29,10 @@
       },
       "ja": {
         "total_zh": 1564,
-        "fresh": 1058,
+        "fresh": 1059,
         "stale": 264,
         "metadata_stale": 38,
-        "missing": 204,
+        "missing": 203,
         "orphan": 0
       },
       "ko": {
@@ -86742,7 +86742,21 @@
           "reason": "same-commit"
         },
         "ja": {
-          "status": "missing"
+          "path": "ja/Society/taiwan-electricity-and-imported-energy.md",
+          "translatedFrom": "Society/台灣的電與進口能源.md",
+          "sourceCommitSha": "40e03a3063",
+          "sourceContentHash": "sha256:0b5a72cb1492532b",
+          "sourceBodyHash": "sha256:c4fc05f5337f2de7",
+          "translatedAt": "2026-12-31T13:41:34+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 28,
+          "bytes": 51362,
+          "armorResidue": 0,
+          "hexEscape": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ko": {
           "status": "missing"
@@ -90261,8 +90275,8 @@
           "sourceContentHash": "sha256:c1799647bb903291",
           "sourceBodyHash": "sha256:d33f4da214503945",
           "translatedAt": "2026-12-31T05:52:19.867135+00:00",
-          "translationLastCommit": "2101a31b",
-          "translationLastModified": "2026-11-19T01:20:34+08:00",
+          "translationLastCommit": "08751c44",
+          "translationLastModified": "2026-12-31T15:26:58+08:00",
           "inferred": false,
           "footnoteDefs": 34,
           "bytes": 60589,
