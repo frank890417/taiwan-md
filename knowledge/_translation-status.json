@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-31T22:08:48+08:00",
-    "zhCommitHead": "830b775cb6",
+    "lastUpdated": "2026-12-31T23:10:06+08:00",
+    "zhCommitHead": "e39ffe0f5a",
     "totalZh": 1565,
     "activeLanguages": [
       "en",
@@ -22,23 +22,23 @@
       "en": {
         "total_zh": 1565,
         "fresh": 1044,
-        "stale": 284,
+        "stale": 285,
         "metadata_stale": 31,
-        "missing": 206,
+        "missing": 205,
         "orphan": 0
       },
       "ja": {
         "total_zh": 1565,
-        "fresh": 1031,
-        "stale": 293,
+        "fresh": 1032,
+        "stale": 292,
         "metadata_stale": 39,
         "missing": 202,
         "orphan": 0
       },
       "ko": {
         "total_zh": 1565,
-        "fresh": 1028,
-        "stale": 297,
+        "fresh": 1029,
+        "stale": 296,
         "metadata_stale": 35,
         "missing": 205,
         "orphan": 0
@@ -61,16 +61,16 @@
       },
       "vi": {
         "total_zh": 1565,
-        "fresh": 1027,
-        "stale": 301,
+        "fresh": 1028,
+        "stale": 300,
         "metadata_stale": 28,
         "missing": 209,
         "orphan": 0
       },
       "id": {
         "total_zh": 1565,
-        "fresh": 1019,
-        "stale": 304,
+        "fresh": 1021,
+        "stale": 302,
         "metadata_stale": 38,
         "missing": 204,
         "orphan": 0
@@ -109,8 +109,8 @@
       },
       "de": {
         "total_zh": 1565,
-        "fresh": 981,
-        "stale": 317,
+        "fresh": 982,
+        "stale": 316,
         "metadata_stale": 58,
         "missing": 209,
         "orphan": 0
@@ -31054,21 +31054,19 @@
         "ja": {
           "path": "ja/Economy/taiwan-machine-tool-industry.md",
           "translatedFrom": "Economy/台灣機械工具產業.md",
-          "sourceCommitSha": "d828e6e640",
-          "sourceContentHash": "sha256:74fc634acab51c40",
-          "sourceBodyHash": "sha256:f5ecba58cc661bc1",
-          "translatedAt": "2026-12-17T02:50:27.618690+00:00",
+          "sourceCommitSha": "99d02966f2",
+          "sourceContentHash": "sha256:30460e475513eb73",
+          "sourceBodyHash": "sha256:4744ccba919f17de",
+          "translatedAt": "2026-12-31T14:49:50.295134+00:00",
           "translationLastCommit": "99d02966",
           "translationLastModified": "2026-12-29T13:34:52+08:00",
           "inferred": false,
           "footnoteDefs": 9,
-          "bytes": 28082,
+          "bytes": 29618,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 3,
-          "diffSummary": "+8 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ko": {
           "path": "ko/Economy/taiwan-machine-tool-industry.md",
@@ -31130,21 +31128,19 @@
         "vi": {
           "path": "vi/Economy/taiwan-machine-tool-industry.md",
           "translatedFrom": "Economy/台灣機械工具產業.md",
-          "sourceCommitSha": "d828e6e640",
-          "sourceContentHash": "sha256:74fc634acab51c40",
-          "sourceBodyHash": "sha256:f5ecba58cc661bc1",
-          "translatedAt": "2026-12-17T03:34:42.170238+00:00",
+          "sourceCommitSha": "99d02966f2",
+          "sourceContentHash": "sha256:30460e475513eb73",
+          "sourceBodyHash": "sha256:4744ccba919f17de",
+          "translatedAt": "2026-12-31T15:05:45.542369+00:00",
           "translationLastCommit": "99d02966",
           "translationLastModified": "2026-12-29T13:34:52+08:00",
           "inferred": false,
           "footnoteDefs": 9,
-          "bytes": 35758,
+          "bytes": 37033,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 3,
-          "diffSummary": "+8 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "id": {
           "path": "id/Economy/taiwan-machine-tool-industry.md",
@@ -31244,21 +31240,19 @@
         "de": {
           "path": "de/Economy/taiwan-machine-tool-industry.md",
           "translatedFrom": "Economy/台灣機械工具產業.md",
-          "sourceCommitSha": "d828e6e640",
-          "sourceContentHash": "sha256:74fc634acab51c40",
-          "sourceBodyHash": "sha256:f5ecba58cc661bc1",
-          "translatedAt": "2026-12-17T03:04:36.045848+00:00",
+          "sourceCommitSha": "99d02966f2",
+          "sourceContentHash": "sha256:30460e475513eb73",
+          "sourceBodyHash": "sha256:4744ccba919f17de",
+          "translatedAt": "2026-12-31T14:46:50.479955+00:00",
           "translationLastCommit": "99d02966",
           "translationLastModified": "2026-12-29T13:34:52+08:00",
           "inferred": false,
           "footnoteDefs": 9,
-          "bytes": 29685,
+          "bytes": 31021,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 3,
-          "diffSummary": "+8 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "th": {
           "status": "missing"
@@ -76303,21 +76297,19 @@
         "ko": {
           "path": "ko/Society/taiwan-grid-resilience.md",
           "translatedFrom": "Society/電網韌性.md",
-          "sourceCommitSha": "8bbc79579",
-          "sourceContentHash": "sha256:52b4e137a0d1dffc",
-          "sourceBodyHash": "sha256:c1f8a1d7abba6456",
-          "translatedAt": "2026-11-03T00:29:56+08:00",
+          "sourceCommitSha": "b34d32e6f2",
+          "sourceContentHash": "sha256:23f0857124ec46cb",
+          "sourceBodyHash": "sha256:72b984e45939e00e",
+          "translatedAt": "2026-12-31T13:41:38+08:00",
           "translationLastCommit": "41a7fd98",
           "translationLastModified": "2026-12-12T14:49:27+08:00",
           "inferred": false,
           "footnoteDefs": 9,
-          "bytes": 27752,
+          "bytes": 32728,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -0"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "es": {
           "path": "es/Society/taiwan-grid-resilience.md",
@@ -82018,8 +82010,8 @@
           "sourceContentHash": "sha256:a87d5f3993d24cb1",
           "sourceBodyHash": "sha256:33fdebb85347a3a8",
           "translatedAt": "2026-12-31T13:41:41+08:00",
-          "translationLastCommit": "f810c9a1",
-          "translationLastModified": "2026-10-21T01:11:03+08:00",
+          "translationLastCommit": "e39ffe0f",
+          "translationLastModified": "2026-12-31T22:08:48+08:00",
           "inferred": false,
           "footnoteDefs": 25,
           "bytes": 44739,
@@ -117194,7 +117186,23 @@
       },
       "translations": {
         "en": {
-          "status": "missing"
+          "path": "en/Nature/taiwan-purple-crow-butterflies.md",
+          "translatedFrom": "Nature/台灣的紫斑蝶.md",
+          "sourceCommitSha": "1e037d1a2c",
+          "sourceContentHash": "sha256:78908e033760c205",
+          "sourceBodyHash": "sha256:c5d2f4d3d9af7e87",
+          "translatedAt": "2026-12-31T13:41:30+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 11,
+          "bytes": 18565,
+          "armorResidue": 0,
+          "hexEscape": 0,
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+3 -2"
         },
         "ja": {
           "status": "missing"
@@ -153230,21 +153238,19 @@
         "id": {
           "path": "id/People/lin-chia-chen-singer.md",
           "translatedFrom": "People/林佳辰.md",
-          "sourceCommitSha": "19ed30a279",
-          "sourceContentHash": "sha256:11fc2d2ddbeac051",
-          "sourceBodyHash": "sha256:ecc6d9a502536bda",
-          "translatedAt": "2026-12-02T12:22:26.090277+00:00",
+          "sourceCommitSha": "f25d717b25",
+          "sourceContentHash": "sha256:4a574a082cebf5f4",
+          "sourceBodyHash": "sha256:4ffdf0aadf293922",
+          "translatedAt": "2026-12-31T13:41:52+08:00",
           "translationLastCommit": "1e037d1a",
           "translationLastModified": "2026-12-31T08:57:11+08:00",
           "inferred": false,
           "footnoteDefs": 11,
-          "bytes": 25225,
+          "bytes": 28127,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+7 -5"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "pt": {
           "path": "pt/People/lin-chia-chen-singer.md",
@@ -156359,19 +156365,19 @@
         "id": {
           "path": "id/People/jensen-huang.md",
           "translatedFrom": "People/黃仁勳.md",
-          "sourceCommitSha": "00dc1f6e04",
-          "sourceContentHash": "sha256:28ebca4abc1527e4",
-          "sourceBodyHash": "sha256:2ae685b1d23ee474",
-          "translatedAt": "2026-11-25T03:38:09.546370+00:00",
+          "sourceCommitSha": "ae70739905",
+          "sourceContentHash": "sha256:7c9aa4497464d54a",
+          "sourceBodyHash": "sha256:2ee3c057b02415d3",
+          "translatedAt": "2026-12-31T13:41:52+08:00",
           "translationLastCommit": "ae707399",
           "translationLastModified": "2026-12-30T09:15:32+08:00",
           "inferred": false,
-          "footnoteDefs": 18,
-          "bytes": 32440,
+          "footnoteDefs": 23,
+          "bytes": 35288,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "footnote-loss (23→18)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "pt": {
           "path": "pt/People/jensen-huang.md",
