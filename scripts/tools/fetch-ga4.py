@@ -38,8 +38,10 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent / "lib"))
 from categories import CONTENT_CATEGORY_SLUGS  # noqa: E402
 from suspected_automation import (  # noqa: E402
+    GA4_FINGERPRINTS,
     definition as automation_definition,
     excluding_filter,
+    fingerprint_filter,
     share,
     suspected_filter,
 )
@@ -376,6 +378,21 @@ def main():
         overall_suspected = overall_excluding = pages_excluding = None
         automation_ok = False
 
+    # Each fingerprint on its own (2026-12-31, v2 has A and B), so the dashboard
+    # and whoever reads the cache can see how big each one is and whether it
+    # still behaves like a bot (engagement rate, session length). Fingerprints
+    # can overlap in principle, so these are not required to add up to the total.
+    overall_by_fingerprint = {}
+    if automation_ok:
+        try:
+            for fp in GA4_FINGERPRINTS:
+                overall_by_fingerprint[fp["id"]] = client.run_report(
+                    overall_request(fingerprint_filter(fp))
+                )
+        except Exception as e:  # noqa: BLE001 — breakdown is extra; the split itself stands
+            print(f"⚠️  per-fingerprint split failed: {type(e).__name__}: {e}", file=sys.stderr)
+            overall_by_fingerprint = {}
+
     # Try articles 7d — isolated try so a regex/filter issue doesn't kill the
     # whole fetch. Leaves empty list if filter isn't supported or returns nothing.
     try:
@@ -517,6 +534,10 @@ def main():
         output["top_pages_excluding_suspected_automation"] = with_titles(
             top_page_rows_excluding, page_titles
         )
+        if overall_by_fingerprint:
+            output["overall_suspected_automation_by_fingerprint"] = {
+                fp_id: parse_overall(report) for fp_id, report in overall_by_fingerprint.items()
+            }
 
     CACHE_DIR.mkdir(parents=True, exist_ok=True)
     latest_path = CACHE_DIR / "ga4-latest.json"
@@ -539,8 +560,16 @@ def main():
             f"excluding: {exc_views:.0f} views / {exc.get('activeUsers', 0):.0f} users",
             file=sys.stderr,
         )
+        for fp_id, fp_overall in output.get("overall_suspected_automation_by_fingerprint", {}).items():
+            print(
+                f"   fingerprint {fp_id}: {fp_overall.get('screenPageViews', 0):.0f} views, "
+                f"engagement rate {fp_overall.get('engagementRate', 0) * 100:.1f}%, "
+                f"avg session {fp_overall.get('averageSessionDuration', 0):.1f}s",
+                file=sys.stderr,
+            )
         # Page views are event counts, so suspected + excluding must add back up to raw.
         gap = views - sus_views - exc_views
+        print(f"   raw − suspected − excluding views = {gap:.0f}", file=sys.stderr)
         if abs(gap) > max(1, views * 0.001):
             print(f"⚠️  suspected + excluding views differ from raw by {gap:.0f}", file=sys.stderr)
     print(f"   → {latest_path}", file=sys.stderr)
