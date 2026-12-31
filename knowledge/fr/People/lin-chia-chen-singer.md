@@ -11,9 +11,9 @@ featured: false
 lastVerified: 2026-08-21
 lastHumanReview: false
 image: '/article-images/people/ozone-taoyuan-youth-month-2024.webp'
-imageCredit: '桃園市政府新聞聯繫科 / Wikimedia Commons'
+imageCredit: '桃園市政府（著作權人）／桃園市政府新聞聯繫科（作者）'
 imageLicense: 'Attribution'
-imageSource: 'https://commons.wikimedia.org/wiki/File:Taiwan.nch.ntnu.apo-hsu.2005-10a.altonthompson.jpg'
+imageSource: 'https://commons.wikimedia.org/wiki/File:Ozone%402024%E6%A1%83%E5%9C%92%E9%9D%92%E5%B9%B4%E6%9C%88.jpg'
 readingTime: 6
 rationale:
   why_this_hook: '以早餐店舞步、房間 Demo 與不插電演出串起林佳辰從團體成員到個人創作者的轉向。'
@@ -167,7 +167,7 @@ Les images utilisées dans cet article ne sont ni de Lin Jiachen ni de scènes d
 
 [^9]: [Chaîne musicale MTV : Le premier Fan Concert personnel de Lin Jiachen est une réussite complète et bondée](https://www.mtv.com.tw/news/newsdetail/13750) — Reportage post-performance d'août 2026, enregistrant les deux représentations vendues, la performance acoustique, la chorégraphie de groupe de filles, les invités membres de Ozone, les souvenirs du service militaire et la fin avec la lettre manuscrite.
 
-[^10]: [Wikimedia Commons : Photo de performance au Taipei National Concert Hall](https://commons.wikimedia.org/wiki/File:Taiwan.nch.ntnu.apo-hsu.2005-10a.altonthompson.jpg) — Photo de performance au Taipei National Concert Hall en 2005 prise par Alton Thompson, la page indique clairement les licences CC BY-SA 3.0 et CC BY 2.5 ; cet article ne l'utilise que comme indicateur visuel contextuel de la culture de performance live taïwanaise.
+[^10]: [Wikimedia Commons : Ozone au Mois de la jeunesse de Taoyuan 2024](https://commons.wikimedia.org/wiki/File:Ozone%402024%E6%A1%83%E5%9C%92%E9%9D%92%E5%B9%B4%E6%9C%88.jpg) — La page du fichier indique comme auteur la section de liaison presse de la municipalité de Taoyuan ; la municipalité de Taoyuan doit être citée comme titulaire des droits. Sur l’événement : [communiqué de la municipalité de Taoyuan](https://news.tycg.gov.tw/News_Content.aspx?n=5016&s=1258044).
 
 [^11]: [Wikipédia : Ozone (groupe taïwanais)](https://zh.wikipedia.org/zh-tw/Ozone_%28%E5%8F%B0%E7%81%A3%E5%9C%98%E9%AB%94%29) — L'article résume l'origine de l'émission, les membres et le point de temps des débuts officiels le 13 septembre 2022 ; cet article ne l'utilise que pour vérifier les données de base du groupe, sans l'utiliser comme source de point de vue sur la personne.
 

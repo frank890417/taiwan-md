@@ -62,7 +62,7 @@ _Camion jaune du service municipal de collecte de Taichung près du jardin botan
 
 ## L'expérience pavlovienne taïwanaise : quand la musique classique devient un conditionnement collectif
 
-Les premiers camions-poubelles musicaux de Taipei sont entrés en service au début de 1968[^17]. Aujourd’hui, entendre « Lettre à Élise » ou « La Prière d’une vierge » indique aux habitants qu’il est temps de sortir leurs déchets.
+Du point de vue de la psychologie comportementale, la musique des camions-poubelles de Taïwan a créé ce qui est peut-être la plus vaste expérience de conditionnement de l’histoire humaine. Pour 23 millions de personnes, plusieurs fois par semaine et depuis près de soixante ans, le réflexe de vouloir sortir les poubelles en entendant « Lettre à Élise » ou « La Prière d’une vierge » fait désormais partie du quotidien à Taïwan[^16][^17].
 
 Les médias étrangers décrivent souvent ce phénomène avec étonnement. _The Guardian_ décrit ces camions jaunes diffusant de la musique classique comme provoquant une « réponse pavlovienne » (_Pavlovian response_)[^16], tandis que le _New York Times_ note que les gens sortent instinctivement jeter leurs déchets dès qu'ils entendent « Für Elise »[^6]. Ce conditionnement traverse même les barrières professionnelles : un agent de propreté de 32 ans interrogé par _The Guardian_ a confié que chaque fois qu'il entendait la mélodie, il ressentait lui aussi le besoin d'aller jeter ses poubelles[^16].
 

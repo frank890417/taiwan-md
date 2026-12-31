@@ -62,7 +62,7 @@ _A yellow municipal garbage truck beside the Taichung Botanical Garden in May 20
 
 ## Taiwan's Pavlovian Experiment: When Classical Music Becomes Collective Conditioning
 
-Taipei’s first musical garbage trucks entered service in early 1968[^17]. Today, hearing “Für Elise” or “A Maiden’s Prayer” is a cue for residents to take out their trash.
+From the standpoint of behavioral psychology, Taiwan’s garbage truck music has created what may be the largest behavioral conditioning experiment in human history. For 23 million people, several times a week, for nearly sixty years, the reflex of wanting to take out the trash at the sound of “Für Elise” or “A Maiden’s Prayer” has become part of everyday life in Taiwan[^16][^17].
 
 Foreign media often describe this phenomenon with amazement. _The Guardian_ described the yellow garbage trucks playing classical music as triggering a "Pavlovian response"[^16], and _The New York Times_ also wrote that people reflexively head out to dispose of trash upon hearing "Für Elise"[^6]. The depth of this conditioning even crosses professional boundaries; a 32-year-old sanitation worker interviewed by _The Guardian_ said that every time he hears "Für Elise," he also feels it is time to go take out the trash[^16].
 

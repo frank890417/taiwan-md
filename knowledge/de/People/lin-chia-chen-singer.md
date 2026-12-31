@@ -17,9 +17,9 @@ featured: false
 lastVerified: 2026-08-21
 lastHumanReview: false
 image: '/article-images/people/ozone-taoyuan-youth-month-2024.webp'
-imageCredit: '桃園市政府新聞聯繫科 / Wikimedia Commons'
+imageCredit: '桃園市政府（著作權人）／桃園市政府新聞聯繫科（作者）'
 imageLicense: 'Attribution'
-imageSource: 'https://commons.wikimedia.org/wiki/File:Taiwan.nch.ntnu.apo-hsu.2005-10a.altonthompson.jpg'
+imageSource: 'https://commons.wikimedia.org/wiki/File:Ozone%402024%E6%A1%83%E5%9C%92%E9%9D%92%E5%B9%B4%E6%9C%88.jpg'
 readingTime: 6
 rationale:
   why_this_hook: '以早餐店舞步、房間 Demo 與不插電演出串起林佳辰從團體成員到個人創作者的轉向。'
@@ -173,7 +173,7 @@ Alle in diesem Text verwendeten Bilder stammen nicht von Lin Jia-chen selbst ode
 
 [^9]: [MTV Music Channel: Lin Jia-chens erstes Solo FAN CONCERT ist ein voller Erfolg](https://www.mtv.com.tw/news/newsdetail/13750) — Ein Bericht nach dem Event im August 2026, der die zwei ausverkauften Shows, die Akustik-Performance, den Girlgroup-Tanz, die Gastauftritte von Ozone und das Ende mit dem handgeschriebenen Brief dokumentiert.
 
-[^10]: [Wikimedia Commons: Auftragsfoto des National Concert Hall in Taipei](https://commons.wikimedia.org/wiki/File:Taiwan.nch.ntnu.apo-hsu.2005-10a.altonthompson.jpg) — Ein Foto aus einer Aufführung im Jahr 2005 vom Alton Thompson, dessen Seite CC BY-SA 3.0 und CC BY 2.5 lizenziert ist; es dient nur zur Veranschaulichung der kulturellen Bühnenlandschaft in Taiwan.
+[^10]: [Wikimedia Commons: Ozone beim Taoyuan-Jugendmonat 2024](https://commons.wikimedia.org/wiki/File:Ozone%402024%E6%A1%83%E5%9C%92%E9%9D%92%E5%B9%B4%E6%9C%88.jpg) — Die Dateiseite nennt die Presseabteilung der Stadtregierung Taoyuan als Urheber; als Rechteinhaberin ist die Stadtregierung Taoyuan anzugeben. Zur Veranstaltung: [Pressemitteilung der Stadtregierung Taoyuan](https://news.tycg.gov.tw/News_Content.aspx?n=5016&s=1258044).
 
 [^11]: [Wikipedia: Ozone (Taiwan Group)](https://zh.wikipedia.org/zh-tw/Ozone_%28%E5%8F%B0%E7%81%A3%E5%9C%98%E9%AB%94%29) — Der Artikel fasst die Herkunft, Mitglieder und das offizielle Debüt von Ozone am 13. September 2022 zusammen; dieser wird nur zur Überprüfung der Gruppendaten verwendet und nicht als Quelle für die persönliche Sichtweise.
 

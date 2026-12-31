@@ -17,9 +17,9 @@ featured: false
 lastVerified: 2026-08-21
 lastHumanReview: false
 image: '/article-images/people/ozone-taoyuan-youth-month-2024.webp'
-imageCredit: '桃園市政府新聞聯繫科 / Wikimedia Commons'
+imageCredit: '桃園市政府（著作權人）／桃園市政府新聞聯繫科（作者）'
 imageLicense: 'Attribution'
-imageSource: 'https://commons.wikimedia.org/wiki/File:Taiwan.nch.ntnu.apo-hsu.2005-10a.altonthompson.jpg'
+imageSource: 'https://commons.wikimedia.org/wiki/File:Ozone%402024%E6%A1%83%E5%9C%92%E9%9D%92%E5%B9%B4%E6%9C%88.jpg'
 readingTime: 6
 rationale:
   why_this_hook: '以早餐店舞步、房間 Demo 與不插電演出串起林佳辰從團體成員到個人創作者的轉向。'
@@ -173,7 +173,7 @@ As imagens usadas neste artigo não são de Lin Chia-chen nem dos seus locais de
 
 [^9]: [MTV Music Channel: Primeiro Fan Concert pessoal de Lin Chia-chen esgotado com sucesso](https://www.mtv.com.tw/news/newsdetail/13750) — Reportagem pós-espetáculo de agosto 2026, regista duas sessões esgotadas, atuação acústica, dança de girl group, membros do Ozone como convidados, memória de serviço militar e final com carta manuscrita.
 
-[^10]: [Wikimedia Commons: Foto de atuação no National Concert Hall de Taipé](https://commons.wikimedia.org/wiki/File:Taiwan.nch.ntnu.apo-hsu.2005-10a.altonthompson.jpg) — Foto de 2005 no National Concert Hall por Alton Thompson, página com CC BY-SA 3.0 e CC BY 2.5, usada apenas como demonstração visual da cultura de espetáculo ao vivo de Taiwan.
+[^10]: [Wikimedia Commons: Ozone no Mês da Juventude de Taoyuan 2024](https://commons.wikimedia.org/wiki/File:Ozone%402024%E6%A1%83%E5%9C%92%E9%9D%92%E5%B9%B4%E6%9C%88.jpg) — A página do arquivo indica como autora a Seção de Ligação com a Imprensa do Governo da Cidade de Taoyuan; o Governo da Cidade de Taoyuan deve ser creditado como titular dos direitos. Sobre o evento: [comunicado do Governo da Cidade de Taoyuan](https://news.tycg.gov.tw/News_Content.aspx?n=5016&s=1258044).
 
 [^11]: [Wikipédia: Ozone (grupo de Taiwan)](https://zh.wikipedia.org/zh-tw/Ozone_%28%E5%8F%B0%E7%81%A3%E5%9C%98%E9%AB%94%29) — Entrada organiza origem do programa, membros e data de estreia oficial 13 setembro 2022, usada apenas para conferir dados básicos do grupo, não como fonte de perspetiva de figura.
 

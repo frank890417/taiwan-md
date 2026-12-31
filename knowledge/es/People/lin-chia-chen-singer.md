@@ -17,9 +17,9 @@ featured: false
 lastVerified: 2026-08-21
 lastHumanReview: false
 image: '/article-images/people/ozone-taoyuan-youth-month-2024.webp'
-imageCredit: '桃園市政府新聞聯繫科 / Wikimedia Commons'
+imageCredit: '桃園市政府（著作權人）／桃園市政府新聞聯繫科（作者）'
 imageLicense: 'Attribution'
-imageSource: 'https://commons.wikimedia.org/wiki/File:Taiwan.nch.ntnu.apo-hsu.2005-10a.altonthompson.jpg'
+imageSource: 'https://commons.wikimedia.org/wiki/File:Ozone%402024%E6%A1%83%E5%9C%92%E9%9D%92%E5%B9%B4%E6%9C%88.jpg'
 readingTime: 6
 rationale:
   why_this_hook: '以早餐店舞步、房間 Demo 與不插電演出串起林佳辰從團體成員到個人創作者的轉向。'
@@ -173,7 +173,7 @@ Las imágenes utilizadas en este artículo no son de Lin Chia-chen ni de sus esc
 
 [^9]: [MTV Music Channel: Lin Chia-chen's first personal FAN CONCERT is full and successful](https://www.mtv.com.tw/news/newsdetail/13750) — Reportaje posterior a la actuación de agosto de 2026, que registra las dos sesiones agotadas, la actuación acústica, el baile de grupo femenino, los miembros invitados de Ozone, los recuerdos del servicio militar y el final con la carta manuscrita.
 
-[^10]: [Wikimedia Commons: Photo of performance at Taipei National Concert Hall](https://commons.wikimedia.org/wiki/File:Taiwan.nch.ntnu.apo-hsu.2005-10a.altonthompson.jpg) — Foto de la actuación en el Teatro Nacional de Taiwán en Taipéi de 2005 tomada por Alton Thompson, la página indica claramente las licencias CC BY-SA 3.0 y CC BY 2.5; este artículo solo lo usa como indicación visual del contexto de la cultura de actuación en vivo de Taiwán.
+[^10]: [Wikimedia Commons: Ozone en el Mes de la Juventud de Taoyuan 2024](https://commons.wikimedia.org/wiki/File:Ozone%402024%E6%A1%83%E5%9C%92%E9%9D%92%E5%B9%B4%E6%9C%88.jpg) — La página del archivo indica como autora a la Sección de Enlace de Prensa del Gobierno de la Ciudad de Taoyuan; debe citarse al Gobierno de la Ciudad de Taoyuan como titular de los derechos. Sobre el evento: [comunicado del Gobierno de la Ciudad de Taoyuan](https://news.tycg.gov.tw/News_Content.aspx?n=5016&s=1258044).
 
 [^11]: [Wikipedia: Ozone (Taiwan Group)](https://zh.wikipedia.org/zh-tw/Ozone_%28%E5%8F%B0%E7%81%A3%E5%9C%98%E9%AB%94%29) — El artículo organiza el origen del programa, los miembros y el punto de tiempo del debut oficial el 13 de septiembre de 2022; este artículo solo lo usa para verificar los datos básicos del grupo, no lo toma como fuente de la perspectiva del personaje.
 

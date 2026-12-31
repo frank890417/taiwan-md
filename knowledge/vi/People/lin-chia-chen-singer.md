@@ -17,9 +17,9 @@ featured: false
 lastVerified: 2026-08-21
 lastHumanReview: false
 image: '/article-images/people/ozone-taoyuan-youth-month-2024.webp'
-imageCredit: '桃園市政府新聞聯繫科 / Wikimedia Commons'
+imageCredit: '桃園市政府（著作權人）／桃園市政府新聞聯繫科（作者）'
 imageLicense: 'Attribution'
-imageSource: 'https://commons.wikimedia.org/wiki/File:Taiwan.nch.ntnu.apo-hsu.2005-10a.altonthompson.jpg'
+imageSource: 'https://commons.wikimedia.org/wiki/File:Ozone%402024%E6%A1%83%E5%9C%92%E9%9D%92%E5%B9%B4%E6%9C%88.jpg'
 readingTime: 6
 rationale:
   why_this_hook: '以早餐店舞步、房間 Demo 與不插電演出串起林佳辰從團體成員到個人創作者的轉向。'
@@ -173,7 +173,7 @@ Tất cả các hình ảnh được sử dụng trong bài viết này đều k
 
 [^9]: [MTV Kênh Âm Nhạc: Fan Concert cá nhân đầu tiên của Lâm Gia Trần bán hết thành công](https://www.mtv.com.tw/news/newsdetail/13750) — Báo cáo sau biểu diễn 2026 tháng 8, ghi lại hai buổi bán hết, biểu diễn không cắm điện, vũ đạo nữ nhóm, khách mời thành viên Ozone, ký ức phục vụ quân đội và kết thúc thư viết tay.
 
-[^10]: [Wikimedia Commons: Ảnh biểu diễn Nhạc viện Quốc gia Đài Bắc](https://commons.wikimedia.org/wiki/File:Taiwan.nch.ntnu.apo-hsu.2005-10a.altonthompson.jpg) — Ảnh biểu diễn 2005 tại Nhạc viện Quốc gia Đài Bắc được chụp bởi Alton Thompson, trang cấp phép rõ ràng CC BY-SA 3.0 và CC BY 2.5, bài viết này chỉ dùng để gợi ý về bối cảnh văn hóa biểu diễn sân khấu Đài Loan.
+[^10]: [Wikimedia Commons: Ozone biểu diễn tại Tháng Thanh niên Đào Viên 2024](https://commons.wikimedia.org/wiki/File:Ozone%402024%E6%A1%83%E5%9C%92%E9%9D%92%E5%B9%B4%E6%9C%88.jpg) — Trang tệp ghi tác giả là Phòng Liên lạc Báo chí Chính quyền thành phố Đào Viên; khi sử dụng phải ghi chủ sở hữu bản quyền là Chính quyền thành phố Đào Viên. Về sự kiện: [thông cáo báo chí của Chính quyền thành phố Đào Viên](https://news.tycg.gov.tw/News_Content.aspx?n=5016&s=1258044).
 
 [^11]: [Wikipedia: Ozone (nhóm Đài Loan)](https://zh.wikipedia.org/zh-tw/Ozone_%28%E5%8F%B0%E7%81%A3%E5%9C%98%E9%AB%94%29) — Mục tổng hợp nguồn chương trình, thành viên và thời điểm ra mắt chính thức ngày 13 tháng 9 năm 2022 của Ozone, bài viết này chỉ dùng để kiểm chứng dữ liệu cơ bản nhóm, không dùng làm nguồn quan điểm nhân vật.
 

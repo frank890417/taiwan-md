@@ -62,7 +62,7 @@ _Camión amarillo del servicio municipal de limpieza de Taichung junto al jardí
 
 ## El experimento de Pavlov en Taiwán: cuando la música clásica se convierte en condicionamiento colectivo
 
-Los primeros camiones de basura musicales de Taipéi entraron en servicio a principios de 1968[^17]. Hoy, oír «Para Elisa» o «La plegaria de una virgen» indica a los vecinos que es hora de sacar la basura.
+Desde la psicología conductual, la música de los camiones de basura de Taiwán ha creado lo que quizá sea el mayor experimento de condicionamiento de la historia humana. Para 23 millones de personas, varias veces por semana y durante casi sesenta años, el reflejo de querer sacar la basura al oír «Para Elisa» o «La plegaria de una virgen» se ha vuelto parte de la vida cotidiana en Taiwán[^16][^17].
 
 Los medios extranjeros suelen describir este fenómeno con asombro. _The Guardian_ describe que los camiones amarillos que emiten música clásica provocan una "respuesta pavloviana" (_Pavlovian response_)[^16], y el _New York Times_ también ha escrito que la gente sale reflexivamente a tirar la basura al oír "Para Elisa"[^6]. La profundidad de este condicionamiento incluso trasciende las barreras profesionales; un trabajador de limpieza de 32 años entrevistado por _The Guardian_ comentó que, cada vez que escucha "Para Elisa", siente que él también debe ir a tirar la basura[^16].
 
