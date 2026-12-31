@@ -50,11 +50,20 @@ def test_scoring_reads_the_registry():
     assert [x["domain"] for x in d] == [x["domain"] for x in DATA["domains"]]
 
 
-def test_held_domains_not_in_registry():
-    doms = {d["domain"] for d in DATA["domains"]}
-    for host in ("scmp.com", "chinanews.com.cn", "news.cn", "mfa.gov.cn", "csmonitor.com"):
-        assert host not in doms
-        assert sr.match_domain(host, sr.domains(DATA)) is None, host
+# 2026-12-31 哲宇決定：先前等決定的五個網域給暫定等級上線，之後再調整
+DECIDED_2026_12_31 = {"csmonitor.com": "中", "scmp.com": "中", "mfa.gov.cn": "中",
+                      "news.cn": "低", "chinanews.com.cn": "低"}
+
+
+def test_decided_domains_have_provisional_grades():
+    rows = {d["domain"]: d for d in DATA["domains"]}
+    for host, grade in DECIDED_2026_12_31.items():
+        r = rows[host]
+        assert r["grade"] == grade, host
+        assert "2026-12-31 暫定，之後調整" in r["reason"], host
+        assert sr.match_domain("www." + host, sr.domains(DATA))["domain"] == host
+    for host in ("mfa.gov.cn", "news.cn", "chinanews.com.cn"):
+        assert "引述中國官方立場可用" in rows[host]["reason"], host
 
 
 # ── 格式錯誤要被抓到 ────────────────────────────────────────────
@@ -196,7 +205,7 @@ def test_lookup_platform_uses_title():
 
 
 def test_lookup_unlisted_and_archive():
-    r = cli.lookup_url("https://www.scmp.com/x", None, W, D, L)
+    r = cli.lookup_url("https://unlisted-example.invalid/x", None, W, D, L)
     assert r["grade"] == cs.UNLISTED and r["row"] is None and r["weight"] == 0.2
     r = cli.lookup_url("https://web.archive.org/web/2020/https://www.drnh.gov.tw/a", None, W, D, L)
     assert r["archived"] and r["grade"] == "高" and r["row"]["domain"] == "drnh.gov.tw"

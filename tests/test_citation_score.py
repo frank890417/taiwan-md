@@ -61,11 +61,13 @@ def test_site_code_u_and_four_counts():
     assert cli.GRADE_CODE["低"] == "l"
 
 
-def test_held_domains_stay_off_the_table():
-    # 立場判斷等哲宇決定：不列表（照「未列」計）
-    _w, d, _l = cs.registry()
-    for host in ("scmp.com", "chinanews.com.cn", "news.cn", "mfa.gov.cn", "csmonitor.com"):
-        assert cs.match_domain(host, d) is None, host
+def test_decided_domains_score_at_their_grade():
+    # 2026-12-31 哲宇決定給暫定等級：中國官方與官媒「引述官方立場可用、事實查核不採信」
+    w, d, l = cs.registry()
+    for host, grade in {"csmonitor.com": "中", "scmp.com": "中", "mfa.gov.cn": "中",
+                        "news.cn": "低", "chinanews.com.cn": "低"}.items():
+        c = cs.classify({"ref": "1", "title": "", "url": f"https://www.{host}/a"}, w, d, l)
+        assert c["grade"] == grade, host
 
 
 # ── CI 模式（--github）：engineering-checks.yml 的 citation job，2026-12-31 ──
