@@ -5,6 +5,15 @@ export const QUESTIONS = [
     id: 'rice',
     articles: [5],
     target: 'chart-food',
+    photo: {
+      image:
+        '/article-images/economy/rice-harvester-with-cattle-egrets-2010.webp',
+      credit: 'Frankou',
+      license: 'CC BY-SA 3.0',
+      url: 'https://commons.wikimedia.org/wiki/File:Bubulcus_coromandus_with_rice_harvester.JPG',
+      zh: '收割機在稻田裡收割，黃頭鷺跟在後方的稻茬上覓食',
+      en: 'A combine harvester cutting rice, with cattle egrets foraging in the stubble behind it',
+    },
     sources: [
       {
         url: 'https://law.moea.gov.tw/LawContent.aspx?id=FL019960&media=print',
@@ -55,6 +64,14 @@ export const QUESTIONS = [
     id: 'power',
     articles: [4],
     target: 'chart-power',
+    photo: {
+      image: '/article-images/society/taichung-power-plant-longjing-2010.webp',
+      credit: '阿爾特斯',
+      license: 'CC BY 3.0',
+      url: 'https://commons.wikimedia.org/wiki/File:Taichung_Fire_Power_Plant.jpg',
+      zh: '從台中龍井遠望台中火力發電廠，前景是透天厝與稻田，遠方立著彩繪的高大煙囪',
+      en: 'Taichung Power Plant seen from Longjing, with houses and rice fields in front and tall painted chimneys behind',
+    },
     sources: [
       {
         url: 'https://www.moea.gov.tw/Mns/Populace/news/News.aspx?kind=1&menu_id=40&news_id=122393',
@@ -94,6 +111,15 @@ export const QUESTIONS = [
     id: 'bus',
     articles: [5],
     target: 'axis-transport',
+    photo: {
+      image:
+        '/article-images/geography/cingshui-cliffs-suhua-highway-2009.webp',
+      credit: 'Fred Hsu',
+      license: 'CC BY-SA 3.0',
+      url: 'https://commons.wikimedia.org/wiki/File:Taiwan_2009_CingShui_Cliffs_on_SuHua_Highway_FRD_6762_Pano_Extracted.jpg',
+      zh: '清水斷崖段蘇花公路沿著陡峭山壁開鑿，下方是太平洋海岸',
+      en: 'The Suhua Highway cut into the Cingshui Cliffs above the Pacific coast',
+    },
     sources: [
       {
         url: 'https://www.thb.gov.tw/News_Content.aspx?n=12181&s=268256&sms=14672',
@@ -138,6 +164,15 @@ export const QUESTIONS = [
     id: 'shelter',
     articles: [7],
     target: 'axis-care',
+    photo: {
+      image:
+        '/article-images/foreign-caregivers/two-caregivers-pushing-wheelchairs.jpg',
+      credit: '玄史生',
+      license: 'CC BY-SA 3.0',
+      url: 'https://commons.wikimedia.org/wiki/File:Two_Foreign_Care-Givers_Pushing_wheelchairs_in_Yanshou_Street_Sidewalk_20131201.jpg',
+      zh: '台北街角，看護推著坐輪椅的長者準備過馬路',
+      en: 'Caregivers pushing older people in wheelchairs at a street corner in Taipei',
+    },
     sources: [
       {
         url: 'https://prepare.mnd.gov.tw/emergency-responses',
@@ -188,6 +223,14 @@ export const QUESTIONS = [
     id: 'cables',
     articles: [6],
     target: 'chart-microwave',
+    photo: {
+      image: '/article-images/society/dongyin-harbor-village-2017.webp',
+      credit: '大頭家族',
+      license: 'CC BY-SA 2.0',
+      url: 'https://commons.wikimedia.org/wiki/File:2017-07-21_Dongyin,_Lienchiang.jpg',
+      zh: '馬祖東引島的港口與山坡上的聚落，一艘橘色拖船駛過港內',
+      en: 'Dongyin harbor in Matsu, with a hillside village and an orange tug crossing the water',
+    },
     sources: [
       {
         url: 'https://ipfs.moda.gov.tw/press/press-releases/15210.html',
@@ -222,6 +265,15 @@ export const QUESTIONS = [
     id: 'video',
     articles: [2, 14, 15],
     target: 'chart-factcheck',
+    photo: {
+      image:
+        '/article-images/society/taiwan-2020-vote-counting-tally-sheet.webp',
+      credit: 'tenz1225',
+      license: 'CC BY-SA 2.0',
+      url: 'https://commons.wikimedia.org/wiki/File:Vote_counting_begins_in_Taiwan%27s_2020_general_election.jpg',
+      zh: '2020 年大選開票現場，選務人員舉起選票唱票，後方記票紙用「正」字劃記',
+      en: 'Vote counting in the 2020 election: a poll worker holds up a ballot while tallies are marked on the sheet behind',
+    },
     sources: [
       {
         url: 'https://prepare.mnd.gov.tw/misinformation-prevention',
@@ -262,6 +314,17 @@ export const QUESTIONS = [
     id: 'help',
     articles: [8, 10, 7],
     target: 'chart-volunteers',
+    photo: {
+      image:
+        '/article-images/technology/guangfu-2025-mud-cleanup-volunteers.webp',
+      // 直幅照片，志工在畫面中下段；裁圖時以這個高度為中心（0＝頂、1＝底）
+      focusY: 0.6,
+      credit: 'Y. Sean',
+      license: 'CC BY-SA 4.0',
+      url: 'https://commons.wikimedia.org/wiki/File:%E5%9C%A8%E5%85%89%E5%BE%A9%E9%84%89%E8%A1%97%E9%81%93%E6%B8%85%E7%90%86%E6%B7%A4%E6%B3%A5%E7%9A%84%E5%BF%97%E5%B7%A5.jpg',
+      zh: '花蓮光復鄉街道上，穿雨鞋的志工拿著鏟子清理淤泥',
+      en: 'Volunteers in rain boots shoveling mud from a street in Guangfu, Hualien',
+    },
     sources: [
       {
         url: 'https://www.mohw.gov.tw/dl-96934-be4d3580-4d33-43d7-ab63-b357318b73ec.html#page=22',

@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
-import { readFileSync } from 'node:fs';
+import { existsSync, readFileSync } from 'node:fs';
 import { QUESTIONS } from '../src/data/resilience/questions.ts';
 import { AXES, CHARTS, hubFor } from '../src/data/resilience/hub.ts';
 
@@ -53,3 +53,27 @@ for (const [i, id] of ids.entries())
         );
     }
   });
+
+test('七問配圖都是站內圖，標了作者、授權與 Commons 出處，兩種寬度都裁好', () => {
+  const pub = (p) => new URL('../public' + p, import.meta.url);
+  for (const q of QUESTIONS) {
+    const p = q.photo;
+    assert.ok(p, q.id + ' 沒有配圖');
+    assert.match(p.image, /^\/article-images\//, q.id);
+    assert.ok(existsSync(pub(p.image)), p.image);
+    assert.ok(p.credit.trim(), q.id + ' 沒有作者');
+    assert.match(p.license, /^(CC BY(-SA)? [0-9.]+|CC0|Public Domain)$/);
+    assert.match(p.url, /^https:\/\/commons\.wikimedia\.org\/wiki\/File:/);
+    assert.ok(p.zh.trim() && p.en.trim(), q.id + ' 缺替代文字');
+    const base = p.image
+      .split('/')
+      .pop()
+      .replace(/\.\w+$/, '');
+    for (const w of [480, 960])
+      assert.ok(
+        existsSync(pub(`/resilience/questions/${base}-${w}.webp`)),
+        `${base}-${w}.webp 沒裁（node scripts/tools/resilience-covers.mjs）`,
+      );
+  }
+  assert.equal(new Set(QUESTIONS.map((q) => q.photo.image)).size, 7);
+});

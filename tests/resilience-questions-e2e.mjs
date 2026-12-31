@@ -1,4 +1,4 @@
-// BASE 指向本機靜態站。可選 SHOTS 保存首屏與通勤題截圖。
+// BASE 指向本機靜態站。可選 SHOTS 保存首屏與通勤題截圖；CHROMIUM_PATH 可指定瀏覽器。
 import assert from 'node:assert/strict';
 import { mkdirSync } from 'node:fs';
 import { createRequire } from 'node:module';
@@ -15,7 +15,9 @@ const legacy =
   'top axes axes-h numbers numbers-h timeline timeline-h regions regions-h articles articles-h reading reading-h foot-h axis-people axis-supplies axis-energy axis-care axis-network axis-transport chart-exports chart-power chart-food chart-microwave chart-volunteers chart-factcheck chart-defence region-islands region-north region-central region-south region-east region-abroad part-overview part-services part-defence-economy part-history part-abroad part-information'.split(
     ' ',
   );
-const browser = await chromium.launch();
+const browser = await chromium.launch({
+  executablePath: process.env.CHROMIUM_PATH,
+});
 try {
   for (const en of [false, true]) {
     const lang = en ? 'en' : 'zh';
@@ -106,6 +108,8 @@ try {
           '.rz-notes li': 5,
           '.rz-extras a': en ? 8 : 9,
           '.rz-sources a': 18,
+          '.rz-answer-fig img': 7,
+          '.rz-qcard img': 7,
         }))
           assert.equal(await page.locator(sel).count(), count, sel);
         if (!en)
@@ -160,6 +164,13 @@ try {
             .evaluateAll((as) => as.map((a) => a.getAttribute('href'))),
           q.sources.map((s) => s.url),
         );
+        // 配圖的出處連到 Commons 原頁，授權寫在圖說裡
+        const caption = target.locator('.rz-answer-fig figcaption');
+        assert.equal(
+          await caption.locator('a').getAttribute('href'),
+          q.photo.url,
+        );
+        assert.ok((await caption.innerText()).includes(q.photo.license));
         const related = await target
           .locator('.rz-action a')
           .evaluateAll((as) => as.map((a) => a.getAttribute('href')));
