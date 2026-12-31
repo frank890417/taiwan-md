@@ -1,13 +1,13 @@
 ---
 title: 'Bubble tea mendunia: merek, bola tapioka, dan cara membuka toko yang dijual ke luar negeri'
-description: 'Februari 2017: 160 gerai Sharetea di Malaysia berganti nama. Tokonya tetap ada, bola tapiokanya juga, tetapi para franchisee tidak lagi menjual teh untuk kantor pusat di Taiwan. Bubble tea tidak dipatenkan; yang diekspor adalah lisensi, bahan baku, dan seluruh metode membuka toko. Artikel ini menelusuri bagaimana Sharetea membuka 1.400 gerai di 63 negara dan wilayah, apa yang didapat pabrik bola tapioka dan petani teh Mingjian, serta bagaimana Gong cha lahir di Kaohsiung, melewati modal Jepang dan Amerika, dan pada 2026 disepakati dijual kepada Bain Capital.'
+description: 'Februari 2017: 160 gerai Chatime di Malaysia berganti nama. Tokonya tetap ada, bola tapiokanya juga, tetapi para franchisee tidak lagi menjual teh untuk kantor pusat di Taiwan. Bubble tea tidak dipatenkan; yang diekspor adalah lisensi, bahan baku, dan seluruh metode membuka toko. Artikel ini menelusuri bagaimana Chatime membuka 1.400 gerai di 63 negara dan wilayah, apa yang didapat pabrik bola tapioka dan petani teh Mingjian, serta bagaimana Gong cha lahir di Kaohsiung, melewati modal Jepang dan Amerika, dan pada 2026 disepakati dijual kepada Bain Capital.'
 date: 2026-12-18
 category: 'Food'
 tags:
   [
     'bubble tea',
     'minuman kocok',
-    'Sharetea',
+    'Chatime',
     'Gong cha',
     'waralaba',
     'rantai pasok',
@@ -20,16 +20,17 @@ lastHumanReview: false
 readingTime: 5
 curation: incubating
 translatedFrom: 'Food/珍珠奶茶全球化.md'
-sourceCommitSha: '992850ce96'
-sourceContentHash: 'sha256:289af8651cdd140c'
-translatedAt: '2026-12-26T02:22:51+08:00'
+sourceCommitSha: '9dd76a7e35'
+sourceContentHash: 'sha256:efbafa3e1d0106b0'
+sourceBodyHash: 'sha256:6cc8d1d7c4af6f3b'
+translatedAt: '2026-12-31T16:57:54+00:00'
 ---
 
-> **Ikhtisar 30 detik:** Bubble tea tidak punya paten, siapa pun boleh menjualnya. Pebisnis Taiwan yang berekspansi ke luar negeri mendapat tiga jenis pemasukan: royalti merek, bahan baku seperti bola tapioka dan teh, serta jasa merancang satu toko secara utuh. Sharetea sampai awal 2025 telah membuka 1.400 gerai di 63 negara dan wilayah. Gong cha didirikan di Kaohsiung pada 2006, dan pada Agustus 2026 bisnis globalnya disepakati dijual ke Bain Capital dari Amerika Serikat; pasar terbesarnya adalah Korea Selatan.
+> **Ikhtisar 30 detik:** Bubble tea tidak punya paten, siapa pun boleh menjualnya. Pebisnis Taiwan yang berekspansi ke luar negeri mendapat tiga jenis pemasukan: royalti merek, bahan baku seperti bola tapioka dan teh, serta jasa merancang satu toko secara utuh. Chatime sampai awal 2025 telah membuka 1.400 gerai di 63 negara dan wilayah. Gong cha didirikan di Kaohsiung pada 2006, dan pada Agustus 2026 bisnis globalnya disepakati dijual ke Bain Capital dari Amerika Serikat; pasar terbesarnya adalah Korea Selatan.
 
-Pada 18 Februari 2017, 160 gerai Sharetea (日出茶太) di Malaysia serentak berganti nama. Sebulan sebelumnya, kantor pusat di Taiwan, 六角國際, baru saja memutus kontrak dengan agen lokalnya, Loob Holding, dengan alasan agen itu menjual bahan baku tanpa izin dan menunggak pembayaran. Loob membantah tuduhan tersebut dan mengalihkan sekitar 95% gerainya ke merek sendiri, Tealive, sambil tetap menjual minuman kocok.[^1][^2]
+Pada 18 Februari 2017, 160 gerai Chatime (日出茶太) di Malaysia serentak berganti nama. Sebulan sebelumnya, kantor pusat di Taiwan, La Kaffa International (六角國際), baru saja memutus kontrak dengan agen lokalnya, Loob Holding, dengan alasan agen itu menjual bahan baku tanpa izin dan menunggak pembayaran. Loob membantah tuduhan tersebut dan mengalihkan sekitar 95% gerainya ke merek sendiri, Tealive, sambil tetap menjual minuman kocok.[^1][^2]
 
-Pihak Sharetea menggugat di Malaysia. Pengadilan banding pada Juni 2018 mengeluarkan perintah sementara, menilai Loob melanggar klausul larangan bersaing dalam aturan waralaba.[^1] Dua bulan kemudian kedua pihak berdamai, semua gugatan dicabut, dan Tealive tetap beroperasi.[^2] Pada Januari 2025, Sharetea punya 45 gerai di Malaysia dan 420 di Indonesia.[^3]
+La Kaffa menggugat di Malaysia. Pengadilan banding pada Juni 2018 mengeluarkan perintah sementara, menilai Loob melanggar klausul larangan bersaing dalam aturan waralaba.[^1] Dua bulan kemudian kedua pihak berdamai, semua gugatan dicabut, dan Tealive tetap beroperasi.[^2] Pada Januari 2025, Chatime punya 45 gerai di Malaysia dan 420 di Indonesia.[^3]
 
 ## Tanpa paten, yang dipertaruhkan adalah cara membuka toko
 
@@ -37,20 +38,20 @@ Perseteruan Chunshuitang (春水堂) dan Hanlin Tea House (翰林茶館) soal si
 
 Resep bisa dipakai siapa saja. Yang masih bisa menghasilkan uang hanyalah merek, bahan baku, dan metode membuka toko.
 
-Ekspansi ke luar negeri bahkan lebih dulu daripada perkara ini. Xieja Ting (歇腳亭) sudah masuk ke luar negeri sejak 1999. Cheng Kai-lung (鄭凱隆), ketua dewan direksi Lian Fa International (聯發國際) yang menaungi grup ini, mengingat banyak pengusaha Taiwan membawa bubble tea ke Asia Tenggara lalu menerima uang waralaba dan menghilang; akibatnya pemegang waralaba lokal tidak lagi percaya pada pemberi lisensi dari Taiwan. Xieja Ting mengatasinya dengan menempatkan penanggung jawab asal Taiwan di tiap negara untuk mengoordinasi gerai dan kantor pusat.[^5]
+Ekspansi ke luar negeri bahkan lebih dulu daripada perkara ini. Sharetea (歇腳亭) sudah masuk ke luar negeri sejak 1999. Cheng Kai-lung (鄭凱隆), ketua dewan direksi Lian Fa International (聯發國際) yang menaungi grup ini, mengingat banyak pengusaha Taiwan membawa bubble tea ke Asia Tenggara lalu menerima uang waralaba dan menghilang; akibatnya pemegang waralaba lokal tidak lagi percaya pada pemberi lisensi dari Taiwan. Sharetea mengatasinya dengan menempatkan penanggung jawab asal Taiwan di pasar setempat untuk jangka panjang untuk mengoordinasi gerai dan kantor pusat.[^5]
 
 ## Empat merek, empat cara jalan
 
-| Merek               | Skala di luar negeri                                                                   | Pengelola                                                               |
-| ------------------- | -------------------------------------------------------------------------------------- | ----------------------------------------------------------------------- |
-| Sharetea (日出茶太) | 63 negara dan wilayah, 1.400 gerai (Januari 2025)[^3]                                  | Perusahaan terdaftar di bursa, 六角國際                                 |
-| CoCo都可            | Lebih dari 5.000 gerai di seluruh dunia, pelanggan non-Tionghoa lebih dari separuh[^6] | Keluarga pendiri Hung Chao-shui (洪肇水)                                |
-| 歇腳亭              | Lebih dari 500 gerai di seluruh dunia, sekitar 160 di Amerika Serikat[^6]              | Perusahaan OTC (上櫃) Lian Fa International (聯發國際)                  |
-| KOI Thé             | 17 negara, lebih dari 700 gerai[^6]                                                    | Ma Ya-fen (馬雅芬), adik perempuan pendiri 五十嵐, Ma Shao-wei (馬紹維) |
+| Merek              | Skala global                                                                           | Pengelola                                                               |
+| ------------------ | -------------------------------------------------------------------------------------- | ----------------------------------------------------------------------- |
+| Chatime (日出茶太) | 63 negara dan wilayah, 1.400 gerai (Januari 2025)[^3]                                  | Perusahaan tercatat di bursa, La Kaffa International (六角國際)         |
+| CoCo都可           | Lebih dari 5.000 gerai di seluruh dunia, pelanggan non-Tionghoa lebih dari separuh[^6] | Keluarga pendiri Hung Chao-shui (洪肇水)                                |
+| Sharetea (歇腳亭)  | Lebih dari 500 gerai di seluruh dunia, sekitar 160 di Amerika Serikat[^6]              | Perusahaan OTC (上櫃) Lian Fa International (聯發國際)                  |
+| KOI Thé            | 17 negara, lebih dari 700 gerai[^6]                                                    | Ma Ya-fen (馬雅芬), adik perempuan pendiri 五十嵐, Ma Shao-wei (馬紹維) |
 
 Tiga baris terakhir berasal dari satu kolom industri tahun 2026; tanggal statistik tiap merek belum tentu sama.
 
-Perkiraan pasar global juga berbeda-beda. Fortune Business Insights memperkirakan nilainya 2,83 miliar dolar AS pada 2025, naik menjadi 4,78 miliar pada 2032, dengan pertumbuhan 7,81% per tahun.[^7] Research Nester menyebut 2,48 miliar dolar AS untuk 2025; menurut mereka tiga besar berturut-turut adalah Gong cha, Sharetea, dan CoCo, dengan pangsa pasar Gong cha 6,9%.[^8]
+Perkiraan pasar global juga berbeda-beda. Fortune Business Insights memperkirakan nilainya 2,83 miliar dolar AS pada 2025, naik menjadi 4,78 miliar pada 2032, dengan pertumbuhan 7,81% per tahun.[^7] Research Nester menyebut 2,48 miliar dolar AS untuk 2025; menurut mereka tiga besar berturut-turut adalah Gong cha, Chatime, dan CoCo, dengan pangsa pasar Gong cha 6,9%.[^8]
 
 ## Bola tapioka, daun teh, dan satu toko utuh
 
@@ -74,7 +75,7 @@ Korea Selatan adalah pasar terbesar Gong cha, dengan lebih dari 800 gerai. Pada 
 
 Milksha (迷客夏) menempuh jalur lain. Pada November 2021, Jollibee (快樂蜂) dari Filipina mengumumkan membeli 51% saham Milksha dengan nilai sekitar 12,8 juta dolar AS, dan berencana menjual minuman Milksha di jaringan restorannya, Chowking (超群).[^11]
 
-Pembeli dari Taiwan juga ada. Pada Januari 2025, dewan direksi Liu Jiao (六角) menyetujui pembelian seluruh saham Hanlin International (翰林國際) senilai NT$272 juta.[^3] Pihak Hanlin Tea House, yang dulu bersengketa soal siapa penemu bubble tea, kini berada dalam grup yang sama dengan Sharetea.
+Pembeli dari Taiwan juga ada. Pada Januari 2025, dewan direksi La Kaffa International (六角國際) menyetujui pembelian seluruh saham Hanlin International (翰林國際) senilai NT$272 juta.[^3] Pihak Hanlin Tea House, yang dulu bersengketa soal siapa penemu bubble tea, kini berada dalam grup yang sama dengan Chatime.
 
 ## Sebutir bubble tea di papan ketik
 
@@ -95,11 +96,11 @@ Pada April tahun yang sama, pengguna Twitter dari Thailand dan Tiongkok bersiteg
 
 [^2]: [马来西亚网红泡泡茶计划明年上市](https://finance.sina.com.cn/world/gjcj/2019-05-14/doc-ihvhiews1861994.shtml) — Sina Finance, 14 Mei 2019, mengutip Bloomberg: bantahan Loob, pengalihan sekitar 95% gerai ke nama baru, dan perdamaian Agustus 2018
 
-[^3]: [日出茶太母公司六角，砸 2.72 億併購翰林茶館](https://ec.ltn.com.tw/article/breakingnews/4915123) — Liberty Times (自由財經), Januari 2025: nilai akuisisi dan jumlah gerai Sharetea per negara
+[^3]: [日出茶太母公司六角，砸 2.72 億併購翰林茶館](https://ec.ltn.com.tw/article/breakingnews/4915123) — Liberty Times (自由財經), Januari 2025: nilai akuisisi dan jumlah gerai Chatime per negara
 
 [^4]: [誰發明珍珠奶茶？春水堂、翰林茶館互告 10 年，法院判決出爐了](https://www.ettoday.net/news/20190731/1502150.htm) — ETtoday, 31 Juli 2019: klaim kedua pihak dan putusan pengadilan
 
-[^5]: [手搖飲的生財之道：一杯珍奶如何發大財？](https://newslab.pts.org.tw/news/96) — Liputan khusus PTS (公視圖發新聞) 2019: Xieja Ting, perusahaan 伯思美, ekspor bola tapioka, dan harga teh Mingjian
+[^5]: [手搖飲的生財之道：一杯珍奶如何發大財？](https://newslab.pts.org.tw/news/96) — Liputan khusus PTS (公視圖發新聞) 2019: Sharetea, perusahaan 伯思美, ekspor bola tapioka, dan harga teh Mingjian
 
 [^6]: [從貢茶到迷客夏、日出茶太，台灣手搖飲為何頻頻成為國際資本併購標的](https://www.foodnext.net/column/columnist/paper/6351190797) — Kolom Foodnext 2026 oleh 王福闓: skala tiap merek, kepemilikan saham, dan transaksi Gong cha dari waktu ke waktu
 
