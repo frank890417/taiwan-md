@@ -319,22 +319,22 @@ export const latestUI = {
     'nav.latest': 'Récents',
     'latest.meta.title': 'Derniers articles',
     'latest.meta.description':
-      'Récemment écrits par l’IA et les contributeurs, du plus récent au plus ancien.',
+      "Récemment écrits par l'IA et les contributeurs, du plus récent au plus ancien.",
     'latest.eyebrow': 'RÉCENT',
     'latest.title': 'Derniers articles',
     'latest.subtitle':
-      'Récemment écrits par l’IA et les contributeurs, du plus récent au plus ancien.',
+      "Récemment écrits par l'IA et les contributeurs, du plus récent au plus ancien.",
     'latest.filterAll': 'Tout',
     'latest.empty': 'Rien pour le moment.',
     'latest.changelogCta':
-      'Toute l’activité de mise à jour de l’IA → Journal des modifications',
+      "Toute l'activité de mise à jour de l'IA → Journal des modifications",
     'latest.railHeading': 'Les plus récents',
     'latest.railViewAll': 'Voir tous les récents',
     'latest.exploreSub': 'Publiés récemment',
     'latest.exploreSeeAll': 'Voir tout →',
     'latest.minRead': 'min',
     'latest.dayCount': 'articles',
-    'latest.today': 'Aujourd’hui',
+    'latest.today': "Aujourd'hui",
     'curation.stage.incubating': 'En évolution',
     'curation.stage.verified': 'Curation approfondie',
     'curation.stage.standard': 'Article standard',
@@ -371,7 +371,7 @@ export const latestUI = {
     'citation.counting':
       'Chaque URL compte une fois, une même source au plus 5 fois, et un article avec très peu de sources ne peut pas obtenir un score élevé.',
     'citation.caveat':
-      'Ce score indique quels types de sources l’article cite. Il ne signifie pas que chaque phrase a été vérifiée ; l’état de vérification figure en tête de l’article.',
+      "Ce score indique quels types de sources l'article cite. Il ne signifie pas que chaque phrase a été vérifiée ; l'état de vérification figure en tête de l'article.",
     'citation.rules': 'Tableau complet',
     'citation.tag': 'Niveau de la source',
     'curation.label': "État de l'article",
