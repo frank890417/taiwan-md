@@ -38,10 +38,10 @@ imageSource: 'https://commons.wikimedia.org/wiki/File:Longshan_Temple,_Taipei_01
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Geography/艋舺.md'
-sourceCommitSha: 'eb970ef90'
-sourceContentHash: 'sha256:8537b35264c53b12'
-sourceBodyHash: 'sha256:a8d735328dd9dad4'
-translatedAt: '2026-12-29T17:53:41+08:00'
+sourceCommitSha: '059fbbbd2'
+sourceContentHash: 'sha256:7a619eef5e0cf5a5'
+sourceBodyHash: 'sha256:686127f7749216ca'
+translatedAt: '2026-12-30T23:41:36+08:00'
 ---
 
 # Bangka: Qing-Era Taipei’s Busiest Place, Now the District with Taipei’s Oldest Average Age
@@ -205,9 +205,9 @@ The last section I want to write is about Bangka Park, the square plaza directly
 
 During the day, older people gather in the park to chat, play chess, exercise, and stretch[^32]. They walk over from nearby lanes and alleys; most have lived in this district all their lives. After night falls, unhoused people use cardboard as mattresses and spend the night beside benches[^32]. After the landscaping project was completed, Bangka Park reopened on October 17, 2026[^33].
 
-The coalition for unhoused people conducted fieldwork from June 13 to 21, 2024. It collected 168 responses from park users, 74 from the general public and 94 from unhoused people. Nearby shops completed a separate set of 33 questionnaires. Of the 70 respondents who slept in Bangka Park, 60% said they were unwilling to stay in a shelter, citing such reasons as curfews, distance from work, and rules preventing couples from staying together. Among the shops surveyed, 58% supported setting up a designated, managed space in the neighborhood for people experiencing homelessness[^34]. In a 2024 interview, Wanhua District legislator Wu Pei-yi said she was coordinating with central government agencies to add a “chapter on unhoused people” to the _Social Assistance Act_[^32].
+The coalition for unhoused people conducted fieldwork from June 13 to 21, 2024. It collected 168 responses from park users, 74 from the general public and 94 from unhoused people. Nearby shops completed a separate set of 33 questionnaires. Of the 70 respondents who slept in Bangka Park, 60% said they were unwilling to stay in a shelter, citing such reasons as curfews, distance from work, and rules preventing couples from staying together. Among the shops surveyed, 58% supported setting up a designated, managed space in the neighborhood for people experiencing homelessness[^34]. In a November 2024 CTWANT report, Wanhua District legislator Wu Pei-yi said she was coordinating with central government agencies to add a chapter on homelessness to the _Social Assistance Act_[^35].
 
-“Displacement has been proven ineffective.” This is another conclusion of the survey[^32].
+The survey also concluded that simply driving unhoused people away was impractical. Most shopkeepers knew that if people left the park, the first place they would go would be the covered walkways in front of those shops[^34].
 
 Unhoused people, temple worshippers, and older people playing chess in the plaza share the same square space, and have shared it for at least 20 years. Tourists come and go; they remain there.
 
@@ -318,8 +318,10 @@ This article uses five CC BY-SA licensed Wikimedia Commons images, all cached in
 
 [^31]: [Snake Alley (Taipei) — Wikipedia](<https://en.wikipedia.org/wiki/Snake_Alley_(Taipei)>) — The English Wikipedia entry on Huaxi Street, or Snake Alley, records the full transformation process of Huaxi Street Tourist Night Market, from the snake-shop boom of the 1990s to the rise of animal protection after 2000, the shift in customers after licensed prostitution was abolished, and the market’s transformation into one centered mainly on snacks.
 
-[^32]: [“Urban Coexistence 1-3” Bangka Park Renovation: Phased Construction and Reduced Walkways Affect Unhoused People; More Than Half of Users Actually “Have Homes” — Right Plus, September 4, 2024](https://rightplus.org/2024/09/04/mongapark1/) — September 2024 reporting on the renovation plans, use of the park, and an interview with the legislator.
+[^32]: [“Urban Coexistence 1”: Bangka Park renovations in phases, shorter covered walkways affecting unhoused people, and more than half of users having a home — Right Plus, September 4, 2024](https://rightplus.org/2024/09/04/mongapark1/) — Reporting on the renovation plans and daytime and nighttime use of the park.
 
 [^33]: [Taipei City Government: Bangka Park reopens after renovation](https://www.gov.taipei/News_Content.aspx?n=F0DDAF49B89E9413&s=A6DCB6E31067539F&sms=72544237BBE4C5F6) — The October 31, 2026 release confirms completion of the landscaping project and reopening on October 17.
 
 [^34]: [Survey of the needs of Bangka Park users](https://docs.google.com/document/d/1NrvcYmavqxF2PAwY6wFWfXgfOrNKMCnP2jO6EFpwQLc/edit?usp=drive_link) — The coalition’s original report, including the survey method, alternative accommodation, and Table 9.
+
+[^35]: [Bangka Park renovation offers new possibilities, but residents worry — CTWANT, November 24, 2024](https://www.ctwant.com/article/378238/) — Legislator Wu Pei-yi discusses coordinating with central government agencies on a chapter on homelessness in the Social Assistance Act.
