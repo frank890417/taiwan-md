@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2027-01-01T07:25:12+08:00",
-    "zhCommitHead": "6038e985a4",
+    "lastUpdated": "2027-01-01T07:29:08+08:00",
+    "zhCommitHead": "fdbeb0bc59",
     "totalZh": 1565,
     "activeLanguages": [
       "en",
@@ -109,8 +109,8 @@
       },
       "de": {
         "total_zh": 1565,
-        "fresh": 987,
-        "stale": 311,
+        "fresh": 988,
+        "stale": 310,
         "metadata_stale": 59,
         "missing": 208,
         "orphan": 0
@@ -205450,8 +205450,8 @@
           "sourceContentHash": "sha256:fcb125a1f20b423d",
           "sourceBodyHash": "sha256:fe7cd414394373d8",
           "translatedAt": "2027-01-01T01:56:07+08:00",
-          "translationLastCommit": "2a62cfd8",
-          "translationLastModified": "2026-11-30T03:10:42+08:00",
+          "translationLastCommit": "fdbeb0bc",
+          "translationLastModified": "2027-01-01T07:25:13+08:00",
           "inferred": false,
           "footnoteDefs": 17,
           "bytes": 19691,
@@ -207270,8 +207270,8 @@
           "sourceContentHash": "sha256:af206eb3fc4fc7de",
           "sourceBodyHash": "sha256:5c80c63c10c91664",
           "translatedAt": "2027-01-01T01:56:07+08:00",
-          "translationLastCommit": "447c8490",
-          "translationLastModified": "2026-12-17T10:53:03+08:00",
+          "translationLastCommit": "fdbeb0bc",
+          "translationLastModified": "2027-01-01T07:25:13+08:00",
           "inferred": false,
           "footnoteDefs": 16,
           "bytes": 16576,
@@ -210280,8 +210280,8 @@
           "sourceContentHash": "sha256:97d5fb2bb839886c",
           "sourceBodyHash": "sha256:25358421d40964e6",
           "translatedAt": "2026-12-31T21:52:01.827319+00:00",
-          "translationLastCommit": "e183cd92",
-          "translationLastModified": "2026-11-23T13:44:49+08:00",
+          "translationLastCommit": "fdbeb0bc",
+          "translationLastModified": "2027-01-01T07:25:13+08:00",
           "inferred": false,
           "footnoteDefs": 8,
           "bytes": 23377,
@@ -276152,21 +276152,19 @@
         "de": {
           "path": "de/Geography/sun-moon-lake.md",
           "translatedFrom": "Geography/日月潭.md",
-          "sourceCommitSha": "be13f045",
-          "sourceContentHash": "sha256:38e87349431f9040",
-          "sourceBodyHash": "sha256:6436714823ccf368",
-          "translatedAt": "2026-09-10T18:19:25+08:00",
+          "sourceCommitSha": "77814eb531",
+          "sourceContentHash": "sha256:c37d508587e344d4",
+          "sourceBodyHash": "sha256:85eacb2460a3eee8",
+          "translatedAt": "2027-01-01T01:56:47+08:00",
           "translationLastCommit": "07de0011",
           "translationLastModified": "2026-11-19T01:14:38+08:00",
           "inferred": false,
           "footnoteDefs": 27,
-          "bytes": 19542,
+          "bytes": 20691,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+6 -6"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "th": {
           "status": "missing"
