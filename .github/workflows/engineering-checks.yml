@@ -1,10 +1,10 @@
 name: Engineering contracts
 on:
   pull_request:
-    paths: ['public/assets/sounds/**', 'assets/sounds/**', 'docs/semiont/harvest/**', 'tsconfig.json', 'astro.config.mjs', 'src/**', 'scripts/**', 'tests/**', 'workers/**', 'supabase/**', 'config/**', 'cli/**', 'package*.json', '.github/workflows/**', 'knowledge/*/*.md', 'data/sources/**', 'SOURCES.md']
+    paths: ['public/assets/sounds/**', 'assets/sounds/**', 'docs/semiont/harvest/**', 'tsconfig.json', 'astro.config.mjs', 'src/**', 'scripts/**', 'tests/**', 'workers/**', 'supabase/**', 'config/**', 'cli/**', 'package*.json', '.github/workflows/**', 'knowledge/*/*.md', 'data/sources/**', 'SOURCES.md', 'data/terminology-article-review.json']
   push:
     branches: [main]
-    paths: ['public/assets/sounds/**', 'assets/sounds/**', 'docs/semiont/harvest/**', 'tsconfig.json', 'astro.config.mjs', 'src/**', 'scripts/**', 'tests/**', 'workers/**', 'supabase/**', 'config/**', 'cli/**', 'package*.json', '.github/workflows/**', 'knowledge/*/*.md', 'data/sources/**', 'SOURCES.md']
+    paths: ['public/assets/sounds/**', 'assets/sounds/**', 'docs/semiont/harvest/**', 'tsconfig.json', 'astro.config.mjs', 'src/**', 'scripts/**', 'tests/**', 'workers/**', 'supabase/**', 'config/**', 'cli/**', 'package*.json', '.github/workflows/**', 'knowledge/*/*.md', 'data/sources/**', 'SOURCES.md', 'data/terminology-article-review.json']
 permissions:
   contents: read
 jobs:
@@ -89,6 +89,9 @@ jobs:
       # `if: !cancelled()`：2026-10-24 實測，根 audit 一紅就把它們全變 skipped，
       # 一條 job 只真的報了一件事。閘門強度不變，任一步紅整條 job 仍然紅。
       - run: npm run test:contracts
+        if: ${{ !cancelled() }}
+      - name: 文章右側資訊欄引用分與狀態
+        run: node --experimental-strip-types --test tests/citation-score.test.mjs tests/cite-grade.test.mjs
         if: ${{ !cancelled() }}
       - uses: actions/setup-python@v6
         with:

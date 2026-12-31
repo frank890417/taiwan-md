@@ -3,6 +3,8 @@
 import textwrap
 from pathlib import Path
 
+import pytest
+
 from lib.article_health import registry
 from lib.article_health.checks import (
     format_structure,
@@ -222,6 +224,16 @@ def test_html_comment_mask_keeps_line_numbers(tmp_path, monkeypatch):
     plain = load_target(_write_article(tmp_path, "一\n二\n三\n![alt](/article-images/x/missing.webp)"))
     plain_lines = {v.line for v in image_health.check(plain, {}) if "不存在" in v.message}
     assert lines == plain_lines
+
+
+@pytest.mark.parametrize("opener", [r"\<!--", "`<!--`", "`` `<` <!-- ``", "~~~md\n<!--\n~~~"])
+def test_literal_comment_opener_does_not_hide_body_image(tmp_path, monkeypatch, opener):
+    monkeypatch.chdir(tmp_path)
+    body = f"{opener}\n\n![alt](/article-images/x/missing.webp)\n\n段落 -->"
+    target = load_target(_write_article(tmp_path, body))
+    violations = list(image_health.check(target, {}))
+    assert any("圖片檔不存在" in v.message for v in violations)
+    assert not any("HTML 註釋" in v.message for v in violations)
 
 
 def test_external_hotlink_flagged(tmp_path, monkeypatch):

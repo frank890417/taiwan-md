@@ -210,7 +210,7 @@ def _md_table(header, rows):
 
 def render_weights_table(data: dict) -> str:
     return _md_table(("等級", "權重", "判準", "例"),
-                     [(w["grade"], f"{float(w['weight']):.1f}", w["criterion"], w["examples"])
+                     [(w["grade"], str(float(w["weight"])), w["criterion"], w["examples"])
                       for w in data["weights"]])
 
 
