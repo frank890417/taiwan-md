@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2027-01-01T00:46:56+08:00",
-    "zhCommitHead": "9aeb7261ed",
+    "lastUpdated": "2027-01-01T01:02:35+08:00",
+    "zhCommitHead": "2705128c78",
     "totalZh": 1565,
     "activeLanguages": [
       "en",
@@ -21,16 +21,16 @@
     "summary": {
       "en": {
         "total_zh": 1565,
-        "fresh": 1045,
-        "stale": 284,
+        "fresh": 1046,
+        "stale": 283,
         "metadata_stale": 31,
         "missing": 205,
         "orphan": 0
       },
       "ja": {
         "total_zh": 1565,
-        "fresh": 1032,
-        "stale": 292,
+        "fresh": 1033,
+        "stale": 291,
         "metadata_stale": 39,
         "missing": 202,
         "orphan": 0
@@ -45,8 +45,8 @@
       },
       "es": {
         "total_zh": 1565,
-        "fresh": 1016,
-        "stale": 307,
+        "fresh": 1017,
+        "stale": 306,
         "metadata_stale": 31,
         "missing": 211,
         "orphan": 0
@@ -31187,8 +31187,8 @@
           "sourceContentHash": "sha256:30460e475513eb73",
           "sourceBodyHash": "sha256:4744ccba919f17de",
           "translatedAt": "2026-12-31T15:15:20.396235+00:00",
-          "translationLastCommit": "99d02966",
-          "translationLastModified": "2026-12-29T13:34:52+08:00",
+          "translationLastCommit": "2705128c",
+          "translationLastModified": "2027-01-01T00:46:56+08:00",
           "inferred": false,
           "footnoteDefs": 9,
           "bytes": 60237,
@@ -40527,19 +40527,19 @@
         "ja": {
           "path": "ja/Technology/open-source-and-g0v.md",
           "translatedFrom": "Technology/開源社群與g0v.md",
-          "sourceCommitSha": "fbc4a394b2",
-          "sourceContentHash": "sha256:49bc798dac7c0848",
-          "sourceBodyHash": "sha256:3eab141a44932c8b",
-          "translatedAt": "2026-12-07T04:10:53.624344+00:00",
+          "sourceCommitSha": "1b8aee2ab6",
+          "sourceContentHash": "sha256:f8a81f63a14fbffb",
+          "sourceBodyHash": "sha256:0247040afa5d5a23",
+          "translatedAt": "2026-12-31T16:50:55.917744+00:00",
           "translationLastCommit": "1b8aee2a",
           "translationLastModified": "2026-12-30T08:57:15+08:00",
           "inferred": false,
-          "footnoteDefs": 8,
-          "bytes": 19894,
+          "footnoteDefs": 11,
+          "bytes": 22726,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "footnote-loss (11→8)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ko": {
           "path": "ko/Technology/open-source-and-g0v.md",
@@ -40561,19 +40561,19 @@
         "es": {
           "path": "es/Technology/open-source-and-g0v.md",
           "translatedFrom": "Technology/開源社群與g0v.md",
-          "sourceCommitSha": "fbc4a394b2",
-          "sourceContentHash": "sha256:49bc798dac7c0848",
-          "sourceBodyHash": "sha256:3eab141a44932c8b",
-          "translatedAt": "2026-12-07T04:09:32.049052+00:00",
+          "sourceCommitSha": "1b8aee2ab6",
+          "sourceContentHash": "sha256:f8a81f63a14fbffb",
+          "sourceBodyHash": "sha256:0247040afa5d5a23",
+          "translatedAt": "2026-12-31T13:41:41+08:00",
           "translationLastCommit": "1b8aee2a",
           "translationLastModified": "2026-12-30T08:57:15+08:00",
           "inferred": false,
-          "footnoteDefs": 8,
-          "bytes": 19226,
+          "footnoteDefs": 11,
+          "bytes": 21558,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "footnote-loss (11→8)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "fr": {
           "path": "fr/Technology/open-source-and-g0v.md",
@@ -216426,21 +216426,19 @@
         "en": {
           "path": "en/Food/ba-wan-meatball.md",
           "translatedFrom": "Food/肉圓.md",
-          "sourceCommitSha": "22286539e",
-          "sourceContentHash": "sha256:6de8df7e037bf580",
-          "sourceBodyHash": "sha256:4ab47a31d7ad3c5f",
-          "translatedAt": "2026-11-05T05:03:29.994018+00:00",
+          "sourceCommitSha": "23ab2d3260",
+          "sourceContentHash": "sha256:c33e7b84bd2d4723",
+          "sourceBodyHash": "sha256:aeea07068e806c76",
+          "translatedAt": "2026-12-31T13:41:30+08:00",
           "translationLastCommit": "d6466d0c",
           "translationLastModified": "2026-11-05T13:23:07+08:00",
           "inferred": false,
           "footnoteDefs": 9,
-          "bytes": 11123,
+          "bytes": 12927,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 2,
-          "diffSummary": "+22 -20"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ja": {
           "path": "ja/Food/ba-wan-meatball.md",
