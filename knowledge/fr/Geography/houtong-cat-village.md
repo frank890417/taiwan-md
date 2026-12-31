@@ -1,303 +1,314 @@
 ---
-title: "Houtong : l'objectif qui a sauvé la ville de montagne a engraissé le plus grand dépotoir à chats de Taïwan ; le TNVR répare ce que la générosité incontrôlée du tourisme ne pouvait pas conclure"
-description: "En 2009, la photographe Chien Pei-ling (Madame Chats) entre dans une ville de montagne oubliée depuis 19 ans après l'arrêt de l'exploitation minière de Ruisan en 1990, sur la ligne Pingxi du Nouveau Taipei. Son objectif a transformé Houtong en l'un des six meilleurs sites d'observation de chats au monde selon CNN en 2013. Mais le label « paradis des chats » a engendré le plus grand dépotoir à chats de Taïwan — épidémie de typhus félin en 2012, au moins 10 cas de maltraitance en 2013, amende de 110 000 NTD pour abandon en 2022. En 2014, Madame Chats se retire en laissant ces mots : « On ne cesse de consommer les chats, de me consommer moi, de consommer Houtong. » En janvier 2026, le TNVR a ramené la population de 200-300 chats à une trentaine, et le magazine Mirror Weekly a couvert l'information avec un cadrage d'« extermination du village ». Mais ce qui a disparu, ce n'est pas le village de chats, c'est « le modèle de revitalisation locale porté par un seul IP de célébrité numérique »."
+title: "Houtong : l'objectif qui a sauvé la ville de montagne, mais qui a nourri un refuge pour chats abandonnés ; le TNR répare là où le tourisme ne peut agir par la seule bienveillance"
+description: "En 2007, la photographe Chien Pei-ling (Madame Chat) s'est rendue à Ruifang, dans le Nouveau Taipei, une ville de montagne restée silencieuse pendant 17 ans après l'arrêt de la mine Ruisan en 1990. Son objectif a transformé Houtong en l'un des six meilleurs sites d'observation de chats au monde selon CNN en 2013. Cependant, ce titre de « paradis des chats » a engendré le plus grand site d'abandon de chats de Taïwan : une épidémie de parvovirus félin en 2012, au moins 10 cas de maltraitance animale en 2013, et en 2022, une affaire d'abandon de chats ayant entraîné une amende totale de NT$140 000 pour deux propriétaires. En 2014, Madame Chat s'est retirée en laissant cette phrase : « Ne cessez pas de consommer les chats, de me consommer et de consommer Houtong ». En janvier 2026, le programme TNVR a permis de réduire la population de 200-300 chats à plus de 30, mais Weekly Magazine a rapporté cela sous l'angle de « l'extermination du village ». Pourtant, ce qui a disparu, ce n'est pas le village des chats, mais le « modèle de revitalisation locale porté par une seule influenceuse »."
 date: 2026-05-27
-author: 'Taiwan.md Contributors'
 category: 'Geography'
-subcategory: '城市與人文地理'
 tags:
   [
     'Houtong',
     'Village des chats',
-    'Ruisan Mining',
-    'Madame Chats',
+    'Mine Ruisan',
+    'Madame Chat',
     'TNVR',
     'Revitalisation locale',
-    'Villages de la rivière Keelung',
-    'Paradoxe de la célébrité numérique',
+    'Assentement de la rivière Keelung',
+    'Paradoxe des influenceurs',
   ]
-readingTime: 17
+subcategory: '城市與人文地理'
+author: 'Taiwan.md Contributors'
+featured: false
 lastVerified: 2026-05-27
 lastHumanReview: false
-featured: false
-curation: 'incubating'
-curationReason: 'unverified'
-translatedFrom: 'Geography/猴硐.md'
-sourceCommitSha: 'be13f045'
-sourceContentHash: 'sha256:da37ca4aa7f65da7'
-sourceBodyHash: 'sha256:e86f8f550c13eab0'
-translatedAt: '2026-06-22T00:30:00+08:00'
+readingTime: 17
 image: '/article-images/geography/houtong-keelung-river-2016.webp'
 imageCredit: 'CharlieDigital / Wikimedia Commons'
 imageLicense: 'CC BY-SA 4.0'
 imageSource: 'https://commons.wikimedia.org/wiki/File:Stairway_to_Keelung_River_near_Houtong_Cat_Village_20160401.jpg'
+rationale:
+  why_this_hook: '從 2014/7 貓夫人退出聲明切入，把 19 年弧線拉出來：2007 走進光復里 → 2013 CNN → 2012 貓瘟 + 2013 虐貓 + 棄養潮 → 2014 退出 → 2024 貓公所 → 2026 貓口剩 30+。Hook 不是「貓村消失是悲歌」也不是「溫柔革命的勝利」二元，是「鏡頭救起 / 鏡頭餵肥 / TNR 收尾」反身性悖論 (D anchor)。'
+  whats_excluded: '九份茶藝觀光 + 金瓜石黃金博物園 + 平溪天燈節 三個 sibling 礦業遺址轉型只在 meta-thesis 帶過，不展開細節（各自有專文）；田代島 / 青島 / Torre Argentina / Disneyland 四個國際對照只用其結構性差異不細展發展史；瑞三鑛業李建興家族戰前政商網絡（含黨政關係）；猴硐礦工文史館 2019 周朝南等退休礦工自力集資完整故事（值得獨立 People 條目）。'
+  where_it_hedges: 'v1 [^1] 寫「1990 年 7 月瑞三鑛業正式停產」實為 1990/5/1 瑞山本坑關閉，內文用「1990 年 5 月 1 日」更正並 footnote 引一手報導。「整煤廠 1920 啟用 / 李建興 1934 創設瑞三」兩個年代並存（前者基隆炭礦株式會社建廠，後者李建興承租改組），內文雙錨呈現避免單一年代誤導。「貓口高峰 200-300 隻」採媒體偏低估算，動保處 2016 公布 240、2017/6 達 274 顯示實際更高，內文用「兩、三百隻」概括。'
+  whos_pushing_back: '光復里里長周晉億主張「貓公所應該負責繁殖植晶片管理」（提案被動保社群跟農業部反對）；2026 滅村框架的鏡週刊報導；觀光業者擔心遊客減少；本地人「猴硐從不是貓天堂」立場 — 四方都有 footnote 引用。'
+curation: 'incubating'
+curationReason: 'unverified'
+translatedFrom: 'Geography/猴硐.md'
+sourceCommitSha: '77814eb531'
+sourceContentHash: 'sha256:d1a66215a6c10abd'
+sourceBodyHash: 'sha256:ff996b6796a61f5a'
+translatedAt: '2026-12-31T18:33:38.656924+00:00'
+translatedBy: 'ollama:gemma4:26b'
 ---
 
-> **En 30 secondes :**
-> En 2009, la photographe Chien Pei-ling (Madame Chats) entre dans une ville de montagne oubliée depuis 19 ans après l'arrêt de l'exploitation minière de Ruisan en 1990, sur la ligne Pingxi du Nouveau Taipei. Son objectif a transformé Houtong en l'un des « six meilleurs sites d'observation de chats au monde » selon CNN en 2013.
-> Mais le label « paradis des chats » a engendré le plus grand dépotoir à chats de Taïwan — épidémie de typhus félin en 2012 avec de multiples décès en une semaine, au moins 10 cas de maltraitance en 2013, amende de 110 000 NTD pour abandon en 2022. En 2014, Madame Chats se retire, laissant ces mots : « On ne cesse de consommer les chats, de me consommer moi, de consommer Houtong. »
-> En janvier 2026, le TNVR a ramené la population de 200-300 chats à une trentaine, et le magazine Mirror Weekly a couvert l'information avec un cadrage d'« extermination du village ». Mais ce qui a disparu, ce n'est pas le village de chats, c'est « le modèle de revitalisation locale porté par un seul IP de célébrité numérique ».
+> **Aperçu en 30 secondes :**
+> En 2007, la photographe Chien Pei-ling (Madame Chat) s'est rendue dans une ville de montagne de Ruifang, à New Taipei, restée silencieuse pendant 17 ans après l'arrêt de l'exploitation minière de Ruisan en 1990. Son objectif a transformé Houtong en l'un des « six sites mondiaux pour observer les chats » selon un classement du CNN en 2013.
+> Cependant, ce titre de « paradis des chats » a engendré le plus grand site d'abandon de chats de Taïwan — plusieurs décès dus au parvovirus félin en une semaine en 2012, au moins 10 cas de maltraitance animale en 2013, et en 2022, deux propriétaires condamnés à une amende totale de NT$ 140 000 pour un cas d'abandon. En 2014, Madame Chat s'est retirée, laissant ces mots : « ne cessent de consommer les chats, de me consommer et de consommer Houtong ».
+> En janvier 2026, le programme TNVR a réduit la population de 200-300 chats à environ 30 individus, tandis que le magazine _Weekly Magazine_ rapportait la situation sous l'angle d'une « disparition du village ». Pourtant, ce n'est pas le village des chats qui disparaît, mais le « modèle de développement local porté par une unique influenceuse (IP) ».
 
-Le 24 juillet 2014, « Madame Chats » Chien Pei-ling publie un message sur Facebook : « **À force d'utiliser sans cesse ces articles pour consommer les chats, me consommer moi, consommer Houtong, jusqu'à ce que ça explose en feuilleton de potins, qui est-ce qui en souffre ? Ce sont les chats, ce sont les habitants de Houtong qui se battent chaque jour pour vivre.** » Puis elle ajoute : « **À partir de juillet, nous nous retirons officiellement d'ici.** »[^1]
+Le 24 juillet 2014, « Madame Chat », Chien Pei-ling, a laissé ce message sur Facebook : « **On ne cesse d'utiliser ces articles pour consommer les chats, me consommer et consommer Houtong, pour finir par une série de ragots dignes d'un feuilleton ; qui est la victime dans tout cela ? Ce sont ces chats, et ce sont les habitants de Houtong qui se battent chaque jour pour leur subsistance.** » Elle a ajouté : « **À partir de juillet, nous nous retirons officiellement d'ici.** » [^1]
 
-Cinq ans après le lancement de la marque « village de chats » de Houtong. Depuis l'opération « Avec les chats, Houtong est le plus beau » qu'elle a initiée en octobre 2009, cinq ans se sont écoulés. Entre-temps, en novembre 2013, CNN Travel a inscrit cette ville de montagne sur sa liste des « six meilleurs sites d'observation de chats au monde »[^2].
+C'était la cinquième année du développement de la marque « village des chats » de Houtong. En comptant depuis le lancement de l'activité « Avec les chats, Houtong est la plus belle » en octobre 2009, elle y a consacré cinq ans. Entre-temps, en novembre 2013, CNN Travel a inscrit cette ville de montagne sur la liste des « six sites mondiaux pour observer les chats » [^2].
 
-Après son retrait, Houtong a continué à « très bien se développer, voire de mieux en mieux »[^3] — c'est ce qu'elle a déclaré plus tard dans une interview à _Culture Journal_. Mais elle a aussi ajouté la phrase qui suit : « **Quand les gens sont bien pris en charge, les animaux peuvent alors aller mieux.** »[^3]
+Après son départ, Houtong a continué à « très bien se développer, voire de mieux en mieux » [^3] — selon ses propres propos lors d'un entretien avec _Culture Weekly_. Mais elle a également ajouté cette seconde partie : « **C'est quand les humains sont pris en charge que les animaux peuvent l'être aussi.** » [^3]
 
-La tension de cette histoire ne réside ni dans le romantisme du « village de chats qui a sauvé la ville de montagne », ni dans l'élégie de l'« extermination du village ». Elle réside dans le fait que l'objectif qui a sauvé la ville de montagne a simultanément engraissé le dépotoir à chats. Et que le TNVR ultérieur a dû venir conclure cette « générosité qui ne pouvait pas s'arrêter ».
+La tension de cette histoire ne réside ni dans le romantisme du « village des chats qui sauve une ville de montagne », ni dans la complainte d'un « village qui disparaît ». Elle réside dans le fait que l'objectif photographique qui a sauvé la ville a, simultanément, nourri un site d'abandon de chats. Le programme TNVR ultérieur tente désormais de clore ce chapitre d'une « bienveillance incontrôlable ».
 
-## Le jour où la dernière plaque de feu a été accrochée à la mine principale de Ruisan
+## Le jour où la dernière plaque de « huo pai zai » fut accrochée à la mine de Ruisan
 
-Pour comprendre tout ce qui s'est passé ensuite à Houtong, il faut commencer par ce jour.
+Pour comprendre toute l'histoire ultérieure de Houtong, il faut remonter à ce jour précis.
 
-Le 1ᵉʳ mai 1990, la mine principale de Ruisan a officiellement fermé[^4]. Les mineurs ont accroché pour la dernière fois la « plaque de feu » (_huǒ pái zǎi_) — une planche de bois indiquant quels mineurs étaient encore dans la galerie et lesquels en étaient sortis. « Tant que la personne est là, la plaque est là » est aujourd'hui la phrase centrale affichée sur le mur du Mémorial des mineurs de Houtong[^5].
+Le 1er mai 1990, la mine de Ruisan a officiellement fermé ses portes[^4]. Ce jour-là, les mineurs ont accroché pour la dernière fois le « huo pai zai » (火牌仔) — une plaque en bois indiquant quels mineurs se trouvaient encore dans la fosse et lesquels en étaient sortis. « Si l'homme est là, la plaque reste » est la phrase centrale que l'on peut lire aujourd'hui sur les murs du Musée de l'histoire des mineurs de Houtong[^5].
 
-L'histoire de la compagnie Ruisan Mining remonte à 1920. Cette année-là, le tronçon Ruifang-Houtong de la ligne ferroviaire de Yilan a été mis en service, et la Compagnie houillère de Keelung a construit une usine moderne de préparation du charbon à l'est de la gare de Houtong (prédécesseur de l'usine de préparation de Ruisan)[^6]. En 1934 (année 9 de Shōwa), le groupe Mitsubishi a jugé le gisement épuisé et a renoncé à l'exploitation. Le magnat minier Lee Chien-hsing a repris le bail et fondé la « Compagnie minière Ruisan », dont il est devenu directeur général[^7]. De 1934 à 1990, Ruisan a extrait du charbon dans cette vallée pendant 56 ans.
+L'histoire de la société Ruisan Mining remonte à 1920. Cette année-là, la section ferroviaire reliant Ruifang à Houtong sur la ligne d'Yilan fut mise en service, et la Keelung Coal Mine Co., Ltd. construisit une usine de lavage du charbon modernisée sur le côté est de la gare de Houtong (l'ancêtre de l'actuelle usine de nettoyage de charbon de Ruisan)^[^6]. En 1934 (Showa 9), le groupe Mitsui, estimant que les ressources s'épuisaient, abandonna l'exploitation. Le magnat de l'industrie minière Li Chien-hsing loua alors le site et fonda la « Ruisan Mining Company », dont il devint le directeur général[^7]. De 1934 à 1990, Ruisan a extrait du charbon dans cette vallée pendant 56 ans.
 
-1970 a été l'apogée de ce village. La production de la mine principale de Ruisan a atteint son maximum, représentant un septième de la production totale de Taïwan à son apogée[^4]. Plus de 1 500 mineurs travaillaient quotidiennement, dont 500 descendaient au fond. La population totale du bourg, incluant les villages miniers environnants, a atteint jusqu'à 25 000 personnes[^8].
+L'année 1970 marqua l'apogée de ce peuplement. La production de la mine de Ruisan atteignit son zénith, représentant alors un septième de la production totale de Taïwan[^4]. Avec plus de 1 500 mineurs dont 500 descendaient dans les fosses chaque jour, la population de la ville, incluant les colonies minières environnantes, atteignit un maximum de plus de 25 000 habitants[^8].
 
-Le 1ᵉʳ mai 1990, ce village avait déjà été érodé par les incendies de forêt, les catastrophes minières et l'épuisement des veines de charbon. Après l'arrêt de la production, les mineurs sont partis, le village a vieilli, les commerces ont fermé. « À part les chats, on ne voyait presque pas de jeunes » — c'est la description faite par Chien Pei-ling lors de sa première visite à Guangfu Li en 2009[^9]. Dix-neuf ans de vide s'étaient écoulés.
+Au 1er mai 1990, ce peuplement avait déjà été fragilisé par les incendies de forêt, les accidents miniers et l'épuisement progressif des couches de charbon. Après l'arrêt de la production, les mineurs sont partis, le village a vieilli et les commerces ont fermé. Lorsque Chien Pei-ling s'est rendue pour la première fois dans le quartier de Guangfu en 2007[^10], l'arrêt de la production remontait déjà à 17 ans.
 
-📝 **Note du curateur :** Ruisan a cessé sa production en 1990, Madame Chats est venue en 2009, et pendant les 19 ans intermédiaires, personne n'a écrit sur Houtong. Le problème structurel du récit « le village de chats a sauvé la ville de montagne » est qu'il fait comme si la mémoire de ces 19 ans pouvait être recouverte par l'objectif d'une photographe.
+📝 **Note du commissaire d'exposition :** La production de Ruisan s'est arrêtée en 1990, mais ce n'est qu'en 2007 que Madame Chat est arrivée avec sa caméra ; entre-temps, très peu de gens ont prêté attention à Houtong. Le problème structurel du récit « le village des chats a sauvé la ville de montagne » réside dans le fait qu'il feint de croire que les souvenirs de ces 17 années peuvent être occultés par l'objectif d'une photographe.
 
-## L'objectif d'une photographe, entrant à Guangfu Li en 2009
+## L'objectif d'une photographe : l'arrivée à Guangfu Li en 2007
 
-Chien Pei-ling, née en 1969 à Taoyuan, photographe, mariée à un vétérinaire[^10]. En 2007, elle se rend pour la première fois à Guangfu Li pour le site web de son mari, puis documente intensivement de 2008 à 2009 et diffuse via son blog[^10]. Dans ses images, des chats errants se faufilent entre les ruines du village minier, des personnes âgées prennent le soleil au coin des ruelles. Pas de touristes, pas de commerces, pas d'infrastructure touristique.
+Chien Pei-ling, née à Taoyuan en 1969, est photographe et son mari est vétérinaire[^10]. En 2007, elle se rend pour la première fois à Guangfu Li, dans le village de Houtong, pour recueillir des images destinées au site web de son mari ; entre 2008 et 2009, elle commence à documenter intensément le lieu et à diffuser ses clichés via un blog[^10]. À travers son objectif, les chats errants circulent entre les ruines du village minier tandis que les personnes âgées prennent le soleil à l'entrée des ruelles. Il n'y a alors ni touristes, ni boutiques, ni infrastructures touristiques.
 
-Le 31 octobre 2009, l'événement « Avec les chats, Houtong est le plus beau » se tient à Guangfu Li — c'est le point de départ de la marque « village de chats de Houtong »[^11].
+Le 31 octobre 2009, l'événement pour amoureux des chats « Avec des chats à ses côtés, Houtong est la plus belle » se tient à Guangfu Li, marquant le point de départ de la marque « Village des chats de Houtong »[^9][^11].
 
-À partir de ce point de départ, la courbe monte en flèche.
+À partir de ce moment, la courbe s'envole :
 
 - Janvier 2010 : environ 500 visiteurs par mois[^12]
-- Second semestre 2010 : plusieurs dizaines de milliers par mois
-- Novembre 2013, après la publication de la liste CNN : près d'un million de visiteurs par an[^12]
-- 2016 : environ 870 000
-- Janvier-septembre 2017 : augmentation de 12 % sur la même période[^12]
+- Décembre 2010 : environ 50 000 visiteurs par mois[^12]
+- Novembre 2013 : publication de la liste CNN
+- 2019 : environ 1 million de touristes par an[^37]
 
-Le gouvernement municipal de Nouveau Taipei a repris et élargi le projet, le plan de Madame Chats a été élevé au rang de marque officielle. Le 30 mars 2013, le « pont aux chats » (_Máo Qiáo_), premier pont au monde partagé par les humains et les chats, a été inauguré pour un coût de 18 millions de NTD[^13]. Ce pont de 60 mètres enjambe la gare, avec une apparence évoquant un tunnel de mine de charbon, de forme féline brune, et a reçu un prix d'excellence en ingénierie[^13].
+Le gouvernement de la ville de New Taipei reprend la gestion et l'étend, le projet « Madame Chat » est élevé au rang de marque publique, et le 30 mars 2013, le « Pont des chats », premier pont au monde conçu pour le partage de l'espace entre humains et chats, est achevé après un investissement de NT$ 18 millions[^13]. Ce pont de 60 mètres de long enjambe la gare ; son design évoque l'image d'un tunnel de mine de charbon avec une silhouette de chat brune, et il a reçu un prix d'excellence en ingénierie[^13].
 
-Le titre de l'article de CNN était « Six travel hotspots where cats rule » (six destinations de voyage où les chats règnent)[^2]. Le texte décrivait « la véritable attraction de Houtong : une colonie d'environ 120 chats »[^2]. La liste comprenait également : Largo di Torre Argentina à Rome (refuge pour chats errants dans un site antique), l'île de Tashirojima à Miyagi au Japon, l'île de Aoshima à Fukuoka, Kalkan en Turquie, et la maison d'Hemingway en Floride.
+Le titre du reportage sélectionné par CNN est « Six travel hotspots where cats rule » (Six destinations touristiques où les chats règnent)[^2]. Le texte précise que « l'attrait véritable de Houtong est une colonie de 120 chats »[^2]. Sur la même liste figurent également : le Largo di Torre Argentina à Rome (un sanctuaire pour chats errants dans des ruines antiques), Tashirojima dans la préfecture de Miyagi au Japon, Aoshima à Fukuoka, Kalkan en Turquie et la maison d'Ernest Hemingway en Floride.
 
-📝 **Note du curateur :** L'article de CNN utilisait les mots « rule » (régner), « outshine » (surpasser), « lure » (attirer) — un vocabulaire qui transforme les chats en spectacle. Tous les problèmes de l'histoire ultérieure sont liés à ce cadrage. Les chats de Tashirojima sont des descendants de chats domestiques introduits au XVIIᵉ siècle pour protéger les vers à soie des rats ; les insulaires n'ont jamais développé le tourisme, il n'y a ni commerces ni restaurants. Les chats de Houtong ont été « fabriqués » par le tourisme[^14].
+📝 **Note du commissaire d'exposition :** Le reportage de CNN utilise des termes tels que « rule » (régner), « outshine » (surpasser) ou « lure » (attirer) — un vocabulaire qui transforme les chats en _spectacle_ (paysage visuel). Tous les problèmes rencontrés par la suite dans l'histoire du village sont liés à ce cadrage (_framing_). Les chats de Tashirojima au Japon sont les descendants de chats domestiques introduits autrefois pour lutter contre les rats lors de l'élevage de vers à soie, et l'île vend également des souvenirs félins ; en revanche, l'île d'Aoshima dans la préfecture d'Ehime, où les résidents n'ont pas cherché délibérément à développer le tourisme grâce aux chats et où il n'y a ni restaurants ni boutiques, est un cas différent[^14]. Les chats de Houtong, eux, ont été « fabriqués » par le tourisme.
 
-## La ville de montagne sauvée par l'objectif, le dépotoir à chats engraissé par l'objectif
+## Une ville de montagne sauvée par l'objectif, un refuge pour chats abandonnés engraissé par lui
 
-Dans les 2-3 ans suivant la sélection par CNN, Houtong est entré dans une période d'abandons massifs[^15].
+Le problème de l'abandon était déjà présent avant que CNN ne s'y intéresse ; dès juin 2010, des rapports faisaient état d'une explosion du nombre de chats abandonnés à Houtong[^39], et en 2019, des propriétaires venaient encore y délaisser leurs animaux[^37].
 
-Le 7 juillet 2012, une épidémie de typhus félin a éclaté. En une semaine, trois chats adultes et plusieurs chatons sont morts, probablement à cause d'un agent pathogène introduit par des chats abandonnés — la plupart des chats errants n'étaient pas vaccinés à l'époque[^16].
+Le 7 juillet 2012, une épidémie de parvovirus félin a éclaté. En une semaine, trois chats adultes et plusieurs chatons sont morts, probablement à cause d'une source d'infection introduite par un abandon — à l'époque, la plupart des chats errants n'avaient pas reçu de vaccinations complètes[^16].
 
-En juin 2013, au moins 10 cas de maltraitance envers les chats ont été signalés[^15]. « Des cas fréquents de maltraitance à Houtong : de nombreux chats errants disparaissent sans raison, certains sont retrouvés blessés ou morts sous la torture, certains ont même été éviscérés »[^15].
+En juin 2013, au moins 10 cas de maltraitance animale ont été recensés[^15]. « Des incidents de maltraitance se produisent fréquemment dans le "village des chats" ; de nombreux chats errants disparaissent sans raison, et certains sont retrouvés blessés ou torturés à mort, certains ayant même subi des éviscérations »[^15].
 
-En avril 2022, un cas d'abandon a été filmé par une caméra de surveillance. Une femme nommée Huang, trouvant son chat trop agressif, l'a abandonné avec son petit ami à Houtong, puis a menti en prétendant que c'était son petit ami seul qui l'avait fait. Le bureau de protection animale a consulté les caméras et découvert la complicité. Chacun a été condamné à une amende de 30 000 NTD ; Mme Huang a écopé de 80 000 NTD supplémentaires pour absence de vaccination antirabique et non-stérilisation, soit un total de 110 000 NTD[^17].
+En avril 2022, un cas d'abandon a été filmé par une caméra de surveillance. Une femme surnommée Huang, estimant que son chat était trop agressif, l'a abandonné avec son petit ami à Houtong, avant de prétendre plus tard que son compagnon l'avait fait seul. Le Département de la protection animale a visionné les images de surveillance pour découvrir qu'ils étaient complices. Mme Huang a été condamnée à une amende totale de NT$ 110 000 pour abandon, absence de vaccin contre la rage et absence de stérilisation ; son petit ami a été condamné à NT$ 30 000 pour abandon, soit un total de NT$ 140 000 pour le couple[^17].
 
-La raison « le chat domestique est trop agressif », juxtaposée au montant de 110 000 NTD, constitue l'envers structurel du label « paradis des chats » — il dit à toute personne qui ne peut plus garder son chat : il y a un endroit où on peut le laisser.
+La raison « le chat domestique est trop agressif », mise en perspective avec cette amende de NT$ 140 000, constitue l'envers structurel de la marque « paradis des chats » — elle indique à quiconque ne peut plus assumer son animal qu'il existe un endroit où il peut s'en débarrasser.
 
-Les vétérinaires ont mis en garde pendant des années : de nombreux touristes, pour attirer les chats, leur donnent des friandises en pâte de viande riches en sel et en phosphore, ce qui représente une charge considérable pour les reins des chats et conduit beaucoup d'entre eux à une insuffisance rénale précoce[^18]. La durée de vie moyenne d'un chat errant est de 3 à 5 ans (contre 12 à 16 ans pour un chat domestique), et les hivers humides et froids de Houtong provoquent fréquemment des infections respiratoires[^15].
+Depuis des années, les vétérinaires alertent sur le fait que de nombreux touristes, pour attirer les chats, leur donnent des pâtées riches en sel et en phosphore. Cela représente une charge énorme pour les reins des félins, entraînant une insuffisance rénale précoce chez beaucoup d'entre eux[^18]. L'espérance de vie moyenne d'un chat errant n'est que de 3 à 5 ans (contre 12 à 16 ans pour un chat domestique), et l'humidité froide de l'hiver à Houtong favorise les infections respiratoires[^15].
 
-Une bénévole locale, Madame Ga (l'épouse du chef de quartier de Guangfu Li), a dit aux touristes dans un reportage approfondi de Wuo-Wuo : « Ne donnez pas de friandises riches en sel ! » La réponse d'un touriste a été : « **Alors dis à ceux d'en bas de ne pas en vendre, et on n'en achètera pas !** »[^19] Hsiao Pei, bénévole de sauvetage des « chats de charbon noir », cite les paroles de son père : « **On nourrit les chiens comme ça, combien un chat peut-il manger.** »[^19]
+Un reportage de Wuo-Wuo en 2016 mentionnait que les colorants sont susceptibles de causer une insuffisance rénale. Dans la zone où l'épouse du chef de village local et la bénévole Ga-furen autorisent désormais les touristes à nourrir les chats, on conseille simplement de ne pas utiliser de nourriture colorée ; pourtant, certains touristes rétorquent : « **Alors dites aux vendeurs en bas d'arrêter d'en vendre, et nous n'en achèterons plus !** ». Xiao-pei, bénévole pour le sauvetage des chats noirs de charbon (_heimeimao_), a également rapporté les paroles de son père lorsqu'il a commencé à nourrir les chats : « **On nourrit même les chiens comme ça, que peuvent bien manger les chats ?** »[^19].
 
-Ces bénévoles de sauvetage ne sont pas des opérateurs touristiques ; ce sont des personnes vivant dans cette vallée, regardant les chats mourir les uns après les autres d'insuffisance rénale.
+Ces bénévoles de sauvetage ne sont pas des opérateurs touristiques, mais des habitants de cette vallée qui voient les chats mourir un par un d'insuffisance rénale.
 
-Des travaux académiques ont documenté cette tension. L'étude de Lin Hongqi, _L'essor de la cité des chats : la formation du paysage touristique des chats à Houtong, Nouveau Taipei_ (mémoire de master, Université nationale de Taïwan, 2016), souligne que le processus de commercialisation / symbolisation / anthropomorphisation de l'économie des chats « marginalise certains résidents, d'autres animaux (comme les chiens), les chats malades ou abandonnés, ainsi que la mémoire et l'identité du village minier »[^20].
+La recherche académique a consigné cette tension. Yeh Wen-chi, dans sa thèse 《貓城崛起：新北市猴硐貓觀光地景的形構》 (_L'ascension de la ville des chats : La formation du paysage touristique félin de Houtong, New Taipei City_, thèse de master de l'Université nationale de Taïwan, 2016), souligne que la marchandisation, la symbolisation et l'anthropomorphisme de l'économie féline « ont également entraîné la marginalisation d'une partie des résidents, des chiens et d'autres animaux, des chats malades et abandonnés, ainsi que de la mémoire et de l'identité du village minier »[^20].
 
-## Pourquoi Madame Chats s'est retirée — « Houtong n'a jamais été un paradis pour les chats »
+## Pourquoi Madame Chat s'est retirée — « Houtong n'a jamais été un paradis pour les chats »
 
-Revenons au message Facebook de juillet 2014.
+Revenons à cette publication Facebook de juillet 2014.
 
-La version complète est la suivante : « **À force d'utiliser sans cesse ces articles pour consommer les chats, me consommer moi, consommer Houtong, jusqu'à ce que ça explose en feuilleton de potins, qui est-ce qui en souffre ? Ce sont les chats, ce sont les habitants de Houtong qui se battent chaque jour pour vivre.** » « **À partir de juillet, nous nous retirons officiellement d'ici.** »[^1]
+La version complète était la suivante : « **On ne cesse d'utiliser ces articles pour consommer les chats, me consommer moi et consommer Houtong ; au bout du compte, avec cette série de potins dignes d'un feuilleton, qui est la victime ? Ce sont les chats, et ce sont les habitants de Houtong qui se battent chaque jour pour leur subsistance.** » « **À partir de juillet, nous nous retirons officiellement d'ici.** » [^1]
 
 Que s'est-il passé entre-temps ?
 
-En 2014, elle a été critiquée pour « avoir envoyé des chats en refuge » et « avoir consommé les chats sans les sauver ». Cinq ans d'engagement accumulés jusqu'à cet été-là, puis le choix de se retirer[^21].
+En 2014, elle fut critiquée pour avoir « envoyé des chats dans des refuges » et pour « consommer l'image des chats sans les sauver ». Après cinq années de dévouement, l'accumulation de ces tensions l'a conduite à choisir le retrait cet été-là [^21].
 
-Dans une interview de septembre 2014 après son retrait, elle a prononcé une phrase longtemps ignorée : « **Les chats de Houtong ont toujours été des chats errants, pas des chats domestiques ; on ne peut pas imposer les standards de soins des chats domestiques aux chats errants.** »[^22]
+Lors d'une interview après son départ en septembre 2014, elle a prononcé une phrase restée longtemps ignorée : « **Les chats de Houtong sont par nature des chats errants, pas des chats domestiques ; on ne peut pas imposer les standards de soin des chats domestiques à des chats errants.** » [^22]
 
-La signification de cette phrase est qu'elle renverse toute la prémisse selon laquelle « Houtong devrait être un paradis pour les chats ». Le monde des chats errants est différent de celui des chats domestiques — les chats errants sont par nature sauvages, non vaccinés, sans collier, avec une durée de vie courte. Imposer « les standards de soins des chats domestiques » aux chats errants est en soi une illusion créée par le récit touristique.
+La portée de cette phrase réside dans le fait qu'elle renverse le postulat même selon lequel « Houtong devrait être un paradis pour les chats ». Le monde des chats errants est différent de celui des chats domestiques : ils sont naturellement sauvages, non vaccinés, ne portent pas de collier et ont une espérance de vie plus courte. Imposer les « standards de soin des chats domestiques » aux chats errants n'est en soi qu'une illusion créée par un récit touristique.
 
-Plus tard, dans une interview à _Culture Journal_, elle a déclaré : « **Je croyais qu'on ne pouvait pas se passer de moi, et après m'être retirée, j'ai découvert que Houtong continuait à très bien se développer, voire de mieux en mieux.** » « **Quand les gens sont bien pris en charge, les animaux peuvent alors aller mieux.** »[^3]
+Plus tard, lors d'un entretien avec _Culture Journal_, elle a déclaré : « **Je pensais autrefois que mon absence serait fatale, mais après m'être retirée, j'ai réalisé que Houtong continuait de bien se développer, et même de mieux en mieux.** » « **C'est quand les humains sont bien pris en charge que les animaux peuvent l'être aussi.** » [^3]
 
-En lisant ces deux passages ensemble — « on ne peut pas se passer de moi vs de mieux en mieux » + « quand les gens sont bien pris en charge, les animaux peuvent alors aller mieux » — on perçoit sa réflexion sur le récit romantique selon lequel « un seul objectif a sauvé une ville de montagne ». Un objectif peut sauver une ville de montagne, mais un objectif ne peut pas conclure la générosité qu'il a engendrée.
+En mettant en parallèle ces deux passages — « mon absence serait fatale vs de mieux en mieux » + « quand les humains sont bien pris en charge, les animaux peuvent l'être aussi » — on comprend sa réflexion sur le récit romantique consistant à vouloir « sauver une ville de montagne grâce à un seul objectif de caméra ». L'objectif peut sauver une ville de montagne, mais il est incapable de conclure la vague de bienveillance qu'il a lui-même engendrée.
 
-![Paysage de ville de montagne dans la vallée de la rivière Keelung, vue surplombante depuis un pont près de la gare de Houtong, la ligne Pingxi traversant la vallée](/article-images/geography/houtong-keelung-river-2016.webp)
-_Paysage de la vallée de Keelung, vue sur la ville de montagne depuis les escaliers panoramiques près de Houtong — la ligne Pingxi traverse la vallée, les arrière-plans de montagnes se fondent dans la brume. Le destin de cette ville de montagne, de l'arrêt de Ruisan en 1990 à l'objectif de Madame Chats en 2009 puis à la population féline réduite à une trentaine en 2026, est indissociable du paysage formé par cette rivière, cette voie ferrée et ces montagnes. Photo : CharlieDigital. [CC BY-SA 4.0 via Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Stairway_to_Keelung_River_near_Houtong_Cat_Village_20160401.jpg)._
+![Escaliers en pierre près de Houtong menant aux rives de la rivière Keelung, quelques touristes descendant les marches vers la plage rocheuse au bord de l'eau](/article-images/geography/houtong-keelung-river-2016.webp)
+_Escaliers en pierre près de Houtong menant aux rives de la rivière Keelung, des touristes descendant les marches vers la plage rocheuse au bord de l'eau. Photo: CharlieDigital. [CC BY-SA 4.0 via Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Stairway_to_Keelung_River_near_Houtong_Cat_Village_20160401.jpg)._
 
-## Le colmatage par le TNVR — de 189 stérilisations au premier « directeur » du bureau des chats, Dorayaki
+## Réparation du TNVR — De la stérilisation de 189 chats à l'arrivée de « Dorayaki », premier directeur du Bureau des Chats
 
-En juin 2015, le bureau de protection animale de Nouveau Taipei a commencé le TNVR (capture, stérilisation, adoption, relâchement) pour les chats errants de Houtong et leur enregistrement[^23].
+En juin 2015, le Département de la protection animale de la ville de New Taipei a commencé à mettre en œuvre le programme TNVR (_Trap-Neuter-Vaccinate-Return_ : capture, stérilisation, vaccination et retour) pour les chats errants de Houtong, tout en établissant un registre de gestion[^23].
 
-La courbe de progression est la suivante :
+Voici l'évolution des chiffres :
 
-- Novembre 2015 : 189 stérilisations achevées[^23]
-- Premier semestre 2016 : 240 chats enregistrés (montrant que les abandons continuaient)[^23]
-- Juin 2017 : 274 chats (abandons toujours en cours)[^23]
-- Avril 2024 : 172 chats enregistrés[^24]
-- Janvier 2026 : une trentaine[^25]
+- Novembre 2015 : 189 stérilisations effectuées[^23]
+- Premier semestre 2016 : 240 chats recensés (indiquant un flux continu d'abandons)[^23]
+- Juin 2017 : 274 chats (le flux d'abandons persiste)[^23]
+- Avril 2024 : 172 chats recensés[^24]
+- Janvier 2026 : un peu plus de 30 chats[^25]
 
-Il a fallu 8 ans pour passer de 274 à une trentaine. Cela a reposé sur la stérilisation, l'adoption et le temps du vieillissement naturel des chats.
+Il a fallu huit ans pour passer de 274 à plus de 30 individus. Cette diminution repose sur la stérilisation, l'adoption et le vieillissement naturel de la population féline.
 
-![Gros plan sur un chat errant de Houtong, un calico tricolore noir-blanc-orange regardant l'objectif depuis une rue, arrière-plan de marches de pierre mouillées](/article-images/geography/houtong-calico-cat-2015.webp)
-_Chat errant de Houtong en 2015 — un calico tricolore noir-blanc-orange regardant l'objectif depuis des marches de pierre. Depuis le lancement du TNVR par le bureau de protection animale de Nouveau Taipei en 2015, chaque chat enregistré possède un numéro et une puce électronique. C'est ce que la ville de montagne de Houtong peut véritablement conserver, au-delà du label « paradis des chats ». Photo : Sun Taro. CC BY-SA 2.0 via Wikimedia Commons._
+![Gros plan d'un chat errant de Houtong, un chat tricolore noir, blanc et roux regardant en arrière vers l'objectif dans la rue, avec des marches en pierre humides en arrière-plan](/article-images/geography/houtong-calico-cat-2015.webp)
+_Un chat errant de Houtong en 2015 — un chat tricolore noir, blanc et roux regarde en arrière vers l'objectif devant des marches en pierre. Depuis le lancement du programme TNVR par le Département de la protection animale de New Taipei en 2015, chaque chat recensé possède un numéro d'identification et une puce électronique ; au-delà de l'image de marque de « paradis des chats », c'est ce qui constitue le véritable héritage durable de cette ville montagneuse de Houtong. Photo : Sun Taro. CC BY-SA 2.0 via Wikimedia Commons._
 
-En 2021, le bureau de protection animale de Nouveau Taipei a créé le « Bureau préparatoire du bureau des chats de Houtong », installé dans d'anciens dortoirs de la Taiwan Railways Administration, avec une façade peinte dans la teinte « Ruifang Gold », faisant écho au paysage minier[^26]. Le 29 avril 2024, il a été officiellement inauguré, et le chat roux « Dorayaki » a été élu premier « directeur » par vote[^27]. La population féline enregistrée était alors de 172 chats.
+En 2021, le Département de la protection animale de New Taipei a établi le « Bureau préparatoire du Bureau des Chats de Houtong », installé dans d'anciens dortoirs de la Taiwan Railways Administration (TRA). Les murs extérieurs sont peints dans des tons « Or de Ruifang » pour faire écho au paysage minier[^26]. Le bureau a été officiellement inauguré le 29 avril 2024, et le chat roux nommé « Dorayaki » a été élu premier directeur par vote populaire[^27]. À cette époque, la population féline recensée était de 172 chats.
 
-La façade extérieure est dotée d'un panneau électronique affichant la position des chats, et l'intérieur est connecté aux adoptions de 8 refuges pour animaux. Le nom « bureau des chats » (_Máo Gōng Suǒ_) juxtapose « bureau » (unité administrative locale) et « chat » — considérant les chats errants comme des « résidents » au sens administratif local.
+Un panneau électronique sur la façade extérieure affiche la localisation des chats, tandis que l'intérieur permet de faciliter l'adoption via huit refuges pour animaux. Le nom « Bureau des Chats » (_Māo Gōngsuǒ_) est un jeu de mots associant le terme _gōngsuǒ_ (unité administrative locale) au mot « chat », traitant ainsi les chats errants comme des « résidents » au sens administratif du terme.
 
-Le 26 mars 2025, le pont aux chats a fait l'objet d'une rénovation majeure et a rouvert. Renforcement de la structure du pont + remplacement des poutres en acier + panneaux en aluminium laqué + antirouille et peinture des composants + amélioration de l'éclairage + réparation des plateformes de jeu et des sièges pour chats[^28]. En raison des normes de sécurité de la Taiwan Railways Administration, la plupart des travaux ont eu lieu la nuit (1h à 4h du matin), avec seulement 3 heures de travail par jour.
+Le 26 mars 2025, d'importants travaux de rénovation ont repris sur le Pont des Chats. Le projet comprend le renforcement de la structure du pont, le remplacement des poutres en acier, la pose de panneaux en aluminium laqués, le décapage et la peinture des composants pour éliminer la rouille, l'amélioration de l'éclairage, ainsi que la réparation des plateformes d'escalade et des sièges pour chats[^28]. En raison des contraintes de sécurité de la TRA, la plupart des travaux sont effectués de nuit (entre 1h00 et 4h00 du matin), limitant le temps de travail à seulement 3 heures par jour.
 
-📝 **Note du curateur :** La « plaque de feu » était la planche de bois accrochée à l'entrée de la mine par les mineurs, indiquant si une personne était encore au fond. La « puce électronique » est le marqueur numérique implanté à chaque chat enregistré par le TNVR. Les deux transforment ce qui ne peut pas être touristifié (la vie et la mort des mineurs / la vie des chats errants) en preuves d'existence visibles.
+📝 **Note du commissaire d'exposition :** Le _huǒpáizǎi_ était la plaque en bois que les mineurs accrochaient à l'entrée des puits pour indiquer s'ils étaient toujours à l'intérieur. La « puce électronique » est le marqueur numérique implanté par le TNVR pour chaque chat recensé. Ces deux éléments transforment ce qui ne peut être purement touristique (la vie ou la mort des mineurs / la vie des chats errants) en une preuve d'existence visible.
 
-Mais début 2026, un signal inverse inattendu est apparu. Le bureau des chats, géré par un opérateur privé mandaté par la municipalité, a vu « l'opérateur résilier le contrat de manière anticipée » en raison de controverses sur la gestion environnementale[^25] — « après la fermeture du site, des ruptures sont apparues dans les circuits de soins et de tourisme »[^25]. L'ensemble de l'infrastructure TNVR + adoption + éducation nécessite un personnel et un financement continus, et cette partie n'a pas été maintenue par les habitants locaux de la même manière que le mémorial des mineurs.
+Cependant, un signal inverse inattendu est apparu au début de l'année 2026. L'exploitant privé chargé du Bureau des Chats par la municipalité a rompu le contrat prématurément en raison de controverses sur la gestion de l'environnement[^25] — « après la fermeture du site, une rupture est apparue dans les soins et les circuits touristiques »[^25]. L'ensemble des infrastructures TNVR, d'adoption et d'éducation nécessite des ressources humaines et financières constantes ; cette partie n'a pas été portée de manière autonome par les habitants locaux, contrairement au Musée de l'histoire des mineurs. À partir du 1er février 2026, le Département de la protection animale de New Taipei a confié la gestion du Bureau des Chats à l'Association taïwanaise de prévention de la cruauté envers les animaux, en collaboration avec le groupe de bénévoles locaux « Houtong Cat Lovers Society » pour s'occuper des chats[^38].
 
-## « Le village de chats disparaît » vs « Le bureau des chats devrait élever » — la polarisation de 2026
+## « Le village des chats va disparaître » vs « Le Bureau des Chats devrait faire de la reproduction » — La polarisation de 2026
 
-Le 21 janvier 2026, le magazine Mirror Weekly a publié un article intitulé « Le village de chats de Houtong risque l'« extermination » ! De 300 chats à l'apogée à seulement 30 », citant trois causes principales : la politique de stérilisation TNR, le vieillissement naturel des chats, et l'impact sur la santé de la nourriture en pâte de viande inconnue donnée par les touristes[^25]. Le même mois, TVBS, ETtoday, TaiSounds et CTWANT ont relayé l'information[^29]. A Day Magazine, le 23 janvier 2026, a adopté une position encore plus affirmée : « Le village de chats de Houtong est sur le point de disparaître : autrefois salué par CNN comme l'un des « meilleurs sites d'observation de chats au monde », mais les animaux n'auraient jamais dû être des jouets pour les humains »[^30].
+Le 21 janvier 2026, le magazine _Mirror Media_ rapporte que « le village des chats de Houtong risque de "disparaître" ! De 300 chats à l'apogée, le nombre a chuté à seulement 30 », citant trois causes principales : la politique de stérilisation TNR (Trap-Neuter-Return), le vieillissement naturel des chats et l'impact sur la santé dû aux pâtées de viande inconnues données par les touristes[^25]. Au cours du même mois, TVBS, ETtoday, TaiSounds et CTWANT ont suivi l'actualité[^29]. Le 23 janvier 2026, _A Day Magazine_ a pris une position encore plus tranchée : « Le village des chats de Houtong est sur le point de disparaître : autrefois classé par CNN comme un "site mondial pour l'observation des chats", les animaux ne devraient en réalité jamais être les jouets des humains »[^30].
 
-Le chef de quartier de Guangfu Li, Zhou Jinyi, a proposé une solution — le bureau des chats devrait être responsable de l'élevage, de la pose de puces et de la gestion des chats[^31].
+Le chef du quartier de Guangfu, Chou Chin-yi, a proposé une solution : le Bureau des Chats devrait être responsable de la reproduction des chats et de leur gestion par puce électronique[^31].
 
-Cette proposition a immédiatement suscité des réactions de la part de la communauté de protection animale et du public.
+Cette proposition a immédiatement suscité l'opposition de la communauté de protection animale et du public.
 
-Des personnes ayant déjà adopté des chats ont déclaré : « **Si le bureau des chats est un site éducatif de protection animale et qu'il pratique aussi le TNR et l'adoption pour les chats errants, commencer à élever des chats pour préserver l'attrait va à l'encontre de l'objectif de sa création.** » « **La diminution des chats à Houtong signifie qu'il y a de moins en moins de chats errants ; je ne comprends pas pourquoi cette bonne chose est considérée comme ne répondant pas aux attentes sociales.** »[^31]
+Des citoyens ayant déjà adopté des chats ont déclaré : « **Puisque le Bureau des Chats est une base d'éducation à la protection animale, qu'il pratique le TNR des chats errants et l'adoption, vouloir commencer la reproduction uniquement pour préserver une caractéristique locale va à l'encontre de sa mission initiale.** », « **La diminution du nombre de chats à Houtong signifie qu'il y a de moins en moins de chats errants ; nous ne comprenons pas pourquoi une telle bonne nouvelle est perçue comme ne répondant pas aux attentes de la société ?** »[^31]
 
-Chen Zhongxing, directeur adjoint du département de protection animale du ministère de l'Agriculture, a déclaré : « **En règle générale, les chats ne peuvent pas être élevés en privé, sauf demande auprès de l'autorité locale de protection animale, avec un plan d'élevage détaillé et un plan de gestion des installations, et en conformité avec les réglementations sur la gestion des animaux de compagnie spécifiques, avant de pouvoir être approuvés pour l'élevage.** »[^31] Le cadre juridique bloque clairement la direction de « l'élevage de chats pour réapprovisionner ».
+Chen Chung-hsing, directeur adjoint du Département de la protection animale du ministère de l'Agriculture, s'est exprimé ainsi : « **En règle générale, la reproduction de chats ne peut se faire de manière privée, à moins d'en faire la demande auprès des autorités locales de protection animale en présentant un plan de reproduction détaillé et un plan de gestion des lieux. Cela doit également être conforme aux dispositions des "Règlements sur la gestion des entreprises d'animaux de compagnie spécifiques" et ne peut avoir lieu qu'après approbation.** »[^31] Le cadre juridique bloque clairement l'idée d'une « reproduction pour reconstituer le stock de chats ».
 
-La signification de cette division n'est pas de savoir qui a raison ou tort, mais qu'elle met officiellement sur la table la question « qu'est-ce que Houtong, exactement ? ».
+La signification de cette fracture ne réside pas dans la question de savoir qui a raison ou tort, mais dans le fait qu'elle expose officiellement la question de ce qu'est réellement Houtong.
 
-Si Houtong est un « village de chats » — alors la chute de la population à 30 chats est une crise, et la proposition d'élevage du chef de quartier est logiquement valide (même si juridiquement impossible).
+Si Houtong est un « village de chats » — alors la chute de la population féline à 30 individus est une crise, et la proposition de reproduction du chef de quartier est logiquement valable (bien que juridiquement impossible).
 
-Si Houtong est un « site de mise en œuvre de la politique TNVR + centre d'éducation à la protection animale » — alors la baisse de 300 à 30 chats est un succès de la politique, et la proposition du chef de quartier va à l'encontre de l'objectif initial.
+Si Houtong est une « base de mise en pratique de la politique TNVR + centre d'éducation à la protection animale » — alors le passage de 300 à 30 chats est un succès de la politique, et la proposition du chef de quartier contredit sa mission initiale.
 
-Si Houtong est un « village de site minier + ville de montagne » — alors les chats ne sont qu'une identité parmi d'autres de cet endroit au cours des 17 dernières années, et la prochaine identité doit repousser à partir du mémorial des mineurs, de l'usine de préparation du charbon et du paysage de la vallée.
+Si Houtong est un « site de vestiges miniers + ville de montagne » — alors les chats ne sont qu'une identité parmi d'autres de ce lieu depuis près de 17 ans, et la prochaine identité devra émerger à nouveau à partir du Musée de l'histoire des mineurs, de l'ancienne usine de lavage du charbon et du paysage de la vallée.
 
-Trois réponses correspondent à trois « prochaines étapes » différentes.
+Ces trois réponses correspondent à trois « prochaines étapes » différentes.
 
-## Le mémorial des mineurs, l'usine de préparation du charbon 2022 + 2025, les quatre villages de la rivière Keelung
+## Musée de l'histoire des mineurs, usine de nettoyage du charbon (2022 + 2026) et les quatre hameaux de la rivière Keelung
 
-Les indices de la prochaine identité sont déjà là.
+L'indice de l'identité suivante est déjà là.
 
-En 2019, des mineurs à la retraite dont Zhou Chaonan, avec des pensions de retraite de quelques milliers de NTD par mois, ont mis en commun leurs ressources pour louer et rénover l'ancien bureau de la mine principale de Ruisan, et ont créé le « Mémorial des mineurs de Houtong » en tant que guides bénévoles[^32]. Ils ont inscrit sur les murs les slogans et la sagesse de vie transmis oralement dans la mine — « **Travaillez avec prudence dans la mine, pour vous, pour la mine, pour votre famille.** » « **Descendre dans la mine pour creuser le charbon, la vie est à moitié en jeu ; même la moitié en jeu, il faut se battre ; si on se bat, on risque de mourir seul, si on ne se bat pas, c'est toute la famille qui meurt.** » « **Le bois de santal gémit, il faut vite partir.** »[^5] Ce sont les voix authentiques de cette vallée avant 1990.
+En 2019, Chou Chao-nan et d'autres mineurs retraités ont utilisé leurs pensions de vieillesse mensuelles de plus de NT$ 3 000 pour financer la location et la rénovation de l'ancien bureau de la mine de Ruisan, devenant eux-mêmes guides pour fonder le « Musée de l'histoire des mineurs de Houtong »[^32]. Ils ont inscrit sur les murs les slogans transmis oralement dans les galeries et la sagesse de vie de l'époque : « **Soyez vigilants au travail dans la fosse, pour vous-même, pour la mine et pour votre famille.** », « **En creusant le charbon dans la fosse, on ne garde que la moitié de sa vie ; il faut en garder la moitié, car il faut se battre pour ne pas qu'une famille entière en pâtisse.** », « **Quand le bois de santal géant (xiangsisimu) gémit, il faut partir vite.** »[^5] C'était la voix authentique de cette vallée avant 1990.
 
-En septembre 2022, l'usine de préparation du charbon de Ruisan, après 3 ans de restauration selon l'esprit de « restaurer l'ancien comme ancien », a rouvert et a reçu le prix d'excellence des travaux publics 2022, attirant près de 500 000 visiteurs la première année[^33]. En 2025, les travaux de la deuxième phase de restauration ont débuté, pour un budget total de 114 millions de NTD (57 millions du gouvernement central + 57 millions du gouvernement local), axés sur la restauration des espaces de vestiges de machines et l'aménagement de l'environnement extérieur[^34].
+En 2022, la première phase de restauration de l'usine de nettoyage du charbon de Ruisan a été achevée et ouverte au public, recevant le prix d'excellence des travaux publics ; en octobre 2024, elle avait attiré près de 500 000 visiteurs cumulés[^33]. Les travaux de la deuxième phase ont débuté le 21 octobre 2024, avec un budget total de NT$ 114 millions (NT$ 57 millions du gouvernement central + NT$ 57 millions des autorités locales)[^33]. Prévue pour une mise en service en octobre 2026, cette phase permettra de relier à nouveau le basculeur, la rampe de transport du charbon et les wagons de charbon[^34].
 
-En juxtaposant « le mémorial des mineurs (construit par les habitants eux-mêmes) + l'usine de préparation du charbon (investissement conjoint central et local) + le pont aux chats (18 millions) + le bureau des chats » — l'investissement en infrastructure accumulé à Houtong au cours des 16 dernières années est l'un des rares exemples de village de site minier à Taïwan ayant connu un cycle complet phase 1 (montée en puissance) → phase 2 (colmatage) → phase 3 (identité multiple).
+En examinant côte à côte le « Musée de l'histoire des mineurs (construit par les habitants) + l'usine de nettoyage du charbon (investissement conjoint central-local) + le Pont des chats (NT$ 18 millions) + le Bureau des Chats », on constate que les investissements infrastructurels accumulés à Houtong au cours des 16 dernières années constituent l'un des rares exemples parmi les sites miniers de Taïwan présentant un cycle complet : phase 1 (explosion de popularité) $\rightarrow$ phase 2 (restauration) $\rightarrow$ phase 3 (identité diversifiée).
 
-En élargissant encore le regard, en remontant le cours de la rivière Keelung, on découvre quatre villages sœurs avec des choix différents :
+En élargissant la perspective et en remontant le cours supérieur de la rivière Keelung, on découvre quatre hameaux sœurs ayant fait des choix différents :
 
-**Jinuangshi** a suivi la voie de l'« éco-musée » du « Parc muséal de l'or » (depuis 2004), intégrant les quartiers de maisons de style japonais, les sites miniers et l'écosystème naturel en éco-musée.
+**Jinguashi** a suivi la voie du musée écologique « Parc muséal de l'or » (depuis 2004), intégrant les anciens dortoirs de style japonais, les vestiges miniers et l'écosystème naturel en un écomusée.
 
-**Jiufen** a suivi la voie du « tourisme de rue commerçante », où la vieille rue et la mémoire de la mine de charbon sont recouvertes en couches superposées par les salons de thé, les boutiques de boules d'igname et le fantôme de _Spirited Away_ de Miyazaki.
+**Jiufen** a opté pour la voie du « tourisme de rue commerçante », où les souvenirs de la mine de charbon sont recouverts par une superposition de maisons de thé, de boutiques de _yuyuan_ (boules de taro) et l'ombre du film _Le Voyage de Chihiro_ de Hayao Miyazaki.
 
-**Pingxi** a suivi la voie de la « prière par lanternes célestes », passant d'un village minier à un lieu emblématique de prière du Nouvel An, mais faisant face en 2026 à la pression de la transition vers des matériaux écologiques.
+**Pingxi** a choisi la voie des « lanternes célestes pour les vœux », passant d'un hameau minier à un lieu emblématique pour célébrer le Nouvel An, bien qu'elle doive faire face en 2026 à la pression de la transition vers des matériaux plus respectueux de l'environnement.
 
-**Houtong** a suivi la voie de l'« IP de célébrité numérique unique » — l'objectif d'une photographe a sauvé une ville de montagne, puis le TNVR a dû venir conclure cette « générosité qui ne pouvait pas s'arrêter ».
+**Houtong** a suivi la voie du « concept unique d'influenceur (IP) » — l'objectif d'un photographe a sauvé une ville de montagne, puis le programme TNVR (_trap-neuter-return_) est venu conclure cette « bonté qui ne s'arrête jamais ».
 
-Aucune de ces voies n'est « la bonne réponse ». Les quatre sont des exemples de revitalisation locale de villages de sites miniers à Taïwan.
+Aucune de ces options n'est la « bonne réponse ». Ces quatre sites sont quatre modèles de revitalisation locale pour les anciens hameaux miniers de Taïwan.
 
-📝 **Note du curateur :** La particularité de Houtong est d'être le seul à avoir clairement traversé le cycle complet phase 1 (montée en puissance) → phase 2 (conclusion), laissant un bilan dont on peut tirer des leçons. Y compris ce qui a été bien fait (contrôle TNVR + renaissance de l'usine de préparation + création autonome du mémorial), et ce qui a été mal fait (vague d'abandons + dommages causés par les touristes + l'épuisement de Madame Chats consommée).
+📝 **Note du commissaire d'exposition :** La particularité de Houtong réside dans le fait qu'il est le seul à avoir parcouru un cycle complet et explicite de la phase 1 (explosion de popularité) $\rightarrow$ phase 2 (consolidation), laissant derrière lui des archives exploitables. Cela inclut ce qui a été bien fait (contrôle par TNVR + renaissance de l'usine de nettoyage du charbon + construction autonome du musée d'histoire) ainsi que les erreurs commises (vague d'abandons + dommages causés par les touristes + l'épuisement lié à la marchandisation de Madame Chat).
 
-## De la plaque de feu à la puce électronique, la prochaine identité de la ville de montagne
+## Des plaques de mineurs aux puces électroniques : la prochaine identité de la ville de montagne
 
-Le jour où la mine principale de Ruisan a cessé ses activités en 1990, les mineurs ont accroché la dernière plaque de feu. « Tant que la personne est là, la plaque est là » est la phrase centrale du mémorial aujourd'hui — une planche de bois témoignant de la survie d'une personne.
+Le jour de la fermeture de la mine de Ruisan en 1990, les mineurs ont accroché leurs dernières plaques d'identification (_huopaizai_). « Tant que l'homme est là, sa plaque est là » est aujourd'hui le cœur du discours du musée d'histoire locale — une simple plaque de bois témoignant de la survie d'un individu.
 
-Lors de l'inauguration du bureau des chats en 2024, chaque chat enregistré a été implanté d'une puce électronique, l'équivalent numérique de la plaque de feu.
+Lors de l'inauguration du Bureau des Chats en 2024, chaque chat répertorié a reçu une puce électronique, l'équivalent numérique de ces plaques d'identification.
 
-Mais en 2026, il ne reste plus qu'une trentaine de « plaques de feu félines » émettant encore un signal à Houtong.
+Pourtant, en 2026, il ne reste plus que trente ou quarante « plaques d'identification félines » émettant un signal à Houtong.
 
-La plaque des mineurs est la preuve que « la personne est là ou pas » ; la puce des chats est le registre que « nous savons que cette vie est encore ici ». Les deux transforment ce qui ne peut pas être touristifié (la vie et la mort des mineurs / la vie des chats errants) en preuves d'existence visibles.
+La plaque du mineur était la preuve de sa présence physique ; la puce du chat est l'enregistrement de notre savoir : « nous savons que cette vie est encore ici ». Les deux visent à transformer ce qui ne peut être marchandisé par le tourisme (la vie ou la mort des mineurs / la vie des chats errants) en une preuve d'existence visible.
 
-Ce qui a véritablement disparu, ce n'est pas le village de chats, c'est « le modèle de revitalisation locale porté par un seul IP de célébrité numérique ».
+Ce qui disparaît réellement, ce n'est pas le village des chats, mais « le modèle de revitalisation locale reposant sur une unique identité numérique (IP) virale ».
 
-Quand Madame Chats s'est retirée en 2014, elle a dit : « Quand les gens sont bien pris en charge, les animaux peuvent alors aller mieux. » Les « gens » dont elle parlait à l'époque étaient les habitants de Houtong écrasés pendant 5 ans par le récit touristique — elle-même incluse.
+Lors de son retrait en 2014, Madame Chat a déclaré : « C'est quand les humains sont bien pris en charge que les animaux peuvent l'être aussi ». Le « humain » dont elle parlait alors désignait les habitants de Houtong, écrasés pendant cinq ans par un récit purement touristique — elle y compris.
 
-La prochaine identité — ce pourrait être le mémorial des mineurs maintenu par Zhou Chaonan et ses collègues, ce pourrait être la deuxième phase de l'usine de préparation en 2025, ce pourrait être quelque chose qui n'a pas encore été inventé — devra pousser à côté de ces trentaines de puces. Non pas en partant du village de chats, mais sans chercher à éliminer la présence des chats. C'est permettre à cette ville de montagne de retrouver, au-delà des « chats », la mémoire ignorée pendant 19 ans avant 1990, et les possibilités pas encore déployées après 2026.
+La prochaine identité — qu'il s'agisse du musée d'histoire des mineurs porté par Chou Chou-nan et son équipe, de la phase 2 de l'usine de nettoyage du charbon qui vient d'être mise en service, ou de quelque chose qui n'a pas encore été inventé — devra émerger de la proximité de ces trente ou quarante puces électroniques. Il ne s'agit pas de partir du concept de « village des chats », mais non plus d'effacer l'existence des félins. L'objectif est de permettre à cette ville de montagne, au-delà des chats, de retrouver les souvenirs négligés de l'ère minière et les possibilités qui s'ouvriront après 2026.
 
-C'est la même eau de la rivière Keelung.
+C'est la même eau qui coule dans le fleuve Keelung.
 
-**Pour aller plus loin :**
+**Lectures complémentaires** :
 
-- [Jinuangshi](/fr/geography/jinguashi) — Village sœur en amont de la rivière Keelung, transition du site minier vers la voie de l'« éco-musée » du « Parc muséal de l'or »
-- [Histoire ferroviaire de Taïwan](/fr/history/taiwan-railway-history) — La mise en service de la ligne Pingxi en 1990 est la base physique de l'ossature touristique de cette route Houtong / Pingxi / Jingtong / Shifen
-- [Culture des animaux errants à Taïwan](/fr/society/stray-animal-culture) — Le contexte taïwanais de la mise en œuvre de la politique TNVR, Houtong étant l'un des cas de succès
-- [Zoos et éthique des animaux de spectacle](/fr/society/zoo-and-exhibition-animal-ethics) — La même tension éthique animale entre le « tourisme des chats » et les zoos / aquariums
-- [Lanternes célestes](/fr/culture/sky-lanterns-pingxi) — Le festival des lanternes célestes de Pingxi fait face aux mêmes tensions de transition de village de site minier : « économie locale vs responsabilité de protection animale / environnementale »
+- [Jinguashi](/fr/geography/jinguashi) — Un établissement frère situé en amont du même fleuve Keelung, où les sites miniers se sont transformés en un parcours de musées écologiques au sein du « Parc géologique de l'or ».
+- [Histoire des chemins de fer à Taïwan](/fr/history/taiwan-railway-history) — La ligne Pingxi a été ouverte dans son intégralité en 1921, constituant le socle physique de l'axe touristique reliant Houtong, Pingxi, Jingtong et Shifen.
+- [Culture des animaux errants à Taïwan](/fr/society/stray-animal-culture) — Le contexte taïwanais de la mise en œuvre de la politique TNVR, dont Houtong est l'un des rares cas de réussite.
+- [Éthique animale dans les zoos et les spectacles animaliers](/fr/society/zoo-and-exhibition-animal-ethics) — La tension éthique liée au « tourisme félin », similaire à celle des zoos ou des aquariums.
+- [Lanterne céleste](/fr/culture/sky-lanterns-pingxi) — Le festival des lanternes de Pingxi fait face à la même tension de transformation des sites miniers : « économie locale contre protection animale et responsabilité environnementale ».
 
 ## Sources des images
 
-Cet article utilise 3 images sous licence CC de Wikimedia Commons, toutes mises en cache dans `public/article-images/geography/` pour éviter les liens directs :
+Cet article utilise 3 images sous licence Wikimedia Commons, toutes mises en cache dans `public/article-images/geography/` afin d'éviter le hotlinking :
 
-- **Paysage de ville de montagne dans la vallée de Keelung** (hero) — Photo CharlieDigital ([Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Stairway_to_Keelung_River_near_Houtong_Cat_Village_20160401.jpg)), 1ᵉʳ avril 2016. Licence : [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
-- **Gros plan sur un chat errant de Houtong** (scene-mid 1) — Photo Sun Taro ([Wikimedia Commons](<https://commons.wikimedia.org/wiki/File:2015-05-03_feral_calico_cat_at_Houtong_(cropped_2022).jpg>)), 3 mai 2015. Licence : [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/).
-- **Silhouette de rue de Houtong** (scene-mid 2) — Photo lienyuan lee ([Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Houtong_Cat_Street_%E4%BE%AF%E7%A1%90%E8%B2%93%E8%A1%97_-_panoramio.jpg)), 2015. Licence : [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/).
+- **Escaliers en pierre sur les rives de la rivière Keelung** (hero) — Photographie de CharlieDigital ([Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Stairway_to_Keelung_River_near_Houtong_Cat_Village_20160401.jpg)), 1er avril 2016. Licence : [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+- **Gros plan d'un chat de rue à Houtong** (scene-mid 1) — Photographie de Sun Taro ([Wikimedia Commons](<https://commons.wikimedia.org/wiki/File:2015-05-03_feral_calico_cat_at_Houtong_(cropped_2022).jpg>)), 3 mai 2015. Licence : [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/).
+- **Silhouette du paysage urbain de Houtong** (scene-mid 2) — Photographie de lienyuan lee ([Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Houtong_Cat_Street_%E4%BE%AF%E7%A1%90%E8%B2%93%E8%A1%97_-_panoramio.jpg)), 2015. Licence : [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/).
 
 ## Références
 
-[^1]: [Déclaration de retrait de Madame Chats sur Facebook — retranscrite par Liberty Times](https://news.ltn.com.tw/news/society/breakingnews/1063418) — Le 24 juillet 2014, Chien Pei-ling publie sur Facebook le texte original « on ne cesse de consommer les chats, de me consommer moi, de consommer Houtong » et « à partir de juillet, nous nous retirons officiellement d'ici », rapporté mot pour mot par Liberty Times.
+[^1]: [Déclaration de retrait de Madame Chat sur Facebook — Transcription du Liberty Times](https://news.ltn.com.tw/news/society/breakingnews/1063418) — Le 24/07/2014, Chien Pei-ling a laissé sur Facebook le texte original : « Arrêtez de consommer les chats, de me consommer, de consommer Houtong » et « À partir de juillet, nous nous retirons officiellement d'ici », cité mot pour mot par le Liberty Times.
 
-[^2]: [CNN — Six travel hotspots where cats rule](https://www.cnn.com/travel/article/where-cats-outshine-sights) — Article original de CNN Travel, novembre 2013, inscrivant Houtong sur la liste des « six meilleurs sites d'observation de chats au monde », avec Largo di Torre Argentina à Rome, l'île de Tashirojima et Aoshima au Japon, Kalkan en Turquie, et la maison d'Hemingway en Floride.
+[^2]: [CNN — Six travel hotspots where cats rule](https://www.cnn.com/travel/article/where-cats-outshine-sights) — CNN Travel a inclus Houtong dans sa liste de novembre 2013 des « six plus grands sites au monde pour observer les chats », comprenant la Largo di Torre Argentina à Rome, les îles Tashirojima et Aoshima au Japon, Kalkan en Turquie et la maison d'Hemingway en Floride.
 
-[^3]: [Réflexion de Madame Chats après son retrait — Culture Journal](https://medium.com/%E6%96%87%E5%8C%96%E4%B8%80%E5%91%A8-culture-journal/1346-%E8%B2%93%E5%A4%AB%E4%BA%BA-%E7%B0%A1%E4%BD%A9%E7%8E%B2-%E5%A4%A9%E6%99%82%E5%9C%B0%E5%88%A9%E4%BF%83%E7%8C%B4%E7%A1%90-%E7%9B%BC-%E5%B0%8A%E9%87%8D%E5%8B%95%E7%89%A9-%E7%B2%BE%E7%A5%9E%E7%95%99%E7%95%B6%E5%9C%B0-745b76cc341d) — Interview de réflexion après le retrait, incluant les citations originales « Je croyais qu'on ne pouvait pas se passer de moi » et « Quand les gens sont bien pris en charge, les animaux peuvent alors aller mieux ».
+[^3]: [Réflexions après le retrait de Madame Chat — Culture Journal](https://medium.com/%E6%96%87%E5%8C%96%E4%B8%80%E5%91%A8-culture-journal/1346-%E8%B2%93%E5%A4%AB%E4%BA%BA-%E7%B0%A1%E4%BD%A9%E7%8E%B2-%E5%A4%A9%E6%99%82%E5%9C%B0%E5%88%A9%E4%BF%83%E7%8C%B4%E7%A1%90-%E7%9B%BC-%E5%B0%8A%E9%87%8D%E5%8B%95%E7%89%A9-%E7%B2%BE%E7%A5%9E%E7%95%99%E7%95%B6%E5%9C%B0-745b76cc341d) — Une interview de réflexion après son départ, incluant ses paroles originales : « Je pensais autrefois que tout s'effondrerait sans moi » et « C'est quand les humains sont bien pris en charge que les animaux peuvent l'être aussi ».
 
-[^4]: [Fermeture de la mine principale de Ruisan le 1ᵉʳ mai 1990 — PTS Our Island](https://ourisland.pts.org.tw/content/11309) — Reportage de PTS Our Island sur la fermeture officielle de Ruisan Mining le 1ᵉʳ mai 1990, le pic de production en 1970 représentant un septième du total taïwanais, et plus de 1 500 mineurs (correction de la v1 « fermeture en juillet »).
+[^4]: [Fermeture de la mine de Ruisan le 01/05/1990 — PTS Our Island](https://ourisland.pts.org.tw/content/11309) — Le reportage de PTS Our Island détaille la chronologie complète de la fermeture officielle de la mine de Ruisan le 1er mai 1990, son pic de production en 1970 représentant un septième de la production de Taïwan et ses plus de 1 500 mineurs (version corrigée v1 « arrêt de production en juillet »).
 
-[^5]: [Slogans de l'entrée de la mine et visites guidées du Mémorial des mineurs de Houtong — Taiwan Museum](https://www.tmaroc.org.tw/2023article46/) — Reportage approfondi de 2023 incluant l'ensemble des slogans transmis oralement par les mineurs : « Tant que la personne est là, la plaque est là », « Travaillez avec prudence dans la mine », « Le bois de santal gémit », avec les visites guidées de Zhou Chaonan.
+[^5]: [Slogans à l'entrée et visites du Musée de l'histoire des mineurs de Houtong — Museum Island](https://www.tmaroc.org.tw/2023article46/) — Une interview approfondie de Museum Island en 2023 comprenant la collection complète des slogans oraux des mineurs tels que « Si l'homme est là, le panneau est là », « Soyez prudent au travail dans la fosse » et « L'acacia pleure », guidée par Chou Chao-nan.
 
-[^6]: [Histoire de l'usine de préparation du charbon de Ruisan — Banque nationale de la mémoire culturelle](https://tcmb.culture.tw/zh-tw/detail?indexCode=Culture_Place&id=313163) — Chronologie complète de la mise en service de la ligne de Yilan en 1920 + construction de l'usine moderne de préparation par la Compagnie houillère de Keelung + reprise et réorganisation par Lee Chien-hsing en 1934.
+[^6]: [Histoire de l'usine de lavage de charbon de Ruisan — National Digital Memory Bank](https://tcmb.culture.tw/zh-tw/detail?indexCode=Culture_Place&id=313163) — La National Digital Memory Bank détaille la chronologie complète : l'ouverture de la ligne Yilan en 1920, la construction d'une usine de lavage moderne par la Keelung Coal Mine Co., Ltd., et la restructuration de la mine de Ruisan par Li Chien-hsing via un bail en 1934.
 
-[^7]: [Lee Chien-hsing — Wikipédia](https://zh.wikipedia.org/zh-tw/%E6%9D%8E%E5%BB%BA%E8%88%88) — Contexte familial du magnat minier Lee Chien-hsing, qui a repré les droits miniers abandonnés par Mitsubishi en 1934 pour fonder Ruisan Mining.
+[^7]: [Li Chien-hsing — Wikipédia](https://zh.wikipedia.org/zh-tw/%E6%9D%8E%E5%BB%BA%E8%88%88) — Le contexte familial du magnat de l'industrie minière Li Chien-hsing, qui a fondé la société Ruisan Mining en 1934 en reprenant les droits miniers abandonnés par le consortium Mitsui.
 
-[^8]: [Courbe démographique de Houtong et ère du charbon — Li Wenwen](https://litwenblog.com/ruifang-houtongcoal/) — Croissance rapide après la construction de l'usine de préparation en 1920, pic de l'extraction dans les années 1960-70 avec une population pouvant atteindre 25 000 personnes, chute à moins de mille après l'arrêt en 1990.
+[^8]: [Courbe de population de Houtong et l'ère du charbon — Li Wen](https://litwenblog.com/ruifang-houtongcoal/) — Après la mise en service de l'usine de lavage en 1920 durant la période coloniale japonaise, la population a crû rapidement pour atteindre un pic de plus de 25 000 personnes dans les années 1960-70, avant de chuter à moins de 1 000 personnes après l'arrêt de la production en 1990.
 
-[^9]: [Wikipédia — Village des chats de Houtong](https://zh.wikipedia.org/zh-tw/%E7%8C%B4%E7%A1%90%E8%B2%93%E6%9D%91) — Inclut la première visite de Chien Pei-ling à Guangfu Li en 2009, le lancement de l'opération « Avec les chats, Houtong est le plus beau » le 31 octobre 2009, au moins 10 cas de maltraitance en juin 2013, et le contexte complet des premières vagues d'abandons.
+[^9]: [Wikipédia — Village des chats de Houtong](https://zh.wikipedia.org/zh-tw/%E7%8C%B4%E7%A1%90%E8%B2%93%E6%9D%91) — Comprend le contexte complet, notamment le lancement de l'événement « Avec les chats à nos côtés, Houtong est la plus belle » le 31/10/2009, au moins 10 incidents de maltraitance animale en juin 2013 et la vague d'abandons précoce.
 
-[^10]: [Wikipédia — Chien Pei-ling](https://zh.wikipedia.org/zh-tw/%E7%B0%A1%E4%BD%A9%E7%8E%B2) — Chien Pei-ling (Madame Chats), née en 1969 à Taoyuan, photographe, mariée à un vétérinaire, première visite à Guangfu Li en 2007, documentation intensive à partir de 2008-2009.
+[^10]: [Wikipédia — Chien Pei-ling](https://zh.wikipedia.org/zh-tw/%E7%B0%A1%E4%BD%A9%E7%8E%B2) — Contexte complet sur Madame Chat, Chien Pei-ling : née à Taoyuan en 1969, photographe, mari vétérinaire, première visite du quartier de Guangfu Li pour ses reportages en 2007, et documentation intensive à partir de 2008-2009.
 
-[^11]: [Wikipédia — Village des chats de Houtong (même que ^9)](https://zh.wikipedia.org/zh-tw/%E7%8C%B4%E7%A1%90%E8%B2%93%E6%9D%91) — Registre du lancement de l'événement « Avec les chats, Houtong est le plus beau » le 31 octobre 2009.
+[^11]: [Wikipédia — Village des chats de Houtong (Idem ^9)](https://zh.wikipedia.org/zh-tw/%E7%8C%B4%E7%A1%90%E8%B2%93%E6%9D%91) — Registre du lancement de l'activité pour les amoureux des chats « Avec les chats à nos côtés, Houtong est la plus belle » le 31/10/2009.
 
-[^12]: [GVM City Studies — Courbe des visiteurs de Houtong](https://city.gvm.com.tw/article/87327) — Données complètes de la courbe : environ 500 visiteurs en janvier 2010 à près d'un million en 2017.
+[^12]: [PTS Our Island — Le vrai et le faux paradis des chats](https://ourisland.pts.org.tw/content/221) — Cite les statistiques du Bureau du Tourisme de la ville de New Taipei : 500 visiteurs en janvier 2010, passant à 50 000 en décembre de la même année.
 
-[^13]: [Site touristique de Nouveau Taipei — Pont aux chats de Houtong](https://newtaipei.travel/zh-tw/attractions/detail/112430) — Inauguration le 30 mars 2013, coût de 18 millions de NTD, premier pont au monde partagé par les humains et les chats, imagerie de tunnel de mine de charbon + forme féline brune, prix d'excellence en ingénierie.
+[^13]: [Site touristique de New Taipei — Pont des chats de Houtong](https://newtaipei.travel/zh-tw/attractions/detail/112430) — Données complètes sur l'inauguration le 30/03/2013, un coût de NT$18 millions, le premier pont piétonnier partagé entre humains et chats au monde, une esthétique de tunnel de charbon avec une forme de chat marron, et son prix d'excellence en ingénierie.
 
-[^14]: [The Pet City — Comparaison entre les îles aux chats japonaises et Houtong](https://thepetcity.co/article/65682/) — Chats de Tashirojima introduits au XVIIᵉ siècle pour protéger les vers à soie / coexistence avec la pêche à la sardine à Aoshima / « les insulaires n'ont jamais activement développé le tourisme » en comparaison avec Houtong engendré par le tourisme.
+[^14]: [The Pet City — Comparaison entre l'île aux chats du Japon et Houtong](https://thepetcity.co/article/65682/) — Présente comment les chats domestiques ont été introduits à Tashirojima pour la sériciculture et la lutte contre les rongeurs, ainsi que la vente de souvenirs félins, contrastant avec l'île d'Aoshima où les résidents n'ont pas développé le tourisme via les chats et ne possèdent ni restaurants ni boutiques.
 
-[^15]: [Wikipédia — Village des chats de Houtong (même que ^9)](https://zh.wikipedia.org/zh-tw/%E7%8C%B4%E7%A1%90%E8%B2%93%E6%9D%91) — Inclut les premières vagues d'abandons causant des infections et décès massifs de chats errants, au moins 10 cas de maltraitance en juin 2013, durée de vie moyenne des chats errants de 3 à 5 ans.
+[^15]: [Wikipédia — Village des chats de Houtong (Idem ^9)](https://zh.wikipedia.org/zh-tw/%E7%8C%B4%E7%A1%90%E8%B2%93%E6%9D%91) — Comprend les données complètes : la vague d'abandons précoces ayant causé de nombreux décès par infection chez les chats errants, au moins 10 cas de maltraitance en juin 2013, et une espérance de vie moyenne de 3 à 5 ans pour les chats de rue.
 
-[^16]: [Centre d'information environnementale — Épidémie de typhus félin à Houtong en juillet 2012](https://e-info.org.tw/node/105755) — Trois chats adultes et plusieurs chatons morts en une semaine le 7 juillet 2012, probablement à cause d'un agent pathogène introduit par des chats abandonnés.
+[^16]: [Centre d'information environnementale — Épidémie de parvovirus félin à Houtong, juillet 2012](https://e-info.org.tw/node/105755) — Rapport complet sur la mort de trois chats adultes et de plusieurs chatons en une semaine à partir du 7 juillet 2012, suspectée d'être due à l'introduction d'une source d'infection par des animaux abandonnés.
 
-[^17]: [CNA — Amende totale de 110 000 NTD pour Mme Huang](https://www.cna.com.tw/news/asoc/202205240202.aspx) — Mme Huang et son petit ami filmés par une caméra de surveillance abandonnant un chat jugé trop agressif en avril 2022, vérification par le bureau de protection animale, amende totale de 110 000 NTD.
+[^17]: [CNA — Affaire d'abandon de chats : Mme Huang condamnée à NT$ 11 000, son petit ami à NT$ 3 000](https://www.cna.com.tw/news/asoc/202205240202.aspx) — Le déroulement complet de l'affaire en avril 2022 où une femme nommée Huang et son petit ami ont été filmés par une caméra de surveillance abandonnant des chats car ils étaient trop agressifs ; Mme Huang a été condamnée à NT$ 11 000 et son compagnon à NT$ 3 000.
 
-[^18]: [GVM City Studies — Friandises riches en sel des touristes et insuffisance rénale](https://city.gvm.com.tw/article/129169) — Mise en garde des vétérinaires concernant la charge rénale des pâtes de viande riches en sel/phosphore, insuffisance rénale précoce chez de nombreux chats.
+[^18]: [Vision City Studies — Insuffisance rénale causée par les snacks trop salés pour les touristes](https://city.gvm.com.tw/article/129169) — Avertissement des vétérinaires sur la charge rénale causée par les pâtées riches en sel et en phosphore, et le contexte de nombreux chats développant une insuffisance rénale à un jeune âge.
 
-[^19]: [Wuo-Wuo — Série « La beauté et la tristesse du village des chats »](https://wuo-wuo.com/topics/stray-animals/63-houtong-cat-village-series/506-beauty-and-sadness-role-debut-cat-village) — Dialogue entre la bénévole locale Madame Ga et un touriste : « Alors dis à ceux d'en bas de ne pas en vendre », citation de Hsiao Pei : « On nourrit les chiens comme ça, combien un chat peut-il manger », reportage approfondi en série.
+[^19]: [Wuo-Wuo « La beauté et la tristesse du village des chats » série](https://wuo-wuo.com/topics/stray-animals/63-houtong-cat-village-series/506-beauty-and-sadness-role-debut-cat-village) — Reportage de 2016 sur Mme Ji qui nourrit les chats, conseille aux touristes de ne pas utiliser de nourriture colorée, les réfutations des touristes, ainsi que les raisons pour lesquelles le père d'Xiao Pei a commencé à nourrir les chats.
 
-[^20]: [Lin Hongqi — L'essor de la cité des chats : la formation du paysage touristique des chats à Houtong, Nouveau Taipei](https://www.airitilibrary.com/Article/Detail/U0001-0202201614380900) — Mémoire de master, Université nationale de Taïwan, 2016, analyse académique de la commercialisation/symbolisation/anthropomorphisation de l'économie des chats + « marginalisation de certains résidents, d'autres animaux (comme les chiens), les chats malades ou abandonnés, la mémoire et l'identité du village minier ».
+[^20]: [Yeh Wen-chi — L'ascension de la ville des chats : La formation du paysage touristique félin de Houtong, New Taipei City](https://tdr.lib.ntu.edu.tw/handle/123456789/4002) — Thèse de master de l'Institut d'architecture et d'urbanisme de l'Université nationale de Taïwan (2016), analysant la marchandisation, la symbolisation et l'anthropomorphisme de l'économie féline, ainsi que la marginalisation de certains résidents, des autres animaux, des chats malades ou abandonnés et de la mémoire du village minier.
 
-[^21]: [Controverse du retrait de Madame Chats en juillet 2014 — Housefun](https://news.housefun.com.tw/news/article/68885877293.html) — Contexte complet de la décision de retrait de Chien Pei-ling après 5 ans d'engagement en raison de controverses (accusée de consommer les chats / de ne pas les sauver / d'envoyer des chats en refuge).
+[^21]: [Madame Chat : Controverse sur son retrait en juillet 2014 — Housefun](https://news.housefun.com.tw/news/article/68885877293.html) — Contexte complet du retrait de Jian Pei-ling après 5 ans d'engagement, suite à des controverses (accusations de consommation commerciale des chats / refus de sauver les chats / envoi de chats dans des refuges).
 
-[^22]: [Interview de Madame Chats après son retrait en septembre 2014 — Housefun](https://news.housefun.com.tw/news/article/68885877293.html) — Texte original de la position après le retrait : « Les chats de Houtong ont toujours été des chats errants, pas des chats domestiques », distinguant les standards de soins entre chats errants et domestiques.
+[^22]: [Madame Chat : Interview après son retrait en septembre 2014 — Housefun](https://news.housefun.com.tw/news/article/68885877293.html) — Position originale après le retrait : « Les chats de Houtong sont des chats de rue, pas des chats domestiques », avec une correction du concept distinguant chats de rue vs chats domestiques.
 
-[^23]: [TaiSounds — Données complètes TNVR de Houtong](https://www.taisounds.com/news/content/94/237355) — Le bureau de protection animale de Nouveau Taipei a lancé le TNVR en juin 2015, 189 stérilisations achevées en novembre 2015, 240 chats enregistrés au premier semestre 2016, 274 en juin 2017.
+[^23]: [TaiSounds — Données complètes TNVR de Houtong](https://www.taisounds.com/news/content/94/237355) — Données de la courbe complète : lancement du TNVR par le département de protection animale de New Taipei City en juin 2015, 189 stérilisations terminées en novembre 2015, 240 au premier semestre 2016 et 274 en juin 2017.
 
-[^24]: [CNA — Inauguration du bureau des chats le 29 avril 2024](https://www.cna.com.tw/news/aloc/202404290169.aspx) — Inauguration officielle après 3 ans de préparation, le chat roux « Dorayaki » élu premier directeur par vote, population féline enregistrée de 172 chats.
+[^24]: [CNA — Inauguration du Bureau des Chats le 29 avril 2024](https://www.cna.com.tw/news/aloc/202404290169.aspx) — Inauguration officielle après 3 ans de préparation, élection du chat roux « Dorayaki » comme premier directeur, et un effectif de 172 chats à l'époque.
 
-[^25]: [Mirror Weekly — Le village des chats de Houtong risque l'« extermination »](https://www.mirrormedia.mg/story/20260121edi014) — Reportage du 21 janvier 2026 : « de 300 chats à l'apogée à seulement 30 », 3 causes principales (stérilisation TNR + vieillissement naturel + dommages causés par la nourriture des touristes) + « résiliation anticipée du contrat par l'opérateur du bureau des chats » + « ruptures dans les circuits de soins et de tourisme ».
+[^25]: [Mirror Media — Le village des chats de Houtong risque de « disparaître »](https://www.mirrormedia.mg/story/20260121edi014) — Reportage du 21 janvier 2026 sur la chute brutale de 300 à seulement 30 chats due à trois raisons majeures (stérilisation TNR + vieillissement naturel + dommages causés par l'alimentation des touristes), ainsi que la résiliation anticipée des contrats par les prestataires du Bureau des Chats et la rupture dans les circuits de soins et de tourisme.
 
-[^26]: [Bureau de protection animale de Nouveau Taipei — Bureau préparatoire du bureau des chats de Houtong](https://www.ahiqo.ntpc.gov.tw/cht/index.php?code=list&flag=detail&ids=23&article_id=3901) — Créé en 2021, ancien dortoir de la Taiwan Railways Administration, façade en teinte « Ruifang Gold » faisant écho au paysage minier.
+[^26]: [Département de protection animale de New Taipei City — Bureau préparatoire du Bureau des Chats de Houtong](https://www.ahiqo.ntpc.gov.tw/cht/index.php?code=list&flag=detail&ids=23&article_id=3901) — Établi en 2021, situé dans d'anciens dortoirs de la Taiwan Railways, avec des murs extérieurs aux tons « or de Ruifang » faisant écho au paysage minier.
 
-[^27]: [CNA — « Dorayaki » premier directeur du bureau des chats (même que ^24)](https://www.cna.com.tw/news/aloc/202404290169.aspx) — Même article incluant le panneau électronique extérieur affichant la position des chats + la connexion aux adoptions de 8 refuges pour animaux.
+[^27]: [CNA — Le premier directeur du Bureau des Chats « Dorayaki » (Idem ^24)](https://www.cna.com.tw/news/aloc/202404290169.aspx) — Identique à l'article précédent, incluant l'affichage électronique sur le mur extérieur indiquant la position des chats + lien vers les explications pour l'adoption dans 8 refuges pour animaux.
 
-[^28]: [Site touristique de Nouveau Taipei — Rénovation et réouverture du pont aux chats en 2025](https://newtaipei.travel/zh-tw/news/detail/3263) — Rénovation majeure et réouverture le 26 mars 2025, travaux nocturnes de 1h à 4h du matin, seulement 3 heures de travail par jour.
+[^28]: [Site de tourisme de New Taipei City — Reprise des rénovations du Pont des Chats en 2025](https://newtaipei.travel/zh-tw/news/detail/3263) — Reprise des rénovations à grande échelle le 26 mars 2025, avec un registre complet des travaux nocturnes effectués quotidiennement de 1h à 4h du matin (3 heures par jour).
 
-[^29]: [TVBS — De 200 chats à seulement 30 aujourd'hui](https://news.tvbs.com.tw/local/3104028) — Reportage de suivi en janvier 2026 avec le cadre de « chute drastique de la population féline », avec TVBS / ETtoday / TaiSounds / CTWANT relayant simultanément.
+[^29]: [TVBS — De 200 chats, il n'en reste que 30 aujourd'hui](https://news.tvbs.com.tw/local/3104028) — Reportage de suivi en janvier 2026 sur la « chute drastique de la population féline », incluant des reportages simultanés de TVBS / ETtoday / TaiSounds / CTWANT le même mois.
 
-[^30]: [A Day Magazine — Le village des chats de Houtong est sur le point de disparaître](https://www.adaymag.com/2026/01/23/houtong-cat-village-controversy.html) — Commentaire approfondi du 23 janvier 2026 avec une position affirmée : « Les animaux n'auraient jamais dû être des jouets pour les humains ».
+[^30]: [A Day Magazine — Le village des chats de Houtong est sur le point de disparaître](https://www.adaymag.com/2026/01/23/houtong-cat-village-controversy.html) — Commentaire approfondi et engagé du 23 janvier 2026 : « Les animaux ne devraient en réalité jamais être les jouets des humains ».
 
-[^31]: [UDN Brand — Le bureau des chats devrait-il élever des chats ?](https://ubrand.udn.com/ubrand/story/123652/9276555) — Proposition du chef de quartier Zhou Jinyi : « Le bureau des chats devrait être responsable de l'élevage, de la pose de puces et de la gestion » + réactions du public : « va à l'encontre de l'objectif de création du bureau des chats » + déclaration du directeur adjoint du ministère de l'Agriculture : « Les chats ne peuvent pas être élevés en privé ».
+[^31]: [Advocates — Le refuge pour chats devrait-il pratiquer la reproduction ?](https://ubrand.udn.com/ubrand/story/123652/9276555) — Compilation complète de la controverse : proposition de Zhou Jin-yi (chef de quartier de Guangfu) selon laquelle « le refuge devrait être responsable de la reproduction et de la gestion des puces » + réfutation des citoyens affirmant que cela « contredit l'intention initiale du refuge » + déclaration de Chen Zhong-xing (directeur adjoint du ministère de l'Agriculture) indiquant que « les chats ne peuvent pas être reproduits en privé ».
 
-[^32]: [Smile Taiwan — Mémorial des mineurs de Houtong](https://smiletaiwan.cw.com.tw/article/8270) — Reportage du trimestriel Smile Taiwan 2023 sur les mineurs à la retraite dont Zhou Chaonan mettant en commun des pensions de quelques milliers de NTD par mois pour louer et rénover l'ancien bureau de la mine principale de Ruisan, et créant le mémorial en tant que guides bénévoles.
+[^32]: [Smile Taiwan — Musée historique des mineurs de Houtong](https://smiletaiwan.cw.com.tw/article/8270) — Le trimestriel Smile Taiwan 2023 rapporte l'histoire complète de Zhou Chao-nan et d'autres mineurs retraités qui, en utilisant leurs pensions de vieillesse de plus de NT$ 3 000 par mois, ont collecté des fonds pour louer l'ancien bureau de la mine Rui San pour le rénover et servir eux-mêmes de guides.
 
-[^33]: [UDN — Réouverture de la première phase de l'usine de préparation du charbon de Ruisan](https://udn.com/news/story/7323/6424633) — Inauguration en septembre 2022, 3 ans de restauration selon l'esprit « restaurer l'ancien comme ancien », prix d'excellence des travaux publics 2022, près de 500 000 visiteurs la première année.
+[^33]: [Communiqué de presse du Bureau du tourisme de la ville de New Taipei (21.10.2024) — Début des travaux de la phase 2 de l'usine de nettoyage du charbon](https://newtaipei.travel/file/2978) — Début des travaux de la phase 2 en octobre 2024 avec un budget total de NT$ 114 millions ; après l'ouverture de la phase 1 en 2022, elle a accueilli près de 500 000 visiteurs et a reçu le prix d'or des travaux publics.
 
-[^34]: [UDN — Début des travaux de la deuxième phase de l'usine de préparation](https://udn.com/news/story/7323/8306882) — Début des travaux de la deuxième phase de restauration en 2025, budget total de 114 millions de NTD (57 millions du gouvernement central + 57 millions du gouvernement local), axé sur la restauration des espaces de vestiges de machines et l'aménagement de l'environnement extérieur.
+[^34]: [Common Week — Mise en service de la phase 2 de l'usine de nettoyage du charbon de Rui San à Houtong](https://www.businesstoday.com.tw/article/category/183031/post/202610120015/) — Mise en service le 9 octobre 2026 et détails sur le contenu de la restauration.
 
-[^35]: [Torre Argentina Cat Sanctuary — Wikipédia](https://en.wikipedia.org/wiki/Torre_Argentina_Cat_Sanctuary) — Chats errants se rassemblant dans la zone des temples de la Place de la République à Rome (Largo di Torre Argentina) après les fouilles de 1929, bénévoles prenant en charge la stérilisation à partir de 1994, environ 150 chats habitant le site antique romain, ouvert aux visiteurs gratuitement de 12h00 à 16h30 — paradigme du sanctuary (en comparaison avec le paradigme du spectacle de Houtong).
+[^35]: [Torre Argentina Cat Sanctuary (Wikipédia)](https://en.wikipedia.org/wiki/Torre_Argentina_Cat_Sanctuary) — Modèle de sanctuaire (comparé au modèle de spectacle de Houtong) : après les fouilles de 1929 dans la zone des temples de Largo di Torre Argentina à Rome, des chats errants s'y sont rassemblés ; depuis 1994, des bénévoles ont pris en charge la stérilisation/castration, environ 150 chats vivent sur les ruines de la Rome antique, et le sanctuaire est ouvert gratuitement aux visiteurs tous les jours de 12h00 à 16h30.
 
-[^36]: [VICE — Programme de chats errants de Disneyland](https://www.vice.com/en/article/disneyland-has-a-feral-cat-problem-1013/) — Disneyland gérant un programme TNR depuis 2001, le Circle D Ranch interne prenant en charge le « contrôle des rats » à partir de 2007 — voie pragmatique en comparaison avec la voie du spectacle de Houtong.
+[^36]: [VICE — Programme de chats errants de Disneyland](https://www.vice.com/en/article/disneyland-has-a-feral-cat-problem-1013/) — Disneyland applique le TNR (capture, stérilisation, retour) depuis 2001 ; depuis 2007, l'exploitation interne Circle D Ranch a adopté une approche pragmatique de « contrôle des rongeurs », par opposition à l'approche de spectacle de Houtong.
+
+[^37]: [Liberty Times : Houtong devient célèbre jusqu'à CNN ! Les médias étrangers soulignent le plus grand problème du village des chats](https://news.ltn.com.tw/news/world/breakingnews/2752019) — Reportage d'avril 2019 indiquant que Houtong attire environ un million de touristes par an.
+
+[^38]: [UDN : Coopération tripartite pour le refuge pour chats de Houtong, New Taipei](https://udn.com/news/story/7470/9337378) — Reportage du 22 février l'Association taïwanaise de prévention de la cruauté envers les animaux a repris l'exploitation du refuge pour chats depuis le 1er février.
+
+[^39]: [Epoch Times (via CNA) : L'explosion des abandons de chats dans la rue des chats de Houtong pourrait entraîner des épidémies](https://www.epochtimes.com/b5/10/6/21/n2944070.htm) — Reportage du 21 juin 2010.
