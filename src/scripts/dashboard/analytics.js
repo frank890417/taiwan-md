@@ -1,4 +1,5 @@
 import { isEn } from './shared.js';
+import { decorateUiIcons } from '../../icons/decorate-ui-icons.mjs';
 import {
   escapeHtml,
   localAnalyticsPath,
@@ -165,6 +166,11 @@ function drawWordCloud(container, words, width, height, isEn) {
   container.removeAttribute('aria-busy');
 }
 
+// Which GA numbers the cards and top pages show (2026-12-31). 'excluding' =
+// suspected automated traffic taken out (default); 'raw' = what GA4 reports.
+// Only meaningful when the data has the split; otherwise raw is all there is.
+let gaView = 'excluding';
+
 function renderAnalytics(data) {
   const totalsEl = document.getElementById('analytics-totals');
   const insightsEl = document.getElementById('analytics-insights');
@@ -185,7 +191,12 @@ function renderAnalytics(data) {
   // generator since Free tier can't refresh it.
   const cloudflare = data.cloudflare7d || data.cloudflare24h || {};
   const cloudflareDays = cloudflare.days || (data.cloudflare7d ? 7 : 1);
-  const t = ga.totals || data.totals || {};
+  const rawTotals = ga.totals || data.totals || {};
+  const sa = ga.suspectedAutomation;
+  const tx = ga.totalsExcludingSuspectedAutomation;
+  const hasSplit = !!(sa && tx);
+  const showExcluding = hasSplit && gaView === 'excluding';
+  const t = showExcluding ? tx : rawTotals;
   const fmtNum = (n) =>
     typeof n === 'number' && Number.isFinite(n) ? n.toLocaleString() : '—';
   const fmtPct = (n) =>
@@ -193,7 +204,11 @@ function renderAnalytics(data) {
   const fmtRank = (n) =>
     typeof n === 'number' && Number.isFinite(n) ? n.toFixed(2) : '—';
   const gaHighlights = ga.highlights || [];
-  const topPages = ga.topPages || data.topPages || [];
+  const rawTopPages = ga.topPages || data.topPages || [];
+  const topPages =
+    showExcluding && ga.topPagesExcludingSuspectedAutomation?.length
+      ? ga.topPagesExcludingSuspectedAutomation
+      : rawTopPages;
   const topArticles7d = ga.topArticles7d || [];
   const topQueries = search.topQueries || [];
   const opportunities = search.opportunities || [];
@@ -261,32 +276,101 @@ function renderAnalytics(data) {
       )
       .join(' | ') || (isEn ? 'Source freshness unknown' : '來源新鮮度未知');
 
-  // Suspected automated traffic (2026-12-13): the GA cards above stay raw; this
-  // line says how much of them is suspected automation and what is left without
-  // it. Fields + definition: scripts/tools/generate-dashboard-analytics.py.
-  const sa = ga.suspectedAutomation;
-  const tx = ga.totalsExcludingSuspectedAutomation;
+  // Suspected automated traffic (2026-12-13; toggle 2026-12-31). The GA cards
+  // and top pages default to the numbers with suspected automation taken out;
+  // the button flips them to raw. The panel says which set is on screen and
+  // what was taken out. Fields + definition:
+  // scripts/tools/generate-dashboard-analytics.py / lib/suspected_automation.py.
   let automationEl = document.getElementById('analytics-suspected-automation');
-  if (sa && tx) {
+  if (hasSplit) {
     if (!automationEl) {
-      automationEl = document.createElement('p');
+      automationEl = document.createElement('div');
       automationEl.id = 'analytics-suspected-automation';
-      totalsEl.after(automationEl);
+      automationEl.className = 'ga-view-panel';
+      totalsEl.before(automationEl);
     }
     const pct = (n) =>
       typeof n === 'number' && Number.isFinite(n) ? fmtPct(n * 100) : '—';
-    const fp = Object.entries(sa.definition?.ga4Fingerprint || {})
-      .map(([k, v]) => `${k}=${v}`)
-      .join(isEn ? ', ' : '、');
+    const sep = isEn ? ', ' : '、';
+    const conds = (fp) =>
+      [
+        ...Object.entries(fp.exact || {}).map(([k, v]) => `${k}=${v}`),
+        ...Object.entries(fp.beginsWith || {}).map(([k, v]) => `${k}=${v}*`),
+      ].join(sep);
+    const shares = Object.fromEntries(
+      (sa.byFingerprint || []).map((f) => [f.id, f]),
+    );
+    const fps = sa.definition?.ga4Fingerprints || [];
+    const fpItems = fps.map((fp) => {
+      const f = shares[fp.id];
+      const label = (isEn ? fp.labelEn : fp.label) || fp.label || '';
+      const size = f
+        ? isEn
+          ? ` — ${fmtNum(f.screenPageViews)} views (${pct(f.shareOfPageViews)}), engagement rate ${pct(f.engagementRate)}, avg session ${Math.round(f.avgEngagementSeconds)}s`
+          : `：${fmtNum(f.screenPageViews)} 次瀏覽（${pct(f.shareOfPageViews)}），互動率 ${pct(f.engagementRate)}、平均停留 ${Math.round(f.avgEngagementSeconds)} 秒`
+        : '';
+      return `<li><strong>${escapeHtml(isEn ? `Fingerprint ${fp.id}` : `指紋 ${fp.id}`)}</strong> ${escapeHtml(label)}${escapeHtml(size)}<br><code>${escapeHtml(conds(fp))}</code></li>`;
+    });
+    // Caches written before v2 carry one flat fingerprint (ga4Fingerprint).
+    if (!fps.length && sa.definition?.ga4Fingerprint) {
+      fpItems.push(
+        `<li><code>${escapeHtml(
+          Object.entries(sa.definition.ga4Fingerprint)
+            .map(([k, v]) => `${k}=${v}`)
+            .join(sep),
+        )}</code></li>`,
+      );
+    }
     const flags = (sa.definition?.clientSignals || []).join(' / ');
-    const def = fp
+    if (flags) {
+      fpItems.push(
+        `<li>${escapeHtml(isEn ? `or client_signals has ${flags}` : `或 client_signals 帶 ${flags}`)}</li>`,
+      );
+    }
+    const status = showExcluding
       ? isEn
-        ? `GA4 fingerprint ${fp}${flags ? `; or client_signals has ${flags}` : ''}`
-        : `GA4 指紋 ${fp}${flags ? `；或 client_signals 帶 ${flags}` : ''}`
-      : sa.definition?.id || '';
-    automationEl.textContent = isEn
-      ? `GA numbers above include suspected automated traffic: ${pct(sa.shareOfPageViews)} of page views, ${pct(sa.shareOfActiveUsers)} of active users. Without it: ${fmtNum(tx.activeUsers)} active users, ${fmtNum(tx.screenPageViews)} page views, engagement rate ${pct(tx.engagementRate)} (raw ${pct(t.engagementRate)}). Definition — ${def}`
-      : `上方 GA 數字含疑似自動化流量：占瀏覽 ${pct(sa.shareOfPageViews)}、活躍使用者 ${pct(sa.shareOfActiveUsers)}。扣掉後：活躍使用者 ${fmtNum(tx.activeUsers)}、瀏覽 ${fmtNum(tx.screenPageViews)}、互動率 ${pct(tx.engagementRate)}（原始 ${pct(t.engagementRate)}）。定義：${def}`;
+        ? `Showing: GA numbers with suspected automated traffic taken out. Taken out: ${fmtNum(sa.screenPageViews)} page views (${pct(sa.shareOfPageViews)} of raw) and ${fmtNum(sa.activeUsers)} active users (${pct(sa.shareOfActiveUsers)}). Left: ${fmtNum(tx.screenPageViews)} page views, engagement rate ${pct(tx.engagementRate)} (raw ${fmtNum(rawTotals.screenPageViews)}, ${pct(rawTotals.engagementRate)}).`
+        : `目前顯示：扣掉疑似自動化流量後的 GA 數字。扣掉 ${fmtNum(sa.screenPageViews)} 次瀏覽（原始的 ${pct(sa.shareOfPageViews)}）、${fmtNum(sa.activeUsers)} 位活躍使用者（${pct(sa.shareOfActiveUsers)}）；剩下 ${fmtNum(tx.screenPageViews)} 次瀏覽，互動率 ${pct(tx.engagementRate)}（原始 ${fmtNum(rawTotals.screenPageViews)} 次、${pct(rawTotals.engagementRate)}）。`
+      : isEn
+        ? `Showing: raw GA numbers, including suspected automated traffic (${pct(sa.shareOfPageViews)} of page views, ${pct(sa.shareOfActiveUsers)} of active users). ${fmtNum(rawTotals.screenPageViews)} page views, engagement rate ${pct(rawTotals.engagementRate)}.`
+        : `目前顯示：GA 原始數字，含疑似自動化流量（占瀏覽 ${pct(sa.shareOfPageViews)}、活躍使用者 ${pct(sa.shareOfActiveUsers)}）。瀏覽 ${fmtNum(rawTotals.screenPageViews)} 次，互動率 ${pct(rawTotals.engagementRate)}。`;
+    const buttonText = showExcluding
+      ? isEn
+        ? 'Show raw numbers'
+        : '看原始數字'
+      : isEn
+        ? 'Take out suspected automation'
+        : '扣掉疑似自動化';
+    const defId = sa.definition?.id
+      ? isEn
+        ? ` (${sa.definition.id})`
+        : `（${sa.definition.id}）`
+      : '';
+    automationEl.dataset.view = showExcluding ? 'excluding' : 'raw';
+    automationEl.innerHTML =
+      '<div class="ga-view-head">' +
+      `<span class="ga-view-badge">${escapeHtml(showExcluding ? (isEn ? 'Bots taken out' : '已扣爬蟲') : isEn ? 'Raw' : '原始')}</span>` +
+      `<button type="button" class="ga-view-toggle" aria-controls="analytics-totals analytics-pages">${escapeHtml(buttonText)}</button>` +
+      '</div>' +
+      `<p class="ga-view-status" aria-live="polite">${escapeHtml(status)}</p>` +
+      `<details class="ga-view-definition"><summary>${escapeHtml((isEn ? 'What counts as suspected automation' : '疑似自動化怎麼認') + defId)}</summary>` +
+      `<p>${escapeHtml(isEn ? 'Any one of these (conditions inside a fingerprint must all hold):' : '符合任一項就扣（同一個指紋裡的條件要全部成立）：')}</p>` +
+      `<ul>${fpItems.join('')}</ul></details>`;
+    automationEl
+      .querySelector('.ga-view-toggle')
+      .addEventListener('click', () => {
+        gaView = showExcluding ? 'raw' : 'excluding';
+        const open = automationEl.querySelector('.ga-view-definition')?.open;
+        renderAnalytics(data);
+        // dashboard-client.js swaps emoji for line icons once after first
+        // render; a re-render puts raw emoji back, so decorate this section again.
+        decorateUiIcons(document.getElementById('analytics'));
+        if (open)
+          automationEl
+            .querySelector('.ga-view-definition')
+            ?.setAttribute('open', '');
+        automationEl.querySelector('.ga-view-toggle')?.focus();
+      });
   } else if (automationEl) {
     automationEl.remove();
   }
@@ -388,9 +472,18 @@ function renderAnalytics(data) {
 
   // GA top pages — top 20 pages (28d window, deduped by normalized path)
   if (pagesEl && topPages.length) {
+    const viewTag = hasSplit
+      ? showExcluding
+        ? isEn
+          ? ' · bots taken out'
+          : '・已扣爬蟲'
+        : isEn
+          ? ' · raw'
+          : '・原始'
+      : '';
     const pagesTitle = isEn
-      ? `🏆 GA Top Pages (last ${gaDays}d)`
-      : `🏆 GA 熱門頁面（近 ${gaDays} 天）`;
+      ? `🏆 GA Top Pages (last ${gaDays}d${viewTag})`
+      : `🏆 GA 熱門頁面（近 ${gaDays} 天${viewTag}）`;
     pagesEl.innerHTML = renderGaList(topPages, pagesTitle);
   }
 
