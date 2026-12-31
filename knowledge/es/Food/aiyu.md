@@ -1,6 +1,6 @@
 ---
-title: 'Aiyu: el gel hecho a mano, y una avispa que solo trabaja para él'
-description: 'El gel de aiyu no se cuece ni lleva gelificantes: un gramo de semillas con 40 a 80 veces su peso en agua, frotado a mano o batido a baja velocidad dos minutos, reposa diez minutos y cuaja. Lien Heng en la "Historia General de Taiwán" registra la historia de un hombre de Tong''an y su hija Aiyu a principios de la era Daoguang; dos siglos después, el laboratorio mide cómo los iones de calcio y las enzimas convierten el agua en gel, y las semillas solo se desarrollan gracias a una avispa que las poliniza exclusivamente; este artículo une ambos lados.'
+title: 'Aiyu: Gelatina lavada a mano y su única abeja polinizadora'
+description: "La gelatina de aiyu no se cocina ni requiere agentes coagulantes; basta con añadir entre cuarenta y ochenta veces su peso en agua a un gramo de semillas, lavar a mano o agitar a baja velocidad durante dos minutos y dejar reposar diez minutos para que cuaje. Desde el relato en la «Historia General de Taiwán» sobre un hombre de Tong'an y su hija Aiyu a principios de la era Daoguang, hasta los experimentos de laboratorio actuales que miden cómo los iones de calcio y las enzimas transforman el agua en gelatina, y cómo las semillas dependen de una pequeña abeja, el único insecto polinizador del aiyu, para crecer; este artículo conecta ambos mundos."
 rationale:
   why_this_hook: '開場放農業部教材裡那份十分鐘食譜，讓讀者先看到「沒有火、沒有凝固劑」這個反直覺的事實，再回頭講連橫怎麼記載、實驗室怎麼量、種籽又是怎麼長出來的。'
   whats_excluded: '不寫愛玉冰的店家名單與排名，不寫各家配料與價格。日本與東南亞的消費不寫，手上沒有可掛腳註的一手來源。愛玉子的醫藥與保健功效不寫。'
@@ -10,13 +10,13 @@ date: 2026-11-21
 category: 'Food'
 tags:
   [
-    'aiyu',
-    'semillas de aiyu',
-    'gel de aiyu',
-    'avispa del aiyu',
-    'higuera trepadora',
+    'Aiyu',
+    'Semillas de aiyu',
+    'Gelatina de aiyu',
+    'Abeja del aiyu',
+    'Ficus pumila',
     'Chiayi',
-    'pectina',
+    'Pectina',
     'Historia General de Taiwán',
   ]
 subcategory: '經典小吃'
@@ -31,20 +31,21 @@ imageLicense: 'CC BY 2.0'
 imageSource: 'https://commons.wikimedia.org/wiki/File:Making_aiyu_jelly_in_the_bucket.jpg'
 curation: 'incubating'
 translatedFrom: 'Food/愛玉.md'
-sourceCommitSha: '9d2957096d'
-sourceContentHash: 'sha256:5f892d97eb093a4a'
-sourceBodyHash: 'sha256:5fee3e8672eae145'
-translatedAt: '2026-11-23T11:07:37+08:00'
+sourceCommitSha: 'e68fab6574'
+sourceContentHash: 'sha256:97d5fb2bb839886c'
+sourceBodyHash: 'sha256:25358421d40964e6'
+translatedAt: '2026-12-31T21:51:12.189222+00:00'
+patchedBy: 'ollama:gemma4:26b'
 ---
 
-![Dos manos con guantes de plástico frotando una bolsa de tela con semillas de aiyu dentro de un cubo blanco, el agua del cubo es de color marrón claro](/article-images/food/aiyu-washing-bucket-2005.webp)
-_Frotando semillas de aiyu en un cubo, tomada en la heladería Baolai 36 Aiyu, octubre de 2005. Foto: 阿坤 Wang kun hung, CC BY 2.0._
+![Dos manos con guantes de plástico frotan una bolsa de tela con semillas de aiyu en un cubo blanco; el agua del cubo es de color marrón claro](/article-images/food/aiyu-washing-bucket-2005.webp)
+_Lavado manual de las semillas de aiyu en un cubo, tomado en la tienda de hielo Aiyu 36, Baolai, octubre de 2005. Photo: 阿坤 Wang kun hung, CC BY 2.0._
 
-> **Resumen en 30 segundos:** El gel de aiyu se hace poniendo las semillas de aiyu en agua y frotándolas, dejando que la pectina, las enzimas y los iones divalentes de las semillas cuajen con el agua a temperatura ambiente, sin cocer, sin añadir gelificantes[^1][^4]. La crónica textual más difundida está en la "Historia General de Taiwán" de Lien Heng, que cuenta que a principios de la era Daoguang un hombre de Tong'an lo descubrió junto a un arroyo en Hou Dapu, Chiayi; su hija se llamaba Aiyu[^3]. Las semillas de aiyu solo se desarrollan gracias a una avispa que las poliniza exclusivamente[^2]. Tras el descenso progresivo de la recolección silvestre, la Estación de Mejora Agrícola de Miaoli lanzó en 2012 y 2013 dos nuevas variedades con un rendimiento aproximado de tres veces el de las silvestres[^6].
+> **Resumen en 30 segundos:** El gel de aiyu se obtiene frotando las semillas de aiyu en agua para que la pectina y las enzimas de la semilla, junto con los iones divalentes del agua, se solidifiquen a temperatura ambiente; no requiere cocción ni agentes coagulantes[^1][^4]. El registro escrito más difundido se encuentra en 《臺灣通史》 (Historia General de Taiwán) de Lien Heng, que relata que a principios de la era Daoguang, un hombre de Tongan descubrió este producto junto al arroyo de Houdaipu, en Chiayi, y su hija se llamaba Aiyu[^3]. Las semillas de aiyu solo pueden producirse gracias a su único insecto polinizador, la abeja de aiyu (_Trigona awkeotsang_)[^2]. Tras la disminución anual de la recolección silvestre, la Estación de Mejora Agrícola de Miaoli lanzó en 2012 y 2013 dos nuevas variedades cuya producción es aproximadamente tres veces superior a la de las especies silvestres[^6].
 
-El Ministerio de Agricultura, Instituto de Investigación de Biodiversidad, publicó en septiembre de 2024 el material didáctico "Aiyu", que incluye una receta para licuadora: un gramo de semillas de aiyu, con 40 a 80 veces su peso en agua hervida y enfriada o agua mineral, batir a baja velocidad unos dos minutos, cuidando no romper las semillas. Verter la pulpa en un recipiente forrado con una bolsa de algodón y exprimir, reposar diez minutos, cuajado completo es gel de aiyu[^1].
+El material didáctico 〈Aiyu〉, publicado por el Instituto de Investigación de Biodiversidad del Ministerio de Agricultura en septiembre de 2024, incluye una receta para usar con batidora: mezclar un gramo de semillas de aiyu con entre cuarenta y ochenta veces su volumen de agua mineral o agua hervida ya fría; batir a baja velocidad durante unos dos minutos, teniendo cuidado de no romper las semillas. Luego, verter la pasta en un recipiente con una bolsa de tela de algodón para escurrirla y dejar reposar durante diez minutos; una vez que cuaje por completo, se obtiene el gel de aiyu[^1].
 
-En esta receta no hay fuego, ni azúcar, ni gelatina ni agar. El agua que se vierte es líquida, diez minutos después es gel. La pectina de las frutas comunes necesita calor, azúcar y ácido para cuajar; el gel de aiyu solo necesita agua y se forma a temperatura ambiente[^4]. El origen del gel está en esa bolsa de semillas frotadas.
+En esta receta no hay fuego, ni azúcar, ni gelatina, ni agar-agar. El agua entra como líquido y, tras diez minutos, se convierte en gel. Mientras que la pectina de la mayoría de las frutas necesita calor, azúcar y ácido para cuajar, el gel de aiyu se forma simplemente añadiendo agua a temperatura ambiente[^4]. ¿Cómo surge este gel? La respuesta se esconde en esa bolsa de semillas que está siendo frotada.
 
 ## Una enzima lavada de un puñado de semillas
 

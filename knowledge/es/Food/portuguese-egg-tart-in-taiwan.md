@@ -1,6 +1,6 @@
 ---
-title: 'Tartas de huevo: desde los monasterios de Macao hasta la memoria colectiva del fenómeno masivo en Taiwán'
-description: 'En 1989, el británico Andrew fundó la pastelería Andrew''s en Coloane, Macao, perfeccionando la receta portuguesa que se convertiría en el origen de la fiebre de las tartas de huevo portuguesas en Taiwán en 1998. En ese año, en la calle Dalian de Taipéi, la gente hacía filas de dos horas bajo el sol abrasador; las tiendas de tartas de huevo brotaron como setas por todo el país, pero cientos de ellas cerraron en menos de un año, dejando tras de sí el término "efecto tarta de huevo". Antes de 1998, KFC Taiwán no incluía tartas de huevo en su menú, pero después las incorporó inesperadamente para capturar la demanda del mercado; en 2024, ha surgido nuevamente en Taiwán la tendencia de las tartas de mil hojas con diseño radial tipo "pequeña flor".'
+title: 'Tartas de huevo: desde los monasterios de Macao hasta la memoria colectiva del «붐» en Taiwán'
+description: "En 1989, el británico Andrew Stow fundó Lord Stow's Bakery en Coloane, Macao, mejorando la receta portuguesa y convirtiéndose en el origen del auge de las tartas de huevo portuguesas en Taiwán en 1998. Tras la fiebre de aquel año, donde cientos de tiendas cerraron dejando el «efecto tarta de huevo», KFC aprovechó la demanda; en 2024, surge una nueva tendencia de tartas de mil hojas con forma de flor."
 date: 2026-06-01
 category: 'Food'
 tags:
@@ -9,7 +9,7 @@ tags:
     'efecto tarta de huevo',
     'KFC',
     'gastronomía de Taiwán',
-    'psicología del consumidor',
+    'psicología del consumo',
   ]
 subcategory: '烘焙與甜點'
 author: 'Taiwan.md Contributors'
@@ -24,112 +24,115 @@ imageSource: 'https://commons.wikimedia.org/wiki/File:Egg_tart.jpg'
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Food/蛋撻.md'
-sourceCommitSha: '203258babd'
-sourceContentHash: 'sha256:e6a3985c0d14509b'
-sourceBodyHash: 'sha256:2199caf3c188c46a'
-translatedAt: '2026-12-17T02:31:40.007485+00:00'
+sourceCommitSha: '77814eb531'
+sourceContentHash: 'sha256:af206eb3fc4fc7de'
+sourceBodyHash: 'sha256:5c80c63c10c91664'
+translatedAt: '2027-01-01T01:56:02+08:00'
+translatedBy: 'ollama:gemma4:26b'
 ---
 
-> **30 segundos de resumen:**
-> El pastel de nata en Taiwán no es solo un postre; es el nombre que da al “efecto pastel de nata” en economía. Desde la ola de puestos en 1998 hasta la quiebra de cientos de locales en cuestión de meses, este pequeño pastel redondo de masa caramelizada registró la ansiedad y el entusiasmo colectivos de la isla. Hoy, el pastel de nata ha evolucionado de un simple símbolo efímero de moda a una herramienta clave de diferenciación para marcas de comida rápida y un campo de pruebas para la nueva técnica de “mil hojas”.
-
----
-
-## 1998: la ansiedad colectiva de la isla
-
-En la calle Da’an de Taipéi en 1998, el aire estaba impregnado del aroma intenso de mantequilla y huevo. No era solo un olor a horno; era el olor del “dinero”. En ese momento, toda Taiwán vivía una euforia que la historia posterior llamaría “la tormenta del pastel de nata”. La gente estaba dispuesta a hacer cola dos horas bajo el sol solo para comprar unos pasteles recién salidos del horno, con manchas oscuras por el caramelo.
-
-Los medios de la época describían cómo los puestos de pasteles de nata aparecían como bambú después de la lluvia por toda la ciudad, incluso convirtiendo tiendas de teléfonos y farmacias en reposterías. Sin embargo, esta ola de entusiasmo se enfrió en menos de un año, dejando cientos de locales cerrados, con sus carteles vacíos y un término que desde entonces se usa ampliamente: **“efecto pastel de nata”** [^1]。
-
-📝 Nota del curador: la obsesión taiwanesa por el pastel de nata no proviene del deseo de postres, sino de un experimento social sobre “escasez” y “ansiedad colectiva”.
-
-## Del convento de Lisboa a la calle de Macau
-
-El origen del pastel de nata (Pastéis de Nata) se remonta al siglo XIX en Portugal. En el convento de los Jerónimos, en el barrio de Belém, las monjas necesitaban utilizar grandes cantidades de claras para coser sus hábitos, y las yemas sobrantes se convirtieron en postre [^2]。
-
-Este postre llegó después al otro lado del océano a Macau. En 1989, el británico Andrew Stow abrió “Andrew’s Bakery” en la calle de Taipa, en Macau. Mejoró la receta tradicional, reemplazando la harina de trigo con crema, huevos y leche, reduciendo el azúcar, lo que dio lugar al “pastel de nata estilo Macau” que hoy conocen en Taiwán [^3]。En 1997, tras divorciarse de su esposa Margaret Wong, ella abrió su propio local en Macau y posteriormente autorizó la receta a KFC, comenzando la leyenda del pastel de nata en cadenas asiáticas [^4]。
-
-![Fachada de Lord Stow's Bakery en una calle de Macau, con gente caminando frente a la tienda](/article-images/food/dan-ta-02-2023.webp)
-_ Fachada de Lord Stow's Bakery en Calle de Rua de Coloane, Macau (febrero 2023). El británico Andrew Stow fundó esta panadería en 1989 en Taipa, mejorando la receta tradicional y convirtiéndola en el punto de partida de la ola de 1998 en Taiwán. Foto: LN9267. [CC BY-SA 4.0 vía Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Lord%20Stow%27s%20Bakery%20Rua%20do%20Cunha%20shop%2001-02-2023.jpg)._
-
-## La tienda de pasteles de nata que vendía pollo frito
-
-Antes de 1998, el menú de KFC en Taiwán no incluía pasteles de nata [^5]。En ese momento, KFC adoptó la receta de Margaret Wong para competir con la ola del pastel de nata. Irónicamente, mientras cientos de tiendas especializadas cerraban, KFC, gracias a su producción estandarizada y calidad estable, terminó absorbiendo toda la demanda restante.
-
-Alrededor de 2022, KFC lanzó una campaña que insinuaba que dejaría de vender pasteles de nata, causando un aluvión de lamentos entre los consumidores taiwaneses. Finalmente, todo resultó ser solo un anuncio para promocionar un nuevo sabor, pero también reafirmó una vez más que el pastel de nata ya no es un “producto pasajero”, sino una “tradición” [^6]。
-
-📝 Nota del curador: cuando un jugador es burlado por ser una “tienda de pasteles de nata que vende pollo frito”, significa que su logro en el negocio secundario ya se ha convertido en un símbolo cultural.
-
-## La disputa de variedades: desde la base de galleta hasta el “mil hoja floreado”
-
-El mercado taiwanés de pasteles de nata no se limita al estilo portugués. Antes de la llegada del pastel de nata portugués, Taiwán ya tenía el “pastel de nata tradicional”, con una corteza dura influenciada por la harina de trigo importada de Estados Unidos en la década de 1950 [^7]。
-
-### Pastel de nata portugués: manchas de caramelo y capas superpuestas
-
-La característica más llamativa del pastel de nata portugués (Pastel de Nata) es su **mancha negra de caramelo** en la superficie. Esto no es un error de horneado; es el resultado de la reacción de Maillard entre el azúcar y la mantequilla a alta temperatura, que le da al pastel una textura amarga y dulce [^10]。
-
-En cuanto al proceso, el pastel de nata portugués utiliza la técnica de “masa superpuesta”. Se enrolla la masa con mantequilla, se dobla y se refrigera repetidamente, luego se enrolla en forma cilíndrica y se corta en rodajas. Finalmente, se presiona manualmente en moldes. Esto crea un patrón en espiral en la base del pastel, con una textura densa y bien estratificada, que crujirá claramente al morderlo (“crac”) [^11]。
-
-### Pastel de nata estilo taiwanés y hongkonés: masa quebradiza y textura china tradicional
-
-Antes de que el pastel de nata portugués se popularizara, Taiwán y Hong Kong preferían pasteles de nata con una corteza lisa. Estos pasteles se dividen principalmente en dos estilos:
-
-- **Masa quebradiza (corteza de galleta)**: esta es la forma más tradicional de “pastel de nata” en Taiwán. La corteza se hace con mantequilla, harina y huevos, sin necesidad de doblar capas. Su textura está entre la corteza de tarta y la galleta. El relleno suele tener un brillo liso perfecto, con una textura densa y un fuerte sabor a leche [^12]。
-- **Corteza china tradicional**: común en cafeterías tradicionales. A diferencia de la masa superpuesta occidental del pastel de nata portugués, la corteza china tradicional usa manteca de cerdo o aceite vegetal, aplicando el método tradicional de “envolver aceite con aceite”. Las capas son extremadamente crujientes y se deshacen al tacto, destacando un aroma suave a grasa en lugar del intenso sabor a mantequilla [^13]。
-
-![Bandeja de madera con tres pasteles de la panadería Tailin: a la izquierda mantequilla de piña, en el centro bollos de pollo, a la derecha el pastel de nata estrella](/article-images/food/dan-ta-01-2019.webp)
-_ Pastel de nata estrella de Tailin en Banqiao, Nueva Taipéi (2019). Tailin es una marca histórica de Hong Kong con presencia en Taiwán, mostrando la conexión de pasteles de nata estilo hongkonés en las calles de Taiwán. Foto: bryan…（Flickr 91049143@N00）. [CC BY-SA 2.0 vía Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Food%20%E7%9A%87%E7%89%8C%E8%9B%8B%E6%92%BB%2C%20%E5%86%B0%E7%81%AB%E8%84%86%E7%9A%AE%E8%8F%A0%E8%98%BF%E6%B2%B9%2C%20%E6%B3%B0%E6%98%8C%E9%9B%9E%E5%B0%BE%E5%8C%85%2C%20%E6%B3%B0%E6%98%8C%E9%A4%85%E5%AE%B6%2C%20%E6%9D%BF%E6%A9%8B%2C%20%E6%96%B0%E5%8C%97%E5%B8%82%2C%20%E5%8F%B0%E7%81%A3%2C%20New%20Taipei%20City%2C%20Taiwan%20%2847201805022%29.jpg)._
-
-### Pastel de nata mil hoja: la reevolución de la técnica en 2024
-
-En 2024, Taiwán vivió nuevamente una ola de entusiasmo por el “pastel de nata mil hoja”. Visualmente, este pastel muestra un hermoso patrón radial de “flores pequeñas”. La diferencia técnica principal con respecto al pastel de nata tradicional radica en el **proceso de moldeado y el molde**。
-
-El pastel de nata mil hoja suele usar mantequilla francesa de alta calidad (como la mantequilla de Mont Blanc) y harina japonesa, buscando una crujiente extremada. En lugar de enrollar y cortar la masa superpuesta, se presiona directamente la masa de múltiples capas en moldes especiales con forma de flor, permitiendo que florezca como pétalos durante el horneado [^14]。El relleno suele usar crema de leche con alto contenido de grasa (como la crema de Nissin), creando una textura líquida similar a la del flan [^15]。
-
-📝 Nota del curador: desde la “base de galleta” del pastel de nata tradicional hasta la “corteza floreada” del pastel de nata mil hoja, la evolución del pastel de nata es como una carrera armamentista entre los taiwaneses por la “crujiente” y el “sabor a leche”.
-
-## Las enseñanzas del efecto pastel de nata hoy
-
-El “efecto pastel de nata” sigue reproduciéndose en Taiwán hoy. Desde el limón de Jadeite, el pollo frito de Fatty Daddy hasta los pescados agrios recientes, siempre hay patrones de “rápido ascenso y rápido declive” en el mercado taiwanés [^9]。Como el originario de este fenómeno, el pastel de nata trasciende ya el significado de un simple alimento. Nos recuerda que detrás de la locura colectiva, siempre hay un profundo deseo de novedad y un miedo a perder la oportunidad.
+> **Resumen en 30 segundos:**
+> En Taiwán, la tarta de huevo no es solo un postre; es el nombre que da origen al concepto económico «efecto tarta de huevo». Desde la fiebre de las colas en 1998 provocada por la llegada de las tartas portuguesas, hasta el cierre de cientos de locales en pocos meses, este pequeño dulce de masa hojaldrada y caramelo registra la ansiedad colectiva y el entusiasmo de los consumidores de la isla. Hoy, la tarta de huevo ha evolucionado de ser un tótem de moda pasajera a convertirse en una ventaja competitiva para las marcas de comida rápida y en un campo de experimentación para la nueva generación de técnicas de «mil hojas».
 
 ---
 
-## Créditos de imágenes
+## 1998: La ansiedad colectiva de la isla aquel año
 
-Este artículo utiliza 3 imágenes con licencia de dominio público o CC, todas almacenadas en caché en `public/article-images/food/` para evitar enlaces calientes:
+En la calle Dalian, en Taipéi, durante 1998, el aire estaba impregnado de un intenso aroma a mantequilla y huevo. No era un olor a repostería cualquiera; era el olor del «dinero». En aquel entonces, todo Taiwán se encontraba sumergido en un frenesí que la posteridad denominaría la «locura de las tartas de huevo». La gente estaba dispuesta a hacer cola bajo el sol abrasador durante dos horas solo para conseguir una caja de tartas de huevo portuguesas recién salidas del horno, con sus características manchas de caramelo quemado.
 
-- [Pastel de nata portugués](https://commons.wikimedia.org/wiki/File:Egg_tart.jpg) — Foto: ProjectManhattan, CC0 1.0 Dominio público
-- [Fachada de Lord Stow's Bakery en Macau](https://commons.wikimedia.org/wiki/File:Lord_Stow%27s_Bakery_Rua_do_Cunha_shop_01-02-2023.jpg) — Foto: LN9267, 2023, CC BY-SA 4.0
-- [Pastel de nata estilo hongkonés de Tailin en Banqiao, Taiwán](https://commons.wikimedia.org/wiki/File:Food_%E7%9A%87%E7%89%8C%E8%9B%8B%E6%92%BB%2C_%E5%86%B0%E7%81%AB%E8%84%86%E7%9A%AE%E8%8F%A0%E8%98%BF%E6%B2%B9%2C_%E6%B3%B0%E6%98%8C%E9%9B%9E%E5%B0%BE%E5%8C%85%2C_%E6%B3%B0%E6%98%8C%E9%A4%85%E5%AE%B6%2C_%E6%9D%BF%E6%A9%8B%2C_%E6%96%B0%E5%8C%97%E5%B8%82%2C_%E5%8F%B0%E7%81%A3%2C_New_Taipei_City%2C_Taiwan_%2847201805022%29.jpg) — Foto: bryan… (Flickr), 2019, CC BY-SA 2.0
+Los informes de prensa de la época describían cómo las tiendas de tartas de huevo aparecían como setas en cada calle y rincón; incluso las tiendas de telecomunicaciones y las farmacias cambiaban su giro comercial para venderlas. Sin embargo, este auge se enfrió rápidamente en menos de un año: cientos de establecimientos cerraron uno tras otro, dejando solo letreros vacíos y un término que desde entonces se cita ampliamente: el **«efecto tarta de huevo»** [^1].
+
+📝 Nota del curador: El frenesí de los taiwaneses por las tartas de huevo no nació de la búsqueda de un postre, sino que fue un experimento social sobre la «escasez» y la «ansiedad colectiva».
+
+## Del monasterio de Lisboa a Coloane, Macao
+
+El origen de las tartas de huevo portuguesas (_Pastéis de Nata_) se remonta al siglo XVIII en Lisboa, Portugal[^3]. En el Monasterio de los Jerónimos, en el barrio de Belém, las monjas utilizaban grandes cantidades de claras de huevo para almidonar sus hábitos, y las yemas sobrantes se utilizaban para elaborar postres [^2].
+
+Este postre cruzó el océano hasta llegar a Macao. En 1989, el británico Andrew Stow abrió «Lord Stow's Bakery» en la calle Taipa, en Coloane (Macao). Él mejoró la receta tradicional portuguesa: dejó de usar polvo de yema y empezó a utilizar nata, huevos y leche, además de reducir el contenido de azúcar. Así evolucionó hacia la «tarta de huevo estilo Macao» que los taiwaneses conocen hoy [^3]. Tras su divorcio de Margaret Wong en 1997, Margaret estableció su propio negocio con el mismo tipo de tarta en la península de Macao y, posteriormente, autorizó la receta a KFC, iniciando la leyenda de las tartas portuguesas en las cadenas de Asia [^4].
+
+![Un edificio de color ladrillo en una calle de Macao, con el letrero de Lord Stow's Bakery en la entrada y peatones pasando frente a la tienda](/article-images/food/dan-ta-02-2023.webp)
+_Fachada de Lord Stow's Bakery en la calle Rua do Cunha, Coloane, Macao (febrero de 2023). El británico Andrew Stow fundó esta tienda en Coloane en 1989; tras mejorar la receta portuguesa, se convirtió en el origen del auge de las tartas portuguesas en Taiwán en 1998. Foto: LN9267. [CC BY-SA 4.0 via Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Lord%20Stow%27s%20Bakery%20Rua%20do%20Cunha%20shop%2001-02-2023.jpg)._
+
+## La tienda especializada que fue «interrumpida» por el pollo frito
+
+Durante el auge de las tartas portuguesas, KFC Taiwán también introdujo la receta de Margaret[^4]. En cuanto a qué año empezó KFC en Taiwán a vender estas tartas, existen diversas versiones: algunos informes dicen que empezaron en 1997[^16], mientras que la Wikipedia en inglés afirma que Margaret vendió la receta a KFC recién en 1999[^5]. Lo irónico es que, mientras las tiendas especializadas de todo Taiwán quebraban, KFC, gracias a su producción estandarizada y calidad estable, absorbió inesperadamente toda la demanda residual del mercado.
+
+Alrededor de 2022, KFC lanzó una campaña de marketing que sugería que dejarían de vender las tartas de huevo, lo que provocó el lamento de los consumidores en todo Taiwán por temor a que este producto clásico desapareciera. Al final resultó ser solo un truco publicitario para lanzar nuevos sabores, pero confirmó una vez más la irremplazabilidad de la tarta de huevo en el corazón de los taiwaneses: ha pasado de ser una «moda» a convertirse en una «tradición» [^6].
+
+📝 Nota del curador: Cuando se bromea diciendo que una marca es una «tienda especializada interrumpida por su actividad secundaria», suele significar que su éxito en el sector secundario se ha convertido en un símbolo cultural.
+
+## La disputa de tipos: desde la base de galleta hasta la evolución de la mil hojas «flor»
+
+El mercado de tartas de huevo en Taiwán no se limita al estilo portugués. Antes del auge de las portuguesas, lo común en Taiwán eran las «tartas de huevo tradicionales», con una masa más dura influenciada por la harina de ayuda estadounidense de la década de 1950; este postre ha existido en Taiwán durante medio siglo [^7].
+
+### Tarta de huevo portuguesa: rayas de caramelo y hojaldre estratificado
+
+La característica más llamativa de la tarta de huevo portuguesa (_Pastel de Nata_) son sus **manchas negras de caramelo** en la superficie. Esto no es un error de horneado, sino el resultado de la reacción de Maillard entre los azúcares y la nata a altas temperaturas, lo que otorga a la tarta una capa única de sabor agridulce [^10].
+
+En cuanto a la técnica, utiliza el proceso de «hojaldre estratificado». Para su elaboración, la masa se envuelve en mantequilla y se pliega y enfría repetidamente, para luego enrollarse en cilindros que se cortan en rodajas y se moldean a mano. Este método hace que la base de la tarta presente una textura en espiral, con un bocado denso y capas bien definidas que producen un crujido claro al morder [^11].
+
+### Tartas estilo Taiwán y Hong Kong: la sencillez de la masa quebrada y el hojaldre chino
+
+Antes de la popularidad de la versión portuguesa, en Taiwán y Hong Kong predominaban las tartas de huevo con una base lisa. Estas se dividen principalmente en dos corrientes:
+
+- **Masa quebrada (tipo galleta)**: Es la forma más tradicional de hacer «tarta de huevo» (_dan-ta_) en Taiwán. La masa se elabora mezclando mantequilla, harina y huevo sin plegados, resultando en una textura intermedia entre una base de tarta y una galleta. El relleno suele presentar una superficie lisa y perfecta, con un sabor denso y lácteo [^12].
+- **Hojaldre chino**: Común en los tradicionales restaurantes de té (_cha chaan teng_). A diferencia del hojaldre occidental de la tarta portuguesa, el hojaldre chino suele utilizar manteca de cerdo o aceite vegetal, empleando el método tradicional de plegado de masa grasa sobre masa seca. Sus capas son extremadamente ligeras y se deshacen al tacto, buscando un aroma sutil a aceite en lugar de una sensación intensa a mantequilla [^13].
+
+![Tres productos de la pastelería Tai Cheong sobre papel: al fondo a la izquierda un pan de cóctel, al fondo a la derecha un pan de piña con mantequilla, y en el centro al frente la tarta de huevo estrella](/article-images/food/dan-ta-01-2019.webp)
+\_Tarta de huevo estrella (al centro al frente) de la pastelería Tai Cheong en Banqiao, Nueva Taipéi, junto a otros productos de Hong Kong, fotografiada en 2019. Tai Cheong es una marca histórica de Hong Kong con presencia en Taiwán, reflejando el contexto de las tartas de estilo Hong Kong en las calles taiwanesas. Foto: bryan… (Flickr 91049143@N00). [CC BY-SA 2.0 via Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Food%20%E7%9A%87%E7%89%8C%E8%9B%8B%E6%92%BB%2C%20%E5%86%B0%E7%81%AB%E8%84%86%E7%9A%AE%E8%8F%A0%E8%98%BF%E6%B2%B9%2C%20%E6%B3%B0%E6%98%8C%E9%9B%9E%E5%B0%BE%E5%8C%85%2C%20%E6%B3%B0%E6%98%8C%E9%A4%85%E5%AE%B6%2C%20%E6%9D%BF%E6%A9%8B%2C%20%E6%96%B0%E5%8C%97%E5%B8%82%2C%20%E5%8F%B0%E7%81%A3%2C%20New%20Taipei%20City%2C%20Taiwan%20%2847201805022%29.jpg).\_
+
+### Tarta de mil hojas: el renacimiento de la técnica extrema en 2024
+
+En 2024, Taiwán experimentó una nueva ola de popularidad de las «tartas de huevo de mil hojas». Visualmente, estas presentan una fascinante forma radial de «pequeña flor», y su principal diferencia técnica con la tarta portuguesa tradicional radica en el **moldeado y el molde**.
+
+Las tartas de mil hojas suelen utilizar mantequilla francesa de alta calidad (como la mantequilla Montaigu) y harina japonesa para buscar una textura extremadamente crujiente. En lugar de enrollar y cortar la masa hojaldrada, se presiona la masa de múltiples capas directamente en moldes especiales con forma de flor, permitiendo que se abran como pétalos durante el horneado [^14]. El relleno suele emplear nata con alto contenido de grasa láctea (como la nata Nakazawa), creando una textura casi de pudín fundente [^15].
+
+📝 Nota del curador: Desde la «base de galleta» de la tarta tradicional hasta los «pétalos de hojaldre» de la tarta de mil hojas, la historia evolutiva de la tarta de huevo es una carrera armamentista de los taiwaneses por alcanzar el máximo nivel de crujido y aroma lácteo.
+
+## Lecciones contemporáneas del efecto tarta de huevo
+
+El «efecto tarta de huevo» sigue repitiéndose en el Taiwán actual. Desde el té con leche espeso de I-Mei en 2017 hasta el pescado con col fermentada (_suan cai yu_) en 2024, el mercado taiwanés mantiene un patrón de «ascensos y caídas explosivas» [^9]. Como precursor de este fenómeno, la tarta de huevo tiene un significado que trasciende el alimento. Nos recuerda que, tras la locura colectiva, suele esconderse un deseo extremo de novedad y el miedo a perder el billete de entrada a la próxima tendencia.
+
+---
+
+## Fuentes de las imágenes
+
+Este artículo utiliza 3 imágenes de dominio público / licencia CC, todas almacenadas en `public/article-images/food/` para evitar la sobrecarga de los servidores de origen:
+
+- [Tarta de huevo portuguesa](https://commons.wikimedia.org/wiki/File:Egg_tart.jpg) — Foto: ProjectManhattan, CC0 1.0 Public Domain
+- [Fachada de Lord Stow's Bakery en Macao](https://commons.wikimedia.org/wiki/File:Lord_Stow%27s_Bakery_Rua_do_Cunha_shop_01-02-2023.jpg) — Foto: LN9267, 2023, CC BY-SA 4.0
+- [Tarta de estilo Hong Kong de Tai Cheong en Banqiao, Taiwán](https://commons.wikimedia.org/wiki/File:Food_%E7%9A%87%E7%89%8C%E8%9B%8B%E6%92%BB%2C_%E5%86%B0%E7%81%AB%E8%84%86%E7%9A%AE%E8%8F%A0%E8%98%BF%E6%B2%B9%2C_%E6%B3%B0%E6%98%8C%E9%9B%9E%E5%B0%BE%E5%8C%85%2C_%E6%B3%B0%E6%98%8C%E9%A4%85%E5%AE%B6%2C_%E6%9D%BF%E6%A9%8B%2C_%E6%96%B0%E5%8C%97%E5%B8%82%2C_%E5%8F%B0%E7%81%A3%2C_New_Taipei_City%2C_Taiwan_%2847201805022%29.jpg) — Foto: bryan… (Flickr), 2019, CC BY-SA 2.0
 
 ## Referencias
 
-[^1]: [Efecto pastel de nata](https://zh.wikipedia.org/wiki/%E8%9B%8B%E5%A1%94%E6%95%88%E6%87%89) — Wikipedia: entrada sobre el efecto pastel de nata, que explica que el término proviene de la ola de puestos en 1998 y el rápido declive posterior
+[^1]: [Efecto tarta de huevo](https://zh.wikipedia.org/wiki/%E8%9B%8B%E5%A1%94%E6%95%88%E6%87%89) — Wikipedia: Entrada sobre el «efecto tarta de huevo», que explica cómo el término surge del auge y rápido enfriamiento de la fiebre por las tartas portuguesas en Taiwán en 1998.
 
-[^2]: [Historia de la repostería: primavera, vamos a disfrutar un pastel de nata dulce](https://sannenggroup.com/%E7%83%98%E7%84%99%E6%95%85%E4%BA%8B%E4%B8%A8%E6%98%A5%E5%A4%A9%EF%BC%8C%E4%BE%86%E5%80%8B%E7%94%9C%E7%94%9C%E7%9A%84%E8%9B%8B%E6%92%BB%E5%90%A7/) — Sanen Group: consulte los datos complementarios en el enlace original
+[^2]: [Historia de la repostería | Primavera, vamos por una dulce tarta de huevo](https://sannenggroup.com/%E7%83%98%E7%84%99%E6%95%85%E4%BA%8B%E4%B8%A8%E6%98%A5%E5%A4%A9%EF%BC%8C%E4%BE%86%E5%80%8B%E7%94%9C%E7%94%9C%E7%9A%84%E8%9B%8B%E6%92%BB%E5%90%A7/) — Sanneng Group: Ver información complementaria en el enlace original.
 
-[^3]: [Pastel de nata portugués](https://zh.wikipedia.org/wiki/%E8%91%A1%E5%BC%8F%E8%9B%8B%E6%92%BB) — Wikipedia: registra que Andrew Stow fundó Andrew’s Bakery en la calle de Taipa, Macau en 1989, mejorando la receta tradicional, reemplazando la harina de trigo con crema y reduciendo el azúcar
+[^3]: [Tarta de huevo portuguesa](https://zh.wikipedia.org/wiki/%E8%91%A1%E5%BC%8F%E8%9B%8B%E6%92%BB) — Wikipedia: Registra que Andrew Stow abrió Lord Stow's Bakery en la calle Taipa, Coloane (Macao) en 1989, mejorando la receta al sustituir el polvo de yema por nata y reducir el azúcar.
 
-[^4]: [Pastel de nata portugués](https://zh.wikipedia.org/wiki/%E8%91%A1%E5%BC%8F%E8%9B%8B%E6%92%BB) — Wikipedia: registra que tras el divorcio de Andrew y su esposa Margaret Wong en 1997, ella abrió su propio local en Macau y luego autorizó la receta a KFC, comenzando la leyenda del pastel de nata en cadenas asiáticas (véase también la entrada en inglés de Wikipedia sobre “Egg tart”: “En 1999, Wong vendió la receta a KFC”)
+[^4]: [Tarta de huevo portuguesa](https://zh.wikipedia.org/wiki/%E8%91%A1%E5%BC%8F%E8%9B%8B%E6%92%BB) — Wikipedia: Registra que tras el divorcio de Andrew y su esposa Margaret en 1997, ella fundó su propio negocio en la península de Macao, y posteriormente la receta entró en la cadena KFC (ver también entrada "Egg tart" en en.wikipedia.org: «In 1999, Wong sold the recipe to KFC»).
 
-[^5]: [Egg tart](https://en.wikipedia.org/wiki/Egg_tart) — Wikipedia en inglés: registra que KFC introdujo el pastel de nata en mercados asiáticos como Taiwán en 1999, adquiriendo la receta de Margaret Wong, lo cual coincide con la afirmación de que antes de 1998 KFC en Taiwán no vendía pasteles de nata (también se menciona en la página oficial de Facebook de “Tainan Style”, aunque no es contenido oficial generado por usuarios)
+[^5]: [Egg tart](https://en.wikipedia.org/wiki/Egg_tart) — Wikipedia (en inglés): Registra que Margaret vendió la receta a KFC en 1999, y esta la introdujo en mercados asiáticos como Singapur y Taiwán.
 
-[^6]: [¿Sabías que antes de 1998, KFC en Taiwán no vendía pasteles de nata?](https://www.facebook.com/tainanstyle2020/posts/545427580564172/) — Tainan Style (página oficial de Facebook): describe el contexto histórico del pastel de nata de KFC en Taiwán; la campaña de 2022 que insinuaba que KFC dejaría de vender pasteles de nata era un tema popular en internet en ese momento, aunque los enlaces originales a declaraciones oficiales o informes han caducado, por lo que se usan publicaciones relacionadas como evidencia del impacto en los consumidores
+[^6]: [¿Sabías que? Antes de 1998, KFC en Taiwán no vendía tartas de huevo](https://www.facebook.com/tainanstyle2020/posts/545427580564172/) — Tainan Style (página de FB): Describe el contexto histórico de las tartas de huevo de KFC en Taiwán; la campaña de marketing de KFC en 2022 que sugería dejar de venderlas fue un tema viral en la red, aunque los enlaces originales a comunicados oficiales han expirado; aquí se utiliza la discusión de la época para corroborar la reacción del consumidor.
 
-[^7]: [Tecnología de pasteles de nata taiwaneses tras la importación de harina de trigo de ayuda estadounidense en los años 50](https://www.threads.com/@sr.say100/post/DUKVVBWiTgy/) - Threads
+[^7]: [Técnicas de tarta de huevo tras la importación de harina estadounidense en Taiwán en los años 50](https://www.threads.com/@sr.say100/post/DUKVVBWiTgy/) - Threads
 
-[^8]: [¿Cuál es la diferencia entre el pastel de nata mil hoja y el de corteza quebradiza?](https://www.youtube.com/shorts/uJntLuOkaOU) - Liz, experta en comida
+[^8]: [¿Qué diferencia hay entre la tarta de mil hojas y la tarta de hojaldre?](https://www.youtube.com/shorts/uJntLuOkaOU) - Liz Gourmet
 
-[^9]: [Efecto pastel de nata](https://zh.wikipedia.org/wiki/%E8%9B%8B%E5%A1%94%E6%95%88%E6%87%89) — Wikipedia: enumera varios casos de “efecto pastel de nata” en Taiwán, incluyendo limón de Jadeite, leche de Nissin espesa y pescado agrio
+[^9]: [Efecto tarta de huevo](https://zh.wikipedia.org/wiki/%E8%9B%8B%E5%A1%94%E6%95%88%E6%87%89) — Wikipedia: Enumera casos del «efecto tarta de huevo» en Taiwán, como el té con leche espeso de I-Mei o el pescado con col fermentada.
 
-[^10]: [Reacción de Maillard](https://zh.wikipedia.org/wiki/%E7%BE%8E%E6%8B%89%E5%BE%B7%E5%8F%8D%E6%87%89) — Wikipedia: explica que la reacción de Maillard es una reacción química entre aminoácidos y azúcares reducidos a alta temperatura, que es el mecanismo principal que da color dorado a marrón y sabores complejos a los alimentos horneados
+[^10]: [Reacción de Maillard](https://zh.wikipedia.org/wiki/%E7%BE%8E%E6%8B%89%E5%BE%B7%E5%8F%8D%E6%87%89) — Wikipedia: Explica que la reacción de Maillard es una reacción química entre aminoácidos y azúcares reductores a altas temperaturas, siendo el principal mecanismo para producir colores dorados a marrón oscuro y sabores complejos en alimentos horneados.
 
-[^11]: [Pastel de nata portugués](https://zh.wikipedia.org/wiki/%E8%91%A1%E5%BC%8F%E8%9B%8B%E6%92%BB) — Wikipedia: registra la técnica de masa superpuesta del pastel de nata portugués, incluyendo las características técnicas de doblar la mantequilla; para conocer la técnica completa de masa superpuesta, consulte también la entrada de “mil hoja” en el mismo sitio
+[^11]: [Tarta de huevo portuguesa](https://zh.wikipedia.org/wiki/%E8%91%A1%E5%BC%8F%E8%9B%8B%E6%92%BB) — Wikipedia: Describe el proceso de elaboración del hojaldre de la tarta portuguesa, incluyendo la técnica de plegado repetido de la mantequilla; para el método completo de hojaldre (_puff pastry_), consultar la entrada «Hojaldre» en el mismo sitio.
 
-[^12]: [Pastel de nata clásico de Hong Kong: corteza china VS corteza de galleta](https://www.facebook.com/o.lala.baking.studio/posts/1460253716114140/) - O'lala Baking Studio
+[^12]: [Clásica tarta de Hong Kong: Hojaldre chino vs masa quebrada](https://www.facebook.com/o.lala.baking.studio/posts/1460253716114140/) - O'lala Baking Studio
 
-[^13]: [Pastel de nata tradicional con corteza quebradiza | ¿la diferencia con el pastel de nata está en la manteca de cerdo?](https://www.youtube.com/watch?v=77OdZ_Mem1o) - YouTube
+[^13]: [Tarta de hojaldre tradicional | ¿La diferencia con la portuguesa es la manteca de cerdo?⁉️](https://www.youtube.com/watch?v=77OdZ_Mem1o) - YouTube
 
-[^14]: [¿Cuál es la diferencia entre el pastel de nata mil hoja y el de corteza quebradiza?](https://www.facebook.com/selftaughtgourmet/videos/1180523609806769/) - Liz, experta en comida
+[^14]: [¿Qué diferencia hay realmente entre la tarta de mil hojas y la de hojaldre?](https://www.facebook.com/selftaughtgourmet/videos/1180523609806769/) - Liz Gourmet
 
-[^15]: [Prueba de venta de pastel de nata mil hoja con corteza quebradiza hoy](https://www.instagram.com/p/C57fQMxvTNF/) - Instagram de Barret Bread
+[^15]: [Comienza la venta de prueba de tartas de mil hojas](https://www.instagram.com/p/C57fQMxvTNF/) - Ballet Bread Instagram
+
+[^16]: [Food Traveler: Reportaje sobre la nueva versión de la tarta original de KFC](https://supertaste.tvbs.com.tw/food/358164) — Informe de enero de 2026, que indica que las tartas originales de KFC se venden desde 1997.
