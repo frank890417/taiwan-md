@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2027-01-01T04:46:21+08:00",
-    "zhCommitHead": "9c49730d37",
+    "lastUpdated": "2027-01-01T04:49:35+08:00",
+    "zhCommitHead": "e09b0a332d",
     "totalZh": 1565,
     "activeLanguages": [
       "en",
@@ -77,8 +77,8 @@
       },
       "pt": {
         "total_zh": 1565,
-        "fresh": 1040,
-        "stale": 290,
+        "fresh": 1041,
+        "stale": 289,
         "metadata_stale": 30,
         "missing": 205,
         "orphan": 0
@@ -42665,21 +42665,19 @@
         "pt": {
           "path": "pt/Technology/east-asian-input-methods.md",
           "translatedFrom": "Technology/東亞文字輸入法.md",
-          "sourceCommitSha": "c6a935a7c4",
-          "sourceContentHash": "sha256:90551a3865db4ef0",
-          "sourceBodyHash": "sha256:2cf976c21e3add32",
-          "translatedAt": "2026-12-18T16:58:22.494262+00:00",
+          "sourceCommitSha": "f6a4893888",
+          "sourceContentHash": "sha256:17b8a468e65140a7",
+          "sourceBodyHash": "sha256:ffca95eca4fe4f46",
+          "translatedAt": "2026-12-31T20:48:36.919948+00:00",
           "translationLastCommit": "73499233",
           "translationLastModified": "2026-12-19T01:30:24+08:00",
           "inferred": false,
           "footnoteDefs": 10,
-          "bytes": 22849,
+          "bytes": 24407,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 3,
-          "diffSummary": "+10 -3"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "hi": {
           "path": "hi/Technology/east-asian-input-methods.md",
@@ -273229,8 +273227,8 @@
           "sourceContentHash": "sha256:3550c782ebcf0761",
           "sourceBodyHash": "sha256:d8422d518f303764",
           "translatedAt": "2026-12-31T19:57:42.823423+00:00",
-          "translationLastCommit": "ab2c0a95",
-          "translationLastModified": "2026-12-31T21:07:39+08:00",
+          "translationLastCommit": "e09b0a33",
+          "translationLastModified": "2027-01-01T04:46:21+08:00",
           "inferred": false,
           "footnoteDefs": 30,
           "bytes": 26114,
@@ -275208,8 +275206,8 @@
           "sourceContentHash": "sha256:d1a66215a6c10abd",
           "sourceBodyHash": "sha256:ff996b6796a61f5a",
           "translatedAt": "2026-12-31T19:04:06.089345+00:00",
-          "translationLastCommit": "2639f9bd",
-          "translationLastModified": "2026-11-19T01:22:19+08:00",
+          "translationLastCommit": "e09b0a33",
+          "translationLastModified": "2027-01-01T04:46:21+08:00",
           "inferred": false,
           "footnoteDefs": 39,
           "bytes": 48992,
