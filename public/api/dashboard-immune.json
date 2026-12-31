@@ -1,17 +1,17 @@
 {
-  "lastUpdated": "2026-12-31T06:06:16.298800",
+  "lastUpdated": "2027-01-01T06:06:24.835157",
   "schemaVersion": "v2-2026-05-16",
   "featureFlag": "IMMUNE_V2",
   "immuneScore": 57,
   "status": "漂移 — 多維度退化中",
   "components": {
-    "review_coverage": 11.5,
+    "review_coverage": 11.4,
     "plugin_pass_rate": 70.7,
     "plugin_health": 95.5,
     "citation_density": 96.8,
     "tool_freshness": 60,
     "drift_velocity": 90.0,
-    "external_rulers": 9.6
+    "external_rulers": 9.7
   },
   "componentWeights": {
     "review_coverage": 0.25,
@@ -25,15 +25,15 @@
   "weightedGaps": [
     {
       "dimension": "review_coverage",
-      "score": 11.5,
+      "score": 11.4,
       "weight": 0.25,
-      "pointsLost": 22.12
+      "pointsLost": 22.15
     },
     {
       "dimension": "external_rulers",
-      "score": 9.6,
+      "score": 9.7,
       "weight": 0.1,
-      "pointsLost": 9.04
+      "pointsLost": 9.03
     },
     {
       "dimension": "plugin_pass_rate",
@@ -68,25 +68,25 @@
   ],
   "topGap": {
     "dimension": "review_coverage",
-    "score": 11.5,
+    "score": 11.4,
     "weight": 0.25,
-    "pointsLost": 22.12
+    "pointsLost": 22.15
   },
   "tierBreakdown": {
     "T1": {
-      "total": 738,
+      "total": 739,
       "reviewed": 88,
       "pct": 11.9,
       "weight": 3.0
     },
     "T2": {
-      "total": 660,
+      "total": 661,
       "reviewed": 71,
-      "pct": 10.8,
+      "pct": 10.7,
       "weight": 1.5
     },
     "T3": {
-      "total": 162,
+      "total": 163,
       "reviewed": 12,
       "pct": 7.4,
       "weight": 0.5
@@ -94,43 +94,43 @@
   },
   "reviewCoverageSplit": {
     "stock": {
-      "total": 1194,
+      "total": 1204,
       "reviewed": 171,
-      "pct": 14.3
+      "pct": 14.2
     },
     "new30d": {
-      "total": 366,
+      "total": 359,
       "reviewed": 0,
       "pct": 0.0
     },
     "dateSource": "frontmatter `date`，缺值退回 git 首次 commit"
   },
   "pluginPassDetail": {
-    "total_files": 1562,
-    "hard_pass_files": 1562,
+    "total_files": 1565,
+    "hard_pass_files": 1565,
     "hard_pass_pct": 100.0,
-    "warn_pass_files": 37,
-    "warn_pass_pct": 2.4,
+    "warn_pass_files": 39,
+    "warn_pass_pct": 2.5,
     "weight_formula": "hard×0.7 + warn×0.3"
   },
   "citationDetail": {
     "grades": {
-      "A": 1424,
+      "A": 1428,
       "B": 38,
       "C": 91,
       "D": 1,
-      "F": 6
+      "F": 5
     },
-    "files_with_grade": 1560
+    "files_with_grade": 1563
   },
   "freshnessDetail": {
-    "editorial_days_old": 7,
-    "avg_plugin_days_old": 90.5,
+    "editorial_days_old": 8,
+    "avg_plugin_days_old": 91.4,
     "plugin_count": 44,
     "source": "git log %ai (not fs mtime — worktree-safe)"
   },
   "driftDetail": {
-    "new_articles_7d": 78,
+    "new_articles_7d": 54,
     "rate_per_article": 1.0,
     "note": "v1 heuristic — longitudinal tracking pending (B-line meta-health)"
   },
@@ -139,270 +139,270 @@
     "plugin_count": 44,
     "healthy_count": 42,
     "unhealthy_count": 2,
-    "editorial_age_days": 7,
+    "editorial_age_days": 8,
     "age_watch_days": 30,
     "plugins": [
       {
         "plugin": "active_html",
-        "plugin_age_days": 16,
-        "healthy": true,
-        "age_watch": false
-      },
-      {
-        "plugin": "ai_residue",
-        "plugin_age_days": 6,
-        "healthy": true,
-        "age_watch": false
-      },
-      {
-        "plugin": "atom_provenance",
-        "plugin_age_days": 7,
-        "healthy": true,
-        "age_watch": false
-      },
-      {
-        "plugin": "attribution_vague",
-        "plugin_age_days": 168,
-        "healthy": true,
-        "age_watch": true
-      },
-      {
-        "plugin": "body_internal_links",
-        "plugin_age_days": 117,
-        "healthy": true,
-        "age_watch": true
-      },
-      {
-        "plugin": "chronicle_lead",
-        "plugin_age_days": 139,
-        "healthy": true,
-        "age_watch": true
-      },
-      {
-        "plugin": "cjk_punct",
-        "plugin_age_days": 241,
-        "healthy": true,
-        "age_watch": true
-      },
-      {
-        "plugin": "claim_echo",
-        "plugin_age_days": 18,
-        "healthy": true,
-        "age_watch": false
-      },
-      {
-        "plugin": "correction_meta",
-        "plugin_age_days": 160,
-        "healthy": true,
-        "age_watch": true
-      },
-      {
-        "plugin": "cross_reference",
-        "plugin_age_days": 12,
-        "healthy": true,
-        "age_watch": false
-      },
-      {
-        "plugin": "curation_consistency",
-        "plugin_age_days": 44,
-        "healthy": true,
-        "age_watch": true
-      },
-      {
-        "plugin": "curation_gap",
-        "plugin_age_days": 57,
-        "healthy": false,
-        "age_watch": true
-      },
-      {
-        "plugin": "fence_prose",
-        "plugin_age_days": 19,
-        "healthy": true,
-        "age_watch": false
-      },
-      {
-        "plugin": "footnote_density",
-        "plugin_age_days": 102,
-        "healthy": true,
-        "age_watch": true
-      },
-      {
-        "plugin": "footnote_format",
-        "plugin_age_days": 96,
-        "healthy": true,
-        "age_watch": true
-      },
-      {
-        "plugin": "footnote_reference",
-        "plugin_age_days": 70,
-        "healthy": true,
-        "age_watch": true
-      },
-      {
-        "plugin": "footnote_url",
-        "plugin_age_days": 83,
-        "healthy": true,
-        "age_watch": true
-      },
-      {
-        "plugin": "format_structure",
-        "plugin_age_days": 1,
-        "healthy": true,
-        "age_watch": false
-      },
-      {
-        "plugin": "frontmatter_format",
-        "plugin_age_days": 12,
-        "healthy": true,
-        "age_watch": false
-      },
-      {
-        "plugin": "frontmatter_title",
-        "plugin_age_days": 83,
-        "healthy": true,
-        "age_watch": true
-      },
-      {
-        "plugin": "gh_footnote_leak",
         "plugin_age_days": 17,
         "healthy": true,
         "age_watch": false
       },
       {
-        "plugin": "heading_format",
-        "plugin_age_days": 61,
-        "healthy": true,
-        "age_watch": true
-      },
-      {
-        "plugin": "heading_presence",
-        "plugin_age_days": 58,
-        "healthy": true,
-        "age_watch": true
-      },
-      {
-        "plugin": "hex_escape",
-        "plugin_age_days": 61,
-        "healthy": true,
-        "age_watch": true
-      },
-      {
-        "plugin": "image_alt",
-        "plugin_age_days": 229,
-        "healthy": true,
-        "age_watch": true
-      },
-      {
-        "plugin": "image_health",
-        "plugin_age_days": 3,
+        "plugin": "ai_residue",
+        "plugin_age_days": 7,
         "healthy": true,
         "age_watch": false
       },
       {
-        "plugin": "law_citation",
-        "plugin_age_days": 19,
-        "healthy": false,
-        "age_watch": false
-      },
-      {
-        "plugin": "link_target",
+        "plugin": "atom_provenance",
         "plugin_age_days": 8,
         "healthy": true,
         "age_watch": false
       },
       {
-        "plugin": "link_url_mangle",
-        "plugin_age_days": 138,
+        "plugin": "attribution_vague",
+        "plugin_age_days": 169,
         "healthy": true,
         "age_watch": true
       },
       {
-        "plugin": "lookalike_codepoint",
-        "plugin_age_days": 11,
+        "plugin": "body_internal_links",
+        "plugin_age_days": 118,
+        "healthy": true,
+        "age_watch": true
+      },
+      {
+        "plugin": "chronicle_lead",
+        "plugin_age_days": 140,
+        "healthy": true,
+        "age_watch": true
+      },
+      {
+        "plugin": "cjk_punct",
+        "plugin_age_days": 242,
+        "healthy": true,
+        "age_watch": true
+      },
+      {
+        "plugin": "claim_echo",
+        "plugin_age_days": 19,
         "healthy": true,
         "age_watch": false
       },
       {
-        "plugin": "media_richness",
-        "plugin_age_days": 160,
+        "plugin": "correction_meta",
+        "plugin_age_days": 161,
         "healthy": true,
         "age_watch": true
       },
       {
-        "plugin": "paragraph_rhythm",
+        "plugin": "cross_reference",
+        "plugin_age_days": 13,
+        "healthy": true,
+        "age_watch": false
+      },
+      {
+        "plugin": "curation_consistency",
+        "plugin_age_days": 45,
+        "healthy": true,
+        "age_watch": true
+      },
+      {
+        "plugin": "curation_gap",
+        "plugin_age_days": 58,
+        "healthy": false,
+        "age_watch": true
+      },
+      {
+        "plugin": "fence_prose",
+        "plugin_age_days": 20,
+        "healthy": true,
+        "age_watch": false
+      },
+      {
+        "plugin": "footnote_density",
+        "plugin_age_days": 103,
+        "healthy": true,
+        "age_watch": true
+      },
+      {
+        "plugin": "footnote_format",
+        "plugin_age_days": 97,
+        "healthy": true,
+        "age_watch": true
+      },
+      {
+        "plugin": "footnote_reference",
         "plugin_age_days": 71,
         "healthy": true,
         "age_watch": true
       },
       {
+        "plugin": "footnote_url",
+        "plugin_age_days": 84,
+        "healthy": true,
+        "age_watch": true
+      },
+      {
+        "plugin": "format_structure",
+        "plugin_age_days": 2,
+        "healthy": true,
+        "age_watch": false
+      },
+      {
+        "plugin": "frontmatter_format",
+        "plugin_age_days": 13,
+        "healthy": true,
+        "age_watch": false
+      },
+      {
+        "plugin": "frontmatter_title",
+        "plugin_age_days": 84,
+        "healthy": true,
+        "age_watch": true
+      },
+      {
+        "plugin": "gh_footnote_leak",
+        "plugin_age_days": 18,
+        "healthy": true,
+        "age_watch": false
+      },
+      {
+        "plugin": "heading_format",
+        "plugin_age_days": 62,
+        "healthy": true,
+        "age_watch": true
+      },
+      {
+        "plugin": "heading_presence",
+        "plugin_age_days": 59,
+        "healthy": true,
+        "age_watch": true
+      },
+      {
+        "plugin": "hex_escape",
+        "plugin_age_days": 62,
+        "healthy": true,
+        "age_watch": true
+      },
+      {
+        "plugin": "image_alt",
+        "plugin_age_days": 230,
+        "healthy": true,
+        "age_watch": true
+      },
+      {
+        "plugin": "image_health",
+        "plugin_age_days": 0,
+        "healthy": true,
+        "age_watch": false
+      },
+      {
+        "plugin": "law_citation",
+        "plugin_age_days": 20,
+        "healthy": false,
+        "age_watch": false
+      },
+      {
+        "plugin": "link_target",
+        "plugin_age_days": 9,
+        "healthy": true,
+        "age_watch": false
+      },
+      {
+        "plugin": "link_url_mangle",
+        "plugin_age_days": 139,
+        "healthy": true,
+        "age_watch": true
+      },
+      {
+        "plugin": "lookalike_codepoint",
+        "plugin_age_days": 12,
+        "healthy": true,
+        "age_watch": false
+      },
+      {
+        "plugin": "media_richness",
+        "plugin_age_days": 161,
+        "healthy": true,
+        "age_watch": true
+      },
+      {
+        "plugin": "paragraph_rhythm",
+        "plugin_age_days": 72,
+        "healthy": true,
+        "age_watch": true
+      },
+      {
         "plugin": "prettier_url_stability",
-        "plugin_age_days": 95,
+        "plugin_age_days": 96,
         "healthy": true,
         "age_watch": true
       },
       {
         "plugin": "prose_health",
-        "plugin_age_days": 117,
+        "plugin_age_days": 118,
         "healthy": true,
         "age_watch": true
       },
       {
         "plugin": "quote_fidelity",
-        "plugin_age_days": 160,
+        "plugin_age_days": 161,
         "healthy": true,
         "age_watch": true
       },
       {
         "plugin": "rationale_presence",
-        "plugin_age_days": 222,
+        "plugin_age_days": 223,
         "healthy": true,
         "age_watch": true
       },
       {
         "plugin": "seo_meta",
-        "plugin_age_days": 112,
+        "plugin_age_days": 113,
         "healthy": true,
         "age_watch": true
       },
       {
         "plugin": "spore_writing",
-        "plugin_age_days": 149,
+        "plugin_age_days": 150,
         "healthy": true,
         "age_watch": true
       },
       {
         "plugin": "subcategory_translation_parity",
-        "plugin_age_days": 114,
+        "plugin_age_days": 115,
         "healthy": true,
         "age_watch": true
       },
       {
         "plugin": "subcategory_valid",
-        "plugin_age_days": 136,
+        "plugin_age_days": 137,
         "healthy": true,
         "age_watch": true
       },
       {
         "plugin": "terminology",
-        "plugin_age_days": 241,
+        "plugin_age_days": 242,
         "healthy": true,
         "age_watch": true
       },
       {
         "plugin": "viz_health",
-        "plugin_age_days": 29,
+        "plugin_age_days": 30,
         "healthy": true,
         "age_watch": false
       },
       {
         "plugin": "wikilink_target",
-        "plugin_age_days": 160,
+        "plugin_age_days": 161,
         "healthy": true,
         "age_watch": true
       },
       {
         "plugin": "word_count",
-        "plugin_age_days": 160,
+        "plugin_age_days": 161,
         "healthy": true,
         "age_watch": true
       }
@@ -410,11 +410,11 @@
     "note": "v2 score = loadable+registered ratio（orphan / import crash / 介面缺欄才算病）。age_watch 為資訊欄不進分數。v1 drift 定義的診斷與拍板紀錄：LESSONS immune-chronic entry §一頁診斷 2026-07-10。"
   },
   "externalRulersDetail": {
-    "ruledArticles": 149,
-    "totalArticles": 1560,
+    "ruledArticles": 151,
+    "totalArticles": 1563,
     "rulerSources": {
       "factcheckReports": true,
-      "patrolAuditFiles": 120,
+      "patrolAuditFiles": 122,
       "readerErrataCommits90d": true,
       "patrolHealCommits90d": true,
       "lastVerifiedExcluded": "99.6% saturated backfill (2026-06-10)"

@@ -1,20 +1,20 @@
 {
-  "totalArticles": 17783,
+  "totalArticles": 17869,
   "totalCategories": 15,
-  "estimatedContributors": 89,
-  "totalTags": 9608,
+  "estimatedContributors": 90,
+  "totalTags": 9617,
   "categories": [
     {
       "name": "people",
-      "count": 4265
+      "count": 4266
     },
     {
       "name": "society",
-      "count": 1916
+      "count": 1981
     },
     {
       "name": "culture",
-      "count": 1828
+      "count": 1832
     },
     {
       "name": "history",
@@ -22,7 +22,7 @@
     },
     {
       "name": "economy",
-      "count": 1359
+      "count": 1361
     },
     {
       "name": "geography",
@@ -46,7 +46,7 @@
     },
     {
       "name": "nature",
-      "count": 582
+      "count": 596
     },
     {
       "name": "music",
@@ -148,41 +148,41 @@
     }
   ],
   "languageDistribution": {
-    "es": 1348,
-    "hi": 1347,
-    "ko": 1353,
-    "en": 1356,
-    "pt": 1352,
-    "ja": 1359,
-    "de": 1348,
-    "fr": 1347,
-    "ru": 1352,
-    "zh-TW": 1562,
-    "vi": 1349,
-    "id": 1351,
-    "ar": 1349,
+    "en": 1360,
+    "es": 1355,
+    "hi": 1352,
+    "ko": 1361,
+    "pt": 1360,
+    "ja": 1364,
+    "de": 1357,
+    "fr": 1353,
+    "ru": 1359,
+    "zh-TW": 1565,
+    "vi": 1357,
+    "id": 1362,
+    "ar": 1354,
     "th": 10
   },
-  "lastUpdated": "2026-12-30T22:05:59.339Z",
-  "stars": 1317,
-  "forks": 204,
-  "zhPages": 1560,
+  "lastUpdated": "2026-12-31T22:06:08.319Z",
+  "stars": 1318,
+  "forks": 205,
+  "zhPages": 1563,
   "languagePages": {
-    "zh-TW": 1560,
-    "en": 1356,
-    "ja": 1359,
-    "ko": 1353,
-    "es": 1348,
-    "fr": 1347,
-    "vi": 1349,
-    "id": 1351,
-    "pt": 1352,
-    "hi": 1347,
-    "ar": 1349,
-    "ru": 1352,
-    "de": 1348,
+    "zh-TW": 1563,
+    "en": 1360,
+    "ja": 1364,
+    "ko": 1361,
+    "es": 1355,
+    "fr": 1353,
+    "vi": 1357,
+    "id": 1362,
+    "pt": 1360,
+    "hi": 1352,
+    "ar": 1354,
+    "ru": 1359,
+    "de": 1357,
     "th": 10
   },
-  "enPages": 1356,
-  "totalPages": 1560
+  "enPages": 1360,
+  "totalPages": 1563
 }

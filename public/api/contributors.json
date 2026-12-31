@@ -1,34 +1,34 @@
 {
-  "lastUpdated": "2026-12-30T22:05:59.197Z",
+  "lastUpdated": "2026-12-31T22:06:07.674Z",
   "totals": {
-    "contributors": 89,
+    "contributors": 90,
     "activeWindow": "last 30d"
   },
   "leaderboard": [
     {
       "login": "frank890417",
-      "commits": 14639,
+      "commits": 14772,
       "avatarUrl": "https://avatars.githubusercontent.com/u/4727572?v=4",
       "profileUrl": "https://github.com/frank890417",
       "firstCommitAt": "2026-03-17 16:05:41 +0800",
-      "lastCommitAt": "2026-12-31 03:10:11 +0800",
+      "lastCommitAt": "2027-01-01 05:00:17 +0800",
       "primaryArea": "system",
       "breakdown": {
-        "content": 3272,
-        "system": 6291,
-        "translation": 2671
+        "content": 3288,
+        "system": 6358,
+        "translation": 2681
       }
     },
     {
       "login": "idlccp1984",
-      "commits": 630,
+      "commits": 632,
       "avatarUrl": "https://avatars.githubusercontent.com/u/271929436?v=4",
       "profileUrl": "https://github.com/idlccp1984",
       "firstCommitAt": "2026-04-03 15:37:37 +0800",
-      "lastCommitAt": "2026-12-25 00:54:40 +0800",
+      "lastCommitAt": "2026-12-30 19:56:14 +0800",
       "primaryArea": "content",
       "breakdown": {
-        "content": 624,
+        "content": 626,
         "system": 1,
         "translation": 0
       }
@@ -49,21 +49,21 @@
     },
     {
       "login": "aiwlulu",
-      "commits": 336,
+      "commits": 360,
       "avatarUrl": "https://avatars.githubusercontent.com/u/68764556?v=4",
       "profileUrl": "https://github.com/aiwlulu",
       "firstCommitAt": "2026-12-12 14:40:38 +0800",
-      "lastCommitAt": "2026-12-29 21:34:44 +0800",
+      "lastCommitAt": "2026-12-31 02:16:38 +0800",
       "primaryArea": "translation",
       "breakdown": {
-        "content": 67,
+        "content": 71,
         "system": 23,
-        "translation": 235
+        "translation": 255
       }
     },
     {
       "login": "aminzai",
-      "commits": 207,
+      "commits": 210,
       "avatarUrl": "https://avatars.githubusercontent.com/u/71848?v=4",
       "profileUrl": "https://github.com/aminzai",
       "firstCommitAt": null,
@@ -484,18 +484,18 @@
       "types": ["💻"]
     },
     {
-      "login": "vaiskalivuan",
-      "name": "vaiskalivuan",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/270533697?v=4",
-      "profileUrl": "https://github.com/vaiskalivuan",
-      "types": ["💻", "🌍"]
-    },
-    {
       "login": "ceruleanstring",
       "name": "柒藍",
       "avatarUrl": "https://avatars.githubusercontent.com/u/265435204?v=4",
       "profileUrl": "https://github.com/ceruleanstring",
       "types": ["🌍"]
+    },
+    {
+      "login": "vaiskalivuan",
+      "name": "vaiskalivuan",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/270533697?v=4",
+      "profileUrl": "https://github.com/vaiskalivuan",
+      "types": ["💻", "🌍"]
     },
     {
       "login": "mendysmile",
@@ -505,18 +505,11 @@
       "types": ["💻", "🌍"]
     },
     {
-      "login": "Ray0907",
-      "name": "Ray Tien",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/29456968?v=4",
-      "profileUrl": "https://github.com/Ray0907",
-      "types": ["💻", "🖋️"]
-    },
-    {
-      "login": "r000tmnt",
-      "name": "ParkCorner",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/62630285?v=4",
-      "profileUrl": "https://github.com/r000tmnt",
-      "types": ["💻", "🖋️"]
+      "login": "LucasFutures",
+      "name": "LucasFutures",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/339159617?v=4",
+      "profileUrl": "https://github.com/LucasFutures",
+      "types": ["💻"]
     },
     {
       "login": "NeilLee93",
@@ -526,11 +519,18 @@
       "types": ["💻"]
     },
     {
-      "login": "LucasFutures",
-      "name": "LucasFutures",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/339159617?v=4",
-      "profileUrl": "https://github.com/LucasFutures",
-      "types": ["💻"]
+      "login": "r000tmnt",
+      "name": "ParkCorner",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/62630285?v=4",
+      "profileUrl": "https://github.com/r000tmnt",
+      "types": ["💻", "🖋️"]
+    },
+    {
+      "login": "Ray0907",
+      "name": "Ray Tien",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/29456968?v=4",
+      "profileUrl": "https://github.com/Ray0907",
+      "types": ["💻", "🖋️"]
     },
     {
       "login": "kafulai1111",
@@ -607,13 +607,6 @@
       "name": "Chen Yu Ling",
       "avatarUrl": "https://avatars.githubusercontent.com/u/118150842?v=4",
       "profileUrl": "https://github.com/Yo0GuitarIT",
-      "types": ["💻"]
-    },
-    {
-      "login": "Aaron2464",
-      "name": "Aaron2464",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/31269964?v=4",
-      "profileUrl": "https://github.com/Aaron2464",
       "types": ["💻"]
     },
     {
@@ -708,6 +701,13 @@
       "types": ["💻", "🖋️"]
     },
     {
+      "login": "yuu-chien",
+      "name": "yuu-chien",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/55533267?v=4",
+      "profileUrl": "https://github.com/yuu-chien",
+      "types": ["🌍"]
+    },
+    {
       "login": "yuweichen1008",
       "name": "Yuwei Chen",
       "avatarUrl": "https://avatars.githubusercontent.com/u/12914366?v=4",
@@ -720,6 +720,13 @@
       "avatarUrl": "https://avatars.githubusercontent.com/u/6036508?v=4",
       "profileUrl": "https://github.com/x1001000",
       "types": ["💻", "🖋️"]
+    },
+    {
+      "login": "Aaron2464",
+      "name": "Aaron2464",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/31269964?v=4",
+      "profileUrl": "https://github.com/Aaron2464",
+      "types": ["💻"]
     },
     {
       "login": "AndyWang505",
@@ -914,14 +921,14 @@
   "topContent": [
     {
       "login": "idlccp1984",
-      "commits": 630,
+      "commits": 632,
       "avatarUrl": "https://avatars.githubusercontent.com/u/271929436?v=4",
       "profileUrl": "https://github.com/idlccp1984",
       "firstCommitAt": "2026-04-03 15:37:37 +0800",
-      "lastCommitAt": "2026-12-25 00:54:40 +0800",
+      "lastCommitAt": "2026-12-30 19:56:14 +0800",
       "primaryArea": "content",
       "breakdown": {
-        "content": 624,
+        "content": 626,
         "system": 1,
         "translation": 0
       }
@@ -986,16 +993,16 @@
   "topSystem": [
     {
       "login": "frank890417",
-      "commits": 14639,
+      "commits": 14772,
       "avatarUrl": "https://avatars.githubusercontent.com/u/4727572?v=4",
       "profileUrl": "https://github.com/frank890417",
       "firstCommitAt": "2026-03-17 16:05:41 +0800",
-      "lastCommitAt": "2026-12-31 03:10:11 +0800",
+      "lastCommitAt": "2027-01-01 05:00:17 +0800",
       "primaryArea": "system",
       "breakdown": {
-        "content": 3272,
-        "system": 6291,
-        "translation": 2671
+        "content": 3288,
+        "system": 6358,
+        "translation": 2681
       }
     },
     {
@@ -1058,16 +1065,16 @@
   "topTranslation": [
     {
       "login": "aiwlulu",
-      "commits": 336,
+      "commits": 360,
       "avatarUrl": "https://avatars.githubusercontent.com/u/68764556?v=4",
       "profileUrl": "https://github.com/aiwlulu",
       "firstCommitAt": "2026-12-12 14:40:38 +0800",
-      "lastCommitAt": "2026-12-29 21:34:44 +0800",
+      "lastCommitAt": "2026-12-31 02:16:38 +0800",
       "primaryArea": "translation",
       "breakdown": {
-        "content": 67,
+        "content": 71,
         "system": 23,
-        "translation": 235
+        "translation": 255
       }
     },
     {
@@ -1127,23 +1134,9 @@
       }
     }
   ],
-  "weeklyActive": 7,
-  "monthlyActive": 14,
+  "weeklyActive": 8,
+  "monthlyActive": 15,
   "recentlyJoined": [
-    {
-      "login": "trinity3c",
-      "commits": 5,
-      "avatarUrl": "https://avatars.githubusercontent.com/u/72737044?v=4",
-      "profileUrl": "https://github.com/trinity3c",
-      "firstCommitAt": "2026-12-02 00:26:44 +0800",
-      "lastCommitAt": "2026-12-03 11:54:24 +0800",
-      "primaryArea": "content",
-      "breakdown": {
-        "content": 3,
-        "system": 0,
-        "translation": 2
-      }
-    },
     {
       "login": "animalvtubers",
       "commits": 1,
@@ -1160,16 +1153,16 @@
     },
     {
       "login": "aiwlulu",
-      "commits": 336,
+      "commits": 360,
       "avatarUrl": "https://avatars.githubusercontent.com/u/68764556?v=4",
       "profileUrl": "https://github.com/aiwlulu",
       "firstCommitAt": "2026-12-12 14:40:38 +0800",
-      "lastCommitAt": "2026-12-29 21:34:44 +0800",
+      "lastCommitAt": "2026-12-31 02:16:38 +0800",
       "primaryArea": "translation",
       "breakdown": {
-        "content": 67,
+        "content": 71,
         "system": 23,
-        "translation": 235
+        "translation": 255
       }
     },
     {
@@ -1202,16 +1195,16 @@
     },
     {
       "login": "mendysmile",
-      "commits": 3,
+      "commits": 4,
       "avatarUrl": "https://avatars.githubusercontent.com/u/54386845?v=4",
       "profileUrl": "https://github.com/mendysmile",
       "firstCommitAt": "2026-12-22 22:45:26 +0900",
-      "lastCommitAt": "2026-12-29 23:11:20 +0900",
+      "lastCommitAt": "2026-12-30 12:09:58 +0900",
       "primaryArea": "translation",
       "breakdown": {
         "content": 0,
         "system": 1,
-        "translation": 2
+        "translation": 3
       }
     },
     {
@@ -1226,6 +1219,20 @@
         "content": 6,
         "system": 2,
         "translation": 9
+      }
+    },
+    {
+      "login": "yuu-chien",
+      "commits": 1,
+      "avatarUrl": "https://avatars.githubusercontent.com/u/55533267?v=4",
+      "profileUrl": "https://github.com/yuu-chien",
+      "firstCommitAt": "2026-12-30 15:50:02 +0800",
+      "lastCommitAt": "2026-12-30 15:50:02 +0800",
+      "primaryArea": "translation",
+      "breakdown": {
+        "content": 0,
+        "system": 0,
+        "translation": 1
       }
     }
   ]

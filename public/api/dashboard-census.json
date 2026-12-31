@@ -1,9 +1,9 @@
 {
-  "generated": "2026-12-31",
+  "generated": "2027-01-01",
   "generator": "scripts/tools/article-census.py",
-  "head": "c72392af9",
+  "head": "71ed8cba2",
   "scope": "knowledge/{Category}/*.md（中文 SSOT；不含 knowledge/{lang}/ 譯文與 _ hub）",
-  "n": 1560,
+  "n": 1563,
   "thresholds": {
     "a_fn_floor": 5,
     "a_cjk_floor": 2000,
@@ -27,8 +27,8 @@
   "traffic_sources": {
     "ga": {
       "file": "public/api/dashboard-analytics.json:ga.topArticles7d",
-      "start": "2026-12-03",
-      "end": "2026-12-31",
+      "start": "2026-12-04",
+      "end": "2027-01-01",
       "days": 28,
       "rows": 20,
       "metric": "views",
@@ -41,24 +41,24 @@
     "C": "沒有可用封面圖",
     "D": "內文簡陋（該進 REWRITE），依流量排序"
   },
-  "tier_counts": { "A": 12, "B": 27, "C": 721, "D": 158 },
-  "curation_counts": { "none": 163, "incubating": 1394, "verified": 3 },
-  "curation_reason_counts": { "none": 645, "unverified": 652, "thin": 97 },
-  "cover_counts": { "local": 839, "none": 721 },
-  "c_subtypes": { "C3": 603, "C2": 99, "C1": 19 },
+  "tier_counts": { "A": 12, "B": 28, "C": 722, "D": 158 },
+  "curation_counts": { "none": 164, "incubating": 1396, "verified": 3 },
+  "curation_reason_counts": { "none": 646, "unverified": 653, "thin": 97 },
+  "cover_counts": { "local": 841, "none": 722 },
+  "c_subtypes": { "C3": 604, "C2": 99, "C1": 19 },
   "distribution": {
     "all": {
-      "n": 1551,
+      "n": 1554,
       "cjk": {
         "p5": 1363,
-        "p10": 1631,
+        "p10": 1632,
         "p25": 2490,
         "p33": 3002,
-        "p50": 4222,
-        "p75": 4940,
-        "p90": 5908,
-        "n": 1551,
-        "mean": 3956.1
+        "p50": 4233,
+        "p75": 4945,
+        "p90": 5917,
+        "n": 1554,
+        "mean": 3958.8
       },
       "fn_defs": {
         "p5": 0,
@@ -68,22 +68,22 @@
         "p50": 15,
         "p75": 26,
         "p90": 47,
-        "n": 1551,
-        "mean": 20.6
+        "n": 1554,
+        "mean": 20.7
       }
     },
     "walked_rewrite": {
-      "n": 539,
+      "n": 543,
       "cjk": {
         "p5": 1957,
         "p10": 2556,
-        "p25": 4432,
-        "p33": 4632,
-        "p50": 4859,
-        "p75": 5573,
+        "p25": 4482,
+        "p33": 4634,
+        "p50": 4864,
+        "p75": 5570,
         "p90": 7243,
-        "n": 539,
-        "mean": 4986.9
+        "n": 543,
+        "mean": 4987.4
       },
       "fn_defs": {
         "p5": 8,
@@ -93,22 +93,22 @@
         "p50": 32,
         "p75": 48,
         "p90": 62,
-        "n": 539,
-        "mean": 35.4
+        "n": 543,
+        "mean": 35.3
       }
     },
     "no_evidence": {
-      "n": 822,
+      "n": 821,
       "cjk": {
         "p5": 1279,
-        "p10": 1510,
+        "p10": 1496,
         "p25": 2136,
-        "p33": 2627,
-        "p50": 3544,
+        "p33": 2626,
+        "p50": 3545,
         "p75": 4652,
         "p90": 5334,
-        "n": 822,
-        "mean": 3515.9
+        "n": 821,
+        "mean": 3515.2
       },
       "fn_defs": {
         "p5": 0,
@@ -118,22 +118,22 @@
         "p50": 12,
         "p75": 16,
         "p90": 23,
-        "n": 822,
+        "n": 821,
         "mean": 13.5
       }
     },
     "incubating": {
-      "n": 1394,
+      "n": 1396,
       "cjk": {
         "p5": 1331,
-        "p10": 1610,
-        "p25": 2476,
+        "p10": 1616,
+        "p25": 2482,
         "p33": 3028,
         "p50": 4283,
         "p75": 4962,
         "p90": 5956,
-        "n": 1394,
-        "mean": 3971.6
+        "n": 1396,
+        "mean": 3972.4
       },
       "fn_defs": {
         "p5": 0,
@@ -143,33 +143,33 @@
         "p50": 15,
         "p75": 25,
         "p90": 46,
-        "n": 1394,
-        "mean": 20.4
+        "n": 1396,
+        "mean": 20.5
       }
     },
     "recent_45d": {
-      "n": 381,
+      "n": 382,
       "cjk": {
-        "p5": 1931,
-        "p10": 2482,
+        "p5": 1972,
+        "p10": 2535,
         "p25": 4234,
-        "p33": 4397,
+        "p33": 4400,
         "p50": 4696,
-        "p75": 5122,
-        "p90": 5719,
-        "n": 381,
-        "mean": 4539.8
+        "p75": 5125,
+        "p90": 5724,
+        "n": 382,
+        "mean": 4557.6
       },
       "fn_defs": {
-        "p5": 8,
+        "p5": 9,
         "p10": 11,
         "p25": 14,
         "p33": 14,
         "p50": 16,
         "p75": 21,
         "p90": 40,
-        "n": 381,
-        "mean": 20.4
+        "n": 382,
+        "mean": 20.5
       }
     }
   },
@@ -203,9 +203,9 @@
         "category": "Food",
         "curation": null,
         "curationReason": null,
-        "reason": "A1 零查證證據：字數 1728 < 2000",
+        "reason": "A1 零查證證據：字數 1718 < 2000",
         "cover": "local",
-        "cjk": 1728,
+        "cjk": 1718,
         "fn": 6
       },
       {
@@ -315,7 +315,7 @@
         "category": "Art",
         "curation": "incubating",
         "curationReason": "unverified",
-        "reason": "標記於 2026-11-17 之後走過 REWRITE 2026-12-04；腳註 100、字數 6362、專業引用分 54.4",
+        "reason": "標記於 2026-11-17 之後走過 REWRITE 2026-12-04；腳註 100、字數 6362、專業引用分 55.6",
         "cover": "local",
         "cjk": 6362,
         "fn": 100
@@ -374,6 +374,17 @@
         "cover": "local",
         "cjk": 4625,
         "fn": 16
+      },
+      {
+        "path": "knowledge/Culture/茄芷袋.md",
+        "title": "茄芷袋：草換成尼龍、名字寫不定，台灣人留下了三道條紋",
+        "category": "Culture",
+        "curation": "incubating",
+        "curationReason": null,
+        "reason": "標記於 2026-08-15 之後走過 REWRITE 2026-12-31；腳註 32、字數 5152、專業引用分 50.3",
+        "cover": "local",
+        "cjk": 5152,
+        "fn": 32
       },
       {
         "path": "knowledge/Economy/台灣企業：聯華電子.md",
@@ -535,7 +546,7 @@
         "category": "People",
         "curation": "incubating",
         "curationReason": null,
-        "reason": "標記於 2026-12-17 之後走過 FACTCHECK 2026-12-18；腳註 22、字數 4826、專業引用分 46.4",
+        "reason": "標記於 2026-12-17 之後走過 FACTCHECK 2026-12-18；腳註 22、字數 4826、專業引用分 48.0",
         "cover": "local",
         "cjk": 4826,
         "fn": 22
@@ -579,9 +590,9 @@
         "category": "Society",
         "curation": "incubating",
         "curationReason": "unverified",
-        "reason": "標記於 2026-10-20 之後走過 REWRITE 2026-12-30；腳註 25、字數 5313、專業引用分 59.2",
+        "reason": "標記於 2026-10-20 之後走過 REWRITE 2026-12-30；腳註 25、字數 5355、專業引用分 59.2",
         "cover": "local",
-        "cjk": 5313,
+        "cjk": 5355,
         "fn": 25
       },
       {
@@ -735,9 +746,9 @@
         "category": "Culture",
         "curation": "incubating",
         "curationReason": null,
-        "reason": "3 軸弱：字數 1581、腳註 0、零媒體",
+        "reason": "3 軸弱：字數 1457、腳註 0、零媒體",
         "cover": "none",
-        "cjk": 1581,
+        "cjk": 1457,
         "fn": 0
       },
       {
@@ -779,9 +790,9 @@
         "category": "Culture",
         "curation": "incubating",
         "curationReason": null,
-        "reason": "3 軸弱：字數 1470、腳註 0、零媒體",
+        "reason": "3 軸弱：字數 1374、腳註 0、零媒體",
         "cover": "none",
-        "cjk": 1470,
+        "cjk": 1374,
         "fn": 0
       },
       {
@@ -988,10 +999,10 @@
         "category": "Food",
         "curation": "incubating",
         "curationReason": "thin",
-        "reason": "3 軸弱：字數 1657、零媒體、段落 15 段／中位 48 字",
+        "reason": "3 軸弱：字數 1650、零媒體、段落 15 段／中位 48 字",
         "cover": "none",
-        "cjk": 1657,
-        "fn": 10
+        "cjk": 1650,
+        "fn": 11
       },
       {
         "path": "knowledge/Food/粽子.md",
@@ -999,10 +1010,10 @@
         "category": "Food",
         "curation": "incubating",
         "curationReason": "unverified",
-        "reason": "3 軸弱：字數 1739、零媒體、段落 28 段／中位 49 字",
+        "reason": "3 軸弱：字數 1781、零媒體、段落 28 段／中位 51 字",
         "cover": "none",
-        "cjk": 1739,
-        "fn": 12
+        "cjk": 1781,
+        "fn": 13
       },
       {
         "path": "knowledge/Food/茶文化.md",
@@ -2368,6 +2379,7 @@
     "knowledge/Society/為台灣而教TFT.md",
     "knowledge/Society/電網韌性.md",
     "knowledge/Technology/超級電腦.md",
+    "knowledge/Economy/台灣造船業.md",
     "knowledge/Art/歌仔戲.md",
     "knowledge/Art/總統府.md",
     "knowledge/Culture/原住民織布.md",
@@ -2387,7 +2399,6 @@
     "knowledge/Economy/Yahoo-kimo.md",
     "knowledge/Economy/口罩國家隊.md",
     "knowledge/Economy/台灣糖業.md",
-    "knowledge/Economy/台灣造船業.md",
     "knowledge/Economy/造紙.md",
     "knowledge/Food/大溪豆乾.md",
     "knowledge/Food/大腸包小腸.md",
@@ -2468,9 +2479,9 @@
     "knowledge/Technology/地震預警系統.md",
     "knowledge/Technology/報禁解除.md",
     "knowledge/People/許美華.md",
+    "knowledge/Society/揮汗有禮.md",
     "knowledge/Culture/生活詞彙地圖.md",
     "knowledge/Food/會客菜.md",
-    "knowledge/Society/揮汗有禮.md",
     "knowledge/Politics/議員制度.md",
     "knowledge/About/台灣官方網站資源.md",
     "knowledge/About/文章如何誕生.md",
@@ -2540,6 +2551,7 @@
     "knowledge/Culture/大甲媽祖遶境.md",
     "knowledge/Culture/媽祖與大道公的傳說.md",
     "knowledge/Culture/客家文化與語言.md",
+    "knowledge/Culture/小梅&穿穿.md",
     "knowledge/Culture/屏東黑鮪魚季.md",
     "knowledge/Culture/巴哈姆特.md",
     "knowledge/Culture/布袋戲.md",
@@ -2557,7 +2569,6 @@
     "knowledge/Culture/皮影戲.md",
     "knowledge/Culture/神豬.md",
     "knowledge/Culture/紙傘.md",
-    "knowledge/Culture/茄芷袋.md",
     "knowledge/Culture/語言多樣性與母語文化.md",
     "knowledge/Culture/誠品書店.md",
     "knowledge/Culture/農曆七月.md",
@@ -2801,6 +2812,7 @@
     "knowledge/Nature/台灣海洋生態.md",
     "knowledge/Nature/台灣海洋生態與珊瑚礁保育.md",
     "knowledge/Nature/台灣溫泉與地熱.md",
+    "knowledge/Nature/台灣的紫斑蝶.md",
     "knowledge/Nature/台灣石虎保育.md",
     "knowledge/Nature/台灣鳥類窗殺議題.md",
     "knowledge/Nature/國家公園.md",
@@ -4572,6 +4584,16 @@
       "d": 0,
       "f": 0
     },
+    "knowledge/Culture/小梅&穿穿.md": {
+      "c": "none",
+      "cr": false,
+      "i": 0,
+      "il": 0,
+      "ir": 0,
+      "m": 1,
+      "d": 1,
+      "f": 0
+    },
     "knowledge/Culture/屏東黑鮪魚季.md": {
       "c": "none",
       "cr": false,
@@ -5003,14 +5025,14 @@
       "f": 0
     },
     "knowledge/Culture/茄芷袋.md": {
-      "c": "none",
-      "cr": false,
-      "i": 0,
-      "il": 0,
+      "c": "local",
+      "cr": true,
+      "i": 4,
+      "il": 4,
       "ir": 0,
-      "m": 0,
-      "d": 0,
-      "f": 0
+      "m": 1,
+      "d": 1,
+      "f": 1
     },
     "knowledge/Culture/菜市場名.md": {
       "c": "local",
@@ -11622,6 +11644,16 @@
       "d": 0,
       "f": 0
     },
+    "knowledge/Nature/台灣的紫斑蝶.md": {
+      "c": "none",
+      "cr": false,
+      "i": 0,
+      "il": 0,
+      "ir": 0,
+      "m": 0,
+      "d": 0,
+      "f": 0
+    },
     "knowledge/Nature/台灣的落羽松.md": {
       "c": "local",
       "cr": true,
@@ -17650,6 +17682,16 @@
       "ir": 0,
       "m": 4,
       "d": 3,
+      "f": 0
+    },
+    "knowledge/Society/豪豬法案與美台軍售.md": {
+      "c": "local",
+      "cr": true,
+      "i": 4,
+      "il": 4,
+      "ir": 0,
+      "m": 4,
+      "d": 4,
       "f": 0
     },
     "knowledge/Society/賽鴿.md": {

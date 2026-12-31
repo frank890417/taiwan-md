@@ -2,17 +2,17 @@
   "categories": {
     "About": 108,
     "Art": 660,
-    "Culture": 1690,
+    "Culture": 1694,
     "Economy": 1259,
     "Food": 1156,
     "Geography": 1160,
     "History": 1624,
     "Lifestyle": 736,
     "Music": 469,
-    "Nature": 537,
-    "People": 3942,
+    "Nature": 549,
+    "People": 3943,
     "Politics": 376,
-    "Society": 1762,
+    "Society": 1827,
     "Technology": 924,
     "resources": 24
   },
@@ -1031,12 +1031,16 @@
     },
     {
       "date": "2026-12-30",
-      "count": 114
+      "count": 117
     },
     {
       "date": "2026-12-31",
-      "count": 23
+      "count": 80
+    },
+    {
+      "date": "2027-01-01",
+      "count": 11
     }
   ],
-  "updated": "2026-12-30"
+  "updated": "2026-12-31"
 }

@@ -1,9 +1,9 @@
 {
-  "_generated": "2026-12-31T06:45:58+08:00",
+  "_generated": "2027-01-01T06:04:16+08:00",
   "schemaVersion": 1,
   "counts": {
-    "spores": 181,
-    "articles": 80,
+    "spores": 182,
+    "articles": 81,
     "withMetrics": 170
   },
   "spores": [
@@ -11586,6 +11586,26 @@
           "shares": 217
         }
       ]
+    },
+    {
+      "id": 192,
+      "slug": "魔法阿媽",
+      "articlePath": "knowledge/Art/魔法阿媽.md",
+      "articleUrl": "/art/魔法阿媽/",
+      "lang": "zh",
+      "platform": "threads",
+      "date": "2026-12-30",
+      "url": "https://www.threads.com/@taiwandotmd/post/DhkgifeDtDl",
+      "template": "輕量日常貼文（Meta Muse 線代發）",
+      "metrics": {
+        "views": null,
+        "likes": null,
+        "reposts": null,
+        "comments": null,
+        "shares": null
+      },
+      "metricsAsOf": null,
+      "history": []
     }
   ],
   "byArticle": {
@@ -11663,6 +11683,7 @@
     "韓國瑜": [24, 26],
     "颱風": [115, 116],
     "馬英九": [80, 81],
+    "魔法阿媽": [192],
     "黃山料": [128, 129],
     "黃崇仁": [165, 166],
     "黃魚鴞": [59, 60],
