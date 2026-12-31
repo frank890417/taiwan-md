@@ -29,10 +29,11 @@ imageSource: 'https://commons.wikimedia.org/wiki/File:%E9%BB%91%E7%86%8A%E5%AD%B
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Society/黑熊學院.md'
-sourceCommitSha: 'be13f045'
-sourceContentHash: 'sha256:f79e860b49a16b41'
-sourceBodyHash: 'sha256:dd6e524ad9f23527'
-translatedAt: '2026-07-27T03:46:58+08:00'
+sourceCommitSha: 'b34d32e6f2'
+sourceContentHash: 'sha256:c1799647bb903291'
+sourceBodyHash: 'sha256:d33f4da214503945'
+translatedAt: '2026-12-31T06:22:14.189957+00:00'
+patchedBy: 'ollama:gemma4:26b'
 ---
 
 # Academia Urso Negro: uma escola de defesa civil que espera um dia não precisar mais existir
@@ -179,24 +180,25 @@ Juntando esses, a singularidade da Academia emerge. A defesa de toda a sociedade
 
 Passando pela lição da Ucrânia, pelo padrão da Finlândia, pela superação de Taiwan, o destino que esta escola mais almeja está escrito no seu próprio estatuto — e é um destino que espera o próprio desaparecimento.
 
-## Uma escola que torce para sumir
+## Uma escola que espera pelo seu próprio desaparecimento
 
-A Academia Urso Negro escreve seu propósito numa frase bem contrária ao senso comum: "O objetivo da fundação é esperar que um dia Taiwan não precise mais da Academia Urso Negro."[^34]
+A Academia Urso Negro escreveu o seu propósito de fundação em uma frase muito incomum: "O objetivo da nossa fundação é esperar que, um dia, Taiwan não precise mais da Academia Urso Negro".[^34]
 
-Poucas organizações no mundo põem no estatuto "esperar que um dia não precisem de nós". Empresa quer sobreviver, instituição quer crescer, mas o desejo máximo da Academia é que Taiwan um dia não precise mais de ninguém ensinando torniquete, ensinando a fugir de ataque aéreo, ensinando a manter a lucidez na desinformação. Ela nasceu da ameaça de guerra, mas construiu todo o método em "capacidade", não em "medo". A China quer que os taiwaneses tenham medo e se sintam impotentes; a resposta da Academia é fazer um trabalhador de escritório na casa dos trinta, na lama e na chuva, conseguir apertar direito um torniquete.
+Existem poucas organizações no mundo que escrevem em seus princípios o desejo de "um dia não serem mais necessárias". Uma empresa quer sobreviver, uma instituição quer crescer, mas o maior desejo da Academia Urso Negro é que, um dia, Taiwan não precise mais de ninguém para ensinar a usar um torniquete, como se esconder de ataques aéreos ou como manter a lucidez em meio à desinformação. Ela nasceu devido à ameaça da guerra, mas construiu todo o seu método sobre a "capacidade", e não sobre o "medo". Enquanto a China quer que os taiwaneses sintam medo e impotência, a resposta da Academia Urso Negro é permitir que um trabalhador de trinta e poucos anos consiga, em meio à lama e à chuva, apertar corretamente um torniquete.
 
-Não é uma escola que ensina a ter medo, pelo contrário. Quanto mais bem-sucedida, mais entra na lista do outro lado, mais vira bola política cá dentro; mas o que ela de fato acumula são dezenas de milhares de pessoas comuns com uma habilidade a mais na mão, e um pouco menos de impotência no coração. Seu sucesso não se mede pelo número três milhões, mas por outra pergunta: quando um taiwanês comum pensa no "pior dia", ele só consegue esperar, ou sabe que na verdade consegue fazer algumas coisas?
+Esta não é uma escola que ensina as pessoas a terem medo; pelo contrário. Quanto mais bem-sucedida ela for, mais provavelmente será incluída em listas pelo outro lado do estreito ou envolvida na política interna de Taiwan; mas o que ela está realmente acumulando são as pequenas habilidades extras nas mãos de dezenas de milhares de pessoas comuns e a redução da sensação de impotência em seus corações. Seu sucesso não deve ser medido pelo número de três milhões, mas sim por outra pergunta: quando um taiwanês comum pensa no "pior dia possível", ele apenas espera ou sabe que, na verdade, pode fazer alguma coisa?
 
-Volta àquele gramado com chuva fina. Aquela que segura o torniquete aprendeu um gesto de primeiros socorros, e também uma postura: mesmo que o pior dia venha, eu não quero ficar de braços cruzados. E o voto que a Academia faz por tudo isso é: que um dia ela nunca mais precise usar esse torniquete; nesse dia, a escola aceitará de bom grado, de Taiwan, desaparecer.
+Voltando àquele gramado sob uma chuva fina. Aquela trabalhadora que segurava o torniquete aprendeu um movimento de primeiros socorros, mas também uma postura: mesmo que o pior dia chegue, eu não ficarei de mãos atadas. E o desejo que a Academia Urso Negro faz para tudo isso é que, um dia, ela não precise mais desse torniquete; quando esse dia chegar, esta escola desaparecerá de Taiwan com todo o gosto.
 
 ---
 
-**Leitura complementar**:
+**Leituras complementares**:
 
-- [Shen Bo-yang](/pt/people/puma-shen) — Cofundador e reitor honorário da Academia Urso Negro, pesquisa guerra cognitiva do PCC, depois alvo de inquérito por "crime de secessão" pela China
-- [Guerra cognitiva](/pt/society/cognitive-warfare-against-taiwan) — Um dos quatro módulos do acampamento básico da Academia, panorama completo das operações de informação do PCC contra Taiwan
-- [Defesa e modernização militar de Taiwan](/pt/society/taiwan-defense-modernization) — Relação complementar entre defesa civil e defesa de todo o povo, entender o outro lado de "defesa civil não é defesa nacional"
-- [O país invisível](/pt/art/invisible-nation) — Documentário termina com taiwaneses fazendo curso de defesa civil, justamente a aula da Academia em versão imagem
+- [Shen Bo-yang](/pt/people/puma-shen) — Co-fundador e diretor honorário da Academia Urso Negro, pesquisador da guerra cognitiva do PCC, posteriormente investigado pela China por "crime de secessão".
+- [Guerra Cognitiva](/pt/society/cognitive-warfare-against-taiwan) — O contexto completo de um dos quatro módulos do acampamento básico da Academia Urso Negro; o panorama da guerra de informação do PCC contra Taiwan.
+- [Defesa e Modernização Militar de Taiwan](/pt/society/taiwan-defense-modernization) — A relação complementar entre defesa civil e defesa nacional, para entender o outro lado de "defesa civil não é defesa nacional".
+- [O Estado Invisível](/pt/art/invisible-nation) — O documentário termina com taiwaneses assistindo a aulas de defesa civil, sendo justamente a versão visual das aulas da Academia Urso Negro.
+- [Resiliência de Defesa de Toda a Sociedade: Quando os cabos de Matsu foram cortados as comunicações não pararam, mas o alarme em Guangfu foi abafado pelo gerador](/pt/society/whole-of-society-defense-resilience) — O comitê da Presidencial mencionado por Liu Wen e as seis missões em que a defesa civil foi dividida nos últimos dois anos.
 
 ## Créditos das imagens
 
