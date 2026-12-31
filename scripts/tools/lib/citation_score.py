@@ -25,6 +25,9 @@ SOURCES = ROOT / "SOURCES.md"
 PER_UNIT_CAP = 5
 PRIOR_EMPTY = 3
 SELF_HOSTS = {"taiwan.md"}
+UNLISTED = "未列"          # 4.2 表上沒有的網域：等級另記，不混進「低」
+UNLISTED_WEIGHT_AS = "低"  # 未列的權重照這一級算
+GRADES = ("高", "中", "低", UNLISTED)
 
 FOOTNOTE_RE = re.compile(r"^\[\^([^\]]+)\]:\s*(.*)$")
 LINK_RE = re.compile(r"\[([^\]]*)\]\((https?://[^)\s]+)\)")
@@ -202,11 +205,13 @@ def classify(item, weights, domains, listed):
         out.update(grade=d["grade"], unit=unit, unit_name=name,
                    listed_domain=lst, listed_publisher=lst, note=note)
     else:
+        # 表上沒有的網域是「還沒分級」，跟「分過、判定為低」是兩件事：等級另記「未列」，
+        # 網站顯示「未分級」；權重照低算（算法不變，見 SOURCES.md §四 4.2 開頭）。
         lst = is_listed(host, listed)
-        out.update(grade="低", unit=host, unit_name=host, listed_domain=lst,
+        out.update(grade=UNLISTED, unit=host, unit_name=host, listed_domain=lst,
                    listed_publisher=lst, note="未列，權重照低算，請補進 SOURCES.md §四 4.2")
         out["unlisted"] = True
-    out["weight"] = weights.get(out["grade"], 0.0)
+    out["weight"] = weights.get(UNLISTED_WEIGHT_AS if out["grade"] == UNLISTED else out["grade"], 0.0)
     return out
 
 
@@ -241,7 +246,7 @@ def score_file(path, research: bool, weights, domains, listed, text: str | None 
     n = len(scored)
     ld = sum(1 for r in scored if r["listed_domain"])
     lp = sum(1 for r in scored if r["listed_publisher"])
-    grades = {g: sum(1 for r in scored if r["grade"] == g) for g in ("高", "中", "低")}
+    grades = {g: sum(1 for r in scored if r["grade"] == g) for g in GRADES}
     return {
         "file": str(path), "mode": mode, "footnotes": len(items),
         "unique": len(rows), "scored": n, "counted": len(counted),

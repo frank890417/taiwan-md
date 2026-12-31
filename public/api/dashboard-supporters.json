@@ -1,25 +1,27 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-30T22:05:48.504Z",
-  "last_fetched": "2026-12-20T17:15:30Z",
+  "last_updated": "2026-12-31T11:49:06.667Z",
+  "last_fetched": "2026-12-31T11:49:06Z",
   "totals": {
-    "total_received_twd": 11700,
-    "transaction_count": 24,
-    "supporter_count": 11,
-    "monthly_subscriptions": 18,
-    "one_time": 6,
-    "anonymous_ratio": 0.5833333333333334
+    "total_received_twd": 13400,
+    "transaction_count": 34,
+    "supporter_count": 14,
+    "monthly_subscriptions": 26,
+    "one_time": 8,
+    "anonymous_ratio": 0.47058823529411764
   },
   "first_date": "2026-04-19",
-  "latest_date": "2026-12-15",
+  "latest_date": "2026-12-30",
   "by_month": {
     "2026-04": 2700,
     "2026-05": 700,
     "2026-06": 4000,
     "2026-07": 1000,
-    "2026-10": 400,
+    "2026-08": 500,
+    "2026-09": 700,
+    "2026-10": 500,
     "2026-11": 500,
-    "2026-12": 2400
+    "2026-12": 2800
   },
   "timeline": [
     {
@@ -167,13 +169,85 @@
       "running_total": 8400
     },
     {
+      "date": "2026-08-13",
+      "timestamp": "2026-08-13T00:01:07Z",
+      "amount": 100,
+      "currency": "TWD",
+      "type": "monthly",
+      "anonymous": false,
+      "running_total": 8500
+    },
+    {
+      "date": "2026-08-15",
+      "timestamp": "2026-08-15T00:00:33Z",
+      "amount": 200,
+      "currency": "TWD",
+      "type": "monthly",
+      "anonymous": true,
+      "running_total": 8700
+    },
+    {
+      "date": "2026-08-17",
+      "timestamp": "2026-08-17T00:00:53Z",
+      "amount": 200,
+      "currency": "TWD",
+      "type": "monthly",
+      "anonymous": false,
+      "running_total": 8900
+    },
+    {
+      "date": "2026-09-01",
+      "timestamp": "2026-09-01T07:35:36Z",
+      "amount": 200,
+      "currency": "TWD",
+      "type": "one-time",
+      "anonymous": false,
+      "running_total": 9100
+    },
+    {
+      "date": "2026-09-12",
+      "timestamp": "2026-09-12T00:01:12Z",
+      "amount": 100,
+      "currency": "TWD",
+      "type": "monthly",
+      "anonymous": false,
+      "running_total": 9200
+    },
+    {
+      "date": "2026-09-14",
+      "timestamp": "2026-09-14T00:00:31Z",
+      "amount": 200,
+      "currency": "TWD",
+      "type": "monthly",
+      "anonymous": true,
+      "running_total": 9400
+    },
+    {
+      "date": "2026-09-16",
+      "timestamp": "2026-09-16T00:01:08Z",
+      "amount": 200,
+      "currency": "TWD",
+      "type": "monthly",
+      "anonymous": false,
+      "running_total": 9600
+    },
+    {
+      "date": "2026-10-12",
+      "timestamp": "2026-10-12T00:00:32Z",
+      "amount": 100,
+      "currency": "TWD",
+      "type": "monthly",
+      "anonymous": false,
+      "running_total": 9700
+    },
+    {
       "date": "2026-10-14",
       "timestamp": "2026-10-14T00:01:11Z",
       "amount": 200,
       "currency": "TWD",
       "type": "monthly",
       "anonymous": true,
-      "running_total": 8600
+      "running_total": 9900
     },
     {
       "date": "2026-10-16",
@@ -182,7 +256,7 @@
       "currency": "TWD",
       "type": "monthly",
       "anonymous": false,
-      "running_total": 8800
+      "running_total": 10100
     },
     {
       "date": "2026-11-11",
@@ -191,7 +265,7 @@
       "currency": "TWD",
       "type": "monthly",
       "anonymous": false,
-      "running_total": 8900
+      "running_total": 10200
     },
     {
       "date": "2026-11-13",
@@ -200,7 +274,7 @@
       "currency": "TWD",
       "type": "monthly",
       "anonymous": true,
-      "running_total": 9100
+      "running_total": 10400
     },
     {
       "date": "2026-11-15",
@@ -209,7 +283,7 @@
       "currency": "TWD",
       "type": "monthly",
       "anonymous": false,
-      "running_total": 9300
+      "running_total": 10600
     },
     {
       "date": "2026-12-11",
@@ -218,7 +292,7 @@
       "currency": "TWD",
       "type": "monthly",
       "anonymous": true,
-      "running_total": 11300
+      "running_total": 12600
     },
     {
       "date": "2026-12-13",
@@ -227,7 +301,7 @@
       "currency": "TWD",
       "type": "monthly",
       "anonymous": true,
-      "running_total": 11500
+      "running_total": 12800
     },
     {
       "date": "2026-12-15",
@@ -236,7 +310,25 @@
       "currency": "TWD",
       "type": "monthly",
       "anonymous": false,
-      "running_total": 11700
+      "running_total": 13000
+    },
+    {
+      "date": "2026-12-29",
+      "timestamp": "2026-12-29T06:10:20Z",
+      "amount": 200,
+      "currency": "TWD",
+      "type": "one-time",
+      "anonymous": false,
+      "running_total": 13200
+    },
+    {
+      "date": "2026-12-30",
+      "timestamp": "2026-12-30T14:58:45Z",
+      "amount": 200,
+      "currency": "TWD",
+      "type": "monthly",
+      "anonymous": false,
+      "running_total": 13400
     }
   ]
 }

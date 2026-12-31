@@ -195,7 +195,7 @@
 
 ### 4.2 網域分級表
 
-工具從網址的網域查這張表，最長的比對勝出（`booksfromtaiwan.moc.gov.tw` 先比 `moc.gov.tw`，再比 `.gov.tw`）。網域欄以 `.` 開頭的是網域結尾規則。`web.archive.org` 的存檔網址照原網址分級。表上沒有的網域，工具印「未列」，**權重照低算**，並提醒要補進表裡；補表時照 4.1 三個問題歸類，不為了讓某篇分數變高而改等級。
+工具從網址的網域查這張表，最長的比對勝出（`booksfromtaiwan.moc.gov.tw` 先比 `moc.gov.tw`，再比 `.gov.tw`）。網域欄以 `.` 開頭的是網域結尾規則。`web.archive.org` 的存檔網址照原網址分級。表上沒有的網域，工具印「未列」，**權重照低算**，並提醒要補進表裡；網站上這類腳註標「未分級」，不標「低」，因為它還沒被分過級，跟「分過、判定為低」是兩件事（2026-12-31 起，網站資料的等級代碼多一個 `u`）。補表時照 4.1 三個問題歸類，不為了讓某篇分數變高而改等級。
 
 | 網域                      | 名稱（別名用／分隔）                               | 等級 | 類型                       |
 | ------------------------- | -------------------------------------------------- | ---- | -------------------------- |
@@ -239,6 +239,8 @@
 | npac-ntch.org             | 國家表演藝術中心／國表藝                           | 高   | 政府捐助機構紀錄           |
 | 228.org.tw                | 二二八事件紀念基金會                               | 高   | 政府捐助機構紀錄           |
 | sciencedirect.com         | ScienceDirect                                      | 高   | 學術期刊                   |
+| rand.org                  | 蘭德公司／RAND                                     | 高   | 研究機構                   |
+| everycrsreport.com        | EveryCRSReport                                     | 高   | 政府原件轉存               |
 | twreporter.org            | 報導者                                             | 中   | 調查報導                   |
 | pts.org.tw                | 公視／公視新聞網／公視台語台                       | 中   | 公共媒體                   |
 | readr.tw                  | READr                                              | 中   | 調查報導                   |
@@ -315,6 +317,15 @@
 | taiwaninsight.org         | Taiwan Insight                                     | 中   | 學會網站文章（非同儕審查） |
 | hakkanews.tw              | 客家新聞                                           | 中   | 主流媒體                   |
 | guide.michelin.com        | 米其林指南                                         | 中   | 主流媒體                   |
+| pbs.org                   | PBS NewsHour／PBS                                  | 中   | 公共媒體                   |
+| npr.org                   | NPR                                                | 中   | 公共媒體                   |
+| cbsnews.com               | CBS News                                           | 中   | 主流媒體                   |
+| cnbc.com                  | CNBC                                               | 中   | 主流媒體                   |
+| defensenews.com           | Defense News                                       | 中   | 專業媒體（國防）           |
+| breakingdefense.com       | Breaking Defense                                   | 中   | 專業媒體（國防）           |
+| foreignaffairs.com        | Foreign Affairs／外交事務                          | 中   | 評論期刊（非同儕審查）     |
+| foreignpolicy.com         | Foreign Policy／外交政策                           | 中   | 評論期刊（非同儕審查）     |
+| warontherocks.com         | War on the Rocks                                   | 中   | 評論網站（有編輯台）       |
 | asianmoviepulse.com       | Asian Movie Pulse                                  | 低   | 小型評論網站               |
 | n.yam.com                 | 蕃新聞                                             | 低   | 新聞聚合轉貼               |
 | wikipedia.org             | 維基百科                                           | 低   | 維基                       |
@@ -344,6 +355,22 @@
 | github.com                | —                                                  | 平台 | 程式碼平台                 |
 | peopo.org                 | —                                                  | 平台 | 公民新聞平台               |
 
+**2026-12-31 補表理由**（〈豪豬法案與美台軍售〉的 16 個未列網域；證據與逐筆說明見 [reports/source-grade-unlisted-pbs-2026-12-31.md](reports/source-grade-unlisted-pbs-2026-12-31.md)）：
+
+- `pbs.org` 中：美國公共電視網，NewsHour 是它的新聞節目，具名記者與編輯台，跟公視、NHK 同列公共媒體。
+- `npr.org` 中：美國全國公共廣播電台的新聞網，具名記者與編輯台，公共媒體。
+- `cbsnews.com` 中：美國三大電視網的新聞部，具名記者與編輯台，主流媒體。
+- `cnbc.com` 中：NBC 環球旗下財經新聞台，具名記者與編輯台，主流媒體。
+- `defensenews.com` 中：國防產業的專業新聞媒體，具名記者、有編輯台；它轉述政府與廠商，不是原件。
+- `breakingdefense.com` 中：同上，國防專業新聞媒體，具名記者與編輯。
+- `foreignaffairs.com` 中：外交關係協會出版的評論期刊，有編輯部審稿，但文章是作者觀點、不走同儕審查，所以不放高。
+- `foreignpolicy.com` 中：外交評論雜誌，新聞與評論都有具名編輯台，主流媒體。
+- `warontherocks.com` 中：國防與外交評論網站，有編輯部審稿，文章是作者觀點，不是原件。
+- `rand.org` 高：研究機構，研究報告是一手研究；網域上也有評論文章，引用評論時關鍵事實仍要第二個來源。
+- `everycrsreport.com` 高：非營利組織 American Governance Institute 經營，轉存美國國會研究處（CRS）報告全文，內容就是政府原件，跟 `web.archive.org` 照原網址分級同一個道理；官方版在 `crsreports.congress.gov`（`.gov`，本來就是高），能找到官方版時優先引官方版。
+- `csmonitor.com` 不列：《基督教科學箴言報》自述由 The First Church of Christ, Scientist 擁有，屬於本節開頭「宗教團體經營的報紙」，等哲宇決定。
+- `scmp.com`、`chinanews.com.cn`、`news.cn`、`mfa.gov.cn` 不列：分級牽涉立場判斷，等哲宇決定。
+
 **本站網址**（taiwan.md）不分級、不計分：自己引自己不能替自己加分。查核方法見 `scripts/tools/self-citation-check.py`。
 
 ---
@@ -366,6 +393,7 @@
 
 ---
 
+_v2.3 | 2026-12-31 — §4.2 補 11 個網域（PBS、NPR、CBS News、CNBC、Defense News、Breaking Defense、Foreign Affairs、Foreign Policy、War on the Rocks、RAND、EveryCRSReport），每個附一行理由；表上沒有的網域在網站上標「未分級」，不再標成「低」，權重仍照低算。csmonitor.com 與四個立場網域不列，等哲宇決定。_
 _v2.2 | 2026-12-30 — 指定來源與一般搜尋改成同時查（不再分先後）；§四 改為高／中／低三級與權重，加網域分級表，`scripts/tools/citation-score.py` 直接讀這張表算專業引用分；學術期刊從 T2 移到高。v2.1 新增的開放博物館、TaiCOL、族語詞典、Cofacts 一併分級。_
 _v2.1 | 2026-12-30 — 併入研究主管交付的各分類來源清單：按機構與入口去重後新增 22 列、25 個機構（人權記憶庫、開放博物館、故宮、ARTouch、Cofacts、監察院、審計部、內政部與衛福部統計、天下遠見、TaiCOL、林保署、族語詞典、地名資訊服務網、關務署、經濟部統計處、中研院經濟所、數發部、國科會、移民署、勞動部、健保署、全民安全指引、環境部），新增 §2.5 依資料夾的第一輪提示；§三 補國家文化記憶庫開放資料集網址與授權版本提醒、典藏台灣授權、國史館引用格式。占比照寫稿當時的版本算，v2.0 原文存於 docs/editorial/sources-versions/。_
 _v2.0 | 2026-12-30 — 依文章分類重編，加入十一家核心指定來源的站內搜尋與公開 API 核對，接進 REWRITE-PIPELINE-SINGLE Step 0.6.4 與 Step 1.1。研究稿來源標「指定／補充」，參考文獻按實際採用、去重後計算占比。_

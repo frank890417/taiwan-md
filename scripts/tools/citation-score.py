@@ -18,7 +18,7 @@ reports/design-professional-citation-score-2026-12-30.md。這支只量、不改
   2. 去重：web.archive.org 存檔先還原成原網址；網址正規化（去 http/https、www、m.、結尾斜線、#、utm_ 參數；youtu.be 轉
      youtube.com/watch?v=）後同一網址只算一次。
   3. 分級：網域查 4.2 表，最長比對勝出；平台網址看標題開頭有沒有表上的機構名稱，
-     有就照那家機構，沒有算低。表上沒有的網域印「未列」，權重照低算。本站網址不計。
+     有就照那家機構，沒有算低。表上沒有的網域印「未列」（網站顯示「未分級」），權重照低算。本站網址不計。
   4. 防灌量：除了第 1 條，同一來源單位（表上同一列；未列的以網域為單位）最多計 5 筆。
   5. 專業引用分 = 100 × Σ權重 ÷（計入筆數 + 3）。分母多加 3 筆零分，
      來源少的文章拿不到高分；腳註再多，分數也不會超過平均權重 × 100。
@@ -47,10 +47,11 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from lib.citation_score import (  # noqa: E402
-    PER_UNIT_CAP, PRIOR_EMPTY, ROOT, RegistryError, load_registry, score_file,
+    PER_UNIT_CAP, PRIOR_EMPTY, ROOT, UNLISTED, RegistryError, load_registry, score_file,
 )
 
-GRADE_CODE = {"高": "h", "中": "m", "低": "l", "本站": "s"}
+# 網站資料的等級代碼；u＝未列（4.2 表上沒有），網站顯示「未分級」，權重仍照低算
+GRADE_CODE = {"高": "h", "中": "m", "低": "l", UNLISTED: "u", "本站": "s"}
 
 
 def site_articles():
@@ -66,7 +67,7 @@ def site_articles():
 
 
 def build_site_data(weights, domains, listed):
-    """文章頁要的最小資料：分數、計入筆數、三級筆數、全站分位、每條腳註的等級。
+    """文章頁要的最小資料：分數、計入筆數、四類筆數（高／中／低／未列）、全站分位、每條腳註的等級。
 
     分位只拿非 About、有計分來源的文章當母體（About 是站務頁；零腳註的不顯示分數）。
     percentile＝本站分數嚴格低於這篇的文章占比（整數 %）。
@@ -84,7 +85,7 @@ def build_site_data(weights, domains, listed):
         g = res["grades"]
         rows[f"{folder}/{f.stem}".replace("\\", "/")] = {
             "s": res["score"], "n": res["counted"],
-            "g": [g["高"], g["中"], g["低"]], "fn": fn, "_about": folder == "About",
+            "g": [g["高"], g["中"], g["低"], g[UNLISTED]], "fn": fn, "_about": folder == "About",
         }
     pool = sorted(v["s"] for v in rows.values() if not v["_about"])
     for v in rows.values():
@@ -113,7 +114,7 @@ def print_detail(res):
     g = res["grades"]
     unit = "腳註" if res["mode"] == "footnote" else "【來源】行"
     print(f"{unit} {res['footnotes']} 條，去重後 {res['unique']} 筆，計分 {res['scored']} 筆"
-          f"（高 {g['高']}／中 {g['中']}／低 {g['低']}），同單位上限擋下 {res['capped']} 筆，計入 {res['counted']} 筆")
+          f"（高 {g['高']}／中 {g['中']}／低 {g['低']}／未列 {g[UNLISTED]}），同單位上限擋下 {res['capped']} 筆，計入 {res['counted']} 筆")
     if res["uncited"]:
         print(f"正文沒有引用、未計：{'、'.join(res['uncited'])}")
     if res["no_url"]:
