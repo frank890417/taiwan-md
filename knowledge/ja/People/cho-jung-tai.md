@@ -242,7 +242,7 @@ The News Lensの記録によれば、[^2] 2018年12月のあの時期、党内�
 
 [^12]: [Premier guarantees Taiwan's minimum wage to exceed NT$30,000 next year - Focus Taiwan](https://focustaiwan.tw/society/202604290022) ――中央社英語版Focus Taiwan 2026年4月29日報道。卓榮泰が労働部の模範労働者表彰式で「I can guarantee to everyone that [the monthly minimum wage] will exceed NT$30,000 next year」（中国語版メディアTVBSおよび聯合報は「保証できます。来年の最低賃金は必ず3万元を超えます」と同時報道）と約束したこと、および最低賃金審議委員会の法定メカニズムの説明を含む。
 
-[^13]: [President Lai announces NT$1.25 trillion in special defense spending - Taiwan Today](https://taiwantoday.tw/Politics/Top-News/278281/President-Lai-announces-NT$1.25-trillion-in-special-defense-spending) ――Taiwan Today 2025年11月公式政府英語メディア報道。頼清徳大統領が自ら1.25兆台湾ドル（約400億米ドル）の8年間「防衛靭性強化および非対称戦力計画調達特別条例草案」を発表したことを記録。2026年に台湾の国防予算がGDP比3.3%に達する見込み。
+[^13]: [President Lai announces NT$1.25 trillion in special defense spending - Taiwan Today](https://taiwantoday.tw/Politics/Top-News/278281/President-Lai-announces-NT$1.25-trillion-in-special-defense-spending) ――Taiwan Today 2025年11月公式政府英語メディア報道。頼清徳大統領が自ら1.25兆台湾ドル（約400億米ドル）の8年間「防衛靭性強化および非対称戦力計画調達特別条例草案」を発表したことを記録。2026年に台湾の国防予算がGDP比3.3%に達する見込み（[アーカイブ](https://github.com/frank890417/taiwan-md/blob/main/reports/taiwantoday-archive/278281/content.json)）。
 
 [^14]: [青白が数の優位を背景に1.25兆国防特別条例を4度目の封殺 - 中央社](https://www.cna.com.tw/news/aipl/202512230177.aspx) ――中央社2025年12月23日報道。立法院程序委員会において、青白の立法委員が数の優位を背景に、1.25兆の国防特別予算の本会議への議題上を4度目で封殺したことを記録。国民党立法委員羅智強の「真に法案を妨害しているのは頼清徳大統領です……頼大統領自身が軍事調達を妨害している」および民主進歩党立法委員王義川の「国民党は一方で中華民国の国防を強化すると言いながら、実際には議題に上げようとしない。本当に笑止だ」の原文を含む。
 

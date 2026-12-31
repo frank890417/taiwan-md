@@ -242,7 +242,7 @@ The News Lens의 기록에 따르면,[^2] 2018년 12월 그 시기, 당내 중�
 
 [^12]: [Premier guarantees Taiwan's minimum wage to exceed NT$30,000 next year - Focus Taiwan](https://focustaiwan.tw/society/202604290022) — 중앙통신사 영문판 Focus Taiwan 2026년 4월 29일 기사, 종융타이가 노동부 모범 노동자 표창식에서 "I can guarantee to everyone that [the monthly minimum wage] will exceed NT$30,000 next year"라고 약속한 것(중문판 매체 TVBS와 聯合報가 동시에 "내년에는 최저임금이 반드시 3만 위안을 넘을 것이라고 보장할 수 있다"고 보도), 그리고 최저임금 심의위원회의 법적 메커니즘 설명.
 
-[^13]: [President Lai announces NT$1.25 trillion in special defense spending - Taiwan Today](https://taiwantoday.tw/Politics/Top-News/278281/President-Lai-announces-NT$1.25-trillion-in-special-defense-spending) — Taiwan Today 2025년 11월 공식 정부 영문 매체 기사, 라이칭더 대통령이 직접 1.25조 위안(약 400억 달러) 8년 기간 "방위 회복력 및 비대칭 전력 계획 구매 특별 조례 초안"을 발표한 것, 2026년 타이완 국방 예산이 GDP의 3.3%에 도달할 것으로 예상.
+[^13]: [President Lai announces NT$1.25 trillion in special defense spending - Taiwan Today](https://taiwantoday.tw/Politics/Top-News/278281/President-Lai-announces-NT$1.25-trillion-in-special-defense-spending) — Taiwan Today 2025년 11월 공식 정부 영문 매체 기사, 라이칭더 대통령이 직접 1.25조 위안(약 400억 달러) 8년 기간 "방위 회복력 및 비대칭 전력 계획 구매 특별 조례 초안"을 발표한 것, 2026년 타이완 국방 예산이 GDP의 3.3%에 도달할 것으로 예상 ([보관본](https://github.com/frank890417/taiwan-md/blob/main/reports/taiwantoday-archive/278281/content.json)).
 
 [^14]: ["청백 연합, 인수 우위로 1.25조 국방 특별 조례 네 번째 차단" - 중앙통신사](https://www.cna.com.tw/news/aipl/202512230177.aspx) — 중앙통신사 2025년 12월 23일 기사, 입법원 절차위원회가 청백 입법위원들의 인수 우위 하에 1.25조 국방 특별 예산의 본회의 안건 상정을 네 번째로 차단한 것; 국민당 입법위원 루즈창의 "진짜 안건을 막고 있는 것은 라이칭더 대통령이다…… 대통령 자신이 군매를 막고 있다"와 민주진보당 입법위원 왕이촨의 "국민당은 한편으로는 중화민국 국방을 강화해야 한다고 말하면서 실제로는 안건을 상정하지 못하고 있어, 정말 웃기다" 원문 포함.
 

@@ -28,7 +28,8 @@ const KNOWLEDGE = join(REPO, 'knowledge');
 
 // 2026-12-30 查 availability API 與 CDX 沒有可用快照的網址（不代為送存）。
 // 前三個有快照但沒有內文：147829 只存到一行轉址到 /2/147829（那頁沒存），
-// 12933 的 AMP 頁只有空框，278281 的內文由 JSON 載入而 JSON 沒存到。
+// 12933 的 AMP 頁只有空框，278281 的內文由 JSON 載入而 JSON 沒存到
+// （2026-12-31 下架當天抓下本機副本，放在 reports/taiwantoday-archive/278281/，腳註改連那份副本）。
 const NO_SNAPSHOT = new Set([
   'https://taiwantoday.tw/news.php?unit=2&post=147829',
   'https://www.taiwantoday.tw/AMP/Economics/Taiwan-Review/12933/Advert-to-Advertising',
