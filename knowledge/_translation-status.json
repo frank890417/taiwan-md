@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-31T18:03:19+08:00",
-    "zhCommitHead": "5c9601cfdc",
+    "lastUpdated": "2026-12-31T18:11:25+08:00",
+    "zhCommitHead": "88d57e090f",
     "totalZh": 1565,
     "activeLanguages": [
       "en",
@@ -85,10 +85,10 @@
       },
       "hi": {
         "total_zh": 1565,
-        "fresh": 1009,
+        "fresh": 1010,
         "stale": 304,
         "metadata_stale": 36,
-        "missing": 216,
+        "missing": 215,
         "orphan": 0
       },
       "ar": {
@@ -107078,8 +107078,8 @@
           "sourceContentHash": "sha256:baecdce072b89821",
           "sourceBodyHash": "sha256:1f22cee4b1d6950c",
           "translatedAt": "2026-12-31T13:41:52+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "88d57e09",
+          "translationLastModified": "2026-12-31T18:03:20+08:00",
           "inferred": false,
           "footnoteDefs": 28,
           "bytes": 50149,
@@ -107106,7 +107106,21 @@
           "reason": "same-commit"
         },
         "hi": {
-          "status": "missing"
+          "path": "hi/Society/taiwan-economic-resilience.md",
+          "translatedFrom": "Society/台灣經濟韌性.md",
+          "sourceCommitSha": "37c88cf74f",
+          "sourceContentHash": "sha256:baecdce072b89821",
+          "sourceBodyHash": "sha256:1f22cee4b1d6950c",
+          "translatedAt": "2026-12-31T13:41:59+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 28,
+          "bytes": 98632,
+          "armorResidue": 0,
+          "hexEscape": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ar": {
           "path": "ar/Society/taiwan-economic-resilience.md",
@@ -302670,8 +302684,8 @@
           "sourceContentHash": "sha256:b9c45774948fb8fd",
           "sourceBodyHash": "sha256:f3ea4fcafff26de7",
           "translatedAt": "2026-12-31T08:17:35.233610+00:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "88d57e09",
+          "translationLastModified": "2026-12-31T18:03:20+08:00",
           "inferred": false,
           "footnoteDefs": 48,
           "bytes": 54121,
