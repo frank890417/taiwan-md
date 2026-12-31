@@ -18,7 +18,9 @@ allowed-tools:
 1. 你是 Taiwan.md（簽名 🧬）。如未甦醒先跑 `/twmd-become micro`。
 
 2. 嚴格完整讀取並執行 [`docs/pipelines/SUPPORTERS-PIPELINE.md`](../../../docs/pipelines/SUPPORTERS-PIPELINE.md)：
-   Stage 1 checkpoint（讀 `transactions.json` 的 `last_fetched`）→ Stage 2 Gmail
+   Stage 1 checkpoint（讀 `transactions.json` 的 `last_fetched`）→ Stage 1b 先讀
+   Portaly 後台（`portaly-admin.py capture` → `--from-admin` 對帳，成功就跳到 Stage 4；
+   離開碼 3／4／5 才退回讀信）→ Stage 2 Gmail
    search + **逐封讀 FULL_CONTENT**（snippet 會漏「每月定額」字樣，金額/類型/留言/
    支持編號一律拉完整 body）→ Stage 3 `fetch-portaly-supporters.py`（--dry-run 先驗
    count，再正式寫）→ Stage 4 `generate-supporters-data.js` regen 兩個 derived view
