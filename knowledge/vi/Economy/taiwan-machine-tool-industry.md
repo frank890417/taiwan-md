@@ -1,7 +1,11 @@
 ---
 title: 'Ngành công nghiệp máy móc công cụ Đài Loan'
-description: 'Khu vực "Thung lũng Vàng" nằm trong bán kính khoảng 60 km quanh núi Dadu tại Đài Trung là nơi tập trung 1.500 doanh nghiệp máy móc chính xác và hàng vạn nhà cung cấp, đây là cụm công nghiệp máy móc chính xác có giá trị sản lượng trên mỗi đơn vị diện tích cao nhất thế giới. Năm 1954, Công ty Máy móc Chính xác Đài Trung (Taichung Machinery) khởi nghiệp từ máy tách vỏ trấu; năm 1998 phải tái cơ cấu với khoản nợ NT$6,7 tỷ và đến năm 2013 đã thoát khỏi tình trạng này; Tập đoàn Youjia thông qua các thương vụ thâu tóm đã trở thành nhà sản xuất máy công cụ lớn thứ ba thế giới. Báo cáo năm 2024 của Bộ Kinh tế cho thấy xuất khẩu máy công cụ của Đài Loan đã giảm từ vị trí thứ 5 xuống thứ 7 trên toàn cầu; với chủ đề thúc đẩy sản xuất bền vững bằng AI tại TMTS 2026, ngành công nghiệp này vẫn đang phải đối mặt với sự mất giá của đồng Yên Nhật và sự cạnh tranh về giá thấp từ Trung Quốc.'
+description: 'Khu vực "Thung lũng Vàng" dài khoảng 60 km tại núi Dadu, Đài Trung là nơi tập trung 1.500 doanh nghiệp máy móc chính xác và hàng vạn nhà cung cấp, trở thành cụm công nghiệp máy móc chính xác có giá trị sản lượng trên mỗi đơn vị diện tích cao nhất thế giới. Năm 1954, Taichung Machinery bắt đầu từ máy bóc vỏ trấu, đến năm 1998 phải tái cơ cấu với khoản nợ NT$6,7 tỷ và thoát khỏi tình trạng này vào năm 2013; Tập đoàn Yu Jia nhờ chiến lược thâu tóm đã trở thành nhà sản xuất máy công cụ lớn thứ ba thế giới. Báo cáo năm 2024 của Bộ Kinh tế cho thấy xuất khẩu máy công cụ của Đài Loan đã giảm từ vị trí thứ 5 xuống thứ 7 trên toàn cầu; với chủ đề "TMTS thúc đẩy sản xuất bền vững bằng AI" vào năm 2026, ngành công nghiệp này vẫn đang phải đối mặt với sự mất giá của đồng Yên Nhật và sự cạnh tranh về giá thấp từ Trung Quốc.'
 date: 2026-04-11
+image: '/article-images/economy/taipei-machine-tool-show-2017-victor-taichung-booth.webp'
+imageCredit: '總統府 / Wikimedia Commons'
+imageLicense: 'CC BY 2.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:03.11_%E7%B8%BD%E7%B5%B1%E5%87%BA%E5%B8%AD%E3%80%8C2017%E5%8F%B0%E5%8C%97%E5%9C%8B%E9%9A%9B%E5%B7%A5%E5%85%B7%E6%A9%9F%E5%B1%95%E8%A6%BD%E6%9C%83%E3%80%8D%EF%BC%8C%E4%B8%A6%E8%81%BD%E5%8F%96%E5%BB%A0%E5%95%86%E7%8F%BE%E5%A0%B4%E8%A7%A3%E8%AA%AA_(32987219170).jpg'
 category: 'Economy'
 tags:
   [
@@ -24,35 +28,39 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Economy/台灣機械工具產業.md'
-sourceCommitSha: 'd828e6e640'
-sourceContentHash: 'sha256:74fc634acab51c40'
-sourceBodyHash: 'sha256:f5ecba58cc661bc1'
-translatedAt: '2026-12-17T03:34:42.170238+00:00'
+sourceCommitSha: '99d02966f2'
+sourceContentHash: 'sha256:30460e475513eb73'
+sourceBodyHash: 'sha256:4744ccba919f17de'
+translatedAt: '2026-12-31T15:05:45.542369+00:00'
+patchedBy: 'ollama:gemma4:26b'
 ---
 
 # Ngành công nghiệp máy công cụ Đài Loan
 
-## Người thợ mộc vùng Hòa Mỹ, Chương Hóa và ngôi nhà tôn năm 1954
+## Người thợ mộc Hòa Mỹ, Chương Hóa và nhà xưởng mái tôn năm 1954
 
 Để hiểu về ngành công nghiệp máy công cụ Đài Loan, hãy bắt đầu từ một người tên là **Hoàng Kỳ Hoàng** (Huang Chi-huang).
 
-Hoàng Kỳ Hoàng xuất thân trong một gia đình thợ mộc tại Hòa Mỹ (Heme), Chương Hóa (Changhua). Ông từng làm học việc dưới thời Nhật thuộc, sau chiến tranh đã cùng đối tác Lý Đạo Đông (Li Dao-dong) mở một xưởng nhỏ trong một ngôi nhà tôn tại Đài Trung, ban đầu sản xuất máy tách vỏ lúa — một loại máy nông nghiệp dùng để tách vỏ hạt gạo. Năm 1954, họ chính thức đăng ký tên công ty là **Công ty Cổ phần Nhà máy Cơ khí Chính xác Đài Trung** (Taichung Precision Machinery Co., Ltd.).[^1]
+Hoàng Kỳ Hoàng xuất thân trong một gia đình thợ mộc tại Hòa Mỹ (Hemei), Chương Hóa. Thời kỳ Nhật thuộc, ông từng làm học việc; sau chiến tranh, ông cùng đối tác Lý Đạo Đông (Li Dao-dong) mở một xưởng sản xuất nhỏ trong một nhà xưởng mái tôn tại Đài Trung, ban đầu chuyên chế tạo máy tách vỏ trấu — một loại máy nông nghiệp dùng để tách vỏ hạt gạo. Năm 1954, họ chính thức đăng ký tên công ty là **Công ty Cổ phần Máy chính xác Đài Trung** (Taichung Machinery, gọi tắt là CMC).[^1]
 
-Từ thợ mộc đến máy tách vỏ lúa rồi đến máy công cụ, lộ trình này không phải do quy hoạch sẵn mà là **được thúc đẩy từng bước bởi nhu cầu thực tế**. Khi đã thành thạo máy tách vỏ lúa, nông dân bắt đầu hỏi liệu họ có thể làm ra những thứ phức tạp hơn không; họ học cách đúc, tiện, mài và bắt đầu sản xuất máy bào giường ngang (planer) — một loại máy gia công kim loại cơ bản nhất. Khi máy bào bán chạy, các nhà máy bắt đầu đặt hàng máy tiện CNC và máy trung tâm gia công đứng.
+Từ thợ mộc đến máy tách vỏ trấu rồi đến máy công cụ, lộ trình này không phải được lập kế hoạch sẵn, mà là **được thúc đẩy từng bước bởi nhu cầu thực tế**. Khi đã thành thạo làm máy tách vỏ trấu, nông dân bắt đầu hỏi liệu họ có thể chế tạo những thứ phức tạp hơn không; họ học thêm về đúc, tiện, mài, và bắt đầu sản xuất máy bào giường ngang (planer) — một loại máy gia công kim loại cơ bản nhất. Khi máy bào bán chạy, các nhà máy bắt đầu đặt hàng máy tiện CNC và trung tâm gia công đứng.
 
-Đến thập niên 1990, Đài Trung Tinh Cơ đã trở thành "thương hiệu cơ khí chính xác số một trong cộng đồng Hoa ngữ", với sản phẩm xuất khẩu ra toàn thế giới.
+![Hướng dẫn gia công của trung tâm tiện đa trục được dán trên cửa máy, phía trước bên trái có một người đang nghiêng mình quan sát](/article-images/economy/taipei-machine-tool-show-2017-turning-center.webp)
+_Tổng thống đương nhiệm Thái Anh Văn (Tsai Ing-wen) tham quan một máy tiện đa trục tại Triển lãm Máy công cụ Quốc tế Đài Bắc năm 2017, chụp ngày 11 tháng 3 năm 2017. Photo: [Phủ Tổng thống / Wikimedia Commons](<https://commons.wikimedia.org/wiki/File:03.11%5F%E7%B8%BD%E7%B5%B1%E5%87%BA%E5%B8%AD%E3%80%8C2017%E5%8F%B0%E5%8C%97%E5%9C%8B%E9%9A%9B%E5%B7%A5%E5%85%B7%E6%A9%9F%E5%B1%95%E8%A6%BD%E6%9C%83%E3%80%8D%EF%BC%8C%E4%B8%A6%E8%81%BD%E5%8F%96%E5%BB%A0%E5%95%86%E7%8F%BE%E5%A0%B4%E8%A7%A3%E8%AA%AA%5F(32526896024).jpg>), CC BY 2.0_
+
+Đến thập niên 1990, CMC đã trở thành "thương hiệu máy chính xác số một trong cộng đồng Hoa ngữ", với sản phẩm xuất khẩu ra toàn thế giới.
 
 Thế rồi, cuộc khủng hoảng tài chính châu Á năm 1998 ập đến.
 
-Giá cổ phiếu của Đài Trung Tinh Cơ đã **sụp đổ từ mức 120 NT$** thành "cổ phiếu trứng nước" (giá dưới 10 NT$). Công ty gánh khoản nợ **6,7 tỷ NT$\*\* và bước vào quá trình tái cấu trúc. Gia đình nhà sáng lập, hàng ngàn nhân viên cùng toàn bộ chuỗi cung ứng cơ khí chính xác tại miền Trung đều bị cơn bão này cuốn vào một thời kỳ đen tối không biết khi nào mới thoát ra được.[^2]
+Giá cổ phiếu của CMC đã **sụp đổ từ mức 120 NT$** thành "cổ phiếu trứng sủi cảo" (giá cổ phiếu dưới 10 NT$). Công ty gánh khoản nợ **6,7 tỷ NT$\*\* và bước vào quá trình tái cấu trúc. Gia đình nhà sáng lập, hàng nghìn nhân viên cùng toàn bộ chuỗi cung ứng máy chính xác tại miền Trung đều bị cơn bão này cuốn vào một giai đoạn đen tối mà không ai biết liệu có thể vượt qua được hay không.[^2]
 
 Họ đã mất 15 năm.
 
-Năm 2013, Tòa án Địa phương Đài Trung phán quyết **Đài Trung Tinh Cơ tái cấu trúc thành công**, sớm hơn 5 năm so với kế hoạch ban đầu. Năm 2019, Đài Trung Tinh Cơ đã xây dựng trụ sở vận hành toàn cầu trị giá **3,5 tỷ NT$** tại Khu đổi mới khoa học công nghệ cơ khí chính xác Trung Kho (Central Taiwan Science Park), với thiết kế hiện đại, thân thiện với môi trường và mang đậm tính nghệ thuật. Thế hệ thứ hai của gia tộc họ Hoàng cùng đội ngũ tái cấu trúc đã dùng 21 năm để đưa một công ty suýt chút nữa đã biến mất trở lại một vị thế cao hơn.
+Năm 2013, Tòa án Địa phương Đài Trung phán quyết **việc tái cấu trúc CMC thành công**, sớm hơn 5 năm so với kế hoạch ban đầu. Năm 2019, CMC đã xây dựng một trụ sở điều hành toàn cầu trị giá **3,5 tỷ NT$** tại Khu Công viên Đổi mới Khoa học Kỹ thuật Máy chính xác Trung Khoa (Central Taiwan Science Park), với kiến trúc hiện đại, thiết kế năng lượng xanh và không gian nội thất đậm chất nghệ thuật. Thế hệ thứ hai của gia tộc họ Hoàng cùng đội ngũ tái cấu trúc đã mất 21 năm để đưa một công ty suýt chút nữa đã biến mất trở lại một vị thế cao hơn.
 
-Câu chuyện này không phải là một vở kịch truyền cảm hứng, mà là hình ảnh thu nhỏ của ngành máy công cụ Đài Loan: **Chưa bao giờ thực sự ổn định, nhưng cũng chưa bao giờ thực sự lụi tàn**.
+Câu chuyện này không phải là một vở kịch truyền cảm hứng, mà là hình ảnh thu nhỏ của ngành công nghiệp máy công cụ Đài Loan: **chưa bao giờ thực sự ổn định, nhưng cũng chưa bao giờ thực sự lụi tàn**.
 
-> **Tóm tắt trong 30 giây**: Đài Loan là quốc gia xuất khẩu máy công cụ lớn thứ 7 thế giới (tụt từ vị trí thứ 5 xuống thứ 7 vào năm 2024). Ngành công nghiệp toàn cầu tập trung tại "Thung lũng Vàng" thuộc Dadu Sơn, Đài Trung, với cụm liên kết gồm 1.500 doanh nghiệp cơ khí chính xác và hàng vạn nhà cung cấp trong phạm vi 60 km; đây là cụm công nghiệp cơ khí chính xác có giá trị sản lượng trên mỗi đơn vị diện tích cao nhất thế giới. Các doanh nghiệp nòng cốt bao gồm Tập đoàn Hữu Gia (FFG - nhà sản xuất máy công cụ lớn thứ ba thế giới, chỉ sau DMG MORI của Đức/Nhật và Yamazaki Mazak của Nhật Bản), Đài Trung Tinh Cơ (thành lập năm 1954, tái cấu trúc khoản nợ 6,7 tỷ NT$ năm 1998, thoát khỏi tái cấu trúc năm 2013), và Đông Đài Tinh Cơ (dẫn đầu liên minh M-Team năm 2011). Triển lãm Quốc tế Máy công cụ TMTS sẽ diễn ra từ ngày 25 đến 28 tháng 3 năm 2026 tại Trung tâm Triển lãm Quốc tế Đài Trung với chủ đề "AI thúc đẩy sản xuất bền vững", quy mô hơn 4.500 gian hàng và 750 nhà triển lãm. Thách thách thức cấu trúc hiện nay của ngành là sự mất giá của đồng Yên, chiến lược giá thấp từ Trung Quốc (máy trung tâm gia công giá 40.000 USD so với 110.000 USD tại Đài Loan), và áp lực chuyển đổi từ sản xuất gia công sang sản xuất thông minh.
+> **Tóm lược 30 giây**: Đài Loan là quốc gia xuất khẩu máy công cụ lớn thứ 7 thế giới (giảm từ vị trí thứ 5 xuống thứ 7 vào năm 2024). Ngành công nghiệp toàn cầu tập trung tại "Thung lũng Vàng" dài 60 km thuộc núi Dadu, Đài Trung, với 1.500 doanh nghiệp máy chính xác và hàng vạn nhà cung cấp, là cụm công nghiệp máy chính xác có giá trị sản lượng trên mỗi đơn vị diện tích cao nhất thế giới. Các nhà sản xuất cốt lõi bao gồm Tập đoàn Youjia (nhà sản xuất máy công cụ lớn thứ ba thế giới, chỉ sau DMG Mori của Đức/Nhật và Yamazaki của Nhật Bản), CMC (thành lập năm 1954, tái cấu trúc khoản nợ 6,7 tỷ NT$ năm 1998 và thoát khỏi tái cấu trúc vào năm 2013), và Tungtai Machinery (dẫn đầu thành lập liên minh M-Team vào năm 2011). Triển lãm Máy công cụ Quốc tế Đài Loan TMTS sẽ diễn ra từ ngày 25 đến 28 tháng 3 năm 2026 tại Trung tâm Triển lãm Quốc tế Đài Trung với chủ đề "AI thúc đẩy sản xuất bền vững", quy tụ hơn 4.500 gian hàng và 750 nhà triển lãm. Thách thức cấu trúc hiện nay của ngành là sự mất giá của đồng Yên Nhật, chiến lược giá rẻ từ Trung Quốc (máy trung tâm gia công giá 40.000 USD so với 110.000 USD tại Đài Loan), và áp lực chuyển đổi từ sản xuất gia công sang sản xuất thông minh.
 
 ## Thung lũng Vàng: Dài 60 km, mật độ cao nhất thế giới
 
