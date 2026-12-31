@@ -752,5 +752,130 @@
   "月付": ["/music/台灣音樂產業與串流時代/"],
   "有效期間": ["/about/台灣官方網站資源重寫/"],
   "期末考": ["/people/楊牧/"],
-  "木馬程式": ["/economy/台灣企業：瑞昱半導體/"]
+  "木馬程式": ["/economy/台灣企業：瑞昱半導體/"],
+  "杜拜": ["/economy/台灣油價機制與中油/", "/geography/台北市/"],
+  "東加": ["/economy/紐澳旅客眼中的台灣/"],
+  "格瑞那達": ["/people/連戰/"],
+  "梵高": ["/people/余光中/", "/people/孫燕姿/"],
+  "標配": [
+    "/food/屏東飯湯/",
+    "/culture/台灣婚喪喜慶與人生禮俗/",
+    "/culture/藍白拖/"
+  ],
+  "模擬": ["/technology/超級電腦/", "/geography/台灣水庫與水資源管理/"],
+  "模板": [
+    "/people/郭台銘/",
+    "/society/外送專法/",
+    "/society/公共美學與採購制度/"
+  ],
+  "機上盒": ["/economy/台灣企業：瑞昱半導體/"],
+  "機率": [
+    "/culture/擲筊/",
+    "/culture/彈珠檯/",
+    "/technology/台灣遊戲產業與數位娛樂/"
+  ],
+  "檔案名稱": ["/society/生成式AI與台灣的資訊戰/"],
+  "檢察署": [
+    "/history/白衫軍/",
+    "/history/軍法審判/",
+    "/society/台灣民主實驗室/"
+  ],
+  "欄位": ["/politics/黨外/", "/politics/選舉公報/", "/technology/TAIHU/"],
+  "死機": ["/technology/數位身分證與數位政府/", "/culture/台灣乖乖文化/"],
+  "泡棉": ["/art/台中國家歌劇院/"],
+  "洋芋片": ["/food/蚵仔煎/"],
+  "浮水印": ["/society/中國對台認知戰敘事索引/"],
+  "溜冰": ["/lifestyle/吉祥物/"],
+  "滾回": ["/people/蔡衍明/"],
+  "瀏覽": ["/people/彎彎/", "/technology/Threads在台灣/", "/culture/痞客邦/"],
+  "瀏覽量": ["/people/蕭上農/", "/society/泛科學/"],
+  "烏茲別克": ["/people/林郁婷/", "/people/郭婞淳/"],
+  "無用信息": ["/technology/迷音Miin/"],
+  "無節操": ["/technology/台灣網路社群遷徙史/"],
+  "無線電視": ["/people/張俊宏/"],
+  "熱炒": [
+    "/food/蘋果西打/",
+    "/lifestyle/小北百貨/",
+    "/food/台灣新住民美食融合/"
+  ],
+  "熱賣": ["/geography/新北市/"],
+  "營業秘密": ["/economy/台灣企業：聯華電子/"],
+  "物料": ["/culture/openchan/", "/people/蔡黑皮/"],
+  "狼性": ["/art/FAB DAO與百岳計畫/", "/food/鬍鬚張/", "/economy/NET/"],
+  "班機": ["/geography/澎湖縣/", "/society/台灣的詐騙與打詐/"],
+  "現實很骨感": ["/art/台灣傳統藝術/"],
+  "瑕疵品": ["/culture/台灣花磚/"],
+  "瑜珈": ["/people/楊丞琳/", "/people/蔡健雅/"],
+  "甘比亞": ["/society/馬英九迷因/"],
+  "甩鍋": ["/history/牡丹社事件/", "/society/馬英九迷因/"],
+  "由上而下": ["/lifestyle/排隊/"],
+  "當機": ["/technology/數位身分證與數位政府/", "/culture/台灣乖乖文化/"],
+  "白給": ["/people/蕭美琴/", "/people/韓國瑜/"],
+  "盲點": [
+    "/politics/選舉公報/",
+    "/economy/台灣企業：大立光電/",
+    "/people/鄭麗文/"
+  ],
+  "直排輪": ["/technology/台灣人工智慧學校/"],
+  "直譯器": ["/people/唐鳳/"],
+  "相容": ["/history/台灣盜版史/", "/people/黃崇仁/", "/technology/Computex/"],
+  "相片": ["/culture/痞客邦/"],
+  "矢量": ["/technology/國家太空中心/"],
+  "知識密集": ["/economy/台灣外貿與全球供應鏈/"],
+  "短板": [
+    "/lifestyle/台灣醫療與全民健保/",
+    "/food/台東紅烏龍/",
+    "/technology/半導體產業/"
+  ],
+  "矽膠": ["/people/金城武/"],
+  "破防": ["/people/壞特/", "/society/台灣學校輔導室的前世今生/"],
+  "硬傷": [
+    "/geography/北大特區/",
+    "/technology/飲料封膜機/",
+    "/nature/台灣溫泉與地熱/"
+  ],
+  "硬控": ["/music/台灣電子音樂與派對文化/", "/art/雲門舞集/"],
+  "硬核": ["/food/金牛角/"],
+  "確認鍵": ["/technology/台灣AI日常/"],
+  "社會保險": [
+    "/economy/健保財務/",
+    "/lifestyle/全民健保/",
+    "/lifestyle/台灣醫療與全民健保/"
+  ],
+  "科普": ["/people/理科太太/", "/people/蒼藍鴿/"],
+  "程式設計": ["/people/唐鳳/", "/lifestyle/小綠人/"],
+  "程式設計師": [
+    "/people/王福瑞/",
+    "/technology/開源社群與g0v/",
+    "/technology/台灣各大技術Conference/"
+  ],
+  "種草": ["/technology/台灣各大技術Conference/"],
+  "突尼西亞": ["/economy/外貿協會/"],
+  "窗口": ["/technology/大宇雙劍/", "/culture/咖波/", "/people/彎彎/"],
+  "立方公尺": [
+    "/geography/台灣水庫與水資源管理/",
+    "/society/台灣災難志工文化/",
+    "/history/阿里山：帝國的林場與高一生的山/"
+  ],
+  "管理顧問": ["/people/劉安婷/"],
+  "範例": [
+    "/people/吳哲宇/",
+    "/people/紀懷新/",
+    "/technology/功字裡的那根反斜線/"
+  ],
+  "範式": ["/history/心戰/", "/society/臺灣大百科全書/"],
+  "簽章": ["/economy/台灣企業：瑞昱半導體/"],
+  "精緻感": [
+    "/culture/台灣茶文化/",
+    "/food/台灣手路菜/",
+    "/food/台灣糕餅文化/"
+  ],
+  "約翰尼斯堡": ["/food/台灣美食總覽/"],
+  "紋理": [
+    "/culture/拼板舟/",
+    "/culture/排灣族琉璃珠/",
+    "/culture/原住民織布/"
+  ],
+  "終止合約": ["/food/珍珠奶茶全球化/"],
+  "結帳": ["/food/宜蘭一串心/", "/economy/便利商店作業系統/", "/economy/發票/"]
 }
