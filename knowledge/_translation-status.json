@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-31T17:33:38+08:00",
-    "zhCommitHead": "45ca2a41fb",
+    "lastUpdated": "2026-12-31T17:48:32+08:00",
+    "zhCommitHead": "b478491235",
     "totalZh": 1564,
     "activeLanguages": [
       "en",
@@ -61,10 +61,10 @@
       },
       "vi": {
         "total_zh": 1564,
-        "fresh": 1054,
+        "fresh": 1055,
         "stale": 273,
         "metadata_stale": 27,
-        "missing": 210,
+        "missing": 209,
         "orphan": 0
       },
       "id": {
@@ -35967,8 +35967,8 @@
           "sourceContentHash": "sha256:7205134c9995ec0a",
           "sourceBodyHash": "sha256:f7b5f4393c21183a",
           "translatedAt": "2026-12-31T07:51:00.311538+00:00",
-          "translationLastCommit": "20b7e962",
-          "translationLastModified": "2026-12-16T16:13:11+08:00",
+          "translationLastCommit": "b4784912",
+          "translationLastModified": "2026-12-31T17:33:38+08:00",
           "inferred": false,
           "footnoteDefs": 69,
           "bytes": 61156,
@@ -106980,7 +106980,21 @@
           "status": "missing"
         },
         "vi": {
-          "status": "missing"
+          "path": "vi/Society/taiwan-economic-resilience.md",
+          "translatedFrom": "Society/台灣經濟韌性.md",
+          "sourceCommitSha": "37c88cf74f",
+          "sourceContentHash": "sha256:baecdce072b89821",
+          "sourceBodyHash": "sha256:1f22cee4b1d6950c",
+          "translatedAt": "2026-12-31T13:41:48+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 28,
+          "bytes": 58020,
+          "armorResidue": 0,
+          "hexEscape": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "id": {
           "status": "missing"
