@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-31T09:00:58+08:00",
-    "zhCommitHead": "a81ceed8bb",
+    "lastUpdated": "2026-12-31T09:08:00+08:00",
+    "zhCommitHead": "3da6b6cc34",
     "totalZh": 1564,
     "activeLanguages": [
       "en",
@@ -21,8 +21,8 @@
     "summary": {
       "en": {
         "total_zh": 1564,
-        "fresh": 1068,
-        "stale": 259,
+        "fresh": 1069,
+        "stale": 258,
         "metadata_stale": 30,
         "missing": 207,
         "orphan": 0
@@ -39,8 +39,8 @@
         "total_zh": 1564,
         "fresh": 1049,
         "stale": 270,
-        "metadata_stale": 34,
-        "missing": 211,
+        "metadata_stale": 35,
+        "missing": 210,
         "orphan": 0
       },
       "es": {
@@ -69,10 +69,10 @@
       },
       "id": {
         "total_zh": 1564,
-        "fresh": 1038,
+        "fresh": 1039,
         "stale": 275,
         "metadata_stale": 39,
-        "missing": 212,
+        "missing": 211,
         "orphan": 0
       },
       "pt": {
@@ -101,18 +101,18 @@
       },
       "ru": {
         "total_zh": 1564,
-        "fresh": 1037,
+        "fresh": 1038,
         "stale": 287,
         "metadata_stale": 28,
-        "missing": 212,
+        "missing": 211,
         "orphan": 0
       },
       "de": {
         "total_zh": 1564,
-        "fresh": 999,
+        "fresh": 1001,
         "stale": 289,
         "metadata_stale": 60,
-        "missing": 216,
+        "missing": 214,
         "orphan": 0
       },
       "th": {
@@ -23903,8 +23903,8 @@
           "sourceContentHash": "sha256:5945efbd925616b0",
           "sourceBodyHash": "sha256:d6888eee7d990965",
           "translatedAt": "2026-12-30T19:26:23+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "b76a3ec4",
+          "translationLastModified": "2026-12-31T09:00:58+08:00",
           "inferred": false,
           "footnoteDefs": 13,
           "bytes": 15879,
@@ -40504,19 +40504,19 @@
         "en": {
           "path": "en/Technology/open-source-and-g0v.md",
           "translatedFrom": "Technology/開源社群與g0v.md",
-          "sourceCommitSha": "fbc4a394b2",
-          "sourceContentHash": "sha256:49bc798dac7c0848",
-          "sourceBodyHash": "sha256:3eab141a44932c8b",
-          "translatedAt": "2026-12-07T04:10:42.047655+00:00",
-          "translationLastCommit": "1b8aee2a",
-          "translationLastModified": "2026-12-30T08:57:15+08:00",
+          "sourceCommitSha": "1b8aee2ab6",
+          "sourceContentHash": "sha256:f8a81f63a14fbffb",
+          "sourceBodyHash": "sha256:0247040afa5d5a23",
+          "translatedAt": "2026-12-30T07:05:09.499119+00:00",
+          "translationLastCommit": "3da6b6cc",
+          "translationLastModified": "2026-12-31T09:06:17+08:00",
           "inferred": false,
-          "footnoteDefs": 8,
-          "bytes": 16693,
+          "footnoteDefs": 11,
+          "bytes": 18407,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "footnote-loss (11→8)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ja": {
           "path": "ja/Technology/open-source-and-g0v.md",
@@ -100601,7 +100601,21 @@
           "status": "missing"
         },
         "de": {
-          "status": "missing"
+          "path": "de/Society/matsu-submarine-cable-outages-and-repair.md",
+          "translatedFrom": "Society/馬祖海纜斷線與修復.md",
+          "sourceCommitSha": "73287583ad",
+          "sourceContentHash": "sha256:193baf00deb45d7b",
+          "sourceBodyHash": "sha256:a2f1c0d5acc83d39",
+          "translatedAt": "2026-12-30T19:27:04+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 26,
+          "bytes": 41785,
+          "armorResidue": 0,
+          "hexEscape": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "th": {
           "status": "missing"
@@ -106355,7 +106369,21 @@
           "reason": "same-commit"
         },
         "de": {
-          "status": "missing"
+          "path": "de/Society/civil-defense-and-community-cooperation.md",
+          "translatedFrom": "Society/民防與社區協作.md",
+          "sourceCommitSha": "ca48073370",
+          "sourceContentHash": "sha256:52d1286a1b578d22",
+          "sourceBodyHash": "",
+          "translatedAt": "2026-12-31T02:17:12+08:00",
+          "translationLastCommit": "075d89ba",
+          "translationLastModified": "2026-12-31T09:05:02+08:00",
+          "inferred": false,
+          "footnoteDefs": 27,
+          "bytes": 54472,
+          "armorResidue": 0,
+          "hexEscape": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "th": {
           "status": "missing"
@@ -176948,7 +176976,21 @@
           "reason": "same-commit"
         },
         "ru": {
-          "status": "missing"
+          "path": "ru/People/yang-mu.md",
+          "translatedFrom": "People/楊牧.md",
+          "sourceCommitSha": "abdeac5d8e",
+          "sourceContentHash": "sha256:f569d10c8abdd985",
+          "sourceBodyHash": "",
+          "translatedAt": "2026-12-31T02:21:49+08:00",
+          "translationLastCommit": "075d89ba",
+          "translationLastModified": "2026-12-31T09:05:02+08:00",
+          "inferred": false,
+          "footnoteDefs": 87,
+          "bytes": 75598,
+          "armorResidue": 0,
+          "hexEscape": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "de": {
           "path": "de/People/yang-mu.md",
@@ -277444,7 +277486,21 @@
           "reason": "footnote-loss (42→41)"
         },
         "id": {
-          "status": "missing"
+          "path": "id/Culture/world-hakka-expo-2023.md",
+          "translatedFrom": "Culture/2023世界客家博覽會客家如何辦一場世界展.md",
+          "sourceCommitSha": "7d76dc2011",
+          "sourceContentHash": "sha256:004ef52b6c87114b",
+          "sourceBodyHash": "",
+          "translatedAt": "2026-12-31T02:25:35+08:00",
+          "translationLastCommit": "b623d5c6",
+          "translationLastModified": "2026-12-31T02:25:53+08:00",
+          "inferred": false,
+          "footnoteDefs": 42,
+          "bytes": 58588,
+          "armorResidue": 0,
+          "hexEscape": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "pt": {
           "path": "pt/Culture/world-hakka-expo-2023.md",
@@ -298490,7 +298546,23 @@
           "status": "missing"
         },
         "ko": {
-          "status": "missing"
+          "path": "ko/Culture/dongzhi-winter-solstice.md",
+          "translatedFrom": "Culture/冬至.md",
+          "sourceCommitSha": "3230a36c5e",
+          "sourceContentHash": "sha256:8851a170c0a75c7e",
+          "sourceBodyHash": "sha256:e5bc3c0ea0eb7a52",
+          "translatedAt": "2026-12-30T12:09:45+09:00",
+          "translationLastCommit": "63d7f083",
+          "translationLastModified": "2026-12-30T12:09:58+09:00",
+          "inferred": false,
+          "footnoteDefs": 16,
+          "bytes": 39432,
+          "armorResidue": 0,
+          "hexEscape": 0,
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+0 -0"
         },
         "es": {
           "status": "missing"
