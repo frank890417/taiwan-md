@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-31T23:52:14+08:00",
-    "zhCommitHead": "f58f211321",
+    "lastUpdated": "2027-01-01T00:18:07+08:00",
+    "zhCommitHead": "2ec6a1a1fc",
     "totalZh": 1565,
     "activeLanguages": [
       "en",
@@ -53,8 +53,8 @@
       },
       "fr": {
         "total_zh": 1565,
-        "fresh": 1007,
-        "stale": 312,
+        "fresh": 1008,
+        "stale": 311,
         "metadata_stale": 33,
         "missing": 213,
         "orphan": 0
@@ -76331,21 +76331,19 @@
         "fr": {
           "path": "fr/Society/taiwan-grid-resilience.md",
           "translatedFrom": "Society/電網韌性.md",
-          "sourceCommitSha": "8bbc79579",
-          "sourceContentHash": "sha256:52b4e137a0d1dffc",
-          "sourceBodyHash": "sha256:c1f8a1d7abba6456",
-          "translatedAt": "2026-11-03T00:30:02+08:00",
+          "sourceCommitSha": "b34d32e6f2",
+          "sourceContentHash": "sha256:23f0857124ec46cb",
+          "sourceBodyHash": "sha256:72b984e45939e00e",
+          "translatedAt": "2026-12-31T13:41:45+08:00",
           "translationLastCommit": "41a7fd98",
           "translationLastModified": "2026-12-12T14:49:27+08:00",
           "inferred": false,
           "footnoteDefs": 9,
-          "bytes": 33146,
+          "bytes": 36085,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -0"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "vi": {
           "path": "vi/Society/taiwan-grid-resilience.md",
@@ -153234,8 +153232,8 @@
           "sourceContentHash": "sha256:4a574a082cebf5f4",
           "sourceBodyHash": "sha256:4ffdf0aadf293922",
           "translatedAt": "2026-12-31T13:41:52+08:00",
-          "translationLastCommit": "1e037d1a",
-          "translationLastModified": "2026-12-31T08:57:11+08:00",
+          "translationLastCommit": "2ec6a1a1",
+          "translationLastModified": "2026-12-31T23:52:15+08:00",
           "inferred": false,
           "footnoteDefs": 11,
           "bytes": 28127,
@@ -156359,8 +156357,8 @@
           "sourceContentHash": "sha256:7c9aa4497464d54a",
           "sourceBodyHash": "sha256:2ee3c057b02415d3",
           "translatedAt": "2026-12-31T13:41:52+08:00",
-          "translationLastCommit": "ae707399",
-          "translationLastModified": "2026-12-30T09:15:32+08:00",
+          "translationLastCommit": "2ec6a1a1",
+          "translationLastModified": "2026-12-31T23:52:15+08:00",
           "inferred": false,
           "footnoteDefs": 23,
           "bytes": 35288,
