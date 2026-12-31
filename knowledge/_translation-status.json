@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-31T13:23:08+08:00",
-    "zhCommitHead": "b6626c3845",
+    "lastUpdated": "2026-12-31T13:29:13+08:00",
+    "zhCommitHead": "8bf22ec291",
     "totalZh": 1564,
     "activeLanguages": [
       "en",
@@ -93,10 +93,10 @@
       },
       "ar": {
         "total_zh": 1564,
-        "fresh": 1017,
+        "fresh": 1018,
         "stale": 305,
         "metadata_stale": 28,
-        "missing": 214,
+        "missing": 213,
         "orphan": 0
       },
       "ru": {
@@ -77785,8 +77785,8 @@
           "sourceContentHash": "sha256:0131ae049ed2c538",
           "sourceBodyHash": "sha256:b90b5042ad1b3ce1",
           "translatedAt": "2026-12-30T19:26:35+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "8bf22ec2",
+          "translationLastModified": "2026-12-31T13:23:09+08:00",
           "inferred": false,
           "footnoteDefs": 17,
           "bytes": 39663,
@@ -77881,7 +77881,21 @@
           "reason": "same-commit"
         },
         "ar": {
-          "status": "missing"
+          "path": "ar/Society/ukraine-finland-israel-civil-defense-lessons.md",
+          "translatedFrom": "Society/烏克蘭芬蘭以色列的民防經驗.md",
+          "sourceCommitSha": "08347ed99d",
+          "sourceContentHash": "sha256:0131ae049ed2c538",
+          "sourceBodyHash": "sha256:b90b5042ad1b3ce1",
+          "translatedAt": "2026-12-30T19:26:57+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 17,
+          "bytes": 50711,
+          "armorResidue": 0,
+          "hexEscape": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ru": {
           "status": "missing"
@@ -96039,8 +96053,8 @@
           "sourceContentHash": "sha256:2bdd60b36ae3b7e3",
           "sourceBodyHash": "sha256:adb7250cfdd7b999",
           "translatedAt": "2026-12-30T19:26:35+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "8bf22ec2",
+          "translationLastModified": "2026-12-31T13:23:09+08:00",
           "inferred": false,
           "footnoteDefs": 20,
           "bytes": 41363,
