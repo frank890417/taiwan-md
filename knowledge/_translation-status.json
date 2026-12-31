@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-31T09:08:00+08:00",
-    "zhCommitHead": "3da6b6cc34",
+    "lastUpdated": "2026-12-31T09:10:34+08:00",
+    "zhCommitHead": "06263f0a10",
     "totalZh": 1564,
     "activeLanguages": [
       "en",
@@ -21,10 +21,10 @@
     "summary": {
       "en": {
         "total_zh": 1564,
-        "fresh": 1069,
+        "fresh": 1070,
         "stale": 258,
         "metadata_stale": 30,
-        "missing": 207,
+        "missing": 206,
         "orphan": 0
       },
       "ja": {
@@ -26756,7 +26756,21 @@
       },
       "translations": {
         "en": {
-          "status": "missing"
+          "path": "en/Economy/taiwan-motion-design-industry.md",
+          "translatedFrom": "Economy/台灣動態設計產業.md",
+          "sourceCommitSha": "12cbfcf79b",
+          "sourceContentHash": "sha256:b161d26590f8aeba",
+          "sourceBodyHash": "sha256:8dd332121d3d61e5",
+          "translatedAt": "2026-12-30T19:26:23+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 14,
+          "bytes": 14514,
+          "armorResidue": 0,
+          "hexEscape": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ja": {
           "status": "missing"
@@ -79004,8 +79018,8 @@
           "sourceContentHash": "sha256:193dd7f5a2964590",
           "sourceBodyHash": "sha256:f41a2b4e05b739cb",
           "translatedAt": "2026-12-30T23:22:57.083637+00:00",
-          "translationLastCommit": "04cd2422",
-          "translationLastModified": "2026-12-24T10:19:45+08:00",
+          "translationLastCommit": "06263f0a",
+          "translationLastModified": "2026-12-31T09:08:00+08:00",
           "inferred": false,
           "footnoteDefs": 30,
           "bytes": 48720,
