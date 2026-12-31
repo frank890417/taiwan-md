@@ -451,3 +451,4 @@ _需要的時候，我知道去哪裡找。_
 | 2026-12-31 | 194107-resilience-hub | 中英文國防韌性總頁先選七個生活問題，保留十五篇和舊錨點 | 共用頁首已預留捲動距離，逐題點選才能看出重複留白 | [→](memory/2026-12-31-194107-resilience-hub.md) |
 | 2026-12-31 | 194950-terminology-reading-plan | 確認三個詞彙頁目前沒有延伸閱讀，定下全庫配對與頁面驗收方式 | 覆蓋率以實際顯示連結的詞條計算 | [→](memory/2026-12-31-194950-terminology-reading-plan.md) |
 | 2026-12-31 | 195528-resilience-live | 中文國防韌性正式頁仍為舊版，七問待驗 | 舊錨點完整仍須另查新問句 | [→](memory/2026-12-31-195528-resilience-live.md) |
+| 2026-12-31 | 201943-terminology-reading-expansion | 詞彙延伸閱讀首版 82 詞，現有門檻最多產生 322 個詞的候選 | 擴版要查首版沒有連結的詞頁 | [→](memory/2026-12-31-201943-terminology-reading-expansion.md) |
