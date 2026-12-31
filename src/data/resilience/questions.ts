@@ -7,7 +7,7 @@ export const QUESTIONS = [
     target: 'chart-food',
     sources: [
       {
-        url: 'https://law.moea.gov.tw/LawContent.aspx?id=FL019960&media=print',
+        url: 'https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=J0010049',
         zh: '經濟部配售辦法',
         en: 'Rationing rules',
       },
