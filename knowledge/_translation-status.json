@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-31T18:58:40+08:00",
-    "zhCommitHead": "fddddec40a",
+    "lastUpdated": "2026-12-31T19:05:08+08:00",
+    "zhCommitHead": "68acd59381",
     "totalZh": 1565,
     "activeLanguages": [
       "en",
@@ -45,10 +45,10 @@
       },
       "es": {
         "total_zh": 1565,
-        "fresh": 1032,
+        "fresh": 1033,
         "stale": 290,
         "metadata_stale": 31,
-        "missing": 212,
+        "missing": 211,
         "orphan": 0
       },
       "fr": {
@@ -105227,8 +105227,8 @@
           "sourceContentHash": "sha256:20255db65b811d98",
           "sourceBodyHash": "sha256:37f6779bb11d324f",
           "translatedAt": "2026-12-31T13:41:38+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "68acd593",
+          "translationLastModified": "2026-12-31T18:58:41+08:00",
           "inferred": false,
           "footnoteDefs": 23,
           "bytes": 45984,
@@ -105238,7 +105238,21 @@
           "reason": "same-commit"
         },
         "es": {
-          "status": "missing"
+          "path": "es/Society/how-to-fact-check-a-message.md",
+          "translatedFrom": "Society/一則訊息怎麼查.md",
+          "sourceCommitSha": "da4410bb16",
+          "sourceContentHash": "sha256:20255db65b811d98",
+          "sourceBodyHash": "sha256:37f6779bb11d324f",
+          "translatedAt": "2026-12-31T13:41:41+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 23,
+          "bytes": 43408,
+          "armorResidue": 0,
+          "hexEscape": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "fr": {
           "status": "missing"
@@ -107066,8 +107080,8 @@
           "sourceContentHash": "sha256:baecdce072b89821",
           "sourceBodyHash": "sha256:1f22cee4b1d6950c",
           "translatedAt": "2026-12-31T13:41:38+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "68acd593",
+          "translationLastModified": "2026-12-31T18:58:41+08:00",
           "inferred": false,
           "footnoteDefs": 28,
           "bytes": 47741,
