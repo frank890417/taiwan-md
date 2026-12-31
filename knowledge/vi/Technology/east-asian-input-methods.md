@@ -20,14 +20,19 @@ author: 'Taiwan.md'
 featured: true
 lastVerified: 2026-03-19
 lastHumanReview: false
+image: '/article-images/technology/zhuyin-mechanical-keyboard-taiwan-2017.webp'
+imageCredit: 'Sinchen.Lin / Wikimedia Commons'
+imageLicense: 'CC BY 2.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:2017_Taiwan_Keyboard_Party_(38237147534).jpg'
 readingTime: 15
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Technology/東亞文字輸入法.md'
-sourceCommitSha: 'c6a935a7c4'
-sourceContentHash: 'sha256:90551a3865db4ef0'
-sourceBodyHash: 'sha256:2cf976c21e3add32'
-translatedAt: '2026-12-18T16:57:53.766205+00:00'
+sourceCommitSha: 'f6a4893888'
+sourceContentHash: 'sha256:17b8a468e65140a7'
+sourceBodyHash: 'sha256:ffca95eca4fe4f46'
+translatedAt: '2026-12-31T19:56:27.994013+00:00'
+patchedBy: 'ollama:gemma4:26b'
 ---
 
 # Xung đột văn hóa trên bàn phím: Sự tiến hóa hàng trăm năm của các phương pháp nhập liệu văn bản Đông Á
@@ -48,101 +53,99 @@ Mỗi nền văn hóa đưa ra câu trả lời hoàn toàn khác nhau, và nh�
 
 ---
 
-## 🇹🇼 Đài Loan: Bộ chữ phiên âm (Tìm kiếm bằng cách phát âm)
+## 🇹🇼 Đài Loan: Zhuyin Fuhao (Dùng "phát âm" để tìm chữ)
 
-### Nguồn gốc lịch sử của bộ chữ phiên âm
+### Nguồn gốc lịch sử của Zhuyin
 
-Phương pháp nhập liệu phổ biến nhất ở Đài Loan là **phương pháp nhập liệu bộ chữ phiên âm**, sử dụng 37 ký tự phiên âm (ㄅㄆㄇㄈ⋯) để đánh dấu cách phát âm. Để gõ "Đài Loan", bạn gõ `ㄊㄞˊ ㄨㄢ`, hệ thống sẽ liệt kê các ký tự đồng âm để chọn.
+Phương pháp nhập liệu chủ lưu tại Đài Loan là **phương pháp nhập liệu Zhuyin** (Chú âm), sử dụng 37 ký hiệu Zhuyin (ㄅㄆㄇㄈ...) để đánh dấu phát âm. Nếu bạn muốn gõ "Đài Loan" (台灣), bạn sẽ nhấn `ㄊㄞˊ ㄨㄢ`, hệ thống sẽ liệt kê các chữ đồng âm để bạn lựa chọn.
 
-Bộ chữ phiên âm ban đầu được gọi là Bộ chữ phiên âm La Mã, năm 1913, Bộ trưởng Giáo dục tổ chức "Hội thảo âm thanh thống nhất", dựa trên "Nhu văn" và "Vân văn" do Chương Thái Nghiên đơn giản hóa từ các phần tử Hán tự, chính thức công bố vào năm 1918[^7]。 Đây là một hệ thống **hoàn toàn độc lập với ký tự Latinh**, điều này cực kỳ quan trọng。
+Zhuyin Fuhao vốn có tên gọi là Chú âm tự mẫu, được quyết định dựa trên nền tảng "Nữu văn" và "Vận văn" do Chương Thái Viêm (Zhang Taiyan) đơn giản hóa từ các bộ thủ của chữ Hán cổ thông qua cuộc họp "Đọc âm Thống nhất" do Bộ Giáo dục triệu tập vào năm 1913, và chính thức được công bố vào năm 1918[^7]. Điều quan trọng là đây là một **hệ thống phát âm hoàn toàn độc lập với bảng chữ cái Latinh**.
 
-### Tại sao Đài Loan kiên định sử dụng bộ chữ phiên âm?
+### Tại sao Đài Loan kiên trì với Zhuyin?
 
-Đài Loan giữ vững bộ chữ phiên âm vì bốn lý do cùng hỗ trợ nhau. Hệ thống giáo dục là nền tảng: trong 10 tuần đầu tiên của lớp một, toàn bộ thời gian được dùng để dạy bộ chữ phiên âm, đây là công cụ đọc viết quen thuộc nhất với mỗi người dân Đài Loan, chi phí thay thế quá cao. Bản sắc văn hóa là động lực: bộ chữ phiên âm được coi là dấu mốc đặc trưng của vương quốc chữ Nho, không sử dụng ký tự Latinh, được xem như sự kế thừa của truyền thống văn hóa Trung Hoa. Về mặt kỹ thuật, bộ chữ phiên âm có thể đánh dấu chính xác bốn thanh thanh điệu và thanh điệu nhẹ của tiếng Quốc Ngữ. Cuối cùng, bàn phím của Đài Loan có ghi chú bộ chữ phiên ân tương ứng ở mỗi phím Latinh, tạo thành bản đồ kép, giúp hệ thống được cài đặt vững chắc ngay trên phần cứng.
+Việc Đài Loan kiên định với Zhuyin được củng cố bởi bốn tầng lý do đan xen. Hệ thống giáo dục là nền tảng: trong 10 tuần đầu tiên của lớp một, học sinh được tập trung toàn lực để học Zhuyin; đây là công cụ nhận diện mặt chữ ăn sâu vào tiềm thức của mỗi người dân Đài Loan, và cái giá để thay thế nó là quá lớn. Bản sắc văn hóa là động lực: hệ thống ký hiệu Zhuyin là đặc trưng riêng biệt của thế giới Chữ Hán phồn thể, không sử dụng ký tự Latinh, được xem là sự tiếp nối truyền thống văn hóa Trung Hoa. Về mặt kỹ thuật, Zhuyin có thể đánh dấu chính xác bốn thanh điệu và thanh nhẹ của tiếng Quốc ngữ. Cuối cùng, bàn phím tại Đài Loan đều được in kèm các ký hiệu Zhuyin tương ứng bên cạnh mỗi chữ cái tiếng Anh, tạo thành hệ thống đánh dấu kép, giúp phương pháp này bám rễ vững chắc ngay cả ở tầng lớp phần cứng.
 
-### Hạn chế của bộ chữ phiên âm
+### Hạn chế của Zhuyin
 
-Vấn đề lớn nhất của bộ chữ phiên âm là **số lượng ký tự đồng âm quá nhiều**. Tiếng Quốc Ngữ chỉ có khoảng 1.300 âm tiết khác nhau nhưng phải đối ứng với hàng chục ngàn Hán tự. Gõ "ㄕˋ" có thể xuất hiện "Thị, Sự, Thứ, Thẩm, Thị, Thí, Thị, Thích, Thế, Thế..." hàng chục ký tự. Người dùng phải chọn từ danh sách ứng cử viên, làm chậm tốc độ nhập liệu.
+Vấn đề lớn nhất của Zhuyin là **quá nhiều chữ đồng âm**. Tiếng Quốc ngữ chỉ có khoảng 1.300 âm tiết khác nhau nhưng phải tương ứng với hàng vạn chữ Hán. Khi gõ "ㄕˋ", có thể xuất hiện hàng chục chữ như 「是、事、式、室、市、試、視、適、勢、世⋯⋯」. Người dùng buộc phải chọn chữ từ danh sách gợi ý, điều này làm chậm tốc độ nhập liệu.
 
-Trong những năm gần đây, phương pháp nhập liệu bộ chữ phiên âm thông minh (như Microsoft Sinophone, RIME) thông qua dự đoán ngữ cảnh AI đã cải thiện đáng kể độ chính xác, nhưng vấn đề nền tảng vẫn tồn tại.
+Những năm gần đây, các phương pháp nhập liệu Zhuyin thông minh (như Microsoft New Zhuyin hay RIME) đã cải thiện đáng kể độ chính xác thông qua dự đoán ngữ cảnh bằng AI, nhưng vấn đề cốt lõi về việc phải chọn chữ vẫn tồn tại.
 
-### Cửu Giác: Một con đường khác
+### Cangjie: Một con đường khác
 
-Năm 1976, **Chu Bồng Tử** (người được gọi là "Cha đẻ của máy tính chữ Nho") sáng tạo ra **phương pháp nhập liệu Cửu Giác**, một cách hoàn toàn không dựa trên phát âm mà dựa trên **phân tích hình dạng ký tự**. Mỗi Hán tự được chia thành 1–5 "nền tảng ký tự", tương ứng với 25 phím trên bàn phím (từ A đến Y, bỏ phím Z[^2]）。
+Năm 1976, **Chu Bang Phục** (Zhu Bangfu), người được mệnh danh là "Cha đẻ của máy tính tiếng Trung", đã phát minh ra **phương pháp nhập liệu Cangjie** (Thương Hiệt). Đây là một phương pháp hoàn toàn không dựa vào phát âm mà dựa vào việc **tách cấu trúc hình thể chữ**. Mỗi chữ Hán được chia thành từ 1 đến 5 "gốc chữ" (radicals), tương ứng với 25 phím trên bàn phím (từ A đến Y, loại bỏ phím Z[^2]).
 
-Ví dụ: "Minh" = Nhật + Nguyệt = `A` + `B`。
+Ví dụ: 「明」 = 日 + 月 = `A` + `B`.
 
-Ưu điểm của Cửu Giác là tỷ lệ mã trùng lặp thấp nhất trong các phương pháp nhập liệu chữ Nho[^2]， người thành thạo có thể gần như không cần chọn ký tự。 Người dùng thành thạo Cửu Giác có tốc độ có thể vượt qua bộ chữ phiên âm。 Năm 1982, Chu Bồng Tử đăng tin báo công bố bỏ quyền sở hữu trí tuệ của phương pháp nhập liệu Cửu Giác[^2]， bất kỳ ai đều có thể sử dụng và tích hợp miễn phí, trước cả khái niệm "mã nguồn mở" (1998) hơn một thập kỷ。
+Ưu điểm của Cangjie là có tỷ lệ trùng mã thấp nhất trong các phương pháp nhập liệu tiếng Trung[^2], giúp những người thành thạo gần như không cần phải chọn chữ. Tốc độ của một người dùng Cangjie chuyên nghiệp có thể vượt qua cả Zhuyin. Năm 1982, Chu Bang Phục đã đăng báo công khai từ bỏ quyền sáng chế đối với phương pháp nhập liệu Cangjie[^2], cho phép bất kỳ ai cũng có thể sử dụng và tích hợp miễn phí, điều này xuất hiện sớm hơn mười năm so với khái niệm "mã nguồn mở" (năm 1998).
 
-Cửu Giác rất phổ biến ở Hồng Kông (hơn một nửa người dùng máy tính), nhưng ở Đài Loan luôn là nhóm thiểu số, chủ yếu vì đường cong học dốc.
+Cangjie là một trong những phương pháp nhập liệu phổ biến nhất tại Hồng Kông, nhưng tại Đài Loan, nó luôn chỉ dành cho một thiểu số do đường cong học tập quá dốc.
 
-### Phương pháp nhập liệu Hàng Lệ
+### Phương pháp nhập liệu Hàng Liệt
 
-**Phương pháp nhập liệu Hàng Lệ** do Lãnh Dĩ Đức sáng tạo là một giải pháp địa phương khác của Đài Loan, phân tích hình dạng ký tự dựa trên vị trí "hàng" và "cột" của nền tảng ký tự trên bàn phím. Phiên bản ban đầu sử dụng phím số ở hàng trên cùng, tổng cộng 40 mã, gọi là "Hàng Lệ 40"; phiên bản hiện tại "Hàng Lệ 30" chỉ sử dụng ba hàng phím chữ cái[^8]。 Đây là minh chứng cho sự đổi mới liên tục của Đài Loan trong lĩnh vực nhập liệu。
-
----
-
-## 🇨🇳 Trung Quốc: Quốc ngữ (Dùng ký tự Latinh để đưa ra Hán tự)
-
-### Lựa chọn Quốc ngữ
-
-Phương pháp nhập liệu phổ biến nhất ở Trung Quốc đại lục là **phương pháp nhập liệu Quốc ngữ**, trực tiếp dùng 26 ký tự Latinh để đưa ra cách phát âm của Hán tự. Để gõ "Đài Loan", bạn nhập `taiwan`, hệ thống chuyển đổi thành chữ đơn giản Trung Quốc.
-
-Lựa chọn này có nền tảng lịch sử sâu sắc:
-
-1. **Năm 1958 công bố Quốc ngữ**: Thay thế cho Bộ chữ phiên âm (Trung Quốc gọi là "Bộ chữ phiên ân") và Quốc ngữ La Mã
-2. **Cải cách chữ đơn giản**: Bắt đầu từ năm 1956, thúc đẩy sử dụng chữ đơn giản, phối hợp với nhập liệu Quốc ngữ — học Quốc ngữ → dùng Quốc ngữ để gõ → xuất ra chữ đơn giản
-3. **Cân nhắc quốc tế**: Quốc ngữ sử dụng ký tự Latinh, thuận tiện cho người nước ngoài học tiếng Trung, đồng thời giúp người dùng tiếng Trung nhập liệu trên bất kỳ bàn phím chuẩn nào
-
-### Quốc ngữ vs Bộ chữ phiên âm: Một sự chia rẽ văn hóa bạn có thể chưa để ý
-
-Bề ngoài, cả bộ chữ phiên âm và Quốc ngữ đều là "tìm ký tự bằng cách phát âm". Nhưng sự khác biệt sâu xa:
-
-|                         | Bộ chữ phiên âm Đài Loan             | Quốc ngữ Trung Quốc           |
-| ----------------------- | ------------------------------------ | ----------------------------- |
-| Hệ thống ký tự          | Ký tự độc lập (ㄅㄆㄇ)               | Ký tự Latinh (bpmf)           |
-| Nguồn gốc văn hóa       | Dựa trên phần tử Hán tự              | Dựa trên phong trào Latinh    |
-| Điều kiện học tập       | Không cần học tiếng Anh trước        | Cần nhận biết ký tự tiếng Anh |
-| Yêu cầu bàn phím        | Cần bàn phím ghi chú bộ chữ phiên âm | Bất kỳ bàn phím tiếng Anh nào |
-| Mối quan hệ với văn bản | "Mô tả phát âm"                      | "Dịch sang ký tự Latinh"      |
-
-Sự khác biệt này không chỉ là kỹ thuật, mà còn phản ánh sự chia rẽ cơ bản giữa hai bờ eo biển trong "chữ Trung phải kết nối với quốc tế như thế nào". Đài Loan chọn giữ lại một hệ thống ký tự độc lập với phương Tây, trong khi Trung Quốc chọn ủng hộ sự Latinh hóa.
-
-### Năm Bát: "Cửu Giác" của Trung Quốc
-
-Đáng chú ý, Trung Quốc cũng có phương pháp nhập liệu dựa trên hình dạng ký tự, đại diện là **Năm Bát** (Vương Vĩnh Nhân, 1983). Logic tương tự như Cửu Giác, chia Hán tự thành các nét và ánh xạ chúng lên bàn phím. Năm Bát rất phổ biến trong văn phòng ở Trung Quốc vào những năm 1990, nhưng với sự thông minh hóa của phương pháp nhập liệu Quốc ngữ và sự lan truyền của điện thoại thông minh, tỷ lệ sử dụng giảm mạnh. Ngày nay, phần lớn người dùng Trung Quốc đều sử dụng Quốc ngữ để nhập liệu.
+**Phương pháp nhập liệu Hàng Liệt** (Hanglie) do Liêu Minh Đức (Liao Mingde) phát minh là một giải pháp bản địa khác của Đài Loan, dựa trên vị trí "hàng" và "cột" của các gốc chữ trên bàn phím để tách cấu trúc chữ. Phiên bản sơ khai sử dụng cả hàng phím số ở trên cùng với tổng cộng 40 mã, gọi là "Hàng Liệt 40"; phiên bản "Hàng Liệt 30" hiện hành chỉ sử dụng ba hàng phím chữ cái[^8]. Nó đại diện cho sự đổi mới liên tục của Đài Loan trong lĩnh vực phương pháp nhập liệu.
 
 ---
 
-## 🇯🇵 Nhật Bản: Ba bước biến đổi từ La Mã sang Kana đến Hán tự
+## 🇨🇳 Trung Quốc: Hán ngữ Pinyin (Dùng chữ La-tinh để phiên âm tiếng Trung)
 
-### Thách thức đặc thù của tiếng Nhật
+### Lựa chọn phương pháp Pinyin
+
+Phương pháp nhập liệu phổ biến nhất tại Trung Quốc đại lục là **phương pháp nhập liệu Hán ngữ Pinyin**, sử dụng trực tiếp 26 chữ cái La-tinh để mô phỏng cách phát âm của chữ Hán. Ví dụ, khi gõ "Đài Loan", người dùng sẽ nhập `taiwan`, hệ thống sau đó sẽ chuyển đổi thành chữ Hán giản thể.
+
+Lựa chọn này có bối cảnh lịch sử sâu sắc:
+
+1. **Ban hành Phương án Hán ngữ Pinyin năm 1958**: Thay thế cho bộ chữ chú âm trước đó (được đổi tên thành "Chú âm phù hiệu" vào năm 1930) và hệ thống phiên âm Wade-Giles.
+2. **Cải cách chữ Giản thể**: Việc thúc đẩy chữ Giản thể từ năm 1956 đã tạo ra sự bổ trợ lẫn nhau với phương pháp nhập liệu Pinyin — học Pinyin $\rightarrow$ dùng Pinyin để đánh máy $\rightarrow$ xuất hiện chữ Giản thể.
+3. **Cân nhắc yếu tố quốc tế hóa**: Pinyin sử dụng chữ cái La-tinh, giúp người nước ngoài dễ dàng học tiếng Trung, đồng thời giúp người sử dụng tiếng Trung có thể nhập liệu trên bất kỳ bàn phím tiêu chuẩn nào.
+
+### Pinyin vs Chú âm: Một sự phân tách văn hóa mà bạn có thể không để ý
+
+Về mặt bề nổi, cả Chú âm và Pinyin đều là phương pháp "dùng âm đọc để tìm chữ". Tuy nhiên, sự khác biệt sâu sắc giữa chúng là rất lớn:
+
+|                        | Chú âm Đài Loan                    | Pinyin Trung Quốc                         |
+| ---------------------- | ---------------------------------- | ----------------------------------------- |
+| Hệ thống ký hiệu       | Các ký hiệu độc lập (ㄅㄆㄇ)       | Chữ cái La-tinh (bpmf)                    |
+| Nguồn gốc văn hóa      | Bắt nguồn từ các bộ thủ chữ Hán    | Bắt nguồn từ phong trào La-tinh hóa       |
+| Điều kiện học tập      | Không cần phải học tiếng Anh trước | Cần phải nhận biết được chữ cái tiếng Anh |
+| Yêu cầu bàn phím       | Cần bàn phím có đánh dấu Chú âm    | Bất kỳ bàn phím tiếng Anh nào             |
+| Mối quan hệ với văn tự | "Mô tả cách phát âm"               | "Dịch sang chữ La-tinh"                   |
+
+Sự khác biệt này không chỉ dừng lại ở khía cạnh kỹ thuật, mà còn phản ánh sự phân tách căn bản giữa hai bờ eo biển về việc "tiếng Trung nên kết nối với quốc tế như thế nào". Đài Loan chọn duy trì một hệ thống ký hiệu độc lập với phương Tây, trong khi Trung Quốc chọn cách đón nhận sự La-tinh hóa.
+
+### Ngũ bút tự hình: "Thương Hiệt" của Trung Quốc
+
+Một điểm đáng lưu ý là Trung Quốc cũng có phương pháp nhập liệu theo hình thể chữ, đại diện là **Ngũ bút tự hình** (Wǔbǐ zìxíng, do Vương Vĩnh Dân [Wang Yongmin] sáng tạo năm 1983). Logic của nó tương tự như Thương Hiệt, chia chữ Hán thành các nét để đối chiếu với bàn phím. Ngũ bút cực kỳ phổ biến trong các văn phòng tại Trung Quốc vào những năm 1990, nhưng cùng với sự thông minh hóa của phương pháp nhập liệu Pinyin và sự phổ cập của điện thoại di động, tỷ lệ sử dụng đã giảm mạnh. Ngày nay, đa số người dùng tại Trung Quốc đều sử dụng Pinyin để nhập liệu.
+
+---
+
+## 🇯🇵 Nhật Bản: Quá trình chuyển đổi ba bước từ Romaji → Kana → Kanji
+
+### Thách thức đặc thù trong nhập liệu tiếng Nhật
 
 Tiếng Nhật là một trong những hệ thống chữ viết phức tạp nhất thế giới, sử dụng đồng thời ba bộ chữ:
 
-- **Hiragana**（ひらがな）：46 ký tự âm thanh cơ bản
-- **Katakana**（カタカナ）：46 ký tự, chủ yếu dùng cho từ vựng nước ngoài
-- **Hán tự**（漢字）：Thường dùng khoảng 2.000–3.000 ký tự
+- **Hiragana** (平仮名): 46 ký hiệu âm tiết cơ bản.
+- **Katakana** (片仮名): 46 ký hiệu, chủ yếu dùng cho các từ mượn nước ngoài.
+- **Kanji** (漢字): Khoảng 2.000 đến 3.000 chữ thường dùng.
 
-Phương pháp nhập liệu tiêu chuẩn của tiếng Nhật là "**Nhập liệu La Mã**"(ローマ字入力）:
+Phương pháp tiêu chuẩn để nhập liệu tiếng Nhật là "**nhập liệu bằng Romaji**" (ローマ字入力):
 
-1. Gõ ký tự tiếng Anh → Tự động chuyển đổi sang Hiragana: `ka` → `か`、`n` → `ん`
-2. Tiếp tục nhập liệu, hệ thống kết hợp thành từ: `kanji` → `かんじ`
-3. Nhấn phím cách để chuyển đổi thành Hán tự: `かんじ` → `漢字`
+1. Gõ các chữ cái Latinh → tự động chuyển đổi thành Hiragana: `ka` → `か`, `n` → `ん`.
+2. Tiếp tục nhập, hệ thống sẽ tổ hợp thành từ: `kanji` → `かんじ`.
+3. Nhấn phím cách (space) để chuyển đổi sang Kanji: `かんじ` → `漢字`.
 
-Đây là một quá trình **chuyển đổi ba tầng**: Ký tự tiếng Anh→Kana→Hán tự, mỗi tầng đều cần sự phán định của người dùng.
+Đây là một quá trình **chuyển đổi ba lớp**: Chữ cái Latinh → Kana → Kanji, và mỗi lớp đều đòi hỏi sự phán đoán của người dùng.
 
-### Tại sao Nhật Bản sử dụng La Mã thay vì nhập liệu Kana trực tiếp?
+### Tại sao Nhật Bản dùng Romaji thay vì nhập trực tiếp bằng Kana?
 
-Nhật Bản thực sự có lựa chọn **nhập liệu Kana trực tiếp**（かな入力）, mỗi phím trên bàn phím tương ứng với một Kana. Nhưng điều này đòi hỏi nhớ 50+ vị trí phím, và hệ thống giáo dục Nhật Bản đã dạy La Mã trong giảng dạy tiếng Anh, nên hầu hết mọười đều thấy sử dụng ký tự tiếng Anh tiện lợi hơn.
+Nhật Bản thực sự có tùy chọn **nhập liệu trực tiếp bằng Kana** (かな入力), trong đó mỗi phím trên bàn phím tương ứng với một ký tự Kana. Tuy nhiên, phương pháp này đòi hỏi phải ghi nhớ vị trí của hơn 50 phím, trong khi chương trình Quốc ngữ tại các trường tiểu học Nhật Bản đã dạy cách dùng Romaji, nên đa số mọi người cảm thấy việc sử dụng chữ cái Latinh thuận tiện hơn.
 
-Trên máy tính, phần lớn người dùng Nhật Bản sử dụng nhập liệu La Mã, nhập liệu Kana trực tiếp đã trở thành ít phần. Trên điện thoại thông minh thì ngược lại, cách nhập Kana trực tiếp được sử dụng rộng rãi[^6]。
+Trên máy tính, đại đa số người dùng Nhật Bản áp dụng phương pháp nhập liệu bằng Romaji, và nhập trực tiếp bằng Kana đã trở thành thiểu số. Ngược lại, trên điện thoại di động, phương thức chọn trực tiếp ký tự Kana lại được sử dụng rộng rãi[^6].
 
-### Ý nghĩa văn hóa của nhập liệu Nhật Bản
+### Ý nghĩa văn hóa của việc nhập liệu tiếng Nhật
 
-Hán tự chuyển đổi trong nhập liệu Nhật Bản có một hiệu fect văn hóa thú vị: thế hệ trẻ bắt đầu **quên cách viết tay Hán tự**. Vì phần mềm nhập liệu sẽ tự động hiển thị Hán tự chính xác, người dùng chỉ cần biết "cách đọc" chứ không cần nhớ "cách viết". Người Nhật thường tự chê mình, sau khi gõ thư điện tử lâu ngày, dù đọc được Hán tự nhưng lấy bút lại không nhớ viết.
-
----
+Việc chuyển đổi Kanji trong tiếng Nhật mang lại một hiệu ứng văn hóa thú vị: giới trẻ đang bắt đầu **quên cách viết tay chữ Kanji**. Vì các bộ gõ sẽ tự động hiển thị đúng chữ Kanji, người dùng chỉ cần biết "cách phát âm" mà không nhất thiết phải nhớ "cách viết". Người Nhật thường tự trào rằng, sau một thời gian dài đánh máy, họ có thể đọc hiểu Kanji nhưng khi cầm bút lên thì lại quên mất cách viết.
 
 ## 🇰🇷 Hàn Quốc: Hệ thống hai bộ (Thiết kế bàn phím tinh tế nhất)
 
@@ -169,19 +172,22 @@ Vì tiếng Hàn được thiết kế cho "dễ học". Năm 1446, "Thư chỉ 
 
 ---
 
-## 🇹🇭 Thái Lan: Kedmanee (Bố trí kế thừa từ thời máy gõ)
+## 🇹🇭 Thái Lan: Kedmanee (Bố cục kế thừa từ thời đại máy đánh chữ)
 
-### Thách thức của tiếng Thái: 44 ký tự con + ký tự thanh
+### Thách thức của tiếng Thái: 44 phụ âm + các dấu thanh
 
-Tiếng Thái có 44 ký tự con, 16 ký tự mẹ (có thể kết hợp thành ít nhất 32 dạng mẹ khác nhau), 4 ký tự thanh, tổng cộng hơn 60 ký tự, xa vượt quá số lượng phím trên bàn phím chuẩn[^10]。
+Tiếng Thái có 44 ký tự phụ âm, 16 ký tự nguyên âm (có thể kết hợp thành ít nhất 32 dạng nguyên âm khác nhau) và 4 dấu thanh, tổng cộng hơn 60 ký tự, vượt xa số lượng phím trên một bàn phím tiêu chuẩn[^10].
 
-Giải pháp là **bố trí Kedmanee**（เกษมณี）， nguồn gốc từ máy gõ tiếng Thái được giới thiệu vào những năm 1920, được gọi là "bố trí truyền thống", cho đến những năm 1970 mới được đặt tên theo thiết kế nổi tiếng Suwanprasert Ketmanee[^4]。 Nó đặt các ký tự thường dùng ở vị trí không cần Shift, các ký tự ít dùng ở lớp Shift.
+Giải pháp là **bố cục Kedmanee** (เกษมณี), có nguồn gốc từ máy đánh chữ tiếng Thái được đưa vào sử dụng từ những năm 1920. Nó vốn được gọi là "bố cục truyền thống", cho đến tận thập niên 1970 mới được đặt tên theo nhà thiết kế huyền thoại Suwanprasert Ketmanee[^4]. Bố cục này đặt các ký tự thông dụng nhất vào vị trí không cần nhấn phím Shift, còn các ký tự ít dùng hơn sẽ nằm ở lớp phím Shift.
 
-### Đặc điểm độc đáo của nhập liệu tiếng Thái
+![Bàn phím của một chiếc máy tính xách tay màu bạc, trên các phím in đồng thời cả chữ cái tiếng Anh và ký tự tiếng Thái](/article-images/technology/macbook-pro-thai-kedmanee-keyboard.webp)
+_Bàn phím của một chiếc MacBook Pro, trên các phím in đồng thời cả chữ cái tiếng Anh và các ký tự theo bố cục Kedmanee của tiếng Thái. Ảnh: [Angkun-ane / Wikimedia Commons](https://commons.wikimedia.org/wiki/File:MacBook%5FPro%5FLate%5F2006%5Fkeyboard,%5FThai%5FKedmanee%5Flayout.jpg), CC BY-SA 4.0_
 
-Tiếng Thái là **chữ phiên âm**, nhưng quy tắc viết rất phức tạp: mẹ có thể xuất hiện trước, sau, trên hoặc dưới con. Ví dụ, เ（e）viết ở trước con nhưng phát âm ở sau. Điều này đồng nghĩa với việc thứ tự nhập liệu và thứ tự đọc không nhất thiết giống nhau, người dùng cần làm quen với một số trường hợp "nhập mẹ trước con sau".
+### Điểm đặc biệt trong nhập liệu tiếng Thái
 
-Nhập liệu tiếng Thái không cần chọn ký tự (giống như tiếng Hàn), nhưng cần nhớ hai lớp（bình thường + Shift）vị trí phím.
+Tiếng Thái là một loại **chữ viết biểu âm**, nhưng quy tắc viết của nó cực kỳ phức tạp: nguyên âm có thể xuất hiện ở phía trước, phía sau, phía trên hoặc phía dưới phụ âm. Ví dụ, ký tự เ (e) được viết ở phía trước phụ âm, nhưng khi phát âm thì lại nằm ở phía sau. Điều này có nghĩa là thứ tự gõ phím và thứ tự đọc không nhất thiết phải đồng nhất; người dùng cần phải làm quen với một số trường hợp "gõ nguyên âm trước rồi mới đến phụ âm".
+
+Việc nhập liệu tiếng Thái không cần chọn ký tự (tương tự như tiếng Hàn), nhưng đòi hỏi người dùng phải nhớ vị trí phím của hai lớp (lớp bình thường và lớp Shift).
 
 ---
 
