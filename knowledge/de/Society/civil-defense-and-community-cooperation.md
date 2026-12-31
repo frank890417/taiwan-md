@@ -144,13 +144,13 @@ Beide Seiten streiten eigentlich über dasselbe. Befürworter der Ausweitung mei
 
 Eine vollständige Teilnahmekarte müsste zwei Fragen beantworten: Wo können Menschen, die helfen wollen, einsteigen? Und wurden die Menschen, die Hilfe brauchen, überhaupt mitgezählt?
 
-| Weg | Wer organisiert | Zeitaufwand | Pflicht nach dem Abschluss |
-| --- | --- | --- | --- |
-| Zivilverteidigungsteams (einschließlich freiwillige Polizei und Verkehrshelfer) | Stadt- und Landkreisregierungen, Polizeibehörden nach Auswahl | Im Neuordnungsjahr 8 Stunden, danach jährlich mindestens 4 Stunden | Ja, nach dem Zivilverteidigungsgesetz einberufbar, bei Nichterscheinen Strafe je nach Gruppe |
-| Katastrophenschutz-Fachkräfte | Zentralministerien, Stadt- und Landkreisregierungen, anerkannte Ausbildungsstellen | Zwei Tage, etwa 15 Stunden, auch in vier Halbtagen möglich | Nein, der Erwerb des Zertifikats ist mit keiner Pflicht verbunden |
-| Fortgeschrittene Katastrophenschutz-Fachkräfte | Wie oben | Freiwillig nach zwei Jahren nach dem Erwerb | Kann die Regierung bei Katastrophenschutzaufgaben unterstützen |
-| T-CERT-Notfalleinheiten | Feuerwehrbehörde berät, Teams aus Gemeinden, Unternehmen und Krankenhäusern | Regelmäßige Ausbildung, Stundenzahl nicht öffentlich | Keine gesetzliche Regelung gefunden |
-| Ausbildung durch Volksorganisationen und Selbstausbildungsteams | Schwarzer-Bär-Akademie, Vast Taiwan, lokale Selbstausbildungsteams u. a. | Je nach Kurs, meist eintägige Lager oder Kursreihen | Nein |
+| Weg                                                                             | Wer organisiert                                                                    | Zeitaufwand                                                        | Pflicht nach dem Abschluss                                                                   |
+| ------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------- | ------------------------------------------------------------------ | -------------------------------------------------------------------------------------------- |
+| Zivilverteidigungsteams (einschließlich freiwillige Polizei und Verkehrshelfer) | Stadt- und Landkreisregierungen, Polizeibehörden nach Auswahl                      | Im Neuordnungsjahr 8 Stunden, danach jährlich mindestens 4 Stunden | Ja, nach dem Zivilverteidigungsgesetz einberufbar, bei Nichterscheinen Strafe je nach Gruppe |
+| Katastrophenschutz-Fachkräfte                                                   | Zentralministerien, Stadt- und Landkreisregierungen, anerkannte Ausbildungsstellen | Zwei Tage, etwa 15 Stunden, auch in vier Halbtagen möglich         | Nein, der Erwerb des Zertifikats ist mit keiner Pflicht verbunden                            |
+| Fortgeschrittene Katastrophenschutz-Fachkräfte                                  | Wie oben                                                                           | Freiwillig nach zwei Jahren nach dem Erwerb                        | Kann die Regierung bei Katastrophenschutzaufgaben unterstützen                               |
+| T-CERT-Notfalleinheiten                                                         | Feuerwehrbehörde berät, Teams aus Gemeinden, Unternehmen und Krankenhäusern        | Regelmäßige Ausbildung, Stundenzahl nicht öffentlich               | Keine gesetzliche Regelung gefunden                                                          |
+| Ausbildung durch Volksorganisationen und Selbstausbildungsteams                 | Schwarzer-Bär-Akademie, Vast Taiwan, lokale Selbstausbildungsteams u. a.           | Je nach Kurs, meist eintägige Lager oder Kursreihen                | Nein                                                                                         |
 
 Für Menschen, die helfen wollen, gibt es also viele Wege. Auf der Seite derjenigen, die Hilfe brauchen, sind die Daten deutlich dünner. Die Assistenzforscherin Wu Yu-ping vom National Science and Technology Center for Disaster Reduction sagte in einer Sendung des Zentrums, dass die Zahl der Menschen mit Behinderungen in Taiwan im Jahr 2001 etwa 750.000 betrug und inzwischen über 1,23 Millionen liegt: „Fast jeder 20. Mensch ist eine Person mit Behinderung."[^23] Sie empfiehlt gehörlosen Menschen, die Gebärdensprachübertragungen der Pressekonferenzen des Wetteramtes zu verfolgen und Notrufe über die Textfunktion der App 119 abzusetzen. Außerdem weist sie darauf hin, dass Hilfsmittel oft aufgeladen werden müssen und dass es in Notunterkünften oft zu wenige Steckdosen gibt. Menschen mit körperlichen Einschränkungen sollten daher eigene Verlängerungskabel mitnehmen.[^23]
 
@@ -173,11 +173,11 @@ Die Selbstausbildungsteams in Taichung treffen sich jede Woche, und die zehn bis
 
 **Weiterführende Lektüre:**
 
-- [Gesamtgesellschaftliche Resilienz](/society/全社會防衛韌性) — wie Ausschuss, Leitlinien für die Gesamtgesellschaft und die städtische Resilienzübung zusammenarbeiten
-- [Schwarzer-Bär-Akademie](/society/黑熊學院) — Kurse, Finanzierung und Kontroversen der zivilen Ausbildungsorganisation
-- [Freiwillige Feuerwehr](/society/義消) — ein weiterer gesetzlicher Hilfsdienst, wie die freiwillige Feuerwehr die Feuerwehr unterstützt
-- [Luftschutzräume](/society/防空避難) — Kennzeichnung der Luftschutzräume, Suchmöglichkeiten und Vorbereitung im Haushalt
-- [Katastrophenhelfer-Kultur in Taiwan](/society/台灣災難志工文化) — wie nach 921 bis zur Gemeinde Guangfu die nach einer Katastrophe herbeieilenden Freiwilligen organisiert wurden
+- [Gesamtgesellschaftliche Resilienz](/de/society/whole-of-society-defense-resilience) — wie Ausschuss, Leitlinien für die Gesamtgesellschaft und die städtische Resilienzübung zusammenarbeiten
+- [Schwarzer-Bär-Akademie](/de/society/kuma-academy-civil-defense-school) — Kurse, Finanzierung und Kontroversen der zivilen Ausbildungsorganisation
+- [Freiwillige Feuerwehr](/de/society/volunteer-firefighters-taiwan) — ein weiterer gesetzlicher Hilfsdienst, wie die freiwillige Feuerwehr die Feuerwehr unterstützt
+- [Luftschutzräume](/de/society/air-raid-shelters-taiwan) — Kennzeichnung der Luftschutzräume, Suchmöglichkeiten und Vorbereitung im Haushalt
+- [Katastrophenhelfer-Kultur in Taiwan](/de/society/taiwan-disaster-volunteer-culture) — wie nach 921 bis zur Gemeinde Guangfu die nach einer Katastrophe herbeieilenden Freiwilligen organisiert wurden
 
 ## Quellen
 
