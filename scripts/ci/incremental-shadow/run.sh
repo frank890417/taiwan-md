@@ -51,6 +51,15 @@ TWMD_DEPS_OUT="$OUT/ledger.json" node scripts/core/build-sharded.mjs > "$OUT/bui
 T_FULL=$(( $(now)-t ))
 t=$(now); node "$HERE/hashdir.mjs" dist "$OUT/dist.tsv" > /dev/null; T_HASH=$(( $(now)-t ))
 
+# 量測用（不影響判定）：曾經沿用舊檔的三個版面，各語言全站 HTML 留進 state，下一輪紅燈才有舊版可比。
+# 分片成員一起記：紅燈跟「哪些語言同片」有關（reports/incremental-shadow-arfr-2027-01-01.md）
+rm -rf "$OUT/keep"; mkdir -p "$OUT/keep"
+for f in dist/*/fork-graph/index.html dist/*/income/labor-pension-calculator/index.html dist/*/income/salary-percentile/index.html; do
+  [ -f "$f" ] || continue
+  rel="${f#dist/}"; mkdir -p "$OUT/keep/$(dirname "$rel")"; cp "$f" "$OUT/keep/$rel"
+done
+grep -E '第 [0-9]+ 份：' "$OUT/build.log" > "$OUT/keep/shards.txt" || true
+
 if [ -f "$OUT/inc.tsv" ]; then
   say "- 時間：增量建置 ${T_INC} 秒；全站建置 ${T_FULL} 秒（輸入快照 ${T_IN}、算要產哪些頁 ${T_PLAN}、輸出雜湊 ${T_HASH}）"
   say ""
@@ -59,7 +68,9 @@ if [ -f "$OUT/inc.tsv" ]; then
   python3 "$HERE/inccheck.py" "$PREV/dist.tsv" "$OUT/inc.tsv" "$OUT/dist.tsv" "$OUT/merged-ledger.json.gone.json" | tee "$OUT/inccheck.txt" | tee -a "$SUM" || STATUS=1
   say '```'
   if [ "$STATUS" = 1 ]; then
-    python3 "$HERE/diffshow.py" "$OUT/inccheck.txt" "$OUT/inc-dist" dist || true
+    python3 "$HERE/diffshow.py" "$OUT/inccheck.txt" "$OUT/inc-dist" dist "$PREV/keep" || true
+    echo "分片成員（基準）:"; cat "$PREV/keep/shards.txt" 2>/dev/null || echo "（基準沒有記）"
+    echo "分片成員（這次）:"; cat "$OUT/keep/shards.txt"
   fi
   FULLPLAN=$(node -e "console.log(require('$OUT/plan.json').full ? 1 : 0)")
   if [ "$STATUS" = 1 ] && [ "$FULLPLAN" = 1 ]; then

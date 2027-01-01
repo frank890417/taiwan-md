@@ -62,7 +62,7 @@ jobs:
         if: always()
         run: |
           [ -f /tmp/state/ledger.json ] && [ -f /tmp/state/dist.tsv ] || { echo "這次沒有完整狀態，不存"; exit 0; }
-          tar -I 'zstd -3 -T0' -cf /tmp/state.tar.zst -C /tmp/state sha inputs ledger.json dist.tsv
+          tar -I 'zstd -3 -T0' -cf /tmp/state.tar.zst -C /tmp/state sha inputs ledger.json dist.tsv keep
           ls -la /tmp/state.tar.zst
           echo "saved=1" >> "$GITHUB_OUTPUT"
       - uses: actions/upload-artifact@v4
