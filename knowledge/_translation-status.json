@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2027-01-01T10:22:15+08:00",
-    "zhCommitHead": "688cab655d",
+    "lastUpdated": "2027-01-01T10:35:19+08:00",
+    "zhCommitHead": "f5051a06c1",
     "totalZh": 1566,
     "activeLanguages": [
       "en",
@@ -77,10 +77,10 @@
       },
       "pt": {
         "total_zh": 1566,
-        "fresh": 1047,
+        "fresh": 1048,
         "stale": 282,
         "metadata_stale": 31,
-        "missing": 206,
+        "missing": 205,
         "orphan": 0
       },
       "hi": {
@@ -94543,7 +94543,21 @@
           "status": "missing"
         },
         "pt": {
-          "status": "missing"
+          "path": "pt/Society/porcupine-act-us-taiwan-arms-sales.md",
+          "translatedFrom": "Society/豪豬法案與美台軍售.md",
+          "sourceCommitSha": "c46006f78a",
+          "sourceContentHash": "sha256:217896ae4da3fb6a",
+          "sourceBodyHash": "sha256:e6d8b2e2c7ae3771",
+          "translatedAt": "2027-01-01T02:22:44.298590+00:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 51,
+          "bytes": 74966,
+          "armorResidue": 0,
+          "hexEscape": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "hi": {
           "status": "missing"
@@ -220738,8 +220752,8 @@
           "sourceContentHash": "sha256:4ddce053208b8cfd",
           "sourceBodyHash": "sha256:99dd5dc40734babb",
           "translatedAt": "2027-01-01T01:56:24+08:00",
-          "translationLastCommit": "0c77b63d",
-          "translationLastModified": "2026-12-16T19:26:06+08:00",
+          "translationLastCommit": "f5051a06",
+          "translationLastModified": "2027-01-01T10:22:16+08:00",
           "inferred": false,
           "footnoteDefs": 13,
           "bytes": 15815,
