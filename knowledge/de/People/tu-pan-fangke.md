@@ -9,7 +9,7 @@ tags:
     'Du Pan Fang-ge',
     'Hakka',
     'Dichterin',
-    '/de/art/li-poetry-society/',
+    'Li-Poesiegesellschaft',
     'Generation des Sprachwechsels',
     '228-Zwischenfall',
     'Hakka-Poesie',
@@ -62,14 +62,14 @@ Das Jahr 1947, der 228-Zwischenfall. Der Onkel mütterlicherseits von Du Pan Fan
 
 Dies war kein ferner Klatsch, sondern der ethische Hintergrund ihrer späteren politisch-satirischen Poesie: Während das offizielle Narrativ von „jährlichem Frieden“ sprach, wusste ihre Familie, durch wen dieser Frieden erkauft wurde. Sowohl die chinesische Wikipedia als auch Hakka-Kulturstudien weisen darauf hin, dass diese Familiengeschichte ihre spätere Kritik und Satire an der Politik prägte: Es war kein bloßes politisches Positionieren nach Slogans, sondern eine langfristige Überempfindlichkeit einer Überlebendenfamilie gegenüber dem Begriff „Frieden“ (Ping'an). [^1]
 
-1948 heiratete sie trotz des Widerstands ihrer Familie den Arzt Du Qing-shou (杜慶壽), zog nach Zhongli in Taoyuan und schrieb neben der Arbeit in der Klinik als Lehrerin für Blumenarrangements. [^1] Zhongli war nicht die herrschaftliche Umgebung von Xinpu, sondern der Alltag zwischen medizinischer Praxis und Kindererziehung. Ihr erstes Gedichtband trug später den Titel „**Qingshou**“ (慶壽, 1977): „Qing“ entnommen dem Namen ihres Mannes, „Shou“ als Segenswunsch für ihren Vater – sie bettete die private Ethik direkt in den Buchtitel ein. [^1] Auch Familiennamen tauchten wieder auf: _Huai Shan Wan Hai_ enthielt die Namen ihrer Eltern „Huai“ und „Wan“, _Zhao Qing_ nahm die Namen ihrer Enkel auf, und _Yuan Qian Hu_ bezog sich auf Freunde (das Zeichen „Qian“ verbindet sie mit Chen Qian-wu der /de/art/li-poetry-society/). [^1] Für sie waren Buchtitel oft Landkarten menschlicher Beziehungen, keine Marketing-Slogans.
+1948 heiratete sie trotz des Widerstands ihrer Familie den Arzt Du Qing-shou (杜慶壽), zog nach Zhongli in Taoyuan und schrieb neben der Arbeit in der Klinik als Lehrerin für Blumenarrangements. [^1] Zhongli war nicht die herrschaftliche Umgebung von Xinpu, sondern der Alltag zwischen medizinischer Praxis und Kindererziehung. Ihr erster Gedichtband trug später den Titel „**Qingshou**“ (慶壽, 1977): „Qing“ entnommen dem Namen ihres Mannes, „Shou“ als Segenswunsch für ihren Vater – sie bettete die private Ethik direkt in den Buchtitel ein. [^1] Auch Familiennamen tauchten wieder auf: _Huai Shan Wan Hai_ enthielt die Namen ihrer Eltern „Huai“ und „Wan“, _Zhao Qing_ nahm die Namen ihrer Enkel auf, und _Yuan Qian Hu_ bezog sich auf Freunde (das Zeichen „Qian“ verbindet sie mit Chen Qian-wu von der [Li-Poesiegesellschaft](/de/art/li-poetry-society/)). [^1] Für sie waren Buchtitel oft Landkarten menschlicher Beziehungen, keine Marketing-Slogans.
 
 ![Das ehemalige Wohnhaus von Wu Zhu-liu in Xinpu. Wu Zhu-liu, ebenfalls aus einer Hakka-Familie in Xinpu stammend, diente Du Pan Fang-ge als Übersetzer für ihre frühen japanischen Gedichte – ein Beispiel dafür, wie die Generation des Sprachwechsels sich gegenseitig beim Ausdruck unterstützte.](/article-images/people/dupan-xinpu-wuzhuoliu-house.webp)
 _Ehemaliges Wohnhaus von Wu Zhu-liu in Xinpu — Materielle Spuren eines Netzwerks von Schriftstellern aus derselben Heimatregion. Es wird vermerkt, dass Du Pan Fang-ge 1966 ihr erstes veröffentlichtes Gedicht mit einer japanischen Fassung einreichte, die von Wu Zhu-liu übersetzt wurde. Foto via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:%E6%96%B0%E5%9F%94%E5%90%B3%E6%BF%81%E6%B5%81%E6%95%85%E5%B1%85.jpg)._
 
 ## Die Frauenstimme unter dem Dach der Li-Poesie, die Stimme unter den Händen der Übersetzer
 
-1965 schloss sie sich der [笠詩社](/de/art/li-poetry-society/) an, einer Poesiegesellschaft, die lokales Bewusstsein betonte: das Flaggschiff der lokalen literarischen Bewegung, gegründet 1964. [^1][^7] Sie gehörte nicht zu den zwölf Gründungsmitgliedern, sondern war eine Dichterin, die im zweiten Jahr der Gesellschaft hinzustieß. Li Yuan-zhen und Li Min-yong verteidigten später mehrfach ihre poetische Vision. [^5]
+1965 schloss sie sich der [Li-Poesiegesellschaft (笠詩社)](/de/art/li-poetry-society/) an, einer Poesiegesellschaft, die lokales Bewusstsein betonte: das Flaggschiff der lokalen literarischen Bewegung, gegründet 1964. [^1][^7] Sie gehörte nicht zu den zwölf Gründungsmitgliedern, sondern war eine Dichterin, die im zweiten Jahr der Gesellschaft hinzustieß. Li Yuan-zhen und Li Min-yong verteidigten später mehrfach ihre poetische Vision. [^5]
 
 Im Juli 1966 erschien ihr Gedicht „Frühling“ in _Taiwan Literature_. Englische Berichte erwähnen: Es war ein japanisches Original, das von **Wu Zhu-liu** ins Chinesische übersetzt wurde. [^4] Hier zeigte sich die typische Produktionsweise der Generation des Sprachwechsels: Das Gedicht reifte zuerst im japanischen Denken und wurde dann von einer anderen Hand auf das chinesische Papier übertragen. Li Yuan-zhen wies später darauf hin, dass frühe chinesische Manuskripte oft durch **männliche Übersetzer** gingen, wodurch die Nuancen der weiblichen Perspektive geglättet wurden – ein Grund, warum ihr Einfluss teils unterschätzt wurde. [^4]
 
@@ -192,12 +192,12 @@ Bevor der Leser diese Seite schließt, kann er sich eine ganz kleine Frage stell
 
 **Weiterführende Literatur**:
 
-- [笠詩社](/art/li-poetry-society/) — Das Netzwerk der lokalen Poesiegesellschaft, dem sie 1965 beitrat.
-- [二二八事件](/history/228-incident) — Die landesweite Trauma-Struktur, in der auch der Fall Zhang Qilang steht.
-- [台灣白色恐怖](/history/taiwanese-white-terror) — Der institutionelle Hintergrund für die politische Lesart von „Ping'an-Spiel“.
-- [台灣文學史](/art/taiwanese-literary-history) — Die langfristige Position der Generation des Sprachwechsels und der Muttersprachenliteratur.
-- [莫那能](/people/monaneng) — Ein anderer Weg, mit dem „durch eine nicht-muttersprachliche/Schriftzeichen-basierte Stimme für eine ethnische Gruppe zu sprechen“.
-- [台灣現代詩](/art/taiwanese-modern-poetry) — Die größere Landkarte der nachkriegszeitlichen Poesiegesellschaften.
+- [Li-Poesiegesellschaft](/de/art/li-poetry-society/) — Das Netzwerk der lokalen Poesiegesellschaft, dem sie 1965 beitrat.
+- [Der 228-Vorfall](/de/history/228-incident/) — Das landesweite Trauma, zu dem auch der Fall Zhang Qilang gehört.
+- [Der weiße Terror in Taiwan](/de/history/taiwan-white-terror/) — Der institutionelle Hintergrund für die politische Lesart von „Ping'an-Spiel“.
+- [Geschichte der taiwanischen Literatur](/de/art/history-of-taiwanese-literature/) — Die langfristige Position der Generation des Sprachwechsels und der Muttersprachenliteratur.
+- [Monaneng](/de/people/monaneng/) — Ein anderer Weg, in einer anderen Sprache als der eigenen Muttersprache oder mit chinesischen Schriftzeichen für die eigene ethnische Gruppe zu sprechen.
+- [Moderne taiwanische Poesie](/de/art/taiwanese-modern-poetry/) — Die größere Landkarte der nachkriegszeitlichen Poesiegesellschaften.
 
 ## Bildquellen
 
