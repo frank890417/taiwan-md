@@ -2,6 +2,166 @@
   "_about": "公開更正紀錄的唯一資料源（SSOT），/corrections 頁由這份檔產生。一條更正一筆，新的放最前面。date＝修正上線的日期；reportedDate＝外界第一次公開指出的日期。reporter 只放公開署名或公開帳號，查不到就寫「讀者」，不放私訊、不放 email。commits 寫修正 commit 的前十碼。流程見 docs/pipelines/CORRECTION-PIPELINE.md。",
   "entries": [
     {
+      "date": "2027-01-01",
+      "reportedDate": "2027-01-01",
+      "article": {
+        "title": "台灣人小時候的英文名字",
+        "href": "/culture/台灣人小時候的英文名字"
+      },
+      "wrong": "寫何嘉仁開分校後「三年內」四家連鎖兒美成軍，但芝麻街是第四年；開頭把引句的場景寫成加州海關。",
+      "fixed": "改為 1983 到 1987 年間；場景改為美國客戶。",
+      "reporter": {
+        "name": "mendysmile",
+        "via": "GitHub issue #3076",
+        "url": "https://github.com/frank890417/taiwan-md/issues/3076"
+      },
+      "commits": ["2bee7a24b2"]
+    },
+    {
+      "date": "2027-01-01",
+      "reportedDate": "2027-01-01",
+      "article": {
+        "title": "蛋撻",
+        "href": "/food/蛋撻"
+      },
+      "wrong": "標題把修道院寫在澳門；把做蛋撻的修士寫成修女。",
+      "fixed": "改為里斯本、修士，並換上愛爾蘭時報的出處。",
+      "reporter": {
+        "name": "mendysmile",
+        "via": "GitHub issue #3078",
+        "url": "https://github.com/frank890417/taiwan-md/issues/3078"
+      },
+      "commits": ["2bee7a24b2"]
+    },
+    {
+      "date": "2027-01-01",
+      "reportedDate": "2027-01-01",
+      "article": {
+        "title": "夜市經濟學",
+        "href": "/economy/夜市經濟學"
+      },
+      "wrong": "寫 1963 年逢甲大學帶來 2 萬名學生；2025 年必比登台北名單舉了不在名單上的蚵仔煎。",
+      "fixed": "拿掉人數（當時是逢甲工商學院）；改舉刈包，夜市店家數照名單改為 8 家。",
+      "reporter": {
+        "name": "mendysmile",
+        "via": "GitHub issue #3078",
+        "url": "https://github.com/frank890417/taiwan-md/issues/3078"
+      },
+      "commits": ["2bee7a24b2"]
+    },
+    {
+      "date": "2027-01-01",
+      "reportedDate": "2027-01-01",
+      "article": {
+        "title": "日月潭",
+        "href": "/geography/日月潭"
+      },
+      "wrong": "年梯步道寫成一階一年；白鹿傳說寫成穿越中央山脈。",
+      "fixed": "改為一階一天、翻越阿里山一帶。",
+      "reporter": {
+        "name": "mendysmile",
+        "via": "GitHub issue #3078",
+        "url": "https://github.com/frank890417/taiwan-md/issues/3078"
+      },
+      "commits": ["2bee7a24b2"]
+    },
+    {
+      "date": "2027-01-01",
+      "reportedDate": "2027-01-01",
+      "article": {
+        "title": "天燈",
+        "href": "/culture/天燈"
+      },
+      "wrong": "胡家來台年代寫成道光；泰國兩部法的罰則混在一起。",
+      "fixed": "改為乾隆；兩部法分開寫並換出處。",
+      "reporter": {
+        "name": "mendysmile",
+        "via": "GitHub issue #3078",
+        "url": "https://github.com/frank890417/taiwan-md/issues/3078"
+      },
+      "commits": ["2bee7a24b2"]
+    },
+    {
+      "date": "2027-01-01",
+      "reportedDate": "2027-01-01",
+      "article": {
+        "title": "猴硐",
+        "href": "/geography/猴硐"
+      },
+      "wrong": "寫貓在 2024 年貓公所開幕時才植入晶片。",
+      "fixed": "改為當時已植入，補公視 2019 年報導。",
+      "reporter": {
+        "name": "mendysmile",
+        "via": "GitHub issue #3078",
+        "url": "https://github.com/frank890417/taiwan-md/issues/3078"
+      },
+      "commits": ["2bee7a24b2"]
+    },
+    {
+      "date": "2027-01-01",
+      "reportedDate": "2027-01-01",
+      "article": {
+        "title": "台北101",
+        "href": "/geography/台北101"
+      },
+      "wrong": "把彭淮南當時的職稱寫成外匯局長。",
+      "fixed": "改為中央銀行副總裁，註明回憶文章的不同稱呼。",
+      "reporter": {
+        "name": "mendysmile",
+        "via": "GitHub issue #3078",
+        "url": "https://github.com/frank890417/taiwan-md/issues/3078"
+      },
+      "commits": ["2bee7a24b2"]
+    },
+    {
+      "date": "2027-01-01",
+      "reportedDate": "2027-01-01",
+      "article": {
+        "title": "移工",
+        "href": "/society/移工"
+      },
+      "wrong": "寫越南籍移工是漁業的絕對主力。",
+      "fixed": "拿掉漁業；農業部資料漁船移工以印尼籍最多。",
+      "reporter": {
+        "name": "mendysmile",
+        "via": "GitHub issue #3078",
+        "url": "https://github.com/frank890417/taiwan-md/issues/3078"
+      },
+      "commits": ["2bee7a24b2"]
+    },
+    {
+      "date": "2027-01-01",
+      "reportedDate": "2027-01-01",
+      "article": {
+        "title": "颱風假",
+        "href": "/society/颱風假"
+      },
+      "wrong": "把製造業、營造業寫成颱風天出勤率最高的行業；替受訪整理者加上他沒有的立場。",
+      "fixed": "照出勤率名單與原報導改寫。",
+      "reporter": {
+        "name": "mendysmile",
+        "via": "GitHub issue #3078",
+        "url": "https://github.com/frank890417/taiwan-md/issues/3078"
+      },
+      "commits": ["2bee7a24b2"]
+    },
+    {
+      "date": "2027-01-01",
+      "reportedDate": "2027-01-01",
+      "article": {
+        "title": "保齡球",
+        "href": "/lifestyle/保齡球"
+      },
+      "wrong": "段落順序讓 1992 年的大火讀起來發生在 2002 年之後。",
+      "fixed": "寫明火災在更早之前。",
+      "reporter": {
+        "name": "mendysmile",
+        "via": "GitHub issue #3078",
+        "url": "https://github.com/frank890417/taiwan-md/issues/3078"
+      },
+      "commits": ["2bee7a24b2"]
+    },
+    {
       "date": "2026-12-31",
       "reportedDate": "2026-12-31",
       "article": {
