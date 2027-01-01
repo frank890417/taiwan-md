@@ -25,10 +25,11 @@ rationale:
   where_it_hedges: '所有得票與投票率以中選會計票頁與中央社引述的北市選委會統計為準；2022 年 67.7%、2018 年 65.97%、2014 年 70.46% 為中央社報導的比較值；12 個行政區的得票率採風傳媒依中選會資料的整理，未自行計算；沈伯洋「民進黨史上第二高票」與文山、內湖、中山等區的比較採中央社選後分析。'
   whos_pushing_back: '認為地方選舉不該用全國政治框架解讀的讀者；認為投票率上升必然代表某一方動員成功的讀者；以及認為行政區得票率分析會掩蓋里級差異的讀者。'
 translatedFrom: 'Politics/2026 台北市長選舉.md'
-sourceCommitSha: '585ff6641f'
-sourceContentHash: 'sha256:5ee08ef5ece0c6f2'
-sourceBodyHash: 'sha256:e251eb6f5210e07d'
-translatedAt: '2026-12-13T15:38:37.761900+00:00'
+sourceCommitSha: '129f9fe0f7'
+sourceContentHash: 'sha256:ea49fb5a29bf42f8'
+sourceBodyHash: 'sha256:5df47ca6d4d6b685'
+translatedAt: '2027-01-01T22:01:48.537502+00:00'
+patchedBy: 'ollama:gemma4:26b'
 ---
 
 Vào ngày 28 tháng 11 năm 2026, tỷ lệ cử tri đi bỏ phiếu trong cuộc bầu cử Thị trưởng Đài Bắc đạt 72,14%. [^2]
@@ -98,18 +99,18 @@ Về phía bầu cử Hội đồng Thành phố, có 61 ghế ứng cử: Quố
 
 ## Cách đọc kết quả này
 
-Lưu ý đầu tiên là tỷ lệ phiếu bầu và số ghế là hai khái niệm khác nhau. Cuộc bầu cử Thị trưởng chỉ có một ghế duy nhất, khoảng cách giữa 53,74% và 45,69% khi chia xuống cấp quận/huyện sẽ tương ứng với tỷ lệ 10 so với 2; nhưng ở cấp phường/làng, khoảng cách giữa hai người có thể chỉ là vài chục phiếu. [^3]
+Lưu ý đầu tiên là tỷ lệ phiếu bầu và số ghế là hai vấn đề khác nhau. Cuộc bầu cử Thị trưởng chỉ có duy nhất một ghế, khoảng cách giữa 53,74% và 45,69% khi chia xuống cấp hành chính quận/huyện sẽ thành 10 so với 2; nhưng ở cấp phường/làng (lý), khoảng cách giữa hai người có thể chỉ là vài chục phiếu. [^3]
 
 Lưu ý thứ hai là ý nghĩa của "số phiếu cao thứ hai". Con số 45,69% tuy chưa phá vỡ kỷ lục 45,91% của Trần Thủy Biển (Chen Shui-bian) vào năm 1998, nhưng đã đưa tỷ lệ phiếu bầu của Đảng Dân tiến trong các cuộc bầu cử Thị trưởng Đài Bắc trở lại ngưỡng đó. [^4]
 
-Lưu ý thứ ba là tỷ lệ cử tri đi bỏ phiếu. Mức 72,14% là mức cao nhất trong bốn kỳ bầu cử gần đây; những lá phiếu tăng thêm này đến từ nhóm cử tri nào và liệu họ có tiếp tục đi bỏ phiếu trong lần tới hay không thì các dữ liệu hiện tại vẫn chưa thể trả lời được. [^2]
+Lưu ý thứ ba là tỷ lệ cử tri đi bỏ phiếu. Mức 72,14% là cao nhất trong bốn kỳ bầu cử gần đây; những lá phiếu tăng thêm này đến từ nhóm cử tri nào và liệu họ có tiếp tục đi bỏ phiếu vào lần tới hay không thì các dữ liệu hiện tại vẫn chưa thể trả lời được. [^2]
 
 **Đọc thêm**:
 
-- [Tưởng Vạn An](/vi/people/chiang-wan-an) — Thị trưởng tái đắc cử, cùng danh sách các công việc hành chính của ông trong bốn năm qua
-- [Thẩm Bá Dương](/vi/people/puma-shen) — Học giả nghiên cứu về chiến tranh nhận thức của Trung Quốc, với 45,69% phiếu bầu trong kỳ bầu cử địa phương đầu tiên
-- [Dòng hải lưu](/politics/洋流) — Hiện tượng vận động tranh cử của những người ủng hộ Thẩm Bá Dương: Từ sự chế giễu trở thành một thương hiệu, cùng khoảng cách giữa sức ảnh hưởng và số phiếu bầu
-- [Bầu cử Cửu hợp nhất 2026](/vi/politics/2026-local-elections-taiwan/) — Toàn cảnh cuộc bầu cử địa phương này
+- [Tưởng Vạn An](/vi/people/chiang-wan-an) — Thị trưởng tái đắc cử, cùng danh sách công việc hành chính của ông trong bốn năm qua
+- [Thẩm Bá Dương](/vi/people/puma-shen) — Học giả nghiên cứu về chiến tranh nhận thức của Trung Quốc, với 45,69% trong kỳ bầu cử địa phương đầu tiên
+- [Dòng hải lưu](/vi/politics/puma-shen-wave) — Hiện tượng vận động tranh cử của những người ủng hộ Thẩm Bá Dương: Từ sự chế giễu trở thành một thương hiệu, cùng sự chênh lệch giữa sức ảnh hưởng truyền thông và phiếu bầu thực tế
+- [Bầu cử cửu hợp nhất 2026](/vi/politics/2026-local-elections-taiwan/) — Toàn cảnh cuộc bầu cử địa phương này
 
 ## Tài liệu tham khảo
 

@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2027-01-02T06:46:11+08:00",
-    "zhCommitHead": "0fe603b4d3",
+    "lastUpdated": "2027-01-02T06:57:29+08:00",
+    "zhCommitHead": "d603d30755",
     "totalZh": 1568,
     "activeLanguages": [
       "en",
@@ -29,10 +29,10 @@
       },
       "ja": {
         "total_zh": 1568,
-        "fresh": 1055,
+        "fresh": 1056,
         "stale": 271,
         "metadata_stale": 40,
-        "missing": 202,
+        "missing": 201,
         "orphan": 0
       },
       "ko": {
@@ -74362,8 +74362,8 @@
           "sourceContentHash": "sha256:3596da4c4f286539",
           "sourceBodyHash": "sha256:21891805821f96eb",
           "translatedAt": "2027-01-01T21:30:39.569373+00:00",
-          "translationLastCommit": "43522a65",
-          "translationLastModified": "2026-12-05T15:40:08+08:00",
+          "translationLastCommit": "d603d307",
+          "translationLastModified": "2027-01-02T06:46:12+08:00",
           "inferred": false,
           "footnoteDefs": 17,
           "bytes": 28978,
@@ -204961,8 +204961,8 @@
           "sourceContentHash": "sha256:c873a6ab940692c6",
           "sourceBodyHash": "sha256:abcbbb8f49afa967",
           "translatedAt": "2027-01-02T00:47:45+08:00",
-          "translationLastCommit": "fc69b991",
-          "translationLastModified": "2026-11-05T17:55:40+08:00",
+          "translationLastCommit": "d603d307",
+          "translationLastModified": "2027-01-02T06:46:12+08:00",
           "inferred": false,
           "footnoteDefs": 9,
           "bytes": 13067,
@@ -215145,8 +215145,8 @@
           "sourceContentHash": "sha256:6ca0513730600e09",
           "sourceBodyHash": "sha256:3df60f0633e26f8f",
           "translatedAt": "2027-01-02T00:47:45+08:00",
-          "translationLastCommit": "07de0011",
-          "translationLastModified": "2026-11-19T01:14:38+08:00",
+          "translationLastCommit": "d603d307",
+          "translationLastModified": "2027-01-02T06:46:12+08:00",
           "inferred": false,
           "footnoteDefs": 29,
           "bytes": 37513,
@@ -217877,7 +217877,21 @@
           "status": "missing"
         },
         "ja": {
-          "status": "missing"
+          "path": "ja/Food/taiwan-strawberry-season.md",
+          "translatedFrom": "Food/台灣的草莓季.md",
+          "sourceCommitSha": "f0f0d9d462",
+          "sourceContentHash": "sha256:fa1ff7fef3f6bc04",
+          "sourceBodyHash": "sha256:53116de9cf8881a7",
+          "translatedAt": "2027-01-01T22:46:41.985330+00:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 40,
+          "bytes": 63413,
+          "armorResidue": 0,
+          "hexEscape": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ko": {
           "status": "missing"
@@ -221316,8 +221330,8 @@
           "sourceContentHash": "sha256:4ddce053208b8cfd",
           "sourceBodyHash": "sha256:99dd5dc40734babb",
           "translatedAt": "2027-01-02T00:47:45+08:00",
-          "translationLastCommit": "9288d2d0",
-          "translationLastModified": "2026-12-17T08:28:01+08:00",
+          "translationLastCommit": "d603d307",
+          "translationLastModified": "2027-01-02T06:46:12+08:00",
           "inferred": false,
           "footnoteDefs": 13,
           "bytes": 16439,

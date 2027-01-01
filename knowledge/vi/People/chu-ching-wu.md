@@ -1,12 +1,12 @@
 ---
-title: 'Chu Kinh Vũ: Năm 1987 đột phá nhiệt độ nitơ lỏng, đồng khám phá ra siêu dẫn nhiệt độ cao Tc=93K'
-description: 'Đồng khám phá ra siêu dẫn nhiệt độ cao. Sinh tại Hồ Nam, lớn lên tại Đài Loan, tốt nghiệp Khoa Vật lý Đại học Thành Công sau đó sang Mỹ lấy bằng tiến sĩ. Từ năm 1979, tại Đại học Houston, ông thành lập nhóm nghiên cứu siêu dẫn. Tháng 1 năm 1987, phát hiện oxit yttrium barium đồng với nhiệt độ 임계 đạt 93K, lần đầu tiên vượt qua ngưỡng nhiệt độ nitơ lỏng, đưa siêu dẫn nhiệt độ cao từ các phòng thí nghiệm hàng đầu đi vào khả thi công nghiệp. Từ 2001 đến 2009 đảm nhiệm hiệu trưởng Đại học Khoa học và Công nghệ Hồng Kông. Tháng 3 năm 2026, ở tuổi 84, ông vẫn công bố trên Tạp chí Viện Hàn lâm Khoa học Quốc gia Mỹ đột phá mới Tc=151K, chưa bao giờ rời xa đường cong nhiệt độ liên tục tăng lên.'
+title: 'Chu Kinh Vũ: Người đồng phát hiện ra siêu dẫn nhiệt độ cao Tc=93K, phá vỡ rào cản nhiệt độ nitơ lỏng năm 1987'
+description: 'Người đồng phát hiện ra lĩnh vực siêu dẫn nhiệt độ cao. Sinh ra tại Hồ Nam, lớn lên tại Đài Loan, tốt nghiệp khoa Vật lý Đại học Thành Công rồi sang Mỹ lấy bằng Tiến sĩ, từ năm 1979 ông xây dựng đội ngũ nghiên cứu siêu dẫn tại Đại học Houston. Tháng 1/1987, ông phát hiện ra YBCO với nhiệt độ tới hạn đạt 93K, lần đầu vượt ngưỡng nitơ lỏng, đưa siêu dẫn nhiệt độ cao từ phòng thí nghiệm đến khả năng ứng dụng công nghiệp. Từ 2001 đến 2009, ông giữ chức Hiệu trưởng Đại học Khoa học và Công nghệ Hồng Kông; đến tháng 3/2026, ở tuổi 84, ông vẫn công bố đột phá Tc=151K trên tạp chí PNAS, chưa bao giờ rời bỏ đường cong nhiệt độ đang không ngừng tăng lên.'
 date: 2026-03-19
 category: 'People'
 tags:
   [
     'Khoa học và Học thuật',
-    'Nhà vật lý học',
+    'Nhà vật lý',
     'Chất siêu dẫn',
     'Đại học Khoa học và Công nghệ Hồng Kông',
     'Đại học Houston',
@@ -20,82 +20,85 @@ readingTime: 7
 curation: 'incubating'
 curationReason: 'thin'
 translatedFrom: 'People/朱經武.md'
-sourceCommitSha: 'a9322956ed'
-sourceContentHash: 'sha256:79c87fb84a11dd9d'
-sourceBodyHash: 'sha256:619ef92c56c46024'
-translatedAt: '2026-11-27T02:37:29.374608+00:00'
+sourceCommitSha: '2273636957'
+sourceContentHash: 'sha256:403cc5dfbd893ddc'
+sourceBodyHash: 'sha256:758deb8ff00fd440'
+translatedAt: '2027-01-02T00:47:17+08:00'
+translatedBy: 'ollama:gemma4:26b'
 ---
 
-# Chu Tĩnh Vũ: Nghiên cứu thành công siêu dẫn 93K năm 1987, người phát hiện chung
+# Chu Kinh Vũ: Người đồng phát hiện ra siêu dẫn nhiệt độ cao Tc=93K, phá vỡ rào cản nhiệt độ nitơ lỏng năm 1987
 
-> **30 giây tóm tắt:** Chu Tĩnh Vũ sinh năm 1941 tại Hương Khê, tốt nghiệp chuyên ngành vật lý tại Đại học Thành Công, sau đó lên du học tại Mỹ, lấy bằng tiến sĩ vật lý tại Đại học California, San Diego. Năm 1987, nhón nghiên cứu của ông tại Đại học Houston cùng với Lý Hoạt Khôn (Đại học Alabama) phát hiện ra hợp chất YBCO có Tc bằng 93K, lần đầu vượt qua nhiệt độ nitơ lỏng (77K), khai mở kỷ nguyên siêu dẫn cao nhiệt độ. Năm 2001, tháng 7 đến năm 2009, giữ chức Hiệu trưởng Đại học Khoa học và Công nghệ Hồng Kông. Năm 2026, tháng 3, công bố trên PNAS với kết quả Tc đạt 151K. Khi đó, ở tuổi 84, ông vẫn tiếp tục nghiên cứu.
+> **Tóm tắt trong 30 giây:** Chu Kinh Vũ (Chu Jingwu) sinh năm 1941 tại Hồ Nam, sau khi tốt nghiệp khoa Vật lý Đại học Thành Công đã sang Mỹ và nhận bằng Tiến sĩ Vật lý tại Đại học California, San Diego. [^1] Vào tháng 1/1987, đội ngũ của ông tại Đại học Houston cùng với Ngô Mậu Côn (Wu Moukun) từ Đại học Alabama đã đồng phát hiện ra vật liệu Yttrium Barium Copper Oxide (YBCO) có Tc=93K, lần đầu tiên vượt qua ngưỡng nhiệt độ nitơ lỏng (77K), mở ra kỷ nguyên siêu dẫn nhiệt độ cao. [^2] Từ tháng 7/2001 đến năm 2009, ông giữ chức Hiệu trưởng Đại học Khoa học và Công nghệ Hồng Kông. [^3] Tháng 3/2026, ông công bố đột phá mới Tc=151K trên tạp chí PNAS, [^4] khi đó đã 84 tuổi và vẫn đang hoạt động nghiên cứu tích cực.
 
-## Năm 1941, Hương Khê tới Đài Loan
+## Năm 1941, từ Hồ Nam đến Đài Loan
 
-Chu Tĩnh Vũ sinh năm 1941 tại Hương Khê, sau đó theo gia đình chuyển đến Đài Loan khi còn nhỏ, học tại chuyên ngành vật lý của Đại học Thành Công. Tốt nghiệp, lên Mỹ, trước tiên học thạc sĩ tại Đại học Fordham, rồi vào Đại học California, San Diego để lấy bằng tiến sĩ vật lý.
+Chu Kinh Vũ sinh năm 1941 tại Hồ Nam, thời thơ ấu cùng gia đình chuyển đến Đài Loan và theo học khoa Vật lý tại Đại học Thành Công. Sau khi tốt nghiệp, ông sang Mỹ, trước tiên nhận bằng Thạc sĩ tại Đại học Fort Hays, sau đó vào Đại học California, San Diego để lấy bằng Tiến sĩ Vật lý. [^1]
 
-Năm 1979, ông chính thức trở thành giảng sư tại khoa vật lý của Đại học Houston, thành lập nhóm nghiên cứu siêu dẫn, bắt đầu hành trình nghiên cứu siêu dẫn kéo dài gần nửa thế kỷ.
+Năm 1979, ông chính thức trở thành Giáo sư khoa Vật lý tại Đại học Houston, xây dựng đội ngũ nghiên cứu chất siêu dẫn, bắt đầu hành trình nghiên cứu kéo dài gần nửa thế kỷ.
 
-Đại học Houston không phải là nơi nghiên cứu vật lý hàng đầu vào thời điểm đó, nhưng lựa chọn này cho phép Chu Tĩnh Vũ có không gian rộng lớn để xây dựng hướng nghiên cứu riêng. Ông không làm việc trong khuôn khổ của một trường học đã có tại một trường đại học danh tiếng, mà trong một môi trường tương đối tự do, đưa nghiên cứu siêu dẫn đến một mức nhiệt độ chưa từng được dự đoán.
+Đại học Houston không phải là cơ sở nghiên cứu vật lý hàng đầu vào thời điểm đó, nhưng lựa chọn này đã giúp Chu Kinh Vũ có không gian lớn hơn để thiết lập hướng nghiên cứu riêng. Ông không làm việc trong khuôn khổ các trường phái sẵn có tại những ngôi trường danh tiếng nhất, mà trong một môi trường tương đối tự do, ông đã đẩy nghiên cứu chất siêu dẫn lên độ cao nhiệt độ mà chưa ai ngờ tới.
 
-## YBCO Tc=93K: Đột phá đồng thời vượt qua ngưỡng nitơ lỏng
+## YBCO Tc=93K: Bước đột phá đồng thời vượt ngưỡng nitơ lỏng
 
-Tháng 1, năm 1987, nhón nghiên cứu của Chu Tĩnh Vũ tại Đại học Houston phát hiện ra hợp chất YBCO có nhiệt độ phản ứng tới 93K, lần đầu tiên vượt qua điểm sôi của nitơ lỏng (77K). Gần như đồng thời, nhón nghiên cứu do Lý Hoạt Khôn dẫn dắt tại Đại học Alabama cũng đạt được cùng một kết quả: hai nhóm độc lập đồng thời vượa qua rào cản này.
+Tháng 1/1987, đội ngũ của Chu Kinh Vũ tại Đại học Houston đã phát hiện ra nhiệt độ tới hạn của Yttrium Barium Copper Oxide (YBCO) đạt mức 93K, lần đầu tiên vượt qua điểm sôi của nitơ lỏng (77K). Gần như cùng lúc đó, đội ngũ do Ngô Mậu Côn lãnh đạo tại Đại học Alabama cũng đạt được đột phá tương tự: hai đội ngũ đã song song chinh phục được rào cản này. [^2]
 
-Ý nghĩa của con số này là: 77K chính là nhiệt độ của nitơ lỏng. Nitơ lỏng rẻ hơn than khí lỏng nhiều lần, và Tc vượt qua 77K có nghĩa là vật liệu siêu dẫn cao nhiệt độ có thể được làm lạnh bằng nitơ lỏng, giảm đáng kể chi phí sử dụng. Phát hiện này đã gây sóng gió trong giới vật lý, các phòng thí nghiệm trên thế giới đua nhau theo đuổi.
+Ý nghĩa của con số này nằm ở chỗ: 77K là nhiệt độ của nitơ lỏng. Nitơ lỏng rẻ hơn heli lỏng hàng chục lần, việc Tc vượt quá 77K đồng nghĩa với việc vật liệu siêu dẫn nhiệt độ cao có thể được làm lạnh bằng nitơ lỏng, giúp giảm đáng kể chi phí thực tế. Phát hiện này đã gây ra một "cơn sốt siêu dẫn" trong giới vật lý, các phòng thí nghiệm trên toàn thế giới đua nhau theo sát.
 
-Kết quả được đăng trên tạp chí Physical Review Letters, được trích dẫn hàng chục nghìn lần.
+Kết quả được công bố trên tạp chí _Physical Review Letters_ và đã được trích dẫn hàng vạn lần. [^2]
 
-Chu Tĩnh Vũ và Lý Hoạt Khôn gần như đồng thời đạt được bước đột phá này, hai nhóm độc lập đến cùng kết luận gần như cùng lúc, là một ví dụ điển hình của "phát hiện đồng thời" trong lịch sử khoa học: nó cho thấy câu trả lời cho vấn đề đã "sẵn sàng" ở thời điểm đó, cũng như minh chứng cho logic tăng tốc của sự cạnh tranh trong khoa học.
+Việc Chu Kinh Vũ và Ngô Mậu Côn đạt được đột phá gần như đồng thời — hai đội ngũ độc lập đi đến cùng một kết luận trong khoảng thời gian tương đương — là một trường hợp kinh điển về "phát hiện song song" trong lịch sử khoa học: nó vừa minh chứng rằng lời giải cho vấn đề này đã "chín muồi" tại thời điểm đó, vừa cho thấy logic tăng tốc của các đột phá khoa học dưới sự thúc đẩy của cạnh tranh.
 
-Cú đột phá siêu dẫn năm 1987 đã gây ra làn sóng "siêu dẫn nóng": New York Times đư tin trên trang chủ, hội nghị hàng năm của Hội Vật lý Hoa Kỳ xuất hiện hiện tượng được truyền thông gọi là "Woodstock của vật lý", hàng trăm nhà vật lý phải chờ đợi đến khuya để nhận được số liệu thí nghiệm mới nhất. Phản ứng xã hội này cho thấy một điều: một bước đột phá khoa học vào một thời điểm nhất định có thể xuyên qua giới học thuật, trực tiếp vào trí tưởng tượng công chúng, và siêu dẫn cao nhiệt độ chính là một trong những trường hợp đó.
+Đột phá siêu dẫn năm 1987 đã tạo ra làn sóng "siêu dẫn nhiệt": tờ _New York Times_ đã đưa tin trên trang nhất, và tại hội nghị thường niên của Hiệp hội Vật lý Hoa Kỳ, giới truyền thông đã mô tả khung cảnh như một "Woodstock của ngành Vật lý", nơi hàng trăm nhà vật lý thức trắng đêm chờ đợi các báo cáo về dữ liệu thực nghiệm mới nhất. Phản ứng mang tính xã hội này minh chứng cho một điều: vào những thời điểm nhất định, đột phá khoa học có thể xuyên qua vòng học thuật để đi thẳng vào trí tưởng tượng của công chúng, và siêu dẫn nhiệt độ cao chính là một trong số đó.
 
-## Hiệu trưởng Đại học Hồng Kông: Tháng 7 năm 2001 đến năm 2009
+## Hiệu trưởng Đại học Khoa học và Công nghệ Hồng Kông: Tháng 7/2001 đến năm 2009
 
-Ngày 1 tháng 7 năm 2001, Chu Tĩnh Vũ nhận nhận chức Hiệu trưởng Đại học Khoa học và Công nghệ Hồng Kông, trở thành hiệu trưởng thứ hai, cho đến năm 2009. Trong thời gian làm việc, ông thúc đẩy phát triển trong lĩnh vực khoa học vật lý, nâng cao vị thế của Đại học Hồng Kông trên trường quốc tế. Sau khi rời chức, ông trở lại Đại học Houston để tiếp tục làm nghiên cứu.
+Ngày 1/7/2001, Chu Kinh Vũ nhậm chức Hiệu trưởng thứ hai của Đại học Khoa học và Công nghệ Hồng Kông (HKUST), nhiệm kỳ kéo dài đến năm 2009. [^3] Trong nhiệm kỳ, ông đã thúc đẩy sự phát triển của lĩnh vực khoa học vật lý, nâng cao vị thế của HKUST trong giới học thuật quốc tế. Sau khi thôi chức, ông trở về Đại học Houston để tiếp tục công tác nghiên cứu.
 
-Vai trò Hiệu trưởng của Đại học Hồng Kông đã biến Chu Tĩnh Vũ từ một nhà nghiên cứu thành một người xây dựng chế制. Trong thời gian làm việc, ông tiếp tục thúc đẩy vị thế nghiên cứu của trường đại học, đưa ra nhiều động thái trong lĩnh vực vật lý, kỹ thuật và kinh tế quản trị. Sự chuyển đổi này (từ việc đo nhiệt độ phản ứng trong phòng thí nghiệm sang lập kế hoạch chiến lược cho trường học) là một phần biến đổi hiếm thấy trong sự nghiệp của ông, đồng thời cho thấy khả năng của ông không chỉ giới hạn ở thiết kế thí nghiệm.
+Vai trò Hiệu trưởng tại HKUST đã giúp Chu Kinh Vũ chuyển mình từ một nhà nghiên cứu sang một người xây dựng thể chế. Trong nhiệm kỳ của mình, ông tiếp tục nâng cao định hướng đại học nghiên cứu của trường, thúc đẩy tiến bộ trong cả ba lĩnh vực: vật lý, kỹ thuật và kinh doanh. Sự chuyển đổi này (từ việc đo lường nhiệt độ tới hạn trong phòng thí nghiệm sang việc hoạch định chiến lược đại học trong văn phòng hành chính) là bước ngoặt bất thường nhất trong sự nghiệp của ông, đồng thời cho thấy năng lực của ông không chỉ giới hạn ở thiết kế thực nghiệm.
 
 ## Tc=151K: Đột phá mới trên PNAS năm 2026
 
-Tháng 3 năm 2026, Chu Tĩnh Vũ và các đồng tác giả công bố trên PNAS (_Kỷ yếu Viện Hàn lâm Khoa học Quốc gia Hoa Kỳ_) một nghiên cứu về chất siêu dẫn cuprat đã biết HgBa₂Ca₂Cu₃O₈₊δ (Hg1223). Sau khi nén mẫu rồi hạ nhanh áp suất ở nhiệt độ thấp, nhóm nghiên cứu đạt nhiệt độ chuyển pha siêu dẫn lên tới 151 K ở áp suất thường.[^4] Mức này thấp hơn nhiệt độ thăng hoa của đá khô (khoảng 195 K ở áp suất 1 atm), nên mẫu vẫn cần được làm lạnh hơn.
+Tháng 3/2026, Chu Kinh Vũ cùng các cộng sự đã công bố một bài báo trên tạp chí _Proceedings of the National Academy of Sciences_ (PNAS). Họ đã thực hiện nén vật liệu siêu dẫn đồng oxit HgBa₂Ca₂Cu₃O₈₊δ (Hg1223) đã biết, sau đó xả áp nhanh ở nhiệt độ thấp, giúp nhiệt độ tới hạn siêu dẫn của vật liệu dưới áp suất thường đạt mức cao nhất là 151 K. [^4] Con số này vẫn thấp hơn nhiệt độ thăng hoa của đá khô dưới áp suất khí quyển (khoảng 195 K), nên vẫn cần các điều kiện làm lạnh ở nhiệt độ thấp hơn.
 
-Từ Tc 93K (năm 1987) đến 151K (năm 2026), sự tiến bộ trong 39 năm này cho thấy rằng nghiên cứu siêu dẫn cao nhiệt độ vẫn chưa kết thúc. Mỗi kỷ lục Tc mới đều mở ra lại câu hỏi "Liệu có thể đạt được siêu dẫn ở nhiệt độ phòng không?". Một khi siêu dẫn ở nhiệt độ phòng được thực hiện, nó sẽ thay đổi hoàn toàn nền tảng chi phí của nhiều lĩnh vực như truyền tải điện năng, giao thông từ trượt từ, tính toán lượt lượng tử.
+Từ Tc=93K (năm 1987) đến 151K (năm 2026), tiến trình trong 39 năm này cho thấy nghiên cứu siêu dẫn nhiệt độ cao vẫn chưa đi đến hồi kết. Mỗi kỷ lục Tc mới lại mở ra câu hỏi: "Liệu siêu dẫn ở nhiệt độ phòng có khả thi?". Một khi chất siêu dẫn ở nhiệt độ phòng được hiện thực hóa, nó sẽ thay đổi hoàn toàn chi phí cơ sở hạ tầng trong nhiều lĩnh vực như truyền tải điện năng, giao thông đệm từ, tính toán lượng tử và nhiều lĩnh vực khác.
 
-Khi kết quả này được công bố, Chu Tĩnh Vũ 84 tuổi và vẫn lãnh đạo phòng thí nghiệm tại Đại học Houston.
+Khi thành tựu này được công bố, Chu Kinh Vũ đã 84 tuổi và vẫn đang điều hành phòng thí nghiệm tại Đại học Houston.
 
-## Danh tính học thuật và giải thưởng
+## Danh hiệu học thuật và vinh dự
 
-Chu Tĩnh Vũ là thành viên Hội Học viện Khoa học Quốc gia Hoa Kỳ, thành viên Hội Nghệ thuật và Khoa học Hoa Kễ, và năm 1994, được bầu làm thành viên của Viện Nghiên cứu Trung Ương. Ông xuất bản hơn 700 bài báo khoa học, thường xuyên được đề cập là ứng cử viên giải Nobel Vật lý.
+Chu Kinh Vũ là Viện sĩ Viện Hàn lâm Khoa học Quốc gia Hoa Kỳ, Viện sĩ Viện Nghệ thuật và Khoa học Hoa Kỳ, và được bầu làm Viện sĩ của Academia Sinica (Trung ương Nghiên cứu) vào năm 1994. [^1] Ông đã công bố hơn 700 bài báo khoa học và từ lâu đã được coi là ứng cử viên cho giải Nobel Vật lý.
 
-700 bài báo khoa học lan tỏa từ bước đột phá siêu dẫn năm 1987 đến kết quả mới nhất trên PNAS năm 2026, con số lượng và thời gian lan rộng này hiếm thấy ở các nhà vật lý thí nghiệm. Điều này không chỉ đại diện cho khối lượng sản phẩm, mà còn cho thấy khả năng nghiên cứu tiên phong trong một phòng thí nghiệm suốt gần nửa thế kỷ trước cùng một vấn đề (nhiệt độ phản ứng làm thế nào để tăng lên).
+700 bài báo trải dài từ đột phá siêu dẫn năm 1987 đến thành tựu mới nhất trên PNAS năm 2026; số lượng và khoảng thời gian này là hiếm thấy đối với một nhà vật lý thực nghiệm. Nó không chỉ đại diện cho sản lượng, mà còn là minh chứng cho năng lực nghiên cứu tiên phong bền bỉ của một phòng thí nghiệm trong gần nửa thế kỷ đối với cùng một vấn đề (làm thế nào để nâng cao nhiệt độ tới hạn).
 
-Chu Tĩnh Vũ thường xuyên được đề cập là ứng cử viên giải Nobel Vật lý, nhưng điều này chỉ là dự đoán từ bên ngoài, không có xác nhận chính thức. Giải Nobel Vật lý năm 1987 cuối cùng cũng được trao cho nhà vật lý người Thụy Sĩ Bednorz và Müller (là những người tiên phong trong việc phát hiện siêu dẫn hợp kim nitơ), và bước đột phá YBCO của Chu Tĩnh Vũ được coi là một bước tiến quan trọng ngay sau đó, nhưng chưa nhận được sự công nhận tương đương.
+Chu Kinh Vũ từ lâu đã được bên ngoài đề cử là ứng cử viên giải Nobel Vật lý, nhưng tư cách ứng cử viên chỉ là suy đoán từ bên ngoài, không phải xác nhận chính thức. Giải Nobel cho siêu dẫn nhiệt độ cao năm 1987 cuối cùng đã được trao cho các nhà vật lý Thụy Sĩ Bednorz và Müller (những người có công tiên phong phát hiện ra chất siêu dẫn đồng oxit); đột phá YBCO của Chu Kinh Vũ được xem là bước tiến quan trọng ngay sau đó, nhưng chưa nhận được sự công nhận tương đương.
 
-Những giải thưỷng học thuật đã được xác nhận của ông bao gồm: thành viên Viện Nghiên cứu Trung Ương (1994), thành viên Hội Học viện Khoa học Quốc gia Hoa Kỳ, thành viên Hội Nghệ thuật và Khoa học Hoa Kễ.
+Các vinh dự học thuật của ông bao gồm: Viện sĩ Academia Sinica (1994), Viện sĩ Viện Hàn lâm Khoa học Quốc gia Hoa Kỳ, Viện sĩ Viện Nghệ thuật và Khoa học Hoa Kỳ.
 
-**Cách gọi thường dùng → Cách đọc chính xác hơn:** Chu Tĩnh Vũ thường được gọi là "cha đẻ của siêu dẫn cao nhiệt độ", nhưng danh hiệu này cần được xác định rõ ràng: ông là người phát hiện chung của YBCO Tc=93K (cùng với Lý Hoạt Khôn), Bednorz và Müller là những người tiên phong trong siêu dẫn hợp kim nitơ trước đó. "Cha đẻ" trong ngữ cảnh này chỉ ra người "vượt qua ngưỡng nhiệt độ thực tế của nitơ lỏng", chứ không phải là người sáng nghĩa ra hướng nghiên cứu siêu dẫn cao nhiệt độ.
+**Cách gọi phổ biến $\rightarrow$ Cách đọc chính xác hơn**: Chu Kinh Vũ thường được gọi là "Cha đẻ của siêu dẫn nhiệt độ cao", nhưng danh hiệu này cần được định vị chính xác: ông là người đồng phát hiện ra YBCO Tc=93K (cùng với Ngô Mậu Côn), còn Bednorz và Müller là những người tiên phong về chất siêu dẫn đồng oxit sớm hơn. "Cha đẻ" trong ngữ cảnh này ám chỉ "người đã phá vỡ rào cản thực dụng của nhiệt độ nitơ lỏng", chứ không phải người phát minh ra chính hướng nghiên cứu siêu dẫn nhiệt độ cao.
 
-> 🎙️ **Ghi chú biên tập viên:** Ý nghĩa của con số 93K vào tháng 1 năm 1987 trong lịch sử vật lý không nằm ở giá trị tuyệt đối của nó, mà ở việc nó vượt qua một ngưỡng ứng dụng cụ thể. Tc > 77K = nitơ lỏng có thể sử dụng = chi phí từ "chỉ ở những phòng thí nghiệm hàng đầu" giảm xuống "khả thi công nghiệp". Bước chuyển đổi này thay đổi hoàn toàn tầm nhìn về phía dưới của nghiên cứu siêu dẫn.
+> 🎙️ **Ghi chú của biên tập viên**: Ý nghĩa của con số (93K) vào tháng 1/1987 trong lịch sử vật lý không nằm ở giá trị tuyệt đối của nó cao bao nhiêu, mà ở chỗ nó đã vượt qua một ngưỡng ứng dụng cụ thể. Tc > 77K = có thể dùng nitơ lỏng = chi phí giảm từ "chỉ dành cho các phòng thí nghiệm hàng đầu" xuống mức "khả thi về mặt công nghiệp". Bước nhảy này đã thay đổi toàn bộ viễn cảnh hạ nguồn của nghiên cứu siêu dẫn.
 >
-> Thời gian làm Hiệu trưởng Đại học Hồng Kông của Chu Tĩnh Vũ (2001-2009), giúp ông ngoài vai trò là nhà vật lý người Đài Loan, còn có thêm một vai trò là nhà xây dựng giáo dục cao học tại châu Á. Hai danh tính này tồn tại đồng thời trên người ông, đại diện cho một hành trình điển hình của nhân lực kỹ thuật Đài Loan trong thập niên 1970 đến 2000: Đài Loan nuôi dưỡng nền tảng, Hoa Kỳ thực hiện nghiên cứu, các khu vực khác ở châu Á xây dựng hệ thống.
+> Nhiệm kỳ Hiệu trưởng của Chu Kinh Vũ tại HKUST (2001-2009) đã mang lại cho ông, bên cạnh danh tính là một nhà vật lý gốc Đài Loan, thêm một vai trò nữa là người xây dựng giáo dục đại học tại châu Á. Sự tồn tại song hành của hai danh tính này trên con người ông đại diện cho một quỹ đạo điển hình của nhân tài khoa học kỹ thuật Đài Loan trong dòng chảy toàn cầu giai đoạn 1970-2000: đào tạo nền tảng tại Đài Loan, nghiên cứu tại Mỹ, và xây dựng thể chế tại các khu vực khác ở châu Á.
 >
-> Tháng 3 năm 2026, ở tuổi 84, Chu Tĩnh Vũ vẫn công bố bài báo trên PNAS, điều này tự thân là một tuyên bố về sức sống khoa học: nghiên cứu siêu dẫn chưa kết thúc, và ông cũng chưa kết thúc.
+> Tháng 3/2026, ở tuổi 84 ông vẫn công bố bài báo trên PNAS, bản thân sự việc này là một lời khẳng định về sức sống của khoa học: nghiên cứu siêu dẫn chưa kết thúc, và ông cũng vậy.
 >
-> Từ Đại học Thành Công đến Đại học California, San Diego, từ Đại học Houston đến Đại học Khoa học và Công nghệ Hồng Kông, hành trình sự nghiệp của Chu Tĩnh Vũ vượ qua gần nửa thế kỷ nghiên cứu siêu dẫn: Tc từ 93K lên đến 151K, ông luôn ở bên cạnh đường cong nhiệt độ tăng dần này.
+> Từ khoa Vật lý Đại học Thành Công đến Đại học California, San Diego; từ Đại học Houston đến Đại học Khoa học và Công nghệ Hồng Kông rồi đến PNAS, lộ trình sự nghiệp của Chu Kinh Vũ là một hình mẫu tiêu chuẩn cho sự dịch chuyển toàn cầu của nhân tài kỹ thuật Đài Loan, nhưng đồng thời cũng trở thành một trường hợp đặc biệt phi tiêu chuẩn nhờ con số 93K năm 1987. Câu chuyện của ông chứng minh rằng: một lộ trình tiêu chuẩn có thể dẫn đến những kết quả phi tiêu chuẩn, với điều kiện là phải dành đủ thời gian cho đúng vấn đề.
 
-Giữa cú đột phá năm 1987 và bài báo PNAS năm 2026, có 39 năm chênh lệch. Trong 39 năm này, sóng thăng hoa và sa sụp của nghiên cứu siêu dẫn thay đổi nhiều lần, nhiều nhà vật lý khi đó đã chuyển hướng sang các chủ đề khác; Chu Tĩnh Vũ thì không. Sự cam kết lâu dài vào một vấn đề duy nhất là một phần đặc trưng độc nhất của ông trong số các nhà vật lý.
+Từ Hồ Nam đến Đài Loan, từ Đại học Thành Công đến Đại học California, San Diego, từ Đại học Houston đến Đại học Khoa học và Công nghệ Hồng Kông rồi đến PNAS, sự nghiệp của Chu Kinh Vũ trải dài gần nửa thế kỷ nghiên cứu siêu dẫn: Tc từ 93K đến 151K, ông luôn ở bên cạnh đường cong nhiệt độ đang không ngừng tăng lên đó.
 
-**Đọc thêm:** [Chu Tĩnh Vũ — Wikipedia](https://zh.wikipedia.org/wiki/朱經武) ｜ [ETHW: Cột mốc lịch sử siêu dẫn cao nhiệt độ](https://ethw.org/Milestones:High-Temperature_Superconductivity,_1987)
+Giữa đột phá năm 1987 và bài báo PNAS năm 2026 là khoảng cách 39 năm. Trong 39 năm này, những đỉnh cao và vực sâu của nghiên cứu siêu dẫn đã thay đổi nhiều lần, nhiều nhà vật lý gia nhập lĩnh vực này năm xưa đã chuyển sang các chủ đề khác; nhưng Chu Kinh Vũ thì không. Sự dấn thân lâu dài vào một vấn đề duy nhất chính là một trong những đặc điểm độc đáo nhất của ông trong giới vật lý.
+
+**Đọc thêm**: [Chu Kinh Vũ — Wikipedia](https://zh.wikipedia.org/wiki/朱經武) ｜ [ETHW: Cột mốc siêu dẫn nhiệt độ cao](https://ethw.org/Milestones:High-Temperature_Superconductivity,_1987)
 
 ## Tài liệu tham khảo
 
-[^1]: [Wikipedia: Chu Tĩnh Vũ](https://zh.wikipedia.org/wiki/朱經武) — Xác nhận sinh năm 1941, tốt nghiệp chuyên ngành vật lý tại Đại học Thành Công, lấy bằng tiến sĩ tại Đại học California, San Diego, giảng sư tại Đại học Houston, thành viên Viện Nghiên cứu Trung Ương (1994). · [Niên giám TWAS 2016: Chu Tĩnh Vũ](https://twas.org/sites/default/files/twas_yearbook_2016_r_0.pdf#page=181)
+[^1]: [Wikipedia: Chu Kinh Vũ](https://zh.wikipedia.org/wiki/朱經武) — Xác nhận sinh năm 1941, khoa Vật lý Đại học Thành Công, Tiến sĩ Đại học California, San Diego, Giáo sư Đại học Houston, Viện sĩ Academia Sinica (1994). · [Niên giám Khoa học Thế giới 2016: Chu Kinh Vũ](https://twas.org/sites/default/files/twas_yearbook_2016_r_0.pdf#page=181)
 
-[^2]: [ETHW: Cột mốc lịch sử siêu dẫn cao nhiệt độ (1987)](https://ethw.org/Milestones:High-Temperature_Superconductivity,_1987) — Xác nhận tháng 1 năm 1987, YBCO Tc=93K, Chu Tĩnh Vũ (Đại học Houston) và Lý Hoạt Khôn (Đại học Alabama) cùng phát hiện, được công bố trên Physical Review Letters.
+[^2]: [ETHW: Cột mốc siêu dẫn nhiệt độ cao (1987)](https://ethw.org/Milestones:High-Temperature_Superconductivity,_1987) — Xác nhận đột phá YBCO Tc=93K vào tháng 1/1987, do Chu Kinh Vũ (Đại học Houston) và Ngô Mậu Côn (Đại học Alabama) đồng phát hiện, công bố trên _Physical Review Letters_.
 
-[^3]: [HKUST: Hiệu trưởng thứ hai nhậm chức](https://hkust.edu.hk/sites/default/files/2025-09/Prof%20Paul%20Ching-Wu%20Chu%20was%20appointed%20the%20second%20HKUST%20President.pdf#page=1) — Ghi nhận ông Chu nhậm chức hiệu trưởng thứ hai vào ngày 1 tháng 7 năm 2001. · [Đại học Houston: Chu trở lại năm 2009](https://www.uh.edu/news-events/stories/2009articles/november2009/1118paulchu.php)
+[^3]: [Đại học Khoa học và Công nghệ Hồng Kông: Thông báo nhậm chức Hiệu trưởng thứ hai](https://hkust.edu.hk/sites/default/files/2025-09/Prof%20Paul%20Ching-Wu%20Chu%20was%20appointed%20the%20second%20HKUST%20President.pdf#page=1) — Ghi chép về việc Chu Kinh Vũ nhậm chức Hiệu trưởng thứ hai vào ngày 1/7/2001. · [Đại học Houston: Trở lại làm việc sau khi thôi chức năm 2009](https://www.uh.edu/news-events/stories/2009articles/november2009/1118paulchu.php)
 
-[^4]: [Deng et al. (2026), PNAS](https://doi.org/10.1073/pnas.2536178123) — Báo cáo nhiệt độ chuyển pha lên tới 151 K ở áp suất thường sau khi hạ nhanh áp suất. · [Trang tin Đời sống mới: Đột phá PNAS Tc=151K của Chu Tĩnh Vũ năm 2026](https://www.chinatimes.com/realtimenews/20260330004531-260408)
+[^4]: [Deng et al. (2026), PNAS](https://doi.org/10.1073/pnas.2536178123) — Giải thích về việc Hg1223 sau khi được tôi luyện dưới áp suất, nhiệt độ chuyển đổi siêu dẫn ở áp suất thường đạt tối đa 151 K. · [Trung Thời News: Đột phá Tc=151K của Chu Kinh Vũ trên PNAS năm 2026](https://www.chinatimes.com/realtimenews/20260330004531-260408)
 
-[^5]: [Viện Nghiên cứu Trung Ương: Hồ sơ thành viên Chu Tĩnh Vũ](https://db1x.sinica.edu.tw/textdb/academicians/02.php?func=22&_op=?ID:M075) — Xác nhận thành viên Viện Nghiên cứu Trung Ương và ghi nhận đóng góp học thuật.
+[^5]: [Academia Sinica: Dữ liệu Viện sĩ Chu Kinh Vũ](https://db1x.sinica.edu.tw/textdb/academicians/02.php?func=22&_op=?ID:M075) — Xác nhận tư cách Viện sĩ và ghi chép về đóng góp học thuật.
