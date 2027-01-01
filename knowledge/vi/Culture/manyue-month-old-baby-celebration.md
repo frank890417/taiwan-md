@@ -109,4 +109,4 @@ Dù là "đầu chắc" cổ xưa hay "hộp quà từ thiện" hiện đại, n
 
 [^13]: [Từ điển văn vật dân gian Đài Loan của Quốc sử quán Đài Loan Văn hiến quán: Đầy tháng](http://dict.th.gov.tw/term/index/2355) — Ghi chép tục cúng cơm dầu và gà nấu rượu, bế bé ra ngoài cầm gậy tre "hét gọi đại bàng", và giữ lại một phần bánh rùa đỏ nhà ngoại để biếu đáp lễ cùng xôi ngọt và cơm dầu.
 
-[^14]: [Chuyên mục Lễ chế Vinh điển Bộ Nội chính: Lễ sinh nở quốc dân hiện đại](https://www.moi.gov.tw/cl.aspx?n=3124) — Cẩm nang chính thức của Bộ Nội chính nêu thông lệ sinh trai tặng cơm dầu, sinh gái tặng bánh ngọt và xu hướng hiện đại tự do lựa chọn không phân biệt giới tính.
+[^14]: [Chuyên mục Lễ chế Vinh điển Bộ Nội chính: Lễ sinh nở quốc dân hiện đại](https://www.taiping.taichung.gov.tw/media/719993/%E7%8F%BE%E4%BB%A3%E5%9C%8B%E6%B0%91%E7%94%9F%E8%82%B2%E7%A6%AE.pdf) — Cẩm nang chính thức của Bộ Nội chính nêu thông lệ sinh trai tặng cơm dầu, sinh gái tặng bánh ngọt và xu hướng hiện đại tự do lựa chọn không phân biệt giới tính.

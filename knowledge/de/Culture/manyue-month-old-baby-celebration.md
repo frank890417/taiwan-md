@@ -109,4 +109,4 @@ Ob das alte „fester Kopf“ oder die moderne „Wohltätigkeits-Geschenkbox“
 
 [^13]: [Lexikon taiwanesischer Volkskundeobjekte von Taiwan Historica (Academia Historica): Vollmondmonat](http://dict.th.gov.tw/term/index/2355) — Dokumentiert die Ahnenverehrung mit Ölreis und Hühnerwein, das „Adler-Rufen“ im Freien mit einer Bambusgerte sowie die Rückgabe mütterlicher roter Schildkrötenkuchen zusammen mit süßem Reiskuchen und Ölreis.
 
-[^14]: [Portal für Riten und Ehrungen des Innenministeriums: Moderne Geburtsriten für Bürgerinnen und Bürger](https://www.moi.gov.tw/cl.aspx?n=3124) — Offizieller Leitfaden des Innenministeriums zur Konvention, bei Jungen Ölreis und bei Mädchen Kuchen zu verschenken, sowie zur heutigen geschlechtsunabhängigen freien Wahl.
+[^14]: [Portal für Riten und Ehrungen des Innenministeriums: Moderne Geburtsriten für Bürgerinnen und Bürger](https://www.taiping.taichung.gov.tw/media/719993/%E7%8F%BE%E4%BB%A3%E5%9C%8B%E6%B0%91%E7%94%9F%E8%82%B2%E7%A6%AE.pdf) — Offizieller Leitfaden des Innenministeriums zur Konvention, bei Jungen Ölreis und bei Mädchen Kuchen zu verschenken, sowie zur heutigen geschlechtsunabhängigen freien Wahl.
