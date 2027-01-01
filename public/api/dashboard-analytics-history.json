@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-31T22:03:43Z",
+  "generatedAt": "2027-01-01T22:03:42Z",
   "ga": {
-    "startDate": "2026-01-01",
-    "endDate": "2026-12-31",
+    "startDate": "2026-01-02",
+    "endDate": "2027-01-01",
     "totals": {
-      "activeUsers": 1024420,
-      "screenPageViews": 1455876,
-      "activeUsersExcludingSuspectedAutomation": 249497,
-      "screenPageViewsExcludingSuspectedAutomation": 361615
+      "activeUsers": 1033050,
+      "screenPageViews": 1466109,
+      "activeUsersExcludingSuspectedAutomation": 250717,
+      "screenPageViewsExcludingSuspectedAutomation": 361809
     },
     "daily": [
       {
@@ -1610,435 +1610,442 @@
         "date": "2026-10-31",
         "activeUsers": 6210,
         "screenPageViews": 6502,
-        "activeUsersExcludingSuspectedAutomation": 2795,
-        "screenPageViewsExcludingSuspectedAutomation": 3019
+        "activeUsersExcludingSuspectedAutomation": 0,
+        "screenPageViewsExcludingSuspectedAutomation": 0
       },
       {
         "date": "2026-11-01",
         "activeUsers": 5232,
         "screenPageViews": 5797,
-        "activeUsersExcludingSuspectedAutomation": 2677,
-        "screenPageViewsExcludingSuspectedAutomation": 3095
+        "activeUsersExcludingSuspectedAutomation": 2678,
+        "screenPageViewsExcludingSuspectedAutomation": 3084
       },
       {
         "date": "2026-11-02",
         "activeUsers": 4481,
         "screenPageViews": 5397,
-        "activeUsersExcludingSuspectedAutomation": 3034,
-        "screenPageViewsExcludingSuspectedAutomation": 3798
+        "activeUsersExcludingSuspectedAutomation": 3023,
+        "screenPageViewsExcludingSuspectedAutomation": 3770
       },
       {
         "date": "2026-11-03",
         "activeUsers": 7084,
         "screenPageViews": 7579,
-        "activeUsersExcludingSuspectedAutomation": 3120,
-        "screenPageViewsExcludingSuspectedAutomation": 3463
+        "activeUsersExcludingSuspectedAutomation": 3118,
+        "screenPageViewsExcludingSuspectedAutomation": 3447
       },
       {
         "date": "2026-11-04",
         "activeUsers": 7105,
         "screenPageViews": 8036,
-        "activeUsersExcludingSuspectedAutomation": 3131,
-        "screenPageViewsExcludingSuspectedAutomation": 3886
+        "activeUsersExcludingSuspectedAutomation": 3144,
+        "screenPageViewsExcludingSuspectedAutomation": 3895
       },
       {
         "date": "2026-11-05",
         "activeUsers": 6950,
         "screenPageViews": 7731,
-        "activeUsersExcludingSuspectedAutomation": 2802,
-        "screenPageViewsExcludingSuspectedAutomation": 3398
+        "activeUsersExcludingSuspectedAutomation": 2803,
+        "screenPageViewsExcludingSuspectedAutomation": 3396
       },
       {
         "date": "2026-11-06",
         "activeUsers": 6890,
         "screenPageViews": 7689,
-        "activeUsersExcludingSuspectedAutomation": 3027,
-        "screenPageViewsExcludingSuspectedAutomation": 3830
+        "activeUsersExcludingSuspectedAutomation": 3020,
+        "screenPageViewsExcludingSuspectedAutomation": 3813
       },
       {
         "date": "2026-11-07",
         "activeUsers": 5850,
         "screenPageViews": 6363,
-        "activeUsersExcludingSuspectedAutomation": 2938,
-        "screenPageViewsExcludingSuspectedAutomation": 3251
+        "activeUsersExcludingSuspectedAutomation": 2943,
+        "screenPageViewsExcludingSuspectedAutomation": 3243
       },
       {
         "date": "2026-11-08",
         "activeUsers": 4616,
         "screenPageViews": 5351,
-        "activeUsersExcludingSuspectedAutomation": 3942,
-        "screenPageViewsExcludingSuspectedAutomation": 4652
+        "activeUsersExcludingSuspectedAutomation": 3938,
+        "screenPageViewsExcludingSuspectedAutomation": 4635
       },
       {
         "date": "2026-11-09",
         "activeUsers": 3319,
         "screenPageViews": 4381,
-        "activeUsersExcludingSuspectedAutomation": 2695,
-        "screenPageViewsExcludingSuspectedAutomation": 3605
+        "activeUsersExcludingSuspectedAutomation": 2694,
+        "screenPageViewsExcludingSuspectedAutomation": 3593
       },
       {
         "date": "2026-11-10",
         "activeUsers": 8393,
         "screenPageViews": 9373,
-        "activeUsersExcludingSuspectedAutomation": 4609,
-        "screenPageViewsExcludingSuspectedAutomation": 5748
+        "activeUsersExcludingSuspectedAutomation": 4607,
+        "screenPageViewsExcludingSuspectedAutomation": 5722
       },
       {
         "date": "2026-11-11",
         "activeUsers": 7125,
         "screenPageViews": 8044,
-        "activeUsersExcludingSuspectedAutomation": 3431,
-        "screenPageViewsExcludingSuspectedAutomation": 4174
+        "activeUsersExcludingSuspectedAutomation": 3440,
+        "screenPageViewsExcludingSuspectedAutomation": 4171
       },
       {
         "date": "2026-11-12",
         "activeUsers": 6307,
         "screenPageViews": 7419,
         "activeUsersExcludingSuspectedAutomation": 3077,
-        "screenPageViewsExcludingSuspectedAutomation": 4209
+        "screenPageViewsExcludingSuspectedAutomation": 4191
       },
       {
         "date": "2026-11-13",
         "activeUsers": 5694,
         "screenPageViews": 6554,
-        "activeUsersExcludingSuspectedAutomation": 3242,
-        "screenPageViewsExcludingSuspectedAutomation": 3963
+        "activeUsersExcludingSuspectedAutomation": 3244,
+        "screenPageViewsExcludingSuspectedAutomation": 3948
       },
       {
         "date": "2026-11-14",
         "activeUsers": 6062,
         "screenPageViews": 6621,
         "activeUsersExcludingSuspectedAutomation": 2890,
-        "screenPageViewsExcludingSuspectedAutomation": 3305
+        "screenPageViewsExcludingSuspectedAutomation": 3299
       },
       {
         "date": "2026-11-15",
         "activeUsers": 6029,
         "screenPageViews": 6576,
-        "activeUsersExcludingSuspectedAutomation": 2650,
-        "screenPageViewsExcludingSuspectedAutomation": 3123
+        "activeUsersExcludingSuspectedAutomation": 2648,
+        "screenPageViewsExcludingSuspectedAutomation": 3115
       },
       {
         "date": "2026-11-16",
         "activeUsers": 6703,
         "screenPageViews": 7565,
-        "activeUsersExcludingSuspectedAutomation": 3256,
-        "screenPageViewsExcludingSuspectedAutomation": 3791
+        "activeUsersExcludingSuspectedAutomation": 3249,
+        "screenPageViewsExcludingSuspectedAutomation": 3780
       },
       {
         "date": "2026-11-17",
         "activeUsers": 6697,
         "screenPageViews": 7460,
-        "activeUsersExcludingSuspectedAutomation": 3361,
-        "screenPageViewsExcludingSuspectedAutomation": 4108
+        "activeUsersExcludingSuspectedAutomation": 3356,
+        "screenPageViewsExcludingSuspectedAutomation": 4092
       },
       {
         "date": "2026-11-18",
         "activeUsers": 6671,
         "screenPageViews": 7503,
-        "activeUsersExcludingSuspectedAutomation": 3519,
-        "screenPageViewsExcludingSuspectedAutomation": 4130
+        "activeUsersExcludingSuspectedAutomation": 3518,
+        "screenPageViewsExcludingSuspectedAutomation": 4117
       },
       {
         "date": "2026-11-19",
         "activeUsers": 7027,
         "screenPageViews": 8419,
-        "activeUsersExcludingSuspectedAutomation": 3853,
-        "screenPageViewsExcludingSuspectedAutomation": 5146
+        "activeUsersExcludingSuspectedAutomation": 3849,
+        "screenPageViewsExcludingSuspectedAutomation": 5137
       },
       {
         "date": "2026-11-20",
         "activeUsers": 6284,
         "screenPageViews": 7297,
-        "activeUsersExcludingSuspectedAutomation": 3093,
-        "screenPageViewsExcludingSuspectedAutomation": 4083
+        "activeUsersExcludingSuspectedAutomation": 3091,
+        "screenPageViewsExcludingSuspectedAutomation": 4074
       },
       {
         "date": "2026-11-21",
         "activeUsers": 4874,
         "screenPageViews": 5485,
-        "activeUsersExcludingSuspectedAutomation": 2423,
-        "screenPageViewsExcludingSuspectedAutomation": 2839
+        "activeUsersExcludingSuspectedAutomation": 2427,
+        "screenPageViewsExcludingSuspectedAutomation": 2838
       },
       {
         "date": "2026-11-22",
         "activeUsers": 5088,
         "screenPageViews": 5779,
         "activeUsersExcludingSuspectedAutomation": 2657,
-        "screenPageViewsExcludingSuspectedAutomation": 3242
+        "screenPageViewsExcludingSuspectedAutomation": 3230
       },
       {
         "date": "2026-11-23",
         "activeUsers": 6046,
         "screenPageViews": 7108,
-        "activeUsersExcludingSuspectedAutomation": 3245,
-        "screenPageViewsExcludingSuspectedAutomation": 4256
+        "activeUsersExcludingSuspectedAutomation": 3239,
+        "screenPageViewsExcludingSuspectedAutomation": 4235
       },
       {
         "date": "2026-11-24",
         "activeUsers": 6674,
         "screenPageViews": 7956,
-        "activeUsersExcludingSuspectedAutomation": 3656,
-        "screenPageViewsExcludingSuspectedAutomation": 4830
+        "activeUsersExcludingSuspectedAutomation": 3646,
+        "screenPageViewsExcludingSuspectedAutomation": 4799
       },
       {
         "date": "2026-11-25",
         "activeUsers": 6718,
         "screenPageViews": 8116,
         "activeUsersExcludingSuspectedAutomation": 3890,
-        "screenPageViewsExcludingSuspectedAutomation": 5253
+        "screenPageViewsExcludingSuspectedAutomation": 5241
       },
       {
         "date": "2026-11-26",
         "activeUsers": 6728,
         "screenPageViews": 7979,
-        "activeUsersExcludingSuspectedAutomation": 4001,
-        "screenPageViewsExcludingSuspectedAutomation": 5253
+        "activeUsersExcludingSuspectedAutomation": 4000,
+        "screenPageViewsExcludingSuspectedAutomation": 5244
       },
       {
         "date": "2026-11-27",
         "activeUsers": 8078,
         "screenPageViews": 10249,
-        "activeUsersExcludingSuspectedAutomation": 5320,
-        "screenPageViewsExcludingSuspectedAutomation": 7408
+        "activeUsersExcludingSuspectedAutomation": 5321,
+        "screenPageViewsExcludingSuspectedAutomation": 7399
       },
       {
         "date": "2026-11-28",
         "activeUsers": 10731,
         "screenPageViews": 14788,
-        "activeUsersExcludingSuspectedAutomation": 7979,
-        "screenPageViewsExcludingSuspectedAutomation": 11998
+        "activeUsersExcludingSuspectedAutomation": 7990,
+        "screenPageViewsExcludingSuspectedAutomation": 11983
       },
       {
         "date": "2026-11-29",
         "activeUsers": 8390,
         "screenPageViews": 10005,
-        "activeUsersExcludingSuspectedAutomation": 5547,
-        "screenPageViewsExcludingSuspectedAutomation": 6660
+        "activeUsersExcludingSuspectedAutomation": 5566,
+        "screenPageViewsExcludingSuspectedAutomation": 6640
       },
       {
         "date": "2026-11-30",
         "activeUsers": 6981,
         "screenPageViews": 8308,
-        "activeUsersExcludingSuspectedAutomation": 4255,
-        "screenPageViewsExcludingSuspectedAutomation": 5396
+        "activeUsersExcludingSuspectedAutomation": 4248,
+        "screenPageViewsExcludingSuspectedAutomation": 5374
       },
       {
         "date": "2026-12-01",
         "activeUsers": 6493,
         "screenPageViews": 7693,
-        "activeUsersExcludingSuspectedAutomation": 3719,
-        "screenPageViewsExcludingSuspectedAutomation": 4816
+        "activeUsersExcludingSuspectedAutomation": 3712,
+        "screenPageViewsExcludingSuspectedAutomation": 4795
       },
       {
         "date": "2026-12-02",
         "activeUsers": 6384,
         "screenPageViews": 8182,
-        "activeUsersExcludingSuspectedAutomation": 3699,
-        "screenPageViewsExcludingSuspectedAutomation": 5259
+        "activeUsersExcludingSuspectedAutomation": 3701,
+        "screenPageViewsExcludingSuspectedAutomation": 5250
       },
       {
         "date": "2026-12-03",
         "activeUsers": 6331,
         "screenPageViews": 7628,
-        "activeUsersExcludingSuspectedAutomation": 3574,
-        "screenPageViewsExcludingSuspectedAutomation": 4648
+        "activeUsersExcludingSuspectedAutomation": 3582,
+        "screenPageViewsExcludingSuspectedAutomation": 4638
       },
       {
         "date": "2026-12-04",
         "activeUsers": 6295,
         "screenPageViews": 7941,
-        "activeUsersExcludingSuspectedAutomation": 3554,
-        "screenPageViewsExcludingSuspectedAutomation": 5116
+        "activeUsersExcludingSuspectedAutomation": 3550,
+        "screenPageViewsExcludingSuspectedAutomation": 5076
       },
       {
         "date": "2026-12-05",
         "activeUsers": 13675,
         "screenPageViews": 18859,
-        "activeUsersExcludingSuspectedAutomation": 10838,
-        "screenPageViewsExcludingSuspectedAutomation": 15781
+        "activeUsersExcludingSuspectedAutomation": 10841,
+        "screenPageViewsExcludingSuspectedAutomation": 15764
       },
       {
         "date": "2026-12-06",
         "activeUsers": 14197,
         "screenPageViews": 20407,
-        "activeUsersExcludingSuspectedAutomation": 11146,
-        "screenPageViewsExcludingSuspectedAutomation": 17265
+        "activeUsersExcludingSuspectedAutomation": 11147,
+        "screenPageViewsExcludingSuspectedAutomation": 17236
       },
       {
         "date": "2026-12-07",
         "activeUsers": 8430,
         "screenPageViews": 11845,
-        "activeUsersExcludingSuspectedAutomation": 6328,
-        "screenPageViewsExcludingSuspectedAutomation": 9957
+        "activeUsersExcludingSuspectedAutomation": 6326,
+        "screenPageViewsExcludingSuspectedAutomation": 9905
       },
       {
         "date": "2026-12-08",
         "activeUsers": 6988,
         "screenPageViews": 8879,
-        "activeUsersExcludingSuspectedAutomation": 4198,
-        "screenPageViewsExcludingSuspectedAutomation": 5850
+        "activeUsersExcludingSuspectedAutomation": 4191,
+        "screenPageViewsExcludingSuspectedAutomation": 5821
       },
       {
         "date": "2026-12-09",
         "activeUsers": 6889,
         "screenPageViews": 8260,
-        "activeUsersExcludingSuspectedAutomation": 3871,
-        "screenPageViewsExcludingSuspectedAutomation": 5420
+        "activeUsersExcludingSuspectedAutomation": 3865,
+        "screenPageViewsExcludingSuspectedAutomation": 5365
       },
       {
         "date": "2026-12-10",
         "activeUsers": 6502,
         "screenPageViews": 8269,
-        "activeUsersExcludingSuspectedAutomation": 3647,
-        "screenPageViewsExcludingSuspectedAutomation": 5359
+        "activeUsersExcludingSuspectedAutomation": 3653,
+        "screenPageViewsExcludingSuspectedAutomation": 5353
       },
       {
         "date": "2026-12-11",
         "activeUsers": 7156,
         "screenPageViews": 8634,
-        "activeUsersExcludingSuspectedAutomation": 3812,
-        "screenPageViewsExcludingSuspectedAutomation": 5239
+        "activeUsersExcludingSuspectedAutomation": 3815,
+        "screenPageViewsExcludingSuspectedAutomation": 5220
       },
       {
         "date": "2026-12-12",
         "activeUsers": 6571,
         "screenPageViews": 7329,
-        "activeUsersExcludingSuspectedAutomation": 2893,
-        "screenPageViewsExcludingSuspectedAutomation": 3596
+        "activeUsersExcludingSuspectedAutomation": 2897,
+        "screenPageViewsExcludingSuspectedAutomation": 3582
       },
       {
         "date": "2026-12-13",
         "activeUsers": 6707,
         "screenPageViews": 7549,
-        "activeUsersExcludingSuspectedAutomation": 2704,
-        "screenPageViewsExcludingSuspectedAutomation": 3654
+        "activeUsersExcludingSuspectedAutomation": 2703,
+        "screenPageViewsExcludingSuspectedAutomation": 3641
       },
       {
         "date": "2026-12-14",
         "activeUsers": 7659,
         "screenPageViews": 8827,
-        "activeUsersExcludingSuspectedAutomation": 3672,
-        "screenPageViewsExcludingSuspectedAutomation": 5355
+        "activeUsersExcludingSuspectedAutomation": 3671,
+        "screenPageViewsExcludingSuspectedAutomation": 5347
       },
       {
         "date": "2026-12-15",
         "activeUsers": 8435,
         "screenPageViews": 9768,
-        "activeUsersExcludingSuspectedAutomation": 3669,
-        "screenPageViewsExcludingSuspectedAutomation": 5082
+        "activeUsersExcludingSuspectedAutomation": 3687,
+        "screenPageViewsExcludingSuspectedAutomation": 5085
       },
       {
         "date": "2026-12-16",
         "activeUsers": 9349,
         "screenPageViews": 10839,
-        "activeUsersExcludingSuspectedAutomation": 4348,
-        "screenPageViewsExcludingSuspectedAutomation": 5786
+        "activeUsersExcludingSuspectedAutomation": 4338,
+        "screenPageViewsExcludingSuspectedAutomation": 5760
       },
       {
         "date": "2026-12-17",
         "activeUsers": 8825,
         "screenPageViews": 9753,
-        "activeUsersExcludingSuspectedAutomation": 3192,
-        "screenPageViewsExcludingSuspectedAutomation": 4331
+        "activeUsersExcludingSuspectedAutomation": 3182,
+        "screenPageViewsExcludingSuspectedAutomation": 4306
       },
       {
         "date": "2026-12-18",
         "activeUsers": 8011,
         "screenPageViews": 9150,
-        "activeUsersExcludingSuspectedAutomation": 3292,
-        "screenPageViewsExcludingSuspectedAutomation": 4420
+        "activeUsersExcludingSuspectedAutomation": 3276,
+        "screenPageViewsExcludingSuspectedAutomation": 4344
       },
       {
         "date": "2026-12-19",
         "activeUsers": 5495,
         "screenPageViews": 6628,
-        "activeUsersExcludingSuspectedAutomation": 3029,
-        "screenPageViewsExcludingSuspectedAutomation": 4103
+        "activeUsersExcludingSuspectedAutomation": 3036,
+        "screenPageViewsExcludingSuspectedAutomation": 4098
       },
       {
         "date": "2026-12-20",
         "activeUsers": 9629,
         "screenPageViews": 13030,
-        "activeUsersExcludingSuspectedAutomation": 7062,
-        "screenPageViewsExcludingSuspectedAutomation": 10538
+        "activeUsersExcludingSuspectedAutomation": 7066,
+        "screenPageViewsExcludingSuspectedAutomation": 10518
       },
       {
         "date": "2026-12-21",
         "activeUsers": 11814,
         "screenPageViews": 15101,
-        "activeUsersExcludingSuspectedAutomation": 7829,
-        "screenPageViewsExcludingSuspectedAutomation": 11283
+        "activeUsersExcludingSuspectedAutomation": 7819,
+        "screenPageViewsExcludingSuspectedAutomation": 11236
       },
       {
         "date": "2026-12-22",
         "activeUsers": 11309,
         "screenPageViews": 13947,
-        "activeUsersExcludingSuspectedAutomation": 6646,
-        "screenPageViewsExcludingSuspectedAutomation": 9507
+        "activeUsersExcludingSuspectedAutomation": 6636,
+        "screenPageViewsExcludingSuspectedAutomation": 9481
       },
       {
         "date": "2026-12-23",
         "activeUsers": 11030,
         "screenPageViews": 13233,
-        "activeUsersExcludingSuspectedAutomation": 6013,
-        "screenPageViewsExcludingSuspectedAutomation": 8294
+        "activeUsersExcludingSuspectedAutomation": 6018,
+        "screenPageViewsExcludingSuspectedAutomation": 8280
       },
       {
         "date": "2026-12-24",
         "activeUsers": 10463,
         "screenPageViews": 12225,
-        "activeUsersExcludingSuspectedAutomation": 4528,
-        "screenPageViewsExcludingSuspectedAutomation": 6488
+        "activeUsersExcludingSuspectedAutomation": 4532,
+        "screenPageViewsExcludingSuspectedAutomation": 6466
       },
       {
         "date": "2026-12-25",
         "activeUsers": 10185,
         "screenPageViews": 11858,
-        "activeUsersExcludingSuspectedAutomation": 4164,
-        "screenPageViewsExcludingSuspectedAutomation": 5961
+        "activeUsersExcludingSuspectedAutomation": 4178,
+        "screenPageViewsExcludingSuspectedAutomation": 5963
       },
       {
         "date": "2026-12-26",
         "activeUsers": 9173,
         "screenPageViews": 10694,
-        "activeUsersExcludingSuspectedAutomation": 3640,
-        "screenPageViewsExcludingSuspectedAutomation": 5147
+        "activeUsersExcludingSuspectedAutomation": 3650,
+        "screenPageViewsExcludingSuspectedAutomation": 5140
       },
       {
         "date": "2026-12-27",
         "activeUsers": 10473,
         "screenPageViews": 11982,
-        "activeUsersExcludingSuspectedAutomation": 4010,
-        "screenPageViewsExcludingSuspectedAutomation": 5565
+        "activeUsersExcludingSuspectedAutomation": 4016,
+        "screenPageViewsExcludingSuspectedAutomation": 5559
       },
       {
         "date": "2026-12-28",
         "activeUsers": 10520,
         "screenPageViews": 12732,
-        "activeUsersExcludingSuspectedAutomation": 4650,
-        "screenPageViewsExcludingSuspectedAutomation": 6659
+        "activeUsersExcludingSuspectedAutomation": 4653,
+        "screenPageViewsExcludingSuspectedAutomation": 6627
       },
       {
         "date": "2026-12-29",
         "activeUsers": 15914,
         "screenPageViews": 21077,
         "activeUsersExcludingSuspectedAutomation": 8867,
-        "screenPageViewsExcludingSuspectedAutomation": 14070
+        "screenPageViewsExcludingSuspectedAutomation": 14063
       },
       {
         "date": "2026-12-30",
         "activeUsers": 13456,
         "screenPageViews": 16460,
-        "activeUsersExcludingSuspectedAutomation": 7899,
-        "screenPageViewsExcludingSuspectedAutomation": 10648
+        "activeUsersExcludingSuspectedAutomation": 7894,
+        "screenPageViewsExcludingSuspectedAutomation": 10639
       },
       {
         "date": "2026-12-31",
-        "activeUsers": 11457,
+        "activeUsers": 11401,
         "screenPageViews": 13115,
-        "activeUsersExcludingSuspectedAutomation": 5692,
-        "screenPageViewsExcludingSuspectedAutomation": 7506
+        "activeUsersExcludingSuspectedAutomation": 5636,
+        "screenPageViewsExcludingSuspectedAutomation": 7495
+      },
+      {
+        "date": "2027-01-01",
+        "activeUsers": 9561,
+        "screenPageViews": 10233,
+        "activeUsersExcludingSuspectedAutomation": 3408,
+        "screenPageViewsExcludingSuspectedAutomation": 4251
       }
     ],
     "suspectedAutomationDefinition": {
@@ -2079,8 +2086,8 @@
   },
   "searchConsole": {
     "startDate": "2026-03-16",
-    "endDate": "2026-12-31",
-    "totals": { "clicks": 284736, "impressions": 26309416 },
+    "endDate": "2027-01-01",
+    "totals": { "clicks": 285928, "impressions": 26470328 },
     "daily": [
       {
         "date": "2026-03-16",
@@ -4107,30 +4114,37 @@
       },
       {
         "date": "2026-12-30",
-        "clicks": 2047,
-        "impressions": 178424,
+        "clicks": 2054,
+        "impressions": 178451,
         "ctr": 1.15,
         "position": 6.94
       },
       {
         "date": "2026-12-31",
-        "clicks": 648,
-        "impressions": 88303,
+        "clicks": 1241,
+        "impressions": 171160,
         "ctr": 0.73,
-        "position": 7.26
+        "position": 7.31
+      },
+      {
+        "date": "2027-01-01",
+        "clicks": 592,
+        "impressions": 78028,
+        "ctr": 0.76,
+        "position": 7.33
       }
     ]
   },
   "sourceFreshness": {
     "ga": {
-      "fetchedAt": "2026-12-31T22:03:43Z",
-      "dataThrough": "2026-12-31",
+      "fetchedAt": "2027-01-01T22:03:42Z",
+      "dataThrough": "2027-01-01",
       "status": "fresh",
       "error": null
     },
     "searchConsole": {
-      "fetchedAt": "2026-12-31T22:03:43Z",
-      "dataThrough": "2026-12-31",
+      "fetchedAt": "2027-01-01T22:03:42Z",
+      "dataThrough": "2027-01-01",
       "status": "fresh",
       "error": null
     }

@@ -2,15 +2,15 @@
   "_meta": {
     "created": "2026-06-25",
     "ga_id": "G-JGC5W00N7T",
-    "last_census": "2026-12-31",
+    "last_census": "2027-01-01",
     "note": "子代名冊 SSOT。GA-derived 欄位(ga/title_ga/last_seen/hostnames/title_brands)由 fork-census.py 每次跑自動更新;investigation-derived 欄位(github/credits/type/cognitive_layer/health/notes)sticky,只有人/agent 填,probe 永不覆寫。每個 entry 同時帶 hostnames + title_brands,讓 probe 下次跑能把同一 fork 的多個指紋 re-consolidate 而非 re-split。",
     "ga_window": "365daysAgo",
     "self_traffic": {
-      "views": 1436183,
-      "users": 1024310
+      "views": 1446043,
+      "users": 1032947
     },
     "dev_noise": {
-      "views": 15070,
+      "views": 15107,
       "users": 749
     },
     "verified_by": "background agent 2026-06-25 (VERIFIED/INFERRED 標記),GA data 主 session 驗",
@@ -44,7 +44,7 @@
         "views": 0,
         "users": 0
       },
-      "last_seen": "2026-12",
+      "last_seen": "2027-01",
       "first_seen": "2026-08"
     },
     {
@@ -66,7 +66,7 @@
       "health": "semi-active",
       "last_push": "2026-06-04",
       "first_seen": "2026-04",
-      "last_seen": "2026-12",
+      "last_seen": "2027-01",
       "ga": {
         "window": "365daysAgo",
         "views": 639,
@@ -99,7 +99,7 @@
       "health": "dormant",
       "last_push": "2026-04-15",
       "first_seen": "2026-03",
-      "last_seen": "2026-12",
+      "last_seen": "2027-01",
       "ga": {
         "window": "365daysAgo",
         "views": 154,
@@ -132,15 +132,15 @@
       "notes": "auto-detected via GA leak — needs investigation",
       "ga": {
         "window": "365daysAgo",
-        "views": 338,
-        "users": 249
+        "views": 340,
+        "users": 251
       },
       "title_ga": {
         "window": "365daysAgo",
         "views": 0,
         "users": 0
       },
-      "last_seen": "2026-12",
+      "last_seen": "2027-01",
       "first_seen": "2026-07"
     },
     {
@@ -167,10 +167,10 @@
       },
       "title_ga": {
         "window": "365daysAgo",
-        "views": 326,
-        "users": 245
+        "views": 328,
+        "users": 247
       },
-      "last_seen": "2026-12",
+      "last_seen": "2027-01",
       "first_seen": "2026-07"
     },
     {
@@ -192,7 +192,7 @@
       "health": "active",
       "last_push": "2026-06-13",
       "first_seen": "2026-03",
-      "last_seen": "2026-12",
+      "last_seen": "2027-01",
       "ga": {
         "window": "365daysAgo",
         "views": 163,
@@ -229,7 +229,7 @@
       "health": "unknown",
       "last_push": "unknown",
       "first_seen": "2026-03",
-      "last_seen": "2026-12",
+      "last_seen": "2027-01",
       "ga": {
         "window": "365daysAgo",
         "views": 72,
@@ -262,7 +262,7 @@
       "health": "unknown",
       "last_push": "unknown",
       "first_seen": "2026-06",
-      "last_seen": "2026-12",
+      "last_seen": "2027-01",
       "ga": {
         "window": "365daysAgo",
         "views": 0,
@@ -303,7 +303,7 @@
         "views": 42,
         "users": 1
       },
-      "last_seen": "2026-12",
+      "last_seen": "2027-01",
       "first_seen": "2026-08"
     },
     {
@@ -325,7 +325,7 @@
       "health": "active",
       "last_push": "2026-06-25",
       "first_seen": "2026-06",
-      "last_seen": "2026-12",
+      "last_seen": "2027-01",
       "ga": {
         "window": "365daysAgo",
         "views": 25,
@@ -366,7 +366,7 @@
         "views": 17,
         "users": 1
       },
-      "last_seen": "2026-12",
+      "last_seen": "2027-01",
       "first_seen": "2026-07"
     },
     {
@@ -388,7 +388,7 @@
       "health": "abandoned",
       "last_push": "2026-03-26",
       "first_seen": "2026-03",
-      "last_seen": "2026-12",
+      "last_seen": "2027-01",
       "ga": {
         "window": "365daysAgo",
         "views": 10,
@@ -429,7 +429,7 @@
         "views": 0,
         "users": 0
       },
-      "last_seen": "2026-12",
+      "last_seen": "2027-01",
       "first_seen": "2026-10"
     },
     {
@@ -459,7 +459,7 @@
         "views": 0,
         "users": 0
       },
-      "last_seen": "2026-12",
+      "last_seen": "2027-01",
       "first_seen": "2026-08"
     },
     {
@@ -489,7 +489,7 @@
         "views": 0,
         "users": 0
       },
-      "last_seen": "2026-12",
+      "last_seen": "2027-01",
       "first_seen": "2026-08"
     },
     {

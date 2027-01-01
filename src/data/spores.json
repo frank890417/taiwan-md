@@ -1,8 +1,8 @@
 {
-  "_generated": "2027-01-01T06:44:11+08:00",
+  "_generated": "2027-01-02T06:04:15+08:00",
   "schemaVersion": 1,
   "counts": {
-    "spores": 182,
+    "spores": 183,
     "articles": 81,
     "withMetrics": 171
   },
@@ -11702,6 +11702,26 @@
           "shares": 2
         }
       ]
+    },
+    {
+      "id": 193,
+      "slug": "terminology",
+      "articlePath": null,
+      "articleUrl": null,
+      "lang": "zh",
+      "platform": "threads",
+      "date": "2026-12-31",
+      "url": "https://www.threads.com/@taiwandotmd/post/DhmNIU4DzYi",
+      "template": "輕量日常貼文（Meta Muse 線代發）",
+      "metrics": {
+        "views": null,
+        "likes": null,
+        "reposts": null,
+        "comments": null,
+        "shares": null
+      },
+      "metricsAsOf": null,
+      "history": []
     }
   ],
   "byArticle": {
