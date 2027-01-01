@@ -1,15 +1,15 @@
 ---
-title: 'Zongzi (Bakcang)'
-description: 'Simbol Festival Perahu Naga di Taiwan, sebutir zongzi menumpuk memori dari empat kelompok etnis: perbedaan antara zongzi utara dan selatan yang dibedakan melalui metode "selatan direbus, utara dikukus" berkaitan dengan identitas lokal, bukan etnis; setelah tahun 1949, zongzi Huzhou dan zongzi Guangdong masuk bersama warga militer dari provinsi luar ke desa-desa veteran (juancun); zongzi sayur Tainan hanya menggunakan ketan, kacang tanah, dan air daun yue tao; sementara makanan bungkus daun seperti cinavu suku Paiwan sama sekali tidak berhubungan dengan Festival Perahu Naga. Pada tahun 2025, penjualan zongzi di Pasar Pertanian Utara menembus rekor baru sebanyak 190.000 butir. Perdebatan tahunan antara zongzi utara dan selatan bukanlah tentang mana yang lebih enak, melainkan tentang versi ibu dalam ingatan masing-masing—perdebatan rasa ini sebenarnya adalah mikrokosmos dari identitas diri.'
+title: 'Zongzi'
+description: 'Simbol Festival Duanwu di Taiwan, sebutir zongzi menyimpan memori empat kelompok etnis: perbedaan utara dan selatan terletak pada teknik "selatan direbus, utara dikukus", yang mencerminkan identitas lokal bukan etnis; setelah 1949, zongzi Huzhou dan Guangdong dibawa oleh militer dan warga dari luar provinsi ke pemukiman militer (juancun); zongzi sayur Tainan hanya menggunakan ketan, kacang tanah, dan daun cardamom; sementara makanan bungkus daun seperti cinavu suku Paiwan tidak ada hubungannya dengan Duanwu. Penjualan zongzi di Taipei Agricultural Products Marketing Corporation pada tahun 2025 mencapai rekor baru melampaui 190.000 butir. Perdebatan tahunan antara zongzi utara dan selatan bukanlah tentang mana yang lebih enak, melainkan versi ibu dalam ingatan masing-masing—perdebatan rasa sebenarnya adalah mikrokosmos dari identitas diri.'
 date: 2026-04-05
 category: 'Food'
 tags:
   [
-    'Festival Perahu Naga',
+    'Festival Duanwu',
     'Budaya Kuliner',
-    'Hokkien',
+    'Hoklo',
     'Hakka',
-    'Waisheng (Provinsi Luar)',
+    'Luar Provinsi',
     'Penduduk Asli',
     'Makanan Festival',
   ]
@@ -22,133 +22,136 @@ readingTime: 7
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Food/粽子.md'
-sourceCommitSha: '994ab45f81'
-sourceContentHash: 'sha256:417f55638e009ac3'
-sourceBodyHash: 'sha256:0a9c845f48a278d1'
-translatedAt: '2026-12-16T09:39:45.889181+00:00'
+sourceCommitSha: 'f6a4893888'
+sourceContentHash: 'sha256:4ddce053208b8cfd'
+sourceBodyHash: 'sha256:99dd5dc40734babb'
+translatedAt: '2027-01-01T01:56:18+08:00'
+translatedBy: 'ollama:gemma4:26b'
 ---
 
 # Zongzi
 
 ## Ringkasan 30 Detik
 
-Zongzi Taiwan tidak memiliki jawaban baku. Bagian utara dikukus, bagian selatan direbus; yang dibungkus kulit rebung _gui-zhu_ dan yang dibungkus daun getah (_Alpinia zerumbet_), keduanya falsafah yang sama sekali berbeda; _zongzi sayur_ khas Tainan untuk sarapan, dan _cinavu_ suku Paiwan dalam upacara, keduanya disebut "zong", tapi nyatanya hampir tidak punya hubungan sama sekali. Setiap tahun Festival Duanwu, "perang zongzi utara-selatan" jadi acara rutin di internet Taiwan — yang diperdebatkan bukan yang lebih enak, tapi versi ibu atau nenek masing-masing yang tersimpan di memori.[^1]
+Zongzi di Taiwan tidak memiliki satu jawaban standar. Bagian utara dikukus, bagian selatan direbus; penggunaan kulit bambu atau daun cardamom mewakili filosofi yang sepenuhnya berbeda; zongzi sayur yang menjadi sarapan orang Tainan dan cinavu dalam upacara suku Paiwan sama-sama disebut "zongzi", tetapi sebenarnya hampir tidak memiliki hubungan apa pun. Setiap tahun saat Festival Duanwu, "Perang Zongzi Utara-Selatan" menjadi agenda tetap di internet Taiwan—yang diperdebatkan bukanlah mana yang lebih enak, melainkan versi ibu atau nenek dalam ingatan setiap orang. [^1]
 
 ---
 
-## Satu Hari Raya, Empat Kenangan
+## Satu Festival, Empat Memori
 
-Makna zongzi Festival Duanwu di Taiwan dari dulu tidak sekadar "mengingat Qu Yuan".
+Zongzi pada Festival Duanwu di Taiwan tidak pernah hanya sekadar "memperingati Qu Yuan".
 
-Taiwan adalah pulau pendatang, zongzi adalah indeks pendatangnya. Zaman Ming-Qing, pendatang dari Hokkien dan Guangdong Timur membawa zongzi kampung halaman mereka; pasca-1949, orang-orang yang mundur ke Taiwan bersama pemerintah dari Hunan, Zhejiang, Guangdong, membawa lagi satu gugus cara buat yang beda total. Sebelum itu, di gunung-gunung, suku Paiwan, Rukai, dan Puyuma sudah punya makanan bungkus daun mereka sendiri — tidak disebut zongzi, juga tidak kaitan dengan Festival Duanwu, melainkan tradisi lebih tua lagi.[^2]
+Taiwan adalah pulau migran, dan zongzi adalah indeks dari migrasi tersebut. Pada masa Dinasti Ming dan Qing, para migran dari wilayah Minnan dan Guangdong membawa zongzi dari kampung halaman mereka; setelah tahun 1949, orang-orang luar provinsi yang datang ke Taiwan bersama pemerintah dari Hunan, Zhejiang, dan Guangdong, membawa metode pembuatan lain yang sangat berbeda. Sebelum itu, suku Paiwan, Rukai, dan Bunun di pegunungan sudah memiliki makanan bungkus daun mereka sendiri—yang tidak disebut zongzi dan tidak ada hubungannya dengan Festival Duanwu, melainkan tradisi lain yang jauh lebih kuno. [^2]
 
-Hari ini zongzi yang kamu beli di Taiwan, di baliknya berdiri minimal empat kenangan kelompok etnis yang berbeda.
+Zongzi yang Anda beli di Taiwan hari ini membawa memori dari setidaknya empat kelompok etnis yang berbeda.
 
 ---
 
-## Perang Utara-Selatan: Apa Yang Sebenarnya Diperdebatkan
+## Perang Utara-Selatan: Apa yang Sebenarnya Diperdebatkan?
 
-Setiap bulan Mei, pembicaraan paling sengit di internet Taiwan bukan soal politik, tapi zongzi.
+Setiap bulan Mei, diskusi paling sengit di internet Taiwan bukanlah soal politik, melainkan zongzi.
 
-Perbedaan intinya cuma satu ungkapan: **selatan rebus, utara kukus**.
+Perbedaan intinya hanya satu rumus: **Selatan Direbus, Utara Dikukus**.
 
-Cara buat zongzi utara: beras ketan panjang dan isian digoreng dulu sampai setengah matang, konsepnya mirip "nasi goreng dibungkus daun bambu lalu dikukus". Hasilnya butiran beras terpisah jelas, kenyal, harum daun bambu kering. Tradisional pakai kulit rebung _gui-zhu_ — coklat muda, tekstur cenderung kering, gunung-gunung utara Taiwan banyak, mudah didapat.[^3]
+Cara pembuatan zongzi utara adalah dengan menumis ketan panjang dan isian hingga setengah matang terlebih dahulu, konsepnya mirip dengan "mengukus nasi minyak di dalam daun bambu". Hasil akhirnya memiliki butiran nasi yang terpisah-pisah, kenyal, dan membawa aroma kering dari daun bambu. Secara tradisional, mereka menggunakan kulit bambu (guizhu)—berwarna kuning pucat cenderung putih, teksturnya kering, melimpah di daerah pegunungan Taiwan utara, sehingga mudah didapat. [^3][^13]
 
-Zongzi selatan kebalikannya: beras ketan bulat mentah dan isian dibungkus langsung, terus dimasak rebus sampai matak. Karena seluruhnya tenggelam direbus, butiran beras menyerap penuh kuah dan rasa daun, makannya lembut, basah, agak lengket. Daunnya pakai daun bambu panjang, dibungkus segitiga.[^4]
+Cara pembuatan zongzi selatan adalah sebaliknya: ketan bulat mentah dan isian dibungkus bersama, lalu langsung direbus dalam air hingga matang. Karena direbus seluruhnya di dalam air, butiran nasi menyerap kaldu dan aroma daun zongzi, sehingga teksturnya lembut, basah, dan agak lengket. Daun yang digunakan adalah daun bambu panjang yang dibentuk segitiga. [^4]
 
-Dua cara ini tidak ada benar salah, cuma soal "ibu mana di rumahmu".
+Kedua metode ini tidak ada yang salah atau benar, hanya masalah "ibu mana yang ada di rumah Anda".
 
-> Menurut wawancara, perbedaan preferensi zongzi utara-selatan utamanya mencerminkan "identitas lokal", bukan identitas etnis.[^5]
+> Berdasarkan wawancara, perbedaan preferensi antara zongzi utara dan selatan terutama mencerminkan "identitas lokal", bukan identitas etnis. [^5]
 
 ---
 
 ## Zongzi Sayur Tainan: Yang Paling Sederhana
 
-Kalau ke Tainan, salah satu pilihan sarapan adalah zongzi sayur.
+Jika Anda pergi ke Tainan, salah satu pilihan sarapan adalah zongzi sayur (caizong).
 
-Tanpa daging, cuma beras ketan dan kacang tanah, dibungkus daun getah, direbus, dicocol saus keciap manis, ditabur bubuk kacang tanah. Isian sangat sederhana, tapi justru "kesederhanaan" ini bikin ketagihan: aroma harum halus daun getah pasca direbus/kukus, itu yang tidak bisa dikeluarkan daun bambu dan kulit rebung _gui-zhu_. Orang Tainan bilang ini "zongzi sayur", kadang juga "zongzi kacang tanah", vegetarian pun bisa makan.
+Tanpa daging, hanya berisi ketan dan kacang tanah, dibungkus dengan daun cardamom, direbus, dicocol kecap manis, dan ditaburi bubuk kacang. Isiannya sangat sederhana, namun "kesederhanaan" inilah yang membuat ketagihan: aroma ringan dari daun cardamom yang dilepaskan setelah dimasak tidak dapat diberikan oleh daun bambu atau kulit bambu. Orang Tainan menyebutnya "caizong", terkadang juga disebut "zongzi kacang tanah", dan bisa dimakan oleh vegetarian.
 
-Zongzi Sayur Minghe di Kecamatan Zhongxi Tainan, tiap pagi jam 5.30 buka jual, kurang dari dua jam habis tutup, dijuluki "zongzi sayur habis terjual". Zongzi Sayur Li yang berdiri 1946, diwariskan tiga generasi, pakai beras ketan putih murni dan kacang tanah, tetep pakai cara bungkus empat lapis daun getah.[^6]
+Zongzi Minghe di Distrik Zhongxi, Tainan, mulai dijual setiap pagi pukul 05.30 dan habis dalam waktu kurang dari dua jam, sehingga dikenal sebagai "caizong yang sudah habis terjual". Toko lama zongzi sayur juga ada di tempat lain di selatan: Zongzi Li di Distrik Lingya, Kaohsiung, didirikan pada tahun 1946 dan telah diwariskan selama tiga generasi, menggunakan ketan putih murni dan kacang tanah, dipadukan dengan daun putih yang halus. [^6]
 
-Tanpa bahan mewah, tanpa kuning telur asin dan kepiting kering. Tapi di Tainan, inilah wajah pagi Festival Duanwu yang seharusnya.
-
----
-
-## Zongzi Waisheng: Bentuk Kerinduan
-
-Sebelum 1949, Taiwan kira-kira tidak ada yang tau "Zongzi Huzhou".
-
-Tahun itu, rombongan besar tentara dan warga sipil yang pindah bersama pemerintah, bawa rasa Jiangnan ke kampung-kampung veteran Taiwan. Zongzi Huzhou berbentuk empat sudut panjang, ukurannya lebih besar dari zongzi biasa, pakai daging berlemak dan kuning telur asin dibungkus beras ketan, dibumbui kecap dan arak putih, rasa manis-asin khas Jiangnan. Zongzi Guangdong isiannya lebih mewah: _char siu_, kuning telur asin, udang kering, biji teratai, kadang tambah kasturi.[^7]
-
-Zongzi-zongzi ini diwariskan di kampung veteran generasi demi generasi. Upaya awal cuma buat nyalin rasa kampung halaman, perlahan jadi bagian peta kuliner Taiwan. Hari ini banyak toko di Taiwan yang menjual "Zongzi Huzhou" atau "Zongzi Guangdong", di baliknya sering ada generasi kedua atau ketiga orang Waisheng, yang membungkus kenangan yang tidak bisa dibawa kakek nenek mereka, tapi dibawa lewat makanan.
+Tanpa hidangan mewah, tanpa kuning telur asin atau kerang kering. Namun di Tainan, inilah tampilan yang seharusnya ada pada pagi hari Festival Duanwu.
 
 ---
 
-## Makanan Bungkus Daun Suku Asli: Bukan Soal Duanwu
+## Zongzi Luar Provinsi: Bentuk Nostalgia
 
-_Cinavu_ suku Paiwan, _abai_ suku Rukai dan Puyuma, kelihatannya mirip zongzi, tapi nol kaitan dengan Festival Duanwu.
+Sebelum tahun 1949, kemungkinan besar tidak ada orang di Taiwan yang pernah mendengar tentang "zongzi Huzhou".
 
-Secara tradisional, _cinavu_ dan _abai_ muncul di upacara, perayaan, dan pertemuan kerabat, melambangkan hormat ke langit, bumi, dan leluhur. Cara buat: di atas daun getah dialasi daun ceplukan (_Physalis angulata_), taruh bajra (atau beras ketan), daging babi, bungkus persegi panjang, kukus. Daun ceplukan tipis menempel di beras, pas buka daun getah daunnya dimakan bareng — kaya serat, bantu cerna, kata nenek moyang itu kebijaksanaan leluhur.[^8]
+Pada tahun itu, gelombang besar militer dan warga sipil yang pindah ke Taiwan bersama pemerintah membawa cita rasa Jiangnan ke pemukiman militer (juancun) di Taiwan. Zongzi Huzhou berbentuk persegi panjang dengan empat sudut, ukurannya sedikit lebih kecil, menggunakan daging perut babi dan kuning telur asin yang dibungkus dalam ketan, lalu dibumbui dengan kecap asin dan arak putih, dengan rasa cenderung manis-asin khas Jiangnan. Isian zongzi Guangdong lebih mewah: char siu, kuning telur asin, udang kering, biji teratai, dan terkadang ditambahkan kastanye. [^7]
 
-Versi suku Amis disebut _alifongfong_ (disebut juga "zongzi kekasih") — bukan karena dimakan Hari Kasih Sayang, tapi karena ini bekal yang dibungkus istri buat suami pergi berburu. Empat daun _lin-tou_ (dibuang duri dan tangkainya) dianyam jadi kantong, diisi beras ketan dan daging babi asin, dikunci rapat, jadi nasi bungkus yang bisa dijinjing.[^9]
-
-Balai Penelitian Pertanian Taitung pernah gelar "Kompetisi Rasa Abai Nasional", juru masak tiap kampung bawa andalan masing-masing adu jotos, disebut "pertemuan pendekar dunia abai".[^10]
+Zongzi ini diwariskan dari generasi ke generasi di dalam pemukiman militer. Apa yang awalnya hanya upaya untuk menghadirkan kembali rasa kampung halaman, perlahan-lahan menjadi bagian dari peta kuliner Taiwan. Saat ini, banyak toko di Taiwan yang menggunakan nama "zongzi Huzhou" atau "zongzi Guangdong", di belakangnya sering kali terdapat generasi kedua atau ketiga orang luar provinsi yang membungkus memori yang tidak bisa dibawa oleh kakek-nenek mereka, namun berhasil dibawa melalui makanan.
 
 ---
 
-## Setiap Festival Duanwu, Taiwan Jual Berapa Zongzi
+## Makanan Bungkus Daun Penduduk Asli: Tidak Ada Hubungannya dengan Duanwu
 
-Perusahaan Produk Pertanian Taipei (北農) tiap tahun jadi penunjuk arah pasar zongzi Duanwu.
+Cinavu dari suku Paiwan, serta abai dari suku Rukai dan Bunun, terlihat seperti zongzi secara fisik, tetapi tidak ada hubungannya dengan Festival Duanwu.
 
-28 April 2025, Festival Duanwu belum tiba, penjualan zongzi 北農 sudah tembus 190 ribu biji, pecahkan rekor 2024 sebesar 165 ribu biji, sasaran menembak 210 ribu biji, pertumbuhan tahunan diperkirakan 30%. 北農 hari itu juga kolaborasi _live streaming_ online, kurang satu jam laku 14 ribu biji, penonton 550 ribu kali.[^11]
+Secara tradisional, cinavu dan abai muncul dalam upacara adat, festival, dan momen berkumpulnya keluarga serta kerabat, sebagai simbol penghormatan kepada langit, bumi, dan rasa syukur kepada leluhur. Cara pembuatannya adalah: lapisan daun _Phyllanthus acidus_ (buah kersen/asam jawa liar) diletakkan di atas daun cardamom, lalu dimasukkan millet (atau ketan) dan daging babi, dibungkus berbentuk persegi panjang, kemudian dikukus. Daun _Phyllanthus acidus_ yang tipis menempel pada nasi; setelah daun cardamom dibuka, daun tersebut dimakan bersama nasi—kaya akan serat dan membantu pencernaan, yang menurut warga suku adalah kebijaksanaan leluhur. [^8]
 
-Sudut lain: volume pembicaraan "zongzi" di media sosial, musim Duanwu 2023 mencapai 223 ribu posting, 2025 turun jadi 165 ribu, peneliti menyebut salah satu sebabnya kemunculan rasa inovatif seperti "zongzi beku", bikin pembicaraan jadi tersebar.[^12]
+Versi suku Amis disebut alifongfong, yang secara populer dikenal sebagai "zongzi kekasih"—bukan karena dimakan saat Hari Valentine, tetapi karena ini adalah "bekal cinta" yang dibungkus istri untuk suami yang pergi berburu. Empat lembar daun _scaevolia_ (daun limau/limtou) dianyam menjadi kantong, diisi dengan ketan dan daging babi asin, lalu disegel, menjadi bungkusan nasi yang bisa digendong di punggung. [^9]
 
-Zongzi tetap simbol Duanwu Taiwan, tapi batasnya melebar — dari zongzi daging tradisional ke versi premium hotel, dari zongzi sayur vegetarian ke zongzi beku matcha, tiap generasi mendefinisikan ulang "zongzi seharusnya apa".
+Stasiun Pengembangan Pertanian Taitung bahkan pernah mengadakan "Kompetisi Masakan Rasa A Bai Nasional", di mana juru masak dari berbagai suku bersaing membawa rasa warisan keluarga mereka, yang oleh sebagian orang disebut sebagai "turnamen bela diri dunia abai". [^10]
 
 ---
 
-## Kenapa Hal Ini Perlu Dibicarakan
+## Berapa Banyak Zongzi yang Terjual di Taiwan Setiap Festival Duanwu?
 
-Perebutan zongzi Taiwan, di permukaan soal rasa, intinya potret identitas.
+Penjualan zongzi tahunan dari Taipei Agricultural Products Marketing Corporation (Beinong) adalah indikator tren pasar.
 
-Kamu rasa "zongzi harusnya" begini, karena di dapur tempat kamu tumbuh, ada orang yang di pagi Festival Duanwu hamparkan daun bambu di meja, pakai tangan kepal beras jadi bentuk itu. Gerakan itu, baunya, itu koordinatmu.
+Pada 28 April 2025, sebelum Festival Duanwu tiba, penjualan zongzi Beinong telah melampaui 190.000 butir, memecahkan rekor tahun 2024 sebesar 165.000 butir, dengan target mencapai 210.000 butir dan estimasi pertumbuhan tahunan sekitar 30%. Sehari sebelumnya (27 April), Beinong bekerja sama dengan siaran langsung internet, menjual 14.000 butir dalam waktu kurang dari satu jam, dengan jumlah penonton mencapai 550.000 orang. [^11]
 
-Zongzi utara, zongzi selatan, zongzi Hakka, zongzi Waisheng, zongzi sayur, zongzi bajra — bukan yang mana "lebih Taiwan", tapi setiap jenis adalah cerita pulau yang benar-benar terjadi.
+Dari sudut pandang lain: volume diskusi tentang "zongzi" di media sosial pada musim Duanwu 2023 mencapai 223.000 unggahan, namun turun menjadi 165.000 unggahan pada tahun 2025. Observasi volume internet mencantumkan tiga kemungkinan alasan: harga yang terus meningkat, kesadaran kesehatan yang membuat generasi muda kurang tertarik, serta isu keamanan pangan yang memengaruhi kepercayaan konsumen (artikel tersebut berpendapat bahwa pengaruh poin terakhir sebenarnya terbatas). [^12]
 
-Cuma semua orang tidak mau kalah.
+Zongzi tetap menjadi simbol Duanwu di Taiwan, tetapi batasannya sedang meluas—dari zongzi daging tradisional ke versi premium hotel, dari zongzi sayur vegetarian hingga zongzi es matcha; setiap generasi terus mendefinisikan ulang "seharusnya seperti apa itu zongzi".
+
+---
+
+## Mengapa Hal Ini Layak Dibahas?
+
+Perdebatan zongzi di Taiwan, di permukaan adalah perdebatan rasa, namun pada hakikatnya adalah mikrokosmos dari identitas diri.
+
+Anda merasa "zongzi seharusnya" berbentuk tertentu karena di dapur tempat Anda tumbuh besar, seseorang membentangkan daun bambu di atas meja saat hari Duanwu dan membentuk nasi dengan tangan mereka. Gerakan itu, aroma itu, adalah koordinat identitas Anda.
+
+Zongzi utara, zongzi selatan, zongzi Hakka, zongzi luar provinsi, caizong, zongzi millet—bukan tentang mana yang "lebih Taiwan", melainkan bahwa setiap jenisnya adalah cerita nyata dari pulau ini.
+
+Hanya saja, tidak ada yang mau kalah.
 
 ---
 
 ## Bacaan Lanjutan
 
-- [Festival Duanwu kamu makan zongzi selatan atau utara? (Masakan．Taiwan)](https://ryoritaiwan.fcdc.org.tw/columns/175) — wawancara ibu-ibu Taiwan soal beda zongzi utara-selatan
-- [Zongzi Kampung Taitung: Abai, Cinavu dan DoReMi (Kotak)](https://vocus.cc/article/60ff6237fd89780001bd966c) — rincian makanan bungkus daun kampung Paiwan, Rukai, Puyuma
-- [Toko Zongzi Sayur Li Khas Tainan Kuno](http://www.caizongli.com/) — berdiri 1946, tiga generasi warisan zongzi sayur Tainan
-- [Setiap Gigitan Punya Cerita? Mengunyah Kisah Budaya Zongzi Taiwan](https://www.buydirectlyfromfarmers.tw/catalogue/handmade-zongzi_6738/) — penggarapan alur sejarah budaya zongzi Taiwan
+- [Apakah Anda makan zongzi selatan atau utara saat Festival Duanwu? (Masakan • Taiwan)](https://ryoritaiwan.fcdc.org.tw/columns/175) — Wawancara dengan para ibu di Taiwan mengenai perbedaan zongzi utara dan selatan
+- [Zongzi Suku Taitung: A-bai, Qi-na-fu, dan DoReMi (Fanggez) (方格子)](https://vocus.cc/article/60ff6237fd89780001bd966c) — Penjelasan mendalam tentang makanan bungkus daun suku Paiwan, Rukai, dan Bunun
+- [Toko Zongzi Caizong Li](http://www.caizongli.com/) — Didirikan tahun 1946, zongzi sayur Kaohsiung yang diwariskan tiga generasi
+- [Setiap Gigitan Punya Cerita? Mengunyah Kisah Budaya Zongzi Taiwan](https://www.buydirectlyfromfarmers.tw/catalogue/handmade-zongzi_6738/) — Penelusuran konteks sejarah dan budaya zongzi Taiwan
 
 ---
 
-[^1]: Shi Guan-yu, "Diferensiasi dan Transformasi Makanan Perayaan: Studi Kasus Perkembangan Zongzi Taiwan", Universitas Nasional Taiwan, 2015. https://tdr.lib.ntu.edu.tw/bitstream/123456789/4907/1/ntu-104-1.pdf
+[^1]: Shih Kuan-yu, "Diferensiasi dan Transformasi Makanan Festival: Studi Kasus Perkembangan Zongzi di Taiwan", Universitas Nasional Taiwan, 2015. https://tdr.lib.ntu.edu.tw/bitstream/123456789/4907/1/ntu-104-1.pdf
 
-[^2]: "Setiap Gigitan Punya Cerita? Mengunyah Kisah Budaya Zongzi Taiwan": "Yang paling awal seharusnya dibawa masuk Taiwan oleh pendatang Hokkien-Guangdong dari daratan Tiongkok zaman Ming-Qing……Pasca-1949 rombongan besar tentara warga mundur ke Taiwan, zongzi Waisheng ikut hadir." https://www.buydirectlyfromfarmers.tw/catalogue/handmade-zongzi_6738/
+[^2]: "Setiap Gigitan Punya Cerita? Mengunyah Kisah Budaya Zongzi Taiwan": "Awalnya kemungkinan dibawa ke Taiwan oleh migran Min-Yue dari Tiongkok daratan pada masa Ming dan Qing... setelah tahun 1949, perpindahan besar militer dan warga sipil membawa zongzi luar provinsi." https://www.buydirectlyfromfarmers.tw/catalogue/handmade-zongzi_6738/
 
-[^3]: "Beda Zongzi Selatan dan Utara Festival Duanwu, Cara Membedakannya?", i Kuliner: "Zongzi utara tradisional pakai 'kulit rebung gui-zhu', putih keabu-abuan, kering, dikukus harumnya hangat." https://imec.imeifoods.com.tw/blogs/news/132722
+[^3]: "Bagaimana membedakan zongzi selatan dan utara saat Festival Duanwu?", i Food: https://imec.imeifoods.com.tw/blogs/news/132722
 
-[^4]: "Cara Beda Zongzi Utara dan Selatan? Bukan Cuma Cara Masak, dari Daun Hingga Bahan Semua Berbeda", Rubrik Kuliner Liberty Times. https://food.ltn.com.tw/article/7405
+[^13]: NOWnews, 〈Lihat asal daerah zongzi Anda saat membeli di Festival Duanwu! Penjual sayur terkuat mengungkap 'kunci identifikasi': Perbedaan utara-selatan sangat besar〉, 19 Juni 2026: "Zongzi utara menggunakan 'kulit bambu guizhu', berwarna agak putih, kering, dan saat dikukus aromanya lembut." https://www.nownews.com/news/6848051
 
-[^5]: Huang Mu-jie (kutipan); rangkuman wawancara Masakan‧Taiwan: "Berdasarkan isi wawancara, perbedaan ibu-ibu ini bikin zongzi, kebanyakan soal proses bikin zongzi utara atau selatan, bukan beda etnis. Dari preferensi soal beda zongzi ini kelihatan orang Taiwan di 'tempat' punya perbedaan pengakuan yang nyata." https://ryoritaiwan.fcdc.org.tw/columns/175
+[^4]: "Bagaimana membedakan zongzi utara dan selatan? Bukan hanya metode masak, dari daun hingga bahan semuanya berbeda", Liberty Times Food Section. https://food.ltn.com.tw/article/7405
 
-[^6]: Info resmi Zongzi Sayur Minghe: buka tiap pagi jam 5.30, dua jam habis. Web Zongzi Sayur Li: "Sejak didirikan 1946, lewat tiga generasi warisan, pilih beras ketan putih murni dan kacang tanah, dipadukan daun putih halus." http://www.caizongli.com/
+[^5]: Chang Yu-hsin, Masakan • Taiwan: "Berdasarkan isi wawancara, perbedaan dalam cara para ibu membungkus zongzi lebih banyak mencerminkan perbedaan proses pembuatan antara utara dan selatan, bukan perbedaan etnis. Dari preferensi perbedaan zongzi ini, terlihat bahwa orang Taiwan memiliki perbedaan identitas 'lokal' yang nyata." https://ryoritaiwan.fcdc.org.tw/columns/175
 
-[^7]: "Sejarah Unik: Zongzi Waisheng Taiwan", Merdeka Daily, 29 Mei 2025: "Pasca-1949 mundur ke Taiwan, mengikuti pemerintah banyak orang Waisheng bawa rasa kenangan kampung halaman ke Taiwan. Yang paling terkenal kira-kira Zongzi Huzhou dan Zongzi Guangdong." https://nie.merit-times.com.tw/newsdetail_tw.php?id=10877
+[^6]: Informasi resmi Minghe Caizong: Mulai dijual pukul 05.30 setiap pagi, habis dalam dua jam. Situs resmi Zongzi Li: "Sejak didirikan pada tahun 1946, melalui tiga generasi warisan, menggunakan ketan putih murni dan kacang tanah, dipadukan dengan daun putih yang halus." http://www.caizongli.com/
 
-[^8]: "Zongzi Kampung Taitung: Abai, Cinavu dan DoReMi", Kotak, Juli 2021: "Secara tradisional cinavu dan abai sering hadir di upacara, perayaan, pertemuan kerabat, melambangkan hormat langit, bumi, leluhur.……Daun ceplukan tipis membungkus beras ketan, bajra, dimakan bareng, ada harum halus, juga tambah serat, punya efek bantu cerna, atasi kembung." https://vocus.cc/article/60ff6237fd89780001bd966c
+[^7]: "Kisah Sejarah: Zongzi Luar Provinsi di Taiwan", Renjian Fubao, 29 Mei 2025: "Setelah pindah ke Taiwan pada tahun 1949, seiring dengan banyaknya orang luar provinsi yang datang bersama pemerintah, mereka juga membawa rasa dari memori kampung halaman ke Taiwan. Di antaranya yang cukup terkenal adalah zongzi Huzhou dan zongzi Guangdong." https://nie.merit-times.com.tw/newsdetail_tw.php?id=10877
 
-[^9]: "Alifongfong (Zongzi Kekasih Suku Amis)", Ensiklopedia Budaya Suku Asli, Agri Harvest: "Alifongfong pakai empat daun lin-tou dianyam, daun lin-tou berduri, harus buang duri dan tangkai baru bisa dipakai." https://www.agriharvest.tw/archives/57144/
+[^8]: "Zongzi Suku Taitung: A-bai, Qi-na-fu, dan DoReMi", Fanggez, Juli 2021: "Secara tradisional cinavu dan abai sering muncul dalam upacara adat, festival, dan momen berkumpulnya keluarga serta kerabat, sebagai simbol penghormatan kepada langit, bumi, dan rasa syukur kepada leluhur. ... Daun _Phyllanthus acidus_ yang tipis membungkus ketan dan millet untuk dimakan bersama, memberikan aroma ringan, menambah serat, serta memiliki efek membantu pencernaan dan meredakan kembung." https://vocus.cc/article/60ff6237fd89780001bd966c
 
-[^10]: Sama [^8]: "Balai Penelitian Pertanian Taitung pernah gelar 'Kompetisi Rasa Abai Nasional', undang juru masak bikin abai, cinavu dari berbagai kampung, keluarin andalan tiap kampung adu jotos, layak disebut pertemuan pendekar dunia abai."
+[^9]: "Alifongfong (Zongzi Kekasih Suku Amis)", Ensiklopedia Budaya Penduduk Asli, Nongchuangmei: "alifongfong menggunakan empat lembar daun _scaevolia_ yang dianyam; daun ini berduri, sehingga duri dan tangkainya harus dibuang agar dapat digunakan." https://www.agriharvest.tw/archives/57144/
 
-[^11]: Storm Media, "Zongzi Duanwu 北農 Laku Kuat Tembus 190 Ribu Bikin Rekor Baru", 28 April 2025: "Hingga hari ini (28), penjualan zongzi Duanwu 北農 sudah tembus 190 ribu biji, lampaui tahun lalu 165 ribu biji, menuju sasaran 210 ribu biji, diperkirakan tumbuh 30%!" https://www.storm.mg/article/5364523
+[^10]: Sama dengan [^8]: "Stasiun Pengembangan Pertanian Taitung juga pernah mengadakan 'Kompetisi Masakan Rasa A Bai Nasional', mengundang juru masak yang membuat abai dan cinavu dari berbagai tempat untuk bersaing membawa rasa warisan suku mereka, yang dapat disebut sebagai turnamen bela diri dunia abai."
 
-[^12]: Situasi, "Dari 223 Ribu ke 165 Ribu: Kenapa Volume Suara Zongzi Duanwu Rekor Terendah?", 28 Mei 2025. https://cursit.com/csresearch-20250528-2
+[^11]: Fengmedia, "Permintaan Zongzi Duanwu Beinong Melonjak Tajam Melampaui 190.000 Butir Mencetak Rekor Baru", 28 April 2025: "Hingga hari ini (tanggal 28), penjualan zongzi Beinong telah melampaui 190.000 butir, melampaui pencapaian tahun lalu sebesar 165.000 butir, menuju target 210.000 butir, dengan estimasi pertumbuhan mencapai 30%!" https://www.storm.mg/article/5364523
+
+[^12]: Shiju, "Dari 223.000 ke 165.000: Mengapa volume diskusi zongzi Duanwu mencapai rekor terendah?", 28 Mei 2025. https://cursit.com/csresearch-20250528-2
