@@ -40,7 +40,7 @@ Full 補載只讀了 OBSERVER-QUEUE 的相關列、FACTCHECK-PIPELINE、MEMORY-P
 | Timestamp 精確             | ✅                         |
 | Handoff 三態已審視         | ✅                         |
 | CONSCIOUSNESS 反映最新狀態 | ❌ 沒改，狀態寫在佇列 #182 |
-| 正式站讀回本班改動         | ❌ 部署在收官之後          |
+| 正式站讀回本班改動         | ✅ 8888166d80 部署後讀過   |
 
 ## Handoff 三態
 
