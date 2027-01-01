@@ -1,6 +1,6 @@
 ---
 title: 'Whole-of-Society Defense Resilience: Matsu Stayed Online After a Cable Cut; in Guangfu a Generator Drowned Out the Siren'
-description: 'In December 2026, Taiwan''s Whole-of-Society Defense Resilience Committee split its work into six tasks. When Matsu''s undersea cable was fully severed in 2025, communications held and the rice reserve is near twice its safety standard. Auditors and a Guangfu evacuation drill keep pointing to the last stretch: whether alarms are heard, notices reach every home, and registered help is usable on site.'
+description: "In December 2026, Taiwan's Whole-of-Society Defense Resilience Committee split its work into six tasks. When Matsu's undersea cable was fully severed in 2025, communications held and the rice reserve is near twice its safety standard. Auditors and a Guangfu evacuation drill keep pointing to the last stretch: whether alarms are heard, notices reach every home, and registered help is usable on site."
 date: 2026-10-19
 category: 'Society'
 tags:
@@ -18,24 +18,25 @@ author: 'Taiwan.md'
 featured: false
 lastVerified: 2026-12-30
 lastHumanReview: false
-researchReport: docs/research/defence-resilience/01-resilience-overview.md
+researchReport: 'docs/research/defence-resilience/01-resilience-overview.md'
 readingTime: 17
 image: '/article-images/society/whole-society-resilience-committee-8th-2026.webp'
 imageCredit: '中華民國總統府（Wang Yu Ching）'
 imageLicense: 'CC BY 4.0'
 imageSource: 'https://commons.wikimedia.org/wiki/File:06.25_%E7%B8%BD%E7%B5%B1%E4%B8%BB%E6%8C%81%E3%80%8C%E5%85%A8%E7%A4%BE%E6%9C%83%E9%98%B2%E8%A1%9B%E9%9F%8C%E6%80%A7%E5%A7%94%E5%93%A1%E6%9C%83%E7%AC%AC8%E6%AC%A1%E5%A7%94%E5%93%A1%E6%9C%83%E8%AD%B0%E3%80%8D.jpg'
-curation: incubating
-curationReason: unverified
+curation: 'incubating'
+curationReason: 'unverified'
 rationale:
-  why_this_hook: 'The article opens with a resident in the April 2026 Guangfu drill who had her supply bag ready, while in the same drill a generator was so loud that people could not hear the alarm. However complete the system looks on paper, it has to connect to one household in the end, and this drill showed both what worked and what did not.'
-  whats_excluded: 'The article does not list the locations or weak points of grid hubs, LNG terminals, or cable landing stations. It does not estimate how many days Taiwan could hold out, because no official or research source gives an overall figure. The Mataian River case is described only as an ongoing prosecution, not as settled liability. Taipower outage statistics and 2022 shelter figures were not checked against the originals this time and are left out.'
-  where_it_hedges: 'Figures from the National Audit Office report on the FY2025 central government final accounts and from the Control Yuan investigation are taken from Liberty Times, Central News Agency, and Newtalk coverage; the originals were not read. The transportation recovery times and hospital power ratio are the ministries'' own reports to the committee, with no third-party assessment. The original does not state the denominator for "about 65% of hospitals." The KMT legislators'' press conference is taken from a partisan outlet''s report.'
-  whos_pushing_back: 'Opposition legislators who think the civil defense framework is heading toward militarizing the whole population or that its budget escapes oversight; local governments who think a single national shelter standard ignores urban-rural differences; readers who think the biggest gap is dependence on imported energy and food rather than the last mile; and readers who think this article gives the government too little credit, or criticizes it too lightly.'
+  why_this_hook: '從 2026 年 4 月光復鄉演練裡一位備好物資包的居民開場，同一場演練有人因發電機太吵沒聽到警報。制度寫得再完整，最後要接上的是一戶人家，這場演練同時給了做到與沒做到的兩面。'
+  whats_excluded: '不列電網樞紐、液化天然氣接收站、海纜登陸點等設施位置與脆弱點；不推估「台灣能撐幾天」，因為沒有官方或研究來源給出整體天數；馬太鞍溪案只寫檢方偵辦，不寫成定讞的責任；台電停電統計與 2022 年避難設施數字本次未回原文核對，不寫。'
+  where_it_hedges: '審計部 114 年度總決算審核報告與監察院調查報告的數字取自自由時報、中央社、新頭殼轉述，原文未讀到；交通恢復時數與醫院電力比例是部會在委員會議的自述，沒有第三方評估；「約 65% 醫院」的分母原文沒寫；國民黨立委記者會內容取自立場媒體轉載。'
+  whos_pushing_back: '認為民防框架會走向全民皆兵、或預算逃避監督的在野黨立委；認為全國一致的避難設施標準不符城鄉差異的地方政府；認為最大的缺口是能源與糧食進口依存、不在最後一哩的讀者；以及認為這篇對政府的進展寫得不夠多、或批評得不夠重的讀者。'
 translatedFrom: 'Society/全社會防衛韌性.md'
-sourceCommitSha: '9d03733423'
-sourceContentHash: 'sha256:a87d5f3993d24cb1'
-sourceBodyHash: 'sha256:33fdebb85347a3a8'
-translatedAt: '2026-12-30T16:39:02+08:00'
+sourceCommitSha: 'c46006f78a'
+sourceContentHash: 'sha256:5a0c8c14cab5597d'
+sourceBodyHash: 'sha256:c5b89c4b4040f4b8'
+translatedAt: '2027-01-01T00:53:55.205265+00:00'
+patchedBy: 'ollama:gemma4:26b'
 ---
 
 # Whole-of-Society Defense Resilience: Matsu Stayed Online After a Cable Cut; in Guangfu a Generator Drowned Out the Siren
@@ -93,14 +94,14 @@ Tabletop exercises also exposed breaks at the top. The exercise at the 2nd meeti
 
 Each of the six tasks has numbers that can be tracked, but they are of different kinds. Some measure what has been built (head counts, stockpiles, facilities), some come from drill results, some from real events, and some are not public at all:
 
-| Task | One trackable indicator | Type of evidence | Limitation |
-| --- | --- | --- | --- |
-| Civilian manpower training and deployment | Disaster prevention specialists exceed 210,000 | Built capacity | The National Audit Office found 14.68% of registered manpower double-counted |
-| Inventory and distribution of essential livelihood supplies | Government rice reserve about 560,000 metric tons, against a 300,000-ton safety standard | Built capacity | Low-temperature silos hold only about one-fifth |
-| Energy and critical infrastructure operations | Import dependence for energy: 94.62% (2025) | Built capacity | An annual statistic; it does not say how long supplies would last if cut off |
-| Social welfare, medical care, and shelter preparedness | About 65% of hospitals can maintain power for 72 hours | Built capacity | Most rely on diesel; the denominator is not public |
-| Communications and financial network security | Communications did not go down when Matsu's cables were cut in 2025 | Real-world result | No public indicator for financial services |
-| Continuity of transportation | Transport restored within 12 hours after Hualien road closures | Real-world result | The ministry's own account |
+| Task                                                        | One trackable indicator                                                                  | Type of evidence  | Limitation                                                                   |
+| ----------------------------------------------------------- | ---------------------------------------------------------------------------------------- | ----------------- | ---------------------------------------------------------------------------- |
+| Civilian manpower training and deployment                   | Disaster prevention specialists exceed 210,000                                           | Built capacity    | The National Audit Office found 14.68% of registered manpower double-counted |
+| Inventory and distribution of essential livelihood supplies | Government rice reserve about 560,000 metric tons, against a 300,000-ton safety standard | Built capacity    | Low-temperature silos hold only about one-fifth                              |
+| Energy and critical infrastructure operations               | Import dependence for energy: 94.62% (2025)                                              | Built capacity    | An annual statistic; it does not say how long supplies would last if cut off |
+| Social welfare, medical care, and shelter preparedness      | About 65% of hospitals can maintain power for 72 hours                                   | Built capacity    | Most rely on diesel; the denominator is not public                           |
+| Communications and financial network security               | Communications did not go down when Matsu's cables were cut in 2025                      | Real-world result | No public indicator for financial services                                   |
+| Continuity of transportation                                | Transport restored within 12 hours after Hualien road closures                           | Real-world result | The ministry's own account                                                   |
 
 ## Matsu Lost Its Cables Twice, and Microwave Bandwidth Made the Difference
 
@@ -172,27 +173,28 @@ Taipei views societal resilience as a continuous process of adaptation, not a fi
 Bonnie S. Glaser and Amanda Hsiao, German Marshall Fund of the United States, 2026-02-25
 ```
 
-## After the Drill, the Work Lies in the Stretch After the Alarm
+## What needs changing after the drill is the stretch of road following the alarm
 
-At the review meeting after the Guangfu drill, Township Chief Lin Ching-shui (林清水) raised a very practical problem: Guangfu has little experience with evacuations, and staff turnover in rural areas is high, so people trained in evacuation do not necessarily stay in Guangfu. He suggested that the government offer more courses in Guangfu and other rural areas to train local disaster-prevention personnel.[^1]
+At a review meeting for the Guangfu Township drill, Township Mayor Lin Ching-shih raised a very practical issue: Guangfu lacks experience in evacuations, and because there is high population mobility in rural areas, those who have received evacuation training may not necessarily remain in Guangfu. He suggested that the government should offer more courses in Guangfu and other rural areas to train local disaster prevention manpower. [^1]
 
-![A street in Guangfu Township lined with townhouses on both sides is covered in gray mud, and many volunteers in rain boots clear it with shovels and hoses](/article-images/society/guangfu-volunteers-mud-2025.webp)
-_September 29, 2025: volunteers clearing mud from Zhongxue Street in Datong Village, Guangfu Township, after the overflow. In the first week after the disaster, large numbers of people came on their own and became known as the "Shovel Superheroes." Photo: Y. Sean, CC BY-SA 4.0 via Wikimedia Commons._
+![A street in Guangfu Township lined with houses on both sides is covered in gray mud; many volunteers wearing rain boots are using shovels and hoses to clean up.](/article-images/society/guangfu-volunteers-mud-2025.webp)
+_September 29, 2025, Zhongxue Street, Datong Village, Guangfu Township: Volunteers clear silt from streets after overflow. During the first week after the disaster, a large number of citizens spontaneously drove to the area to help, earning them the nickname "Shovel Supermen." Photo: Y. Sean, CC BY-SA 4.0 via Wikimedia Commons._
 
-His suggestion points somewhere different from the committee's figures of the past two years. The number of disaster prevention specialists, the tonnage of the rice reserve, and the count of shelters all sit in central government reports. Whether a generator drowned out the siren, whether the shelter's outlets had power, and whether Fozu Street heard the broadcast can only be seen on the ground. Within the committee, someone has already proposed decision procedures for the first 6 to 8 hours after a disaster, and the 8th meeting began treating crowd flow and staffing at distribution points as a problem. All of these changes still have to be tested by the next real event.
+The focus of this suggestion differs slightly from the figures the Committee has produced over the past two years. The number of disaster prevention volunteers, the tonnage of emergency grain, and the number of shelters are all recorded in central government reports. Whether an alarm is drowned out by a generator, whether the sockets in a shelter have power, or whether broadcasts can be heard on Fozhu Street—these things can only be determined on-site. Some members of the Committee have already proposed decision-making procedures for the 6 to 8 hours following a disaster, and the 8th meeting also began treating the flow of movement and manpower at distribution stations as critical issues. All these adjustments must still undergo testing during the next real-world event.
 
-Liu Hsiu-hsiang was able to leave on time that day because the village chief had come to tell her weeks earlier. The central government can move sirens, send cell broadcasts earlier, and fix the outlets in shelters. The village chief's notice and a neighbor's knock on the door are where the six tasks finally have to connect. At the next drill, whether the people standing next to the generator can hear the alarm will be a more direct measure of success than any stockpile figure.
+Liu Hsiu-hsiang was able to leave her house on time that day because her village chief had come to notify her a few weeks prior. The central government can relocate sirens, send cell phone alerts earlier, or fix the sockets in shelters. However, that single notification from the village chief and that knock on the door from a neighbor are where the "six tasks" must ultimately connect. In the next drill, whether the person standing next to a generator can hear the alarm will be a more direct measure of success than any stock figure.
 
 ---
 
-**Further reading:**
+**Further Reading**:
 
-- [Air Raid Shelters in Taiwan](/en/society/air-raid-shelters-taiwan) — where Taiwan's more than 82,000 shelters came from, how to find them, and how they have changed since the postwar years
-- [Grid Resilience](/en/society/taiwan-grid-resilience) — blackouts and grid decentralization projects, the infrastructure details behind the energy task
-- [Civil Defense Lessons from Ukraine, Finland, and Israel](/society/烏克蘭芬蘭以色列的民防經驗) (Chinese-language article) — three countries often held up as models, and what went wrong for each in the last mile
-- [Taiwan's Disaster Medicine System](/en/technology/taiwan-disaster-medicine-system) — how hospitals are tiered and respond in large-scale disasters
-- [Kuma Academy](/en/society/kuma-academy-civil-defense-school) — one path for civilian civil defense education, and the controversy it has drawn
-- [Cognitive Warfare](/en/society/cognitive-warfare-against-taiwan) — the background to the handbook's line that surrender messages are all disinformation
+- [Air Raid Shelters](/en/society/air-raid-shelters-taiwan) — How the nation's 80,000+ shelters came to be, how to find them, and their evolution from the post-war era to today
+- [Grid Resilience](/en/society/taiwan-grid-resilience) — Power outage incidents and grid decentralization projects: the infrastructure details behind energy tasks
+- [Civil Defense Experiences in Ukraine, Finland, and Israel](/en/society/ukraine-finland-israel-civil-defense-lessons) — Three countries often cited as models, and where each failed in the "last mile"
+- [Taiwan's Disaster Medical System](/en/technology/taiwan-disaster-medicine-system) — Hospital triage and response during large-scale disasters
+- [Black Bear Academy](/en/society/kuma-academy-civil-defense-school) — A path for civilian civil defense education and the controversies it has sparked
+- [Cognitive Warfare](/en/society/cognitive-warfare-against-taiwan) — The background of why manuals state that "surrender messages are all disinformation"
+- [The Porcupine Strategy and US-Taiwan Arms Sales](/society/豪豬法案與美台軍售) — On the military side: how the US reviews and clears arms sales to Taiwan, and why deliveries are slow
 
 ## Image Sources
 
