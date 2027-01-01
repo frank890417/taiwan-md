@@ -1,115 +1,130 @@
 ---
-title: 'Macaco-formosano: o jogo de sobrevivência na Universidade Nacional Sun Yat-sen, o poder matrilinear e a verdade dos colonizadores de dez mil anos'
-description: 'Do absurdo cotidiano dos estudantes da Universidade Nacional Sun Yat-sen "pegando delivery armados", até a primeira apresentação deste primata insular ao Ocidente por Robert Swinhoe em 1862, o macaco-formosano costuma ser rotulado de "bandido". Por trás disso está uma rigorosa sociedade matrilinear que se estabeleceu no Monte Shou há dez mil anos, forçada a evoluir uma cultura de sobrevivência sob a expansão do campus e a alimentação humana.'
+title: 'Macacos de Taiwan: o jogo de sobrevivência na Universidade Sun Yat-sen, o poder matriarcal e a verdade sobre os habitantes milenares'
+description: 'Dos absurdos cotidianos de estudantes com armas de brinquedo à descoberta científica em 1862, o macaco de Taiwan é rotulado como "vândalo", mas esconde uma rigorosa sociedade matriarcal.'
 date: 2026-04-25
-author: 'Taiwan.md Contributors'
 category: 'Nature'
-subcategory: '野生動物'
 tags:
-  - 'macaco-formosano'
-  - 'Universidade Nacional Sun Yat-sen'
-  - 'Monte Shou'
-  - 'sociedade matrilinear'
-  - 'Robert Swinhoe'
-  - 'conflito homem-macaco'
-  - 'conservação da vida selvagem'
-readingTime: 15
+  [
+    'Macaco de Taiwan',
+    'Universidade Sun Yat-sen',
+    'Shoushan',
+    'sociedade matriarcal',
+    'Robert Swinhoe',
+    'conflito humano-animal',
+    'conservação de vida selvagem',
+  ]
+subcategory: '野生動物'
+author: 'Taiwan.md Contributors'
+featured: false
 lastVerified: 2026-04-25
 lastHumanReview: false
-featured: false
+image: '/article-images/nature/formosan-macaque-chaishan-2021.webp'
+imageCredit: 'LiCheng Shih / Wikimedia Commons'
+imageLicense: 'CC BY 2.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:Macaca_cyclopis_2021-09-24.jpg'
+readingTime: 15
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Nature/台灣獼猴.md'
-sourceCommitSha: 'be13f045'
-sourceContentHash: 'sha256:cdaa1e14237e0765'
-sourceBodyHash: 'sha256:a5f55aca8739dd3e'
-translatedAt: '2026-07-25T10:53:20+08:00'
+sourceCommitSha: '77814eb531'
+sourceContentHash: 'sha256:294a7d3e998e461e'
+sourceBodyHash: 'sha256:93a09723ba5b2c37'
+translatedAt: '2027-01-01T01:56:24+08:00'
+translatedBy: 'ollama:gemma4:26b'
 ---
 
-> **Visão geral em 30 segundos:** O macaco-formosano é o único primata nativo da ilha além do _Homo sapiens_, possuindo uma rigorosa hierarquia de "sucessão matrilinear". O conflito homem-macaco na Universidade Nacional Sun Yat-sen e no Monte Shou tem sua origem na sobreposição de habitats, que leva estes animais de alto QI a incorporar o comportamento humano em sua lógica de sobrevivência. Este artigo leva você desde a história do descobrimento no século XIX até o núcleo de poder governado por "rainhas", repensando a real situação destes colonizadores de dez mil anos na "era pós-conservação".
+> **Resumo em 30 segundos:** O macaco de Taiwan é o único primata nativo da ilha além do _Homo sapiens_, possuindo uma rigorosa hierarquia de "matrilinearidade". Os conflitos entre humanos e macacos na Universidade Sun Yat-sen e em Shoushan originam-se do fato de que esses animais altamente inteligentes, sob a pressão da sobreposição de habitats, incorporaram o comportamento humano à sua lógica de sobrevivência. Este artigo levará você desde a história de suas descobertas no século XIX até o núcleo de poder governado por "rainhas", repensando a real situação desses habitantes milenares na "era pós-conservação".
 
-No campus da Universidade Nacional Sun Yat-sen, existe uma peculiar "cultura de delivery". Quando o entregador chega à porta do dormitório, o que o estudante tem na mão ao descer buscar a refeição costuma ser uma arma de BB ou um longo bastão de madeira [^1]. A segurança do campus não se deteriorou; os estudantes andam armados para se prevenir daquelas criaturas ágeis, sempre prontas a interceptar sanduíches e chás de bolhas — os "veteranos" macacos-formosanos. Em 2022, chegou a viralizar um vídeo na internet: um professor da universidade, para espantar um macaco que estava no teto do carro, brandia uma vassoura no ar com movimentos que lembravam o Lü Bu dos jogos eletrônicos, ganhando o apelido de "Grande Batalha da Vassoura contra o Macaco" [^2].
+No campus da Universidade Nacional Sun Yat-sen, existe uma cultura peculiar de "delivery". Quando os entregadores chegam à porta dos dormitórios, alguns estudantes descem para buscar a comida carregando armas de brinquedo (BB guns) ou bastões para evitar roubos [^1]. A segurança do campus não está em declínio; os alunos portam essas ferramentas para se defenderem daqueles que são seus "veteranos" ágeveis e prontos para interceptar sanduíches e chá de bolhas — os macacos de Taiwan. Em 2022, um vídeo viralizou na internet: um professor da Universidade Sun Yat-sen, tentando afugentar macacos que estavam no teto de seu carro, brandia uma vassoura freneticamente no ar, com movimentos que lembravam o personagem Lü Bu de videogames, sendo apelidado jocosamente de "A Grande Batalha da Vassoura contra os Macacos" [^2].
 
-Contudo, quando nos queixamos de macacos invadindo escritórios, discando ramais internos [^3], ou até "fazendo tocaia" diante dos dormitórios para interceptar entregadores, frequentemente esquecemos a ordem histórica dos fatos. Esta partida de xadrez que dura meio século no campus esconde, na verdade, uma profunda tragédia sobre habitat, poder e aprendizado errado.
+![Macacos de Taiwan no campus da Universidade Sun Yat-sen](/article-images/nature/formosan-macaque-nsysu-campus-2019.webp)
+_Macacos de Taiwan fotografados no campus da Universidade Sun Yat-sen, setembro de 2019 (foto recortada). Foto: [Aa7778273 / Wikimedia Commons](https://commons.wikimedia.org/wiki/File:%E5%9C%A8%E4%B8%AD%E5%B1%B1%E5%A4%A7%E5%AD%B8%E6%A0%A1%E5%8D%80%E7%99%BC%E7%8F%BE%E7%9A%84%E5%8F%B0%E7%81%A3%E7%8D%BC%E7%8C%B4.jpg), CC BY-SA 4.0_
 
-### O primeiro registro de 1862: de "caça civilizada" a descoberta científica
+No entanto, quando reclamamos que os macacos invadem escritórios, ligam para ramais internos [^3] ou até "emboscam" entregadores em frente aos dormitórios, frequentemente esquecemos a ordem cronológica dos fatos. Este jogo de convivência no campus, que dura meio século, é, na verdade, uma profunda tragédia sobre habitat, poder e aprendizado equivocado.
 
-A entrada do macaco-formosano no radar científico ocidental deu-se no século XIX, pelo naturalista britânico Robert Swinhoe. Em 1862, este então vice-cônsul destacado em Taiwan capturou este primata de cauda longa em Fengshan (região da atual Kaohsiung) e o apresentou formalmente à comunidade acadêmica no ano seguinte [^4].
+### O primeiro encontro em 1862: da "caça exótica" à descoberta científica
 
-Curiosamente, Swinhoe registrou de forma direta: "Sua carne é doce e tenra" [^5]. Naquela época, o macaco era visto pelos ilhéus como caça, e pelos naturalistas como espécie novidade. Swinhoe observou o grupo movendo-se com agilidade entre penhascos rochosos, batizando-o de _Macaca cyclopis_. Difícil imaginar que, cento e cinquenta anos depois, estes seres que ele via como "caça" se tornariam a questão social mais controversa desta ilha.
+O Ocidente já sabia que Taiwan tinha macacos após a chegada do missionário francês de Mailla em 1715[^13]. Contudo, os primeiros espécimes científicos só foram coletados por volta de 1862 pelo naturalista britânico Robert Swinhoe (史溫侯)[^13]. Swinhoe era o vice-consul britânico enviado a Taiwan e publicou um relatório em 1863, apresentando e nomeando este primata à comunidade acadêmica [^4].
 
-### A rainha manda: a verdade por trás do mal-entendido "rei macaco"
+Curiosamente, Swinhoe escreveu de forma direta em seus registros: "sua carne é doce e macia" [^5]. Naquela época, o macaco era visto pelos habitantes da ilha como uma caça exótica e pelos naturalistas como uma espécie curiosa. Swinhoe nomeou-o _Macaca cyclopis_. Pesquisadores sugerem que _cyclopis_ deriva do grego para "círculo", referindo-se à cabeça arredondada dos espécimes de filhotes observados por Swinhoe[^13]. Naquele momento, ele talvez não pudesse imaginar que esses seres, vistos por ele como "comida", se tornariam um dos temas sociais mais controversos desta ilha cento e cinquenta anos depois.
 
-O público costuma supor que o bando é liderado pelo macho mais forte (o "rei macaco"), mas isso é um equívoco completo. O macaco-formosano é uma "sociedade matrilinear" padrão: o núcleo do grupo é composto por fêmeas com laços de sangue, e seu poder é hereditário. Se a mãe macaca ocupa alta posição, a filha já nasce com prioridade sobre comida, espaço e "serviços de grooming" [^6].
+### O governo das rainhas: a verdade sobre o mal compreendido "Rei Macaco"
 
-Quanto àqueles machos de porte avantajado, no grupo funcionam mais como "população flutuante". Ao atingirem a maturidade, entre 3 e 5 anos, os machos precisam deixar o bando natal e tornam-se "macacos solitários" errantes. Devem demonstrar sinceridade e estabilidade suficientes para serem aceitos por outro grupo de fêmeas, tornando-se "machos centrais". Seu papel assemelha-se ao de "guarda do chefe da vila": vigiam perigos e medeiam conflitos internos. Se o desempenho for ruim, ou após cumprirem cerca de quatro anos para evitar endogamia, iniciam nova migração em busca do próximo ponto de apoio [^6].
+O público costuma pensar que os grupos de macacos são governados pelo macho mais forte (o Rei Macaco), mas isso é um erro total. O macaco de Taiwan possui uma estrutura de "sociedade matriarcal" padrão, onde o núcleo da comunidade é composto por fêmeas com laços de parentesco, e seu poder é hereditário. Se a mãe tem um status elevado, sua filha nasce com prioridade sobre alimentos, espaço e "serviços de limpeza de pelos" [^6].
 
-| Função                    | Papel social                                                     | Fonte de poder                                                 |
-| :------------------------ | :--------------------------------------------------------------- | :------------------------------------------------------------- |
-| **Fêmea de alto escalão** | Define rotas de deslocamento, inicia forrageio, governa o núcleo | Hereditariedade por sangue, sucessão matrilinear               |
-| **Macho central**         | Vigia ameaças, cuida de filhotes, media conflitos                | Aceitação e reconhecimento do grupo de fêmeas                  |
-| **Macho periférico**      | Guarda da comunidade, observa o ambiente, detecta perigos        | Recém-chegado, membro em observação                            |
-| **Macho disperso**        | Intercâmbio genético, busca novo grupo, explora habitat          | Vida solitária independente, aprendizado de experiência social |
+Quanto aos machos de porte robusto, eles funcionam mais como uma "população flutuante". Após atingirem a maturidade entre os 3 e 5 anos, os machos devem deixar o grupo onde nasceram para se tornarem "macacos solitários" errantes. Eles precisam demonstrar sinceridade e estabilidade suficientes para serem aceitos por outro grupo de fêmeas e se tornarem "machos centrais". Seu papel aproxima-se ao de um "líder comunitário guardião", responsável por alertar sobre perigos e mediar conflitos internos. Se não tiverem um bom desempenho, ou após quatro anos — para evitar a consanguinidade —, eles iniciam uma nova migração em busca de outro lugar para se estabelecer [^6].
 
-> 📝 Nota do curador: No mundo dos macacos, o poder vem do sangue hereditário, não da força na briga. Aqueles que "bloqueiam o caminho" na porta da Universidade Nacional Sun Yat-sen costumam ser machos jovens aprendendo as regras sociais, tentando integrar-se a um novo grupo.
+| Papel                    | Função Social                                                         | Fonte de Poder                                |
+| :----------------------- | :-------------------------------------------------------------------- | :-------------------------------------------- |
+| **Fêmea de alto status** | Decide rotas de movimento, inicia buscas por comida, governa o núcleo | Hereditariedade, sucessão matriarcal          |
+| **Macho central**        | Alerta sobre predadores, cuida de filhotes, media conflitos           | Aceitação e reconhecimento do grupo de fêmeas |
+| **Macho periférico**     | Guarda comunitário, observa o ambiente, detecta perigos               | Membro migrante em observação                 |
+| **Macho errante**        | Intercâmbio genético, busca novos grupos, explora habitats            | Vagabundagem independente, aprendizado social |
 
-### Seguro social: o grooming vai muito além da higiene
+> 📝 Nota do Curador: No mundo dos macacos, o poder baseia-se na linhagem sanguínea, não na força bruta de combate. Aqueles que "bloqueiam o caminho" na entrada da Universidade Sun Yat-sen são frequentemente machos jovens aprendendo as regras sociais e tentando se integrar a um novo grupo.
 
-Nos gramados do Monte Shou, vê-se frequentemente macacos mexendo no pelo uns dos outros. Este comportamento é muitas vezes confundido com "catar piolhos", mas, na verdade, o grooming é a mais importante ferramenta social dos macacos-formosanos. Através dele, indivíduos de baixo escalão "pagam proteção" aos de alto escalão em troca de segurança; pares de mesmo escalão constroem alianças.
+### Seguro Social: a limpeza de pelos vai muito além da higiene
 
-É um complexo "sistema de seguro social". Pesquisas mostram que fêmeas adultas dedicam grande tempo a interações de grooming, garantindo que, quando eclodem conflitos, tenham aliados ao lado [^7]. Quanto aos "grânulos brancos" que colocam na boca durante o grooming, geralmente são sais secretados pela pele ou caspa — para o macaco, uma pequena recompensa após o investimento social.
+Nos gramados de Shoushan, é comum ver macacos limpando os pelos uns dos outros. Esse comportamento é frequentemente confundido com "catar piolhos", mas, na verdade, o _grooming_ (limpeza de pelos) é a ferramenta social mais importante dos macacos. Através desse ato, indivíduos de baixo status podem "pagar proteção" aos de alto status em troca de segurança; já indivíduos do mesmo nível estabelecem alianças através da limpeza mútua.
 
-### A herança da cultura de roubo de comida: o preço do alto QI
+![Macacos de Taiwan limpando os pelos em Shoushan](/article-images/nature/formosan-macaque-grooming-chaishan-2022.webp)
+_Dois macacos de Taiwan limpando os pelos em Shoushan, fotografados em janeiro de 2022. Foto: [LiCheng Shih / Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Macaca%5Fcyclopis%5Fat%5FShoushan,%5FKaohsiung%5F2022-01-08.jpg), CC BY 2.0_
 
-O comportamento de roubar comida apresenta até "herança transgeracional" no bando. Estes "antropólogos" de alto QI aprenderam a fraqueza e os padrões humanos. Pesquisas em Taroko e no Monte Shou descobriram que filhotes observam como as mães arrancam sacolas plásticas de turistas, aprendendo a identificar quais embalagens (como sanduíches de loja de conveniência) indicam comida mais saborosa [^8].
+Trata-se de um complexo "sistema de seguro social". Estudos mostram que fêmeas adultas gastam uma quantidade significativa de tempo em interações de limpeza, o que garante que tenham aliados por perto caso surjam conflitos [^7]. Quanto aos "grânulos brancos" colocados na boca durante a limpeza, geralmente são sais ou descamações da pele; para os macacos, representam uma pequena recompensa após a interação social.
 
-O preço deste "aprendizado errado" é sangrento. Em 2021, uma faxineira do Monte Shou, comendo pão, teve o tendão rompido ao ser atacada durante um roubo [^9]. Quando humanos, por afeto ou curiosidade, alimentam os macacos, na verdade estão dizendo: "Humanos = fonte de comida". Isso leva o macaco a ver o humano como uma "máquina de venda automática" de onde se pode exigir; se a máquina não "devolve o troco" (não dá comida), adotam ações mais agressivas.
+### A disseminação do hábito de roubar comida: o custo da alta inteligência
 
-> 📝 Nota do curador: Quando definimos a vida selvagem como "animal nocivo", frequentemente esquecemos quem bateu primeiro à porta da casa deles. No Monte Chai, os macacos chegaram há dez mil anos; fomos nós que ocupamos a casa dos macacos, para depois os culpar por não conhecerem o regimento do campus.
+Alguns macacos que foram alimentados por humanos por longos períodos aprenderam que os humanos são fontes de alimento, tornando-se o que se chama de "antropólogos". Eles passam a revirar lixos em quiosques ou paradas de descanso, esperam por comida e até roubam alimentos das mãos de turistas ou de sacolas plásticas — um hábito que se espalha rapidamente pelo grupo [^8].
 
-### Os desafios da era pós-conservação: o cabo de guerra entre lei e violência
+O custo desse "aprendizado equivocado" é sangrento. Em dezembro de 2020, um limpador em Shoushan sofreu uma ruptura de tendão após ter seu pão roubado por um macaco [^9]. Quando os humanos alimentam os animais por caridade ou curiosidade, estão, na verdade, dizendo aos macacos: "humanos equivalem a comida". Isso faz com que eles vejam o ser humano como uma "máquina de vendas automática"; quando a máquina não "devolve o troco" (não dá comida), eles passam a adotar ações mais agressivas.
 
-Em 2019, o macaco-formosano foi rebaixado de "categoria de conservação" para "categoria geral". Embora a decisão refletisse a estabilidade populacional, gerou efeitos colaterais inesperados na psicologia social. Após o rebaixamento, multiplicaram-se casos de maus-tratos, chegando a aparecer macacos com as patas decepadas por armadilhas, cobertos de tinta vermelha por maldade [^10].
+> 📝 Nota do Curador: Quando definimos animais selvagens como "pragas", muitas vezes esquecemos quem primeiro bateu à porta da casa deles. Em Shoushan, os macacos já estavam lá há milênios; nós é que ocupamos o espaço deles e depois os culpamos por não seguirem as regras da universidade.
 
-Atualmente, Kaohsiung já aprovou o _Regulamento Autônomo de Conservação da Vida Selvagem_, prevendo multa de até dez mil novos dólares taiwaneses para quem alimentar macacos em áreas específicas [^11]. Porém, a lei é apenas o piso. Na Universidade Nacional Sun Yat-sen, a direção começou a promover "mochilas de lona à prova de macacos" e a educação de "não deixar comida à vista", tentando reencontrar, entre os colonizadores de dez mil anos e os estudantes modernos, aquela fronteira de respeito que se perdeu.
+### Desafios na era pós-conservação: o cabo de guerra entre lei e violência
 
-### Conclusão: reaprender a ser vizinho
+Em 2019, o macaco de Taiwan foi rebaixado de "espécie protegida" para "espécie comum". Embora essa decisão reflita a estabilidade do tamanho da população, gerou efeitos colaterais psicológicos inesperados na sociedade. Após o rebaixamento, incidentes de maus-tratos contra macacos tornaram-se frequentes, incluindo casos cruéis onde macacos tiveram as patas cortadas por armadilhas e depois foram alvo de ataques com tinta vermelha [^10].
 
-Resolver o conflito homem-macaco não passa por remover os macacos, mas por mudar o comportamento humano. O macaco-formosano é o ser vivo desta ilha geneticamente mais próximo de nós; a intimidade do grooming entre as árvores, o cuidado com os filhotes, revelam as emoções mais primais dos primatas.
+Atualmente, a cidade de Kaohsiung aprovou o "Regulamento de Autonomia para Conservação de Animais Selvagens", que prevê multas de até NT$10.000 para quem alimentar macacos em áreas específicas [^11]. No entanto, a lei é apenas o limite mínimo. Na Universidade Sun Yat-sen, a instituição começou a promover sacolas de pano "anti-macaco" e educação sobre "não expor comida", tentando restaurar a fronteira de respeito que se perdeu entre os habitantes milenares e os estudantes modernos.
 
-Em vez de vê-los como bandidos, melhor reaprender a manter a "distância adequada". Afinal, nesta terra que compartilhamos, nós e eles somos, de fato, moradores da ilha.
+### Conclusão: reaprendendo a ser vizinhos
+
+Para resolver o conflito entre humanos e macacos, a chave não está em remover os animais, mas em mudar o comportamento humano. O macaco de Taiwan é um dos seres biologicamente mais próximos de nós nesta ilha; a intimidade com que limpam seus pelos nas florestas e o cuidado com os filhotes demonstram as emoções primordiais dos primatas.
+
+Em vez de vê-los como vândalos, deveríamos reaprender a manter uma "distância apropriada". Afinal, nesta terra onde compartilhamos a vida, nós e eles somos, na verdade, todos residentes desta ilha.
 
 ---
 
-## Leitura complementar
+## Leitura Complementar
 
-- [Ética dos zoológicos e animais de exibição](/pt/society/zoo-and-exhibition-animal-ethics) (動物園與展演動物倫理) — Discussão ética sobre animais em cativeiro, complementar ao enquadramento de "vizinhos" dos macacos selvagens deste artigo
-- [Quais zoológicos existem em Taiwan](/pt/society/taiwan-zoos) (台灣有哪些動物園) — Coexistência geográfica do Zoológico do Monte Shou com a população de macacos do Monte Shou
-- [Robert Swinhoe: quando o diplomata vira naturalista](/pt/people/robert-swinhoe-naturalist) (史溫侯：當外交官變成博物學家) — O naturalista britânico que nomeou _Macaca cyclopis_ em 1862, a pré-história das notas [^4][^5] deste artigo
-- [Garça-noturna-de-coroa-preta](/pt/nature/malayan-night-heron) (黑冠麻鷺) — Outro caso de vida selvagem entrando em área humana; a aproximação do macaco vem mais de atrativo alimentar, enquanto a entrada da garça na cidade se aproxima mais de expansão de habitat — humanos criaram acidentalmente nichos urbanos semelhantes a florestas de baixa altitude
+- [Ética em Zoológicos e Animais de Exibição](/pt/society/zoo-and-exhibition-animal-ethics) — Discussão ética sobre animais em cativeiro, que complementa a perspectiva de "vizinhos" dos macacos selvagens deste artigo.
+- [Quais são os zoológicos em Taiwan?](/pt/society/taiwan-zoos) — A coexistência geográfica entre o Zoológico de Shoushan e as populações de macacos locais.
+- [Swinhoe: Quando um diplomata se torna naturalista](/pt/people/robert-swinhoe-naturalist) — O naturalista britânico que nomeou _Macaca cyclopis_ em 1862; a pré-história dos fatos citados em [^4][^5].
+- [Black-crowned Laughingthrush (黑冠麻鷺)](/pt/nature/malayan-night-heron) — Outro caso de vida selvagem entrando em áreas humanas; enquanto a aproximação dos macacos é motivada por comida, o movimento desta ave para as cidades aproxima-se da expansão de habitat — os humanos criaram acidentalmente nichos urbanos semelhantes a florestas de baixa altitude.
 
 ## Referências
 
-[^1]: [Estudante da Universidade Nacional Sun Yat-sen precisa levar arma de BB para pegar delivery e evitar roubo por macaco-formosano - Vocus](https://vocus.cc/article/62d68611fd8978000162d34e) — Artigo do Vocus registrando cenários concretos do cotidiano "delivery à prova de macaco" no campus da Universidade Nacional Sun Yat-sen.
+[^1]: [Problema grave de roubo de comida por macacos na Universidade Sun Yat-sen; estudante usa BB gun para pegar comida - PNN](https://news.pts.org.tw/article/519662) — Reportagem de março de 2021 sobre estudantes usando armas de brinquedo e bastões para evitar roubos.
 
-[^2]: [Professor da Universidade Nacional Sun Yat-sen viraliza em batalha de vassoura contra macaco-formosano - Mirror Weekly](https://today.line.me/tw/v3/article/KwkWwXn) — Reportagem da mídia sobre o vídeo viral de 2022 "Grande Batalha da Vassoura contra o Macaco".
+[^2]: [Professor da Universidade Sun Yat-sen viraliza em "Batalha da Vassoura" contra macacos - Mirror Media](https://today.line.me/tw/v3/article/KwkWwXn) — Cobertura midiática do vídeo viral de 2022.
 
-[^3]: [Conflito homem-macaco: o cotidiano da Universidade Nacional Sun Yat-sen? - YouTube](https://www.youtube.com/watch?v=t44iOLV0FGE) — Registro em vídeo do conflito homem-macaco na Universidade Nacional Sun Yat-sen, incluindo macacos invadindo escritórios, discando ramais, entre outros cenários concretos.
+[^3]: [Conflito Humano-Macaco: O cotidiano na Universidade Sun Yat-sen? - YouTube](https://www.youtube.com/watch?v=t44iOLV0FGE) — Registros de imagens de conflitos, incluindo macacos invadindo escritórios e usando telefones.
 
-[^4]: [Macaco-formosano: o descobrimento e nomeação por Robert Swinhoe - Museu Aberto](https://openmuseum.tw/muse/digi_object/8585f19d3cedbdfcf8290ef26164c6dc) — Acervo do Museu Aberto do Ministério da Cultura, registrando a história científica de 1862 quando Robert Swinhoe nomeou _Macaca cyclopis_.
+[^4]: [Macaco de Taiwan: A descoberta e nomeação por Swinhoe - Museu Aberto](https://openmuseum.tw/muse/digi_object/8585f19d3cedbdfcf8290ef26164c6dc) — Acervo do Ministério da Cultura registrando a história científica da nomeação de _Macaca cyclopis_ em 1862.
 
-[^5]: [A caça civilizada vista por Swinhoe - AgriHarvest](https://www.agriharvest.tw/archives/108299/) — AgriHarvest compila as observações e registros de "caça" de Robert Swinhoe sobre o macaco-formosano no século XIX.
+[^5]: [A caça exótica vista por Swinhoe - Agência de Mídia Agrícola](https://www.agriharvest.tw/archives/108299/) — Compilação das observações de Swinhoe no século XIX sobre os macacos de Taiwan e seus registros como "caça".
 
-[^6]: [O macaco é sociedade matrilinear, quem manda são as fêmeas - Associação de Promoção da Coexistência com Macacos-formosanos](https://twmonkey.com/%E7%8D%BC%E7%8C%B4%E6%98%AF%E6%AF%8D%E7%B3%BB%E7%A4%BE%E6%9C%83/) — Associação de Promoção da Coexistência com Macacos-formosanos explica a estrutura de sociedade matrilinear, poder hereditário das fêmeas, cultura de migração dos machos.
+[^6]: [Macacos vivem em sociedade matriarcal, onde as fêmeas comandam - Associação para a Coexistência do Macaco de Taiwan](https://twmonkey.com/%E7%8D%BC%E7%8C%B4%E6%98%AF%E6%AF%8D%E7%B3%BB%E7%A4%BE%E6%9C%83/) — Explicação sobre a estrutura matriarcal, poder hereditário das fêmeas e cultura de migração dos machos.
 
-[^7]: [Pesquisa sobre grooming social de fêmeas adultas de macaco-formosano - Sistema de Valor Agregado de Teses de Mestrado e Doutorado de Taiwan](https://ndltd.ncl.edu.tw/handle/sg3jfr) — Índice de tese acadêmica, registrando pesquisa sobre comportamento de grooming de fêmeas adultas e seu significado social de construção de alianças.
+[^7]: [Estudo sobre o grooming social em fêmeas adultas do macaco de Taiwan - Sistema de Informação de Teses de Taiwan](https://ndltd.ncl.edu.tw/handle/sg3jfr) — Índice de tese acadêmica sobre o significado social da limpeza de pelos e formação de alianças.
 
-[^8]: [Não deixe o macaco-formosano virar "antropólogo" - Vista da Ciência e Tecnologia](https://scitechvista.nat.gov.tw/Article/C000003/detail?ID=f93ab151-3742-4235-97ff-2bd1e0049da3) — Artigo especial da Vista da Ciência e Tecnologia, analisando o fenômeno de "aprendizado errado" de macacos aprendendo comportamento humano transgeracionalmente.
+[^8]: [Não deixe o macaco de Taiwan se tornar um "antropólogo" - Science Tech](https://scitechvista.nat.gov.tw/Article/C000003/detail?ID=f93ab151-3742-4235-97ff-2bd1e0049da3) — Artigo explicando como o hábito de roubar comida se espalha devido à alimentação humana.
 
-[^9]: [Faxineira do Monte Shou tem tendão rompido ao ter pão roubado por macaco-formosano - Liberty Times](https://news.ltn.com.tw/news/Kaohsiung/breakingnews/3398642) — Reportagem concreta de 2021 sobre faxineira do Monte Shou ferida por roubo de macaco.
+[^9]: [Limpador em Shoushan sofre ruptura de tendão após macaco roubar seu pão - Liberty Times](https://news.ltn.com.tw/news/Kaohsiung/breakingnews/3398642) — Reportagem do incidente ocorrido em dezembro de 2020.
 
-[^10]: [Macaco do Monte Chai tem pata decepada e leva tinta, alimentação humana pode ser causa - Wuo-Wuo](https://wuo-wuo.com/report/106-wuo-weekly-news/1278-harassmacaque) — Mídia de proteção animal Wuo-Wuo reporta o contexto e análise de causas dos casos de maus-tratos a macacos após o rebaixamento de 2019.
+[^10]: [Macaco em Shoushan tem pata cortada e é alvo de tinta; alimentação humana pode ser a causa - Wuo-Wuo](https://wuo-wuo.com/report/106-wuo-weekly-news/1278-harassmacaque) — Análise da mídia de proteção animal sobre os casos de maus-tratos após o rebaixamento de 2019.
 
-[^11]: [Alimentação intencional provoca revolta de bando de macacos, Bureau de Agricultura pode multar até 10 mil - FTV News](https://www.ftvnews.com.tw/news/detail/2025913U11M1) — FTV News reporta as penalidades por alimentação no _Regulamento Autônomo de Conservação da Vida Selvagem_ de Kaohsiung.
+[^11]: [Pessoas alimentam macacos propositalmente causando tumultos; multa máxima de NT$10.000 - PTS News](https://www.ftvnews.com.tw/news/detail/2025913U11M1) — Reportagem sobre as penalidades do regulamento de Kaohsiung.
 
-[^12]: [Assédio humano incessante, macacos do Monte Chai levam a pior - Site da Universidade Nacional Sun Yat-sen (citado do Taiwan Stand News)](https://www.nsysu.edu.tw/p/404-1000-37155.php?Lang=zh-tw) — Site da Universidade Nacional Sun Yat-sen cita reportagem do Taiwan Stand News, registrando o impacto de longo prazo da alimentação humana no comportamento da população de macacos-formosanos do Monte Chai.
+[^12]: [Invasão humana constante; macacos de Shoushan pagam o preço - Site da Universidade Sun Yat-sen (citando Taiwan Liberty)](https://www.nsysu.edu.tw/p/404-1000-37155.php?Lang=zh-tw) — Registro dos impactos de longo prazo da alimentação humana no comportamento das populações de Shoushan.
+
+[^13]: [Fooden & Wu, Systematic review of the Taiwanese macaque (2001)](https://archive.org/stream/systematicreview98food/systematicreview98food_djvu.txt) — Registra a chegada de Mailla em 1715, a coleta de Swinhoe em 1862 e a etimologia de _cyclopis_.
