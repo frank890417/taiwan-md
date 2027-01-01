@@ -1,6 +1,6 @@
 ---
-title: 'Zongzi'
-description: 'Taiwans Symbol des Drachenbootfestes: Ein Zongzi vereint die Erinnerungen vierer Ethnien. Nord- und Süd-Zongzi unterscheiden sich durch „Süden kocht, Norden dämpft“, Präferenzunterschiede betreffen lokale Identität, nicht Ethnizität. Nach 1949 kamen Huzhou-Zongzi und Guangdong-Zongzi mit militärischem und zivilem Festlandchinesen in die Militärsiedlungen. Tainans Cai-Zongzi verwendet nur Klebreis, Erdnüsse und wird in Alpinia-Blättern gekocht. Die cinavu der Paiwan und andere Blattwickelgerichte haben nichts mit dem Drachenbootfest zu tun. 2025 brach der Zongzi-Absatz von Beinong mit 190.000 Stück einen neuen Rekord. Der jährlich ausgetragene Nord-Süd-Zongzi-Krieg streitet nicht um den besseren Geschmack, sondern um die Version der Mutter in der Erinnerung – der Geschmacksstreit ist eigentlich ein Abbild der Identitätssuche.'
+title: 'Zongzi (Klebreisballen)'
+description: 'Ein Symbol des Drachenbootfestes in Taiwan, das vier verschiedene kollektive Erinnerungen vereint: Die Unterscheidung zwischen Nord- und Süd-Zongzi basiert auf der Zubereitung („Süden kochen, Norden dämpfen“), was eher lokale Identität als ethnische Zugehörigkeit widerspiegelt. Nach 1949 brachten Vertriebene aus Huzhou und Guangdong ihre Traditionen in die Militärdörfer; Tainans vegetarische Zongzi nutzen nur Klebreis, Erdnüsse und Alpinia-Blätter; während die cinavu der Paiwan völlig unabhängig vom Drachenbootfest sind. Im Jahr 2025 erreichte der Verkauf am Taipei Agricultural Products Marketing Corporation einen Rekord von über 190.000 Stück. Der jährliche Streit zwischen Nord- und Süd-Zongzi dreht sich nicht um den Geschmack, sondern um die Version der eigenen Mutter in der Erinnerung – ein kulinarischer Konflikt als Spiegelbild der Identität.'
 date: 2026-04-05
 category: 'Food'
 tags:
@@ -9,7 +9,7 @@ tags:
     'Esskultur',
     'Minnan',
     'Hakka',
-    'Waishengren',
+    'Waishengren (Vertriebene)',
     'Ureinwohner',
     'Festtagsessen',
   ]
@@ -22,133 +22,136 @@ readingTime: 7
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Food/粽子.md'
-sourceCommitSha: '994ab45f81'
-sourceContentHash: 'sha256:417f55638e009ac3'
-sourceBodyHash: 'sha256:0a9c845f48a278d1'
-translatedAt: '2026-12-16T23:21:29.978828+00:00'
+sourceCommitSha: 'f6a4893888'
+sourceContentHash: 'sha256:4ddce053208b8cfd'
+sourceBodyHash: 'sha256:99dd5dc40734babb'
+translatedAt: '2027-01-02T00:47:45+08:00'
+translatedBy: 'ollama:gemma4:26b'
 ---
 
 # Zongzi
 
-## Kurzübersicht
+## 30-Sekunden-Überblick
 
-Taiwan hat keine Standardantwort für Zongzi. Im Norden werden sie gedämpft, im Süden gekocht; die mit Kwei-Bambussprossen und Mönchsbambusblättern eingewickelten sind eine völlig andere Philosophie als jene, die in Tainan zum Frühstück gegessen wird oder bei der Zeremonie der Paiwan (排灣族) serviert wird. Sie heißen alle „Zong“, aber sie haben kaum etwas miteinander zu tun. Jedes Jahr ist das „Nord-Süd-Zongzi-Duell“ ein fester Bestandteil des taiwanesischen Internets – es geht nicht darum, welche besser schmeckt, sondern um die Version, die in der Erinnerung jedes Einzelnen von seiner Mutter oder Großmutter existiert.[^1]
-
----
-
-## Ein Festtag, vier Gedächtnisse
-
-Die Zongzi zum Laternenfest (端午節) sind in Taiwan nie nur „eine Ehrung für Qu Yuan“ gewesen.
-
-Taiwan ist eine Insel der Migration, und das Zongzi ist ein Index dieser Migration. Während der Ming-Qing-Zeit brachten Migranten aus Minnan und Guangdong ihre Heimatzongzi mit; nach 1949 brachten die Außerhalb-der-Insel-Menschen (外省人), die mit der Regierung aus Hunan, Zhejiang und Guangdong in Taiwan flohen, eine ganz andere Art von Zubereitung. Davor hatten die indigenen Völker wie Paiwan (排灣族), Rukai (魯凱族) und Bunun (卑南族) bereits ihre eigenen blättrumwickelten Speisen – diese wurden nicht Zongzi genannt und haben nichts mit dem Laternenfest zu tun, sondern sind ein älteres, eigenständiges Brauchtum.[^2]
-
-Die Zongzi, die Sie heute in Taiwan kaufen, repräsentieren mindestens vier verschiedene kulturelle Gedächtnisse.
+In Taiwan gibt es keine Standardantwort auf die Frage nach dem perfekten Zongzi. Im Norden gedämpft, im Süden gekocht; eingewickelt in Bambusspindeln oder Alpinia-Blätter – dies sind völlig unterschiedliche Philosophien. Die vegetarischen Zongzi zum Frühstück in Tainan und das cinavu bei den Zeremonien der Paiwan werden beide als „Zongzi“ bezeichnet, haben aber praktisch nichts miteinander zu tun. Jedes Jahr zum Drachenbootfest ist der „Nord-Süd-Zongzi-Krieg“ ein fester Bestandteil des taiwanesischen Internets – es geht dabei nicht darum, welche Sorte besser schmeckt, sondern um die Version der eigenen Mutter oder Großmutter in der persönlichen Erinnerung. [^1]
 
 ---
 
-## Nord-Süd-Duell: Worum kämpfen sie eigentlich?
+## Ein Fest, vier Erinnerungen
 
-Im Mai ist die intensivste Debatte im taiwanesischen Internet nicht über Politik, sondern über Zongzi.
+Die Bedeutung von Zongzi zum Drachenbootfest ist in Taiwan weit mehr als nur die „Gedenkkultur an Qu Yuan“.
 
-Der Kernunterschied lässt sich auf einen einzigen Satz reduzieren: **Süden kocht, Norden dämpft**.
+Taiwan ist eine Insel der Migranten, und Zongzi fungieren als Index dieser Migration. Während der Ming- und Qing-Dynastien brachten Migranten aus den Regionen Minnan und Ost-Guangdong ihre heimischen Rezepte mit; nach 1949 brachten die Waishengren (Vertriebene), die mit der Regierung aus Hunan, Zhejiang und Guangdong nach Taiwan kamen, eine weitere, völlig andere Tradition ein. Bereits zuvor hatten die Paiwan, Rukai und Puyuma in den Bergen ihre eigenen in Blättern eingewickelten Speisen – diese werden nicht Zongzi genannt und stehen in keinem Zusammenhang mit dem Drachenbootfest; sie sind eine weitaus ältere Tradition. [^2]
 
-Die Zubereitung der nordischen Zongzi beginnt damit, den langen Klebreis und die Zutaten halbgar zu braten, ein Konzept, das dem „Einwickeln von Reisgerichten in Bambusblätter zum Dämpfen“ nahekommt. Das Endprodukt besteht aus klar definierten Reiskörnern mit Biss, begleitet vom trockenen Aroma des Bambusblattes. Traditionell wird Kwei-Bambussprossen (桂竹筍殼) verwendet – hellbraun und tendenziell trocken, reichlich in den Bergregionen Nordtaiwan verfügbar.[^3]
-
-Die südliche Zubereitung ist das Gegenteil: Der rohe runde Klebreis wird zusammen mit der Füllung eingewickelt und direkt im Wasser gekocht. Da die ganze Kugel im Wasser gart, saugt der Reis die Brühe und den Geschmack des Zongblattes auf; er schmeckt weich, feucht und leicht klebrig. Für die Wickelung werden lange Bambusblätter verwendet, die zu Dreiecken gefaltet werden.[^4]
-
-Keine Methode ist besser oder schlechter, es geht nur darum: „Zu welcher Mutter gehörst du?“
-
-> Laut Interviews spiegelt der Präferenzunterschied zwischen Nord- und Süd-Zongzi hauptsächlich die „lokale Identität“ wider, nicht die ethnische Zugehörigkeit.[^5]
+Die Zongzi, die man heute in Taiwan kauft, stehen im Hintergrund von mindestens vier verschiedenen kollektiven Erinnerungen.
 
 ---
 
-## Die Zai Zongzi von Tainan: Die einfachste Art
+## Der Nord-Süd-Krieg: Worum geht es eigentlich?
 
-Wenn Sie nach Tainan gehen, ist eine der Frühstücksoptionen die Zai Zongzi (菜粽).
+Jeden Mai sind die hitzigsten Diskussionen im taiwanesischen Internet nicht politischer Natur, sondern drehen sich um Zongzi.
 
-Ohne Fleisch, nur mit Klebreis und Erdnüssen, eingewickelt in Mönchsbambusblätter, gekocht und mit Sojasauce und Erdnussmehl bestreut. Die Füllung ist extrem einfach, aber gerade diese „Einfachheit“ macht süchtig: Der leichte Duft, der beim Dämpfen des Mönchsbambusblattes freigesetzt wird, kann nicht von Bambusblättern oder Kwei-Bambussprossen geliefert werden. Die Menschen in Tainan nennen es „Zai Zongzi“, manchmal auch „Erdnusszongzi“, und sie können auch von Vegetariern gegessen werden.
+Der Kernunterschied lässt sich in einer einfachen Formel zusammenfassen: **„Im Süden kochen, im Norden dämpfen“ (南煮北蒸)**.
 
-Die Minghe Zai Zongzi aus dem Mittleren Westen von Tainan wird jeden Morgen um halb sechs verkauft, ist innerhalb von zwei Stunden ausverkauft und genannt „ausverkaufte Zai Zongzi“. Die Familie Cai Zong (菜粽李), die 1946 gegründet wurde und drei Generationen pflegt, verwendet reinen weißen Klebreis und Erdnüsse und hält bei der Wickelmethode mit vier Mönchsbambusblättern fest.[^6]
+Bei der Zubereitung der Nord-Zongzi wird der lange Klebreis zusammen mit den Zutaten zunächst halbgar angebraten – das Konzept ähnelt dem „Einwickeln von fettigem Reis in Bambusblätter und anschließendem Dämpfen“. Das Ergebnis sind einzelne, deutlich voneinander unterscheidbare Reiskörner mit Biss und einem trockenen, aromatischen Duft nach Bambus. Traditionell werden die Schalen von Guayuzhu-Bambus verwendet – sie sind hellgelb bis weiß, haben eine trockene Textur und sind in den Bergregionen Nordtaiwans leicht verfügbar. [^3][^13]
 
-Keine Wildgerichte, kein Eigelb und keine Austern. Aber in Tainan ist das die Art von Zongzi, wie sie am Laternenfest sein sollte.
+Die Methode im Süden ist genau umgekehrt: Roher Rundklebreis wird zusammen mit der Füllung eingewickelt und direkt im Topf gekocht, bis er gar ist. Da die Ballen während des Kochens vollständig im Wasser liegen, saugen die Reiskörner die Brühe und das Aroma der Blätter auf, was zu einer weichen, feuchten und leicht klebrigen Konsistenz führt. Hier werden längliche Bambusblätter verwendet, um Dreiecke zu formen. [^4]
 
----
+Es gibt kein Richtig oder Falsch bei diesen beiden Methoden; es ist lediglich eine Frage des persönlichen Hintergrunds: „Welche Mutter hat es dir beigebracht?“
 
-## Außerhalb-der-Insel-Zongzi: Die Form der Nostalgie
-
-Vor 1949 kannte wohl kaum jemand „Huzhou Zongzi“.
-
-An diesem Jahr brachten die großen Truppen und Zivilisten, die mit der Regierung nach Taiwan flohen, den Geschmack des Jiangnan in die Siedlungen dieser Außerhalb-der-Insel-Menschen (外省人). Huzhou Zongzi sind viereckig und größer als gewöhnliche Zongzi. Sie werden mit Schweinefleisch und gesalzenem Eigelb in Klebreis gefüllt, mit Sojasauce und Weißwein gewürzt, und haben einen süß-salzigen Jiangnan-Geschmack. Die Füllung der Guangdong Zongzi ist luxuriöser: Char Siu (Schweinebraten), gesalzenes Eigelb, Garnelen und Lotuskerne, manchmal sogar Kastanien.[^7]
-
-Diese Zongzi wurden von Generation zu Generation in den Siedlungen weitergegeben. Was anfangs nur ein Versuch war, die Heimatgeschmäcker wiederzugeben, wurde allmählich Teil der taiwanesischen Esskultur. Viele heute unter „Huzhou Zongzi“ oder „Guangdong Zongzi“ stehende Geschäfte in Taiwan sind oft Zweit- oder Drittgenerationen von Außerhalb-der-Insel-Menschen, die das Gedächtnis transportierten, das sie nicht mitnehmen konnten, aber durch Essen vermittelten.
+> Laut Interviews spiegelt der Unterschied in den Vorlieben zwischen Nord- und Süd-Zongzi primär die „lokale Identität“ wider und nicht die ethnische Zugehörigkeit. [^5]
 
 ---
 
-## Indigene Blättergerichte: Unabhängig vom Laternenfest
+## Tainans vegetarische Zongzi: Die puristische Variante
 
-Die cinavu der Paiwan (排灣族), die abai der Rukai (魯凱族) und der Bunun (卑南族) sehen zwar aus wie Zongzi, haben aber nichts mit dem Laternenfest zu tun.
+Wer nach Tainan reist, findet unter den Frühstücksoptionen oft die vegetarischen Zongzi (Cai-Zongzi).
 
-Traditionell tauchen cinavu und abai bei Zeremonien, Festen und Familientreffen auf und symbolisieren die Verehrung des Himmels, der Erde und der Vorfahren. Die Zubereitung ist: Eine Schicht künstlicher Säurebeerenblätter wird auf das Mönchsbambusblatt gelegt, gefolgt von Hirse (oder Klebreis) und Schweinefleisch, alles zu einem Rechteck gewickelt und gedämpft. Das dünne Blatt der künstlichen Säurebeere haftet am Reis; beim Öffnen des Mönchsbambusblattes wird das Blatt selbst gegessen – es ist reich an Ballaststoffen und hilft bei der Verdauung, was die Clans als Weisheit der Vorfahren bezeichnen.[^8]
+Sie enthalten kein Fleisch, sondern nur Klebreis und Erdnüsse, werden in Alpinia-Blättern gewickelt, gekocht und mit Sojasauce sowie Erdnusspulver serviert. Die Füllung ist extrem schlicht, doch genau diese Einfachheit macht süchtig: Der zarte Duft, den die Alpinia-Blätter beim Kochen freisetzen, kann weder Bambusblätter noch Guayuzhu-Schalen bieten. In Tainan nennt man sie „Cai-Zongzi“ (Gemüse-Zongzi), manchmal auch „Erdnuss-Zongzi“, und sie sind für Vegetarier geeignet.
 
-Die Version der Amis (阿美族) heißt alifongfong (阿里鳳鳳), umgangssprachlich „Liebesschmuck-Zongzi“ – nicht weil sie am Valentinstag gegessen wird, sondern weil es ein „Liebespaket“ ist, das die Frau ihrem Mann mitgibt, der hinausjagt. Vier gespannte Linthornblätter (林投葉) werden zu einer Tasche geflochten und mit Klebreis und gepökeltem Schweinefleisch gefüllt und verschlossen; es ist ein Reisbündel, das man auf dem Rücken tragen kann.[^9]
+In der Minghe-Gegend im Bezirk Zhongxi in Tainan beginnt der Verkauf bereits um 5:30 Uhr morgens, und innerhalb von weniger als zwei Stunden ist alles ausverkauft – man spricht dort oft humorvoll vom „ausverkauften Cai-Zongzi“. Auch in anderen Teilen des Südens gibt es traditionsreiche Läden: In Kaohsiung, im Bezirk Lingya, wurde der Laden „Cai-Zongzi Li“ 1946 gegründet und wird in dritter Generation geführt. Er verwendet reinweißen Klebreis und Erdnüsse kombiniert mit feinen weißen Blättern. [^6]
 
-Das Landwirtschaftliche Umstrukturierungswerk in Taitung veranstaltete sogar einen „Nationalen A Bai Geschmackswettbewerb“, bei dem Köche aus verschiedenen Stämmen ihre eigenen ererbten Geschmäcker präsentierten – manche nannten es ein „Wulin-Turnier der Abai“.[^10]
-
----
-
-## Wie viele Zongzi verkauft Taiwan jedes Jahr zum Laternenfest?
-
-Die Taipei Agricultural Co. (北農) ist der Marktindikator für die Zongzi jedes Jahr.
-
-Am 28. April 2025, noch vor dem Laternenfest, hatte 北農 bereits mehr als 190.000 Zongzi verkauft und damit den Rekord von 165.000 im Jahr 2024 gebrochen, mit einem Ziel von 210.000, was einer geschätzten jährlichen Wachstumsrate von etwa 30 % entspricht.[^11] 北農 kooperierte an diesem Tag mit Live-Streaming und verkaufte in weniger als einer Stunde 14.000 Stück bei 550.000 Zuschauern.[^11]
-
-Ein anderer Blickwinkel: Die Diskussionen über „Zongzi“ in den sozialen Medien erreichten im Laternenfest-Quartal 2023 einen Höhepunkt von 223.000 Beiträgen, sanken jedoch 2025 auf 165.000 Beiträge. Forscher führen dies unter anderem zum Auftauchen innovativer Geschmacksrichtungen wie „Eiszongzi“ an, die die Diskussion zerstreuen.[^12]
-
-Zongzi bleiben ein Symbol des Laternenfestes in Taiwan, aber ihre Grenzen dehnen sich aus – von traditionellen Fleischzongzi zu Gourmet-Versionen der Hotels, von vegetarischen Zai Zongzi bis hin zu Matcha Eiszongzi. Jede Generation definiert neu, was „ein Zongzi sein sollte“.
+Keine Delikatessen, kein Eigelb und keine Jakobsmuscheln. Aber für Tainan ist das genau die Art von Morgen, wie sie sich beim Drachenbootfest anfühlen sollte.
 
 ---
 
-## Warum diese Geschichte erzählt werden muss
+## Waishengren-Zongzi: Die Form der Nostalgie
 
-Die Debatte um die Zongzi in Taiwan ist oberflächlich ein Geschmacksstreit, aber im Kern ein Mikrokosmos der Identitätssuche.
+Vor 1949 hatte in Taiwan wohl kaum jemand von „Huzhou-Zongzi“ gehört.
 
-Sie denken, dass „Zongzi so aussehen müssen“, weil jemand in Ihrer Kindheitsküche an diesem Laternenfest Bambusblätter auf den Tisch gelegt und mit den Händen Reis zu dieser Form geformt hat. Diese Geste, dieser Duft – das ist Ihr Koordinatensystem.
+In jenem Jahr brachten die großen Mengen an Militär und Zivilisten, die mit der Regierung nach Taiwan flohen, den Geschmack des Jangtse-Deltas in die Militärdörfer (Juncun). Huzhou-Zongzi sind länglich-viereckig, etwas kleiner und werden mit Schweinebauch und gesalzenem Eigelb gefüllt. Sie werden mit Sojasauce und weißem Reiswein abgeschmeckt und haben einen eher süß-salzigen Geschmack im Stil der Region Jiangnan. Die Füllung der kantonesischen Zongzi ist noch luxuriöser: Char Siu (gegrilltes Schweinefleisch), gesalzenes Eigelb, getrocknete Garnelen, Lotuskerne und manchmal Kastanien. [^7]
 
-Nord-Zongzi, Süd-Zongzi, Hakka Zongzi, Außerhalb-der-Insel-Zongzi, Zai Zongzi, Hirse-Zongzi – keines davon ist „mehr taiwanesisch“, sondern jedes erzählt eine echte Inselgeschichte.
-
-Nur dass niemand verlieren will.
+Diese Zongzi wurden in den Militärdörfern von Generation zu Generation weitergegeben. Was ursprünglich nur der Versuch war, den Geschmack der Heimat zu reproduzieren, wurde allmählich Teil der kulinarischen Landkarte Taiwans. Viele heutige Geschäfte in Taiwan, die „Huzhou-Zongzi“ oder „kantonesische Zongzi“ anbieten, werden oft von der zweiten oder dritten Generation der Waishengren geführt – Menschen, die die Erinnerungen ihrer Großeltern bewahren, die sie zwar nicht physisch mitbringen konnten, aber durch das Essen doch in Taiwan verankerten.
 
 ---
 
-## Weiterführende Lektüre
+## Die Blätter-Speisen der Ureinwohner: Ohne Bezug zum Drachenbootfest
 
-- [Was isst du zum Laternenfest? Süd- oder Nordzongzi? (Küche · Taiwan)](https://ryoritaiwan.fcdc.org.tw/columns/175) — Interviews mit taiwanesischen Müttern über die Unterschiede zwischen Nord- und Süd-Zongzi
-- [Indigene Zongzi aus Taitung: Abai, Cinavu und DoReMi (Quadratisch)](https://vocus.cc/article/60ff6237fd89780001bd966c) — Detaillierte Erklärung der blättrumwickelten Speisen der Paiwan, Rukai und Bunun
-- [Cai Zongli in Tainan: Traditionelle Zai Zongzi](http://www.caizongli.com/) — Die Zai Zongzi von Cai Zongli, gegründet 1946 und über drei Generationen weitergegeben
-- [Jeder Bissen eine Geschichte? Die Kulturgeschichte des Kauens von taiwanesischen Zongzi](https://www.buydirectlyfromfarmers.tw/catalogue/handmade-zongzi_6738/) — Eine Gliederung der historischen und kulturellen Zusammenhänge der taiwanesischen Zongzi
+Das _cinavu_ der Paiwan sowie das _abai_ der Rukai und Puyuma ähneln optisch den Zongzi, haben aber absolut nichts mit dem Drachenbootfest zu tun.
+
+Traditionell erscheinen _cinavu_ und _abai_ bei Zeremonien, Festen oder Familientreffen und symbolisieren die Ehrfurcht vor Himmel und Erde sowie den Dank an die Ahnen. Die Zubereitung erfolgt so: Auf Alpinia-Blätter wird eine Schicht aus Blättern der _Solanum pseudocapsicum_ (Falsche Kapuzinerkresse) gelegt, darauf kommen Hirse (oder Klebreis) und Schweinefleisch. Das Ganze wird rechteckig eingewickelt und gedämpft oder gekocht. Die dünnen Blätter der _Solanum pseudocapsicum_ kleben am Reis; beim Öffnen des Alpinia-Blattes isst man die kleinen Blätter direkt mit – sie sind ballaststoffreich und fördern die Verdauung, was die Stammesmitglieder als Weisheit der Ahnen bezeichnen. [^8]
+
+Die Version der Amis heißt _alifongfong_, umgangssprachlich auch „Liebes-Zongzi“ genannt – nicht weil man es am Valentinstag isst, sondern weil es das „Liebes-Lunchpaket“ ist, das eine Ehefrau ihrem jagenden Ehemann mitgibt. Vier Blätter des Scaevola taccada (Lin-tou) werden zu einem Beutel geflochten, mit Klebreis und gesalzenem Schweinefleisch gefüllt und versiegelt, sodass es als Reisbeutel auf dem Rücken getragen werden kann. [^9]
+
+In Taitung gab es sogar einen „Nationalen A Bai Geschmackswettbewerb“, bei dem Köche verschiedener Stämme ihre besten Rezepte präsentierten – manche nannten es das „Wulin-Treffen der Abai-Welt“. [^10]
 
 ---
 
-[^1]: Shi Guanyu, „Die Differenzierung und Transformation von Festtagsspeisen: Am Beispiel der Entwicklung der taiwanesischen Zongzi“, National Taiwan University, 2015. https://tdr.lib.ntu.edu.tw/bitstream/123456789/4907/1/ntu-104-1.pdf
+## Wie viele Zongzi werden in Taiwan pro Drachenbootfest verkauft?
 
-[^2]: „Jeder Bissen eine Geschichte? Die Kulturgeschichte der taiwanesischen Zongzi“: „Ursprünglich brachten die Minnan- und Guangdong-Migranten aus dem chinesischen Festland in der Ming-Qing-Zeit das Zongzi nach Taiwan... Nach 1949 kamen große Truppen und Zivilisten von Außerhalb der Insel, und auch die Außerhalb-der-Insel-Zongzi folgten.“ https://www.buydirectlyfromfarmers.tw/catalogue/handmade-zongzi_6738/
+Der Absatz an der Taipei Agricultural Products Marketing Corporation (Beinong) gilt als Indikator für den Markt.
 
-[^3]: „Nordische vs. Südliche Zongzi: Wie unterscheiden sie sich? Nicht nur durch Dämpftechnik, sondern auch von Blättern bis Zutaten“, Liberty Times Food Section. https://food.ltn.com.tw/article/7405
+Am 28. April 2025, noch vor dem eigentlichen Drachenbootfest, überschritt der Verkauf bei Beinong bereits die Marke von 190.000 Stück und brach damit den Rekord von 165.000 Stück aus dem Jahr 2024. Das Ziel liegt bei 210.000 Stück, was einer geschätzten jährlichen Wachstumsrate von etwa 30 % entspricht. Am Vortag (27. April) kooperierte Beinong mit einem Livestream; in weniger als einer Stunde wurden 14.000 Stück verkauft, bei insgesamt 550.000 Zuschauern. [^11]
 
-[^4]: „Wie unterscheidet man Nord- und Süd-Zongzi? Unterschiedlich nicht nur beim Kochen, sondern auch bei den Blättern und Zutaten“, Freedom Media. https://imec.imeifoods.com.tw/blogs/news/132722
+Ein anderer Blickwinkel: Das Diskussionsvolumen über „Zongzi“ in den sozialen Medien lag während der Drachenboot-Saison 2023 bei 223.000 Beiträgen, sank jedoch 2025 auf 165.000. Beobachtungen nennen drei mögliche Gründe: kontinuierlich steigende Preise, ein wachsendes Gesundheitsbewusstsein, das das Interesse der jüngeren Generation verringert, sowie Themen der Lebensmittelsicherheit, die das Vertrauen der Konsumenten beeinflussen (wobei letzteres laut dem Artikel nur begrenzten Einfluss hat). [^12]
 
-[^5]: Huang Muke (zitierte); Interviewsammlung von Küche · Taiwan: „Laut dem Interview spiegeln die Unterschiede dieser Mütter bei der Zongzi-Herstellung hauptsächlich die Unterschiede im Herstellungsprozess von Nord- oder Süd-Zongzi wider, nicht die ethnische Zugehörigkeit. Und aus diesen Unterschieden lässt sich ein deutlicher lokaler Identitätsunterschied der Menschen in Taiwan erkennen.“ https://ryoritaiwan.fcdc.org.tw/columns/175
+Zongzi bleiben das Symbol für das Drachenbootfest in Taiwan, aber ihre Grenzen erweitern sich – von traditionellen Fleisch-Zongzi hin zu Premium-Versionen aus Hotels, von vegetarischen Varianten bis hin zu Matcha-Eis-Zongzi. Jede Generation definiert neu, was ein „Zongzi“ sein sollte.
 
-[^6]: Offizielle Informationen zu Minghe Zai Zongzi: Verkauf jeden Morgen um halb sechs; innerhalb von zwei Stunden ausverkauft. Cai Zongli Website: „Seit der Gründung im Jahr 1946, durch drei Generationen weitergegeben, wird reiner weißer Klebreis und Erdnüsse verwendet, kombiniert mit feinen weißen Blättern.“ http://www.caizongli.com/
+---
 
-[^7]: „Historische Anekdoten: Außerhalb-der-Insel-Zongzi in Taiwan“, Human Mind Report, 29. Mai 2025: „Nach der Flucht nach Taiwan im Jahr 1949 brachten viele Menschen von Außerhalb der Insel den Geschmack ihrer Heimat mit. Die bekanntesten sind wahrscheinlich Huzhou Zongzi und Guangdong Zongzi.“ https://nie.merit-times.com.tw/newsdetail_tw.php?id=10877
+## Warum dieses Thema wichtig ist
 
-[^8]: „Indigene Zongzi aus Taitung: Abai, Cinavu und DoReMi“, Fang Gezi (方格子), Juli 2021: „Traditionell tauchen cinavu und abai bei Zeremonien, Festen und Familientreffen auf und symbolisieren die Verehrung des Himmels, der Erde und der Vorfahren. ... Die dünnen Blätter der künstlichen Säurebeere umwickeln Klebreis und Hirse; sie werden zusammen gegessen und haben einen leichten Duft und erhöhen den Ballaststoffgehalt und helfen bei der Verdauung.“ https://vocus.cc/article/60ff6237fd89780001bd966c
+Der Streit um Zongzi in Taiwan ist oberflächlich betrachtet ein Kampf der Geschmäcker, im Kern jedoch ein Mikrokosmos der Identitätsfindung.
 
-[^9]: „Alifongfong (Amis Liebeszongzi)“, Enzyklopädie indigener Kulturen, Landwirtschaftsmedien: „alifongfong wird aus vier gespannten Linthornblättern geflochten. Die Blätter von Linthorn enthalten Dornen und müssen entfernt werden.“ https://www.agriharvest.tw/archives/57144/
+Dass Sie denken, ein Zongzi „müsse so aussehen“, liegt daran, dass in der Küche, in der Sie aufgewachsen sind, jemand am Drachenbootfest Bambusblätter auf den Tisch legte und den Reis mit den Händen in diese Form drückte. Diese Bewegung, dieser Duft – das ist Ihr persönlicher Koordinatenpunkt.
 
-[^10]: Wie in [^8]: „Das Landwirtschaftliche Umstrukturierungswerk in Taitung veranstaltete einen ‚Nationalen A Bai Geschmackswettbewerb‘, bei dem Köche aus verschiedenen Stämmen ihre eigenen ererbten Geschmäcker präsentierten – manche nannten es ein ‚Wulin-Turnier der Abai‘.“
+Nord-Zongzi, Süd-Zongzi, Hakka-Zongzi, Waishengren-Zongzi, vegetarische Zongzi, Hirse-Zongzi – es geht nicht darum, welche Sorte „taiwanischer“ ist; jede einzelne ist eine reale Geschichte dieser Insel.
 
-[^11]: Feng Media: „Die Kaufkraft von 北農 Zongzi explodiert und bricht den Rekord von 190.000 Stück“, 28. April 2025: „Bis zum heutigen Tag (28.) wurden über 190.000 北農 Zongzi verkauft, was den Rekord von letztem Jahr mit 165.000 übertrifft und auf das Ziel von 210.000 zusteuert, mit einer geschätzten Steigerung von bis zu 30 %!“ https://www.storm.mg/article/5364523
+Nur möchte niemand verlieren.
 
-[^12]: Shi Ju: „Von 223.000 auf 165.000: Warum die Zongzi-Diskussion so niedrig ist?“, 28. Mai 2025. https://cursit.com/csresearch-20250528-2
+---
+
+## Weiterführende Literatur
+
+- [Essen Sie zum Drachenbootfest Süd- oder Nord-Zongzi? (Cooking Taiwan)](https://ryoritaiwan.fcdc.org.tw/columns/175) — Interviews mit taiwanesischen Müttern über die Unterschiede zwischen Nord- und Süd-Zongzi
+- [Stammes-Zongzi in Taitung: A-Bei, Qi-Na-Fu und DoReMi (Pai-Gezzi)](https://vocus.cc/article/60ff6237fd89780001bd966c) — Detaillierte Erläuterung der eingewickelten Speisen der Paiwan, Rukai und Puyuma
+- [Cai-Zongzi Li Shop](http://www.caizongli.com/) — 1946 gegründet, in dritter Generation geführter vegetarischer Zongzi-Laden in Kaohsiung
+- [Jeder Bissen hat eine Geschichte? Die kulturellen Erzählungen der taiwanesischen Zongzi](https://www.buydirectlyfromfarmers.tw/catalogue/handmade-zongzi_6738/) — Eine Analyse des historischen und kulturellen Kontextes von Zongzi in Taiwan
+
+---
+
+[^1]: Shih Kuan-yu, „Differenzierung und Transformation von Festtagsessen: Am Beispiel der Entwicklung von Zongzi in Taiwan“, National Taiwan University, 2015. https://tdr.lib.ntu.edu.tw/bitstream/123456789/4907/1/ntu-104-1.pdf
+
+[^2]: „Jeder Bissen hat eine Geschichte? Die kulturellen Erzählungen der taiwanesischen Zongzi“: „Ursprünglich brachten wohl die Migranten aus den Regionen Minnan und Yue aus dem chinesischen Festland während der Ming- und Qing-Dynastien die Zongzi nach Taiwan... Nach 1949 brachten große Mengen an Militär und Zivilisten nach Taiwan auch die Waishengren-Zongzi mit.“ https://www.buydirectlyfromfarmers.tw/catalogue/handmade-zongzi_6738/
+
+[^3]: „Wie unterscheidet man Süd- und Nord-Zongzi zum Drachenbootfest?“, iFood: https://imec.imeifoods.com.tw/blogs/news/132722
+
+[^13]: NOWnews, 〈Mit einem Blick auf die Zongzi zum Drachenbootfest den Herkunftsort bestimmen! Der stärkste Gemüsehändler enthüllt den „Schlüssel zur Identifizierung“: Große Unterschiede zwischen Nord und Süd〉, 19. Juni 2026: „Nord-Zongzi verwenden ‚Guayuzhu-Bambusschalen‘, sind eher weiß, trocken und haben beim Dämpfen ein sanftes Aroma.“ https://www.nownews.com/news/6848051
+
+[^4]: „Wie unterscheidet man Nord- und Süd-Zongzi? Nicht nur die Zubereitung, auch Blätter und Zutaten unterscheiden sich stark“, Liberty Times Food Section. https://food.ltn.com.tw/article/7405
+
+[^5]: Chang Yu-hsin, Cooking Taiwan: „Basierend auf den Interviews zeigen die Unterschiede in der Zubereitung bei diesen Müttern eher Unterschiede im Prozess zwischen Nord- und Süd-Zongzi als ethnische Unterschiede. Anhand dieser Vorlieben lässt sich erkennen, dass die Taiwanesen eine deutliche Identitätsunterschiede in Bezug auf ihre ‚lokale Herkunft‘ haben.“ https://ryoritaiwan.fcdc.org.tw/columns/175
+
+[^6]: Offizielle Informationen zu Cai-Zongzi Li: Verkauf ab 5:30 Uhr morgens, ausverkauft innerhalb von zwei Stunden. Website von Cai-Zongzi Li: „Seit der Gründung 1946 in dritter Generation geführt, verwenden wir reinweißen Klebreis und Erdnüsse zusammen mit feinen weißen Blättern.“ http://www.caizongli.com/
+
+[^7]: „Historische Anekdote: Die Waishengren-Zongzi Taiwans“, Renjian Fubao, 29. Mai 2025: „Nach der Migration nach Taiwan im Jahr 1949 brachten viele Waishengren mit der Regierung auch den Geschmack ihrer Heimat mit. Besonders bekannt sind wohl die Huzhou-Zongzi und die kantonesischen Zongzi.“ https://nie.merit-times.com.tw/newsdetail_tw.php?id=10877
+
+[^8]: „Stammes-Zongzi in Taitung: A-Bei, Qi-Na-Fu und DoReMi“, Pai-Gezzi, Juli 2021: „Traditionell erscheinen cinavu und abai häufig bei Zeremonien, Festen oder Familientreffen als Zeichen der Ehrfurcht vor Himmel und Erde sowie des Dankes an die Ahnen. ... Die dünnen Blätter der Solanum pseudocapsicum werden zusammen mit dem Klebreis oder Hirse gegessen; sie verleihen ein sanftes Aroma, erhöhen den Ballaststoffgehalt und helfen bei der Verdauung sowie gegen Blähungen.“ https://vocus.cc/article/60ff6237fd89780001bd966c
+
+[^9]: „Alifongfong (Amis Liebes-Zongzi)“, Enzyklopädie der indigenen Kulturen, Nongchan Media: „alifongfong wird aus vier Blättern des Scaevola taccada geflochten; da diese Blätter Dornen haben, müssen die Dornen und Blattstiele entfernt werden, um sie verwenden zu können.“ https://www.agriharvest.tw/archives/57144/
+
+[^10]: Wie [^8]: „In Taitung veranstaltete die landwirtschaftliche Versuchsstation sogar einen ‚Nationalen A Bai Geschmackswettbewerb‘, bei dem Köche aus verschiedenen Stämmen ihre besten abai- und cinavu-Rezepte präsentierten – ein wahres Fest der kulinarischen Traditionen.“
+
+[^11]: Fengmedia, „Starker Absatz von Beinong-Zongzi zum Drachenbootfest bricht Rekord von 190.000 Stück“, 28. April 2025: „Bis zum heutigen (28.) Tag hat der Verkauf bei Beinong die Marke von 190.000 Stück überschritten, womit das Ergebnis des Vorjahres von 165.000 übertroffen wurde. Das Ziel liegt bei 210.000 Stück, was einem geschätzten Wachstum von bis zu 30 % entspricht!“ https://www.storm.mg/article/5364523
+
+[^12]: Shiju, „Von 223.000 auf 165.000: Warum sinkt das Diskussionsvolumen über Zongzi zum Drachenbootfest?“, 28. Mai 2025. https://cursit.com/csresearch-20250528-2

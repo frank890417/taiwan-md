@@ -1,11 +1,11 @@
 ---
-title: 'Die kleine grüne Figur: Von der Countdown-Anzeige zur Grenze der Verkehrssignale'
-description: '1998 führte Taipeh die Countdown-Anzeige und menschenähnliche Animationen in Fußgängerampeln ein, sodass sich der Schritt der ursprünglich statischen grünen Figur je nach verbleibender Gehzeit veränderte; wenn weniger als 10 Sekunden verbleiben, beschleunigt die kleine grüne Figur ihren Gang. Dieses menschenähnliche Signal geht auf den Entwurf von Karl Peglau aus der DDR aus dem Jahr 1961 zurück. Die animierte Version in Taipeh machte den abstrakten Countdown sichtbar und ging so von einer technischen Innovation in das kollektive Gedächtnis über, was lokale Variationen, urbane Legenden und Sicherheitsdebatten auslöste, bis die Animation für das schnelle Gehen im Jahr 2026 offiziell ausläuft.'
+title: 'Das kleine grüne Männchen: Zwischen Countdown und Verkehrssignal'
+description: '1998 führte Taipeh einen Countdown und eine menschliche Animation in die Fußgängerampeln ein. Das ursprünglich statische grüne Männchen passt nun seinen Schrittrhythmus der verbleibenden Gehzeit an; wenn weniger als 10 Sekunden verbleiben, beschleunigt das kleine grüne Männchen seinen Gang. Dieses menschenähnliche Signal basiert auf einem Entwurf von Karl Peglau aus Ostdeutschland (1961). Die animierte Version in Taipeh machte den abstrakten Countdown visuell erlebbar und ging von einer technischen Innovation in das kollektive Gedächtnis über. Dies löste lokale Variationen, urbane Legenden und Sicherheitsdebatten aus, bis das Verkehrsministerium im Jahr 2026 die Abschaffung der „Schnellgang-Animation“ ankündigte.'
 date: 2026-03-24
 category: 'Lifestyle'
 tags:
   [
-    'Grüne Fußgängerfigur',
+    'Grünes Männchen',
     'Fußgängerampel',
     'Verkehrsdesign',
     'Taiwan-Kultur',
@@ -19,10 +19,11 @@ lastVerified: 2026-08-14
 lastHumanReview: false
 curation: 'incubating'
 translatedFrom: 'Lifestyle/小綠人.md'
-sourceCommitSha: '1955c074c9'
-sourceContentHash: 'sha256:f214b9d9d05db4dc'
-sourceBodyHash: 'sha256:ab70eee97a6c20a9'
-translatedAt: '2026-12-05T07:06:49.687142+00:00'
+sourceCommitSha: 'f6a4893888'
+sourceContentHash: 'sha256:3596da4c4f286539'
+sourceBodyHash: 'sha256:21891805821f96eb'
+translatedAt: '2027-01-01T21:30:39.569373+00:00'
+patchedBy: 'ollama:gemma4:26b'
 ---
 
 ## Zuerst das Countdown am Kreuzungspunkt
@@ -109,15 +110,15 @@ Das ist keine abstrakte Debatte über Ästhetik. Die Entscheidung von Chiayi, ei
 
 Die Kritik an der schnellen Laufanimation ist noch direkter. Die Zeitung „Taobao“ zitierte den Vorsitzenden des Vereins „Rückgabe der Straße an die Menschen“, Wu Yichuan, der darauf hinwies, dass Fußgänger, die plötzlich auf dem Überweg schneller laufen, die Geschwindigkeitserwartung der Fahrer stören und dass die Fußgänger selbst eher die Aufmerksamkeit von ihrer Umgebung ablenken.[^13] Der Bericht fasst die blinkenden Signale zusammen als „sicherer Warnsignal, kein Startschuss“.[^13] Diese Sichtweise lehnt die Kreativität der Animation nicht ab, sondern erinnert an eine noch grundlegendere Wahrheit: Verkehrsampeln sind kein Kurzfilm, den man anhalten und dekodieren muss, sondern ein Signal, das Menschen sofort eine sichere Entscheidung ermöglicht.
 
-## Der Abschied von der schnellen Animation
+## Die „Schnellgehen“-Animation soll eingestellt werden
 
-Am 11. März 2026 wurden die Verkehrsgesetze des Verkehrsministeriums und des Innenministeriums gemeinsam geändert und veröffentlicht, und zwar §207 der „Vorschriften zur Platzierung von Verkehrszeichen, -markierungen und -signalen auf der Straße“. Die aktuelle Vorschrift besagt, dass eine konstant leuchtende grüne „Gehen“-Fußgängerampel das Überqueren der Straße erlaubt. Wenn das grüne Licht blinkt, bedeutet dies, dass die verbleibende Zeit des grünen Lichts begrenzt ist; Fußgänger, die noch nicht auf die Straße getreten sind, sollten nicht beginnen zu laufen, während Fußgänger, die bereits auf der Straße sind, so schnell wie möglich durchfahren oder an einer Insel zum Halten kommen sollten.[^14]
+Am 11. März 2026 werden das Verkehrsministerium und das Innenministerium gemeinsam den Artikel 207 der „Regeln für die Einrichtung von Straßenverkehrszeichen, Fahrbahnmarkierungen und Signalanlagen“ ändern. Die geltenden Vorschriften besagen, dass ein stabil leuchtendes grünes „Fußgänger“-Signal die Erlaubnis zum Überqueren der Straße bedeutet. Wenn das grüne Licht blinkt, signalisiert dies, dass nur noch wenig Grünzeit verbleibt; Personen, die die Straße noch nicht betreten haben, sollten den Übertritt vermeiden, während Personen, die sich bereits auf der Straße befinden, die Kreuzung schnellstmöglich überqueren oder auf einer Verkehrsinsel verharren sollten. [^14]
 
-Die Vorschrift behandelt das Blinken als Bedeutung, während die schnelle Laufanimation eine andere Ebene von Hardware und Programmierung darstellt. In der politischen Erklärung des folgenden Tages erklärte das Verkehrsministerium, dass die schnelle Laufanimation am Ende des Countdowns abgeschafft wird, das Blinken jedoch beibehalten wird, um zu verhindern, dass Fußgänger das Signal als „letzte Chance zum Sprinten“ interpretieren.[^15] Zur selben Zeit erklärte das Ministerium, dass einige der Programme in verschiedenen Regionen angepasst werden müssen und in Zusammenarbeit mit den lokalen Regierungen koordiniert werden, mit dem Ziel, dies innerhalb des Jahres 2026 einheitlich umzusetzen. Laut dem Bericht der „Central News Agency“ gibt es in 19 Regionen Fußgängerampeln mit schneller Laufanimation.[^15]
+Während sich die gesetzlichen Regelungen mit der Bedeutung des „Blinkens“ befassen, stellt die „Schnellgehen“-Animation eine zusätzliche Ebene der Hardware und Programmierung dar. In einer am Folgetag veröffentlichten Grundsatzklärung gab das Verkehrsministerium bekannt, dass die Animation des „schnellen Gehens“ in der letzten Phase des Countdowns abgeschafft, das Blinksignal jedoch beibehalten wird. Damit soll verhindert werden, dass Fußgänger das Signal als „letzte Chance zum Sprint“ missverstehen. [^15] Das Verkehrsministerium erklärte zudem, dass die Ampelprogramme in einigen Landkreisen und Städten angepasst werden müssten, wofür man sich mit den Lokalregierungen abstimmen werde; Ziel sei eine Vereinheitlichung innerhalb des Jahres 2026. Von den von der Central News Agency aufgeführten 19 Landkreisen und Städten verfügen alle über Fußgängerampeln mit einer „Schnellgehen“-Animation. [^15]
 
-Das war nicht der erste Versuch, das Sprinten zu reduzieren. Eine lokale Meldung der Zeitung „United Daily News“ im Jahr 2026 berichtete, dass Taipeh bereits seit 2021 die Animationsgeschwindigkeit von 3–4 Zyklen pro Sekunde auf 2 Zyklen pro Sekunde reduziert hat. Die Zahlen, die die Verkehrsabteilung von Taipeh in der Meldung bereitstellte, zeigen, dass der Anteil der Fußgänger, die auf dem Überweg rasen, von 1,56 % vor der Anpassung auf 1,12 % nach der Anpassung gesunken ist.[^16] Diese Zahlen reichen nicht aus, um allein die Sicherheitswirkung zu beweisen, aber sie zeigen eine Richtung: Die Geschwindigkeit der Bewegung der Ampel kann tatsächlich beeinflussen, wie Fußgänger die verbleibende Zeit an der Kreuzung verstehen.
+Dies ist nicht die erste Anpassung, um die Suggestion eines Sprints zu verringern. Ein lokaler Bericht der United Daily News aus dem Jahr 2026 wies darauf hin, dass Taipeh bereits seit 2021 die Zyklusfrequenz der „Schnelllauf“-Animation von 3 bis 4 Zyklen pro Sekunde auf 2 Zyklen pro Sekunde reduziert hat. Die vom Verkehrsamt der Stadt Taipeh in dem Bericht bereitgestellten Umfragewerte zeigten, dass die Rate der Fußgänger, die über die Straße rannten, von 1,56 % vor der Anpassung auf 1,12 % sank. [^16] Diese Datenreihe reicht zwar nicht aus, um alle Sicherheitsauswirkungen isoliert zu beweisen, zeigt jedoch eine Tendenz: Die Geschwindigkeit der Ampelbewegung selbst kann tatsächlich beeinflussen, wie Fußgänger die verbleibende Zeit an der Kreuzung interpretieren.
 
-Diese Anpassung fügt dem kleinen grünen eine weitere, weniger romantische, aber wichtigere Pointe hinzu. Vor über zwanzig Jahren machte die Animation das abstrakte Zählen sichtbar. Vor über zwanzig Jahren verlangte die Sicherheitsdenken weniger vom Licht, damit die Menschen mehr Zeit haben, auf die Straße zu schauen und die Fahrer besser vorhersagen können. Die Bedeutung des kleinen grünen wird nicht allein durch seine Geschwindigkeit bestimmt; das Problem, das er hinterlässt, ist: Wie kann der öffentliche Raum sowohl lokale Persönlichkeit behalten, ohne dass die wichtigsten Sicherheitshinweise von der Geschichte übertönt werden?
+Diese Anpassung setzt einen weniger romantischen, aber wichtigeren Schlusspunkt in die Geschichte des „kleinen Grünen“. Vor über zwanzig Jahren machte die Animation den abstrakten Countdown sichtbar. Über zwanzig Jahre später fordert das Sicherheitsdenken, dass Signale weniger kommunizieren sollten, um Fußgängern mehr Zeit zum Beobachten der Umgebung zu geben und es Autofahrern zu erleichtern, das Verhalten vorherzusehen. Die Bedeutung des „kleinen Grünen“ wird nicht allein durch seine Laufgeschwindigkeit bestimmt; die verbleibende Designfrage lautet: Kann der öffentliche Raum lokale Identität bewahren, ohne dass die wichtigsten Sicherheitssignale von einer Erzählung überlagert werden?
 
 ## Weiterführende Literatur
 
