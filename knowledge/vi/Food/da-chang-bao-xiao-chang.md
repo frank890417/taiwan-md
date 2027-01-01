@@ -19,10 +19,11 @@ lastHumanReview: false
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'Food/大腸包小腸.md'
-sourceCommitSha: '33cbec658d'
-sourceContentHash: 'sha256:3f97cae5733af4e2'
-sourceBodyHash: 'sha256:3e8a8c6a8e1706a0'
-translatedAt: '2026-12-09T01:44:50.070562+00:00'
+sourceCommitSha: '659be399d4'
+sourceContentHash: 'sha256:32d0959d55c15682'
+sourceBodyHash: 'sha256:ded58fd43537b74a'
+translatedAt: '2027-01-01T08:09:21.048384+00:00'
+patchedBy: 'ollama:gemma4:26b'
 ---
 
 # Đại Tràng Bao Tiểu Tràng: Xúc xích nếp không phải bánh mì, nhưng đã biến xúc xích thành món hot dog của Đài Loan
@@ -86,15 +87,15 @@ Ngược lại, bài viết của tác giả tiếng Anh cũng ghi lại một c
 
 Trong tài liệu dinh dưỡng địa phương, Cục Vệ sinh Huyện Chương Hóa đã ghi lại món Đại Tràng Bao Tiểu Tràng của cửa hàng ở thị trấn Điền Mi, với thông số 130 gram/phần, 362 kcal, liệt kê carbohydrate, protein, chất béo và chất xơ. Những con số này chỉ mô tả mẫu sản phẩm của một cửa hàng cụ thể, không thể dùng để đảm bảo dinh dưỡng cho tất cả các quầy hàng. Nhưng nó nhắc nhở chúng ta rằng món ăn này không chỉ có thành phần "gạo" hay "thịt", mà còn bao gồm lương thực chính, thịt, chất béo và một lượng nhỏ rau củ phụ[^10].
 
-## Câu chuyện nguồn gốc cần để lại khoảng trống
+## Hãy để lại một khoảng trống cho câu chuyện về nguồn gốc
 
-"Nguồn gốc từ khách gia Hoa Liên, thịnh hành từ những năm 1990" là nhóm lời kể phổ biến nhất trong các bài viết tiếng Trung công khai hiện nay. Cả tài liệu của Cục Quản lý Xuất nhập cảnh và Quỹ Đài Loan đều ghi lại như vậy, tài liệu sau còn đưa món ăn vặt khi ra ngoài, trò chơi tung xúc xắc, than củi và chợ đêm vào cùng một câu chuyện[^1] [^6].
+"Bắt nguồn từ người khách gia ở Hoa Liên và bắt đầu phổ biến vào những năm 1990" là cách diễn đạt phổ biến nhất trong các bài viết tiếng Trung hiện nay. Các bài viết từ Cục Di trú thuộc Bộ Nội vụ và Quỹ Nhìn thấy Đài Loan (Taiwan Foundation) đều đề cập đến Hoa Liên và thập niên 1990, trong khi thuyết về người khách gia chỉ xuất hiện trong bài viết của Quỹ Nhìn thấy Đài Loan. Bài viết đó còn lồng ghép các yếu tố như món ăn nhẹ khi đi làm, trò cá cược xúc xắc, than củi và chợ đêm vào cùng một câu chuyện. [^1] [^6]
 
-Nhưng "được nhiều bài viết lặp lại" không có nghĩa là "đã được nghiên cứu lịch sử chứng minh". Cả hai tài liệu này đều thuộc loại trang giới thiệu văn hóa hoặc câu chuyện ẩm thực, chúng có thể giải thích một ký ức địa phương đang lưu truyền, nhưng không thể trả lời riêng rẽ xem quầy đầu tiên ở đâu, ai đặt tên, và khi nào chính thức xuất hiện tại chợ đêm toàn Đài Loan. Cách viết trung thực hơn là coi Hoa Liên và những năm 1990 là điểm khởi đầu tiềm năng của các câu chuyện có thể thấy được, chứ không phải là một giấy chứng nhận nguồn gốc không thể nghi ngờ[^1] [^2].
+Tuy nhiên, việc "được nhiều bài viết lặp lại" không đồng nghĩa với việc "đã được nghiên cứu lịch sử chứng minh". Cả hai nguồn tài liệu này đều thuộc dạng giới thiệu văn hóa hoặc trang kể chuyện ẩm thực; chúng có thể giải thích về một ký ức địa phương đang lưu truyền, nhưng không thể đơn độc trả lời câu hỏi rằng quầy hàng đầu tiên nằm ở đâu, do ai đặt tên, hay khi nào nó chính thức tiến vào các chợ đêm trên toàn Đài Loan. Một cách viết trung thực hơn là coi Hoa Liên và những năm 1990 như những ứng cử viên cho điểm khởi đầu của các lối kể chuyện hiện có, thay vì viết chúng như một giấy khai sinh không thể tranh cãi. [^1] [^2]
 
-Việc giữ lại khoảng trống này không làm suy yếu Đại Tràng Bao Tiểu Tràng, mà ngược lại khiến nó giống với món ăn đường phố thực tế hơn. Các món ăn đường phố hiếm khi có một bản kế hoạch kinh doanh để lưu giữ mọi sự thay đổi của chúng. Chúng thường xuất hiện tại một quầy hàng nào đó trước, sau đó bị các người bán khác mô phỏng, thay đổi nguyên liệu, đổi tên, và cuối cùng được người tiêu dùng mang đi bằng một câu dễ nhớ. Lịch sử của Đại Tràng Bao Tiểu Tràng có lẽ không phải là khoảnh khắc một người đặt hai loại ruột cạnh nhau, mà là quá trình hình dáng dần được chợ đêm công nhận chung.
+Việc giữ lại sự mơ hồ này không làm giảm đi giá trị của Đại Tràng Bao Tiểu Tràng, mà ngược lại, khiến nó giống với một món ăn đường phố thực thụ hơn. Hiếm có món ăn đường phố nào sở hữu một bản thuyết trình khởi nghiệp lưu giữ lại mọi thay đổi của nó. Thông thường, nó sẽ xuất hiện tại một quầy hàng nào đó, sau đó được các tiểu thương khác bắt chước, thay đổi nguyên liệu, đổi tên, và cuối cùng được người tiêu dùng mang đi bằng một cái tên dễ nhớ. Lịch sử của Đại Tràng Bao Tiểu Tràng có lẽ không phải là khoảnh khắc một cá nhân đặt hai cây xúc xích cạnh nhau, mà là một quá trình hình dáng của nó dần được cộng đồng chợ đêm công nhận chung.
 
-Khi không tìm thấy nhà phát minh duy nhất, đừng dùng trí tưởng tượng để điền vào chỗ trống. Hãy đặt trước mắt độc giả những lời kể phổ biến có thể xác minh, những khoảng trống vẫn đang chờ nghiên cứu, và lý do tại sao chúng ta lại ghi nhớ cái tên này.
+Khi không tìm thấy người phát minh duy nhất, đừng dùng trí tưởng tượng để lấp đầy khoảng trống. Hãy đặt những cách nói phổ biến đã được xác nhận, những khoảng trắng vẫn đang chờ nghiên cứu, và lý do tại sao chúng ta ghi nhớ cái tên này cạnh nhau trước mắt độc giả.
 
 ## Sau một miếng, thứ còn lại là gạo
 

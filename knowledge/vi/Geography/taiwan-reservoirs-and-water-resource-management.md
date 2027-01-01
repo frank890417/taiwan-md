@@ -1,12 +1,12 @@
 ---
-title: 'Hồ chứa nước và quản lý nguồn nước tại Đài Loan'
-description: 'Trên đảo mưa với lượng mưa hàng năm dồi dào, nguồn nước lại thường cảm thấy thiếu hụt do mưa tập trung vào mùa bão và vùng bóng mưa rõ rệt; từ Thạch Môn, Tăng Văn đến Bích Ngọc, Nam Hoa, hệ thống hồ chứa nước gánh vác mạch sống dùng nước của vạn dân, mùa mưa lũy không đến và bão tránh đi khiến tình hình nước trở thành từ khóa hàng năm, phân bổ không đồng đều giữa Bắc - Nam cộng với vấn đề bồi lắng, thách thức gay gắt tương lai dùng nước của đảo này.'
+title: 'Hệ thống hồ chứa và quản lý tài nguyên nước tại Đài Loan'
+description: 'Trên một đảo quốc mưa nhiều, tài nguyên nước thường xuyên rơi vào tình trạng căng thẳng do lượng mưa tập trung vào mùa bão và sự phân hóa vùng bóng mưa rõ rệt; từ hồ chứa Shimen, Zengwen đến Feicui, Nanhua, hệ thống hồ chứa là huyết mạch cung cấp nước cho hàng triệu người, khiến tình hình thủy văn trở thành từ khóa quan trọng hàng năm.'
 date: 2026-03-20
 category: 'Geography'
 tags:
   [
-    'Nguồn nước',
-    'Hồ chứa nước',
+    'Tài nguyên nước',
+    'Hồ chứa',
     'Thiếu nước',
     'Công trình thủy lợi',
     'Biến đổi khí hậu',
@@ -21,227 +21,228 @@ readingTime: 11
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Geography/台灣水庫與水資源管理.md'
-sourceCommitSha: '22286539e'
-sourceContentHash: 'sha256:58cfc27dba0ac67b'
-sourceBodyHash: 'sha256:4e6245b3f0401bec'
-translatedAt: '2026-11-05T05:16:28.777002+00:00'
+sourceCommitSha: '4d6982c3b3'
+sourceContentHash: 'sha256:df08d80adf4ed161'
+sourceBodyHash: 'sha256:fbdab970f5cd2851'
+translatedAt: '2027-01-01T08:53:04+08:00'
+translatedBy: 'ollama:gemma4:26b'
 ---
 
-# Đài Loan: Hệ thống hồ chứa và quản lý nguồn nước
+# Hệ thống hồ chứa và quản lý tài nguyên nước tại Đài Loan
 
-Trên hòn đảo này với lượng mưa năm trung bình 2.500 mm, được mệnh danh là 「雨島」 (Đảo Mưa), nguồn nước lại thường xuyên thiếu hụt. Mùa xuân không có mưa meiyu, mùa hè bão tránh đi, khiến 「水情吃緊」 (tình hình nước khan hiếm) trở thành từ khóa hàng năm của Đài Loan. Từ hồ chứa Thạch Môn (Shimen) đến hồ chứa Tăng Văn (Zengwen), từ hồ chứa Bích Ngọc (Feitsui) đến hồ chứa Nam Hoa (Nanhua), hệ thống hồ chứa của Đài Loan gánh vác mạch nước sống cho 23 triệu người.
+Trên "đảo mưa" với lượng mưa hàng năm lên tới 2.500 mm này, tài nguyên nước lại thường xuyên rơi vào tình trạng thiếu hụt. Những mùa xuân không có mưa đầu mùa (Meiyu) hay những mùa hè bão đi qua khiến cụm từ "tình hình nước căng thẳng" trở thành từ khóa quan trọng hàng năm tại Đài Loan. Từ hồ chứa Shimen đến Zengwen, từ Feicui đến Nanhua, hệ thống hồ chứa của Đài Loan đang gánh vác huyết mạch cung cấp nước cho 23 triệu dân.
 
-## Điều kiện tự nhiên của nguồn nước Đài Loan
+## Điều kiện tự nhiên của tài nguyên nước Đài Loan
 
-### Lượng mưa dồi dào nhưng phân bố không đều
+### Lượng mưa dồi dào nhưng không đồng đều
 
-Đài Loan nằm ở khu vực khí hậu gió mùa cận nhiệt đới, lượng mưa trung bình năm khoảng 2500 mm, gấp 2,6 lần giá trị trung bình thế giới. Tuy nhiên, con số này mang tính chất gây hiểu lầm, vì lượng mưa về mặt thời gian và không gian đều phân bố cực kỳ không đều.
+Đài Loan nằm trong vùng khí hậu gió mùa cận nhiệt đới, lượng mưa trung bình hàng năm khoảng 2.500 mm, gấp 2,6 lần mức trung bình thế giới. Tuy nhiên, con số này có tính chất đánh lừa vì lượng mưa cực kỳ không đồng đều cả về thời gian lẫn không gian.
 
-Về mặt thời gian, khoảng 80% lượng mưa tại Đài Loan tập trung vào mùa nước dồi dào từ tháng 5-10, trong đó mùa bão mang lại lượng mưa lớn nhất. Một cơn bão trung bình có thể mang lại hơn 1000 mm mưa, nhưng những cơn mưa này thường đến rất nhanh và dữ dội, phần lớn chảy thẳng ra biển, không thể khai thác hiệu quả.
+Về mặt thời gian, khoảng 80% lượng mưa của Đài Loan tập trung vào mùa nước dồi dào từ tháng 5 đến tháng 10, trong đó lượng mưa tập trung nhất là vào mùa bão. Một cơn bão quy mô trung bình có thể mang lại lượng mưa trên 1.000 mm, nhưng những trận mưa này thường đến rất nhanh và mạnh, phần lớn chảy trực tiếp ra đại dương mà không thể sử dụng hiệu quả.
 
-Về mặt không gian, phía Đông Đài Loan lượng mưa năm có thể đạt trên 4000 mm, trong khi Tây Nam có thể dưới 1500 mm. Hiệu ứng chắn ngang của dãy núi Trung Yang tạo ra vùng bóng mưa rõ rệt. Các vùng đồng bằng chính như Gia Nam (嘉南平原) và Cao Hùng (高雄平原) nằm ngay ở khu vực Tây Nam tương đối khô hạn, nhu cầu nước lớn nhưng cung cấp tự nhiên thiếu hụt.
+Về mặt không gian, lượng mưa hàng năm ở phía Đông Đài Loan có thể đạt trên 4.000 mm, trong khi vùng Tây Nam có thể chưa tới 1.500 mm. Hiệu ứng chắn gió của dãy núi Trung ương (Central Mountain Range) đã tạo ra các vùng bóng mưa rõ rệt. Các khu vực nông nghiệp trọng điểm như đồng bằng Gia Nam (Chia-nan), đồng bằng Cao Hùng nằm ngay tại vùng Tây Nam tương đối khô hạn, nơi có nhu cầu sử dụng nước lớn nhưng nguồn cung tự nhiên lại thiếu hụt.
 
-### Tác động của địa hình đến nguồn nước
+### Ảnh hưởng của địa hình đến tài nguyên nước
 
-Đài Loan núi cao dốc đứng, sông ngòi ngắn và dốc, khoảng cách từ dãy Trung Yang đến bờ biển trung bình dưới 100 km. Đặc điểm địa hình này khiến nước mưa nhanh chóng chảy ra biển, khả năng điều tiết tự nhiên rất kém.
+Đài Loan có địa hình núi cao dốc đứng, sông ngòi ngắn và dốc, khoảng cách trung bình từ dãy núi Trung ương ra đến bờ biển chưa đầy 100 km. Đặc điểm địa hình này khiến nước mưa chảy nhanh ra biển, khả năng điều tiết tự nhiên rất kém.
 
-Các sông ở phía tây dãy Trung Yang, như Trọc Thủy Khê (濁水溪), Cao Bính Khê (高屏溪), Tăng Văn Khê (曾文溪) v.v., dù diện tích lưu vực lớn, nhưng do địa hình dốc, lưu lượng thay đổi cực lớn giữa mùa khô và mùa mưa. Mùa mưa có thể xảy ra lũ lụt nghiêm trọng, mùa khô thì có thể cạn khô hoàn toàn.
+Các con sông ở phía Tây dãy núi Trung ương như sông Zhuoshui, sông Gaoping, sông Zengwen dù có lưu vực lớn nhưng do địa hình dốc nên lưu lượng thay đổi cực lớn giữa mùa khô và mùa lũ. Mùa lũ có thể gây ra lũ lụt nghiêm trọng, trong khi mùa khô có thể khiến lòng sông cạn trơ đáy.
 
-Điều kiện địa chất cũng ảnh hưởng đến việc khai thác nguồn nước. Đồng bằng phía Tây chủ yếu là tầng bồi tích, nước ngầm phong phú nhưng dễ bị khai thác quá mức gây xuống cấp; phía Đông đa số là đá cứng, khó chứa nước nhưng chất lượng nước tốt hơn; phía Nam có địa hình đá vôi, dễ hình thành hệ thống nước ngầm nhưng cũng dễ bị ô nhiễm.
+Điều kiện địa chất cũng ảnh hưởng đến việc sử dụng tài nguyên nước. Vùng đồng bằng phía Tây chủ yếu là tầng trầm tích, nước ngầm phong phú nhưng dễ bị sụt lún do khai thác quá mức; phía Đông chủ yếu là đá cứng, khó tích trữ nước nhưng chất lượng nước tốt hơn; phía Nam có địa hình đá vôi, dễ hình thành hệ thống nước ngầm nhưng cũng dễ bị ô nhiễm.
 
-## Lịch sử phát triển hồ chứa Đài Loan
+## Lịch sử phát triển hồ chứa tại Đài Loan
 
-### Thời kỳ Nhật trị: Khởi đầu của thủy lợi hiện đại
+### Thời kỳ Nhật trị: Điểm khởi đầu của thủy lợi hiện đại
 
-Xây dựng hồ chứa hiện đại tại Đài Loan bắt đầu từ thời kỳ Nhật trị. Hồ chứa Ô Sơn Đầu (烏山頭水庫) hoàn thành năm 1930 là hồ chứa quy mô lớn đầu tiên, do Bát Điền Nhất (八田與一) thiết kế và xây dựng, chủ yếu cung cấp nước tưới cho Cái Rạch Lớn Gia Nam (嘉南大圳). Công nghệ xây dựng hồ chứa này khá tiên tiến lúc bấy giờ, áp dụng đập đất đá kiểu bán thủy lực điền đắp (半水力填築式土石壩), dung tích chứa nước đạt 150 triệu mét khối.
+Việc xây dựng các hồ chứa hiện đại tại Đài Loan bắt đầu từ thời kỳ Nhật trị. Hồ chứa Wushantou hoàn thành vào năm 1930 là hồ chứa lớn đầu tiên, do kiến trúc sư Hata Yoichi (八田與一) thiết kế và xây dựng, chủ yếu cung cấp nước tưới tiêu cho hệ thống kênh mương Gia Nam. Kỹ thuật xây dựng hồ chứa này rất tiên tiến vào thời điểm đó, sử dụng đập đất đá đắp kiểu bán thủy lực, với dung tích trữ nước đạt 150 triệu mét khối.
 
-Thành công của hồ chứa Ô Sơn Đầu đã biến đồng bằng Gia Nam từ ruộng "nhìn trời mà ăn" thành ruộng tốt, sản lượng lúa tăng mạnh. Công trình này cũng đặt nền móng kỹ thuật cho xây dựng thủy lợi Đài Loan, đào tạo nhân tài thủy lợi bản địa.
+Sự thành công của hồ chứa Wushantou đã biến đồng bằng Gia Nam từ vùng canh tác phụ thuộc vào thời tiết thành vùng đất màu mỡ, giúp sản lượng lúa gạo tăng mạnh. Công trình này cũng thiết lập nền tảng kỹ thuật cho ngành xây dựng thủy lợi Đài Loan và đào tạo đội ngũ nhân lực thủy lợi bản địa.
 
-Thời kỳ Nhật trị còn xây dựng hồ chứa Nhật Nguyệt Đàm (日月潭水庫), nhưng mục đích chính là phát điện chứ không phải cấp nước. Hồ chứa này tận dụng địa hình tự nhiên của Nhật Nguyệt Đàm, xây dựng nhà máy thủy điện, trở thành cơ sở quan trọng cho phát triển điện lực Đài Loan.
+Thời kỳ Nhật trị cũng xây dựng hồ chứa Nhật Nguyệt Đàm (Sun Moon Lake), nhưng mục đích chính là phát điện thay vì cấp nước. Hồ chứa này tận dụng địa hình tự nhiên của Nhật Nguyệt Đàm để xây dựng nhà máy thủy điện, trở thành nền tảng quan trọng cho sự phát triển điện lực của Đài Loan.
 
-### Thời kỳ tái thiết sau chiến: Quan tâm nước sinh hoạt
+### Thời kỳ tái thiết sau chiến tranh: Chú trọng nước sinh hoạt
 
-Sau chiến, dân số Đài Loan tăng nhanh, mức độ đô thị hóa cao, nhu cầu nước sinh hoạt tăng vọt. Chính phủ bắt đầu quy hoạch xây dựng hồ chứa với mục đích chính là cấp nước.
+Sau chiến tranh, dân số Đài Loan tăng trưởng nhanh chóng, tốc độ đô thị hóa cao khiến nhu cầu nước sinh hoạt tăng vọt. Chính phủ bắt đầu quy hoạch và xây dựng các hồ chứa với mục đích chính là cấp nước.
 
-Năm 1964, hồ chứa Thạch Môn (石門水庫) hoàn thành, là hồ chứa đa mục đích quy mô lớn đầu tiên sau chiến tại Đài Loan. Hồ chứa này đồng thời có chức năng cấp nước, phát điện, phòng lũ, du lịch, trở thành điển hình cho xây dựng hồ chứa Đài Loan. Hồ chứa Thạch Môn chủ yếu cấp nước cho khu vực Trạch Nguyên (桃園), Tân Bắc (新北) một phần, có công lao to lớn cho phát triển Bắc Đài.
+Năm 1964, hồ chứa Shimen hoàn thành, là hồ chứa đa mục tiêu lớn đầu tiên của Đài Loan sau chiến tranh. Hồ chứa này tích hợp các chức năng cấp nước, phát điện, chống lũ và du lịch, trở thành hình mẫu cho việc xây dựng hồ chứa tại Đài Loan. Hồ chứa Shimen chủ yếu cung cấp nước cho khu vực Đào Viên và một phần Tân Bắc, đóng góp không nhỏ vào sự phát triển của miền Bắc Đài Loan.
 
-Năm 1973, hồ chứa Phi Bích (翡翠水庫) bắt đầu được quy hoạch, hoàn thành năm 1987. Hồ chứa này được xây dựng chuyên để cấp nước cho khu vực Đài Bắc (台北), áp dụng quản lý lưu vực thu nước nghiêm ngặt, đảm bảo chất lượng nước tốt. Thành công của hồ chứa Phi Bích khiến Đài Bắc trở thành đô thị duy nhất tại Đài Loan không thiếu nước.
+Năm 1971, kế hoạch xây dựng hồ chứa Feicui[^2] được bắt đầu và hoàn thành vào năm 1987. Hồ chứa này được xây dựng chuyên biệt để cấp nước cho khu vực Đài Bắc, áp dụng các biện pháp kiểm soát lưu vực nghiêm ngặt để đảm bảo chất lượng nước ưu việt. Hồ chứa Feicui giúp nguồn cung nước của Đài Bắc ổn định hơn nhiều, nhưng vào đợt hạn hán năm 2002, khu vực Đại Đài Bắc vẫn phải thực hiện cắt nước luân phiên theo khu vực[^1].
 
-### Thập niên 1980-1990: Thời kỳ xây dựng lớn
+### Zengwen, Deji, Wushe: Hoàn thành liên tiếp trước thập niên 1980
 
-Thập niên 1980, kinh tế Đài Loan cất cánh, nhu cầu nước công nghiệp tăng mạnh, chính phủ xây dựng hồ chứa quy mô lớn. Thời kỳ này hoàn thành các hồ chứa quan trọng như hồ chứa Tăng Văn (曾文水庫), hồ chứa Đức Cơ (德基水庫), hồ chứa Vụ Xã (霧社水庫), v.v.
+Vào thập niên 1980, kinh tế Đài Loan cất cánh, nhu cầu nước công nghiệp tăng mạnh. Một số hồ chứa quan trọng đã được hoàn thành trước đó: hồ chứa Wushe hoàn thành năm 1957 và hoàn thiện toàn bộ công trình vào năm 1960[^3]; hồ chứa Zengwen hoàn thành năm 1973; hồ chứa Deji hoàn thành năm 1974.
 
-Hồ chứa Tăng Văn hoàn thành năm 1973, là hồ chứa lớn nhất Đài Loan, dung tích chứa nước đạt 700 triệu mét khối. Hồ chứa này chủ yếu cấp nước nông nghiệp và công nghiệp cho khu vực Gia Nam, có vị trí then chốt đối với phát triển Nam Đài.
+Hồ chứa Zengwen hoàn thành năm 1973 là hồ chứa lớn nhất Đài Loan, với dung tích trữ nước đạt 700 triệu mét khối. Hồ chứa này chủ yếu cung cấp nước nông nghiệp và công nghiệp cho khu vực Gia Nam, giữ vai trò then chốt trong sự phát triển của miền Nam Đài Loan.
 
-Hồ chứa Đức Cơ nằm ở thượng nguồn sông Đại Giáp (大甲溪), hoàn thành năm 1974, chủ yếu cấp nước cho khu vực Đài Trung (台中). Hồ chứa núi cao này có độ cao trên 1000m, chất lượng nước tốt, nhưng cũng đối mặt với vấn đề bồi lắng bùn cát do bão và mưa lớn gây ra.
+Hồ chứa Deji nằm ở thượng nguồn sông Dajia, hoàn thành năm 1974, chủ yếu cung cấp nước cho khu vực Đài Trung. Hồ chứa vùng cao này có độ cao trên 1.000 mét, chất lượng nước tốt nhưng cũng đối mặt với vấn đề bồi lắng bùn cát do mưa bão lớn.
 
-### Phát triển gần đây: Nhận thức môi trường trỗi dậy
+### Phát triển gần đây: Sự trỗi dậy của ý thức bảo vệ môi trường
 
-Sau thập niên 1990, nhận thức môi trường trỗi dậy, xây dựng hồ chứa mới gặp nhiều trở ngại hơn. Các kế hoạch hồ chứa Mỹ Nông (美濃水庫), hồ nhân tạo Cát Dương (吉洋人工湖) đều phải dừng xây do tranh cãi môi trường. Dân gian bắt đầu chất疑 sự cần thiết và giá trị môi trường của các hồ chứa quy mô lớn.
+Từ sau thập niên 1990, ý thức về bảo vệ môi trường tăng cao khiến việc xây dựng hồ chứa mới gặp nhiều trở ngại. Các dự án như hồ chứa Meinong hay hồ nhân tạo Jiyang đều bị đình chỉ do tranh chấp về môi trường. Người dân bắt đầu đặt câu hỏi về sự cần thiết và cái giá môi trường của các hồ chứa quy mô lớn.
 
-Gần đây, xây dựng hồ chứa chủ yếu quy mô trung và nhỏ, như hồ chứa Hồ Sơn (湖山水庫), cập nhật hồ chứa A Công Điển (阿公店水庫), v.v. Đồng thời, chính phủ cũng bắt đầu chú trọng bảo trì quản lý các hồ chứa hiện hữu, thúc đẩy công tác đào bồi, cập nhật thiết bị, v.v.
+Việc xây dựng hồ chứa những năm gần đây chủ yếu tập trung vào quy mô vừa và nhỏ, như hồ chứa Hushan hay việc nâng cấp hồ chứa Agongdian. Đồng thời, chính phủ cũng bắt đầu chú trọng quản lý bảo trì các hồ chứa hiện có, thúc đẩy công tác nạo vét bùn và nâng cấp cơ sở hạ tầng.
 
 ## Giới thiệu các hệ thống hồ chứa chính
 
-### Hệ thống nguồn nước miền Bắc
+### Hệ thống tài nguyên nước miền Bắc
 
-**Hồ Bích Ngọc** là nguồn nước quan trọng nhất cho khu đô thị Đài Bắc, đồng thời là một trong những hồ chứa được quản lý thành công nhất tại Đài Loan. Lưu vực hồ bị kiểm soát chặt chẽ về khai thác, chất lượng nước được duy trì ở mức tốt trong dài hạn. Hồ trang bị hệ thống lấy nước hai lớp, cho phép chọn lớp lấy nước tùy theo tình trạng chất lượng nước, đảm bảo chất lượng cung cấp.
+**Hồ chứa Feicui** là nguồn nước quan trọng nhất của khu vực đô thị Đài Bắc, cũng là một trong những hồ chứa được quản lý thành công nhất Đài Loan. Việc phát triển trong lưu vực được kiểm soát nghiêm ngặt, giúp chất lượng nước luôn duy trì ở mức ưu việt. Hồ chứa sử dụng thiết bị lấy nước hai tầng, cho phép lựa chọn tầng lấy nước dựa trên tình trạng chất lượng nước để đảm bảo chất lượng cung cấp.
 
-**Hồ Thạch Môn** phục vụ Đào Viên và một phần Tân Bắc, là nguồn nước quan trọng của miền Bắc Đài Loan. Tuy nhiên, hồ này đối mặt với vấn đề bồi lắng nghiêm trọng, dung tích chứa nước hiệu quả giảm dần theo năm. Chính phủ đang triển khai Kế hoạch cập nhật Hồ Thạch Môn, bao gồm các công trình xử lý bồi lắng, nâng cao thân đập, v.v.
+**Hồ chứa Shimen** phục vụ Đào Viên và một phần Tân Bắc, là nguồn nước quan trọng của miền Bắc Đài Loan. Tuy nhiên, hồ chứa này đang đối mặt với vấn đề bồi lắng nghiêm trọng, khiến dung tích trữ nước hiệu dụng giảm dần qua từng năm. Chính phủ đang thúc đẩy kế hoạch nâng cấp hồ chứa Shimen, bao gồm nạo vét bùn và nâng cao thân đập.
 
-**Hồ Tân Sơn**, **Hồ Thành Phúc** và các hồ chứa trung nhỏ khác đảm nhận chức năng cung cấp nước bổ sung. Dù quy mô không lớn, các hồ này phát huy vai trò then chốt trong mùa khô.
+Các hồ chứa quy mô vừa và nhỏ như **hồ chứa Xinshan**, **hồ chứa Chengfu** đảm nhận chức năng cung cấp nước bổ trợ. Dù quy mô không lớn, các hồ này đóng vai trò then chốt trong mùa khô.
 
-### Hệ thống nguồn nước miền Trung
+### Hệ thống tài nguyên nước miền Trung
 
-**Hồ Đức Cơ** nằm trên thượng nguồn sông Đại Giáp, là nguồn nước chính cho khu vực Đài Trung. Hồ núi cao này có chất lượng nước tốt, nhưng do lưu vực địa chất yếu, bão và mưa lớn thường gây ra lượng lớn dòng bùn đá chảy vào, dẫn đến tình trạng bồi lắng nghiêm trọng.
+**Hồ chứa Deji** nằm ở thượng nguồn sông Dajia, là nguồn nước chính của khu vực Đài Trung. Hồ chứa vùng cao này có chất lượng nước tốt, nhưng do địa chất lưu vực dễ bị tổn thương, mưa bão thường gây ra lượng lớn đất đá chảy vào, dẫn đến vấn đề bồi lắng nghiêm trọng.
 
-**Hồ Lý Ngư Đàm** cung cấp nước cho khu vực Miêu Lịch, áp dụng thiết kế hồ chứa lệch dòng chảy chính, tránh được vấn đề bồi lắng của dòng sông chính. Triết lý thiết kế này sau đó được áp dụng cho các hồ chứa mới xây khác.
+**Hồ chứa Liyu (Lý Ngư Đàm)** cung cấp nước cho khu vực Miêu Lịch, sử dụng thiết kế hồ chứa tách dòng (off-stream reservoir) để tránh vấn đề bồi lắng ở dòng chính. Ý tưởng thiết kế này sau đó đã được áp dụng cho các hồ chứa mới khác.
 
-**Hồ Hồ Sơn** là hồ chứa quy mô lớn mới nhất hoàn thành tại Đài Loan, đi vào vận hành năm 2016, chủ yếu cung cấp nước cho khu vực Vân Lâm. Hồ này áp dụng thiết kế hiện đại, trang bị hệ thống giám sát hoàn chỉnh và các biện pháp bảo vệ môi trường.
+**Hồ chứa Hushan** là hồ chứa lớn mới nhất của Đài Loan, bắt đầu vận hành từ năm 2016, chủ yếu cung cấp nước cho khu vực Vân Lâm. Hồ chứa này áp dụng thiết kế hiện đại, trang bị hệ thống giám sát và các biện pháp bảo vệ môi trường hoàn thiện.
 
-### Hệ thống nguồn nước miền Nam
+### Hệ thống tài nguyên nước miền Nam
 
-**Hồ Tăng Văn** là hồ chứa lớn nhất Đài Loan, vận hành liên kết với Hồ Ô Sơn Đầu, hình thành Hệ thống hồ chứa Tăng Văn - Ô Sơn Đầu. Hệ thống này là nguồn nước chính cho nông nghiệp và sinh hoạt tại khu vực Gia Nam, diện tích tưới tiêu đạt 150.000 héc-ta.
+**Hồ chứa Zengwen** là hồ chứa lớn nhất Đài Loan, được vận hành liên kết với hồ chứa Wushantou tạo thành hệ thống hồ chứa Zengwen-Wushantou. Hệ thống này là nguồn cung cấp nước nông nghiệp và sinh hoạt chính cho khu vực Gia Nam. Khi hệ thống kênh mương Gia Nam hoàn thành vào năm 1930, diện tích canh tác luân canh ba năm đạt khoảng 150.000 ha[^9]; hiện nay, Ban Quản lý Gia Nam thuộc Cục Thủy lợi Nông nghiệp ghi nhận các tuyến trục Nam-Bắc cung cấp nước nông nghiệp cho 64.000 ha khu vực Gia Nam[^4].
 
-**Hồ Nam Hoá** cung cấp nước cho Đài Nam, Cao Hùng một phần, áp dụng tư duy thiết kế mới hơn, có các biện pháp bảo vệ chất lượng nước tốt. Tuy nhiên, diện tích lưu vực của hồ này tương đối nhỏ, khả năng cung cấp nước bị hạn chế.
+**Hồ chứa Nanhua** cung cấp nước cho một phần Đài Nam và Cao Hùng, áp dụng ý tưởng thiết kế mới hơn với các biện pháp bảo vệ chất lượng nước tốt. Tuy nhiên, diện tích lưu vực của hồ này tương đối nhỏ nên khả năng cung cấp nước có hạn.
 
-**Hồ A Công Điếm** là đập đất đá đầu tiên của Đài Loan, có lịch sử lâu đời nhưng cơ sở hạ tầng cũ kỹ. Gần năm nay đã tiến hành cải tạo nâng cấp, nâng cao khả năng cung cấp nước và an toàn.
+**Hồ chứa Agongdian** là hồ chứa đầu tiên được hoàn thành tại Đài Loan sau Thế chiến II[^5], hiện cơ sở hạ tầng đã cũ kỹ. Những năm gần đây, các hoạt động nâng cấp và cải tạo đang được tiến hành để nâng cao khả năng cung cấp nước và độ an toàn.
 
-**Đập chắn sông Cao Bính** dù không phải hồ chứa, nhưng là công trình nguồn nước quan trọng của khu vực Cao Hùng. Thông qua đập chắn nâng mực nước, tăng cường độ ổn định cho việc lấy nước.
+**Đập ngăn sông Gaoping** tuy không phải là hồ chứa nhưng là công trình nguồn nước quan trọng của khu vực Cao Hùng. Thông qua việc nâng mực nước tại đập, sự ổn định trong việc lấy nước được tăng cường.
 
 ## Thách thức trong quản lý tài nguyên nước
 
-### Vấn đề bồi lắng: Bệnh mãn tính của hồ chứa
+### Vấn đề bồi lắng: Căn bệnh mãn tính của các hồ chứa
 
-Các hồ chứa tại Đài Loan đều đối mặt với vấn đề bồi lắng nghiêm trọng. Do địa chất khu vực tập lưu nước mong manh, bão và mưa lớn thường mang theo lượng lớn đất đá, tích tụ trong hồ chứa khiến dung tích chứa nước giảm xuống.
+Các hồ chứa tại Đài Loan nhìn chung đều đối mặt với vấn đề bồi lắng nghiêm trọng. Do địa chất lưu vực dễ bị xói mòn, mưa bão thường mang theo lượng lớn đất đá tích tụ trong lòng hồ, làm giảm dung tích trữ nước.
 
-Hồ chứa Thạch Môn (石門水庫) bị bồi lắng trầm trọng nhất, dung tích hữu hiệu đã giảm từ 200 triệu mét khối theo thiết kế ban đầu xuống còn 1,7 tỷ mét khối. Hồ chứa Đức Cơ (德基水庫) tỷ lệ bồi lắng lên tới 47%, ảnh hưởng nghiêm trọng đến khả năng cấp nước.
+Hồ chứa Shimen đã chịu cảnh bồi lắng trong nhiều năm, dung tích trữ nước hiệu dụng giảm từ mức kế hoạch khoảng 236 triệu mét khối vào năm 1988 xuống còn khoảng 203 triệu mét khối vào năm 2021[^6]. Tỷ lệ bồi lắng tại hồ chứa Deji thậm chí còn cao hơn, lên tới 47%, ảnh hưởng nghiêm trọng đến khả năng cung cấp nước.
 
-Làm sạch bồi lắng là phương pháp giải quyết chính, nhưng chi phí cao và hiệu quả hạn chế. Gần năm nay chính phủ đẩy mạnh "Kế hoạch tăng cường bảo tồn và điều trị khu vực tập lưu hồ chứa" (加強水庫集水區保育治理計劃), hy vọng giảm thiểu đất đá chảy vào từ nguồn. Đồng thời cũng nghiên cứu phát triển công nghệ làm sạch mới, như xả cát bằng thủy lực, khai thác bồi lắng trên cạn, v.v.
+Nạo vét là phương pháp chính để giải quyết vấn đề này, nhưng chi phí rất cao và hiệu quả có hạn. Những năm gần đây, chính phủ thúc đẩy "Kế hoạch tăng cường quản lý bảo tồn lưu vực hồ chứa" với hy vọng giảm thiểu lượng đất đá chảy vào từ nguồn. Đồng thời, các kỹ thuật nạo vét mới như xả cát bằng thủy lực hay nạo vét cơ học cũng đang được nghiên cứu phát triển.
 
-### Bảo vệ chất lượng nước: Hai khó giữa phát triển và bảo tồn
+### Bảo vệ chất lượng nước: Thế lưỡng nan giữa phát triển và bảo tồn
 
-Việc bảo vệ chất lượng nước ở khu vực tập lưu hồ chứa là bài toán vĩnh cửu. Các hoạt động nông nghiệp, chăn nuôi, du lịch trong khu vực tập lưu đều có thể ảnh hưởng đến chất lượng nước. Chính phủ phải cân bằng giữa phát triển kinh tế và bảo vệ chất lượng nước.
+Bảo vệ chất lượng nước trong lưu vực hồ chứa là một bài toán vĩnh cửu. Các hoạt động nông nghiệp, chăn nuôi, du lịch trong lưu vực đều có thể tác động đến chất lượng nước. Chính phủ phải tìm điểm cân bằng giữa phát triển kinh tế và bảo vệ nguồn nước.
 
-Quản lý hồ chứa Bích Ngọc (翡翠水庫) nghiêm ngặt nhất, cấm khai thác phát triển trong khu vực tập lưu, thậm chí hạn chế du khách vào. Biên chế chặt chẽ này đảm bảo chất lượng nước tốt, nhưng cũng hạn chế phát triển địa phương.
+Quản lý tại hồ chứa Feicui là nghiêm ngặt nhất, cấm mọi hoạt động khai thác trong lưu vực, thậm chí hạn chế khách du lịch ra vào. Sự kiểm soát chặt chẽ này đảm bảo chất lượng nước tuyệt vời nhưng cũng hạn chế sự phát triển của địa phương.
 
-Các hồ chứa khác có chế độ quản lý khu vực tập lưu tương đối thoáng hơn, chịu áp lực ô nhiễm lớn hơn. Khu vực tập lưu hồ chứa Tăng Văn (曾文水庫) có hoạt động nông nghiệp, du lịch, quản lý chất lượng nước phức tạp hơn. Chính phủ đang thúc đẩy các biện pháp kỹ thuật sinh thái, giảm ô nhiễm, hy vọng vừa phát triển vừa bảo tồn.
+Ngược lại, việc quản lý lưu vực tại các hồ chứa khác tương đối lỏng lẻo hơn, đối mặt với áp lực ô nhiễm lớn hơn. Lưu vực hồ chứa Zengwen có nhiều hoạt động nông nghiệp và du lịch, khiến việc quản lý chất lượng nước trở nên phức tạp. Chính phủ đang thúc đẩy các biện pháp như kỹ thuật sinh thái và giảm thiểu ô nhiễm nhằm hài hòa giữa phát triển và bảo tồn.
 
 ### Thách thức mới từ biến đổi khí hậu
 
-Biến đổi khí hậu đặt ra thách thức mới cho quản lý tài nguyên nước tại Đài Loan. Dạng mưa thay đổi, sự kiện thời tiết cực đoan tăng lên, các phương pháp quy hoạch tài nguyên nước truyền thống có thể không còn phù hợp.
+Biến đổi khí hậu đang đặt ra những thách thức mới cho việc quản lý tài nguyên nước tại Đài Loan. Hình thái lượng mưa thay đổi, các hiện tượng thời tiết cực đoan gia tăng khiến các phương pháp quy hoạch tài nguyên nước truyền thống có thể không còn phù hợp.
 
-Gần năm nay Đài Loan thường xuất hiện hiện tượng "mùa xuân không mưa" (春雨不來), lượng mưa mùa mưa梅 (梅雨季) giảm, khiến hồ chứa không thể tích trữ nước hiệu quả. Năm 2021, nạn hạn hán trăm năm một gặp, nhiều hồ chứa tỷ lệ chứa nước giảm xuống mức thấp kỷ lục, làm nổi bật mối đe dọa từ biến đổi khí hậu.
+Những năm gần đây, Đài Loan thường xuyên xuất hiện hiện tượng "mưa đầu mùa không đến", lượng mưa trong mùa Meiyu giảm khiến các hồ chứa không thể tích trữ nước hiệu quả. Đợt hạn hán lịch sử vào năm 2021 đã khiến tỷ lệ tích nước của nhiều hồ chứa rơi xuống mức thấp kỷ lục, làm nổi bật mối đe dọa từ biến đổi khí hậu.
 
-Đường bão thay đổi cũng ảnh hưởng đến tài nguyên nước. Những cơn bão xưa thường mang lại lượng mưa phong phú cho Đài Loan, gần năm nay thường đi qua ngoài rìa, giảm lượng mưa bổ sung. Dù có bão đến, cũng có thể do cường độ quá mạnh, mưa đến quá đột ngột và dữ dội, không thể tận dụng hiệu quả.
+Sự thay đổi quỹ đạo bão cũng ảnh hưởng đến tài nguyên nước. Trước đây, các cơn bão thường mang lại lượng mưa dồi dào cho Đài Loan, nhưng gần đây chúng thường chỉ đi lướt qua rìa đảo, làm giảm lượng mưa bổ sung. Ngay cả khi có bão đổ bộ, nếu cường độ quá mạnh khiến mưa đến quá nhanh và dữ dội, nước cũng không thể được tận dụng hiệu quả.
 
-## Sự phân bố không đồng đều và điều phối nguồn nước theo khu vực
+## Sự phân bổ không đều và điều tiết tài nguyên nước theo vùng
 
-### Chênh lệch Nam - Bắc: Sự đối比 giữa dư thừa và thiếu hụt nước
+### Khoảng cách Nam - Bắc: Sự tương phản giữa thừa và thiếu
 
-Nguồn nước tại Đài Loan phân bố cực kỳ không đồng đều, hình thành chênh lệch rõ rệt giữa Nam và Bắc. Bắc Bộ có các hồ chứa lớn như Bích Ngọc (Feitsui), Thạch Môn (Shimen), nguồn nước tương đối dồi dào; Nam Bộ dù có hồ chứa lớn như Tăng Văn (Zengwen), nhưng đối mặt với áp lực dùng nước lớn hơn.
+Phân bố tài nguyên nước tại Đài Loan cực kỳ không đồng đều, tạo ra khoảng cách rõ rệt giữa miền Bắc và miền Nam. Miền Bắc có các hồ chứa lớn như Feicui, Shimen nên nguồn nước tương đối đầy đủ; trong khi miền Nam dù có hồ chứa lớn như Zengwen nhưng lại đối mặt với áp lực sử dụng nước lớn hơn nhiều.
 
-Khu vực đô thị Đài Bắc nhờ nguồn nước dồi dào từ hồ Bích Ngọc, hầu như chưa từng đối mặt với khủng hoảng thiếu nước. Ngay cả trong hạn hán nghiêm trọng năm 2021, khu vực Đài Bắc vẫn duy trì được cấp nước bình thường. Ngược lại, khu vực Trung - Nam thường xuyên gặp khó khăn do tình hình nước thiếu hụt.
+Khu vực đô thị Đài Bắc nhờ có hồ chứa Feicui nên việc cung cấp nước tương đối ổn định, nhưng ngay cả trong đợt hạn hán năm 2002 vẫn phải thực hiện cắt nước luân phiên theo khu vực[^1]. Ngay cả trong đợt hạn hán nghiêm trọng năm 2021, khu vực Đài Bắc vẫn duy trì được việc cấp nước bình thường. Ngược lại, các khu vực miền Trung và miền Nam thường xuyên gặp khó khăn do tình trạng thiếu nước.
 
-Chênh lệch này không chỉ do điều kiện tự nhiên mà còn liên quan đến phát triển lịch sử. Bắc Bộ do vị thế chính trị quan trọng, đầu tư xây dựng thủy lợi nhiều hơn; Nam Bộ dù nông nghiệp phát triển, nhưng cơ sở thủy lợi lại tương đối thiếu thốn.
+Sự chênh lệch này không chỉ do điều kiện tự nhiên mà còn liên quan đến quá trình phát triển lịch sử. Miền Bắc do có vị thế chính trị quan trọng nên được đầu tư nhiều hơn vào hạ tầng thủy lợi; trong khi miền Nam dù nông nghiệp phát triển nhưng cơ sở hạ tầng thủy lợi lại tương đối thiếu hụt.
 
-### Cạnh tranh giữa nước nông nghiệp và nước dân sinh
+### Sự cạnh tranh giữa nước nông nghiệp và nước sinh hoạt
 
-Nước nông nghiệp tại Đài Loan chiếm hơn 70% tổng lượng nước sử dụng, nhưng giá trị sản xuất nông nghiệp trong GDP chỉ dưới 2%. Theo chuyển đổi cấu trúc kinh tế, áp lực chuyển nước nông nghiệp sang dân sinh và công nghiệp ngày càng tăng.
+Nước nông nghiệp chiếm hơn 70% tổng lượng nước sử dụng tại Đài Loan, nhưng giá trị sản xuất nông nghiệp trong GDP lại chưa tới 2%. Cùng với sự chuyển dịch cơ cấu kinh tế, áp lực chuyển đổi nước từ nông nghiệp sang nước sinh hoạt và công nghiệp ngày càng tăng.
 
-Phân bổ nguồn nước tại khu vực Gia - Nam (Chiayi - Tainan) phức tạp nhất. Hệ thống hồ Tăng Văn - Ô Sơn Đầu (Zengwen - Wushantou) chủ yếu phục vụ tưới tiêu nông nghiệp, nhưng các khu công nghiệp như Khu Khoa học Đài Nam (Tainan Science Park) cũng cần lượng nước lớn. Làm thế nào để đáp ứng các nhu cầu khác nhau trong nguồn nước hữu hạn là thách thức lớn đối với đơn vị quản lý.
+Việc phân bổ tài nguyên nước tại khu vực Gia Nam là phức tạp nhất. Hệ thống hồ chứa Zengwen-Wushantou chủ yếu phục vụ tưới tiêu nông nghiệp, nhưng các khu công nghiệp như Khu khoa học kỹ thuật Đài Nam cũng cần lượng nước khổng lồ. Làm thế nào để đáp ứng các nhu cầu khác nhau trong nguồn tài nguyên hữu hạn là một thách thức lớn đối với các đơn vị quản lý.
 
-Chính phủ thúc đẩy chính sách chuyển giao nước nông nghiệp, khuyến khích nông dân giảm tưới tiêu trong mùa khô, chuyển nguồn nước cho dân sinh và công nghiệp sử dụng. Nhưng cách làm này cũng gây phản ứng gay gắt từ nông dân, cho rằng ảnh hưởng đến phát triển nông nghiệp.
+Chính phủ đang thúc đẩy chính sách điều chuyển nước nông nghiệp, khuyến khích nông dân giảm tưới tiêu vào mùa khô để nhường nước cho sinh hoạt và công nghiệp. Tuy nhiên, cách làm này cũng vấp phải sự phản đối của nông dân vì lo ngại ảnh hưởng đến phát triển nông nghiệp.
 
-### Thách thức kỹ thuật của điều phối nước liên khu vực
+### Thách thức kỹ thuật trong việc điều tiết nước liên vùng
 
-Để giải quyết vấn đề phân bố không đồng đều nguồn nước theo khu vực, chính phủ đã lên kế hoạch nhiều dự án điều phối nước liên khu vực. Nhưng địa hình Đài Loan phức tạp, điều phối nước liên khu vực đối mặt với thách thức kỹ thuật lớn.
+Để giải quyết vấn đề phân bổ không đều, chính phủ đã quy hoạch nhiều dự án điều tiết nước liên vùng. Tuy nhiên, địa hình phức tạp của Đài Loan khiến việc điều tiết nước giữa các vùng gặp nhiều thách thức kỹ thuật lớn.
 
-Kế hoạch "Nam thủy Bắc điều" (Điều nước Nam ra Bắc) hy vọng điều nguồn nước từ Nam ra Bắc, nhưng do chi phí quá cao và khó khăn kỹ thuật mà tạm hoãn. "Đông thủy Tây điều" (Điều nước Đông sang Tây) thì hy vọng tận mưa dồi dào ở Đông Bộ để bổ sung nhu cầu nước ở Tây Bộ, nhưng cũng gặp chướng ngại địa hình tương tự.
+Dự án "Nam thủy Bắc điều" (đưa nước từ miền Nam lên miền Bắc) nhằm mục đích đưa tài nguyên nước miền Nam về miền Bắc nhưng đã phải tạm hoãn do chi phí quá cao và khó khăn về kỹ thuật. Dự án "Đông thủy Tây điều" (tận dụng lượng mưa dồi dào ở phía Đông để bổ sung cho phía Tây) cũng gặp phải các trở ngại về địa hình tương tự.
 
-Hiện tại phương án khả thi nhất là điều phối khu vực ngắn hạn. Như điều phối liên hợp giữa Đài Bắc - Tân Bắc, hỗ trợ giữa Thào Viên - Tân Trúc等. Các biện pháp này dù quy mô không lớn, nhưng trong tình huống khẩn cấp vẫn phát huy tác dụng.
+Hiện tại, phương án khả thi hơn là điều tiết quy mô nhỏ trong phạm vi hẹp, chẳng hạn như phối hợp giữa Đài Bắc và Tân Bắc, hoặc hỗ trợ giữa Đào Viên và Tân Trúc. Dù quy mô không lớn nhưng các biện pháp này có thể phát huy tác dụng trong các tình huống khẩn cấp.
 
 ## Phát triển nguồn nước thay thế
 
-### Khử muối nước biển: Lấy nước từ đại dương
+### Khử muối nước biển: Tìm nước từ đại dương
 
-Đối mặt với thiếu hụt nguồn nước, khử muối nước biển trở thành lựa chọn thay thế quan trọng. Đài Loan bốn mặt giáp biển, khử muối nước biển có ưu điểm ổn định, không bị ảnh hưởng bởi khí hậu.
+Đối mặt với sự thiếu hụt tài nguyên nước, khử muối nước biển trở thành một lựa chọn thay thế quan trọng. Đài Loan bốn bề là biển, việc khử muối nước biển có ưu điểm là ổn định và không bị ảnh hưởng bởi khí hậu.
 
-Hiện tại Đài Loan đã có nhiều nhà máy khử muối nước biển vận hành, bao gồm các đảo như Phúc Hồ, Kim Môn, Mã Tổ, cũng như Vĩnh Khang tại Đài Nam và Tân Trúc. Các thiết bị này chủ yếu áp dụng công nghệ thẩm thấu ngược, chi phí khử muối liên tục giảm xuống.
+Hiện nay Đài Loan đã có nhiều nhà máy khử muối đang vận hành tại các đảo như Bành Hồ (Penghu), Kim Môn (Kinmen), Mã Tổ (Matsu). Một nhà máy khử muối quy mô lớn tại đảo chính đang được xây dựng ở Tân Trúc, dự kiến hoàn thành vào năm 2028 sau khi đấu thầu vào tháng 6 năm 2024[^7]. Các cơ sở này chủ yếu sử dụng công nghệ thẩm thấu ngược (RO), với chi phí khử muối đang liên tục giảm xuống.
 
-Tuy nhiên, khử muối nước biển cũng có giới hạn. Tiêu thụ năng lượng lớn, mỗi tấn nước ngọt sản xuất cần 3–5 kWh điện; nước thải độ mặn cao thải ra có thể ảnh hưởng môi trường biển; chi phí bảo trì thiết bị cao, cần kỹ thuật chuyên nghiệp. Tương lai khử muối nước biển có thể phát triển quy mô lớn hay không, vẫn cần vượt qua những thách thức này.
+Tuy nhiên, khử muối nước biển cũng có những hạn chế. Tiêu thụ năng lượng lớn (cần 3-5 số điện để sản xuất 1 tấn nước ngọt); nước thải có độ mặn cao xả ra có thể ảnh hưởng đến môi trường biển; chi phí bảo trì cơ sở hạ tầng cao và đòi hỏi kỹ thuật chuyên môn. Việc khử muối nước biển có thể phát triển quy mô lớn trong tương lai hay không còn phụ thuộc vào việc vượt qua các thách thức này.
 
-### Sử dụng nước tái sinh: Thực tiễn kinh tế tuần hoàn
+### Tái sử dụng nước: Thực hành kinh tế tuần hoàn
 
-Nước tái sinh là nước thải sau xử lý được tái sử dụng, là cách quan trọng để tuần hoàn sử dụng nguồn nước. Nước tái sinh của Đài Loan chủ yếu dùng cho làm mát công nghiệp, tưới cảnh quan, xả nhà vệ sinh, v.v.
+Nước tái chế là nước thải sau khi được xử lý để sử dụng lại, là một phương thức quan trọng trong việc tuần hoàn tài nguyên nước. Tại Đài Loan, nước tái chế chủ yếu dùng cho làm mát công nghiệp, tưới cảnh quan, xả bồn cầu, v.v. Trung tâm thu hồi tài nguyên nước Vĩnh Khang (Yongkang), Đài Nam được đưa vào vận hành cuối năm 2022 là nhà máy tái chế đầu tiên trên toàn đảo cung cấp nước cho ngành sản xuất tấm wafer công nghệ cao[^8].
 
-Khu Khoa học Tân Trúc là tiên phong trong việc sử dụng nước tái sinh, ngay từ thập niên 1990 đã xây dựng nhà máy nước tái sinh, cung cấp cho các doanh nghiệp trong khu. Kinh nghiệm thành công này sau đó được mở rộng ra các khu khoa học khác.
+Khu khoa học kỹ thuật Tân Trúc là đơn vị tiên phong trong việc tái sử dụng nước, đã xây dựng các nhà máy tái chế từ những năm 1990 để cung cấp cho các doanh nghiệp trong khu. Kinh nghiệm thành công này sau đó đã được nhân rộng ra các khu khoa học kỹ thuật khác.
 
-Việc thúc đẩy nước tái sinh dân sinh gặp khó khăn, chủ yếu do vấn đề chấp nhận của người dân. Dù nước tái sinh qua xử lý có chất lượng tốt, nhưng đa số người dân vẫn có rào cản tâm lý. Chính phủ đang thúc đẩy tuyên truyền giáo dục về nước tái sinh, hy vọng thay đổi nhận thức của người dân.
+Việc thúc đẩy tái sử dụng nước sinh hoạt gặp nhiều khó khăn hơn, chủ yếu do vấn đề chấp nhận của người dân. Mặc dù chất lượng nước tái chế sau xử lý rất tốt, nhưng đa số người dân vẫn còn rào cản tâm lý. Chính phủ đang đẩy mạnh giáo dục và tuyên truyền về nước tái chế với hy vọng thay đổi quan niệm của công chúng.
 
-### Chứa đựng nước mưa: Trí tuệ lấy vật liệu tại chỗ
+### Thu gom nước mưa: Trí tuệ từ nguồn lực tại chỗ
 
-Chứa đựng nước mưa là cách sử dụng nguồn nước cổ xưa nhưng hiệu quả. Ở Đài Loan có độ đô thị hóa cao, chứa đựng nước mưa không chỉ tăng thêm nguồn nước, còn giảm thiểu nguy hiểm ngập lụt đô thị.
+Thu gom nước mưa là một phương thức sử dụng tài nguyên nước cổ xưa nhưng hiệu quả. Tại một quốc gia có tốc độ đô thị hóa cao như Đài Loan, việc thu gom nước mưa không chỉ tăng thêm nguồn cung mà còn giảm thiểu rủi ro ngập lụt đô thị.
 
-Chính phủ thúc đẩy "Tiêu chuẩn thiết lập thiết施 chứa đựng nước mưa tại cơ sở kiến trúc", yêu cầu công trình mới thiết lập thiết施 chứa đựng nước mưa. Các thiết施 này có thể thu thập nước mưa trên mái nhà, dùng cho tưới tiêu, vệ sinh, v.v.
+Chính phủ thúc đẩy "Tiêu chuẩn lắp đặt thiết bị thu gom nước mưa tại các công trình xây dựng", yêu cầu các tòa nhà mới phải lắp đặt hệ thống này. Các thiết bị này có thể thu thập nước mưa từ mái nhà để dùng cho việc tưới cây, vệ sinh, v.v.
 
-Hệ thống chứa đựng nước mưa kiểu cộng đồng cũng dần được phổ biến. Thông qua thiết lập thiết施 chứa nước quy mô lớn, toàn bộ cộng đồng có thể cùng sử dụng nguồn nước mưa. Cách làm này đặc biệt phù hợp với đặc điểm khí hậu Đài Loan nhiều mưa nhưng phân bố không đều.
+Hệ thống thu gom nước mưa cấp cộng đồng cũng đang dần được phổ biến. Thông qua việc lắp đặt các bể chứa lớn, cả cộng đồng có thể cùng sử dụng nguồn tài nguyên nước mưa. Cách làm này đặc biệt phù hợp với đặc tính khí hậu nhiều mưa nhưng phân bổ không đều của Đài Loan.
 
-## Tương lai của quản trị nước thông minh
+## Tương lai của quản lý nước thông minh
 
 ### Ứng dụng công nghệ IoT
 
-Công nghệ Internet of Things (IoT) mang lại sự thay đổi cách mạng cho quản trị nguồn nước. Thông qua việc lắp đặt cảm biến tại hồ chứa, mạng ống và đầu người dùng, có thể giám sát thời gian thực mực nước, chất lượng nước, lưu lượng và các dữ liệu khác, thực hiện quản trị chính xác.
+Công nghệ Internet vạn vật (IoT) đang mang lại những thay đổi mang tính cách mạng cho việc quản lý tài nguyên nước. Thông qua việc lắp đặt các cảm biến tại hồ chứa, mạng lưới đường ống và phía người dùng, có thể giám sát thời gian thực các dữ liệu về mực nước, chất lượng nước, lưu lượng, từ đó thực hiện quản lý chính xác.
 
-Công ty Cấp nước Đài Loan (Taiwan Water Corporation) đang thúc đẩy kế hoạch "Mạng lưới nước thông minh", thông qua đồng hồ nước thông minh, giám sát áp lực, phát hiện rò rỉ và các công nghệ khác, nâng cao hiệu quả cấp nước. Các công nghệ này có thể phát hiện sớm vấn đề rò rỉ nước, giảm thiểu lãng phí nguồn nước.
+Công ty Nước Đài Loan (Taiwan Water) đang thúc đẩy dự án "Mạng lưới nước thông minh", sử dụng công nghệ đồng hồ nước thông minh, giám sát áp suất và phát hiện rò rỉ để nâng cao hiệu quả cung cấp nước. Những công nghệ này giúp phát hiện sớm các vấn đề rò rỉ, giảm thiểu lãng phí tài nguyên nước.
 
-Quản trị hồ chứa cũng dẫn nhập công nghệ IoT. Thông qua các hệ thống giám sát khí tượng, cảnh báo mực nước, vận hành tự động, có thể điều phối nguồn nước chính xác hơn. Việc ứng dụng công nghệ trí tuệ nhân tạo (AI) còn cho phép dự báo nhu cầu dùng nước, tối ưu hóa chiến lược cấp nước.
+Quản lý hồ chứa cũng được đưa vào ứng dụng IoT. Thông qua hệ thống giám sát khí tượng, cảnh báo mực nước và vận hành tự động, việc điều tiết tài nguyên nước có thể thực hiện chính xác hơn. Việc ứng dụng trí tuệ nhân tạo (AI) còn giúp dự báo nhu cầu sử dụng nước và tối ưu hóa chiến lược cung cấp nước.
 
 ### Công nghệ bản sao số (Digital Twin)
 
-Công nghệ bản sao số (Digital Twin) tái tạo các công trình thủy lợi thực tế trong không gian ảo, cho phép mô phỏng các tình huống khác nhau, đánh giá hiệu quả của các chiến lược khác nhau.
+Công nghệ Bản sao số (Digital Twin) tái lập các cơ sở thủy lợi thực tế trong không gian ảo, cho phép mô phỏng nhiều kịch bản khác nhau để đánh giá hiệu quả của các chiến lược khác nhau.
 
-Công nghệ này đặc biệt phù hợp cho quản trị vận hành hồ chứa. Thông qua xây dựng mô hình số của hồ chứa, có thể mô phỏng biến động mực nước dưới các tình huống mưa khác nhau, từ đó制定 chiến lược vận hành tối ưu. Cũng có thể đánh giá hiệu quả các phương án cải tiến công trình, giảm thiểu rủi ro thi công thực tế.
+Công nghệ này đặc biệt phù hợp với quản lý vận hành hồ chứa. Bằng cách xây dựng mô hình số của hồ chứa, có thể mô phỏng sự thay đổi mực nước dưới các tình huống mưa khác nhau để đưa ra chiến lược vận hành tối ưu. Nó cũng giúp đánh giá hiệu quả của các phương án cải tạo công trình, giảm thiểu rủi ro khi thi công thực tế.
 
-Quản trị mạng ống cũng có thể ứng dụng công nghệ bản sao số. Xây dựng mô hình số hoàn chỉnh của mạng ống, có thể mô phỏng biến đổi áp lực nước, tác động của rò rỉ, hỗ trợ lập kế hoạch bảo trì.
+Quản lý mạng lưới đường ống cũng có thể ứng dụng công nghệ này. Việc xây dựng mô hình số hoàn chỉnh cho mạng lưới sẽ giúp mô phỏng sự thay đổi áp lực nước, ảnh hưởng của rò rỉ, từ đó hỗ trợ lập kế hoạch bảo trì.
 
 ### Dự báo bằng trí tuệ nhân tạo
 
-Trí tuệ nhân tạo thể hiện tiềm năng lớn trong dự báo nguồn nước. Thông qua phân tích dữ liệu khí tượng lịch sử, dữ liệu dùng nước, có thể dự báo chính xác hơn lượng mưa, nhu cầu dùng nước và các chỉ số then chốt khác.
+Trí tuệ nhân tạo thể hiện tiềm năng to lớn trong việc dự báo tài nguyên nước. Thông qua phân tích dữ liệu khí tượng lịch sử và dữ liệu sử dụng nước, AI có thể dự báo chính xác hơn các chỉ số quan trọng như lượng mưa và nhu cầu sử dụng nước.
 
-Về dự báo ngắn hạn, AI có thể dự báo nhu cầu dùng nước trong vài ngày tới, hỗ trợ điều phối nguồn nước. Dự báo dài hạn thì có thể đánh giá tác động của biến đổi khí hậu, quy hoạch các công trình thủy lợi trong tương lai.
+Về dự báo ngắn hạn, AI có thể dự đoán nhu cầu nước trong vài ngày tới để hỗ trợ điều tiết nguồn nước. Về dự báo dài hạn, nó có thể đánh giá tác động của biến đổi khí hậu để quy hoạch các công trình thủy lợi trong tương lai.
 
-Cảnh báo sự kiện cực đoan là ứng dụng quan trọng của AI. Thông qua phân tích dữ liệu khí tượng, có thể cảnh báo sớm hạn hán hoặc mưa bão,争取 thời gian ứng phó. Điều này đặc biệt quan trọng đối với Đài Loan, một khu vực có biến đổi khí hậu gay gắt.
+Cảnh báo các sự kiện cực đoan là một ứng dụng quan trọng của AI. Bằng cách phân tích dữ liệu khí tượng, AI có thể cảnh báo sớm về hạn hán hoặc mưa lớn, giúp giành thêm thời gian ứng phó. Điều này đặc biệt quan trọng đối với một khu vực có biến đổi khí hậu mạnh mẽ như Đài Loan.
 
 ## Kinh nghiệm quốc tế và bài học cho Đài Loan
 
-### Chiến lược "Bốn nguồn nước" của Xin-ga-po
+### Chiến lược "Bốn nguồn nước" của Singapore
 
-Xin-ga-po là điển hình thành công trong quản lý tài nguyên nước, "Chiến lược Bốn nguồn nước" của quốc gia này đáng để Đài Loan học tập. Bốn nguồn nước bao gồm: nguồn nước địa phương, nguồn nước nhập khẩu, nước tái chế và nước biển khử muối, đảm bảo an ninh cung cấp nước.
+Singapore là hình mẫu thành công về quản lý tài nguyên nước, với "Chiến lược bốn nguồn nước" rất đáng để Đài Loan học hỏi. Bốn nguồn này bao gồm: nguồn nước tại chỗ, nguồn nước nhập khẩu, nước tái chế và nước khử muối, nhằm đảm bảo an ninh cung cấp nước.
 
-Công nghệ nước tái chế của Xin-ga-po đặc biệt tiên tiến, chất lượng nước tái chế thậm chí có thể uống trực tiếp. Chính phủ thông qua thương hiệu hóa "NEWater", đã thành công thay đổi nhận thức của người dân đối với nước tái chế. Kinh nghiệm này rất có giá trị tham khảo cho việc thúc đẩy nước tái chế tại Đài Loan.
+Công nghệ tái chế nước của Singapore đặc biệt tiên tiến, chất lượng nước tái chế thậm chí có thể uống trực tiếp. Thông qua việc xây dựng thương hiệu "NEWater", chính phủ đã thành công trong việc thay đổi quan niệm của người dân về nước tái chế. Kinh nghiệm này mang lại nhiều gợi ý cho Đài Loan trong việc thúc đẩy sử dụng nước tái chế.
 
-Về khía cạnh khử muối nước biển, Xin-ga-po liên tục cải tiến công nghệ, giảm chi phí và tiêu thụ năng lượng. Các nhà máy khử muối nước biển của quốc gia này áp dụng công nghệ màng tiên tiến nhất, hiệu suất tăng vọt. Đài Loan có thể tham khảo kinh nghiệm công nghệ và quản lý của họ.
+Về khử muối nước biển, Singapore liên tục cải tiến công nghệ để giảm chi phí và tiêu thụ năng lượng. Các nhà máy khử muối của họ sử dụng công nghệ màng lọc tiên tiến nhất, giúp nâng cao đáng kể hiệu suất. Đài Loan có thể tham khảo cả về mặt kỹ thuật lẫn kinh nghiệm quản lý này.
 
-### Nông nghiệp tiết kiệm nước của Y-xe-len
+### Nông nghiệp tiết kiệm nước của Israel
 
-Y-xe-len phát triển các công nghệ nông nghiệp tiết kiệm nước tiên tiến ở khu vực khô hạn, bao gồm tưới nhỏ giọt, tưới phun vi lượng, tích hợp nước và phân bón, v.v. Các công nghệ này nâng cao đáng kể hiệu quả sử dụng tài nguyên nước, biến sa mạc thành thũng lũng xanh.
+Israel đã phát triển các công nghệ nông nghiệp tiết kiệm nước tiên tiến tại các vùng khô hạn, bao gồm tưới nhỏ giọt, phun sương và tích hợp phân bón qua nước. Những công nghệ này giúp nâng cao đáng kể hiệu quả sử dụng tài nguyên nước, biến sa mạc thành ốc đảo.
 
-Mặc dù Đài Loan không phải khu vực khô hạn, nhưng lượng nước dùng cho nông nghiệp rất lớn, nên công nghệ nông nghiệp tiết kiệm nước cũng rất quan trọng. Chính phủ đang thúc đẩy nông nghiệp thông minh, bao gồm tưới tiêu chính xác, giám sát đất, v.v., hy vọng nâng cao hiệu quả sử dụng nước trong nông nghiệp.
+Mặc dù Đài Loan không phải là vùng khô hạn, nhưng lượng nước nông nghiệp tiêu thụ rất lớn, nên các công nghệ nông nghiệp tiết kiệm nước cũng quan trọng không kém. Chính phủ đang thúc đẩy nông nghiệp thông minh, bao gồm tưới chính xác và giám sát đất, nhằm nâng cao hiệu quả sử dụng nước trong nông nghiệp.
 
-Chính sách giá nước của Y-xe-len cũng đáng tham khảo. Thông qua giá nước theo bậc thang, khuyến khích tiết kiệm nước; đối với việc sử dụng nước vượt mức thu thuế nặng để kìm hãm sự lãng phí. Cơ chế thị trường này hiệu quả hơn so với quản lý hành chính.
+Chính sách giá nước của Israel cũng là một tham khảo đáng giá. Thông qua biểu giá lũy tiến để khuyến khích tiết kiệm nước; áp thuế nặng đối với việc sử dụng quá mức để hạn chế lãng phí. Cơ chế thị trường này thường hiệu quả hơn các biện pháp quản lý hành chính.
 
-## Tương lai bền vững của nguồn nước Đài Loan
+## Tương lai bền vững của tài nguyên nước Đài Loan
 
-Đối mặt với thách thức của biến đổi khí hậu và tăng trưởng dân số, Đài Loan phải thiết lập hệ thống quản lý nguồn nước bền vững hơn. Điều này đòi hỏi nỗ lực chung của chính phủ, doanh nghiệp và người dân.
+Đối mặt với thách thức từ biến đổi khí hậu và sự gia tăng dân số, Đài Loan phải xây dựng một hệ thống quản lý tài nguyên nước bền vững hơn. Điều này đòi hỏi sự nỗ lực chung của chính phủ, doanh nghiệp và người dân.
 
-Về mặt kỹ thuật, cần tiếp tục phát triển các công nghệ nước tái chế, khử muối nước biển, quản lý thông minh, nhằm nâng cao hiệu quả sử dụng nguồn nước. Đồng thời phải cải thiện các cơ sở hạ tầng hiện có, bao gồm đào bồi hồ chứa, thay thế mạng lưới ống dẫn, v.v.
+Về mặt kỹ thuật, cần tiếp tục phát triển các công nghệ như nước tái chế, khử muối nước biển và quản lý thông minh để nâng cao hiệu quả sử dụng nước. Đồng thời, cần cải thiện các cơ sở hạ tầng hiện có, bao gồm nạo vét hồ chứa và thay thế mạng lưới đường ống.
 
-Về mặt thể chế, cần xây dựng cơ chế giá nước hợp lý hơn, phản ánh chi phí thực tế của nguồn nước. Đồng thời phải hoàn thiện chế độ quyền nước, để nguồn nước có thể được phân bổ hiệu quả giữa các mục đích sử dụng khác nhau.
+Về mặt thể chế, cần xây dựng cơ chế giá nước hợp lý hơn, phản ánh đúng chi phí thực của tài nguyên nước. Đồng thời hoàn thiện chế độ quyền sử dụng nước để nguồn lực được phân bổ hiệu quả giữa các mục đích khác nhau.
 
-Về mặt xã hội, cần tăng cường giáo dục tiết kiệm nước cho người dân, hình thành ý thức tiết kiệm sử dụng nước. Doanh nghiệp cũng phải gánh vác trách nhiệm xã hội, áp dụng công nghệ tiết kiệm nước, giảm thiểu lãng phí nguồn nước.
+Về mặt xã hội, cần tăng cường giáo dục tiết kiệm nước cho người dân, nuôi dưỡng ý thức sử dụng nước tiết kiệm. Các doanh nghiệp cũng cần gánh vác trách nhiệm xã hội bằng cách áp dụng công nghệ tiết kiệm nước, giảm thiểu lãng phí.
 
-Nước là nguồn gốc của sự sống, cũng là nền tảng của phát triển kinh tế. Trên đảo quốc xinh đẹp này, chúng ta phải trân trọng từng giọt nước, quản lý nguồn nước một cách khôn ngoan, đảm bảo cho con cháu mai sau cũng được tận hưởng nguồn nước sạch đầy đủ. Điều này không chỉ là trách nhiệm của chính phủ, mà là sứ mệnh của mỗi cá nhân.
+Nước là nguồn sống và cũng là nền tảng của phát triển kinh tế. Trên hòn đảo xinh đẹp này, chúng ta phải trân trọng từng giọt nước, quản lý tài nguyên nước một cách thông minh để đảm bảo các thế hệ mai sau vẫn có đủ nguồn nước sạch và dồi dào. Đây không chỉ là trách nhiệm của chính phủ mà còn là sứ mệnh của mỗi cá nhân.
 
 ---
 
@@ -249,4 +250,24 @@ Nước là nguồn gốc của sự sống, cũng là nền tảng của phát 
 
 - [Hệ thống sông ngòi và đặc điểm thủy văn Đài Loan](/vi/geography/taiwan-river-systems-and-hydrology)
 - [Khí hậu](/vi/geography/climate)
-- [Hoạt động kiến tạo và động đất Đài Loan](/vi/geography/tectonic-plates-and-seismic-activity)
+- [Chuyển động mảng kiến tạo và hoạt động địa chấn tại Đài Loan](/vi/geography/tectonic-plates-and-seismic-activity)
+
+## Tài liệu tham khảo
+
+[^1]: [Wikipedia — Cuộc khủng hoảng thiếu nước do hạn hán tại miền Bắc Đài Loan năm 2002](https://zh.wikipedia.org/zh-tw/2002年北臺灣旱災缺水危機) — Khu vực Đại Đài Bắc thực hiện cắt nước luân phiên theo khu vực
+
+[^2]: [Wikipedia — Hồ chứa Feicui](https://zh.wikipedia.org/zh-tw/翡翠水庫) — Bắt đầu quy hoạch từ năm 1971
+
+[^3]: [Wikipedia — Hồ chứa Wushe](https://zh.wikipedia.org/zh-tw/霧社水庫) — Hồ chứa hoàn thành năm 1957, toàn bộ công trình hoàn tất vào tháng 8 năm 1960
+
+[^4]: [Ban Quản lý Gia Nam thuộc Cục Thủy lợi Nông nghiệp — Cổng phân nhánh trục Bắc-Nam](https://www.iacna.nat.gov.tw/fun/ShuizhenPage?a=10573&q=&p=1&id=20) — Cung cấp nước nông nghiệp cho 64.000 ha khu vực Gia Nam
+
+[^5]: [Wikipedia — Hồ chứa Agongdian](https://zh.wikipedia.org/zh-tw/阿公店水庫) — Hồ chứa đầu tiên được hoàn thành tại Đài Loan sau Thế chiến II
+
+[^6]: [Wikipedia — Hồ chứa Shimen](<https://zh.wikipedia.org/zh-tw/石門水庫_(臺灣)>) — Dung tích trữ nước hiệu dụng theo kế hoạch là 235.669.000 m³ (năm 1988), hiện còn khoảng 202.661.000 m³ (ngày 18 tháng 5 năm 2021)
+
+[^7]: [CNA — Công ty Chung Teck được chọn thầu dự án xây dựng nhà máy khử muối Tân Trúc](https://www.cna.com.tw/news/afe/202406260042.aspx) — Sản lượng nước 100.000 tấn/ngày, dự kiến hoàn thành năm 2028
+
+[^8]: [CNA — Trung tâm thu hồi tài nguyên nước Vĩnh Khang, Đài Nam đi vào hoạt động](https://www.cna.com.tw/news/ahel/202212300136.aspx) — Đi vào hoạt động tháng 12 năm 2022, cung cấp nước tái chế cho ngành sản xuất wafer công nghệ cao
+
+[^9]: [Cục Thủy lợi Nông nghiệp thuộc Bộ Nông nghiệp — Hệ thống kênh mương Gia Nam](https://www.ia.gov.tw/zh-TW/media/StoryContent?a=109&id=422&p=2&listid=109) — Diện tích canh tác luân canh ba năm đạt 150.000 ha, hoàn thành vào năm 1930

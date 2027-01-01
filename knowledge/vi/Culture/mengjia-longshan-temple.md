@@ -33,10 +33,11 @@ rationale:
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Culture/艋舺龍山寺.md'
-sourceCommitSha: '42bc88bd02'
-sourceContentHash: 'sha256:5ee0275f2bb2fa89'
-sourceBodyHash: 'sha256:d989493925011e07'
-translatedAt: '2026-12-14T09:24:16+08:00'
+sourceCommitSha: '659be399d4'
+sourceContentHash: 'sha256:b7fdd63a456eb0ba'
+sourceBodyHash: 'sha256:905d42ac2b67aa21'
+translatedAt: '2027-01-01T07:02:21.626238+00:00'
+patchedBy: 'ollama:gemma4:26b'
 ---
 
 > **Tóm tắt trong 30 giây:** Chùa Long Sơn Mạn Giáp khởi công năm 1738 và hoàn thành vào năm 1740, do các di dân từ ba huyện (Tam Ấp) gồm Tấn Giang, Nam An và Huệ An thuộc Tuyền Châu hợp vốn xây dựng; tượng Quan Âm là phân linh từ chùa Long Sơn ở An Hải, Tấn Giang. Vào thời nhà Thanh, nơi đây vừa là trung tâm tín ngưỡng của người Tam Ấp, vừa là trụ sở hành chính và tổ chức tự vệ của các bang hội (Hành Giao), đóng vai trò là trung tâm chỉ huy tác chiến trong cuộc xung đột Đỉnh Hạ Giao năm 1853. Năm 1919, nghệ nhân Tuyền Châu Vương Ích Thuận (Wang Yishun) đã chủ trì đại trùng tu, để lại cột rồng đúc đồng và trần bát giác độc nhất Đài Loan. Sau khi chính điện bị thiêu rụi do không kích năm 1945, truyền thuyết về việc tượng Quan Âm còn nguyên vẹn đã trở thành điểm tựa tinh thần cho người dân Mạn Giáp. Năm 2018, chùa được nâng cấp lên di tích quốc gia, lễ hội Trung Nguyên Vu Lan được công nhận là di sản văn hóa phi vật thể; từ năm 2020, tín đồ chuyển sang chắp tay bái lạy thay vì thắp nhang. [^1][^2][^3][^13]
@@ -94,17 +95,17 @@ Ranh giới tộc người tại bồn địa Đài Bắc thời nhà Thanh vẫ
 
 ## Hòa thượng Phúc Trí quyên góp tiền tiết kiệm, Vương Ích Thuận biến ngôi chùa thành cung điện nghệ thuật
 
-Chùa Long Sơn từng bị hư hại bởi động đất và mưa bão trong các năm Gia Khánh và Đồng Trị; thời kỳ Nhật thuộc, một phần không gian chùa được dùng làm trường học, doanh trại quân đội và văn phòng. Năm 1919, khi điện thờ đã cũ nát, trụ trì là Hòa thượng Phúc Trí (Fu Zhi) đã quyên góp toàn bộ tiền tiết kiệm 7.200 New Taiwan dollar của mình cùng với các hương thân thế gia để tái thiết; chùa mời nghệ nhân mộc lớn từ Tuyền Châu là Vương Ích Thuận thiết kế, cùng hơn 20 nghệ nhân khác như thợ đá Tân A Cứu (Xin A Jiu), bậc thầy gốm Giao Chỉ (Jiaozhi) Hồng Khôn Phúc (Hong Kunfu) vượt biển đến thi công. [^2][^12] Phần thân chính được cải tạo vào năm 1920 và hoàn thành vào năm 1924, định hình nên diện mạo ngày nay. [^5][^11]
+Chùa Long Sơn đã lần lượt chịu hư hại do động đất và mưa bão trong các niên hiệu Gia Khánh, Đồng Trị; dưới thời Nhật thuộc, một phần không gian của chùa từng được dùng làm trường học, doanh trại quân đội và văn phòng. Năm 1919, khi điện thờ đã xuống cấp, trụ trì là Pháp sư Phúc Trí (Fuzhi) đã quyên góp toàn bộ số tiền tiết kiệm NT$7,200 của mình, cùng với các hương thân thế tộc gây quỹ để tái thiết. Công trình được mời thợ mộc lớn vùng Tuyền Châu là Vương Ích Thuận (Wang Yishun) thiết kế, cùng hơn 20 nghệ nhân khác vượt biển sang thi công, bao gồm thợ đá Tân A Cứu (Xin Ajiu) và bậc thầy cắt dán gốm Giao Chỉ Hồng Khôn Phúc (Hong Kunfu).[^2][^12] Phần thân chính được cải tạo vào năm 1920, công trình hoàn thành vào năm 1924, đặt nền móng cho diện mạo như ngày nay.[^5][^11]
 
-Những gì còn lại từ cuộc đại trùng tu này đều là những tác phẩm tiêu biểu của kiến trúc đền chùa Đài Loan. Điện Tam Xuyên ở phía trước có bề rộng 11 gian; trần bát giác được kết hợp bởi 32 bộ đấu củng hướng về tâm; cột rồng đúc đồng tại lối vào chính là độc nhất Đài Loan, do Hồng Khôn Phúc làm khuôn đất và thợ đúc Lý Lộc Tinh (Li Luxing) từ xưởng sắt Đài Bắc đổ khuôn; đầu cột còn mang phong cách cổ điển phương Tây; hai bên lầu chuông trống trên hộ long sử dụng kiểu mái ba tầng dạng kiệu đỉnh (jiao ding), lần đầu tiên xuất hiện tại Đài Loan và sau đó được các đền chùa khác học tập. [^2]
+Những gì còn sót lại từ đợt trùng tu này đều là những tác phẩm tiêu biểu của kiến trúc chùa chiền Đài Loan. Tiền điện có tổng chiều rộng mặt tiền gồm 11 gian, chia thành Tam Xuyên điện, Long Môn sảnh và Hổ Môn sảnh; tường của Tam Xuyên điện được cấu thành từ đá xanh và đá trắng. Trần vòm bát giác (藻井 - tảo tỉnh) ở tiền điện được kết hợp từ 32 bộ đấu củng hướng về tâm điểm. Cột rồng đúc đồng tại lối vào chính là cột duy nhất trên toàn Đài Loan, do Hồng Khôn Phúc làm khuôn đất và Lý Lộc Tinh (Li Luxing) từ xưởng sắt Đài Bắc đúc bằng phương pháp đúc cát; đầu cột còn mang phong cách cổ điển phương Tây. Tháp chuông trống trên phần hộ long ở hai bên sử dụng kiểu mái ba tầng dạng kiệu đỉnh (kiệu đỉnh thức), lần đầu tiên xuất hiện tại Đài Loan, sau đó các ngôi chùa khắp nơi đều bắt chước theo.[^2]
 
-Trần xoắn ốc tại chính điện có đường kính 5,82 mét, được kết hợp từ 32 bộ đấu củng, tường được cấu thành từ đá xanh và đá trắng. [^2] Các tác phẩm điêu khắc gỗ, điêu khắc đá, vẽ màu, gốm Giao Chỉ và cắt dán (jian nian) đều là bút tích của những bậc thầy. [^14]
+Trần vòm xoắn ốc tại chính điện có đường kính 5,82 mét, được tạo thành từ 32 bộ đấu củng.[^2] Các tác phẩm chạm khắc gỗ, chạm khắc đá, vẽ màu, gốm Giao Chỉ và cắt dán (剪黏 - tiễn niêm) đều là bút tích của những danh gia.[^14]
 
-Đánh giá của Bộ Văn hóa cho rằng ngôi chùa này tập hợp tinh hoa nghệ thuật kiến trúc truyền thống Đài Loan, phản ánh đặc điểm kết hợp đa dạng các kỹ thuật xây dựng gỗ, gạch và đá qua các thời đại; cột rồng đúc đồng và đầu cột cổ điển phương Tây cho thấy sự thử nghiệm của các nghệ nhân truyền thống trước những vật liệu và ngôn ngữ mới. Cuộc trùng tu từ năm 1919 do phái thợ vùng Khê Đê, Huệ An, Tuyền Châu chủ trì, hệ thống xây dựng của phái này đã phát triển thành những hình thái mới tại Đài Loan. [^1]
+Đánh giá từ Bộ Văn hóa cho rằng ngôi chùa này là nơi hội tụ tinh hoa nghệ thuật kiến trúc truyền thống Đài Loan, phản ánh đặc trưng của việc kết hợp đa dạng các kỹ thuật xây dựng bằng gỗ, gạch và đá qua các thời đại khác nhau. Cột rồng đúc đồng cùng đầu cột mang phong cách cổ điển phương Tây cho thấy sự thử nghiệm của các nghệ nhân truyền thống trước những vật liệu và ngôn ngữ kiến trúc mới. Đợt trùng tu bắt đầu từ năm 1919 do phái thợ vùng Đáy suối Huệ An, Tuyền Châu chủ trì, hệ thống xây dựng của phái thợ này đã nảy nở ra những hình thái mới tại Đài Loan.[^1]
 
-![Mái kiểu kiệu đỉnh của lầu chuông trống chùa Long Sơn Mạn Giáp, hình thái tiên phong từ cuộc trùng tu năm 1919](/article-images/culture/mengjia-longshan-temple-drum-tower.webp)
+![Mái kiểu kiệu đỉnh của tháp chuông trống chùa Long Sơn Mạn Giáp, hình thái sáng tạo đầu tiên trong đợt trùng tu năm 1919](/article-images/culture/mengjia-longshan-temple-drum-tower.webp)
 
-_Lầu chuông trống chùa Long Sơn. Kiểu mái ba tầng dạng kiệu đỉnh lần đầu xuất hiện tại các đền chùa Đài Loan, ảnh hưởng đến hình thái lầu chuông trống ở nhiều nơi sau này. Ảnh: Bernard Gagnon, CC BY-SA 3.0, Wikimedia Commons._
+_Tháp chuông trống chùa Long Sơn. Kiểu mái ba tầng dạng kiệu đỉnh lần đầu xuất hiện tại các ngôi chùa Đài Loan, gây ảnh hưởng đến hình thái tháp chuông trống ở nhiều nơi về sau. Ảnh chụp bởi Bernard Gagnon, CC BY-SA 3.0, Wikimedia Commons._
 
 ## Đêm chính điện cháy thành tro bụi, Quan Âm vẫn ngồi trên tòa sen
 
