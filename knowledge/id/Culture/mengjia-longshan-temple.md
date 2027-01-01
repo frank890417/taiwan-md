@@ -33,10 +33,11 @@ rationale:
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Culture/艋舺龍山寺.md'
-sourceCommitSha: '42bc88bd02'
-sourceContentHash: 'sha256:5ee0275f2bb2fa89'
-sourceBodyHash: 'sha256:d989493925011e07'
-translatedAt: '2026-12-14T09:24:19+08:00'
+sourceCommitSha: '659be399d4'
+sourceContentHash: 'sha256:b7fdd63a456eb0ba'
+sourceBodyHash: 'sha256:905d42ac2b67aa21'
+translatedAt: '2027-01-01T06:05:55.194577+00:00'
+patchedBy: 'ollama:gemma4:26b'
 ---
 
 > **Ringkasan 30 Detik:** Kuil Longshan Mengjia mulai dibangun pada 1738 dan selesai pada 1740, didanai bersama oleh migran dari tiga wilayah Quanzzhou: Jinjiang, Nan'an, dan Huian. Patung Guanyin merupakan replika (fenli) yang dibawa dari Kuil Longshan di Anhai, Jinjiang. Pada masa Dinasti Qing, kuil ini berfungsi sebagai pusat kepercayaan bagi orang-orang Tiga Wilayah, sekaligus markas administratif dan organisasi pertahanan diri Dingxia Jiao; pada konflik Dingxia Jiao tahun 1853, kuil ini menjadi pusat komando operasi. Tahun 1919, pengrajin Quanzhou Wang Yi-shun (王益順) memimpin renovasi besar, meninggalkan pilar naga perunggu dan plafon oktagonal (zaojing) yang satu-satunya di Taiwan. Setelah aula utama hancur akibat serangan udara tahun 1945, kabar bahwa patung Guanyin selamat menjadi pilar spiritual warga Mengjia. Ditingkatkan statusnya menjadi Monumen Nasional pada 2018, dan perayaan Zhongyuan/Ghost Festival terdaftar sebagai warisan budaya takbenda. Sejak tahun 2020, umat mengganti pembakaran dupa dengan sikap merangkapkan tangan (he-zhang). [^1][^2][^3][^13]
@@ -92,19 +93,19 @@ Istilah "Tiga Gerbang Kuil Besar" juga menempatkan Kuil Longshan kembali dalam p
 
 Batas-batas etnis di Dataran Taipei pada masa Dinasti Qing masih dapat dibaca melalui distribusi kuil-kuil saat ini. Pada tahun 2018, Kuil Longshan dan Kuil Bao'an ditingkatkan statusnya secara bersamaan menjadi Monumen Nasional; lawan dari era pertempuran kini bersanding dalam daftar warisan budaya, yang merupakan bukti bahwa sejarah migrasi Taiwan telah menempuh siklus lengkapnya. [^1][^2]
 
-## Pendeta Fuzhi Menyumbangkan Tabungannya, Wang Yi-shun Mengubah Kuil Menjadi Istana Seni
+## Biksu Fuzhi Menyumbangkan Tabungannya, Wang Yishun Membangun Kuil Menjadi Istana Seni
 
-Kuil Longshan sempat rusak akibat gempa bumi dan hujan badai pada masa pemerintahan Kaisar Jiaqing dan Tongzhi; selama periode penjajahan Jepang, sebagian ruangnya digunakan sebagai sekolah, barak militer, dan kantor. Pada tahun 1919, karena bangunan kuil sudah tua, Pendeta Fuzhi (福智法師) menyumbangkan tabungannya sebesar NT$7.200 dan mengumpulkan dana bersama para tokoh masyarakat untuk renovasi. Mereka mengundang pengrajin kayu besar dari Quanzhou, Wang Yi-shun, untuk mendesainnya, serta melibatkan lebih dari dua puluh pengrajin yang menyeberangi laut, termasuk tukang batu Xin A-jiu dan master keramik _Jiaozhi_ Hong Kun-fu. [^2][^12] Struktur utamanya dibangun kembali pada tahun 1920 dan selesai pada 1924, menetapkan bentuknya yang sekarang. [^5][^11]
+Kuil Longshan mengalami kerusakan akibat gempa bumi dan hujan badai secara berturut-turut selama era Jiaqing dan Tongzhi; pada masa pendudukan Jepang, sebagian ruangnya digunakan sebagai sekolah, barak militer, dan kantor. Pada tahun 1919, karena bangunan kuil sudah tua, Biksu Fuzhi menyumbangkan tabungannya sebesar NT$7.200 dan menggalang dana bersama para tokoh masyarakat untuk membangun kembali kuil tersebut. Mereka mengundang tukang kayu ahli dari Quanzhou, Wang Yishun, untuk merancang desainnya, serta lebih dari dua puluh pengrajin yang menyeberangi laut untuk pengerjaan, termasuk tukang batu Xin Ajiu dan master seni _jiannian_ (potongan keramik) Teochew, Hong Kun-fu. [^2][^12] Struktur utamanya direnovasi pada tahun 1920, dan proyek tersebut selesai pada tahun 1924, membentuk tampilan kuil seperti yang ada saat ini. [^5][^11]
 
-Hasil dari renovasi ini adalah karya representatif dari arsitektur kuil di Taiwan. Aula depan (Aula Sanchuan) memiliki lebar sebelas ruang; plafon oktagonal disusun dengan tiga puluh dua set _dougong_ menuju pusat; pilar naga perunggu di pintu masuk utama adalah satu-satunya di Taiwan. Hong Kun-fu membuat cetakan tanah liat, dan Li Lu-xing dari pabrik besi Taipei melakukan pengecoran pasir; bagian kepala pilar juga membawa gaya klasik Barat. Menara lonceng dan genderang di kedua sisi menggunakan atap tiga tingkat model _jiaoding_, yang pertama kali muncul di Taiwan dan kemudian ditiru oleh berbagai kuil lainnya. [^2]
+Setiap elemen yang ditinggalkan dari renovasi kali ini merupakan karya representatif dari arsitektur kuil di Taiwan. Aula depan memiliki lebar total sebelas ruang (_jian_), yang terbagi menjadi Aula Sanchuan, Aula Longmen, dan Aula Humen; dinding Aula Sanchuan tersusun dari batu biru dan putih. Langit-langit _caojing_ (plafond dekoratif) berbentuk oktagonal di aula depan terdiri dari tiga puluh dua set _dougong_ (sistem penyangga kayu) yang menyatu ke arah pusat. Pilar naga perunggu di pintu masuk utama adalah satu-satunya di Taiwan; Hong Kun-fu membuat cetakan tanah liatnya, dan Li Luxing dari pabrik besi Taipei melakukan pengecoran pasir. Bagian kepala pilar ini juga membawa gaya klasik Barat, sementara menara lonceng dan genderang pada pelindung naga di kedua sisi mengadopsi atap tiga lapis model _jiaoding_ (atap seperti tandu), yang merupakan kemunculan pertama di Taiwan dan kemudian banyak ditiru oleh kuil-kuil lain di berbagai daerah. [^2]
 
-Plafon spiral di aula utama berdiameter 5,82 meter, terdiri dari susunan tiga puluh dua set _dougong_, dengan dinding yang terbuat dari batu biru dan putih. [^2] Ukiran kayu, ukiran batu, lukisan warna-warni, keramik _Jiaozhi_, dan teknik _jiannian_ semuanya berasal dari tangan para master. [^14]
+Langit-langit spiral di aula utama memiliki diameter 5,82 meter, yang dibentuk dari tiga puluh dua set _dougong_. [^2] Ukiran kayu, ukiran batu, lukisan warna, keramik Teochew, dan seni _jiannian_ semuanya merupakan hasil karya para ahli ternama. [^14]
 
-Evaluasi Kementerian Kebudayaan menyatakan bahwa kuil ini mengumpulkan esensi seni arsitektur tradisional Taiwan, mencerminkan karakteristik penggabungan berbagai teknik konstruksi kayu, bata, dan batu dari era yang berbeda; pilar naga perunggu dan kepala pilar klasik Barat menunjukkan upaya pengrajin tradisional dalam menghadapi material dan kosakata baru. Renovasi sejak 1919 ini dipimpin oleh aliran pengrajin Huianxi dari Quanzhou, di mana sistem konstruksi aliran ini melahirkan bentuk-bentuk baru di Taiwan. [^1]
+Menurut penilaian Kementerian Kebudayaan, kuil ini menghimpun esensi seni arsitektur tradisional Taiwan, mencerminkan karakteristik penggabungan berbagai teknik konstruksi kayu, bata, dan batu dari era yang berbeda. Pilar naga perunggu dan kepala pilar bergaya klasik Barat menunjukkan upaya para pengrajin tradisional dalam menghadapi material dan kosakata desain baru. Renovasi yang dimulai sejak tahun 1919 ini dipimpin oleh aliran tukang Huian Xidi dari Quanzhou, di mana sistem konstruksi dari aliran tukang ini telah menumbuhkan bentuk-bentuk baru di Taiwan. [^1]
 
-![Atap model jiaoding pada menara lonceng Kuil Longshan, bentuk inovatif pertama hasil renovasi 1919](/article-images/culture/mengjia-longshan-temple-drum-tower.webp)
+![Atap model *jiaoding* pada menara lonceng dan genderang Kuil Longshan Mengjia, bentuk inovatif pertama dari renovasi tahun 1919](/article-images/culture/mengjia-longshan-temple-drum-tower.webp)
 
-_Menara lonceng Kuil Longshan. Atap tiga tingkat model jiaoding adalah yang pertama muncul di kuil-kuil Taiwan, memengaruhi bentuk menara lonceng di berbagai tempat kemudian. Foto oleh Bernard Gagnon, CC BY-SA 3.0, Wikimedia Commons._
+_Menara lonceng dan genderang Kuil Longshan. Atap tiga lapis model *jiaoding* adalah yang pertama kali muncul pada kuil di Taiwan, yang kemudian memengaruhi bentuk menara lonceng di berbagai daerah. Foto oleh Bernard Gagnon, CC BY-SA 3.0, Wikimedia Commons._
 
 ## Malam Saat Aula Utama Menjadi Abu, Guanyin Masih Duduk di Atas Teratai
 
