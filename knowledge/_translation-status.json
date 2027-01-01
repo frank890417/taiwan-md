@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2027-01-02T07:10:14+08:00",
-    "zhCommitHead": "80f2775972",
+    "lastUpdated": "2027-01-02T07:33:18+08:00",
+    "zhCommitHead": "0c34f63200",
     "totalZh": 1568,
     "activeLanguages": [
       "en",
@@ -45,24 +45,24 @@
       },
       "es": {
         "total_zh": 1568,
-        "fresh": 1040,
+        "fresh": 1041,
         "stale": 286,
         "metadata_stale": 31,
-        "missing": 211,
+        "missing": 210,
         "orphan": 0
       },
       "fr": {
         "total_zh": 1568,
-        "fresh": 1032,
-        "stale": 290,
+        "fresh": 1033,
+        "stale": 289,
         "metadata_stale": 34,
         "missing": 212,
         "orphan": 0
       },
       "vi": {
         "total_zh": 1568,
-        "fresh": 1053,
-        "stale": 281,
+        "fresh": 1054,
+        "stale": 280,
         "metadata_stale": 29,
         "missing": 205,
         "orphan": 0
@@ -79682,21 +79682,19 @@
         "fr": {
           "path": "fr/Society/taiwan-nuclear-debate.md",
           "translatedFrom": "Society/台灣與核能的討論.md",
-          "sourceCommitSha": "eb64cdb81f",
-          "sourceContentHash": "sha256:147407ceb406fcdd",
-          "sourceBodyHash": "sha256:7222edec6e1ea830",
-          "translatedAt": "2026-12-23T20:09:32.296549+00:00",
+          "sourceCommitSha": "129f9fe0f7",
+          "sourceContentHash": "sha256:00cc010ae34e4cce",
+          "sourceBodyHash": "sha256:81aa71e47509ba41",
+          "translatedAt": "2027-01-01T23:22:51.845950+00:00",
           "translationLastCommit": "cf315147",
           "translationLastModified": "2026-12-28T12:31:35+08:00",
           "inferred": false,
           "footnoteDefs": 85,
-          "bytes": 120467,
+          "bytes": 120415,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "vi": {
           "path": "vi/Society/taiwan-nuclear-debate.md",
@@ -210732,8 +210730,8 @@
           "sourceContentHash": "sha256:96fb69bbc6d5dd2d",
           "sourceBodyHash": "sha256:9720306dcc821529",
           "translatedAt": "2027-01-02T00:47:40+08:00",
-          "translationLastCommit": "1985be0c",
-          "translationLastModified": "2026-11-05T10:35:38+08:00",
+          "translationLastCommit": "0c34f632",
+          "translationLastModified": "2027-01-02T07:10:15+08:00",
           "inferred": false,
           "footnoteDefs": 9,
           "bytes": 19446,
@@ -217897,7 +217895,21 @@
           "status": "missing"
         },
         "es": {
-          "status": "missing"
+          "path": "es/Food/taiwan-strawberry-season.md",
+          "translatedFrom": "Food/台灣的草莓季.md",
+          "sourceCommitSha": "f0f0d9d462",
+          "sourceContentHash": "sha256:fa1ff7fef3f6bc04",
+          "sourceBodyHash": "sha256:53116de9cf8881a7",
+          "translatedAt": "2027-01-01T23:10:38.328883+00:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 40,
+          "bytes": 65939,
+          "armorResidue": 0,
+          "hexEscape": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "fr": {
           "status": "missing"
@@ -286121,8 +286133,8 @@
           "sourceContentHash": "sha256:59d1ab13eeb28409",
           "sourceBodyHash": "sha256:c2e78222b16b63d5",
           "translatedAt": "2027-01-02T00:47:40+08:00",
-          "translationLastCommit": "92d04ee5",
-          "translationLastModified": "2026-12-16T14:11:03+08:00",
+          "translationLastCommit": "0c34f632",
+          "translationLastModified": "2027-01-02T07:10:15+08:00",
           "inferred": false,
           "footnoteDefs": 0,
           "bytes": 13551,
@@ -288721,8 +288733,8 @@
           "sourceContentHash": "sha256:8725cba5827e48a2",
           "sourceBodyHash": "sha256:485529569dc2e21d",
           "translatedAt": "2027-01-02T00:47:40+08:00",
-          "translationLastCommit": "c2705fb0",
-          "translationLastModified": "2026-09-14T22:26:45+08:00",
+          "translationLastCommit": "0c34f632",
+          "translationLastModified": "2027-01-02T07:10:15+08:00",
           "inferred": false,
           "footnoteDefs": 11,
           "bytes": 19279,
@@ -307967,19 +307979,19 @@
         "vi": {
           "path": "vi/Culture/kaji-bag.md",
           "translatedFrom": "Culture/茄芷袋.md",
-          "sourceCommitSha": "4a95859b1",
-          "sourceContentHash": "sha256:ce021fd2a077ae57",
-          "sourceBodyHash": "sha256:ca35c2a9b4b8b4ff",
-          "translatedAt": "2026-09-28T17:32:42+08:00",
+          "sourceCommitSha": "e7deb3338a",
+          "sourceContentHash": "sha256:54af0b4ee04e98e5",
+          "sourceBodyHash": "sha256:f8bcb91156789872",
+          "translatedAt": "2027-01-01T23:23:22.117502+00:00",
           "translationLastCommit": "3b693b51",
           "translationLastModified": "2026-09-28T17:54:41+08:00",
           "inferred": false,
-          "footnoteDefs": 9,
-          "bytes": 24462,
+          "footnoteDefs": 32,
+          "bytes": 57119,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "footnote-loss (32→9)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "id": {
           "path": "id/Culture/kaji-bag.md",
