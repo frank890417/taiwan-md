@@ -25,10 +25,11 @@ rationale:
   where_it_hedges: '歷次公投的票數與投票率採維基百科彙整表（該表逐案標明來源為中選會），2026 年第 22 案的成案經過採遠見與壹蘋新聞對中選會審議結果的報導，投票結果採中選會 12 月 4 日新聞稿，開票時間的估計是主委在記者會的預估，不是保證。'
   whos_pushing_back: '主張公投門檻應再降低、讓多數民意更容易成案的一方，以及主張公投容易被動員與假訊息帶走、門檻不該放太寬的一方。'
 translatedFrom: 'Politics/台灣公投制度.md'
-sourceCommitSha: '857b5cae79'
-sourceContentHash: 'sha256:544dab997033189a'
-sourceBodyHash: 'sha256:85d978c739b4b76a'
-translatedAt: '2026-12-16T04:44:11.218233+00:00'
+sourceCommitSha: '129f9fe0f7'
+sourceContentHash: 'sha256:6b1ac79288a716d5'
+sourceBodyHash: 'sha256:9a4cf950e5266c22'
+translatedAt: '2027-01-01T20:51:50.491852+00:00'
+patchedBy: 'ollama:gemma4:26b'
 ---
 
 # El sistema de referéndum de Taiwán: escrito en la Constitución de 1947, esperó 56 años a una ley
@@ -101,20 +102,20 @@ Así se llega al panorama de 2026: el 28 de noviembre, día de las elecciones lo
 
 El 4 de diciembre, la comisión plenaria de la CEC revisó los resultados. El caso n.º 22 tenía un censo de 20 003 835 electores; votos a favor: 7 434 677; en contra: 4 557 768. Los votos a favor superan a los en contra y representan el 37,17 % del censo, por encima del umbral del cuarto (5 000 959 votos); la CEC anunció su aprobación.[^11]
 
-## Por qué merece la pena recordar esta línea
+## Por qué vale la pena recordar esta línea
 
-Si se extienden todas las disputadas, el sistema de referéndum de Taiwán solo ha estado equilibrando realmente tres cosas.
+Si analizamos cada debate, lo que el sistema de referéndum de Taiwán realmente sopesa una y otra vez son solo tres cuestiones.
 
-En el primer plato de la balanza está el umbral: los seis casos de 2004 y 2008 fracasaron por un umbral demasiado estricto; la gente salió a votar pero no alcanzó la marca. La reforma de 2017 lo bajó al cuarto, y el problema se desplazó al otro lado: con baja participación y alto porcentaje de síes, puede seguir sin prosperar; el caso n.º 21 de 2025 es esa combinación. En el segundo plato está la capacidad logística: el año de los diez casos a la vez llevó los colegios al límite, de ahí la separación de 2019; pero tras la separación se cuestionó el calor del debate referendario, de ahí el retorno a la vinculación en 2025. El tercer plato es «qué opiniones logran llegar a esa papeleta», lo que depende de si la recogida de firmas sigue en papel y si el voto fuera de domicilio se habilita; ambas cosas siguen a la espera de sus leyes de desarrollo.[^6]
+En un extremo de la balanza está el umbral: el problema de los seis casos de 2004 y 2008 fue que el umbral era demasiado estricto, por lo que se movilizó el voto pero no lograron aprobarse; tras el cambio al sistema de un cuarto en 2017, el problema pasó al otro extremo, donde una baja participación sumada a un alto porcentaje de votos a favor aún puede resultar en la desaprobación, como ocurrió con el caso n.º 21 de 2025. El otro extremo es la capacidad de la gestión electoral: el año en que diez casos coincidieron en la misma fecha llevó la capacidad de los centros de votación al límite, lo que dio lugar a la separación de las votaciones en 2019; tras esa separación, se cuestionó el interés generado por los referéndums, lo que llevó a su vinculación nuevamente en 2025. El tercer extremo es «quién logra que su opinión entre en esa papeleta», lo cual depende de si la recogida de firmas requiere formato papel o si se permite el voto ausente, y ambos aspectos aún están pendientes de las leyes que definan su implementación. [^6]
 
-Ninguna de estas tres es nunca un problema puramente técnico; cada vez se recalcula en la arena política. Y las huellas que deja el sistema son fáciles de leer: qué año se reformó, qué artículo, qué participación, si el umbral era la mitad o el cuarto. Alineados por año, esos números son el relato de cómo esta isla ha ido aprendiendo a usar los derechos políticos directos mientras ajustaba su propio recipiente.
+Ninguna de estas tres cuestiones es un problema puramente técnico; cada una es recalculada constantemente en el tablero político. Las huellas que deja el sistema son fáciles de identificar: en qué año se reformó la ley, qué artículo se modificó, cuál fue la participación y si el umbral era de un cuarto o de la mitad. Al ordenar estos datos por años, se observa el proceso de cómo esta isla aprende a utilizar la democracia directa mientras ajusta su propio contenedor.
 
-**Lecturas complementarias**:
+**Lecturas adicionales**:
 
-- [Sistema de la CEC](/es/politics/central-election-commission) — El organismo que recorre el camino del referéndum desde la propuesta, la recogida de firmas hasta la votación
-- [Historia de los umbrales del derecho a voto](/es/politics/voting-rights-threshold-history) — La línea que decide quién puede entrar al colegio electoral también se ha ido reformando
-- [Elecciones unificadas 2026](/es/politics/2026-local-elections-taiwan/) — La otra mitad de la papeleta del 28 de noviembre
-- [El debate de Taiwán sobre la energía nuclear](/es/society/taiwan-nuclear-debate) — El fondo del caso n.º 22: el cierre de la tercera nuclear se somete a revisión, y la condición de «consenso social» se coloca en la papeleta del mismo día
+- [Sistema de la CEC](/es/politics/central-election-commission) — La institución que gestiona todo el proceso del referéndum, desde la propuesta y la recogida de firmas hasta la votación.
+- [Historia de los umbrales del derecho al voto](/es/politics/voting-rights-threshold-history) — La línea que determina quién tiene derecho a entrar en un centro de votación también ha sido objeto de constantes reformas.
+- [Elecciones unificadas de 2026](/es/politics/2026-local-elections-taiwan/) — La otra mitad de la papeleta del 28 de noviembre.
+- [El debate sobre Taiwán y la energía nuclear](/es/society/taiwan-nuclear-debate) — El propio tema del caso n.º 22: la tercera central nuclear se examina etapa por etapa, y la condición de que «exista un consenso social» se ha incluido en la votación del mismo día.
 
 ## Referencias
 
