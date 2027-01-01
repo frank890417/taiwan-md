@@ -1,6 +1,6 @@
 ---
-title: 'Hsieh Su-wei: Hsinchu 1986, a primeira campeã de Grand Slam de Taiwan e detentora de sete títulos de duplas femininas'
-description: 'Nascida em Hsinchu e criada com o apoio total de seu pai, que era motorista de ônibus da Taiwan Cooperative Bus, é uma tenista profissional que, em 2013, conquistou o título de duplas femininas em Wimbledon ao lado de Peng Shuai, tornando-se a primeira campeã de Grand Slam na história de Taiwan; naquele mesmo ano, seu ranking de simples alcançou a 23ª posição mundial. Ao longo de onze anos, acumulou sete títulos de duplas femininas de Grand Slam com diferentes parceiras. Em 2021, aos 35 anos, tornou-se a primeira mulher taiwanesa a chegar às semifinais de simples no Australian Open, e em 2025 alcançou o vice-campeonato de duplas femininas em Wimbledon.'
+title: 'Hsieh Su-wei: Hsinchu 1986, a primeira campeã de Grand Slam de Taiwan e sete troféus de duplas femininas'
+description: 'Nascida em Hsinchu e criada com o apoio total de seu pai, motorista da empresa de ônibus Taiwan Bus, esta tenista profissional conquistou o título de duplas femininas em Wimbledon com Peng Shuai em 2013, tornando-se a primeira campeã de Grand Slam da história de Taiwan.'
 date: 2026-03-19
 category: 'People'
 tags:
@@ -9,8 +9,8 @@ tags:
     'Tênis',
     'Wimbledon',
     'Grand Slam',
-    'Duplas femininas',
-    'Tênis profissional',
+    'Duplas Femininas',
+    'Tênis Profissional',
   ]
 subcategory: '體育'
 author: 'Taiwan.md'
@@ -19,84 +19,85 @@ lastVerified: 2026-05-07
 lastHumanReview: true
 readingTime: 7
 translatedFrom: 'People/謝淑薇.md'
-sourceCommitSha: '2a5b98d9cd'
-sourceContentHash: 'sha256:e699feede1257135'
-sourceBodyHash: 'sha256:86d8a4b7771c32c4'
-translatedAt: '2026-11-27T02:18:08.020707+00:00'
+sourceCommitSha: '4dda3c0f91'
+sourceContentHash: 'sha256:8f72ee545483406c'
+sourceBodyHash: 'sha256:7dfd1c1581af80f1'
+translatedAt: '2027-01-01T18:16:15+08:00'
+translatedBy: 'ollama:gemma4:26b'
 ---
 
-# Hsieh Su-wei: Hsinchu 1986, primeira campeã de Grand Slam de Taiwan e sete títulos de duplas femininas
+# Hsieh Su-wei: Hsinchu 1986, a primeira campeã de Grand Slam de Taiwan e sete troféus de duplas femininas
 
-> **Visão geral em 30 segundos:** Hsieh Su-wei nasceu a 4 de janeiro de 1986 em Hsinchu, filha de Hsieh Tzu-lung (natural de Hsinpu, Hsinchu, motorista de autocarro da Taiwan Bus), que teve 7 filhos, 6 dos quais enveredaram pelo ténis; Hsieh Tzu-lung faleceu em outubro de 2023.[^2] Melhor ranking WTA de simples: n.º 23 (2013, recorde do ténis feminino de Taiwan).[^1] Sete títulos de Grand Slam em duplas femininas: Wimbledon 2013 (parceira Peng Shuai), Roland Garros 2014, Wimbledon 2019, Wimbledon 2021 (parceira Mertens), Roland Garros 2023 (parceira Wang Xinyu), Wimbledon 2023, Aberto da Austrália 2024 (parceira Mertens).[^3] Em 2021 no Aberto da Austrália, aos 35 anos, atingiu as meias-finais de simples de um Grand Slam, primeira mulher de Taiwan a consegui-lo.[^3] Em julho de 2025, vice-campeã de duplas femininas em Wimbledon (parceira Ostapenko), 6-3, 2-6, 4-6.[^5]
+> **Resumo em 30 segundos:** Hsieh Su-wei nasceu em 4 de janeiro de 1986, em Hsinchu. Seu pai, Hsieh Tzu-lung (nascido em Xinpu, Hsinchu, motorista da empresa de ônibus Taiwan Bus), teve 7 filhos, sendo que 6 se dedicaram ao tênis; Hsieh Tzu-lung faleceu em outubro de 2023. [^2] Seu ranking mais alto na WTA em simples foi o 23º lugar (em 2013, um recorde para o tênis feminino de Taiwan). [^1] Possui sete títulos de duplas femininas em Grand Slams: Wimbledon 2013 (com Peng Shuai), Roland Garros 2014 (com Peng Shuai), Wimbledon 2019 (com Barbora Strýcová), Wimbledon 2021 (com Elise Mertens), Roland Garros 2023 (com Wang Hsin-yu), Wimbledon 2023 (com Barbora Strýcová) e Australian Open 2024 (com Elise Mertens). [^3] No Australian Open de 2021, aos 35 anos, alcançou as quartas de final em simples, um feito inédito para uma mulher taiwanesa. [^6] Em julho de 2025, foi vice-campeã de duplas femininas em Wimbledon (com Ostapenko), com placar de 6-3, 2-6, 4-6. [^5]
 
-## As sete irmãs tenistas da família de um motorista de autocarro de Hsinchu
+## As sete irmãs do tênis na casa do motorista de ônibus de Hsinchu
 
-Hsieh Su-wei nasceu a 4 de janeiro de 1986 em Hsinchu, filha de Hsieh Tzu-lung (natural de Hsinpu, Hsinchu), motorista de autocarro da Taiwan Bus, que teve 7 filhos, dos quais, exceto a irmã mais velha, 6 enveredaram pelo ténis, um caso raro de formação familiar no ténis de Taiwan.[^2] Iniciou-se aos 7 anos, destacando-se na Ásia durante a juventude, e tornou-se profissional em 2005.
+Hsieh Su-wei nasceu em 4 de janeiro de 1986, em Hsinchu. Seu pai, Hsieh Tzu-lung (natural de Xinpu, Hsinchu), era motorista da empresa de ônibus Taiwan Bus e teve 7 filhos; com exceção da irmã mais velha, os outros seis se dedicaram ao tênis, um caso raro de formação familiar no tênis de Taiwan. [^2] Ela começou a aprender aos 7 anos e construiu sua reputação na região asiática durante a juventude, tornando-se profissional em 2005.
 
-O modelo de formação familiar de Hsieh Tzu-lung é um caso especial na história do desporto de Taiwan: uma família de um motorista de autocarro, sem patrocínios comerciais nem ambiente de treino de elite, usou os recursos familiares para lançar seis filhos no ténis profissional. O cerne desta história não é o sistema de ténis de Taiwan, mas o julgamento de um pai sobre o potencial dos filhos e a sua entrega total, julgamento esse que viria a ser validado pelos sete títulos de Grand Slam de Hsieh Su-wei.
+O modelo de formação familiar de Hsieh Tzu-lung é um caso especial na história do esporte em Taiwan: uma família de um motorista de ônibus que, sem patrocínios comerciais ou ambientes de treinamento de elite, utilizou os recursos familiares para impulsionar seis filhos para o tênis profissional. O cerne desta história não é o sistema de tênis de Taiwan, mas sim o julgamento e a dedicação total de um pai ao potencial de seus filhos — um julgamento que foi finalmente validado pelos sete troféus de ouro de Hsieh Su-wei.
 
-Em outubro de 2023, o pai Hsieh Tzu-lung faleceu.[^2]
+Em outubro de 2023, seu pai, Hsieh Tzu-lung, faleceu. [^2]
 
-Hsieh Tzu-lung faleceu em outubro de 2023, menos de quatro meses após Hsieh Su-wei conquistar o título de duplas femininas em Wimbledon nesse mesmo mês de julho. O discurso de Hsieh Su-wei após esse título de Wimbledon é uma das suas declarações públicas mais íntimas: o treino do pai, a entrega total da família, e o significado que ela atribuiu a «trazer esta medalha de ouro de volta para o pai». O título de Wimbledon de 2023, no contexto dessa história familiar, ganhou um peso que vai além da tabela de jogos.
+O falecimento de Hsieh Tzu-lung ocorreu em outubro de 2023, menos de quatro meses após Hsieh Su-wei conquistar o título de duplas femininas em Wimbledon naquele ano. As palavras de Hsieh Su-wei após o título de Wimbledon foram uma de suas declarações públicas mais íntimas: sobre o treinamento do pai, a dedicação total da família e o significado de "trazer esta medalha de ouro de volta para o meu pai". Sob o contexto dessa história familiar, o título de Wimbledon de 2023 adquiriu um peso que ia além das tabelas de torneios.
 
-## Campeã de duplas femininas em Wimbledon: a primeira campeã de Grand Slam de Taiwan
+## Campeã de duplas em Wimbledon: a primeira vencedora de Grand Slam de Taiwan
 
-Em Wimbledon 2013, Hsieh Su-wei fez par com a jogadora chinesa Peng Shuai e venceu a final por 7-6, 6-1 em sets diretos.[^3] Hsieh Su-wei tornou-se a primeira campeã de Grand Slam da história de Taiwan. No mesmo ano, o seu ranking WTA de simples atingiu o melhor da carreira: n.º 23 mundial.[^1]
+No Wimbledon de 2013, Hsieh Su-wei formou dupla com a jogadora chinesa Peng Shuai e venceu a final por 7-6, 6-1. [^3] Com isso, Hsieh Su-wei tornou-se a primeira pessoa na história de Taiwan a conquistar um título de Grand Slam. No mesmo ano, seu ranking de simples da WTA atingiu o 23º lugar mundial, o mais alto de sua carreira. [^1]
 
-O significado dessa final de 2013, nas coordenadas da história do ténis de Taiwan, é duplo: o título de duplas e o n.º 23 de simples, ambos no mesmo ano, estabeleceram que Hsieh Su-wei não era apenas uma «especialista de duplas», mas uma jogadora completa com competitividade de simples no sistema do WTA Tour. Esse desempenho em duas frentes é, até hoje, a vez em que o ténis feminino de Taiwan esteve mais perto do topo mundial.
+O significado daquela final de 2013 é duplo na cronologia do tênis em Taiwan: o troféu de duplas e o 23º lugar no ranking de simples alcançados no mesmo ano estabeleceram que Hsieh Su-wei não era apenas uma "especialista em duplas", mas uma atleta completa com competitividade em simples dentro do sistema do circuito WTA. Esse desempenho duplo foi a aproximação mais significativa do tênis feminino de Taiwan ao topo mundial até hoje.
 
-## Sete títulos de Grand Slam em duplas femininas (2013–2024)
+## Sete títulos de duplas femininas em Grand Slams (2013–2024)
 
-Hsieh Su-wei conquistou sete títulos de Grand Slam em duplas femininas:[^3]
+Hsieh Su-wei conquistou um total de sete títulos de duplas femininas em Grand Slams: [^3]
 
-Wimbledon 2013 (parceira Peng Shuai), Roland Garros 2014, Wimbledon 2019, Wimbledon 2021 (parceira Elise Mertens), Roland Garros 2023 (parceira Wang Xinyu), Wimbledon 2023, Aberto da Austrália 2024 (parceira Elise Mertens).
+Wimbledon 2013 (com Peng Shuai), Roland Garros 2014 (com Peng Shuai), Wimbledon 2019 (com Barbora Strýcová), Wimbledon 2021 (com Elise Mertens), Roland Garros 2023 (com Wang Hsin-yu), Wimbledon 2023 (com Barbora Strýcová) e Australian Open 2024 (com Elise Mertens).
 
-(Nota: os nomes das parceiras em Roland Garros 2014, Wimbledon 2019 e Wimbledon 2023 aguardam confirmação por parte do Tianji.)
+Manter uma competitividade de elite em duplas por mais de dez anos, abrangendo sete troféus ao longo de 11 anos (2013-2024) dentro do mesmo sistema de circuito, exige não apenas estabilidade técnica, mas também a capacidade contínua de encontrar parceiras que complementem seu estilo de jogo. Hsieh Su-wei jogou com Peng Shuai (Wimbledon 2013), Mertens (Wimbledon 2021, Australian Open 2024) e Wang Hsin-yu (Roland Garros 2023); o sucesso com diferentes parceiras demonstra que sua adaptabilidade em duplas transcende a química com um único parceiro.
 
-Sete títulos ao longo de 11 anos (2013–2024), mantendo competitividade de topo em duplas femininas no mesmo circuito por mais de uma década, exige não só estabilidade técnica, mas a capacidade contínua de encontrar parceiras cujo estilo se complemente ao seu. Hsieh Su-wei jogou com Peng Shuai (Wimbledon 2013), Mertens (Wimbledon 2021, Aberto da Austrália 2024), Wang Xinyu (Roland Garros 2023); o sucesso com diferentes parceiras demonstra que a sua adaptabilidade em duplas é transversal, não dependente de uma única química de parceria.
+## Australian Open 2021: Quartas de final em simples aos 35 anos
 
-<!-- TODO: Tianji — confirmar nomes das parceiras de Hsieh Su-wei em Roland Garros 2014, Wimbledon 2019, Wimbledon 2023 -->
+No Australian Open de 2021, Hsieh Su-wei, aos 35 anos, chegou às quartas de final de simples, tornando-se a primeira jogadora taiwanesa a alcançar essa fase em um Grand Slam. Ela foi derrotada nas quartas de final por 2–6, 2–6 para a futura campeã Naomi Osaka. [^6]
 
-## Aberto da Austrália 2021: meias-finais de simples de Grand Slam, aos 35 anos
+Aos 35 anos, uma atleta está próxima do fim de sua carreira no tênis profissional. A maioria das jogadoras de elite atinge o auge em simples antes dos 30 anos. O fato de Hsieh Su-wei ter chegado às quartas de final de um Grand Slam aos 35 anos é um desempenho de "rejuvenescimento" raro na história do tênis, indicando que sua habilidade não depende inteiramente de explosão física, mas sim de uma profunda acumulação de leitura de jogo e estratégia. Essas quartas de final foram o argumento mais forte de sua tese de que "o tênis profissional não é apenas uma competição de juventude".
 
-No Aberto da Austrália 2021, Hsieh Su-wei, então com 35 anos, atingiu as meias-finais de simples de um Grand Slam, tornando-se a primeira mulher de Taiwan a alcançar esse feito.[^3]
+## Wimbledon 2025: Vice-campeã de duplas
 
-Aos 35 anos, no ténis profissional, está-se perto do fim da carreira. A grande maioria dos jogadores de topo atinge o pico de simples antes dos 30. Hsieh Su-wei, aos 35, chegar às meias-finais de um Grand Slam é um raro desempenho «contra a idade» na história do ténis profissional, demonstrando que a sua capacidade tenística não assenta apenas na explosão física, mas numa acumulação mais profunda de leitura do adversário e ajustamento estratégico. Essa meia-final é a sua argumentação mais forte perante a tese de que «o ténis profissional não é apenas uma competição de juventude».
+Em julho de 2025, Hsieh Su-wei, em dupla com a letã Ostapenko, foi derrotada por Veronika Kudermetova e Elise Mertens na final de duplas femininas de Wimbledon por 6–3, 2–6, 4–6, ficando com o vice-campeonato. [^5]
 
-## Oitava final de Grand Slam: vice-campeã de duplas femininas em Wimbledon 2025
+Este vice-campeonato ocorreu no ano seguinte ao seu título no Australian Open de 2024, provando que ela ainda compete no nível das finais de Grand Slam em duplas. A parceria entre Hsieh Su-wei e Ostapenko também demonstrou força para o título na grama de Wimbledon. Ela já havia sido vice-campeã de duplas no Australian Open de 2020 com Strýcová e, novamente, no Australian Open de 2025 com Ostapenko. [^7] De 2020 no Australian Open até 2025 em Wimbledon, ela também conquistou outros quatro títulos de duplas em Grand Slams. [^3]
 
-Em julho de 2025, Hsieh Su-wei fez par com a jogadora da Letónia Ostapenko e, na final de duplas femininas de Wimbledon, perdeu por 6-3, 2-6, 4-6, ficando com o vice-campeonato.[^5]
+**Dito comum $\rightarrow$ Leitura mais precisa**: Hsieh Su-wei é frequentemente descrita como uma "especialista em duplas", um rótulo que é preciso, mas incompleto. Seu alcance das quartas de final de simples no Australian Open de 2021 e seu 23º lugar mundial mostram que ela é uma atleta completa que, por acaso, atingiu o auge nas duplas, e não uma jogadora que "focou em duplas porque não era boa o suficiente em simples". Suas conquistas em duplas são resultado de uma escolha, não uma transição forçada pelo teto de seu desempenho em simples.
 
-Esse vice-campeonato surgiu um ano após o título no Aberto da Austrália 2024, mostrando que ela permanece a competir ao nível de finais de Grand Slam em duplas femininas. Aos 40 anos, Hsieh Su-wei continua a ser uma das duplas mais fortes na relva de Wimbledon. O vice-campeonato de 2025 é a sua oitava final de Grand Slam em duplas femininas, após os sete títulos; para além do resultado, o próprio registo atesta a sua presença duradoura no palco mundial de duplas femininas.
-
-**Dito comum → leitura mais precisa**: Hsieh Su-wei é frequentemente descrita como «especialista de duplas» — o rótulo é exato, mas incompleto. As meias-finais de simples no Aberto da Austrália 2021 e o n.º 23 mundial de simples mostram que ela é uma jogadora completa que por acaso atingiu o pico em duplas, não uma jogadora que «não era suficientemente boa em simples e por isso se especializou em duplas». O seu sucesso em duplas resulta de uma escolha, não de um teto em simples que a forçou a transitar.
-
-> 🎙️ **Nota do curador**: Sete títulos de Grand Slam em duplas femininas entre 2013 e 2024, 11 anos de desempenho contínuo de topo, conferem à carreira de Hsieh Su-wei uma forma atípica: o pico não surgiu numa única idade para depois declinar, mas foi-se renovando em novos ápices com diferentes parceiras.
+> 🎙️ **Nota do Curador**: Os sete títulos de duplas em Grand Slams abrangendo de 2013 a 2024 conferem à carreira de Hsieh Su-wei uma forma atípica: o auge não declinou após atingir certa idade, mas continuou criando novos picos com diferentes combinações de parceiras.
 >
-> O seu percurso de formação familiar (o pai Hsieh Tzu-lung, um motorista de autocarro, a lançar seis filhos no ténis profissional) é um caso quase sem precedentes na história do desporto de Taiwan. Os sete títulos de Hsieh Su-wei são o maior retorno dessa aposta familiar.
+> Seu histórico de formação familiar (o pai motorista, Hsieh Tzu-lung, enviando seis filhos para o tênis profissional) é um caso quase sem precedentes na história do esporte em Taiwan. Os sete troféus de ouro de Hsieh Su-wei são o maior retorno sobre a aposta feita por essa família.
 >
-> O falecimento do pai Hsieh Tzu-lung em outubro de 2023, menos de três meses após o título de Wimbledon de julho de 2023, fez com que ela levasse essa medalha de ouro a tempo de o pai ainda a ver. Essa sobreposição temporal é o trecho mais íntimo e pesado da narrativa da sua carreira.
+> O falecimento de seu pai, Hsieh Tzu-lung, em outubro de 2023, ocorreu menos de três meses após seu título de duplas em Wimbledon em julho de 2023; ela conseguiu trazer aquela medalha de ouro para o pai ainda em vida. Essa sobreposição temporal é o capítulo mais íntimo e significativo da narrativa de sua carreira.
 
-A carreira de Hsieh Su-wei é também um exemplo de escolha profissional sobre o «equilíbrio entre simples e duplas». A maioria dos jogadores, em dado momento, opta por um lado: concentrar recursos no simples ou nas duplas. Hsieh Su-wei escolheu manter ambos, ajustando de forma flexível consoante o seu estado nas diferentes fases da carreira. Essa escolha prolongou a sua longevidade profissional face a quem aposta tudo no simples, e fez com que o seu total de conquistas de Grand Slam superasse largamente o de qualquer outro jogador de Taiwan.
+A carreira de Hsieh Su-wei também é um exemplo de escolha profissional sobre o "equilíbrio entre simples e duplas". A maioria das atletas escolhe um lado em determinado momento: concentrar recursos em simples ou em duplas. Hsieh optou por manter ambos, ajustando-se de forma flexível conforme seu estado físico em diferentes fases da carreira. Essa escolha permitiu que sua longevidade profissional fosse maior do que a de atletas que apostaram apenas em simples, e fez com que suas conquistas em Grand Slams superassem em volume as de qualquer outra atleta de Taiwan.
 
-O núcleo técnico das suas duplas é a «leitura da intenção do adversário». O ritmo das duplas é rápido, as trocas de posição frequentes, exigindo comunicação imediata entre parceiras e capacidade de antecipar onde a bola vai cair. O discernimento de Hsieh Su-wei nesse aspeto é amplamente reconhecido por pares e treinadores, sendo a raiz técnica da sua capacidade de vencer Grand Slams com diferentes parceiras.
+O núcleo de sua técnica em duplas é "ler a intenção da adversária". O ritmo das duplas é rápido e as trocas de posição são frequentes, exigindo comunicação instantânea com a parceira e capacidade de prever onde a adversária jogará a bola. A capacidade de julgamento de Hsieh Su-wei nesse aspecto é amplamente reconhecida por suas colegas e treinadores, sendo a raiz técnica que lhe permite conquistar títulos de Grand Slam com diferentes parceiras.
 
-Nos sete títulos de Grand Slam, as suas parceiras abrangem três países: China (Peng Shuai), Bélgica (Mertens), Taiwan (Wang Xinyu). Parcerias internacionais de duplas exigem rapidez a criar entrosamento e formas de comunicação; a adaptabilidade de Hsieh Su-wei nessa dimensão é uma das competências nucleares da sua carreira de topo de mais de dez anos.
+Entre seus sete títulos de Grand Slam, ela venceu com Peng Shuai, Strýcová, Mertens e Wang Hsin-yu. [^3] Parcerias internacionais de duplas exigem a criação rápida de sintonia e métodos de comunicação; a adaptabilidade de Hsieh Su-wei nesse aspecto é uma de suas principais competências competitivas em sua década de elite nas duplas.
 
-De Hsinchu, da família Hsieh, à relva de Wimbledon, ao piso duro do Aberto da Austrália, até à final de Wimbledon de 2025, a carreira de Hsieh Su-wei demonstra que a força do ténis de Taiwan não reside apenas em infraestruturas ou recursos nacionais, mas pode brotar da entrega total de uma família. A história dessa família é um dos casos que mais merece ser registado com precisão na história do desporto de Taiwan.
+Da família Hsieh em Hsinchu às gramas de Wimbledon, das quadras duras do Australian Open à final de Wimbledon em 2025, a carreira de Hsieh Su-wei demonstra que o talento no tênis de Taiwan não reside apenas em infraestrutura ou recursos nacionais, mas pode florescer a partir da dedicação total de uma única família. A história desta família é um dos casos mais dignos de registro preciso na história do esporte em Taiwan.
 
-Dos sete filhos de Hsieh Tzu-lung, seis enveredaram pelo ténis — uma proporção rara em qualquer família desportiva de Taiwan. As infraestruturas e os recursos de formação sistemática de ténis em Taiwan estão longe dos do Japão ou da Coreia do Sul; os sete títulos de Grand Slam de Hsieh Su-wei provam uma coisa: num ambiente de recursos limitados, a entrega total de uma família e de um jogador individual pode gerar conquistas de excelência que não dependem da escala do sistema.
+Dos sete filhos de Hsieh Tzu-lung, seis se dedicaram ao tênis, uma proporção rara em qualquer família esportiva em Taiwan. A infraestrutura de tênis e os recursos de formação sistemática em Taiwan são muito inferiores aos do Japão ou da Coreia do Sul; os sete títulos de Grand Slam de Hsieh Su-wei provam uma coisa: em ambientes de recursos limitados, a dedicação total de famílias e atletas individuais pode criar conquistas extraordinárias que não dependem da escala de um sistema.
 
-**Leitura adicional**: [Hsieh Su-wei — Wikipédia em chinês](https://zh.wikipedia.org/zh-tw/謝淑薇) ｜ [Hsieh Su-wei — Wikipedia](https://en.wikipedia.org/wiki/Hsieh_Su-wei) ｜ [WTA: Hsieh Su-wei](https://www.wtatennis.com/players/310053/su-wei-hsieh)
+**Leitura complementar**: [Hsieh Su-wei — Wikipédia em chinês](https://zh.wikipedia.org/zh-tw/謝淑薇) ｜ [Hsieh Su-wei — Wikipedia](https://en.wikipedia.org/wiki/Hsieh_Su-wei) ｜ [WTA: Hsieh Su-wei](https://www.wtatennis.com/players/310053/su-wei-hsieh)
 
 ## Referências
 
-[^1]: [Wikipédia em inglês: Hsieh Su-wei](https://en.wikipedia.org/wiki/Hsieh_Su-wei) — Confirma nascimento a 4 de janeiro de 1986, melhor ranking WTA de simples n.º 23 (2013), conquistas da carreira.
+[^1]: [Wikipedia em inglês: Hsieh Su-wei](https://en.wikipedia.org/wiki/Hsieh_Su-wei) — Confirmação de nascimento em 4 de janeiro de 1986, ranking máximo de simples da WTA (23º em 2013) e conquistas na carreira.
 
-[^2]: [Agência Central de Notícias: Falecimento de Hsieh Tzu-lung (2023/10)](https://www.cna.com.tw/news/aspt/202310020081.aspx) — Confirma pai Hsieh Tzu-lung (natural de Hsinpu, Hsinchu, motorista de autocarro da Taiwan Bus) com 7 filhos (exceto a mais velha, 6 enveredaram pelo ténis); falecimento em outubro de 2023.
+[^2]: [CNA: Falecimento de Hsieh Tzu-lung (outubro/2023)](https://www.cna.com.tw/news/aspt/202310020081.aspx) — Confirmação de que o pai, Hsieh Tzu-lung (nascido em Xinpu, Hsinchu, motorista da Taiwan Bus), teve 7 filhos (6 dedicaram-se ao tênis); faleceu em outubro de 2023.
 
-[^3]: [Wikipédia em chinês: Hsieh Su-wei](https://zh.wikipedia.org/zh-tw/謝淑薇) — Confirma registo de sete títulos de Grand Slam em duplas femininas (Wimbledon 2013 a Aberto da Austrália 2024), meias-finais de simples no Aberto da Austrália 2021, primeira mulher de Taiwan.
+[^3]: [WTA: Perfil e registros de carreira de Hsieh Su-wei](https://www.wtatennis.com/players/310053/su-wei-hsieh) — Verificação dos sete títulos de duplas femininas em Grand Slams e suas parceiras (de Wimbledon 2013 ao Australian Open 2024).
 
-[^4]: [WTA Tennis: Hsieh Su-wei](https://www.wtatennis.com/players/310053/su-wei-hsieh) — Registo oficial da WTA de títulos de Grand Slam em duplas femininas por ano, com informação de parceiras.
+[^4]: [WTA Tennis: Hsieh Su-wei](https://www.wtatennis.com/players/310053/su-wei-hsieh) — Registros oficiais da WTA de títulos de duplas femininas em Grand Slams, incluindo informações sobre as parceiras.
 
-[^5]: [Focus Taiwan: Vice-campeonato de duplas femininas em Wimbledon 2025](https://focustaiwan.tw/sports/202507140003) — Confirma final de duplas femininas de Wimbledon em julho de 2025, Hsieh Su-wei/Ostapenko perderam por 6-3, 2-6, 4-6, ficando com o vice-campeonato.
+[^5]: [WTA: Final de duplas femininas de Wimbledon 2025](https://www.wtatennis.com/tournaments/wimbledon/scores/LD61463527) — Verificação das duas duplas e pontuação de cada set.
+
+[^6]: [WTA: Naomi Osaka derrota Hsieh Su-wei para avançar nas quartas do Australian Open](https://www.wtatennis.com/news/2031530/osaka-sweeps-past-hsieh-into-australian-open-semifinals) — · [CNA: Hsieh Su-wei chega às quartas de simples no Australian Open](https://www.cna.com.tw/news/firstnews/202102145002.aspx) — Verificação da rodada, pontuação e o feito inédito para uma jogadora taiwanesa
+
+[^7]: [Australian Open: Histórico de campeãs e vice-campeãs de duplas](https://ausopen.com/history/honour-roll/womens-doubles) — Verificação dos registros de vice-campeã em duplas com Strýcová (2020) e Ostapenko (2025).
