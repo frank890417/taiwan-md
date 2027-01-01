@@ -49,7 +49,7 @@ verification:
   unverified:
     [
       '1988《英文名字大全》具名 ISBN — 已改用 1992《英文姓名寶鑑》或泛稱「九〇年代英文姓名類書籍」',
-      'Kevin → Chia-Hao 改名潮 — 已改寫成「實務專家建議加簽護照別名」',
+      'Kevin → Chia-Hao 改名潮 — 已改寫成「護照外文別名的法規說明」',
       '一家四口四種拼法具體案例 — 用「結構性可能」表述（法條承認）',
     ]
 rationale:
@@ -64,9 +64,9 @@ rationale:
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Culture/台灣人小時候的英文名字.md'
-sourceCommitSha: 'a9aad749a'
-sourceContentHash: 'sha256:5edee244dbc608b4'
-sourceBodyHash: 'sha256:1da24d664c73acbd'
+sourceCommitSha: 'ab2c0a9575'
+sourceContentHash: 'sha256:af75c6534e7876e4'
+sourceBodyHash: 'sha256:2ba7730398d20d8d'
 translatedAt: '2026-12-25T05:31:57.605225+00:00'
 ---
 
@@ -74,7 +74,7 @@ translatedAt: '2026-12-25T05:31:57.605225+00:00'
 
 > **Tổng quan 30 giây:** Năm 1983, Karen Hess khai trương chi nhánh đầu tiên, tiếp theo đó trong ba năm, Kidcastle, Giraffe và Sesame English ba trung tâm tiếng Anh cho trẻ liên tục được thành lập. Năm 1987, Sesame English ở Đài Bắc hô hào "NO CHINESE, ENGLISH PLEASE". Từ thời điểm đó, trẻ em Đài Loan bắt đầu vào lớp học ngày đầu tiên, nhận được một cái tên Anh văn từ miệng cô giáo mà bạn chưa bao giờ chọn: Mary, John, Kevin, Peter, hầu hết đến từ danh sách nhân vật trong sách giáo trình Longman và tài liệu giảng dạy ở trung tâm tiếng Anh. Một bài báo học thuật nghiên cứu thế hệ "được ghi tên" này (Barešová & Pikhart 2020, N=76) cho rằng, hầu hết mọi người lấy tên Anh văn đầu tiên từ cô giáo Anh văn đầu tiên. Khi lớn lên, cái tên đó sẽ tiếp tục được kiểm tra qua mã Romanization hộ chiếu, tài khoản Outlook của công ty nước ngoài, cốc cà phê Starbucks và lối hải quan sân bay, cho tới một ngày nào đó, có ai đó tại hải quan California hỏi bạn: "So your name is Chia-hao, not Kevin?"
 
-Kolas Yotaka năm 2024 theo Luật Tên Gọi mới, trở thành người đầu tiên ở Đài Loan có giấy tờ tùy thân hoàn toàn không có chữ Hán, chỉ còn tên tộc[^1]. Khi phỏng vấn với China Times, cô nói đến một điều: "Yotaka là tên Nhật của cha" (viết bằng chữ 豐, cái tên được ghi lại trong hộ tịch thời kỳ Nhật hoá dân chúng)[^2]. Một đường thẳng từ tên Nhật của cha đến tên tộc của cô, giữa là cả một quá trình lịch sử khi người Đài Loan bị người khác viết tên của họ. Khi cô nghĩ rằng cái tên của cô cuối cùng đã trở về nhà, có thể sẽ thấy một nhóm khác gồm 5 tuổi ở góc phố của trung tâm tiếng Anh vừa nhận được Olivia, Aiden, Mason từ cô giáo. Hành động đặt tên dù có bị vứt bỏ không bao giờ, chỉ là thay đổi người phát tên.
+Kolas Yotaka năm 2024 theo Luật Tên Gọi mới, trở thành người đầu tiên ở Đài Loan có giấy tờ tùy thân hoàn toàn không có chữ Hán, chỉ còn tên tộc[^1]. Khi phỏng vấn với China Times, cô nói đến một điều: "Yotaka là tên Nhật của cha", viết bằng tiếng Nhật là "豊, ゆたか" (chữ Hán viết là 豐, tên đầy đủ Yoshinari Yotaka / 吉成豐), cái tên được ghi lại trong hộ tịch thời kỳ Hoàng dân hóa[^2]. Một đường thẳng từ tên Nhật của cha đến tên tộc của cô, giữa là cả một quá trình lịch sử khi người Đài Loan bị người khác viết tên của họ. Khi cô nghĩ rằng cái tên của cô cuối cùng đã trở về nhà, có thể sẽ thấy một nhóm khác gồm 5 tuổi ở góc phố của trung tâm tiếng Anh vừa nhận được Olivia, Aiden, Mason từ cô giáo. Hành động đặt tên dù có bị vứt bỏ không bao giờ, chỉ là thay đổi người phát tên.
 
 ## 「Mary, John, Ahong」: 30 giây mà cô giáo nhìn vào danh sách tên
 
@@ -97,10 +97,10 @@ Cái cảnh giáo viên tra danh sách, sau lưng là phần cứng đỡ đầu
 
 ```tw-timeline
 1983 | Khởi nghiệp Karen Hess | Karen Hess và vợ chồng Chu Gia Tông (Joseph Chu) thành lập tại Đài Bắc, chủ打 môi trường toàn tiếng Anh
-1986 | Chevady và Giraffe ra đời cùng năm | Chevady tại Đài Bắc, Giraffe tại Trung Lịch, lần lượt khai trương chi nhánh đầu tiên
+1986 | Kid Castle + Giraffe ra đời cùng năm | Giraffe khai trương trung tâm dạy tiếng Anh cho trẻ mầm non và thiếu nhi đầu tiên vào năm sau, Kid Castle ra mắt giáo trình tự biên soạn năm 1988
 1987 | Sesame English gia nhập | Nhập khẩu thương hiệu cấp phép từ Mỹ, tung ra khẩu hiệu 「NO CHINESE, ENGLISH PLEASE」
-1999 | Tiếng Anh bắt buộc tiểu học | Bộ Giáo dục thực hiện chín năm liên tục, tên tiếng Anh từ nghi thức trung tâm gia sư thăng cấp thành hồ sơ trường học
-Nguồn: Sơ yếu bốn thương hiệu tiếng Anh trẻ em trích dẫn trong bài (Karen Hess, Chevady, Giraffe, Sesame English) và tư liệu chính sách tiếng Anh bắt buộc tiểu học năm 1999[^6][^7][^8][^9]
+2001 | Triển khai dạy tiếng Anh lớp 5 và lớp 6 tiểu học | Bắt đầu từ niên khóa 90 (2001), đồng bộ với chương trình giáo dục 9 năm liên thông
+Nguồn: Lịch sử bốn thương hiệu tiếng Anh trẻ em trích dẫn trong bài (Karen Hess, Kid Castle, Giraffe, Sesame English) và tư liệu chính sách tiếng Anh tiểu học niên khóa 90[^6][^7][^8][^9][^40]
 ```
 
 Karen Hess thành lập năm 1983, người sáng lập là chính Karen Hess (Karen Hess) và Chu Gia Tông (Joseph Chu) vợ chồng[^6]. Năm 1987 tập đoàn mở rộng đội ngũ R&D giáo viên Việt - ngoại, 1990 khai trương nhà sách Karen Hess đầu tiên. Chevady thành lập 1986, 1988 tung ra bộ giáo trình tự chủng thế hệ đầu 《Chevady's World》[^7]. Giraffe tiếng Anh cũng khởi nghiệp 1986, 1987 khai trương đầu tiên 「Trung tâm dạy tiếng Anh cho trẻ mầm non và tiểu học」, 1989 chương trình tiếng Anh lên Đài truyền hình Đài Bắc (TTV) và Hoa thị (CTS)[^8]. Sesame English thành lập trụ sở Đài Loan năm 1987, là thương hiệu nhập khẩu cấp phép, phỏng vấn chuyên đề Thiên Hạ tạp chí 2025 ghi lại khẩu hiệu năm xưa: 「**NO CHINESE, ENGLISH PLEASE**」，đến 2025 tích lũy 103 chi nhánh, 500 nghìn học viên[^9].
@@ -141,11 +141,11 @@ Bảng xếp hạng cho biết các tên này phổ biến đến đâu. Chỉ n
 > 💡 **Bạn có biết không**
 > Longman (Longman) thương hiệu xuất bản này năm 1724 khởi sự bên trong Nhà thờ St. Paul ở London, Anh Quốc, cho tới bây giờ đã gần 300 năm rồi. Tom với Mary là lũy tích từ thế kỷ 18 của ngành xuất bản ngôn ngữ Đế quốc Anh, thế kỷ 20 cuối cùng gói vào một bộ tiêu chuẩn hóa giảng dạy tiếng Anh cho trẻ em, bán cho toàn bộ phạm vi Trung Quốc nói tiếng Hoa. Cả một thế hệ ở Hồng Kông và Đài Loan được ghi tên, thực tế là được một nhà xuất bản Anh quốc ghi tên.
 
-## Hộ chiếu không viết Kevin Lin: Ba hệ thống Romanization chia nhau một trang giấy
+## Mục đó trên hộ chiếu viết gì: Ba hệ thống Romanization chia nhau một trang giấy
 
 Lịch sử đặt tên trong lớp học tiếng Anh cho trẻ là của dân gian, lịch sử đặt tên trên trang hộ chiếu là của quốc gia.
 
-Mở Luật Hộ chiếu điều 14 khoản hai, pháp lệnh viết rất rõ ràng bằng tiếng Trung: "Khi người nộp đơn lần đầu tiên nộp đơn xin hộ chiếu, nếu không có tên **Ngôn ngữ Quốc gia** ngoài, thì dịch từng âm tiết tên Trung Quốc vào chữ La-tinh"[^14]. Hãy chú ý từ khóa "Ngôn ngữ Quốc gia", không phải "tên Anh văn". Thiết kế pháp luật từ đầu đã khóa chặt tổ hợp "tên Anh văn + Romanization họ Trung Quốc" như Kevin Lin được in trực tiếp trên hộ chiếu. Cột tên chính thức trên hộ chiếu, cần thiết yếu là dịch từng chữ Romanization của tên gốc Trung Quốc, không phải chọn một cái tên Anh văn khác.
+Mở Quy tắc thi hành Điều lệ Hộ chiếu Điều 14 khoản 2, văn bản pháp luật tiếng Trung viết rất rõ ràng: "Khi người nộp đơn lần đầu tiên xin cấp hộ chiếu mà không có tên ngoại văn, thì phiên âm từng chữ tên tiếng Trung sang chữ cái La-tinh theo cách đọc **Ngôn ngữ Quốc gia**"[^14]. Hãy chú ý từ khóa "Ngôn ngữ Quốc gia", không phải "tên tiếng Anh". Khoản này áp dụng cho người chưa có tên ngoại văn. Khoản 4 cùng điều quy định khác: khi nộp đơn lần đầu, nếu giấy tờ tùy thân hoặc văn bản chính thức bằng ngoại ngữ do chính phủ cấp, giấy khai sinh của bệnh viện, hoặc giấy chứng nhận đang theo học, bằng tốt nghiệp của trường học đã đăng ký hợp pháp đã ghi sẵn tên ngoại văn thì được ưu tiên sử dụng[^14]. Với những người không có các giấy tờ như vậy, tên ngoại văn trên hộ chiếu chính là bản phiên âm chữ La-tinh của tên tiếng Trung.
 
 Ngoài cách đọc, cách viết còn có tầng chọn lựa thứ hai. Bảng Romanization từ Bộ Ngoại giao liệt kê bốn hệ thống Romanization: Wade-Giles, Quốc Âm Chú Âm Thứ Hai, Chữ Thông Dụng, Hán Pinyin, dân chúng tự do lựa chọn[^15]. Bốn chữ "tự do lựa chọn" là từ ngữ Bộ Ngoại giao năm 2016 khi đáp lại bức thư gửi Tờ Tự Do 〈Xin Bộ Ngoại giao đừng biến chúng tôi thành "người Trung Quốc"〉. Bức thư chỉ trích Bộ Ngoại giao liệt kê Hán Pinyin ở vị trí đầu tiên của bảng Romanization, câu trả lời của Bộ Ngoại giao là "**vị trí không có ý nghĩa đặc biệt**"[^16]. Nhưng mỗi lần chính phủ đổi người, hàng thứ tự của bảng này lại được kiểm tra lại một lần.
 
@@ -159,13 +159,13 @@ Nguồn: Bộ Hành chính, Bộ Giáo dục, Bộ Ngoại giao công báo
 
 Chính phủ Trần Thủy Biển năm 2002 ngày 22 tháng 8 gửi Chữ Thông Dụng vào Hội đồng Hành chính xác nhận, làm tiêu chuẩn dịch tên địa danh, nhân vật[^17]. Chính phủ Mã Anh Cửu năm 2008 ngày 16 tháng 9 công bố chuyển sang dùng Hán Pinyin, ngày 1 tháng 1 năm 2009 có hiệu lực[^18]. Chính phủ Thái Anh Văn năm 2019 ngày 9 tháng 8 với ngoại giao lệnh 1086603416 thay đổi từ "Quốc Âm đọc" trong khoản hai điều 14 pháp luật thành "**Ngôn ngữ Quốc gia đọc**", Mân Nam tiếng, tiếng Khách Gia, ngôn ngữ Bản địa Romanization từ đây cùng chỉnh[^19]. Ba làn sóng sửa đổi pháp luật, ba ký hiệu chính trị xếp chồng trên cùng một trang hộ chiếu.
 
-Không phải chỉ có chính phủ đổi, mà trong gia đình nó cũng có thể bị mất cân bằng. Pháp luật điều 14 khoản năm mục hai đặc biệt viết đến một kiểu lý do thay đổi: "Nếu Romanization họ ngoài và **người hàng thẳng hoặc anh em chị em họ khác nhau**" có thể xin thay đổi[^20]. Bản thân sự tồn tại của pháp lệnh này chứng nhận một hiện tượng kết cấu: cùng một gia đình, vì cha mẹ, con cái được cấp hộ chiếu dưới tiêu chuẩn Romanization khác nhau của các chính quyền khác nhau, họ có thể được viết thành ba phiên bản (một Chen, một Chern, một Chen, Ba hệ thống Wade-Giles, Chú Âm Thứ Hai, Hán Pinyin khi Romanization họ "Trần" này, chênh lệch ở chi tiết tầng này). Pháp luật mở một cánh cửa sau cho sự mất cân bằng này.
+Không phải chỉ có chính phủ đổi, mà trong gia đình nó cũng có thể bị mất cân bằng. Pháp luật điều 14 khoản năm mục hai đặc biệt viết đến một kiểu lý do thay đổi: "Nếu Romanization họ ngoài và **người hàng thẳng hoặc anh em chị em họ khác nhau**" có thể xin thay đổi[^20]. Bản thân sự tồn tại của pháp lệnh này chứng nhận một hiện tượng kết cấu: cùng một gia đình, vì cha mẹ, con cái được cấp hộ chiếu dưới tiêu chuẩn Romanization khác nhau của các chính quyền khác nhau, họ có thể được viết thành ba hoặc bốn phiên bản. Ví dụ với họ Trương (張): trên bảng đối chiếu của Bộ Ngoại giao, hệ Wade-Giles viết là Chang, Chú âm Quốc ngữ thức thứ hai viết là Jang, Chữ Thông Dụng viết là Jhang và Hán Pinyin viết là Zhang. Pháp luật mở một cánh cửa sau cho sự lệch pha này.
 
 > 📊 **Ba hệ thống Romanization Romanize cùng một họ**
 >
 > | Họ  | Wade-Giles | Chữ Thông Dụng | Hán Pinyin |
 > | --- | ---------- | -------------- | ---------- |
-> | 陳  | Chen       | Chen           | Chen       |
+> | 張  | Chang      | Jhang          | Zhang      |
 > | 蔡  | Tsai       | Cai            | Cai        |
 > | 周  | Chou       | Jhou           | Zhou       |
 > | 邱  | Chiu       | Ciou           | Qiu        |
@@ -187,31 +187,29 @@ Câu hỏi kiểm tra của hải quan / khách hàng này, là kinh nghiệm ch
 
 Anne Chang viết trên Medium từ góc nhìn khác: khi nghe người khác gọi Anne, cô cảm thấy "**thân mật hàng ngày**"; khi nghe tên Romanization của mình, cô "**không tự giác ngồi thẳng**", thể hiện trạng thái chính thức phù hợp[^23]. Cùng một người, bị hai cái tên gọi, sẽ khích hoạt hai khí cách cơ thể. Anne là lớp học và quán cà phê, Romanization là chính phủ và ngân hàng.
 
-Tầng nơi làm việc cũng đã thể chế hóa rồi. Diễn đàn Dcard tech_job có một bài đăng ghi lại nhân viên TSMC có thể thay đổi tên Anh văn trong hệ thống HR[^24]. Nhìn gần hơn nữa, diễn đàn PTT Tech_Job có một bài viết năm 2014 nói rằng: vì công ty có quá nhiều cùng tên, anh bị gán tên thành "YC13_chen", nhân viên thứ 13 được gọi là YC_chen trong công ty[^25]. Một cái tên Anh văn cuối cùng biến thành một chuỗi mã. Báo cáo Buzzorange năm 2015, giải thích của Phó Giáo sư Đại học Đông Hải Hoàng Yingyun là: tên Anh văn có thể "**đưa gần khoảng cách giữa nhau, thoát khỏi cấp bậc chức vụ**"; lời giải thích của Trưởng Phòng Nhân sự 104 Trương Văn Tùng là tên Anh văn "**tương đối dễ 'đánh dấu', có lợi cho 'tìm kiếm lịch sử hội thoại'**"[^26]. Một là diễn giải văn hoá (thoát khỏi chuyên quyền), một là diễn giải kỹ thuật (cơ sở dữ liệu tìm kiếm tốt), cái gì kết hợp với cái gì, mới hoàn chỉnh.
+Tầng nơi làm việc cũng đã thể chế hóa rồi. Diễn đàn Dcard tech_job có một bài đăng ghi lại nhân viên TSMC có thể thay đổi tên Anh văn trong hệ thống HR[^24]. Nhìn gần hơn nữa, dưới một bài viết năm 2014 trên bảng PTT Tech_Job, có người nhắc trong phần bình luận (push comment) rằng hộp thư công ty của một người bạn là YC13_chen[^25]. Khi trong công ty có quá nhiều người trùng chữ viết tắt phiên âm, tài khoản được nối thẳng thêm một dãy số thứ tự ở phía sau. Báo cáo Buzzorange năm 2015, giải thích của Phó Giáo sư Đại học Đông Hải Hoàng Yingyun là: tên Anh văn có thể "**đưa gần khoảng cách giữa nhau, thoát khỏi cấp bậc chức vụ**"; lời giải thích của Trưởng Phòng Nhân sự 104 Trương Văn Tùng là tên Anh văn "**tương đối dễ 'đánh dấu', có lợi cho 'tìm kiếm lịch sử hội thoại'**"[^26]. Một là diễn giải văn hoá (thoát khỏi chuyên quyền), một là diễn giải kỹ thuật (cơ sở dữ liệu tìm kiếm tốt), cái gì kết hợp với cái gì, mới hoàn chỉnh.
 
 > 📝 **Ghi chú của nhà sáng tác**
-> Tên Anh văn trong tuổi thơ bị ghi tên, tên Romanization khi trưởng thành bị pháp luật khóa lại. Giữa là một giai đoạn mà bạn tưởng là có quyền lực đặt tên của riêng mình: bạn tưởng bạn đã tự chọn Kevin, bạn cũng tưởng bạn đã chọn tài khoản LinkedIn gọi là Kevin, nhưng thực tế hộ chiếu dòng đó từ năm bạn sinh ra đó đã quyết định sẽ được hải quan hỏi gì khi trưởng thành. Hành động đặt tên từ chưa bao giờ thực sự quay trở lại tay bạn, nó chỉ đổi người hỏi.
+> Tên Anh văn trong tuổi thơ bị chỉ định, tên Romanization khi trưởng thành phần lớn do quy định pháp luật quyết định. Giữa là một giai đoạn mà bạn tưởng là có quyền lực đặt tên của riêng mình: bạn tưởng bạn đã tự chọn Kevin, bạn cũng tưởng bạn đã chọn tài khoản LinkedIn gọi là Kevin, nhưng dòng tên trên hộ chiếu viết gì còn tùy thuộc vào việc bạn có những giấy tờ nào trong tay khi nộp đơn lần đầu. Hành động đặt tên chưa bao giờ thực sự quay trở lại tay bạn, nó chỉ đổi người hỏi.
 
-## Thêm biệt danh hộ chiếu, rẻ hơn đổi tên NT$1,300
+## Thêm một biệt danh ngoại văn trên hộ chiếu
 
-Khi Kevin và Chia-hao trên hộ chiếu không khớp nhau, giải pháp đầu tiên đa số người nghĩ đến là «đổi hộ chiếu». Thực tế con đường này không đi được, nhưng còn một lối thoát rẻ hơn.
+Khi Kevin và Chia-hao trên hộ chiếu không khớp nhau, giải pháp đầu tiên đa số người nghĩ đến là «sửa hộ chiếu». Có sửa được hay không còn tùy thuộc có đáp ứng các trường hợp luật định hay không; ngoài ra còn có mục biệt danh ngoại văn.
 
-Chi tiết thực thi Điều lệ hộ chiếu Điều 14 khoản 5 mục 1 viết rất cứng: «Tên ngoại văn phiên âm không khớp với phát âm ngôn ngữ quốc gia của tên tiếng Trung. **Việc thay đổi theo lý do này, chỉ được một lần**»[^27]. Nghĩa là, cả đời bạn chỉ được đổi tên ngoại văn hộ chiếu theo lý do «phiên âm sai» một lần, đổi xong thì không còn cơ hội thứ hai.
+Quy tắc thi hành Điều lệ Hộ chiếu Điều 14 khoản 5 mục 1 viết rất cứng: «Tên ngoại văn phiên âm không khớp với phát âm ngôn ngữ quốc gia của tên tiếng Trung. **Việc thay đổi theo lý do này chỉ được giới hạn một lần**»[^27]. Nghĩa là, cả đời bạn chỉ được đổi tên ngoại văn hộ chiếu theo lý do «phiên âm không khớp» một lần, đổi xong thì không còn cơ hội thứ hai. Mục 3 cùng khoản còn mở một hướng khác: nếu giấy khai sinh, bằng tốt nghiệp hoặc giấy tờ tương tự có ghi tên ngoại văn quen dùng và được đối chiếu xác nhận khớp, cũng có thể nộp đơn xin thay đổi[^28].
 
-Nhưng cùng bộ thực thi細則 Điều 14-1 lại mở một cửa khác: biệt danh ngoại văn (Foreign Alias). Quy định ghi: «Sau khi thay đổi, tên ngoại văn gốc phải được liệt kê làm biệt danh, nhưng lần đổi cấp hộ chiếu sau có thể miễn liệt kê» «Nếu đã có biệt danh ngoại văn thứ hai, lần đổi cấp sau chọn một để đăng tải, **không được thêm ký biệt danh ngoại văn thứ hai nữa**»[^28]. Thực tế, bạn có thể giữ tên chính thức trên hộ chiếu là LIN, CHIA-HAO, đồng thời thêm ký «Kevin Lin» làm biệt danh ngoại văn, hai cái in chung một trang. Phí xin cấp NT$1,300, thường 10 ngày làm việc, cấp tốc 3 ngày[^28].
-
-aithley.com viết một đoạn đánh giá chi phí thẳng thắn cho con đường này: «**Trừ khi vấn đề chính tả hộ chiếu thực sự gây ra khó khăn thực tế về nghề nghiệp hoặc pháp lý, chi phí thay đổi thương hiệu 10 năm thường cao hơn lợi ích**» «Giữ tên tiếng Anh hiện tại, đồng thời xin cấp nó làm **biệt danh tiếng Anh hộ chiếu**, để cả hai cùng tồn tại»[^22]. Nói cách khác, với其改 một cái Kevin dùng 10 năm, không như thêm ký nó vào hộ chiếu, để hải quan thấy «LIN, CHIA-HAO (aka Kevin Lin)», ba giây xác thực danh tính.
+Điều 14-1 của cùng bản Quy tắc thi hành có quy định riêng về biệt danh ngoại văn (Foreign Alias). Khi lấy biệt danh ngoại văn lần đầu phải có họ; họ phải trùng với họ ngoại văn trên hộ chiếu hoặc được phiên âm theo cách đọc ngôn ngữ quốc gia của họ tiếng Trung (người có các giấy tờ chứng minh nêu trên không bị giới hạn bởi quy định này), còn phần tên phải phù hợp với thông lệ sử dụng chung[^28]. Người có tên chính thức trên hộ chiếu là LIN, CHIA-HAO có thể theo quy định này xin thêm «Kevin Lin» làm biệt danh ngoại văn. Trong thời hạn hộ chiếu còn hiệu lực, nếu lần đầu tiên muốn thêm biệt danh thì phải nộp đơn xin cấp đổi hộ chiếu[^41]. Lệ phí cấp đổi cho người từ 14 tuổi trở lên là NT$1,300, hồ sơ thường nhận sau 10 ngày làm việc kể từ khi thụ lý[^42].
 
 ```tw-stat
-NT$1,300 | Thêm ký biệt danh ngoại văn | Một lần xin, có thể đăng tải hai tên
-NT$0 thêm | Hạn mức đổi tên cả đời | Chỉ một lần, dùng hết là khóa
-3 ngày làm việc | Lấy cấp tốc | Thường 10 ngày làm việc
-Nguồn: Chi tiết thực thi Điều lệ hộ chiếu Điều 14-1 (biệt danh ngoại văn) và đánh giá chi phí thực tế[^22][^28]
+NT$1,300 | Lệ phí cấp đổi hộ chiếu | Thêm biệt danh ngoại văn lần đầu phải cấp đổi, từ 14 tuổi trở lên
+1 lần | Hạn mức đổi do lệch phiên âm | Thay đổi theo lý do này chỉ giới hạn một lần
+10 ngày làm việc | Nhận hồ sơ thường | Tính từ sau khi thụ lý, không gồm ngày nghỉ lễ và cuối tuần
+Nguồn: Điều 14, 14-1 Quy tắc thi hành Điều lệ Hộ chiếu và hướng dẫn của Cục Lãnh sự[^28][^41][^42]
 ```
 
 Việc đổi tên, xã hội Đài Loan đã minh họa một lần năm 2021. Khi đó cửa hàng sushi khuyến mãi cho người đổi tên «Cá hồi» ăn miễn phí cá hồi, 331 người đến văn phòng hộ tịch đổi tên, sử gọi là «Loạn cá hồi»[^29]. Bộ Nội chính nói vui trên Facebook rằng ai dùng hết lượt đổi tên có thể phải giữ tên “cá hồi”[^30]. Điều 9 Luật Họ tên cho phép đổi tên tối đa ba lần vì nghĩa thô tục hoặc khiếm nhã, phiên âm quá dài hoặc lý do đặc biệt[^39]. Bốn năm sau, chính quyền Đài Trung cho biết trong 50 người đổi tên tại thành phố, khoảng 80% đã xin đổi lại tên cũ và khoảng 20% vẫn mang tên “cá hồi”[^29].
 
-Tên ngoại văn hộ chiếu và tên tiếng Trung chứng minh nhân dân là hai đường line độc lập, trước «chỉ một lần», sau «tối đa ba lần với các lý do trên». Nhưng hai đường line dạy điều giống nhau: ở Đài Loan, tên viết lên văn kiện chính thức thì có trọng lượng, quay đầu đổi phải trả giá. Vậy con đường rẻ hơn đó, thêm ký biệt danh NT$1,300, thực ra là một sự thỏa hiệp thể chế. Nó nói: «Kevin được phân công thời thơ ấu không cần đổi tên, chúng tôi để nó cùng tồn tại với tên phiên âm trên cùng một trang».
+Tên ngoại văn hộ chiếu và tên tiếng Trung chứng minh nhân dân là hai đường line độc lập, trước «chỉ một lần», sau «tối đa ba lần với các lý do trên». Nhưng hai đường line dạy điều giống nhau: ở Đài Loan, tên viết lên văn kiện chính thức thì có trọng lượng, quay đầu đổi phải trả giá. Vì vậy mục biệt danh ngoại văn này thực ra là một sự thỏa hiệp thể chế. Nó nói: «Kevin được phân công thời thơ ấu không cần đổi tên, chúng tôi để nó cùng tồn tại với tên phiên âm trên cùng một trang».
 
 ## Tên Nhật của cha Kolas: Người bản địa bị đặt tên ba lần
 
@@ -223,13 +221,13 @@ Chủ thể hành động: Đế quốc Nhật | Chủ thể hành động: Chí
 Đối tượng: Toàn Đài Loan | Đối tượng: Toàn bộ (đặc biệt người bản địa) | Đối tượng: Tuổi tiền học đường đến tiểu học
 Mức độ bắt buộc: Chế độ cho phép 2.06% đổi | Mức độ bắt buộc: Hạn chế 3 tháng 100% | Mức độ bắt buộc: Tự nguyện, trung tâm tiếng Anh cho trẻ mặc định
 Vị trí tên: Hộ tịch pháp lệnh | Vị trí tên: Hộ tịch pháp lệnh | Vị trí tên: Luôn luôn biệt danh lớp học
-Bãi bỏ: 1945/12/15 thay đổi lại | Bãi bỏ: Từ 1995 trở đi có thể khôi phục tên truyền thống | Chưa bao giờ bãi bỏ
+Bãi bỏ: Từ 1946/5/21 hạn định đổi lại | Bãi bỏ: Từ 1995 trở đi có thể khôi phục tên truyền thống | Chưa bao giờ bãi bỏ
 Nguồn: Tư liệu về chính sách đổi tên thời Nhật và năm 1946[^33][^34]
 ```
 
 Ngày 11 tháng 2 năm 1940 (ngày Lịch Vàng thứ 2600 của Đế quốc), Công xứ Đài Loan phát hành Chỉ thị Công xứ số 19 sửa đổi 〈Quy tắc Đăng ký Hộ〉, khởi động "Tạo tên sắc lệnh". Bài viết điều kiện 〈Phong trào Nhật hoá dân chúng〉trên Wikipedia sắp xếp số liệu: "Cuối năm 1941, trong tổng dân số, số người đổi họ tên khoảng 1%. Từ năm 1940 đến 1943, số người thay đổi họ tên tính được khoảng 126,000 người. Với tổng dân số Đài Loan khoảng 6.13 triệu vào năm 1943, số người thay đổi họ tên chiếm khoảng **2.06%** tổng số dân"[^31]. So sánh với số liệu Triều Tiên cùng thời, Phó chủ biên bộ phận văn hóa của tờ Sản Kinh Tân Văn Nhật Bản Kita Yoshiyoshi sắp xếp là "Triều Tiên, **8 phần** của 'Tạo tên sắc lệnh' Đài Loan, **vài phần của 'Thay tên'**"[^32]. Đài Loan 2%, Triều Tiên 80%, khác biệt không ở ý chí, ở thiết kế thể chế. Đài Loan là "chế độ cho phép + kiểm tra điều kiện" (phải là gia đình dùng tiếng Nhật thường xuyên + khí chất Nhật hoá), Triều Tiên là "tự nguyện nộp đơn nhưng những người từ chối bị loại khỏi phân bổ lương thực, chức vụ công, bị ưu tiên trưng định lao động bắt buộc"[^31].
 
-Năm 1945 chiến tranh kết thúc, ngày 21 tháng 5 năm 1946, Chính phủ Dân quốc công bố 〈Sửa đổi Quy định về Khôi phục Tên Gốc cho Người dân Đài Loan〉, yêu cầu toàn Đài Loan trong 3 tháng đổi tên Nhật từ thời Nhật trị về tên Trung Quốc[^33]. Việc này với gia đình Nhật trị chỉ là điền chữ Hán, với người bản địa là một cuộc tiêu diệt ngôn ngữ, vì tên truyền thống của họ từ chưa bao giờ có tương ứng chữ Hán. Nghiên cứu có liên quan từ Viện Dân tộc học Viện Hàn lâm Trung ương:
+Năm 1945 chiến tranh kết thúc, ngày 21 tháng 5 năm 1946, Văn phòng Hành chính Trưởng quan tỉnh Đài Loan công bố và thi hành 〈Sửa đổi Biện pháp Khôi phục Tên Gốc cho Nhân dân tỉnh Đài Loan〉, yêu cầu toàn Đài Loan trong 3 tháng đổi tên Nhật từ thời Nhật trị về tên Trung Quốc[^33][^34]. Việc này với gia đình Nhật trị chỉ là điền chữ Hán, với người bản địa là một cuộc tiêu diệt ngôn ngữ, vì tên truyền thống của họ từ chưa bao giờ có tương ứng chữ Hán. Nghiên cứu có liên quan từ Viện Dân tộc học Viện Hàn lâm Trung ương:
 
 > **✦** "Trong áp lực hoàn thành trong 3 tháng⋯⋯Cơ quan đăng ký hộ tịch do đó **dùng từ điển quốc ngữ hay những từ điển thông dụng, tùy tiện phân bổ họ và tên cho người bản địa**⋯⋯xuất hiện tình trạng một toàn bộ bộ lạc/làng mạc cùng một lúc được phân bổ tên để dễ đăng ký."[^34]
 
@@ -246,7 +244,7 @@ Phong trào đặt lại tên từ những năm 1980 khởi động, mỗi vài 
 Nguồn: Các lần sửa Luật Họ tên và phong trào lấy lại tên của người bản địa[^1][^2][^35]
 ```
 
-Ngày 14 tháng 5 năm 2024, Viện Lập pháp ba lần đọc thông qua sửa đổi 〈Luật Tên〉, cho phép người bản địa chỉ ghi tên tộc (thuần La-tinh) trên giấy tờ tùy thân, không phải thêm chữ Hán[^35]. Cùng năm, Kolas Yotaka dựa theo luật mới trở thành **người đầu tiên ở Đài Loan có giấy tờ tùy thân hoàn toàn không có chữ Hán**[^1]. Cô khi phỏng vấn China Times năm 2018 đã nói về cái tên của mình: "**Yotaka là tên Nhật của cha**", viết bằng chữ 豐[^2]. Tên tộc Kolas Yotaka của một con gái Amis, mang đậu của cha cô được đăng ký trong hộ tịch thời kỳ Nhật hoá dân chúng. Ba tầng lịch sử đặt tên chồng lên cùng một giấy tờ tùy thân: tên Nhật trị → tên đồng hóa → đặt lại tên.
+Ngày 14 tháng 5 năm 2024, Viện Lập pháp ba lần đọc thông qua sửa đổi 〈Luật Tên〉, cho phép người bản địa chỉ ghi tên tộc (thuần La-tinh) trên giấy tờ tùy thân, không phải thêm chữ Hán[^35]. Cùng năm, Kolas Yotaka dựa theo luật mới trở thành **người đầu tiên ở Đài Loan có giấy tờ tùy thân hoàn toàn không có chữ Hán**[^1]. Cô khi phỏng vấn China Times năm 2018 đã nói về cái tên của mình: "**Yotaka là tên Nhật của cha**", viết bằng tiếng Nhật là "豊, ゆたか"[^2]. Tên tộc Kolas Yotaka của một con gái Amis, mang đậu của cha cô được đăng ký trong hộ tịch thời kỳ Nhật hoá dân chúng. Ba tầng lịch sử đặt tên chồng lên cùng một giấy tờ tùy thân: tên Nhật trị → tên đồng hóa → đặt lại tên.
 
 > ⚠️ **Dòng này không viết thành dấu bằng**
 > Trẻ em người Hán ở trung tâm tiếng Anh cho trẻ bị ghi tên Mary, với người bản địa bị quốc gia dùng từ điển tùy tiện phân bổ họ Hán, **kết cấu liên kết có thể viết, dấu bằng bị cấm**. Cái trước là kết cấu mềm văn hoá cộng với sự lựa chọn cha mẹ dưới toàn cầu hóa (phần lớn cha mẹ chủ động đưa trẻ vào trung tâm tiếng Anh cho trẻ), cái sau là bạo lực quốc gia, là 3 tháng hạn chế, là từ điển tùy tiện lật, là một toàn bộ thế hệ quãng ngắt tộc. Cùng nhau là "hành động đặt tên bị chuyển giao" không sai, nhưng trọng lượng chuyển giao không giống nhau, chi phí quay lại cũng không giống nhau. Bảng so sánh liệt kê "cùng là không thể tự ghi tên" đặc trưng kết cấu này, không phải nói hai việc có thể đổi chỗ cho nhau.
@@ -272,7 +270,7 @@ Nguồn: Ví dụ ở lớp và ở nhà
 > 📝 **Ghi chú của nhà sáng tác**
 > Quyền lực đặt tên có vẻ như đang quay về nhà — từ cô giáo trung tâm tiếng Anh cho trẻ quay về cha mẹ, rồi từ cha mẹ quay về trẻ con (lớp hai tự đổi Mary → Chloe là con đường phổ biến). Vì vậy "khi nào tôi mới thực sự có thể quyết định gọi mình là gì" khoảnh khắc, có thể từ chưa bao giờ thực sự đến. Nó chỉ bị trì hoãn đến giấy tờ danh tính tiếp theo — đại học, hộ chiếu, di cư, thương hiệu nơi làm việc — giao cho hệ thống tiếp theo để tiếp tục kiểm tra.
 
-Hồng Kông có một số liệu đối lập: theo Trung tâm Nghiên cứu Khoa học Xã hội Đại học Hồng Kông, năm 2015, ba nhà khoa học Bacon-Shone, Bolton, Luke, "25.8% người Hồng Kông trong tên pháp lệnh có tên Anh văn được ghi, thêm 38.3% dù tên pháp lệnh không có tên Anh văn nhưng dùng tiếng Anh hàng ngày" — cộng lại là **64.1%**[^37]. Khác biệt chính yếu nhất ở chỗ: tên Anh văn ở Hồng Kông có thể vào **giấy tờ tùy thân Hồng Kông**, tên Anh văn ở Đài Loan luôn luôn là biệt danh lớp học, vào không được giấy tờ tùy thân, vào không được cột tên chính thức hộ chiếu[^38]. Hồng Kông có lịch sử thực dân hỗ trợ vị thế hợp pháp, Đài Loan chỉ có cha mẹ tự trả tiền trung tâm tiếng Anh cho trẻ.
+Hồng Kông có một số liệu đối lập: theo Trung tâm Nghiên cứu Khoa học Xã hội Đại học Hồng Kông, năm 2015, ba nhà khoa học Bacon-Shone, Bolton, Luke, "25.8% người Hồng Kông trong tên pháp lệnh có tên Anh văn được ghi, thêm 38.3% dù tên pháp lệnh không có tên Anh văn nhưng dùng tiếng Anh hàng ngày" — cộng lại là **64.1%**[^37]. Khác biệt chính yếu nhất ở chỗ: tên Anh văn ở Hồng Kông có thể vào **giấy tờ tùy thân Hồng Kông**, tên Anh văn ở Đài Loan luôn luôn là biệt danh lớp học, vào không được giấy tờ tùy thân; muốn ghi vào mục tên ngoại văn trên hộ chiếu phải có giấy tờ chứng minh như giấy khai sinh hoặc bằng tốt nghiệp[^14][^38]. Hồng Kông có lịch sử thực dân hỗ trợ vị thế hợp pháp, Đài Loan chỉ có cha mẹ tự trả tiền trung tâm tiếng Anh cho trẻ.
 
 Kolas Yotaka năm 2024 trên giấy tờ tùy thân là Kolas Yotaka, là Đài Loan một mốc đặt tên lịch sử hiện tại xa nhất — một cái tên từng bị người thực dân viết lại, cuối cùng quay về nhà trên giấy tờ tùy thân của chính người. Nhưng cùng khoảnh khắc đó, ngày khai giảng ở một trung tâm tiếng Anh cho trẻ ở Đài Bắc, một cô giáo đứng trước 5 tuổi, nhìn vào danh sách tên, công bố: "Em gọi là Olivia." Olivia vừa nhận cái tên này, vừa vẫn đang học ký tự Chù Âm.
 
@@ -296,7 +294,7 @@ _(Hình hero và hình cảnh đợi Stage 4 xâu dệt lại. Dự kiến ancho
 
 [^1]: [Wikipedia: Kolas Yotaka](https://zh.wikipedia.org/zh-hant/%E8%B0%B7%E8%BE%A3%E6%96%AF%C2%B7%E5%B0%A4%E9%81%94%E5%8D%A1) — Chính trị gia người Amis đảng Dân chủ Tiến bộ, năm 2005-2006 đã đổi về tên tộc, năm 2024 theo Luật Tên mới trở thành người đầu tiên ở Đài Loan có giấy tờ tùy thân hoàn toàn không có chữ Hán, ghi lại quá trình đặt lại tên hoàn chỉnh và bối cảnh ba tầng lịch sử đặt tên.
 
-[^2]: [China Times 2018/7/14 phỏng vấn Kolas Yotaka](https://zh.wikipedia.org/zh-hant/%E8%B0%B7%E8%BE%A3%E6%96%AF%C2%B7%E5%B0%A4%E9%81%94%E5%8D%A1) — Tự thuật Kolas "Yotaka là tên Nhật của cha" (viết là 豐), ba tầng Nhật hoá thực dân (tên Nhật trị → đồng hóa → đặt lại tên) dòng đối thoại trực tiếp người nói, được xác nhận chéo thông qua tiêu đề Wikipedia.
+[^2]: [nippon.com: Chữ "豊" của Kolas Yotaka tuyệt đối không phải "Dạ Ưng"](https://www.nippon.com/hk/column/g00571/) — Kolas tự thuật trong phỏng vấn China Times năm 2018 rằng "Yotaka là tên Nhật của cha"; tên tiếng Nhật đầy đủ của cha bà là Yoshinari Yotaka (吉成豐, tiếng Nhật viết là 豊, ゆたか, chuyển âm nguyên âm tiếng Amis thành Yotaka), xem [bài viết của chính Kolas Yotaka](https://n.yam.com/Article/20220710536414) và chuyên mục khảo chứng của Sumirai Hikari.
 
 [^3]: [Chris Wang: 【Tiểu luận】Tên Anh văn (Medium, 2017)](https://chris916.medium.com/%E9%9A%A8%E7%AD%86-%E8%8B%B1%E6%96%87%E5%90%8D%E5%AD%97-f8ae337a2772) — Blog cá nhân tiểu luận ghi lại thời điểm nghi lễ khi cô giáo trung tâm tiếng Anh cho trẻ "ghi tên tức thời", cung cấp trường hợp first-person verbatim thời "Trương Tính gọi John, Lý Tứ gọi Tom, Ahong gọi Mary" cụ thể.
 
@@ -308,7 +306,7 @@ _(Hình hero và hình cảnh đợi Stage 4 xâu dệt lại. Dự kiến ancho
 
 [^7]: [Baby Edu Hub: Đánh giá toàn diện Kidcastle tiếng Anh](https://babyeduhub.com/kidcastle-reviews/) — Phương tiện truyền thông phân tích giáo dục trẻ em, ghi lại Kidcastle năm 1986 thành lập, năm 1988 tự phát triển giáo trình trung tâm tiếng Anh cho trẻ thế hệ đầu tiên 《Chevady's World》, năm 1990 thiết lập thương hiệu KID CASTLE thứ tự thời gian, nguồn tài liệu duy nhất thứ hai tay cho Kidcastle bài viết.
 
-[^8]: [Giraffe tiếng Anh: Về Giraffe](https://www.giraffe.com.tw/aboutGiraffe.html) — Trang web chính thức doanh nghiệp Giraffe tiếng Anh phát triển lịch sử, ghi lại năm 1986 thành lập, năm 1987 trung tâm giảng dạy tiếng Anh trẻ lần đầu, năm 1989 chương trình tiếng Anh phát sóng CTV và HK TV, hiện có 658 chi nhánh thứ tự thời gian.
+[^8]: [Giraffe tiếng Anh: Về Giraffe](https://web.archive.org/web/20260718023632/https://www.giraffe.com.tw/aboutGiraffe.html) — Trang lịch sử phát triển trên website chính thức của doanh nghiệp Giraffe English, ghi lại mốc thành lập năm 1986, trung tâm dạy tiếng Anh cho trẻ mầm non và thiếu nhi đầu tiên năm 1987, chương trình tiếng Anh phát sóng trên TTV và CTS năm 1989 cùng quy mô gần 300 phân hiệu.
 
 [^9]: [Tạp chí Thiên Hạ: Sesame English Không chỉ dạy tiếng Anh (2025)](https://www.cw.com.tw/article/5072615) — Phỏng vấn tạp chí Thiên Hạ Sesame English, ghi lại khẩu hiệu "NO CHINESE, ENGLISH PLEASE" khi đưa vào năm 1987 và kích thước năm 2025 tích luỹ 103 chi nhánh, 500,000 học sinh dữ liệu quy mô.
 
@@ -320,7 +318,7 @@ _(Hình hero và hình cảnh đợi Stage 4 xâu dệt lại. Dự kiến ancho
 
 [^13]: [Plurk người dùng i4iys5: Hồi ức tiểu học giáo trình Longman](https://www.plurk.com/p/i4iys5) — Người dùng Plurk Đài Loan hồi ức tiểu học dùng giáo trình tiếng Anh Longman "Peter/Mary, Tom/Sally" nhân vật, với minh chứng bên cạnh diễn đàn mẹ Hồng Kông song song danh sách nhân vật giáo trình Longman nhất quán Hồng Kông-Đài Loan.
 
-[^14]: [Bộ Ngoại giao Sở Lãnh sự: Quy định Luật Hộ chiếu](https://law.mofa.gov.tw/LawContent.aspx?LSID=FL027080) — Trích dẫn từng chữ Luật Hộ chiếu điều 14 khoản hai "Khi người nộp đơn lần đầu tiên nộp đơn xin hộ chiếu, nếu không có tên Ngôn ngữ Quốc gia ngoài, dịch từng âm tiết tên Trung Quốc vào chữ La-tinh", nguồn pháp luật bài viết "Hộ chiếu không viết Kevin Lin".
+[^14]: [Cơ sở dữ liệu Pháp quy Toàn quốc: Quy tắc thi hành Điều lệ Hộ chiếu Điều 14](https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=E0030004&flno=14) — Điều 14 khoản 2 quy định người xin cấp hộ chiếu lần đầu chưa có tên ngoại văn thì phiên âm từng chữ tên tiếng Trung theo cách đọc ngôn ngữ quốc gia; khoản 4 quy định trường hợp giấy tờ tùy thân ngoại văn của chính phủ, giấy khai sinh bệnh viện hoặc giấy chứng nhận đang học, bằng tốt nghiệp của trường học hợp pháp đã ghi tên ngoại văn thì được ưu tiên sử dụng.
 
 [^15]: [Bộ Ngoại giao Sở Lãnh sự: Bảng đối chiếu tên ngoài Romanization](https://www.boca.gov.tw/cp-2-4226-c0eff-1.html) — Bảng Romanization chính thức Sở Lãnh sự, liệt kê Wade-Giles, Chú Âm Quốc Âm Thứ Hai, Chữ Thông Dụng, Hán Pinyin bốn hệ thống song song, cung cấp cho dân chúng tự do lựa chọn.
 
@@ -336,19 +334,19 @@ _(Hình hero và hình cảnh đợi Stage 4 xâu dệt lại. Dự kiến ancho
 
 [^21]: [Tạp chí Quang Hoa Đài Loan: Chiến tranh Romanization](https://www.taiwan-panorama.com/) — Báo cáo sâu tạp chí Quang Hoa ghi lại bảng chỉ đường Quang Phục Nam hai bên "Quang Phục" lần lượt dịch Kwangfu và Guangfu, Quang Phục Đông phần bốn và năm Romanization không nhất quán trường hợp cụ thể phố, hiện thị sai lệch trực quan chính sách Romanization chuyển đổi.
 
-[^22]: [Aithley.com: Hướng dẫn Romanization hộ chiếu Đài Loan](https://aithley.com/taiwan-guide/passport-romanization/) — Trang web kiến thức Romanization hộ chiếu phân tích trường hợp cụ thể, cung cấp "Kevin dùng ba năm đột nhiên ở hải quan Mỹ được hỏi So your name is Chia-hao, not Kevin?" trích dẫn vàng ròng, cũng như "giữ lại tên Anh văn hiện tại + thêm bí danh hộ chiếu NT$1,300" đề xuất thực tế hướng ngược lại.
+[^22]: [Aithley.com: Hướng dẫn Romanization hộ chiếu Đài Loan](https://aithley.com/taiwan-guide/passport-romanization/) — Trang web kiến thức về phiên âm hộ chiếu, bàn về hệ thống phiên âm La-tinh và biệt danh ngoại văn trên hộ chiếu Đài Loan.
 
 [^23]: [Anne Chang: Tên của tôi (Medium)](https://annechang11.medium.com/%E6%88%91%E7%9A%84%E5%90%8D%E5%AD%97-%E8%8B%B1%E6%96%87%E6%9A%B1%E7%A8%B1%E8%88%87%E6%9C%AC%E5%90%8D%E7%9A%84%E9%81%B8%E6%93%87-477295b5e8ea) — Tiểu luận cá nhân ghi lại khi nghe Anne và nghe tên Romanization hai tư thế cơ thể khác (thân mật hàng ngày vs ngồi thẳng), hiển thị dual-track chuyển đổi cảm giác tự mình khi nghe tên Anh văn biệt danh và tên Romanization gốc sau tuổi trưởng thành.
 
 [^24]: [Dcard tech_job bảng: Chia sẻ vô dụng TSMC đổi tên Anh văn](https://www.dcard.tw/f/tech_job/p/241201657) — Bài đăng nhân viên TSMC ghi lại hệ thống HR công ty cho phép nhân viên tự đổi tên Anh văn, tiết lộ thực trạng sử dụng cao độ thể chế tên Anh văn trong ngành công nghệ.
 
-[^25]: [PTT Tech_Job bảng: M.1417156688 (2014)](https://www.ptt.cc/bbs/Tech_Job/M.1417156688.A.E20.html) — Người dùng mạng ghi lại vì trùng tên công ty nhiều bị mã hóa thành "YC13_chen" (thứ 13 YC_chen), hiển thị cách tên Anh văn bị cơ sở dữ liệu hoá, mã hóa trường hợp cụ thể ở công ty lớn ngành công nghệ.
+[^25]: [PTT Tech_Job bảng: M.1417156688 (2014)](https://www.ptt.cc/bbs/Tech_Job/M.1417156688.A.E20.html) — Một người dùng nhắc trong phần bình luận (push comment) rằng hộp thư công ty của bạn mình là YC13_chen, cho thấy thực tế tại các công ty công nghệ lớn dùng số thứ tự để phân biệt các hộp thư trùng chữ viết tắt phiên âm.
 
 [^26]: [Buzzorange: Người Đài Loan cuối cùng tại sao thích lấy tên Anh văn? (2015)](https://buzzorange.com/vidaorange/2015/12/30/why-use-english-name/) — Phương tiện truyền thông phỏng vấn Phó giáo sư Đại học Đông Hải Hoàng Yingyun "tên Anh văn đưa gần khoảng cách giữa nhau, thoát khỏi cấp bậc chức vụ", Trưởng nhân sự 104 Trương Văn Tùng "tên Anh văn tương đối dễ 'đánh dấu', có lợi 'tìm kiếm lịch sử hội thoại'" hai diễn giải song hành.
 
 [^27]: [Bộ Ngoại giao Sở Lãnh sự: Hỏi đáp thay đổi tên ngoài hộ chiếu (khoản 14 khoản năm mục một)](https://www.boca.gov.tw/cp-35-500-573cd-1.html) — Luật Hộ chiếu điều 14 khoản năm mục một "Nếu Romanization họ ngoài không nhất trí với tên Trung Quốc Ngôn ngữ Quốc gia đọc. Những người thay đổi theo cách này, giới hạn một lần" pháp luật gốc, xác nhận trọng điểm sửa đổi năm 2019 là "Ngôn ngữ Quốc gia" không phải "lần thay đổi không giới hạn".
 
-[^28]: [Bộ Ngoại giao Sở Lãnh sự: Quy định bí danh ngoài hộ chiếu](https://www.boca.gov.tw/cp-2-4226-c0eff-1.html) — Luật Hộ chiếu điều 14-1 quy định bí danh ngoài (Foreign Alias), bao gồm "Sau thay đổi tên ngoài ban đầu sẽ được liệt kê là bí danh" "không được thêm bí danh ngoài lần thứ hai" "phí xin NT$1,300, thường 10 ngày làm việc, tăng tốc 3 ngày" SOP vận hành thực tế.
+[^28]: [Cơ sở dữ liệu Pháp quy Toàn quốc: Quy tắc thi hành Điều lệ Hộ chiếu](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=E0030004) — Điều 14 khoản 5 quy định các trường hợp thay đổi tên ngoại văn và Điều 14-1 quy định cách ghi biệt danh ngoại văn.
 
 [^29]: [NOWnews, 2025-09-10](https://www.nownews.com/news/6729476) — Bốn năm sau, chính quyền Đài Trung cho biết trong 50 người đổi tên tại thành phố, khoảng 80% đã xin đổi lại tên cũ và khoảng 20% vẫn mang tên “cá hồi”.
 
@@ -358,7 +356,7 @@ _(Hình hero và hình cảnh đợi Stage 4 xâu dệt lại. Dự kiến ancho
 
 [^32]: [BuzzOrange: Tạo tên sắc lệnh so sánh nghiên cứu](https://buzzorange.com/citiorange/2015/02/11/taiwan-name-change-japan-name/) — Trích dẫn phó chủ biên bộ phận văn hóa tờ Sản Kinh Tân Văn Kita Yoshiyoshi nghiên cứu "Triều Tiên, 8 phần của 'Tạo tên sắc lệnh' Đài Loan, vài phần của 'Thay tên'", cung cấp Đài Loan 2% so với Triều Tiên 80% khác biệt xác thực đa nguồn.
 
-[^33]: [Đại học Quốc gia Dương Minh Giao Thông Lịch sử và Chính trị Dân tộc bản địa](https://indigenous-history.nctu.edu.tw/page13.html) — Trang web học thuật ghi lại ngày 21 tháng 5 năm 1946 Chính phủ Dân quốc công bố 〈Sửa đổi Quy định về Khôi phục Tên Gốc cho Người dân Đài Loan〉, giới hạn 3 tháng, cơ quan đăng ký hộ tịch dùng từ điển Quốc Âm tùy tiện phân bổ họ tên cho bản địa quá trình lịch sử.
+[^33]: [Mạng Hỗ trợ Giảng dạy Lưu trữ: Biện pháp Khôi phục Tên Gốc cho Nhân dân tỉnh Đài Loan](https://art.archives.gov.tw/tw/art/1811-15314.html) — Tư liệu thuyết minh của Cục Quản lý Lưu trữ thuộc Hội đồng Phát triển Quốc gia, ghi rõ biện pháp được trình Viện Hành chính thẩm định ngày 10/12/1945, sửa đổi thông qua ngày 06/05/1946 và được Văn phòng Hành chính Trưởng quan tỉnh Đài Loan công bố thi hành ngày 21/05/1946.
 
 [^34]: [Wikipedia: Tên nhân vật người bản địa Đài Loan](https://zh.wikipedia.org/zh-tw/%E8%87%BA%E7%81%A3%E5%8E%9F%E4%BD%8F%E6%B0%91%E6%97%8F%E4%BA%BA%E5%90%8D) — Tiêu đề Wikipedia từng từ ghi lại năm 1946 cơ quan đăng ký hộ tịch "từ điển Quốc Âm hay từ điển thông dụng, tùy tiện phân bổ họ tên cho bản địa" "một bộ lạc/làng mạc cùng một lúc được phân bổ tên" dẫn đến "cộng đồng bản địa xã hội xuất hiện cùng tộc và người thân nhân nhưng họ khác nhau" tổn thương lịch sử.
 
@@ -371,3 +369,9 @@ _(Hình hero và hình cảnh đợi Stage 4 xâu dệt lại. Dự kiến ancho
 [^38]: [Wikipedia: Giấy tờ tùy thân Hồng Kông](https://en.wikipedia.org/wiki/Hong_Kong_identity_card) — Giấy tờ tùy thân Hồng Kông tài liệu chế độ ghi lại tên Anh văn Hồng Kông có thể vào giấy tờ tùy thân pháp lệnh gốc gốc lịch sử thực dân (tiếng Anh trước năm 1974 là ngôn ngữ chính thức duy nhất), và Đài Loan "tên Anh văn luôn luôn là biệt danh lớp học, vào không được giấy tờ tùy thân" hình thành đối lập thể chế tầng.
 
 [^39]: [姓名條例 § 9 I (6), II](https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0030011&flno=9) — Điều 9 Luật Họ tên cho phép đổi tên tối đa ba lần vì nghĩa thô tục hoặc khiếm nhã, phiên âm quá dài hoặc lý do đặc biệt.
+
+[^40]: [Những khó khăn và đối sách khi triển khai dạy tiếng Anh ở trường tiểu học](https://teric.naer.edu.tw/wSite/PDFReader?xmlId=2033835&fileName=1552166536086&format=pdf) — Nghiên cứu chuyên đề lớp bồi dưỡng hiệu trưởng tiểu học, ghi nhận việc chính thức triển khai dạy tiếng Anh cho lớp 5 và lớp 6 tiểu học từ niên khóa 90 (2001).
+
+[^41]: [Cục Lãnh sự Bộ Ngoại giao: Hướng dẫn các loại ghi chú bổ sung và thêm trang hộ chiếu gắn chip trong nước](https://www.boca.gov.tw/cp-32-26-a85b6-1.html) — Giải thích rằng người lần đầu lấy biệt danh ngoại văn trong thời hạn hộ chiếu còn hiệu lực phải nộp đơn xin cấp đổi hộ chiếu theo quy định.
+
+[^42]: [Cục Lãnh sự Bộ Ngoại giao: Hướng dẫn lệ phí hộ chiếu trong nước và phụ phí xử lý nhanh](https://www.boca.gov.tw/cp-17-7139-036df-1.html) — Lệ phí xin cấp hộ chiếu trong nước cho người từ đủ 14 tuổi trở lên là 1.300 Đài tệ mỗi cuốn, thời gian xử lý hồ sơ thường là 10 ngày làm việc.
