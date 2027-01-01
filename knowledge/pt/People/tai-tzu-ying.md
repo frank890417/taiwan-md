@@ -23,19 +23,19 @@ featured: true
 lastVerified: 2026-03-21
 lastHumanReview: true
 translatedFrom: 'People/戴資穎.md'
-sourceCommitSha: '246b788b9c'
-sourceContentHash: 'sha256:09508783c6cb88c7'
-sourceBodyHash: 'sha256:d6c334a05958a296'
-translatedAt: '2026-12-25T09:05:16+08:00'
+sourceCommitSha: 'cc1de8bb78'
+sourceContentHash: 'sha256:bf1708176fc3bdd5'
+sourceBodyHash: 'sha256:c8b6c224a08fd1ee'
+translatedAt: '2026-12-31T19:03:03+08:00'
 ---
 
 # Tai Tzu-ying (戴資穎)
 
 > **Resumo em 30 segundos:** Nascida em 1994 no distrito de Qianzhen, Kaohsiung, Tai Tzu-ying começou a praticar aos 7 anos e tornou-se atleta de elite aos 12. Em 2016, alcançou o primeiro lugar do mundo pela primeira vez. Ela estabeleceu o recorde de 214 semanas como número um no ranking mundial de simples feminino, conquistou 32 títulos de circuitos mundiais e ganhou a medalha de prata nos Jogos Olímpicos de Tóquio 2021, sendo a primeira rainha mundial do badminton de Taiwan.
 
-Na noite de 1º de agosto de 2021, no Yoyogi National Gymnasium em Tóquio, Tai Tzu-ying, aos 27 anos, enfrentou a atleta chinesa Chen Yufei na final de simples feminino de badminton nos Jogos Olímpicos. Após perder o primeiro set por 18-21 e vencer o segundo em uma disputa acirrada por 21-19, ela acabou derrotada no terceiro set por 18-21, conquistando a medalha de prata.
+Na noite de 1º de agosto de 2021, no Musashino Forest Sport Plaza em Tóquio, Tai Tzu-ying, aos 27 anos, enfrentou a atleta chinesa Chen Yufei na final de simples feminino de badminton nos Jogos Olímpicos. Após perder o primeiro set por 18-21 e vencer o segundo em uma disputa acirrada por 21-19, ela acabou derrotada no terceiro set por 18-21, conquistando a medalha de prata.
 
-Esta medalha de prata representa a maior honra na história do badminton de Taiwan, mas para Tai Tzu-ying, é apenas um capítulo de sua carreira lendária. Da menina do distrito de Qianzhen, em Kaohsiung, à rainha mundial do badminton, ela redefiniu o lugar de Taiwan no cenário esportivo internacional com seu recorde de 214 semanas no topo do mundo.
+Foi a primeira medalha de prata olímpica de Taiwan no badminton de simples feminino[^4], mas para Tai Tzu-ying, é apenas um capítulo de sua carreira lendária. Da menina do distrito de Qianzhen, em Kaohsiung, à rainha mundial do badminton, ela redefiniu o lugar de Taiwan no cenário esportivo internacional com seu recorde de 214 semanas no topo do mundo.
 
 ## O despertar para o badminton em Qianzhen, Kaohsiung
 
@@ -78,11 +78,11 @@ Os Jogos Olímpicos de Tóquio 2021 foram o palco mais importante da carreira de
 ![Tai Tzu-ying segurando o mascote dos Jogos Olímpicos de Tóquio, posando para uma foto com três líderes governamentais fazendo o sinal de positivo](/article-images/people/tai-tzu-ying-our-heroes-party-2021.webp)
 _1º de setembro de 2021, na festa de celebração "Our Heroes! Taiwan Heroes", Tai Tzu-ying (segunda da direita) posa com a então presidente Tsai Ing-wen (segunda da esquerda) e outros. Foto: [Presidência / Wikimedia Commons](https://commons.wikimedia.org/wiki/File:2021.%5F09.01%5F%E7%B8%BD%E7%B5%B1%E5%81%95%E5%90%8C%E5%89%AF%E7%B8%BD%E7%B5%B1%E5%87%BA%E5%B8%AD%E3%80%8COur%5FHeroes%EF%BC%81%E5%8F%B0%E7%81%A3%E8%8B%B1%E9%9B%84%5F%E5%87%B1%E6%97%8B%E6%B4%BE%E5%B0%8D%E3%80%8D%5F(51416192847).jpg, CC BY 2.0_
 
-Em Tóquio, Tai Tzu-ying respondeu às críticas com ações. Ela reverteu uma desvantagem para derrotar a tailandesa Ratchanok Intanon nas quartas de final e venceu a indiana PV Sindhu nas semifinais, alcançando historicamente a final olímpica. Este foi o melhor resultado do badminton de Taiwan em uma Olimpíada.
+Em Tóquio, Tai Tzu-ying respondeu às críticas com ações. Ela reverteu uma desvantagem para derrotar a tailandesa Ratchanok Intanon nas quartas de final e venceu a indiana PV Sindhu nas semifinais, alcançando historicamente a final olímpica. Com isso, garantiu uma medalha em simples feminino.
 
 Na final contra a chinesa Chen Yufei, Tai Tzu-ying demonstrou a resiliência de uma atleta de elite. Embora tenha perdido o primeiro set, ela resistiu à pressão e empatou o placar no segundo. Apesar da derrota no terceiro set, seu espírito de luta emocionou todo o país.
 
-Esta medalha de prata olímpica possui um significado histórico profundo. Além de ser a maior honra do badminton de Taiwan, quebrou o "estigma de grandes torneios" de Tai Tzu-ying, provando sua capacidade de performar nos maiores palcos.
+Lee Yang e Wang Chi-lin haviam conquistado o ouro em duplas masculinas no dia anterior. Para Tai Tzu-ying, a prata no simples feminino foi um marco que encerrou a suposta maldição nos grandes torneios.[^4]
 
 ## Estilo técnico único e o título de "Doutora Tai"
 
@@ -153,6 +153,8 @@ Mais importante que isso, o espírito de Tai Tzu-ying — nunca desistir, progre
 [^2]: [PTSN News: Tai Tzu-ying vence Chen Yufei e conquista o All England, retornando ao topo do ranking](https://news.pts.org.tw/article/470506) — Reportagem de 16 de março de 2020, registrando que este foi seu terceiro título individual no All England Open e seu retorno ao posto de número um.
 
 [^3]: [CommonWealth Magazine: Tai Tzu-ying defende título no torneio de Hong Kong, conquistando seu 7º título do ano](https://www.gvm.com.tw/article/41198) — Publicado em 27 de novembro de 2017, registrando que seus títulos de 2017 incluíram o All England, e que ela se tornou a primeira rainha mundial de Taiwan após o Aberto de Hong Kong em 2016.
+
+[^4]: [Taipei Times](https://www.taipeitimes.com/News/front/archives/2021/08/02/2003761870) — Informa o placar e o local da final de simples feminino. Veja também as reportagens da CNA sobre [a prata em simples feminino](https://www.cna.com.tw/news/firstnews/202108010248.aspx) e [o ouro em duplas masculinas](https://www.cna.com.tw/news/firstnews/202107310270.aspx).
 
 - [Tai Tzu-ying estabelece recorde de 12 anos consecutivos no top 10 do simples feminino - TBO Taiwan](https://tbotaiwan.com/pride-of-taiwan-tai-tzu-ying-set-a-new-record-of-bwf-world-ranking/)
 - [De prodígio a rainha mundial por 214 semanas: A "transformação gloriosa" de Tai Tzu-ying com recorde de 32 títulos no simples feminino - ETtoday](https://sports.ettoday.net/news/2788571)
