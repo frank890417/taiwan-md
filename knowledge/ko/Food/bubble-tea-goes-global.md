@@ -12,9 +12,9 @@ lastHumanReview: false
 readingTime: 5
 curation: incubating
 translatedFrom: 'Food/珍珠奶茶全球化.md'
-sourceCommitSha: '992850ce96'
-sourceContentHash: 'sha256:289af8651cdd140c'
-sourceBodyHash: 'sha256:92d7df94257cd40b'
+sourceCommitSha: '9dd76a7e35'
+sourceContentHash: 'sha256:efbafa3e1d0106b0'
+sourceBodyHash: 'sha256:6cc8d1d7c4af6f3b'
 translatedAt: '2026-12-31T10:57:28+09:00'
 translatedBy: 'anthropic:claude-opus-5-6'
 # 譯者：mendysmile（GitHub），以 AI 翻譯並對照中文複查。
@@ -37,7 +37,7 @@ translatedBy: 'anthropic:claude-opus-5-6'
 
 ## 네 브랜드, 네 갈래 길
 
-| 브랜드          | 해외 규모                                             | 운영 주체                                                        |
+| 브랜드          | 전 세계 규모                                          | 운영 주체                                                        |
 | --------------- | ----------------------------------------------------- | ---------------------------------------------------------------- |
 | 차타임          | 63개 국가 및 지역, 1,400곳(2025년 1월)[^3]            | 상장사 라카파 인터내셔널                                         |
 | 코코(CoCo都可)  | 전 세계 5,000곳 이상, 비(非)화인 고객이 절반 이상[^6] | 창업자 훙자오수이(洪肇水) 일가                                   |
