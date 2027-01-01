@@ -13,9 +13,9 @@ readingTime: 8
 curation: 'incubating'
 curationReason: 'thin'
 translatedFrom: 'Geography/野柳.md'
-sourceCommitSha: '22286539'
-sourceContentHash: 'sha256:061c7b5484113eed'
-sourceBodyHash: 'sha256:e080c9e068d13667'
+sourceCommitSha: '9b529b79'
+sourceContentHash: 'sha256:f3ff8d8975cb1b66'
+sourceBodyHash: 'sha256:e3274096a50d40af'
 translatedAt: '2026-09-14T05:11:28+08:00'
 ---
 
@@ -28,7 +28,7 @@ Wer heute den Yehliu-Geopark betritt, kommt auf dem Weg zum Königinnenkopf stet
 
 ### Vom „Teufelskap" zur „Yehliu-Schildkröte"
 
-Im Zeitalter der großen Entdeckungsfahrten verzeichneten spanische Seekarten dieses vorspringende Kap als „Punto Diablos", das „Teufelskap".[^2] Schiffe, die damals die Gewässer Nordtaiwans passierten, verunglückten hier häufig an den tückischen Strömungen und den dicht verteilten Riffen, sodass die Seefahrer diesem Ort mit Ehrfurcht begegneten. Interessanterweise verstanden die einheimischen Bewohner kein Spanisch und verhörten „Diablos" (Teufel) zu „ia-los"; im Lauf der Zeit wandelte sich die Aussprache zum heutigen taiwanischen Hokkien-Namen „Yeh-liu" (野柳, ia-liu).[^3]
+Im Zeitalter der großen Entdeckungsfahrten nannten spanische Seefahrer diese Landspitze „Punto Diablos“, das „Teufelskap“. Der Name steht auch auf einer alten niederländischen Karte des Großraums Taipeh.[^2] Schiffe, die damals die Gewässer Nordtaiwans passierten, verunglückten hier häufig an den tückischen Strömungen und den dicht verteilten Riffen, sodass die Seefahrer diesem Ort mit Ehrfurcht begegneten. Interessanterweise verstanden die einheimischen Bewohner kein Spanisch und verhörten „Diablos" (Teufel) zu „ia-los"; im Lauf der Zeit wandelte sich die Aussprache zum heutigen taiwanischen Hokkien-Namen „Yeh-liu" (野柳, ia-liu).[^3]
 
 Aus der Vogelperspektive gleicht dieses rund 1.700 Meter lange Kap einer riesigen Schildkröte, die ins Meer taucht — weshalb die Einheimischen es auch „Yehliu-Schildkröte" nennen. Die Entstehung dieser „Riesenschildkröte" reicht zurück zu den Sandsteinschichten der Daliao-Formation vor 22 Millionen Jahren und wurde vor 6 Millionen Jahren durch die Penglai-Gebirgsbildung emporgehoben und verschoben.[^4] Ganz Yehliu ist ein um 20 Grad nach Südosten geneigter Schichtstufenberg (Cuesta); Geologen bezeichnen ihn als den Ort, der „auf der Erde am meisten dem Mars gleicht" — die Vielfalt seiner Landschaftsformen macht ihn zu einem natürlichen Museum.
 
@@ -52,7 +52,7 @@ Die tiefere Kontroverse lautet: Sollten wir überhaupt in die Natur eingreifen? 
 
 ### Die Schutzgottheit, die durchs Wasser und durchs Feuer geht
 
-Neben dem geologischen Wunder zeigt sich die Seele Yehlius auch in seiner einzigartigen religiösen Kultur. Jedes Jahr zum Laternenfest veranstaltet der Bao'an-Tempel von Yehliu das landesweit einzige Ritual der „Hafenreinigung durch die Gottheit" (神明淨港). Diese Tradition geht auf das Jahr 1820 zurück (im 25. Regierungsjahr des Qing-Kaisers Jiaqing), als ein unbemanntes Segelschiff mit einer Statue des Kaigan-Heiligen-Königs (開漳聖王) vor den Hafen von Yehliu trieb. Nachdem die Dorfbewohner die Statue empfangen hatten, verschwand eine Seuche wie durch ein Wunder.[^8]
+Neben dem geologischen Wunder zeigt sich die Seele Yehlius auch in seiner einzigartigen religiösen Kultur. Jedes Jahr zum Laternenfest veranstaltet der Bao'an-Tempel von Yehliu das landesweit einzige Ritual der „Hafenreinigung durch die Gottheit" (神明淨港). Der Überlieferung nach trieb 1820 (im 25. Regierungsjahr des Qing-Kaisers Jiaqing) ein Schiff ohne Besatzung mit einer Statue des Heiligen Königs Kaizhang und Baumaterial vor den Hafen von Yehliu. Die Dorfbewohner brachten die Statue an Land und errichteten ihr einen Tempel. Der Brauch der Hafenreinigung soll dagegen auf einen Schiffbruch am Ende der Qing-Zeit zurückgehen. Auf Geheiß des Heiligen Königs trugen die Bewohner zum Laternenfest die Göttersänfte zur Inspektion des Hafens ins Wasser.[^8]
 
 Bei dem Ritual tragen kräftige junge Männer die Sänfte der Gottheit und springen damit ins eiskalte Hafenwasser (Hafenreinigung), um anschließend barfuß über glühende Kohlen zu schreiten (Feuerlauf) — als Sinnbild dafür, „durchs Wasser und durchs Feuer" zu gehen, um für sichere Ausfahrten und reiche Fänge zu beten.[^9] Dieses kraftvolle, lebensstrotzende Fest bildet einen starken Kontrast zum stillen Verschwinden des Königinnenkopfs am Ufer.
 

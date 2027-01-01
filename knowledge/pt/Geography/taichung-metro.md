@@ -28,10 +28,10 @@ rationale:
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'Geography/台中捷運.md'
-sourceCommitSha: '28abca0209'
-sourceContentHash: 'sha256:9851afbe3b082508'
-sourceBodyHash: 'sha256:9e4ce2561244c6a9'
-translatedAt: '2026-11-28T23:53:44.624589+00:00'
+sourceCommitSha: 'ac04938207'
+sourceContentHash: 'sha256:d9ed5fef296cbd74'
+sourceBodyHash: 'sha256:fdffa2781578e089'
+translatedAt: '2026-12-31T10:56:47+08:00'
 ---
 
 > **30 秒 de visão geral:** Em 2020, a primeira linha de metrô verde de Taichung parou após uma falha no acoplador no sexto dia da operação de teste e só entrou em operação oficial no ano seguinte. Essa linha de 16,7 km elevada conecta Nantun, a avenida Wufu e a estação da século-cheio ferroviária de Taichung, levando uma cidade que sempre dependeu deônibus, motocicletas e carros para a era do trilho, onde precisa debater transferências, segurança e caminhada. O que realmente mudou não foi apenas de onde as pessoas embarcam, mas como Taichung começou a redefinir sua própria distância a partir da "próxima parada".
@@ -57,7 +57,7 @@ Este período foi longo, o suficiente para que o nome da linha, as entidades con
 > **📝 Nota do curador**
 > O contra-intuitivo da linha verde de Taichung não está em ser mais rápida que as de outras cidades, mas em transformar a discussão "Taichung precisa de metro?" num problema de vida que se pode verificar pessoalmente todas as manhãs.
 
-A escala da obra também se esconde facilmente atrás de um "inauguração". O Railway Gazette noticiou que a construção da linha verde começou em 2009, com extensão de cerca de 16,7 km, custo total de cerca de 59,3 mil milhões de novos dólares taiwaneses, dos quais o governo central suportou cerca de 32,8 mil milhões. O sistema adota condução sem condutor, com frota de 36 composições de duas carruagens cada.[^5]
+A escala da obra também se esconde facilmente atrás de um "inauguração". O Railway Gazette noticiou que a construção da linha verde começou em 2009, com extensão de cerca de 16,7 km, custo total de cerca de 59,3 mil milhões de novos dólares taiwaneses, dos quais o governo central suportou cerca de 32,8 mil milhões. Segundo o gabinete de engenharia do metro de Taichung, a frota da Linha Verde tem 18 comboios sem condutor, com duas carruagens cada, num total de 36 carruagens.[^5]
 
 A mesma obra teve ainda de ser feita por cima de bairros densos. O registo de projeto da Otis, fornecedora de escadas rolantes e elevadores, menciona 117 escadas rolantes de alta capacidade e 59 elevadores, com algumas estações a ter espaço de construção a apenas 5 ou 6 metros dos edifícios vizinhos. Estes números não são apenas uma lista de equipamentos; explicam por que a linha verde de Taichung sempre pareceu uma cirurgia a decorrer em paralelo com as ruas existentes.[^6]
 
@@ -207,7 +207,7 @@ O destino não é a estação de alta velocidade de Taichung, nem a próxima cor
 
 [^4]: [Gabinete de Engenharia do Metro do Governo da Cidade de Taichung: Rede ferroviária global](https://tcrt.taichung.gov.tw/content/index?Parser=1,6,44) — Governo da Cidade de Taichung explica evolução do planeamento do metro, linha verde como prioritária e direção global da rede com extensão da linha verde, linhas azul, laranja, roxa, vermelha.
 
-[^5]: [Railway Gazette: Taichung Green Line ready to open](https://www.railwaygazette.com/metro-metro-categories/2020/11/11/taichung-green-line-ready-to-open/) — Mídia ferroviária internacional especializada resume, antes da operação experimental, extensão, custo, estações, comboios sem condutor, terminais e configuração elevada da linha verde, fornecendo fonte cruzada em inglês.
+[^5]: [Railway Gazette: Taichung Green Line ready to open](https://www.railwaygazette.com/metro-metro-categories/2020/11/11/taichung-green-line-ready-to-open/) — Mídia ferroviária internacional especializada resume, antes da operação experimental, extensão, custo, estações, comboios sem condutor, terminais e configuração elevada da linha verde, fornecendo fonte cruzada em inglês. [Gabinete de engenharia do metro de Taichung: Linha Verde](https://tcrt.taichung.gov.tw/form/index?Parser=2%2C6%2C45%2C%2C%2C%2C%2C%2C2)
 
 [^6]: [Otis Global Projects: Taichung MRT](https://www.otis.com/en/us/our-company/global-projects/taichung-mrt) — Página de projeto do fornecedor de escadas rolantes e elevadores regista 18 estações, 117 escadas rolantes de alta capacidade, 59 elevadores e coordenação de construção em bairros densos, completando a escala de equipamentos no local de obra.
 

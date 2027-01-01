@@ -358,6 +358,150 @@
       "updated": "2026-12-31"
     },
     {
+      "domain": "taifuten.com",
+      "names": ["名單之後：臺灣近代美術檔案庫", "名單之後：臺府展史料庫"],
+      "grade": "高",
+      "type": "研究資料庫",
+      "reason": "陳澄波文化基金會建置，系統性保存 1895–1960 年臺府展圖錄與當年報刊原文，是原件保存者。",
+      "updated": "2026-12-31"
+    },
+    {
+      "domain": "chengpo.org",
+      "names": ["財團法人陳澄波文化基金會", "陳澄波文化基金會"],
+      "grade": "高",
+      "type": "研究資料庫",
+      "reason": "保存並公開陳澄波原作、書信、速寫本原件數位檔與《陳澄波全集》年表，是原件保存者。",
+      "updated": "2026-12-31"
+    },
+    {
+      "domain": "tcaaarchive.org",
+      "names": ["台灣當代藝術資料庫", "TCAA"],
+      "grade": "高",
+      "type": "研究資料庫",
+      "reason": "台灣視覺藝術協會建置之非營利當代藝術文獻庫，保存展覽請柬、畫冊與替代空間一手檔案，是原件保存者。",
+      "updated": "2026-12-31"
+    },
+    {
+      "domain": "clab.org.tw",
+      "names": ["臺灣當代文化實驗場", "C-LAB"],
+      "grade": "高",
+      "type": "政府捐助機構紀錄",
+      "reason": "文化部捐助設立之臺灣生活美學基金會營運，記錄自身策展與補助業務，是原件。",
+      "updated": "2026-12-31"
+    },
+    {
+      "domain": "juming.org.tw",
+      "names": ["朱銘美術館"],
+      "grade": "高",
+      "type": "博物館典藏",
+      "reason": "依《博物館法》認證之私立美術館，典藏原作並出版學術刊物《雕塑研究》，是原件保存者。",
+      "updated": "2026-12-31"
+    },
+    {
+      "domain": "limeishu.org",
+      "names": ["李梅樹紀念館"],
+      "grade": "高",
+      "type": "博物館典藏",
+      "reason": "典藏李梅樹原作、底稿書信與三峽祖師廟重建一手檔案，是原件保存者（現用官網）。",
+      "updated": "2026-12-31"
+    },
+    {
+      "domain": "limeishu.org.tw",
+      "names": ["李梅樹紀念館"],
+      "grade": "高",
+      "type": "博物館典藏",
+      "reason": "典藏李梅樹原作、底稿書信與三峽祖師廟重建一手檔案，是原件保存者（舊網域，站內條目仍有引用）。",
+      "updated": "2026-12-31"
+    },
+    {
+      "domain": "chimeimuseum.org",
+      "names": ["奇美博物館"],
+      "grade": "高",
+      "type": "博物館典藏",
+      "reason": "專業綜合博物館，提供公開館藏數位目錄與典藏研究紀錄，是原件保存者。",
+      "updated": "2026-12-31"
+    },
+    {
+      "domain": "moca.taipei",
+      "names": ["台北當代藝術館", "MoCA Taipei"],
+      "grade": "高",
+      "type": "博物館典藏",
+      "reason": "臺北市政府文化局委託臺北市文化基金會營運之公立當代美術館，保存歷屆展覽原始紀錄（現用官網）。",
+      "updated": "2026-12-31"
+    },
+    {
+      "domain": "mocataipei.org.tw",
+      "names": ["台北當代藝術館", "MoCA Taipei"],
+      "grade": "高",
+      "type": "博物館典藏",
+      "reason": "臺北市政府文化局委託臺北市文化基金會營運之公立當代美術館，保存歷屆展覽原始紀錄（舊網域）。",
+      "updated": "2026-12-31"
+    },
+    {
+      "domain": "shungye-art.org",
+      "names": ["順益台灣美術館", "順益台灣原住民博物館"],
+      "grade": "高",
+      "type": "博物館典藏",
+      "reason": "典藏大量台灣前輩與近現代畫作及原住民族文物之專業博物館，提供公開館藏紀錄，是原件保存者。",
+      "updated": "2026-12-31"
+    },
+    {
+      "domain": "yuyuyang.com.tw",
+      "names": ["楊英風美術館", "楊英風藝術教育基金會"],
+      "grade": "高",
+      "type": "博物館典藏",
+      "reason": "典藏雕塑家楊英風原作、手稿、工作日記與《楊英風全集》一手文獻，是原件保存者。",
+      "updated": "2026-12-31"
+    },
+    {
+      "domain": "twcenter.org.tw",
+      "names": ["財團法人吳三連台灣史料基金會", "吳三連台灣史料基金會"],
+      "grade": "高",
+      "type": "研究資料庫",
+      "reason": "台灣史專業圖書館與檔案中心，收藏日治與戰後私人文獻並出版學術期刊《台灣史料研究》，是原件保存者。",
+      "updated": "2026-12-31"
+    },
+    {
+      "domain": "toaj.stpi.niar.org.tw",
+      "names": ["臺灣學術期刊開放取用平台", "TOAJ"],
+      "grade": "高",
+      "type": "學術期刊",
+      "reason": "國科會國研院科政中心營運之台灣學術期刊開放取用平台，收錄論文原件（因網域為 .org.tw 未自動列入）。",
+      "updated": "2026-12-31"
+    },
+    {
+      "domain": "tdri.org.tw",
+      "names": ["台灣設計研究院", "TDRI"],
+      "grade": "高",
+      "type": "政府捐助機構紀錄",
+      "reason": "經濟部捐助設立之國家級設計研究機構，記錄自身業務與設計獎項，是原件。",
+      "updated": "2026-12-31"
+    },
+    {
+      "domain": "npac-weiwuying.org",
+      "names": ["衛武營國家藝術文化中心", "衛武營"],
+      "grade": "高",
+      "type": "政府捐助機構紀錄",
+      "reason": "國家表演藝術中心所屬場館，記錄自身演出與典藏業務，是原件（補齊表上已有之 npac-ntch.org）。",
+      "updated": "2026-12-31"
+    },
+    {
+      "domain": "npac-ntt.org",
+      "names": ["臺中國家歌劇院"],
+      "grade": "高",
+      "type": "政府捐助機構紀錄",
+      "reason": "國家表演藝術中心所屬場館，記錄自身演出與典藏業務，是原件（補齊表上已有之 npac-ntch.org）。",
+      "updated": "2026-12-31"
+    },
+    {
+      "domain": "tidf.org.tw",
+      "names": ["台灣國際紀錄片影展", "TIDF"],
+      "grade": "高",
+      "type": "獎項主辦單位紀錄",
+      "reason": "國家電影及視聽文化中心主辦之影展官網，歷屆入圍與得獎紀錄是原件（比照金馬獎 goldenhorse.org.tw）。",
+      "updated": "2026-12-31"
+    },
+    {
       "domain": "twreporter.org",
       "names": ["報導者"],
       "grade": "中",
@@ -1063,6 +1207,102 @@
       "grade": "中",
       "type": "評論網站（有編輯台）",
       "reason": "國防與外交評論網站，有編輯部審稿，文章是作者觀點，不是原件。",
+      "updated": "2026-12-31"
+    },
+    {
+      "domain": "taiwaneseamericanhistory.org",
+      "names": ["台美史料中心", "Taiwanese American Archives"],
+      "grade": "中",
+      "type": "研究資料庫（含社群整理）",
+      "reason": "原由鄭寶鼎博士創辦、2021 年交由 UCSD 台灣研究中心接管，保存海外台美檔案但亦含志工整理稿，保守列中。",
+      "updated": "2026-12-31"
+    },
+    {
+      "domain": "lianggallery.com",
+      "names": ["尊彩藝術中心"],
+      "grade": "中",
+      "type": "當事人代理機構官網",
+      "reason": "前輩藝術家家屬授權之商業代理畫廊官網，年表與展覽紀錄屬當事方一手說法但有立場，關鍵事實仍需第二來源。",
+      "updated": "2026-12-31"
+    },
+    {
+      "domain": "taishinart.org.tw",
+      "names": ["台新銀行文化藝術基金會", "台新藝術獎"],
+      "grade": "中",
+      "type": "藝文基金會與藝評平台",
+      "reason": "含台新藝術獎歷屆得獎紀錄，亦含大量 ARTalks 評論文章（非同儕審查），保守列中。",
+      "updated": "2026-12-31"
+    },
+    {
+      "domain": "artemperor.tw",
+      "names": ["非池中藝術網"],
+      "grade": "中",
+      "type": "主流媒體",
+      "reason": "具名記者與常設編輯台之台灣視覺藝術新聞與專訪媒體，屬轉述者（比照表上 artouch.com）。",
+      "updated": "2026-12-31"
+    },
+    {
+      "domain": "taiwantoday.tw",
+      "names": ["台灣今日", "Taiwan Today"],
+      "grade": "中",
+      "type": "官方新聞媒體",
+      "reason": "外交部營運之官方英文新聞站，具名編輯台，屬轉述報導；涉及政策觀點時需配非政府來源。",
+      "updated": "2026-12-31"
+    },
+    {
+      "domain": "ptsplus.tv",
+      "names": ["公視+", "PTS+"],
+      "grade": "中",
+      "type": "公共媒體",
+      "reason": "公共電視影音與專題平台，具名編輯台，屬公廣公共媒體（補齊表上已有之 pts.org.tw）。",
+      "updated": "2026-12-31"
+    },
+    {
+      "domain": "taiwanplus.com",
+      "names": ["TaiwanPlus"],
+      "grade": "中",
+      "type": "公共媒體",
+      "reason": "公視體系營運之國際公共影音新聞平台，具名記者與編輯台，屬公共媒體。",
+      "updated": "2026-12-31"
+    },
+    {
+      "domain": "hakkatv.org.tw",
+      "names": ["客家電視台", "客家電視"],
+      "grade": "中",
+      "type": "公共媒體",
+      "reason": "公廣集團公共媒體，具名編輯台，屬轉述者（表上已收公視、華視、原視，補齊客視）。",
+      "updated": "2026-12-31"
+    },
+    {
+      "domain": "wowlavie.com",
+      "names": ["La Vie"],
+      "grade": "中",
+      "type": "主流媒體",
+      "reason": "城邦集團旗下專業設計與藝文雜誌媒體，具名編輯台，屬轉述者（比照 verse.com.tw、biosmonthly.com）。",
+      "updated": "2026-12-31"
+    },
+    {
+      "domain": "bfi.org.uk",
+      "names": ["英國電影協會", "BFI"],
+      "grade": "中",
+      "type": "電影機構與專業期刊",
+      "reason": "英國國家電影典藏機構暨《Sight & Sound》雜誌官網，含典藏資料與非同儕審查影評，比照 par.npac-ntch.org 保守列中。",
+      "updated": "2026-12-31"
+    },
+    {
+      "domain": "seattletimes.com",
+      "names": ["西雅圖時報", "The Seattle Times"],
+      "grade": "中",
+      "type": "主流媒體",
+      "reason": "美國主流報紙，具名記者與編輯台，屬轉述者（比照 nytimes.com、theguardian.com）。",
+      "updated": "2026-12-31"
+    },
+    {
+      "domain": "sensesofcinema.com",
+      "names": ["Senses of Cinema"],
+      "grade": "中",
+      "type": "評論期刊（非全面同儕審查）",
+      "reason": "澳洲創辦之國際電影評論季刊，常設編輯團隊，僅部分長文採申請制同儕審查，比照 acas.world、foreignaffairs.com 列中。",
       "updated": "2026-12-31"
     },
     {

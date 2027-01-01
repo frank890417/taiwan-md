@@ -996,8 +996,8 @@
     "en": "R&D spending as share of GDP"
   },
   "indicators/indicators/rd-gdp/period": {
-    "zh-TW": "2024 年",
-    "en": "2024"
+    "zh-TW": "2025 年",
+    "en": "2025"
   },
   "indicators/indicators/rd-gdp/compare/period": {
     "zh-TW": "2020 年",
@@ -1008,12 +1008,12 @@
     "en": "National Science and Technology Council"
   },
   "indicators/indicators/rd-gdp/insight": {
-    "zh-TW": "全國研發經費首度破兆（10,493 億元），其中 85.8% 由民間部門出資。",
-    "en": "National R&D spending passed NT$1 trillion for the first time (NT$1.0493 trillion), 85.8% of it from the private sector."
+    "zh-TW": "全國研發經費 11,380 億元（年增 8.5%），其中 86.2% 由民間部門出資；因名目 GDP 成長 11.6%，占比較前一年略降。",
+    "en": "National R&D spending reached NT$1.138 trillion (up 8.5%), 86.2% from the private sector; the share dipped slightly as nominal GDP grew 11.6%."
   },
   "indicators/indicators/rd-gdp/why": {
-    "zh-TW": "全國研發經費第一次破兆，民間部門出資 85.8%。企業出的錢多半投向自己的產品，基礎研究與其他產業能分到多少，要看政府出的那一成多。",
-    "en": "National R&D spending passed NT$1 trillion for the first time, 85.8% of it from the private sector. Company money mostly goes into company products; how much reaches basic research and other industries depends on the government's smaller share."
+    "zh-TW": "全國研發經費達 11,380 億元，民間部門出資 86.2%。企業出的錢多半投向自己的產品，基礎研究與其他產業能分到多少，要看政府出的那一成多。",
+    "en": "National R&D spending reached NT$1.138 trillion, 86.2% of it from the private sector. Company money mostly goes into company products; how much reaches basic research and other industries depends on the government's smaller share."
   },
   "indicators/indicators/internet-use/title": {
     "zh-TW": "個人上網率（12 歲以上）",
@@ -1612,20 +1612,20 @@
     "en": "kg"
   },
   "indicators/indicators/meat-per-capita/period": {
-    "zh-TW": "2024 年",
-    "en": "2024"
+    "zh-TW": "2025 年",
+    "en": "2025"
   },
   "indicators/indicators/meat-per-capita/source/agency": {
     "zh-TW": "農業部統計處",
     "en": "Ministry of Agriculture"
   },
   "indicators/indicators/meat-per-capita/insight": {
-    "zh-TW": "跟穀類（87.6 公斤）幾乎一樣多，是白米的兩倍；蔬菜 108.8、水果 104.3 公斤最多。",
-    "en": "Almost the same as cereals (87.6 kg) and twice the rice; vegetables (108.8 kg) and fruit (104.3 kg) top the list."
+    "zh-TW": "比前一年增加 5.9%，已是白米（41.8 公斤）的兩倍多；2024 年（86.8 公斤）已與穀類（87.6 公斤）幾乎一樣多。",
+    "en": "Up 5.9% from a year earlier and more than twice white rice (41.8 kg); by 2024 (86.8 kg) it already nearly matched all cereals (87.6 kg)."
   },
   "indicators/indicators/meat-per-capita/why": {
-    "zh-TW": "每人每年 86.8 公斤肉，按重量算已經跟穀類一樣多，是白米的兩倍。餐桌上的主角換了，台灣吃進去的熱量也只有三成是自己生產的。",
-    "en": "At 86.8 kg per person a year, meat now matches grains by weight and is twice the amount of white rice. The table has a new centrepiece, and only about 30% of the calories Taiwan eats are produced at home."
+    "zh-TW": "每人每年 91.6 公斤肉，按重量算是白米（41.8 公斤）的兩倍多。餐桌上的主角換了，台灣吃進去的熱量也只有三成是自己生產的。",
+    "en": "At 91.6 kg per person a year, meat is now more than twice the weight of white rice (41.8 kg). The table has a new centrepiece, and only about 30% of the calories Taiwan eats are produced at home."
   },
   "indicators/indicators/food-self-sufficiency/title": {
     "zh-TW": "糧食自給率（熱量）",
@@ -1912,8 +1912,8 @@
     "en": "How much of what Taiwan eats does Taiwan grow?"
   },
   "threads/threads/bowl/essay": {
-    "zh-TW": "1948 年，台灣的佃農約占農家的 38.7%。土地改革之後，農地落到自耕農手上，1965 年佃農家庭的比例降到 12.61%，今天的小農結構從這裡開始。\n\n之後的六十年，餐桌換了樣子：2001 年每人一年吃 50.1 公斤白米，2025 年剩 41.8 公斤，現在每人每年的肉類有 86.8 公斤，按重量算跟穀類幾乎一樣多。\n\n以熱量計算的糧食自給率，1984 年是 55.6%，1992 年第一次跌破四成，2025 年是 30.4%，吃進去的熱量七成靠進口。稻米反而自給有餘：2025 年稻米的自給率是 107.3%，國產米比國內吃得掉的還多，缺口都在稻米以外的作物。",
-    "en": "In 1948, tenant farmers made up about 38.7% of farming households in Taiwan. Land reform put the land in the hands of owner-farmers, and by 1965 the share of tenant households had fallen to 12.61%; today's pattern of small family farms starts here.\n\nOver the following sixty years the dinner table changed: in 2001 each person ate 50.1 kg of white rice a year, in 2025 41.8 kg, and meat now comes to 86.8 kg per person a year, by weight almost as much as all grains.\n\nMeasured in calories, food self-sufficiency was 55.6% in 1984, fell below 40% for the first time in 1992 and stood at 30.4% in 2025: seven in ten calories are imported. Rice is the exception, with a self-sufficiency rate of 107.3% in 2025, more than the country eats; the whole shortfall lies in crops other than rice."
+    "zh-TW": "1948 年，台灣的佃農約占農家的 38.7%。土地改革之後，農地落到自耕農手上，1965 年佃農家庭的比例降到 12.61%，今天的小農結構從這裡開始。\n\n之後的六十年，餐桌換了樣子：2001 年每人一年吃 50.1 公斤白米，2025 年剩 41.8 公斤，每人每年的肉類升到 91.6 公斤，按重量算是白米的兩倍多。\n\n以熱量計算的糧食自給率，1984 年是 55.6%，1992 年第一次跌破四成，2025 年是 30.4%，吃進去的熱量七成靠進口。稻米反而自給有餘：2025 年稻米的自給率是 107.3%，國產米比國內吃得掉的還多，缺口都在稻米以外的作物。",
+    "en": "In 1948, tenant farmers made up about 38.7% of farming households in Taiwan. Land reform put the land in the hands of owner-farmers, and by 1965 the share of tenant households had fallen to 12.61%; today's pattern of small family farms starts here.\n\nOver the following sixty years the dinner table changed: in 2001 each person ate 50.1 kg of white rice a year, in 2025 41.8 kg, and meat rose to 91.6 kg per person a year, more than twice the weight of white rice.\n\nMeasured in calories, food self-sufficiency was 55.6% in 1984, fell below 40% for the first time in 1992 and stood at 30.4% in 2025: seven in ten calories are imported. Rice is the exception, with a self-sufficiency rate of 107.3% in 2025, more than the country eats; the whole shortfall lies in crops other than rice."
   },
   "threads/threads/bowl/chart/body": {
     "zh-TW": "以熱量計算的糧食自給率，從 1984 年的 55.6% 降到 2025 年的 30.4%（%）\n年 | 糧食自給率\n1984 | 55.60\n1989 | 45.41\n1994 | 38.49\n1999 | 35.76\n2004 | 32.05\n2009 | 31.85\n2014 | 34.19\n2019 | 32.24\n2024 | 30.78\n2025 | 30.36\n來源：農業部統計處糧食自給率（熱量）開放資料，現行修正序列",

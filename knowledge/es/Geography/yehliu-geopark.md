@@ -14,14 +14,14 @@ readingTime: 8
 curation: 'incubating'
 curationReason: 'thin'
 translatedFrom: 'Geography/野柳.md'
-sourceCommitSha: '22286539e'
-sourceContentHash: 'sha256:061c7b5484113eed'
-sourceBodyHash: 'sha256:e080c9e068d13667'
+sourceCommitSha: '9b529b791'
+sourceContentHash: 'sha256:f3ff8d8975cb1b66'
+sourceBodyHash: 'sha256:e3274096a50d40af'
 translatedAt: '2026-11-05T06:39:46.659527+00:00'
 ---
 
 > **Panorama en 30 segundos:**
-> El parque geológico de Yehliu no es solo un destino turístico en el norte de Taiwán; fue en su tiempo el temido «Punto Diablos» (cabo del diablo) en los mapas de navegación españoles. Su famosa «Cabeza de Reina» no es eterna: el perímetro de su cuello ha pasado de 220 centímetros hace veinte años a menos de 120 centímetros en la actualidad. Este artículo te adentrará en este paisaje descrito como «lo más parecido a Marte en tierra firme», te permitirá conocer la calidez humana del pescador heroico Lin Tian-zhen y explorará por qué los esfuerzos humanos por «detener el envejecimiento» con nanotecnología deben, en última instancia, rendirse ante la ley natural de la decadencia.
+> El parque geológico de Yehliu no es solo un destino turístico en el norte de Taiwán; fue en su tiempo el temido «Punto Diablos» (cabo del diablo) para los navegantes españoles. Su famosa «Cabeza de Reina» no es eterna: el perímetro de su cuello ha pasado de 220 centímetros hace veinte años a menos de 120 centímetros en la actualidad. Este artículo te adentrará en este paisaje descrito como «lo más parecido a Marte en tierra firme», te permitirá conocer la calidez humana del pescador heroico Lin Tian-zhen y explorará por qué los esfuerzos humanos por «detener el envejecimiento» con nanotecnología deben, en última instancia, rendirse ante la ley natural de la decadencia.
 
 El 18 de marzo de 1964, enormes olas azotaban la costa de Wanlin, en Yehliu. Un estudiante universitario que visitaba la zona cayó accidentalmente al mar. Lin Tian-zhen, un pescador que regentaba un pequeño puesto de comida en los alrededores, se lanzó al agua sin dudar para rescatarlo, y ambos perdieron la vida trágicamente. Esta historia se incluyó posteriormente en los libros de texto de educación primaria con el título «El pescador heroico», convirtiéndose en un recuerdo compartido por innumerables taiwaneses.[^1]
 
@@ -29,7 +29,7 @@ Hoy, al recorrer el parque geológico de Yehliu en busca de la Cabeza de Reina, 
 
 ### Del «cabo del diablo» a la «tortuga de Yehliu»
 
-Durante la Era de los Descubrimientos, los cartógrafos españoles marcaron este saliente marino en sus cartas de navegación como «Punto Diablos», es decir, «cabo del diablo».[^2] Los barcos que navegaban por las aguas del norte de Taiwán solían naufragar debido a las peligrosas corrientes submarinas y los arrecifes ocultos de la zona, lo que llenaba de temor a los marineros. Curiosamente, los habitantes locales, que no entendían español, deformaron «Diablos» (diablo) en «ia-los», y la pronunciación evolucionó hasta convertirse en el actual «Yehliu» (ia-liu) en taiwanés.[^3]
+Durante la Era de los Descubrimientos, los navegantes españoles bautizaron este cabo como «Punto Diablos», es decir, «cabo del diablo». El nombre figura también en un mapa antiguo de la región de Taipéi trazado por neerlandeses.[^2] Los barcos que navegaban por las aguas del norte de Taiwán solían naufragar debido a las peligrosas corrientes submarinas y los arrecifes ocultos de la zona, lo que llenaba de temor a los marineros. Curiosamente, los habitantes locales, que no entendían español, deformaron «Diablos» (diablo) en «ia-los», y la pronunciación evolucionó hasta convertirse en el actual «Yehliu» (ia-liu) en taiwanés.[^3]
 
 Vista desde el aire, esta lengua de tierra de aproximadamente 1.700 metros de longitud se asemeja a una tortuga gigante sumergiéndose en el mar, por lo que los lugareños también la llaman «tortuga de Yehliu». La formación de esta «tortuga gigante» se remonta a las areniscas de la formación Dailiao de hace 22 millones de años, que fueron empujadas y elevadas durante el orógeno de Penglai hace 6 millones de años.[^4] Yehliu entera es una montaña monoclinal inclinada 20 grados hacia el sureste; los geólogos la consideran «el lugar de la Tierra que más se parece a Marte», y su riqueza paisajística la convierte en un museo natural.
 
@@ -53,7 +53,7 @@ El debate más profundo radica en: ¿debemos intervenir artificialmente en la na
 
 ### El protector que viene del agua y cruza el fuego
 
-Además de sus maravillas geológicas, el alma de Yehliu también reside en su singular cultura religiosa. Cada año, durante el Festival de los Faroles, el templo Bao'an de Yehliu celebra el único ritual de «purificación del puerto por los dioses» de todo Taiwán. Esta tradición se remonta a 1820 (vigésimo quinto año del reinado Jiaqing de la dinastía Qing), cuando un velero sin tripulación transportando una estatua del dios Kaizhang Shengwang llegó a la deriva frente al puerto de Yehliu. Tras recoger la estatua, la epidemia que asolaba la zona desapareció milagrosamente.[^8]
+Además de sus maravillas geológicas, el alma de Yehliu también reside en su singular cultura religiosa. Cada año, durante el Festival de los Faroles, el templo Bao'an de Yehliu celebra el único ritual de «purificación del puerto por los dioses» de todo Taiwán. Según la tradición local, en 1820 (vigésimo quinto año del reinado de Jiaqing, de la dinastía Qing) llegó a la deriva frente al puerto de Yehliu un barco sin tripulación que llevaba una estatua de Kaizhang Shengwang y materiales de construcción. Los vecinos llevaron la estatua a tierra y construyeron un templo para venerarla. Otra leyenda atribuye el origen del ritual a un naufragio a finales de la dinastía Qing. Siguiendo las indicaciones de la deidad, los vecinos llevaron un palanquín sagrado al agua durante el Festival de los Faroles para inspeccionar el puerto.[^8]
 
 Durante la ceremonia, los hombres fuertes saltan al frío agua del puerto con las andas divinas sobre los hombros (purificación del puerto) y luego caminan descalzos sobre brasas ardientes (paso por el fuego), simbolizando «venir del agua y cruzar el fuego», en busca de viajes marítimos seguros y pesquerías abundantes.[[9] Este ritual vigoroso y rebosante de vitalidad contrasta fuertemente con la Cabeza de Reina, que en silencio se desvanece en la orilla.
 

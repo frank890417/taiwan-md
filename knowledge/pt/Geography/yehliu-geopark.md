@@ -14,9 +14,9 @@ readingTime: 8
 curation: 'incubating'
 curationReason: 'thin'
 translatedFrom: 'Geography/野柳.md'
-sourceCommitSha: '22286539e'
-sourceContentHash: 'sha256:061c7b5484113eed'
-sourceBodyHash: 'sha256:e080c9e068d13667'
+sourceCommitSha: '9b529b791'
+sourceContentHash: 'sha256:f3ff8d8975cb1b66'
+sourceBodyHash: 'sha256:e3274096a50d40af'
 translatedAt: '2026-11-05T05:44:22.310389+00:00'
 ---
 
@@ -29,7 +29,7 @@ Hoje, ao entrar no Parque Geológico de Yehliu, os visitantes, ao procurar a Cab
 
 ### De 'Cabo do Diabo' a 'Tartaruga de Yehliu'
 
-Durante a Era das Grandes Navegações, os mapas marítimos espanhóis marcaram essa ponta de costa proeminente como “Punto Diablos”, que significa “Cabo do Diabo”.[^2] Os navios que passavam pelo mar do norte de Taiwan frequentemente se afundavam aqui devido às correntes perigosas e aos recifes densos, e os marinheiros sentiam grande reverência por esse local. Curiosamente, os habitantes locais não entendiam o espanhol e confundiram “Diablos” (diabo) com “ia-los”, cuja pronúncia evoluiu até hoje, tornando‑se a pronúncia taiwanesa “Yehliu” (ia-liu).[^3]
+Durante a Era das Grandes Navegações, marinheiros espanhóis chamaram este promontório de “Punto Diablos”, ou “Cabo do Diabo”. O nome também aparece num mapa antigo da Grande Taipei feito por neerlandeses.[^2] Os navios que passavam pelo mar do norte de Taiwan frequentemente se afundavam aqui devido às correntes perigosas e aos recifes densos, e os marinheiros sentiam grande reverência por esse local. Curiosamente, os habitantes locais não entendiam o espanhol e confundiram “Diablos” (diabo) com “ia-los”, cuja pronúncia evoluiu até hoje, tornando‑se a pronúncia taiwanesa “Yehliu” (ia-liu).[^3]
 
 De cima, essa ponta de costa de aproximadamente 1.700 metros parece uma enorme tartaruga submersa, razão pela qual os locais também a chamam de “Tartaruga de Yehliu”. A formação dessa “tartaruga gigante” remonta a 22 milhões de anos atrás, à camada de arenito de Daliao, e foi empurrada e levantada durante a orogenia de Penglai há 6 milhões de anos. [^4] Todo Yehliu é uma montanha de face única que inclina 20 graus para sudeste; os geólogos a chamam de “o lugar que mais se assemelha a Marte na terra”, e sua riqueza paisagística é digna de um museu natural.
 
@@ -55,7 +55,7 @@ A discussão mais profunda é: devemos interferir artificialmente na natureza? U
 
 ### O guardião que vem da água e vai para o fogo
 
-Além da maravilha geológica, o espírito de Yehliu também se manifesta em sua cultura religiosa única. Todo Ano Novo Lunar, o Templo de Segurança de Yehliu realiza o único “Ritual de Limpeza Divina” em Taiwan. Essa tradição remonta a 1820 (25º ano da era Jiaqing da Dinastia Qing), quando um barco de vela sem tripulação carregava a estátua do Santo Rei de Kaichang que flutuou para fora do porto de Yehliu; os moradores receberam a estátua de volta, e a epidemia desapareceu milagrosamente. [^8]
+Além da maravilha geológica, o espírito de Yehliu também se manifesta em sua cultura religiosa única. Todo ano, durante o Festival das Lanternas, o Templo Bao’an de Yehliu realiza o único “Ritual de Limpeza Divina” em Taiwan. Segundo a tradição local, em 1820 (25.º ano do reinado de Jiaqing, na dinastia Qing), um barco sem tripulação que levava uma estátua de Kaizhang Shengwang e materiais de construção ficou à deriva ao largo de Yehliu. Os moradores trouxeram a estátua para terra e construíram um templo para abrigá-la e prestar-lhe culto. Outra lenda atribui a origem do ritual a um naufrágio no fim da dinastia Qing. Por orientação da divindade, os moradores entraram na água com um palanquim sagrado durante o Festival das Lanternas para inspecionar o porto. [^8]
 
 No ritual, os guerreiros carregam o carrinho divino e pulam para a água fria do porto (Limpeza Divina), depois pisam descalços sobre o fogo ardente (Fogo Divino), simbolizando “vem da água, vai para o fogo”, pedindo segurança no mar e abundância de pesca. [^9] Essa celebração vigorosa e cheia de vida contrasta fortemente com a silenciosa e lenta perda da Cabeça da Rainha na costa.
 

@@ -22,10 +22,10 @@ readingTime: 10
 curation: 'incubating'
 curationReason: 'thin'
 translatedFrom: 'Culture/長輩圖.md'
-sourceCommitSha: '22286539e'
-sourceContentHash: 'sha256:a9ec01947f1e86fd'
-sourceBodyHash: 'sha256:5921893fd25166ac'
-translatedAt: '2026-11-05T04:27:59.375828+00:00'
+sourceCommitSha: 'f9f6747c3'
+sourceContentHash: 'sha256:68184281270ec9bd'
+sourceBodyHash: 'sha256:a9d2690be8c17f2e'
+translatedAt: '2026-12-31T18:45:00+00:00'
 ---
 
 > **Ringkasan 30 Detik:**
@@ -58,11 +58,11 @@ Dalam konteks gambar salaman lansia, elemen gambar bukan racikan sembarangan, me
 
 Dibanding ngetik, para lansia sering habiskan lebih banyak waktu untuk pilih gambar dengan makna tepat.[^3] Bagi mereka, kirim gambar Buddha sama saja dengan menyalakan lampion kesejahteraan untukmu di pura.
 
-### "Aku Masih Di Sini, Aku Memikirkanmu": Konfirmasi Keberadaan di Platform Media Sosial
+### "Aku Masih di Sini, Aku Mengingatmu": Konfirmasi Keberadaan di Platform Media Sosial
 
-Kenapa lansia begitu suka kirim gambar salaman lansia? Psikolog menganalisis, ini perilaku "mencari pengakuan dan rasa memiliki".[^4] Bagi kaum lansia pasca-pensiun dengan lingkungan sosial yang menyusut, grup LINE adalah salur penting mereka terhubung dengan masyarakat.
+Kenapa lansia begitu suka kirim gambar salaman lansia? Sebuah artikel psikologi populer berpendapat bahwa hal ini serupa dengan perilaku anak muda dalam mencari pengakuan dan rasa memiliki.[^4] Bagi kaum lansia pasca-pensiun dengan lingkungan sosial yang menyusut, grup LINE adalah salur penting mereka terhubung dengan masyarakat.
 
-"Sebenarnya buat orang tua, ngetik lambat, mata buruk, ngetik 'apa kabar' aja butuh lima menit." Seorang netizen yang sharing perasaan ibunya di Threads bilang, gambar penuh bunga di baliknya artinya: "Aku hari ini masih hidup, dan aku masih memikirkanmu."[^5]
+"Sebenarnya buat orang tua, ngetik lambat, penglihatan kurang baik, ngetik 'apa kabar' butuh lima menit." Seorang pengguna Threads menulis bahwa gambar penuh bunga segar dan Buddha itu sebenarnya berarti: "Hari ini aku masih hidup, dan aku masih mengingatmu."[^5]
 
 Saat mengirim pesan, keinginan mereka ikut dunia anak cucu sudah terpenuhi. Soal kamu balas atau tidak, balas apa, bagi mereka sering jadi kedua.
 
@@ -98,13 +98,13 @@ Besok pas HP kamu ding dong pagi-pagi, lihat gambar "selamat pagi" berkedip caha
 
 [^4]: [不懂長輩圖？因為你只想到你自己](https://onyourpsy.com/051001-2/) — 哇賽！心理學 2016 年專文，分析長輩圖背後的歸屬感與認同尋求動機
 
-[^5]: [為什麼長輩每天早上都要傳「蓮花早安圖」？](https://www.threads.com/@grandmafeelcool/post/DUc25IcAGhH/) — Threads 2026 第一人稱轉述，紀錄母親視角下長輩圖作為生存確認的意義
+[^5]: [Mengapa lansia mengirim "gambar selamat pagi teratai" setiap pagi?](https://www.threads.com/@grandmafeelcool/post/DUc25IcAGhH/) — Unggahan sudut pandang orang pertama di Threads 2026 yang melihat gambar salaman lansia sebagai semacam "absensi digital"
 
 [^6]: [長輩圖終結者 - 有趣板](https://www.dcard.tw/f/funny/p/224375091) — Dcard 2016 年貼文，年輕人反制長輩圖洗版的世代衝突實例
 
 [^7]: [長輩圖錯了嗎？銀髮族熱愛、年輕人卻嘲笑的小圖片，其實很有用](https://opinion.cw.com.tw/blog/profile/390/article/9375) — 獨立評論@天下 2020 年深度評論，重新詮釋長輩圖的社會功能
 
-[^8]: [長輩群組內假訊息流竄現象之深度剖析：台灣脈絡下的成因](https://home.gamer.com.tw/artwork.php?sn=6127379) — 巴哈姆特 2025 年深度調查，剖析假訊息透過長輩圖在家庭群組傳播的機制
+[^8]: [Analisis mendalam fenomena beredarnya hoaks di grup lansia: penyebab dalam konteks Taiwan](https://home.gamer.com.tw/artwork.php?sn=6127379) — Artikel rangkuman yang diterbitkan anggota Bahamut di ruang kreasi pribadinya pada 2025 (bukan investigasi resmi Bahamut), membahas cara hoaks menyebar melalui gambar salaman lansia di grup keluarga
 
 [^9]: [長輩圖、影片藏「春節補助1.2萬」假消息警通報下架](https://tw.news.yahoo.com/%E9%95%B7%E8%BC%A9%E5%9C%96-%E5%BD%B1%E7%89%87%E8%97%8F-%E6%98%A5%E7%AF%80%E8%A3%9C%E5%8A%A91-2%E8%90%AC-%E5%81%87%E6%B6%88%E6%81%AF-121119947.html) — Yahoo 新聞 2025 年案例，春節補助假訊息透過長輩圖傳播被警方下架的實例
 

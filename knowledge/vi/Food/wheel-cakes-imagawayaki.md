@@ -49,7 +49,7 @@ Vào cuối thế kỷ 19, khi người Nhật thống trị, loại bánh này 
 
 Bánh bánh xe mới trở thành "món ăn vặt nhà nói" chính thức, điểm chuyển đo lại quan trọng xảy ra vào những năm 1960 tại Wanda, Đắc Lịch.
 
-Theo hồ sơ của Cục Nông nghiệp và Hội Nông dân Wanda, việc trồng đậu đỏ ở Wanda bắt đầu vào những năm 1960 (thế kỷ 20), khi họ giới thiệu các giống đậu đỏ "Lại chủng" từ Alishan, Chiayi[^3]. Sau khi cộng đồng Wanda thành công trong việc thử nghiệm đậu đỏ, chỉ sau ba năm, đậu đỏ đã trở thành một loại cây phụ trợ kinh tế của khu vực Wanda.
+Theo Hội Nông dân hương Vạn Đan (Wandan), huyện Bình Đông bắt đầu trồng đậu đỏ vào thập niên 1960 với giống địa phương “Zailai Zhong” được đưa về từ Alishan, huyện Gia Nghĩa[^3]. Chưa đầy ba năm sau khi trồng thử thành công ở Vạn Đan, đậu đỏ đã trở thành cây trồng thương phẩm sau vụ lúa thứ hai.
 
 Vào năm 1970 (năm 59 của Dân Quốc), một gian hàng nhỏ đã xuất hiện bên cạnh trường tiểu học Wanda, do Huang Nguến Đến khởi xuất phát từ cách màng đậu đỏ tươi nhất khu vực làm bánh[^4].
 
@@ -86,7 +86,7 @@ Từ bánh Imagawa-yaki đắt giá của Nhật Bản, đến bánh đậu đ�
 
 [^2]: [TLife Tàu Kỵ: Ăn bánh đậu đỏ, hãy biết trước bánh bánh xe!](https://tlife.thsrc.com.tw/tw/article/1438) — Giới thiệu về nguồn gốc bánh bánh xe từ thời Nhật thống trị đưa vào Đài Loan, và vị trí xã hội của nó như một món ăn đắt giá.
 
-[^3]: [Hội Nông dân Wanda: Giới thiệu ngành đậu đỏ và lịch sử](https://www.pwfa.org.tw/m/404-1023-1190.php?Lang=zh-tw) — Bản ghi chép chính thức về nguồn gốc ngành đậu đỏ Wanda, từ việc thử nghiệm thành công vào những năm 1960 đến khi trở thành sản phẩm đặc sản địa phương.
+[^3]: [Hội Nông dân hương Vạn Đan: Giới thiệu ngành đậu đỏ](https://www.pwfa.org.tw/pages/introduction-to-red-bean-industry) — Ghi lại quá trình đậu đỏ được trồng thử ở Vạn Đan rồi trở thành đặc sản địa phương.
 
 [^4]: [Khám phá đường phố: Nơi sinh ra bánh đậu đỏ Wanda! 49 năm vận hành](https://today.line.me/tw/v3/article/NpnjKG) — Phỏng vấn chủ cửa hàng đầu tiên của bánh đậu đỏ Wanda, ghi lại câu chuyện kinh doanh và đặc sản từ năm 59 của Dân Quốc đến nay.
 
@@ -96,6 +96,6 @@ Từ bánh Imagawa-yaki đắt giá của Nhật Bản, đến bánh đậu đ�
 
 [^7]: [Threads: Bánh đậu đỏ là của Đài Loan hay Nhật Bản?](https://www.threads.com/@jojoh.food/post/DRj4eeWjPrd/) — Thảo luận về vấn đề nhận diện "tên gọi bánh đậu đỏ" trên nền tảng xã hội, thu thập phản hồi của người dân địa phương về tên gọi và kỷ niệm.
 
-[^8]: [Luận văn học: Văn hóa bánh đậu đỏ trong không gian thiết kế – Quyền lực chuyển đổi và nhận diện](https://ndltd.ncl.edu.tw/handle/62383881563079120266) — Luận văn thạo sĩ của Trường Văn hóa Đài Loan, nghiên cứu hệ thống về chuyển đổi nhận diện của bánh đậu đỏ và hiện tượng toàn cầu hóa.
+[^8]: [Sự hình thành văn hóa bánh đậu đỏ: Chuyển dịch quyền lực và bản sắc qua biên giới](https://ndltd.ncl.edu.tw/handle/62383881563079120266) — Luận văn thạc sĩ của Ling-huei Lee tại Đại học Quốc gia Cao Hùng về Khách sạn và Du lịch (2011), nghiên cứu cách imagawayaki của Nhật Bản được bản địa hóa thành bánh đậu đỏ Đài Loan.
 
 [^9]: [Bộ Nông nghiệp: Phân tích kinh tế và thương mại ngành đậu đỏ Đài Loan](https://www.moa.gov.tw/ws.php?id=4431) — Cung cấp số liệu thống kê chính thức về ngành đậu đỏ Đài Loan, phân tích biến động sản lượng và sức cạnh tranh trên thị trường.

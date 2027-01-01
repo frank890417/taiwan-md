@@ -113,7 +113,7 @@ Reading the three foreigners' documents alongside this Taiwanese-language newspa
 
 Articles in the Yi-Wei War series and original historical sources. This series uses an "object-first" method to approach the multiple perspectives of 1895 through specific documents.
 
-- [Yi-Wei War: The 148 Days of the Taiwan Democratic State](/history/yi-wei-war) — Series D-1. Entering through the perspective of 19-year-old Hakka youth Chiang Shao-tsu, recounting the entire arc of the 148-day Democratic State: the president's flight, a poet's surrender, Hakka militia resistance, and the birth of Japan's first colonial government.
+- [Yi-Wei War: The 148 Days of the Taiwan Democratic State](/en/history/1895-taiwan-resistance-war/) — Series D-1. Entering through the perspective of 19-year-old Hakka youth Chiang Shao-tsu, recounting the entire arc of the 148-day Democratic State: the president's flight, a poet's surrender, Hakka militia resistance, and the birth of Japan's first colonial government.
 - [National Museum of Taiwan History Overseas Taiwan Historical Sources Archive](https://taiwanoverseas.nmth.gov.tw/) — A digital collection of 2,100+ pages of foreign-language historical sources on the Yi-Wei War, including translated works by all three authors in this article and British consular reports; can be browsed online directly.
 - [James W. Davidson, _The Island of Formosa, Past and Present_ (1903)](https://archive.org/details/islandofformosap00davi) — The full English text of Davidson's compiled embedded notes, 600+ pages, freely available on Internet Archive. One of the most important English-language primary sources on Taiwanese history; recommended to be read with awareness of the author's positional background.
 

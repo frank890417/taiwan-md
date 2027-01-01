@@ -49,9 +49,9 @@ Depois, ele retornou a Xiamen para continuar como tradutor, mas manteve a ilha n
 
 ## Uma diferença de fuso horário
 
-Em 1858, o Tratado de Tianjin foi assinado, e os portos de Tamsui, Anping, Kaohsiung e Daguu foram abertos ao comércio internacional[^3]. A Grã-Bretanha precisava de alguém para estabelecer uma embaixada em Formosa. Em dezembro de 1860, Swinhoe, com 24 anos, foi nomeado primeiro vice-embaixador britânico em Taiwan.
+O Tratado de Tianjin foi assinado em 1858. Depois disso, os portos de Tamsui, Anping, Keelung e Takao (atual Kaohsiung) foram abertos gradualmente ao comércio internacional[^3]. A Grã-Bretanha precisava de alguém para estabelecer um consulado em Formosa. Em dezembro de 1860, Swinhoe, com 24 anos, foi nomeado o primeiro vice-cônsul britânico em Formosa.
 
-Em julho de 1861, ele chegou à cidade de Taiwan (hoje Tainan), com seu assistente George Braune, e abriu a embaixada britânica[^4]. Seu cargo oficial era resolver disputas comerciais entre comerciantes britânicos e chineses, combater o tráfico de âmbar e lidar com conflitos entre missionários e autoridades locais. Em 1865, foi promovido a embaixador.
+Em julho de 1861, ele chegou à cidade de Taiwan (hoje Tainan) com seu assistente George Braune e abriu o consulado britânico[^4]. Entre suas atribuições oficiais estavam resolver disputas comerciais envolvendo mercadores britânicos, lidar com o contrabando de cânfora e mediar conflitos entre missionários e autoridades locais. Em 1865, foi promovido a cônsul.
 
 Mas ao revisar suas comunicações e artigos, percebe-se uma coisa: seus relatórios diplomáticos incluíam observações de biologia, e suas cartas ao Instituto de Ornitologia da Grã-Bretanha discutiam classificação de espécies, não tratados comerciais[^5]. Em 17 de janeiro de 1862, escreveu uma carta de Tamsui ao _Ibis_ descrevendo um pássaro novo que havia visto naquele dia. Enquanto isso, seus superiores esperavam relatórios sobre receita de portos.
 
@@ -97,7 +97,7 @@ A tartaruga de água doce _Rafetus swinhoei_ seguiu um caminho diferente. Nomead
 
 O legado de Swinhoe em Taiwan vai além das espécies. Em 1862, escreveu um relatório comercial sobre o potencial de exportação do chá de Taiwan[^16]. Esse relatório atraiu indirectamente comerciantes escoceses John Dodd, que trouxe mudas de chá de Anxi em 1869 e exportou pela primeira vez 2.131 onças de chá oolong de Taiwan diretamente para Nova York, com a embalagem "Choicest Formosa Oolong Tea" — o início da exportação de chá de Taiwan, iniciado por um relatório comercial de um naturalista.
 
-Em 1864, publicou dois artigos em _Scientific American_: um sobre o âmbar de Taiwan e outro sobre o papel de arroz do _Cyperus alternifolius_[^17]. O âmbar desencadeou disputas comerciais internacionais em 1868: a empresa de produtos exóticos Yiji provocou a confissão de âmbar, Swinhoe retornou brevemente a Taiwan para resolver a questão, e os dois lados assinaram um tratado de exclusão comercial do âmbar.
+Em 1864, publicou dois artigos na _Scientific American_: um sobre a cânfora de Taiwan e outro sobre a medula de _Tetrapanax papyrifer_, usada para fazer o chamado papel de arroz[^17]. Em 1868, a cânfora desencadeou uma disputa comercial internacional. As autoridades Qing apreenderam a cânfora contrabandeada pela casa comercial Yiji. Swinhoe retornou brevemente a Taiwan para tratar da questão, e os dois lados assinaram um acordo sobre a cânfora que pôs fim ao monopólio.
 
 Ele também deixou, sem perceber, uma "linha de base ecológica". Setenta anos depois, ecologistas usam seus registros para medir o que foi perdido em Taiwan. Alguns habitats que ele descreveu desapareceram, e algumas vilas indígenas que ele mencionou não existem mais.
 
@@ -111,7 +111,7 @@ Seus 3.700 exemplares foram comprados pelo colecionador Henry Sewald e depois do
 
 ## Cem e quarenta e sete anos depois
 
-Em 2013, o Departamento Municipal de Cultura de Kaohsiung restaurou a residência e a embaixada britânicas de Swinhoe, incluindo uma escultura de wax de Swinhoe em ação, recriando a cena dele trabalhando com espécies de macaco-verde de Taiwan. Em 2019, o Museu Nacional de Ciências de Taiwan teve uma exposição especial "Com o Nome de Swinhoe"[^21].
+Em 2013, o Departamento Municipal de Cultura de Kaohsiung restaurou o consulado britânico de Takao e a residência oficial. Uma estátua de cera recria uma cena de Swinhoe trabalhando com um espécime de macaco-de-Taiwan. Em 2019, o Museu Nacional de Ciências de Taiwan teve uma exposição especial "Com o Nome de Swinhoe"[^21].
 
 Em 17 de janeiro de 2019, o neto de quinta geração de Swinhoe, Christopher Swinhoe-Standen, voou da Grã-Bretanha para Kaohsiung. Ele fotografou ao lado da escultura de wax de Swinhoe. "Vou levar a foto para minha mãe de 91 anos," disse. "Estou certo de que essa história será passada adiante na família."[^22]
 
@@ -127,12 +127,12 @@ Aquele pássaro ainda canta nas montanhas de Taiwan. Ele não sabe seu nome cien
 
 **Leituras adicionais**:
 
-- [A Ornitologia de Formosa](/nature/ornitologia-de-formosa) — Análise aprofundada de _The Ornithology of Formosa_ de Swinhoe (1863): 201 nomes latinos, 30 caçadores e as montanhas centrais que ele nunca explorou.
-- [A Era da Restauração Chinesa](/history/era-da-restauracao-chinesa) — Contexto histórico da viagem de Swinhoe: abertura de portas, disputas pelo âmbar, Taiwan entre as fendas do Império.
-- [Espécies Endêmicas de Taiwan](/nature/especies-endemicas-de-taiwan) — Muitas das espécies que Swinhoe registrou foram confirmadas posteriormente como endêmicas de Taiwan.
-- [O Magpie-azul de Taiwan](/nature/magpie-azul-de-taiwan) — Espécie coletada por Swinhoe em 1862, eleita pássaro nacional de Taiwan em 2007 por 520.000 votos.
-- [Li Xianede](/people/li-xianede) — Outro diplomata estrangeiro na época que deixou uma marca profunda em Taiwan, mas com motivações diferentes.
-- [A Guerra do Âmbar no Século XIX](/history/guerra-do-ambul-xix-século) — O artigo de Swinhoe em 1864 sobre o âmbar de Formosa é a história prévia da guerra: diferenças de preço (6/16/28), presentes que autorizavam desbaste, produção anual de 6.000 onças em Tamsui.
+- [A Ornitologia de Formosa](/pt/nature/the-ornithology-of-formosa/) — Análise aprofundada de _The Ornithology of Formosa_ de Swinhoe (1863): 201 nomes latinos, 30 caçadores e as montanhas centrais que ele nunca explorou.
+- [Período de Domínio Qing](/pt/history/qing-dynasty-rule/) — Contexto histórico da estada de Swinhoe: abertura dos portos ao comércio, disputas pela cânfora e a posição de Formosa entre os impérios.
+- [Espécies Endêmicas de Taiwan](/pt/nature/endemic-species/) — Muitas das espécies que Swinhoe registrou foram confirmadas posteriormente como endêmicas de Taiwan.
+- [Pega-azul-de-Taiwan](/pt/nature/taiwan-blue-magpie/) — Swinhoe coletou um exemplar em 1862. A espécie venceu a votação de 2007 para a escolha da ave nacional, com 520.000 votos.
+- [Charles Le Gendre](/pt/people/charles-le-gendre/) — Outro diplomata estrangeiro na época que deixou uma marca profunda em Taiwan, mas com motivações diferentes.
+- [A Guerra da Cânfora no Século XIX](/pt/history/19th-century-camphor-wars/) — O artigo de Swinhoe de 1864 sobre a cânfora de Formosa ajuda a entender os antecedentes da guerra: três preços (6/16/28), presentes para obter licença de corte e uma produção anual de 6.000 piculs em Tamsui.
 
 ## Referências
 
@@ -168,7 +168,7 @@ Aquele pássaro ainda canta nas montanhas de Taiwan. Ele não sabe seu nome cien
 
 [^16]: [Mesmo ^4, Taiwan Panorama (2023)](https://www.taiwan-panorama.com/en/Articles/Details?Guid=c6fa9d92-4c13-4e9e-bd57-3bd138d9e48a) — Relatório comercial de Swinhoe em 1862 atraiu John Dodd, que trouxe mudas de chá de Anxi e exportou pela primeira vez chá oolong de Taiwan para Nova York em 1869.
 
-[^17]: [Swinhoe, "Formosa Camphor," _Scientific American_ (6 Feb 1864): 85; "The Rice-Paper of Formosa," _Scientific American_ (24 Sep 1864): 194](https://www.biodiversitylibrary.org/creator/15136) — Dois artigos publicados em _Scientific American_ descrevendo o âmbar de Taiwan e o papel de arroz do _Cyperus alternifolius_.
+[^17]: [Swinhoe, "Formosa Camphor," _Scientific American_ (6 Feb 1864): 85; "The Rice-Paper of Formosa," _Scientific American_ (24 Sep 1864): 194](https://www.biodiversitylibrary.org/creator/15136) — Dois artigos publicados na _Scientific American_ sobre a cânfora de Taiwan e a medula de _Tetrapanax papyrifer_, usada para fazer o chamado papel de arroz.
 
 [^18]: [Taipei Times: The Diplomat with a Scientific Soul (2019/1/27)](https://www.taipeitimes.com/News/feat/archives/2019/01/27/2003708716) — Inclui citações de Davidson, discussão sobre causas da morte e histórias de descendentes.
 
@@ -178,4 +178,4 @@ Aquele pássaro ainda canta nas montanhas de Taiwan. Ele não sabe seu nome cien
 
 [^21]: [Museu Nacional de Ciências de Taiwan: Exposição Especial "Com o Nome de Swinhoe"](https://www.nmns.edu.tw/exhibit/history_exhibits/swinhoe/index.html) — Exposição de 2019 com curadoria de Chen Huijuan, incluindo rotas de coleta de espécies e história da nomenclatura.
 
-[^22]: [Liberdade: Primeiro descendente de Swinhoe, da Grã-Bretanha a Taiwan, busca raízes (2019/1/18)](https://news.ltn.com.tw/news/life/breakingnews/2675808) — Christopher Swinhoe-Standen visita a embaixada britânica de Swinhoe em 17 de janeiro de 2019, fotografando ao lado da escultura de wax. Reportagens da agência Central e _China Times_ também cobriram a visita.
+[^22]: [Liberdade: Primeiro descendente de Swinhoe, da Grã-Bretanha a Taiwan, busca raízes (2019/1/18)](https://news.ltn.com.tw/news/life/breakingnews/2675808) — Christopher Swinhoe-Standen visitou o consulado britânico de Takao em 17 de janeiro de 2019 e foi fotografado ao lado da estátua de cera de Swinhoe. Reportagens da agência Central e _China Times_ também cobriram a visita.

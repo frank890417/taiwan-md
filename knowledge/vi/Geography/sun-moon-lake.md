@@ -1,6 +1,6 @@
 ---
 title: 'Hồ Sao Mặt Trời: Dưới mực nước 18,18 mét, nơi bị ngập và được nhìn thấy của trái tim Đài Loan'
-description: 'Năm 2026, Hồ Sao Mặt Trời là pin lưu trữ điện hút nhắc lớn nhất trên thế giới, đồng thời là đất của tổ tiên bị mất của người Thảo. Bắt đầu từ năm 1934, khi mực nước tăng 18,18 mét thay đổi địa hình, hồ nước này giữa lòng một kỷ niệm di cư dân cư và triển vọng điện lực bền vững.'
+description: 'Năm 2026, Hồ Sao Mặt Trời đóng vai trò hồ chứa trên của hệ thống thủy điện tích năng lớn nhất Đài Loan, đồng thời là đất của tổ tiên bị mất của người Thảo. Bắt đầu từ năm 1934, khi mực nước tăng 18,18 mét thay đổi địa hình, hồ nước này giữa lòng một kỷ niệm di cư dân cư và triển vọng điện lực bền vững.'
 date: 2026-04-27
 category: 'Geography'
 tags:

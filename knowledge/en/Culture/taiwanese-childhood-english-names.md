@@ -49,7 +49,7 @@ verification:
   unverified:
     [
       '1988《英文名字大全》具名 ISBN — 已改用 1992《英文姓名寶鑑》或泛稱「九〇年代英文姓名類書籍」',
-      'Kevin → Chia-Hao 改名潮 — 已改寫成「實務專家建議加簽護照別名」',
+      'Kevin → Chia-Hao 改名潮 — 已改寫成「護照外文別名的法規說明」',
       '一家四口四種拼法具體案例 — 用「結構性可能」表述（法條承認）',
     ]
 rationale:
@@ -64,9 +64,9 @@ rationale:
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Culture/台灣人小時候的英文名字.md'
-sourceCommitSha: 'a9aad749a'
-sourceContentHash: 'sha256:5edee244dbc608b4'
-sourceBodyHash: 'sha256:1da24d664c73acbd'
+sourceCommitSha: '31fb8abaf1'
+sourceContentHash: 'sha256:5b4ff3f4bb3615b8'
+sourceBodyHash: 'sha256:d0fe0cb9b63e584f'
 translatedAt: '2026-12-25T05:31:57.489131+00:00'
 ---
 
@@ -97,10 +97,10 @@ The scene where the teacher looks at the name list was backed by the physical in
 
 ```tw-timeline
 1983 | Karen Hess Founded | Established in Taipei by Karen Hess and Joseph Chu, focusing on an all-English environment
-1986 | Kid's Castle + Giraffe English Debut | Kid's Castle opened its first branch in Taipei; Giraffe English in Zhongli
+1986 | Kid Castle + Giraffe Founded in the Same Year | Giraffe opened its first children's English teaching center the next year; Kid Castle launched its own textbook in 1988
 1987 | Sesame Street English Enters | Introduced as a licensed brand from the US, using the slogan "NO CHINESE, ENGLISH PLEASE"
-1999 | Mandatory Primary School English | Implementation of the nine-year compulsory education by the Ministry of Education; English names upgraded from cram school rituals to official school records
-Source: Evolution of the four children's English brands cited in this article (Karen Hess, Kid's Castle, Giraffe English, Sesame Street) and 1999 primary school English policy data[^6][^7][^8][^9]
+2001 | English Instruction Introduced in Grades 5 and 6 | Starting in Academic Year 90 (2001) alongside the Grade 1–9 Integrated Curriculum
+Source: Evolution of the four children's English brands cited in this article (Karen Hess, Kid Castle, Giraffe English, Sesame Street) and Academic Year 90 primary school English policy data[^6][^7][^8][^9][^40]
 ```
 
 Karen Hess was formed in 1983 by founders Karen Hess and Joseph Chu[^6]. In 1987, the group expanded to include a research and development team of local and foreign teachers, and in 1990, they opened the first Karen Hess bookstore. Kid's Castle was founded in 1986 and launched its own first-generation children's English teaching material, _Chevady's World_, in 1988[^7]. Giraffe English also started in 1986, opening its first "Early Childhood English Teaching Center" in 1987; by 1989, its English programs were airing on TTV and CTS[^8]. Sesame Street English established its Taiwan headquarters in 1987 as a licensed brand. A 2025 interview by _CommonWealth Magazine_ recorded the slogan it used back then: "**NO CHINESE, ENGLISH PLEASE**"; by 2025, it had accumulated 103 branches and 500,000 students[^9].
@@ -141,11 +141,11 @@ The ranking tells us how common those names were. Where teachers found the names
 > 💡 **Did You Know**
 > Longman, the publishing brand, began in the precincts of St. Paul’s Cathedral in London in 1724 and is now nearly 300 years old. Tom and Mary were defaults of an English textbook industry accumulated by the British Empire’s language publishing from the 18th century, then fitted at the end of the 20th century into standardized children’s English teaching packages and sold across the global Sinophone world. The generation named across Hong Kong and Taiwan was, in effect, named by a British publisher.
 
-## A Passport Will Not Say Kevin Lin: How Three Romanization Systems Divided One Sheet of Paper
+## What Goes in That Field on the Passport: How Three Romanization Systems Divided One Sheet of Paper
 
 The naming history of the children’s English classroom is civil; the naming history of the passport field is national.
 
-Open Article 14, Subparagraph 2 of the Enforcement Rules of the Passport Act. The Chinese text is very clear: “When an applicant applies for a passport for the first time and does not have a foreign-language name, the Chinese name shall be transliterated character by character into Latin letters according to the pronunciation of the **national languages**”[^14]. Note the key term: “national languages,” not “English name.” From the start, the legal design blocked a combination such as Kevin Lin, an “English name + romanized Chinese surname,” from being printed directly in the passport. The official name field in the passport wants the Roman-letter transliteration of the Chinese name, not a separately chosen English name.
+Open Article 14, Subparagraph 2 of the Enforcement Rules of the Passport Act. The Chinese text is very clear: “When an applicant applies for a passport for the first time and does not have a foreign-language name, the Chinese name shall be transliterated character by character into Latin letters according to the pronunciation of the **national languages**”[^14]. Note the key term: “national languages,” not “English name.” This subparagraph applies to applicants without an existing foreign-language name. Subparagraph 4 of the same article provides otherwise: when applying for the first time, if a foreign-language name already appears on an official foreign-language ID or document issued by a government, a hospital birth certificate, or an enrollment certificate or diploma issued by a registered school, it may be adopted with priority[^14]. For those without such documents, the foreign-language name on the passport is the Roman-letter transliteration of the Chinese name.
 
 Beyond pronunciation, how to spell it introduces a second layer of choice. The Ministry of Foreign Affairs’ romanization table lists four systems side by side: Wade-Giles, Mandarin Phonetic Symbols II, Tongyong Pinyin, and Hanyu Pinyin, which people may choose freely[^15]. “Choose freely” was the Ministry’s phrasing in 2016 when it responded to a _Liberty Times_ letter titled “Ministry of Foreign Affairs, Please Don’t Turn Us into ‘Chinese People.’” The letter criticized the Ministry for putting Hanyu Pinyin first in the table; the Ministry answered that “**the order has no special significance**”[^16]. But every time the government changes hands, the ordering of this table gets inspected again.
 
@@ -159,13 +159,13 @@ Sources: Executive Yuan, Ministry of Education, MOFA Gazette
 
 On August 22, 2002, the Chen Shui-bian government sent Tongyong Pinyin to the Executive Yuan for filing as the standard for romanizing place and personal names[^17]. On September 16, 2008, the Ma Ying-jeou government announced the adoption of Hanyu Pinyin, effective January 1, 2009[^18]. On August 9, 2019, the Tsai Ing-wen government, through MOFA order Wai-Shou-Ling-Yi No. 1086603416, amended the “Mandarin pronunciation” in Article 14, Subparagraph 2 to “**national-language** pronunciation,” giving the romanization of Tâi-gí, Hakka, and Indigenous languages equal standing with “Mandarin” romanization[^19]. Three waves of amendment, three sets of political symbols layered onto the same passport.
 
-Misalignment also occurs not only between governments but within families. Article 14, Subparagraph 5, Item 2 of the rules specifically names one reason for change: where “the romanized foreign-language surname differs in spelling from that of a **lineal blood relative or sibling**,” an application for change may be filed[^20]. The existence of this legal clause itself acknowledges a structural phenomenon: in the same family, because parents and children obtained passports under different governments’ romanization standards, surnames may be written in several versions. A legal back door was opened for this kind of misalignment.
+Misalignment also occurs not only between governments but within families. Article 14, Subparagraph 5, Item 2 of the rules specifically names one reason for change: where “the romanized foreign-language surname differs in spelling from that of a **lineal blood relative or sibling**,” an application for change may be filed[^20]. The existence of this legal clause itself acknowledges a structural phenomenon: in the same family, because parents and children obtained passports under different governments’ romanization standards, a surname may be written in three or four versions. Take the surname 張, for example: on the Ministry of Foreign Affairs’ table, Wade-Giles spells it Chang, Mandarin Phonetic Symbols II spells it Jang, Tongyong Pinyin spells it Jhang, and Hanyu Pinyin spells it Zhang. A legal back door was opened for this kind of misalignment.
 
 > 📊 **How Three Romanization Systems Spell the Same Surname**
 >
 > | Surname | Wade-Giles | Tongyong Pinyin | Hanyu Pinyin |
 > | ------- | ---------- | --------------- | ------------ |
-> | 陳      | Chen       | Chen            | Chen         |
+> | 張      | Chang      | Jhang           | Zhang        |
 > | 蔡      | Tsai       | Cai             | Cai          |
 > | 周      | Chou       | Jhou            | Zhou         |
 > | 邱      | Chiu       | Ciou            | Qiu          |
@@ -187,31 +187,29 @@ That customs or client interrogation is a shared experience of all adults in the
 
 Anne Chang wrote about the perspective from the other side on Medium: when she hears others call her Anne, it feels “**warm and everyday**”; when she hears her romanized name, she “**instinctively sits up straight**,” entering a formal, official state[^23]. The same person, called by two names, activates two bodily postures. Anne belongs to the classroom and the cafe; the romanized name belongs to the government and the bank.
 
-The workplace layer has also been institutionalized. A post on Dcard’s tech_job board records that TSMC employees can change their English names in the HR system[^24]. Pull the lens in closer: a 2014 post on PTT’s Tech_Job board wrote that because there were too many duplicate names in the company, the author was coded as “YC13_chen,” the 13th employee in the company named YC_chen[^25]. An English name ultimately became a serial number. In a 2015 BuzzOrange report, Tunghai University associate professor Huang Ying-mei explained that English names can “**bring people closer to one another and free them from rank and position**”; 104 Job Bank chief HR officer Chung Wen-hsiung explained that English names are “**relatively easy to ‘tag’ and help ‘search conversation history’**”[^26]. One is a cultural explanation (de-authoritarianization), the other an engineering explanation (database searchability). Only together are they complete.
+The workplace layer has also been institutionalized. A post on Dcard’s tech_job board records that TSMC employees can change their English names in the HR system[^24]. Pull the lens in closer: under a 2014 post on PTT’s Tech_Job board, someone mentioned in a push comment that a friend’s company email was YC13_chen[^25]. The reason: the company already had 12 YC_chens before him, so the English name ended up with a serial number. In a 2015 BuzzOrange report, Tunghai University associate professor Huang Ying-mei explained that English names can “**bring people closer to one another and free them from rank and position**”; 104 Job Bank chief HR officer Chung Wen-hsiung explained that English names are “**relatively easy to ‘tag’ and help ‘search conversation history’**”[^26]. One is a cultural explanation (de-authoritarianization), the other an engineering explanation (database searchability). Only together are they complete.
 
 > 📝 **Curator’s Note**
-> The childhood English name was assigned. The adult romanized name is locked in by law. In between is a period when you think you have naming authority: you think you chose Kevin, and you also think you chose Kevin as your LinkedIn account. But in reality, the line on the passport has determined since the year you were born what customs will ask you in adulthood. The act of naming never truly returned to your hands; only the person asking the question changed.
+> The childhood English name was assigned. The adult romanized name is mostly determined by regulations. In between is a period when you think you have naming authority: you think you chose Kevin, and you also think you chose Kevin as your LinkedIn account, yet what goes on that passport line also depends on what documents you hold when applying for the first time. The act of naming never truly returned to your hands; only the person asking the question changed.
 
-## Adding a Passport Foreign Alias is NT$1,300 Cheaper Than Changing Your Name
+## Adding a Foreign-Language Alias to a Passport
 
-When Kevin and Chia-hao don't match on a passport, most people's first instinct is to "change the passport." In practice, this solution is difficult to execute, but there is a cheaper alternative.
+When Kevin and Chia-hao don't match on a passport, most people's first instinct is to "change the passport." Whether it can be changed depends on meeting the conditions listed in the regulations; in addition, there is the foreign-language alias field.
 
-Article 14, Subparagraph 5, Item 1 of the Enforcement Rules of the Passport Act is quite rigid: "The transliterated foreign name does not match the pronunciation of the national language of the Chinese name. **Changes made on this basis are limited to one occurrence**" [^27]. This means you only get one chance in your lifetime to change your passport's foreign name based on the reason that "the transliteration is incorrect"; once it's done, there is no second chance.
+Article 14, Subparagraph 5, Item 1 of the Enforcement Rules of the Passport Act is quite rigid: "The transliterated foreign name does not match the pronunciation of the national language of the Chinese name. **Changes made on this basis are limited to one occurrence**"[^27]. This means you only get one chance in your lifetime to change your passport's foreign name based on the reason that "the transliteration is incorrect"; once it's done, there is no second chance. Item 3 of the same subparagraph offers another path: if a birth certificate, diploma, or similar document bears a customarily used foreign-language name verified upon inspection, an application for change may also be filed[^28].
 
-However, Article 14-1 of the same Enforcement Rules opens another window: a Foreign Alias. The rule states: "After the change, the original foreign name shall be listed as an alias, but this may be omitted when renewing or reissuing the passport next time"; "If a second foreign alias already exists, one may be selected for recording during the next renewal or reissue, and **a second foreign alias may not be added**" [^28]. In practical terms, you can keep your official passport name as LIN, CHIA-HAO while simultaneously adding "Kevin Lin" as a foreign alias, with both printed on the same page. The application fee is NT$1,300, with a standard processing time of 10 working days or 3 days for expedited service [^28].
-
-Aithley.com provided a blunt cost assessment regarding this path: "**Unless passport spelling issues cause actual professional or legal difficulties, the cost of changing a 10-year brand is usually higher than the benefit**"; "Keep your existing English name and simultaneously apply for it as a **passport foreign alias**, allowing both to coexist" [^22]. In other words, rather than changing a "Kevin" you have used for 10 years, it is better to add it to your passport so that customs sees "LIN, CHIA-HAO (aka Kevin Lin)," resolving identity alignment in three seconds.
+Article 14-1 of the same Enforcement Rules separately governs the Foreign Alias. Adding a foreign-language alias for the first time requires a surname, which must match the passport's foreign-language surname or be transliterated from the national-language pronunciation of the Chinese surname (holders of the aforementioned supporting documents are exempt), while the given name must conform to customary usage[^28]. Someone whose official passport name is LIN, CHIA-HAO can apply under this rule to add "Kevin Lin" as a foreign-language alias. Adding an alias for the first time during a passport's validity period requires applying for a replacement passport[^41]. The replacement fee for applicants aged 14 and older is NT$1,300, with standard pickup 10 working days after acceptance[^42].
 
 ```tw-stat
-NT$1,300 | Add Foreign Alias | One-time application; can list two names
-NT$0 Extra | Name Change Quota | Limited to one time; once used, it is locked
-3 Working Days | Expedited Pickup | Standard is 10 working days
-Source: Enforcement Rules of the Passport Act, Article 14-1 (Foreign Alias) and practical cost assessment [^22][^28]
+NT$1,300 | Passport Replacement Fee | Required when adding a foreign alias for the first time (age 14+)
+1 time | Transliteration-Mismatch Quota | Changes on this ground are limited to once
+10 working days | Standard Pickup | Counted from acceptance, excluding weekends and holidays
+Source: Articles 14 and 14-1 of the Enforcement Rules of the Passport Act and Bureau of Consular Affairs instructions[^28][^41][^42]
 ```
 
 Taiwanese society demonstrated the weight of changing names once in 2021. That year, a sushi restaurant promotion offered free salmon to anyone who changed their name to "Salmon," leading 331 people to visit household registration offices to change their names—an event known in history as the "Salmon Chaos"[^29]. The Interior Ministry joked on Facebook that anyone who used up their quota might be stuck with “Salmon”[^30]. Article 9 of the Name Act limits changes of given name to three when the grounds are a vulgar or indecent meaning, an excessively long transliteration or a special reason[^39]. Four years later, Taichung reported that about 80% of the 50 people whose changes it handled had applied to change back. About 20% still had “Salmon” in their names[^29].
 
-A passport's foreign name and a national ID's Chinese name are two independent tracks: the former is "limited to one occurrence," while the latter is "limited to three changes on the grounds listed above." But both tracks teach the same lesson: in Taiwan, once a name is written on official documents, it carries weight, and changing it comes at a price. Therefore, that cheaper path—adding an alias for NT$1,300—is actually a systemic compromise. It says, "That 'Kevin' assigned to you in childhood doesn't need to be changed; we will let it coexist with your transliterated name on the same page."
+A passport's foreign name and a national ID's Chinese name are two independent tracks: the former is "limited to one occurrence," while the latter is "limited to three changes on the grounds listed above." But both tracks teach the same lesson: in Taiwan, once a name is written on official documents, it carries weight, and changing it comes at a price. Therefore, the foreign-language alias field is actually an institutional compromise. It says, "That 'Kevin' assigned to you in childhood doesn't need to be changed; we will let it coexist with your transliterated name on the same page."
 
 ## Kolas's Father's Japanese Name: Indigenous People Named Three Times
 
@@ -223,13 +221,13 @@ Agent: Empire of Japan | Agent: ROC Government | Agent: Parents + Cram-school te
 Target: All of Taiwan | Target: Everyone (especially Indigenous peoples) | Target: Preschool to primary school
 Degree of Coercion: Permit system, 2.06% changed | Degree of Coercion: 100% within a 3-month deadline | Degree of Coercion: Voluntary; default in English classes
 Name Location: Legal household registration | Name Location: Legal household registration | Name Location: Permanent classroom nickname
-Abolished: Reverted on 1945/12/15 | Abolished: Traditional names can be restored from 1995 | Never abolished
+Abolished: Deadline to revert from 1946/5/21 | Abolished: Traditional names can be restored from 1995 | Never abolished
 Sources: Kōminka Movement Soshi Kaimei, the 1946 "Regulations for the Restoration of Original Names by the People of Taiwan Province," and historical materials on the Indigenous Name Rectification Movement cited in this text[^33][^34]
 ```
 
 On February 11, 1940 (an auspicious day in the 2600th year of the Imperial Calendar), the Governor-General of Taiwan issued an amendment to the "Household Registration Rules" via Government Ordinance No. 19, launching _soshi kaimei_ (the practice of changing one's surname to a Japanese one). The Wikipedia entry for "Kōminka Movement" summarizes the figures: "By the end of 1941, about 1% of the population in Taiwan had changed their names. From 1940 to 1943, a total of 126,000 people changed their names. With Taiwan's total population being approximately 6.13 million in 1943, the number of people who changed their names accounted for about **2.06%** of the total population"[^31]. Comparing this to contemporary figures from Korea, research by Kita Yoshihiro, an editorial committee member of the Nikkei Newspaper's culture department, notes: "Korea: **80%** underwent _soshi kaimei_; Taiwan: **a few percent** changed their names"[^32]. The difference between Taiwan's 2% and Korea's 80% was not a matter of willingness, but institutional design. In Taiwan, it was a "permit system + conditional review" (requiring Japanese-speaking households + an "Imperial subject" temperament), whereas in Korea, it was "voluntary declaration, but those who refused were excluded from food rations, public office, and priority for forced labor"[^31].
 
-After the war ended in 1945, on May 21, 1946, the Nationalist Government announced the "Regulations for the Restoration of Original Names by the People of Taiwan Province," requiring everyone in Taiwan to change their Japanese names from the colonial period back to Chinese names within three months[^33]. For families who had lived under Japanese rule, this was merely a matter of filling in Han characters; for Indigenous peoples, it was an act of linguistic genocide, as their traditional names had no corresponding Han characters. Relevant research records from the Institute of Ethnology at Academia Sinica state:
+After the war ended in 1945, on May 21, 1946, the Taiwan Provincial Administrative Executive Office promulgated and enforced the "Amended Regulations for the Restoration of Original Names by the People of Taiwan Province," requiring everyone in Taiwan to change their Japanese names from the colonial period back to Chinese names within three months[^33][^34]. For families who had lived under Japanese rule, this was merely a matter of filling in Han characters; for Indigenous peoples, it was an act of linguistic genocide, as their traditional names had no corresponding Han characters. Relevant research records from the Institute of Ethnology at Academia Sinica state:
 
 > **✦** "Under the pressure of completing [the process] within three months... household registration offices would **arbitrarily assign names to Indigenous people using the Mandarin dictionary and other common dictionaries**... leading to situations where entire settlements or villages were assigned names collectively to facilitate registration."[^34]
 
@@ -272,7 +270,7 @@ Most respondents got their first English name in preschool or elementary school.
 > 📝 **Curator’s Note**
 > Naming authority seems to be coming home: from cram-school teachers back to parents, then from parents back to children themselves (changing from Mary to Chloe in high school is a common path). So the moment of “when do I truly get to decide what I am called?” may never really arrive. It is merely deferred to the next identity document, such as university records, passport, immigration file, or workplace brand, and handed to the next system for further interrogation.
 
-Hong Kong offers a comparative figure: according to a 2015 survey by Bacon-Shone, Bolton, and Luke at the University of Hong Kong’s Social Sciences Research Centre, “25.8% of Hongkongers have English given names in their legal names, while another 38.3% use English names in everyday life even though those are not in their legal names” — a combined **64.1%**[^37]. The key difference is this: Hong Kong English names can enter the **Hong Kong identity card**; in Taiwan, English names remain classroom nicknames forever, unable to enter the national ID card or the official passport name field[^38]. Hong Kong has a legal status supported by colonial history; Taiwan has only cram-school tuition paid by parents themselves.
+Hong Kong offers a comparative figure: according to a 2015 survey by Bacon-Shone, Bolton, and Luke at the University of Hong Kong’s Social Sciences Research Centre, “25.8% of Hongkongers have English given names in their legal names, while another 38.3% use English names in everyday life even though those are not in their legal names” — a combined **64.1%**[^37]. The key difference is this: Hong Kong English names can enter the **Hong Kong identity card**; in Taiwan, English names remain classroom nicknames forever, unable to enter the national ID card; to enter the passport’s foreign-language name field, supporting documents such as a birth certificate or diploma are required[^14][^38]. Hong Kong has a legal status supported by colonial history; Taiwan has only cram-school tuition paid by parents themselves.
 
 Kolas Yotaka on a 2024 national ID card is currently the farthest marker in Taiwan’s naming history: a name once rewritten by colonizers has finally come home on its own identity card. But at that same moment, on the first day of class at a children’s English school somewhere in Taipei, a teacher stands before a five-year-old child, glances at a list, and announces: “You are Olivia.” Olivia receives this name while still learning Zhuyin, Taiwan’s Mandarin phonetic symbols.
 
@@ -308,7 +306,7 @@ _(Hero and scene images to be inserted during Stage 4 media weaving. Expected an
 
 [^7]: [Baby Edu Hub: Complete Review of Kid Castle English](https://babyeduhub.com/kidcastle-reviews/) — Children’s English education review site recording Kid Castle’s founding in 1986, its 1988 development of the first generation of in-house children’s English materials, _Chevady’s World_, and the establishment of the KID CASTLE brand in 1990; the single secondary source for this article’s Kid Castle information.
 
-[^8]: [Giraffe English: About Giraffe](https://www.giraffe.com.tw/aboutGiraffe.html) — Corporate history page for Giraffe English, recording its founding in 1986, first children and youth English teaching center in 1987, English programs broadcast on TTV and CTS in 1989, and current 658 branches.
+[^8]: [Giraffe English: About Giraffe](https://web.archive.org/web/20260718023632/https://www.giraffe.com.tw/aboutGiraffe.html) — Corporate history page for Giraffe English, recording its founding in 1986, first children and youth English teaching center in 1987, English programs broadcast on TTV and CTS in 1989, and nearly 300 branches.
 
 [^9]: [_CommonWealth Magazine_: “Sesame Street English Does More Than Teach English” (2025)](https://www.cw.com.tw/article/5072615) — _CommonWealth Magazine_ interview with Sesame Street English recording its 1987 launch slogan “NO CHINESE, ENGLISH PLEASE” and its 2025 scale of 103 branches and 500,000 students.
 
@@ -320,7 +318,7 @@ _(Hero and scene images to be inserted during Stage 4 media weaving. Expected an
 
 [^13]: [Plurk user i4iys5: elementary-school Longman textbook recollection](https://www.plurk.com/p/i4iys5) — Taiwanese Plurk user recalling elementary-school Longman English materials with “Peter/Mary, Tom/Sally” characters, parallel evidence with the Hong Kong parenting forum that Longman character lists were consistent across children’s English education in Hong Kong and Taiwan.
 
-[^14]: [Bureau of Consular Affairs, MOFA: Enforcement Rules of the Passport Act](https://law.mofa.gov.tw/LawContent.aspx?LSID=FL027080) — Source of the verbatim Article 14, Subparagraph 2 language: “When an applicant applies for a passport for the first time and does not have a foreign-language name, the Chinese name shall be transliterated character by character into Latin letters according to the pronunciation of the national languages,” the legal basis for this article’s claim that “a passport will not say Kevin Lin.”
+[^14]: [Laws & Regulations Database: Enforcement Rules of the Passport Act, Article 14](https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=E0030004&flno=14) — Article 14, Subparagraph 2 provides that first-time applicants without a foreign-language name transliterate their Chinese name character by character according to national-language pronunciation; Subparagraph 4 provides that existing foreign-language names on official government IDs, hospital birth certificates, or enrollment certificates and diplomas from registered schools may be adopted with priority.
 
 [^15]: [Bureau of Consular Affairs, MOFA: Foreign-Language Name Romanization Table](https://www.boca.gov.tw/cp-2-4226-c0eff-1.html) — Official BOCA romanization table listing Wade-Giles, Mandarin Phonetic Symbols II, Tongyong Pinyin, and Hanyu Pinyin side by side for people to choose freely.
 
@@ -336,19 +334,19 @@ _(Hero and scene images to be inserted during Stage 4 media weaving. Expected an
 
 [^21]: [_Taiwan Panorama_: Romanization Wars](https://www.taiwan-panorama.com/) — _Taiwan Panorama_ feature recording concrete street cases in Taipei: road signs on opposite sides of Guangfu South Road rendering “光復” as Kwangfu and Guangfu, and Zhongxiao East Road shifting from Chunghsiao in Section 4 to ZhongSiao in Section 5, showing the visual misalignment caused by romanization policy changes.
 
-[^22]: [Aithley.com: Taiwan Passport Romanization Guide](https://aithley.com/taiwan-guide/passport-romanization/) — Passport romanization explainer offering the “golden quote” case in which Kevin, after using the name for three years, is asked at U.S. customs, “So your name is Chia-hao, not Kevin?” It also gives the practical reverse recommendation: keep the existing English name and add it as a passport English alias for NT$1,300.
+[^22]: [Aithley.com: Taiwan Passport Romanization Guide](https://aithley.com/taiwan-guide/passport-romanization/) — Passport romanization explainer discussing romanization systems and foreign-language aliases on Taiwan passports.
 
 [^23]: [Anne Chang: “My Name” (Medium)](https://annechang11.medium.com/%E6%88%91%E7%9A%84%E5%90%8D%E5%AD%97-%E8%8B%B1%E6%96%87%E6%9A%B1%E7%A8%B1%E8%88%87%E6%9C%AC%E5%90%8D%E7%9A%84%E9%81%B8%E6%93%87-477295b5e8ea) — Personal essay recording two different bodily postures when hearing Anne versus a romanized legal name (warm everydayness versus sitting up straight), showing the dual-track switching between English nickname and romanized given name in adulthood.
 
 [^24]: [Dcard tech_job board: “Useless Little TSMC Tip: Changing Your English Name”](https://www.dcard.tw/f/tech_job/p/241201657) — TSMC employee post recording that the company HR system allows employees to change their English names, revealing the highly institutionalized use of English names in the technology workplace.
 
-[^25]: [PTT Tech_Job board: M.1417156688 (2014)](https://www.ptt.cc/bbs/Tech_Job/M.1417156688.A.E20.html) — User records being coded as “YC13_chen” because of duplicate names in the company, the 13th YC_chen, providing a concrete case of English names being databased and serialized inside large technology firms.
+[^25]: [PTT Tech_Job board: M.1417156688 (2014)](https://www.ptt.cc/bbs/Tech_Job/M.1417156688.A.E20.html) — A commenter mentions in a push comment that a friend’s company email is YC13_chen, because the company already had 12 YC_chens before him.
 
 [^26]: [BuzzOrange: “Why Do Taiwanese People Love Taking English Names?” (2015)](https://buzzorange.com/vidaorange/2015/12/30/why-use-english-name/) — Media interview presenting two explanations side by side: Tunghai University associate professor Huang Ying-mei saying English names “bring people closer to one another and free them from rank and position,” and 104 Job Bank chief HR officer Chung Wen-hsiung saying English names are relatively easy to “tag” and help “search conversation history.”
 
 [^27]: [Bureau of Consular Affairs, MOFA: Passport Foreign-Language Name Change FAQ (Article 14, Subparagraph 5, Item 1)](https://www.boca.gov.tw/cp-35-500-573cd-1.html) — Original legal text of Article 14, Subparagraph 5, Item 1 of the Enforcement Rules of the Passport Act: “The romanized foreign-language name does not match the national-language pronunciation of the Chinese name. Changes under this item shall be limited to one time,” confirming that the focus of the 2019 amendment was “national languages,” not unlimited name changes.
 
-[^28]: [Bureau of Consular Affairs, MOFA: Passport Foreign-Language Alias Rules](https://www.boca.gov.tw/cp-2-4226-c0eff-1.html) — Article 14-1 rules for foreign-language aliases, including “a second foreign-language alias may not be added again,” “after the change, the original foreign-language name shall be listed as an alias,” and practical SOP details such as the NT$1,300 application fee, standard 10 working days, and rush processing in three working days.
+[^28]: [Laws & Regulations Database: Enforcement Rules of the Passport Act](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=E0030004) — Article 14, Subparagraph 5 grounds for changing a foreign-language name, and Article 14-1 rules on recording foreign-language aliases.
 
 [^29]: [NOWnews, 2025-09-10](https://www.nownews.com/news/6729476) — Four years later, Taichung reported that about 80% of the 50 people whose changes it handled had applied to change back. About 20% still had “Salmon” in their names.
 
@@ -358,7 +356,7 @@ _(Hero and scene images to be inserted during Stage 4 media weaving. Expected an
 
 [^32]: [BuzzOrange: Comparative research on _soshi-kaimei_](https://buzzorange.com/citiorange/2015/02/11/taiwan-name-change-japan-name/) — Cites research by Yoshihiro Kita, culture editor at Japan’s _Sankei Shimbun_: “Korea, 80% ‘soshi-kaimei’; Taiwan, a few percent ‘name changing,’” providing cross-source verification of the Taiwan 2% versus Korea 80% difference.
 
-[^33]: [National Yang Ming Chiao Tung University: Indigenous History and Politics](https://indigenous-history.nctu.edu.tw/page13.html) — Academic site recording that on May 21, 1946, the Nationalist government promulgated the _Amended Measures for the People of Taiwan Province to Restore Their Original Names_, imposed a three-month deadline, and had household registration offices randomly assign names to Indigenous people using Mandarin dictionaries.
+[^33]: [Archival Resources for Teaching: Regulations for the Restoration of Original Names by the People of Taiwan Province](https://art.archives.gov.tw/tw/art/1811-15314.html) — National Archives Administration historical note recording that the regulations were submitted to the Executive Yuan for review on December 10, 1945, amended and approved on May 6, 1946, and promulgated and enforced by the Taiwan Provincial Administrative Executive Office on May 21, 1946.
 
 [^34]: [Wikipedia: Names of Taiwan’s Indigenous Peoples](https://zh.wikipedia.org/zh-tw/%E8%87%BA%E7%81%A3%E5%8E%9F%E4%BD%8F%E6%B0%91%E6%97%8F%E4%BA%BA%E5%90%8D) — Wikipedia entry recording verbatim how in 1946 household registration offices used “Mandarin dictionaries and other general dictionaries to randomly assign names to Indigenous people” and “assigned names collectively to entire tribes or villages,” causing historical harm in which “members of the same clan and even family had different Han surnames.”
 
@@ -371,3 +369,9 @@ _(Hero and scene images to be inserted during Stage 4 media weaving. Expected an
 [^38]: [Wikipedia: Hong Kong identity card](https://en.wikipedia.org/wiki/Hong_Kong_identity_card) — Hong Kong identity card documentation recording the colonial institutional roots that allow English names to enter legal identity cards in Hong Kong (English was the only official language before 1974), forming an institutional contrast with Taiwan, where English names remain classroom nicknames and cannot enter the national ID card.
 
 [^39]: [姓名條例 § 9 I (6), II](https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0030011&flno=9) — Article 9 of the Name Act limits changes of given name to three when the grounds are a vulgar or indecent meaning, an excessively long transliteration or a special reason.
+
+[^40]: [Challenges and Countermeasures in Implementing Elementary School English Instruction](https://teric.naer.edu.tw/wSite/PDFReader?xmlId=2033835&fileName=1552166536086&format=pdf) — Elementary school principals' training cohort study recording the formal implementation of English instruction for grades 5 and 6 in Academic Year 90 (2001).
+
+[^41]: [Bureau of Consular Affairs, MOFA: Domestic Instructions for Biometric Passport Endorsements and Extra Pages](https://www.boca.gov.tw/cp-32-26-a85b6-1.html) — States that passport holders adopting a foreign-language alias for the first time during the validity period must apply for a replacement passport.
+
+[^42]: [Bureau of Consular Affairs, MOFA: Domestic Passport Fees and Expedited Processing Surcharges](https://www.boca.gov.tw/cp-17-7139-036df-1.html) — Domestic passport fee of NT$1,300 per passport for applicants aged 14 and older, and standard processing time of 10 working days.

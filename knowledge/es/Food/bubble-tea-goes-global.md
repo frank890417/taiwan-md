@@ -20,10 +20,10 @@ lastHumanReview: false
 readingTime: 5
 curation: incubating
 translatedFrom: 'Food/珍珠奶茶全球化.md'
-sourceCommitSha: '992850ce96'
-sourceContentHash: 'sha256:289af8651cdd140c'
-sourceBodyHash: 'sha256:92d7df94257cd40b'
-translatedAt: '2026-12-27T13:24:05Z'
+sourceCommitSha: '9dd76a7e35'
+sourceContentHash: 'sha256:efbafa3e1d0106b0'
+sourceBodyHash: 'sha256:6cc8d1d7c4af6f3b'
+translatedAt: '2026-12-31T16:58:38+00:00'
 ---
 
 > **Panorama en 30 segundos:** El té de burbujas no tiene patente y cualquiera puede venderlo. Las empresas taiwanesas obtienen tres tipos de ingresos en el extranjero: licencias de marca, venta de ingredientes como las perlas de tapioca y las hojas de té, y servicios para montar tiendas completas. A principios de 2025, Chatime ya tenía 1.400 locales en 63 países y territorios. Gong cha nació en Kaohsiung en 2006 y en agosto de 2026 se acordó vender su negocio mundial a la firma estadounidense Bain Capital. Su mayor mercado es Corea del Sur.
@@ -42,7 +42,7 @@ La expansión internacional empezó antes que el litigio. Sharetea ya se había 
 
 ## Cuatro marcas, cuatro modelos de expansión
 
-| Marca    | Alcance internacional                                                                       | Quién gestiona el negocio                                            |
+| Marca    | Escala mundial                                                                              | Quién gestiona el negocio                                            |
 | -------- | ------------------------------------------------------------------------------------------- | -------------------------------------------------------------------- |
 | Chatime  | 1.400 locales en 63 países y territorios, en enero de 2025[^3]                              | La Kaffa International, empresa cotizada                             |
 | CoCo     | Más de 5.000 locales en el mundo; más de la mitad de la clientela no es de origen chino[^6] | La familia del fundador, Hung Chao-shui (洪肇水)                     |

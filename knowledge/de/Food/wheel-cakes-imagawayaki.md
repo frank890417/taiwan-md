@@ -49,7 +49,7 @@ Ende des 19. Jahrhunderts gelangte dieser Snack, der nahe dem Imagawa-Bashi in G
 
 Der entscheidende Wendepunkt, an dem Walfurongbing vom „luxuriösen japanischen Gebäck“ zum „alltagstauglichen Snack“ wurde, fand in den 1960er Jahren in Mandan, Pingtung, statt.
 
-Laut Aufzeichnungen des Ministeriums für Landwirtschaft und der Bauernvereinigung von Wandan begannen die Menschen in Pingtung, Mungobohnen anzubauen, in den 1960er Jahren (ROC-Jahrgang 50). Die anfangs importierten Bohnen stammten aus Alishan, Chiayi, als „Zai-lai-zhong“[^3]. Nach dem erfolgreichen Feldtest durch die Dorfbewohner von Wandan wurde Mungobohne innerhalb weniger Jahre zu einer Kulturpflanze nach der zweiten Ernte des Reises in dieser Region.
+Nach Angaben des Bauernverbands der Gemeinde Wandan begann der Anbau von Adzukibohnen im Landkreis Pingtung in den 1960er-Jahren. Verwendet wurde die einheimische Sorte „Zailai Zhong“ aus Alishan im Landkreis Chiayi[^3]. Weniger als drei Jahre nach den erfolgreichen Anbauversuchen in Wandan wurden Adzukibohnen nach der zweiten Reisernte als Marktfrucht angebaut.
 
 Im Jahr 1970 (ROC-Jahrgang 59) entstand neben der Grundschule von Wandan ein kleiner Stand, an dem Huang Yuanlai begann, den Snack mit den frischesten lokalen Mungobohnen herzustellen[^4].
 
@@ -86,7 +86,7 @@ Vom teuren japanischen „Imagawa-yaki“, über den „Mungobohnenkekon“ auf 
 
 [^2]: [TLife Taiwan High Speed Rail: Essen Sie Walfurongbing, kennen Sie zuerst den Walfurongbing!](https://tlife.thsrc.com.tw/tw/article/1438) — stellt den Hintergrund vor, wie der Snack während der japanischen Kolonialzeit nach Taiwan kam, und seine frühere soziale Stellung als Luxusgebäck.
 
-[^3]: [Bauernvereinigung Wandan: Einführung in die Mungobohnenindustrie und Geschichte](https://www.pwfa.org.tw/m/404-1023-1190.php?Lang=zh-tw) — Offizielle Aufzeichnung über den Ursprung des Anbaus von Mungobohnen in Wandan, vom erfolgreichen Test in den 1960er Jahren bis zur Entwicklung zu einem lokalen Spezialprodukt.
+[^3]: [Bauernverband Wandan: Überblick über den Adzukibohnenanbau](https://www.pwfa.org.tw/pages/introduction-to-red-bean-industry) — Dokumentiert die Einführung der Adzukibohne und ihren Aufstieg zum lokalen Erzeugnis.
 
 [^4]: [Shi Shang Player: Der Urvater des Mungobohnenkekons von Wandan! Das 49-jährige Geschäft](https://today.line.me/tw/v3/article/NpnjKG) — Interview mit dem Gründergeschäft von Mungobohnenkekon in Wandan, das die Geschäftsgeschichte und die Geschmacksmerkmale seit der Gründung im ROC-Jahrgang 59 dokumentiert.
 
@@ -96,6 +96,6 @@ Vom teuren japanischen „Imagawa-yaki“, über den „Mungobohnenkekon“ auf 
 
 [^7]: [Threads: Ist Mungobohnenkekon taiwanesisch oder japanisch?](https://www.threads.com/@jojoh.food/post/DRj4eeWjPrd/) — Kulturelle Diskussion auf einer sozialen Plattform, die die Anerkennung und Erinnerungen mehrerer lokaler Nutzer bezüglich des Namens „Mungobohnenkekon“ sammelt.
 
-[^8]: [Akademische Arbeit: Die Mungobohnenkultur in der Formung – grenzüberschreitende Macht und Identitätsverschiebung](https://ndltd.ncl.edu.tw/handle/62383881563079120266) — Masterarbeit der Abteilung für Taiwanische Literatur an der National University of Science and Technology, die die Identitätsverschiebung und das Globalisierungsproblem des Mungobohnenkekons in Taiwan systematisch untersucht.
+[^8]: [Die Entstehung der Kultur rund um Adzukibohnenküchlein: Macht und Identität über Grenzen hinweg](https://ndltd.ncl.edu.tw/handle/62383881563079120266) — Masterarbeit von Ling-huei Lee an der National Kaohsiung University of Hospitality and Tourism (2011) zur Entwicklung japanischer Imagawayaki zu taiwanischen Adzukibohnenküchlein.
 
 [^9]: [Ministerium für Landwirtschaft: Analyse der Produktions- und Vertriebswirtschaft von Mungobohnen](https://www.moa.gov.tw/ws.php?id=4431) — Liefert offizielle statistische Daten zur Mungobohnenindustrie Taiwans und analysiert die Schwankungen der Produktion und die Wettbewerbsfähigkeit des Marktes.

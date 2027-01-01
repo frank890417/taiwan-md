@@ -47,7 +47,7 @@ A finales del siglo XIX, con la llegada del dominio japonés, este pastel, origi
 
 El pastel de rueda pasó de ser un «dulce japonés de alta categoría» a un «antojito nacional» gracias a un punto de inflexión en la década de 1960 en Wandan, Pingtung.
 
-Según los registros del Ministerio de Agricultura y la asociación agrícola de Wandan, el cultivo de frijol rojo en el condado de Pingtung comenzó en la década de 1950 (años 60), introduciéndose una variedad llamada “Zailai‑zong” procedente de Alishan, Chiayi[^3]. Tras el éxito de los ensayos de campo realizados por los residentes de Wandan, en menos de tres años el frijol rojo se convirtió en un cultivo económico de segunda temporada después del arroz.
+Según la Asociación de Agricultores de Wandan, el cultivo de judías azuki en el condado de Pingtung comenzó en los años sesenta con la variedad local «Zailai Zhong», procedente de Alishan, en Chiayi[^3]. Menos de tres años después del éxito de los ensayos de campo en Wandan, el azuki ya se cultivaba para la venta tras la segunda cosecha de arroz.
 
 En 1970 (año 59 de la era republicana), surgió un pequeño puesto junto a la escuela primaria de Wandan, fundado por Huang Yuan‑lai, que empezó a elaborar el pastel con los frijoles rojos más frescos de la zona[^4].
 
@@ -84,7 +84,7 @@ De la costosa Imagawa-yaki japonesa, al frijol rojo cultivado en los campos de P
 
 [^2]: [TLife 台灣高鐵：吃紅豆餅，先認識車輪餅！](https://tlife.thsrc.com.tw/tw/article/1438) — Presenta el contexto histórico de la introducción del pastel durante la ocupación japonesa y su posición social como postre de lujo.
 
-[^3]: [萬丹鄉農會：紅豆產業簡介與歷史](https://www.pwfa.org.tw/m/404-1023-1190.php?Lang=zh-tw) — Registro oficial del origen del cultivo de frijol rojo en Wandan, desde los ensayos de los años 60 hasta su consolidación como producto local.
+[^3]: [Asociación de Agricultores de Wandan: panorama del cultivo de azuki](https://www.pwfa.org.tw/pages/introduction-to-red-bean-industry) — Documenta los orígenes del cultivo de azuki en Wandan y su consolidación como producto local.
 
 [^4]: [食尚玩家：萬丹紅豆餅始祖！49年老店](https://today.line.me/tw/v3/article/NpnjKG) — Entrevista al fundador Huang Yuan‑lai, que documenta la evolución del puesto desde su apertura en el año 59 de la era republicana.
 
@@ -94,6 +94,6 @@ De la costosa Imagawa-yaki japonesa, al frijol rojo cultivado en los campos de P
 
 [^7]: [Threads：紅豆餅是台灣的還是日本的？](https://www.threads.com/@jojoh.food/post/DRj4eeWjPrd/) — Discusión en la plataforma social que recoge opiniones de usuarios locales sobre la identidad del nombre del pastel de frijol rojo.
 
-[^8]: [學術論文：形塑中的紅豆餅文化－權力跨界與認同轉移](https://ndltd.ncl.edu.tw/handle/62383881563079120266) — Tesis de maestría del Departamento de Estudios Taiwaneses de la Universidad Normal de Taiwán que analiza la transferencia de identidad y la globalización del pastel de frijol rojo en Taiwán.
+[^8]: [La formación de la cultura de los pasteles de frijol rojo: poder e identidad a través de las fronteras](https://ndltd.ncl.edu.tw/handle/62383881563079120266) — Tesis de maestría de Ling-huei Lee en la Universidad Nacional de Hostelería y Turismo de Kaohsiung (2011), sobre cómo el imagawayaki japonés se adaptó en Taiwán y dio origen al pastel de judía roja.
 
 [^9]: [農業部：紅豆產業產銷經濟分析](https://www.moa.gov.tw/ws.php?id=4431) — Estadísticas oficiales sobre la producción y el mercado del frijol rojo en Taiwán.

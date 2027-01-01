@@ -1,6 +1,6 @@
 ---
 title: 'Sun Moon Lake: Sob o Nível de Água de 18,18 Metros, o Coração de Taiwan Submerso e Visto'
-description: 'Em 2026, Sun Moon Lake é a maior bateria de bombeamento reversível do mundo e a terra ancestral perdida do povo Thao. Desde a elevação do nível da água em 18,18 metros em 1934, que transformou a paisagem, este lago carrega um século de migração étnica e milagres elétricos entre destino turístico e coração energético.'
+description: 'Em 2026, Sun Moon Lake serve de reservatório superior do maior sistema hidrelétrico reversível de Taiwan e é também a terra ancestral perdida do povo Thao. Desde a elevação do nível da água em 18,18 metros em 1934, que transformou a paisagem, este lago carrega um século de migração étnica e milagres elétricos entre destino turístico e coração energético.'
 date: 2026-04-27
 author: 'Taiwan.md Contributors'
 category: 'Geography'

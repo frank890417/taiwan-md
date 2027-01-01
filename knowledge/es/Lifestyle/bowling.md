@@ -1,6 +1,6 @@
 ---
 title: 'Bolos: de los clubes militares estadounidenses al auge y caída del "UFO Ball" en los Juegos Asiáticos de Bangkok'
-description: 'En la década de 1990, los bolos fueron el deporte más frenético en Taiwán. Gracias a la técnica propia "UFO Ball", Taiwán arrasó con seis medallas de oro en los Juegos Asiáticos de Bangkok 1998.'
+description: 'En la década de 1990, los bolos fueron el deporte más frenético en Taiwán. Gracias a la técnica propia "UFO Ball", Taiwán ganó seis medallas de oro en los Juegos Asiáticos de Bangkok 1998.'
 date: 2026-06-27
 category: 'Lifestyle'
 tags:
@@ -34,7 +34,7 @@ translatedAt: '2026-08-04T12:41:09+08:00'
 
 En 1946, las tropas estadounidenses estacionadas en Taiwán tras el fin de la Segunda Guerra Mundial introdujeron los bolos en la zona militar de Zuoying y en el "Club Amigos de China" en Taipéi.[^13] En aquel entonces, era un deporte aristocrático reservado solo para altos funcionarios y la élite. En 1963, la primera bolera privada de Taiwán, la "Bolera Rongxing", abrió sus puertas en la calle Nanjing West de Taipéi (en el lugar donde hoy se encuentra la tienda Eslite Nanshi), marcando la entrada de los bolos al sector civil.[^13]
 
-En esa época, el "coste" de los bolos era tangible: una partida costaba 20 yuanes, mientras que un cuenco de fideos con ternera costaba solo 3 yuanes, y el salario mensual de un trabajador recién incorporado a la sociedad era de unos 1200 yuanes.[^13] En otras palabras, jugar dos partidas equivalía al salario de un día entero. No fue hasta 1966, con la inauguración de la Bolera Yuanshan —que requirió una inversión de 70 millones de yuanes y contaba con 36 pistas totalmente automáticas—, cuando comenzó realmente el gran capítulo de los bolos en Taiwán.[^12][^13]
+En esa época, el "coste" de los bolos era tangible: una partida costaba 20 yuanes, mientras que un cuenco de fideos con ternera costaba solo 3 yuanes, y el salario mensual de un trabajador recién incorporado a la sociedad era de unos 1200 yuanes.[^13] En otras palabras, jugar dos partidas equivalía al salario de un día entero. No fue hasta 1966, con la inauguración de la Bolera Yuanshan —que requirió una inversión de 30 millones de nuevos dólares taiwaneses y contaba con 36 pistas totalmente automáticas—, cuando comenzó realmente el gran capítulo de los bolos en Taiwán.[^12][^13]
 
 ## El descenso del disco: un método de supervivencia forjado en "pistas deficientes"
 
@@ -46,7 +46,7 @@ El "UFO Ball" requiere que el jugador, en el momento del lanzamiento, mantenga l
 
 ## Juegos Asiáticos de Bangkok: la era dorada de los 300,000 yuanes de ingresos diarios
 
-Los Juegos Asiáticos de Bangkok de 1998 representaron el momento más brillante en la historia de los bolos en Taiwán. La delegación de la República de China (Taiwán) obtuvo 19 medallas de oro, de las cuales 6 provinieron de los bolos, arrasando en las modalidades individual masculino, individual femenino, parejas, tríos y quintetos.[^5] El ganador del oro en la modalidad individual masculino, Wu Fu-lung, recibió incluso un mensaje de felicitación del vicepresidente.[^6]
+Los Juegos Asiáticos de Bangkok de 1998 representaron el momento más brillante en la historia de los bolos en Taiwán. La delegación de Taiwán (compitiendo como Taipéi Chino) obtuvo 19 medallas de oro, seis de ellas en bolos: individual, dobles y equipos de cinco en la categoría masculina, y tríos, equipos de cinco y máster en la femenina.[^5] El ganador del oro en la modalidad individual masculino, Wu Fu-lung, recibió incluso un mensaje de felicitación del vicepresidente.[^6]
 
 Esta magnitud de fenómeno se reflejaba en los datos económicos: invertir en una bolera de 30 pistas requería unos 30 millones de yuanes, pero durante el apogeo de la década de 1990, los ingresos diarios podían alcanzar entre 200,000 y 300,000 yuanes, con un periodo de recuperación de la inversión de apenas un año.[^13] En las boleras era común el "juego del pino rojo": si el pino número uno aparecía en rojo y se lograba un _strike_, la partida era gratuita o se entregaban premios.[^13] En aquel entonces, las boleras no eran solo arenas de competición, sino centros sociales que funcionaban las 24 horas del día.[^8]
 
@@ -76,7 +76,7 @@ Aunque los bolos ya no ocupan los titulares deportivos, siguen girando silencios
 
 [^4]: [¿Qué características y encanto tiene el UFO Ball, originario de Taiwán, que cautivó al mundo entero?](https://www.facebook.com/bowlingmen/videos/1515557145839087/) — Explicación en vídeo de Gungun Zhugong, Facebook, 2024
 
-[^5]: [Juegos Asiáticos de Hangzhou / Retrospectiva: Los 19 oros de Bangkok 1998 fueron los mejores de la historia; los bolos, con 6 oros, fueron eliminados](https://www.nownews.com/news/6257390) — Reportaje de Lu Hao-wei, NOWnews, 2023
+[^5]: [Bangkok 1998: Taiwán gana seis medallas de oro en bolos](https://www.nownews.com/news/6257390) — Reportaje de Lu Hao-wei, NOWnews, 2023
 
 [^6]: [El vicepresidente envía mensaje de felicitación a Wu Fu-lung, representante de nuestros Juegos Asiáticos, por ganar el oro en la modalidad individual masculino de bolos en Bangkok 1998](https://www.president.gov.tw/NEWS/5152) — Comunicado de prensa de la Presidencia de la República de China (Taiwán), 1998
 
@@ -90,7 +90,7 @@ Aunque los bolos ya no ocupan los titulares deportivos, siguen girando silencios
 
 [^11]: [El auge y caída de los bolos protegiendo los recuerdos de la juventud](https://enews.ccu.edu.tw/p/405-1089-64556,c179.php?Lang=zh-tw) — Noticiero estudiantil de la Universidad Nacional Chung Cheng, 2024
 
-[^12]: [¡Cierre inesperado de la Bolera Yuanshan! La era dorada del UFO Ball queda en el recuerdo](https://www.threads.com/@r2sale/post/DZjRp78gWo/) — Publicación de un residente local, Threads, 2026
+[^12]: [La bolera Yuanshan cierra tras casi 60 años](https://www.nownews.com/news/6846404) — NOWnews, 2026: la bolera abrió en 1966 con una inversión de 30 millones de nuevos dólares taiwaneses y acabó cerrando.
 
 [^13]: [60 años de auge y caída de los bolos en Taiwán: de deporte aristocrático a lágrima de la época](https://m.youtube.com/watch?v=i7WGrfWthns) — Documental "Entrando en la Historia", YouTube, 2024
 

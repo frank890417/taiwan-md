@@ -1,6 +1,6 @@
 ---
 title: 'Sun Moon Lake: Taiwan’s Heart, Submerged and Revealed beneath an 18.18-Meter Rise in Water Level'
-description: 'In 2026, Sun Moon Lake is the world’s largest pumped-storage power battery, and also the Thao people’s lost ancestral-spirit homeland. Since the 18.18-meter rise in water level in 1934 transformed its landscape, this lake has stood between tourist destination and energy heart, carrying a century of ethnic migration and electric-power miracles.'
+description: 'In 2026, Sun Moon Lake serves as the upper reservoir for Taiwan’s largest pumped-storage hydropower system and is also the Thao people’s lost ancestral-spirit homeland. Since the 18.18-meter rise in water level in 1934 transformed its landscape, this lake has stood between tourist destination and energy heart, carrying a century of ethnic migration and electric-power miracles.'
 date: 2026-04-27
 author: 'Taiwan.md Contributors'
 category: 'Geography'
