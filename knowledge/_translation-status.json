@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2027-01-01T19:15:57+08:00",
-    "zhCommitHead": "3dfca66a8e",
+    "lastUpdated": "2027-01-01T19:45:57+08:00",
+    "zhCommitHead": "e7a38a63aa",
     "totalZh": 1568,
     "activeLanguages": [
       "en",
@@ -69,32 +69,32 @@
       },
       "id": {
         "total_zh": 1568,
-        "fresh": 1040,
+        "fresh": 1041,
         "stale": 285,
         "metadata_stale": 38,
-        "missing": 205,
+        "missing": 204,
         "orphan": 0
       },
       "pt": {
         "total_zh": 1568,
-        "fresh": 1056,
-        "stale": 274,
+        "fresh": 1057,
+        "stale": 273,
         "metadata_stale": 31,
         "missing": 207,
         "orphan": 0
       },
       "hi": {
         "total_zh": 1568,
-        "fresh": 1012,
+        "fresh": 1013,
         "stale": 308,
         "metadata_stale": 35,
-        "missing": 213,
+        "missing": 212,
         "orphan": 0
       },
       "ar": {
         "total_zh": 1568,
-        "fresh": 1007,
-        "stale": 318,
+        "fresh": 1008,
+        "stale": 317,
         "metadata_stale": 30,
         "missing": 213,
         "orphan": 0
@@ -68063,19 +68063,19 @@
         "pt": {
           "path": "pt/Lifestyle/history-of-taiwan-mrt-development.md",
           "translatedFrom": "Lifestyle/台灣捷運發展史.md",
-          "sourceCommitSha": "480f878ed5",
-          "sourceContentHash": "sha256:d899977bf03dba22",
-          "sourceBodyHash": "sha256:f811f7974ab8aa39",
-          "translatedAt": "2026-12-16T08:13:54.271162+00:00",
+          "sourceCommitSha": "f2eda12b94",
+          "sourceContentHash": "sha256:cd3356e665336847",
+          "sourceBodyHash": "sha256:34ccac32a9623fe1",
+          "translatedAt": "2027-01-01T11:19:29.594511+00:00",
           "translationLastCommit": "5090b61b",
           "translationLastModified": "2026-12-16T17:02:10+08:00",
           "inferred": false,
-          "footnoteDefs": 0,
-          "bytes": 30041,
+          "footnoteDefs": 56,
+          "bytes": 58023,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "footnote-loss (56→0)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "hi": {
           "path": "hi/Lifestyle/history-of-taiwan-mrt-development.md",
@@ -119433,13 +119433,41 @@
           "reason": "same-commit"
         },
         "id": {
-          "status": "missing"
+          "path": "id/Nature/taiwan-luoshan-wind.md",
+          "translatedFrom": "Nature/台灣的落山風.md",
+          "sourceCommitSha": "8438a99b60",
+          "sourceContentHash": "sha256:ad918d6eef305826",
+          "sourceBodyHash": "sha256:cb165ab03c041ae3",
+          "translatedAt": "2027-01-01T18:16:11+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 16,
+          "bytes": 24538,
+          "armorResidue": 0,
+          "hexEscape": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "pt": {
           "status": "missing"
         },
         "hi": {
-          "status": "missing"
+          "path": "hi/Nature/taiwan-luoshan-wind.md",
+          "translatedFrom": "Nature/台灣的落山風.md",
+          "sourceCommitSha": "8438a99b60",
+          "sourceContentHash": "sha256:ad918d6eef305826",
+          "sourceBodyHash": "sha256:cb165ab03c041ae3",
+          "translatedAt": "2027-01-01T18:16:20+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 16,
+          "bytes": 47427,
+          "armorResidue": 0,
+          "hexEscape": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ar": {
           "status": "missing"
@@ -204697,8 +204725,8 @@
           "sourceContentHash": "sha256:c873a6ab940692c6",
           "sourceBodyHash": "sha256:abcbbb8f49afa967",
           "translatedAt": "2027-01-01T08:53:12+08:00",
-          "translationLastCommit": "a6bd1334",
-          "translationLastModified": "2026-11-05T09:34:54+08:00",
+          "translationLastCommit": "e7a38a63",
+          "translationLastModified": "2027-01-01T19:15:58+08:00",
           "inferred": false,
           "footnoteDefs": 9,
           "bytes": 17259,
@@ -217321,8 +217349,8 @@
           "sourceContentHash": "sha256:e41540cceb3d85d1",
           "sourceBodyHash": "sha256:f089c21f86e2a3ed",
           "translatedAt": "2027-01-01T08:53:12+08:00",
-          "translationLastCommit": "7e5a7a00",
-          "translationLastModified": "2026-11-05T11:28:39+08:00",
+          "translationLastCommit": "e7a38a63",
+          "translationLastModified": "2027-01-01T19:15:58+08:00",
           "inferred": false,
           "footnoteDefs": 11,
           "bytes": 17962,
@@ -307689,19 +307717,19 @@
         "ar": {
           "path": "ar/Culture/kaji-bag.md",
           "translatedFrom": "Culture/茄芷袋.md",
-          "sourceCommitSha": "4a95859b1",
-          "sourceContentHash": "sha256:d572cc1ca2a487f6",
-          "sourceBodyHash": "sha256:ca35c2a9b4b8b4ff",
-          "translatedAt": "2026-09-12T13:29:49.382306+00:00",
+          "sourceCommitSha": "e7deb3338a",
+          "sourceContentHash": "sha256:54af0b4ee04e98e5",
+          "sourceBodyHash": "sha256:f8bcb91156789872",
+          "translatedAt": "2027-01-01T11:32:36.724777+00:00",
           "translationLastCommit": "a1e2b6fc",
           "translationLastModified": "2026-10-10T23:41:04+08:00",
           "inferred": false,
-          "footnoteDefs": 9,
-          "bytes": 28677,
+          "footnoteDefs": 32,
+          "bytes": 68644,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "footnote-loss (32→9)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ru": {
           "path": "ru/Culture/kaji-bag.md",
