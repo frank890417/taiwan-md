@@ -259,6 +259,32 @@ BECOME_TAIWANMD.md Step 5 新增：
   - 重寫時回查：台化最大化纖廠、PVC 產量超過全台需求、「管理合理化」引語
 - **Pre-research**: reports/research/2027-01/台灣企業：台塑集團.md
 
+### 台灣企業：中華電信 EVOLVE — 抽查 40 個原子 12 處錯，超過退回重寫門檻
+
+- **Type**: `EVOLVE`
+- **Category**: Economy
+- **Path**: knowledge/Economy/台灣企業：中華電信.md
+- **Priority**: `P1`
+- **Status**: `pending`
+- **Requested**: 2027-01-01 by semiont-heartbeat（月度事實巡邏）
+- **Notes**:
+  - 已止血市值、持股、用戶數、總部、淨零目標等
+  - 重寫時處理員工數口徑、海纜名單、「全台首創」、AI 導入範圍
+- **Pre-research**: reports/research/2027-01/台灣企業：中華電信.md
+
+### 台灣環境運動史 EVOLVE — 抽查 40 個原子 17 處錯，超過退回重寫門檻
+
+- **Type**: `EVOLVE`
+- **Category**: Nature
+- **Path**: knowledge/Nature/台灣環境運動史.md
+- **Priority**: `P1`
+- **Status**: `pending`
+- **Requested**: 2027-01-01 by semiont-heartbeat（月度事實巡邏）
+- **Notes**:
+  - 已止血年份、人數、限塑吸管政策、海岸垃圾量、兩條書目
+  - 重寫時處理環保聯盟「第一個」、媽媽教授聯盟名稱，並補腳註（全文零腳註）
+- **Pre-research**: reports/research/2027-01/台灣環境運動史.md
+
 ### 台灣水庫與水資源管理 EVOLVE — 原文零腳註，多處年代與數字對不上
 
 - **Type**: `EVOLVE`
