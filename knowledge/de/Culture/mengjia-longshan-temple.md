@@ -33,10 +33,11 @@ rationale:
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Culture/艋舺龍山寺.md'
-sourceCommitSha: '42bc88bd02'
-sourceContentHash: 'sha256:5ee0275f2bb2fa89'
-sourceBodyHash: 'sha256:d989493925011e07'
-translatedAt: '2026-12-14T09:24:38+08:00'
+sourceCommitSha: '659be399d4'
+sourceContentHash: 'sha256:b7fdd63a456eb0ba'
+sourceBodyHash: 'sha256:905d42ac2b67aa21'
+translatedAt: '2027-01-01T07:22:39.028676+00:00'
+patchedBy: 'ollama:gemma4:26b'
 ---
 
 > **30-Sekunden-Überblick:** Der Longshan-Tempel in Mengjia wurde 1738 begonnen und 1740 fertiggestellt, finanziert durch Migranten aus den drei Distrikten (San-Yi) von Quanzhou: Jinjiang, Nan'an und Huian. Die Guanyin-Statue ist eine Kopie aus dem Longshan-Tempel in Anhai, Jinjiang. Während der Qing-Dynastie diente er gleichzeitig als religiöses Zentrum der San-Yi-Leute, als administratives Hauptquartier des „Ding-Jiao“-Handelsverbandes und als Selbstverteidigungsorganisation; im Konflikt der „Ding-Xia-Jiao“ von 1853 fungierte der Tempel als militärische Kommandozentrale. Eine umfassende Renovierung unter der Leitung des Quanzhou-Meisters Wang Yishun (1919) hinterließ die einzigen Bronzedrachensäulen Taiwans und eine achteckige Kassettendecke. Die Haupthalle wurde 1945 bei einem Luftangriff zerstört, doch die Legende, dass die Guanyin-Statue überlebte, blieb ein spiritueller Anker für die Menschen in Mengjia. Seit 2018 ist er ein nationales Kulturdenkmal, das Zhongyuan-Geisterfest gehört zum immateriellen Kulturerbe, und seit 2020 ersetzen gefaltete Hände das Verbrennen von Räucherstäbchen. [^1][^2][^3][^13]
@@ -92,19 +93,19 @@ Die Bezeichnung der „Drei großen Tempeltore“ ordnet den Longshan-Tempel in 
 
 Die ethnischen Grenzen des Beckens von Taipeh während der Qing-Zeit lassen sich noch heute an der Verteilung der Tempel ablesen. Dass der Longshan-Tempel und der Baoan-Tempel 2018 gemeinsam als nationale Kulturdenkmäler eingestuft wurden – die einstigen Gegner in einer Liste des Kulturerbes –, ist ein Beweis für den abgeschlossenen Zyklus der Migrationsgeschichte Taiwans. [^1][^2]
 
-## Mönch Fuzhi spendete seine Ersparnisse, Wang Yishun machte den Tempel zu einem Kunstwerk
+## Mönch Fuzhi spendet seine Ersparnisse, Wang Yishun macht den Tempel zu einem Palast der Kunst
 
-Der Longshan-Tempel wurde während der Jiaqing- und Tongzhi-Ära durch Erdbeben und schwere Regenfälle beschädigt. Während der japanischen Kolonialzeit wurden Teile des Geländes als Schule, Kaserne und Büro genutzt. Da die Hallen 1919 baufällig waren, spendete Abt Fuzhi seine Ersparnisse von 7.200 NT$ und sammelte mit lokalen Honoratioren Mittel für den Wiederaufbau. Er beauftragte den Quanzhou-Meister Wang Yishun mit dem Entwurf; über zwanzig Handwerker, darunter der Steinmetz Xin A-jiu und der Meister des Koji-Keramik-Schnitts Hong Kun-fu, kamen über das Meer, um die Arbeiten auszuführen. [^2][^12] Der Hauptbau wurde 1920 umgestaltet und die Arbeiten wurden 1924 abgeschlossen, was das heutige Erscheinungsbild festlegte. [^5][^11]
+Der Longshan-Tempel wurde während der Regierungszeiten von Jiaqing und Tongzhi nacheinander durch Erdbeben und heftige Regenfälle beschädigt; während der japanischen Kolonialzeit wurden Teile der Räumlichkeiten als Schule, Kaserne und Büro genutzt. Da die Tempelhalle im Jahr 1919 baufällig war, spendete der Abt Mönch Fuzhi seine Ersparnisse in Höhe von NT$7.200 und sammelte gemeinsam mit lokalen Honoratioren Mittel für den Wiederaufbau. Man beauftragte den Großtischler Wang Yishun aus Quanzhou mit dem Entwurf; über zwanzig Handwerker, darunter der Steinmetz Xin Ajiu und der Meister des Kaltziegel-Mosaiks (Jiannian) Hong Kunfu, überquerten das Meer, um die Arbeiten auszuführen. [^2][^12] Der Hauptteil wurde 1920 umgebaut, die Arbeiten wurden 1924 abgeschlossen und legten den Grundstein für das heutige Erscheinungsbild. [^5][^11]
 
-Die bei dieser Renovierung entstandenen Werke sind allesamt Meisterwerke der taiwanesischen Tempelarchitektur. Die Sanchuan-Halle im Vorderbereich hat eine Breite von elf Jochen; die achteckige Kassettendecke besteht aus zweiunddreißig Gruppen von Dougong-Konsolen, die zur Mitte hin zusammenlaufen. Die Bronzedrachensäulen am Haupteingang sind die einzigen ihrer Art in Taiwan; Hong Kun-fu fertigte das Tonmodell an, während Li Luxing von der Taipeh Eisenwerkstatt den Sandguss übernahm. Die Kapitelle weisen westlich-klassische Stilelemente auf, und die Glocken- und Trommeltürme an den Seiten nutzen ein dreistufiges Dach in „Satteldach-Stil“ (Jiaoding), was in Taiwan eine Premiere war und später von vielen Tempeln nachgeahmt wurde. [^2]
+Die bei dieser Renovierung hinterlassenen Elemente sind allesamt Meisterwerke der taiwanesischen Tempelarchitektur. Die Vorderhalle hat eine Gesamtbreite von elf Jochen und unterteilt sich in die Sanchuan-Halle, die Longmen-Halle und die Humen-Halle; die Wände der Sanchuan-Halle bestehen aus blauem und weißem Stein. Die achteckige Kassettendecke (Zaojing) der Vorderhalle besteht aus zweiunddreißig Gruppen von Kragarmen (Dougong), die zur Mitte hin kombiniert sind. Die bronzene Drachensäule am Haupteingang ist die einzige ihrer Art in ganz Taiwan; Hong Kunfu fertigte den Tonmodell-Rohling an, während Li Luxing von der Eisenwerkstatt Taipeh das Sandgussverfahren anwandte. Der Säulenkapitell weist zudem westlich-klassische Stilelemente auf. Die Glocken- und Trommeltürme auf den flankierenden Drachenschutzmauern nutzen ein dreistufiges Zeltdach (Jiaoding-Stil), was in Taiwan eine Premiere darstellte und später von Tempeln in ganz dem Land nachgeahmt wurde. [^2]
 
-Die spiralförmige Kassettendecke der Haupthalle hat einen Durchmesser von 5,82 Metern und besteht aus zweiunddreißig Gruppen von Dougong-Konsolen; die Wände sind aus blauem und weißem Stein gefertigt. [^2] Holzschnitzereien, Steinschnitzereien, Malerei, Koji-Keramik und Scherenschnitt (Jiannian) stammen allesamt von berühmten Meistern. [^14]
+Die Kassettendecke der Haupthalle hat einen Durchmesser von 5,82 Metern und ist aus zweiunddreißig Gruppen von Kragarmen zusammengesetzt. [^2] Holzschnitzereien, Steinschnitzereien, Malereien, Kaltziegel-Mosaike (Jiaozhi Tao) und Scherbenmosaike (Jiannian) stammen allesamt aus der Hand berühmter Meister. [^14]
 
-Das Kulturministerium bewertet den Tempel als eine Sammlung der Essenz traditioneller taiwanesischer Baukunst. Er spiegelt die Verbindung verschiedener Bautechniken aus Holz, Ziegel und Stein über verschiedene Epochen hinweg wider. Die Bronzedrachensäulen und die klassisch-westlichen Kapitelle zeigen das Experimentieren der traditionellen Handwerker mit neuen Materialien und Vokabularen. Diese Renovierung ab 1919 wurde von der Huian-Xi-Di-Handwerksschule geleitet, deren Bausystem in Taiwan neue Formen entwickelte. [^1]
+Nach Einschätzung des Kulturministeriums vereint dieser Tempel die Essenz der traditionellen taiwanesischen Baukunst und spiegelt die Merkmale verschiedener Epochen wider, in denen Holz-, Ziegel- und Steinbautechniken kombiniert wurden. Die bronzene Drachensäule und die westlich-klassischen Kapitelle zeigen den Versuch traditioneller Handwerker, mit neuen Materialien und einer neuen Formensprache umzugehen. Die ab 1919 begonnene Renovierung wurde von der Handwerkerschule aus Xidi, Huian (Quanzhou) geleitet; das Bausystem dieser Schule entwickelte in Taiwan neue Formen. [^1]
 
-![Das Glocken- und Trommelturm-Dach im Jiaoding-Stil des Longshan-Tempels, ein 1919 neu geschaffenes Design](/article-images/culture/mengjia-longshan-temple-drum-tower.webp)
+![Glocken- und Trommelturm des Longshan-Tempels in Mengjia mit dem bei der Renovierung 1919 erstmals eingeführten Zeltdach](/article-images/culture/mengjia-longshan-temple-drum-tower.webp)
 
-_Glocken- und Trommelturm des Longshan-Tempels. Das dreistufige Dach im Jiaoding-Stil war das erste seiner Art in taiwanesischen Tempeln und beeinflusste spätere Bauformen. Foto: Bernard Gagnon, CC BY-SA 3.0, Wikimedia Commons._
+_Glocken- und Trommelturm des Longshan-Tempels. Das dreistufige Zeltdach war das erste Mal in einem taiwanesischen Tempel zu sehen und beeinflusste das Design späterer Glocken- und Trommeltürme. Foto: Bernard Gagnon, CC BY-SA 3.0, Wikimedia Commons._
 
 ## In der Nacht, als die Haupthalle zu Asche wurde, saß Guanyin noch auf ihrem Lotusthron
 
