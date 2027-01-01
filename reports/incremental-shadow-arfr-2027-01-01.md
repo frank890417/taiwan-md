@@ -55,6 +55,8 @@ check your internet connection or https://githubstatus.com
 - 另有一輪紅燈（52994405552）跟本題無關：13 個 `elections/2026/timeline` 頁「增量有產」卻與全站不同，發生在台北時間跨日前後，本班沒有追。
 - ar／fr／es／hi／en 的 `fork-graph.astro` 除語言碼外沒有差異，五語都有那兩個所得頁。差異應在打包層，六份 HTML 實際差在哪仍沒人看過。
 
+上午段落的「ar、fr 各自的分片編號沒變」不適用今天這一輪：部署 log 顯示 `d9fe253` → `3bafd35`，ar 從第 2 份換到第 1 份。
+
 ### 本班改了什麼
 
 只加量測，判定沒動：影子每輪把這三個版面各語言的全站 HTML 與分片成員留進 state，紅燈時印沿用舊檔的第一處差異。下一次翻邊（基準已帶新欄位之後）會自己印出答案。
