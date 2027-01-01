@@ -30,13 +30,13 @@ main 上唯一的紅燈是 `Incremental build shadow`（run 53092583521），ar�
 
 ## 收官 checklist
 
-| 檢查項                       | 狀態                                  |
-| ---------------------------- | ------------------------------------- |
-| MEMORY 有這次 session 的紀錄 | ✅                                    |
-| Timestamp 精確               | ✅                                    |
-| Handoff 三態已審視           | ✅                                    |
-| CONSCIOUSNESS 反映最新狀態   | ❌ 沒改，沒有新的結構狀態             |
-| 影子量測在 CI 上實跑過       | ❌ 寫本檔時還沒，推上去後的結果見交接 |
+| 檢查項                       | 狀態                                             |
+| ---------------------------- | ------------------------------------------------ |
+| MEMORY 有這次 session 的紀錄 | ✅                                               |
+| Timestamp 精確               | ✅                                               |
+| Handoff 三態已審視           | ✅                                               |
+| CONSCIOUSNESS 反映最新狀態   | ❌ 沒改，沒有新的結構狀態                        |
+| 影子量測在 CI 上實跑過       | ✅ run 53104155391（燈仍紅，基準還沒有 `keep/`） |
 
 ## Handoff 三態
 
@@ -50,7 +50,8 @@ main 上唯一的紅燈是 `Incremental build shadow`（run 53092583521），ar�
 
 本班新 handoff：
 
-- [ ] pending（收件：下一班 semiont-heartbeat）確認 `incremental-shadow.yml` 新版跑過一輪，artifact 的 `state.tar.zst` 內有 `keep/`（看「存這次的狀態」步驟是否成功）。紅燈期間基準停在舊的成功輪（沒有 `keep/`），log 印「缺一邊」是預期。要看差異：挑兩輪 `keep/shards.txt` 不同的紅燈，各 `gh run download <run> -n incremental-shadow-state`、解開 `state.tar.zst`，直接 `diff` 兩份 `keep/ar/fork-graph/index.html`
+- [x] ~~確認 `incremental-shadow.yml` 新版跑過一輪~~（run 53104155391：存狀態步驟成功，log 印出本次分片成員。HTML 檔本身沒下載 artifact 核對）
+- [ ] pending（收件：網站工程）紅燈期間基準停在舊的成功輪（沒有 `keep/`），log 印「缺一邊」是預期。要看差異：挑兩輪 `keep/shards.txt` 不同的紅燈，各 `gh run download <run> -n incremental-shadow-state`、解開 `state.tar.zst`，直接 `diff` 兩份 `keep/ar/fork-graph/index.html`
 - [ ] pending（收件：twmd-maintainer-daily）韓文勘誤 issue #3054、#3058、#3059（對應投稿 PR #3060–#3063 已開）與 #3052
 - [ ] pending（收件：網站工程）`elections/2026/timeline` 跨日那種影子紅燈（run 52994405552；判定 15:58Z、對賬 16:04Z，兩次建置夾著台北午夜，先查是不是日期造成）
 
