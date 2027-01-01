@@ -259,6 +259,19 @@ BECOME_TAIWANMD.md Step 5 新增：
   - 重寫時回查：台化最大化纖廠、PVC 產量超過全台需求、「管理合理化」引語
 - **Pre-research**: reports/research/2027-01/台灣企業：台塑集團.md
 
+### 地形與地質 EVOLVE — 抽查 20 個原子 5 處矛盾 9 處查無，超過退回重寫門檻
+
+- **Type**: `EVOLVE`
+- **Category**: Geography
+- **Path**: knowledge/Geography/地形與地質.md
+- **Priority**: `P1`
+- **Status**: `pending`
+- **Requested**: 2027-01-02 by semiont-heartbeat（月度事實巡邏）
+- **Notes**:
+  - 已止血板塊隱沒方向、冰島面積、深鑽深度與查無出處的數字
+  - 重寫時處理五大山脈年代表、地熱現況、四大泉質、防災與傳統建築整節；與〈台灣板塊運動與地震活動〉分工
+- **Pre-research**: reports/research/2027-01/地形與地質.md
+
 ### 台灣企業：中華電信 EVOLVE — 抽查 40 個原子 12 處錯，超過退回重寫門檻
 
 - **Type**: `EVOLVE`

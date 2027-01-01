@@ -534,7 +534,10 @@ def _run_claude(prompt, model, timeout_s, hosts, log_dir, stamp, extra_args, gua
         rc, timed_out = _spawn(cmd, env, left, out_path, err_path)
         out = parse_claude_json(out_path.read_text(encoding="utf-8", errors="replace"))
         is_error = bool(out.get("is_error")) or rc != 0
-        text = str(out.get("result", ""))[:2000] + " " + err_path.read_text(encoding="utf-8", errors="replace")[-2000:]
+        # 有些權杖問題只寫在 api_error_code（2027-01-02：帳號停用回 403
+        # oauth_not_allowed_for_organization，結語那句話不含任何權杖字眼，被記成一般 error、也不換下一把）
+        text = " ".join((str(out.get("result", ""))[:2000], str(out.get("api_error_code") or ""),
+                         err_path.read_text(encoding="utf-8", errors="replace")[-2000:]))
         if timed_out:
             status = "timeout"
         elif not is_error:
