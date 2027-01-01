@@ -1,6 +1,6 @@
 ---
 title: 'Histoire du mouvement environnemental à Taïwan'
-description: "En 1982, des étudiants de l'Université nationale de Taïwan se sont opposés à l'implantation d'une usine DuPont à Lukang, marquant le début du mouvement environnemental taïwanais ; en 1986, l'incident des huîtres vertes a révélé la pollution aux métaux lourds sur la côte de Tainan ; en 1987, l'Alliance pour la protection de l'environnement a été fondée ; en 1988, la grande marche « J'aime Taïwan et je suis contre le nucléaire » a attiré des dizaines de milliers de personnes. En 2000, la marée noire du cargo Amas a gravement endommagé les eaux de Kenting ; en 2018, le gouvernement a mis en œuvre une restriction sur l'usage du plastique ; depuis 2021, les chaînes de cafés ont interdit les pailles en plastique. Les eaux taïwanaises abritent 32 espèces de cétacés, et environ 14 000 tonnes de déchets sont collectées chaque année sur les côtes. Le mouvement est passé d'un mode de protestation à un mode de plaidoyer politique et de surveillance."
+description: 'Le mouvement environnemental taïwanais est passé de la lutte contre la pollution dans les années 1980 au plaidoyer politique et à la surveillance des politiques actuelles.'
 date: 2026-03-20
 category: 'Nature'
 tags:
@@ -8,7 +8,7 @@ tags:
     'mouvement environnemental',
     "protection de l'environnement",
     'mouvement social',
-    'mouvement anti-nucléaire',
+    'mouvement antinucléaire',
     "pollution de l'air",
     'protection marine',
   ]
@@ -24,104 +24,104 @@ imageSource: 'https://commons.wikimedia.org/wiki/File:1995.9.3_%E5%85%A8%E5%9C%8
 readingTime: 12
 curation: 'incubating'
 translatedFrom: 'Nature/台灣環境運動史.md'
-sourceCommitSha: '66d82982de'
-sourceContentHash: 'sha256:cbbf72d4561854f5'
-sourceBodyHash: 'sha256:3fd7536d13ffa312'
-translatedAt: '2026-12-17T03:23:43.485415+00:00'
+sourceCommitSha: 'b3a481b613'
+sourceContentHash: 'sha256:616741013932a44f'
+sourceBodyHash: 'sha256:f615881e263c78f9'
+translatedAt: '2027-01-01T18:16:00+08:00'
+translatedBy: 'ollama:gemma4:26b'
 ---
 
-# Histoire du mouvement environnemental à Taïvan
+# Histoire du mouvement environnemental à Taïwan
 
-Le mouvement environnemental à Taïwan s'est développé parallèlement au processus de démocratisation. Partant des luttes anti-pollution du début des années 1980, il a progressivement formé un réseau d'actions écologiques diversifié. Ces mouvements ne se limitent pas à la simple protection de l'environnement ; ils reflètent une réflexion profonde de la société taïwanaise sur les modèles de développement, la qualité de vie et la justice intergénérationnelle.
+Le mouvement environnemental à Taïwan s'est développé parallèlement au processus de démocratisation. Commençant par des luttes contre la pollution au début des années 1980, il a progressivement formé un réseau d'actions écologiques diversifiées. Ces mouvements ne sont pas de simples actions de protection de l'environnement ; ils reflètent également une réflexion profonde de la société taïwanaise sur les modèles de développement, la qualité de vie et la justice intergénérationnelle.
 
-## Phase d'émergence : Les luttes anti-pollution (années 1980-1990)
+## Phase d'émergence : Luttes contre la pollution (années 1980-1990)
 
-Les prémices du mouvement environnemental à Taïwan remontent à plusieurs incidents de pollution majeurs dans les années 1980. En 1982, des étudiants de l'Université nationale de Taïwan se sont opposés à l'implantation d'une usine DuPont à Lukang, devenant un symbole précoce du mouvement. Par la suite, les protestations contre le projet de centrale thermique de Houjin et le mouvement anti-barrage de Meinong ont illustré la réaction directe des citoyens face à la pollution industrielle lourde.
+L'origine du mouvement environnemental à Taïwan remonte à plusieurs incidents de pollution majeurs dans les années 1980. En 1985, l'entreprise américaine DuPont a déposé une demande auprès du ministère de l'Économie pour établir une usine à Lukang (鹿港). En 1986, l'Association d'auto-assistance des résidents de Lukang a lancé le « mouvement anti-DuPont », devenant un symbole précoce du militantisme environnemental. Par la suite, les luttes contre la pollution à Houjin (後勁) et le mouvement contre le barrage de Meinong (美濃) ont illustré la réaction directe des citoyens face à la pollution causée par l'industrie lourde.
 
-Le mouvement environnemental de cette période était fortement marqué par une idéologie « anti-développement ». Les populations faisaient face à des menaces directes pour leur santé : pollution de l'air, dégradation de l'eau et contamination des sols par les métaux lourds. En 1986, l'incident des « huîtres vertes » a révélé la présence de métaux lourds sur la côte de Tainan, suscitant une attention nationale. À cette époque, Taïwan était en pleine phase d'expansion économique, et la logique du « développement économique d'abord, protection de l'environnement ensuite » dominait les politiques, les contestations environnementales étant souvent perçues comme des obstacles au progrès.
+Le mouvement environnemental de cette période était fortement marqué par une dimension « anti-développement ». Les citoyens faisaient face à des menaces directes pour leur santé : pollution de l'air, dégradation de la qualité de l'eau et contamination des sols par les métaux lourds. L'incident des huîtres vertes en 1986 a révélé que l'embouchure de la rivière Erren (二仁溪) était polluée par des déchets métalliques et des effluents chimiques, affectant les élevages d'huîtres près de Qiaotou (茄萣) à Kaohsiung, ce qui a suscité une attention nationale. À l'époque, Taïwan était en pleine phase d'essor économique, et la mentalité « d'abord le développement économique, ensuite la protection de l'environnement » dominait l'élaboration des politiques ; les contestations environnementales étaient souvent perçues comme un obstacle au progrès.
 
-L'Alliance pour la protection de l'environnement a été fondée en 1987, devenant la première organisation environnementale à l'échelle nationale à Taïwan. Sa philosophie fondatrice, « préserver un Taïwan propre pour nos descendants », reflétait la réflexion de la société de l'époque sur le coût du développement.
+L'Alliance pour la protection de l'environnement (環保聯盟) a été fondée en 1987, devenant la première organisation environnementale nationale à Taïwan. Sa création reflétait une prise de conscience sociale quant au coût du développement.
 
-## La ligne de front continue du mouvement anti-nucléaire
+## La ligne de front continue du mouvement antinucléaire
 
-Le mouvement anti-nucléaire à Taïwan a débuté dans les années 1980 et se poursuit depuis plus de trente ans. Après la catastrophe nucléaire de Tchernobyl en 1985, la voix anti-nucléaire s'est intensifiée à Taïwan. En 1988, la grande marche « J'aime Taïwan, anti-nucléaire » a rassemblé des dizards de personnes, marquant un jalon important dans l'histoire du mouvement environnemental taïwanais.
+Le mouvement antinucléaire à Taïwan a débuté dans les années 1980 et se poursuit depuis plus de trente ans. Après la catastrophe nucléaire de Tchernobyl en 1986, les voix s'élevant contre le nucléaire se sont intensifiées à Taïwan. Le 24 avril 1988, des groupes antinucléaires ont organisé pour la première fois une grande marche nationale à Taipei, rassemblant environ deux mille personnes, ce qui constitue un jalon important de l'histoire du mouvement environnemental taïwanais.
 
-La controverse autour de la centrale nucléaire de quatrième unité (Nuke 4) est devenue le champ de bataille central du mouvement. Entre sa construction débutée en 1999, son démantèlement en 2014 et le référendum de relance en 2021, la question de Nuke 4 a traversé différents gouvernements et générations. En 2000, le gouvernement de Chen Shui-bian a annoncé l'arrêt des travaux, mais la construction a repris sous la pression du Legislative Yuan et de l'opposition. En 2014, le gouvernement de Ma Ying-jeou a décidé de mettre la centrale en dépose, avant que le référendum de 2021 pour sa relance ne soit rejeté, mettant un point final temporaire à cette controverse.
+La controverse autour de la centrale nucléaire de quatrième unité (核四) est devenue le champ de bataille central du mouvement. De sa construction commencée en 1999 à son arrêt en 2015, jusqu'au référendum de relance en 2021, la question du nucléaire a traversé différents gouvernements et générations. En 2000, le gouvernement de Chen Shui-bian a annoncé l'arrêt des travaux, mais les activités ont repris sous la pression du Legislative Yuan et de l'opposition. En 2014, le gouvernement de Ma Ying-jeou a décidé de sceller la centrale, puis en 2021, le projet de référendum pour la « relance du nucléaire » a été rejeté, mettant temporairement un point final à cette controverse.
 
-La caractéristique du mouvement anti-nucléaire est la participation intergénérationnelle. Des experts et universitans des débuts aux « Alliances des professeurs-mamans », en passant par les clubs étudiants et la génération de la jeunesse actuelle, chaque tranche d'âge dispose de canaux de participation. Chaque année, la grande marche anti-nucléaire de mars est devenue un événement majeur du mouvement environnemental à Taïwan.
+La caractéristique du mouvement antinucléaire est sa participation intergénérationnelle. Des experts et universitaires des débuts aux coalitions de professeurs-mères, en passant par les associations étudiantes et plus récemment la génération de la jeunesse, chaque tranche d'âge dispose de canaux de participation. Les grandes marches contre le nucléaire ont souvent eu lieu au printemps, constituant autrefois un événement annuel majeur du mouvement environnemental taïwanais.
 
-## La longue bataille contre la pollution atmosphérique
+## La longue bataille contre la pollution de l'air
 
-La problématique de la pollution de l'air à Taïwan a commencé à être prise au sérieux à la fin des années 1990. Les zones industrielles pétrochimiques, les centrales thermiques et les aciéries du centre et du sud du pays ont engendré de graves problèmes de qualité de l'air. Après que l'Organisation mondiale de la santé a classé les PM2.5 comme cancérogènes de classe 1 en 2015, l'attention de la société taïwanaise pour la pollution atmosphérique a atteint un nouveau sommet.
+La question de la pollution de l'air à Taïwan a commencé à être prise au sérieux à la fin des années 1990. Les zones industrielles pétrochimiques, les centrales thermiques et les aciéries du centre et du sud de l'île ont causé de graves problèmes de qualité de l'air. Après que l'Agence internationale de recherche sur le cancer (CIRC), sous l'égide de l'OMS, a classé la pollution de l'air extérieur (dont les particules fines sont un composant majeur) comme cancérogène de groupe 1 en 2013, l'intérêt de la société taïwanaise pour ce sujet a atteint un nouveau sommet.
 
-La centrale thermique de Taichung est devenue le point focal des luttes contre la pollution de l'air. Cette centrale au charbon, l'une des plus grandes au monde, émet environ 55 millions de tonnes de CO2 par an. Les conflits entre les gouvernements locaux et le gouvernement central concernant les politiques de réduction du charbon reflètent la complexité de la transition énergétique.
+La centrale thermique de Taichung est devenue le point focal des luttes contre la pollution atmosphérique. Elle fut l'une des plus grandes centrales au charbon au monde et le centre des controverses sur la réduction du carbone dans le centre du pays. Les conflits répétés entre les gouvernements locaux et le gouvernement central concernant les politiques de réduction du charbon reflètent la complexité de la transition énergétique.
 
-La pollution de l'air dans la région de Kaohsiung est encore plus complexe. La zone de Dalin-Pulin est entourée de complexes pétrochimiques, exposant les résidents à des risques sanitaires chroniques. En 2018, le gouvernement municipal de Kaohsiung a lancé un plan de relocalisation pour Dalin-Pulin, mais la progression lente montre que la résolution des questions de justice environnementale nécessite une volonté politique accrue.
+La pollution de l'air dans la région de Kaohsiung est encore plus complexe. La zone de Dalinpu (大林蒲) est entourée de zones industrielles pétrochimiques, et les résidents locaux font face à des risques sanitaires constants. En 2016, l'Exécutif a ordonné l'intégration du relogement du village de Dalinpu dans le projet d'un parc industriel de recyclage de nouveaux matériaux ; bien que le projet de parc ait été approuvé en 2019, la progression est lente, montrant que la résolution des questions de justice environnementale nécessite une volonté politique accrue.
 
-Le comté de Changhua, en raison de sa proximité avec la centrale thermique de Taichung et de sa propre pollution industrielle, présente une qualité d'air souvent médiocre. Les groupes écologiques locaux ont lancé la « Grande Alliance pour la réduction du charbon à Changhua », exigeant que le gouvernement réduise activeเอ activement la production d'électricité au charbon.
+Le comté de Changhua (彰化), en raison de sa proximité avec la centrale thermique de Taichung et de sa propre pollution industrielle, souffre d'une mauvaise qualité de l'air toute l'année. Des groupes tels que l'Alliance pour la protection de l'environnement de Changhua continuent de manifester dans les rues, organisant notamment une grande marche contre la pollution de l'air dans le centre en 2017.
 
 ## L'éveil de la conscience pour la protection marine
 
-Taïwan est entourée de mers, mais l'importance accordée à la protection marine est apparue relativement tardivement. À partir des années 1990, les problèmes de pollution marine ont progressivement attiré l'attention. En 2000, l'incident de marée noire du cargo _Amas_ a gravement pollué les eaux de Kenting, devenant un tournant pour la protection marine à Taïwan.
+Bien que Taïwan soit entourée de mers, l'importance accordée à la protection marine est apparue relativement tardivement. À partir des années 1990, les problèmes de pollution marine ont progressivement attiré l'attention. En 2001, le naufrage et la marée noire du cargo _Amas_ (阿瑪斯號) ont gravement pollué les récifs coralliens de la réserve écologique de Longkeng (龍坑) à Kenting, marquant un tournant pour la protection marine à Taïwan.
 
-La question des déchets marins est devenue centrale dans les années 2010. Selon les statistiques de l'Agence de protection de l'environnement, environ 14 000 tonnes de déchets sont collectées chaque année sur les côtes taïwanaises, dont 70 % sont des produits plastiques. Ces données ont forcé la société à se confronter au problème du « plastique océanique ».
+La question des déchets marins est devenue une priorité dans les années 2010. Le volume de nettoyage reste important : selon les statistiques de l'Agence de gestion de l'environnement du ministère de l'Environnement, 84 000 tonnes de déchets côtiers ont été nettoyées sur l'ensemble de l'île en 2025.
 
-L'écosystème corallien des eaux taïwanaises est également menacé. Les récifs coralliens de Kenting, de l'île Verte (Lüdao) et de l'île aux Orchidées (Lanyu) subissent un blanchissement dû au changement climatique, à la pollution et au surdéveloppement. Les organisations de conservation marine ont commencé à promouvoir des programmes de restauration corallienne, bien que les résultats restent à observer.
+Les écosystèmes coralliens des eaux taïwanaises sont également menacés. Les récifs de Kenting, de l'île Verte (Lüdao) et de l'île Orchidée (Lanyu) subissent un blanchissement dû au changement climatique, à la pollution et au développement excessif. Des organisations de conservation marine ont commencé à promouvoir des programmes de restauration corallienne, mais l'efficacité reste à observer.
 
-La protection des cétacés est un autre aspect crucial. Les eaux taïwanaises abritent 32 espèces de cétacés, mais l'activité de pêche, le bruit des navires et la destruction des habitats les menacent. Des organisations telles que l'Association pour la protection des cétacés de Taïwan promeuvent les soins et la conservation des cétacés, tout en plaidant pour la création d'aires marines protégées.
+La protection des cétacés est un autre aspect crucial. Les registres de l'Agence de conservation marine indiquent que 32 espèces de cétacés ont été recensées autour de Taïwan ces 20 dernières années, mais les activités de pêche, le bruit des navires et la destruction des habitats constituent des menaces pour elles. Des organisations comme l'Association pour la protection des cétacés de Taïwan (中華鯨豚協會) promeuvent le sauvetage et la conservation des cétacés, tout en plaidant pour la création de zones marines protégées.
 
 ## Participation citoyenne au mouvement de réduction du plastique
 
-En 2018, le gouvernement a commencé à mettre en œuvre une « loi limitant le plastique », interdisant aux chaînes de magasins de fournir gratuitement des sacs plastiques. Cette politique a déclenché un « mouvement de réduction du plastique », transformant un décret gouvernemental en un mouvement citoyen.
+Depuis 2002, le gouvernement limite la distribution gratuite de sacs en plastique dans les grandes surfaces, les supermarchés et les magasins de proximité ; en 2018, cette réglementation a été étendue de 7 à 14 catégories d'articles. Cette politique a déclenché un « mouvement de réduction du plastique », transformant une mesure gouvernementale en un mouvement citoyen.
 
-La caractéristique de ce mouvement est son aspect « quotidien ». Contrairement aux enjeux nécessitant une expertise technique comme le nucléaire ou la pollution atmosphérique, la réduction du plastique est une action écologique accessible à tous. Apporter son propre sac de courses, utiliser des gourdes et refuser les ustensiles jetables sont devenus de nouvelles habitudes sociales.
+Le mouvement se caractérise par son aspect « quotidien ». Contrairement aux enjeux comme le nucléaire ou la pollution de l'air qui nécessitent des connaissances spécialisées, la réduction du plastique est une action écologique accessible à tous. Apporter ses propres sacs de courses, utiliser des tasses réutilisables et refuser les ustensiles jetables sont devenus de nouvelles habitudes sociales.
 
-Les groupes environnementaux promeuvent le projet « Océan sans plastique », combinant nettoyage des côtes, éducation et plaidoyer politique. Des organisations comme la Wilderness Protection Association ou la Fondation culturelle et éducative marine de Kuroshio organisent régulièrement des nettoyages de plages. Ces activités attirent un grand nombre de bénévoles, incluant des employés d'entreprises, des clubs étudiants et le grand public.
+Les groupes environnementaux promeuvent le projet « Océan sans plastique », combinant nettoyage des côtes, éducation et plaidoyer politique. Des organisations telles que la Wilderness Protection Association (荒野保護協會) et la Fondation de l'éducation culturelle et marine Kuroshio (黑潮海洋文教基金會) organisent régulièrement des nettoyages de plages. Ces activités attirent un grand nombre de bénévoles, incluant des employés d'entreprises, des associations étudiantes et le grand public.
 
-Les supérettes et les boutiques de thés glacés sont devenues des points clés de l'application de cette politique. Depuis 2021, les chaînes de boissons ont interdit les pailles en plastique au profit de pailles en papier ou en matériaux biodégradables. Bien que cela ait initialement suscité des plaintes de consommateurs, la pratique est progressivement acceptée.
+Les pailles constituent un autre point clé de la mise en œuvre. Depuis juillet 2019, les services gouvernementaux, les écoles, les grands magasins, les centres commerciaux et les chaînes de restauration rapide ne peuvent plus fournir de pailles en plastique à usage unique pour une consommation sur place. Bien que cela ait initialement provoqué des plaintes de consommateurs, la mesure a été progressivement acceptée.
 
 ## Nouvelles caractéristiques du mouvement environnemental contemporain
 
-Entré dans le XXIe siècle, le mouvement environnemental à Taïwan présente plusieurs nouvelles caractéristiques :
+Depuis le XXIe siècle, le mouvement environnemental taïwanais présente plusieurs nouvelles caractéristiques :
 
-**Diversification des enjeux** : Les luttes ne se limitent plus à une pollution unique mais s'étendent au changement climatique, à la biodiversité et à la justice environnementale. De nouvelles organisations, comme l'Alliance pour le climat des jeunes ou l'Association de planification environnementale de Taïwan, se concentrent sur des problématiques plus vastes.
+**Diversification des enjeux** : Les luttes ne se limitent plus à une seule forme de pollution mais s'étendent au changement climatique, à la biodiversité et à la justice environnementale. De nouvelles organisations, comme l'Alliance pour le climat des jeunes ou l'Association taïwanaise de planification environnementale, se concentrent sur des problématiques plus larges.
 
-**Relève générationnelle** : La jeune génération participe aux mouvements écologiques via les réseaux sociaux et l'action de rue. Lors de la Journée mondiale pour le climat en 2019, des étudiants taïwanais ont répondu à l'appel du « Grève pour le climat », illustrant la transmission de la conscience environnementale.
+**Renouvellement générationnel** : La jeune génération participe au mouvement via les réseaux sociaux et l'action de rue. Lors de la Journée mondiale pour le climat en 2019, des étudiants taïwanais ont répondu à l'appel « Grève pour le climat », illustrant la transmission de la conscience environnementale entre les générations.
 
-**Discours scientifique** : Les groupes écologiques accordent une importance croissante aux preuves scientifiques, collaborant avec le milieu universitaire pour la surveillance environnementale et l'évaluation des risques sanitaires. La lutte contre la pollution atmosphérique s'appuie massivement sur des données de santé et des études épidémiologiques.
+**Discours scientifique** : Les groupes environnementaux accordent une importance accrue aux preuves scientifiques, collaborant avec le monde académique pour la surveillance de l'environnement et l'évaluation des risques sanitaires. La lutte contre la pollution de l'air s'appuie largement sur des données de santé et des études épidémiologiques.
 
-**Participation aux politiques** : Le modèle est passé de la contestation pure au plaidoyer et à la surveillance des politiques. Les groupes environnementaux participent activement aux évaluations d'impact environnemental et aux consultations publiques, tentant d'impulser des réformes au sein même du système institutionnel.
+**Participation aux politiques** : Le mode d'action est passé de la contestation pure au plaidoyer et à la surveillance des politiques. Les groupes environnementaux participent activement aux évaluations d'impact environnemental et aux consultations politiques, tentant de promouvoir des réformes au sein même du système.
 
-**Connexion internationale** : Les organisations taïwanaises commencent à intégrer les réseaux environnementaux internationaux, échangeant et collaborant avec des organisations de la région Asie-Pacifique. Les enjeux mondiaux tels que le changement climatique et la protection marine poussent les mouvements locaux à s'aligner sur l'échelle internationale.
+**Connexion internationale** : Les organisations taïwanaises commencent à intégrer les réseaux environnementaux internationaux et à échanger avec des organisations de la région Asie-Pacifique. Les enjeux mondiaux tels que le changement climatique et la protection marine poussent les mouvements locaux à s'aligner sur l'échelle internationale.
 
 ## Défis et perspectives
 
-Le mouvement environnemental à Taïwan est confronté à plusieurs défis persistants :
+Le mouvement environnemental taïwanais fait face à plusieurs défis persistants :
 
-**Pressions du développement économique** : Dans le contexte de la compétition mondiale, l'équilibre entre protection de l'environnement et croissance économique demeure difficile. La transition énergétique et la transformation industrielle nécessitent toutes deux une planification à long terme et un consensus social.
+**Pression du développement économique** : Dans un contexte de compétition mondiale, l'équilibre entre protection de l'environnement et croissance économique reste difficile à trouver. La transition énergétique et industrielle nécessite une planification à long terme et un consensus social.
 
-**Risque de politisation** : Les questions environnementales sont facilement politisées, ce qui affecte la continuité des politiques. La politique nucléaire en est un exemple flagrant, les positions variant selon le parti au pouvoir.
+**Risque de politisation** : Les enjeux environnementaux sont facilement politisés, ce qui peut affecter la continuité des politiques. La politique nucléaire en est un exemple frappant, les positions variant selon le parti au pouvoir.
 
-**Différences générationnelles** : Les perceptions des valeurs environnementales diffèrent selon les générations, ce qui influence le socle social nécessaire à la mise en œuvre des politiques.
+**Différences de perception générationnelle** : Les perceptions des valeurs environnementales diffèrent selon les générations, ce qui influence la base sociale nécessaire à la mise en œuvre des politiques.
 
-**Limitation des ressources** : Par rapport aux entreprises et au gouvernement, les organisations de protection de l'environnement disposent de ressources limitées, ce qui affecte l'ampleur et la pérennité de leurs actions.
+**Limitation des ressources** : Par rapport aux entreprises et au gouvernement, les ressources des groupes environnementaux sont limitées, ce qui affecte l'ampleur et la pérennité de leurs actions.
 
-Après quarante ans de développement, le mouvement environnemental taïwanais est passé de la lutte contre la pollution à des actions diversifiées visant le développement durable. Ce processus reflète l'évolution des valeurs de la société taïwanaise : de la recherche d'une croissance rapide vers l'importance accordée à la qualité de vie ; de l'intérêt individuel vers la responsabilité intergénérationnelle. La prochaine étape du mouvement environnemental sera de savoir comment établir des mécanismes de gouvernance environnementale plus efficaces au sein du système démocratique.
+Après quarante ans d'évolution, le mouvement environnemental taïwanais est passé de la lutte contre la pollution à une multitude d'actions visant le développement durable. Ce processus reflète une transformation des valeurs de la société taïwanaise : de la recherche d'une croissance rapide vers l'importance accordée à la qualité de vie ; de l'intérêt individuel vers la responsabilité intergénérationnelle. La prochaine étape du mouvement sera de savoir comment établir des mécanismes de gouvernance environnementale plus efficaces au sein du système démocratique.
 
 **Lectures complémentaires** :
 
-- [Le débat sur Taïwan et le nucléaire](/fr/society/taiwan-nuclear-debate) — Comment le mouvement anti-nucléaire a émergé du mouvement environnemental, pour être ensuite redéfini par la génération climatique : l'histoire complète des débats à travers trois référendums en quarante ans.
-- [Crise climatique et transition vers le zéro net à Taïwan](/fr/nature/taiwan-climate-change-net-zero-transition) — Comment la conscience environnementale s'est transformée en politiques nationales de transition vers le zéro net et en restructuration de la structure énergétique.
-- [Zebra](/fr/people/chi-po-lin) — En 2013, le film 《看見台灣》 (_Voir Taïwan_) a permis à tout le pays de découvrir ensemble le coût du développement au cinéma ; les controverses ultérieures sur l'aménagement du territoire et les sédiments ont ensuite été reprises par des acteurs locaux.
+- [Débats sur Taïwan et le nucléaire](/fr/society/taiwan-nuclear-debate) — Comment le mouvement antinucléaire est issu du mouvement environnemental, pour être ensuite redéfini par la génération climatique : une histoire complète de quarante ans de débats à travers trois référendums.
+- [Crise climatique et transition vers le zéro net à Taïwan](/fr/nature/taiwan-climate-change-net-zero-transition) — Comment la conscience environnementale se transforme en politiques nationales de transition vers le zéro net et en restructuration de la structure énergétique.
+- [Zibalin (齊柏林)](/fr/people/chi-po-lin) — En 2013, le film _Looking for Taiwan_ a permis à tout le pays de voir en salle le coût du développement ; les controverses ultérieures sur l'aménagement du territoire et les sédiments ont été reprises par des acteurs locaux.
 
 ## Références
 
-- [Centre d'études environnementales et foncières de Taïwan](http://www.elt.org.tw/) — Recherche sur l'histoire et le développement du mouvement environnemental à Taïwan.
-- [Alliance pour l'action citoyenne verte](https://www.gcaa.org.tw/) — Mouvement anti-nucléaire et plaidoyer pour les politiques environnementales.
+- [Archives de la mémoire culturelle nationale : « Le mouvement anti-DuPont »](https://tcmb.culture.tw/zh-tw/detail?id=28310087551&indexCode=MOCCOLLECTIONS) — La demande d'implantation d'usine en 1985 et l'association d'auto-assistance de Lukang en 1986.
+- [Alliance pour l'action citoyenne verte (Green Citizen Action Alliance)](https://www.gcaa.org.tw/) — Mouvement antinucléaire et plaidoyer pour les politiques environnementales.
 - [Wilderness Protection Association](https://www.sow.org.tw/) — Conservation de la nature et éducation environnementale.
-- [Fondation pour la protection de l'environnement des ménagères](https://www.huf.org.tw/) — Écologie au quotidien et surveillance des politiques.
-- [Association d'information environnementale de Taïwan](https://e-info.org.tw/) — Actualités et reportages sur les enjeux environnementaux.
+- [Fondation pour la protection de l'environnement de l'Union des ménagères](https://www.huf.org.tw/) — Écologie au quotidien et surveillance des politiques.
+- [Association taïwanaise de l'information environnementale](https://e-info.org.tw/) — Rapports sur les actualités et enjeux environnementaux.
 - [Fondation pour la garantie des droits environnementaux](https://www.erf.org.tw/) — Droit de l'environnement et litiges d'intérêt public.
-- Données statistiques de l'Agence de protection de l'environnement du Conseil exécutif — Données officielles sur la qualité de l'air, le traitement des déchets, etc.
-- _Introduction au mouvement environnemental de Taïwan_, He Ming-xiu, Chunxue Publishing, 2006.
-- _Le mouvement anti-nucléaire et la société taïwanaise_, Fan Yun et al., Taiwan Social Research Press, 2014.
+- Statistiques de l'Agence de protection de l'environnement de l'Exécutif — Données officielles sur la qualité de l'air, le traitement des déchets, etc.
+- _Green Democracy: A Study of Taiwan's Environmental Movement_, écrit par He Ming-xiu, Chung-Hsueh Publishing, 2006.
