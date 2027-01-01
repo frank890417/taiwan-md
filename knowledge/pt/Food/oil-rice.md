@@ -1,16 +1,16 @@
 ---
-title: 'Arroz de óleo: do arroz glutinoso que exibe riqueza ao presente que carrega o peso da vida no mês de um'
-description: "Nas ruas de Taiwan em 2026, um prato de arroz de óleo ainda é a escolha principal de muitas pessoas para celebrar a chegada de um novo bebê. Essa iguaria, originária da tradição dos imigrantes chineses e que evoluiu em Taiwan para uma combinação de salgado e doce na proporção dos 'antigos gourmets', combina arroz glutinoso e cebolinha vermelha para ser a bênção mais sólida das famílias taiwanesas em momentos de transição de vida."
+title: 'Youfan: do arroz glutinoso de "ostentação" ao presente que carrega o peso da vida'
+description: 'Nas ruas de Taiwan em 2026, uma tigela de Youfan continua sendo a escolha favorita para celebrar o nascimento.'
 date: 2026-04-28
 category: 'Food'
 tags:
   [
-    'arroz de óleo',
-    'mês de um',
-    'lanches de Taiwan',
+    'Youfan',
+    'celebração de um mês',
+    'petiscos de Taiwan',
     'cultura alimentar',
     'arroz glutinoso',
-    'cultura de banquetes',
+    'cultura Ban-tō',
   ]
 subcategory: '小吃'
 author: 'Taiwan.md Contributors'
@@ -21,98 +21,101 @@ readingTime: 10
 curation: 'incubating'
 curationReason: 'thin'
 translatedFrom: 'Food/油飯.md'
-sourceCommitSha: '22286539e'
-sourceContentHash: 'sha256:9645370116faf0ce'
-sourceBodyHash: 'sha256:e335b1f6c8cbb675'
-translatedAt: '2026-11-05T04:01:39.180929+00:00'
+sourceCommitSha: 'c11680e457'
+sourceContentHash: 'sha256:e41540cceb3d85d1'
+sourceBodyHash: 'sha256:f089c21f86e2a3ed'
+translatedAt: '2027-01-01T08:53:09+08:00'
+translatedBy: 'ollama:gemma4:26b'
 ---
 
-> **30 segundos de visão geral：**  
-> O arroz de óleo é o prato de arroz glutinoso mais representativo de Taiwan, é a “primeira carta de visita” na cultura de rituais de vida chinesa e o núcleo do presente de um mês. Ele surgiu nas tradições de Ano Novo dos imigrantes, e em Taiwan desenvolveu uma técnica única de “mistura” e um status de banquete. Desde o Lin He-Fa de 100 anos na Dihua Street até o arroz de óleo de Fenggu em Hsinchu, este prato carrega o desejo de Taiwan por plenitude e colheita, e mostra sabores distintos nas culturas Hakka e Minnan.
+> **Resumo em 30 segundos:**
+> O Youfan é um dos pratos de arroz glutinoso mais representativos de Taiwan, servindo como o "primeiro cartão de visitas social" nos rituais de vida da etnia Han e o núcleo das celebrações de um mês de vida (Miyue). Originado nos costumes festivos dos primeiros imigrantes, desenvolveu em Taiwan uma técnica única de mistura e um status especial nos banquetes _Ban-tō_. De Lin Hefá, com seus cem anos na Rua Dihua, ao Fenggu Youfan em Hsinchu, este prato carrega o desejo de plenitude e fartura dos taiwaneses, apresentando sabores distintos nas culturas Hakka e Hoklo.
 
-## I. Origem: da bagagem dos imigrantes ao sabor da terra taiwanesa
+## I. Origem: das bagagens dos imigrantes aos sabores da terra de Taiwan
 
-O espírito do arroz de óleo — o arroz glutinoso — tem sua história rastreável até a civilização agrícola do sul da China. O historiador de alimentos Cao Ming-zong e o historiador Weng Chia-yin apontam em “A História da Alimentação de Taiwan” que a formação da cultura alimentar de Taiwan é profundamente influenciada pela interação entre ambiente natural e mudanças migratórias[^1]. Com a chegada de imigrantes Minnan e Hakka durante os períodos Ming e Qing, esse hábito alimentar que usa arroz glutinoso como base e mistura óleo também se enraizou.
+A alma do Youfan — o arroz glutinoso — tem sua história ligada à civilização rizicultora do sul da China. Os escritores de história e cultura Cao Ming-tsung (曹銘宗) e a historiadora Weng Chia-yin (翁佳音) apontam em _A História da Comida em Taiwan_ que a formação da cultura alimentar de Taiwan foi profundamente influenciada pela intersecção entre o ambiente natural e as mudanças migratórias[^1]. Com a chegada dos imigrantes Hoklo e Hakka durante as dinastias Ming e Qing, o hábito de consumir arroz glutinoso refogado com gordura enraizou-se no país.
 
-Lian Heng menciona em “Ya Yan”: “Na tradição taiwanesa, nascem filhos, três ciclos ou um mês completo, o arroz de arroz glutinoso é cozido, misturado com óleo de gergelim, carne de porco…”[^2]. Isso demonstra que, já no final da dinastia Qing e início da República, o arroz de óleo já havia evoluído de um simples alimento reconfortante para um “presente” com funções de sacrifício e ritual. Em Taiwan, o arroz de óleo absorveu cebolinha vermelha, óleo de gergelim preto e gengibre envelhecido locais, evoluindo para um “estilo antigo taiwanês” muito diferente do de sua terra natal.
+Lian Heng (連橫), em sua obra _Ya Yan_ (雅言), mencionou: "Nos costumes de Taiwan, ao nascer uma criança, após três dias ou um mês, faz-se arroz cozido no vapor com arroz glutinoso, misturado com óleo de gergelim e carne de porco..."[^2]. Como o _Ya Yan_ foi serializado no jornal _San Liu Jiu Xiao Bao_ em 1932, nota-se que, pelo menos no início da década de 1930, o uso do Youfan para celebrar o nascimento já era registrado como um "costume de Taiwan" (臺俗) por Lian Heng[^11]. O Youfan não servia apenas para saciar a fome, mas era um "presente" distribuído a amigos e parentes. Nesta terra, o Youfan absorveu ingredientes locais como chalotas, óleo de gergelim preto e gengibre velho, evoluindo para um sabor tradicional taiwanês distinto de sua origem.
 
-## II. Não é bolo de arroz: um mal-entendido sobre óleo e técnica
+## II. Não é Mi-gao: um mal-entendido sobre "gordura" e "técnica"
 
-“Isso não é bolo de arroz?” é uma dúvida comum entre turistas de fora. Mas na lógica da culinária taiwanesa tradicional, o arroz de óleo e o bolo de arroz são duas linhas paralelas totalmente distintas.
+"Isso não é Mi-gao?" Esta é uma dúvida comum de turistas estrangeiros. No entanto, na lógica da culinária tradicional de Taiwan, o Youfan e o Mi-gao são duas linhas paralelas distintas.
 
-O diferencial está na forma de participação do óleo. O arroz de óleo (Oily Rice) leva seu nome ao fato de, após o cozimento do arroz glutinoso, ser misturado imediatamente com abundante cebolinha vermelha, óleo de porco e molho de soja, envolvendo cada grão em óleo e apresentando um brilho translúcido marrom[^3]. Já o bolo de arroz comum em Tainan, cozinha o arroz glutinoso, depois o serve em uma tigela e o rega com pedaços de carne de porco e molho de soja, onde o óleo é “externo” ao arroz.
+A chave reside na "forma como a gordura é incorporada". O Youfan (arroz oleoso) faz jus ao nome: após o arroz glutinoso ser cozido no vapor, ele é misturado ainda quente com uma grande quantidade de óleo de porco com chalotas e molho de cozimento (_lu shui_), fazendo com que cada grão seja firmemente envolto pela gordura, apresentando um tom castanho brilhante[^3]. Já o Mi-gao (bolo de arroz), comum em Tainan, consiste em servir o arroz glutinoso cozido no vapor em uma tigela e, então, regá-lo com pedaços de carne de porco gordurosa e molho; a gordura é um "adicional" colocado sobre o arroz.
 
-📝 Nota do curador: O arroz de óleo é uma “integração contida”, o bolo de arroz é um “acúmulo externo”; embora ambos sejam pratos de arroz glutinoso, seus temperamentos são distintos.
+📝 Nota do Curador: O Youfan é uma "fusão contida", enquanto o Mi-gao é um "empilhamento exposto"; embora ambos sejam pratos de arroz glutinoso, suas personalidades são, respectivamente, estática e dinâmica.
 
-## III. O arroz glutinoso que exibe riqueza: por que o mês de um pede arroz de óleo?
+## III. O arroz glutinoso da ostentação: por que presentear com Youfan no primeiro mês?
 
-Na tradição taiwanesa, quando um bebê completa um mês de vida (mês de um), os pais enviam arroz de óleo a amigos e familiares. Nos anos de escassez material, isso não era apenas uma partilha de alegria, mas também uma demonstração oculta de “poder financeiro”.
+Nos costumes tradicionais de Taiwan, quando um bebê completa um mês de vida (Miyue), os pais distribuem Youfan para amigos e familiares. Em épocas passadas de escassez material, isso não era apenas compartilhar a alegria, mas também uma forma implícita de "exibição de riqueza".
 
-1. **A raridade do arroz glutinoso**: nos primeiros anos, Taiwan cultivava principalmente arroz de origem, e o arroz glutinoso era escasso e caro, sendo um “produto de luxo” que só se podia consumir em festividades[^4].
-2. **A preciosidade do óleo**: o arroz de óleo usa abundante óleo de porco ou óleo de gergelim, o que, no passado, indicava uma família próspera, capaz de oferecer alimentos ricos em calorias e nutrição.
-3. **A evolução do frango**: de acordo com o banco de memória cultural nacional, o arroz de óleo de mês de um nas primeiras décadas não incluía coxa de frango. O frango, como símbolo de “força masculina”, só começou a ser incluído de forma generalizada nos pacotes de presente de mês de um por volta da década de 1980 (cerca de 1985)[^5].
+1. **A raridade do arroz glutinoso**: Antigamente, Taiwan cultivava principalmente o arroz _zai-lai_ (arroz local); o arroz glutinoso tinha menor produção e preços elevados, sendo um "item de luxo" reservado para festivais[^4].
+2. **O valor da gordura**: O Youfan utiliza grandes quantidades de banha ou óleo de gergelim, o que, no passado, representava uma família próspera, capaz de fornecer alimentos de alta caloria e alto valor nutricional.
+3. **A adição da coxa de frango**: Tomando como exemplo o Fenggu Youfan em Hsinchu, quando produziam Youfan para clientes em celebrações de um mês, não se adicionava coxa de frango; isso só começou a ser feito por volta de 1985[^5].
 
-📝 Nota do curador: O arroz de óleo de mês de um é a primeira “carta de visita” da vida de uma criança; ele usa a viscosidade do arroz glutinoso e o aroma do óleo para anunciar ao mundo a chegada de uma nova vida.
+📝 Nota do Curador: O Youfan de celebração de um mês é o primeiro "cartão de visitas social" da vida de uma criança; ele usa a viscosidade do arroz e o aroma da gordura para anunciar ao mundo a chegada de uma nova vida.
 
-## IV. A proporção oculta dos gourmets: oito por cento salgado e dois por cento doce
+## IV. A proporção dos gourmets: 8 partes salgado e 2 partes doce
 
-Muitos não sabem que o arroz de óleo de mês de um tradicional não tem apenas sabor salgado. Nas primeiras décadas, o arroz de óleo de mês de um era servido em uma grande tigela, com uma proporção de “sete por cento salgado, três por cento doce”[^3].
+Muitos não sabem que o Youfan tradicional de celebração não possui apenas sabor salgado. Antigamente, o prato era servido em grandes pratos redondos, configurados com uma proporção de "sete partes salgado e três partes doce"[^3].
 
-A geração mais velha, na “forma de comer dos gourmets antigos”, pegava um pequeno pedaço de bolo de arroz doce junto com uma grande porção de arroz de óleo salgado, criando a proporção dourada “oito por cento salgado, dois por cento doce”. Essa forma de comer faz com que a camada salada se destaque sob um leve doce, criando um sabor delicado; o contraste salgado e doce era um privilégio reservado apenas a pais e avós.
+O modo de comer dos mais velhos, os verdadeiros conhecedores, consiste em pegar uma pequena porção de Mi-gao doce acompanhada de uma grande colherada de Youfan salgado, criando a proporção de ouro de "oito partes salgado e duas partes doce". Esse método permite que as camadas do sabor salgado se tornem mais elegantes sob o contraste do leve adocicado; esse sabor maravilhoso, resultante da intersecção entre o salgado e o doce, já foi um privilégio apreciado apenas por pais e anciãos.
 
-## V. Marcas de sabor dos grupos étnicos: Minnan vs. Hakka
+## V. Marcas de sabor étnicas: Hoklo vs. Hakka
 
-Em Taiwan, o arroz de óleo não tem apenas uma aparência; diferentes grupos étnicos deixam suas próprias marcas culturais no arroz glutinoso.
+Em Taiwan, o Youfan não possui apenas uma face; diferentes grupos étnicos deixaram suas marcas culturais no arroz glutinoso.
 
-- **Arroz de óleo Minnan**: enfatiza o aroma de óleo de gergelim preto e cebolinha vermelha. Normalmente usa arroz glutinoso de longa duração da Taiwan, combinado com cogumelos aromatizados, tiras de carne e camarão seco, resultando em uma textura “Q” e grãos distintos[^6].
-- **Arroz de óleo Hakka (Fàn-gan)**: os Hakka de Meigong e outras regiões chamam de “Fàn-gan”. Diferentemente do estilo Minnan, a técnica Hakka costuma separar o arroz glutinoso dos ingredientes, que frequentemente incluem rabanete seco (cápa), tofu seco e cebolinha, criando um sabor mais seco e salgado[^7].
+- **Youfan Hoklo**: Enfatiza o aroma do "óleo de gergelim preto" e das "chalotas". Geralmente utiliza arroz glutinoso longo nativo de Taiwan, acompanhado de cogumelos shiitake, tiras de carne e camarão seco refogados, resultando em uma textura elástica e grãos bem definidos[^6].
+- **Youfan Hakka (Fan-kan)**: Os Hakka de áreas como Meinong chamam-no de "Fan-kan" (arroz seco). Diferente do estilo Hoklo, o método Hakka costuma tratar o arroz glutinoso e os acompanhamentos separadamente; é comum encontrar rabanete seco (_caipo_), tofu seco e cebolinha, apresentando um sabor mais seco e salgado[^7].
 
-## VI. O coração da cultura de banquetes: o “toque de óleo” do chefe de cozinha
+## VI. A alma da cultura Ban-tō: o "Mo-you-tang" do Chef Principal
 
-Em banquetes de “ban-diao” em Taiwan, o arroz de óleo normalmente aparece na metade posterior do banquete, assumindo a responsabilidade de “satisfazer a fome”.
+Nos banquetes _Ban-tō_ de Taiwan, o Youfan geralmente aparece na metade final do banquete, assumindo a importante tarefa de "saciar os convidados".
 
-O chefe de cozinha (ban-diao) costuma chamar sua profissão de “toque de óleo”, e o arroz de óleo é o prato que mais testa suas habilidades. O arroz glutinoso deve ser cozido até que cada grão esteja distinto, e a mistura deve ser uniforme, garantindo que cada grão absorva o caldo, mas não fique mole. Nos banquetes antigos, se os convidados não terminassem, o arroz de óleo era o prato mais popular para levar para casa[^8].
+O _Zong-pu-shi_ (chef principal de banquetes) costuma chamar sua profissão de "Mo-you-tang" (mestre do caldo de óleo), e o Youfan é justamente o prato que mais testa a habilidade desse chef. O arroz glutinoso deve ser cozido ao vapor de modo que os grãos fiquem bem separados; durante o refogado, a força deve ser uniforme para garantir que cada grão absorva o molho sem ficar excessivamente mole. Nos banquetes de antigamente, se os convidados não terminassem, o Youfan era o prato mais popular para "levar para casa" (embrulhar)[^8].
 
-## VII. Lojas centenárias e memórias locais
+## VII. Lojas centenárias e marcas locais
 
-Em Taiwan, o arroz de óleo também é um veículo de memória local:
+Em Taiwan, o Youfan também é um portador de memórias locais:
 
-- **Lin He-Fa na Dihua Street**: fundado em 1894, escondido no mercado Yongle de Dadaocheng. Seu arroz de óleo é conhecido por “aroma contido e qualidade estável”, sendo uma memória compartilhada dos antigos taiwaneses de Taipei[^9].
-- **Arroz de óleo Fenggu em Hsinchu**: testemunha a evolução das tradições de mês de um em Hsinchu. Nos primeiros anos, os residentes traziam seus próprios ingredientes para a fábrica, refletindo a estrutura social de ajuda mútua da época[^5].
-- **Yóu Jì Ba Yán de Arroz de óleo de 100 anos em Taoyuan**: transmitido por quatro gerações, mantém ingredientes genuínos e mexe em grandes panelas, sendo o guardião da cultura de arroz de óleo do norte de Taiwan[^10].
+- **Lin Hefá na Rua Dihua**: Fundada em 1894, escondida no Mercado Yongle, em Dadaocheng. Seu Youfan é conhecido pelo "aroma contido e qualidade estável", sendo uma memória comum dos antigos moradores de Taipé[^9].
+- **Fenggu Youfan em Hsinchu**: Testemunha das mudanças nos costumes de celebração de um mês na região de Hsinchu. Antigamente, os residentes traziam seus próprios ingredientes para que a fábrica processasse, refletindo a estrutura social de ajuda mútua entre vizinhos[^5].
+- **Youfan Centenário You-ji em Taoyuan**: Transmitido por quatro gerações, mantém o uso de ingredientes autênticos e o preparo em grandes caldeirões, sendo um guardião da cultura do Youfan no norte de Taiwan[^10].
 
-## VIII. Desafios e mudanças: da tigela redonda ao caixa de papel, do óleo de gergelim ao azeite
+## VIII. Desafios e transformações: do prato redondo à caixa de papel, do excesso de óleo à redução de gordura
 
-Com a mudança de época, o arroz de óleo também enfrenta desafios da modernização.
+Com a mudança dos tempos, o Youfan também enfrenta desafios de modernização.
 
-- **Considerações de saúde**: o alto teor calórico do arroz de óleo tradicional, com a crescente consciência de saúde, tem levado a versões com menos óleo ou até mesmo com óleo vegetal.
-- **Igualdade de gênero**: a antiga regra de “arroz de óleo para meninos, bolo para meninas” está se desfazendo. Pais modernos escolhem com base no gosto, e muitas mães de mês de um também optam por arroz de óleo.
+- **Considerações de saúde**: A alta caloria do Youfan tradicional, diante da crescente consciência de saúde moderna, começou a dar lugar a versões com menos óleo ou até mesmo o uso de óleos vegetais.
+- **Igualdade de gênero**: A regra não escrita de que "Youfan para meninos e bolo para meninas" está se desfazendo. Os pais modernos escolhem mais com base na preferência pessoal, e muitos presentes de um mês para meninas também optam pelo caloroso Youfan.
 
-📝 Nota do curador: Quando o arroz de óleo deixa de estar ligado ao gênero, ele volta à essência da culinária — uma partilha de alegria de um novo nascimento que transcende gênero.
+📝 Nota do Curador: Quando o Youfan deixa de estar vinculado ao gênero, ele retorna à sua essência culinária — um presente que transcende o gênero para compartilhar puramente a alegria do nascimento.
 
-**Extensão de leitura**:
+**Leitura Adicional**:
 
-- [Lanches de Taiwan](/pt/food/taiwanese-street-food) — o contexto cultural de lanches de Taiwan ao qual o arroz de óleo pertence
-- [Comida de mão de Taiwan](/pt/food/taiwan-specialty-home-cooking) — a posição da técnica do arroz de óleo nos banquetes de Taiwan e o contexto do banquete
+- [Petiscos de Taiwan](/pt/food/taiwanese-street-food) — O contexto da cultura de petiscos taiwaneses ao qual o Youfan pertence.
+- [Culinária Artesanal de Taiwan](/pt/food/taiwan-specialty-home-cooking) — A posição técnica do Youfan na cultura _Ban-tō_ e seu contexto em banquetes.
 
 ## Referências
 
-[^1]: [O nome do Reino da Gastronomia: de onde vem? A origem histórica dos alimentos de Cao Ming-zong × Weng Chia-yin](https://www.taiwan-panorama.com/ch/Articles/Details?Guid=fda3af25-f111-4fed-a0aa-fc0bad03c846) — Entrevista da revista Taiwan Guanghua com o historiador de alimentos Cao Ming-zong e o historiador Weng Chia-yin sobre a formação histórica da cultura alimentar de Taiwan.
+[^1]: [De onde vem o nome do Reino Gastronômico? Uma investigação histórica sobre a comida por Cao Ming-tsung × Weng Chia-yin](https://www.taiwan-panorama.com/ch/Articles/Details?Guid=fda3af25-f111-4fed-a0aa-fc0bad03c846) — Entrevista da revista Taiwan Guanghua com o escritor de história e cultura Cao Ming-tsung e a historiadora Weng Chia-yin sobre as investigações históricas da formação da cultura alimentar de Taiwan.
 
-[^2]: [A origem do arroz de óleo](https://vocus.cc/article/64cb008bfd89780001964ef4) — Compilação de Vocus sobre o texto original de Lian Heng em “Ya Yan” sobre a tradição de arroz de óleo de três ciclos/mês completo em Taiwan.
+[^2]: [A origem do Youfan](https://vocus.cc/article/64cb008bfd89780001964ef4) — Compilação da plataforma Vocus sobre os registros originais de Lian Heng no _Ya Yan_ sobre o costume de Youfan para celebrações de três dias ou um mês em Taiwan.
 
-[^3]: [O arroz de óleo desempenha um papel importante na cultura alimentar de Taiwan?](https://news.readmoo.com/2025/02/04/taiwanese-oily-rice/) — Resumo do Readmoo sobre as diferenças de técnica entre arroz de óleo e bolo de arroz, e as práticas tradicionais de proporção salgado/dulce.
+[^3]: ["O Youfan desempenha um papel importante na cultura alimentar dos taiwaneses?"](https://news.readmoo.com/2025/02/04/taiwanese-oily-rice/) — Compilação da Readmoo sobre as diferenças técnicas entre Youfan e Mi-gao, e os métodos tradicionais de proporção salgado-doce.
 
-[^4]: [【100 anos de arroz】Da importação colonial ao alimento doméstico: a evolução do arroz de Taiwan](https://www.instagram.com/p/DWqzScgDMj9/) — Resumo do Instagram @frank890417 sobre a história do arroz de Taiwan desde a época colonial até se tornar alimento doméstico, incluindo preços do arroz glutinoso e do arroz de origem.
+[^4]: [【Ondas de Arroz Centenárias 02】Da importação colonial ao alimento básico doméstico: a evolução do arroz em Taiwan](https://www.instagram.com/p/DWqzScgDMj9/) — Compilação do Instagram @frank890417 sobre a história do arroz em Taiwan, desde a importação no período colonial até se tornar um alimento básico, incluindo preços de arroz glutinoso e comparação com o arroz local.
 
-[^5]: [O presente de mês de um de Hsinchu “Fenggu Oily Rice”](https://tcmb.culture.tw/zh-tw/detail?indexCode=Culture_Place&id=482375) — Registro oral no banco de memória cultural nacional sobre o arroz de óleo de Fenggu em Hsinchu, incluindo a evolução da inclusão de coxa de frango nos pacotes de presente de mês de um na década de 1980.
+[^5]: [O presente de um mês dos habitantes de Hsinchu: "Fenggu Youfan"](https://tcmb.culture.tw/zh-tw/detail?indexCode=Culture_Place&id=482375) — História oral do Fenggu Youfan em Hsinchu arquivada no National Cultural Memory Bank, incluindo o processo de adição de coxa de frango por volta de 1985.
 
-[^6]: [Cada um tem seu próprio sabor de casa - Sabor de Taiwan](https://ryoritaiwan.fcdc.org.tw/columns/7550) — Coluna de culinária de Taiwan sobre a fórmula de tempero e características sensoriais do arroz de óleo Minnan.
+[^6]: [O sabor caseiro exclusivo de cada pessoa — Sabor de Taiwan](https://ryoritaiwan.fcdc.org.tw/columns/7550) — Coluna de culinária de Taiwan detalhando a receita de especiarias e as características de textura do Youfan Hoklo.
 
-[^7]: [Os habitantes de Meigong chamam o arroz glutinoso de “Fàn-gan”: a característica do arroz de óleo Hakka](https://www.facebook.com/photo.php?fbid=183866703838240) — Post de Facebook sobre a diferença de técnica e ingredientes (rabanete seco, tofu seco, cebolinha) do arroz de óleo Hakka.
+[^7]: [Pessoas de Meinong chamam o arroz glutinoso de "Fan-kan": Características do novo Youfan Hakka](https://www.facebook.com/photo.php?fbid=183866703838240) — Introdução da culinária Hakka de Meinong sobre as diferenças técnicas e acompanhamentos (rabanete seco, tofu seco, cebolinha) do _Fan-kan_ Hakka.
 
-[^8]: [A festa está aqui! Banquete!](https://www.taiwan-panorama.com/Articles/Details?Guid=76b6356f-4849-4a01-98a1-c17ca8c92c9d) — Reportagem aprofundada da revista Taiwan Guanghua sobre o papel do chefe de cozinha (toque de óleo) na cultura de banquetes de Taiwan e a posição do arroz de óleo no banquete.
+[^8]: [Banquetes gloriosos! Coma um Ban-tō!](https://www.taiwan-panorama.com/Articles/Details?Guid=76b6356f-4849-4a01-98a1-c17ca8c92c9d) — Reportagem profunda da revista Taiwan Guanghua sobre o papel do _Zong-pu-shi_ (mestre de banquetes) na cultura _Ban-tō_ e a posição do Youfan nos banquetes.
 
-[^9]: [Lin He-Fa na Dihua Street Oily Rice: Arroz de óleo de mês de um de 100 anos](https://feitravel.tw/p-5069953240/) — Registro de gastronomia do mercado Yongle sobre a história da loja de arroz de óleo de Lin He-Fa, fundada em 1894, escondida no mercado Yongle de Dadaocheng.
+[^9]: [Youfan Lin Hefá da Rua Dihua: Especialista em Youfan de celebração por cem anos](https://feitravel.tw/p-5069953240/) — Registro gastronômico do Mercado Yongle sobre a história da loja centenária Lin Hefá, fundada em 1894 no Mercado Yongle, Dadaocheng.
 
-[^10]: [Quatro gerações de arroz de óleo de 100 anos: sabor salgado e intenso de cobre](https://www.ttv.com.tw/info/view.asp?id=53283) — Reportagem da TV Taiwan “Encontrando o poder de Taiwan” sobre a tradição de quatro gerações do arroz de óleo de 100 anos em Taoyuan, mantendo...
+[^10]: [Delícia salgada e rica de quatro gerações e cem anos de Youfan](https://www.ttv.com.tw/info/view.asp?id=53283) — Reportagem da TTV "Procurando o Poder de Emoção de Taiwan" sobre a persistência técnica e a memória local do Youfan centenário You-ji em Taoyuan.
+
+[^11]: [Ya Yan | National Cultural Memory Bank](https://tcmb.culture.tw/zh-tw/detail?indexCode=Culture_Object&id=600204) — _Ya Yan_ era originalmente uma coluna de Lian Heng no jornal _San Liu Jiu Xiao Bao_, iniciada em 1932.

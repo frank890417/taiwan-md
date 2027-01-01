@@ -1,96 +1,102 @@
 ---
-title: 'Bolo de abacaxi: de lanche eleitoral a "tijolo de ouro" taiwanês com faturamento anual de 25 bilhões'
-description: 'Em 1945, a padaria Yen Hsin-fa em Taichung aprimorou o tradicional bolo de dragão e fênix no pequeno bolo de abacaxi. Da transformação do recheio de melão de inverno na década de 1970 devido à contração das exportações, até 2009, quando a SunnyHills resgatou o sabor agridoce do abacaxi nativo, este pequeno "tijolo de ouro" esteve entrelaçado com o destino da agricultura taiwanesa por oitenta anos; hoje, seu faturamento anual ultrapassa 25 bilhões de novos dólares taiwaneses, tornando-se o sabor mais representativo de Taiwan para visitantes estrangeiros.'
+title: 'Bolinho de Abacaxi (Pineapple Cake): De petisco eleitoral a "barra de ouro" dos presentes de Taiwan'
+description: 'Em 1945, a padaria Yan Xin-fa em Taichung adaptou o tradicional bolo de casamento para criar o bolinho de abacaxi. De uma transição para recheio de melão de inverno nos anos 70 devido à queda nas exportações, ao resgate do sabor ácido e autêntico do abacaxi local pela SunnyHills em 2009, este pequeno "ouro" entrelaçou-se com o destino agrícola de Taiwan por 80 anos, atingindo um valor de produção anual estimado em NT$ 25 bilhões.'
 date: 2026-04-24
 category: 'Food'
 tags:
   [
-    'Bolo de abacaxi',
+    'Bolinho de Abacaxi',
     'Gastronomia de Taiwan',
-    'Lembrança',
-    'Transformação agrícola',
+    'Presentes de Viagem',
+    'Transição Agrícola',
     'SunnyHills',
-    'Yen Hsin-fa',
+    'Yan Xin-fa',
   ]
 subcategory: '烘焙與甜點'
 author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-04-24
 lastHumanReview: false
+image: '/article-images/food/pineapple-cake-cut-open.webp'
+imageCredit: 'Ocdp / Wikimedia Commons'
+imageLicense: 'CC0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:Taiwanese_Pineapple_Cake_001.jpg'
 readingTime: 8
 curation: 'incubating'
 curationReason: 'thin'
 translatedFrom: 'Food/鳳梨酥.md'
-sourceCommitSha: '22286539e'
-sourceContentHash: 'sha256:9eb46329e221026d'
-sourceBodyHash: 'sha256:d1a328d777682bdd'
-translatedAt: '2026-11-05T01:56:46.113805+00:00'
+sourceCommitSha: 'c11680e457'
+sourceContentHash: 'sha256:c873a6ab940692c6'
+sourceBodyHash: 'sha256:abcbbb8f49afa967'
+translatedAt: '2027-01-01T08:53:09+08:00'
+translatedBy: 'ollama:gemma4:26b'
 ---
 
-> **Resumo de 30 segundos:** O bolo de abacaxi é o microcosmo do encontro entre a agricultura e a arte de panificação de Taiwan. 1945: Yen Shu-mu, da Yen Hsin-fa em Taichung, cria o protótipo; década de 1970: o bloqueio às exportações de abacaxi impulsiona o recheio cremoso de melão de inverno; 2009: a SunnyHills recoloca o abacaxi nativo (variedade Kaien) no centro do palco. Hoje, este pequeno tijolo de ouro fatura mais de 25 bilhões de TWD por ano e é, para o turista estrangeiro, _o_ sabor de Taiwan.
+> **Resumo em 30 segundos:** O bolinho de abacaxi (鳳梨酥, _fènglí sū_) é um microcosmo do encontro entre a agricultura e a confeitaria de Taiwan. Fundado pela Yan Xin-fa em Taichung em 1945, passou por uma fase de recheio de melão de inverno nos anos 70 devido a obstáculos nas exportações de abacaxi, e retornou ao destaque popular após 2009 com a estratégia do "abacaxi local" da SunnyHills. A revista _Next Magazine_ estimou que o valor de produção anual em Taiwan fosse de cerca de NT$ 25 bilhões em 2013. Esta pequena "barra de ouro" tornou-se o sabor mais representativo de Taiwan no coração dos viajantes estrangeiros.
 
-Em setembro de 1945, na "Yen Hsin-chen Commercial Firm" (atual Padaria Yen Hsin-fa) na Rua Chenggong, em Taichung, o herdeiro de segunda geração Yen Shu-mu estava ocupado aprimorando o tradicional bolo de casamento de grande porte. Para concorrer a cargo público, ele bolou um pequeno lanche prático para receber a equipe de campanha, carregado do auspício de "wang-lai" (旺來, "prosperidade chega" — trocadilho fonético com _ông-lâi_, "abacaxi" em hokkien taiwanês): reduziu o gigantesco "bolo de fênix" e incorporou a técnica de massa de biscoito ocidental estilo japonês que aprendera no exterior. Nascia assim o protótipo do bolo de abacaxi moderno[^1].
+Em setembro de 1945, na "Yan Xin-zhen Trading" (atual padaria Yan Xin-fa), localizada na estrada Chenggong em Taichung, o sucessor de segunda geração, Yan Shu-mu (顏樹木), estava ocupado aperfeiçoando os tradicionais bolos grandes usados em casamentos. Para sua campanha política, ele idealizou um pequeno petisco que fosse prático para servir aos funcionários e simbolizasse a boa sorte do "Wang Lai" (prosperidade); ele reduziu o tamanho do enorme "bolo de abacaxi" original e incorporou técnicas de massa de biscoito ocidental aprendidas no Japão, criando o protótipo do moderno bolinho de abacaxi[^1].
 
-### Do "bolo de fênix" ao "tijolo de ouro": uma reforma que atravessa tempos
+### Do "Bolo de Abacaxi" à "Barra de Ouro": Uma evolução através do tempo
 
-O nascimento do bolo de abacaxi é, em essência, um "mestiçagem" de técnicas de panificação orientais e ocidentais. Yen Shu-mu fora ao Japão aprender o ofício, dominando a confeitaria estilo japonês; ao retornar, fundiu a massa folhada ocidental, rica em manteiga, com o recheio tradicional taiwanês de abacaxi, rompendo a impressão de peso dos bolos chineses (漢餅)[^2]. A reforma não se limitou à redução de tamanho; o ponto crucial foi a revolução na textura: o recheio de abacaxi, antes de fibras grossas e duras, passou a ser envolto numa massa perfumada de manteiga, fazendo com que o doce se espalhasse rapidamente entre os mestres de Taichung.
+O nascimento do bolinho de abacaxi é, essencialmente, uma "mistura" de técnicas de confeitaria orientais e ocidentais. Yan Shu-mu estudou no Japão na juventude, aprendendo o ofício da confeitaria japonesa; ao retornar para Taiwan, combinou a massa amanteigada e crocante do Ocidente com o recheio tradicional de abacaxi de Taiwan, quebrando a imagem pesada dos bolos chineses tradicionais[^2]. Além da redução do tamanho, o ponto crucial da melhoria foi uma revolução na textura: o recheio de abacaxi, que antes possuía fibras grossas e duras, passou a ser envolto em uma massa rica e amanteigada, fazendo com que este petisco se espalhasse rapidamente pelo setor de confeitaria de Taichung.
 
-O verdadeiro salto do bolo de abacaxi a "doce nacional", porém, está umbilicalmente ligado aos ciclos da agricultura taiwanesa.
+No entanto, a ascensão do bolinho de abacaxi ao status de "doce nacional" está intimamente ligada aos altos e baixos da agricultura de Taiwan.
 
-### A sinfonia do melão de inverno e do abacaxi: a virada da década de 1970
+### O concerto entre o melão de inverno e o abacaxi: A transição dos anos 1970
 
-Antes da década de 1970, Taiwan foi o segundo maior exportador mundial de abacaxi enlatado. A variedade então predominante, o "Kaien" (開英種) de abacaxi nativo, tinha acidez alta e fibras grossas, ideal para processamento. Mas, com o acirramento da concorrência internacional, as encomendas de exportação despencaram, deixando enormes volumes de abacaxi encalhados. Para escoar a produção, os mestres de bolos chineses começaram a desenvolver recheios de abacaxi[^3].
+Antes da década de 1970, Taiwan era o segundo maior exportador mundial de abacaxi em conserva. Na época, cultivava-se amplamente a variedade local "Kaiying", que possuía alta acidez e fibras grossas, sendo ideal para o processamento industrial. Contudo, com o aumento da competição internacional, os pedidos de exportação diminuíram drasticamente, resultando em grandes excedentes de abacaxi. Para escoar a produção, os fabricantes de bolos tradicionais começaram a desenvolver recheios de abacaxi[^3].
 
-"O abacaxi nativo da época tinha fibras demasiado grossas, 'mordia a língua' (咬舌, sensação adstringente), e a textura não era agradável." Os mestres descobriram que o melão de inverno, cultivado em rotação nos campos em pousio, era rico em água e de fibras finas; adicionado ao abacaxi, neutralizava a acidez e criava uma textura cremosa, semelhante a pasta[^4]. Esse "recheio de melão de inverno e abacaxi" tornou-se o padrão dos bolos de abacaxi taiwaneses pelos trinta anos seguintes, fixando na memória coletiva o gosto "aromático, doce, não gruda nos dentes".
+"Naquela época, as fibras do abacaxi local eram muito grossas e podiam 'morder a língua', o que não era uma textura agradável." Os confeiteiros descobriram que o melão de inverno (冬瓜), cultivado em rotação nas terras agrícolas de Taiwan durante os períodos de pousio, possuía umidade suficiente e fibras delicadas. Ao ser adicionado ao abacaxi, ele neutralizava a acidez, criando uma textura densa e cremosa como um creme[^4]. Esse "recheio de melão de inverno com abacaxi" tornou-se o padrão para os bolinhos de abacaxi em Taiwan nos trinta anos seguintes, estabelecendo a memória gustativa do público por um doce "doce e que não gruda nos dentes".
 
-### O renascimento do abacaxi nativo: a revolução agrícola da SunnyHills
+### O renascimento do abacaxi local: A revolução agrícola da SunnyHills
 
-Em 2009, um sanheyuan (casa de pátio tradicional de três alas) nas encostas do Monte Baguashan, em Nantou, mudou novamente o destino do bolo de abacaxi. O fundador da SunnyHills, Hsu Ming-jen, originalmente à frente de uma empresa de tecnologia em Taipé, decidiu, para ajudar a escoar o chá e o abacaxi encalhados de sua terra natal, unir-se ao tio Lan Sha-chung e resgatar o "abacaxi nativo" esquecido pelo mercado[^5].
+Um pátio tradicional (_sanheyuan_) nas montanhas Bagua, em Nantou, mudou novamente o destino do bolinho de abacaxi. Em 2007, devido à dificuldade de vender suas folhas de chá, Hsu Sheng-ming (許勝銘), que cultivava chá nas montanhas, pediu ajuda ao seu tio aposentado, Lan Sha-zhong (藍沙鐘), que trabalhava com confeitaria há meio século. Ele também contou com o apoio de seu irmão mais velho, Hsu Ming-jen (許銘仁), que gerenciava uma empresa de tecnologia em Taipé, e de seu primo, Lan Hung-jen (藍宏仁). O grupo fundou a empresa em 2008, começou a produzir bolinhos de abacaxi em 2009 e, seguindo o conselho do consultor Hsieh Chen-shun (謝禎舜), passou a utilizar o "abacaxi local" (土鳳梨)[^5].
 
-"O que queremos é devolver ao abacaxi seu sabor original." A SunnyHills insistiu em usar abacaxi nativo Kaien No. 2 e No. 3, sem adição de melão de inverno, preservando a acidez frutada marcante e a sensação de fibra[^6]. Essa estratégia "contra a corrente" explodiu inesperadamente na onda de busca por ingredientes naturais e locais. O preço de compra do abacaxi nativo saltou de menos de 5 TWD por jin (600 g) para 10 TWD, e a área de cultivo por contrato expandiu-se para 270 hectares em toda a ilha, convertendo com sucesso a agricultura tradicional em "agroindústria" de alto valor agregado[^7].
+![O pátio frontal de um sanheyuan com tijolos vermelhos e telhas cinzas, com visitantes caminhando e sentados sob coberturas nas laterais](/article-images/food/sunnyhills-nantou-courtyard-house-2013.webp)
+_O pátio sanheyuan da SunnyHills em Nantou, fotografado em abril de 2013. Foto: [Fang-lan / Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Brick%5Fhouse%5Fof%5FSunny%5FHills.jpg), CC BY 2.0_
 
-### Faturamento e escolas: o sabor de Taiwan rumo ao mundo
+A SunnyHills optou pelas variedades locais Kaiying nº 2 e nº 3, sem adicionar melão de inverno. Lan Sha-zhong explicou o motivo da escolha: "Porque ele tem acidez e aroma de fruta"[^5]. Essa estratégia de "ir contra a corrente" tornou-se um sucesso inesperado em meio à onda de busca por ingredientes naturais e locais. O preço de compra do abacaxi local saltou de menos de NT$ 5 por _jin_ para NT$ 10, e a área de cultivo sob contrato expandiu-se para 270 hectares em todo o país, transformando com sucesso a agricultura tradicional em uma "empresa agrícola" de alto valor[^7].
 
-Segundo estatísticas de 2025, o faturamento anual da indústria de bolos de abacaxi de Taiwan já ultrapassou 25 bilhões de TWD, mantendo-se no topo das lembranças taiwanesas[^8]. De casas centenárias como Chia Te, Kuo Yuan Ye e Li Hu, a marcas como SunnyHills e Sunrise (日出), o bolo de abacaxi desenvolveu múltiplas correntes:
+### Valor de produção e estilos: O sabor de Taiwan indo para o mundo
 
-| Tipo                            | Características do recheio                                         | Marcas representativas      |
-| ------------------------------- | ------------------------------------------------------------------ | --------------------------- |
-| **Bolo de abacaxi tradicional** | Mistura de melão de inverno e abacaxi, textura cremosa e aromática | Chia Te, Kuo Yuan Ye, Li Hu |
-| **Bolo de abacaxi nativo**      | 100% abacaxi, acidez alta, fibra marcante                          | SunnyHills, Sunrise         |
-| **Sabores inovadores**          | Adição de gema de salgada (bolo de fênix), cranberry, etc.         | Hsiao Pan, I Chi Hsuan      |
+No início de 2014, a _Next Magazine_ estimou que o valor de produção anual dos bolinhos de abacaxi em Taiwan em 2013 fosse de aproximadamente NT$ 25 bilhões[^8]. De marcas tradicionais como Chia Te (佳德) e Xiao Pan (小潘), até marcas como SunnyHills e Jiu Zhen Nan (舊振南), o bolinho de abacaxi desenvolveu diversos estilos:
 
-Com a expansão internacional, o bolo de abacaxi enfrenta também o desafio da "exportação cultural". Tendências de mercado de 2026 indicam que consumidores exigem cada vez mais "transparência de origem" e "fórmulas com menos açúcar"[^9]. Este pequeno tijolo de ouro já extrapolou a condição de simples lembrança; carrega o peso histórico da travessia de Taiwan de sociedade agrícola para cultura gastronômica refinada.
+| Tipo                               | Características do Recheio                                    | Marcas Representativas       |
+| :--------------------------------- | :------------------------------------------------------------ | :--------------------------- |
+| **Bolinho de Abacaxi Tradicional** | Mistura de melão de inverno e abacaxi, textura cremosa e doce | Chia Te, Kuo Yuan Yeh, Li Hu |
+| **Bolinho de Abacaxi Local**       | Feito puramente com abacaxi, alta acidez e fibras marcantes   | SunnyHills, Sunrise          |
+| **Sabores Inovadores**             | Adição de gema de ovo (bolo fênix), cranberry, etc.           | Xiao Pan, Yi Zhi Xuan        |
 
-Por trás de cada bolo de abacaxi, está o esforço de agricultores e mestres panificadores de cada era para guardar aquele voto de "wang-lai".
+Com a expansão do mercado internacional, o bolinho de abacaxi também começou a enfrentar o desafio da "exportação cultural". As tendências de mercado para 2026 mostram que as exigências dos consumidores por "transparência da origem" e "fórmulas com menos açúcar" estão cada vez maiores[^9]. Esta pequena barra de ouro ultrapassou a posição de um simples presente de viagem; ela carrega o peso histórico da transição de Taiwan de uma sociedade agrícola para uma cultura gastronômica refinada.
 
-### Festival Cultural do Bolo de Abacaxi: de lanche local a cartão de visita internacional
+Por trás de cada bolinho de abacaxi, há o esforço de agricultores e confeiteiros taiwaneses em cada era para preservar esse sentimento de "prosperidade" (_wang lai_).
 
-Em 2006, o Governo da Cidade de Taipé realizou o primeiro "Festival Cultural do Bolo de Abacaxi de Taipé", elevando o doce de pastelaria tradicional ao palco internacional por meio de concursos, marketing e branding[^10]. O evento alavancou a notoriedade do bolo de abacaxi e impulsionou indústrias correlatas, consolidando-o como o "tijolo de ouro" indispensável na mala de todo turista. O sucesso do bolo de abacaxi inspirou diversas localidades de Taiwan a desenvolver suas próprias lembranças características, tornando-se paradigma de revitalização local e marketing cultural.
+### Festival Cultural do Bolinho de Abacaxi: De lanche local a cartão de visitas internacional
 
-## Leitura adicional
+Em 2006, o Governo Municipal de Taipé organizou o primeiro "Festival Cultural do Bolinho de Abacaxi de Taipé", utilizando competições, marketing e embalagem de marca para levar o bolinho de abacaxi dos doces tradicionais ao cenário internacional[^10]. Este evento aumentou a visibilidade do produto e impulsionou o desenvolvimento da indústria relacionada, tornando-o o presente de "ouro" indispensável para turistas em Taiwan. O sucesso do bolinho de abacaxi inspirou uma tendência de desenvolvimento de presentes locais característicos em toda Taiwan, tornando-se um modelo de revitalização regional e marketing cultural.
 
-- [Cultura de doces e bolos de Taiwan](/pt/food/taiwan-pastry-culture) — A herança da técnica dos bolos de massa de trigo (_hanbing_) e a genética das sobremesas modernas; veja a transformação dos doces taiwaneses junto com o bolo de abacaxi.
-- [Macarrão com carne bovina (Niu Rou Mian)](/pt/food/beef-noodle-soup) — Outro representante da "diplomacia popular" que define a memória gustativa de Taiwan, servindo como um contraponto interno e externo ao bolo de abacaxi.
-- [Modernização da agricultura em Taiwan](/pt/economy/taiwan-agricultural-modernization) — Dos dilemas de produção e comercialização à transformação das empresas agrícolas; o bolo de abacaxi é uma etapa nessa longa jornada.
+## Leitura Complementar
+
+- [Cultura da Confeitaria de Taiwan](/pt/food/taiwan-pastry-culture) — A genética de camadas entre a técnica dos bolos tradicionais e os doces modernos; veja a transformação da confeitaria taiwanesa junto com o bolinho de abacaxi.
+- [Macarrão com Carne Bovina (Beef Noodles)](/pt/food/beef-noodle-soup) — Outro representante da "diplomacia popular" que define a memória gustativa de Taiwan, servindo como contraponto interno e externo ao bolinho de abacaxi.
+- [Modernização da Agricultura em Taiwan](/pt/economy/taiwan-agricultural-modernization) — Da dificuldade de produção e vendas à transformação em empresas agrícolas; o bolinho de abacaxi é um trecho desta longa jornada.
 
 ## Referências
 
-[^1]: [Yen Hsin-fa, padaria centenária — História da marca centenária](https://www.ysfa.com.tw/article_d.php?lang=tw&tb=1&id=7) — Página oficial de história da marca Yen Hsin-fa, registra a narrativa familiar de 1945: Yen Shu-mu, por causa da campanha eleitoral, reformou o bolo de casamento e criou o protótipo do bolo de abacaxi.
+[^1]: [Padaria Centenária Yan Xin-fa — História de uma marca centenária](https://www.ysfa.com.tw/article_d.php?lang=tw&tb=1&id=7) — Página oficial da história da marca Yan Xin-fa, registrando a narrativa familiar de como Yan Shu-mu adaptou os bolos de casamento para fins eleitorais em 1945, criando o protótipo do bolinho de abacaxi.
 
-[^2]: [TVBS News — A invenção do pão de maçã afinal veio de Taichung](https://news.tvbs.com.tw/travel/1867651) — Reportagem de 2022-08-04, resume a trajetória de Yen Shu-mu: aprendizado no Japão e retorno para fundir massa estilo ocidental.
+[^2]: [TVBS News — A invenção do pão de maçã veio de Taichung](https://news.tvbs.com.tw/travel/1867651) — Reportagem de 04/08/2022, detalhando a trajetória de Yan Shu-mu de estudar no Japão e retornar para Taiwan para combinar a massa ocidental.
 
-[^3]: [ETtoday Health Cloud — Originalmente o recheio levava melão de inverno! História da evolução do bolo de abacaxi](https://health.ettoday.net/news/1246982) — Compilação de 2018-08-31 sobre a virada da década de 1970: exportação de abacaxi convertida em mercado interno, mestres desenvolvem recheio de abacaxi.
+[^3]: [ETtoday Health Cloud — Originalmente com recheio de melão de inverno! A evolução do bolinho de abacaxi](https://health.ettoday.net/news/1246982) — Reportagem de 31/08/2018 detalhando o contexto industrial da transição das exportações de abacaxi para o mercado interno e o desenvolvimento de recheios pelos confeiteiros na década de 1970.
 
-[^4]: [foodNEXT — A razão pela qual o bolo de abacaxi virou bolo de melão de inverno](https://www.foodnext.net/news/newstrack/paper/4527) — Mídia especializada em alimentos analisa o princípio: fibras grossas do abacaxi nativo neutralizadas pelo melão de inverno, resgatando a origem técnica da fórmula "recheio de melão de inverno e abacaxi".
+[^4]: [FoodNEXT — O motivo pelo qual o bolinho de abacaxi virou bolinho de melão](https://www.foodnext.net/news/newstrack/paper/4527) — Mídia especializada em alimentos analisando o princípio das fibras grossas do abacaxi local e como o melão de inverno neutraliza a acidez, restaurando a origem técnica da receita de "recheio de melão e abacaxi".
 
-[^5]: [Taiwan Panorama — SunnyHills: a lenda do bolo de abacaxi aos pés do Baguashan](https://www.taiwan-panorama.com/Articles/Details?Guid=59960b88-840d-45d4-943e-4c5a3606e228) — Reportagem profunda de 2012-07, detalha o processo completo de Hsu Ming-jen e Lan Sha-chung: empreenderam do sanheyuan em 2009 e decidiram resgatar o abacaxi nativo.
+[^5]: [Taiwan Glory Magazine — SunnyHills: A lenda do bolinho de abacaxi ao pé da montanha Bagua](https://www.taiwan-panorama.com/Articles/Details?Guid=59960b88-840d-45d4-943e-4c5a3606e228) — Reportagem profunda de julho de 2012, descrevendo o processo de fundação da empresa em um _sanheyuan_ em 2008 por Hsu Sheng-ming, Hsu Ming-jen, Lan Sha-zhong e Lan Hung-jen, e a decisão de usar o abacaxi local.
 
-[^6]: [Mirror Media — Série lojas fundadoras do bolo de abacaxi: até MacArthur comprou bolos por fama](https://www.mirrormedia.mg/story/20200401bus004) — Entrevista de figuras de 2020-04-10, cita a filosofia da SunnyHills "devolver ao abacaxi seu sabor original" e a base de escolha das variedades Kaien No. 2 e No. 3.
+[^7]: [Taiwan Glory Magazine — SunnyHills: A lenda do bolinho de abacaxi ao pé da montanha Bagua (mesma nota 5)](https://www.taiwan-panorama.com/Articles/Details?Guid=59960b88-840d-45d4-943e-4c5a3606e228) — Mesma reportagem profunda, registrando os dados específicos do aumento do preço de compra do abacaxi local e a escala de 270 hectares sob contrato em Taiwan.
 
-[^7]: [Taiwan Panorama — SunnyHills: a lenda do bolo de abacaxi aos pés do Baguashan (mesma nota 5)](https://www.taiwan-panorama.com/Articles/Details?Guid=59960b88-840d-45d4-943e-4c5a3606e228) — Mesma reportagem profunda, registra a alta do preço de compra do abacaxi nativo e a escala concreta de 270 hectares de cultivo por contrato em toda a ilha.
+[^8]: [Next Magazine — O milagre da barra de ouro de Taiwan](https://www.businesstoday.com.tw/article/category/154686/post/201402050004/) — Reportagem de 05/02/2014, citando pesquisa encomendada pela Associação de Confeitaria de Taipé (NT$ 18,9 bilhões em 2011) e a estimativa da revista de cerca de NT$ 25 bilhões para 2013.
 
-[^8]: [Threads @mabangde2012 — Estatísticas de exportação de abacaxi 2025 do Ministério da Agricultura](https://www.threads.com/@mabangde2012/post/DRN7_nXEsaq) — Postagem em rede social compilando anúncio oficial de 2025 do Ministério da Agricultura: abacaxi é a fruta nº 1 em valor e volume de exportação de Taiwan. Fonte é retransmissão em rede social; dados originais seguem as estatísticas do Ministério.
+[^9]: [Empresa de Big Data — Relatório de Insights do Grande Prêmio de Confeitaria de Taiwan 2025](https://big-data.com.tw/news/27-big-data-releases-2025-taiwan-bakery-awards-insight-report) — Relatório anual de tendências da indústria de confeitaria de 27/02/2025, revelando a tendência de demanda dos consumidores por transparência de origem e fórmulas com menos açúcar.
 
-[^9]: [Big Data Company — Relatório de insights do Prêmio de Panificação de Taiwan 2025](https://big-data.com.tw/news/27-big-data-releases-2025-taiwan-bakery-awards-insight-report) — Relatório anual de voz do setor de panificação de 2025-02-27, revela a tendência de demanda dos consumidores por transparência de origem e fórmulas com menos açúcar.
-
-[^10]: [Departamento de Turismo e Divulgação do Governo de Taipé — Apresentação do Festival Cultural do Bolo de Abacaxi de Taipé](https://www.travel.taipei/zh-tw/attraction/details/2117) — Página oficial de turismo de Taipé compila a história do primeiro festival em 2006: concursos, marketing e trajetória de promoção internacional.
+[^10]: [Departamento de Promoção Turística do Governo Municipal de Taipé — Introdução ao Festival Cultural do Bolinho de Abacaxi de Taipé](https://www.travel.taipei/zh-tw/attraction/details/2117) — Página oficial de turismo de Taipé detalhando o processo de competição, marketing e promoção internacional do primeiro festival em 2006.
