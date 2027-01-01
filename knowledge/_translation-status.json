@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2027-01-02T04:18:36+08:00",
-    "zhCommitHead": "4b8057972f",
+    "lastUpdated": "2027-01-02T04:31:03+08:00",
+    "zhCommitHead": "3a5ca30e3d",
     "totalZh": 1568,
     "activeLanguages": [
       "en",
@@ -45,26 +45,26 @@
       },
       "es": {
         "total_zh": 1568,
-        "fresh": 1034,
-        "stale": 292,
+        "fresh": 1035,
+        "stale": 291,
         "metadata_stale": 31,
         "missing": 211,
         "orphan": 0
       },
       "fr": {
         "total_zh": 1568,
-        "fresh": 1026,
-        "stale": 296,
+        "fresh": 1027,
+        "stale": 295,
         "metadata_stale": 34,
         "missing": 212,
         "orphan": 0
       },
       "vi": {
         "total_zh": 1568,
-        "fresh": 1048,
+        "fresh": 1049,
         "stale": 284,
         "metadata_stale": 29,
-        "missing": 207,
+        "missing": 206,
         "orphan": 0
       },
       "id": {
@@ -26823,8 +26823,8 @@
           "sourceContentHash": "sha256:b161d26590f8aeba",
           "sourceBodyHash": "sha256:8dd332121d3d61e5",
           "translatedAt": "2027-01-02T00:46:57+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "3a5ca30e",
+          "translationLastModified": "2027-01-02T04:18:37+08:00",
           "inferred": false,
           "footnoteDefs": 14,
           "bytes": 17615,
@@ -31176,21 +31176,19 @@
         "es": {
           "path": "es/Economy/taiwan-machine-tool-industry.md",
           "translatedFrom": "Economy/台灣機械工具產業.md",
-          "sourceCommitSha": "d828e6e640",
-          "sourceContentHash": "sha256:74fc634acab51c40",
-          "sourceBodyHash": "sha256:f5ecba58cc661bc1",
-          "translatedAt": "2026-12-17T03:37:25.040236+00:00",
+          "sourceCommitSha": "99d02966f2",
+          "sourceContentHash": "sha256:30460e475513eb73",
+          "sourceBodyHash": "sha256:4744ccba919f17de",
+          "translatedAt": "2027-01-01T20:19:50.329975+00:00",
           "translationLastCommit": "99d02966",
           "translationLastModified": "2026-12-29T13:34:52+08:00",
           "inferred": false,
           "footnoteDefs": 9,
-          "bytes": 31108,
+          "bytes": 32659,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 3,
-          "diffSummary": "+8 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "fr": {
           "path": "fr/Economy/taiwan-machine-tool-industry.md",
@@ -118551,7 +118549,21 @@
           "status": "missing"
         },
         "vi": {
-          "status": "missing"
+          "path": "vi/Nature/taiwan-bald-cypress.md",
+          "translatedFrom": "Nature/台灣的落羽松.md",
+          "sourceCommitSha": "e7c1217028",
+          "sourceContentHash": "sha256:293aae3ab854a6a2",
+          "sourceBodyHash": "sha256:385fd99f00a5c40c",
+          "translatedAt": "2027-01-01T20:21:55.654177+00:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 37,
+          "bytes": 58546,
+          "armorResidue": 0,
+          "hexEscape": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "id": {
           "status": "missing"
@@ -121996,8 +122008,8 @@
           "sourceContentHash": "sha256:6b1ac79288a716d5",
           "sourceBodyHash": "sha256:9a4cf950e5266c22",
           "translatedAt": "2027-01-01T18:44:50.058728+00:00",
-          "translationLastCommit": "cf315147",
-          "translationLastModified": "2026-12-28T12:31:35+08:00",
+          "translationLastCommit": "3a5ca30e",
+          "translationLastModified": "2027-01-02T04:18:37+08:00",
           "inferred": false,
           "footnoteDefs": 11,
           "bytes": 21439,
@@ -288603,21 +288615,19 @@
         "fr": {
           "path": "fr/Culture/dajia-mazu-pilgrimage.md",
           "translatedFrom": "Culture/大甲媽祖遶境.md",
-          "sourceCommitSha": "9d6f6678a",
-          "sourceContentHash": "sha256:c6ff5ec261e11e72",
-          "sourceBodyHash": "sha256:9ca9ab3653bc089e",
-          "translatedAt": "2026-09-11T23:52:04+08:00",
+          "sourceCommitSha": "9dd76a7e35",
+          "sourceContentHash": "sha256:8725cba5827e48a2",
+          "sourceBodyHash": "sha256:485529569dc2e21d",
+          "translatedAt": "2027-01-02T00:47:12+08:00",
           "translationLastCommit": "f605717f",
           "translationLastModified": "2026-09-15T00:07:10+08:00",
           "inferred": false,
-          "footnoteDefs": 12,
-          "bytes": 15172,
+          "footnoteDefs": 11,
+          "bytes": 13347,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+13 -4"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "vi": {
           "path": "vi/Culture/dajia-mazu-pilgrimage.md",
