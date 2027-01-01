@@ -15,9 +15,9 @@ _Fuente de la imagen: [Arusanov](https://commons.wikimedia.org/wiki/File:Tsmc_fa
 
 ## Leyenda del Escudo de Silicio: El Nacimiento de la Montaña Guardiana de la Nación
 
-En el mapa tecnológico global, no hay ningún lugar como Taiwán que con un área geográfica tan pequeña lleve un valor estratégico tan enorme. La existencia de TSMC es casi el epítome perfecto del milagro tecnológico taiwanés. Esta empresa fundada por [Morris Chang](/people/morris-chang-tsmc) en 1987 no solo creó el modelo de negocio completamente nuevo de "fundición de obleas", sino que también hizo que Taiwán ocupara una posición irremplazable en la cadena de suministro global de la [industria de semiconductores](/technology/industria-de-semiconductores).
+En el mapa tecnológico global, no hay ningún lugar como Taiwán que con un área geográfica tan pequeña lleve un valor estratégico tan enorme. La existencia de TSMC es casi el epítome perfecto del milagro tecnológico taiwanés. Esta empresa fundada por [Morris Chang](/es/people/tsmc-morris-chang/) en 1987 no solo creó el modelo de negocio completamente nuevo de "fundición de obleas", sino que también hizo que Taiwán ocupara una posición irremplazable en la cadena de suministro global de la [industria de semiconductores](/es/technology/taiwan-semiconductor-industry/).
 
-📖 Lectura adicional: [Industria de Semiconductores](/technology/industria-de-semiconductores) ｜ [Morris Chang](/people/morris-chang-tsmc)
+📖 Lectura adicional: [Industria de Semiconductores](/es/technology/taiwan-semiconductor-industry/) ｜ [Morris Chang](/es/people/tsmc-morris-chang/)
 
 Cuando la tecnología de proceso de 3 nanómetros de TSMC lidera globalmente, cuando gigantes tecnológicos como Apple, NVIDIA y AMD hacen fila esperando la capacidad de TSMC, esta pequeña isla muestra una fuerza tecnológica más allá de la imaginación. TSMC controla más del 60% del mercado global de fundición de obleas, en el campo de procesos más avanzados de 5 nanómetros y menos, la cuota de mercado alcanza hasta el 90%. Desde los chips de la serie A de Apple hasta las GPU de gama alta de NVIDIA, desde los procesadores móviles de Qualcomm hasta las CPU de AMD, estos componentes centrales que impulsan el progreso tecnológico global nacen en las salas blancas de Hsinchu, Taiwán.
 
@@ -25,9 +25,9 @@ Esta posición de liderazgo tecnológico ha dado a Taiwán el valor estratégico
 
 ## Magia Innovadora del Parque Científico
 
-El establecimiento del [Parque Científico de Hsinchu](/technology/desarrollo-de-parques-cientificos) fue la decisión más importante en la historia del desarrollo tecnológico de Taiwán. En 1980, cuando el gobierno estableció el primer parque científico en Hsinchu, este lugar aún era un campo de arroz. Más de cuarenta años después, aquí se ha convertido en la región con la mayor densidad de la industria de semiconductores en todo el mundo, conocida por los medios internacionales como el "Silicon Valley del Este".
+El establecimiento del [Parque Científico de Hsinchu](/es/technology/science-park-development/) fue la decisión más importante en la historia del desarrollo tecnológico de Taiwán. En 1980, cuando el gobierno estableció el primer parque científico en Hsinchu, este lugar aún era un campo de arroz. Más de cuarenta años después, aquí se ha convertido en la región con la mayor densidad de la industria de semiconductores en todo el mundo, conocida por los medios internacionales como el "Silicon Valley del Este".
 
-📖 Lectura adicional: [Desarrollo de Parques Científicos](/technology/desarrollo-de-parques-cientificos)
+📖 Lectura adicional: [Desarrollo de Parques Científicos](/es/technology/science-park-development/)
 
 El parque reúne más de quinientas empresas de alta tecnología, la densidad de valor de producción por kilómetro cuadrado es la más alta entre los parques industriales globales. TSMC, MediaTek, ASE y UMC, estos nombres resonantes construyen conjuntamente la columna vertebral del imperio de semiconductores taiwanés. MediaTek tiene más del 30% de cuota de mercado en el mercado global de chips de teléfonos móviles, ASE ocupa firmemente el primer lugar mundial en el campo de ensamblaje y prueba de semiconductores, y UMC tiene una posición única en el campo de procesos especiales. Este efecto de clúster industrial crea una sinergia asombrosa: el diseño, fabricación, ensamblaje y prueba de un chip pueden completarse dentro de un radio de diez kilómetros, la eficiencia es tan alta que deja a los competidores globales asombrados.
 
