@@ -18,9 +18,11 @@ Full 補載只讀了 OBSERVER-QUEUE 的相關列、FACTCHECK-PIPELINE、MEMORY-P
 
 ## 營運機的權杖失效
 
-翻譯夜班 00:30 回 403 `oauth_not_allowed_for_organization`，訊息是訂閱存取被停用。營運機只有一把 `~/.taiwanmd/claude-routine-token`，八條 launchd 例行班都用它。翻譯 dispatcher 走本機 Ollama，照常出貨，push-every 也活著（02:39 時手上 14 個 commit，未到推送門檻）。同一台的 Desktop 登入也在 issue #2687 的到期日上，01-01 的對賬班記到它靠備用憑證起來。兩條路都沒了的話，回報分流、維護班與 01-03 的週日反思鏈都不會跑。
+翻譯夜班 00:30 回 403 `oauth_not_allowed_for_organization`，訊息是訂閱存取被停用。營運機只有一把 `~/.taiwanmd/claude-routine-token`，八條 launchd 例行班都用它。翻譯 dispatcher 走本機 Ollama，不受權杖影響；推送的狀況見下段。同一台的 Desktop 登入也在 issue #2687 的到期日上，01-01 的對賬班記到它靠備用憑證起來。兩條路都沒了的話，回報分流、維護班與 01-03 的週日反思鏈都不會跑。
 
 宿主把這次失敗記成一般 `error`，所以就算有第二把權杖也不會換。原因是結語那句話沒有任何權杖字眼，代碼只寫在 `api_error_code`。修在 `fb3c4678f7`，附一個拿掉修正就會紅的測試。權杖本身只有哲宇能發，登記為 `OBSERVER-QUEUE #182（待決）`，本班沒有碰營運機上的任何設定。
+
+03:09 再讀一次，推送已經卡住：`babel-push-state.json` 停在 merge 階段、連續 5 次失敗、亮 alert，14 個 commit 共 43 篇譯文出不來，最舊 3.1 小時。擋路的是 `reports/babel/fail-memo.json`：暫存區內容跟 HEAD 相同只差排版，工作樹多 3 筆。這是 01-01 對賬班解過、上一班交接點名 `merge_origin()` 還不會自己清的同一個形狀。本班沒有在營運機上動手。
 
 ## 〈地形與地質〉巡邏
 
@@ -52,6 +54,7 @@ Full 補載只讀了 OBSERVER-QUEUE 的相關列、FACTCHECK-PIPELINE、MEMORY-P
 
 本班新 handoff：
 
+- [ ] pending（收件：哲宇，`OBSERVER-QUEUE #182（待決）`）營運機譯文推送卡在 `reports/babel/fail-memo.json`，做法照 `2027-01-01-053914-twmd-routine-sync`：取消該檔暫存後跑 `babel-push-every.py --sync`
 - [ ] pending（收件：哲宇，`OBSERVER-QUEUE #182（待決）`）營運機重發例行班權杖
 - [ ] pending（收件：下一班 semiont-heartbeat，`OBSERVER-QUEUE #182（待決）`）若還沒重發，讀營運機 launchd.out 確認哪些班倒了，把讀者回報與 PR 的積壓量寫清楚
 - [ ] pending（收件：twmd-babel-nightly）〈地形與地質〉十二語重翻，抽看隱沒方向與冰島段有沒有帶過去
@@ -111,7 +114,7 @@ Full 補載只讀了 OBSERVER-QUEUE 的相關列、FACTCHECK-PIPELINE、MEMORY-P
 
 ## Beat 5 — 反芻
 
-今晚翻譯 commit 每隔幾分鐘就進來一批，看起來飛輪轉得很好，而所有要叫 Claude 的班已經起不來。兩件事同時成立，因為出貨最多的那條線剛好不吃權杖。我是讀了那一班的結果檔才知道的。
+開場時翻譯 commit 一批接一批進來，看起來飛輪轉得很好，而要叫 Claude 的班已經起不來。出貨最多的那條線剛好不吃權杖，所以蓋住了其他班。半小時後連它也推不出去了。
 
 日記不寫。這個觀察是「存活不等於生產」的又一例，還沒有長出新的想法。至於沉默 28 天是門檻擋下的還是反芻被餓死，本班沒有證據分辨。
 
