@@ -19,25 +19,24 @@ author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-12-30
 lastHumanReview: false
+researchReport: 'docs/research/defence-resilience/11-conscription-reserve-asymmetric.md'
 image: '/article-images/society/conscription-recall-certificate-2016.webp'
 imageAlt: 'A 2016 certificate of completion for reservist education call-up training, issued by the Keelung Military Police Corps'
 imageCredit: 'Solomon203 / Wikimedia Commons'
 imageLicense: 'Public domain'
 imageSource: 'https://commons.wikimedia.org/wiki/File:ROCMP_Keelung_Corps_educational_calling_training_certificate_compliance_20160513.jpg'
-researchReport: docs/research/defence-resilience/11-conscription-reserve-asymmetric.md
 readingTime: 18
-curation: 'incubating'
-curationReason: 'unverified'
 rationale:
-  why_this_hook: 'Chen Chang-jung''s fourth call-up was chosen because, from 2027 on, reservist training is the defense reform the largest number of people will actually experience. His words capture both the change in the curriculum and the gap on the ground, and he is named, his age is given, and his quotes can be checked.'
-  whats_excluded: 'No unit designations, garrison locations, or base and facility positions, and no mapping of where specific equipment gaps sit. Reporting procedures, exemptions, and compensation for reservist training are left to "Military Service in Taiwan"; civil defense is left to "Whole-of-Society Defense Resilience" and "Kuma Academy." Reported vote counts for the third reading do not agree across outlets, so they are omitted.'
-  where_it_hedges: 'The 214,000 figure is the planned 2027 call-up quota; no public data yet exists on how many completed training or how effective it was. The arms sales backlog figure comes from a U.S. academic tracking site. That the submarine has not yet done deep-water testing is an expert''s claim, not a Ministry of National Defense announcement.'
-  whos_pushing_back: 'The Ministry of National Defense argues the special act as passed, by cutting drones and commercial and contracted procurement, will create capability gaps; the KMT argues a special act should not become an all-purpose cash machine. The body gives the strongest case for each side: Lee Hsi-ming, who favors an asymmetric-first approach, and the researchers who favor keeping fighter jets and warships to handle gray-zone pressure.'
+  why_this_hook: '選陳長融的第四次教召，因為2027年起最多人會碰到的國防改革就是教召，他的話同時說出課表的改變和現場的落差，又有具名、有年齡、有原話可查。'
+  whats_excluded: '不寫部隊番號、駐地、基地與設施位置，也不整理裝備缺口的具體位置。教召的報到、核免與補償細節留給〈當兵〉，民防留給〈全社會防衛韌性〉與〈黑熊學院〉。三讀票數各家報導對不上，不寫。'
+  where_it_hedges: '21.4萬人是2027年的計畫員額，完訓人數與訓練成效目前沒有公開資料。軍售積壓金額採美國學術追蹤網站的統計。潛艦尚未深海測試是專家說法，不是國防部公告。'
+  whos_pushing_back: '國防部認為三讀的特別條例刪掉無人機與商購、委製會造成戰力缺口，國民黨認為特別條例不該變成萬用提款機。主張以不對稱為主的李喜明，和主張保留戰機軍艦應付灰色地帶的研究者，正文各寫最強論證。'
 translatedFrom: 'Society/台灣國防與軍事現代化.md'
-sourceCommitSha: 'd4120119f9'
-sourceContentHash: 'sha256:193dd7f5a2964590'
+sourceCommitSha: 'c46006f78a'
+sourceContentHash: 'sha256:b4f4125a005acc7f'
 sourceBodyHash: 'sha256:f41a2b4e05b739cb'
-translatedAt: '2026-12-30T16:43:04+08:00'
+translatedAt: '2027-01-01T03:32:34.427967+00:00'
+patchedBy: 'ollama:gemma4:26b'
 ---
 
 > **30-second overview:** Since 2024, Taiwan's compulsory military service has been back to one year. From 2027, reservist training becomes 14 days a year for four consecutive years, and the Ministry of National Defense expects to call up 214,000 people a year. The 2027 defense budget of NT$1.1225 trillion is the first to exceed NT$1 trillion. The numbers on paper change quickly; the numbers on the ground move far more slowly. At the end of 2025, one-year conscripts filled only 2.7% of authorized positions across the armed forces, and it is volunteers who hold the force together. The Executive Yuan's NT$1.25 trillion special act for defense came out of its third reading with a cap of NT$780 billion, and the first year's actual appropriation was NT$8.8 billion. As of November 2026, about US$30.1 billion in U.S.-approved arms sales to Taiwan had still not been delivered. Most of the partisan fight is over whether the money should run through the annual budget or a special act, yet the NT$8.8 billion appropriated in fiscal 2026 for the first five cases passed its third reading with no objection from either side.
@@ -185,13 +184,14 @@ Comparing his four call-ups, Chen Chang-jung felt something only in the last two
 
 ## Further Reading
 
-- [Military Service in Taiwan](/en/society/military-service-in-taiwan) — How the term went from three years to two, to four months, and back to one year, plus details on reporting, exemptions, and compensation for reservist call-ups
-- [Whole-of-Society Defense Resilience](/en/society/whole-of-society-defense-resilience) — Civil defense preparation beyond the military, and a handbook delivered to every household
-- [Kuma Academy](/en/society/kuma-academy-civil-defense-school) — How people without uniforms prepare for civil defense
-- [Taiwan Strait Crises and Cross-Strait Relations](/en/history/taiwan-strait-crises-and-cross-strait-relations) — The cross-Strait situation behind Taiwan's defense reforms
-- [Taiwan's Political Landscape and Electoral System](/en/society/taiwan-political-landscape-and-electoral-system) — The political structure behind the partisan fight over the defense budget
-- [Puma Shen](/en/people/puma-shen) — The legislator who studies China's cognitive warfare and promotes civil defense education
-- Chi Lin-lien (季麟連) (zh only) — From Army general to a different defense position in cross-Strait discourse
+- [Military Service](/en/society/military-service-in-taiwan) — How service terms changed from three years, two years, and four months back to one year; details on call-up reporting, exemptions, and compensation
+- [All-Society Defense Resilience](/en/society/whole-of-society-defense-resilience) — Civil defense preparations beyond the military: a handbook delivered to households
+- [Black Bear Academy](/en/society/kuma-academy-civil-defense-school) — How those without military uniforms can prepare for civil defense
+- [Taiwan Strait Crisis and Cross-Strait Relations](/en/history/taiwan-strait-crises-and-cross-strait-relations) — The cross-strait situation behind Taiwan's defense reforms
+- [Taiwan's Political Environment and Electoral System](/en/society/taiwan-political-landscape-and-electoral-system) — The political structure of the tug-of-war over the defense budget
+- [Shen Po-yang](/en/people/puma-shen) — Legislator researching China's cognitive warfare and promoting civil defense education
+- [Ji Lin-lien](/en/people/ji-lin-lian) — An alternative defense stance, from Army General to cross-strait discourse
+- [Porcupine Strategy and U.S.-Taiwan Arms Sales](/society/豪豬法案與美台軍售) — How the U.S. Congress shortened the review period for arms sales to Taiwan to fifteen days, while weapons remain queued behind production lines
 
 ## Image Credits
 
@@ -202,32 +202,61 @@ Comparing his four call-ups, Chen Chang-jung felt something only in the last two
 ## References
 
 [^1]: [The Reporter, "Observations from the Han Kuang 42 exercise: can the new 14-day call-up truly restore reservists' combat readiness?" (〈漢光42號軍演現場觀察：新制14天教召，能讓後備軍人真正恢復戰力嗎？〉)](https://www.twreporter.org/a/2026-han-kuang-exercise-and-reservist-training) — Published August 31, 2026; interviews Chen Chang-jung, Chen Hsi, and Lai Chao-hsiang, who took part in the 14-day call-up, and records more than 20,000 reservists reporting nationwide and a 136-hour curriculum.
+
 [^2]: [Laws & Regulations Database of the Republic of China (Taiwan), Military Service Act (《兵役法》)](https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=F0040001) — Article 16 sets standing-force active duty at one year and military training at no more than four months; Article 37 defines education call-ups. Last amended May 3, 2023.
+
 [^3]: [NOWnews, "9,839 conscripts to be drafted in fiscal 2025; MND: freeze and cuts to operating funds affect unit operations" (〈114年度義務役男徵集9839人 國防部：作業費凍刪影響部隊運作〉)](https://www.nownews.com/news/6663470) — March 26, 2025 report on Cheng Chia-chi, director of the Human Resources Division in the MND Department of Resources Planning, stating 6,956 drafted in 2024 and 9,839 expected in 2025, and spokesman Sun Li-fang's remarks on a two-year term.
+
 [^4]: [Ministry of National Defense, 2025 National Defense Report (《114年國防報告書》)](https://www.mnd.gov.tw/File/54313) — Published 2025; sets out 8-week basic training, pre-assignment courses on new weapons, four force-development principles, the "technology replacing manpower" principle, and the three main components of the NT$473.9 billion fiscal 2025 budget.
+
 [^5]: [Newtalk, "Conscription highlights severe manpower shortages in frontline units! Expert warns 2027 is a bigger challenge" (〈義務役凸顯國軍第一線部隊人力嚴重不足! 專家示警2027是更大挑戰〉)](https://newtalk.tw/news/view/2025-01-20/953729) — January 20, 2025 report: deferred university conscripts begin enlisting in 2027, numbering as many as 30,000; Chieh Chung estimates 36.4% go to main combat units, while the MND responds that about 30% do.
+
 [^6]: [Taiwanese Public Opinion Foundation, written materials for January 2023 press conference](https://www.tpof.org/wp-content/uploads/2023/01/TPOF%E8%A8%98%E8%80%85%E6%9C%83%E6%9B%B8%E9%9D%A2%E8%B3%87%E6%96%99.pdf) — Telephone survey of 1,070 people on December 12–13, 2022, including results on "conscripts should serve at least one year" and the 20-to-24 age group's views on one-year service.
+
 [^7]: [PTS News, "Armed forces respond to falling conscript numbers, plan to restart reserve officer exams from next year" (〈國軍因應役男人數下降衝擊 擬自明年起重啟預官考試〉)](https://news.pts.org.tw/article/816668) — July 8, 2026 report: volunteers at 77.3% and one-year conscripts at 2.7%, plus measures including restarting reserve officer and NCO exams and the increase in volunteers.
+
 [^8]: [Legislative Yuan, "Assessment Report on the Fiscal 2027 Unit Budget of the Ministry of National Defense" (〈國防部主管116年度單位預算評估報告〉)](https://www.ly.gov.tw/Pages/List.aspx?nodeid=56771) — Summary entry for the Budget Center's October 2026 report (No. 115166), covering the volunteer staffing ratio, draft-eligible men, and procurement progress on rifles and uncrewed vehicles.
+
 [^9]: [CNA, "President announces new Type 3 combat-unit allowance, NT$4,000 more a month" (〈總統宣布新增第3類型戰鬥部隊加給 每月加薪4000元〉)](https://www.cna.com.tw/news/aipl/202608190253.aspx) — August 19, 2026 report: a new NT$4,000 monthly Type 3 combat-unit allowance from July 1.
+
 [^10]: [Focus Taiwan, "Taiwan to require 4 consecutive years of training for called-up reservists"](https://focustaiwan.tw/politics/202612110007) — CNA English-language report, December 2026: all four training sessions scheduled with the same unit; conscripts can be called up within 8 years of discharge, officers and NCOs within 12 years.
+
 [^11]: [Global Views Monthly, republishing CNA, "MND: 14-day call-ups fully implemented from this year, 'one counts as two' incentive dropped" (〈國防部：教召14天今年起全面實施，取消「1次抵2次」鼓勵〉)](https://www.gvm.com.tw/article/130987) — June 22, 2026 report: the 14-day call-up was piloted from 2022 and fully implemented in 2026, and the credit counting it as two call-ups was dropped.
+
 [^12]: [CNA, "Reservist call-ups to be once a year for 4 consecutive years from next year; MND: 'three things stay the same'" (〈國軍教召明年起1年1次連續4年 國防部：維持三不變〉)](https://www.cna.com.tw/news/aipl/202612150099.aspx) — December 15, 2026 report: Wu Lai-yi explains the "three things stay the same," the 14-day curriculum, and the removal of marching and disaster relief.
+
 [^13]: [CNA, "MND: over 400 reservists have less than half a year between call-ups; same-quarter scheduling studied from 2028" (〈國防部：400餘人教召間隔不足半年 研議117年起同季召訓〉)](https://www.cna.com.tw/news/aipl/202612220206.aspx) — December 22, 2026 report: the 2027 call-up quota grows to 214,000; more than 400 reservists have under 6 months between call-ups; same-quarter scheduling studied from 2028.
+
 [^14]: [Taipei Times, "Ministry defends reservist training"](https://www.taipeitimes.com/News/front/archives/2026/12/16/2003869545) — December 16, 2026 report: Wu Lai-yi compares Singapore's 135 days with Taiwan's 56, and says rounds fired increased from 25 to 145.
+
 [^15]: [CNA, "Call-ups once a year for 14 days; Koo: compensation mechanism under study" (〈教召1年1次14天 顧立雄：研議補償機制〉)](https://www.cna.com.tw/news/aipl/202612140043.aspx) — December 14, 2026 report: Minister of National Defense Wellington Koo responds to public feedback and notes existing rules barring employers from docking pay.
+
 [^16]: [PTS News, "First HIMARS payment of NT$800 million due at month's end; President Lai: fears legislative deadlock will make it too late" (〈軍購海馬士8億首期款月底交付 總統賴清德：怕立院卡關來不及〉)](https://news.pts.org.tw/article/807565) — May 2026 report: the NT$1.25 trillion act proposed by the Executive Yuan at the end of 2025 was blocked by the opposition 10 times in the legislature.
+
 [^17]: [PTS News, "Special defense act passes third reading; KMT and TPP jointly pass NT$780 billion cap" (〈國防特別條例三讀拍板 藍白聯手通過7800億上限版本〉)](https://news.pts.org.tw/article/807444) — May 8, 2026 report: the two-tranche allocation, the period of effect, and the MND's criticism of cutting drones and excluding commercial and contracted procurement.
+
 [^18]: [Taipei Times, "Legislature passes defense budget bill"](https://www.taipeitimes.com/News/front/archives/2026/05/09/2003857017) — May 9, 2026 English-language report: NT$780 billion cap, with the first NT$300 billion tranche corresponding to arms sales approved on December 17 of the previous year.
+
 [^19]: [PTS News, "Premier Cho delivers special report to the legislature, hopes it will allow budgeting for HIMARS and four other cases" (〈卓揆赴立院專案報告 盼允編列海馬士等5案預算〉)](https://news.pts.org.tw/article/809072) — May 19, 2026 report: the first tranche of five cases including the HIMARS multiple rocket launcher system, totaling about NT$294.9 billion.
+
 [^20]: [CNA, "Fiscal 2026 special arms budget passes third reading; NT$8.8 billion with only NT$2 million cut" (〈115年度軍購特別預算三讀 88億元僅減列200萬元〉)](https://www.cna.com.tw/news/aipl/202605290081.aspx) — May 29, 2026 report: fiscal 2026 special budget of NT$8,810,571,000, entirely financed by borrowing, with no partisan objection.
+
 [^21]: [CNA, "Fiscal 2027 general budget expenditure and revenue both exceed NT$3.9 trillion; defense above 3% of GDP" (〈116年總預算歲出歲入雙破3.9兆 國防占GDP逾3%〉)](https://www.cna.com.tw/news/aipl/202608200111.aspx) — August 20, 2026 report: amounts for the MND budget, special budgets, and funds, and the share of GDP under two methods of calculation.
+
 [^22]: [Focus Taiwan, "Cabinet approves 2027 budget proposal, defense spending at 3.01% of GDP"](https://focustaiwan.tw/politics/202608200011) — August 20, 2026 English-language report listing NT$103.8 billion for pensions and NT$47.9 billion for the Coast Guard, the NATO method, and fiscal 2026's 3.32% share.
+
 [^23]: [CNA, "Fiscal 2026 general budget cut by NT$48 billion, latest third reading on record" (〈115年總預算減列480億元 創最晚三讀紀錄〉)](https://www.cna.com.tw/news/aipl/202608140278.aspx) — August 14, 2026 report: NT$48 billion cut from the general budget, with military equipment and facilities cut across the board by 2.5%.
+
 [^24]: [Taiwan Security Monitor, "Arms Sales Backlog"](https://tsm.schar.gmu.edu/category/arms-sales-backlog/) — Monthly tracking by a George Mason University team, recording the value of undelivered arms sales, the M1A2T listed as delivered, and the number of F-16 Block 70s delivered.
+
 [^25]: [CNA, "Hai Kun completes 27th sea trial; expert: Chinese interference factors growing" (〈海鯤號第27次海測 專家：中國干擾因素加大〉)](https://www.cna.com.tw/news/aipl/202612240039.aspx) — December 24, 2026 report: the _Hai Kun_ completes its 27th sea trial and 21st submerged trial; Chi Tung-yun notes it has not yet done deep-water testing.
+
 [^26]: [PTS News, "Legislature passes NT$780 billion special arms budget on third reading; U.S.: any funding delay is a concession to the CCP" (〈立院三讀7800億軍購特別預算 美方：若資金延宕是對中共讓步〉)](https://news.pts.org.tw/article/807549) — May 9, 2026 report with quotes from Wang Ting-yu and Su Tzu-yun, President Lai Ching-te's assessment, and the U.S. State Department's warning about funding delays.
+
 [^27]: [China Times, "ODC pushed during his tenure was overturned; former Chief of the General Staff Lee Hsi-ming responds" (〈任內推動ODC遭推翻 前參謀總長李喜明這樣說〉)](https://www.chinatimes.com/realtimenews/20220902003585-260407) — September 2, 2022 report quoting former Chief of the General Staff Lee Hsi-ming on buying M1A2 tanks on "decisive battle at the beachhead" grounds.
+
 [^28]: [Texas National Security Review, "A Large Number of Small Things: A Porcupine Strategy for Taiwan"](https://tnsr.org/2021/12/a-large-number-of-small-things-a-porcupine-strategy-for-taiwan/) — December 2021 paper by James Timbie and James Ellis analyzing the trade-offs between conventional platforms and distributed defense, and Lee Hsi-ming's Overall Defense Concept.
+
 [^29]: [University of Nottingham Taiwan Research Hub, "D-Day versus Everyday"](https://www.nottingham.ac.uk/research/groups/taiwan-research-hub/documents/taiwan's-defence-against-multifaceted-threats.pdf) — 2025 report by Yenlin Wang and Chenwei Lin arguing that asymmetry alone is insufficient against everyday gray-zone threats.
+
 [^30]: [ETtoday, "Reports that the Executive Yuan is studying a special act for drones; KMT caucus: a special budget is not an all-purpose cash machine" (〈傳政院研議無人機特別條例 藍黨團：特別預算不是萬用提款機〉)](https://www.ettoday.net/news/20260510/3163577.htm) — May 10, 2026 report on KMT caucus secretary-general Lin Pei-hsiang's criticism of handling defense procurement through a special act.
