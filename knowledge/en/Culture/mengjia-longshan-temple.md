@@ -33,10 +33,11 @@ rationale:
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Culture/艋舺龍山寺.md'
-sourceCommitSha: '42bc88bd02'
-sourceContentHash: 'sha256:5ee0275f2bb2fa89'
-sourceBodyHash: 'sha256:d989493925011e07'
-translatedAt: '2026-12-14T09:23:59+08:00'
+sourceCommitSha: '659be399d4'
+sourceContentHash: 'sha256:b7fdd63a456eb0ba'
+sourceBodyHash: 'sha256:905d42ac2b67aa21'
+translatedAt: '2027-01-01T06:48:18.725033+00:00'
+patchedBy: 'ollama:gemma4:26b'
 ---
 
 > **30-Second Overview:** Bangka Longshan Temple began construction in 1738 and was completed in 1740, co-funded by immigrants from the three Quanzhou districts of Jinjiang, Nan'an, and Huian. Its Guanyin statue is a branch from the Anhai Longshan Temple in Jinjiang. During the Qing Dynasty, it served simultaneously as the spiritual center for the San-yi people, the administrative headquarters for the _Ding-jiao_ (top district) and _Xing-jiao_ (trade district) organizations, and a self-defense unit; it acted as the command center during the 1853 Ding-Xia Jiao fight. In 1919, the master craftsman Wang Yi-shun led a major renovation, leaving behind Taiwan's only bronze dragon pillars and an octagonal _zaojing_ (caisson ceiling). The main hall was destroyed by air raids in 1945, but the legend that the Guanyin statue survived became a spiritual pillar for Bangka residents. Elevated to a National Historic Site in 2018, its Zhongyuan Ghost Festival rituals are listed as intangible cultural heritage. Since 2020, devotees have replaced incense burning with folded hands in prayer. [^1][^2][^3][^13]
@@ -92,19 +93,19 @@ The "Three Great Temple Gates" concept places Longshan Temple within Taipei's im
 
 The ethnic boundaries of the Taipei Basin during the Qing Dynasty can still be read in the distribution of temples today. In 2018, Longshan Temple and Baoan Temple were both elevated to National Historic Sites; seeing former rivals listed together on a cultural heritage register is proof of the full circle of Taiwan's immigrant history. [^1][^2]
 
-## Monk Fuzhi Donated His Savings, Wang Yi-shun Turned the Temple into an Art Palace
+## Master Fujhi Donated His Savings, and Wang Yi-shun Transformed the Temple into an Artistic Palace
 
-Longshan Temple was damaged by earthquakes and heavy rains during the Qianlong and Tongzhi eras, and during the Japanese colonial period, parts of it were used as schools, barracks, and offices. In 1919, as the temple halls had aged, the resident monk Master Fuzhi (福智法師) donated his savings of NT$7,200 to rebuild the temple alongside local gentry. They commissioned the Quanzhou master carpenter Wang Yi-shun for the design, and over twenty craftsmen—including stonemason Xin A-jiu and masters of _jiaozhi_ pottery and _jian-nian_ (cut-and-paste porcelain) like Hong Kun-fu—crossed the sea to work on it. [^2][^12] The main structure was rebuilt in 1920, with construction completed in 1924, establishing its current appearance. [^5][^11]
+Longshan Temple was damaged by earthquakes and heavy rains during the Jiaqing and Tongzhi eras; during the Japanese colonial period, parts of its space were used as schools, military barracks, and offices. In 1919, due to the aging of the temple halls, Abbot Fujhi donated NT$7,200 of his savings to rebuild the temple alongside fundraising efforts from local gentry. They commissioned the master carpenter Wang Yi-shun from Quanzhou for the design, and over twenty artisans—including stonemason Hsin A-chiu and _jiǎozhītáo_ (cut-and-paste porcelain) masters such as Hung Kun-fu—crossed the sea to carry out the work. [^2][^12] The main structure was rebuilt in 1920, with construction completed in 1924, establishing its current appearance. [^5][^11]
 
-Every element left by this renovation is a masterpiece of Taiwanese temple architecture. The front hall, Sanchuan Hall, has an eleven-bay width; the octagonal _zaojing_ uses thirty-two sets of _dougong_ (bracket sets) to converge at the center. The bronze dragon pillars at the main entrance are unique in Taiwan; Hong Kun-fu created the clay models, and Li Lu-xing of the Taipei Ironworks handled the sand casting. The pillar heads feature Western classical styles, and the bell and drum towers on either side utilize a "palanquin-style" triple-eave roof—a first in Taiwan that was later imitated by temples across the country. [^2]
+Every element left behind from this reconstruction is a masterpiece of Taiwanese temple architecture. The front hall has a total width of eleven bays, divided into the Sanchuan Hall, Longmen Hall, and Humen Hall; the walls of the Sanchuan Hall are composed of blue and white stone. The octagonal _zǎojǐng_ (caisson ceiling) in the front hall is formed by thirty-two sets of _dǒugǒng_ (bracket sets) converging toward the center. The bronze-cast dragon column at the main entrance is the only one of its kind in Taiwan; Hung Kun-fu created the clay model, which was then sand-cast by Li Lu-hsing of the Taipei Ironworks. The column head also features Western classical styles, and the bell and drum towers on the protective dragons on both sides utilize a _jiàodǐng_ (palanquin-style) triple-eave roof—a first in Taiwan, which was subsequently imitated by temples across the country. [^2]
 
-The spiral _zaojing_ in the main hall has a diameter of 5.82 meters, composed of thirty-two sets of _dougong_, with walls made of blue and white stone. [^2] The wood carvings, stone carvings, paintings, _jiaozhi_ pottery, and _jian-nian_ were all produced by master artists. [^14]
+The spiral _zǎojǐng_ in the main hall has a diameter of 5.82 meters and is composed of thirty-two sets of _dǒugǒng_. [^2] The wood carvings, stone carvings, paintings, _jiǎozhītáo_, and _jiǎnjiān_ (cut-and-paste pottery) all originated from the hands of renowned masters. [^14]
 
-The Ministry of Culture evaluates the temple as a collection of Taiwan's traditional architectural essences, reflecting how different eras combined diverse construction techniques involving wood, brick, and stone. The bronze dragon pillars and Western classical pillar heads demonstrate the attempts of traditional craftsmen to engage with new materials and vocabularies. This 1919 renovation was led by the Huian-Xi-di craftsman school from Quanzhou; this school's construction system grew into new forms within Taiwan. [^1]
+The Ministry of Culture evaluates this temple as a collection of the essence of traditional Taiwanese architectural art, reflecting the characteristics of combining diverse construction techniques involving wood, brick, and stone across different eras. The bronze-cast dragon column and Western classical column heads demonstrate the attempts of traditional artisans to engage with new materials and vocabularies. This reconstruction, which began in 1919, was led by the Huian Xidi artisan school from Quanzhou; this school's construction system grew into new forms within Taiwan. [^1]
 
-![The palanquin-style roof of the Longshan Temple bell and drum tower, a design pioneered during the 1919 renovation](/article-images/culture/mengjia-longshan-temple-drum-tower.webp)
+![The palanquin-style roof of the Longshan Temple bell and drum tower, a design first introduced during the 1919 reconstruction](/article-images/culture/mengjia-longshan-temple-drum-tower.webp)
 
-_Longshan Temple Bell and Drum Tower. The palanquin-style triple-eave roof appeared in Taiwanese temples for the first time, influencing the design of bell and drum towers elsewhere. Photo by Bernard Gagnon, CC BY-SA 3.0, Wikimedia Commons._
+_Longshan Temple bell and drum tower. The palanquin-style triple-eave roof appeared for the first time in Taiwanese temples, influencing the design of bell and drum towers elsewhere later on. Photo by Bernard Gagnon, CC BY-SA 3.0, Wikimedia Commons._
 
 ## The Night the Main Hall Turned to Ash, Guanyin Still Sat on Her Lotus Throne
 

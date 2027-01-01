@@ -1,8 +1,8 @@
 {
   "_meta": {
-    "lastUpdated": "2027-01-01T16:08:42+08:00",
-    "zhCommitHead": "71c53f2621",
-    "totalZh": 1566,
+    "lastUpdated": "2027-01-01T16:20:30+08:00",
+    "zhCommitHead": "2ff56c4a13",
+    "totalZh": 1567,
     "activeLanguages": [
       "en",
       "ja",
@@ -20,107 +20,107 @@
     ],
     "summary": {
       "en": {
-        "total_zh": 1566,
+        "total_zh": 1567,
         "fresh": 1060,
         "stale": 269,
         "metadata_stale": 31,
-        "missing": 206,
+        "missing": 207,
         "orphan": 0
       },
       "ja": {
-        "total_zh": 1566,
+        "total_zh": 1567,
         "fresh": 1045,
         "stale": 279,
         "metadata_stale": 40,
-        "missing": 202,
-        "orphan": 0
-      },
-      "ko": {
-        "total_zh": 1566,
-        "fresh": 1044,
-        "stale": 283,
-        "metadata_stale": 36,
         "missing": 203,
         "orphan": 0
       },
+      "ko": {
+        "total_zh": 1567,
+        "fresh": 1044,
+        "stale": 283,
+        "metadata_stale": 36,
+        "missing": 204,
+        "orphan": 0
+      },
       "es": {
-        "total_zh": 1566,
+        "total_zh": 1567,
         "fresh": 1030,
         "stale": 295,
         "metadata_stale": 31,
-        "missing": 210,
+        "missing": 211,
         "orphan": 0
       },
       "fr": {
-        "total_zh": 1566,
+        "total_zh": 1567,
         "fresh": 1020,
         "stale": 300,
         "metadata_stale": 34,
-        "missing": 212,
+        "missing": 213,
         "orphan": 0
       },
       "vi": {
-        "total_zh": 1566,
-        "fresh": 1041,
-        "stale": 288,
+        "total_zh": 1567,
+        "fresh": 1042,
+        "stale": 287,
         "metadata_stale": 29,
-        "missing": 208,
+        "missing": 209,
         "orphan": 0
       },
       "id": {
-        "total_zh": 1566,
-        "fresh": 1035,
+        "total_zh": 1567,
+        "fresh": 1036,
         "stale": 289,
         "metadata_stale": 38,
         "missing": 204,
         "orphan": 0
       },
       "pt": {
-        "total_zh": 1566,
-        "fresh": 1051,
-        "stale": 279,
+        "total_zh": 1567,
+        "fresh": 1052,
+        "stale": 278,
         "metadata_stale": 31,
-        "missing": 205,
-        "orphan": 0
-      },
-      "hi": {
-        "total_zh": 1566,
-        "fresh": 1008,
-        "stale": 311,
-        "metadata_stale": 35,
-        "missing": 212,
-        "orphan": 0
-      },
-      "ar": {
-        "total_zh": 1566,
-        "fresh": 1002,
-        "stale": 323,
-        "metadata_stale": 30,
-        "missing": 211,
-        "orphan": 0
-      },
-      "ru": {
-        "total_zh": 1566,
-        "fresh": 1029,
-        "stale": 301,
-        "metadata_stale": 30,
         "missing": 206,
         "orphan": 0
       },
+      "hi": {
+        "total_zh": 1567,
+        "fresh": 1009,
+        "stale": 310,
+        "metadata_stale": 35,
+        "missing": 213,
+        "orphan": 0
+      },
+      "ar": {
+        "total_zh": 1567,
+        "fresh": 1003,
+        "stale": 322,
+        "metadata_stale": 30,
+        "missing": 212,
+        "orphan": 0
+      },
+      "ru": {
+        "total_zh": 1567,
+        "fresh": 1029,
+        "stale": 301,
+        "metadata_stale": 30,
+        "missing": 207,
+        "orphan": 0
+      },
       "de": {
-        "total_zh": 1566,
+        "total_zh": 1567,
         "fresh": 995,
         "stale": 304,
         "metadata_stale": 59,
-        "missing": 208,
+        "missing": 209,
         "orphan": 0
       },
       "th": {
-        "total_zh": 1566,
+        "total_zh": 1567,
         "fresh": 13,
         "stale": 2,
         "metadata_stale": 0,
-        "missing": 1551,
+        "missing": 1552,
         "orphan": 0
       }
     },
@@ -23969,7 +23969,21 @@
           "status": "missing"
         },
         "id": {
-          "status": "missing"
+          "path": "id/Economy/taitra.md",
+          "translatedFrom": "Economy/外貿協會.md",
+          "sourceCommitSha": "0f09bfd362",
+          "sourceContentHash": "sha256:5945efbd925616b0",
+          "sourceBodyHash": "sha256:d6888eee7d990965",
+          "translatedAt": "2027-01-01T08:53:06+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 13,
+          "bytes": 16980,
+          "armorResidue": 0,
+          "hexEscape": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "pt": {
           "status": "missing"
@@ -85427,6 +85441,55 @@
           "reason": "trailer-only-drift",
           "commitsBehind": 1,
           "diffSummary": "+1 -1"
+        },
+        "th": {
+          "status": "missing"
+        }
+      }
+    },
+    "Society/台灣的元旦新制.md": {
+      "zh": {
+        "lastCommit": "f3b0b37a",
+        "lastModified": "2027-01-01T15:11:03+08:00",
+        "contentHash": "sha256:973b4a6f6d994ab8",
+        "bodyHash": "sha256:769d88420a59eb7f"
+      },
+      "translations": {
+        "en": {
+          "status": "missing"
+        },
+        "ja": {
+          "status": "missing"
+        },
+        "ko": {
+          "status": "missing"
+        },
+        "es": {
+          "status": "missing"
+        },
+        "fr": {
+          "status": "missing"
+        },
+        "vi": {
+          "status": "missing"
+        },
+        "id": {
+          "status": "missing"
+        },
+        "pt": {
+          "status": "missing"
+        },
+        "hi": {
+          "status": "missing"
+        },
+        "ar": {
+          "status": "missing"
+        },
+        "ru": {
+          "status": "missing"
+        },
+        "de": {
+          "status": "missing"
         },
         "th": {
           "status": "missing"
@@ -215262,21 +215325,19 @@
         "vi": {
           "path": "vi/Food/da-chang-bao-xiao-chang.md",
           "translatedFrom": "Food/大腸包小腸.md",
-          "sourceCommitSha": "33cbec658d",
-          "sourceContentHash": "sha256:3f97cae5733af4e2",
-          "sourceBodyHash": "sha256:3e8a8c6a8e1706a0",
-          "translatedAt": "2026-12-09T01:44:50.070562+00:00",
+          "sourceCommitSha": "659be399d4",
+          "sourceContentHash": "sha256:32d0959d55c15682",
+          "sourceBodyHash": "sha256:ded58fd43537b74a",
+          "translatedAt": "2027-01-01T08:09:21.048384+00:00",
           "translationLastCommit": "b0f76085",
           "translationLastModified": "2026-12-09T10:18:12+08:00",
           "inferred": false,
           "footnoteDefs": 10,
-          "bytes": 28464,
+          "bytes": 28913,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "id": {
           "path": "id/Food/da-chang-bao-xiao-chang.md",
@@ -215319,21 +215380,19 @@
         "hi": {
           "path": "hi/Food/da-chang-bao-xiao-chang.md",
           "translatedFrom": "Food/大腸包小腸.md",
-          "sourceCommitSha": "33cbec658d",
-          "sourceContentHash": "sha256:3f97cae5733af4e2",
-          "sourceBodyHash": "sha256:3e8a8c6a8e1706a0",
-          "translatedAt": "2026-12-09T03:04:02.860911+00:00",
+          "sourceCommitSha": "659be399d4",
+          "sourceContentHash": "sha256:32d0959d55c15682",
+          "sourceBodyHash": "sha256:ded58fd43537b74a",
+          "translatedAt": "2027-01-01T08:15:28.276359+00:00",
           "translationLastCommit": "f1444633",
           "translationLastModified": "2026-12-09T12:38:55+08:00",
           "inferred": false,
           "footnoteDefs": 10,
-          "bytes": 50117,
+          "bytes": 50909,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ar": {
           "path": "ar/Food/da-chang-bao-xiao-chang.md",
@@ -266500,19 +266559,19 @@
         "pt": {
           "path": "pt/Geography/taiwan-reservoirs-and-water-resource-management.md",
           "translatedFrom": "Geography/台灣水庫與水資源管理.md",
-          "sourceCommitSha": "22286539e",
-          "sourceContentHash": "sha256:58cfc27dba0ac67b",
-          "sourceBodyHash": "sha256:4e6245b3f0401bec",
-          "translatedAt": "2026-11-05T05:18:25.169082+00:00",
+          "sourceCommitSha": "4d6982c3b3",
+          "sourceContentHash": "sha256:df08d80adf4ed161",
+          "sourceBodyHash": "sha256:fbdab970f5cd2851",
+          "translatedAt": "2027-01-01T08:53:09+08:00",
           "translationLastCommit": "ac2668d9",
           "translationLastModified": "2026-11-05T14:27:52+08:00",
           "inferred": false,
-          "footnoteDefs": 0,
-          "bytes": 24219,
+          "footnoteDefs": 9,
+          "bytes": 26707,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "footnote-loss (9→0)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "hi": {
           "path": "hi/Geography/taiwan-reservoirs-and-water-resource-management.md",
@@ -266534,19 +266593,19 @@
         "ar": {
           "path": "ar/Geography/taiwan-reservoirs-and-water-resource-management.md",
           "translatedFrom": "Geography/台灣水庫與水資源管理.md",
-          "sourceCommitSha": "22286539e",
-          "sourceContentHash": "sha256:58cfc27dba0ac67b",
-          "sourceBodyHash": "sha256:4e6245b3f0401bec",
-          "translatedAt": "2026-11-05T05:19:23.776762+00:00",
+          "sourceCommitSha": "4d6982c3b3",
+          "sourceContentHash": "sha256:df08d80adf4ed161",
+          "sourceBodyHash": "sha256:fbdab970f5cd2851",
+          "translatedAt": "2027-01-01T08:53:12+08:00",
           "translationLastCommit": "2c2ae2c2",
           "translationLastModified": "2026-11-05T14:28:28+08:00",
           "inferred": false,
-          "footnoteDefs": 0,
-          "bytes": 36033,
+          "footnoteDefs": 9,
+          "bytes": 40739,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "footnote-loss (9→0)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ru": {
           "path": "ru/Geography/taiwan-reservoirs-and-water-resource-management.md",
@@ -266555,11 +266614,11 @@
           "sourceContentHash": "sha256:df08d80adf4ed161",
           "sourceBodyHash": "sha256:fbdab970f5cd2851",
           "translatedAt": "2027-01-01T08:53:14+08:00",
-          "translationLastCommit": "53f897fd",
-          "translationLastModified": "2026-11-05T14:29:04+08:00",
+          "translationLastCommit": "bf2b96dd",
+          "translationLastModified": "2027-01-01T16:08:43+08:00",
           "inferred": false,
           "footnoteDefs": 9,
-          "bytes": 32361,
+          "bytes": 32363,
           "armorResidue": 0,
           "hexEscape": 0,
           "status": "fresh",
@@ -287377,8 +287436,8 @@
           "sourceContentHash": "sha256:b7fdd63a456eb0ba",
           "sourceBodyHash": "sha256:905d42ac2b67aa21",
           "translatedAt": "2027-01-01T07:21:46.717136+00:00",
-          "translationLastCommit": "1c86c28f",
-          "translationLastModified": "2026-12-14T14:58:50+08:00",
+          "translationLastCommit": "bf2b96dd",
+          "translationLastModified": "2027-01-01T16:08:43+08:00",
           "inferred": false,
           "footnoteDefs": 14,
           "bytes": 44175,
@@ -294683,8 +294742,8 @@
           "sourceContentHash": "sha256:a7b613bd9e3ff0a3",
           "sourceBodyHash": "sha256:ac30f20b14acb1b9",
           "translatedAt": "2027-01-01T08:53:14+08:00",
-          "translationLastCommit": "6d2fe3cf",
-          "translationLastModified": "2026-12-19T01:06:22+08:00",
+          "translationLastCommit": "bf2b96dd",
+          "translationLastModified": "2027-01-01T16:08:43+08:00",
           "inferred": false,
           "footnoteDefs": 14,
           "bytes": 46762,

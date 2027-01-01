@@ -19,10 +19,11 @@ lastHumanReview: false
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'Food/大腸包小腸.md'
-sourceCommitSha: '33cbec658d'
-sourceContentHash: 'sha256:3f97cae5733af4e2'
-sourceBodyHash: 'sha256:3e8a8c6a8e1706a0'
-translatedAt: '2026-12-09T01:21:21.397431+00:00'
+sourceCommitSha: '659be399d4'
+sourceContentHash: 'sha256:32d0959d55c15682'
+sourceBodyHash: 'sha256:ded58fd43537b74a'
+translatedAt: '2027-01-01T07:55:07.175638+00:00'
+patchedBy: 'ollama:gemma4:26b'
 ---
 
 # Da Chang Bao Xiao Chang: Glutinous Rice Sausage Is Not a Bun, But It Turns Sausages Into Taiwan's Hot Dog
@@ -86,15 +87,15 @@ Conversely, an article by English creators also records another home-making path
 
 In local nutritional data, the Changhua County Health Bureau records a Da Chang Bao Xiao Chang from a stall in Tianwei Township, listing 130 grams per serving, 362 calories, and carbohydrates, protein, fat, and dietary fiber. These numbers only describe the single stall sample on that page and cannot serve as a nutritional guarantee for all stalls. But they remind us that this snack is not just one component of "rice" or "meat," but simultaneously contains staples, meat, fat, and small amounts of vegetable toppings. [^10]
 
-## Origin Stories Leave Some Blank Space
+## Leave Some Blank Space for the Origin Story
 
-"Originating among Hakka in Hualien, becoming popular in the 1990s" is currently the most common set of narratives in public Chinese articles. Articles from the Immigration and Entry Administration and the See Taiwan Foundation record this, with the latter placing snacks for workers on the go, dice gambling, charcoal fire, and night markets into the same story. [^1] [^6]
+"Originating from Hakka people in Hualien and becoming popular in the 1990s" is currently the most common narrative found in public Chinese-language articles. Articles from the National Immigration and Inspection Agency and the See Taiwan Foundation both mention Hualien and the 1990s, while the mention of Hakka origins appears only in the See Taiwan Foundation piece. That article weaves together snacks taken to work, dice gambling, charcoal fires, and night markets into a single story. [^1] [^6]
 
-But "repeated by many articles" is not equal to "proven by historical research." These two materials belong to cultural introductions or food story pages; they can explain a circulating local memory, but cannot alone answer where the first stall was, who named it, or when it formally entered night markets across the island. A more honest way of writing is to treat Hualien and the 1990s as the starting point candidates for currently visible narratives, rather than writing them as an unquestionable birth certificate. [^1] [^2]
+However, being "repeated in many articles" does not equate to being "proven by historical research." Both of these sources belong to cultural introductions or food story pages; they can illustrate a circulating piece of local memory, but they cannot independently answer where the first stall was located, who named it, or when it officially entered night markets across Taiwan. A more honest approach is to treat Hualien and the 1990s as candidate starting points for the currently visible narrative, rather than writing them as unquestionable birth certificates. [^1] [^2]
 
-This reservation does not weaken Da Chang Bao Xiao Chang; rather, it makes it more like a real street food. Street snacks rarely have a startup presentation preserving every modification. They usually appear first at one stall, then are imitated by other vendors, with toppings and names changed, finally carried away by consumers with a memorable phrase. The history of Da Chang Bao Xiao Chang may not be the moment one person put two sausages together, but a process where a shape was gradually recognized by the night market.
+Preserving this uncertainty does not weaken _Da Chang Bao Xiao Chang_; instead, it makes it feel more like authentic street food. It is rare for a street snack to have a business presentation that preserves every single iteration of its evolution. Usually, it first appears at a certain stall, then is imitated by other vendors, modified with different toppings or names, and finally carried away by consumers through a catchy phrase. The history of _Da Chang Bao Xiao Chang_ may not be the single moment someone put two sausages together, but rather a process in which a specific shape was gradually recognized by the night market community.
 
-When a unique inventor cannot be found, do not fill the void with imagination. Place the verifiable popular narrative, the still-unresearched blanks, and why we remember this name side by side for the reader.
+When a sole inventor cannot be found, do not use imagination to fill in the blanks. Instead, place the verifiable popular claims, the gaps awaiting research, and the reasons why we remember this name side-by-side before the reader.
 
 ## After One Bite, What Remains Is Rice
 
