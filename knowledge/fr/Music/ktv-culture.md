@@ -2,6 +2,11 @@
 title: "La culture KTV à Taïwan : de l'ère de Holiday et Cashbox à l'évolution sociale des salons privés"
 description: "Le concept unique de socialisation en salon privé à Taïwan trouve ses racines dans le karaoké importé du Japon dans les années 1980. Cashbox a commencé son ascension en 1989 sur Linsen North Road, tandis qu'Holiday a établi en 1993 le modèle de salons en chaîne avec tarification à la durée. À la fin des années 1990, on comptait plus de 200 000 salons privés dans toute l'île pour un chiffre d'affaires annuel dépassant les NT$50 milliards ; l'influence des classements de chansons était telle qu'elle surpassait celle des ventes de disques, dictant ainsi les stratégies de production des maisons de disques. Après l'annonce de la fusion des deux géants en 2019 et l'impact dévastateur de la pandémie de COVID-19 en 2020, le secteur s'est tourné vers des modèles hybrides et numériques. Le KTV à Taïwan agit comme un « tampon social », répondant à un besoin d'expression par le chant que les plateformes de streaming ne pourront pas remplacer."
 date: 2026-03-19
+image: '/article-images/music/ktv-holiday-taipei-xining-2009.webp'
+imageAlt: 'Façade de l’établissement Holiday de Xining à Taipei, enseigne orange « Holiday KTV »'
+imageCredit: '玄史生 / Wikimedia Commons'
+imageLicense: 'CC BY-SA 3.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:Holiday_Taipei_Xining_Store_20090801.jpg'
 category: 'Music'
 tags:
   [
@@ -20,10 +25,10 @@ lastVerified: 2026-03-19
 lastHumanReview: true
 readingTime: 12
 translatedFrom: 'Music/台灣KTV文化.md'
-sourceCommitSha: '994ab45f81'
-sourceContentHash: 'sha256:ca4313d4abe8702e'
-sourceBodyHash: 'sha256:8fefb63f4d82855d'
-translatedAt: '2026-12-16T10:50:26.832959+00:00'
+sourceCommitSha: 'a851c2f0e7'
+sourceContentHash: 'sha256:f50734f17ccf3491'
+sourceBodyHash: 'sha256:11259cb164c197f4'
+translatedAt: '2027-01-01T16:20:01.000000+00:00'
 ---
 
 # Culture KTV à Taïwan : de Holiday et Cashbox à l'ère du social en cabine
@@ -80,6 +85,9 @@ Après 2000, le marché se consolide. Holiday atteint plus d’une centaine de p
 
 ### Un mode social taïwanais
 
+![Hall d’entrée d’un KTV à Taipei](/article-images/music/ktv-taipei-entrance-hall-2004.webp)
+_Juillet 2004, le hall d’entrée d’un KTV à Taipei. Photo: [vintagesound / Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Taipei%5FKTV-Eingangshalle.jpg), CC BY-SA 3.0_
+
 Les cabines KTV ont créé un mode social propre à Taïwan, différent des bars occidentaux ou des izakayas japonais. Le chant devient le cœur des réunions.
 
 Pour les amis, le KTV est le lieu privilégié des anniversaires, des fêtes de fin d’études, offrant un espace sûr et privé adapté à toutes les tranches d’âge, et permettant aux personnes réservées de s’intégrer grâce à la musique. Dans le cadre professionnel, le KTV devient un espace de networking : l’ambiance « joyeuse » facilite les liens, le KTV après le dîner est devenu une étape standard des repas d’affaires, et sert de vitrine pour le charisme et les compétences sociales. Au niveau familial, le KTV prolonge les repas de famille, accueille trois générations et crée un langage musical commun entre aînés et jeunes.
@@ -131,6 +139,9 @@ Avec la généralisation des smartphones, les exploitants développent des appli
 ## Impact de la pandémie et transformation industrielle (2020‑aujourd’hui)
 
 ### Conséquences dévastatrices du COVID‑19
+
+![Façade de l’établissement Cashbox de Sogo](/article-images/music/ktv-cashbox-sogo-2020.webp)
+_28 avril 2020, l’établissement Cashbox de Sogo en activité. Photo: [Cjackh / Wikimedia Commons](https://commons.wikimedia.org/wiki/File:%E9%8C%A2%E6%AB%83Sogo%E5%BA%97.jpg), CC BY-SA 4.0_
 
 La pandémie de COVID‑19 en 2020 a gravement touché le secteur KTV.[^5] Les restrictions d’exploitation se sont traduites par des fermetures temporaires ou des horaires limités, la capacité des cabines passant de 10‑20 personnes à moins de 5, des protocoles de désinfection et de contrôle du personnel augmentant les coûts, et des réglementations locales variables compliquant la gestion multi‑site. Le comportement des consommateurs a changé : réduction des rassemblements, quasi‑disparition des réceptions d’affaires, migration des jeunes vers le streaming (Netflix, jeux en ligne) et diminution des réunions familiales. Les coûts fixes (loyers, amortissement du matériel, salaires) restent élevés, rendant difficile la rentabilité avec moins de cabines. De nombreux établissements ont sollicité des aides gouvernementales, certains ont résilié leurs baux pour réduire leur empreinte.
 

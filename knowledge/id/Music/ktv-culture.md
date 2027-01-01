@@ -2,6 +2,11 @@
 title: 'Budaya KTV Taiwan: Perubahan Era dari Holiday dan Cashbox hingga Era Sosialisasi Ruang Privat'
 description: 'Sosialisasi dalam ruang privat yang unik di Taiwan; karaoke diperkenalkan dari Jepang pada tahun 1980-an. Cashbox memulai bisnisnya di Linsen North Road pada tahun 1989, sementara Holiday menetapkan model rantai ruang privat dengan sistem tarif berbasis waktu pada tahun 1993. Pada akhir 1990-an, terdapat lebih dari 200.000 ruang privat di seluruh Taiwan dengan omzet tahunan melebihi NT$50 miliar; kredibilitas tangga lagu karaoke bahkan melampaui daftar penjualan rekaman, sehingga memengaruhi strategi produksi label rekaman. Pada tahun 2019, dua raksasa industri mengumumkan merger, dan pada tahun 2020 pandemi COVID-19 memberikan dampak besar bagi industri ini, mendorong pelaku usaha beralih ke model hibrida dan digitalisasi. Di Taiwan, KTV lebih berfungsi sebagai "penyangga sosial", di mana kebutuhan untuk membuka percakapan melalui lagu tidak akan tergantikan oleh platform streaming.'
 date: 2026-03-19
+image: '/article-images/music/ktv-holiday-taipei-xining-2009.webp'
+imageAlt: 'Tampak luar gedung Haoledi cabang Xining, Taipei, dengan papan nama oranye bertuliskan Holiday KTV'
+imageCredit: '玄史生 / Wikimedia Commons'
+imageLicense: 'CC BY-SA 3.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:Holiday_Taipei_Xining_Store_20090801.jpg'
 category: 'Music'
 tags:
   [
@@ -20,10 +25,10 @@ lastVerified: 2026-03-19
 lastHumanReview: true
 readingTime: 12
 translatedFrom: 'Music/台灣KTV文化.md'
-sourceCommitSha: '994ab45f81'
-sourceContentHash: 'sha256:ca4313d4abe8702e'
-sourceBodyHash: 'sha256:8fefb63f4d82855d'
-translatedAt: '2026-12-16T09:17:44.340829+00:00'
+sourceCommitSha: 'a851c2f0e7'
+sourceContentHash: 'sha256:f50734f17ccf3491'
+sourceBodyHash: 'sha256:11259cb164c197f4'
+translatedAt: '2027-01-01T16:20:01.000000+00:00'
 ---
 
 # Budaya KTV Taiwan: Dari Haoledi Qian Gui ke Era Perubahan Sosial Ruang Privat
@@ -80,6 +85,9 @@ Pasca-2000, pasar KTV memasuki fase konsolidasi. Haoledi pada puncaknya jumlah t
 
 ### Model Sosial Khas Taiwan
 
+![Lobi masuk sebuah KTV di Taipei](/article-images/music/ktv-taipei-entrance-hall-2004.webp)
+_Juli 2004, lobi masuk sebuah KTV di Taipei. Photo: [vintagesound / Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Taipei%5FKTV-Eingangshalle.jpg), CC BY-SA 3.0_
+
 Ruang privat KTV menciptakan model sosial khas Taiwan, berbeda dari budaya bar Barat atau izakaya Jepang, masyarakat Taiwan mengembangkan budaya berkumpul dengan "menyanyi" sebagai inti.
 
 Lapis pertemuan teman, KTV menjadi pilihan utama ulang tahun, pesta wisuda, menyediakan ruang berkumpul aman dan pribadi, cocok untuk hiburan bersama berbagai usia, juga memungkinkan orang yang tidak pandai bicara menyatu ke dalam kelompok lewat suara nyanyi. Lapis hiburan bisnis, KTV menjadi tempat penting pertemuan bisnis, suasana "bersama-sama" membantu membangun hubungan, KTV setelah makan malam menjadi rangkaian standar pertemuan bisnis, juga menjadi panggung memamerkan daya tarik pribadi dan kemampuan sosial. Lapis pertemuan keluarga, KTV menjadi lanjutan makan bersama keluarga, mampu menampung hiburan bersama tiga generasi, juga memungkinkan orang tua dan generasi muda menemukan bahasa musik bersama.
@@ -131,6 +139,9 @@ Pasca-populer smartphone, pelaku KTV mengembangkan aplikasi mobile. Pemilihan la
 ## Guncangan Pandemi dan Transformasi Industri (2020-sekarang)
 
 ### Dampak Pemusnahan COVID-19
+
+![Tampak luar cabang Qian Gui di Sogo](/article-images/music/ktv-cashbox-sogo-2020.webp)
+_28 April 2020, cabang Qian Gui di Sogo saat masih beroperasi. Photo: [Cjackh / Wikimedia Commons](https://commons.wikimedia.org/wiki/File:%E9%8C%A2%E6%AB%83Sogo%E5%BA%97.jpg), CC BY-SA 4.0_
 
 2020, pandemi COVID-19 menimpa industri KTV secara berat. [^5] Pembatasan operasional paling langsung: berkali-kali terpaksa tutup atau dibatasi jam operasional ketat, kapasitas ruang privat dari 10-20 orang dipangkas jadi 5 orang ke bawah, konsumsi ketat disinfeksi dan pengelolaan personel menaikkan biaya drastis, ditambah peraturan pencegahan bervariasi antar kabupaten/kota membuat manajemen toko lintas wilayah sulit. Perilaku konsumen ikut berubah: masyarakat mengurangi hiburan berkumpul, hiburan bisnis hampir berhenti total (KTV tipe bisnis jadi korban pertama), generasi muda beralih ke Netflix dan live streaming game hiburan online, pertemuan keluarga juga berkurang karena kesadaran pencegahan naik. Tekanan keuangan datang dari biaya tetap yang tak bisa dikompresi: sewa, penyusutan peralatan, gaji karyawan sulit dikurangi, jumlah ruang privat dipangkas tapi pendapatan tak bisa menopang pengeluaran asal, banyak pelaku mengajukan subsidi bantuan ke pemerintah, sebagian memilih akhiri kontrak sewa lebih awal memangkas skala toko.
 

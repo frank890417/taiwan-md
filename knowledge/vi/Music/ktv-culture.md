@@ -2,6 +2,11 @@
 title: 'Văn hóa KTV tại Đài Loan: Từ thời đại của Holiday, Cashbox đến sự chuyển mình của văn hóa giao tiếp trong phòng hát riêng'
 description: 'Văn hóa giao tiếp trong phòng hát riêng độc đáo tại Đài Loan; Karaoke được du nhập từ Nhật Bản vào thập niên 1980; Cashbox khởi nghiệp từ đường Lâm Sâm Bắc Lộ năm 1989, Holiday thiết lập mô hình chuỗi phòng hát và thu phí theo giờ năm 1993; cuối thập niên 1990 có hơn 200.000 phòng hát với doanh thu hàng năm vượt 50 tỷ Đài tệ, bảng xếp hạng bài hát thậm chí còn có sức ảnh hưởng lớn hơn cả doanh số bán đĩa nhạc. Sau khi hai ông lớn công bố sáp nhập vào năm 2019 và đại dịch COVID-19 gây chấn động ngành vào năm 2020, các đơn vị kinh doanh đã chuyển hướng sang mô hình phức hợp và kỹ thuật số. KTV tại Đài Loan giống như một "vùng đệm xã hội", nơi nhu cầu mượn lời ca để mở lời sẽ không bị thay thế bởi các nền tảng phát nhạc trực tuyến.'
 date: 2026-03-19
+image: '/article-images/music/ktv-holiday-taipei-xining-2009.webp'
+imageAlt: 'Mặt ngoài tòa nhà Holiday tại Xining, Đài Bắc, biển hiệu màu cam ghi Holiday KTV'
+imageCredit: '玄史生 / Wikimedia Commons'
+imageLicense: 'CC BY-SA 3.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:Holiday_Taipei_Xining_Store_20090801.jpg'
 category: 'Music'
 tags:
   [
@@ -20,10 +25,10 @@ lastVerified: 2026-03-19
 lastHumanReview: true
 readingTime: 12
 translatedFrom: 'Music/台灣KTV文化.md'
-sourceCommitSha: '994ab45f81'
-sourceContentHash: 'sha256:ca4313d4abe8702e'
-sourceBodyHash: 'sha256:8fefb63f4d82855d'
-translatedAt: '2026-12-16T18:00:23+08:00'
+sourceCommitSha: 'a851c2f0e7'
+sourceContentHash: 'sha256:f50734f17ccf3491'
+sourceBodyHash: 'sha256:11259cb164c197f4'
+translatedAt: '2027-01-01T16:20:01.000000+00:00'
 ---
 
 # Văn hóa KTV tại Đài Loan: Từ thời đại của Holiday, Cashbox đến sự chuyển mình của văn hóa giao tiếp trong phòng hát riêng
@@ -80,6 +85,9 @@ Sau thập niên 2000, thị trường KTV bước vào giai đoạn hợp nhấ
 
 ### Mô hình giao tiếp kiểu Đài Loan
 
+![Sảnh vào của một KTV ở Đài Bắc](/article-images/music/ktv-taipei-entrance-hall-2004.webp)
+_Tháng 7 năm 2004, sảnh vào của một KTV ở Đài Bắc. Photo: [vintagesound / Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Taipei%5FKTV-Eingangshalle.jpg), CC BY-SA 3.0_
+
 Phòng hát KTV đã tạo ra một mô hình giao tiếp độc đáo tại Đài Loan, khác với văn hóa quán bar ở phương Tây hay Izakaya ở Nhật Bản; người Đài Loan đã phát triển một văn hóa tụ tập lấy "ca hát" làm trung tâm.
 
 Ở khía cạnh tụ tập bạn bè, KTV là lựa chọn hàng đầu cho các buổi mừng sinh nhật hay liên hoan tốt nghiệp, cung cấp không gian an toàn, riêng tư, phù hợp với giải trí chung của mọi lứa tuổi, đồng thời giúp những người ít nói có thể hòa nhập nhóm thông qua tiếng hát. Trong tiếp đãi thương mại, KTV trở thành địa điểm giao lưu kinh doanh quan trọng; bầu không khí "cùng vui vẻ" giúp xây dựng các mối quan hệ, và sau bữa ăn chính, KTV trở thành lịch trình kéo dài tiêu chuẩn của các buổi tiệc kinh doanh, cũng là nền tảng để thể hiện sức hút cá nhân và năng lực xã hội. Về mặt gia đình, KTV là hoạt động mở rộng của các bữa cơm gia đình, có thể đáp ứng hình thức giải trí chung cho cả ba thế hệ, giúp người lớn tuổi và thế hệ trẻ tìm thấy ngôn ngữ âm nhạc chung.
@@ -131,6 +139,9 @@ Sau khi điện thoại thông minh trở nên phổ biến, các đơn vị KTV
 ## Tác động của đại dịch và chuyển đổi ngành (2020-nay)
 
 ### Ảnh hưởng mang tính hủy diệt của COVID-19
+
+![Mặt ngoài chi nhánh Cashbox tại Sogo](/article-images/music/ktv-cashbox-sogo-2020.webp)
+_Ngày 28 tháng 4 năm 2020, chi nhánh Cashbox tại Sogo đang hoạt động. Photo: [Cjackh / Wikimedia Commons](https://commons.wikimedia.org/wiki/File:%E9%8C%A2%E6%AB%83Sogo%E5%BA%97.jpg), CC BY-SA 4.0_
 
 Năm 2020, đại dịch COVID-19 đã gây ra cú sốc lớn cho ngành KTV. [^5] Các hạn chế về vận hành là trực tiếp nhất: nhiều lần bị buộc đóng cửa hoặc bị giới hạn nghiêm ngặt thời gian hoạt động; số lượng người trong phòng hát giảm từ 10-20 người xuống còn dưới 5 người; các quy định khử trùng và kiểm soát nhân sự nghiêm ngặt làm tăng đáng kể chi phí, cộng với việc quy định phòng dịch không đồng nhất giữa các huyện thị khiến việc quản lý các điểm kinh doanh liên tỉnh trở nên khó khăn. Hành vi tiêu dùng cũng thay đổi theo: người dân giảm tụ tập giải trí, các buổi tiếp đãi doanh nghiệp gần như đình trệ (KTV kiểu thương mại chịu ảnh hưởng nặng nề nhất), giới trẻ chuyển sang giải trí trực tuyến như Netflix và livestream game, các buổi tụ họp gia đình cũng giảm do ý thức phòng dịch tăng cao. Áp lực tài chính đến từ các chi phí cố định không thể cắt giảm: tiền thuê mặt bằng, khấu hao thiết bị, lương nhân viên rất khó cắt giảm; sau khi số lượng phòng hát giảm đi, doanh thu không đủ bù đắp chi tiêu ban đầu, khiến nhiều đơn vị phải xin trợ cấp cứu trợ từ chính phủ, một số chọn cách chấm dứt hợp đồng thuê sớm để thu hẹp quy mô cửa hàng.
 

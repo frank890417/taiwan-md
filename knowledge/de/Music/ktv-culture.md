@@ -2,6 +2,11 @@
 title: 'Die KTV-Kultur Taiwans: Der Wandel von Holiday und Cashbox hin zur Ära der sozialen Privatzimmer'
 description: 'Das in Taiwan einzigartige soziale Phänomen der Privatzimmer (KTV) basiert auf dem in den 1980er Jahren aus Japan eingeführten Karaoke. Während Cashbox 1989 in der Linsen North Road begann, etablierte Holiday 1993 das Modell der Ketten-Privatzimmer mit zeitbasierter Abrechnung. Ende der 1990er Jahre gab es in ganz Taiwan über 200.000 solcher Räumlichkeiten mit einem Jahresumsatz von über NT$50 Milliarden; die Glaubwürdigkeit der Song-Charts war damals sogar höher als die der Tonträgerverkaufslisten und beeinflusste maßgeblich die Produktionsstrategien der Plattenfirmen. Nachdem die beiden Branchenriesen 2019 eine Fusion ankündigten, traf die COVID-19-Pandemie das Geschäft im Jahr 2020 schwer, woraufhin sich die Betreiber hin zu hybriden und digitalisierten Konzepten entwickelten. In Taiwan fungiert KTV eher als „sozialer Puffer“ – das Bedürfnis, durch das Singen von Liedern das Gespräch zu suchen, wird nicht durch Streaming-Plattformen ersetzt werden.'
 date: 2026-03-19
+image: '/article-images/music/ktv-holiday-taipei-xining-2009.webp'
+imageAlt: 'Außenansicht der Holiday-Filiale in Taipeh Xining mit orangem Schild „Holiday KTV“'
+imageCredit: '玄史生 / Wikimedia Commons'
+imageLicense: 'CC BY-SA 3.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:Holiday_Taipei_Xining_Store_20090801.jpg'
 category: 'Music'
 tags:
   [
@@ -20,10 +25,10 @@ lastVerified: 2026-03-19
 lastHumanReview: true
 readingTime: 12
 translatedFrom: 'Music/台灣KTV文化.md'
-sourceCommitSha: '994ab45f81'
-sourceContentHash: 'sha256:ca4313d4abe8702e'
-sourceBodyHash: 'sha256:8fefb63f4d82855d'
-translatedAt: '2026-12-16T08:14:51.344078+00:00'
+sourceCommitSha: 'a851c2f0e7'
+sourceContentHash: 'sha256:f50734f17ccf3491'
+sourceBodyHash: 'sha256:11259cb164c197f4'
+translatedAt: '2027-01-01T16:20:01.000000+00:00'
 ---
 
 # Taiwan-KTV-Kultur: Von Holiday und Cashbox zur Ära des Karaoke-Box-Soziallebens
@@ -80,6 +85,9 @@ Nach den 2000er Jahren trat der KTV-Markt in eine Konsolidierungsphase ein. Holi
 
 ### Taiwanesisches Sozialmodell
 
+![Eingangshalle eines KTV in Taipeh](/article-images/music/ktv-taipei-entrance-hall-2004.webp)
+_Juli 2004, Eingangshalle eines KTV in Taipeh. Photo: [vintagesound / Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Taipei%5FKTV-Eingangshalle.jpg), CC BY-SA 3.0_
+
 KTV-Boxen schufen ein einzigartiges taiwanesisches Sozialmodell, das sich sowohl von der westlichen Bar-Kultur als auch von den japanischen Izakayas unterscheidet. Taiwaner entwickelten eine versammlungsorientierte Kultur mit „Singen“ als Kern.
 
 Bei Freundestreffen ist KTV der bevorzugte Ort für Geburtstagsfeiern und Abschlussessen; es bietet einen sicheren, privaten Versammlungsraum, der für verschiedene Altersgruppen gemeinsam unterhaltsam ist, und ermöglicht auch weniger redegewandten Personen, sich durch Gesang in die Gruppe einzufügen. Bei geschäftlichen Unterhaltungen wird KTV zu einem wichtigen Ort für Business-Networking; die „gemeinsame Freude“-Atmosphäre fördert den Beziehungsaufbau; KTV nach dem Essen wird zur Standard-Ergänzung geschäftlicher Essen und dient als Plattform zur Demonstration persönlicher Ausstrahlung und sozialer Kompetenz. Bei Familientreffen ist KTV die Fortsetzung des Familienessens; es ist eine Unterhaltungsform, die drei Generationen gemeinsam genießen können, und lässt Ältere und jüngere Generationen eine gemeinsame musikalische Sprache finden.
@@ -131,6 +139,9 @@ Nach der Verbreitung von Smartphones entwickelten KTV-Betreiber Mobile Apps. Mob
 ## Pandemie-Schock und Branchen-Transformation (2020–Gegenwart)
 
 ### COVID-19s verheerende Auswirkungen
+
+![Außenansicht der Cashbox-Filiale bei Sogo](/article-images/music/ktv-cashbox-sogo-2020.webp)
+_28. April 2020, geöffnete Cashbox-Filiale bei Sogo. Photo: [Cjackh / Wikimedia Commons](https://commons.wikimedia.org/wiki/File:%E9%8C%A2%E6%AB%83Sogo%E5%BA%97.jpg), CC BY-SA 4.0_
 
 2020 traf die COVID-19-Pandemie die KTV-Industrie hart.[^5] Betriebsbeschränkungen waren am direktesten: mehrfache Zwangsschließungen oder strenge Öffnungszeitbeschränkungen; Boxenkapazität von früher 10–20 Personen auf unter 5 reduziert; strenge Desinfektions- und Personalkontrollen erhöhten die Kosten massiv; dazu kamen unterschiedliche Präventionsvorschriften in verschiedenen Landkreisen, was das überregionale Filialmanagement erschwerte. Das Konsumverhalten änderte sich: Menschen reduzierten Gruppenunterhaltung; geschäftliche Unterhaltungen kamen fast zum Erliegen (Business-KTVs am stärksten betroffen); jüngere Altersgruppen wanderten zu Netflix und Game-Streaming ab; Familientreffen nahmen aufgrund gestiegener Präventionsbewusstsein ab. Finanzieller Druck kam von nicht komprimierbaren Fixkosten: Miete, Geräteabschreibung, Gehälter kaum reduzierbar; nach Boxenreduzierung deckten Einnahmen die ursprünglichen Ausgaben nicht mehr; viele Betreiber beantragten staatliche Hilfszuschüsse; einige wählten vorzeitige Mietvertragsauflösung und Filialverkleinerung.
 

@@ -2,6 +2,11 @@
 title: 'Cultura KTV de Taiwan: do Holiday e Cashbox à evolução social das salas privadas'
 description: 'A cultura única de socialização em salas privadas de Taiwan, o karaokê foi introduzido do Japão nos anos 1980, a Cashbox começou em 1989 na Rua Linsen Norte, a Holiday estabeleceu em 1993 o modelo de cadeia de salas privadas com cobrança por hora, no final dos anos 1990 havia mais de 200.000 salas em toda Taiwan, com faturamento anual superior a NT$ 50 bilhões, a credibilidade das paradas de músicas solicitadas superava até as paradas de vendas de discos, influenciando as estratégias de produção das gravadoras. Em 2019, as duas gigantes anunciaram fusão, em 2020 a pandemia de COVID-19 atingiu duramente o setor, as empresas voltaram-se para modelos híbridos e digitalização. O KTV em Taiwan funciona mais como um "amortecedor social", a necessidade de se expressar através da música não será substituída por plataformas de streaming.'
 date: 2026-03-19
+image: '/article-images/music/ktv-holiday-taipei-xining-2009.webp'
+imageAlt: 'Fachada do prédio da Hao-le-ti em Xining, Taipei, com letreiro laranja escrito Holiday KTV'
+imageCredit: '玄史生 / Wikimedia Commons'
+imageLicense: 'CC BY-SA 3.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:Holiday_Taipei_Xining_Store_20090801.jpg'
 category: 'Music'
 tags:
   [
@@ -20,10 +25,10 @@ lastVerified: 2026-03-19
 lastHumanReview: true
 readingTime: 12
 translatedFrom: 'Music/台灣KTV文化.md'
-sourceCommitSha: '994ab45f81'
-sourceContentHash: 'sha256:ca4313d4abe8702e'
-sourceBodyHash: 'sha256:8fefb63f4d82855d'
-translatedAt: '2026-12-16T10:09:38.425243+00:00'
+sourceCommitSha: 'a851c2f0e7'
+sourceContentHash: 'sha256:f50734f17ccf3491'
+sourceBodyHash: 'sha256:11259cb164c197f4'
+translatedAt: '2027-01-01T16:20:01.000000+00:00'
 ---
 
 # Cultura de KTV em Taiwan: da Hao-le-ti e Ch'ien-kuei à evolução da socialização em salas privadas
@@ -80,6 +85,9 @@ Após os anos 2000, o mercado de KTV entrou em período de consolidação. A Hao
 
 ### Modelo social ao estilo taiwanês
 
+![Saguão de entrada de um KTV em Taipei](/article-images/music/ktv-taipei-entrance-hall-2004.webp)
+_Julho de 2004, o saguão de entrada de um KTV em Taipei. Photo: [vintagesound / Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Taipei%5FKTV-Eingangshalle.jpg), CC BY-SA 3.0_
+
 As salas de KTV criaram um modelo social único em Taiwan, diferente da cultura de bares ocidental ou dos izakayas japoneses; os taiwaneses desenvolveram uma cultura de encontros centrada em "cantar".
 
 No aspecto de encontros entre amigos, o KTV é o local preferido para celebrações de aniversário e jantares de formatura, oferecendo espaço de encontro seguro e privado, adequado para entretenimento conjunto de diferentes faixas etárias, permitindo também que pessoas menos falantes se integrem ao grupo através da canção. No entretenimento comercial, o KTV tornou-se importante local de socialização empresarial; a atmosfera de "diversão conjunta" ajuda a construir relacionamentos; o KTV após o jantar tornou-se extensão padrão de encontros comerciais, e também plataforma para demonstrar carisma pessoal e habilidades sociais. No aspecto familiar, o KTV é atividade de extensão de jantares familiares, forma de entretenimento comum que acomoda três gerações, permitindo que idosos e jovens encontrem linguagem musical comum.
@@ -131,6 +139,9 @@ Com a popularização dos smartphones, empresas de KTV desenvolveram apps móvei
 ## Impacto da pandemia e transformação da indústria (2020-presente)
 
 ### Impacto devastador da COVID-19
+
+![Fachada da unidade Ch'ien-kuei no Sogo](/article-images/music/ktv-cashbox-sogo-2020.webp)
+_28 de abril de 2020, a unidade Ch'ien-kuei no Sogo em funcionamento. Photo: [Cjackh / Wikimedia Commons](https://commons.wikimedia.org/wiki/File:%E9%8C%A2%E6%AB%83Sogo%E5%BA%97.jpg), CC BY-SA 4.0_
 
 A pandemia de COVID-19 em 2020 causou golpe severo na indústria de KTV. [^5] Restrições operacionais mais diretas: múltiplas paralisações forçadas ou restrições severas de horário; capacidade das salas reduzida de 10-20 pessoas para 5 ou menos; rigorosos controles de desinfecção e pessoal aumentando custos drasticamente; além de normas de prevenção inconsistentes entre condados/cidades dificultando gestão de lojas interregionais. Mudança de comportamento do consumidor: público reduziu entretenimento em grupo; entretenimento empresarial quase parou (KTV comercial foi o mais atingido); jovens voltaram-se para Netflix e streaming de jogos; encontros familiares também diminuíram devido à maior consciência preventiva. Pressão financeira veio de custos fixos incompressíveis: aluguel, depreciação de equipamentos, salários difíceis de cortar; receita insuficiente após redução de salas para sustentar despesas originais; múltiplas empresas solicitaram subsídios de alívio ao governo; algumas optaram por encerrar contratos antecipadamente reduzindo escala de lojas.
 

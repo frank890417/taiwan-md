@@ -2,6 +2,11 @@
 title: '대만의 KTV 문화: 홀리데이(Holiday)와 캐시박스(錢櫃)를 통해 본 룸 소셜라이징 시대의 변천사'
 description: "대만 특유의 룸 소셜라이징 문화인 카라오케는 1980년대 일본에서 도입되었습니다. 캐시박스(錢櫃)는 1989년 린선베이루에서 시작되었고, 홀리데이는 1993년 체인형 룸과 시간제 요금 모델을 확립했습니다. 1990년대 말 대만 전역의 KTV 룸은 20만 개를 넘어섰으며 연간 매출액은 NT$500억을 상회했습니다. 당시 노래방 차트의 공신력은 음반 판매 순위를 넘어설 정도여서 레코드사의 제작 전략에도 영향을 미쳤습니다. 2019년 양대 강자가 합병을 발표했으나, 2020년 COVID-19 팬데믹으로 산업이 큰 타격을 입으면서 업체들은 복합 문화 공간 및 디지털화로 방향을 전환했습니다. 대만에서 KTV는 일종의 '사회적 완충제' 역할을 하며, 노래를 빌려 소통하고자 하는 욕구는 스트리밍 플랫폼에 의해 대체되지 않을 것입니다."
 date: 2026-03-19
+image: '/article-images/music/ktv-holiday-taipei-xining-2009.webp'
+imageAlt: '타이베이 시닝의 홀리데이 건물 외관, 주황색 간판에 Holiday KTV라고 적혀 있다'
+imageCredit: '玄史生 / Wikimedia Commons'
+imageLicense: 'CC BY-SA 3.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:Holiday_Taipei_Xining_Store_20090801.jpg'
 category: 'Music'
 tags:
   [
@@ -20,10 +25,10 @@ lastVerified: 2026-03-19
 lastHumanReview: true
 readingTime: 12
 translatedFrom: 'Music/台灣KTV文化.md'
-sourceCommitSha: '994ab45f81'
-sourceContentHash: 'sha256:ca4313d4abe8702e'
-sourceBodyHash: 'sha256:8fefb63f4d82855d'
-translatedAt: '2026-12-16T10:49:58.294251+00:00'
+sourceCommitSha: 'a851c2f0e7'
+sourceContentHash: 'sha256:f50734f17ccf3491'
+sourceBodyHash: 'sha256:11259cb164c197f4'
+translatedAt: '2027-01-01T16:20:01.000000+00:00'
 ---
 
 # 타이완 KTV 문화: 홀리데이·캐시박스에서 방 문화의 시대 변천까지
@@ -80,6 +85,9 @@ KTV 문화는 타이완의 소셜 방식과 대중음악 생태계에 깊은 영
 
 ### 타이완식 소셜 방식
 
+![타이베이의 한 KTV 입구 로비](/article-images/music/ktv-taipei-entrance-hall-2004.webp)
+_2004년 7월, 타이베이의 한 KTV 입구 로비. Photo: [vintagesound / Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Taipei%5FKTV-Eingangshalle.jpg), CC BY-SA 3.0_
+
 KTV 방은 타이완 고유의 소셜 방식을 만들어냈다. 서양의 바 문화나 일본의 이자카야와 달리, 타이완 사람들은 '노래 부르기'를 핵심으로 한 모임 문화를 발전시켰다.
 
 친구 모임 측면에서, KTV는 생일 축하, 졸업 회식의 선호 장소가 되었다. 안전하고 사적인 모임 공간을 제공하며, 다양한 연령층이 함께 즐길 수 있고, 말솜씨가 서투른 사람도 노래를 통해 집단에 녹아들 수 있다. 비즈니스 접대에서는 KTV가 중요한 비즈니스 소셜 장소가 되었다. '함께 즐기기' 분위기가 관계 구축에 도움이 되고, 식사 후 KTV는 비즈니스 회식의 표준 연장 코스가 되며, 개인의 매력과 소셜 능력을 보여주는 무대이기도 하다. 가족 모임 측면에서, KTV는 가족 회식의 연장 활동이 되어 삼대가 함께 즐길 수 있는 오락 형식을 제공하고, 어르신과 젊은 세대가 공통의 음악 언어를 찾을 수 있게 한다.
@@ -131,6 +139,9 @@ KTV 업체들은 지속적으로 서비스 내용을 혁신했다. 식음료 업
 ## 팬데믹 충격과 산업 전환 (2020-현재)
 
 ### 코로나19의 파괴적 영향
+
+![캐시박스 Sogo점의 외관](/article-images/music/ktv-cashbox-sogo-2020.webp)
+_2020년 4월 28일, 영업 중인 캐시박스 Sogo점. Photo: [Cjackh / Wikimedia Commons](https://commons.wikimedia.org/wiki/File:%E9%8C%A2%E6%AB%83Sogo%E5%BA%97.jpg), CC BY-SA 4.0_
 
 2020년 코로나19 팬데믹은 KTV 산업에 심각한 타격을 주었다.[^5] 운영 제한이 가장 직접적이었다. 여러 차례 강제 휴업이나 영업 시간 엄격 제한이 이루어졌고, 방 인원이 과거 10-20명에서 5명 이하로 축소되었으며, 엄격한 소독과 인력 관리로 비용이 대폭 증가했다. 일부 현(縣)의 방역 규정이 달라 현(縣) 간 매장 관리가 어려웠다. 소비 행위도 함께 변했다. 사람들이 집단 여가를 줄이고, 기업 접대가 사실상 중단되었고(비즈니스형 KTV가 가장 큰 타격), 젊은 세대는 넷플릭스와 게임 라이브 스트리밍 등 온라인 엔터테인먼트로 전환했으며, 가족 모임도 방역 의식 강화로 감소했다. 재정 압박은 고정비용의 비압축성에서 비롯되었다. 임대료, 설비 감가상각, 직원 급여를 줄이기 어려웠고, 방 수 감소 후 수익이 기존 지출을 감당하지 못했다. 다수의 업체가 정부에 지원금을 신청했고, 일부 업체는 임대 계약을 조기 종료하여 매장 규모를 축소했다.
 
