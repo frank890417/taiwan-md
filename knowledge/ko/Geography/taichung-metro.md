@@ -21,10 +21,10 @@ rationale:
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'Geography/台中捷運.md'
-sourceCommitSha: '28abca0209'
-sourceContentHash: 'sha256:9851afbe3b082508'
-sourceBodyHash: 'sha256:9e4ce2561244c6a9'
-translatedAt: '2026-11-28T22:39:26.288532+00:00'
+sourceCommitSha: 'ac04938207'
+sourceContentHash: 'sha256:d9ed5fef296cbd74'
+sourceBodyHash: 'sha256:fdffa2781578e089'
+translatedAt: '2026-12-31T10:56:47+08:00'
 ---
 
 > **30초 요약:** 2020년 타이중 최초의 트램인 녹색 노선은 시범 운행 6일 만에 연결기 결함으로 운행이 중단되었고, 다음 해에야 정식 개통했다. 이 16.7km 고가 노선은 북툰, 원신로(文心路) 및 타이중 고속철도역을 연결하며, 오랫동안 버스, 이륜차, 자동차 이동에 의존해 온 도시를 환승, 안전, 보행이 논의되는 철도 시대로 이끌었다. 진정으로 변화한 것은 사람들이 어디서 탑승하는지가 아니라, 타이중이 '다음 역'을 통해 자신들의 거리를 재인식하기 시작했다는 점이다.
@@ -50,7 +50,7 @@ _그림: 타이중 트램 녹색 노선 열차. 촬영: Cbliu._ 이미지 출처
 > **📝 큐레이터 노트**
 > 타이중 녹색 노선의 역설은 다른 도시보다 빠르다는 점에 있는 것이 아니라, '타이중에 트램이 필요한가?'라는 논쟁을 매일 아침 스스로 검증해야 하는 생활 문제로 만들었다는 데 있다.
 
-공사의 규모 역시 '개통'이라는 단어 뒤에 가려지기 쉽다. Railway Gazette의 보도에 따르면, 녹색 노선 건설은 2009년부터 시작되었으며, 노선 길이는 약 16.7km이고 총 예산은 신대만 달러(TWD)로 약 593억 위안이며, 중앙 정부가 약 328억 위안을 부담했다. 열차는 무인 운행 시스템을 채택했으며, 차량대는 36세트의 2량 편성 열차로 구성되었다.[^5]
+공사의 규모 역시 '개통'이라는 단어 뒤에 가려지기 쉽다. Railway Gazette의 보도에 따르면, 녹색 노선 건설은 2009년부터 시작되었으며, 노선 길이는 약 16.7km이고 총 예산은 신대만 달러(TWD)로 약 593억 위안이며, 중앙 정부가 약 328억 위안을 부담했다. 타이중시의 도시철도 건설 담당 기관에 따르면 녹색 노선에는 2량 편성 무인 열차 18편성이 있으며, 객차는 총 36량이다.[^5]
 
 동일한 공사는 밀집된 구역 상공에서 진행되었다. 엘리베이터 및 에스컬레이터 공급업체 오티스(Otis)의 프로젝트 기록에 따르면, 이 공사에는 117대의 중하중 에스컬레이터와 59대의 엘리베이터가 포함되었으며, 일부 역사의 건설 공간은 주변 건물과 불과 5~6미터 떨어져 있었다. 이러한 수치들은 단순한 장비 목록이 아니라, 타이중 녹색 노선이 왜 기존 도로와 병행하는 수술처럼 느껴졌는지를 설명해 준다.[^6]
 
@@ -200,7 +200,7 @@ _그림: 타이중 트램 송죽 역과 타이베이 철도 송죽 역 사이의
 
 [^4]: [타이중시청트램엔지니어링국: 전체 궤도망](https://tcrt.taichung.gov.tw/content/index?Parser=1,6,44) — 타이중시청이 트램 계획의 연혁, 녹색 노선의 우선 경로와 녹색 노선 연장, 파란색, 주황색, 보라색, 빨간색 등 전체 노선망 방향을 설명한다.
 
-[^5]: [Railway Gazette: Taichung Green Line ready to open](https://www.railwaygazette.com/metro-metro-categories/2020/11/11/taichung-green-line-ready-to-open/) — 국제 철도 전문 매체가 시범 운행 전에 녹색 노선의 길이, 예산, 역사 수, 무인 운행 열차, 노선 종점 및 고가 설비를 정리하여 영어 교차 출처를 제공한다.
+[^5]: [Railway Gazette: Taichung Green Line ready to open](https://www.railwaygazette.com/metro-metro-categories/2020/11/11/taichung-green-line-ready-to-open/) — 국제 철도 전문 매체가 시범 운행 전에 녹색 노선의 길이, 예산, 역사 수, 무인 운행 열차, 노선 종점 및 고가 설비를 정리하여 영어 교차 출처를 제공한다. [타이중시 도시철도 건설 담당 기관: 녹색 노선](https://tcrt.taichung.gov.tw/form/index?Parser=2%2C6%2C45%2C%2C%2C%2C%2C%2C2)
 
 [^6]: [Otis Global Projects: Taichung MRT](https://www.otis.com/en/us/our-company/global-projects/taichung-mrt) — 에스컬레이터 및 엘리베이터 공급업체의 프로젝트 페이지는 녹색 노선의 18개 역사, 117대의 중하중 에스컬레이터, 59대의 엘리베이터와 밀집 구역 건설 협의를 기록하며 공사 현장의 장비 규모를 보충한다.
 

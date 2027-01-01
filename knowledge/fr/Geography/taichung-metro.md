@@ -28,10 +28,10 @@ rationale:
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'Geography/台中捷運.md'
-sourceCommitSha: '28abca0209'
-sourceContentHash: 'sha256:9851afbe3b082508'
-sourceBodyHash: 'sha256:9e4ce2561244c6a9'
-translatedAt: '2026-11-28T22:40:19.314526+00:00'
+sourceCommitSha: 'ac04938207'
+sourceContentHash: 'sha256:d9ed5fef296cbd74'
+sourceBodyHash: 'sha256:fdffa2781578e089'
+translatedAt: '2026-12-31T10:56:47+08:00'
 ---
 
 > **Aperçu en 30 secondes :** En 2020, la première ligne de métro verte de Taïchung a été arrêtée pour défaillance de l'accouplement au cours de la 6ᵉ journée d'exploitation d'essai, et n'a été mise en service officielle qu'un an plus tard. Cette ligne surélevée de 16,7 km relie Beitun, la rue Wénchén et la gare de l'étau de Taïchung, amenant une ville longtemps dépendante des autobus, des motos et des automobiles dans l'ère du rail où il faut discuter des correspondances, de la sécurité et de la marche à pied. Ce qui a véritablement changé, ce n'est pas seulement d'où viennent les passagers, c'est que Taïchung commence à réinventer ses distances à partir de « la prochaine station ».
@@ -57,7 +57,7 @@ Cette période est longue, au point que le nom de la ligne, les unités de const
 > **📝 Note du conservateur**
 > L'anti-intuition de la ligne verte de Taïchung ne réside pas dans le fait qu'elle soit plus rapide que celle d'autres villes, mais dans le fait qu'elle transforme le débat « Taïchung a-t-il besoin d'un métro ? » en une question de vie quotidienne que l'on peut vérifier soi-même chaque matin.
 
-L'ampleur des travaux est également facilement masquée par le simple fait de « l'ouverture ». Selon Railway Gazette, la construction de la ligne verte a débuté en 2009, la longueur de la ligne est d'environ 16,7 km, le coût total est d'environ 59,3 milliards de dollars neufs taïwanais (TWD), dont environ 32,8 milliards de dollars pris en charge par le gouvernement central. Les trains utilisent un système de conduite sans conducteur, la flotte étant composée de 36 rames à deux wagons. [^5]
+L'ampleur des travaux est également facilement masquée par le simple fait de « l'ouverture ». Selon Railway Gazette, la construction de la ligne verte a débuté en 2009, la longueur de la ligne est d'environ 16,7 km, le coût total est d'environ 59,3 milliards de dollars neufs taïwanais (TWD), dont environ 32,8 milliards de dollars pris en charge par le gouvernement central. Selon le bureau d’ingénierie du métro de la ville de Taichung, le parc de la ligne verte se compose de 18 rames sans conducteur de deux voitures chacune, soit 36 voitures au total. [^5]
 
 Le même projet de construction doit être réalisé au-dessus de quartiers denses. Les dossiers de projet du fournisseur d'escaliers mécaniques et d'ascenseurs Otis indiquent que les travaux comprennent 117 escaliers mécaniques lourds et 59 ascenseurs ; dans certaines stations, l'espace de construction est à seulement 5 ou 6 mètres des bâtiments environnants. Ces chiffres ne sont pas seulement une liste d'équipements ; ils expliquent pourquoi la ligne verte de Taïchung ressemble constamment à une chirurgie parallèle à la rue existante. [^6]
 
@@ -207,7 +207,7 @@ La fin de ligne n'est pas la gare TGV de Taïchung, ni la prochaine couleur sur 
 
 [^4]: [Bureau des projets de MRT du gouvernement municipal de Taïchung : Réseau ferroviaire global](https://tcrt.taichung.gov.tw/content/index?Parser=1,6,44) — Le gouvernement municipal de Taïchung explique l'histoire de la planification du MRT, la priorité de la ligne verte, l'extension de la ligne verte, et les directions du réseau global incluant les lignes bleue, orange, violette et rouge.
 
-[^5]: [Railway Gazette : Taichung Green Line ready to open](https://www.railwaygazette.com/metro-metro-categories/2020/11/11/taichung-green-line-ready-to-open/) — Le média professionnel international du rail a compilé avant le service d'essai la longueur de la ligne verte, les coûts, les stations, les trains sans conducteur, les extrémités de la ligne et la configuration aérienne, fournissant une source croisée en anglais.
+[^5]: [Railway Gazette : Taichung Green Line ready to open](https://www.railwaygazette.com/metro-metro-categories/2020/11/11/taichung-green-line-ready-to-open/) — Le média professionnel international du rail a compilé avant le service d'essai la longueur de la ligne verte, les coûts, les stations, les trains sans conducteur, les extrémités de la ligne et la configuration aérienne, fournissant une source croisée en anglais. [Bureau d’ingénierie du métro de Taichung : ligne verte](https://tcrt.taichung.gov.tw/form/index?Parser=2%2C6%2C45%2C%2C%2C%2C%2C%2C2)
 
 [^6]: [Otis Global Projects : Taichung MRT](https://www.otis.com/en/us/our-company/global-projects/taichung-mrt) — La page de projet du fournisseur d'escaliers mécaniques et d'ascenseurs enregistre les 18 stations de la ligne verte, les 117 escaliers mécaniques lourds, les 59 ascenseurs et la coordination de la construction dans les quartiers denses, complétant l'échelle des équipements sur le site.
 
