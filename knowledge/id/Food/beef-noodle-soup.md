@@ -15,13 +15,13 @@ tags:
 subcategory: '經典小吃'
 author: 'Taiwan.md'
 featured: true
-lastVerified: 2026-05-16
+lastVerified: 2026-12-29
 lastHumanReview: true
 translatedFrom: 'Food/牛肉麵.md'
-sourceCommitSha: '271c50fbe'
-sourceContentHash: 'sha256:0f8567c72fce22ef'
-sourceBodyHash: 'sha256:31e72a4ea39ea451'
-translatedAt: '2026-09-01T17:09:55+08:00'
+sourceCommitSha: '5b2bec5473'
+sourceContentHash: 'sha256:142a83887dd89f60'
+sourceBodyHash: 'sha256:5fd9fc6bb13508b0'
+translatedAt: '2027-01-01T08:58:01+00:00'
 image: '/images/wiki/5be514264de6.jpg'
 imageAlt: 'Niu rou mian Taiwan'
 imageCredit: 'Wikimedia Commons, CC BY-SA 2.0'
@@ -29,7 +29,7 @@ imageCredit: 'Wikimedia Commons, CC BY-SA 2.0'
 
 # Mi Sapi Taiwan
 
-> **Ringkasan 30 detik:** _Niu rou mian_ (牛肉麵, mi sapi Taiwan) lahir dari pengalaman _waishengren_ (外省人, migran daratan yang tiba bersama Kuomintang (KMT), terutama setelah 1949). Para veteran asal Sichuan, Shandong, dan Hunan membawa teknik memasak daging sapi dari berbagai provinsi, lalu memadukannya dengan selera lokal hingga melahirkan gaya _hongshao_ (紅燒, rebus kecap berempah), _qingdun_ (清燉, kuah bening), tomat, dan lainnya. Pada 2005, Festival Mi Sapi Internasional Taipei memulai upaya membangun citra kota; pada 2018, Panduan Michelin Taiwan yang pertama memasukkan Liu Shandong, Niu Ba Ba, dan Jian Hong ke dalam daftar rekomendasinya; nama "California Beef Noodle" pun merambah Amerika Utara. Semangkuk mi ini memuat 75 tahun perubahan tabu, percampuran latar provinsi, dan ingatan rasa.
+> **Ringkasan 30 detik:** _Niu rou mian_ (牛肉麵, mi sapi Taiwan) lahir dari pengalaman _waishengren_ (外省人, migran daratan yang tiba bersama Kuomintang (KMT), terutama setelah 1949). Para veteran asal Sichuan, Shandong, dan Hunan membawa teknik memasak daging sapi dari berbagai provinsi, lalu memadukannya dengan selera lokal hingga melahirkan gaya _hongshao_ (紅燒, rebus kecap berempah), _qingdun_ (清燉, kuah bening), tomat, dan lainnya. Festival Mi Sapi Taipei mulai membangun citra kota pada 2005. Panduan Michelin Taipei memasukkan delapan kedai mi sapi ke daftar Bib Gourmand 2018, termasuk Liu Shandong dan Jian Hong. Nama “California Beef Noodle” menempuh jalur dari Amerika Serikat kembali ke Asia. Semangkuk mi ini memuat 75 tahun perubahan tabu, percampuran latar provinsi, dan ingatan rasa.
 
 Semangkuk _niu rou mian_ yang mengepul, dengan kuah pekat, daging sapi empuk, dan mi kenyal, telah menjadi salah satu makanan nasional Taiwan yang paling representatif. Hidangan mi yang tampak sederhana ini membawa kenangan kampung halaman para _waishengren_, sekaligus menjadi saksi sejarah peleburan berbagai kelompok masyarakat Taiwan. Dari jajanan kaki lima, hidangan ini naik kelas menjadi bintang di panggung kuliner internasional: dalam semangkuk mi tersimpan keberagaman dan sikap terbuka budaya kuliner Taiwan.
 
@@ -50,7 +50,7 @@ Kelahiran _niu rou mian_ merupakan proses peleburan sekaligus inovasi. Di lingku
 
 ### Perpaduan Cita Rasa Daerah
 
-_Niu rou mian_ Taiwan memadukan ciri berbagai masakan daerah. Gaya Sichuan memakai _doubanjiang_ (豆瓣醬, pasta kacang cabai fermentasi) dan aneka rempah, menghasilkan warna merah cerah dengan rasa _mala_ yang kebas, pedas, pekat, dan harum. Para veteran Sichuan di Gangshan, Kaohsiung, menjadi penggerak utama aliran ini.[^2] Orang Shandong mahir membuat mi dan menyumbangkan teknik pembuatan mi bermutu bagi _niu rou mian_ Taiwan; paduan roti pipih Shandong dengan daging sapi juga menjadi kombinasi klasik. Ciri Hunan tampak pada penggunaan cabai dan teknik mengungkep, yang menambah lapisan rasa masakan Hunan ke dalam _niu rou mian_. Tahap terakhir adalah penyesuaian lokal: mengikuti selera orang Taiwan dengan mengurangi rasa pedas berlebihan serta memperkuat keseimbangan rasa manis dan umami.
+_Niu rou mian_ Taiwan memadukan ciri berbagai masakan daerah. Gaya Sichuan memakai _doubanjiang_ (豆瓣醬, pasta kacang cabai fermentasi) dan aneka rempah, menghasilkan warna merah cerah dengan rasa _mala_ yang kebas, pedas, pekat, dan harum. Menurut sejarawan kuliner Lu Yaodong (逯耀東), gaya ini berasal dari veteran Sichuan di permukiman keluarga Angkatan Udara di Gangshan, Kaohsiung. Mereka mengolah kedelai menjadi tiruan pasta kacang khas Pixian, lalu memakainya untuk merebus daging sapi [^2]. Orang Shandong mahir membuat mi dan menyumbangkan teknik pembuatan mi bermutu bagi _niu rou mian_ Taiwan; paduan roti pipih Shandong dengan daging sapi juga menjadi kombinasi klasik. Ciri Hunan tampak pada penggunaan cabai dan teknik mengungkep, yang menambah lapisan rasa masakan Hunan ke dalam _niu rou mian_. Tahap terakhir adalah penyesuaian lokal: mengikuti selera orang Taiwan dengan mengurangi rasa pedas berlebihan serta memperkuat keseimbangan rasa manis dan umami.
 
 ## Aliran Utama dan Ciri Rasanya
 
@@ -89,7 +89,7 @@ Dalam menyesuaikan ketebalan, mi lebar cocok dengan kuah _hongshao_ yang pekat, 
 
 ### Peluncuran Festival Mi Sapi
 
-Pada 2005, Pemerintah Kota Taipei meluncurkan "Festival Mi Sapi Internasional Taipei" untuk mempromosikan budaya _niu rou mian_ Taiwan dan meningkatkan pengakuannya di dunia internasional.[^3] Acara tahunan ini mencakup kompetisi _niu rou mian_ dalam kategori _hongshao_, _qingdun_, kreasi, dan lainnya; pameran kedai-kedai ternama dari seluruh Taiwan; kegiatan budaya seperti pameran sejarah _niu rou mian_ dan demonstrasi memasak; serta promosi internasional dengan mengundang media asing dan pencinta kuliner untuk mencicipinya. Dalam standar kompetisi, juri memberi nilai pada kuah, mutu daging, mi, dan performa keseluruhan, lalu memilih peraih medali emas, perak, dan perunggu setiap tahun.
+Pada 2005, Pemerintah Kota Taipei meluncurkan “Festival Mi Sapi Taipei” untuk mempromosikan budaya _niu rou mian_ Taiwan. Pada 2006, festival mengundang pakar kuliner internasional dan berganti nama menjadi “Festival Mi Sapi Internasional Taipei” [^3]. Pemerintah kota menghentikan festival ini pada 2015. Asosiasi Pertukaran dan Pengembangan Mi Sapi Taipei menghidupkannya kembali pada 2018 [^5]. Acara yang pernah digelar meliputi kompetisi _niu rou mian_ dalam kategori _hongshao_, _qingdun_, kreasi, dan lainnya; pameran kedai-kedai ternama dari seluruh Taiwan; kegiatan budaya seperti pameran sejarah _niu rou mian_ dan demonstrasi memasak; serta promosi internasional dengan mengundang media asing dan pencinta kuliner untuk mencicipinya. Dalam standar kompetisi, juri memberi nilai pada kuah, mutu daging, mi, dan performa keseluruhan, lalu memilih peraih medali emas, perak, dan perunggu dalam kompetisi tersebut.
 
 ### Sorotan Media Internasional
 
@@ -97,14 +97,10 @@ Pada 2005, Pemerintah Kota Taipei meluncurkan "Festival Mi Sapi Internasional Ta
 _Niu rou mian_ Taiwan telah memperoleh pengakuan dari berbagai media internasional dan panduan kuliner. Sebagai salah satu pintu masuk utama untuk mengenal Taiwan, popularitas internasionalnya terus meningkat.[^4]
 
 **Panduan Michelin:**
-Setelah Panduan Michelin Taiwan terbit pada 2018, sejumlah kedai _niu rou mian_ mendapat rekomendasi, antara lain:
-
-- Liu Shandong Beef Noodles: Bib Gourmand
-- Niu Ba Ba Beef Noodles: rekomendasi Michelin
-- Jian Hong Beef Noodles: rekomendasi berciri khas lokal
+Panduan Michelin Taipei memasukkan delapan kedai mi sapi ke daftar Bib Gourmand 2018, termasuk Yongkang, Lin Tung-fang, Liao Jia, Liu Shandong, Jian Hong, dan Halal Chinese Beef Noodles [^6].
 
 **Perkembangan di luar negeri:**
-Kedai _niu rou mian_ Taiwan telah membuka cabang di Amerika Serikat, Kanada, Australia, dan berbagai tempat lain. Bahkan ada merek bernama "California Beef Noodle", yang sebenarnya merujuk pada _niu rou mian_ gaya Taiwan.
+Kedai _niu rou mian_ Taiwan telah membuka cabang di Amerika Serikat, Kanada, dan Australia. Nama “California Beef Noodle” menempuh jalur berbeda: mi sapi Taiwan mula-mula sampai ke Amerika Serikat, lalu nama itu dipakai kembali di Taiwan dan menyebar ke Tiongkok [^7].
 
 ### Kekuatan Lunak Diplomasi
 
@@ -116,11 +112,11 @@ _Niu rou mian_ menempati posisi yang jelas dalam diplomasi budaya Taiwan:
 
 ## Ciri Daerah dan Budaya Kedai Ternama
 
-**Wilayah Taipei** adalah medan persaingan utama _niu rou mian_ Taiwan. Pada 1950-an, Jalan Taoyuan menjadi tempat berkumpulnya kedai kaki lima mi sapi halal, lalu perlahan berkembang dengan gaya Sichuan. Kawasan komersial Jalan Yongkang terkenal dengan kedai-kedai lama seperti Yongkang Beef Noodles, Lao Zhang Beef Noodles, dan Pin Chuan Lan Beef Noodles. Sementara itu, kawasan Ximending berpusat pada kedai-kedai _niu rou mian_ di sekitar Lao Tian Lu, yang terkenal dengan hidangan _luwei_ atau rebusan kecap berbumbu, serta kreasi rasa untuk anak muda.
+**Wilayah Taipei** adalah medan persaingan utama _niu rou mian_ Taiwan. Pada 1950-an, Jalan Taoyuan menjadi tempat berkumpulnya kedai kaki lima mi sapi halal, lalu perlahan berkembang dengan gaya Sichuan. Kawasan komersial Jalan Yongkang terkenal dengan kedai-kedai lama seperti Yongkang Beef Noodles, Lao Zhang Beef Noodles, dan Pin Chuan Lan Beef Noodles. Sementara itu, kawasan Ximending berpusat pada kedai-kedai _niu rou mian_ di sekitar Lao Tian Lu, yang terkenal dengan hidangan _luwei_ atau rebusan kecap berbumbu, serta kreasi rasa untuk anak muda. Di dekat Ximending, kedai lama Fu Hong Beef Noodles berada di Jalan Luoyang, Distrik Wanhua [^8].
 
 **Wilayah Taipei Baru** memiliki Yonghe, yang mengembangkan model usaha unik berupa "kedai susu kedelai yang juga menjual _niu rou mian_", dengan layanan 24 jam untuk memenuhi kebutuhan pada berbagai waktu. Di sekitar Stasiun Fuzhong, Banqiao, berkumpul banyak kedai lama yang menawarkan harga terjangkau dan berpadu dengan budaya pasar malam.
 
-**Wilayah Taichung** lebih menyukai _niu rou mian_ bercita rasa segar. Kuahnya lebih ringan daripada gaya Taipei, tetapi tetap berlapis. Kedai yang mewakilinya antara lain jaringan Duan Chun Zhen Beef Noodles dan kedai lama setempat, Fuhong Beef Noodles. **Wilayah Tainan**, sesuai kegemaran kota tua ini terhadap rasa manis, juga cenderung memberi bumbu yang lebih manis pada _niu rou mian_. **Wilayah Kaohsiung** memiliki Gangshan, tempat lahirnya _niu rou mian_ gaya Sichuan. Para veteran asal Sichuan menciptakan gaya autentik di sini, dengan tingkat rasa kebas dan pedas yang lebih tinggi; hingga kini, ciri Sichuan yang lebih kuat masih dipertahankan.
+Di **Taichung**, kuah mi sapi lebih ringan daripada di Taipei, tetapi tetap memiliki cita rasa yang kaya. **Wilayah Tainan**, sesuai kegemaran kota tua ini terhadap rasa manis, juga cenderung memberi bumbu yang lebih manis pada _niu rou mian_. Sejarawan kuliner Lu Yaodong (逯耀東) menelusuri asal mi sapi rebus berempah gaya Sichuan ke Gangshan, Kaohsiung [^2].
 
 ## Makna Budaya dan Dampak Sosial
 
@@ -148,7 +144,7 @@ Budaya kedai juga menjadi sisi yang tak terpisahkan dari _niu rou mian_ Taiwan. 
 
 Di dalam semangkuk _niu rou mian_ yang mengepul: kuahnya adalah ingatan sejarah setelah 1949, mi menjadi jejak percampuran latar provinsi, dan minyak cabainya adalah kerinduan kampung halaman yang dibawa para veteran Sichuan di Gangshan, Kaohsiung.
 
-Dari kedai halal di Jalan Taoyuan, Taipei, kedai-kedai lama di Jalan Yongkang, dan _niu rou mian_ gaya Sichuan di Gangshan, hingga Panduan Michelin Taiwan pertama pada 2018 yang memasukkan Liu Shandong, Niu Ba Ba, dan Jian Hong ke daftar rekomendasi, lalu nama "California Beef Noodle" yang merambah Amerika Utara: semangkuk mi ini telah menempuh perjalanan 75 tahun, mengubah tabu menjadi keseharian dan kerinduan kampung halaman menjadi makanan nasional.
+Kedai halal di Jalan Taoyuan, kedai lama di Jalan Yongkang, mi sapi gaya Sichuan di Gangshan, Bib Gourmand di Taipei, dan nama California yang kembali ke Asia menandai berbagai babak perjalanan mi sapi ini. Mi ini telah menempuh perjalanan 75 tahun, mengubah tabu menjadi keseharian dan kerinduan kampung halaman menjadi makanan nasional.
 
 ## Bacaan Lanjutan
 
@@ -164,8 +160,16 @@ Dari kedai halal di Jalan Taoyuan, Taipei, kedai-kedai lama di Jalan Yongkang, d
 
 [^1]: [Wikipedia: Sejarah _niu rou mian_ Taiwan](https://zh.wikipedia.org/zh-tw/%E7%89%9B%E8%82%89%E9%BA%B5) — Memuat kajian sejarawan Lu Yaodong: artikel Wikipedia
 
-[^2]: [The News Lens: Hubungan historis antara _doubanjiang_ Gangshan dan _niu rou mian_](https://www.thenewslens.com/article/117978) — Kajian asal-usul _niu rou mian hongshao_ di kalangan veteran Sichuan di Gangshan, Kaohsiung
+[^2]: [Kementerian Pertanian: daging sapi dan asal-usul mi sapi](https://fae.moa.gov.tw/map/food_item.php?id=259&type=AS08) · [Michelin Guide](https://guide.michelin.com/tw/zh_TW/article/features/Taiwanese-beef-noodles) — Lu Yaodong mengaitkan asal gaya Sichuan dengan permukiman keluarga Angkatan Udara di Gangshan
 
-[^3]: [Situs resmi Festival Mi Sapi Internasional Taipei](https://tpebeefnoodle.com.tw/) — Materi resmi kegiatan pencitraan kota yang didorong Pemerintah Kota Taipei sejak 2005
+[^3]: [Pemerintah Kota Taipei: sejarah festival](https://www-ws.gov.taipei/001/Upload/public/Attachment/211215325852.pdf#page=18) · [iSee Taiwan Foundation](https://www.iseetaiwan.org/feature/%E5%9C%B0%E6%96%B9%E6%8E%A2%E7%B4%A2/5LmikZ0f2E) — Pemerintah Kota Taipei menggelar festival pertama pada 2005 dan namanya berubah pada 2006
 
 [^4]: [Panduan Michelin: Rekomendasi _niu rou mian_ Taiwan yang wajib dicoba](https://guide.michelin.com/tw/zh_TW/best-of/must-eat-beef-noodles-taiwan-recommendations) — Halaman resmi Panduan Michelin Taiwan merangkum daftar kedai _niu rou mian_ yang wajib dicoba, termasuk pilihan Bib Gourmand dan restoran berbintang, sekaligus mencatat posisi internasional _niu rou mian_ sebagai makanan yang mewakili Taiwan.
+
+[^5]: [United Daily News: sejarah Festival Mi Sapi Taipei](https://time.udn.com/udntime/story/122833/8006464) — Pemerintah kota menghentikannya pada 2015 dan sebuah asosiasi menggelarnya kembali pada 2018
+
+[^6]: [Panduan Michelin: Bib Gourmand Taipei 2018](https://guide.michelin.com/tw/zh_TW/article/news-and-views/taipei-michelin-guide-bib-2018) — Bib Gourmand Taipei 2018 mencantumkan delapan kedai mi sapi
+
+[^7]: [Riwayat nama California Beef Noodle](https://www.gvm.com.tw/article/47210) · [Wei-Hsin Pan, University of Edinburgh](https://era.ed.ac.uk/server/api/core/bitstreams/9e20fc2b-dc9a-4fd1-889e-c5de517505a3/content#page=65) — Hidangan ini sampai ke Amerika Serikat dari Taiwan dan nama California kemudian kembali ke Asia
+
+[^8]: [Kedai Fu Hong di Wanhua](https://tw.trip.com/blog/fuhong-beef-noodle/) — Kedai ini berada di Jalan Luoyang, Distrik Wanhua, Taipei

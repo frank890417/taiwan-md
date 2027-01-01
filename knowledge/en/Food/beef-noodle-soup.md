@@ -21,10 +21,10 @@ image: '/images/wiki/5be514264de6.jpg'
 imageAlt: 'Taiwanese beef noodle soup'
 imageCredit: 'Wikimedia Commons, CC BY-SA 2.0'
 translatedFrom: 'Food/牛肉麵.md'
-sourceCommitSha: '8f74315e9f'
-sourceContentHash: 'sha256:5f0a3748226ad09b'
+sourceCommitSha: '5b2bec5473'
+sourceContentHash: 'sha256:142a83887dd89f60'
 sourceBodyHash: 'sha256:5fd9fc6bb13508b0'
-translatedAt: '2026-12-29T18:20:40+08:00'
+translatedAt: '2027-01-01T08:58:01+00:00'
 translatedBy: 'ollama:gemma4:26b'
 ---
 
@@ -161,16 +161,16 @@ From the Halal stalls of Taipei's Taoyuan Street, the old establishments of Yong
 
 [^1]: [Wikipedia: History of Taiwanese Beef Noodle Soup](https://zh.wikipedia.org/zh-tw/%E7%89%9B%E8%82%89%E9%BA%B5) — Including research by historian Lu Yao-tung: Wikipedia entry
 
-[^2]: [The Reporter: Yu Yi-fang, "Beef Noodles and Mutton Soup"](https://www.storm.mg/article/547729) — Citing Lu Yao-tung's "A Study of Taiwan Braised Beef Noodles": Sichuan-style braised beef noodles originated from Sichuanese veterans in the Gangshan Air Force military dependents' village using improvised Pixian _doubanjiang_
+[^2]: [Ministry of Agriculture: Beef](https://fae.moa.gov.tw/map/food_item.php?id=259&type=AS08) · [Michelin Guide: Taipei’s beef noodle soup](https://guide.michelin.com/tw/zh_TW/article/features/Taiwanese-beef-noodles) — Lu Yaodong traces the Sichuan style to the air force settlement in Gangshan
 
-[^3]: [Taipei International Beef Noodle Festival Official Website](https://tpebeefnoodle.com.tw/) — Official data on the city branding activity promoted by the Taipei City Government since 2005
+[^3]: [Taipei City Government: Taipei International Beef Noodle Festival 2012](https://www-ws.gov.taipei/001/Upload/public/Attachment/211215325852.pdf#page=18) · [iSee Taiwan Foundation: The Taipei Beef Noodle Festival](https://www.iseetaiwan.org/feature/%E5%9C%B0%E6%96%B9%E6%8E%A2%E7%B4%A2/5LmikZ0f2E) — The municipal record dates the first festival to 2005 and the foundation documents the 2006 name change
 
 [^4]: [Michelin Guide: Recommended Must-Eat Taiwanese Beef Noodles](https://guide.michelin.com/tw/zh_TW/best-of/must-eat-beef-noodles-taiwan-recommendations) — The Michelin Guide Taiwan official page organizes a list of must-eat beef noodle shops, including Bib Gourmand and starred selections, recording the international positioning of beef noodles as a representative of Taiwanese cuisine.
 
-[^5]: [Wikipedia: Taipei International Beef Noodle Festival](https://zh.wikipedia.org/zh-tw/%E5%8F%B0%E5%8C%97%E5%9C%8B%E9%9A%9B%E7%89%9B%E8%82%89%E9%BA%B5%E7%AF%80) — Founded in 2005 as "Taipei Beef Noodle Festival," renamed in 2006, suspended in 2015, and revived by the private sector in 2018
+[^5]: [United Daily News archive: History of the Taipei Beef Noodle Festival](https://time.udn.com/udntime/story/122833/8006464) — The city suspended the festival in 2015 and private organizers revived it in 2018
 
 [^6]: [Michelin Guide: 2018 Taipei Bib Gourmand Selection](https://guide.michelin.com/tw/zh_TW/article/news-and-views/taipei-michelin-guide-bib-2018) — _Michelin Guide Taipei_ 2018 Bib Gourmand selection, including eight beef noodle shops
 
-[^7]: [Wikipedia: California Beef Noodles](https://zh.wikipedia.org/zh-tw/%E5%8A%A0%E5%B7%9E%E7%89%9B%E8%82%89%E9%9D%A2) — The "California Beef Noodles" brand originated from operators who went to the US and then returned to Asia to open shops
+[^7]: [Global Views Monthly: Taipei’s beef noodles](https://www.gvm.com.tw/article/47210) · [Wei-Hsin Pan, University of Edinburgh](https://era.ed.ac.uk/server/api/core/bitstreams/9e20fc2b-dc9a-4fd1-889e-c5de517505a3/content#page=65) — The dish spread from Taiwan to the United States and the California name then traveled back to Asia
 
 [^8]: [Trip.com: Fu Hong Beef Noodles](https://tw.trip.com/blog/fuhong-beef-noodle/) — Located on Luoyang Street, Wanhua District, Taipei City

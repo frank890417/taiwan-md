@@ -21,10 +21,10 @@ image: '/images/wiki/5be514264de6.jpg'
 imageAlt: 'Sopa de fideos con carne de res de Taiwán'
 imageCredit: 'Wikimedia Commons, CC BY-SA 2.0'
 translatedFrom: 'Food/牛肉麵.md'
-sourceCommitSha: '8f74315e9f'
-sourceContentHash: 'sha256:5f0a3748226ad09b'
+sourceCommitSha: '5b2bec5473'
+sourceContentHash: 'sha256:142a83887dd89f60'
 sourceBodyHash: 'sha256:5fd9fc6bb13508b0'
-translatedAt: '2026-12-29T18:20:54+08:00'
+translatedAt: '2027-01-01T08:58:01+00:00'
 translatedBy: 'ollama:gemma4:26b'
 ---
 
@@ -159,16 +159,16 @@ Desde los puestos Halal de Taipéi hasta la inclusión en la Guía Michelin en 2
 
 [^1]: [Wikipedia: Historia de la sopa de fideos con carne de res en Taiwán](https://zh.wikipedia.org/zh-tw/%E7%89%9B%E8%82%89%E9%BA%B5) — Incluye las investigaciones del historiador Lu Yao-dong.
 
-[^2]: [Fengmedia: "Sopa de fideos con carne de res y sopa de cordero" por Yu Yi-fang](https://www.storm.mg/article/547729) — Cita el estudio de Lu Yao-dong sobre el origen del estilo Sichuan en Gangshan.
+[^2]: [Ministerio de Agricultura: carne de vacuno](https://fae.moa.gov.tw/map/food_item.php?id=259&type=AS08) · [Guía Michelin: los fideos con carne de Taipéi](https://guide.michelin.com/tw/zh_TW/article/features/Taiwanese-beef-noodles) — Lu Yaodong sitúa el origen del estilo de Sichuan en el barrio de las familias de la fuerza aérea de Gangshan
 
-[^3]: [Sitio web oficial del Festival Internacional de la Sopa de Fideos con Carne de Taipéi](https://tpebeefnoodle.com.tw/) — Datos oficiales sobre la actividad de marca ciudad promovida por el gobierno de Taipéi desde 2005.
+[^3]: [Gobierno de Taipéi: Festival Internacional de Fideos con Carne de Taipéi de 2012](https://www-ws.gov.taipei/001/Upload/public/Attachment/211215325852.pdf#page=18) · [Fundación iSee Taiwan: el festival de fideos con carne de Taipéi](https://www.iseetaiwan.org/feature/%E5%9C%B0%E6%96%B9%E6%8E%A2%E7%B4%A2/5LmikZ0f2E) — El municipio celebró el primer festival en 2005 y la fundación documenta el cambio de nombre en 2006
 
 [^4]: [Guía Michelin: Recomendaciones de sopa de fideos con carne de res en Taiwán](https://guide.michelin.com/tw/zh_TW/best-of/must-eat-beef-noodles-taiwan-recommendations) — Página oficial de Michelin que recopila establecimientos recomendados, incluyendo Bib Gourmand y estrellas.
 
-[^5]: [Wikipedia: Festival Internacional de la Sopa de Fideos con Carne de Taipéi](https://zh.wikipedia.org/zh-tw/%E5%8F%B0%E5%8C%97%E5%9C%8B%E9%9A%9B%E7%89%9B%E8%82%89%E9%BA%B5%E7%AF%80) — Detalles sobre su fundación en 2005, cambios de nombre y reactivación civil en 2018.
+[^5]: [Archivo de United Daily News: historia del festival de fideos con carne de Taipéi](https://time.udn.com/udntime/story/122833/8006464) — El municipio suspendió el festival en 2015 y una asociación lo reanudó en 2018
 
 [^6]: [Guía Michelin: Lista Bib Gourmand Taipei 2018](https://guide.michelin.com/tw/zh_TW/article/news-and-views/taipei-michelin-guide-bib-2018) — Selección de la Guía Michelin Taipei 2018 que incluye ocho tiendas de fideos con carne.
 
-[^7]: [Wikipedia: California Beef Noodle](https://zh.wikipedia.org/zh-tw/%E5%8A%A0%E5%B7%9E%E7%89%9B%E8%82%89%E9%9D%A2) — Sobre el origen del nombre "California" en establecimientos de Asia.
+[^7]: [Global Views Monthly: los fideos con carne de Taipéi](https://www.gvm.com.tw/article/47210) · [Wei-Hsin Pan, Universidad de Edimburgo](https://era.ed.ac.uk/server/api/core/bitstreams/9e20fc2b-dc9a-4fd1-889e-c5de517505a3/content#page=65) — El plato pasó de Taiwán a Estados Unidos y el nombre californiano volvió a Asia
 
 [^8]: [Trip.com: Fu Hong Beef Noodle](https://tw.trip.com/blog/fuhong-beef-noodle/) — Ubicación del establecimiento en la calle Luoyang, distrito de Wanhua, Taipéi.
