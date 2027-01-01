@@ -442,11 +442,11 @@ Những vấn đề phức tạp không có câu trả lời đơn giản. Nhưn
 
 **Mở rộng đọc**:
 
-- [Bảo tồn mèo rừng Đài Loan](/nature/bảo-tồn-mèo-rừng-đài-loan) — toàn Đài Loan chỉ còn dưới năm trăm con, sinh sống ở vùng chân núi giao nhau, loài chính của "chó giết mèo rừng" 21 trường hợp trong bài này
-- [Gấu đen Đài Loan](/nature/gấu-đen-đài-loan) — loài chỉ báo hệ sinh thái rừng Đài Loan, một trong những tuyến trước khi chó hoang lan tỏa tới độ cao thấp
-- [Chim đất Đài Loan](/nature/chim-đất-đài-loan) — cá thể nhập viện cấp cứu có năm mươi phần trăm bị chó hoang cắn vào đuôi
-- [Vấn đề kính cửa chim Đài Loan](/nature/vấn-đề-kính-cửa-chim-đài-loan) — một khía cạnh khác của chi phí con người đối với động vật hoang dã
-- [Đạo đức vườn bách thú và động vật biểu diễn](/society/đạo-đức-vườn-bách-thú-và-động-vật-biểu-diễn) — khía cạnh khác của kỳ ngộ động vật, khi con người quyết định lựa chọn cho động vật
+- [Bảo tồn mèo báo Đài Loan (tiếng Trung)](/nature/台灣石虎保育/) — toàn Đài Loan chỉ còn dưới năm trăm con, sinh sống ở vùng chân núi giao nhau, loài chính của "chó giết mèo rừng" 21 trường hợp trong bài này
+- [Gấu đen Đài Loan](/vi/nature/taiwanese-black-bear/) — loài chỉ báo hệ sinh thái rừng Đài Loan, một trong những tuyến trước khi chó hoang lan tỏa tới độ cao thấp
+- [Tê tê Đài Loan (tiếng Trung)](/nature/台灣穿山甲/) — cá thể nhập viện cấp cứu có năm mươi phần trăm bị chó hoang cắn vào đuôi
+- [Vấn đề chim va cửa kính tại Đài Loan](/vi/nature/bird-window-collision-taiwan/) — một khía cạnh khác của chi phí con người đối với động vật hoang dã
+- [Đạo đức vườn bách thú và động vật biểu diễn](/vi/society/zoo-and-exhibition-animal-ethics/) — khía cạnh khác của kỳ ngộ động vật, khi con người quyết định lựa chọn cho động vật
 
 ---
 
