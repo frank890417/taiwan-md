@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2027-01-01T13:48:35+08:00",
-    "zhCommitHead": "6ca94cc25a",
+    "lastUpdated": "2027-01-01T14:05:06+08:00",
+    "zhCommitHead": "c1e7dc98a3",
     "totalZh": 1566,
     "activeLanguages": [
       "en",
@@ -53,8 +53,8 @@
       },
       "fr": {
         "total_zh": 1566,
-        "fresh": 1016,
-        "stale": 304,
+        "fresh": 1017,
+        "stale": 303,
         "metadata_stale": 34,
         "missing": 212,
         "orphan": 0
@@ -281296,8 +281296,8 @@
           "sourceContentHash": "sha256:f026eb6500478d96",
           "sourceBodyHash": "sha256:877c856abe071114",
           "translatedAt": "2027-01-01T04:09:05.618305+00:00",
-          "translationLastCommit": "624dbefc",
-          "translationLastModified": "2026-12-23T23:19:49+08:00",
+          "translationLastCommit": "c1e7dc98",
+          "translationLastModified": "2027-01-01T13:48:35+08:00",
           "inferred": false,
           "footnoteDefs": 39,
           "bytes": 54860,
@@ -294599,19 +294599,19 @@
         "fr": {
           "path": "fr/Culture/taiwan-panorama-magazine.md",
           "translatedFrom": "Culture/光華雜誌.md",
-          "sourceCommitSha": "c6a935a7c4",
-          "sourceContentHash": "sha256:76f9feb9b62dd8a1",
-          "sourceBodyHash": "sha256:b0016f60e7fc31e0",
-          "translatedAt": "2026-12-18T16:26:55.412009+00:00",
+          "sourceCommitSha": "f6a4893888",
+          "sourceContentHash": "sha256:a7b613bd9e3ff0a3",
+          "sourceBodyHash": "sha256:ac30f20b14acb1b9",
+          "translatedAt": "2027-01-01T08:53:02+08:00",
           "translationLastCommit": "748d5616",
           "translationLastModified": "2026-12-19T00:29:00+08:00",
           "inferred": false,
-          "footnoteDefs": 10,
-          "bytes": 35156,
+          "footnoteDefs": 14,
+          "bytes": 34264,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "footnote-loss (14→10)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "vi": {
           "path": "vi/Culture/taiwan-panorama-magazine.md",
