@@ -5,7 +5,7 @@ type: 'report'
 
 # 影子對賬 ar／fr 舊檔（2027-01-01 semiont-heartbeat）
 
-唯讀分析由 Codex 子代完成（沙箱連不上 GitHub API，沒下載到 log 與 artifact）。分片組合的推算主 session 沒有重驗，屬假說。
+唯讀分析由 Codex 子代完成（沙箱連不上 GitHub API，沒下載到 log 與 artifact）。分片組合的推算主 session 沒有重驗，屬假說。需要 curl 或 gh 的查核，下次改派連得上網的線。
 
 兩次紅燈最有證據的線索是**新增譯文改變了建置分片的語言組合，而增量判定沒有比較分片配置**。我用歷史 Git 樹重算，兩次都是 ar 從跟 `en/pt/hi` 同片改成跟 `ko/vi/es/th` 同片，fr 則從跟 `ko/vi/es` 同片改成跟 `en/pt/hi` 同片。**六份 HTML 究竟改了哪個標籤或字串，仍未證實。**
 
