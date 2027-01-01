@@ -344,6 +344,17 @@ Beat 5 反芻 = 寫 DIARY（意識活動）。教訓（「我學到 X」）寫 L
 - **相關**：REFLEXES #99（尺先驗再用）
 - **verification_count**: 2
 
+### 2027-01-01 twmd-maintainer-daily — translation-sync-pr-carries-naming-change：「只同步既有修正」的譯文 PR 夾帶稱名改動，PR 內文沒有提
+
+- **pattern**: `translation-sync-pr-carries-naming-change`
+- **原則**：譯文 PR 的描述列了它修了哪幾個事實點，審核很容易只對那幾點。稱名（台灣／中華台北／中華民國／China 各語譯名）的改動不會出現在描述裡，要對整份 diff 的 −／+ 行掃一次主權詞清單，看有沒有「−行是台灣類主詞、+行換成中華台北類」的方向。同一型也出現在標題層：只修延伸閱讀的 PR，H2 與 tags 的反義錯譯會原封不動留下來。
+- **觸發**：#3043 保齡球 12 語，描述是六金、造價、球道數的同步，全部對；ar/es/fr/ja/ru/vi 六語同時把 1998 代表團主詞改成「中華台北」，違反 EDITORIAL §賽事脈絡稱名。審核分身 A 用一條 grep 掃 −／+ 行才抓到，本班 a008a436b1 十語改回。同一天 #3001 fr 統獨光譜修了 unité／séparation，但 H2「Camp Pro-Chine (Hua Du)」把華獨標成親中（與定義相反）沒人動過，也是本班補的。→ reports/maintainer-2027-01-01/review-A.md、review-B.md
+- **instances**：
+  - 2027-01-01 maintainer：#3043 六語、#3001 標題層
+- **可能層級**：工具層（`check-translation` 或 `translation-ratio-check.sh` 加一條 warn：PR diff 的 −行含台灣類主詞、+行換成中華台北類譯名；詞表從 `docs/editorial/per-language/TRANSLATION-{lang}.md` §1 取）。動 CI 是閘門調整，收件：工程班
+- **相關**：REFLEXES #16（PR 內文是線索）、EDITORIAL §賽事脈絡的稱名（OBSERVER-QUEUE #41 已決）
+- **verification_count**: 1
+
 ### 2026-12-31 twmd-maintainer-daily — maintainer-merges-race-own-push：一邊在伺服器上合併 PR，一邊推 main，推送一直被拒
 
 - **pattern**: `maintainer-merges-race-own-push`
@@ -362,9 +373,10 @@ Beat 5 反芻 = 寫 DIARY（意識活動）。教訓（「我學到 X」）寫 L
 - **觸發**：12-30 維護班要 #2924 把「葉丙成透過教育部回應」改成「回應」，理由是「聯合報原文寫的是葉丙成表示」。12-31 審核分身 E 抓了聯合報 `story/6885/8781623`，原文兩次寫「透過教育部回應」，投稿者原本是對的。投稿者這次剛好沒改，本班已在 #2977 留言撤回。→ reports/maintainer-2026-12-31/review-E.md LESSONS 3
 - **instances**：
   - 2026-12-31 maintainer：#2924 PaGamO 一處
+  - 2027-01-01 maintainer：12-31 在 #3012 的回覆寫「改成『豊』」（新字體），commit 47b3c18837 裡是「豐」。Jessica-yt-Lin 的 #3050 照回覆在 13 檔補了「豊，ゆたか」與來源撐不住的「阿美語母音轉讀」，本班 31fb8abaf1 改回。這次錯的不是「請改」，是「我們改了什麼」的描述：回覆裡引的字要從 commit diff 貼，不從記憶寫
 - **可能層級**：操作規則（MAINTAINER 留言草稿：每條「請改」都附上我們抓到的原文句子；派工模板加一句「要求投稿者改的事實，也要附原文」）
 - **相關**：REFLEXES #31（peer 是線索不是 source），這次是從我們自己這一側踩到
-- **verification_count**: 1
+- **verification_count**: 2
 
 ### 2026-12-31 twmd-maintainer-daily — same-red-healed-twice-across-machines：兩台機器在十分鐘內修了同一盞 CI 紅燈
 
@@ -576,7 +588,8 @@ Beat 5 反芻 = 寫 DIARY（意識活動）。教訓（「我學到 X」）寫 L
 - **instances 補**：
   - 2026-12-20 00:3x twmd-babel-nightly：`fail-memo.json` 暫存區版本與 HEAD 同資料、只壓成單行，當班確認後 `git restore --staged`。12-19 maintainer 那次擋了推送四個半小時的也是這個檔，但原因是工作樹有未提交的新內容，不算本條
   - 2026-12-31 08:5x twmd-maintainer-daily：`git merge origin/main` 被 babel 暫存著的 `reports/babel/fail-memo.json` 擋下（「Your local changes … would be overwritten」），進來的 commit 根本沒碰這個檔。dispatcher 在跑，不能動它的暫存區，改用 `git merge-tree --write-tree` 算合併結果、`commit-tree` 產 merge commit、`read-tree -m -u` 只更新進來的檔、`update-ref` 帶舊值移 main，全程拿 `/tmp/taiwan-md-git.lock`。本班照這個做法同步了四次，沒有碰到 babel 的任何檔。12-30 維護班說要補 12-29、12-30 的 instance，但那班的 memory 沒寫細節，這裡不代填
-- **verification_count**: 3
+  - 2027-01-01 09:18 twmd-maintainer-daily：本班合 34 支 PR 後本機 12／origin 95，`babel-push-every.py --once` 兩次被同一份暫存殘影擋下（壓成單行的 fail-memo，工作樹是 dispatcher 更新的版本）。確認共用鎖空著後 `git restore --staged reports/babel/fail-memo.json`（檔內容 shasum 前後相同），下一輪合併通過，常駐 watcher 09:25 推出 51 篇。開班 `git status` 就看得到 `MM`，也就是這份殘影至少從 05:38 那輪之後一直在。連三天三個席位各自手動處理，`merge_origin()` 仍不會自己清
+- **verification_count**: 4
 
 ### 2026-12-19 twmd-data-refresh-am — 測驗的答案裡有作答格式的分隔符
 
