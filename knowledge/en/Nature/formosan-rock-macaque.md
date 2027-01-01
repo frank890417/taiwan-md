@@ -1,117 +1,130 @@
 ---
-title: "Formosan Rock Macaque: Survival Games at NSYSU, Matrilineal Power, and the Truth About Taiwan's Ten-Thousand-Year Settlers"
-description: 'From the absurd daily routine at NSYSU — students collecting food deliveries while armed — to Robert Swinhoe''s 1862 introduction of the island''s primates to Western science, the Formosan Rock Macaque is often branded a "thug." Behind the label is a strict matrilineal society that settled on Mount Chai (柴山) tens of thousands of years ago, forced to evolve a survival culture under campus expansion and human feeding.'
-category: Nature
-subcategory: '野生動物'
+title: 'Taiwan Macaques: Survival Games at National Sun Yat-sen University, Matriarchal Power, and the Truth of Ten-Thousand-Year Settlers'
+description: 'From the absurd daily life of students "armed" to collect deliveries at NSYSU to the first scientific specimens collected by Swinhoe around 1862, Taiwan macaques are often labeled as "hooligans." Behind this lies a rigorous matriarchal society that settled in Mt. Shoushan ten thousand years ago, forced to evolve a survival culture under campus expansion and human feeding.'
+date: 2026-04-25
+category: 'Nature'
 tags:
   [
-    formosan rock macaque,
-    nsysu,
-    mount shou,
-    matrilineal society,
-    robert swinhoe,
-    human-monkey conflict,
-    wildlife conservation,
+    'Taiwan Macaque',
+    'National Sun Yat-sen University',
+    'Shoushan',
+    'Matriarchal Society',
+    'Robert Swinhoe',
+    'Human-macaque conflict',
+    'Wildlife conservation',
   ]
+subcategory: '野生動物'
 author: 'Taiwan.md Contributors'
-date: 2026-04-25
-readingTime: 15
+featured: false
 lastVerified: 2026-04-25
 lastHumanReview: false
+image: '/article-images/nature/formosan-macaque-chaishan-2021.webp'
+imageCredit: 'LiCheng Shih / Wikimedia Commons'
+imageLicense: 'CC BY 2.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:Macaca_cyclopis_2021-09-24.jpg'
+readingTime: 15
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Nature/台灣獼猴.md'
-sourceCommitSha: 'be13f045'
-sourceContentHash: 'sha256:cdaa1e14237e0765'
-sourceBodyHash: 'sha256:a5f55aca8739dd3e'
-translatedAt: '2026-04-30T22:33:56+08:00'
-featured: false
+sourceCommitSha: '77814eb531'
+sourceContentHash: 'sha256:294a7d3e998e461e'
+sourceBodyHash: 'sha256:93a09723ba5b2c37'
+translatedAt: '2027-01-01T01:55:45+08:00'
+translatedBy: 'ollama:gemma4:26b'
 ---
 
-> **30-second overview:** The Formosan Rock Macaque (_Macaca cyclopis_) is the only native primate on this island other than _Homo sapiens_, with a strictly hereditary matrilineal hierarchy. Human-monkey conflict at National Sun Yat-sen University (NSYSU) and Mount Shou (壽山) traces back to highly intelligent macaques that have folded human behavior into their survival logic under the pressure of overlapping habitats. This article starts from 19th-century discovery history, dives into a power core ruled by "queens," and rethinks what these ten-thousand-year settlers really face in the "post-conservation era."
+> **30-Second Overview:** The Taiwan macaque is the only native primate on the island besides humans, possessing a strict "matrilineal inheritance" hierarchy. The human-macaque conflicts at National Sun Yat-sen University (NSYSU) and Shoushan stem from these highly intelligent animals incorporating human behavior into their survival logic under the pressure of overlapping habitats. This article takes you from their 19th-century discovery to the power core ruled by "queens," rethinking the true situation of these ten-thousand-year settlers in the "post-conservation era."
 
-At National Sun Yat-sen University, there is a peculiar local "delivery culture." When the food-delivery rider arrives at the dorm gate and a student comes downstairs to take the bag, what they're often holding is a BB gun or a long wooden stick.[^1] Campus security hasn't deteriorated — the students are armed against a group of nimble "seniors" ever ready to ambush a sandwich or a bubble tea. The Formosan Rock Macaque. In 2022, a viral video showed an NSYSU professor wildly swinging a broomstick to drive macaques off his car roof, his motion compared to the video-game warrior Lü Bu, and the clip was nicknamed "Broomstick vs. Naughty Monkey."[^2]
+On the campus of National Sun Yat-sen University, there is a unique "delivery culture." When delivery drivers arrive at dormitory entrances, some students go downstairs to collect their food while carrying BB guns or wooden sticks to prevent robbery [^1]. Campus security hasn't actually deteriorated; students carry weapons to defend against those agile "seniors"—the Taiwan macaques—who are always ready to intercept sandwiches and bubble tea. In 2022, a video even went viral online: an NSYSU professor, attempting to drive away macaques on top of his car, swung a broom wildly in the air with movements reminiscent of Lu Bu from a video game, earning him the nickname "The Broom vs. The Rogue Monkey" [^2].
 
-Yet when we complain that monkeys break into offices and dial campus extensions,[^3] or that they "ambush" delivery riders outside dorms, we tend to forget the chronological order. This decades-long campus contest is, in fact, a deep tragedy of habitat, power, and mistaken learning.
+![Taiwan macaques on the NSYSU campus](/article-images/nature/formosan-macaque-nsysu-campus-2019.webp)
+_Taiwan macaques photographed on the National Sun Yat-sen University campus, September 2019 (photo cropped). Photo: [Aa7778273 / Wikimedia Commons](https://commons.wikimedia.org/wiki/File:%E5%9C%A8%E4%B8%AD%E5%B1%B1%E5%A4%A7%E5%AD%B8%E6%A0%A1%E5%8D%80%E7%99%BC%E7%8F%BE%E7%9A%84%E5%8F%B0%E7%81%A3%E7%8D%BC%E7%8C%B4.jpg), CC BY-SA 4.0_
 
-### The First Encounter in 1862: From "Civilized Game Meat" to Scientific Discovery
+However, when we complain about monkeys intruding into offices, dialing campus extensions [^3], or even "ambushing" delivery drivers in front of student dormitories, we often forget the chronological order of history. This half-century-long campus game is actually a profound tragedy regarding habitat, power, and maladaptive learning.
 
-The Formosan Rock Macaque entered the Western scientific record through the 19th-century British naturalist Robert Swinhoe. In 1862, the then-Vice Consul stationed in Taiwan caught one of these long-tailed primates in Fongshan (today's Kaohsiung area), and formally announced it to the scientific community the following year.[^4]
+### The First Encounter in 1862: From "Civilized Game" to Scientific Discovery
 
-Interestingly, Swinhoe wrote bluntly in his notes: "Their flesh is sweet and tender."[^5] In that era, the macaque was both game meat to islanders and a novel species to naturalists. Swinhoe observed how nimbly they moved among rocky cliffs and named the species _Macaca cyclopis_. He could hardly have imagined that, a century and a half later, the creatures he saw as "game" would become one of the most contested social issues on this island.
+Westerners have known about monkeys in Taiwan since the arrival of the French missionary de Mailla in 1715[^13]. However, it wasn't until around 1862 that the first scientific specimens were collected by the British naturalist Robert Swinhoe[^13]. Swinhoe was a British vice-consul stationed in Taiwan at the time; he published a report in 1863 introducing and naming this primate to the academic community [^4].
 
-### A Queen in Charge: The Truth Behind the "Monkey King" Myth
+Interestingly, Swinhoe once wrote bluntly in his records: "Their meat is both sweet and tender" [^5]. In that era, macaques were seen as wild game by islanders and as novel species by naturalists. Swinhoe named them _Macaca cyclopis_. Researchers speculate that _cyclopis_ was derived from the Greek word for "round," referring to what Swinhoe perceived as the round heads of juvenile specimens[^13]. At the time, he might not have imagined that these creatures, whom he viewed as "game," would become one of the island's most controversial social issues 150 years later.
 
-The public usually imagines that a troop is ruled by the strongest male — the "monkey king" — but this is a thorough misunderstanding. The Formosan Rock Macaque has a textbook **matrilineal society**: the core of the troop is a group of related females, and their power is hereditary. If the mother is high-ranking, her daughter is born with priority access to food, space, and "grooming services."[^6]
+### Rule by Queens: The Truth Behind Misunderstood "Monkey Kings"
 
-The bulky males? In the troop, they're more like a "floating population." After becoming adults at three to five years old, males must leave the natal troop and become wandering "lone monkeys." They have to demonstrate enough sincerity and stability to be accepted by another female troop and become "core males." Their role is closer to that of "neighborhood watchman": guarding against danger and mediating internal disputes. If they don't perform well — or after staying for around four years to avoid inbreeding — they pack up and move on, looking for the next place to settle.[^6]
+The public often assumes monkey troops are ruled by the strongest male (a "monkey king"), but this is a complete misunderstanding. Taiwan macaques live in a standard "matriarchal society," where the core of the community consists of closely related females whose power is hereditary. If a mother monkey holds a high rank, her daughter possesses priority access to food, space, and "grooming services" from birth [^6].
 
-| Role                    | Social Function                                              | Source of Power                                |
-| :---------------------- | :----------------------------------------------------------- | :--------------------------------------------- |
-| **High-ranking female** | Decides movement routes, initiates foraging, rules the core  | Matrilineal inheritance, blood lineage         |
-| **Core male**           | Guards against threats, cares for infants, mediates disputes | Acceptance and recognition by the female troop |
-| **Peripheral male**     | Community watch, environment scanning, danger detection      | Newcomer, on probation                         |
-| **Lone male**           | Gene flow, troop search, habitat exploration                 | Independent wandering, social learning         |
+As for the large-bodied males, they function more like a "floating population" within the community. After reaching maturity at age 3 to 5, males must leave their natal group and become wandering "lone monkeys." They must demonstrate sufficient sincerity and stability to be accepted by another female group and become a "core male." Their role is closer to that of a "neighborhood warden," responsible for guarding against danger and mediating internal disputes. If they perform poorly, or after staying for four years to avoid inbreeding, they initiate migration again to find their next home [^6].
 
-> 📝 Curator's Note: In the macaque world, power is hereditary by blood, not earned by combat strength. The macaques "blocking the road" outside NSYSU are often young males still learning the social rules and trying to integrate into a new troop.
+| Role                    | Social Function                                                 | Source of Power                                   |
+| :---------------------- | :-------------------------------------------------------------- | :------------------------------------------------ |
+| **High-ranking Female** | Decides movement paths, initiates foraging, rules the core      | Bloodline inheritance, matrilineal succession     |
+| **Core Male**           | Guards against threats, cares for infants, mediates disputes    | Acceptance and recognition by the female group    |
+| **Peripheral Male**     | Community security, environmental observation, detecting danger | Immigrants, members under observation             |
+| **Lone Male**           | Genetic exchange, seeking new communities, exploring habitats   | Independent wandering, learning social experience |
 
-### Social Insurance: Grooming Goes Way Beyond Cleanliness
+> 📝 Curator's Note: In the world of macaques, power relies on bloodline inheritance, not fighting strength. The monkeys "blocking the way" at the entrance of NSYSU are often young males learning social rules and attempting to integrate into new communities.
 
-On the lawns of Mount Shou you often see macaques combing through each other's fur. The behavior is often misread as "picking lice," but in fact grooming is the macaque's most important social tool. Through grooming, low-ranking individuals can "pay protection money" to high-ranking ones in exchange for safety; same-rank individuals build alliances.
+### Social Insurance: Grooming is Far More Than Just Cleaning
 
-This is a complex "social insurance" system. Studies show that adult females spend significant time on grooming interactions, ensuring they have allies on hand when conflicts erupt.[^7] As for the "white granules" that get popped into the mouth during grooming — these are usually salt secretions or skin flakes; for the macaque, they're a small reward after the social act.
+On the lawns of Shoushan, one can often see macaques grooming each other's fur. This behavior is frequently mistaken for "picking lice," but in reality, grooming is the most important social tool for macaques. Through grooming, low-ranking individuals can pay "protection money" to high-ranking ones in exchange for safety; meanwhile, peers establish alliances through grooming.
 
-### The Inheritance of Food-Snatching Culture: The Cost of High Intelligence
+![Taiwan macaques grooming on Mt. Shoushan](/article-images/nature/formosan-macaque-grooming-chaishan-2022.webp)
+_Two Taiwan macaques grooming on Mt. Shoushan, photographed in January 2022. Photo: [LiCheng Shih / Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Macaca%5Fcyclopis%5Fat%5FShoushan,%5FKaohsiung%5F2022-01-08.jpg), CC BY 2.0_
 
-Food-snatching even propagates across generations within troops. These highly intelligent "anthropologists" learned the weaknesses and habits of humans. Studies in Taroko and on Mount Shou found that juvenile macaques observe how their mothers grab plastic bags from tourists' hands, and learn to recognize which packaging (e.g., a convenience-store sandwich) signals tastier food.[^8]
+This is a complex "social insurance system." Research shows that adult females spend significant time on grooming interactions, which ensures they have allies for support when conflicts arise [^7]. As for the "white particles" stuffed into their mouths during grooming, these are usually salt or skin flakes secreted by the skin; for macaques, it is a tiny reward following social interaction.
 
-The cost of this "mistaken learning" is bloody. In 2021, a Mount Shou cleaner had her tendon torn while eating bread when a macaque grabbed for it.[^9] When humans feed macaques out of love or curiosity, they are effectively telling the animals: "human equals food source." This makes the macaque view humans as a kind of "vending machine" they can demand from — and once the vending machine refuses to dispense (no food given), the macaque escalates to more aggressive action.
+### The Spread of Foraging Habits: The Price of High Intelligence
 
-> 📝 Curator's Note: When we label wildlife as "pests," we often forget who knocked on whose door first. On Mount Chai, the macaques arrived tens of thousands of years ago — we encroached on their home, then blamed them for not knowing the school rules.
+Some monkeys that have been fed long-term learn that humans are a food source, becoming so-called "anthropologists." They will scavenge trash at pavilions or rest stops, wait to be fed, or even snatch food from tourists' hands or plastic bags—a habit that spreads rapidly through the troop [^8].
 
-### The Post-Conservation Era: A Tug-of-War Between Law and Violence
+The cost of this "maladaptive learning" is bloody. In December 2020, a cleaner on Shoushan suffered a ruptured tendon after being robbed while eating bread [^9]. When humans feed them out of kindness or curiosity, they are actually telling the macaques: "Humans equal food sources." This leads macaques to view humans as "vending machines" that can be demanded; once the vending machine fails to dispense (provide food), they resort to more aggressive actions.
 
-In 2019, the Formosan Rock Macaque was downgraded from "protected" to "general" wildlife. The decision reflected stable population numbers, but it also produced an unexpected social-psychological side effect. After the downgrade, abuse incidents proliferated — including macaques whose paws had been severed by traps, then maliciously splashed with red paint.[^10]
+> 📝 Curator's Note: When we define wildlife as "pests," we often forget who first knocked on their door. In Shoushan, macaques arrived ten thousand years ago; it is we who have encroached upon their home, yet we blame them for not knowing the campus rules.
 
-Today, Kaohsiung City has passed a Wildlife Conservation Self-Government Ordinance, allowing fines of up to NT$10,000 for feeding macaques in designated zones.[^11] But law is only a baseline. At NSYSU, the school has begun promoting "monkey-proof canvas bags" and "food out of sight" education, trying to recover the lost line of mutual respect between ten-thousand-year settlers and modern students.
+### Challenges in the Post-Conservation Era: The Tug-of-War Between Law and Violence
+
+In 2019, the Taiwan macaque was downgraded from a "protected species" to a "general species." While this decision reflected stable population numbers, it produced unexpected psychological side effects in society. Following the downgrade, incidents of animal cruelty against macaques have been frequently reported, including horrific cases where monkeys had their paws severed by traps and were subsequently maliciously splashed with red paint [^10].
+
+Currently, Kaohsiung City has passed the _Wildlife Conservation Autonomy Ordinance_, which can impose fines of up to NT$10,000 for feeding macaques in specific areas [^11]. However, the law is merely the baseline. At NSYSU, the university has begun promoting "monkey-proof tote bags" and education on "not showing food openly," attempting to find that lost boundary of respect between ten-thousand-year-old settlers and modern students.
 
 ### Conclusion: Relearning How to Be Neighbors
 
-Solving human-monkey conflict isn't about removing the monkeys; it's about changing human behavior. The Formosan Rock Macaque is the closest relative to us on this island; their intimacy in mutual grooming and tenderness toward infants display the most primal emotions of primates.
+To resolve human-macaque conflicts, the key lies not in removing the monkeys, but in changing human behavior. The Taiwan macaque is the creature most closely related to us on this island; their intimacy while grooming in the woods and their care for infants demonstrate the most primal primate emotions.
 
-Rather than treating them as thugs, we should relearn what "appropriate distance" means. After all, on this shared land, we and they are both residents of the island.
+Rather than viewing them as hooligans, we should relearn how to maintain "appropriate distance." After all, on this land where we live together, both we and they are residents of this island.
 
 ---
 
 ## Further Reading
 
-- [Zoo and Exhibition Animal Ethics](/en/society/zoo-and-exhibition-animal-ethics/) — A discussion of captive-animal ethics that complements the "neighbor" framing of wild macaques in this article.
-- [Taiwan Zoos](/en/society/taiwan-zoos/) — Shou Shan Zoo and the Mount Shou macaque population coexist in the same geography.
-- Robert Swinhoe (史溫侯) — The British naturalist who named _Macaca cyclopis_ in 1862; the prehistory of footnotes [^4][^5].
-- [Malayan Night Heron](/en/nature/malayan-night-heron/) — Another case of a wild animal entering human activity zones — but the opposite of the macaque: the macaque approaches humans largely for food incentives, while the night heron's move into the city is closer to habitat expansion. Humans accidentally built urban niches that resemble low-elevation forest.
+- [Zoo and Performing Animal Ethics](/en/society/zoo-and-exhibition-animal-ethics) — Ethical discussions regarding captive animals, complementing the "neighbor" framework of wild macaques in this article.
+- [What Zoos are in Taiwan?](/en/society/taiwan-zoos) — The co-existence of Shoushan Zoo and the Shoushan macaque population in the same geography.
+- [Swinhoe: When a Diplomat Became a Naturalist](/en/people/robert-swinhoe-naturalist) — The backstory of the British naturalist who named _Macaca cyclopis_ in 1862, as mentioned in [^4][^5].
+- [Black-crowned Laughingthrush](/en/nature/malayan-night-heron) — Another case of wildlife entering human activity areas; while macaques approach due to food incentives, the Black-crowned Laughingthrush's entry into cities is closer to habitat expansion—humans accidentally creating urban habitats similar to low-altitude forests.
 
 ## References
 
-[^1]: [NSYSU female student needs BB gun to receive food delivery to avoid Formosan macaques — Vocus](https://vocus.cc/article/62d68611fd8978000162d34e) — A Vocus article documenting the concrete scene of NSYSU's "delivery anti-monkey" campus life.
+[^1]: [Serious Food Robbery Issues by Monkeys at NSYSU; Female Student Uses BB Gun to Collect Food - PNN News](https://news.pts.org.tw/article/519662) — March 2021 report regarding students using BB guns or wooden sticks to protect food during delivery collection.
 
-[^2]: [NSYSU professor's broomstick battle with the Formosan macaque goes viral — Mirror Weekly](https://today.line.me/tw/v3/article/KwkWwXn) — Media coverage of the 2022 viral "Broomstick vs. Naughty Monkey" video.
+[^2]: [NSYSU Professor's "Broom vs. Monkey" Battle Goes Viral - Mirror Media](https://today.line.me/tw/v3/article/KwkWwXn) — Media report on the viral "Broom vs. Rogue Monkey" video from 2022.
 
-[^3]: [Human-Monkey Conflict: A Day at NSYSU? — YouTube](https://www.youtube.com/watch?v=t44iOLV0FGE) — Video records of human-monkey conflict at NSYSU, including macaques breaking into offices and dialing extensions.
+[^3]: [Human-Macaque Conflict: Daily Life at NSYSU? - YouTube](https://www.youtube.com/watch?v=t44iOLV0FGE) — Video documentation of human-macaque conflicts at NSYSU, including monkeys entering offices and dialing extensions.
 
-[^4]: [Formosan Rock Macaque: Swinhoe's Discovery and Naming — Open Museum](https://openmuseum.tw/muse/digi_object/8585f19d3cedbdfcf8290ef26164c6dc) — The Ministry of Culture's Open Museum collection, documenting the 1862 history of Swinhoe naming _Macaca cyclopis_.
+[^4]: [Taiwan Macaque: Swinhoe's Discovery and Naming - Open Museum](https://openmuseum.tw/muse/digi_object/8585f19d3cedbdfcf8290ef26164c6dc) — Archives from the Ministry of Culture's Open Museum recording the scientific history of Swinhoe naming _Macaca cyclopis_ in 1862.
 
-[^5]: [The Civilized Game Swinhoe Saw — Agriharvest](https://www.agriharvest.tw/archives/108299/) — Agriharvest compiles Swinhoe's 19th-century observations of the Formosan Rock Macaque and his "game meat" notes.
+[^5]: [The Civilized Game Seen by Swinhoe - Agri-Media](https://www.agriharvest.tw/archives/108299/) — Agri-Media's compilation of Swinhoe's 19th-century observations and "wild game" records regarding Taiwan macaques.
 
-[^6]: [Macaques are matrilineal — females are in charge — Taiwan Macaque Coexistence Promotion Association](https://twmonkey.com/%E7%8D%BC%E7%8C%B4%E6%98%AF%E6%AF%8D%E7%B3%BB%E7%A4%BE%E6%9C%83/) — The Taiwan Macaque Coexistence Promotion Association explains the matrilineal social structure, female hereditary power, and male migration culture.
+[^6]: [Macaques are a Matriarchal Society; Females are the Bosses - Taiwan Macaque Coexistence Promotion Association](https://twmonkey.com/%E7%8D%BC%E7%8C%B4%E6%98%AF%E6%AF%8D%E7%B3%BB%E7%A4%BE%E6%9C%83/) — Explains the matriarchal structure, female hereditary power, and male migration culture.
 
-[^7]: [Study on Social Grooming in Adult Female Formosan Rock Macaques — Taiwan Master's Theses](https://ndltd.ncl.edu.tw/handle/sg3jfr) — Academic thesis index entry; a study of adult female grooming behavior and the building of alliances through grooming.
+[^7]: [Social Grooming Research of Adult Female Taiwan Macaques - Taiwan Academic Thesis Knowledge Base](https://ndltd.ncl.edu.tw/handle/sg3jfr) — Academic thesis index recording research on the social significance of grooming behavior and alliance building in adult females.
 
-[^8]: [Don't Let the Formosan Rock Macaque Become an "Anthropologist" — Sci-Tech Vista](https://scitechvista.nat.gov.tw/Article/C000003/detail?ID=f93ab151-3742-4235-97ff-2bd1e0049da3) — A Sci-Tech Vista feature analyzing the cross-generational "mistaken learning" of human behavior by macaques.
+[^8]: [Don't Let Taiwan Macaques Become "Anthropologists" - Tech Grand View](https://scitechvista.nat.gov.tw/Article/C000003/detail?ID=f93ab151-3742-4235-97ff-2bd1e0049da3) — Feature article explaining how macaques develop foraging habits due to human feeding and how this spreads through troops.
 
-[^9]: [Mount Shou cleaner's tendon torn after macaque seized her bread — Liberty Times](https://news.ltn.com.tw/news/Kaohsiung/breakingnews/3398642) — Coverage of a 2021 incident on Mount Shou in which a cleaner was injured by a food-snatching macaque.
+[^9]: [Shoushan Cleaner Suffers Ruptured Tendon After Being Robbed of Bread by Macaque - Liberty Times](https://news.ltn.com.tw/news/Kaohsiung/breakingnews/3398642) — Report on the specific incident in December 2020 where a Shoushan cleaner was injured during a macaque robbery.
 
-[^10]: [Mount Chai macaque suffered hand amputation and paint splashing; human feeding may be the cause — Wuo-Wuo](https://wuo-wuo.com/report/106-wuo-weekly-news/1278-harassmacaque) — Animal-protection media Wuo-Wuo's report on post-2019-downgrade macaque-abuse incidents and a contextual analysis of their causes.
+[^10]: [Shoushan Macaque's Paw Severed and Painted; Human Feeding May Be the Cause - Wuo-Wuo](https://wuo-wuo.com/report/106-wuo-weekly-news/1278-harassmacaque) — Animal protection media report analyzing the context and causes of monkey abuse incidents following the 2019 downgrade.
 
-[^11]: [Citizens deliberately feeding triggers macaque riots; Agriculture Bureau can fine up to NT$10,000 — FTV News](https://www.ftvnews.com.tw/news/detail/2025913U11M1) — FTV News coverage of the feeding penalties under Kaohsiung's Wildlife Conservation Self-Government Ordinance.
+[^11]: [Deliberate Feeding Causes Monkey Troop Riots; Agriculture Bureau Can Fine Up to NT$10,000 - PTS News](https://www.ftvnews.com.tw/news/detail/2025913U11M1) — PTS News report on the feeding penalties under Kaohsiung City's _Wildlife Conservation Autonomy Ordinance_.
 
-[^12]: [Constant human disturbance — Mount Chai macaques bear the brunt — NSYSU website (citing Lihpao Daily)](https://www.nsysu.edu.tw/p/404-1000-37155.php?Lang=zh-tw) — The NSYSU website cites a Lihpao Daily report documenting the long-term effects of human feeding on the behavior of Mount Chai macaques.
+[^12]: [Constant Human Encroachment: Shoushan Monkeys Suffer Losses - NSYSU Website (Cited from Taiwan Liberty)](https://www.nsysu.edu.tw/p/404-1000-37155.php?Lang=zh-tw) — NSYSU website citing a Taiwan Liberty report on the long-term impact of human feeding on Shoushan macaque troop behavior.
+
+[^13]: [Fooden & Wu, Systematic review of the Taiwanese macaque (2001)](https://archive.org/stream/systematicreview98food/systematicreview98food_djvu.txt) — Records de Mailla's arrival in 1715, Swinhoe's collection of the first scientific specimens around 1862, and speculation on the origin of the species name _cyclopis_.
