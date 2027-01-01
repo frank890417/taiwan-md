@@ -1,16 +1,16 @@
 ---
-title: 'Die Pilgerschaft der Dajia-Mazu: Eine millionenstarke Religionsveranstaltung und ein Experiment der Zivilgesellschaft'
-description: 'Die jährliche Dajia-Mazu-Pilgerschaft im Frühling des lunisolaren Kalenders zieht mit einer halben Million Gläubigen, die entweder Weihrauch in den Händen halten oder einfach bequeme Kleidung tragen, eine neuntägige, acht nächtliche Pilgerschaft über mehrere hundert Kilometer in Taiwan hinter sich. Eingeschätzt von der internationalen Medienplattform Discovery als eine der drei größten religiösen Veranstaltungen weltweit, ist dieses traditionelle Volksfest weit mehr als ein bloßes rituelles Fest. Es ist eine fesselnde soziologische Erscheinung, in der historische Macht, ethnisches Gedächtnis und eine starke, bürgerschaftliche Unterstützungsnetzwerke miteinander verwoben sind.'
+title: 'Dajia Mazu-Wallfahrt: Ein religiöses Großereignis für Millionen und ein Experiment der Zivilgesellschaft'
+description: 'Die jährliche Dajia Mazu-Wallfahrt im dritten Mondmonat ist nicht nur ein Volksfest, das von Discovery als eines der drei größten religiösen Ereignisse der Welt bezeichnet wird, sondern auch ein soziologisches Phänomen aus Geschichte, kollektiver Erinnerung und zivilgesellschaftlicher Solidarität.'
 date: 2026-08-13
 category: 'Culture'
 tags:
   [
-    'Dajia-Mazu',
-    'Pilgerschaft',
-    'Zhenlantempel',
+    'Dajia Mazu',
+    'Wallfahrt',
+    'Zhenlan-Tempel',
     'Volksglaube',
     'Zivilgesellschaft',
-    'taiwanesische Kultur',
+    'taiwanische Kultur',
   ]
 subcategory: '宗教與民俗'
 author: 'Taiwan.md Contributors'
@@ -20,76 +20,75 @@ lastHumanReview: false
 readingTime: 15
 curation: 'incubating'
 translatedFrom: 'Culture/大甲媽祖遶境.md'
-sourceCommitSha: '9d6f6678a'
-sourceContentHash: 'sha256:c6ff5ec261e11e72'
-sourceBodyHash: 'sha256:9ca9ab3653bc089e'
-translatedAt: '2026-09-14T14:50:08+08:00'
+sourceCommitSha: '9dd76a7e35'
+sourceContentHash: 'sha256:8725cba5827e48a2'
+sourceBodyHash: 'sha256:485529569dc2e21d'
+translatedAt: '2027-01-01T08:53:16+08:00'
+translatedBy: 'ollama:gemma4:26b'
 ---
 
-> **30 秒概覽：** Jedes Jahr im Frühling des lunisolaren Kalenders versammeln sich Hunderttausende Gläubige, einige mit Weihrauch in den Händen, andere in einfacher Kleidung, um der Dajia-Mazu-Pilgerschaft in Taichung zu folgen. Über neun Tage und acht Nächte, mehrere hundert Kilometer zu Fuß, begleiten sie die heilige Mazu-Mazu-Prozession. Dieses von internationalen Medien wie Discovery als eine der drei größten religiösen Veranstaltungen weltweit angesehene "Dajia-Mazu-Pilgerschaft" ist weit mehr als ein einfaches Volksglaubensritual. Es ist ein soziales Experiment, das historische Macht, ethnisches Gedächtnis und ein starkes bürgerschaftliches Unterstützungsnetzwerk miteinander verbindet und die beeindruckende Solidarität und den Gemeinschaftsgeist der taiwanesischen Unterklasse demonstriert.
+> **30-Sekunden-Überblick:** Jeden Jahr im dritten Mondmonat folgen Millionen von Gläubigen, die Weihrauchstäbchen halten oder leicht gekleidet sind, der Mazu-Sänfte des Zhenlan-Tempels in Dajia (Taichung) auf einer neuntägigen und achtnachtigen Pilgerreise über hunderte Kilometer. Dieses als eines der drei größten religiösen Ereignisse der Welt gepriesene „Dajia Mazu-Wallfahrt“ hat den Rahmen des reinen Volksglaubens längst überschritten. Es ist ein Experiment der Zivilgesellschaft, das die Verbindung zwischen verschiedenen Landkreisen Zentraltaiwans herstellt, soziale Klassenunterschiede auflöst und durch die Kultur der „Diǎnxīndān“ (kostenlose Verpflegungsstationen) entlang der Route die enorme Kohäsionskraft und den gegenseitigen Beistand der taiwanischen Basisgesellschaft perfekt demonstriert.
 
-Wenn man in Taiwans jährlichem Veranstaltungskalender eine Kollektivzeremonie sucht, die den größten Eindruck hinterlässt und die stärkste Mobilisierung erreicht, ist die "Verrückte Mazu" im Frühling des lunisolaren Kalenders eindeutig die beste Wahl[^3]。Wenn die Glocke des Zhenlantempels in Dajia ertönt, versammeln sich Hunderttausende Gläubige und Anhänger verschiedener Gruppen zu einer endlosen Menschenmenge, die eine Pilgerschaft über mehrere hundert Kilometer durch Taichung, Changhua, Yunlin und Chiayi unternimmt[^8]。Dieses von der renommierten Medienplattform Discovery als eine der drei größten religiösen Veranstaltungen weltweit ausgezeichnete Fest trägt nicht nur Jahrhunderte historischer Erinnerung in sich, sondern hat sich auch zu einem einzigartigen kulturellen und sozialem Phänomen in der modernen Gesellschaft entwickelt[^4]。
+Wenn man im Jahreskalender Taiwans eine kollektive Zeremonie mit der größten Erschütterungskraft und Mobilisierungskraft auswählen müsste, wäre das „Mazu-Fieber“ im dritten Mondmonat zweifellos die erste Wahl[^3]. Wenn die Gongs des Zhenlan-Tempels in Dajia ertönen, sammeln sich Millionen von Gläubigen und verschiedene Prozessionsgruppen zu einer endlosen Menschenmenge, die eine über 300 Kilometer lange Pilgerreise durch die vier Landkreise Taichung, Changhua, Yunlin und Chiayi antritt[^8]. Dieses Fest, das vom internationalen Sender _Discovery_ als eines der drei größten religiösen Ereignisse der Welt eingestuft wurde, trägt nicht nur jahrhundertealte historische Erinnerungen in sich, sondern hat sich in der modernen Gesellschaft zu einem einzigartigen kulturellen und sozialen Phänomen entwickelt[^4].
 
-Wenn man die Dajia-Mazu-Pilgerschaft jedoch nur als eine traditionelle religiöse Praxis oder ein lokales Götzenfest betrachtet, verpasst man ihren wahren modernen Wert. Diese neuntausendachtundzwanzigstündliche Pilgerschaft ist in Wirklichkeit ein groß angelegtes Experiment der Zivilgesellschaft, das tief in das tägliche Leben der taiwanesischen Menschen verwurzelt ist.
+Wer die Dajia Mazu-Wallfahrt jedoch lediglich als traditionistischen religiösen Aberglauben oder ein lokales Fest betrachtet, verpasst ihren zentralen modernen Wert. Diese neuntägige Pilgerreise ist im Wesentlichen ein groß angelegtes Experiment der Zivilgesellschaft, das tief im Alltag der Menschen in Taiwan verwurzelt ist.
 
-## Historische Wurzeln und die Entwicklung des göttlichen Netzwerks
+## Historische Wurzeln und die Evolution religiöser Netzwerke
 
-Die Geschichte der Dajia-Mazu-Pilgerschaft kann bis ins Yongzheng-Reich der Qing-Dynastie zurückgeführt werden[^8]。Laut historischen Dokumenten und der Religionskulturkarte des Innenministeriums Taiwans wurde um das Jahr 1730 (das achte Jahr von Yongzheng), als der Fujianer Lin Yongxing die von ihm getragenen Mazu-Opfer mitbrachte und in der Festung Dajia in Taiwan ansiedelte, schrittweise von lokalen Gläubigen und Gelehrten das Tempelgelände für Mazu errichtet, wodurch das Zhenlan-Tempel-Geländer entstand[^8]。
+Die Geschichte der Dajia Mazu-Wallfahrt lässt sich bis zur Yongzheng-Ära der Qing-Dynastie zurückverfolgen[^8]. Laut Dokumenten und dem „Taiwan Religious Culture Map“ des Innenministeriums brachte Lin Yongxing, ein Bewohner aus Meizhou (Fujian), um das Jahr 1730 (das achte Jahr der Yongzheng-Ära) die Mazu-Verehrung nach Dajiabao in Taiwan. Die lokalen Gläubigen und Honoratioren errichteten daraufhin den heute hochverehrten Zhenlan-Tempel[^8].
 
-In der frühen Entwicklung war das Tempelgeländer für Mazu in Dajia noch nicht die dominierende Kraft. Forschungsarbeiten zeigen, dass die aktive Förderung von langen Pilgerschaften und Prozessionen durch Mazu in Dajia teilweise darauf abzielte, durch externe Kontakte (wie das Nordstrand-Temple in Beihai oder andere Tempel) göttliche Kraft zu erlangen und die Verbindungen zu stärken, wodurch die Stellung innerhalb des regionalen religiösen Netzwerks gesichert und die Loyalität der Gläubigen erweitert werden konnte[^2]。Mit der Entwicklung der Zeit hat sich die Pilgerschaftsroute von einigen spezifischen Stätten allmählich zu dem heute festgelegten neuntägigen und achtnächtlichen Programm entwickelt, das schließlich beim Tempel Fengtian in Xingang endet. Jeder Tempel und jedes Dorf entlang des Weges hat auf der Zeitleiste der Geschichte enge politische, ethnisches und wirtschaftliche Verflechtungen aufgebaut.
+In der frühen Entwicklungsphase nahm der Zhenlan-Tempel nicht sofort eine dominierende Stellung ein. Wissenschaftliche Untersuchungen zeigen, dass die aktive Förderung langer Pilgerreisen und Wallfahrten durch die Dajia Mazu teilweise darauf abzielte, durch die Suche nach spiritueller Kraft und die Verknüpfung von Routen mit anderen Tempeln (wie dem Beigang Chaotian-Tempel) die eigene Position im regionalen religiösen Netzwerk zu festigen und die Bindung der Gläubigen zu stärken[^2]. Im Laufe der Zeit entwickelte sich die Route von spezifischen Orten hin zur heutigen festen neuntägigen Reise nach Xingang Fengtian-Tempel. Jeder Tempel und jedes Dorf entlang des Weges knüpfte so über die historische Achse dichte politische, ethnische und wirtschaftliche Bündnisse.
 
-## Die Kultur der kostenlosen Versorgung und die Ökonomie der Bewegung
+## Die „Diǎnxīndān“ und die Ökonomie der bedingungslosen Großzügigkeit
 
-Für ausländische Beobachter oder junge Menschen, die die Dajia-Mazu-Pilgerschaft zum ersten Mal erleben, ist es oft nicht die Ehrhaftigkeit des göttlichen Schaises, die sie beeindruckt, sondern die endlos erscheinende Kultur der "kostenlosen Versorgung" entlang des Weges[^3]。
+Für ausländische Beobachter oder die jüngere Generation, die zum ersten Mal an der Dajia Mazu-Wallfahrt teilnimmt, ist oft nicht die Erhabenheit der Sänften am beeindruckendsten, sondern die ununterbrochene Kultur des „kostenlosen Teilens“ entlang der Strecke[^3].
 
-Entlang der langen Pilgerschaftsroute können Menschen oft kostenlose Versorgungsstände finden, die von Einheimischen, Unternehmen oder Freiwilligen initiiert wurden. Von frisch frittiertem Reisgericht, Schweinefuß, Reisnudeln, bis zu erfrischendem Bohnensuppe, Früchten, Sportgetränken, sogar kostenlosen Massage- und Fußbadestationen – all diese Versorgungsmittel werden von Gläubigen selbst bezahlt und kostenlos an alle unbekannten Pilger verteilt.
+An den langen Straßen, die die Prozessionsroute säumen, sieht man häufig von Anwohnern, Unternehmen oder Freiwilligengruppen spontan errichtete „Diǎnxīndān“ (Verpflegungsstationen). Von Klebreis mit Fleisch (Yòufàn), Fleisch-Zongzi und Reisnudeln bis hin zu erfrischender Mungbohnensuppe, Obst, Sportgetränken sowie sogar kostenlosen Massagen und Waschstationen für die Füße – all diese Vorräte werden von Gläubigen aus eigener Tasche bezahlt und allen fremden Pilgern (Xiāngdīngjiǎo) kostenlos zur Verfügung gestellt.
 
-Diese uneigennützige Großzügigkeit beruht nicht auf offiziellen Verwaltungsvorschriften oder kommerziellen Transaktionen, sondern auf einer tief verwurzelten religiösen Dankbarkeit und Tradition der Gegenseitigkeit. Die Gläubigen glauben fest an die Lehre "Es ist besser zu geben als zu empfangen", und sie drücken ihre Dankbarkeit gegenüber den Göttern durch die Hingabe ihrer Arbeitskraft und Nahrung, während sie zugleich für sich selbst und ihre Familien gutes Karma aufbauen. Diese mobile, kostenlose Ökonomie ist in der hochkapitalistischen modernen Gesellschaft äußerst selten und herzlich, und sie zerstört in wenigen Tagen die Barrieren zwischen Menschen, wodurch die ganze Pilgerschaftsroute zu einem Utopie der Gegenseitigkeit und des Vertrauens wird.
+Diese uneigennützige Großzügigkeit basiert weder auf staatlichen Anordnungen noch auf kommerziellem Austausch, sondern entspringt einem tiefen religiösen Bedürfnis nach Dankbarkeit und der Tradition des gegenseitigen Beistands. Gläubige sind fest davon überzeugt, dass „Geben glücklicher macht als Nehmen“. Durch die Spende von Arbeitskraft und Nahrung drücken sie ihre Dankbarkeit gegenüber der Gottheit aus und sammeln gleichzeitig spirituelles Verdienst (Fúbào) für sich und ihre Familien. Diese mobile, bedingungslose Ökonomie wirkt in einer hochkapitalisierten modernen Gesellschaft besonders außergewöhnlich und warmherzig; sie bricht innerhalb weniger Tage die soziale Distanz zwischen den Menschen auf und verwandelt die gesamte Route in eine Utopie des Vertrauens und der gegenseitigen Hilfe.
 
-## Die Auflösung sozialer Klassen und ein Mikrokosmos der modernen Demokratie
+## Auflösung von Klassenschranken: Ein Mikrokosmos der modernen Demokratie
 
-Ein weiteres faszinierendes soziologisches Merkmal der Dajia-Mazu-Pilgerschaft ist ihre Fähigkeit, die bestehenden sozialen Klassen für eine gewisse Zeit zu verwischen.
+Ein weiteres faszinierendes soziologisches Merkmal der Dajia Mazu-Wallfahrt ist die temporäre Auflösung alltäglicher sozialer Schichten.
 
-In der langen, mehrere hundert Kilometer lange Marschkolonne befinden sich Unternehmer, Politiker, Professoren, Fabrikarbeiter, Taxifahrer und Rentner, alle in einfacher Kleidung, alle unter dem selben Sonnenschein und Regen, alle mit dem gleichen Schritt. In dieser Situation ist es irrelevant, wie hoch jemand im sozialen Status steht, wie reich er ist oder wie hoch sein Bildungsabschluss ist. Entscheidend ist nur, ob man die Beine noch hält und die Ausdauer hat.
+In der hunderte Kilometer langen Prozession tragen Unternehmer, Politiker, Professoren, Fabrikarbeiter, Taxifahrer und Rentner dieselbe praktische Kleidung und trotzen gemeinsam der Hitze und dem Regen. Hier spielt es keine Rolle, welchen sozialen Status, Reichtum oder akademischen Grad man besitzt; das Einzige, was darüber entscheidet, ob man durchhält, sind die eigenen Beine und die Willenskraft.
 
-Dieses kollektive Erlebnis der "Klassenlosigkeit" erzeugt bei den Teilnehmern ein starkes Gefühl der Gemeinschaft und Identität. Viele politische Persönlichkeiten betrachten die Teilnahme an der Pilgerschaft als eine wichtige Gelegenheit, ihre Nähe zum Volk zu zeigen. Dennoch bleibt die wahre Orchestrierung der Veranstaltung stets bei den einfachen Menschen, die still am Rand der Straße gehen und mit ihren Füßen die Geschichte schreiben.
+Diese „deklassierende“ kollektive Erfahrung schafft ein starkes Gefühl der Identität und Gemeinschaft. Viele Politiker nutzen die Teilnahme als wichtiges politisches Ritual, um Volksnähe zu demonstrieren. Doch ungeachtet dessen, wie sehr sich Politiker durch die Menge bewegen, sind es stets die einfachen Menschen, die im Stillen an den Seiten der Prozession gehen und mit ihren Füßen Geschichte schreiben, die den Rhythmus dieses Ereignisses bestimmen.
 
-## Die digitale Revolution und die Erneuerung traditioneller Bräuche
+## Digitale Transformation und die moderne Wiedergeburt des Brauchtums
 
-Mit dem Beginn des 21. Jahrhunderts hat die Dajia-Mazu-Pilgerschaft auch einer tiefgreifenden technologischen und digitalen Transformation unterzogen. Die Zeit, in denen man nur durch mündliche Übertragung oder gedruckte Handbücher die Position der Pilgerkolonne verfolgen konnte, ist vorbei. Heute ist die Dajia-Mazu-Pilgerschaft als eine der religiösen Aktivitäten mit der höchsten technischen Dichte weltweit bekannt.
+Mit dem Eintritt in das 21. Jahrhundert hat die Dajia Mazu-Wallfahrt eine massive technologische und digitale Transformation erfahren. Die Zeit, in der man sich nur auf mündliche Überlieferungen oder Papierhandbücher verlassen konnte, um die Position der Prozession zu bestimmen, ist vorbei. Heute gilt die Wallfahrt als eine der „technologisch fortschrittlichsten“ religiösen Aktivitäten der Welt.
 
-Die Gläubigen können nicht nur über die offizielle "Zhenlan-Tempel"-App oder GPS-Positionierungssysteme in Echtzeit die genauen Positionen der göttlichen Schaines bestimmen, sondern auch auf sozialen Medien 24-Stunden-Übertragungen verfolgen. Diese perfekte Verbindung von traditionellen Bräuchen und modernster Technologie hat nicht nur die Beteiligungshürden für junge Menschen erheblich gesenen, sondern zieht auch zahlreiche einheimische und ausländische Touristen an, die über digitale Geräte von zu Hause teilnehmen können, wodurch die lokale religiöse Kultur erfolgreich auf die internationale Bühne tritt.
+Gläubige können nicht nur über die „Dajia Mazu“-App oder GPS-Systeme den Echtzeitstandort der Sänfte verfolgen, sondern auch über soziale Medien 24-Stunden-Livestreams verfolgen. Diese perfekte Verbindung von Tradition und High-Tech hat die Hürden für die jüngere Generation gesenkt und zieht zahlreiche in- und ausländische Touristen an, die digital teilnehmen. Dies ermöglicht es der lokalen religiösen Kultur Taiwans, erfolgreich auf die internationale Bühne zu treten.
 
-## Schlussfolgerung: Die Spuren des taiwanesischen Geistes in Bewegung
+## Fazschluss: Ein fließendes Abbild des Geistes Taiwans
 
-Die jährliche Massenmigration im Frühling des lunisolaren Kalenders ist weit mehr als ein einfaches Gebet. Es ist ein Fossil der taiwanesischen Geschichte, eine demokratische Übung der Kompromisse und Verbindungen zwischen Ethnien und lokalen Gemeinschaften, und zugleich ein großer Auftritt für die Toleranz, Großzügigkeit und Ausdauer der einfachen Menschen.
+Diese jährliche Massenbewegung im dritten Mondmonat ist längst mehr als ein bloßes Gebetsritual. Sie ist ein lebendiges Fossil der historischen Erinnerung Taiwans, eine demokratische Übung des Kompromisses und der Vernetzung zwischen ethnischen Gruppen und lokalen Gesellschaften und die größte Bühne, auf der das einfache Volk Inklusivität, Großzügigkeit und Resilienz zeigt.
 
-Wenn die göttliche Schaines langsam durch die engen Gassen der Stadt zieht, begleitet von Hunderttausenden Menschen, ist das laute Knall der Feuerwerke und das unermüdliche Rufen von "Kommt rein! Kommt rein!" nicht nur ein frommer Aufruf an die Götter, sondern auch eine kollektive Erklärung der taiwanesischen Insel, dass sie im Sturm und Regen weitergeht und sich immer wieder neu zusammenfindet.
+Wenn die Mazu-Sänfte inmitten von zehntausenden Menschen langsam durch die Straßen zieht, sind der ohrenbetäubende Lärm der Feuerwerkskörper und die unaufhörlichen Rufe „Jìn o! Jìn o!“ (Vorwärts!) nicht nur ein frommer Ruf an die Gottheit, sondern eine kollektive Erklärung der Menschen auf dieser Insel: dass sie auch im Sturm immer wieder Konsens finden und gemeinsam voranschreiten.
 
 ---
 
 ## Referenzen
 
-[^1]: [Mazu und Seine Familie: Die historischen Spuren und kulturelle Erneuerung der millionenfachen Pilgerschaft](https://www.twreporter.org/topics/mazu-pilgrimage) — Eine tiefgehende Analyse der Berichterstattung über die historische Entwicklung und die moderne gesellschaftliche Bedeutung der Dajia-Mazu-Pilgerschaft und der Baiya-Mazu-Pilgerschaft.
+[^1]: [Mazu und ihre Familie: Historische Spuren und kulturelle Erneuerung der Millionen-Pilgerfahrt](https://www.twreporter.org/topics/mazu-pilgrimage) — Eine tiefgehende Analyse von Reporter über die historische Entwicklung und die heutige soziale Bedeutung der Dajia- und Baishatun-Mazu-Wallfahrten.
 
-[^2]: [Hong Yingfa / Über das Zusammentreffen von Individuum und Öffentlichkeit: Die rituellen Veränderungen der Dajia-Mazu-Pilgerschaft](https://www.twreporter.org/a/opinion-dajia-mazu-pilgrimages-ritual-change) — Der Gelehrte Hong Yingfa analysiert detailliert die historischen Veränderungen der religiösen Rituale und die Bedeutung der räumlichen Routen der Dajia-Mazu-Pilgerschaft.
+[^2]: [Hong Ying-fa / Schnittpunkt zwischen Individuum und Öffentlichkeit: Rituelle Veränderungen der Dajia Mazu-Wallfahrt](https://www.twreporter.org/a/opinion-dajia-mazu-pilgrimages-ritual-change) — Der Wissenschaftler Hong Ying-fa analysiert detailliert den historischen Wandel der religiösen Rituale und die räumliche Bedeutung der Routen.
 
-[^3]: [Mit der Dajia-Mazu-Pilgerschaft unterwegs: Die pure Gesellschaft in der Erinnerung der Pilgerschaft](https://www.cw.com.tw/article/5089193) — Eine tiefgehende Berichterstattung der Magazin "China Times" über die Kultur der kostenlosen Versorgung entlang der Dajia-Mazu-Pilgerschaft und die einfache Menschlichkeit der taiwanesischen Unterklasse.
+[^3]: [Auf den Spuren der Dajia Mazu: Erleben einer schlichten Gesellschaft während der Wallfahrt](https://www.cw.com.tw/article/5089193) — Ein Tiefenbericht des _天下雜誌_ (天下雜誌) über die Kultur der „Diǎnxīndān“ und die menschliche Wärme der taiwanischen Basisgesellschaft.
 
-[^4]: [Dajia-Mazu-Pilgerschaft - Religionskulturkarte Taiwans](https://taiwangods.moi.gov.tw/html/landscape/1_0011.aspx?i=39) — Die offizielle Religionskulturkarte des Innenministeriums Taiwans dokumentiert die Herkunft, die historische Entwicklung und den kulturellen Wert der Dajia-Mazu-Pilgerschaft.
+[^4]: [Dajia Zhenlan-Tempel Mazu-Wallfahrt - Taiwan Religious Culture Map](https://taiwangods.moi.gov.tw/html/landscape/1_0011.aspx?i=39) — Die offizielle religiöse Landkarte des Innenministeriums dokumentiert den Ursprung, die Geschichte und den kulturellen Wert der Wallfahrt.
 
-[^5]: [Die "Mazu-Ökonomie", die von der Pandemie gestört wurde](https://newslab.pts.org.tw/news/222) — Das taiwanesische öffentliche Rundfunknetz erforscht die massive wirtschaftliche Wertschöpfung und die gesellschaftliche Auswirkung der neuntägigen, millionenfachen Pilgerschaft der Dajia-Mazu.
+[^5]: [Die durch die Pandemie gestörte „Mazu-Ökonomie“ der Dajia Mazu-Wallfahrt](https://newslab.pts.org.tw/news/222) — Ein Bericht von _PTS News_ über die enorme wirtschaftliche Wertschöpfung und soziale Auswirkungen hinter der neuntägigen Pilgerreise.
 
-[^6]: [Globales Informationsnetz des Dajia-Zhenlan-Tempels](https://www.dajiamazu.org.tw/) — Die offizielle Website des Dajia-Zhenlan-Tempels bietet offizielle Informationen über die Geschichte des Glaubens an Mazu, die Planung der Pilgerschaftsroute und die jährlichen Veranstaltungen.
+[^6]: [Offizielle Website des Zhenlan-Tempels in Dajia](https://www.dajiamazu.org.tw/) — Die offizielle Website bietet Informationen zur Geschichte des Mazu-Glaubens, Routenplanungen und jährlichen Aktivitäten.
 
-[^7]: [Mad About Mazu: Die Leidenschaft und Philanthropie der Pilgerschaften](https://www.taiwan-panorama.com/en/Articles/Details?Guid=723424aa-fc92-4323-bccc-1fb32408464d&CatId=10&postname=Mad%20About%20Mazu%3A-The%20Passion%20and%20Philanthropy%20of%20Pilgrimages) — Eine englischsprachige Sonderausgabe des Magazins "Taiwan Panorama" berichtet über die Leidenschaft, Wohltätigkeit und den Einsatz der Freiwilligen bei der Dajia-Mazu-Pilgerschaft.
+[^7]: [Mad About Mazu: The Passion and Philanthropy of Pilgrimages](https://www.taiwan-panorama.com/en/Articles/Details?Guid=723424aa-fc92-4323-bccc-1fb32408464d&CatId=10&postname=Mad%20About%20Mazu%3A-The%20Passion%20and%20Philanthropy%20of%20Pilgrimages) — Ein englischsprachiger Bericht der _光華雜誌_ über die Leidenschaft, Wohltätigkeit und den Freiwilligengeist der Dajia-Wallfahrt.
 
-[^8]: [Mazu-Pilgerschaft vom Zhenlan-Tempel in Dajia - Religionskulturkarte Taiwans (Englisch)](https://taiwangods.moi.gov.tw/html/landscape_en/1_0011.aspx?i=39) — Offizielle englische Dokumente des Innenministeriums Taiwans dokumentieren den historischen Kontext der Tempelerrichtung und Pilgerschaft der Dajia-Mazu seit 1730.
+[^8]: [Mazu Pilgrimage from Zhenlan Temple, Dajia - Taiwan Religious Culture Map (English Edition)](https://taiwangods.moi.gov.tw/html/landscape_en/1_0011.aspx?i=39) — Offizielle englische Daten des Innenministeriums zur Geschichte des Tempelbaus und der Pilgerfahrten seit 1730.
 
-[^9]: [Dajia-Mazu-Pilgerschaft - Wikipedia](https://en.wikipedia.org/wiki/Dajia_Mazu_Pilgrimage) — Wikipedia dokumentiert detailliert das Ausmaß der Dajia-Mazu-Pilgerschaft, die Bewertung durch internationale Medien (Discovery-Kanal als eine der drei größten religiösen Veranstaltungen weltweit) und den Ablauf der Veranstaltung.
+[^9]: [Dajia Mazu Pilgrimage - Wikipedia](https://en.wikipedia.org/wiki/Dajia_Mazu_Pilgrimage) — Englischer Wikipedia-Artikel über den Ablauf der Wallfahrt, die Sänften und die Prozessionsgruppen.
 
-[^10]: [Die drei größten religiösen Veranstaltungen der Welt finden in Taiwan statt! Die Herkunft und Legende der Dajia-Mazu-Pilgerschaft](https://www.youtube.com/watch?v=2EDDzGOJLNI) — Ein Video-Themenspecial, das den historischen Kontext, die Verbindungen zwischen dem Zhenlan-Tempel und dem Nordstrand-Temple sowie die gesellschaftliche Auswirkung der Dajia-Mazu-Pilgerschaft systematisch zusammenfasst.
+[^10]: [Die drei größten religiösen Ereignisse der Welt in Taiwan! Ursprung und Legende der Dajia Mazu-Wallfahrt](https://www.youtube.com/watch?v=2EDDzGOJLNI) — Ein Video-Feature zur historischen Entwicklung und zum Zusammenhang zwischen dem Zhenlan- und dem Chaotian-Tempel.
 
-[^11]: [【Podcast】Die Geschichte von Taiwanern und Mazu: Die göttliche Schaines von Dajia bleibt in seiner Familie, während die Asche von Mazu in Nordstrand als Soldat dient](https://www.twreporter.org/a/podcast-2023-04-26) — Ein Podcast der "Reporter"-Reihe mit einem exklusiven Interview von lokalen Geschichte- und Kulturarbeitern und Journalisten über die Erhaltung der göttlichen Schaines und die familiäre Glaubensüberlieferung.
-
-[^12]: [Soziologische Beobachtungen und moderne Transformationen der Dajia-Mazu-Pilgerschaft](https://www.facebook.com/sinicaedu/posts/%E5%A6%82%E4%BD%95%E5%9C%A8%E9%98%B2%E7%96%AB%E8%88%87%E6%B0%91%E4%BF%97%E6%B4%BB%E5%8B%95%E4%B8%AD%E5%8F%96%E5%BE%97%E6%9C%80%E5%A4%A7%E5%85%AC%E7%B4%85%E6%95%B8-%E4%B9%9F%E8%A8%B1%E5%8F%AF%E4%BB%A5%E5%85%88%E4%BA%86%E8%A7%A3%E7%82%BA%E4%BD%95%E8%A6%81%E9%80%B2%E9%66%89%E7%82%BA%E4%BD%95%E8%A6%81%E7%B9%9E%。%82%/) — Ein Gelehrter vom Institut für Ethnologie der Akademie der Forschung über die räumlichen Aspekte der Rituale, die Organisation der Gruppen und die sozialen Verträge der Dajia-Mazu-Pilgerschaft.
+[^11]: [【Podcast】Die Geschichte der Taiwaner und Mazu: Die Sänfte in der Familie, die Asche des Beigang-Mazu beim Militärdienst](https://www.twreporter.org/a/podcast-2023-04-26) — Ein Podcast von _報導者_ (Reporter) mit Interviews über die Bewahrung der Sänften und familiäre Glaubensgeschichten.
