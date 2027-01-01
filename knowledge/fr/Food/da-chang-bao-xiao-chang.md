@@ -19,10 +19,11 @@ lastHumanReview: false
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'Food/大腸包小腸.md'
-sourceCommitSha: '33cbec658d'
-sourceContentHash: 'sha256:3f97cae5733af4e2'
-sourceBodyHash: 'sha256:3e8a8c6a8e1706a0'
-translatedAt: '2026-12-09T01:39:25.426340+00:00'
+sourceCommitSha: '659be399d4'
+sourceContentHash: 'sha256:32d0959d55c15682'
+sourceBodyHash: 'sha256:ded58fd43537b74a'
+translatedAt: '2027-01-01T07:38:12.793693+00:00'
+patchedBy: 'ollama:gemma4:26b'
 ---
 
 # Le « grand intestin enveloppant le petit » : le riz gluant n'est pas du pain, mais il transforme la saucisse en hot-dog taïwanais
@@ -86,15 +87,15 @@ Inversement, l'article des auteurs anglophones note également une autre voie de
 
 Dans les données nutritionnelles locales, le Bureau de la santé du comté de Changhua enregistre une collation de « grand intestin enveloppant le petit » dans un magasin du canton de Tianwei, indiquant une portion de 130 grammes et 362 kilocalories, avec les valeurs en glucides, protéines, lipides et fibres alimentaires. Ces chiffres ne décrivent qu'un échantillon unique de ce magasin spécifique et ne peuvent servir de garantie nutritionnelle pour tous les stands. Ils nous rappellent cependant que cette collation n'a pas un seul composant « riz » ou « viande », mais contient simultanément un plat principal, de la viande, des graisses et de petites quantités de légumes. [^10]
 
-## L'histoire de l'origine doit laisser un vide
+## Laisser une part d'ombre à l'histoire des origines
 
-« Originaire des Hakka de Hualien, popularisé dans les années 1990 » est le récit le plus courant dans les articles chinois publics. Les articles de l'Administration de l'immigration du Ministère de l'Intérieur et de la Fondation Voir Taïwan le notent ainsi, cette dernière intégrant la collation pour le travail itinérant, le jeu de dés, le charbon de bois et le marché de nuit dans une seule histoire. [^1] [^6]
+« Originaire des Hakka de Hualien et devenu populaire dans les années 1990 » est l'ensemble de récits le plus fréquemment rencontré dans les articles chinois publics actuels. Les articles de l'Administration de l'immigration du Ministère de l'Intérieur et de la Fondation Voir Taïwan mentionnent tous deux Hualien et les années 1990 ; la mention des Hakka n'apparaît que dans l'article de la Fondation Voir Taïwan. Ce dernier intègre également dans un même récit les collations emportées pour le travail, les paris aux dés, le charbon de bois et les marchés de nuit. [^1] [^6]
 
-Mais « répété par de nombreux articles » n'est pas égal à « prouvé par la recherche historique ». Ces deux données relèvent de présentations culturelles ou de pages d'histoires culinaires ; elles peuvent expliquer une mémoire locale en circulation, mais ne peuvent répondre seules à la question du premier stand, de son nommeur, ou de son entrée formelle dans les marchés de nuit de tout le pays. Une écriture honnête consiste à considérer Hualien et les années 1990 comme les candidats de départ des récits actuellement visibles, plutôt que de les écrire comme un certificat de naissance incontestable. [^1] [^2]
+Cependant, le fait qu'une information soit « répétée dans de nombreux articles » ne signifie pas qu'elle a été « prouvée par la recherche historique ». Ces deux sources relèvent de la présentation culturelle ou du récit gastronomique ; elles illustrent une mémoire locale circulant dans l'espace public, mais ne peuvent répondre seules à la question de savoir où se trouvait le premier stand, qui lui a donné son nom ou quand il est officiellement entré dans les marchés de nuit de tout Taïwan. Une approche plus honnête consisterait à considérer Hualien et les années 1990 comme des candidats potentiels au point de départ du récit actuel, plutôt que de les présenter comme un acte de naissance incontestable. [^1] [^2]
 
-Ce maintien du vide ne diminue pas le « grand intestin enveloppant le petit », au contraire, il le rend plus proche d'un aliment de rue réel. Les collations de rue ont rarement une présentation d'entreprise préservant chaque modification. Elles apparaissent généralement d'abord dans un stand, sont imitées par d'autres, voient leurs ingrédients et noms modifiés, et sont finalement emportées par les consommateurs avec un mot facile à retenir. L'histoire du « grand intestin enveloppant le petit » n'est peut-être pas l'instant où une personne a mis deux saucisses ensemble, mais un processus graduel par lequel une forme a été reconnue collectivement par les marchés de nuit.
+Cette réserve ne vise pas à affaiblir le _dàcháng bāo xiǎocháng_, elle le rend au contraire plus proche de la réalité d'une nourriture de rue. Il est rare qu'un snack de rue dispose d'une présentation d'entreprise qui documente chacune de ses évolutions. En général, il apparaît d'abord sur un stand, puis est imité par d'autres vendeurs, dont les ingrédients ou le nom sont modifiés, pour finir par être adopté par les consommateurs grâce à une expression mémorable. L'histoire du _dàcháng bāo xiǎocháng_ n'est peut-être pas l'instant précis où quelqu'un a placé deux saucisses ensemble, mais plutôt un processus par lequel cette forme a été progressivement reconnue par la communauté des marchés de nuit.
 
-Lorsqu'on ne trouve pas d'inventeur unique, ne comblez pas le vide par l'imagination. Placez côte à côte les récits de popularisation confirmés, les vides restant à étudier, et la raison pour laquelle nous nous souvenons de ce nom.
+Lorsqu'on ne trouve pas d'inventeur unique, il ne faut pas combler les vides par l'imagination. Présentez côte à côte devant le lecteur les versions populaires confirmées, les zones d'ombre restant à étudier et les raisons pour lesquelles ce nom est resté gravé dans nos mémoires.
 
 ## Après une bouchée, ce qui reste est le riz
 
