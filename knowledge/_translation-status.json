@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2027-01-01T10:36:08+08:00",
-    "zhCommitHead": "7c53670966",
+    "lastUpdated": "2027-01-01T11:17:53+08:00",
+    "zhCommitHead": "3ffba98116",
     "totalZh": 1566,
     "activeLanguages": [
       "en",
@@ -85,26 +85,26 @@
       },
       "hi": {
         "total_zh": 1566,
-        "fresh": 1004,
+        "fresh": 1005,
         "stale": 314,
         "metadata_stale": 35,
-        "missing": 213,
+        "missing": 212,
         "orphan": 0
       },
       "ar": {
         "total_zh": 1566,
-        "fresh": 999,
+        "fresh": 1000,
         "stale": 325,
         "metadata_stale": 30,
-        "missing": 212,
+        "missing": 211,
         "orphan": 0
       },
       "ru": {
         "total_zh": 1566,
-        "fresh": 1025,
+        "fresh": 1026,
         "stale": 304,
         "metadata_stale": 30,
-        "missing": 207,
+        "missing": 206,
         "orphan": 0
       },
       "de": {
@@ -81971,8 +81971,8 @@
           "sourceContentHash": "sha256:5a0c8c14cab5597d",
           "sourceBodyHash": "sha256:c5b89c4b4040f4b8",
           "translatedAt": "2027-01-01T00:53:55.205265+00:00",
-          "translationLastCommit": "0e63d07a",
-          "translationLastModified": "2026-12-30T16:48:07+08:00",
+          "translationLastCommit": "3ffba981",
+          "translationLastModified": "2027-01-01T10:36:09+08:00",
           "inferred": false,
           "footnoteDefs": 25,
           "bytes": 46467,
@@ -94560,13 +94560,55 @@
           "reason": "same-commit"
         },
         "hi": {
-          "status": "missing"
+          "path": "hi/Society/porcupine-act-us-taiwan-arms-sales.md",
+          "translatedFrom": "Society/豪豬法案與美台軍售.md",
+          "sourceCommitSha": "c46006f78a",
+          "sourceContentHash": "sha256:217896ae4da3fb6a",
+          "sourceBodyHash": "sha256:e6d8b2e2c7ae3771",
+          "translatedAt": "2027-01-01T02:36:35.546866+00:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 51,
+          "bytes": 150304,
+          "armorResidue": 0,
+          "hexEscape": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ar": {
-          "status": "missing"
+          "path": "ar/Society/porcupine-act-us-taiwan-arms-sales.md",
+          "translatedFrom": "Society/豪豬法案與美台軍售.md",
+          "sourceCommitSha": "c46006f78a",
+          "sourceContentHash": "sha256:217896ae4da3fb6a",
+          "sourceBodyHash": "sha256:e6d8b2e2c7ae3771",
+          "translatedAt": "2027-01-01T02:50:49.382192+00:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 51,
+          "bytes": 102278,
+          "armorResidue": 0,
+          "hexEscape": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ru": {
-          "status": "missing"
+          "path": "ru/Society/porcupine-act-us-taiwan-arms-sales.md",
+          "translatedFrom": "Society/豪豬法案與美台軍售.md",
+          "sourceCommitSha": "c46006f78a",
+          "sourceContentHash": "sha256:217896ae4da3fb6a",
+          "sourceBodyHash": "sha256:e6d8b2e2c7ae3771",
+          "translatedAt": "2027-01-01T03:04:17.902174+00:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 51,
+          "bytes": 121534,
+          "armorResidue": 0,
+          "hexEscape": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "de": {
           "status": "missing"
