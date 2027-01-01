@@ -7774,6 +7774,11 @@
     "origin": "Thêm đối phương vào danh sách đen. Trung Quốc nói 「拉黑」(đưa vào danh sách đen), Đài Loan nói 「封鎖」. Đây là thuật ngữ tiêu chuẩn của các phần mềm mạng xã hội Trung Quốc như WeChat, QQ.",
     "textHash": "1ac667f978a9"
   },
+  "拔乾": {
+    "gloss": "kem nền gây cảm giác khô da",
+    "glossHash": "9e890f08ce89",
+    "model": "chatgpt"
+  },
   "招募": {
     "gloss": "tuyển dụng",
     "glossHash": "379a57b4f932",
@@ -8024,6 +8029,11 @@
     "glossHash": "245596b9a90d",
     "model": "gemma4:12b"
   },
+  "搓泥": {
+    "gloss": "mỹ phẩm vón khi thoa chồng lớp",
+    "glossHash": "d8b27bc70a93",
+    "model": "chatgpt"
+  },
   "搜尋引擎": {
     "gloss": "công cụ tìm kiếm",
     "glossHash": "822f214097e5",
@@ -8188,6 +8198,11 @@
     "notes": "Nguồn: caris-events/invade (CC0)",
     "origin": "Biểu thị việc một người đang kiệt sức về cả thể chất lẫn tinh thần, hoặc một vật phẩm nào đó đang tiến gần đến trạng thái 「解體」(giải thể), 「撐不住」(không thể chống đỡ), 「無法承受」(không thể chịu đựng) hoặc 「散架」(rã rời).",
     "textHash": "3bf467ea4116"
+  },
+  "散粉": {
+    "gloss": "phấn phủ dạng bột",
+    "glossHash": "cd758ea9ab97",
+    "model": "chatgpt"
   },
   "整合式開發環境": {
     "gloss": "môi trường phát triển tích hợp (IDE)",
@@ -9307,6 +9322,11 @@
     "notes": "Hồng Kông cũng dùng 「薯片」: từ này thuộc loại 「中港同形、台灣獨行」 (Trung Quốc và Hồng Kông cùng hình thức, Đài Loan đi riêng), khi phán định từ đến từ Trung Quốc cần lưu ý khả năng nguồn gốc Hồng Kông.",
     "origin": "Cách dịch potato chips rẽ nhánh giữa Đài Loan và Trung Quốc: Đài Loan 「洋芋片」 (洋芋 là tên cũ kiểu Đài Loan của khoai tây), Trung Quốc 「薯片」. 「薯片」 kiểu Hồng Kông cùng hình thức với Trung Quốc, bạn đọc Đài Loan thấy nó cả trong phim Hồng Kông lẫn trên bao bì đồ ăn vặt Trung Quốc. Bao bì ở Đài Loan của các nhãn hàng như Lay's vẫn giữ 「洋芋片」, là ví dụ về việc bản địa hóa hàng hóa giữ được từ ngữ."
   },
+  "洗面奶": {
+    "gloss": "sữa rửa mặt dạng sữa",
+    "glossHash": "31bd739f49a0",
+    "model": "chatgpt"
+  },
   "洗髮水": {
     "gloss": "dầu gội đầu",
     "glossHash": "eae31291b673",
@@ -9650,6 +9670,11 @@
     "gloss": "Danh mục cha",
     "glossHash": "070e336e9381",
     "model": "gemma4:12b"
+  },
+  "爽膚水": {
+    "gloss": "nước cân bằng da mặt",
+    "glossHash": "46e61d98b557",
+    "model": "chatgpt"
   },
   "片語": {
     "gloss": "Cụm từ",
@@ -15051,6 +15076,11 @@
     "gloss": "Người bán vé chợ đen",
     "glossHash": "bf9a1d54d377",
     "model": "gemma4:12b"
+  },
+  "黃皮": {
+    "gloss": "sắc da ngả vàng",
+    "glossHash": "36e8bcfba69a",
+    "model": "chatgpt"
   },
   "黏貼": {
     "gloss": "Dán (paste)",

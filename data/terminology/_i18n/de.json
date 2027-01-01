@@ -7772,6 +7772,11 @@
     "origin": "Die andere Person auf eine schwarze Liste setzen. In China sagt man „拉黑“ (in die schwarze Liste aufnehmen), in Taiwan sagt man „封鎖“. Dies ist der Standardbegriff in chinesischen sozialen Netzwerken wie WeChat oder QQ.",
     "textHash": "1ac667f978a9"
   },
+  "拔乾": {
+    "gloss": "austrocknende Foundation",
+    "glossHash": "9e890f08ce89",
+    "model": "chatgpt"
+  },
   "招募": {
     "gloss": "Rekrutierung von Personal.",
     "glossHash": "379a57b4f932",
@@ -8022,6 +8027,11 @@
     "glossHash": "245596b9a90d",
     "model": "gemma4:12b"
   },
+  "搓泥": {
+    "gloss": "Krümelbildung beim Schichten von Kosmetik",
+    "glossHash": "d8b27bc70a93",
+    "model": "chatgpt"
+  },
   "搜尋引擎": {
     "gloss": "Suchmaschine",
     "glossHash": "822f214097e5",
@@ -8185,6 +8195,11 @@
     "model": "gemma4:12b",
     "origin": "Es drückt aus, dass eine Person körperlich und geistig erschöpft ist oder dass sich ein Gegenstand einem Zustand des Zerfalls oder Zusammenbruchs nähert.",
     "textHash": "3bf467ea4116"
+  },
+  "散粉": {
+    "gloss": "loser Fixierpuder",
+    "glossHash": "cd758ea9ab97",
+    "model": "chatgpt"
   },
   "整合式開發環境": {
     "gloss": "Integrierte Entwicklungsumgebung (IDE).",
@@ -9305,6 +9320,11 @@
     "notes": "Auch Hongkong verwendet 「薯片」: Das Wort gehört zum Typ 「中港同形、台灣獨行」 (China und Hongkong gleich, Taiwan geht eigene Wege); bei der Beurteilung, ob etwas aus China stammt, ist eine mögliche Hongkonger Herkunft mitzudenken.",
     "origin": "Die Übersetzung von potato chips gabelte sich zwischen Taiwan und China: 「洋芋片」 in Taiwan (洋芋 ist der alte taiwanische Name der Kartoffel), 「薯片」 in China. Hongkongs 「薯片」 hat dieselbe Form wie das chinesische, und taiwanische Leser sehen es sowohl in Hongkonger Serien als auch auf chinesischen Snackpackungen. Marken wie Lay's bleiben auf ihren Verpackungen in Taiwan bei 「洋芋片」, ein Beispiel dafür, wie Produktlokalisierung den eigenen Wortschatz bewahrt."
   },
+  "洗面奶": {
+    "gloss": "Gesichtsreinigungsmilch",
+    "glossHash": "31bd739f49a0",
+    "model": "chatgpt"
+  },
   "洗髮水": {
     "gloss": "Haarshampoo.",
     "glossHash": "eae31291b673",
@@ -9647,6 +9667,11 @@
     "gloss": "Übergeordnete Kategorie",
     "glossHash": "070e336e9381",
     "model": "gemma4:12b"
+  },
+  "爽膚水": {
+    "gloss": "Gesichtswasser",
+    "glossHash": "46e61d98b557",
+    "model": "chatgpt"
   },
   "片語": {
     "gloss": "Eine kurze Phrase oder Redewendung",
@@ -15045,6 +15070,11 @@
     "gloss": "Tickethändler",
     "glossHash": "bf9a1d54d377",
     "model": "gemma4:12b"
+  },
+  "黃皮": {
+    "gloss": "gelblich wirkender Hautton",
+    "glossHash": "36e8bcfba69a",
+    "model": "chatgpt"
   },
   "黏貼": {
     "gloss": "Einfügen",

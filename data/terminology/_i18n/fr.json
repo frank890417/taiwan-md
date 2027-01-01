@@ -7775,6 +7775,11 @@
     "origin": "Ajouter l'autre personne à une liste noire. En Chine, on dit 「拉黑」(ajouter à la liste noire), tandis qu'à Taïwan, on dit 「封鎖」. Il s'agit du terme standard utilisé sur les réseaux sociaux chinois comme WeChat ou QQ.",
     "textHash": "1ac667f978a9"
   },
+  "拔乾": {
+    "gloss": "fond de teint qui dessèche la peau",
+    "glossHash": "9e890f08ce89",
+    "model": "chatgpt"
+  },
   "招募": {
     "gloss": "recruitment",
     "glossHash": "379a57b4f932",
@@ -8025,6 +8030,11 @@
     "glossHash": "245596b9a90d",
     "model": "gemma4:12b"
   },
+  "搓泥": {
+    "gloss": "boulochage de produits cosmétiques superposés",
+    "glossHash": "d8b27bc70a93",
+    "model": "chatgpt"
+  },
   "搜尋引擎": {
     "gloss": "Moteur de recherche.",
     "glossHash": "822f214097e5",
@@ -8189,6 +8199,11 @@
     "notes": "Source : caris-events/invade (CC0)",
     "origin": "Indique qu'une personne est épuisée physiquement et mentalement, ou qu'un objet approche d'un état de 「解體」(désintégration), 「撐不住」(incapacité à tenir) ou 「無法承受」(incapacité à supporter). En Chine, le terme utilisé est 「散架」.",
     "textHash": "3bf467ea4116"
+  },
+  "散粉": {
+    "gloss": "poudre libre fixatrice",
+    "glossHash": "cd758ea9ab97",
+    "model": "chatgpt"
   },
   "整合式開發環境": {
     "gloss": "environnement de développement intégré",
@@ -9308,6 +9323,11 @@
     "notes": "Hong Kong emploie aussi 「薯片」 : c'est un cas du type 「中港同形、台灣獨行」 (même forme en Chine et à Hong Kong, Taïwan fait cavalier seul), et pour juger d'un vocabulaire d'origine chinoise il faut penser à une possible origine hongkongaise.",
     "origin": "La traduction de potato chips a bifurqué entre Taïwan et la Chine : 「洋芋片」 à Taïwan (洋芋 est l'ancien nom taïwanais de la pomme de terre), 「薯片」 en Chine. Le 「薯片」 de Hong Kong a la même forme que celui de Chine, et les lecteurs taïwanais le voient aussi bien dans les séries hongkongaises que sur les emballages de snacks chinois. Des marques comme Lay's conservent 「洋芋片」 sur leurs emballages à Taïwan, exemple d'une localisation de produit qui préserve le vocabulaire."
   },
+  "洗面奶": {
+    "gloss": "lait nettoyant pour le visage",
+    "glossHash": "31bd739f49a0",
+    "model": "chatgpt"
+  },
   "洗髮水": {
     "gloss": "Shampooing",
     "glossHash": "eae31291b673",
@@ -9651,6 +9671,11 @@
     "gloss": "Catégorie parente",
     "glossHash": "070e336e9381",
     "model": "gemma4:12b"
+  },
+  "爽膚水": {
+    "gloss": "lotion tonique pour le visage",
+    "glossHash": "46e61d98b557",
+    "model": "chatgpt"
   },
   "片語": {
     "gloss": "Expression ou locution",
@@ -15050,6 +15075,11 @@
     "gloss": "revendeur de billets",
     "glossHash": "bf9a1d54d377",
     "model": "gemma4:12b"
+  },
+  "黃皮": {
+    "gloss": "teint tirant sur le jaune",
+    "glossHash": "36e8bcfba69a",
+    "model": "chatgpt"
   },
   "黏貼": {
     "gloss": "coller",
