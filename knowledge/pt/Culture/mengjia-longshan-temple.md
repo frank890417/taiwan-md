@@ -33,10 +33,11 @@ rationale:
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Culture/艋舺龍山寺.md'
-sourceCommitSha: '42bc88bd02'
-sourceContentHash: 'sha256:5ee0275f2bb2fa89'
-sourceBodyHash: 'sha256:d989493925011e07'
-translatedAt: '2026-12-14T09:24:22+08:00'
+sourceCommitSha: '659be399d4'
+sourceContentHash: 'sha256:b7fdd63a456eb0ba'
+sourceBodyHash: 'sha256:905d42ac2b67aa21'
+translatedAt: '2027-01-01T07:43:16.618017+00:00'
+patchedBy: 'ollama:gemma4:26b'
 ---
 
 > **Resumo em 30 segundos:** O Templo Longshan de Bangka teve sua construção iniciada em 1738 e concluída em 1740, financiado por imigrantes dos três distritos (San-yi) de Jinjiang, Nan'an e Huian, em Quanzhou. A imagem de Guanyin foi trazida de Anhai, Jinjiang. Durante a dinastia Qing, serviu simultaneamente como centro espiritual dos San-yi, sede administrativa da organização Dingjiao e organização de autodefesa; em 1853, o templo funcionou como centro de comando durante o conflito Dingxiaojiaopian. Em 1919, o mestre Wang Yi-shun liderou uma grande restauração, deixando para trás os únicos pilares de dragão de bronze de Taiwan e um teto octogonal decorado. O salão principal foi destruído por um bombardeio em 1945, mas a história de que a estátua de Guanyin sobreviveu tornou-se o pilar espiritual de Bangka. Elevado a Monumento Nacional em 2018 e com seu festival de Zhongyuan listado como patrimônio cultural imaterial, desde 2020 os fiéis substituíram o incenso pelo gesto de unir as mãos em prece. [^1][^2][^3][^13]
@@ -92,19 +93,19 @@ A ideia dos "Três Grandes Portais de Templos" também coloca o Templo Longshan 
 
 As fronteiras étnicas da bacia de Taipé na dinastia Qing ainda podem ser lidas na distribuição dos templos hoje. Em 2018, o Templo Longshan e o Templo Baoan foram elevados simultaneamente a Monumentos Nacionais; os antigos rivais aparecem lado a lado na lista de patrimônio cultural, o que é uma prova de como a história migratória de Taiwan completou seu ciclo. [^1][^2]
 
-## O monge Fuzhi doou suas economias e Wang Yi-shun transformou o templo em um palácio de arte
+## O monge Fuzhi doou suas economias e Wang Yishun transformou o templo em um palácio de arte
 
-O Templo Longshan sofreu danos por terremotos e tempestades durante os reinados de Jiaqing e Tongzhi; durante o período de ocupação japonesa, parte do espaço foi usado como escola, quartel e escritório. Em 1919, devido ao envelhecimento das estruturas, o abade Fuzhi (福智) doou suas economias de NT$7.200 e, junto com a elite local, arrecadou fundos para a reconstrução. O projeto foi confiado ao mestre carpinteiro de Quanzhou, Wang Yi-shun, com mais de vinte artesãos cruzando o mar, incluindo o pedreiro Xin A-jiu e mestres de cerâmica de Kutchi (Jiaozhi) como Hong Kun-fu. [^2][^12] A reconstrução principal ocorreu em 1920 e foi concluída em 1924, estabelecendo a aparência atual. [^5][^11]
+O Templo Longshan sofreu danos sucessivos por terremotos e tempestades durante os reinados de Jiaqing e Tongzhi; durante o período do domínio japonês, parte de seus espaços foi utilizada como escola, quartel e escritório. Em 1919, devido ao estado precário das estruturas, o abade Venerável Fuzhi doou suas economias de NT$7.200 e, junto com as elites locais, arrecadou fundos para a reconstrução. O projeto foi confiado ao mestre carpinteiro de Quanzhou, Wang Yishun, contando com a colaboração de mais de vinte artesãos que cruzaram o mar para a obra, incluindo o mestre pedreiro Xin Ajiu e o especialista em cerâmica de Chaozhou (_Jiaozhi Tao_) e técnica de recorte e colagem (_Jiannian_), Hong Kunfu. [^2][^12] A reconstrução da estrutura principal ocorreu em 1920, sendo concluída em 1924, estabelecendo a aparência que o templo possui hoje. [^5][^11]
 
-Cada elemento deixado por esta restauração é uma obra-prima da arquitetura de templos de Taiwan. O Salão Sanchuan possui onze vãos de largura; o teto octogonal utiliza trinta e duas conjuntos de _dougong_ (suportes de madeira) voltados para o centro; os pilares de dragão de bronze na entrada frontal são os únicos em Taiwan. Hong Kun-fu preparou o molde de argila, e Li Lu-xing da Fábrica de Ferro de Taipé realizou a fundição em areia. O topo dos pilares apresenta um estilo clássico ocidental; as torres de sino e tambor nas laterais adotaram o estilo de telhado de três camadas "estilo liteira" (jiao-ding), uma inovação na época que foi imitada por outros templos posteriormente. [^2]
+Cada elemento preservado desta reconstrução é uma obra representativa da arquitetura de templos de Taiwan. O salão frontal possui uma largura total de onze vãos, divididos nos salões Sanchuan, Longmen e Humen, com as paredes do salão Sanchuan compostas por pedras azuis e brancas. O teto em formato de caixotão octogonal (_zaojing_) do salão frontal é composto por 32 conjuntos de suportes de madeira (_dougong_) que convergem para o centro. As colunas de bronze esculpidas com dragões na entrada principal são as únicas de seu tipo em Taiwan; Hong Kunfu moldou o barro e Li Luxing, da Fábrica de Ferro de Taipé, realizou a fundição em areia. O topo das colunas ainda apresenta um estilo clássico ocidental. Além disso, a torre de sinos e tambores sobre os dragões protetores laterais utiliza um telhado de três beirais no estilo "teto de palanquim" (_jiaoding_), uma inovação que surgiu pela primeira vez em Taiwan e que foi posteriormente imitada por templos em diversas regiões. [^2]
 
-O teto em espiral do salão principal tem 5,82 metros de diâmetro, composto por trinta e dois conjuntos de _dougong_, com paredes feitas de pedras azuis e brancas. [^2] Esculturas em madeira, pedra, pinturas coloridas, cerâmica Kutchi e técnicas de _jian-nian_ (recorte e colagem) foram todas executadas por mestres renomados. [^14]
+O teto em formato de caixotão espiral do salão principal tem 5,82 metros de diâmetro e é formado pela combinação de 32 conjuntos de _dougong_. [^2] As esculturas em madeira, em pedra, as pinturas coloridas, a cerâmica de Chaozhou e a técnica de recorte e colagem foram todas executadas por mestres renomados. [^14]
 
-Segundo o Ministério da Cultura, este templo reúne a essência da arte arquitetônica tradicional de Taiwan, refletindo a combinação de diversas técnicas de construção em madeira, tijolo e pedra de diferentes épocas. Os pilares de bronze e os capitéis clássicos ocidentais demonstram a tentativa dos artesãos tradicionais de lidar com novos materiais e vocabulários estéticos. Esta restauração iniciada em 1919 foi liderada pela escola de artesãos de Huian, de Quanzhou, cujo sistema construtivo desenvolveu novas formas em Taiwan. [^1]
+A avaliação do Ministério da Cultura é que este templo reúne a essência da arte arquitetônica tradicional de Taiwan, refletindo as características da integração de diversas técnicas de construção em madeira, tijolo e pedra de diferentes épocas. As colunas de bronze com dragões e os capitéis de estilo clássico ocidental demonstram a tentativa dos artesãos tradicionais de lidar com novos materiais e novos vocabulários estéticos. Esta reconstrução iniciada em 1919 foi liderada pela escola de artesãos de Xidi, de Huian, Quanzhou, cujo sistema construtivo desenvolveu novas formas ao se estabelecer em Taiwan. [^1]
 
-![Torre de sino e tambor do Templo Longshan com telhado estilo liteira, formato inovador da restauração de 1919](/article-images/culture/mengjia-longshan-temple-drum-tower.webp)
+![Telhado estilo "teto de palanquim" da torre de sinos e tambores do Templo Longshan de Bangka, um formato inovador da reconstrução de 1919](/article-images/culture/mengjia-longshan-temple-drum-tower.webp)
 
-_Torre de sino e tambor do Templo Longshan. O telhado de três camadas em estilo liteira foi a primeira vez que apareceu em templos de Taiwan, influenciando o design de torres subsequentes. Foto de Bernard Gagnon, CC BY-SA 3.0, Wikimedia Commons._
+_Torre de sinos e tambores do Templo Longshan. O telhado de três beirais no estilo "teto de palanquim" surgiu pela primeira vez em templos de Taiwan, influenciando o formato das torres de sinos e tambores subsequentes em diversas regiões. Foto de Bernard Gagnon, CC BY-SA 3.0, Wikimedia Commons._
 
 ## Na noite em que o salão principal virou cinzas, Guanyin ainda estava sentada no lótus
 
