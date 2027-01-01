@@ -46,7 +46,7 @@ A bola UFO exige que, no momento do lançamento, a palma da mão vire para baixo
 
 ## Jogos Asiáticos de Bangcoc: a era de ouro do faturamento diário de 300 mil
 
-Os Jogos Asiáticos de Bangcoc de 1998 foram o momento mais brilhante da história do boliche em Taiwan. A delegação de Taipé Chinês conquistou 19 medalhas de ouro, seis delas no boliche: individual, duplas e equipes de cinco no masculino, e trios, equipes de cinco e Masters no feminino.[^5] Na época, o campeão do individual masculino, Wu Fu-lung, chegou a receber um telegrama de felicitações do vice-presidente.[^6]
+Os Jogos Asiáticos de Bangcoc de 1998 foram o momento mais brilhante da história do boliche em Taiwan. A delegação de Taiwan (competindo como Taipé Chinesa) conquistou 19 medalhas de ouro, seis delas no boliche: individual, duplas e equipes de cinco no masculino, e trios, equipes de cinco e Masters no feminino.[^5] Na época, o campeão do individual masculino, Wu Fu-lung, chegou a receber um telegrama de felicitações do vice-presidente.[^6]
 
 Esse frenesi refletia-se nos números econômicos: investir em uma casa de boliche de 36 pistas custava cerca de 30 milhões de dólares, mas, no auge dos anos 1990, o faturamento diário podia atingir 2 a 3 milhões de dólares, com payback em apenas um ano.[^13] Nas casas de boliche, era comum o "jogo da garrafa vermelha" — se a garrafa vermelha aparecesse na posição 1 e o jogador fizesse um _strike_, a partida saía de graça ou ganhava um prêmio.[^13] As casas de boliche da época não eram apenas arenas de competição, mas centros sociais que funcionavam 24 horas sem fechar.[^8]
 

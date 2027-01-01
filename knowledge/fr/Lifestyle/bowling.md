@@ -46,7 +46,7 @@ Le _UFO Ball_ exige que le joueur oriente la paume vers le bas au moment du lâc
 
 ## Jeux asiatiques de Bangkok : l'âge d'or aux revenus journaliers de 300 000 dollars
 
-Les Jeux asiatiques de Bangkok en 1998 représentent le moment le plus éclatant de l'histoire du bowling taïwanais. La délégation de Taipei chinois a remporté 19 médailles d’or, dont six au bowling : individuel, double et équipe de cinq chez les hommes, trio, équipe de cinq et Masters chez les femmes.[^5] Le vainqueur de l'épreuve individuelle masculine, Wu Fu-long, a même reçu un télégramme de félicitations du vice-président.[^6]
+Les Jeux asiatiques de Bangkok en 1998 représentent le moment le plus éclatant de l'histoire du bowling taïwanais. La délégation de Taïwan (en compétition sous le nom de « Taipei chinois ») a remporté 19 médailles d’or, dont six au bowling : individuel, double et équipe de cinq chez les hommes, trio, équipe de cinq et Masters chez les femmes.[^5] Le vainqueur de l'épreuve individuelle masculine, Wu Fu-long, a même reçu un télégramme de félicitations du vice-président.[^6]
 
 Cette ferveur se reflétait dans les données économiques : investir dans un bowling de 30 pistes coûtait environ 30 millions de dollars, mais à son apogée dans les années 1990, le revenu journalier pouvait atteindre 200 000 à 300 000 dollars, permettant un retour sur investissement en seulement un an.[^13] On trouvait souvent dans les centres le « jeu de la quille rouge » : si une quille rouge apparaissait en position n°1 et qu'un _strike_ était réalisé, la partie était gratuite ou accompagnée d'un prix.[^13] À l'époque, les centres de bowling n'étaient pas seulement des arènes sportives, mais des centres sociaux ouverts 24 heures sur 24.[^8]
 

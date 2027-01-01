@@ -46,7 +46,7 @@ Bola Flying Saucer (UFO Ball) mewajibkan pemain saat melepaskan bola telapak tan
 
 ## Asian Games Bangkok: Kejayaan Emas dengan Pendapatan Harian 300.000
 
-Asian Games Bangkok 1998 adalah momen paling gemilang dalam sejarah bowling Taiwan. Kontingen Tionghoa Taipei meraih 19 medali emas, enam di antaranya dari boling: tunggal, ganda, dan tim lima pemain putra, serta trio, tim lima pemain, dan masters putri. [^5] Pemenang emas putra tunggal saat itu Wu Fu-lung (吳福龍) bahkan menerima telegram selamat dari Wakil Presiden. [^6]
+Asian Games Bangkok 1998 adalah momen paling gemilang dalam sejarah bowling Taiwan. Kontingen Taiwan (bertanding sebagai Chinese Taipei) meraih 19 medali emas, enam di antaranya dari boling: tunggal, ganda, dan tim lima pemain putra, serta trio, tim lima pemain, dan masters putri. [^5] Pemenang emas putra tunggal saat itu Wu Fu-lung (吳福龍) bahkan menerima telegram selamat dari Wakil Presiden. [^6]
 
 Kegilaan itu tercermin dalam angka ekonomi: investasi bowling center 30 lorong sekitar 30 juta yuan, tapi di puncak 1990-an pendapatan harian bisa mencapai 200.000–300.000 yuan, modal balik hanya butuh setahun. [^13] Di bowling center sering ada "Permainan Pin Merah" — jika pin merah muncul di posisi 1 dan pemain strike, game itu gratis atau dapat hadiah. [^13] Bowling center zaman itu bukan hanya arena kompetisi, tapi juga pusat sosial 24 jam non-stop. [^8]
 

@@ -46,7 +46,7 @@ El "UFO Ball" requiere que el jugador, en el momento del lanzamiento, mantenga l
 
 ## Juegos Asiáticos de Bangkok: la era dorada de los 300,000 yuanes de ingresos diarios
 
-Los Juegos Asiáticos de Bangkok de 1998 representaron el momento más brillante en la historia de los bolos en Taiwán. La delegación de Taipéi Chino obtuvo 19 medallas de oro, seis de ellas en bolos: individual, dobles y equipos de cinco en la categoría masculina, y tríos, equipos de cinco y máster en la femenina.[^5] El ganador del oro en la modalidad individual masculino, Wu Fu-lung, recibió incluso un mensaje de felicitación del vicepresidente.[^6]
+Los Juegos Asiáticos de Bangkok de 1998 representaron el momento más brillante en la historia de los bolos en Taiwán. La delegación de Taiwán (compitiendo como Taipéi Chino) obtuvo 19 medallas de oro, seis de ellas en bolos: individual, dobles y equipos de cinco en la categoría masculina, y tríos, equipos de cinco y máster en la femenina.[^5] El ganador del oro en la modalidad individual masculino, Wu Fu-lung, recibió incluso un mensaje de felicitación del vicepresidente.[^6]
 
 Esta magnitud de fenómeno se reflejaba en los datos económicos: invertir en una bolera de 30 pistas requería unos 30 millones de yuanes, pero durante el apogeo de la década de 1990, los ingresos diarios podían alcanzar entre 200,000 y 300,000 yuanes, con un periodo de recuperación de la inversión de apenas un año.[^13] En las boleras era común el "juego del pino rojo": si el pino número uno aparecía en rojo y se lograba un _strike_, la partida era gratuita o se entregaban premios.[^13] En aquel entonces, las boleras no eran solo arenas de competición, sino centros sociales que funcionaban las 24 horas del día.[^8]
 

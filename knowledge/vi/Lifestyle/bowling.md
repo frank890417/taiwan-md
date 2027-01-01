@@ -46,7 +46,7 @@ Bóng trượt phi thuyền (UFO Ball) yêu cầu cầu thủ hướng bàn tay 
 
 ## ASIAD Bangkok 1998: Thời kỳ hoàng kim với doanh thu 300.000 Đài tệ/ngày
 
-ASIAD 1998 tại Bangkok là thời điểm rực rỡ nhất trong lịch sử bowling Đài Loan. Đoàn Đài Bắc Trung Hoa giành 19 huy chương vàng, trong đó sáu huy chương thuộc môn bowling: đơn nam, đôi nam, đồng đội nam năm người, bộ ba nữ, đồng đội nữ năm người và Masters nữ. [^5] Wu Fu-lung (吳福龍), người giành huy chương vàng đơn nam, còn nhận được điện chúc mừng từ phó tổng thống. [^6]
+ASIAD 1998 tại Bangkok là thời điểm rực rỡ nhất trong lịch sử bowling Đài Loan. Đoàn Đài Loan (thi đấu với tên Đài Bắc Trung Hoa) giành 19 huy chương vàng, trong đó sáu huy chương thuộc môn bowling: đơn nam, đôi nam, đồng đội nam năm người, bộ ba nữ, đồng đội nữ năm người và Masters nữ. [^5] Wu Fu-lung (吳福龍), người giành huy chương vàng đơn nam, còn nhận được điện chúc mừng từ phó tổng thống. [^6]
 
 Mức độ sôi động này được phản ánh rõ rệt trong số liệu kinh tế: Đầu tư vào một cửa hàng với 30 đường trượt tốn khoảng 30 triệu Đài tệ, nhưng trong những năm 1990, doanh thu hàng ngày có thể lên tới 200.000–300.000 Đài tệ, và thời gian hoàn vốn chỉ mất một năm. [^13] Trong cửa hàng, thường thấy trò chơi "bình đỏ" — nếu bình đỏ xuất hiện ở vị trí số 1 và đạt được tất cả, trận đấu sẽ miễn phí hoặc tặng quà. [^13] Những cửa hàng bóng bảy trượt không chỉ là nơi thi đấu, mà còn là trung tâm xã hội hoạt động 24 giờ không ngừng. [^8]
 
