@@ -25,10 +25,11 @@ rationale:
   where_it_hedges: '歷次公投的票數與投票率採維基百科彙整表（該表逐案標明來源為中選會），2026 年第 22 案的成案經過採遠見與壹蘋新聞對中選會審議結果的報導，投票結果採中選會 12 月 4 日新聞稿，開票時間的估計是主委在記者會的預估，不是保證。'
   whos_pushing_back: '主張公投門檻應再降低、讓多數民意更容易成案的一方，以及主張公投容易被動員與假訊息帶走、門檻不該放太寬的一方。'
 translatedFrom: 'Politics/台灣公投制度.md'
-sourceCommitSha: '857b5cae79'
-sourceContentHash: 'sha256:544dab997033189a'
-sourceBodyHash: 'sha256:85d978c739b4b76a'
-translatedAt: '2026-12-16T03:14:23.815070+00:00'
+sourceCommitSha: '129f9fe0f7'
+sourceContentHash: 'sha256:6b1ac79288a716d5'
+sourceBodyHash: 'sha256:9a4cf950e5266c22'
+translatedAt: '2027-01-01T07:42:29.536589+00:00'
+patchedBy: 'ollama:gemma4:26b'
 ---
 
 # Sistem Referendum Taiwan: Tertulis dalam Konstitusi sejak 1947, Menunggu 56 Tahun demi Sebuah Undang-Undang
@@ -103,18 +104,18 @@ Pada 4 Desember, rapat komite CEC meninjau hasil pemungutan suara. Jumlah pemili
 
 ## Mengapa Garis Ini Layak Diingat
 
-Jika kita membedah setiap perdebatan, hal yang benar-benar ditimbang secara berulang dalam sistem referendum Taiwan hanyalah tiga hal.
+Jika kita menelaah setiap perdebatan secara mendalam, sistem referendum Taiwan sebenarnya terus-menerus mempertimbangkan tiga hal utama.
 
-Di ujung pertama timbangan adalah ambang batas: masalah enam proposal pada tahun 2004 dan 2008 adalah ambang batas yang terlalu ketat, di mana suara berhasil dikumpulkan tetapi gagal lulus; setelah diubah menjadi sistem seperempat pada 2017, masalah berpindah ke sisi lain, di mana partisipasi rendah ditambah proporsi setuju yang tinggi tetap bisa menyebabkan kegagalan, seperti pada Proposal ke-21 tahun 2025. Ujung kedua adalah kapasitas manajemen pemilihan: tahun dengan sepuluh proposal dalam satu hari mendorong daya tampung TPS hingga batas maksimal, sehingga muncullah pemisahan pada 2019; namun setelah dipisahkan, intensitas diskusi referendum dipertanyakan, sehingga muncullah penggabungan kembali pada 2025. Ujung ketiga adalah "siapa yang opininya bisa masuk ke dalam surat suara", hal ini bergantung pada apakah tanda tangan harus menggunakan kertas atau tidak, dan apakah pemungutan suara tidak di tempat diperbolehkan, sementara kedua hal ini masih menunggu undang-undang mengenai metode pelaksanaannya. [^6]
+Di satu sisi timbangan terdapat ambang batas: masalah pada enam proposal di tahun 2004 dan 2008 adalah ambang batas yang terlalu ketat, sehingga meskipun partisipasi pemilih berhasil didorong, proposal tersebut tetap tidak lolos; setelah sistem diubah menjadi seperempat suara pada tahun 2017, masalahnya berpindah ke sisi lain, di mana tingkat partisipasi yang rendah ditambah dengan proporsi persetujuan yang tinggi tetap dapat menyebabkan kegagalan, dan Proposal ke-21 pada tahun 2025 adalah kombinasi ini. Sisi lainnya adalah kapasitas penyelenggaraan pemilu; pelaksanaan sepuluh proposal pada hari yang sama dalam satu tahun telah mendorong kapasitas tempat pemungutan suara hingga batas maksimal, yang kemudian memicu pemisahan jadwal referendum pada tahun 2019. Namun, setelah pemisahan tersebut, antusiasme diskusi mengenai referendum kembali dipertanyakan, sehingga muncullah kebijakan penggabungan kembali pada tahun 2025. Hal ketiga adalah "pendapat siapa yang dapat masuk ke dalam surat suara tersebut", yang bergantung pada apakah pengumpulan tanda tangan memerlukan dokumen fisik dan apakah pemilih yang tidak berada di domisili dapat memberikan suara, di mana kedua hal ini masih menunggu regulasi mengenai metode pelaksanaannya. [^6]
 
-Ketiga hal ini tidak pernah murni menjadi masalah teknis; setiap kali terjadi, semuanya dihitung ulang di panggung politik. Dan jejak yang ditinggalkan oleh sistem ini sangat mudah dikenali: tahun berapa amandemen dilakukan, pasal mana yang diamandemen, berapa tingkat partisipasi pemilih, dan apakah ambang batasnya seperempat atau setengah. Menyusun angka-angka ini berdasarkan tahun akan menunjukkan proses bagaimana pulau ini belajar menggunakan hak demokrasi langsung sambil terus menyesuaikan wadahnya sendiri.
+Ketiga hal ini tidak pernah murni menjadi masalah teknis; setiap kali terjadi, semuanya dihitung ulang di arena politik. Jejak yang ditinggalkan oleh sistem ini sangat mudah dikenali: tahun berapa undang-undang direvisi, pasal mana yang direvisi, berapa tingkat partisipasi pemilih, serta apakah ambang batasnya seperempat atau setengah. Menyusun angka-angka ini berdasarkan tahun akan menunjukkan proses bagaimana pulau ini belajar menggunakan hak demokrasi langsung sambil terus menyesuaikan wadahnya sendiri.
 
 **Bacaan Lanjutan**:
 
-- [Sistem CEC](/id/politics/central-election-commission) — Lembaga yang menjalankan seluruh proses proposal referendum, mulai dari pengajuan, tanda tangan, hingga pemungutan suara.
-- [Sejarah Ambang Batas Hak Pilih](/id/politics/voting-rights-threshold-history) — Garis tentang siapa yang berhak melangkah ke TPS, yang juga terus mengalami amandemen.
-- [Pemilihan Lokal 2026](/id/politics/2026-local-elections-taiwan/) — Bagian lain dari surat suara pada 28 November ini.
-- [Diskusi Taiwan dan Energi Nuklir](/id/society/taiwan-nuclear-debate) — Mengenai isu Proposal ke-22 itu sendiri: masalah Nuklir Ketiga yang diuji tahap demi tahap, di mana syarat "konsensus sosial" dimasukkan ke dalam pemungutan suara pada hari yang sama.
+- [Sistem CEC](/id/politics/central-election-commission) — Lembaga yang mengelola seluruh proses proposal referendum, mulai dari pengajuan, pengumpulan tanda tangan, hingga pemungutan suara
+- [Sejarah Ambang Batas Hak Pilih](/id/politics/voting-rights-threshold-history) — Garis tentang siapa yang berhak melangkah ke tempat pemungutan suara, yang juga terus mengalami revisi
+- [Pemilihan Lokal 2026](/id/politics/2026-local-elections-taiwan/) — Bagian lain dari surat suara pada tanggal 28 November
+- [Diskusi Taiwan dan Energi Nuklir](/id/society/taiwan-nuclear-debate) — Mengenai Proposal ke-22 itu sendiri: peninjauan nuklir dilakukan tahap demi tahap, dan syarat "adanya konsensus sosial" dimasukkan ke dalam pemungutan suara referendum pada hari yang sama
 
 ## Referensi
 
