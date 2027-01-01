@@ -1,101 +1,112 @@
 ---
-title: "Wheel Cake: The Arc of Taiwanese Identity from Japanese 'Imagawa-yaki' to Wudan Red Bean"
-description: "A 2026 'Red Bean Cake Controversy' ignited language identity disputes. This expensive snack, originating from the Edo period and introduced during the Japanese colonial era, evolved into Taiwan's most accessible penny-snack memory after the successful trial planting of Wudan red beans in the 1960s."
+title: 'Wheel Cakes: From Japanese-era "Imagawa-yaki" to Wandan Red Bean—A Curve of Taiwanese Identity'
+description: 'A 2026 "Red Bean Cake Controversy" ignites a debate over linguistic identity. Discover how this Edo-period snack, brought during the Japanese colonial period, evolved from an expensive treat into Taiwan''s most beloved street food following successful red bean cultivation in Wandan, Pingtung, in the 1960s.'
 date: 2026-04-28
+category: 'Food'
 tags:
   [
     'Wheel Cake',
     'Red Bean Cake',
-    'Wudan',
-    'Taiwanese Snacks',
+    'Wandan',
+    'Taiwanese snacks',
     'Imagawa-yaki',
-    'Food Culture',
+    'Food culture',
   ]
 subcategory: '台灣小吃'
 author: 'Taiwan.md Contributors'
-category: 'Food'
-readingTime: 12
+featured: false
 lastVerified: 2026-04-28
 lastHumanReview: false
+image: '/article-images/food/wheel-pie-round-griddle-yilan-2016.webp'
+imageCredit: '測鏡者 / Wikimedia Commons'
+imageLicense: 'CC BY-SA 2.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:2016-12-18_a_street_vendor_making_Imagawayaki,_in_Taiwan.jpg'
+readingTime: 12
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Food/車輪餅.md'
-sourceCommitSha: 'be13f045'
-sourceContentHash: 'sha256:75886d0c9c5c9b1f'
-sourceBodyHash: 'sha256:b1f515f692de800c'
-translatedAt: '2026-06-09T02:31:19+08:00'
-featured: false
+sourceCommitSha: '9dd76a7e35'
+sourceContentHash: 'sha256:07618c2d25141204'
+sourceBodyHash: 'sha256:316595e4e0bb67c6'
+translatedAt: '2027-01-02T00:46:52+08:00'
+translatedBy: 'ollama:gemma4:26b'
 ---
 
 > **30-Second Overview:**
-> In April 2026, a workplace argument over whether "Red Bean Cake" was a Chinese term turned this national snack into an unexpected cultural battlefield. In fact, the wheel cake originated from "Imagawa-yaki" in Japan's Edo period. It was an expensive treat only accessible to a few when introduced to Taiwan during the Japanese colonial era. It was not until the successful trial planting of Wudan red beans in Pingtung in the 1960s that this snack truly "took root," growing its own name and story on the streets of Taiwan.
+> In April 2026, an office argument over whether "Red Bean Cake" (_hongdou bing_) is a Chinese term turned this national snack into an unexpected cultural battlefield. In reality, wheel cakes originate from the Japanese Edo-period _Imagawa-yaki_. When introduced to Taiwan during the Japanese colonial period, they were an expensive delicacy enjoyed by only a few. It wasn't until the successful trial cultivation of red beans in Wandan, Pingtung, in the 1960s that this snack truly "took root," developing its own names and stories on the streets of Taiwan.
 
-"Red bean cake is a Chinese term; Taiwanese should call it wheel cake!"
+"Red Bean Cake is a dialect term; Taiwanese people should call it Wheel Cake!"
 
-In April 2026, this sentence sparked an intense "Red Bean Cake Controversy" on Threads. An office employee was corrected by a colleague for calling the snack "Red Bean Cake," leading to an argument that even made a female colleague cry on the spot[^1]. The controversy, superficially a political anxiety over terminology, is actually the evolutionary history of this snack in Taiwan spanning a century and three generations.
+In April 2026, this sentence ignited a fierce "Red Bean Cake Riot" on Threads. An office worker was corrected by a colleague for calling the snack "Red Bean Cake," leading to an argument that left a female colleague in tears[^1]. While the controversy appeared to be about political anxiety regarding terminology, it actually touched upon the century-long evolution of this snack across three generations in Taiwan.
 
-In fact, on the official "ID card" of this snack in Taiwan, there is a name full of Japanese flavor: Imagawa-yaki (Imagawa-yaki).
+In fact, on the official "identity card" of this snack in Taiwan, it bears a name full of Japanese influence: _Imagawa-yaki_ (今川燒).
 
-### From Edo's Kanda to Taipei's Streets
+### From Edo Kanda to Taipei Streets
 
-At the end of the 19th century, with the rule of the Japanese, this snack, which originated near the Imagawa Bridge in Kanda, Edo, was introduced to Taiwan. At that time, it was unequivocally a "high-end dessert."
+At the end of the 19th century, following Japanese rule, this snack—which originated near Imagawa Bridge in Kanda, Edo—was introduced to Taiwan. At that time, it was an indisputable "high-end dessert."
 
-"In early Taiwan, red beans were not produced locally and had to be imported from abroad, making the price very expensive," pointed out a curator researching Taiwanese food culture. During the Japanese colonial period, this snack with red bean filling and a soft outer skin was a luxury that only the class with a fixed income could occasionally indulge in[^2]. At that time, Taiwanese people looked at the round, patterned pastry skin and called it "Imagawa-yaki" or "Taiko-yaki."
+![Wheel cakes lined up on a street vendor's griddle; several are not yet covered with batter, revealing purple and green fillings](/article-images/food/wheel-pie-stall-taipei-2017.webp)
+_A wheel cake stall on the streets of Taipei, April 2017. Photo: [Pedro Cambra / Wikimedia Commons](<https://commons.wikimedia.org/wiki/File:Taipei%5F-%5F2017%5F(30075938898).jpg>), CC BY 2.0_
+
+"In the early days, Taiwan did not produce red beans; they all had to be imported, making them very expensive." A curator researching Taiwanese food culture noted that during the Japanese colonial period, this snack—with its soft crust and red bean filling—was a luxury that only those with a steady income could occasionally enjoy[^2]. At the time, Taiwanese people looked at the round, patterned crusts and called them _Imagawa-yaki_ or _Taiko-yaki_.
 
 > **📝 Curator's Note**
-> The name of a snack often marks its status when it entered this land.
+> The name of a snack often marks its social status at the moment it enters a land.
 
-### 1960: The "Democratization" Revolution of Wudan Red Beans
+### 1960: The "Democratization" Revolution of Wandan Red Beans
 
-The key turning point that transformed the wheel cake from a "high-end Japanese wagashi" into a "national snack" occurred in Wudan, Pingtung, in the 1960s.
+The key turning point that transformed wheel cakes from "high-end Japanese confectionery" into a "national snack" occurred in Wandan, Pingtung, during the 1960s.
 
-According to the Wandan Township Farmers’ Association, red bean cultivation in Pingtung County began in the 1960s with a local variety called “Zailai Zhong” from Alishan in Chiayi[^3]. Less than three years after successful field trials in Wandan, red beans became a cash crop grown after the second rice harvest.
+According to records from the Wandan Township Farmers' Association, red bean cultivation in Pingtung County began in the 1960s with the introduction of "Zai-lai-zhong" (再來種) red beans from Alishan, Chiayi[^3]. After successful trial planting by Wandan residents, red beans became a secondary crop for economic use following the second rice harvest in the Wandan area within less than three years.
 
-In 1970 (the 59th year of the Republic of China), a small stall appeared next to Wudan Elementary School, where the founder, Huang Yuanlai, began making snacks using the freshest local red beans[^4].
+In 1970, a small stall appeared next to Wandan Elementary School, where founder Huang Yuan-lai began making snacks using the freshest local red beans[^4].
 
-"Customers bought the red bean cake, finished it nearby, and praised, 'Jiuhe jia!' (Really delicious)." This simple praise opened the legend of Wudan red bean cake[^5]. Huang Yuanlai's small stall later evolved into today's popular "Huang Family Wudan Red Bean Cake," linking the name "Wudan" with red bean cake.
+"Customers would buy a Red Bean Cake and eat it right there, praising it by saying '_Kiu-ho-kah!_' (It's delicious!)." This simple compliment launched the legend of Wandan Red Bean Cakes[^5]. Huang Yuan-lai's small stall eventually evolved into today's immensely popular "Huang Family Wandan Red Bean Cake," making the name "Wandan" synonymous with red bean cakes.
 
 ### 1980: Automated Molds and the Birth of the "Wheel"
 
-Although Wudan popularized red bean cake, what truly made it "bloom everywhere" on the streets of Taiwan was the intervention of Taiwan's mechanical industry in the 1980s.
+While Wandan made red bean cakes popular, it was the intervention of Taiwan's machinery industry in the 1980s that allowed them to "bloom everywhere" across the island.
 
-Early red bean cake molds were mostly hand-cast iron pans, capable of baking only 10 to 12 pieces at a time, with uneven heating. In the 1980s, Taiwanese manufacturers developed rotating circular automated baking pans, the shape of which resembled a giant wheel. This is the technical background behind the term "wheel cake" spreading rapidly in northern metropolitan areas[^6]. This baking pan not only increased production but also created a crispy texture on the edges of the pastry, similar to cookies, formally diverging from the traditional Japanese soft "Imagawa-yaki."
+Early red bean cake molds were mostly hand-cast iron plates that could only bake 10 to 12 pieces at a time, often with uneven heating. In the 1980s, Taiwanese manufacturers developed rotating circular automated griddles that resembled giant wheels. This technological background is why the term "Wheel Cake" (_chelun bing_) spread rapidly in northern urban areas[^6]. These griddles not only increased production but also created a biscuit-like crispness on the edges of the crust, officially diverging from the traditional soft Japanese _Imagawa-yaki_.
 
 > **📝 Curator's Note**
-> Technological innovation often reshapes language. When the baking pan started spinning, it was no longer just a carrier for red beans in the eyes of urbanites, but a spinning "wheel."
+> Technological innovation often reshapes language. As the griddle began to rotate, it was no longer just a vessel for red beans in the eyes of city dwellers; it became a spinning "wheel."
 
 ### Linguistic Misconceptions and Cultural Depth
 
-Returning to the controversy in 2026. The correctors believed that "Red Bean Cake" was a Chinese term because it "flattened" and unified all flavors. However, from a historical perspective, people in Wudan had been calling it red bean cake 50 years ago. This is not an外来语 (foreign loanword) but rather a pride in local industry.
+Returning to the 2026 controversy: those doing the correcting argued that "Red Bean Cake" is a Chinese term because it "flattens" all flavors into one generic name. However, looking at the historical context, Wandan residents had been calling them Red Bean Cakes for 50 years. This is not an external imposition, but rather a point of pride for the local industry.
 
-"We have called it red bean cake since we were children. This has nothing to do with politics; it is about the red beans of our hometown," responded a Wudan native born in the 73rd year of the Republic of China (1984) helplessly on social media[^7].
+![A street vendor stall with signs for "Red Bean Cake" and "Taiwanese Pizza"; a yellow taxi is in the background](/article-images/food/red-bean-cake-cart-downtown-taichung.webp)
+_A street vendor in Taichung City; the sign reads "Red Bean Cake." Photo: [Lordcolus / Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Scene%5Fin%5Fdowntown%5FTaichung%5F04.jpg), CC BY 2.0_
 
-Today's wheel cake is no longer limited to red bean flavors. From classic butter and taro to Taiwan-specific radish shreds and bubble tea, and even French truffle, this snack has shown extreme inclusiveness in Taiwan. From the perspective of cultural identity, academic research has already viewed the naming difference between "Red Bean Cake / Wheel Cake" as a concrete specimen of cross-regional power and identity flow[^8].
+"We have called them Red Bean Cakes since we were children; this has nothing to do with politics, it is about our hometown's red beans," a resident born in 1973 responded helplessly on social media[^7].
 
-From the expensive Japanese "Imagawa-yaki," to the "Red Bean Cake" in the Pingtung fields, to the "Wheel Cake" on the city street corner, this snack has rolled a unique cultural arc on the taste buds of Taiwanese people over a hundred years. The next time you bite into that hot filling, perhaps we can temporarily put aside the disputes over names and simply enjoy that sweetness spanning time and space.
+Today's wheel cakes are no longer limited to red bean flavors. From classics like custard and taro to Taiwan-specific fillings like shredded radish, pearl milk tea, or even French truffle, this snack demonstrates immense inclusivity in Taiwan. From a cultural identity perspective, academic studies have viewed the naming discrepancy between "Red Bean Cake" and "Wheel Cake" as a concrete specimen of cross-regional power and identity shifts[^8].
+
+From the expensive Japanese _Imagawa-yaki_ to the "Red Bean Cakes" of the Pingtung fields, and finally to the "Wheel Cakes" on urban street corners, this snack has rolled out a unique cultural arc across the palates of Taiwanese people over the span of a century. Next time you bite into that steaming filling, perhaps we can temporarily set aside the disputes over names and simply enjoy that sweetness that transcends time and space.
 
 **Further Reading**
 
-- [Taiwanese Snacks](https://github.com/frank890417/taiwan-md/blob/main/knowledge/Food/台灣小吃.md) — Explore the diverse origins and evolution of Taiwanese street food.
-- [Taiwanese Pastry Culture](https://github.com/frank890417/taiwan-md/blob/main/knowledge/Food/台灣糕餅文化.md) — From traditional sacrifices to modern snacks, see the century-long transformation of Taiwanese pastries.
+- [Taiwanese Snacks](https://github.com/frank890417/taiwan-md/blob/main/knowledge/Food/台灣小吃.md) — Explore the diverse origins and evolution of Taiwan's street food.
+- [Taiwanese Pastry Culture](https://github.com/frank890417/taiwan-md/blob/main/knowledge/Food/台灣糕餅文化.md) — From traditional rituals to modern snacks, see the century-long transformation of Taiwanese baked goods.
 - [Night Market Culture](https://github.com/frank890417/taiwan-md/blob/main/knowledge/Food/夜市文化.md) — The status and competition of wheel cakes and red bean cakes in Taiwan's night markets.
 
 ## References
 
-[^1]: [GQ Magazine: The debate over the names Wheel Cake and Red Bean Cake on the internet has flipped](https://city.gvm.com.tw/article/129254) — Reports on the controversy over the name of red bean cake on social media platforms in April 2026 and traces its historical origins.
+[^1]: [Business Weekly: Online Argument Over Names "Wheel Cake" vs "Red Bean Cake" Explodes](https://city.gvm.com.tw/article/129254) — Reports on the April 2026 social media controversy regarding the name of Red Bean Cakes and traces its historical origins.
 
-[^2]: [TLife Taiwan High Speed Rail: Eat Red Bean Cake, First Get to Know Wheel Cake!](https://tlife.thsrc.com.tw/tw/article/1438) — Introduces the background of wheel cake's introduction to Taiwan during the Japanese colonial period and its social status as a high-end snack in the early days.
+[^2]: [TLife Taiwan High Speed Rail: To eat Red Bean Cake, first get to know Wheel Cake!](https://tlife.thsrc.com.tw/tw/article/1438) — Introduces the background of wheel cakes being introduced to Taiwan during the Japanese colonial period and their early social status as high-end snacks.
 
-[^3]: [Wandan Township Farmers’ Association: Introduction to the Red Bean Industry](https://www.pwfa.org.tw/pages/introduction-to-red-bean-industry) — Traces the origins of red bean cultivation in Wandan and its development into a local specialty.
+[^3]: [Wandan Township Farmers' Association: Introduction and History of the Red Bean Industry](https://www.pwfa.org.tw/pages/introduction-to-red-bean-industry) — Official record of the origins of red bean cultivation in Wandan, from successful trial planting in the 1960s to becoming a local specialty.
 
-[^4]: [Shang Shan Wan Jia: Wudan Red Bean Cake Ancestor! 49-Year-Old Shop](https://today.line.me/tw/v3/article/NpnjKG) — Interviews with the founding shop Huang Family of Wudan Red Bean Cake, recording its business story and flavor characteristics from the 59th year of the Republic of China to the present.
+[^4]: [TVBS Food: The Ancestor of Wandan Red Bean Cakes! A 49-Year-Old Shop](https://today.line.me/tw/v3/article/NpnjKG) — An interview with the Huang family, the founders of Wandan Red Bean Cakes, recording their business story and flavor characteristics since 1970.
 
-[^5]: [Xiao Di Fang News Network: My Sense of Place - Pingtung Wudan](https://www.dfun.tw/?p=12739) — In-depth interviews with locals in Wudan, describing how red bean cake became a collective memory and industrial pillar for locals.
+[^5]: [Xiaodifang News: My Sense of Place—Wandan, Pingtung](https://www.dfun.tw/?p=12739) — An in-depth interview with Wandan locals describing how red bean cakes became a collective memory and industrial pillar for the community.
 
-[^6]: [Academic Paper: The Taste of Different Cultures between Wheel Cake and Pancake](https://www.airitilibrary.com/Article/Detail/P20160811001-201310-201608110015-201608110015-365-372) — Professor Qiu Lijuan published in 2013, exploring the naming differences, technological evolution, and cultural metaphors of wheel cake in Taiwan.
+[^6]: [Academic Paper: Cross-Cultural Tastes of Wheel Cakes and Pancakes](https://www.airitilibrary.com/Article/Detail/P20160811001-201310-201608110015-201608110015-365-372) — Published by Professor Chiu Li-chuan in 2013, exploring naming differences, technological evolution, and cultural metaphors of wheel cakes in Taiwan.
 
-[^7]: [Threads: Is Red Bean Cake Taiwanese or Japanese?](https://www.threads.com/@jojoh.food/post/DRj4eeWjPrd/) — Cultural discussions on social media platforms, collecting the identity and memories of many local netizens regarding the name "Red Bean Cake."
+[^7]: [Threads: Is Red Bean Cake Taiwanese or Japanese?](https://www.threads.com/@jojoh.food/post/DRj4eeWjPrd/) — Cultural discussions on social media, collecting identity reflections and memories from local netizens regarding the name "Red Bean Cake."
 
-[^8]: [The Culture Making of Red Bean Cake: Transfers of Cross-border Powers and Identities](https://ndltd.ncl.edu.tw/handle/62383881563079120266) — Ling-huei Lee’s master’s thesis at National Kaohsiung University of Hospitality and Tourism (2011) examines how Japanese imagawayaki developed into Taiwanese red bean cakes.
+[^8]: [Academic Paper: The Shaping of Red Bean Cake Culture—Cross-border Power and Identity Shift](https://www.airitilibrary.com/Article/Detail/U0018-2007201117352200) — Master's thesis, Institute of Taiwan Food Culture Industry, National Kaohsiung University of Hospitality and Tourism (Li Ling-hui, 2011), exploring how _Imagawa-yaki_ was localized into Red Bean Cakes after entering Taiwan.
 
-[^9]: [Ministry of Agriculture: Economic Analysis of Red Bean Industry Production and Sales](https://www.moa.gov.tw/ws.php?id=4431) — Provides official statistical data on Taiwan's red bean industry, analyzing changes in production volume and market competitiveness.
+[^9]: [Ministry of Agriculture: Economic Analysis of the Red Bean Industry's Production and Marketing](https://www.moa.gov.tw/ws.php?id=4431) — Provides official statistical data on Taiwan's red bean industry, analyzing production changes and market competitiveness.
