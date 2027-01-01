@@ -1,13 +1,13 @@
 ---
 title: 'Geschichte der Umweltbewegung in Taiwan'
-description: '1982 protestierten Studierende der Nationaluniversität Taiwan in Lukang gegen den Bau eines DuPont-Werks und läuteten damit die Umweltbewegung in Taiwan ein; 1986 deckte der Grüne-Auster-Vorfall die Schwermetallverschmutzung der Küste von Tainan auf, 1987 wurde die Umweltallianz gegründet, 1988 zog die Großdemonstration „Ich liebe Taiwan – gegen Atomkraft“ Zehntausende an. 2000 verursachte der Ölaustritt des Frachters „Amorgos“ schwere Schäden im Meeresgebiet von Kenting; 2018 führte die Regierung ein Plastikbeschränkungsgebot ein, ab 2021 verboten Kettengetränkeläden Plastikstrohhalme. In Taiwans Gewässern gibt es 32 Wal- und Delfinarten, an den Küsten werden jährlich rund 14.000 Tonnen Müll gesammelt, woraufhin die Bewegung vom Protestmodus hin zu politischer Interessenvertretung und Überwachung überging.'
+description: 'Die Umweltbewegung begann 1986 mit dem Protest gegen die DuPont-Fabrik in Lukang; sie entwickelte sich von Anti-Atomkraft-Protesten über Luftreinhaltung bis hin zu moderner politischer Interessenvertretung und Meeresökologie.'
 date: 2026-03-20
 category: 'Nature'
 tags:
   [
     'Umweltbewegung',
     'Umweltschutz',
-    'Soziale Bewegung',
+    'soziale Bewegungen',
     'Anti-Atomkraft-Bewegung',
     'Luftverschmutzung',
     'Meeresschutz',
@@ -24,104 +24,104 @@ imageSource: 'https://commons.wikimedia.org/wiki/File:1995.9.3_%E5%85%A8%E5%9C%8
 readingTime: 12
 curation: 'incubating'
 translatedFrom: 'Nature/台灣環境運動史.md'
-sourceCommitSha: '66d82982de'
-sourceContentHash: 'sha256:cbbf72d4561854f5'
-sourceBodyHash: 'sha256:3fd7536d13ffa312'
-translatedAt: '2026-12-17T02:48:56.916332+00:00'
+sourceCommitSha: 'b3a481b613'
+sourceContentHash: 'sha256:616741013932a44f'
+sourceBodyHash: 'sha256:f615881e263c78f9'
+translatedAt: '2027-01-01T18:16:33+08:00'
+translatedBy: 'ollama:gemma4:26b'
 ---
 
 # Geschichte der Umweltbewegung in Taiwan
 
-Die Umweltbewegung in Taiwan entwickelte sich parallel zur Demokratisierung und bildete ab den frühen Protesten gegen die Verschmutzung in den 1980er Jahren ein vielfältiges Netzwerk von Umweltschutzaktivitäten. Diese Bewegungen waren nicht nur reine Umweltschutzbemühungen, sondern spiegelten auch das tiefgreifende Nachdenken der taiwanesischen Gesellschaft über Entwicklungsmodelle, Lebensqualität und Generationengerechtigkeit wider.
+Die Umweltbewegung in Taiwan hat sich parallel zum Demokratisierungsprozess entwickelt. Angefangen mit den Protesten gegen Verschmutzung in den frühen 1980er-Jahren, hat sie sich schrittweise zu einem vielfältigen Netzwerk ökologischer Aktionen ausgebildet. Diese Bewegungen sind nicht nur reiner Umweltschutz; sie spiegeln auch die tiefgreifenden Überlegungen der taiwanesischen Gesellschaft über Entwicklungsmodelle, Lebensqualität und Generationengerechtigkeit wider.
 
-## Keimphase: Der Kampf gegen die Verschmutzung (1980er bis 1990er Jahre)
+## Entstehungsphase: Proteste gegen Verschmutzung (1980er–1990er-Jahre)
 
-Der Ursprung der Umweltbewegung in Taiwan lässt sich auf mehrere große Verschmutzungsereignisse der 1980er Jahre zurückführen. Im Jahr 1982 protestierten Studenten der National Taiwan University in Lukang gegen die Errichtung einer Fabrik von DuPont, was zu einem frühen Symbol der Umweltbewegung wurde. Die nachfolgenden Proteste der "Fünf Kleinindustrien" und die Wasserreservoire-Proteste in Meinong zeigten den direkten Widerstand der Bevölkerung gegen die Verschmutzung durch Schwerindustrie.
+Der Ursprung der Umweltbewegung in Taiwan lässt sich auf mehrere bedeutende Verschmutzungsereignisse in den 1980er-Jahren zurückführen. Als das US-Unternehmen DuPont 1985 beim Wirtschaftsministerium die Errichtung einer Fabrik in Lukang (鹿港) beantragte, rief die „Lukang Residents' Self-Help Group“ 1986 die „Anti-DuPont-Bewegung“ ins Leben, die zu einem frühen Symbol der Umweltbewegung wurde. Darauf folgten Proteste wie der Kampf gegen das Houjin-Kraftwerk (後勁五輕抗爭) und die Bewegung gegen den Staudammbau in Meinong (美濃反水庫運動), die den direkten Widerstand der Bevölkerung gegen die Verschmutzung durch die Schwerindustrie zeigten.
 
-Die Umweltbewegungen dieser Zeit waren stark von einer „Anti-Entwicklungs“-Haltung geprägt. Die Menschen sahen sich direkten Gesundheitsbedrohungen gegenüber: Luftverschmutzung, Wasserverschlechterung und Schwermetallbelastung des Bodens. Der "Grüne Muschel"-Vorfall im Jahr 1986 deckte die Schwermetallprobleme entlang der Küste von Tainan auf und erregte landesweite Aufmerksamkeit. Damals befand sich Taiwan in einer Phase des wirtschaftlichen Aufschwungs, wobei das Denken „erst Wirtschaftsentwicklung, dann Umweltschutz“ die Politik bestimmte; Umweltproteste wurden oft als Hindernis für den Fortschritt angesehen.
+Die Umweltbewegung dieser Zeit war stark von einem „Anti-Entwicklungs“-Charakter geprägt. Die Menschen sahen sich direkten Gesundheitsbedrohungen gegenüber: Luftverschmutzung, Verschlechterung der Wasserqualität und Schwermetallbelastung des Bodens. Der Vorfall um die „grünen Austern“ im Jahr 1986, bei dem die Verschmutzung des Ästuars des Erren-Flusses (二仁溪) durch Industrieabfälle die Austernzucht in der Nähe von Keqelong (Kaohsiung) schädigte, erregte landesweite Aufmerksamkeit. Damals befand sich Taiwan in einer Phase des wirtschaftlichen Aufschwungs; das Denken nach dem Motto „erst wirtschaftliche Entwicklung, dann Umweltschutz“ dominierte die Politik, und Umweltproteste wurden oft als Hindernis für den Fortschritt betrachtet.
 
-Die Environmental Protection League (環保聯盟) wurde 1987 gegründet und war die erste landesweite Umweltorganisation in Taiwan. Das Gründungsideal lautete: „Ein sauberes Taiwan für unsere Nachkommen“, was die Reflexion der Gesellschaft über die Kosten der Entwicklung widerspiegelte.
+1987 wurde die Environmental Protection Union (環保聯盟) gegründet, die erste landesweite Umweltschutzorganisation Taiwans. Ihre Gründung spiegelte das wachsende Bewusstsein der Gesellschaft für die Kosten der Entwicklung wider.
 
-## Die anhaltende Front des Anti-Kernenergie-Kampfes
+## Die kontinuierliche Front der Anti-Atomkraft-Bewegung
 
-Der Anti-Kernenergie-Kampf in Taiwan begann in den 1980er Jahren und dauert seit über dreißig Jahren an. Nach der Tschernobyl-Katastrophe im Jahr 1985 intensivierte sich die anti-kernenergische Stimmung in Taiwan. Der „Ich liebe Taiwan“-Anti-Kernenergie-Marsch von 1988 zog Zehntausende Teilnehmer an und wurde zu einem wichtigen Meilenstein in der Geschichte der Umweltbewegung in Taiwan.
+Die Anti-Atomkraft-Bewegung in Taiwan begann in den 1980er-Jahren und hält seit über dreißig Jahren an. Nach der Nuklearkatastrophe von Tschernobyl im Jahr 1986 verstärkte sich die Stimmung gegen Kernenergie. Am 24. April 1988 fand in Taipeh zum ersten Mal eine landesweite Anti-Atomkraft-Demonstration statt, an der etwa zweitausend Menschen teilnahmen – ein wichtiger Meilenstein in der Geschichte der taiwanesischen Umweltbewegung.
 
-Der Streit um das Kernkraftwerk Nr. 4 (核四) wurde zum zentralen Schlachtfeld des Anti-Kernenergie-Kampfes. Von der Errichtung ab 1999, über die Versiegelung bis 2014 und die Wiederaufnahme eines Volksvotums im Jahr 2021 erstreckte sich das Thema Nr. 4 über verschiedene Regierungen und Generationen hinweg. Die Regierung Chen Shui-bian kündigte 2000 die Einstellung des Baus von Nr. 4 an, doch es wurde unter Druck des Gesetzgebers und der Opposition wieder aufgenommen. Die Regierung Ma Ying-jeou entschied 2014, Nr. 4 zu versiegeln, und das Volksvotum zur „Wiederaufnahme von Nr. 4“ im Jahr 2021 wurde abgelehnt, was diesen Streit vorübergehend beendete.
+Die Kontroverse um das Kernkraftwerk Nr. 4 (核四) wurde zum zentralen Schlachtfeld der Bewegung. Von Baubeginn 1999 über die Stilllegung 2015 bis hin zum Referendum über eine Wiederaufnahme im Jahr 2021 erstreckte sich das Thema über verschiedene Regierungen und Generationen hinweg. Die Regierung unter Chen Shui-bian (陳水扁) erklärte 2000 den Baustopp, doch unter Druck des Parlaments und der Opposition wurde die Arbeit wieder aufgenommen. Im Jahr 2014 entschied die Regierung unter Ma Ying-jeou (馬英九), das Werk zu versiegeln; 2021 wurde ein Referendum zur Wiederaufnahme abgelehnt, was die Debatte vorerst beendete.
 
-Ein Merkmal des Anti-Kernenergie-Kampfes ist die generationsübergreifende Beteiligung. Von frühen Wissenschaftlern und Experten über spätere Allianzen von Müttern und Professoren (媽媽教授聯盟) und Studentenvereinigungen bis hin zu jüngeren Generationen gibt es für verschiedene Altersgruppen Beteiligungsmöglichkeiten. Der jährliche Marsch gegen die Kernenergie im März ist ein wichtiges Ereignis der Umweltbewegung in Taiwan.
+Ein Merkmal der Anti-Atomkraft-Bewegung ist die generationenübergreifende Beteiligung – von Wissenschaftlern und Experten in der Frühphase über die „Mothers and Professors Alliance“ (媽媽教授聯盟) und studentische Gruppen bis hin zur heutigen Jugendgeneration. Die großen Demonstrationen gegen Kernenergie fanden häufig im Frühjahr statt und waren einst das jährliche Hauptereignis der Umweltbewegung.
 
-## Der lange Kampf um Luftreinhaltung
+## Der lange Kampf gegen die Luftverschmutzung
 
-Die Luftverschmutzungsproblematik in Taiwan wurde erst Ende der 1990er Jahre ernst genommen. Die petrochemischen Industriegebiete, Kraftwerke und Stahlwerke im südlichen Mittelland verursachten erhebliche Probleme mit der Luftqualität. Nachdem die Weltgesundheitsorganisation (WHO) PM2.5 2015 als Karzinogen der Kategorie 1 eingestuft hatte, erreichte das Bewusstsein der taiwanesischen Gesellschaft für Luftverschmutzung ein neues Niveau.
+Die Problematik der Luftverschmutzung in Taiwan rückte Ende der 1990er-Jahre verstärkt in den Fokus. Petrochemische Industriezonen, Wärmekraftwerke und Stahlwerke in Zentral- und Südtaiwan verursachten erhebliche Probleme bei der Luftqualität. Nachdem das Internationale Krebsforschungszentrum (IARC) der Weltgesundheitsorganisation die Außenluftverschmutzung (insbesondere Feinstaub) 2013 als krebserregend eingestuft hatte, erreichte das öffentliche Interesse ein neues Niveau.
 
-Das Kraftwerk in Taichung wurde zum Brennpunkt des Kampfes gegen die Luftverschmutzung. Dieses weltweit größte Kohlekraftwerk emittiert jährlich etwa 55 Millionen Tonnen Kohlendioxid. Die lokalen und zentralen Regierungen gerieten wiederholt in Konflikt über die Kohleemissionsreduktionspolitik, was die Komplexität der Energiewende widerspiegelt.
+Das Wärmekraftwerk in Taichung (台中火力發電廠) wurde zum Zentrum des Kampfes gegen Luftverschmutzung. Als eines der weltweit größten Kohlekraftwerke war es der Dreh- und Angelpunkt der Debatten um die CO2-Reduktion in Zentraltaiwan. Konflikte zwischen Lokal- und Zentralregierung über die Kohlepolitik verdeutlichten die Komplexität der Energiewende.
 
-Die Luftverschmutzung im Raum Kaohsiung ist noch komplizierter. Das Gebiet Dalinpu wird von petrochemischen Industriegebieten umgeben, und die dort lebenden Bewohner sind seit langem Gesundheitsrisiken ausgesetzt. Die Stadtverwaltung von Kaohsiung initiierte 2018 den Plan zur Umsiedlung von Dalinpu, doch der Fortschritt war langsam, was zeigt, dass die Lösung der Umweltgerechtigkeitsfrage mehr politisches Engagement erfordert.
+In der Region Kaohsiung ist die Lage noch komplexer. Das Gebiet Dalin-Puh (大林蒲) ist von Petrochemie-Industriezonen umgeben, wodurch die Bewohner langfristigen Gesundheitsrisiken ausgesetzt sind. Die Exekutive wies 2016 an, die Umsiedlung des Dorfes in einen neuen Industriepark für Kreislaufwirtschaft zu planen; der Plan wurde 2019 genehmigt, doch der Fortschritt ist langsam, was zeigt, dass die Lösung von Fragen der Umweltgerechtigkeit mehr politischen Willen erfordert.
 
-Die Luftqualität in Changhua ist aufgrund der Nähe zum Kraftwerk Taichung und der eigenen industriellen Verschmutzung oft schlecht. Lokale Umweltschutzgruppen initiierten die „Changhua Coal Reduction Alliance“ (彰化減煤大聯盟) und forderten die Regierung auf, die Kohleelektrischerzeugung aktiv zu reduzieren.
+Changhua (彰化) leidet aufgrund der Nähe zum Kraftwerk Taichung und der eigenen industriellen Verschmutzung oft unter schlechter Luftqualität. Gruppen wie die Changhua Environmental Protection Union (彰化環保聯盟) protestieren regelmäßig, zuletzt bei einer großen Anti-Luftverschmutzungs-Demonstration in Zentraltaiwan im Jahr 2017.
 
-## Das Aufkommen des Meeresschutzes
+## Aufstieg des Bewusstseins für den Meeresschutz
 
-Taiwan ist von Meeren umgeben, aber der Fokus auf den Meeresschutz war relativ spät. Ab den 1990er Jahren wurde das Problem der Meeresverschmutzung allmählich thematisiert. Der Öltanker-Vorfall mit der "Amass" im Jahr 2000 führte zu einer schweren Verschmutzung in den Gewässern von Kenting und markierte einen Wendepunkt für den Meeresschutz in Taiwan.
+Obwohl Taiwan von Meer umgeben ist, wurde dem Meeresschutz erst relativ spät Bedeutung beigemessen. Ab den 1990er-Jahren rückte die Meeresverschmutzung zunehmend in den Fokus. Ein Wendepunkt war das Jahr 2001, als das Frachtschiff _Amas_ auf Grund lief und Öl auslief, was die Korallenriffe im ökologischen Schutzgebiet Longkeng (龍坑) in Kenting schwer beschädigte.
 
-Das Problem des marinen Mülls wurde in den 2010er Jahren zum Fokus. Laut Statistiken der Umweltbehörde wurden jährlich etwa 14.000 Tonnen Müll an den Küsten von Taiwan gesammelt, wobei Kunststoffe etwa sieben Zehntel ausmachten. Diese Daten zwangen die Gesellschaft dazu, das Problem des „marinen Plastiks“ anzuerkennen.
+Das Problem des Meeresmülls wurde in den 2010er-Jahren zum zentralen Thema. Das Volumen der Reinigung bleibt enorm: Laut Statistiken des Environmental Protection Administration (EPA) wurden im Jahr 2025 landesweit 84.000 Tonnen Küstenabfälle beseitigt.
 
-Auch die Korallenökosysteme in taiwanesischen Gewässern sind bedroht. Die Riffe in Kenting, Grüne Insel und Lan Yu leiden unter Klimawandel, Verschmutzung und Überentwicklung (Korallenbleiche). Marine Schutzorganisationen haben Programme zur Korallenrestauration initiiert, deren Erfolg noch abzuwarten ist.
+Auch die Korallenökosysteme in den Gewässern Taiwans sind bedroht. In Kenting, auf der Grünen Insel (Grüne Insel/Lyudao) und auf Lanyu (蘭嶼) kommt es aufgrund des Klimawandels, der Verschmutzung und Übernutzung zur Korallenbleiche. Meeresbiologische Organisationen fördern zwar Programme zur Korallenrestaurierung, deren Erfolg bleibt jedoch abzuwarten.
 
-Der Schutz von Walen und Delfinen ist ein weiterer wichtiger Aspekt. In taiwanesischen Gewässern gibt es 32 Arten von Meeressäugern, die durch Fischereiaktivitäten, Schiffslärm und Lebensraumzerstörung bedroht sind. Organisationen wie der Taiwan Whale and Dolphin Association (中華鯨豚協會) fördern Rettungs- und Schutzmaßnahmen für diese Tiere und fordern die Einrichtung von Meeresschutzgebieten.
+Der Schutz von Walen und Delphinen ist ein weiterer wichtiger Aspekt. Aufzeichnungen zeigen, dass in den letzten 20 Jahren rund 32 Arten von Walen und Delphinen in den Gewässern um Taiwan gesichtet wurden, doch Fischereiaktivitäten, Schiffsgeräusche und die Zerstörung von Lebensräumen stellen eine Bedrohung dar. Organisationen wie die Formosa Dolphin Association (中華鯨豚協會) leisten Erste Hilfe für verletzte Tiere und setzen sich für die Einrichtung von Meeresschutzgebieten ein.
 
-## Die breite Beteiligung der Plastikreduzierungsbewegung
+## Die breite Beteiligung der Plastikreduktions-Bewegung
 
-Im Jahr 2018 führte die Regierung das „Plastikbeschränkungsgesetz“ ein, bei dem Kettenfilialen keine Plastiktüten mehr kostenlos anboten. Diese Politik löste die „Plastikreduzierungsbewegung“ aus und verwandelte eine staatliche Vorschrift in eine gesellschaftliche Bewegung.
+Seit 2002 beschränkt die Regierung die kostenlose Abgabe von Plastiktüten in Großmärkten, Supermärkten und Convenience-Stores; 2018 wurde diese Regelung von sieben auf 14 Kategorien ausgeweitet. Diese Politik löste eine „Plastikreduktions-Bewegung“ aus, die sich von einer staatlichen Verordnung zu einer gesellschaftlichen Bewegung entwickelte.
 
-Das Besondere an der Plastikreduzierungsbewegung ist ihre „Alltagstauglichkeit“. Im Gegensatz zu Themen wie Anti-Kernenergie oder Luftverschmutzung, die Fachwissen erfordern, ist die Reduzierung von Plastik ein Umweltschutzakt, an dem jeder teilnehmen kann. Die eigene Mitnahme von Einkaufstaschen, die Verwendung umweltfreundlicher Becher und der Verzicht auf Einweggeschirr wurden zu einem neuen gesellschaftlichen Trend.
+Das Besondere an dieser Bewegung ist ihr „alltagsnaher“ Charakter. Im Gegensatz zu komplexen Themen wie Kernenergie oder Luftverschmutzung ist Plastikvermeidung eine ökologische Handlung, an der jeder teilnehmen kann. Das Mitbringen eigener Einkaufstaschen, die Nutzung von Mehrwegbechern und der Verzicht auf Einwegbesteck sind zu neuen gesellschaftlichen Standards geworden.
 
-Umweltschutzgruppen fördern das Projekt „Plastikfreies Meer“, das Küstenreinigung, Bildungsaufklärung und politische Lobbyarbeit kombiniert. Organisationen wie die Wilderness Protection Association (荒野保護協會) und die Black Tide Marine Culture Foundation (黑潮海洋文教基金會) veranstalten regelmäßig Strandreinigungen. Diese Aktivitäten ziehen zahlreiche Freiwillige an, darunter Angestellte von Unternehmen, Studentenvereinigungen und normale Bürger.
+Umweltgruppen fördern Projekte wie „Plastikfreie Meere“, die Küstenreinigungen mit Bildung und politischer Interessenvertretung verbinden. Organisationen wie die Wildlands Conservation Association (荒野保護協會) und die Black Tide Ocean Foundation (黑潮海洋文教基金會) organisieren regelmäßig Strandreinigungen, an denen viele Freiwillige teilnehmen – von Firmenmitarbeitern über Studenten bis hin zu Privatpersonen.
 
-Supermärkte und Kaffeeketten wurden zu wichtigen Schauplätzen der Plastikreduzierungsrichtlinie. Ab 2021 verzichten Ketten auf Plastikstrohhalme und verwenden stattdessen Papier- oder biologisch abbaubare Materialien. Obwohl dies anfänglich zu Beschwerden der Verbraucher führte, wurde es allmählich akzeptiert.
+Ein weiterer Schwerpunkt ist der Verzicht auf Strohhalme. Seit Juli 2019 dürfen staatliche Stellen, Schulen, Kaufhäuser und Fast-Food-Ketten für den Verzehr vor Ort keine Einweg-Plastikstrohhalme mehr bereitstellen. Obwohl dies anfangs zu Beschwerden führte, hat es sich allmählich etabliert.
 
-## Neue Merkmale der modernen Umweltbewegung
+## Neue Merkmale der zeitgenössischen Umweltbewegung
 
-Im 21. Jahrhundert zeigt die Umweltbewegung in Taiwan mehrere neue Merkmale:
+Im 21. Jahrhundert weist die taiwanesische Umweltbewegung mehrere neue Merkmale auf:
 
-**Themenvielfalt**: Von dem Kampf gegen eine einzelne Verschmutzung erweiterte sich der Fokus auf den Klimawandel, die biologische Vielfalt und die Umweltgerechtigkeit. Neue Organisationen wie die Youth Climate Alliance (青年氣候聯盟) und die Taiwan Environment & Planning Association (台灣環境規劃協會) beschäftigen sich mit breiteren Umweltfragen.
+**Diversifizierung der Themen**: Die Proteste haben sich von reiner Verschmutzungskämpfe hin zu Themen wie Klimawandel, Biodiversität und Umweltgerechtigkeit ausgeweitet. Neue Organisationen wie die Youth Climate Coalition (青年氣候聯盟) befassen sich mit einem breiteren Spektrum ökologischer Fragen.
 
-**Generationenwechsel**: Die junge Generation beteiligt sich an der Umweltbewegung durch soziale Medien und Straßenaktivitäten. Am Tag des globalen Klimaschutzes 2019 reagierten auch Studenten in Taiwan mit einem „Klimastudienstreik“, was die Weitergabe des Umweltbewusstseins zeigt.
+**Generationenwechsel**: Die jüngere Generation beteiligt sich über soziale Medien und Straßenaktionen an der Umweltbewegung. Am globalen Klimaschutzaktionstag 2019 riefen taiwanesische Studierende zum „Klimastreik“ auf, was den generationenübergreifenden Transfer des Umweltbewusstseins zeigt.
 
-**Wissenschaftliche Argumentation**: Umweltschutzgruppen legen größeren Wert auf wissenschaftliche Beweise und arbeiten mit der Wissenschaft zusammen, um Umweltüberwachung und Gesundheitsrisikobewertungen durchzuführen. Die Förderung von Luftverschmutzungsthemen nutzt in großem Umfang Gesundheitsdaten und epidemiologische Studien.
+**Wissenschaftliche Argumentation**: Umweltgruppen legen mehr Wert auf wissenschaftliche Belege und arbeiten mit der akademischen Welt bei der Umweltüberwachung und der Bewertung von Gesundheitsrisiken zusammen. Bei Themen wie Luftverschmutzung werden verstärkt Gesundheitsdaten und epidemiologische Studien genutzt.
 
-**Politische Beteiligung**: Der Fokus verschob sich vom früheren Protestmodell hin zur politischen Lobbyarbeit und Überwachung. Umweltschutzgruppen beteiligen sich aktiv an Umweltverträglichkeitsprüfungen und politischen Beratungen und versuchen, Reformen innerhalb des Systems voranzutreiben.
+**Politische Teilhabe**: Der Modus hat sich vom reinen Protest hin zur politischen Interessenvertretung und Überwachung gewandelt. Umweltgruppen beteiligen sich aktiv an Umweltverträglichkeitsprüfungen und politischen Konsultationen, um Reformen innerhalb des Systems voranzutreiben.
 
-**Internationale Vernetzung**: Taiwanesische Umweltschutzgruppen nehmen an internationalen Umweltnetzwerken teil und tauschen sich mit Organisationen in der asiatisch-pazifischen Region aus. Globale Themen wie Klimawandel und Meeresschutz bringen die lokale Bewegung in Einklang mit internationalen Entwicklungen.
+**Internationale Vernetzung**: Taiwanesische Umweltorganisationen nehmen zunehm an internationalen Netzwerken teil und tauschen sich mit Organisationen im asiatisch-pazifischen Raum aus. Globale Themen wie der Klimawandel und der Meeresschutz führen dazu, dass lokale Bewegungen international vernetzt sind.
 
 ## Herausforderungen und Ausblick
 
-Die Umweltbewegung in Taiwan steht vor mehreren anhaltenden Herausforderungen:
+Die Umweltbewegung in Taiwan steht vor fortwährenden Herausforderungen:
 
-**Druck durch wirtschaftliche Entwicklung**: Im globalen Wettbewerb bleibt das Gleichgewicht zwischen Umweltschutz und Wirtschaftswachstum schwierig. Die Energiewende sowie die industrielle Transformation erfordern langfristige Planung und einen gesellschaftlichen Konsens.
+**Druck durch wirtschaftliche Entwicklung**: Im globalen Wettbewerb bleibt das Gleichgewicht zwischen Umweltschutz und Wirtschaftswachstum schwierig. Die Energiewende und der industrielle Strukturwandel erfordern langfristige Planung und gesellschaftlichen Konsens.
 
-**Risiko der Politisierung**: Umweltfragen werden leicht politisiert, was die Kontinuität der politischen Maßnahmen beeinträchtigt. Die Kernenergiepolitik ist ein deutliches Beispiel dafür, da verschiedene Parteien je nach Regierungsführung unterschiedliche Standpunkte vertreten.
+**Risiko der Politisierung**: Umweltfragen werden leicht politisiert, was die Kontinuität der Politik beeinträchtigen kann. Die Kernenergiepolitik ist hierfür ein deutliches Beispiel, da sich die Positionen je nach Regierungspartei ändern.
 
-**Generationsunterschiede in der Wahrnehmung**: Verschiedene Generationen haben unterschiedliche Vorstellungen von Umweltwerten, was die gesellschaftliche Basis für die Umsetzung politischer Maßnahmen beeinflusst.
+**Unterschiedliche Generationenkonzepte**: Unterschiedliche Generationen haben verschiedene Vorstellungen von Umweltwerten, was die gesellschaftliche Basis für politische Maßnahmen beeinflusst.
 
-**Ressourcenbeschränkungen**: Im Vergleich zu Unternehmen und der Regierung sind die Ressourcen von Umweltschutzorganisationen begrenzt, was den Umfang und die Beständigkeit ihres Handelns einschränkt.
+**Ressourcenbeschränkungen**: Im Vergleich zu Unternehmen und der Regierung sind die Ressourcen von Umweltorganisationen begrenzt, was den Umfang und die Nachhaltigkeit ihrer Aktionen einschränkt.
 
-Die Umweltbewegung in Taiwan hat eine vierzigjährige Entwicklung durchlaufen – von Protesten gegen Verschmutzung hin zu vielfältigen Aktionen für eine nachhaltige Entwicklung. Dieser Prozess spiegelt den Wandel der gesellschaftlichen Werte in Taiwan wider: vom Streben nach schnellem Wachstum hin zur Wertschätzung der Lebensqualität; vom Eigeninteresse hin zur Verantwortung gegenüber künftigen Generationen. Der nächste Schritt der Umweltbewegung wird darin bestehen, innerhalb des demokratischen Systems effektivere Mechanismen für die Umweltverwaltung (Environmental Governance) zu etablieren.
+Die Umweltbewegung in Taiwan hat eine vierzigjährige Entwicklung durchlaufen – vom Widerstand gegen Verschmutzung hin zu vielfältigen Aktionen für eine nachhaltige Entwicklung. Dieser Prozess spiegelt den Wandel der gesellschaftlichen Werte wider: von der Suche nach schnellem Wachstum hin zur Wertschätzung der Lebensqualität; vom Eigeninteresse hin zur Verantwortung gegenüber kommenden Generationen. Der nächste Schritt der Umweltbewegung wird darin bestehen, innerhalb des demokratischen Systems effektivere Mechanismen der Umweltsteuerung (Environmental Governance) zu etablieren.
 
 **Weiterführende Literatur**:
 
-- [Diskussionen über Taiwan und Kernenergie](/de/society/taiwan-nuclear-debate) — Wie sich die Anti-Atomkraft-Bewegung aus der Umweltbewegung heraus entwickelte und durch die „Climate Generation“ neu konfiguriert wurde: Eine vollständige Debattengeschichte über vier Jahrzehnte und drei Volksentscheide.
-- [Taiwans Klimakrise und die Transformation zur Netto-Null-Emission](/de/nature/taiwan-climate-change-net-zero-transition) — Wie sich das Umweltbewusstsein in nationale Strategien zur Netto-Null-Transformation und in eine Umstrukturierung der Energiestruktur verwandelt hat.
-- [Formosa Beleza (Qi Bo Lin)](/de/people/chi-po-lin) — Der Film 《看見台灣》 (2013) ließ ganz Taiwan im Kino gemeinsam den Preis der Erschließung erkennen; die darauffolgenden Debatten über Landnutzung und Sedimentation wurden von lokalen Akteuren vor Ort weitergeführt.
+- [Diskussionen über Taiwan und Kernenergie](/de/society/taiwan-nuclear-debate) — Wie die Anti-Atomkraft-Bewegung aus der Umweltbewegung hervorging und in der Klimageneration neu bewertet wurde: Eine vollständige Debattengeschichte über vier Jahrzehnte und drei Referenden.
+- [Taiwans Klimakrise und die Netto-Null-Transformation](/de/nature/taiwan-climate-change-net-zero-transition) — Wie sich Umweltbewusstsein in nationale Netto-Null-Politiken und eine Umstrukturierung der Energiestruktur verwandelt.
+- [Zibalin (Chlorophyll)](/de/people/chi-po-lin) — Der Film „See Taiwan“ (2013) ließ ganz Taiwan die Kosten der Erschließung im Kino miterleben; die darauffolgenden Debatten über Landnutzung und Sedimentation wurden von lokalen Akteuren übernommen.
 
 ## Referenzen
 
-- [Taiwan Environmental and Land Research Center](http://www.elt.org.tw/) — Forschung über die Geschichte und Entwicklung der Umweltbewegung in Taiwan
-- [Green Citizen Action Alliance](https://www.gcaa.org.tw/) — Anti-Kernenergie-Bewegung und politische Umweltlobbyarbeit
-- [Wilderness Protection Association](https://www.sow.org.tw/) — Naturschutz und Umweltbildung
-- [Housewives' Alliance for Environmental Protection (主婦聯盟環境保護基金會)](https://www.huf.org.tw/) — Alltagsumweltschutz und politische Überwachung
-- [Taiwan Environmental Information Association](https://e-info.org.tw/) — Umweltnachrichten und Themenberichterstattung
-- [Environmental Rights Protection Foundation](https://www.erf.org.tw/) — Umweltrecht und gemeinnützige Klagen
-- Statistikdaten der Umweltbehörde (行政院環境保護署) — Offizielle Daten zu Luftqualität, Abfallbehandlung usw.
-- _Grundlagen der Umweltbewegung in Taiwan_, von He Mingxiu (何明修), Qunxue Publishing House, 2006
-- _Anti-Kernenergie-Bewegung und die taiwanesische Gesellschaft_, von Fan Yun et al., Taiwan Social Science Research Journal, 2014
+- [National Digital Library of Taiwan: „Anti-DuPont-Bewegung“](https://tcmb.culture.tw/zh-tw/detail?id=28310087551&indexCode=MOCCOLLECTIONS) — Der Fabrikantrag von 1985 und die Lukang Self-Help Group von 1986.
+- [Green Citizens Action League](https://www.gcaa.org.tw/) — Anti-Atomkraft-Bewegung und Umweltpolitik-Advocacy.
+- [Wildlands Conservation Association](https://www.sow.org.tw/) — Naturschutz und Umweltbildung.
+- [Environmental Protection Foundation der Housewives' International Association](https://www.huf.org.tw/) — Alltaglicher Umweltschutz und politische Überwachung.
+- [Taiwan Environmental Information Network](https://e-info.org.tw/) — Umweltnachrichten und Themenberichterstattung.
+- [Environmental Rights Protection Foundation](https://www.erf.org.tw/) — Umweltrecht und Gemeinwohlklagen.
+- Statistische Daten der Environmental Protection Administration (EPA) des Exekutiv-Yuans — Offizielle Daten zu Luftqualität, Abfallentsorgung usw.
+- _Green Democracy: A Study of Taiwan's Environmental Movement_, von He Ming-hsiu, Qunxue Publishing, 2006.

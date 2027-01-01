@@ -1,14 +1,14 @@
 ---
-title: 'Walfurongbing: Die kulturelle Achse der taiwanesischen Identität – vom japanischen „Imagawa-yaki“ zum Mungobohnenkeks von Wandan'
-description: 'Ein „Mungobohnenkekon-Streit“ im Jahr 2026 entfachte eine Debatte über die sprachliche Identität. Wie dieser teure, aus der Edo-Zeit stammende Snack nach seinem erfolgreichen Test in Mandan, Pingtung, in den 1960er Jahren vom „Imagawa-yaki“ zum alltagsnahen Symbol auf den Straßen Taiwans wurde.'
+title: 'Chelun-Bing: Von der japanischen „Imagawa-yaki“ zur taiwanesischen Identität durch Wandan-Rote-Bohnen'
+description: 'Ein Streit um die Bezeichnung „Hongdou-bing“ entfachte 2026 eine Debatte über sprachliche Identität. Erfahren Sie, wie sich diese aus der Edo-Zeit stammende Delikatesse nach dem Erfolg des Anbaus in Wandan in den 1960er Jahren zum beliebtesten Streetfood Taiwans entwickelte.'
 date: 2026-04-28
 category: 'Food'
 tags:
   [
-    'Walfurongbing',
-    'Mungobohnenkeks',
+    'Chelun-Bing',
+    'Hongdou-bing',
     'Wandan',
-    'taiwanesische Snacks',
+    'taiwanesisches Streetfood',
     'Imagawa-yaki',
     'Esskultur',
   ]
@@ -17,85 +17,96 @@ author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-04-28
 lastHumanReview: false
+image: '/article-images/food/wheel-pie-round-griddle-yilan-2016.webp'
+imageCredit: '測鏡者 / Wikimedia Commons'
+imageLicense: 'CC BY-SA 2.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:2016-12-18_a_street_vendor_making_Imagawayaki,_in_Taiwan.jpg'
 readingTime: 12
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Food/車輪餅.md'
-sourceCommitSha: 'be13f045'
-sourceContentHash: 'sha256:75886d0c9c5c9b1f'
-sourceBodyHash: 'sha256:b1f515f692de800c'
-translatedAt: '2026-09-10T18:19:25+08:00'
+sourceCommitSha: '9dd76a7e35'
+sourceContentHash: 'sha256:07618c2d25141204'
+sourceBodyHash: 'sha256:316595e4e0bb67c6'
+translatedAt: '2027-01-01T18:16:33+08:00'
+translatedBy: 'ollama:gemma4:26b'
 ---
 
 > **30-Sekunden-Überblick:**
-> Im April 2026 führte ein Bürostreit über die Bezeichnung „Mungobohnenkekon“ zu einem kulturellen Schlachtfeld. Tatsächlich stammt der Walfurongbing aus dem japanischen Edo-Zeitalter als „Imagawa-yaki“ und war während der japanischen Kolonialzeit ein Luxusgenuss für wenige. Erst nach erfolgreichem Test in Mandan, Pingtung, in den 1960er Jahren konnte dieser Snack wirklich „ankommen“ und seinen eigenen Namen und Geschichte auf den Straßen Taiwans entwickeln.
+> Im April 2026 wurde ein Bürostreit darüber, ob der Begriff „Hongdou-bing“ (Rote-Bohnen-Kuchen) chinesisch sei, zu einem unerwarteten kulturellen Schlachtfeld für diesen nationalen Snack. Tatsächlich stammt das Gebäck vom japanischen „Imagawa-yaki“ aus der Edo-Zeit; während der japanischen Kolonialzeit war es ein teurer Luxus für wenige. Erst nach dem erfolgreichen Versuchsanbau von roten Bohnen in Wandan, Pingtung, in den 1960er Jahren schlug das Gebäck „lokale Wurzeln“ und erhielt in den Straßen Taiwans seinen eigenen Namen und seine eigene Geschichte.
 
-„Mungobohnenkekon ist ein Dialektwort; die Menschen von Taiwan sollten ihn Walfurongbing nennen!“
+„Hongdou-bing ist ein Begriff aus der Min-Sprache (Hokkien), Taiwaner sollten es Chelun-Bing nennen!“
 
-Im April 2026 löste dieser Satz einen heftigen „Mungobohnenkekon-Streit“ in Threads aus. Ein Büroangestellter wurde von einem Kollegen korrigiert, weil er den Snack als „Mungobohnenkekon“ bezeichnet hatte, und der Streit eskalierte so sehr, dass eine Kollegin vor Schock zu Tränen geraten musste[^1]. Die Debatte ist oberflächlich ein politisches Sprachproblem, doch im Hintergrund steht die jahrhundertelange Entwicklungsgeschichte dieses Snacks in Taiwan, die drei Generationen überspannt.
+Im April 2026 löste dieser Satz auf der Plattform Threads einen heftigen „Hongdou-bing-Aufstand“ aus. Ein Büroangestellter wurde von Kollegen korrigiert, weil er das Gebäck als „Hongdou-bing“ bezeichnet hatte, was dazu führte, dass eine Kollegin vor Ort in Tränen ausbrach[^1]. Hinter der oberflächlichen politischen Angst um die Wortwahl verbirgt sich die über hundertjährige Evolutionsgeschichte dieses Snacks, die drei Generationen umfasst.
 
-Tatsächlich trägt der offizielle Ausweis des Snacks einen sehr japanisch anmutenden Namen: Imagawa-yaki (今川燒).
+Tatsächlich trägt dieses Gebäck in seinem offiziellen taiwanesischen „Ausweis“ einen Namen mit japanischem Flair: Imagawa-yaki (今川燒).
 
-### Von Goda in Edo bis auf die Straßen Taiwans
+### Von Edo Kanda zu den Straßen von Taipeh
 
-Ende des 19. Jahrhunderts gelangte dieser Snack, der nahe dem Imagawa-Bashi in Goda, Edo, seinen Ursprung hat, nach Taiwan. Damals war er unbestreitbar ein „Delikatesse“.
+Ende des 19. Jahrhunderts gelangte dieses Gebäck, das ursprünglich aus der Nähe der Imagawa-Brücke in Kanda, Edo, stammte, während der japanischen Herrschaft nach Taiwan. Damals war es ein unbestreitbarer „Luxus-Snack“.
 
-„In frühen Zeiten gab es in Taiwan keine Mungobohnen; sie mussten alle importiert werden und waren sehr teuer“, erklärte eine Kuratorin der taiwanesischen Esskultur. Während der japanischen Kolonialzeit war dieser mit Mungobohne gefüllte, weich gebackene Snack ein Luxusgenuss, den nur die wohlhabenderen Schichten sich leisten konnten[^2]. Die Menschen in Taiwan nannten den runden, gemusterten Keks damals „Imagawa-yaki“ oder „Taiko-yaki“.
+![Chelun-Bing auf einem Verkaufsstand, einige sind noch nicht mit Teig bedeckt und zeigen lila und grüne Füllungen](/article-images/food/wheel-pie-stall-taipei-2017.webp)
+_Ein Chelun-Bing-Stand in den Straßen von Taipeh, April 2017. Foto: [Pedro Cambra / Wikimedia Commons](<https://commons.wikimedia.org/wiki/File:Taipei%5F-%5F2017%5F(30075938898).jpg>), CC BY 2.0_
 
-> **📝 Kuratorentipp**
-> Der Name eines Snacks kennzeichnet oft seinen Wert bei der Einführung in ein neues Land.
+„Früher wurden in Taiwan keine roten Bohnen produziert; alles musste importiert werden, was die Preise extrem hoch machte“, erklärt ein Kurator für taiwanesische Esskultur. Während der japanischen Kolonialzeit war dieses Gebäck mit roter Bohnenfüllung und weichem Teig ein Luxus, den sich nur Menschen mit festem Einkommen gelegentlich leisten konnten[^2]. Die Taiwaner jener Zeit betrachteten die runden, gemusterten Fladen und nannten sie „Imagawa-yaki“ oder „Taiko-yaki“.
 
-### 1960: Die „Volksnäher“-Revolution des Mungobohnenkekons von Wandan
+> **📝 Notiz des Kurators**
+> Der Name eines Gebäcks markiert oft dessen sozialen Status zum Zeitpunkt seiner Ankunft in diesem Land.
 
-Der entscheidende Wendepunkt, an dem Walfurongbing vom „luxuriösen japanischen Gebäck“ zum „alltagstauglichen Snack“ wurde, fand in den 1960er Jahren in Mandan, Pingtung, statt.
+### 1960: Die „Demokratisierung“ durch die roten Bohnen aus Wandan
 
-Nach Angaben des Bauernverbands der Gemeinde Wandan begann der Anbau von Adzukibohnen im Landkreis Pingtung in den 1960er-Jahren. Verwendet wurde die einheimische Sorte „Zailai Zhong“ aus Alishan im Landkreis Chiayi[^3]. Weniger als drei Jahre nach den erfolgreichen Anbauversuchen in Wandan wurden Adzukibohnen nach der zweiten Reisernte als Marktfrucht angebaut.
+Der entscheidende Wendepunkt, an dem sich das Gebäck von einem „hochwertigen japanischen Wagashi“ zu einem „nationalen Snack“ wandelte, fand in den 1960er Jahren in Wandan, Pingtung, statt.
 
-Im Jahr 1970 (ROC-Jahrgang 59) entstand neben der Grundschule von Wandan ein kleiner Stand, an dem Huang Yuanlai begann, den Snack mit den frischesten lokalen Mungobohnen herzustellen[^4].
+Laut Aufzeichnungen der Landwirtschaftsgenossenschaft von Wandan begann der Anbau roter Bohnen im Landkreis Pingtung in den 1960er Jahren mit der Einführung einer Sorte aus Alishan, Kaohsiung[^3]. Nachdem die Bewohner von Wandan den Versuchsanbau auf den Feldern erfolgreich abgeschlossen hatten, entwickelten sich rote Bohnen innerhalb von weniger als drei Jahren zu einer wichtigen Zwischenfrucht nach der zweiten Reisernte in der Region.
 
-„Die Kunden aßen den Mungobohnenkekon daneben und lobten: ‚Juk-ka-jia!‘ (Sehr lecker).“ Dieses einfache Lob leitete die Legende des Mungobohnenkekons von Wandan ein[^5]. Der kleine Stand von Huang Yuanlai entwickelte sich später zum heute beliebten „Huang Jia Mandan Mungobohnenkekon“, und der Name „Wandan“ wurde untrennbar mit dem Mungobohnenkeks verbunden.
+Im Jahr 1970 eröffnete Huang Yuan-lai neben der Wandan Grundschule einen kleinen Stand und begann, Gebäck aus den frischesten lokalen roten Bohnen herzustellen[^4].
 
-### 1980: Die Geburt des „Rades“ durch automatisierte Formen
+„Die Kunden aßen den Hongdou-bing direkt daneben und lobten ihn mit ‚Kiu-ho-kah!‘ (Sehr lecker!).“ Dieses einfache Lob leitete die Legende der Wandan-Hongdou-bing ein[^5]. Huangs kleiner Stand entwickelte sich später zum heute extrem populären „Huang-Familie Wandan Hongdou-bing“ und sorgte dafür, dass der Name „Wandan“ untrennbar mit dem roten Bohnen-Gebäck verbunden wurde.
 
-Obwohl Wandan den Mungobohnenkekon populär machte, war es die Beteiligung der taiwanesischen Maschinenindustrie in den 1980er Jahren, die ihn auf den Straßen Taiwans zum „allgegenwärtigen Phänomen“ machte.
+### 1980: Automatisierte Formen und die Geburt des „Rades“
 
-Die frühen Formen für den Mungobohnenkekon waren meist handgegossene Eisenplatten, von denen pro Durchgang nur 10 bis 12 Stück gebacken werden konnten und deren Erhitzung ungleichmäßig war. In den 1980er Jahren entwickelten taiwanesische Hersteller rotierende, automatisierte runde Backformen, die dem Aussehen eines riesigen Rades ähnelten – dies ist der technische Hintergrund für die schnelle Verbreitung des Begriffs „Walfurongbing“ in den städtischen Gebieten im Norden[^6]. Diese Formen erhöhten nicht nur die Produktion, sondern sorgten auch dafür, dass der Rand des Kekses eine knusprige Textur wie ein Keks bekam und sich damit offiziell von dem traditionellen, weichen „Imagawa-yaki“ unterschieden.
+Während Wandan die Verbreitung der Hongdou-bing vorantrieb, war es die taiwanesische Maschinenindustrie der 1980er Jahre, die das Gebäck in ganz Taiwan populär machte.
 
-> **📝 Kuratorentipp**
-> Technologischer Wandel formt oft die Sprache. Als die Formen anfingen zu drehen, war sie in den Augen der Stadtbewohner nicht mehr nur ein Träger für Mungobohnen, sondern ein rotierendes „Rad“.
+Frühe Formen für Hongdou-bing waren meist handgegossene Eisenplatten, die nur 10 bis 12 Stück gleichzeitig backen konnten und oft eine ungleichmäßige Hitze verteilten. In den 1980er Jahren entwickelten taiwanesische Hersteller rotierbare, runde, automatisierte Backplatten, deren Form an ein riesiges Wagenrad erinnerte. Dies war der technologische Hintergrund, warum sich der Begriff „Chelun-Bing“ (Rad-Kuchen) in den städtischen Gebieten des Nordens so schnell verbreitete[^6]. Diese Platten erhöhten nicht nur die Produktion, sondern verliehen dem Rand des Teigs auch eine knusprige Textur, wodurch sich das Gebäck endgültig von der traditionell weichen japanischen „Imagawa-yaki“ unterschied.
+
+> **📝 Notiz des Kurators**
+> Technologische Innovationen formen oft die Sprache neu. Als sich die Backplatten zu drehen begannen, waren sie in den Augen der Stadtbewohner nicht mehr nur Träger für rote Bohnen, sondern ein rotierendes „Rad“.
 
 ### Sprachliche Missverständnisse und kulturelle Tiefe
 
-Zurück zum Streit von 2026. Die Korrigierenden argumentierten, dass „Mungobohnenkekon“ ein chinesischer Begriff sei, weil er alle Geschmacksrichtungen pauschal bezeichne. Aus historischer Sicht jedoch nannten die Menschen von Wandan diesen Snack bereits vor 50 Jahren Mungobohnenkekon – das war nicht nur kein Fremdwort, sondern ein Stolz auf die lokale Industrie.
+Zurück zum Streit von 2026. Die Korrektoren argumentierten, „Hongdou-bing“ sei ein chinesischer Begriff, da er alle Geschmacksrichtungen zu stark vereinfache. Doch historisch gesehen nannten die Menschen in Wandan das Gebäck bereits seit 50 Jahren so; dies ist kein Fremdwort, sondern Ausdruck des Stolzes auf die lokale Industrie.
 
-„Wir haben es seit unserer Kindheit Mungobohnenkekon genannt; das hat nichts mit Politik zu tun, es hat mit den Mungobohnen aus unserer Heimat zu tun“, antwortete ein Dorfbewohner von Wandan in sozialen Medien resigniert[^7].
+![Ein Straßenstand mit Schildern für „Hongdou-bing“ und „Taiwanese Pizza“, im Hintergrund ein gelbes Taxi](/article-images/food/red-bean-cake-cart-downtown-taichung.webp)
+_Ein Verkaufsstand in der Stadt Taichung mit dem Schild „Hongdou-bing“. Foto: [Lordcolus / Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Scene%5Fin%5Fdowntown%5FTaichung%5F04.jpg), CC BY 2.0_
 
-Der heutige Walfurongbing ist nicht mehr auf die Mungobohne beschränkt. Von klassischen Cremes und Taro bis hin zu taiwanesischen Spezialitäten wie Kohlstreifen (Luobo Si), Pearl Milk Tea oder sogar französischen Trüffeln zeigt dieser Snack eine enorme Inklusivität in Taiwan. Aus kultureller Identifikationssicht haben Wissenschaftler die Namensunterschiede zwischen „Mungobohnenkekon / Walfurongbing“ als konkretes Beispiel für den Fluss von Macht und Identität über Regionen hinweg untersucht[^8].
+„Wir nennen es schon seit unserer Kindheit Hongdou-bing. Das hat nichts mit Politik zu tun, sondern mit den roten Bohnen unserer Heimat“, antwortete ein 73-jähriger Bewohner von Wandan resigniert in den sozialen Medien[^7].
 
-Vom teuren japanischen „Imagawa-yaki“, über den „Mungobohnenkekon“ auf den Feldern in Pingtung bis zum „Walfurongbing“ an der städtischen Ecke – dieser Snack hat in hundert Jahren eine einzigartige kulturelle Kurve auf dem Geschmackssinn der Menschen Taiwans gerollt. Beim nächsten Bissen des heißen Füllers können wir vielleicht die Namensstreitigkeiten ruhen lassen und einfach die zeitüberschreitende Süße genießen.
+Das heutige Chelun-Bing ist längst nicht mehr auf rote Bohnen beschränkt. Von klassischen Varianten wie Butter und Taro bis hin zu taiwanesischen Spezialitäten wie Rettich-Fäden, Perlenmilchtee oder sogar Trüffeln – dieses Gebäck zeigt eine enorme kulturelle Inklusivität. Aus kulturwissenschaftlicher Sicht betrachten Forscher die Namensunterschiede zwischen „Hongdou-bing“ und „Chelun-Bing“ als konkretes Beispiel für den Fluss von Macht und Identität über regionale Grenzen hinweg[^8].
 
-**Weiterführende Lektüre**
+Vom teuren japanischen „Imagawa-yaki“ über das „Hongdou-bing“ auf den Feldern von Pingtung bis zum „Chelun-Bing“ an den Straßenecken der Städte – dieser Snack hat in hundert Jahren eine einzigartige kulturelle Kurve auf den Geschmacksknosen der Taiwaner gezeichnet. Wenn wir das nächste Mal in die heiße Füllung beißen, sollten wir den Streit um die Namen vielleicht beiseitelegen und einfach die zeitlose Süße genießen.
 
-- [Taiwanesische Snacks](https://github.com/frank890417/taiwan-md/blob/main/knowledge/Food/台灣小吃.md) — Erkundung der vielfältigen Ursprünge und Entwicklungen der Straßenküche Taiwans.
-- [Taiguan-Gebäckkultur](https://github.com/frank890417/taiwan-md/blob/main/knowledge/Food/台灣糕餅文化.md) — Von traditionellen Ritualen zu modernen Süßspeisen: Die hundertjährige Transformation des Gebäcks in Taiwan.
-- [Nachtmarkt-Kultur](https://github.com/frank890417/taiwan-md/blob/main/knowledge/Food/夜市文化.md) — Der Status und der Wettbewerb von Walfurongbing und Mungobohnenkekon auf den Nachtmärkten Taiwans.
+**Weiterführende Literatur**
 
-**Referenzen**
+- [Taiwanesisches Streetfood](https://github.com/frank890417/taiwan-md/blob/main/knowledge/Food/台灣小吃.md) — Erforschung der vielfältigen Ursprünge und Evolution des Streetfoods in Taiwan.
+- [Taiwanesische Gebäckkultur](https://github.com/frank890417/taiwan-md/blob/main/knowledge/Food/台灣糕餅文化.md) — Vom traditionellen Ritual bis zum modernen Snack: Der hundertjährige Wandel der taiwanesischen Backwaren.
+- [Nachtmarkt-Kultur](https://github.com/frank890417/taiwan-md/blob/main/knowledge/Food/夜市文化.md) — Die Stellung und Konkurrenz von Chelun-Bing und Hongdou-bing in den taiwanesischen Nachtmärkten.
 
-[^1]: [Yuanjian Magazin: Streit um die Namen Walfurongbing und Mungobohnenkekon](https://city.gvm.com.tw/article/129254) — Berichtet über den Streittag im April 2026 in sozialen Medien bezüglich des Namens von Mungobohnenkekon und verfolgt dessen historische Wurzeln.
+## Referenzen
 
-[^2]: [TLife Taiwan High Speed Rail: Essen Sie Walfurongbing, kennen Sie zuerst den Walfurongbing!](https://tlife.thsrc.com.tw/tw/article/1438) — stellt den Hintergrund vor, wie der Snack während der japanischen Kolonialzeit nach Taiwan kam, und seine frühere soziale Stellung als Luxusgebäck.
+[^1]: [Vision Magazine: Streit um die Namen Chelun-Bing und Hongdou-bing in den sozialen Medien](https://city.gvm.com.tw/article/129254) — Bericht über den Vorfall im April 2026 bezüglich der Namensgebung und Rückverfolgung der historischen Ursprünge.
 
-[^3]: [Bauernverband Wandan: Überblick über den Adzukibohnenanbau](https://www.pwfa.org.tw/pages/introduction-to-red-bean-industry) — Dokumentiert die Einführung der Adzukibohne und ihren Aufstieg zum lokalen Erzeugnis.
+[^2]: [TLife Taiwan High Speed Rail: Bevor Sie Hongdou-bing essen, lernen Sie Chelun-Bing kennen!](https://tlife.thsrc.com.tw/tw/article/1438) — Einführung in den Hintergrund des Imports von Imagawa-yaki während der japanischen Kolonialzeit und dessen damaligen sozialen Status als Luxusgut.
 
-[^4]: [Shi Shang Player: Der Urvater des Mungobohnenkekons von Wandan! Das 49-jährige Geschäft](https://today.line.me/tw/v3/article/NpnjKG) — Interview mit dem Gründergeschäft von Mungobohnenkekon in Wandan, das die Geschäftsgeschichte und die Geschmacksmerkmale seit der Gründung im ROC-Jahrgang 59 dokumentiert.
+[^3]: [Landwirtschaftsgenossenschaft Wandan: Einführung in die rote Bohnenindustrie und ihre Geschichte](https://www.pwfa.org.tw/pages/introduction-to-red-bean-industry) — Offizielle Aufzeichnungen über den Beginn des Anbaus roter Bohnen in Wandan von den 1960er Jahren bis zur Etablierung als lokales Spezialprodukt.
 
-[^5]: [Xiao Di Fang News Network: Mein lokales Gefühl – Wandan, Pingtung](https://www.dfun.tw/?p=12739) — Tiefgehendes Interview mit Einheimischen von Wandan, das beschreibt, wie Mungobohnenkekon zu einem kollektiven Gedächtnis und einer Säule der lokalen Industrie geworden ist.
+[^4]: [Food Traveler: Der Ursprung der Wandan-Hongdou-bing! Ein 49 Jahre altes Geschäft](https://today.line.me/tw/v3/article/NpnjKG) — Interview mit der Gründerfamilie Huang und die Geschichte ihres Betriebs seit den 1970er Jahren.
 
-[^6]: [Akademische Arbeit: Geschmackskulturen von Walfurongbing und Pancake](https://www.airitilibrary.com/Article/Detail/P20160811001-201310-201608110015-201608110015-365-372) — Veröffentlicht von Professor Qiu Li-juan im Jahr 2013, untersucht die Namensunterschiede, technische Entwicklung und kulturellen Metaphern des Walfurongbing in Taiwan.
+[^5]: [Xiaodifang News: Mein Gefühl von Heimat – Wandan, Pingtung](https://www.dfun.tw/?p=12739) — Tiefgehende Interviews mit Einheimischen darüber, wie Hongdou-bing zum kollektiven Gedächtnis und zur wirtschaftlichen Stütze der Region wurde.
 
-[^7]: [Threads: Ist Mungobohnenkekon taiwanesisch oder japanisch?](https://www.threads.com/@jojoh.food/post/DRj4eeWjPrd/) — Kulturelle Diskussion auf einer sozialen Plattform, die die Anerkennung und Erinnerungen mehrerer lokaler Nutzer bezüglich des Namens „Mungobohnenkekon“ sammelt.
+[^6]: [Akademische Arbeit: Kulturelle Unterschiede im Geschmack von Chelun-Bing und Pancakes](https://www.airitilibrary.com/Article/Detail/P20160811001-201310-201608110015-201608110015-365-372) — Veröffentlicht von Professor Chiu Li-chuan im Jahr 2013; untersucht Namensunterschiede, technologische Entwicklung und kulturelle Metaphern in Taiwan.
 
-[^8]: [Die Entstehung der Kultur rund um Adzukibohnenküchlein: Macht und Identität über Grenzen hinweg](https://ndltd.ncl.edu.tw/handle/62383881563079120266) — Masterarbeit von Ling-huei Lee an der National Kaohsiung University of Hospitality and Tourism (2011) zur Entwicklung japanischer Imagawayaki zu taiwanischen Adzukibohnenküchlein.
+[^7]: [Threads: Ist Hongdou-bing taiwanesisch oder japanisch?](https://www.threads.com/@jojoh.food/post/DRj4eeWjPrd/) — Kulturelle Diskussion auf einer Social-Media-Plattform mit Kommentaren lokaler Nutzer zur Identität des Namens.
 
-[^9]: [Ministerium für Landwirtschaft: Analyse der Produktions- und Vertriebswirtschaft von Mungobohnen](https://www.moa.gov.tw/ws.php?id=4431) — Liefert offizielle statistische Daten zur Mungobohnenindustrie Taiwans und analysiert die Schwankungen der Produktion und die Wettbewerbsfähigkeit des Marktes.
+[^8]: [Akademische Arbeit: Die Formung der Hongdou-bing-Kultur – Grenzüberschreitende Macht und Identitätsverschiebung](https://www.airitilibrary.com/Article/Detail/U0018-2007201117352200) — Masterarbeit der National Kaohsiung University of Hospitality and Tourism (Li Ling-hui, 2011), die untersucht, wie sich Imagawa-yaki in Taiwan zu Hongdou-bing lokalisiert hat.
+
+[^9]: [Landwirtschaftsministerium: Wirtschaftsanalysen der roten Bohnenindustrie](https://www.moa.gov.tw/ws.php?id=4431) — Offizielle statistische Daten zur Produktion und Wettbewerbsfähigkeit der taiwanesischen roten Bohnenindustrie.
