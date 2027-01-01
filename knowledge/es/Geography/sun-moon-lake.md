@@ -1,6 +1,6 @@
 ---
 title: 'Lago Sun Moon: bajo un nivel de agua de 18.18 metros, el corazón de Taiwán sumergido y visible'
-description: 'El Lago Sun Moon de 2026 es la mayor batería de almacenamiento hidroeléctrico por bombeo del mundo y también la tierra ancestral perdida del pueblo Thao. Desde que el aumento de 18.18 metros del nivel del agua transformó el paisaje en 1934, este lago, entre destino turístico y corazón energético, ha cargado con un siglo de migraciones étnicas y milagros eléctricos.'
+description: 'El Lago Sun Moon de 2026 sirve de embalse superior del mayor sistema hidroeléctrico de bombeo de Taiwán y también es la tierra ancestral perdida del pueblo Thao. Desde que el aumento de 18.18 metros del nivel del agua transformó el paisaje en 1934, este lago, entre destino turístico y corazón energético, ha cargado con un siglo de migraciones étnicas y milagros eléctricos.'
 date: 2026-04-27
 author: 'Taiwan.md Contributors'
 category: 'Geography'
