@@ -1,6 +1,6 @@
 ---
 title: 'Dã Liu: Trên mũi đất Quỷ, một cuộc đua với thời gian về "Nữ hoàng" được phong và từ trần'
-description: 'Một vụ vỡ đá bất ngờ năm 1962 đã khiến "Đầu Nữ hoàng Dã Liu" được "phong", nhưng kỳ quan địa chất cấp thế giới này đang biến mất với tốc độ 2 cm mỗi năm. Từ "mũi đất Quỷ" trong mắt người Tây Ban Nha đến di tích văn hóa được cả dân tộc bảo vệ, câu chuyện Dã Liu không chỉ là kỳ quan địa chất, mà còn là quá trình người Đài Loan học cách buông bỏ giữa quy luật tự nhiên và sự lưu luyến cảm xúc.'
+description: 'Một vụ vỡ đá bất ngờ năm 1962 đã khiến "Đầu Nữ hoàng Dã Liu" được "phong", nhưng kỳ quan địa chất cấp thế giới này vẫn đang bị phong hóa. Từ "mũi đất Quỷ" trong mắt người Tây Ban Nha đến di tích văn hóa được cả dân tộc bảo vệ, câu chuyện Dã Liu không chỉ là kỳ quan địa chất, mà còn là quá trình người Đài Loan học cách buông bỏ giữa quy luật tự nhiên và sự lưu luyến cảm xúc.'
 date: 2026-04-26
 category: 'Geography'
 tags:
@@ -14,14 +14,14 @@ readingTime: 8
 curation: 'incubating'
 curationReason: 'thin'
 translatedFrom: 'Geography/野柳.md'
-sourceCommitSha: '9b529b791'
-sourceContentHash: 'sha256:f3ff8d8975cb1b66'
-sourceBodyHash: 'sha256:e3274096a50d40af'
-translatedAt: '2026-11-05T05:44:11.179316+00:00'
+sourceCommitSha: 'dcb7762876'
+sourceContentHash: 'sha256:23685788e2dee0ea'
+sourceBodyHash: 'sha256:c8a785e274c7ca1d'
+translatedAt: '2027-01-01T08:30:49+00:00'
 ---
 
 > **Tóm tắt 30 giây:**
-> Công viên địa chất Dã Liu không chỉ là điểm du lịch nổi tiếng Bắc Đài Loan, nơi đây từng là "mũi đất Quỷ" (Punto Diablos) khiến thủy thủ Tây Ban Nha kinh hoàng. "Đầu Nữ hoàng" nổi tiếng nhất tại đây không phải là vĩnh cửu, chu vi cổ đã co từ 220 cm hai mươi năm trước xuống dưới 120 cm ngày nay. Bài viết sẽ đưa bạn vào kỳ quan "giống Sao Hỏa nhất trên cạn", thấy nhiệt huyết của ngư phu nghĩa勇 Lâm Thêm Trinh, và thảo luận tại sao nỗ lực "giữ thanh xuân" bằng công nghệ nano của con người cuối cùng vẫn phải khuất phục trước quy luật tàn phai của thiên nhiên.
+> Công viên địa chất Dã Liu không chỉ là điểm du lịch nổi tiếng Bắc Đài Loan, nơi đây từng là "mũi đất Quỷ" (Punto Diablos) khiến thủy thủ Tây Ban Nha kinh hoàng. "Đầu Nữ hoàng" nổi tiếng nhất tại đây không phải là vĩnh cửu, chu vi cổ đã giảm từ khoảng 220 cm năm 1994 xuống 116,59 cm theo số đo tháng 10 năm 2024. Bài viết sẽ đưa bạn vào kỳ quan "giống Sao Hỏa nhất trên cạn", thấy nhiệt huyết của ngư phu nghĩa勇 Lâm Thêm Trinh, và thảo luận tại sao nỗ lực "giữ thanh xuân" bằng công nghệ nano của con người cuối cùng vẫn phải khuất phục trước quy luật tàn phai của thiên nhiên.
 
 Ngày 18 tháng 3 năm 1964, biển Vạn Lǐ Dã Liu nổi sóng to, một sinh viên đại học đang du lịch tại địa phương bất ngờ rơi xuống biển. Lúc bấy giờ, ngư phu Lâm Thêm Trinh đang kinh doanh quán ăn nhỏ gần đó, không ngần ngại nhảy xuống biển cứu người, cuối cùng hai người đều hy sinh. Câu chuyện này sau đó được viết vào sách giáo khoa tiểu học, bài học mang tên 〈Ngư phu nghĩa勇〉, trở thành ký ức chung của vô số người Đài Loan.[^1]
 
@@ -41,7 +41,7 @@ Ngôi sao sáng nhất của Dã Liu chắc chắn là "Đầu Nữ hoàng". Nh�
 
 Tuy nhiên, lễ phong thần này từ đầu đã là một "đếm ngược". Cổ Đầu Nữ hoàng thuộc sỏi đá, còn đầu chứa nốt kết canxi cứng hơn, loại "xâm ph식 khác biệt" này tạo nên vẻ đẹp, cũng định đoạt bi kịch.
 
-"Khu vực song Bắc (Đài Bắc - Tân Bắc) nếu xảy ra động đất độ rung 3 trở lên, Đầu Nữ hoàng có thể gãy cổ ngay lập tức!" Tổng giám đốc Công viên địa chất Dã Liu Dương Cảnh Khiêm từng cảnh báo như vậy.[^5] Dữ liệu cho thấy, chu vi cổ Nữ hoàng 20 năm trước còn 220 cm, năm 2006 co lại 144 cm, đến năm 2023 đã dưới 118 cm.[^6] Chuyên gia ước tính, nếu không can thiệp nhân tạo, Nữ hoàng có thể trong 10–15 năm sẽ gãy tự nhiên do không chịu nổi trọng lượng phần đầu.
+"Khu vực song Bắc (Đài Bắc - Tân Bắc) nếu xảy ra động đất độ rung 3 trở lên, Đầu Nữ hoàng có thể gãy cổ ngay lập tức!" Tổng giám đốc Công viên địa chất Dã Liu Dương Cảnh Khiêm từng cảnh báo như vậy.[^5] Theo số đo của Ban quản lý Khu danh thắng quốc gia Bờ biển phía Bắc và Quan Âm Sơn, chu vi cổ Đầu Nữ hoàng vào khoảng 220 cm năm 1994 và là 116,59 cm vào tháng 10 năm 2024.[^6]
 
 ### Cuốg "giữ thanh xuân" bằng công nghệ nano
 
@@ -77,7 +77,7 @@ Có lẽ một ngày nào đó, Nữ hoàng sẽ thực sự cúi đầu từ tr
 
 [^5]: [Đầu Nữ hoàng Dã Liu: Lực chống nguy cơ gãy cổ](https://www.taiwan-panorama.com/Articles/Details?Guid=4b275ff0-c4ff-4dc3-bb58-93c0e8ba0d18&CatId=7&postname=%E9%87%8E%E6%9F%B3%E5%A5%B3%E7%8E%8B%E9%A0%AD-%E5%8A%9B%E6%8A%97%E6%96%B7%E9%A0%B8%E5%8D%B1%E6%A9%9F) — Tạp chí Đài Loan Panorama: Bài chuyên mục Tạp chí Đài Loan Panorama
 
-[^6]: [Ma quỷ thiên nhiên: Đầu Nữ hoàng đối mặt nguy cơ gãy cổ](https://www.peopo.org/news/634394) - PeoPo Công dân báo chí
+[^6]: [Chu vi cổ Đầu Nữ hoàng ở Dã Liu thay đổi theo thời gian](https://news.tvbs.com.tw/life/4037068) — TVBS dẫn số đo chu vi cổ của Ban quản lý Bờ biển phía Bắc vào năm 1994 và tháng 10 năm 2024.
 
 [^7]: [Kỳ quan nổi tiếng "Đầu Nữ hoàng" tại Công viên địa chất Dã Liu Bắc Hải An nước ta, gần như gãy cổ lo ngại](https://www.cy.gov.tw/News_Content.aspx?n=125&s=12857) — Tin tức Giám Sát Viện: Báo cáo纠正 Giám Sát Viện
 

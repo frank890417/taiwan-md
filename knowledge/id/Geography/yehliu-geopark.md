@@ -1,6 +1,6 @@
 ---
 title: 'Yehliu: Di Tanjung Setan, Sebuah "Ratu" yang Berlari Melawan Waktu untuk Ditahtakan dan Berpamitan'
-description: 'Pada 1962, sebuah kecelakaan patahnya batu membuat "Ratu Kepala Yehliu" "ditahtakan", namun lanskap berkelas dunia ini kini menyusut 2 cm per tahun. Dari "Tanjung Setan" dalam mata pelaut Spanyol hingga menjadi landmark budaya yang dijaga seluruh rakyat, kisah Yehliu bukan sekadar keajaiban geologi, melainkan proses orang Taiwan belajar melepaskan di antara hukum alam dan rasa rindu emosional.'
+description: 'Pada 1962, sebuah kecelakaan patahnya batu membuat "Ratu Kepala Yehliu" "ditahtakan", namun lanskap berkelas dunia ini terus mengalami pelapukan. Dari "Tanjung Setan" dalam mata pelaut Spanyol hingga menjadi landmark budaya yang dijaga seluruh rakyat, kisah Yehliu bukan sekadar keajaiban geologi, melainkan proses orang Taiwan belajar melepaskan di antara hukum alam dan rasa rindu emosional.'
 date: 2026-04-26
 category: 'Geography'
 tags: ['Yehliu', 'Ratu Kepala', 'Taman Geologi', 'Wanli', 'Lin Tien-chen']
@@ -13,14 +13,14 @@ readingTime: 8
 curation: 'incubating'
 curationReason: 'thin'
 translatedFrom: 'Geography/野柳.md'
-sourceCommitSha: '9b529b791'
-sourceContentHash: 'sha256:f3ff8d8975cb1b66'
-sourceBodyHash: 'sha256:e3274096a50d40af'
-translatedAt: '2026-11-05T02:49:40.819477+00:00'
+sourceCommitSha: 'dcb7762876'
+sourceContentHash: 'sha256:23685788e2dee0ea'
+sourceBodyHash: 'sha256:c8a785e274c7ca1d'
+translatedAt: '2027-01-01T08:30:49+00:00'
 ---
 
 > **Ringkasan 30 Detik:**
-> Taman Geologi Yehliu bukan hanya destinasi wisata di utara Taiwan, ia pernah disebut "Tanjung Setan" (Punto Diablos) yang menakutkan oleh pelaut Spanyol. "Ratu Kepala" paling terkenal di sini bukanlah abadi; keliling lehernya telah menyusut dari 220 cm 20 tahun lalu menjadi kurang dari 120 cm hari ini. Artikel ini mengajak Anda memasuki lanskap "paling mirip Mars di darat", menyaksikan kehangatan kisah nelayan berani Lin Tien-chen, dan mengulas mengapa upaya manusia "mencegah penuaan" dengan nanoteknologi pada akhirnya harus kembali pada hukum peluruhan alam.
+> Taman Geologi Yehliu bukan hanya destinasi wisata di utara Taiwan, ia pernah disebut "Tanjung Setan" (Punto Diablos) yang menakutkan oleh pelaut Spanyol. "Ratu Kepala" paling terkenal di sini bukanlah abadi; keliling lehernya telah menyusut dari sekitar 220 cm pada 1994 menjadi 116,59 cm pada pengukuran Oktober 2024. Artikel ini mengajak Anda memasuki lanskap "paling mirip Mars di darat", menyaksikan kehangatan kisah nelayan berani Lin Tien-chen, dan mengulas mengapa upaya manusia "mencegah penuaan" dengan nanoteknologi pada akhirnya harus kembali pada hukum peluruhan alam.
 
 Pada 18 Maret 1964, ombak raksasa menghantam pantai Yehliu Wanli, seorang mahasiswa yang berwisata di sana terseret ke laut. Saat itu, nelayan Lin Tien-chen yang mengelola warung makan di dekatnya, tanpa mempedulikan keselamatan dirinya melompat ke laut menyelamatkan, namun keduanya nasibnya tragis meninggal dunia. Kisah ini kemudian dicatat dalam buku pelajaran sekolah dasar berjudul "Nelayan Berani", menjadi kenangan bersama tak terhapus bagi jutaan orang Taiwan. [^1]
 
@@ -40,7 +40,7 @@ Bintang paling bercahaya di Yehliu tak lain adalah "Ratu Kepala". Namun jarang y
 
 Namun, upacara ketahtaan ini sejak awal adalah "hitung mundur". Leher Ratu Kepala terbuat dari batupasir, sedangkan kepalanya mengandung konkreksi kalsium yang lebih keras, "eroisi diferensial" inilah yang menciptakan keindahannya, sekaligus menentukan tragedinya.
 
-"Jika terjadi gempa skala 3 ke atas di wilayah Taipei-Keelung, Ratu Kepala bisa patah leher secara instan!" Peringatan demikian disampaikan oleh Manajer Umum Taman Geologi Yehliu, Yang Ching-chien. [^5] Data menunjukkan, keliling leher Ratu Kepala 20 tahun lalu masih 220 cm, 2006 menyusut jadi 144 cm, dan 2023 sudah di bawah 118 cm. [^6] Ahli memperkirakan, tanpa intervensi manusia, Ratu Kepala mungkin dalam 10-15 tahun akan patah alami karena tidak sanggup menopang berat kepalanya.
+"Jika terjadi gempa skala 3 ke atas di wilayah Taipei-Keelung, Ratu Kepala bisa patah leher secara instan!" Peringatan demikian disampaikan oleh Manajer Umum Taman Geologi Yehliu, Yang Ching-chien. [^5] Menurut pengukuran pengelola Kawasan Pemandangan Nasional Pesisir Utara dan Guanyinshan, keliling leher Ratu Kepala sekitar 220 cm pada 1994 dan 116,59 cm pada Oktober 2024.[^6]
 
 ### Perjuangan "Anti Penuaan" Nanoteknologi
 
@@ -76,7 +76,7 @@ Mungkin suatu hari, Ratu benar-benar akan menunduk pamit. Tapi sebelum itu, ia t
 
 [^5]: [Kepala Ratu Yehliu: Melawan Krisis Patah Leher](https://www.taiwan-panorama.com/Articles/Details?Guid=4b275ff0-c4ff-4dc3-bb58-93c0e8ba0d18&CatId=7&postname=%E9%87%8E%E6%9F%B3%E5%A5%B3%E7%8E%8B%E9%A0%AD-%E5%8A%9B%E6%8A%97%E6%96%B7%E9%A0%B8%E5%8D%B1%E6%A9%9F) — Majalah Taiwan Panorama: Artikel Khusus Majalah Taiwan Panorama
 
-[^6]: [Krisis Patah Leher Kepala Ratu: Kerja Tangan Dewa Alam](https://www.peopo.org/news/634394) - PeoPo Berita Warga
+[^6]: [Perubahan keliling leher Kepala Ratu di Yehliu](https://news.tvbs.com.tw/life/4037068) — TVBS mengutip pengukuran keliling leher oleh pengelola Pesisir Utara pada 1994 dan Oktober 2024.
 
 [^7]: [Landmark Terkenal "Kepala Ratu" di Taman Geologi Yehliu Pantai Utara Negara Kita, Hampir Patah Leher](https://www.cy.gov.tw/News_Content.aspx?n=125&s=12857) — Pers Rilis Lembaga Pengawasan: Laporan Koreksi Lembaga Pengawasan
 

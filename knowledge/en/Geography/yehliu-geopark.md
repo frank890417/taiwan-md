@@ -1,6 +1,6 @@
 ---
 title: "Yehliu: A Queen's Coronation and Farewell on a Devil's Cape, Racing Against Time"
-description: "A 1962 rock fracture accident 'crowned' the Queen's Head of Yehliu, but this world-class landscape is disappearing at 2 centimeters per year. From 'Punto Diablos' feared by Spanish sailors to a cultural landmark beloved and protected by the whole nation, the story of Yehliu is not just geological wonder — it is the process by which Taiwanese people learned to let go, navigating between the laws of nature and the pull of emotional attachment."
+description: "A 1962 rock fracture accident 'crowned' the Queen's Head of Yehliu, but this world-class landscape continues to weather. From 'Punto Diablos' feared by Spanish sailors to a cultural landmark beloved and protected by the whole nation, the story of Yehliu is not just geological wonder — it is the process by which Taiwanese people learned to let go, navigating between the laws of nature and the pull of emotional attachment."
 date: 2026-04-26
 category: 'Geography'
 tags: ['Yehliu', "Queen's Head", 'geopark', 'Wanli', 'Lin Tian-zheng']
@@ -13,14 +13,14 @@ readingTime: 8
 curation: 'incubating'
 curationReason: 'thin'
 translatedFrom: 'Geography/野柳.md'
-sourceCommitSha: '9b529b791'
-sourceContentHash: 'sha256:f3ff8d8975cb1b66'
-sourceBodyHash: 'sha256:e3274096a50d40af'
-translatedAt: '2026-11-05T07:24:19.158646+00:00'
+sourceCommitSha: 'dcb7762876'
+sourceContentHash: 'sha256:23685788e2dee0ea'
+sourceBodyHash: 'sha256:c8a785e274c7ca1d'
+translatedAt: '2027-01-01T08:30:49+00:00'
 ---
 
 > **30-second overview:**
-> Yehliu Geopark is more than a northern Taiwan tourist destination — it was once what Spanish sailors called the terrifying "Punto Diablos" (Devil's Cape). The park's most famous rock formation, the Queen's Head, is not unchanging: its neck circumference has shrunk from 220 centimeters twenty years ago to less than 120 centimeters today. This article takes you into this landscape described as "the most Mars-like place on land," introduces the human warmth of heroic fisherman Lin Tian-zheng, and explores why humanity's attempts to "stop the aging" of the rock using nanotechnology must ultimately yield to nature's own laws of decay.
+> Yehliu Geopark is more than a northern Taiwan tourist destination — it was once what Spanish sailors called the terrifying "Punto Diablos" (Devil's Cape). The park's most famous rock formation, the Queen's Head, is not unchanging: its neck circumference has shrunk from about 220 centimeters in 1994 to a measured 116.59 centimeters in October 2024. This article takes you into this landscape described as "the most Mars-like place on land," introduces the human warmth of heroic fisherman Lin Tian-zheng, and explores why humanity's attempts to "stop the aging" of the rock using nanotechnology must ultimately yield to nature's own laws of decay.
 
 On March 18, 1964, massive waves crashed along the shore at Yehliu in Wanli. A university student visiting the area accidentally fell into the sea. Lin Tian-zheng, a fisherman who ran a small food stall nearby, threw himself into the water without regard for his own safety to attempt a rescue — and tragically both were lost. This story was later written into elementary school textbooks under the title "The Heroic Fisherman," becoming a shared memory for countless Taiwanese people.[^1]
 
@@ -40,7 +40,7 @@ Yehliu's most dazzling star is undoubtedly the "Queen's Head." But few people kn
 
 But this coronation was a countdown from the very beginning. The Queen's Head's neck is made of sandstone, while the head portion contains a harder calcareous nodule. This "differential erosion" created her beauty — and determined her tragedy.
 
-"If an earthquake of magnitude 3 or above strikes the Taipei-New Taipei area, the Queen's Head could immediately snap its neck!" warned Yang Ching-chien, general manager of Yehliu Geopark.[^5] Data shows that the Queen's Head's neck circumference measured 220 centimeters twenty years ago, shrank to 144 centimeters in 2006, and by 2023 was below 118 centimeters.[^6] Experts estimate that without human intervention, the Queen's Head may naturally fracture from the weight of its own head within 10 to 15 years.
+"If an earthquake of magnitude 3 or above strikes the Taipei-New Taipei area, the Queen's Head could immediately snap its neck!" warned Yang Ching-chien, general manager of Yehliu Geopark.[^5] Measurements from the North Coast and Guanyinshan National Scenic Area Headquarters put the Queen's Head's neck circumference at about 220 centimeters in 1994 and 116.59 centimeters in October 2024.[^6]
 
 ### The "Freeze-Aging" Struggle of Nanotechnology
 
@@ -76,7 +76,7 @@ Perhaps one day the Queen will truly bow and take her final curtain call. But un
 
 [^5]: [Yehliu Queen's Head — Fighting the Broken-Neck Crisis](https://www.taiwan-panorama.com/Articles/Details?Guid=4b275ff0-c4ff-4dc3-bb58-93c0e8ba0d18&CatId=7&postname=%E9%87%8E%E6%9F%B3%E5%A5%B3%E7%8E%8B%E9%A0%AD-%E5%8A%9B%E6%8A%97%E6%96%B7%E9%A0%B8%E5%8D%B1%E6%A9%9F) — Taiwan Panorama: Taiwan Panorama feature article
 
-[^6]: [Nature's Masterwork: The Queen's Head Broken-Neck Crisis](https://www.peopo.org/news/634394) — PeoPo Citizen News
+[^6]: [Yehliu’s Queen’s Head: neck measurements and reinforcement trials](https://news.tvbs.com.tw/life/4037068) — TVBS reports the North Coast and Guanyinshan National Scenic Area Headquarters’ measurements from 1994 and October 2024.
 
 [^7]: [The Famous "Queen's Head" Landmark at Yehliu Geopark on Taiwan's North Coast Is Near the Brink of Snapping](https://www.cy.gov.tw/News_Content.aspx?n=125&s=12857) — Control Yuan Press Release: Control Yuan rectification report
 

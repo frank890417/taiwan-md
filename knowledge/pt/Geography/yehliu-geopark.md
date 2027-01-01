@@ -1,6 +1,6 @@
 ---
 title: "Yehliu: Na ponta do Cabo do Diabo, a coroação e o encerramento da 'Rainha' que corre contra o tempo"
-description: "Um acidente de ruptura de rocha em 1962 coroou a Cabeça da Rainha de Yehliu, mas essa paisagem de nível mundial está desaparecendo a 2 centímetros por ano. Desde o 'Cabo do Diabo' visto pelos espanhóis até o marco cultural protegido por toda a população, a história de Yehliu não é apenas um fenômeno geológico, mas o processo pelo qual os taiwaneses aprendem a deixar ir entre as leis naturais e o apego emocional."
+description: "Um acidente de ruptura de rocha em 1962 coroou a Cabeça da Rainha de Yehliu, mas essa paisagem de nível mundial continua a sofrer desgaste natural. Desde o 'Cabo do Diabo' visto pelos espanhóis até o marco cultural protegido por toda a população, a história de Yehliu não é apenas um fenômeno geológico, mas o processo pelo qual os taiwaneses aprendem a deixar ir entre as leis naturais e o apego emocional."
 date: 2026-04-26
 category: 'Geography'
 tags:
@@ -14,14 +14,14 @@ readingTime: 8
 curation: 'incubating'
 curationReason: 'thin'
 translatedFrom: 'Geography/野柳.md'
-sourceCommitSha: '9b529b791'
-sourceContentHash: 'sha256:f3ff8d8975cb1b66'
-sourceBodyHash: 'sha256:e3274096a50d40af'
-translatedAt: '2026-11-05T05:44:22.310389+00:00'
+sourceCommitSha: 'dcb7762876'
+sourceContentHash: 'sha256:23685788e2dee0ea'
+sourceBodyHash: 'sha256:c8a785e274c7ca1d'
+translatedAt: '2027-01-01T08:30:49+00:00'
 ---
 
 > **30 segundos de visão geral:**  
-> O Parque Geológico de Yehliu não é apenas um destino turístico do norte de Taiwan; ele foi chamado de “Cabo do Diabo” (Punto Diablos) pelos marinheiros espanhóis. A mais famosa “Cabeça da Rainha” não é permanente; seu pescoço já reduziu de 220 centímetros há 20 anos para menos de 120 centímetros hoje. Este artigo vai levá-lo a explorar essa paisagem que parece mais a Marte na terra, a sentir a calorosa humanidade do pescador voluntário Lin Tien-chen, e discutir por que os humanos tentam “congelar a idade” com nanotecnologia, mas ainda precisam retornar às leis de decadência da natureza.
+> O Parque Geológico de Yehliu não é apenas um destino turístico do norte de Taiwan; ele foi chamado de “Cabo do Diabo” (Punto Diablos) pelos marinheiros espanhóis. A mais famosa “Cabeça da Rainha” não é permanente; a circunferência do seu pescoço passou de cerca de 220 centímetros em 1994 para 116,59 centímetros na medição de outubro de 2024. Este artigo vai levá-lo a explorar essa paisagem que parece mais a Marte na terra, a sentir a calorosa humanidade do pescador voluntário Lin Tien-chen, e discutir por que os humanos tentam “congelar a idade” com nanotecnologia, mas ainda precisam retornar às leis de decadência da natureza.
 
 Em 18 de março de 1964, ondas gigantes atingiram a costa de Wanli Yehliu, e um estudante universitário que estava viajando localmente caiu no mar. O pescador Lin Tien-chen, que operava um pequeno restaurante de comida de rua nas proximidades, mergulhou no mar para salvar a pessoa, e ambos acabaram morrendo. Essa história foi depois incluída nos livros didáticos de escolas primárias, com o título “O pescador voluntário”, tornando‑se uma memória compartilhada por inúmeros taiwaneses.[^1]
 
@@ -41,7 +41,7 @@ A estrela mais brilhante de Yehliu é, sem dúvida, a Cabeça da Rainha. Mas pou
 
 No entanto, essa cerimônia de coroação foi, desde o início, uma contagem regressiva. O pescoço da Cabeça da Rainha é feito de arenito, enquanto a cabeça contém nódulos calcários mais duros; essa “erosão diferencial” cria sua beleza e também determina seu drama.
 
-“Se houver um terremoto de magnitude 3 ou superior na região de Taipei e Taichung, a Cabeça da Rainha pode quebrar imediatamente!” alertou o gerente geral do Parque Geológico de Yehliu, Yang Jing-Quan. [^5] Os dados mostram que o pescoço da Cabeça da Rainha media 220 centímetros há 20 anos, reduziu para 144 centímetros em 2006, e em 2023 ficou abaixo de 118 centímetros. [^6] Os especialistas estimam que, sem intervenção humana, a Cabeça da Rainha pode quebrar naturalmente em 10 a 15 anos devido à incapacidade de sustentar o peso da cabeça.
+“Se houver um terremoto de magnitude 3 ou superior na região de Taipei e Taichung, a Cabeça da Rainha pode quebrar imediatamente!” alertou o gerente geral do Parque Geológico de Yehliu, Yang Jing-Quan. [^5] Segundo as medições da administração da Área Cênica Nacional da Costa Norte e de Guanyinshan, a circunferência do pescoço da Cabeça da Rainha era de cerca de 220 centímetros em 1994 e de 116,59 centímetros em outubro de 2024.[^6]
 
 ### O esforço de “congelar a idade” com nanotecnologia
 
@@ -79,7 +79,7 @@ Talvez um dia a Rainha realmente abaixe a cabeça e encerre. Mas até lá, ela p
 
 [^5]: [野柳女王頭 力抗斷頸危機](https://www.taiwan-panorama.com/Articles/Details?Guid=4b275ff0-c4ff-4dc3-bb58-93c0e8ba0d18&CatId=7&postname=%E9%87%8E%E6%9F%B3%E5%A5%B3%E7%8E%8B%E9%A0%AD-%E5%8A%9B%E6%8A%97%E6%96%B7%E9%A0%B8%E5%8D%B1%E6%A9%9F) — 台灣光華雜誌：台灣光華雜誌專文
 
-[^6]: [大自然鬼斧神工女王頭斷頸危機](https://www.peopo.org/news/634394) - PeoPo 公民新聞
+[^6]: [A variação na circunferência do pescoço da Cabeça da Rainha de Yehliu](https://news.tvbs.com.tw/life/4037068) — A TVBS cita as medições da Administração da Costa Norte em 1994 e outubro de 2024.
 
 [^7]: [我國北海岸野柳地質公園之著名景點「女王頭」，幾近斷頸虞慮](https://www.cy.gov.tw/News_Content.aspx?n=125&s=12857) — 監察院新聞稿：監察院糾正報告
 
