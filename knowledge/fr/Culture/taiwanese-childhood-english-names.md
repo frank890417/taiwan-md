@@ -64,9 +64,9 @@ rationale:
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Culture/台灣人小時候的英文名字.md'
-sourceCommitSha: 'ab2c0a9575'
-sourceContentHash: 'sha256:af75c6534e7876e4'
-sourceBodyHash: 'sha256:2ba7730398d20d8d'
+sourceCommitSha: '31fb8abaf1'
+sourceContentHash: 'sha256:5b4ff3f4bb3615b8'
+sourceBodyHash: 'sha256:d0fe0cb9b63e584f'
 translatedAt: '2026-12-25T05:31:57.513406+00:00'
 ---
 

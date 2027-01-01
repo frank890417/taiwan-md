@@ -16,8 +16,8 @@ lastVerified: 2026-06-25
 lastHumanReview: false
 curation: 'incubating'
 translatedFrom: 'Culture/滿月習俗.md'
-sourceCommitSha: 'c11680e45'
-sourceContentHash: 'sha256:20fc4914964134ca'
+sourceCommitSha: '31fb8abaf1'
+sourceContentHash: 'sha256:af42a1ddfcafebac'
 sourceBodyHash: 'sha256:8a8ea75c56cbd295'
 translatedAt: '2026-12-31T18:45:00+08:00'
 ---
