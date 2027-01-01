@@ -34,7 +34,7 @@ translatedAt: '2026-09-12T16:22:12+08:00'
 
 1946 brachte das US-Militär nach Kriegsende Bowling in die Militärbasis in Zuoying und in den „China Friends Association“ in Taipeh [^13]. Damals war es ein Sport, der nur hochrangigen Persönlichkeiten vorbehalten war. 1963 eröffnete die erste zivile Bowlingbahn Taiwans, die „Rongxing Bowling Center“, in Nanjing West Road, Taipeh (heutige Adresse: Eslite Southside), und markierte den Eintritt des Bowlings in die breite Öffentlichkeit [^13].
 
-In dieser Ära war der Luxus beim Bowling konkret: Eine Bahn kostete 20 NTD, während eine Schüssel Beef Noodle nur 3 NTD kostete, und ein Berufstätiger am Anfang seiner Karriere verdiente etwa 1.200 NTD pro Monat [^13]. Mit anderen Worten musste man zwei Bahnen spielen, um einen Tageslohn auszugeben. Erst die Eröffnung des Yuanshan Bowling Center im Jahr 1966 mit 70 Millionen NTD Investition und 36 vollautomatischen Bahnen leitete das große Kapitel des taiwanesischen Bowlings ein [^12][^13].
+In dieser Ära war der Luxus beim Bowling konkret: Eine Bahn kostete 20 NTD, während eine Schüssel Beef Noodle nur 3 NTD kostete, und ein Berufstätiger am Anfang seiner Karriere verdiente etwa 1.200 NTD pro Monat [^13]. Mit anderen Worten musste man zwei Bahnen spielen, um einen Tageslohn auszugeben. Erst die Eröffnung des Yuanshan Bowling Center im Jahr 1966 mit 30 Millionen NTD Investition und 36 vollautomatischen Bahnen leitete das große Kapitel des taiwanesischen Bowlings ein [^12][^13].
 
 ## Die Ankunft der UFO Ball: Ein Überlebensweg auf „schlechten Bahnen“
 
@@ -46,7 +46,7 @@ Die UFO Ball erforderte von den Spielern, dass sie die Handfläche beim Loslasse
 
 ## Asienspiele Bangkok: Ein goldenes Zeitalter mit 300.000 NTD Einnahmen pro Tag
 
-Die Asienspiele in Bangkok im Jahr 1998 waren der glanzvollste Moment in der Geschichte des Bowlings in Taiwan. Die taiwanesische Delegation gewann insgesamt 19 Goldmedaillen, wovon sechs beim Bowling erzielt wurden, bei dem sie die Einzel-, Doppel-, Dreier- und Fünferwettbewerbe für Männer und Frauen dominierten [^5]. Der Gewinner der Einzelgoldmedaille in den Herren war Wu Fu-long, der sogar eine Gratulationsbotschaft vom Vizepräsidenten erhielt [^6].
+Die Asienspiele in Bangkok im Jahr 1998 waren der glanzvollste Moment in der Geschichte des Bowlings in Taiwan. Die taiwanesische Delegation gewann insgesamt 19 Goldmedaillen, davon sechs im Bowling: im Einzel, im Doppel und im Fünferteam der Männer sowie im Trio, im Fünferteam und im Masters der Frauen [^5]. Der Gewinner der Einzelgoldmedaille in den Herren war Wu Fu-long, der sogar eine Gratulationsbotschaft vom Vizepräsidenten erhielt [^6].
 
 Diese Wahnsinnigkeit spiegelte sich in den Wirtschaftsdaten wider: Ein Bowlingcenter mit 30 Bahnen kostete etwa 30 Millionen NTD, aber während des goldenen Zeitalters in den 1990er Jahren konnten die Einnahmen pro Tag 200.000 bis 300.000 NTD erreichen, sodass sich die Investition innerhalb eines Jahres amortisierte [^13]. In den Bowlingzentren war das „Roten-Flaschen-Spiel“ üblich – wenn eine rote Flasche an Position 1 stand und ein Total-Spin ausgelöst wurde, war diese Runde kostenlos oder es gab ein Präsent. Die Bowlingbahnen waren damals nicht nur Wettkampfstätten, sondern auch rund um die Uhr betriebene soziale Zentren [^8].
 
@@ -54,7 +54,7 @@ Diese Wahnsinnigkeit spiegelte sich in den Wirtschaftsdaten wider: Ein Bowlingce
 
 Unter den vielen Helden ist Tseng Su-fen, die „UFO Ball Prinzessin“, am erinnerungswürdigsten. Sie gewann die Weltmeisterschaft der AMF in Kairo im Jahr 1997 und wurde die einzige taiwanesische Spielerin, die in die internationale Bowling-Ehrenhalle aufgenommen wurde [^9]. Doch die Legende endete abrupt im Jahr 2002. Tseng Su-fen, erst 28 Jahre alt, nahm sich aus emotionalen Gründen das Leben und schockierte ganz Taiwan [^10].
 
-Ihr Abschied kündigte das Ende des goldenen Zeitalters an. Am Morgen des 11. Mai 1992 brannte das Zhonghe Ziqiang Bowling Center ab, was zu 20 Todesopfern führte und das öffentliche Sicherheitsimage der Bahn schwer beschädigte [^15][^16]. Da die internationalen Wettkämpfe die Öllage anpassten, um UFO Ball zu kontern, und da die Unterhaltungselektronik aufkam, begannen die Bowlingzentren, eines nach dem anderen abzuschalten [^11][^13]. Im Juni 2026 schloss das Yuanshan Bowling Center, das fast ein Jahrzehnt lang betrieben wurde, ohne Vorwarnung seine Türen und symbolisierte das Ende einer Ära [^12][^13].
+Ihr Abschied kündigte das Ende des goldenen Zeitalters an. Am Morgen des 11. Mai 1992 brannte das Zhonghe Ziqiang Bowling Center ab, was zu 20 Todesopfern führte und das öffentliche Sicherheitsimage der Bahn schwer beschädigte [^15][^16]. Da die internationalen Wettkämpfe die Öllage anpassten, um UFO Ball zu kontern, und da die Unterhaltungselektronik aufkam, begannen die Bowlingzentren, eines nach dem anderen abzuschalten [^11][^13]. Im Juni 2026 schloss das Yuanshan Bowling Center, das fast sechs Jahrzehnte lang betrieben wurde, ohne Vorwarnung seine Türen und symbolisierte das Ende einer Ära [^12][^13].
 
 📝 Kuratorentipp: Wir vermissen nicht die 15-Pound-Kugel, sondern die unschuldige Zeit, in der Freunde am Rand der Bahn zusammenkamen und die ganze Nacht über den Total-Spin feierten.
 
@@ -76,7 +76,7 @@ Obwohl Bowling nicht mehr Schlagzeile der Sportnachrichten ist, lebt es in gewis
 
 [^4]: [Was sind die Besonderheiten und der Charme des einst weltberühmten UFO Balls aus Taiwan?](https://www.facebook.com/bowlingmen/videos/1515557145839087/) — Facebook Rollenden Volksgenossen, Videoanalyse vom 2024
 
-[^5]: [Asienspiele Hangzhou / Rückblick: Die besten 19 Goldmedaillen von Bangkok 1998 – Sechs Goldmedaillen im Bowling wurden eliminiert](https://www.nownews.com/news/6257390) — NOWnews Heute-Nachrichten vom 2023, Sonderbericht von Lu Hao-wei
+[^5]: [Bangkok 1998: Taiwan gewinnt sechs Goldmedaillen im Bowling](https://www.nownews.com/news/6257390) — NOWnews Heute-Nachrichten vom 2023, Sonderbericht von Lu Hao-wei
 
 [^6]: [Vizepräsident sendet Telegramm an die Delegierten der Asienspiele: Wu Fu-long gewinnt Gold bei den Herren im Bowling in Bangkok 1998](https://www.president.gov.tw/NEWS/5152) — Präsidentenamt der Republik China, Pressemitteilung vom 1998
 
@@ -90,7 +90,7 @@ Obwohl Bowling nicht mehr Schlagzeile der Sportnachrichten ist, lebt es in gewis
 
 [^11]: [Der Aufstieg und Fall des Bowlings bewahrt Jugenderinnerungen](https://enews.ccu.edu.tw/p/405-1089-64556,c179.php?Lang=zh-tw) — National Chung Cheng University Zhongzheng E-News vom 2024
 
-[^12]: [Yuanshan Bowling Center schließt überraschend! Das goldene Zeitalter der UFO Ball wird zur Erinnerung](https://www.threads.com/@r2sale/post/DZjRp78gWo/) — Threads, Live-Zeugnis von Anwohnern vom 2026
+[^12]: [Yuanshan Bowling Center schließt nach fast 60 Jahren](https://www.nownews.com/news/6846404) — NOWnews, 2026: Die Halle eröffnete 1966 nach einer Investition von 30 Millionen NTD und stellte später den Betrieb ein.
 
 [^13]: [Die 60-jährige Geschichte des Bowlings in Taiwan: Vom Adelssport zu Tränen der Ära](https://m.youtube.com/watch?v=i7WGrfWthns) — YouTube Eintreten in die Geschichte, Dokumentarfilm vom 2024
 

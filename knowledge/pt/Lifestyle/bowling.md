@@ -1,6 +1,6 @@
 ---
 title: 'Boliche: dos clubes dos militares dos EUA aos seis ouros nos Jogos Asiáticos de Bangcoc, a ascensão e queda da "bola UFO" de Taiwan'
-description: 'Nos anos 1990, o boliche era o esporte nacional mais frenético de Taiwan. Graças à técnica autodesenvolvida de "bola UFO", Taiwan varreu seis ouros nos Jogos Asiáticos de Bangcoc de 1998, e o número de casas de boliche em toda a ilha ultrapassou 600, com faturamento diário de até 300 mil novos dólares taiwaneses.'
+description: 'Nos anos 1990, o boliche era o esporte nacional mais frenético de Taiwan. Graças à técnica autodesenvolvida de "bola UFO", Taiwan conquistou seis ouros nos Jogos Asiáticos de Bangcoc de 1998, e o número de casas de boliche em toda a ilha ultrapassou 600, com faturamento diário de até 300 mil novos dólares taiwaneses.'
 date: 2026-06-27
 category: 'Lifestyle'
 tags:
@@ -34,7 +34,7 @@ translatedAt: '2026-08-04T14:12:36+08:00'
 
 Em 1946, após o fim da Segunda Guerra Mundial, os militares estadunidenses estacionados em Taiwan introduziram o boliche na área militar de Zuoying e no "China Friendship Society" de Taipé.[^13] Naquele tempo, era um esporte restrito a altas autoridades e celebridades. Em 1963, a primeira casa de boliche de capital privado de Taiwan, a "Rongxing Bowling Alley", inaugurou-se na Nanjing West Road, em Taipé (o endereço atual é a Eslite Spectrum Nanjing West), marcando a entrada do boliche no meio civil.[^13]
 
-Naquela época, o "caro" do boliche era tangível: uma partida custava 20 dólares, enquanto uma tigela de macarrão com carne custava apenas 3 dólares, e o salário mensal de um recém-ingresso no mercado de trabalho era de cerca de 1200 dólares.[^13] Em outras palavras, jogar duas partidas consumia o salário de um dia inteiro. Somente em 1966, quando o Yuanshan Bowling Alley inaugurou-se com um investimento de 70 milhões de dólares e 36 pistas totalmente automáticas, é que se abriu verdadeiramente o grande capítulo do boliche em Taiwan.[^12][^13]
+Naquela época, o "caro" do boliche era tangível: uma partida custava 20 dólares, enquanto uma tigela de macarrão com carne custava apenas 3 dólares, e o salário mensal de um recém-ingresso no mercado de trabalho era de cerca de 1200 dólares.[^13] Em outras palavras, jogar duas partidas consumia o salário de um dia inteiro. Somente em 1966, quando o Yuanshan Bowling Alley inaugurou-se com um investimento de 30 milhões de novos dólares taiwaneses e 36 pistas totalmente automáticas, é que se abriu verdadeiramente o grande capítulo do boliche em Taiwan.[^12][^13]
 
 ## A chegada da bola UFO: o caminho de sobrevivência lapidado em "pistas ruins"
 
@@ -46,7 +46,7 @@ A bola UFO exige que, no momento do lançamento, a palma da mão vire para baixo
 
 ## Jogos Asiáticos de Bangcoc: a era de ouro do faturamento diário de 300 mil
 
-Os Jogos Asiáticos de Bangcoc de 1998 foram o momento mais brilhante da história do boliche em Taiwan. A delegação de Taipé Chinesa conquistou 19 ouros, dos quais o boliche contribuiu com 6, varrendo as provas individual, duplas, trios e quintetos, tanto no masculino quanto no feminino.[^5] Na época, o campeão do individual masculino, Wu Fu-lung, chegou a receber um telegrama de felicitações do vice-presidente.[^6]
+Os Jogos Asiáticos de Bangcoc de 1998 foram o momento mais brilhante da história do boliche em Taiwan. A delegação de Taipé Chinês conquistou 19 medalhas de ouro, seis delas no boliche: individual, duplas e equipes de cinco no masculino, e trios, equipes de cinco e Masters no feminino.[^5] Na época, o campeão do individual masculino, Wu Fu-lung, chegou a receber um telegrama de felicitações do vice-presidente.[^6]
 
 Esse frenesi refletia-se nos números econômicos: investir em uma casa de boliche de 36 pistas custava cerca de 30 milhões de dólares, mas, no auge dos anos 1990, o faturamento diário podia atingir 2 a 3 milhões de dólares, com payback em apenas um ano.[^13] Nas casas de boliche, era comum o "jogo da garrafa vermelha" — se a garrafa vermelha aparecesse na posição 1 e o jogador fizesse um _strike_, a partida saía de graça ou ganhava um prêmio.[^13] As casas de boliche da época não eram apenas arenas de competição, mas centros sociais que funcionavam 24 horas sem fechar.[^8]
 
@@ -76,7 +76,7 @@ Embora o boliche não ocupe mais as manchetes esportivas, ele continua girando s
 
 [^4]: [Qual é exatamente a característica e o encanto da bola UFO, originária de Taiwan e que já varreu o mundo?](https://www.facebook.com/bowlingmen/videos/1515557145839087/) — Facebook "Gun Gun Zhu Gong" 2024, vídeo explicativo
 
-[^5]: [Jogos Asiáticos de Hangzhou / Retrospectiva de 1998 em Bangcoc: 19 ouros, o melhor da história; varridos 6 ouros no boliche, mas este foi cortado](https://www.nownews.com/news/6257390) — NOWnews 2023, reportagem de Lu Hao-wei
+[^5]: [Bangcoc 1998: Taiwan conquista seis medalhas de ouro no boliche](https://www.nownews.com/news/6257390) — NOWnews 2023, reportagem de Lu Hao-wei
 
 [^6]: [Vice-presidente envia telegrama parabenizando a delegação dos Jogos Asiáticos; Wu Fu-lung conquista corajosamente o ouro no individual masculino de boliche nos Jogos Asiáticos de Bangcoc de 1998](https://www.president.gov.tw/NEWS/5152) — Gabinete da Presidência da República da China 1998, comunicado de imprensa
 
@@ -90,7 +90,7 @@ Embora o boliche não ocupe mais as manchetes esportivas, ele continua girando s
 
 [^11]: [Ascensão e queda do boliche, guardando as memórias da juventude](https://enews.ccu.edu.tw/p/405-1089-64556,c179.php?Lang=zh-tw) — National Chung Cheng University Chung Cheng E-News 2024, notícia estudantil
 
-[^12]: [Yuanshan Bowling Alley fecha de surpresa! A era de ouro da bola UFO vira lembrança](https://www.threads.com/@r2sale/post/DZjRp78gWo/) — Threads 2026, postagem de testemunha local
+[^12]: [Boliche Yuanshan encerra atividades após quase 60 anos](https://www.nownews.com/news/6846404) — NOWnews, 2026: a casa de boliche abriu em 1966 com investimento de 30 milhões de novos dólares taiwaneses e depois encerrou as atividades.
 
 [^13]: [História de 60 anos de ascensão e queda do boliche em Taiwan: do esporte aristocrático às lágrimas da época](https://m.youtube.com/watch?v=i7WGrfWthns) — YouTube "Walk Into History" 2024, documentário
 
