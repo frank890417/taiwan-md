@@ -1,11 +1,15 @@
 ---
-title: 'Taiwans MRT-Entwicklungsgeschichte: Eine urbane Evolution, geschrieben mit Blut und Geld'
-description: 'Taiwans Metropolen-MRT ist eine in Blut und Geld geschriebene Evolution: Vor der Eröffnung der Muzha-Linie 1996 brannten zwei Züge, der Rechtsstreit mit dem französischen Unternehmen Matra zog sich über zwölf Jahre hin, die Stadtregierung Taipeh verlor 2005 den Prozess und musste NT$1,64 Milliarden Schadenersatz zahlen; 2015 stürzte ein 209 Tonnen schwerer Stahlträger der Taichung-Grünen Linie zur Hauptverkehrszeit ab und riss vier Menschen in den Tod. Selbst die Taipei-MRT mit dem höchsten Fahrgastaufkommen konnte 2019 mit Fahrgeldeinnahmen von NT$16,74 Milliarden die Betriebskosten von NT$18 Milliarden nicht decken und ist auf Werbe- und Mieteinnahmen angewiesen. Insgesamt wurden für die bereits in Betrieb befindlichen Linien landesweit mehr als NT$1 Billion ausgegeben, weitere über 20 Linien befinden sich im Bau oder in der Planung, wofür noch einmal NT$1,1 Billionen investiert werden sollen – Taiwan setzt damit die Steuereinnahmen der nächsten 30 Jahre auf eine unsichere städtische Vision.'
+title: 'Die Geschichte der Entwicklung des taiwanesischen MRT: Die Fahrpreise der Taipei Metro sind seit 30 Jahren unverändert; Differenzen werden durch Stationswerbung und Ladenmieten ausgeglichen'
+description: 'Nach der vollständigen Eröffnung der Xindian-Linie im Jahr 1999 wurde vor der Station Taipower Building ein Denkmal errichtet, um die Arbeiter zu ehren, die beim Tunnelbau an Dekompressionskrankheit litten; bei acht von ihnen konnten erst im Jahr 2023 Entschädigungen ausgehandelt werden. Die Taipei Metro befördert im Jahr 2025 täglich 2,1 Millionen Fahrgäste, macht aber allein durch den Transportbetrieb immer noch einen Verlust von NT$1,69 Milliarden, der durch Werbung und Ladenmieten gedeckt werden muss. In Kaohsiung hat die Stadtverwaltung die elektromechanischen Vermögenswerte übernommen, in Taichung stützt die Stadtverwaltung das System durch Kapitalerhöhungen, und für die noch nicht fertiggestellte Blaue Linie müssen fast NT$100 Milliarden zusätzlich aufgewendet werden. Die Kosten jenseits der Fahrpreise sowie die menschlichen Opfer werden von den verschiedenen Städten auf unterschiedliche Weise getragen.'
 date: 2026-03-23
+image: '/article-images/lifestyle/xindian-line-workers-cenotaph-2009.webp'
+imageCredit: 'Howard61313 / Wikimedia Commons'
+imageLicense: 'CC BY-SA 3.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:The_cenotaph_of_Taipei_Metro_Xindian_Line_decompression_sickness_workers_20090709.jpg'
 category: 'Lifestyle'
 tags:
   [
-    'Metro',
+    'MRT',
     'MRT',
     'Verkehr',
     'Taipeh',
@@ -20,270 +24,273 @@ tags:
 subcategory: '交通與移動'
 author: 'Taiwan.md'
 featured: true
-lastVerified: 2026-10-08
+lastVerified: 2026-12-24
 lastHumanReview: false
-readingTime: 15
+researchReport: 'reports/research/2026-12/b1-07.md'
+readingTime: 16
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Lifestyle/台灣捷運發展史.md'
-sourceCommitSha: '480f878ed5'
-sourceContentHash: 'sha256:d899977bf03dba22'
-sourceBodyHash: 'sha256:f811f7974ab8aa39'
-translatedAt: '2026-12-16T06:33:04.621783+00:00'
+sourceCommitSha: 'f2eda12b94'
+sourceContentHash: 'sha256:cd3356e665336847'
+sourceBodyHash: 'sha256:34ccac32a9623fe1'
+translatedAt: '2027-01-01T13:21:24.722065+00:00'
+translatedBy: 'ollama:gemma4:26b'
 ---
 
-# Taiwans MRT-Entwicklungsgeschichte: Eine Stadtentwicklung, geschrieben mit Blut und Geld
+# Die Entwicklungsgeschichte der taiwanesischen MRT: Fahrpreise in Taipeh seit 30 Jahren unverändert, Defizite durch Werbung und Ladenmieten gedeckt
 
-> **30-Sekunden-Überblick:** Taiwans MRT-Systeme haben in 30 Jahren über 1 Billion NT$ gekostet, doch selbst die meistbefahrene Taipei-MRT ist auf Werbeeinnahmen angewiesen, um Gewinn zu erzielen.
-> Vom 1,64-Milliarden-Rechtsstreit mit dem französischen Matra bis zum tödlichen 209-Tonnen-Stahlträger in Taichung –
-> dies ist eine Geschichte über Ambition, Kosten und schmerzhaftes Lernen.
+> **30-Sekunden-Überblick:** Die Metro Taipeh (MRT Taipei) hat seit ihrer Eröffnung im Jahr 1996 ihre Fahrpreise nie erhöht. Obwohl das Kerngeschäft des Transports im Jahr 2025 einen Verlust von NT$1,69 Milliarden verzeichnete, konnten durch Einnahmen aus Werbung und Ladenmieten Überschüsse erzielt werden. Die elektromechanischen Vermögenswerte der Metro Kaohsiung wurden von der Stadtverwaltung zurückgekauft, die Taoyuan MRT kehrte nach der Pandemie in die Gewinnzone zurück, und die Metro Taichung wartet noch auf eine Kapitalerhöhung durch die Stadtverwaltung. Die Baukosten für neue Linien steigen stetig an; allein für die blaue Linie in Taichung müssen fast NT$100 Milliarden zusätzlich bereitgestellt werden. Dieser Artikel beginnt bei einem Denkmal für Arbeiter vor der Station Taipower Building und beleuchtet, wer die Kosten für den Schienenverkehr trägt und welche Schicksale die Menschen ereilten, die den Bau der MRT realisierten.
 
-Am 10. April 2015, 16:58 Uhr, an der Kreuzung Beitun Road und Wenxin Road in Taichung: Ein 209 Tonnen schwerer MRT-Stahlträger stürzte aus halber Höhe. Der Träger zerstörte zwei Autos, 4 Tote, 4 Verletzte.
+Im Jahr 2016 fuhr Chen Shun-ming mit der MRT zur Station Taipower Building und sah ein Denkmal. Draußen vor dem Fenster war es stockfinster, und er sagte: „Ich habe absolut keine Erinnerung mehr daran, welchen Abschnitt ich damals ausgehoben habe.“ Vor dreiundzwanzig Jahren war er 46 Jahre alt und grub Tunnel in drei bis vier Stockwerke tiefe Schächte der Xindian-Linie aus, woraufhin er eine Taucherkrankheit erlitt. [^1]
 
-Zum Unfallzeitpunkt herrschte abendlicher Berufsverkehr, die Baustelle war lediglich mit Warnkegeln „gesichert“, ohne Straßensperrung oder Verkehrslenkung. Noch absurder: Der Verkehrslenkungsplan sah vor, dass „Stahlkasten-Trägerarbeiten zwingend nachts zwischen 23:30 und 05:30 Uhr durchzuführen sind“, doch der Bauunternehmer begann bereits vormittags mit der Vormontage und dem Heben der Träger, und erst um 15:15 Uhr faxte er der Verkehrsbehörde eine Bauanzeige – nicht als Antrag, sondern bloß als Mitteilung, dass um 16:00 Uhr gehoben werde.
+Das Denkmal befindet sich vor dem Ausgang 2; auf der schwarzen Steinfläche sind goldene Schriftzeichen eingraviert. Arbeiter aus demselben Dorf empfanden es als einen „Grabstein für Arbeiter“, doch Chen Shun-ming sagte lachend: „Unsere Namen stehen dort ja nicht drauf.“ [^1]
 
-Diese Tragödie zwang die Taichung-MRT-Grünlinie zu einem viermonatigen Baustopp; die Linie ging erst am April 2021 in Betrieb. Sie wirkt wie ein Spiegel, der das wahre Gesicht von Taiwans MRT-Entwicklung zeigt: wahnsinnige Ambition, erschreckende Kosten und der mühsame Lernprozess aus Fehlern.
+Die Inschrift besagt, dass die Arbeiten „unter Anwendung der Druckluftmethode“ durchgeführt werden mussten, was dazu führte, dass „Dutzende von Arbeitskollegen an Dekompressionskrankheit erkrankten“. Dies war der erste bedeutende Fall einer Berufskrankheit bei einem öffentlichen Bauprojekt in Taiwan. Unterzeichnet wurde es von der Abteilung für Südliche Ingenieurprojekte des Metro-Bauamtes der Stadtverwaltung Taipeh, datiert auf den 11. November des Jahres 88 der Republik China (1999). [^2] An genau diesem Tag im Jahr 1999 wurde die gesamte Xindian-Linie in Betrieb genommen. [^3]
 
-## Der Matra-Krieg: Das teure Lehrgeld für Taiwans erste MRT
+## Arbeiter verließen die Grube nach nur fünf bis zehn Minuten
 
-Am 28. März 1996 ging die Muzha-Linie in Betrieb: Taiwans MRT-Ära begann offiziell. Doch dieser Anfang war bitter.
+Chen Shun-ming war bei der Ausschreibung Nr. 221 der Xindian-Linie tätig. Im Jahr 1993 drang Grundwasser in die Baustelle ein, was zu Erdrutschen führte. Die Bauunternehmen stellten daraufhin auf die Druckluftmethode um, bei der ein atmosphärischer Druck von 1,3 kg in den Tunnel gepumpt wurde, um das Sickerwasser zurückzuhalten. [^1] Wenn Menschen längere Zeit unter hohem Druck verweilen, löst sich Stickstoff im Körper; beim Auftauchen muss der Druck langsam abgebaut werden, da sich der Stickstoff sonst im Körper zu Blasen formieren kann. [^4]
 
-Die französische Matra hatte 1988 den Auftrag für die Muzha-Linie erhalten; spätere Verzögerungen der Tiefbau-Unternehmer verlängerten Matras Bauzeit, woraufhin Matra Schadenersatz von über 2 Milliarden NT$ forderte. Der Schieds- und Gerichtsstreit zog sich über zwölf Jahre hin; die Stadtverwaltung berief sich zuletzt auf Verjährung, doch der Oberste Gerichtshof entschied 2005 endgültig gegen die Stadt: samt Zinsen rund 1,64 Milliarden NT$.
+Der Arbeiter Luo Yi-hsiang sagte später gegenüber Sanli News: „Normalerweise müsste man 30 Minuten bleiben, aber wir sind schon nach 5 bis 10 Minuten wieder herausgekommen.“ [^5] Laut Chen Shun-ming lag der Bauplan im Verzug und es musste unter Hochdruck gearbeitet werden; manche verbrachten sogar vierzehn Stunden am Tag in der Grube. Insgesamt erkrankten 44 Arbeiter an der Xindian-Linie und der Bannan-Linie zusammen. [^1] Ein Bericht von Sanli News besagt, dass die Arbeiter glaubten, sie litten unter Gicht oder Rheuma, was die medizinische Behandlung verzögerte. Li Shi-xian sagte: „Ich dachte immer, ich sei einfach nur zu erschöpft von der Arbeit; ich wusste nicht, dass es an diesem Problem (Dekompressionskrankheit) liegt.“ [^5]
 
-Abseits des Prozesses stolperte die Muzha-Linie selbst. Im Mai und September 1993 brannten während der Testfahrze zweimal Züge: Systemintegrationsfehler führten dazu, dass bei einer Achse die Bremse griff, während die andere noch rollte, die Bremsen blockierten, Reifen überhitzten und Feuer fing – das Vertrauen der Bevölkerung in die MRT sank auf den Nullpunkt. Ende Mai 1996, kaum zwei Monate nach Eröffnung, zog Matra wegen Vertragsstreitigkeiten ohne Vorwarnung ab und untersagte Subunternehmern, Ersatzteile an die Taipei-MRT zu liefern; die Muzha-Linie fiel großflächig aus. Der damalige Taipeher Bürgermeister Chen Shui-bian rief aus: „Matra zieht nicht, wir ziehen selbst!“
+Zwischen 1997 und 1999 erhielten etwa 25 Arbeiter der Xindian-Linie nacheinander jeweils NT$700.000 als Abfindung von den Auftragnehmern. [^54] Im Jahr 1998 einigten sich das gemeinsam tätige Xinya Construction und das japanische Unternehmen Aoki Construction mit weiteren acht Personen darauf, dass bei einer Untersuchung und Feststellung als Berufskrankheit ebenfalls NT$700.000 gezahlt würden. Diese Zahlung wurde jedoch nicht geleistet. [^6]
 
-> **📝 Kuratorennotiz**
-> Beim Abzug nahm Matra kritische Wartungshandbücher und Software-Passwörter mit. Die Nord-MRT musste ohne Originalsupport eine eigene Betriebs- und Wartungsfähigkeit aufbauen. „Wir ziehen selbst“ war nicht nur ein Slogan.
+Das Tri-Service General Hospital stellte später fest, dass diese acht Personen an einer Berufskrankheit litten, woraufhin sie Klage einreichten. [^6] Zwanzig Jahre nach der Inbetriebnahme der Xindian-Linie beantragten sie über die Lokalregierungen nacheinander eine Begutachtung beim Arbeitsministerium. Das Arbeitsministerium erkannte im Jahr 2020 sieben von ihnen als Berufskranke an, und im Jahr 2022 wurde festgestellt, dass die Erkrankung der achten Person durch die Ausübung ihrer Tätigkeit verursacht wurde. Das Bezirksgericht Taipeh verurteilte sie jedoch im Jahr 2021 mit der Begründung, dass die Verjährungsfrist überschritten sei, als unterlegene Partei. [^8] Im März 2023 änderte das Hohe Gericht das Urteil und verpflichtete Xinya zur Zahlung von NT$350.000 pro Person, wobei die andere Hälfte von Aoki zu tragen sei; letzteres Unternehmen hatte jedoch seine Registrierung bereits gelöscht. Das Urteil stellte zudem fest, dass das Taipei Metro Bureau keine gesamtschuldnerische Haftung trage. [^6]
 
-Ob sich diese 1,64 Milliarden Lehrgeld lohnten? Rückblickend bewies die Muzha-Linie (heute Wenhu-Linie) eines Entscheiden: **Taiwaner können MRT bauen.** Trotz holprigem Verlauf fährt sie – und das seit 30 Jahren.
+Der Fall ging bis vor den Obersten Gerichtshof, wo eine Schlichtung mit einer Zahlung von NT$500.000 pro Person erzielt wurde, worüber am 15. Dezember 2023 berichtet wurde. Der Arbeiter Chen Ding-an sagte: „Es reicht nicht aus, aber wir haben keine andere Wahl; wir hatten Angst, dass wir bei einem weiteren Prozess wieder verlieren würden, und unsere Krankheit hat sich bereits über 20 Jahre hingezogen.“ [^7] Im darauffolgenden Monat veröffentlichte die Behörde für Arbeitssicherheit und Gesundheit des Arbeitsministeriums eine Pressemitteilung, in der sie von einem „glücklichen Abschluss“ sprach. [^8]
 
-## Das Wunder der Tamsui-Linie: Der wahre Beginn der MRT-Kultur
+## Ein Verkehrsnetz im Wert von NT$ 441,7 Milliarden, finanziert je zur Hälfte durch die Zentralregierung und die Lokalverwaltungen
 
-Mit der Eröffnung der Tamsui-Linie im Jahr 1997 nahm die Taipei MRT erst richtig Fahrt auf.
+Die Xindian-Linie war Teil des ursprünglichen Streckennetzes der MRT Taipeh. Der Exekutiv院 (Exekutiv-Yuan) genehmigte diesen Plan im Jahr 1986; im Folgejahr wurde das MRT-Büro der Stadtverwaltung Taipeh gegründet. Um Zeit zu sparen, wurde beschlossen, die Arbeiten an den verschiedenen Linien gleichzeitig aufzunehmen. Das ursprüngliche Netz war mit 86,8 Kilometern und 81 Stationen geplant, wobei das Sonderbudget für die drei Phasen insgesamt NT$ 441,7 Milliarden betrug. Nach damaligen Berechnungen des Haushaltsamtes der Stadt Taipeh entsprach dies etwa dem gesamten lokalen Haushalt der Stadt Taipeh für zweieinhalb Jahre. Die Zentralregierung übernahm die Hälfte der Kosten, während der Rest zwischen der Stadt Taipeh und der Provinz Taiwan aufgeteilt wurde. [^9]
 
-Im Gegensatz zur französischen Technologie der Wuzhi-Linie wurde die Tamsui-Linie durch den Umbau der ehemaligen Tamsui-Nebenstrecke der Taiwan Railways (TRA) realisiert. Die vorhandenen Wegerechte kombiniert mit dem Lernfortschritt taiwanesischer Ingenieure ermöglichten es den Menschen in Taiwan schließlich, das Erlebnis einer „Weltklasse-MRT“ zu genießen – klimatisierte Waggons, elektronische Anzeigen, pünktliche Ankünfte und barrierefreies Design.
+Die erste Linie, die in Betrieb ging, war die Wuzhou-Linie (Muzha-Linie) im März 1996, gefolgt von der Tamsui-Linie im nächsten Jahr. Am 24. Dezember 1998 wurden die Zhonghe-Linie und der nördliche Abschnitt der Xindian-Linie am selben Tag eröffnet. Der südliche Abschnitt der Xindian-Linie ging am 11. November 1999 in Betrieb, womit die Hauptstrecke vollständig eröffnet war. Am 24. Dezember desselben Jahres wurden der Abschnitt von Longshan-Tempel bis Ximen der Banqiao-Linie und der Abschnitt von Ximen bis zum Rathaus der Nangang-Linie am selben Tag eröffnet. [^3][^9] Bis zum Jahr 2000 betrug die Länge der in Betrieb befindlichen Strecken etwa 57 Kilometer, mit fast 700.000 Fahrgästen pro Tag. [^9]
 
-Was noch wichtiger war: Die Tamsui-Linie etablierte die für Taiwan einzigartige „MRT-Zivilisation“. Das Essen und Trinken im gesamten Zug war verboten; bei Verstößen drohten Bußgelder von bis zu NT$7.500. Auf Rolltreppen wurde konsequent rechts gestanden, und in den Waggons war es so leise wie in einer Bibliothek. Diese Regeln, die heute als selbstverständlich gelten, waren in den 1990er Jahren ein revolutionäres soziales Experiment.
+Die Wuzhou-Linie führte auch dazu, dass die Stadt Taipeh eine Summe zahlen musste, deren endgültige Höhe erst nach Abschluss der Bauarbeiten feststand. Der französische Konzern Matra, der das elektromechanische System übernahm, unterzeichnete 1988 den Vertrag. Später verzögerten Subunternehmer im Tiefbaubau den Zeitplan, was die Arbeitszeit von Matra verlängerte und zu einem Rechtsstreit führte, der von einer Schiedsgerichtsbarkeit bis vor ein ordentliches Gericht reichte. Im Jahr 2005 wurde das Urteil gefällt: Die Summe aus Kapital und Zinsen belief sich auf etwa NT$ 1,64 Milliarden. [^10] Wie Matra abwanderte und wie die MRT Taipeh lernte, die Wartung selbst zu übernehmen, wird im Artikel über die [Wenhu-Linie](/de/geography/wenhu-line) beschrieben.
 
-> **💡 Wussten Sie schon?**
-> Das Ess- und Trinkverbot der Taipei MRT gehört zu den strengsten U-Bahn-Regeln weltweit. Gemäß Artikel 50 des „Mass Rapid Transit Act“ (大眾捷運法) werden bei Verstößen in den Verbotszonen Bußgelder zwischen NT$1.500 und NT$7.500 verhängt; die Grenze ist die gelbe Linie vor den Fahrgastschranken. Doch genau diese Konsequenz hat dazu geführt, dass die Sauberkeit der Waggons in der Taipei MRT bei internationalen Reisenden einen bleibenden Eindruck hinterlässt.
+## Taipei Metro befördert täglich 2,1 Millionen Fahrgäste, macht aber allein mit Fahrpreisen Verluste
 
-Der Erfolg der Tamsui-Linie lässt sich durch eine entscheidende Kennzahl belegen: Sie verband die am dichtesten besiedelten Wohngebiete Taipeis (Beitou, Shilin, Datong) mit dem Stadtzentrum, was zu einem enormen Pendleraufkommen führte. Während die Taipei MRT allein mit der Wuzhi-Linie nur 40.000 Fahrgäste pro Tag beförderte, stieg diese Zahl nach der Inbetriebnahme der Tamsui-Linie auf 85.000 an. Erst durch das sukzessive Ausbauen des Streckennetzes konnte das Passagieraufkommen massiv gesteigert werden.
+Im Jahr 2025 beförderte die Taipei Metro durchschnittlich 2,102 Millionen Fahrgäste pro Tag, was einem Jahresgesamtvolumen von 770 Millionen Personen entspricht. [^11] Im selben Jahr verzeichnete das Kerngeschäft des Transportwesens einen Verlust von NT$1,69 Milliarden. Nebengeschäfte wie Werbung, Auftragsarbeiten sowie Erträge aus Investitionen und Finanzmanagement steuerten insgesamt NT$2,146 Milliarden bei, woraus sich am Ende ein Überschuss des Unternehmens von NT$456 Millionen ergab. Im Mai 2026 hängten Werbetreibende zudem kostenlose Hautpflegeproben an die Haltegriffe in den Waggons auf, sodass Fahrgäste diese direkt mitnehmen konnten. [^12]
 
-**Geografische Vorteile + technisches Lernen + kulturelle Formung = Das Wunder der Tamsui-Linie.** Diese Formel wurde später von unzähligen Städten imitiert, doch nur wenige konnten sie erfolgreich replizieren.
+![Bahnsteig der Taipei Metro Station Taipower Building](/article-images/lifestyle/taipower-building-station-platform-2026.webp)
+_Bahnsteig der Taipei Metro Station Taipower Building, fotografiert im Juli 2026. Foto: [ZKang123 / Wikimedia Commons](https://commons.wikimedia.org/wiki/File:G08_Taipower_Building_Station_Platforms_20260725_133146.jpg), CC BY-SA 4.0_
 
-## Die Bannan-Linie als Kreuzungsnetz: Der strategische Wendepunkt der Taipei-MRT
+Die höchste Fahrgastzahl wurde vor der Pandemie im Jahr 2019 erreicht; in jenem Jahr beliefen sich die Einnahmen aus Ticketverkäufen auf NT$16,74 Milliarden, während die Betriebskosten bei etwa NT$18 Milliarden lagen, womit das Kerngeschäft ebenfalls defizitär war. Die Taipei Metro generiert Gewinne durch Nebengeschäfte, wobei die Stationenwerbung den größten Anteil ausmacht; im selben Jahr beliefen sich die Werbeeinnahmen auf etwa NT$2,5 Milliarden. [^13] Der Vorstandsvorsitzende der Taipei Metro, Dong Rui-bin, erklärte bereits 2017, dass das Unternehmen in den zwanzig Jahren seit Eröffnung des Betriebs nur durch Werbung und Mieteinnahmen aus Ladenstraßen die Verluste in einen Überschuss verwandeln konnte. [^16]
 
-1999 ging die Bannan-Linie in Betrieb, Taipei hatte endlich sein erstes „kreuzförmiges“ MRT-Rückgrat.
+Die Fahrpreise wurden seit dreißig Jahren nicht angepasst. Bei der Erläuterung der Entscheidung gegen eine Preiserhöhung im Jahr 2024 stellte die Taipei Metro einen Vergleich auf: Seit der Inbetriebnahme ist der Verbraucherpreisindex um 34 % gestiegen, während die Löhne im Transport- und Lagergewerbe um 51,2 % zugenommen haben. Das Unternehmen entschied sich damals dafür, die Rabatte für Stammkunden zu reduzieren – statt der bisherigen 10 % bis 30 % Rabatt wurden diese auf 5 % bis 15 % gesenkt, was schätzungsweise 300.000 Fahrgäste betrifft. [^14]
 
-Die strategische Bedeutung der Bannan-Linie übersteigt die reine Transportfunktion. Sie durchquert Taipehs wertvollste Ost-West-Achse – von Banqiao über Ximending, Taipei Hauptbahnhof, Zhongxiao Fuxing bis Nangang – und verknüpft kommerzielle, politische und verkehrliche Kernzonen. Vor allem begann sie, Taipehs Immobilienkarte „neu zu definieren“.
+Die Kosten hingegen steigen stetig. Die Stromkosten erhöhten sich von NT$1,837 Milliarden im Jahr 2021 auf NT$2,817 Milliarden im Jahr 2024. Zudem muss die Taipei Metro jährlich Miete an die Stadtverwaltung Taipeh zahlen. Infolge der Pandemiejahre und unter Einbeziehung des Jahres 2025 belief sich die von der Stadtverwaltung genehmigte Mietstundung auf insgesamt NT$8,923 Milliarden; bis Ende 2024 sind davon noch NT$4,82 Milliarden offen. [^15] Für die kommenden dreißig Jahre muss zudem ein Ersatzfonds von etwa NT$130 Milliarden bereitgestellt werden, [^14] um veraltete Fahrzeuge und elektromechanische Anlagen zu ersetzen. [^16]
 
-„MRT-Nähe“ wurde zum stärksten Schlagwort in Wohnungsanzeigen; die städtische Entwicklungsschwerpunkt verlagerte sich Richtung MRT-Trassen.
+Der Betrieb hingegen ist stabil: Im Jahr 2024 verzeichnete die Taipei Metro bei durchschnittlich 23,009 Millionen Wagenkilometern nur eine Verspätung von mehr als fünf Minuten; insgesamt gab es im Jahr fünf solche Vorfälle, was einer Reduktion um einen Fall gegenüber dem Vorjahr entspricht und den besten Wert seit der Inbetriebnahme darstellt. [^17] Im März 2026, zum 30-jährigen Jubiläum des Betriebs, sagte Hu Zheng-lun, Leiter der Planungsabteilung der Taipei Metro, gegenüber dem Sender PTS: „Da die Fahrpreise in den 30 Jahren des Betriebs nicht angepasst wurden, schreibt unser Kerngeschäft tatsächlich Verluste.“ [^18]
 
-2008 durchbrach die Taipei-MRT die 3-Milliarden-Fahrgast-Marke (kumuliert). Die MRT war kein „Neuheit“ mehr, sondern Lebensinfrastruktur der Taipeher.
+## 1.700 thailändische Arbeiter in Unterkünften in Gangshan
 
-Doch die wirklich schockierenden Zahlen kommen erst jetzt.
+Als die Kaohsiung MRT Orange Line im Jahr 1995 genehmigt wurde, lag die Zuständigkeit ursprünglich bei der Stadtverwaltung von Kaohsiung. Drei Jahre später wurde das Projekt auf ein BOT-Modell (Build-Operate-Transfer) mit privater Beteiligung umgestellt, bei dem ein privates Unternehmen den Bau übernahm und den Betrieb für einen gewissen Zeitraum leitete. [^19] Die Gesamtkosten des Projekts bei Fertigstellung beliefen sich auf NT$ 183,962 Milliarden; die staatlichen Investitionen und Aufgaben machten NT$ 153,159 Milliarden aus, während die privaten Investitionen NT$ 30,804 Milliarden betrugen, was etwa einem Sechstel entspricht. [^20]
 
-## Das Nord-MRT-Paradox: Selbst Taiwans erfolgreichste MRT macht im Kerngeschäft Verlust
+Am Sonntagabend, dem 21. August 2005, protestierten thailändische Arbeiter auf einer Baustelle der Kaohsiung MRT in den Unterkünften von Gangshan, wobei es zu Brandstiftungen kam. [^21][^22] In dem fünfstöckigen Wohnheim lebten 1.700 Personen. Laut Berichten der _Taipei Times_ herrschte in der Unterkunft ein Alkoholverbot, die Nutzung von Mobiltelefonen war untersagt und thailändische Fernsehprogramme durften nicht geschaut werden; zudem mussten Arbeiter für Einkäufe in den Unterkünften-Shops Token verwenden. In der Nacht des Vorfalls soll Verwaltungspersonal versucht haben, einen Arbeiter daran zu hindern, ein Mobiltelefon zu benutzen, wobei er Berichten zufolge mit einem Elektroschockstab geschlagen wurde. [^21] Die Arbeiter gaben zudem an, dass das Personalvermittlungsunternehmen Huapan Überstundenvergütungen schuldig sei, da für jeweils 100 geleistete Überstunden nur 46 Stunden bezahlt wurden. Bei den Verhandlungen am nächsten Tag stimmte Huapan 14 von 16 Forderungen zu. [^22]
 
-Die Taipei-MRT hat Taiwans höchste Fahrgastzahlen und gehört zu den wenigen Systemen, die überhaupt Geld verdienen; vor der Pandemie rund 2 Millionen Fahrgäste täglich. Doch eine wenig bekannte Tatsache: **Das Kerngeschäft der Taipei-MRT ist defizitär.**
+Das Ministerium für Arbeit und Soziales forderte daraufhin die Stadt- und Bezirksverwaltung von Kaohsiung zur Untersuchung auf. Die Stadtverwaltung von Kaohsiung wurde mit einer Geldstrafe von NT$ 300.000 gegen das Unternehmen Kaohsiung MRT belegt, da es an ausreichendem Personal für die Verwaltung des Lebens der ausländischen Arbeitskräfte mangelte. [^23] Im Jahr 2011 verabschiedete der Kontrollbehörde (Control Yuan) eine Korrekturmaßnahme gegen das Exekutiv-Yuan, den Engineering Council, das Ministerium für Arbeit und Soziales, das Verkehrsministerium und die Stadtverwaltung von Kaohsiung. Es wurde gerügt, dass die Stadtverwaltung von Kaohsiung das Projekt auf der Grundlage überhöhter Fahrgastprognosen und Selbstfinanzierungsraten vorangetrieben habe; zudem wurde die Entscheidung des Ministeriums für Arbeit und Soziales aus dem Jahr 2003 kritisiert, die Einfuhr ausländischer Arbeitskräfte durch BOT-Betreiber zu erleichtern. [^19]
 
-Generaldirektor Huang Ching-hsin blätterte 2022 im Interview durch den Geschäftsbericht: 2019 erreichte die Nord-MRT ihren Fahrgastrekord, Fahrgeldeinnahmen 16,74 Milliarden NT$, Betriebskosten jedoch 18 Milliarden NT$, **Kernverlust 1,26 Milliarden NT$**.
+Die Orange Line wurde im September 2008 vollständig in Betrieb genommen, doch bereits vier Jahre später stand das Unternehmen Kaohsiung MRT kurz vor dem finanziellen Zusammenbruch. Sein Kapital von NT$ 10 Milliarden war bis Ende 2012 auf nur noch NT$ 1,3 Milliarden geschrumpft, bei monatlichen Verlusten von etwa NT$ 200 Millionen; es wurde prognostiziert, dass das Nettovermögen im Juli des Folgejahres auf Null sinken würde. Ein Bericht des Budget Center des Legislativ Yuan stellte klar, dass das Unternehmen neben den Zinsen für langfristige Kredite monatlich auch Abschreibungen und Lizenzgebühren abführen müsse. Im Jahr 2013 passten die Stadtverwaltung und Kaohsiung MRT die vertraglichen Vereinbarungen an, wodurch die Stadtverwaltung elektromechanische Vermögenswerte im Wert von NT$ 26,377 Milliarden vorzeitig übernahm. Schätzungen zufolge musste die Stadtverwaltung insgesamt NT$ 27,137 Milliarden tragen. Im Jahr der Vertragsanpassung schwenkte Kaohsiung MRT in eine leichte Gewinnzone um. [^20]
 
-Wovon lebt die Taipei-MRT dann? Vom **Nebengeschäft**. 2019 brachten Werbeeinnahmen in den Stationen ca. 2,5 Milliarden NT$, Mieten für Geldautomaten, Telekom-Standorte etc. ca. 0,5 Milliarden NT$; dank dieser Nebengeschäfte wies die Nord-MRT 2018 und 2019 Gesamtgewinne von 0,64 bzw. 0,83 Milliarden NT$ aus. Anders gesagt: Die Taipei-MRT wird von Werbetafeln und Bankautomaten in den Stationen am Leben erhalten.
+Nachdem die Stadtverwaltung die Ausrüstung übernommen hatte, stiegen die Fahrgastzahlen allmählich wieder an. Im Jahr 2025 erreichte die durchschnittliche tägliche Fahrgastzahl der Kaohsiung MRT 195.352 Personen und übertraf damit den Rekord vor der Pandemie; das Unternehmen führte dies auf Konzerte und das TPASS-Pendler-Monatsticket zurück. [^24] Im Juni desselben Jahres gab das Verkehrsamt der Stadt Kaohsiung bekannt, dass die Kaohsiung MRT erstmals seit der Pandemie wieder Gewinne erwirtschaftet habe, mit einem Überschuss von etwa NT$ 70 Millionen. [^25] Nachdem die Ringbahn (Circular Light Rail) zu einem geschlossenen Kreis verbunden wurde, stieg die tägliche Fahrgastzahl von etwa 21.000 auf 39.200 Personen an, wobei es zu Stoßzeiten an beliebten Stationen bereits zu Überfüllungen kam, sodass ein Einsteigen kaum noch möglich war. [^26]
 
-> **⚠️ Kontraintuitive Wahrheit**
-> Laut „New News“ gibt es weltweit nur sieben U-Bahn/MRT-Systeme, die Gewinn erwirtschaften: Hongkong, Tokio, Singapur, Taipei u. a. Taipehs Platz in dieser Runde stützt sich ebenfalls auf Werbe- und Mieteinnahmen, nicht auf den Fahrkartenverkauf.
+## Taoyuan hat Bankkredite zurückgezahlt, Taichung wartet noch auf Kapitalerhöhung durch die Stadtverwaltung
 
-Dieses „Nord-MRT-Paradox“ enthüllt eine harte Realität: **Wenn selbst die Taipei-MRT auf Werbeeinnahmen angewiesen ist, sind die MRTs anderer Städte zum Verlust verurteilt.**
+Bevor die Taoyuan Airport MRT im Jahr 2017 den Betrieb aufnahm, verzeichnete sie aufgrund von Bauverzögerungen bereits einen Verlust von NT$1,805 Milliarden. Zwischen der Inbetriebnahme und 2019 erwirtschaftete sie einen Gewinn von NT$680 Millionen, doch mit dem Ausbruch der Pandemie fielen die Einnahmen um durchschnittlich etwa NT$100 Millionen pro Monat aus. Im Oktober 2022 gab das Unternehmen bekannt, dass sich die kumulierten Verluste auf NT$3,488 Milliarden belaufen. [^27] Die Taoyuan Airport MRT hatte fast NT$1,1 Milliarden bei Banken aufgenommen, um den Betrieb aufrechtzuerhalten; diese Schulden wurden im April 2025 zurückgezahlt. Im selben Jahr lag das Fahrgastaufkommen bei über 46 Millionen Personen, mit einem Überschuss von fast NT$680 Millionen. [^28] Zudem wurde im Januar 2025 der über sechs Jahre bestehende Zehn-Yuan-Tarif für die gesamte Strecke abgeschafft, was die jährlichen Subventionen um etwa NT$180 Millionen senkt. [^29]
 
-| Betrieblich führend, doch Kernverlust (2019 Fahrgäste) | 2022 „New News“-Bilanz       |
-| ------------------------------------------------------ | ---------------------------- |
-| Taipei-MRT 2 Mio. Fahrgäste/Tag                        | Kernverlust 1,26 Mrd.        |
-| Kaohsiung-MRT 180.000 Fahrgäste/Tag                    | Kumulierter Verlust 750 Mio. |
-| Taoyuan Airport MRT 40.000 Fahrgäste/Tag               | Kumulierter Verlust 2 Mrd.   |
-| Taichung-MRT 26.000 Fahrgäste/Tag                      | Erstjahresverlust 600 Mio.   |
+Die Taichung MRT nahm im April 2021 offiziell den Betrieb auf und verfügt bis heute nur über eine einzige Linie, die grüne Linie. Der von der Taichung MRT vorgelegte Plan für das Jahr 2027 prognostiziert Einnahmen von NT$546 Millionen bei Ausgaben von NT$1,277 Milliarden – das bedeutet, dass für jeden verdienten Dollar mehr als zwei Dollar ausgegeben werden müssen. Das tägliche Fahrgastaufkommen im Jahr 2025 lag bei etwa 47.000 Personen. Das Verkehrsamt erklärte dazu, dass es für eine einzelne Linie schwierig sei, sich selbst zu tragen, weshalb die Stadtverwaltung Subventionen bereitstellen werde. [^30]
 
-## Die Lektion Kaohsiung: Der harte Versuch im Süden
+Die Taichung MRT gab an, dass der Basispreis der grünen Linie nach der Tarifformel eigentlich 10 NT$ pro Kilometer betragen müsste. Da die Stadtverwaltung die Metro jedoch als notwendiges Verkehrsmittel des täglichen Lebens betrachtet, wurde der Fahrpreis auf nur 4 NT$ festgesetzt; die Differenz müsse das Unternehmen tragen. Bis Ende 2025 belaufen sich die kumulierten Verluste auf NT$3,57 Milliarden, woraufhin die Stadtverwaltung über drei Jahre hinweg weitere 2 Milliarden NT$ als Kapitalzuführung bereitstellen wird. Der Vorstandsvorsitzende Yen Pang-chieh sagte, dass das Unternehmen auch in Zukunft jährlich Verluste machen werde und im Jahr 2028 eine Finanzpolitik vorlegen müsse, um Ticketsubventionen zu erwirken. [^31]
 
-2008 gingen Kaohsiungs Rote und Orange Linie in Betrieb, Taiwans zweite MRT-Stadt war geboren. Doch Kaohsiungs Schicksal verlief gänzlich anders als Taipehs.
+Die Stadt New Taipei zeigt ein anderes Risiko auf: Die ursprünglich geschätzten Fahrgastzahlen sind nicht eingetreten. Das Ziel der Danhai Light Rail war es, im Jahr 2021 täglich 44.000 Fahrgäste zu befördern; im ersten Quartal 2025 waren es tatsächlich nur 15.600 Personen pro Tag. Die Ankeng Light Rail verzeichnete im selben Quartal 5.230 Fahrgäste pro Tag, während das Ziel für 2041 bei 69.000 liegt. [^32] Für den Bau der Metro in New Taipei wurde neben dem staatlichen Budget zunächst Geld über Schulden aufgenommen, das durch Nettobetriebsgewinne, Landerschließungen und erhöhte Steuereinnahmen zurückgezahlt werden soll. Prüfungen des Rechnungsprüfungsamtes ergaben jedoch, dass bis Ende 2025 diese Einnahmen zusammen nur 24,86 % der erwarteten Werte erreichten, wobei die Landerschließung rund um die Bahnhöfe lediglich 3,2 % ausmachte. [^33]
 
-Die Kaohsiung-MRT war auf 500.000 Fahrgäste/Tag ausgelegt; real erreichte sie vor der Pandemie höchstens 180.000 – bloß 36 % der Prognose. Strukturelle Gründe: geringere Bevölkerungsdichte im Großraum Kaohsiung, extrem hoher Rollerbesitz, unzureichendes Bus-Zubringersystem. Entscheidend: Kaohsiunger sind an Tür-zu-Tür-Rollerfahrten gewöhnt, das „Last-Mile-Problem“ wiegt hier besonders schwer.
+## Der Stahlträger, der nachts hätte gehoben werden sollen, wurde am Tag gehoben
 
-Die Kaohsiung-MRT-Gesellschaft stand zeitweise vor dem Bankrott. 2013 musste die Stadtregierung den BOT-Vertrag ändern, die elektromechanischen Anlagen vorzeitig übernehmen und die Lasten der Gesellschaft auf sich nehmen – gleichbedeutend mit direkter Steuergeld-Transfusion.
+Am 10. April 2015 stürzte auf einer Baustelle der Taichung MRT (Grüne Linie) ein Stahlkastenbalken ab, wobei drei Arbeiter und eine vorbeifahrende Autofahrerin starben und vier Personen verletzt wurden. Gemäß dem Plan hätte diese Arbeit nachts nach einer Straßensperrung durchgeführt werden sollen. [^34]
 
-Doch Kaohsiung gab nicht auf. Die Circular Light Rail ging ab 2015 stückweise in Betrieb, 2024 schloss sich der Ring. Mit deutlich geringeren Baukosten (Light Rail ca. 1 Mrd. NT$/km vs. MRT ca. 5 Mrd. NT$/km) verdichtete sie das Netz, kombiniert mit YouBike-Leihrädern formte sich allmählich ein „MRT + Light Rail + Fahrrad“-Verbundmodell.
+Das Urteil des Bezirksgerichts Taichung vom August 2018 besagte, dass dieser gebogene Stahlträger gemäß Plan mit einem temporären Stützgestell gegen Umkippen hätte gesichert werden müssen und die Arbeiten ebenfalls nachts hätten stattfinden sollen. Das verantwortliche Personal handelte jedoch nach eigenem Ermessen: Es wurde kein Stützgestell errichtet und es wurde kein Änderungsplan eingereicht; stattdessen wurde lediglich durch eine Bauanzeige die Arbeitszeit von Nacht auf Tag geändert. [^35] Die Stadtverwaltung von Taichung fasste am selben Tag den Inhalt des Urteils zusammen und ergänzte den weiteren Verlauf: Vor Ort wurde ein Kran anstelle des Stützgestells verwendet, und die Tragseile wurden vorzeitig gelöst, woraufhin der Schwerpunkt des Stahlträgers verschob sich und er einstürzte. [^36]
 
-Kaohsiungs Erfahrung beweist: **Die MRT ist kein Allheilmittel; sie braucht ganzheitliche Verkehrspolitik, Stadtplanung und Lebensstilwandel als Begleitung.**
+Acht Personen wurden wegen fahrlässiger Tötung unter anderem zu Freiheitsstrafen zwischen acht Monaten und anderthalb Jahren verurteilt. [^36] Ein stellvertretender Ingenieur der Bauabteilung der Taipei Metro wurde zu acht Monaten verurteilt, sieben Personen aus dem Bau- und Stahlbauunternehmen erhielten Bewährungsstrafen, während zwei Personen freigesprochen wurden. Das Subunternehmen Jinyi wurde zu einer Geldstrafe von NT$200.000 verurteilt; gegen das gesamte Verfahren kann noch Berufung eingelegt werden. [^34] Das Gericht berücksichtigte, dass das Stahlbauunternehmen bereits einen Vergleich mit den Angehörigen geschlossen und insgesamt über NT$60 Millionen an Entschädigungen gezahlt hat. [^35] Der Auftragnehmer Yuanyang betonte während der Debatte, man habe nicht gewusst, dass am besagten Tag Kranarbeiten stattfänden; die Ehefrau des verstorbenen Kranführers warf dem Unternehmen jedoch vor, dies sei lediglich ein Versuch, sich der Schuld zu entziehen. [^37]
 
-## Airport MRT und Taoyuan: Die Doppelprobe aus Tor zur Welt und Pendlerverkehr
+Zwei Jahre nach der Inbetriebnahme der Grünen Linie ereignete sich ein weiterer Vorfall. Am 10. Mai 2023 fiel der Ausleger eines Krans von einer Baustelle neben den Gleisen auf die Schienen und wurde von einem fahrenden Zug erfasst, was einen Toten und über zehn Verletzte zur Folge hatte. Die Taichung MRT erklärte, dass zwischen der Entdeckung der Unregelmäßigkeit durch das Begleitpersonal nach dem Anfahren des Zuges und dem Aufprall nur 13 Sekunden vergingen. [^38] Im Februar 2025 befand das Bezirksgericht Taichung den Kranführer und den Einweiser für schuldig; einer erhielt eine Freiheitsstrafe von einem Jahr und zwei Monaten, der andere ein Jahr Haft, beide jeweils auf drei Jahre auf Bewährung. Der Bauleiter wurde mangels Beweisen nicht angeklagt. [^39]
 
-2017 nahm die Taoyuan Airport MRT den Betrieb auf; Taiwan hatte endlich „flughafentauglichen“ Schienenverkehr. Vom Taipei Hauptbahnhof zum Flughafen Taoyuan in 35 Minuten – das jahrelang kritisierte „Tor-Verkehrs-Problem“ war gelöst.
+## Mehr Metro-Linien, aber der Anteil an Bus und Bahn bleibt nahezu gleich
 
-Die Airport MRT bietet am Taipei Hauptbahnhof „In-town Check-in“: Reisende erledigen Gepäckaufgabe und Check-in schon am Hauptbahnhof, fahren leicht per MRT direkt zum Abfluggate.
+Das Verkehrsministerium führt seit 2009 Umfragen darüber durch, welche Verkehrsmittel die Bevölkerung an Werktagen nutzen. In jenem Jahr entfielen auf je hundert Fahrten der Einwohner von Taipeh 39,5 Fahrten mit dem öffentlichen Nahverkehr; im Jahr 2024 waren es 38,3. In diesen fünfzehn Jahren kamen in Taipeh Linien wie Luzhou, Xinzhuang, Xinyi und Songshan hinzu. [^3] In Taichung kam eine grüne Linie hinzu, wobei die Zahl von 9,1 auf 9,0 sank. Der landesweite Durchschnitt fiel ebenfalls von 16,3 auf 15,2. Der Verlauf war dabei keine flache Linie; die Zahlen für Taipeh und das gesamte Land waren in den 2010er-Jahren höher, sanken in den Umfragen von 2020 und 2022 kontinuierlich ab und stiegen 2024 wieder leicht an. [^40]
 
-Doch die Airport MRT deckte ein weiteres Risiko auf: **Übermäßige Abhängigkeit von einer spezifischen Kundengruppe**. Vor der Pandemie machten Flughafenreisende 60 % des Umsatzes aus. Nach Ausbruch brach das Tagesvolumen von 70.000 auf 40.000 ein, kumulierter Verlust ca. 2 Mrd. NT$. Generaldirektor Cheng Te-fa sagte: „Ein Monat geschlossene Landesgrenze bedeutet mind. 100 Mio. NT$ Mindereinnahme.“
-
-Noch peinlicher: Entlang der Strecke gibt es „Geisterbahnhöfe“. Die Station Hengshan verzeichnete im ersten Halbjahr 2022 täglich nur ca. 300 Ein-/Aussteiger; alle halbe Stunde fährt ein Zug, niemand steigt ein oder aus. Draußen zeigt der Bushaltestellen-Anzeiger „Letzter Bus bereits abgefahren“, ringsum wuchert Unkraut auf Brachland.
-
-Dieses Bild wirft eine grausame Frage auf: **Bauen wir MRT – oder bauen wir Geisterbahnhöfe?**
-
-## Die Taichung-Tragödie: Nach dem Sturz des 209-Tonnen-Trägers
-
-Zurück zum eingangs geschilderten Unfall.
-
-Der Untersuchungsbericht zum Taichung-MRT-Grünlinien-Stahlträgersturz liest sich wie ein Lehrbuch der Arbeitssicherheits-Katastrophen:
-
-- Der Kran hatte keine Holzplatten unter den hydraulischen Stützen; der Asphalt hielt dem Druck nicht stand und gab nach.
-- Der bogenförmige Träger hatte versetzten Schwerpunkt; das „exzentrische Moment“ war zu groß und verursachte Verdrehung und Kippen.
-- Die Baustelle war nur mit Warnkegeln gesichert, ohne Straßensperrung.
-- Vorgeschrieben war Nachtarbeit, ausgeführt wurde zur Tages-Hauptverkehrszeit.
-- Der Bruder des verunglückten Vorarbeiters Hsieh Kuang-hui berichtete, man habe Stützgerüste beantragt, der Subunternehmer verweigerte.
-
-Die 4 Todesopfer: Su Chia-chen (42), Hsieh Kuang-hui (57), Tu Ya-yu (60), Liang Hsiao-kai (26). Der Jüngste, Liang Hsiao-kai, war erst 26, in der Blüte seines Lebens.
-
-Die strafrechtliche Folge: 2018 erstinstanzlich – Wang Chi-sen, stellv. Ingenieur der Taipei-MRT-Bauabteilung II, 8 Monate Haft; Chen Sung-yen (Yuan Yang Co.), Tu Fang-ming (China Steel Structure Co.) u. 5 weitere 10 Monate bis 1,5 Jahre, alle zur Bewährung ausgesetzt; Jui-Yi Engineering Co. 200.000 NT$ Geldstrafe. Als Milderungsgrund nannte das Gericht u. a., dass China Steel Structure mit allen Hinterbliebenen Vergleiche geschlossen und Entschädigung gezahlt hatte.
-
-**Erstinstanzlich: 4 Menschenleben gegen Bewährungsstrafen und 200.000 NT$ Strafe.**
-
-Am 25. April 2021 ging die Taichung-MRT-Grünlinie endlich offiziell in Betrieb. Erstjahres-Tagesvolumen ca. 26.000 Fahrgäste, ursprünglich waren 80.000 prognostiziert.
-
-> **📝 Kuratorennotiz**
-> Zum Zeitpunkt des Taichung-Stahlträgerunfalls liefen im fernen New Taipei ähnliche Stahlkasten-Hebearbeiten für die Circular Line. Der Unterschied: Die Circular Line setzte strikt „Nachtarbeit + Straßensperrung“ durch. Dieselbe Technik, anderes Management – entschied über Leben und Tod.
-
-## Das Geheimnis der Pünktlichkeit: 13,92 Millionen Kilometer Qualitätsrevolution
-
-Nach all diesen Blut- und Tränenlehren vollzog sich in Taiwans MRT-Branche eine kaum beachtete „Qualitätsrevolution“.
-
-Laut Berichten erreichte die Taipei-MRT bis August 2023 im Durchschnitt **13,92 Millionen Kilometer** pro Verspätung über 5 Minuten. Wie bemerkenswert ist diese Zahl?
-
-Zum Vergleich: 2016 hatte die Singapur-MRT alle 160.000 km eine solche Verspätung, Hongkong alle 520.000 km, Taipei damals 800.000 km. 2022 verbesserte sich Singapur auf 2,09 Millionen km.
-
-Die Pünktlichkeitsrate aller Taipei-MRT-Linien liegt seit Jahren über **99 %**, weltweit spitze im ÖPNV. Diese „Pünktlichkeitskultur“ veränderte das Zeitgefühl der Taiwaner – „Nächster Zug in 3 Minuten“ wandelte sich von mündlicher Zusage zu verlässlicher Tatsache.
-
-Wie kam diese Qualitätsrevolution zustande? Ein „Asia News Network“-Bericht 2018 fasste 5 Schlüsselfaktoren zusammen:
-
-1. **Wöchentliche Technikbesprechungen**: Über 7.000 SOPs zu diversen Problemen gebündelt.
-2. **Regelmäßige Simulationsübungen**: Krisenreaktionsfähigkeit.
-3. **Solide planmäßige Instandhaltung**: Vorgesetzten-Kontrolle sichert Qualität.
-4. **Langjährige Belegschaft**: Nord-MRTs 5.700 Mitarbeiter haben durchschnittlich ca. 10 Jahre Betriebszugehörigkeit – etwa doppelt so hoch wie bei Singapurs SMRT.
-5. **Bürgeridentifikation**: Bei hoher Qualität zeigen Fahrgäste freiwillig mehr öffentliche Tugend.
-
-> **✦** „Jeder pünktlich einfahrende Zug erzählt schweigend: Diese Insel nimmt das öffentliche Leben ernst.“
-
-## Taiwans großer MRT-Sprung: Der über 2 Billionen teure Wetteinsatz
-
-Heute befindet sich Taiwan im „Groß-MRT-Zeitalter“.
-
-Laut „New News“ 2022 beliefen sich die Investitionen in bereits eröffnete MRTs auf über 1 Billion NT$; im Bau und in Planung befinden sich über 20 weitere Linien, weitere 1,1 Billionen NT$ vorgesehen, Gesamtlänge ca. 500+ km – entspricht dem 3-fachen des heutigen Taipei-MRT-Netzes.
-
-| Atemberaubende Investitionssumme    | Ernüchternde Betriebsrealität                           |
-| ----------------------------------- | ------------------------------------------------------- |
-| Eröffnet + Bau/Planung > 2 Bill.    | Nur Taipei gesamt leicht im Plus, Kern weiter defizitär |
-| 20+ Linien in Bau/Planung           | Kaohsiung: Pandemie 2 Jahre kumul. Verlust 750 Mio.     |
-| Hochkapazitive U-Bahn ca. 5 Mrd./km | Taoyuan Airport MRT kumul. Verlust ca. 2 Mrd.           |
-
-In den Wahlprogrammen der Städte- und Kreisvorsteher sind „MRT, Light Rail“ die absoluten Renner. Ein langjähriger Politbeobachter sagt: „Heute schreit jeder nach MRT, Light Rail – für Wahlstimmen nur Plus, nie Minus.“
-
-Die Frage: Haben diese neuen Linien wirklich Bedarf?
-
-Am Beispiel der New Taipei Danhai Light Rail: Prognostiziertes Tagesvolumen 44.000, 2021 real nur 19.000 – nicht einmal die Hälfte. Ursache: Die Bevölkerungsentwicklung im Danhai-New-Town blieb weit hinter Erwartungen: 1992 bei Planung für 2014 300.000 Einwohner vorgesehen, später Entwicklungsgebiet verkleinert, Ziel auf 130.000 gesenkt, real eingezogen nur 40.000+.
-
-> **⚠️ Expertenwarnung**
-> Prof. Li Yu-hsin, Leiter des Rail Transportation Center der National Cheng Kung University, weist direkt darauf hin: Lokalregierungen gehen oft mit der Haltung „MRT bauen“ heran, lassen Machbarkeitsstudien und Gesamtplanungen von Beratern erstellen; Berater widersprechen nicht dem „Auftraggeberwunsch“, bei Unmachbarkeit listen sie „machbare Bedingungen“ auf – z. B. Industriegebietsentwicklung, Parkplatzreduzierung. „Doch im Bau- und Betriebsprozess werden diese Prämissen ignoriert, weshalb das Volumen als ‚aufgebläht‘ gilt.“
-
-## Der Widerstand des Roller-Königreichs: Warum MRT Verkehrsgewohnheiten nicht ändert
-
-Ein verwirrendes Phänomen: Taiwan investierte 1 Billion NT$ in MRT, doch Auto- und Rollerbestände wachsen weiter.
-
-Taipehs MRT-Netz ist so dicht, doch der ÖV-Anteil stieg von 39,5 % (2009) nur auf 40,4 % (2020) – praktisch unverändert. Ex-Verkehrsminister Ho Chen-tan analysierte: „Selbst in Groß-Taipei wechselten nur Teile der ursprünglichen Busnutzer zur MRT, der Gesamt-ÖV-Anteil verharrt bei 40 %.“
-
-Kaohsiung ist noch drastischer. Nach MRT-Eröffnung stieg der ÖV-Anteil von 9,1 % (2009) nur auf 9,3 % (2016) – noch unter dem damaligen Landesdurchschnitt von 18 %. Im gleichen Zeitraum wuchs der Pkw-Bestand in Kaohsiung von 790.000 auf 930.000, ein Plus von 140.000.
-
-Taichung und Taoyuan liegen langfristig unter dem landesweiten ÖV-Durchschnitt.
-
-Woran liegt das? Prof. Chung Hui-yu, stellv. Leiterin des Smart Transportation & Innovation Center der Chaoyang University of Technology, bringt es auf den Punkt: **„Weil es an Auto- und Roller-Management-Politik fehlt!“**
-
-Sie führt aus: Sowohl Taipei als auch Kaohsiung führten nach MRT-Bau keine angemessenen Fahrzeugmanagement-Maßnahmen ein. Die MRT bot neue Wahlmöglichkeit, aber die alte blieb zu bequem.
-
-**Nur MRT bauen ändert Verkehrsgewohnheiten nicht. Es braucht „Möhre + Stock“: MRT ist die Möhre, Auto-/Roller-Regulierung der Stock.** Taipei verstärkte einst Abschleppen und Straßenparkgebühren, der Pkw-Bestand sank tatsächlich – doch die meisten Städte verteilten nur Möhren.
-
-## Das Schicksal der Verlustbringer: Wer bezahlt die über 2 Billionen Rechnung?
-
-Da selbst die Taipei-MRT auf Werbung angewiesen ist, sind andere Städte-MRTs zum Verlust verdammt – wer zahlt die Zeche?
-
-Antwort: Die Allgemeinheit.
-
-Wenn MRT-Verluste das Kapital übersteigen, schießen die Lokalregierungen Kapital zu – gleichbedeutend mit gesamtgesellschaftlicher Lastenteilung. Besonders heikel bei der Taoyuan Airport MRT: Sie quert Taipei, New Taipei, Taoyuan; künftige Kapitalerhöhungen brauchen Zustimmung aller drei Stadträte – dahinter verbergen sich komplexe politische Machtspiele.
-
-Ein MRT-Insider: „Das wird zum Politikum: Wenn Taipei- und New-Taipei-Ratsmehrheiten anderer Parteizugehörigkeit sind als der Taoyuaner Bürgermeister, verweigern sie möglicherweise die Kapitalerhöhung für die Taoyuan-MRT – dann steht die Taoyuan-MRT vor einer Krise.“
-
-Prof. Cheng Yung-hsiang, Leiter des Dept. of Transportation Management Science der National Cheng Kung University, sagt unverblümt: „Das Kernproblem ist: nicht genug Menschen.“ Verkehrsbau müsse von Anfang an Stadtplanung einbeziehen; um MRT herum brauche es wirtschaftliche Aktivität, damit Menschenströme reichen, sonst bleiben alle Schulden den künftigen Generationen.
-
-**Taiwan wettet mit den Steuereinnahmen der nächsten 30 Jahre auf eine ungewisse Stadtvision.**
-
-## Der Lichtkuppel von Formosa Boulevard: MRT als Kulturwahrzeichen
-
-Doch der Wert der MRT beschränkt sich nicht auf Transport. Sie wurden zu kulturellen Koordinaten der Städte.
-
-Die „Lichtkuppel“ der Kaohsiung-Station Formosa Boulevard, geschaffen vom italienischen Künstler Narcissus Quagliata, wird von der Kaohsiung-MRT als weltweit größtes Einzelglas-Kunstwerk bezeichnet. 2012 wählte das US-Reiseportal BootsnAll sie unter die 15 schönsten U-Bahnhöfe der Welt – Platz 2.
-
-Taipehs Tamsui-Station ist Synonym für Wochenendausflüge, die Umgebung der Zhongshan-Station formte eine einzigartige Buchhandels- und Kunstszene. Diese Stationen sind nicht nur Verkehrsknoten, sondern Symbole städtischer Identität.
-
-Aus einer anderen Perspektive ist Taiwans MRT auch ein gelungenes „Zivilisationsexperiment“. Die stille Ordnung in den Wagen, das konsequente Essverbot, die etablierte Pünktlichkeitskultur – all das wurde international zur Vitrine von „Taiwans Soft Power“.
-
-> **💡 Internationale Perspektive**
-> Als die Singapur-MRT in eine Krise geriet, bat sie die Nord-MRT um Hilfe; diese entsandte ein Team unter Vizegeneraldirektoren nach Singapur, um Wartungserfahrung weiterzugeben. Die Taipei-MRT wandelte sich vom „Schüler“ der 1990er zum „Lehrer“ der 2010er. Dieser Rollenwechsel markiert Taiwans Reife im öffentlichen Bauwesen.
-
-## Ausblick: Ein expandierendes Schienennetz und zukünftige Herausforderungen
-
-Bis zum Jahr 2026 expandiert das taiwanesische MRT-System (Mass Rapid Transit) kontinuierlich:
-
-1. **Neu in Betrieb 2026**: Die Sanxing-Linie in New Taipei City (Testbetrieb ab dem 30. Juni).
-2. **Im Bau**: Die Taoyuan Green Line (Phase 1 voraussichtlich Fertigstellung 2026), die Nord- und Südabschnitte der Taipei Circular Line, die Wandan-Linie in New Taipei City, die Yellow Line in Kaohsiung sowie die Taichung Blue Line (Baubeginn des Depots im Juni 2025).
-3. **In Planung**: Die Keelung MRT, die Hsinchu Light Rail und die Tainan MRT.
-
-```tw-map
-MRT in den drei Metropolregionen Nord, Zentral und Süd, basierend auf dem Fahrplan vom 6. August 2026
-Taipeh Metropolregion: TRTC, Airport MRT, New Taipei MRT | rail | 121.5,25.05,10.6 | 2026-08-06 8 | rsys=trtc,tymc,ntm
-Kaohsiung: MRT und Light Rail | rail | 120.3,22.64,11.2 | 2026-08-06 8 | rsys=krtc,klrt
-Taichung: MRT Green Line | rail | 120.65,24.16,11.4 | 2026-08-06 8 | rsys=tmrt
-Quelle: Mini Taiwan Pulse (Migu); Fahrpläne des Verkehrsministeriums TDX
+```tw-slope
+In 15 Jahren wurden mehrere Metro-Linien gebaut; unter den sechs Metropolregionen stieg nur der Anteil des öffentlichen Nahverkehrs in Kaohsiung (%)
+2009 | 2024
+Taipeh | 39,5 | 38,3
+New Taipei | 29,0 | 29,0
+Taoyuan | 13,8 | 12,9
+*Kaohsiung | 9,1 | 10,2
+Taichung | 9,1 | 9,0
+Tainan | 6,5 | 4,9
+Quelle: Zusammenfassende Analyse der Umfrage zum täglichen Gebrauch von Verkehrsmitteln im Jahr 113, Tabelle 3, Statistikabteilung des Verkehrsministeriums
 ```
 
-Ein interessanter Trend ist, dass immer mehr neue Linien auf fahrerlose Systeme setzen. Vom VAL-System der Muzha-Linie bis hin zum vollautomatischen Betrieb der Circular Line bewegt sich Taiwan von der reinen „Einführung ausländischer Technologien“ hin zur „eigenständigen Integrationsfähigkeit“.
+Unter den sechs Metropolregionen ist nur Kaohsiung höher als im Jahr 2009; 2024 überschritt die Stadt in dieser Umfrage zum ersten Mal die 10 %-Marke. Die Stadtverwaltung von Kaohsiung führt diese Veränderung auf die Inbetriebnahme der Light Rail zurück. [^25] Da diese Tabelle jedoch den gesamten öffentlichen Nahverkehr misst, würde auch ein Rückgang der Busfahrgäste den Wert senken; man kann daraus also nicht direkt schließen, dass die Metro wirkungslos sei. Die Beobachtung des ehemaligen Verkehrsministers He Chen-dan im Jahr 2022 lautete, dass die Situation im Großraum Taipeh „nur darauf zurückzuführen ist, dass ein Teil der ursprünglichen Busnutzer auf die Metro umgestiegen ist“. [^13]
 
-Die eigentliche Herausforderung liegt jedoch darin, wie das MRT-System auf die Entwicklung Taiwans zu einer Super-Aging-Gesellschaft reagieren wird. Werden die barrierefreien Einrichtungen mit dem Bedarf Schritt halten können? Sind die Mechanismen zur Fahrpreisanpassung angemessen? Und vor allem die grundlegende Frage: Wie lange kann das Fahrgastaufkommen auf diesen Linien angesichts des Abwärtstrends der Bevölkerungszahl stabil bleiben?
+> **📝 Kuratornotiz**
+> Dieselbe Umfrage enthält eine weitere Tabelle, die die Nutzung von Motorrädern und Autos misst. In Taipeh sank dieser Wert von 43,3 auf 37,0, während er landesweit von 71,4 leicht auf 72,0 anstieg. Betrachtet man nur die Spalte für den öffentlichen Nahverkehr, könnte man meinen, in Taipeh habe sich in fünfzehn Jahren nichts bewegt. Erst wenn man beide Tabellen zusammen betrachtet, erkennt man, dass der Anteil von Motorrädern und Autos in Taipeh geschrumpft ist. [^40]
 
-> **📝 Kuratorische Notiz**
-> Vor 30 Jahren besaß Taiwan nicht einmal einen einzigen Kilometer MRT. Heute ist die MRT die überzeugendste Visitenkarte der urbanen Zivilisation Taiwans. Jeder ruhige, geordnete Waggon und jeder saubere, helle Bahnsteig erzählt davon, wie diese Insel gelernt hat, „öffentliches Leben“ zu führen.
->
-> Der Preis dafür waren über NT$2 Billionen und zahlreiche Menschenleben. War der Preis es wert? Auf diese Frage gibt es keine Standardantwort. Aber zumindest sind wir dem Preis ehrlich begegnet.
+Seit Juli 2023 fördert die Zentralregierung das TPASS-Pendlerabonnement. Das Verkehrsministerium geht davon aus, dass dies zusammen mit der Erholung nach der Pandemie dazu geführt hat, dass der Anteil des öffentlichen Nahverkehrs im Jahr 2024 den Abwärtstrend stoppte und um 0,9 Prozentpunkte gegenüber 2022 stieg, wenngleich das Niveau von 2020 noch nicht wieder erreicht wurde. Im selben Jahr erreichte auch der Anteil der Pkw einen Höchststand in der Geschichte der Umfragen. Die Erklärung der Leiterin der Statistikabteilung, Chen Hui-hsin, ist, dass die Menschen während der Pandemie kaum den öffentlichen Nahverkehr nutzten und die damals gekauften Autos „noch sehr neu sind“. [^41] Das Monatsticket für die Region Taipeh, New Taipei, Taoyuan und Keelung erfordert jährlich etwa NT$6 Milliarden an Mitteln, wovon mehr als die Hälfte aus zentralstaatlichen Zuschüssen stammt. Da der Gesamthaushalt der Zentralregierung für Anfang 2026 noch nicht geprüft wurde, erklärte der Leiter des Verkehrsministeriums der Stadt Taipeh, Hsieh Ming-hung, dass die vorhandenen Mittel höchstens bis Mai oder Juni reichen könnten, falls die zentralen Zuschüsse nicht reibungslos ausgezahlt werden können. [^42]
 
-Von den 1,64 Milliarden [New Taiwan Dollars] für die Ausbildung bei Matra in Frankreich über die vier Todesopfer durch herabstürzende Stahlträger in Taichung bis hin zum heutigen, für seine Pünktlichkeit bekannten MRT-System – die Entwicklungsgeschichte der taiwanesischen MRT ist eine Theorie der städtischen Evolution, geschrieben mit Blut und Geld.
+## Der Untergrundabschnitt der Taichung Blue Line befindet sich noch in der Planung, das Gesamtbudget steigt bereits um 100 Milliarden NT$
 
-Sie beweist eines: Eine Gesellschaft kann aus Fehlern lernen und aus schmerzhaften Opfern bessere Systeme aufbauen. Voraussetzung dafür ist jedoch, dass wir uns diesen Kosten ehrlich stellen, anstatt sie zu vergessen.
+Am 1. Dezember 2026 leitete die Stadtverwaltung von Taichung den ersten Korrekturplan für die Blue Line an das Verkehrsministerium weiter. Dabei wurde das Gesamtbudget von 161,514 Milliarden NT$[^44] auf 261,497 Milliarden NT$ angehoben, während sich die Bauzeit um 29 Monate verlängert. [^43] Als die Machbarkeitsstudie für diese Linie im Oktober 2018 genehmigt wurde, beliefen sich die geschätzten Kosten auf 98,149 Milliarden NT$. [^55] Nicht nur in Taichung, auch bei drei weiteren Linien werden die Budgets nach oben korrigiert.
 
-## Weiterführende Lektüre
+| Linie                 | Ursprüngliche Genehmigung (Mrd. NT$) | Korrekturplan (Mrd. NT$) | Steigerung | Aktueller Status                                                                           |
+| --------------------- | ------------------------------------ | ------------------------ | ---------- | ------------------------------------------------------------------------------------------ |
+| Taichung Blue Line    | 161,514                              | 261,497                  | 61,9%      | Korrekturplan in Prüfung[^43]                                                              |
+| Kaohsiung Yellow Line | 144,237                              | 236,858                  | 64,2%      | Vom Exekutiv-Yuan im Oktober 2025 genehmigt[^45]                                           |
+| Taoyuan Green Line    | 98,264                               | 121,616                  | 23,8%      | Korrekturplan noch nicht genehmigt[^46]                                                    |
+| Wandan Phase 1        | 74,178                               | 84,801                   | 14,3%      | Korrekturplan wird im November 2025 geprüft; Fertigstellung voraussichtlich Ende 2027[^47] |
 
-- [Taiwans Roller-Kultur](/de/lifestyle/taiwan-scooter-culture) – Wie der größte Konkurrent der MRT das Stadtleben prägt
+Für die ersten drei Linien fallen insgesamt etwa 216 Milliarden NT$ Mehrkosten an. Bei der Erklärung der Preissteigerungen durch das Metro-Bauamt der Stadt Taichung wurden ein Mangel an ausländischen Arbeitskräften, unzureichende Teams für Tunnelbohrmaschinen sowie erhöhte Baurisiken angeführt. Die Lohnkosten machen etwa 30 % der Bauposten aus, wobei die Marktpreise für technisches Personal deutlich gestiegen sind. Bei einigen wichtigen Bauposten erhöhten sich die Budgets um 60 bis 90 %, während die Kosten für Wasser-, Strom- und Klimakontrollsysteme (MEP) sich mehr als verdoppelt haben. [^48] Die Taoyuan Green Line sah sich zudem mit archäologischen Funden, der Pandemie und steigenden Baukosten konfrontiert; die ursprünglich geplante Eröffnung in zwei Abschnitten für 2024 und 2028 wurde im Korrekturplan auf 2030 und 2032 verschoben. [^46]
 
-## Quellen
+Die Fraktion der Demokratischen Progressiven Partei (DPP) im Stadtrat von Taichung vertritt eine andere Ansicht: Sie macht die Änderung der Linienführung, der Depots und der Bahnhofslagen durch die Stadtverwaltung verantwortlich für die Verzögerungen und den massiven Kostenanstieg. [^48] Das Verkehrsministerium hingegen erklärte, dass die Änderung der Streckenführung im Shalu-Abschnitt sowie die Entscheidung, den Abschnitt unterirdisch statt auf Viadukten zu bauen, in der Zuständigkeit der Stadtverwaltung Taichung lägen. Von der Einreichung des Gesamtplans durch die Stadtverwaltung bis zur Genehmigung durch den Exekutiv-Yuan habe der Prüfprozess etwa zwei Jahre und zehn Monate gedauert, es gäbe keine künstlichen Verzögerungen. [^43]
 
-- [Taipei Rapid Transit Corporation Annual Report (2024)](https://www.metro.taipei/)
-- [Kaohsiung Rapid Transit Corporation Operation Statistics](https://corp.krtc.com.tw/)
-- [MOTC Statistics Query: Monthly Ridership of Mass Rapid Transit Systems](https://stat.motc.gov.tw/)
-- [Taichung MRT Green Line Steel Beam Collapse Accident - Wikipedia](https://zh.wikipedia.org/zh-tw/臺中捷運綠線鋼梁墜落事故)
-- [13.92 Million Kilometers per >5-Minute Delay - The Critical Review Network](https://www.thenewslens.com/article/193682)
-- [MRT Money Pit 1: Island-wide MRT Frenzy, Over 2 Trillion Spent – Why So Many Money-Losing Lines? - New News](https://new7.storm.mg/article/4499383)
-- [Muzha MRT Line: Matra Wins, Taipei City to Pay 1.64 Billion - Epoch Times](https://www.epochtimes.com/b5/5/7/23/n995027.htm)
-- [How Taipei MRT Became an "Assembled MRT"? - Alleyway Sociology](https://twstreetcorner.org/)
-- [Legislative Yuan: Kaohsiung MRT Contract Amendment for Early Transfer of Electromechanical Assets](https://www.ly.gov.tw/Pages/Detail.aspx?nodeid=10077&pid=139625)
-- [Taipei Rapid Transit Corporation - Passenger Eating/Drinking Prohibition Rules](https://www.metro.taipei/News_Content.aspx?n=566DA580861CEE77&sms=87415A8B9CE81B16&s=CBB430D2363C29FC)
-- [30 Years of Taipei MRT: Train Fires, Matra Technical Staff Withdrawal - TVBS](https://news.tvbs.com.tw/life/3161302)
-- [Train Fires, Foreign Object Punctures! Muzha Line's Fateful Pre-Opening History - United Daily News Time](https://time.udn.com/udntime/story/122833/7899496)
-- [Taipei MRT Historical Ridership Milestones - TVBS](https://news.tvbs.com.tw/life/1094779)
-- [Taichung MRT Steel Beam Collapse Case First Instance Judgment - PTS News](https://news.pts.org.tw/article/404511)
-- [Formosa Boulevard Station - Wikipedia](https://zh.wikipedia.org/zh-tw/%E7%BE%8E%E9%BA%97%E5%B3%B6%E7%AB%99)
-- [New Taipei MRT Sanying Line - Wikipedia](https://zh.wikipedia.org/zh-tw/%E6%96%B0%E5%8C%97%E6%8D%B7%E9%81%8B%E4%B8%89%E9%B6%AF%E7%B7%9A)
-- [Taichung MRT Blue Line - Wikipedia](https://zh.wikipedia.org/zh-tw/%E8%87%BA%E4%B8%AD%E6%8D%B7%E9%81%8B%E8%97%8D%E7%B7%9A)
+Die Debatte betrifft jedoch auch eine noch frühere Phase: die Schätzung selbst. Das Budgetzentrum des Legislativ-Yuans warnte bereits 2015 bei einer Untersuchung von öffentlichen Bauprojekten mit „regionale Wertschöpfung“ davor, dass die Nutzung der Selbstfinanzierungsrate (wie viel der Bau durch eigene Einnahmen refinanziert werden kann) zur Priorisierung und Festlegung von Subventionen dazu verleiten könnte, dass Lokalregierungen ihre Finanzquellen übertreiben. [^49] Li Yu-hsin, Direktor des Zentrums für Schienenverkehrstransport an der National Cheng Kung University, sagte in einem Interview im Jahr 2022, dass Machbarkeitsberichte zwar Bedingungen auflisten, die das Projekt rentabel erscheinen lassen, „diese Grundannahmen jedoch während des Baus und Betriebs von Verkehrsinfrastrukturen oft ignoriert werden, weshalb die Fahrgastzahlen später als künstlich aufgebläht gelten.“ [^13]
+
+## Von Dingpu nach Yingge: Die San-Ying-Linie integriert sich in das Verkehrsnetz
+
+Am 30. Juni 2026 wurde die New Taipei San-Ying-Linie eröffnet; sie umfasst 14,29 Kilometer und 12 Stationen und verbindet Dingpu in Tucheng mit Sanxia und Yingge. Die korrigierten Kosten belaufen sich auf NT$55,491 Milliarden. [^50] Nach einem kostenlosen Testbetrieb bis Ende August [^56] verzeichnete sie ein kumuliertes Fahrgastaufkommen von über 1,7 Millionen Personen. [^51] Zwei Monate später erhielt die Taipei Tamsui-Xinyi-Linie eine zusätzliche Station im Osten: Die Station Guangci/Fengtian-Palast wurde am 30. August in Betrieb genommen. [^52]
+
+![Die Dreibogenbrücke der San-Ying-Linie über den Dahan-Fluss](/article-images/lifestyle/sanying-line-dahan-river-bridge-2026.webp)
+_San-Ying-Linie, Dahan-Flussbrücke, aufgenommen im Juni 2026. Foto: [Sinsyuan / Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Sanying_Line_Dahan_River_Bridge_20260630.jpg), CC BY-SA 4.0_
+
+Als Nächstes könnte der vorläufige Nordabschnitt der Taoyuan Green Line eröffnet werden, der sieben Stationen vom Arts District bis nach Kengkou umfasst. Die Stadtverwaltung strebt eine Eröffnung bis Ende 2026 an, hat jedoch bis Mitte Dezember noch kein genaues Datum bekannt gegeben. [^53] Die erste Phase der Taipei Wandan-Linie soll voraussichtlich Ende 2027 fertiggestellt sein, [^47] während das Taichung MRT Bureau im Juni 2026 erklärte, dass die Blue Line mit dem Ziel einer Fertigstellung im Jahr 2034 geplant sei. [^48]
+
+```tw-map
+Die Metros der drei Ballungsräume Nord, Zentral und Süd laufen gemäß dem Fahrplan vom 6. August 2026 gemeinsam
+Taipeh Metropolregion: TRTC, Airport MRT, New Taipei Metro | rail | 121.5,25.05,10.6 | 2026-08-06 8 | rsys=trtc,tymc,ntm
+Kaohsiung: Metro und Light Rail | rail | 120.3,22.64,11.2 | 2026-08-06 8 | rsys=krtc,klrt
+Taichung: Metro Green Line | rail | 120.65,24.16,11.4 | 2026-08-06 8 | rsys=tmrt
+Quelle: Mini Taiwan Pulse (Migu); TDX-Fahrplan des Verkehrsministeriums
+```
+
+Die Stele vor der Taipower-Gebäude erwähnt im hinteren Teil, dass erkrankte Arbeiter sowie die Association of Victims of Occupational Injuries und das Workers' Legislative Action Committee gemeinsam für ihre Rechte kämpften. Die Stadtverwaltung leistete medizinische Zuschüsse und koordinierte Entschädigungen durch die Auftragnehmer, „um den Arbeitern eine angemessene Versorgung zu gewährleisten“, und erklärte, dass die gesundheitlichen Opfer und der Einsatz der Arbeiter „die Inbetriebnahme der Xindian-Linie ermöglichten“. [^2] Die Stele wurde 1999 errichtet. Die Entschädigung für acht Arbeiter, darunter Chen Ding-an, wurde erst im Jahr 2023 abgeschlossen. [^7]
+
+**Weiterführende Literatur**:
+
+- [Wenhu-Linie](/de/geography/wenhu-line) — In diesem Artikel geht es um den Brand des Wuzhou-Zuges der Muzha-Linie, die Evakuierung in Mattala und die Eigenentwicklung der Wartungskapazitäten der TRTC.
+- [Taichung Metro](/de/geography/taichung-metro) — Der vollständige Ablauf der Green Line, von Störungen während des Testbetriebs und Ausfällen bis hin zur offiziellen Inbetriebnahme.
+- [Taiwanische Motorradkultur](/de/lifestyle/taiwan-scooter-culture) — Da der Anteil des öffentlichen Nahverkehrs seit Jahren niedrig ist, sind Motorräder die andere Hauptakteurin.
+- [Das Bussystem in Taiwan](/de/lifestyle/taiwan-bus-system) — Ein Teil der Metro-Fahrgäste im Großraum Taipeh nutzt ursprünglich Busse; dieser Artikel behandelt die Busseite.
+
+## Referenzen
+
+[^1]: [Mirror Media: Sonderbericht über MRT-Arbeiter mit Taucherkrankheit](https://www.mirrormedia.mg/story/20161028pol002) — Ein im Oktober 2016 veröffentlichtes Interview mit erkrankten Arbeitern wie Chen Shun-ming, das dokumentiert, wie bei der Ausschreibung Nr. 221 im Jahr 1993 aufgrund von Wasserzutritt auf die Druckluftmethode umgestellt wurde, die Arbeitszeiten beim Eintreten in die Gruben sowie die Erkrankung von 44 Arbeitern; zudem begleitet es ihn zurück zur Taipei Arena Station, um das Denkmal zu sehen.
+
+[^2]: [Wikimedia Commons: Foto des Denkmals für Arbeiter mit Taucherkrankheit der MRT-Xindian-Linie](https://commons.wikimedia.org/wiki/File:The_cenotaph_of_Taipei_Metro_Xindian_Line_decompression_sickness_workers_20090709.jpg) — Ein im Jahr 2009 aufgenommenes Foto der Gedenktafel, auf dem der gesamte Text, die Unterschrift des Southern District Engineering Office des Metro Engineering Bureau der Stadtverwaltung Taipeh sowie das Datum 11. November 1999 deutlich lesbar sind.
+
+[^3]: [TVBS: Chronik der wichtigsten Ereignisse der 30-jährigen Geschichte der MRT Taipeh](https://news.tvbs.com.tw/life/3161302) — Listet die Eröffnungstage der einzelnen Linien auf, darunter die Wuzhou-Linie am 28. März 1996, die Tamsui-Linie 1997, die gesamte Xindian-Linie am 11. November 1999 sowie die Luzhou-, Xinzhuang-, Xinyi- und Songshan-Linien zwischen 2010 und 2014. [Taipei Metro: Chronik](https://www.metro.taipei/cp.aspx?n=b27e7bc8cbbcda61) dokumentiert die Teileröffnungen der Zhonghe- und Xindian-Linien sowie die Abschnitte der Banqiao- und Nangang-Linien, die Ende 1999 in Betrieb gingen.
+
+[^4]: [Mirror Media: Warum MRT-Arbeiter Taucherkrankheit bekommen, ohne zu tauchen](https://www.mirrormedia.mg/story/20161027pol001) — Erklärt das Prinzip, wie Stickstoff unter hohem Druck in den Körper eindringt und durch zu schnelles Dekomprimieren Blasen bildet, und hält fest, dass insgesamt 44 Personen auf der Xindian- und Banqiao-Linie erkrankten.
+
+[^5]: [Sanli News: MRT-Arbeiter leiden unter Taucherkrankheit](https://www.setn.com/news/213327) — Ein Bericht vom Januar 2017, in dem die Arbeiter Luo Yi-xiang, Li Shi-xian und Xu Sheng-qing namentlich über unzureichende Dekompressionszeiten und ihre Schmerzen berichten; die im Bericht genannte Zahl der Erkrankten beträgt 45 Personen.
+
+[^6]: [Liberty Times: Urteil zur Klage von 8 MRT-Arbeitern mit Taucherkrankheit: Firma muss entschädigen](https://news.ltn.com.tw/news/society/breakingnews/4254103) — Ein Bericht vom 28. März 2023 über ein Urteil des Hohen Gerichts, der die beiden Vereinbarungen von 1997 und 1998 sowie die Gründe für die Entschädigung von NT$350.000 in der zweiten Instanz zusammenfasst.
+
+[^7]: [PTS News: 8 MRT-Arbeiter mit Taucherkrankheit erhalten nach Schlichtung jeweils NT$500.000](https://news.pts.org.tw/article/671717) — Ein Bericht vom 15. Dezember 2023 über das Ergebnis der Schlichtung durch den Obersten Gerichtshof, der Gespräche der Arbeiter Chen Ding-an und Li Shi-xian sowie des Schlichters Wang Cong-ming enthält.
+
+[^8]: [Arbeitsschutzbehörde des Ministeriums für Arbeit: Entschädigungsfall von 8 MRT-Arbeitern mit Taucherkrankheit](https://www.osha.gov.tw/48110/48417/48423/161734/post) — Eine Pressemitteilung vom 3. Januar 2024, die erläutert, dass die acht Personen in den Jahren 2019 und 2021 Gutachten beantragt haben, das Gericht diese Gutachten übernahm und die Firma Xinya zugestimmt hat, jedem eine Entschädigung von NT$500.000 zu zahlen.
+
+[^9]: [Amt für Statistik der Stadtverwaltung Taipeh: Wöchentliche Stadtstatistik Nr. 60](https://www-ws.gov.taipei/001/Upload/367/relfile/46908/7951021/f5bf9249-b76f-4aea-805f-0ddb4d8391d7.pdf) — Offizielle Statistiken vom Juni 2000, die die Genehmigung des ersten Streckennetzes, das Gründungsjahr des Metro-Büros, die Kilometeranzahl, die Anzahl der Stationen, ein Budget von NT$441,7 Milliarden, die Aufteilung der Kosten zwischen Zentralregierung und Kommunen sowie das damalige Fahrgastaufkommen dokumentieren.
+
+[^10]: [Da Yi News (reprint von Liberty Times): Mattala gewinnt Prozess gegen MRT Wuzhou-Linie; Stadt Taipeh muss NT$1,64 Milliarden zahlen](https://www.epochtimes.com/b5/5/7/23/n995027.htm) — Ein Bericht vom Juli 2005, der den Vertragsschluss im Jahr 1988, Verzögerungen im Tiefbau, das Schiedsgerichtsurteil von 1993 sowie die Schätzung der Gesamtersatzsumme inklusive Kapital und Zinsen darlegt.
+
+[^11]: [Amt für Statistik der Stadtverwaltung Taipeh: Stadtstatistische Meldung Nr. 1374](https://www-ws.gov.taipei/001/Upload/367/relfile/46908/9572775/b4fa5fb9-57f2-43f2-89ea-e5384a06de83.pdf) — Veröffentlicht am 6. Mai 2026, listet die Fahrgastzahlen und Betriebseinnahmen der MRT Taipeh von 2021 bis 2025 auf, wobei für 2025 ein täglicher Durchschnitt von 2,102 Millionen Personen angegeben wird.
+
+[^12]: [TVBS: Erste Kontroverse um 'Haltegriffe mit Gratisgeschenken' in MRT-Waggons](https://news.tvbs.com.tw/life/3208192) — Ein Bericht vom 19. Mai 2026 über eine Werbediskussion in den Waggons, der unter Berufung auf Statistiken der MRT Taipeh erklärt, dass das Kerngeschäft des Transports im Jahr 2025 Verluste machte und durch Nebengeschäfte ausgeglichen wurde.
+
+[^13]: [The New Republic: Taiwan-Hype um die MRT – Warum werden nach Investitionen von über NT$2 Billionen so viele Verlustbringer gebaut?](https://new7.storm.mg/article/4499383) — Ein investigativer Bericht vom September 2022 mit Interviews mit dem Generaldirektor der MRT Taipeh Huang Qing-xin, dem ehemaligen Verkehrsminister He Chen-dan, Li Yu-xin von der National Cheng Kung University und anderen; er liefert Daten zu Einnahmen und Ausgaben sowie Werbeeinnahmen der MRT Taipeh für das Jahr 2019.
+
+[^14]: [Pressemitteilung der Taipei Metro: Fahrpreise der MRT werden nicht angepasst](https://www.metro.taipei/News_Content.aspx?n=30CCEFD2A45592BF&sms=72544237BBE4C5F6&s=829A7697640A6CD2) — Veröffentlicht am 29. November 2024, erläutert die Entscheidung des Vorstands, die Fahrpreise nicht zu erhöhen und die Vergünstigungen für Stammkunden anzupassen, sowie die Auswirkungen von Preissteigerungen, Lohnwachstum und der Belastung durch den Erneuerungsfonds.
+
+[^15]: [Pressemitteilung der Taipei Metro: Kerngeschäft der MRT verzeichnet von Januar bis April dieses Jahres Verluste von NT$259 Millionen](https://www.metro.taipei/News_Content.aspx?n=30CCEFD2A45592BF&sms=72544237BBE4C5F6&s=6659A558D2DFDB93) — Veröffentlicht am 6. Juni 2025, legt die Veränderungen der Stromkosten von 2021 bis 2024, den kumulierten Betrag der aufgeschobenen Mietzahlungen und den noch ausstehenden Restbetrag offen.
+
+[^16]: [Liberty Times: NT$1 Billion für 5 Linien und 117 Stationen der Taipei Metro; das Transportgeschäft macht seit 20 Jahren noch Verluste](https://news.ltn.com.tw/news/politics/breakingnews/2113994) — Ein Bericht vom Juni 2017, in dem der Vorstandsvorsitzende der Taipei Metro, Dong Rui-bin, erläutert, dass der Erneuerungsfonds für den Austausch von Fahrzeugen und Elektromechanik verwendet wird und die Rentabilität durch Werbung und Mieteinnahmen aus Ladenstraßen erzielt wird.
+
+[^17]: [Verkehrsministerium: Verkehrsjahrbuch 2024, Betriebsübersicht des Massenverkehrssystems im Großraum Taipeh](https://www.motc.gov.tw/ch/app/yearbook/doc?id=21&year=113&module=directory&detailNo=2&serno=13773&type=s) — Offizielles Jahrbuch mit Angaben zur Zuverlässigkeit des Taipei-Metro-Systems, der Anzahl der Verspätungen von über fünf Minuten, der Betriebslänge und dem durchschnittlichen täglichen Fahrgastaufkommen im Jahr 2024.
+
+[^18]: [PTS News: 30. Jahrestag des Betriebs der ersten Metro-Linie Wuzhou landesweit](https://news.pts.org.tw/article/801094) — Ein Bericht vom 28. März 2026, in dem Hu Zheng-lun, Leiter der Planungsabteilung der Taipei Metro, über die unveränderten Fahrpreise und Verluste im Kerngeschäft spricht sowie Stromkosten und Personalkosten diskutiert.
+
+[^19]: [New Head: Kontrollbehörde verabschiedet Korrekturmaßnahme zur Kaohsiung Metro](https://newtalk.tw/news/view/2011-06-14/15193) — Ein Bericht vom 14. Juni 2011, der die Korrekturanweisungen der Kontrollbehörde zu Themen wie der Umstellung auf das BOT-Modell, der Überschätzung des Fahrgastaufkommens und der Selbstfinanzierungsrate sowie der Lockerung der Einführung ausländischer Arbeitskräfte zusammenfasst.
+
+[^20]: [Legislativ Yuan: Vertragsänderung zur vorzeitigen Übertragung von elektromechanischen Vermögenswerten der Kaohsiung Metro](https://www.ly.gov.tw/Pages/Detail.aspx?nodeid=10077&pid=139625) — Sonderstudie des Legislativ Yuan, die die Aufteilung der Gesamtkosten zwischen Regierung und Privatsektor, das Nettovermögen der Kaohsiung Metro, monatliche Verluste, den Prozess der Vertragsänderung und die finanzielle Belastung durch die Stadtverwaltung aufführt.
+
+[^21]: [Taipei Times: Titelmeldung vom 23. August 2005](https://www.taipeitimes.com/News/front/archives/2005/08/23/2003268802) — Englischsprachiger Bericht über den Verlauf der Proteste in den Gangshan-Unterkünften, der die Größe der Unterkünfte, das Alkoholverbot, das Handyverbot und das Token-System sowie die Reaktion der Huapan-Gesellschaft beschreibt.
+
+[^22]: [International Association of Labourers Taiwan (Übernahme von China Post): Thaiische Arbeiter revoltieren in Kaohsiung](https://tiwa.org.tw/%E6%96%B0%E8%81%9E-thai-laborers-riot-in-kaohsiung/) — Englischsprachiger Bericht vom 23. August 2005, der die 16 Forderungen der Arbeiter, Beschwerden über Überstundenvergütungen und die Verhandlungsergebnisse dokumentiert.
+
+[^23]: [Arbeitsministerium: Pressemitteilung vom 5. September 2005](https://www.mol.gov.tw/1607/1632/1640/14123/post) — Damalige Erklärung des Arbeitsministeriums zur Untersuchung der Kaohsiung Metro und der Huapan-Gesellschaft sowie Dokumentation der Gründe für die von der Stadtverwaltung Kaohsiung am 29. August verhängte Strafe in Höhe von NT$300.000.
+
+[^24]: [Commercial Times: Kaohsiung Metro erreicht mit durchschnittlich über 195.000 Fahrgästen pro Tag im Jahr 2025 einen neuen Höchststand](https://www.ctee.com.tw/news/20260101700545-431401) — Bericht vom 1. Januar 2026, der Statistiken der Kaohsiung Metro zitiert, das tägliche Fahrgastaufkommen von 2025 mit dem von 2019 vergleicht und die Gründe für das Wachstum erläutert.
+
+[^25]: [Central News Agency: Stadtverwaltung Kaohsiung schließt jährliche Bewertung des Schienenverkehrs ab; Metro erzielt nach der Pandemie erstmals Gewinn](https://www.cna.com.tw/news/aloc/202506270258.aspx) — Bericht vom 27. Juni 2025, der einen Überschuss der Kaohsiung Metro von etwa NT$70 Millionen sowie die Aussage des Verkehrsministeriums über eine Nutzungsrate des öffentlichen Nahverkehrs von über 10 % dokumentiert.
+
+[^26]: [Epoch Times: Fahrgastaufkommen der Kaohsiung Light Rail im Jahr 2025 mit über 13,33 Millionen Passagieren auf neuem Rekordhoch](https://www.epochtimes.com/b5/26/2/13/n14697510.htm) — Bericht vom 13. Februar 2026, der das durchschnittliche tägliche Fahrgastaufkommen vor und nach der Eröffnung des Chengyuan-Abschnitts vergleicht und Aussagen des Metro-Büros über Überlastung während der Stoßzeiten zitiert.
+
+[^27]: [Bekanntmachung der Taoyuan Metro Company: Erläuterungen zur Unternehmensfinanzierung und Fahrpreispolitik](https://www.tymetro.com.tw/tymetro-new/tw/_pages/news/show-1673-6.html) — Bekanntmachung vom 5. Oktober 2022, die Verluste vor dem Betrieb, Überschüsse von 2017 bis 2019 und die kumulierten Verluste nach der Pandemie aufschlüsselt.
+
+[^28]: [Juwen Tianxia: Taoyuan Metro kehrt in die Gewinnzone zurück, Fahrgastaufkommen erreicht Rekordhoch](https://www.bigmedia.com.tw/article/1795572005175) — Bericht vom 25. November 2026, der Aussagen des Bürgermeisters von Taoyuan, Chang Shan-cheng, und der Stadtverwaltung zitiert und die Überschüsse, Schuldentilgungen und Veränderungen des Nettovermögens von 2023 bis 2026 auflistet.
+
+[^29]: [CTS News: Kumulierter Verlust der Taoyuan Metro beträgt NT$3,2 Milliarden; 10-Yuan-Tarifermäßigung für die gesamte Linie wird abgeschafft](https://news.cts.com.tw/cts/life/202410/202410162389648.html) — Bericht vom 16. Oktober 2024, der erläutert, wann und warum die seit Oktober 2018 bestehende 10-Yuan-Ermäßigung aufgehoben wird und wie hoch die geschätzte Entlastung ausfällt.
+
+[^30]: [Liberty Times: Taichung Metro macht pro Fahrgast NT$40 Verlust](https://news.ltn.com.tw/news/Taichung/breakingnews/5593789) — Bericht vom 2. Oktober 2026 über eine Befragung durch Stadtrat Chen Yu-jung, der Einnahmen, Ausgaben und Fahrgastzahlen aus dem Betriebsplan der Taichung Metro für das nächste Jahr zitiert sowie die Antworten des Verkehrsministeriums und der Taichung Metro Company wiedergibt.
+
+[^31]: [Liberty Times: Im nächsten Jahr könnte das Stammkapital aufgezehrt werden; Taichung Metro wird Finanzpolitik vorschlagen, um Ticketsubventionen zu erwirken](https://news.ltn.com.tw/news/Taichung/breakingnews/5531094) — Bericht vom 6. August 2026, in dem der Vorstandsvorsitzende Yen Pang-chieh die Pläne für die Kapitalerhöhung über drei Jahre, das Stammkapital und die Subventionen für das Jahr 2028 erläutert.
+
+[^32]: [Legislativ Yuan: Fahrgastzahlen der Light Rail erreichen die Zielvorgaben noch nicht](https://www.ly.gov.tw/Pages/Detail.aspx?nodeid=56070&pid=253053) — Budgetbewertungsbericht des Legislativ Yuan, der die Ziel- und tatsächlichen täglichen Fahrgastzahlen der Light Rail in Kaohsiung, Danshui und Ankeng Jahr für Jahr auflistet; Daten bis März 2025.
+
+[^33]: [Rechnungsprüfungsamt der Stadt New Taipei: Prüfbericht zum Jahresabschluss der Stadt New Taipei für das Geschäftsjahr 114](https://www.bas.ntpc.gov.tw/uploaddowndoc?file=bas11%2F202608041538150.pdf&filedisplay=114%E5%B9%B4%E5%BA%A6%E6%96%B0%E5%8C%97%E5%B8%82%E7%B8%BD%E6%B1%BA%E7%AE%97%E6%9A%A8%E9%99%84%E5%B1%AC%E5%96%AE%E4%BD%8D%E6%B1%BA%E7%AE%97%E5%8F%8A%E7%B6%9C%E8%A8%88%E8%A1%A8%E5%AF%A9%E6%A0%B8%E5%A0%B1%E5%91%8A.pdf&flag=doc) — Im Jahr 2026 veröffentlichter Prüfbericht, der die kumulierte Realisierungsrate der Einnahmen aus Schienenbauprojekten in New Taipei bei 24,86 % festhält und die Gründe für die unter den Erwartungen liegende Entwicklung darlegt.
+
+[^34]: [ETtoday: Urteil im Fall des Einsturzes eines Stahlträgers der Taichung MRT mit 4 Toten: 8 Personen schuldig gesprochen](https://www.ettoday.net/news/20180828/1245729.htm) — Bericht vom 28. August 2018, der die Kategorien der Verstorbenen und Verletzten, die Vorschriften für Baustellenarbeiten bei nächtlicher Fahrbahnsperrung, das Strafmaß der einzelnen Angeklagten sowie die Möglichkeit der Berufung dokumentiert.
+
+[^35]: [China Times: Einsturz des Stahlträgers der Taichung Metro mit 4 Toten; 8 Beamte und Geschäftsleute zu Haftstrafen verurteilt](https://www.chinatimes.com/realtimenews/20180828002265-260402) — Bericht vom 28. August 2018, der Auszüge aus dem Urteil über die Bewertung von Stützstrukturen, die Umstellung von Nacht- auf Tagarbeit sowie oberflächliches Handeln und die Vergleichssummen zur Entschädigung enthält.
+
+[^36]: [Verkehrsministerium 168 Verkehrssicherheitsportal: Antwort der Stadtverwaltung Taichung zum Urteil in erster Instanz über den Unfall des Stahlkastenbalkens der grünen Linie der Taichung Metro](https://168.motc.gov.tw/theme/news/post/1906121103928) — Pressemitteilung der Stadtverwaltung Taichung vom 28. August 2018, die basierend auf Anklage und Urteil die direkten Ursachen für den Einsturz des Stahlkastenbalkens zusammenfasst sowie die Anklagepunkte und den Strafrahmen angibt.
+
+[^37]: [TVBS: Einsturz des Stahlkastenbalkens der Taichung Metro verursacht Unfall; Richter verurteilen 8 Personen schuldig](https://news.tvbs.com.tw/local/981946) — Bericht vom 28. August 2018, der die Unzufriedenheit der Ehefrau des verstorbenen Kranunternehmensmitarbeiters mit dem Urteil sowie das höchste Strafmaß dokumentiert.
+
+[^38]: [PTS News: Kranarmsturz verursacht Unfall bei Taichung Metro; Xingfu Fa baut Turmdrehkran bei Bauprojekt ab](https://news.pts.org.tw/article/651199) — Bericht vom August 2023 über die Abbrucharbeiten des Turmdrehkrans unter Rückblick auf den Unfall vom 10. Mai; die Seite listet zwei Arten von Opferstatistiken auf: ein Todesfall und zehn Verletzte sowie ein Todesfall und dreizehn Verletzte.
+
+[^39]: [ICRT: Taichung MRT Crane Accident Workers Receive Suspended Sentences](https://www.icrt.com.tw/info_details.php?mlevel1=6&mlevel2=12&news_id=278316) — Englischsprachiger Bericht vom 25. Februar 2025, der den Hergang des Zusammenstoßes des Zuges mit dem Kranarm, die Haftstrafen und Bewährungsstrafen für zwei Arbeiter sowie die Möglichkeit der Berufung erläutert.
+
+[^40]: [Statistikamt des Verkehrsministeriums: Zusammenfassende Analyse der Umfrage zum täglichen Gebrauch von Verkehrsmitteln im Jahr 113](https://www.motc.gov.tw/ch/app/data/doc?id=56&module=survey&detailNo=1389089679046873088&serno=202506190000&type=s) — Veröffentlicht im Juni 2025; Tabelle 3 listet den Marktanteil des öffentlichen Nahverkehrs an der Anzahl der Fahrten landesweit und in den einzelnen Städten und Landkreisen von 2009 bis 2024 auf.
+
+[^41]: [CNA: Erholung nach der Pandemie und TPASS treiben Marktanteil des öffentlichen Nahverkehrs um 0,9 Prozentpunkte nach oben](https://www.cna.com.tw/news/ahel/202506200237.aspx) — Bericht vom 20. Juni 2025, in dem Chen Hui-hsin, Leiter des Statistikamtes des Verkehrsministeriums, den Anstieg des Anteils des öffentlichen Nahverkehrs und den Rekordanteil der Personenkraftwagen erklärt.
+
+[^42]: [Mirror Media: Wie lange kann TPASS Bestand haben?](https://www.mirrormedia.mg/story/20260112edi008) — Bericht vom 11. Januar 2026, der die jährlichen Mittel für Monatstickets in der Region Keelung-Taipei-New Taipei-Taoyuan, den Anteil der zentralstaatlichen Subventionen und die Dauer erläutert, die das derzeitige Budget der Stadt Taipeh decken kann.
+
+[^43]: [Commercial Times: Verzögerung der blauen Linie der Taichung Metro; Gesamtbudget soll um fast 100 Milliarden NT$ steigen](https://www.ctee.com.tw/news/20261218700121-439901) — Bericht vom 18. Dezember 2026, der den am 1. Dezember von der Stadtverwaltung Taichung eingereichten Korrekturplan, die Budgetsteigerung, die Anzahl der Monate der Verlängerung, die Zeit für die Prüfung der Gesamtplanung sowie die Erläuterungen des stellvertretenden Ministers des Verkehrsministeriums Wu Sheng-yuan dokumentiert.
+
+[^44]: [Liberty Times: Zentralstaatliche Kostenbelastung für die blaue Linie der Taichung Metro steigt um 22,28 Milliarden NT$](https://news.ltn.com.tw/news/life/breakingnews/4568169) — Bericht vom 31. Januar 2024 über die Genehmigung der Gesamtplanung der blauen Linie; Vergleich der NT$ 98,149 Milliarden aus der Machbarkeitsstudie mit den genehmigten NT$ 161,514 Milliarden.
+
+[^45]: [Metro Engineering Bureau der Stadtverwaltung Kaohsiung: Planungsbeschreibung der Metrolinie (gelbe Linie)](https://mtbu.kcg.gov.tw/KaohsiungMetro/ApprovedRoutes/yellow/yellow02.html) — Offizielle Routenseite, die die Genehmigungsdaten der Gesamtplanung von 2022 und des Korrekturplans vom 21. Oktober 2025 sowie die gesamten Baukosten auflistet.
+
+[^46]: [PChome News: Verzögerung beim Bau der grünen MRT-Linie in Taoyuan, Budget soll um NT$ 23,352 Milliarden erhöht werden](https://news.pchome.com.tw/society/tyenews/20260809/index-78624669504213343002.html) — Bericht vom 9. August 2026 unter Berufung auf einen Bericht des Rechnungsprüfungsamtes der Stadt Taoyuan über die korrigierten Kosten, die Gründe für die Verzögerungen und den Fortschritt bei der Klärung durch die Eisenbahnbehörde.
+
+[^47]: [Liberty Times: Der Korrekturplan der Phase 1 der Wandan-Linie wird nach zwei Jahren endlich wieder aufgenommen](https://news.ltn.com.tw/news/Taipei/breakingnews/5257413) — Bericht vom 25. November 2025, der dokumentiert, dass das Budget für die erste Phase von NT$ 74,178 Milliarden auf NT$ 84,801 Milliarden angepasst wurde, sowie die Erwartung einer Fertigstellung bis Ende 2027.
+
+[^48]: [Central News Agency: Taichungs blaue MRT-Linie benötigt zusätzliche Milliardengelder im Budget](https://www.cna.com.tw/news/aloc/202606070142.aspx) — Bericht vom 7. Juni 2026, der die Kritik der Fraktion der DPP im Stadtrat sowie die Erläuterungen des Büros für Metro-Bauprojekte zu Löhnen, Wanderarbeitern, Tunnelbohrmaschinen-Teams und Fertigungszielen darstellt.
+
+[^49]: [Legislativ Yuan: Die Nutzung der Selbstfinanzierungsrate zur Priorisierung von Projekten kann moralische Risiken bergen](https://www.ly.gov.tw/Pages/Detail.aspx?nodeid=10071&pid=139504) — Ein Forschungsbericht des Budgetzentrums des Legislativ Yuan vom August 2015, der die Anreize für Lokalregierungen analysiert, im Rahmen eines regionalen Mehrwertsystems eigene Finanzierungsquellen übertrieben darzustellen.
+
+[^50]: [Metro Engineering Bureau der Stadtverwaltung New Taipei: Erläuterung zur Sanxieng-Linie](https://www.dorts.ntpc.gov.tw/about/route/1MJjdJr7dAv6) — Offizielle Routenseite mit Angaben zu den 14,29 Kilometern Länge, 12 Stationen, dem Baubeginn der Hauptarbeiten im Jahr 2016, der Inbetriebnahme am 30. Juni 2026 und den korrigierten Kosten.
+
+[^51]: [TTV (Übernahme von Central News Agency): Die MRT-Sanxieng-Linie erhebt ab September Fahrgelder](https://news.cts.com.tw/cna/local/202609/202609013073805.html) — Bericht vom 1. September 2026, in dem die New Taipei Rapid Transit Corporation das kumulierte Fahrgastaufkommen während des Testbetriebs, die fünf wichtigsten Stationen und die Ticketpreise bekannt gibt.
+
+[^52]: [TTV News: Die Stationen Guangci/Fengtian-Palast nehmen den Betrieb offiziell auf](https://news.cts.com.tw/cts/general/202608/202608303073104.html) — Bericht vom 30. August 2026, der über die Eröffnung der neuen Stationen im östlichen Erweiterungsabschnitt der Tamsui-Xinyi-Linie berichtet.
+
+[^53]: [The Reporter: Taiwans neueste MRT-Linie steht vor der Inbetriebnahme](https://www.storm.mg/lifestyle/11190297) — Bericht vom 17. Dezember 2026, der die sieben Stationen des nördlichen Abschnitts der grünen Linie in Taoyuan und die Ziele für eine schrittweise Inbetriebnahme zusammenfasst, wobei darauf hingewiesen wird, dass das offizielle Betriebsdatum noch nicht bekannt gegeben wurde.
+
+[^54]: [Mirror Media: Wofür kämpfen die Verletzten beim Bau der Taipei Metro?](https://www.mirrormedia.mg/story/20161103pol006) — Bericht aus dem November 2016, der dokumentiert, dass zwischen 1997 und 1999 etwa 25 Arbeiter der Xindian-Linie Entschädigungen von NT$ 700.000 erhielten, 7 Arbeiter der Banqiao-Linie NT$ 1 Million und dass im Jahr 2016 noch immer 6 Personen keine Entschädigung erhalten hatten.
+
+[^55]: [NOWnews: Verzögerung bei der Genehmigung der blauen MRT-Linie in Taichung, Zheng Wen-tsan reagiert](https://www.nownews.com/news/6356701) — Bericht vom 31. Januar 2024, der festhält, dass der Exekutiv-Yuan am 3. Oktober 2018 den Machbarkeitsstudienbericht für die blaue Linie mit Gesamtkosten von NT$ 98,149 Milliarden genehmigt hat.
+
+[^56]: [United Daily News: MRT-Sanxieng-Linie nimmt am 30. Juni den Betrieb auf, zwei Monate lang kostenlos](https://udn.com/news/story/7323/9591381) — Bericht vom 27. Juni 2026, der erläutert, dass die Nutzung mit einem elektronischen Ticket vom Tag der Inbetriebnahme bis zum 31. August kostenlos möglich ist.

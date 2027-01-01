@@ -1,157 +1,156 @@
 ---
-title: 'Ho Hsin-chun'
-description: 'Ho Hsin-chun wurde in eine Familie eines KMT-Stadtrats der roten Fraktion geboren. 1998 kandidierte sie erstmals als Parteilose für den Taichung-Kreisrat und verlor mit 1.959 Stimmen. Danach wechselte sie zur DPP und war drei Amtszeiten Kreis- und Stadträtin sowie vier Amtszeiten Legislativ-Yuan-Mitglied. 2026 wurde sie mit 776.310 Stimmen zur Bürgermeisterin von Taichung gewählt und trat am 25. Dezember ihr Amt an.'
+title: 'He Xinshun (Ho Hsin-shun)'
+description: 'He Xinshun wuchs in einer politisch einflussreichen Familie der KMT auf, kandidierte 1998 zunächst als parteilose Stadträtin in Taichung und scheiterte. Später trat sie für die DPP an, diente drei Amtszeiten als Stadträtin sowie vier Amtszeiten als Legislatorin und wurde 2026 mit 776.310 Stimmen zur Bürgermeisterin von Taichung gewählt; ihr Amtsantritt erfolgte am 25. Dezember.'
 date: 2026-12-11
 category: 'People'
 tags:
   [
-    'Ho Hsin-chun',
+    'He Xinshun',
     'Bürgermeisterin von Taichung',
-    'Neun-in-eins-Wahlen 2026',
-    'Legislativ-Yuan-Mitglied',
+    'Kommunalwahlen 2026',
+    'Legislatorin',
     'Frauen in der Politik',
   ]
 subcategory: '政治與民主'
 author: 'Taiwan.md Contributors'
 featured: false
-lastVerified: 2026-12-12
+lastVerified: 2026-12-27
 lastHumanReview: false
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'People/何欣純.md'
-sourceCommitSha: 'b6a5732629'
-sourceContentHash: 'sha256:8dbc4fa99f8eeb68'
-sourceBodyHash: 'sha256:553709de720034eb'
-translatedAt: '2026-12-12T04:56:08.313481+00:00'
+sourceCommitSha: '4a8b34d5f1'
+sourceContentHash: 'sha256:b161a1343d7afd53'
+sourceBodyHash: 'sha256:3d427894b3cec11e'
+translatedAt: '2027-01-01T18:16:33+08:00'
+translatedBy: 'ollama:gemma4:26b'
 ---
 
-# Ho Hsin-chun
+# He Xinshun (何欣純)
 
-> **Wahljahres-Hinweis**: Ho Hsin-chun ist die Gewinnerin der Taichung-Bürgermeisterwahl 2026 und tritt ihr Amt am 25. Dezember an. Diese Seite wurde von der Community beigetragen und befindet sich noch in der Verifizierung; sie stellt keine Unterstützung für irgendeinen Kandidaten dar. Für wahlbezogene Informationen bitten wir, auf offizielle Quellen wie die Zentrale Wahlkommission zu verweisen; alle Kandidaten finden Sie unter [2026 Neun-in-eins-Wahlen](/elections/2026).
+> **30-Sekunden-Überblick:** He Xinshun wurde 1973 im Dorf Dali, Landkreis Taichung, geboren. Ihre Mutter war eine ehemalige Stadträtin des Landkreises Taichung von der KMT. Während ihres Geschichtsstudiums an der National Cheng Kung University kam sie mit der taiwanischen Geschichte und sozialen Bewegungen in Kontakt. Während eines Auslandsaufenthalts in Großbritannien erkrankte ihre Mutter, woraufhin sie nach Taiwan zurückkehrte, um Frauen in Gewaltopfersituationen zu unterstützen. Nach einer gescheiterten parteilosen Kandidatur im Jahr 1998 wurde sie ab 2002 als Mitglied der DPP für zwei Amtszeiten Stadträtin des Landkreises Taichung und eine Amtszeit Stadträtin der Stadt Taichung. 2012 trat sie in das Parlament ein und wurde bis zur 11. Legislaturperiode wiedergewählt. Am 28. November 2026 wurde sie zur Bürgermeisterin von Taichung gewählt und vereidigte sich am 25. Dezember.
 
-> **30-Sekunden-Überblick:** Ho Hsin-chun, 1973 in Dali Township, Taichung County, geboren, ist die Tochter der ehemaligen KMT-Kreistagsabgeordneten von Taichung. An der Geschichtsabteilung der Nationalen Cheng-Kung-Universität kam sie mit taiwanesischer Geschichte und sozialen Bewegungen in Berührung. Während ihres Aufenthalts in Großbritannien erkrankte ihre Mutter, woraufhin sie nach Taiwan zurückkehrte und sich in der Betreuung von Gewaltopfern engagierte. 1998 kandidierte sie als Parteilose und unterlag; ab 2002 wurde sie als DPP-Mitglied für zwei Amtsperioden in den Taichung-Kreistag und für eine Periode in den Taichung-Stadtrat gewählt. 2012 zog sie in den Legislativ-Yuan ein und wurde bis zur 11. Legislaturperiode wiedergewählt. Am 28. November 2026 wurde sie zur Bürgermeisterin von Taichung gewählt und tritt am 25. Dezember ihr Amt an.
+![Offizielles Porträt von He Xinshun als Mitglied der 11. Legislaturperiode.](/article-images/people/ho-hsin-chun-legislator-portrait.webp)
 
-![Ho Hsin-chun, offizielles Porträt als Abgeordnete der 11. Legislaturperiode.](/article-images/people/ho-hsin-chun-legislator-portrait.webp)
+_Offizielles Porträt von He Xinshun als Mitglied der 11. Legislaturperiode. (Legislativ-Yuan Global Information Website / Wikimedia Commons)_
 
-_Offizielles Porträt von Ho Hsin-chun als Abgeordnete der 11. Legislaturperiode. (Website des Legislativ-Yuans / Wikimedia Commons)_
+Am 28. November 2026 erhielt He Xinshun bei der Wahl zur Bürgermeisterin von Taichung 776.310 Stimmen (50,68 %) und besiegte damit Jiang Qichen (江啟臣) von der KMT mit einem Vorsprung von 35.079 Stimmen. [^1] Sie trat am 25. Dezember ihr Amt an und löste die zwei Amtszeiten lang amtierende Lu Shiow-yen (盧秀燕) ab, womit auch die achtjährige Herrschaft der KMT in Taichung endete. [^2][^23] Vor der Wahl war sie Mitglied der 11. Legislaturperiode für den 7. Wahlbezirk der Stadt Taichung (Taiping, Dali). [^3][^4]
 
-Am 28. November 2026 erhielt Ho Hsin-chun bei der Taichung-Bürgermeisterwahl 776.310 Stimmen bei einer Wahlbeteiligung von 50,68 % und besiegte den KMT-Kandidaten Chiang Chi-chen mit einem Vorsprung von 35.079 Stimmen.[^1] Sie wird am 25. Dezember ihr Amt antreten und die nach zwei Amtsperioden ausscheidende Lu Hsiu-yen ablösen, womit die achtjährige KMT-Herrschaft in Taichung endet.[^2] Zuvor war sie Abgeordnete der 11. Legislaturperiode, ihr Wahlkreis war der siebte Wahlkreis von Taichung (Taiping, Dali).[^3][^4]
+Ihr Ausgangspunkt lag auf der anderen politischen Seite. Ihre Mutter, Lin Shu-man (林淑滿), war eine ehemalige Stadträtin des Landkreises Taichung von der KMT und gehörte zum lokalen konservativen Flügel ("Red Faction"). [^4][^5] Obwohl ihre Mutter sie immer wieder zur Parteimitgliedschaft drängte, lehnte sie dies ab und trat bei ihrer ersten Kandidatur als Parteilose an. [^5] Ihr Cousin ist der ehemalige Legislator und derzeitige Botschafter in Finnland, Lin Chang-zu (林昶佐), der Sänger der Band Fire Swallows. [^4][^5]
 
-Ihr Ausgangspunkt lag auf der anderen Seite. Ihre Mutter Lin Shu-man war eine ehemalige KMT-Kreistagsabgeordnete von Taichung und gehörte der lokalen „roten Fraktion“ an.[^4][^5] Die Mutter drängte sie stets, der Partei beizutreten, doch sie lehnte ab; ihre erste Kandidatur erfolgte als Parteilose.[^5] Ihr Cousin ist Freddy Lim (Lin Chang-tzu), Sänger der Band Chthonic, ehemaliger Abgeordneter und derzeitiger Vertreter in Finnland.[^4][^5]
+## Leben: Die Tochter aus Dali
 
-## Biografie: Die Tochter, die in Dali aufwuchs
+He Xinshun wurde 1973 im Dorf Dali, Landkreis Taichung (heute Bezirk Dali, Stadt Taichung), geboren. [^5] Sie ist die älteste Tochter und hat zwei jüngere Brüder. Ihr Vater betrieb in Dali ein Bauunternehmen; kurz vor dem chinesischen Neujahrsfest in ihrem elften Lebensjahr erlitt er eine Hirnblutung und verstarb drei Tage später. [^4] Ihre Mutter kandidierte für den Stadtrat des Landkreises Taichung und wurde bereits beim ersten Versuch gewählt, scheiterte jedoch bei der Wiederwahl, was die Familie hoch verschuldet zurückließ. He Xinshun finanzierte ab der Highschool ihre Ausbildung und Lebenshaltungskosten selbst und arbeitete unter anderem mit Mitschülern in den Bergdörfern von Lishan als Erntehelferin. [^4]
 
-Ho Hsin-chun wurde 1973 im Landkreis Dali des Kreises Taichung geboren, heute Bezirk Dali der Stadt Taichung.[^5] Sie ist das älteste Mädchen der Familie und hat zwei jüngere Brüder. Ihr Vater führte in Dali ein Bauunternehmen; am Vorabend des chinesischen Neujahrs, als sie 11 Jahre alt war, erlitt er eine Hirnblutung, wurde ins Krankenhaus eingeliefert und verstarb drei Tage später.[^4] Ihre Mutter kandidierte als Abgeordnete des Kreises Taichung, wurde beim ersten Antritt gewählt, verlor aber bei der Wiederwahl, und die Familie hatte Schulden aufgenommen. Ab der Oberschule finanzierte sie ihre Studien- und Lebenshaltungskosten selbst; sie arbeitete einst mit Klassenkameraden in den Bergdörfern von Lishan beim Obsternten.[^4]
+Sie besuchte die Tucheng-Grundschule, die Chenggong-Mittelschule, das Taichung Girls' Senior High School und studierte Geschichte an der National Cheng Kung University. [^3] Ursprünglich sah sie sich im Lehrberuf oder in einem Bürojob, entdeckte jedoch durch studentische Gruppen die taiwanische Geschichte, soziale Bewegungen und den Feminismus, was sie dazu brachte, an Demonstrationen teilzunehmen; als dies die Familie erreichte, kam es zu einem kalten Krieg zwischen Mutter und Tochter. [^4] Sie wollte im Ausland studieren, doch ihre Mutter war der Meinung, dass ein Universitätsabschluss für Mädchen ausreiche. Schließlich überzeugte sie ihre Mutter, ihr ein Jahr Zeit zu geben, und erhielt ein Stipendium für einen Master in Women's Studies an der University of York in Großbritannien. [^4]
 
-In Dali besuchte sie die Grundschule Tucheng und die Mittelschule Chenggong, danach das Mädchengymnasium Taichung und das Historische Institut der Nationalen Chenggong-Universität.[^3] Ursprünglich dachte sie, sie würde Lehrerin oder Angestellte werden; in oppositionellen Studentengruppen an der Universität las sie über taiwanische Geschichte, soziale Bewegungen und Feminismus und begann, an Straßenprotesten teilzunehmen; als die Nachricht nach Hause drang, kam es zu einem Schweigekrieg zwischen Mutter und Tochter.[^4] Sie wollte ins Ausland zum Studieren, doch ihre Mutter fand, ein Universitätsabschluss reiche für ein Mädchen. Sie bat ihre Mutter um ein Jahr Zeit und wurde in den Masterstudiengang Women's Studies an der University of York in Großbritannien aufgenommen.[^4]
+Nach nur einem Jahr im Ausland erkrankte ihre Mutter, und die finanzielle Lage der Familie verschlechterte sich. In einem Interview mit _今周刊 (今周刊)_ erinnerte sie sich daran, wie sie mit Anfang zwanzig nach Taiwan zurückkehrte, um sich um ihre Mutter und ihre Brüder zu kümmern; sie begleitete ihre Mutter dreimal wöchentlich zur Dialyse und musste sich zudem allein den Gläubigern stellen. [^4]
 
-Kaum ein Jahr im Ausland, erkrankte die Mutter, und die Familie geriet in finanzielle Schwierigkeiten. In einem Exklusivinterview mit _Business Weekly_ erinnerte sie sich: Als Zwanzigjährige kehrte sie nach Taiwan zurück, um Mutter und Brüder zu pflegen, begleitete die Mutter dreimal wöchentlich zur Dialyse ins Krankenhaus und musste allein den Leuten gegenübertreten, die mit Wechseln an der Tür standen und Schulden eintreiben wollten.[^4]
+Nach ihrer Rückkehr gründete sie die Vereinigung zur Förderung der Rechte von Frauen im Landkreis Taichung, um Gewaltopfer zu unterstützen. In demselben Interview berichtete sie, dass das Gesetz gegen häusliche Gewalt damals noch nicht verbreitet war und häusliche Gewalt oft als reine Privatsache betrachtet wurde; sie begleitete verletzte Frauen zur Polizeistation, wo die Beamten oft passiv reagierten oder Täter durch lokale Einflussnahmen Druck ausübten. Obwohl sie Vorsitzende einer Frauengruppe war, fehlte es ihr in der Polizeistation an institutioneller Macht, was sie dazu entschloss, selbst als Volksvertreterin mit öffentlicher Gewalt zu kandidieren. [^4]
 
-Nach ihrer Rückkehr gründete sie die Vereinigung zur Förderung der Frauenrechte im Kreis Taichung, um misshandelten Frauen zu helfen. In demselben Interview erinnerte sie sich, dass das _Gesetz zur Verhütung häuslicher Gewalt_ damals noch nicht weit verbreitet war; häusliche Gewalt wurde oft als Privatsache behandelt; sie begleitete verletzte Frauen zur Polizeiwache, wo die Beamten passiv reagierten, und es gab Fälle, in denen Täter lokale Einflussnehmer einschalteten, um Druck auszuüben. Selbst als Vorsitzende einer Frauenorganisation fehlte ihr im Polizeirevier die institutionelle Macht – das bewog sie, selbst als gewählte Volksvertreterin mit öffentlicher Gewalt anzutreten.[^4]
+Nach ihrer Hochzeit brachte sie zwei Töchter zur Welt. Unmittelbar nach dem Wochenbett begann sie bereits wieder mit ihrem Wahlkampf; die Kinder wurden von ihrer Schwiegermutter, ihrem Ehemann und ihrer Schwägerin betreut. Nachdem ihre Töchter in die Grundschule gekommen waren, nahm sie sie bei ihren Reisen während der Wochenenden oft mit ins Auto, um über deren Schulalltag zu hören. [^4]
 
-Nach der Heirat bekam sie zwei Töchter. Als die Töchter geboren waren, kehrte sie nach dem Wochenbett sofort zu ihren Terminen zurück, die Kinder überließ sie der Schwiegermutter, dem Ehemann und der Schwägerin; nachdem die Töchter in die Grundschule kamen, begann sie, sie an Wochenendterminen mitzunehmen und im Auto ihren Schilderungen aus dem Schulalltag zuzuhören.[^4]
+> **📝 Kuratorische Notiz:** Die Mutter war Stadträtin der KMT, doch die Tochter trat zunächst parteilos und erst später der DPP bei. Viele Berichte über sie beginnen mit dieser Familiengeschichte.
 
-> **📝 Kuratorische Anmerkung:** Die Mutter war KMT-Kreistagsabgeordnete, die Tochter trat nicht in die Partei ein, kandidierte zuerst als Parteilose und schloss sich erst später der DPP an. Viele Porträts beginnen mit dieser Familiengeschichte.
+## Vom Kreisstadtrat zur Stadträtin
 
-## Vom Kreis- zum Stadtrat
+1998 kandidierte sie als Parteilose für den Stadtrat des Landkreises Taichung, erhielt jedoch nur 1.959 Stimmen und schied aus. [^5]
 
-1998 kandidierte sie als Parteilose für den Kreistag von Taichung, erhielt 1.959 Stimmen und wurde nicht gewählt.[^5]
+Nach der Niederlage trat sie über die Vermittlung ihres Lehrers Lin Rui-ming (林瑞明) in die Verwaltung des Landkreises Taichung unter dem Landrat Liao Yung-lai (廖永來) ein. Zunächst arbeitete sie als Aushilfe im Servicezentrum für Bürgeranliegen, später wurde sie als Leiharbeiterin im Büro des Vize-Landrats tätig. [^5] Im Jahr 2002 kandidierte sie als Mitglied der DPP für den Stadtrat des Landkreises Taichung, erhielt 4.821 Stimmen und wurde gewählt; eine weitere Amtszeit folgte. [^5][^3] Bei der Zusammenlegung von Kreis und Stadt im Jahr 2010 wurde sie mit der höchsten Stimmenzahl der gesamten Stadt zur ersten Stadträtin der Stadt Taichung gewählt. [^4][^3]
 
-Nach der Niederlage vermittelte ihr Professor Lin Rui-ming von der Chenggong-Universität eine Stelle in der Kreisregierung Taichung unter Magistrat Liao Yung-lai; zunächst bearbeitete sie als befristete Kraft im Bürgerdienstzentrum Petitionen, später wurde sie zur vertraglichen Sekretärin im Büro des Vize-Magistrats versetzt.[^5] 2002 trat sie als DPP-Mitglied für den Kreistag von Taichung an, erhielt 4.821 Stimmen und wurde gewählt; sie wurde einmal wiedergewählt.[^5][^3] 2010, nach der Zusammenlegung von Kreis und Stadt, wurde sie mit den stadtweit meisten Stimmen in den ersten Stadtrat von Taichung gewählt.[^4][^3]
+Nach drei Amtszeiten als Stadträtin wurde das Dun-Viertel in Dali zu ihrer Hochburg, weshalb man sie lokal die „Königin von Dun“ nannte. [^4]
 
-Nach drei Amtsperioden als Abgeordnete wurde der Tun-Bezirk im Raum Dali zu ihrer politischen Basis; vor Ort wird sie die „Königin des Tun-Bezirks“ genannt.[^4]
+## Vier Amtszeiten im Parlament
 
-## Vier Amtszeiten als Legislativ-Yuan-Abgeordnete
+2012 kandidierte sie für den Sitz im Legislativ-Yuan für den 7. Wahlbezirk der Stadt Taichung und trat damit erstmals in das Parlament ein. [^5][^3]
 
-2012 kandidierte sie im siebten Wahlkreis von Taichung für das Legislativ-Yuan und zog nach ihrem Wahlsieg erstmals in den Legislativ-Yuan ein.[^5][^3]
+Danach wurde sie 2016 mit 119.098 Stimmen wiedergewählt, was die höchste Stimmenzahl unter allen gewählten Kandidaten in den Wahlbezirken von Taichung war. Im Jahr 2020 erhielt sie 149.538 Stimmen, womit sie die am stärksten gewählte Regional-Legislatorin des Landes war; 2024 wurde sie zum vierten Mal gewählt. [^6][^7][^4][^5] Im Parlament diente sie als Fraktionsgeschäftsführerin und Sekretärin der DPP sowie als Vorsitzende der Ausschüsse für Bildung und Kultur sowie Verkehr. [^3][^5]
 
-2016 wurde sie mit 119.098 Stimmen wiedergewählt – die höchste Stimmenzahl aller Wahlkreissieger in Taichung; 2020 erhielt sie 149.538 Stimmen, die höchste Stimmenzahl aller regionalen Legislativ-Yuan-Abgeordneten landesweit; 2024 wurde sie zum vierten Mal gewählt.[^6][^7][^4][^5] Im Legislativ-Yuan war sie Generalsekretärin und Sekretärin der DPP-Fraktion sowie einberufende Vorsitzende der Ausschüsse für Bildung und Kultur sowie für Verkehr.[^3][^5]
+Während des Wahlkampfs 2026 warf die KMT-Fraktion im Parlament ihr vor, dass ihr Ehemann, der Architekt Hsieh Chun-hsiung (謝俊雄), zwischen 2002 und 2010 insgesamt 17 Ausschreibungen des Landkreises Taichung und der Kreisschulen mit einem Gesamtwert von etwa NT$9,5 Millionen angenommen habe. Das Justizministerium hatte ihn aufgrund des Gesetzes zur Vermeidung von Interessenkonflikten für Amtsträger mit einer Geldstrafe von etwa NT$9,5 Millionen belegt; das Verwaltungsgerichtsverfahren wurde 2014 rechtskräftig abgeschlossen. Die KMT-Fraktion hinterfragte, warum sie als Volksvertreterin nicht verhindert habe, dass ihr Ehepartner Aufträge von Behörden annahm, die sie beaufsichtigte, und forderte eine Erklärung gegenüber den Bürgern. [^8][^9] Das Wahlkampfkomitee von He Xinshun entgegnete, dass die Strafe ordnungsgemäß bezahlt worden sei und das Kontrollamt (Control Yuan) die Untersuchung bereits 2013 abgeschlossen habe, wobei festgestellt wurde, dass He Xinshun nicht gegen das Gesetz verstoßen habe. Zudem erklärte das Verfassungsgericht durch Interpretation Nr. 716, dass Teile des damaligen Gesetzes zu Interessenkonflikten verfassungswidrig waren, und warf der KMT vor, einen alten Fall wieder aufzurollen. [^9][^10]
 
-Während des Wahlkampfs 2026 warf die KMT-Fraktion im Legislativ-Yuan die Frage auf, dass ihr Ehemann, der Architekt Hsieh Chun-hsiung, während ihrer Amtszeit als Taichunger Kreisrätin von 2002 bis 2010 insgesamt 17 Aufträge von der Taichunger Kreisregierung und kreisständigen Schulen im Wert von rund NT$9,5 Millionen erhalten habe, woraufhin das Justizministerium sie gemäß dem „Gesetz über Interessenkonflikte und Amtsentzug von öffentlichen Amtsträgern“ zu einer Strafe von rund NT$9,5 Millionen verurteilte, wobei der Verwaltungsrechtsstreit 2014 rechtskräftig entschieden wurde; die KMT-Fraktion zweifelte an, warum sie als Volksvertreterin nicht verhindert habe, dass ihr Ehegatte Aufträge von den von ihr beaufsichtigten Behörden annahm, und forderte sie auf, sich den Bürgern zu erklären.[^8][^9]
+## Nominierungskampf
 
-Ho Hsin-chuns Wahlkampfteam antwortete, die Strafe sei gesetzeskonform beglichen worden, die Kontroll-Yuan habe 2013 ihre Untersuchung abgeschlossen und festgestellt, dass Ho Hsin-chun kein Gesetz verletzt habe, und die Große Justizkammer habe mit Auslegung Nr. 716 Teile des frühen Interessenkonfliktgesetzes für verfassungswidrig erklärt, worauf sie der KMT vorwarf, einen alten Fall wieder aufzuwärmen.[^9][^10]
+Im April 2022 hielt sie eine Pressekonferenz ab, in der sie erklärte, sie hoffe, dass die Parteivorsitzende Tsai Ing-wen (蔡英文) sie für die Bürgermeisterwahl in Taichung nominieren würde, da sie „auf Basis der lokalen Ebene die am besten geeignete Person“ sei. [^11] In diesem Fall nominierte die DPP letztlich den damaligen Vizepräsidenten des Legislativ-Yuans, Tsai Chi-chang (蔡其昌). [^12]
 
-## Kampf um die Nominierung
+Am 22. Oktober 2025 nominierte die DPP sie offiziell für das Rennen um das Bürgermeisteramt von Taichung im Jahr 2026. [^13] Die KMT stellte den Vizepräsidenten des Legislativ-Yuans Jiang Qichen (江啟臣) auf. [^2]
 
-Im April 2022 hielt sie eine Pressekonferenz ab, um ihre Bereitschaft zu erklären, dass die Parteivorsitzende Tsai Ing-wen sie als Kandidatin für das Amt der Bürgermeisterin von Taichung nominiert, und sagte: „Von der Basis aus gesehen bin ich die am besten geeignete Person.“[^11] Letztlich nominierte die DPP jedoch den amtierenden Vizepräsidenten des Legislativ-Yuans, Tsai Chi-chang.[^12]
+Im Wahlkampf betonte sie, eine „Schwiegertochter der Küstenregion (Haishen), die seit über 20 Jahren in Qingshui lebt“ zu sein. Im September 2026 präsentierte sie das Programm „4321 Haishen Großangriff“: vier Schienenprojekte, drei Lebensadern des Verkehrs und die Weiterentwicklung von zwei Häfen/Flughäfen, um die „Nummer 1 der Küstenregion“ zu schaffen. [^14] Dazu gehörte unter anderem der Ausbau des internationalen Flughafens Taichung mit einem dritten Terminal sowie neuen Rollwegen und Parkflächen, mit dem Ziel, die internationalen Flüge innerhalb von vier Jahren zu verdoppeln und die jährliche Passagierzahl auf über 5 Millionen zu steigern. Der Hafen von Taichung sollte durch die Verknüpfung von Kreuzfahrt-Tourismus, der Umgestaltung alter Hafengebäude und einer Touristenbahn mit dem Fischerhafen Wuchi und den Gaomei-Feuchtgebieten weiterentwickelt werden. [^14]
 
-Am 22. Oktober 2025 nominierte die DPP sie offiziell als Kandidatin für die Bürgermeisterwahl in Taichung 2026.[^13] Die KMT stellt den Vizepräsidenten des Legislativ-Yuans, Chiang Chi-chen, auf.[^2]
+## Prioritäten bei der Debatte der politischen Programme
 
-Im Wahlkampf betont sie, dass sie eine „seit über 20 Jahren in Qingshui verheiratete Schwiegertochter der Küstenlinie“ sei. Im September 2026 legte sie den „4321 Großangriff für die Küstenlinie“ vor: vier Schienenbauprojekte, drei Verkehrsadern, die Weiterentwicklung von zwei See- und Flughäfen, um „die Küstenlinie zur Nummer eins zu machen“.[^14] Dabei soll der Internationale Flughafen Taichung um ein drittes Terminal, Rollwege und Vorfelder erweitert werden, mit dem Ziel, die internationalen Flüge innerhalb von vier Jahren zu verdoppeln und das jährliche Passagieraufkommen auf über 5 Millionen zu steigern; der Hafen Taichung soll durch die Verknüpfung von Kreuzfahrttourismus, dem Umbau des alten Hafenamtsgebäudes und einer Tourismusbahn mit dem Fischereihafen Wuqi und den Gaomei-Feuchtgebieten vernetzt werden.[^14]
+Bei der offiziellen Debatte am 17. November erklärte sie, dass ihre erste Amtshandlung die Verbesserung des Verkehrs sein werde; Metro, Straßen, Busse und Fußgängerbereiche stünden innerhalb der ersten vier Jahre an oberster Stelle. Die Erweiterungen der Metro-Linien Blau, Orange, Grün sowie Rot und Violett müssten finanziell detailliert geplant werden. Beim Busverkehr wolle sie nicht nur die Routen optimieren, sondern auch die Taktung und Qualität verbessern. [^15]
 
-## Prioritäten bei der offiziellen Programmpräsentation
+Sie fasste ihre Schwerpunkte als „3 Erstklassige und 1 Großer Flughafen“ zusammen: der Baubeginn der Metro-Linie Blau, die Erweiterung der Linien Grün und Orange, die Doppelgleisigkeit der Berg-Meer-Ringlinie sowie der Küstenbahn, die Implementierung intelligenter Verkehrssteuerung auf der gesamten Autobahn 74 in Taiwan und der Ausbau des Terminals am internationalen Flughafen Taichung zur Verdoppelung der internationalen Flüge. [^16] Im industriellen Bereich forderte sie die Zentralregierung auf, ein „Intelligentes Fertigungszentrum für unbemannte Träger in Taichung“ einzurichten, um kleine und mittlere Unternehmen bei der Transformation in Bereiche wie Luftfahrt und Drohnen zu unterstützen. [^16]
 
-Bei der offiziellen Programmpräsentation am 17. November sagte sie, ihre erste Amtshandlung werde die Verbesserung des Verkehrs sein – MRT, Straßen, Busse und Fußgängerbereiche seien alles Projekte für die ersten vier Jahre; für die MRT-Blaue Linie, die Orange Linie, die Verlängerung der Grünen Linie sowie die Rote und Violette Linie müssten zunächst die Finanzplanungen detailliert ausgearbeitet werden. Beim Busverkehr gehe es nicht nur um die Optimierung der Linien, sondern auch um die Verbesserung von Taktung und Qualität.[^15]
+Im Sozialbereich versprach sie, ohne Neuverschuldung die erste „allgemeine Barzahlung“ (Cash Dividend) der Stadt Taichung einzuführen. Zudem plante sie höhere Geburtsbeihilfen, eine Unterstützung von NT$50.000 pro Kind für das Wochenbett, eine Verdoppelung der Plätze in staatlichen Kitas und 2-Jahres-Klassen, längere Öffnungszeiten für die Notbetreuung sowie eine Aufstockung der Gesundheitsleistungen für Senioren. Zudem wolle sie ein „Jugendamtes“ gründen. [^16] Die Unterstützung der Gesundheitsvorsorge für Ältere und kostenloses Mittagessen in Schulen sollten fortgeführt und ausgebaut werden. [^15]
 
-Sie fasste ihre Schwerpunkte als „drei Erste und ein großer Flughafen“ zusammen: Baubeginn der MRT-Blauen Linie, Verlängerung der Grünen und Orangen Linie, der Berg-Meer-Ringlinie sowie die zweigleisige Hochlegung der Küstenbahn, Einrichtung einer intelligenten Verkehrssteuerung auf der gesamten Provinzstraße 74, Erweiterung des Terminals des Taichung International Airport, um internationale Flüge zu verdoppeln.[^16] In der Industriepolitik forderte sie, dass die Zentralregierung in Taichung ein „Taichung Intelligentes Fertigungszentrum für unbemannte Fahrzeuge“ einrichte, um KMU bei der Transformation in Richtung Luftfahrt und Drohnen zu unterstützen.[^16]
-
-Im Sozialbereich versprach sie, ohne neue Schulden die erste „universelle Barauszahlung“ der Stadt Taichung einzuführen, und plante eine Erhöhung der Geburtszulage, einen Zuschuss von NT$50.000 pro Kind für die Wochenbettbetreuung, Verdopplung der Plätze in öffentlichen Kinderkrippen und für Zweijährige, Ausweitung der Notfallbetreuung an Abenden und Feiertagen, Erhöhung der Senioren-Krankenversicherungszuschüsse und dass die Seniorenkarte nicht auf null gesetzt wird, sowie die Gründung eines „Jugendreferats“.[^16] Die Senioren-Krankenversicherungszuschüsse und das kostenlose Mittagessen für Senioren würden fortgeführt und erhöht, sagte sie.[^15]
-
-Bei ihrer Dankesveranstaltung nach der Wahl sagte sie, die erste Amtshandlung sei eine Bestandsaufnahme der Finanzen, und sie werde in der ersten Sitzungsperiode des Stadtrats einen Nachtragshaushalt vorlegen: „Solange der Rat zustimmt, kann jeder die universelle Barauszahlung erwarten.“ Der KMT-Fraktionsgeschäftsführer im Taichunger Stadtrat, Li Chung, sagte, wenn das Geld auftreibbar sei, unterstütze man voll und ganz, aber sie müsse auch ihre Wahlversprechen einhalten; der DPP-Fraktionsvorsitzende Chou Yung-hung sagte, man werde voll unterstützen; der TPP-Stadtrat Chiang Ho-shu erklärte seine Unterstützung für eine universelle Auszahlung von NT$50.000.[^17]
+Bei ihrem Dankeswort nach der Wahl sagte sie, die erste Aufgabe sei eine Bestandsaufnahme der Finanzen, um in der ersten Sitzungsperiode des Stadtrats Zusatzbudgetvorschläge einzubringen: „Wenn das Parlament zustimmt, können sich alle auf die allgemeine Barzahlung freuen.“ Li Zhong (李中), der Fraktionssekretär der KMT im Stadtrat von Taichung, erklärte, man unterstütze sie voll, wenn das Geld gefunden werde, fordere aber auch die Umsetzung ihrer Wahlversprechen. Der DPP-Fraktionsvorsitzende Chou Yung-hung (周永鴻) sagte seine volle Unterstützung zu, während der Stadtrat der Volkspartei (TPP), Chiang Ho-shu (江和樹), eine Unterstützung für eine Auszahlung von NT$50.000 erklärte. [^17]
 
 ## Nach der Wahl
 
-Die Zentrale Wahlkommission gab die Ergebnisse bekannt: Ho Hsin-chun erhielt 776.310 Stimmen, Chiang Chi-chen 741.231 Stimmen.[^1] Der am selben Tag gewählte Stadtrat von Taichung sieht die DPP mit 29 Sitzen als größte Partei, einen Sitz mehr als die KMT mit 28 Sitzen; die TPP hat 3 Sitze, Unabhängige 5 Sitze. Keine Partei erreicht die absolute Mehrheit (33 Sitze erforderlich).[^18]
+Das Ergebnis der Zentralen Wahlkommission ergab für He Xinshun 776.130 Stimmen und für Jiang Qichen 741.231 Stimmen. [^1] Am selben Tag wurde auch der Stadtrat von Taichung gewählt: Die DPP gewann 29 Sitze und wurde damit mit nur einem Sitz Vorsprung vor der KMT (28 Sitze) die stärkste Fraktion. Die Volkspartei (TPP) erhielt 3 Sitze, 5 Personen traten parteilos an; keine Partei erreichte die absolute Mehrheit (erforderlich wären 33 Sitze). [^18]
 
-Die Übergabe begann zügig. Am 1. Dezember gratulierte Lu Hsiu-yen Ho Hsin-chun telefonisch; die Stadtregierung bestimmte Generalsekretär Huang Chung-tien als Leiter der Übergabegruppe.[^19] Am 3. Dezember gab Ho Hsin-chun bekannt, dass der ehemalige Justizminister Chiu Tai-san ihre Übergabegruppe leiten wird; die Stadtregierung plant, die Amtsübergabe bis zum 24. Dezember abzuschließen.[^20]
+Die Übergabe begann zügig. Am 1. Dezember sprach Lu Shiow-yen ihr Glückwünsche aus; der Übergabesausschuss wurde unter Leitung des Generalsekretärs Huang Chung-tien (黃崇典) gebildet. [^19] Am 3. Dezember gab He Xinshun bekannt, dass der ehemalige Justizminister Chiu Tai-san (邱太三) den Vorsitz des Übergabesausschusses übernehmen werde; die Übergabe der Geschäfte soll bis zum 24. Dezember abgeschlossen sein. [^20]
 
-Nach der Wahl stellten Nutzer fest, dass in 13 der 1.980 Wahllokale Taichungs beide Kandidaten exakt dieselbe Stimmenzahl erhielten, was Zweifel aufkommen ließ. Die Wahlkommission Taichung erklärte, dass sowohl das blaue als auch das grüne Lager Beobachter bei der Auszählung entsandt hätten; dies sei das tatsächliche Ergebnis.[^21]
+Nach der Wahl stellten Internetnutzer fest, dass in 13 der insgesamt 1.980 Wahllokale in Taichung die Stimmenzahlen beider Kandidatinnen und Kandidaten exakt identisch waren, was Fragen aufwarf. Die Wahlkommission der Stadt Taichung erklärte, dass sowohl Vertreter der KMT als auch der DPP die Auszählung überwacht hätten und dies das tatsächliche Ergebnis sei. [^21]
 
-Am 9. Dezember gab Ho Hsin-chuns Büro bekannt, dass nach Abführung eines Drittels der Wahlkampfkostenerstattung an die Zentralpartei die verbleibenden rund NT$15,52 Millionen (15,52 Millionen NT$) vollständig an wohltätige Organisationen gespendet werden, darunter die Garden of Hope Foundation, das Taichung Hope Home, die Maria Social Welfare Foundation, die Ten Directions Social Welfare Foundation und über zehn weitere Gruppen. Das Büro erklärte, dies setze ihre Praxis fort, seit ihrer Zeit als Legislativ-Yuan-Abgeordnete Wahlkampfkostenerstattungen zu spenden.[^22]
+Am 9. Dezember gab das Büro von He Xinshun bekannt, dass nach Abzug des ein Drittel an die Zentralpartei fließenden Wahlsubventionsbetrags der Rest von etwa NT$15,526,200 vollständig für wohltätige Zwecke gespendet werde. Die Empfänger seien über zehn Organisationen, darunter die Lixin Foundation, Hope Home Taichung, die Maria Foundation und die Shifang Social Welfare Foundation. Das Büro betonte, dies entspreche ihrer Gewohnheit, seit ihrer Zeit als Legislatorin Wahlsubventionen zu spenden. [^22]
 
-## Weiterführende Links
+## Weiterführende Literatur
 
-- [Freddy Lim](/de/people/freddy-lim) — Ho Hsin-chuns Cousin, ehemaliger Legislativ-Yuan-Abgeordneter und Sänger von Chthonic, ehemaliger Vertreter in Finnland.
-- [Lu Hsiu-yen](/de/people/lu-hsiu-yan) — Die beiden Amtsperioden vor Ho Hsin-chun als Bürgermeisterin von Taichung.
-- [Taichung](/de/geography/taichung-city) — Die Stadt, die Ho Hsin-chun bald übernimmt.
-- [2026 Neun-in-eins-Wahlen](/elections/2026) — Kandidaten und Wahldaten aller Städte und Landkreise.
+- [Lin Chang-zu (林昶佐)](/de/people/freddy-lim) — Cousins von He Xinshun, ehemaliger Legislator, Sänger der Band Fire Swallows und Botschafter in Finnland.
+- [Lu Shiow-yen (盧秀燕)](/de/people/lu-hsiu-yan) — Die zwei Bürgermeisterinnen von Taichung vor He Xinshun.
+- [Stadt Taichung (台中市)](/de/geography/taichung-city) — Die Stadt, in der He Xinshun Bürgermeisterin wurde.
+- [Kommunalwahlen 2026 (2026 九合一選舉)](/elections/2026) — Informationen zu Kandidaten und Wahlergebnissen.
 
-## Quellen
+## Referenzen
+
+[^1]: [Zentrale Wahlkommission: Stimmenanzahl der Kandidaten für das Amt der Bürgermeisterin der Stadt Taichung](https://vote.cec.gov.tw/2026-local/zh-TW/TC/66000000000000000.html) — Ergebnisseite der Wahlkommission (Stand 4. Dezember): He Xinshun 776.130 Stimmen (50,68 %), Jiang Qichen 741.231 Stimmen (48,39 %), Hung Li-hua 14.113 Stimmen.
+
+[^2]: [Focus Taiwan: DPP's Ho claims Taichung mayoral victory, ending KMT's 8-year rule](https://focustaiwan.tw/politics/202611280031) — Bericht der Central News Agency (CNA) auf Englisch über den Sieg von He Xinshun, das Ende der achtjährigen KMT-Regierung und ihren Amtsantritt am 25. Dezember; Jiang Qichen war zu diesem Zeitpunkt Vizepräsident des Legislativ-Yuans.
+
+[^3]: [Legislativ-Yuan Global Information Website: Abgeordnete He Xinshun](https://www.ly.gov.tw/Pages/List.aspx?nodeid=46765) — Daten zur 11. Legislaturperiode, Wahlbezirk 7 der Stadt Taichung, Bildungsweg sowie Erfahrungen als Abgeordnete und Fraktionsfunktionärin in den 8. bis 11. Perioden.
+
+[^4]: [今周刊: Interview mit He Xinshun / Die einsame politische Erbin, die den politischen Weg ablehnte – Wie die „Königin von Dun“ Widrigkeiten überwand](https://www.businesstoday.com.tw/article/category/183027/post/202610060036/) — Interview vom 6. Oktober 2026 über den frühen Tod ihres Vaters, die Rückkehr nach Taiwan wegen der Krankheit ihrer Mutter, ihre Arbeit für Frauen, ihren Beinamen und ihren Cousin Lin Chang-zu.
+
+[^5]: [知新聞: Personen | He Xinshun dreht Taichung um! Von einer tiefblauen Familie zur Grünen – Kritik der Mutter](https://www.knews.com.tw/news/B54D539C96F0FF549219F6E777B1945E) — Porträt nach den Wahlen 2026 über ihre parteilose Kandidatur 1998 mit nur 1.959 Stimmen, ihre Zeit in der Verwaltung des Landkreises Taichung und ihre Wahl als Stadträtin 2002.
+
+[^6]: [Datenbank der Zentralen Wahlkommission: Stimmen pro Wahlbezirk in Taichung bei der Wahl der 9. Legislaturperiode](https://db.cec.gov.tw/static/elections/data/tickets/ELC/L0/L1/d6a7beec795ae3988e9f8d5d6615d931/A/66_000_00_000_0000.json) — He Xinshun erhielt 2016 im 7. Wahlbezirk der Stadt Taichung 119.098 Stimmen (63,07 %), die höchste Zahl unter allen gewählten Kandidaten in Taichung.
+
+[^7]: [Datenbank der Zentralen Wahlkommission: Stimmen pro Wahlbezirk in Taichung bei der Wahl der 10. Legislaturperiode](https://db.cec.gov.tw/static/elections/data/tickets/ELC/L0/L1/be404784efb488c1004009663c892e18/A/66_000_00_000_0000.json) — He Xinshun erhielt 2020 im 7. Wahlbezirk der Stadt Taichung 149.538 Stimmen (63,3 %).
+
+[^8]: [NOWnews: „Xin-Chao-Fluss 2.0“ neue Kontroversen! KMT wirft Ehemann von He Xinshun vor, 17 Aufträge im Wert von 9,5 Mio. erhalten zu haben](https://www.nownews.com/news/6891680) — Bericht vom 12. November 2026 über die Vorwürfe der KMT-Fraktion gegen Hsieh Chun-hsiung und das rechtskräftige Urteil des obersten Verwaltungsgerichts aus dem Jahr 2014.
+
+[^9]: [TVBS: KMT bezweifelt Korruption des Ehemanns, Wahlkampfteam von He Xinshun: Kontrollamt stellte bereits Unrechtlosigkeit fest](https://news.tvbs.com.tw/politics/4049624) — Bericht vom 12. November 2026 über die Reaktion auf die Vorwürfe zu den 17 Aufträgen und die Untersuchungsergebnisse des Kontrollamtes aus dem Jahr 2013.
+
+[^10]: [Liberty Times: KMT greift alten Fall nach über 10 Jahren wieder auf, Wahlkampfteam von He Xinshun legt Dokumente von 2013 zur Entlastung vor](https://news.ltn.com.tw/news/politics/breakingnews/5638243) — Bericht vom 12. November 2026 über die Reaktion des Wahlkampfteams unter Berufung auf das Kontrollamt und die Verfassungsinterpretation Nr. 716.
+
+[^11]: [TVBS: Unterstützung durch die TPP, He Xinshun erklärt ihren Wunsch für Taichung: Ich bin die am besten geeignete Person](https://news.tvbs.com.tw/politics/1770009) — Pressekonferenz vom 19. April 2022 über ihr Interesse an der Nominierung durch die DPP.
+
+[^12]: [PTS News: Grüne Partei plant Nominierung von Tsai Chi-chang für Taichung, Blaue Partei fordert Rücktritt vom Amt des Vizepräsidenten](https://news.pts.org.tw/article/577854) — Bericht vom 25. April 2022 über die Empfehlungen der DPP und He Xinshuns vorherige Absichtserklärung.
+
+[^13]: [Newtalk: Erste vier Nominierungen der DPP für Bürgermeisterämter stehen fest! Lai Ching-te: Herausragende Talente mit lokaler Verwurzelung](https://newtalk.tw/news/view/2025-10-22/1000442) — Bericht vom 22. Oktober 2025 über die offizielle Nominierung von He Xinshun.
+
+[^14]: [DragonMedia: Schlagabtausch im Wahlkampf um das Bürgermeisteramt von Taichung, Jiang Qichen und He Xinshun präsentieren Verkehrsprogramme für die Küstenregion](https://www.fountmedia.io/article/437180) — Übertragung eines CNA-Berichts vom 22. Oktober 2026 über He Xinshuns Programm zum Flughafen und Hafen.
+
+[^15]: [CNA: Debatte der politischen Programme für das Bürgermeisteramt von Taichung, He Xinshun setzt auf Verkehr, Jiang Qichen auf intelligente Sicherheit](https://www.cna.com.tw/news/aloc/202611170312.aspx) — Bericht zur Debatte am 17. November 2026 über die Schwerpunkte Verkehr, Busse und Seniorenleistungen.
+
+[^16]: [PTS News: Bei der Debatte in Taichung schlägt He Xinshun Verbesserung des Verkehrs vor, Jiang Qichen setzt auf Smart City](https://news.pts.org.tw/article/836220) — Bericht vom 17. November 2026 über das Programm „3 Erstklassige und 1 Großer Flughafen“, soziale Leistungen und die intelligente Fertigung.
+
+[^17]: [UDN: Wahlkampf-Tour zur Dankesrede, He Xinshun: Allgemeine Barzahlung ist zu erwarten](https://udn.com/news/story/124652/9909625) — Bericht nach der Wahl über die Finanzplanung, das Zusatzbudget und die Reaktionen der Fraktionen im Stadtrat.
+
+[^18]: [Digital Times: Wahllisten für Stadträte in Taoyuan und Taichung 2026, alle Ergebnisse auf einen Blick](https://www.bnext.com.tw/article/93256/2026-taoyuan-taichung-city-councilor-election-results) — Ergebnisse des Stadtrats von Taichung: DPP 29 Sitze, KMT 28 Sitze, TPP 3 Sitze, 5 parteilose Mitglieder.
+
+[^19]: [CNA: Lu Shiow-yen gratuliert He Xinshun telefonisch und setzt Generalsekretär für Übergabeteam ein](https://www.cna.com.tw/news/aloc/202612010036.aspx) — Bericht vom 1. Dezember 2026 über die Glückwünsche von Lu Shiow-yen.
+
+[^20]: [Sanlih News: Ehemaliger Justizminister Chiu Tai-san leitet Übergabeteam der Stadtverwaltung Taichung](https://www.setn.com/ampnews/1948803) — Bericht vom 3. Dezember 2026 über die Ernennung von Chiu Tai-san.
+
+[^21]: [EBC News: He Xinshun und Jiang Qichen in 13 Wahllokalen identische Stimmenanzahl, Antwort der Wahlkommission Taichung](https://news.ebc.net.tw/news/politics/584210) — Bericht über die Unstimmigkeiten bei den Stimmenzahlen und die Stellungnahme der Wahlkommission.
+
+[^22]: [CNA: He Xinshun spendet Rest der Wahlsubvention in Höhe von 15,52 Mio. an über 10 Wohltätigkeitsorganisationen](https://www.cna.com.tw/news/aloc/202612090090.aspx) — Bericht vom 9. Dezember 2026 über die Spende der verbleibenden Mittel.
+
+[^23]: [UDN: He Xinshun vereidigt sich als Bürgermeisterin von Taichung, fordert „Handeln, Wärme und Innovation“ gegen Bürokratie](https://udn.com/news/story/125082/9961761) — Bericht vom 25. Dezember 2026 über ihre Vereidigung und die drei Leitprinzipien.
 
 ## Bildquellen
 
-- [Offizielles Porträt von Ho Hsin-chun als 11. Legislativ-Yuan-Abgeordnete (Wikimedia Commons)](https://commons.wikimedia.org/wiki/File:%E7%AC%AC%E5%8D%81%E4%B8%80%E5%B1%86%E7%AB%8B%E6%B3%95%E5%A7%94%E5%93%A1%E4%BD%95%E6%AC%A3%E7%B4%94%E8%82%96%E5%83%8F.jpg) — Bereitgestellt vom Legislative Yuan Global Information Network, lizenziert gemäß der Open Data Declaration of Government Websites; Quellenangabe bei Verwendung erforderlich.
-
-[^1]: [Zentrale Wahlkommission: Stimmenzahlen der Kandidaten bei der Bürgermeisterwahl der regierungsunmittelbaren Stadt Taichung](https://vote.cec.gov.tw/2026-local/zh-TW/TC/66000000000000000.html) — Seite mit den Wahlergebnissen der Zentralen Wahlkommission (Datenstand 4. Dezember): Ho Hsin-chun 776.310 Stimmen, Stimmenanteil 50,68 %; Chiang Chi-chen 741.231 Stimmen, 48,39 %; Hung Li-hua 14.113 Stimmen.
-
-[^2]: [Focus Taiwan: DPP-Kandidatin Ho erringt Bürgermeistersieg in Taichung, beendet achtjährige KMT-Herrschaft](https://focustaiwan.tw/politics/202611280031) — Englischsprachiger Bericht der Zentralen Nachrichtenagentur: Ho Hsin-chun gewinnt die Wahl, die achtjährige Regierungszeit der KMT endet, Amtsantritt am 25. Dezember; Chiang Chi-chen war damals Vizepräsident des Legislativ-Yuans.
-
-[^3]: [Website des Legislativ-Yuans: Abgeordnete Ho Hsin-chun](https://www.ly.gov.tw/Pages/List.aspx?nodeid=46765) — Daten zur 11. Legislaturperiode: Wahlkreis 7 von Taichung, Ausbildung, Abgeordnete der 8. bis 11. Legislaturperiode sowie Funktionen als Fraktionsgeschäftsführerin und Generalsekretärin.
-
-[^4]: [Business Weekly: Exklusivinterview mit Ho Hsin-chun – Die einsame Polit-Tochter zweiter Generation, die einst der Politik fernblieb: Wie die ‚Königin des Tun-Bezirks‘ sich im Widerwandel verwandelte](https://www.businesstoday.com.tw/article/category/183027/post/202610060036/) — Interview vom 6. Oktober 2026, das den frühen Tod des Vaters, die Rückkehr nach Taiwan wegen der schweren Krankheit der Mutter, die Arbeit mit misshandelten Frauen, den Titel ‚Königin des Tun-Bezirks‘, den Cousin Lin Chang-tso und den Wahlkreis dokumentiert.
-
-[^5]: [The News Lens: Porträt – Wie Ho Hsin-chun Taichung umkrempelt! Aus tiefblauer Familie ins grüne Lager, von Mutter heftig gescholten](https://www.knews.com.tw/news/B54D539C96F0FF549219F6E777B1945E) — Nachwahlbericht 2026, der dokumentiert, wie sie 1998 als Parteilose antrat und lediglich 1.959 Stimmen erhielt, im Taichunger Kreisamt arbeitete und 2002 mit 4.821 Stimmen zur Kreisrätin gewählt wurde.
-
-[^6]: [Wahldatenbank der Zentralen Wahlkommission: Stimmen bei der 9. Legislativ-Yuan-Wahl in den Wahlkreisen Taichungs](https://db.cec.gov.tw/static/elections/data/tickets/ELC/L0/L1/d6a7beec795ae3988e9f8d5d6615d931/A/66_000_00_000_0000.json) — 2016 erhielt Ho Hsin-chun im 7. Wahlkreis Taichungs 119.098 Stimmen, ein Stimmenanteil von 63,07 %, der höchste aller gewählten Kandidaten in den Taichunger Wahlkreisen.
-
-[^7]: [Wahldatenbank der Zentralen Wahlkommission: Stimmen bei der 10. Legislativ-Yuan-Wahl in den Wahlkreisen Taichungs](https://db.cec.gov.tw/static/elections/data/tickets/ELC/L0/L1/be404784efb488c1004009663c892e18/A/66_000_00_000_0000.json) — 2020 erhielt Ho Hsin-chun im 7. Wahlkreis Taichungs 149.538 Stimmen, ein Stimmenanteil von 63,3 %.
-
-[^8]: [NOWnews: ‚Hsin-Chao-Liu 2.0‘ sorgt erneut für Kontroversen! Blaues Lager wirft Ho Hsin-chuns Ehemann vor, 17 Aufträge erhalten und 9,5 Millionen Strafe gezahlt zu haben](https://www.nownews.com/news/6891680) — Bericht vom 12. November 2026: Die KMT-Fraktion wirft Hsieh Chun-hsiung vor, vom Justizministerium mit rund 9,5 Millionen New Taiwan Dollar bestraft worden zu sein, das Urteil des Obersten Verwaltungsgerichts wurde 2014 rechtskräftig.
-
-[^9]: [TVBS: Blaues Lager zweifelt an Ehemanns Integrität; Ho Hsin-chuns Wahlkampfteam: Kontroll-Yuan klärte bereits, keine Rechtsverletzung](https://news.tvbs.com.tw/politics/4049624) — Bericht vom 12. November 2026: Zweifel der KMT-Fraktion an 17 Aufträgen und einer Strafe von 9,5 Millionen New Taiwan Dollar; das Wahlkampfteam erklärt, die Strafe sei beglichen, verweist auf das Untersuchungsergebnis des Kontroll-Yuans 2013 und die Großjustiz-Interpretation.
-
-[^10]: [Liberty Times: KMT greift mit über zehn Jahre altem Fall an; Ho Hsin-chuns Wahlkampfteam legt Dokument von 2013 vor, um sich zu entlasten](https://news.ltn.com.tw/news/politics/breakingnews/5638243) — Bericht vom 12. November 2026: Das Wahlkampfteam von Ho Hsin-chun zitiert die Untersuchung des Kontroll-Yuans 2013 und die Antwort der Großjustiz-Interpretation Nr. 716.
-
-[^11]: [TVBS: Unterstützung durch Abgeordnete der regierenden Partei; Ho Hsin-chun erklärt Kandidatur für Taichunger Bürgermeisterin: ‚Ich bin die Geeignetste‘](https://news.tvbs.com.tw/politics/1770009) — Pressekonferenz am 19. April 2022, auf der Ho Hsin-chun ihre Absicht bekundet, von der DPP für die Taichunger Bürgermeisterwahl nominiert zu werden.
-
-[^12]: [PTS News: Grünes Lager plant Nominierung von Tsai Chi-chang für Taichung; Blaues Lager: Er sollte als Vizepräsident des Legislativ-Yuans zurücktreten](https://news.pts.org.tw/article/577854) — Bericht vom 25. April 2022: Das Wahlkampfkomitee der DPP schlägt die Nominierung von Tsai Chi-chang vor und erwähnt Ho Hsin-chuns frühere Bewerbung.
-
-[^13]: [Newtalk: DPP bestätigt erste Welle von vier Stadt- und Kreisbürgermeister-Nominierungen! Lai Ching-te: ‚Hervorragende Talente, die lokal verwurzelt sind‘](https://newtalk.tw/news/view/2025-10-22/1000442) — Bericht vom 22. Oktober 2025: Die DPP nominiert Ho Hsin-chun für die Taichunger Bürgermeisterwahl.
-
-[^14]: [Fount Media: Schlagabtausch im Taichunger Bürgermeisterwahlkampf: Chiang Chi-chen und Ho Hsin-chun präsentieren Verkehrspolitik für die Küstenlinie](https://www.fountmedia.io/article/437180) — Übernahme eines CNA-Artikels vom 22. Oktober 2026: Ho Hsin-chun erläutert die Flughafen- und Hafeninhalte des ‚4321 Küstenlinien-Großangriffs‘ (derselbe Artikel enthält auch Chiang Chi-chens Küstenlinien-Politik).
-
-[^15]: [CNA: Taichunger Bürgermeisterwahl-Politikpräsentation: Ho Hsin-chun setzt auf Verkehr als Priorität, Chiang Chi-chen auf intelligente Sicherheit](https://www.cna.com.tw/news/aloc/202611170312.aspx) — Bericht über die offizielle Politikpräsentation am 17. November 2026: Ho Hsin-chun macht Verkehr zur ersten Aufgabe nach Amtsantritt und fordert Maßnahmen zu Bussen, Krankenversicherung für Senioren und Schulmittagessen.
-
-[^16]: [PTS-Nachrichten: Taichung-Politikpräsentation – Ho Hsin-chun schlägt Verkehrsverbesserungen vor, Chiang Chi-chen setzt sich für Smart-City-Entwicklung ein](https://news.pts.org.tw/article/836220) — Bericht vom 17. November 2026, fasst Ho Hsin-chuns „3 erste Plätze und 1 Großflughafen“, universelle Bargeldauszahlung und Sozialpolitik sowie das Zentrum für intelligente Fertigung unbemannter Fahrzeuge zusammen.
-
-[^17]: [UDN-Nachrichten: Dankesfahrt, Ho Hsin-chun: Universelle Bargeldauszahlung erwartenswert](https://udn.com/news/story/124652/9909625) — Nachwahl-Dankesbericht, Ho Hsin-chun erläutert Finanzbestandsaufnahme, Zusatzbudget und universelle Bargeldauszahlung sowie die Reaktionen der Fraktionen im Stadtrat.
-
-[^18]: [Digital Times: 2026 Taoyuan, Taichung Stadtratsgewählte, Wahlergebnisse aller Wahlkreise im Überblick](https://www.bnext.com.tw/article/93256/2026-taoyuan-taichung-city-councilor-election-results) — Taichung Stadtratswahlergebnisse: DPP 29 Sitze, KMT 28 Sitze, TPP 3 Sitze, Unabhängige 5 Sitze, Mehrheit erfordert 33 Sitze.
-
-[^19]: [Zentrale Nachrichtenagentur: Lu Hsiu-yen gratuliert Ho Hsin-chun telefonisch, beauftragt Generalsekretär mit Bildung einer Übergabegruppe](https://www.cna.com.tw/news/aloc/202612010036.aspx) — Bericht vom 1. Dezember 2026: Lu Hsiu-yen gratuliert telefonisch, Generalsekretär Huang Chung-tien leitet die Übergabegruppe.
-
-[^20]: [SETN-Nachrichten: Ex-Justizminister Chiu Tai-san wird Leiter der Übergabegruppe der Taichung-Stadtregierung](https://www.setn.com/ampnews/1948803) — Bericht vom 3. Dezember 2026: Ho Hsin-chun ernennt Chiu Tai-san zum Leiter der Übergabegruppe, Stadtregierung plant Abschluss der Amtsübergabe bis 24. Dezember.
-
-[^21]: [ETtoday-Nachrichten: Ho Hsin-chun und Chiang Chi-chen erhalten in 13 Wahllokalen exakt gleiche Stimmenzahlen, Taichung-Wahlkommission reagiert](https://news.ebc.net.tw/news/politics/584210) — Vorwürfe identischer Stimmenzahlen in 13 Wahllokalen sowie Erklärung der Taichung-Wahlkommission, dass bei der Auszählung sowohl Blaue als auch Grüne Beobachter anwesend waren.
-
-[^22]: [Zentrale Nachrichtenagentur: Ho Hsin-chun spendet NT$15,52 Millionen aus verbleibender Wahlkampfkostenerstattung, unterstützt über 10 gemeinnützige Organisationen](https://www.cna.com.tw/news/aloc/202612090090.aspx) — Bericht vom 9. Dezember 2026, verbleibende Wahlkampfkostenerstattung von etwa NT$15,526.200 vollständig an gemeinnützige Organisationen und Begünstigte gespendet.
+- [Offizielles Porträt von He Xinshun als Mitglied der 11. Legislaturperiode (Wikimedia Commons)](https://commons.wikimedia.org/wiki/File:%E7%AC%AC%E5%8D%81%E4%B8%80%E5%B1%86%E7%AB%8B%E6%B3%95%E5%A7%94%E5%93%A1%E4%BD%95%E6%AC%A3%E7%B4%94%E8%82%96%E5%83%8F.jpg) — Bereitgestellt durch die Website des Legislativ-Yuans unter einer Open-Data-Lizenz; Quellenangabe erforderlich.
