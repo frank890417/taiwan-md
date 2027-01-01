@@ -1,6 +1,6 @@
 ---
 title: "Bowling: From US Military Clubs to Six Gold Medals at the Bangkok Asian Games—The Rise, Fall, and Afterglow of Taiwan's UFO Ball"
-description: 'In the 1990s, bowling was Taiwan''s most craze-inducing national sport. Using the self-invented "UFO Ball" technique, Taiwan swept six gold medals at the 1998 Bangkok Asian Games, with bowling alleys across Taiwan once exceeding 600 locations and daily revenues reaching 300,000 TWD.'
+description: 'In the 1990s, bowling was Taiwan''s most craze-inducing national sport. Using the self-invented "UFO Ball" technique, Taiwan won six gold medals at the 1998 Bangkok Asian Games, with bowling alleys across Taiwan once exceeding 600 locations and daily revenues reaching 300,000 TWD.'
 date: 2026-06-27
 category: 'Lifestyle'
 tags:
@@ -34,7 +34,7 @@ translatedAt: '2026-08-04T12:41:09+08:00'
 
 In 1946, US military personnel stationed in Taiwan following the end of WWII brought bowling to the Zuoying military district and Taipei's "China Friendship Club."[^13] At the time, it was an elite sport reserved for high-ranking officials and socialites. In 1963, the opening of Taiwan's first private bowling alley, "Rongxing Bowling Alley," on Nanjing West Road in Taipei (now the site of Eslite Spectrum Nanxi) marked bowling's entry into the mainstream.[^13]
 
-In that era, the "luxury" of bowling was tangible: a single game cost 20 TWD, while a bowl of beef noodles cost only 3 TWD, and the monthly salary for a young professional entering the workforce was approximately 1,200 TWD.[^13] In other words, playing two games of bowling would consume an entire day's wages. It was not until 1966, when the Yuanshan Bowling Alley opened with an investment of 70 million TWD and 36 fully automated lanes, that the grand chapter of Taiwanese bowling truly began.[^12][^13]
+In that era, the "luxury" of bowling was tangible: a single game cost 20 TWD, while a bowl of beef noodles cost only 3 TWD, and the monthly salary for a young professional entering the workforce was approximately 1,200 TWD.[^13] In other words, playing two games of bowling would consume an entire day's wages. It was not until 1966, when the Yuanshan Bowling Alley opened with an investment of NT$30 million and 36 fully automated lanes, that the grand chapter of Taiwanese bowling truly began.[^12][^13]
 
 ## The Arrival of the UFO: Survival Skills Forged on "Bad Lanes"
 
@@ -46,7 +46,7 @@ UFO Ball requires the player to point their palm downward at the moment of relea
 
 ## Bangkok Asian Games: The Golden Age of 300,000 TWD Daily Revenue
 
-The 1998 Bangkok Asian Games represented the most dazzling moment in Taiwan's bowling history. Taiwan's delegation captured 19 gold medals, with bowling contributing six—sweeping the men's, women's, doubles, and team events.[^5] The men's singles gold medalist, Wu Fu-lung, even received a congratulatory telegram from the Vice President.[^6]
+The 1998 Bangkok Asian Games represented the most dazzling moment in Taiwan's bowling history. Taiwan's delegation won 19 gold medals, six in bowling: men's singles, doubles and five-player team, and women's trios, five-player team and masters.[^5] The men's singles gold medalist, Wu Fu-lung, even received a congratulatory telegram from the Vice President.[^6]
 
 This frenzy was reflected in economic data: investing in a 30-lane bowling alley required approximately 30 million TWD, but during its 1990s peak, daily revenues could reach 200,000 to 300,000 TWD, with a payback period of only one year.[^13] Bowling alleys frequently featured "Red Pin Games"—if a red pin appeared in the No. 1 spot and resulted in a strike, the game was free or a prize was awarded.[^13] At the time, bowling alleys were not just arenas for competition, but 2_4-hour social hubs.[^8]
 
@@ -76,7 +76,7 @@ Although bowling is no longer a sports headline, it continues to spin quietly in
 
 [^4]: [What are the actual characteristics and charm of the UFO Ball, which originated in Taiwan and swept the world?](https://www.facebook.com/bowlingmen/videos/1515557145839087/) — Facebook Guangu Zhugong 2024 Video Commentary
 
-[^5]: [Hangzhou Asian Games / Retrospective: 1998 Bangkok's 19 Golds—the best in history; Bowling swept 6 golds but was excluded](https://www.nownews.com/news/6257390) — NOWnews 2023, Lu Hao-wei Report
+[^5]: [Bangkok 1998: Taiwan wins six bowling gold medals](https://www.nownews.com/news/6257390) — NOWnews 2023, Lu Hao-wei Report
 
 [^6]: [Vice President sends telegram of congratulations to our Asian Games representative Wu Fu-lung for winning the 1998 Bangkok Asian Games Men's Singles Gold](https://www.president.gov.tw/NEWS/5152) — Office of the President, ROC 1998 Press Release
 
@@ -90,7 +90,7 @@ Although bowling is no longer a sports headline, it continues to spin quietly in
 
 [^11]: [The rise and fall of bowling guards youthful memories](https://enews.ccu.edu.tw/p/405-1089-64556,c179.php?Lang=zh-tw) — National Chung Cheng University CC E-News 2024 Student News
 
-[^12]: [Surprise closure of Yuanshan Bowling Alley! The golden age of UFO Ball becomes a memory](https://www.threads.com/@r2sale/post/DZjRp78gWo/) — Threads 2026 Local Resident Witness Post
+[^12]: [Yuanshan Bowling Alley closes after nearly 60 years](https://www.nownews.com/news/6846404) — NOWnews, 2026: the alley opened in 1966 after an investment of NT$30 million and has since closed.
 
 [^13]: [60 Years of Taiwan Bowling's Rise and Fall: From Elite Sport to Tears for the Era](https://m.youtube.com/watch?v=i7WGrfWthns) — YouTube Walking into History 2024 Documentary
 

@@ -49,7 +49,7 @@ En réalité, sur la carte d'identité officielle de ce en-cas à Taïwan, figur
 
 Le véritable tournant qui transforma le chēlún bǐng d'un « wagashi haut de gamme » (和菓子) en « snack populaire national » se produisit dans les années 1960 à Wandan, dans le comté de Pingtung.
 
-Selon les archives de l'Agence de l'alimentation et de l'agriculture ainsi que de la chambre d'agriculture du canton de Wandan, la culture du haricot rouge dans le comté de Pingtung débuta dans les années 50 de la République de Chine (années 1960), avec l'introduction de la variété « Zaizhong » (再來種) provenant des monts Alishan de Chiayi[^3]. Après la réussite des essais en champ par les habitants du canton de Wandan, en moins de trois ans, le haricot rouge devint une culture de rente de contre-saison après la récolte de riz de la deuxième saison dans la région de Wandan.
+Selon l’association des agriculteurs de Wandan, la culture du haricot azuki dans le comté de Pingtung a débuté dans les années 1960 avec une variété locale, « Zailai Zhong », provenant d’Alishan, dans le comté de Chiayi[^3]. Moins de trois ans après les premiers essais réussis à Wandan, l’azuki est devenu une culture de rente après la deuxième récolte annuelle de riz.
 
 En 1970 (59e année de la République de Chine), un petit étal apparut à côté de l'école primaire de Wandan. Son fondateur, Huang Yuanlai (黃源來), commença à préparer des en-cas avec les haricots rouges les plus frais de la région[^4].
 
@@ -86,7 +86,7 @@ De l'Imagawa-yaki japonais onéreux, au « gâteau aux haricots rouges » des ch
 
 [^2]: [TLife 台灣高鐵：吃紅豆餅，先認識車輪餅！](https://tlife.thsrc.com.tw/tw/article/1438) — Présentation du contexte d'introduction du chēlún bǐng à Taïwan durant la période coloniale japonaise, ainsi que de son statut social d'en-cas haut de gamme à l'époque.
 
-[^3]: [萬丹鄉農會：紅豆產業簡介與歷史](https://www.pwfa.org.tw/m/404-1023-1190.php?Lang=zh-tw) — Archives officielles sur l'origine de la culture du haricot rouge à Wandan, depuis les essais réussis des années 1960 jusqu'à son devenir une spécialité locale.
+[^3]: [Association des agriculteurs de Wandan : présentation de la filière de l’azuki](https://www.pwfa.org.tw/pages/introduction-to-red-bean-industry) — Retrace les débuts de la culture de l’azuki à Wandan et son essor comme spécialité locale.
 
 [^4]: [食尚玩家：萬丹紅豆餅始祖！49年老店](https://today.line.me/tw/v3/article/NpnjKG) — Reportage sur la boutique fondatrice du gâteau aux haricots rouges de Wandan, la maison Huang, retraçant son histoire entrepreneuriale et ses spécialités depuis sa fondation en 1970.
 
@@ -96,6 +96,6 @@ De l'Imagawa-yaki japonais onéreux, au « gâteau aux haricots rouges » des ch
 
 [^7]: [Threads：紅豆餅是台灣的還是日本的？](https://www.threads.com/@jojoh.food/post/DRj4eeWjPrd/) — Discussion culturelle sur les plateformes sociales, recueillant les témoignages et souvenirs d'internautes locaux concernant l'identité du nom « gâteau aux haricots rouges ».
 
-[^8]: [學術論文：形塑中的紅豆餅文化－權力跨界與認同轉移](https://ndltd.ncl.edu.tw/handle/62383881563079120266) — Mémoire de master du département de littérature taïwanaise de l'Université normale nationale de Taïwan, étude systématique du transfert identitaire et de la mondialisation du gâteau aux haricots rouges à Taïwan.
+[^8]: [La formation de la culture du gâteau aux haricots rouges : transferts de pouvoir et d’identité au-delà des frontières](https://ndltd.ncl.edu.tw/handle/62383881563079120266) — Mémoire de master de Ling-huei Lee à l’Université nationale d’hôtellerie et de tourisme de Kaohsiung (2011), consacré à l’adaptation de l’imagawayaki japonais en gâteau taïwanais aux haricots rouges.
 
 [^9]: [農業部：紅豆產業產銷經濟分析](https://www.moa.gov.tw/ws.php?id=4431) — Données statistiques officielles sur l'industrie du haricot rouge à Taïwan, analysant les variations de production et la compétitivité du marché.

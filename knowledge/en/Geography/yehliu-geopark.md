@@ -13,9 +13,9 @@ readingTime: 8
 curation: 'incubating'
 curationReason: 'thin'
 translatedFrom: 'Geography/野柳.md'
-sourceCommitSha: '22286539e'
-sourceContentHash: 'sha256:061c7b5484113eed'
-sourceBodyHash: 'sha256:e080c9e068d13667'
+sourceCommitSha: '9b529b791'
+sourceContentHash: 'sha256:f3ff8d8975cb1b66'
+sourceBodyHash: 'sha256:e3274096a50d40af'
 translatedAt: '2026-11-05T07:24:19.158646+00:00'
 ---
 
@@ -28,7 +28,7 @@ Today, when visitors enter Yehliu Geopark searching for the Queen's Head, they f
 
 ### From "Devil's Cape" to "Yehliu Turtle"
 
-In the age of exploration, Spanish nautical charts marked this jutting headland as "Punto Diablos" — meaning Devil's Cape.[^2] Ships passing through northern Taiwan's waters frequently came to grief in the treacherous currents and hidden reefs, and sailors held this place in fearful awe. Intriguingly, local residents who could not understand Spanish misheard "Diablos" (devil) as something closer to "ia-los," and through phonological shift the name became the Taiwanese-pronounced "Yehliu" (ia-liu).[^3]
+In the age of exploration, Spanish sailors called this headland "Punto Diablos," meaning "Devil’s Cape." The name also appears on a historical Dutch map of the greater Taipei area.[^2] Ships passing through northern Taiwan's waters frequently came to grief in the treacherous currents and hidden reefs, and sailors held this place in fearful awe. Intriguingly, local residents who could not understand Spanish misheard "Diablos" (devil) as something closer to "ia-los," and through phonological shift the name became the Taiwanese-pronounced "Yehliu" (ia-liu).[^3]
 
 Viewed from the sky, this approximately 1,700-meter headland resembles a giant turtle diving into the sea, which is why locals also call it "Yehliu Turtle." The formation of this "giant turtle" can be traced back to the Daliao Formation sandstone from 22 million years ago, pushed upward by the Penglai Orogeny about 6 million years ago.[^4] The entire Yehliu is a cuesta tilting 20 degrees to the southeast. Geologists call it "the most Mars-like place on land," with a richness of rock landforms comparable to a natural museum.
 
@@ -52,7 +52,7 @@ A deeper controversy arose: should we intervene at all? A 2014 public survey sho
 
 ### Coming from Water, Going through Fire: A Guardian God
 
-Beyond the geological wonders, Yehliu's soul is also embodied in its distinctive religious culture. Every year during the Lantern Festival, Yehliu's Pao-an Temple holds the "Holy Statues Cleansing the Harbor" ritual — the only such ceremony in all of Taiwan. This tradition originated in 1820 (the 25th year of the Jiaqing era of the Qing dynasty), when an unmanned sailboat carrying a statue of the Kaizhang Shengwang deity drifted into Yehliu harbor. After residents welcomed the statue ashore, a plague miraculously vanished.[^8]
+Beyond the geological wonders, Yehliu's soul is also embodied in its distinctive religious culture. Every year during the Lantern Festival, Yehliu's Pao-an Temple holds the "Holy Statues Cleansing the Harbor" ritual — the only such ceremony in all of Taiwan. According to local tradition, a ship without a crew carrying a statue of Kaizhang Shengwang and building materials drifted off Yehliu harbor in 1820, the 25th year of the Jiaqing era of the Qing dynasty. Villagers brought the statue ashore and built a temple to enshrine it. A separate legend traces the harbor-cleansing ritual to a shipwreck in the late Qing period. At the deity’s instruction, residents carried a sacred palanquin into the water during the Lantern Festival to inspect the harbor.[^8]
 
 During the ritual, young men carry the deity's palanquin and leap into the cold harbor waters (cleansing the harbor), and then walk barefoot across burning hot charcoal (crossing fire), symbolizing "coming from water and going through fire" — a prayer for safe voyages at sea and an abundant catch.[^9] This fierce, life-filled ceremony forms a powerful contrast with the Queen's Head quietly disappearing on the shore nearby.
 

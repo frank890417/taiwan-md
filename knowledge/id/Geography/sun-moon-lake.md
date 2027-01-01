@@ -1,6 +1,6 @@
 ---
 title: 'Danau Matahari-Bulan: Di Bawah Ketinggian Air 18,18 Meter, Jantung Taiwan yang Tenggelam dan Terlihat'
-description: 'Danau Matahari-Bulan pada 2026 adalah baterai pompa simpan tenaga terbesar di dunia, serta tanah leluhur yang hilang bagi suku Thao. Sejak kenaikan muka air 18,18 meter pada 1934 mengubah lanskap, danau ini di antara destinasi wisata dan jantung energi, memikul seratus tahun migrasi etnis dan keajaiban listrik.'
+description: 'Danau Matahari-Bulan pada 2026 berfungsi sebagai waduk atas bagi sistem penyimpanan energi hidro dengan pompa terbesar di Taiwan, sekaligus menjadi tanah leluhur yang hilang bagi suku Thao. Sejak kenaikan muka air 18,18 meter pada 1934 mengubah lanskap, danau ini di antara destinasi wisata dan jantung energi, memikul seratus tahun migrasi etnis dan keajaiban listrik.'
 date: 2026-04-27
 category: 'Geography'
 tags:

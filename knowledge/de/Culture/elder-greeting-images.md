@@ -22,10 +22,10 @@ readingTime: 10
 curation: 'incubating'
 curationReason: 'thin'
 translatedFrom: 'Culture/長輩圖.md'
-sourceCommitSha: '22286539e'
-sourceContentHash: 'sha256:a9ec01947f1e86fd'
-sourceBodyHash: 'sha256:5921893fd25166ac'
-translatedAt: '2026-11-04T21:47:16.422967+00:00'
+sourceCommitSha: 'f9f6747c3'
+sourceContentHash: 'sha256:68184281270ec9bd'
+sourceBodyHash: 'sha256:a9d2690be8c17f2e'
+translatedAt: '2026-12-31T18:45:00+00:00'
 ---
 
 > **30-Sekunden-Überblick:**
@@ -57,11 +57,11 @@ Im Kontext von Generationenbildern sind die Bilder nicht willkürlich zusammenge
 
 Anstatt zu tippen, verbringen die Senioren oft mehr Zeit damit, das richtige Bild auszuwählen. [^3] Für sie ist das Senden eines Buddha-Bildes vergleichbar damit, in einem Tempel eine Laterne des Friedens anzuzünden.
 
-### „Ich bin noch da, ich kümmere mich um dich“: Bestätigung der Existenz auf sozialen Plattformen
+### „Ich bin noch da, ich erinnere mich an dich“: Bestätigung der Existenz auf sozialen Plattformen
 
-Warum lieben Senioren es, Generationenbilder zu versenden? Psychologen analysieren dies als ein Verhalten, das „Bestätigung und Zugehörigkeit sucht“. [^4] Für ältere Menschen, deren soziales Umfeld nach dem Ruhestand schrumpft, sind LINE-Gruppen eine wichtige Verbindung zur Gesellschaft.
+Warum lieben Senioren es, Generationenbilder zu versenden? Ein populärpsychologischer Artikel sieht darin eine verblüffende Parallele zum Verhalten junger Menschen auf der Suche nach Anerkennung und Zugehörigkeit. [^4] Für ältere Menschen, deren soziales Umfeld nach dem Ruhestand schrumpft, sind LINE-Gruppen eine wichtige Verbindung zur Gesellschaft.
 
-Ein Netizen, der die Gefühle seiner Mutter auf Threads teilte, berichtete: „Für alte Leute ist Tippen langsam und die Sicht schlecht; ein einfaches ‚Wie geht es dir?‘ kann fünf Minuten dauern.“ Das Bild voller Blumen bedeutet hinter der Fassade tatsächlich: „Ich lebe noch, und ich kümmere mich um dich.“ [^5]
+Ein Threads-Nutzer schrieb: „Für ältere Menschen ist das Tippen langsam und die Sehkraft schlecht; ein einfaches ‚Wie geht es dir?‘ dauert fünf Minuten.“ Das Bild voller Blumen und Buddha-Figuren bedeutet in Wahrheit: „Ich bin heute noch am Leben, und ich erinnere mich noch an dich.“ [^5]
 
 In dem Moment des Senden haben sie ihren Wunsch nach Teilnahme an der Welt der Jüngeren erfüllt. Ob du antwortest oder was du antwortest, ist für sie oft sekundär.
 
@@ -97,13 +97,13 @@ Wenn dein Handy also morgens piept und du ein „Guten-Morgen“ siehst, das mit
 
 [^4]: [Du verstehst Generationenbilder nicht? Weil du nur an dich selbst denkst](https://onyourpsy.com/051001-2/) — WaSai! Psychologie-Artikel von 2016, der die Motivation hinter dem Streben nach Zugehörigkeit und Anerkennung bei Generationenbildern analysierte.
 
-[^5]: [Warum senden Senioren jeden Morgen „Lotus-Guten-Morgen“-Bilder?](https://www.threads.com/@grandmafeelcool/post/DUc25IcAGhH/) — Threads-Transkription von 2026 aus der Ich-Perspektive, die die Bedeutung des Generationenbildes als Existenzbestätigung aus Sicht einer Mutter dokumentiert.
+[^5]: [Warum senden Senioren jeden Morgen „Lotus-Guten-Morgen“-Bilder?](https://www.threads.com/@grandmafeelcool/post/DUc25IcAGhH/) — Threads-Beitrag aus der Ich-Perspektive von 2026, der Generationenbilder als eine Art „digitalen Appell“ betrachtet.
 
 [^6]: [Generationenbild-Killer – Interessantes Forum](https://www.dcard.tw/f/funny/p/224375091) — Dcard-Beitrag von 2016, ein Beispiel für den generationsübergreifenden Konflikt, bei dem junge Leute Generationenbilder bekämpften.
 
 [^7]: [Sind Generationenbilder falsch? Kleine Bilder, die Senioren lieben und Junge verspotten, sind eigentlich nützlich](https://opinion.cw.com.tw/blog/profile/390/article/9375) — Unabhängige Kritik von 2020, die die soziale Funktion der Generationenbilder neu interpretierte.
 
-[^8]: [Tiefenanalyse des Phänomens der Falschmeldungen in Senioren-Gruppen: Ursachen im Kontext Taiwans](https://home.gamer.com.tw/artwork.php?sn=6127379) — Bahamut Tiefenuntersuchung von 2025, die den Mechanismus der Verbreitung von Falschinformationen durch Generationenbilder in Familienkreisen analysierte.
+[^8]: [Tiefenanalyse des Phänomens der Falschmeldungen in Senioren-Gruppen: Ursachen im Kontext Taiwans](https://home.gamer.com.tw/artwork.php?sn=6127379) — Von einem Bahamut-Mitglied 2025 im persönlichen Kreativbereich veröffentlichter Übersichtsartikel (keine offizielle Untersuchung von Bahamut), der erörtert, wie sich Falschinformationen über Generationenbilder in Familiengruppen verbreiten.
 
 [^9]: [Generationenbilder und Videos wurden bei der Meldung falscher „Neujahrsbeihilfen von 12.000“ gelöscht](https://tw.news.yahoo.com/%E9%95%B7%E8%BC%A9%E5%9C%96-%E5%BD%B1%E7%89%87%E8%97%8F-%E6%98%A5%E7%AF%80%E8%A3%9C%E5%8A%A91-2%E8%90%AC-%E5%81%87%E6%B6%88%E6%81%AF-121119947.html) — Yahoo Nachrichtenfallbericht von 2025, ein Fall, in dem Falschmeldungen über Neujahrsbeihilfen durch Generationenbilder verbreitet und von der Polizei entfernt wurden.
 

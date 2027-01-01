@@ -23,10 +23,10 @@ featured: true
 lastVerified: 2026-03-21
 lastHumanReview: true
 translatedFrom: 'People/戴資穎.md'
-sourceCommitSha: '246b788b9c'
-sourceContentHash: 'sha256:09508783c6cb88c7'
-sourceBodyHash: 'sha256:d6c334a05958a296'
-translatedAt: '2026-12-25T09:05:03+08:00'
+sourceCommitSha: 'cc1de8bb78'
+sourceContentHash: 'sha256:bf1708176fc3bdd5'
+sourceBodyHash: 'sha256:c8b6c224a08fd1ee'
+translatedAt: '2026-12-31T19:03:03+08:00'
 translatedBy: 'ollama:gemma4:26b'
 ---
 
@@ -34,9 +34,9 @@ translatedBy: 'ollama:gemma4:26b'
 
 > **Ringkasan 30 Detik:** Lahir di Qianzhen, Kaohsiung pada tahun 1994, Tai Tzu-ying mulai memegang raket pada usia 7 tahun dan menjadi pemain bulu tangkis kelas A pada usia 12 tahun. Ia mencapai peringkat pertama dunia untuk pertama kalinya pada tahun 2016. Ia mencetak rekor sebagai peringkat satu dunia tunggal putri terlama selama 214 minggu, meraih 32 gelar juara BWF World Tour, dan memenangkan medali perak di Olimpiade Tokyo 2021. Ia adalah ratu bulu tangkis dunia pertama dari Taiwan.
 
-Pada malam tanggal 1 Agustus 2021, di Yoyogi National Gymnasium, Tokyo, Tai Tzu-ying yang berusia 27 tahun menghadapi pemain Tiongkok Chen Yufei dalam final tunggal putri bulu tangkis Olimpiade. Ia kehilangan gim pertama dengan skor 18-21, memenangkan gim kedua dalam pertarungan sengit 21-19, namun kalah tipis di gim ketiga dengan skor 18-21, dan akhirnya meraih medali perak.
+Pada malam tanggal 1 Agustus 2021, di Musashino Forest Sport Plaza, Tokyo, Tai Tzu-ying yang berusia 27 tahun menghadapi pemain Tiongkok Chen Yufei dalam final tunggal putri bulu tangkis Olimpiade. Ia kehilangan gim pertama dengan skor 18-21, memenangkan gim kedua dalam pertarungan sengit 21-19, namun kalah tipis di gim ketiga dengan skor 18-21, dan akhirnya meraih medali perak.
 
-Medali perak ini adalah kehormatan tertinggi dalam sejarah bulu tangkis Taiwan, namun bagi Tai Tzu-ying, ini hanyalah satu babak dari karier legendarisnya. Dari seorang gadis kecil di Distrik Qianzhen, Kaohsiung, hingga menjadi ratu bulu tangkis dunia, ia menggunakan rekor 214 minggu sebagai peringkat satu dunia untuk mendefinisikan ulang posisi Taiwan dalam arena olahraga internasional.
+Inilah medali perak Olimpiade pertama Taiwan pada nomor tunggal putri bulu tangkis[^4], namun bagi Tai Tzu-ying, ini hanyalah satu babak dari karier legendarisnya. Dari seorang gadis kecil di Distrik Qianzhen, Kaohsiung, hingga menjadi ratu bulu tangkis dunia, ia menggunakan rekor 214 minggu sebagai peringkat satu dunia untuk mendefinisikan ulang posisi Taiwan dalam arena olahraga internasional.
 
 ## Awal Mula Bulu Tangkis di Qianzhen, Kaohsiung
 
@@ -79,11 +79,11 @@ Olimpiade Tokyo 2021 adalah panggung terpenting dalam karier profesional Tai Tzu
 ![Tai Tzu-ying memeluk boneka maskot Olimpiade Tokyo, berfoto bersama tiga pejabat pemerintah sambil memberikan tanda jempol di depan tangga](/article-images/people/tai-tzu-ying-our-heroes-party-2021.webp)
 _1 September 2021 dalam acara "Our Heroes! Taiwan Heroes Triumph Party", Tai Tzu-ying (kedua dari kanan) berfoto bersama Presiden Tsai Ing-wen (kedua dari kiri) dan lainnya. Foto: [Kantor Kepresidenan / Wikimedia Commons](https://commons.wikimedia.org/wiki/File:2021.%5F09.01%5F%E7%B8%BD%E7%B5%B1%E5%81%95%E5%90%8C%E5%89%AF%E7%B8%BD%E7%B5%B1%E5%87%BA%E5%B8%AD%E3%80%8COur%5FHeroes%EF%BC%81%E5%8F%B0%E7%81%A3%E8%8B%B1%E9%9B%84%5F%E5%87%B1%E6%97%8B%E6%B4%BE%E5%B0%8D%E3%80%8D%5F(51416192847).jpg, CC BY 2.0_
 
-Di Tokyo, Tai Tzu-ying menjawab keraguan tersebut melalui tindakan nyata. Ia membalikkan keadaan untuk mengalahkan pemain Thailand, Ratchanok Intanon, di perempat final, dan mengalahkan pemain India, P.V. Sindhu, di semifinal, untuk melaju ke final Olimpiade secara bersejarah. Ini merupakan pencapaian terbaik bulu tangkis Taiwan di ajang Olimpiade.
+Di Tokyo, Tai Tzu-ying menjawab keraguan tersebut melalui tindakan nyata. Ia membalikkan keadaan untuk mengalahkan pemain Thailand, Ratchanok Intanon, di perempat final, dan mengalahkan pemain India, P.V. Sindhu, di semifinal, untuk melaju ke final Olimpiade secara bersejarah. Dengan itu, ia memastikan satu medali di nomor tunggal putri.
 
 Menghadapi pemain Tiongkok Chen Yufei di final, Tai Tzu-ying menunjukkan ketangguhan seorang atlet papan atas. Meskipun kehilangan gim pertama, ia mampu menahan tekanan dan menyamakan kedudukan di gim kedua. Walaupun gagal meraih emas di gim ketiga, semangat juangnya dalam pertandingan ini menginspirasi seluruh Taiwan.
 
-Medali perak Olimpiade ini memiliki signifikansi sejarah yang besar. Ini bukan hanya kehormatan tertinggi dalam sejarah bulu tangkis Taiwan, tetapi juga mematahkan "kutukan turnamen besar" Tai Tzu-ying, membuktikan bahwa ia mampu menunjukkan kemampuannya di panggung tertinggi.
+Lee Yang dan Wang Chi-lin telah meraih emas di nomor ganda putra sehari sebelumnya. Bagi Tai Tzu-ying, medali perak di tunggal putri ini merupakan pencapaian bersejarah yang mematahkan anggapan bahwa ia selalu gagal di turnamen besar.[^4]
 
 ## Gaya Teknik yang Unik dan Julukan "Dr. Tai"
 
@@ -154,6 +154,8 @@ Yang lebih penting, semangat Tai Tzu-ying—tidak pernah menyerah, terus berkemb
 [^2]: [PTSN News: Tai Tzu-ying mengalahkan Chen Yufei untuk menjuarai All England dan kembali menjadi ratu dunia](https://news.pts.org.tw/article/470506) — Laporan tanggal 16 Maret 2020, mencatat ini adalah gelar All England Open ketiga pribadinya, dan ia kembali ke posisi peringkat satu dunia setelah kemenangan tersebut.
 
 [^3]: [View Report: Tai Tzu-ying mempertahankan gelar di Hong Kong Open, meraih gelar ke-7 tahun ini](https://www.gvm.com.tw/article/41198) — Diterbitkan 27 November 2017, mencatat bahwa gelar yang diraihnya pada tahun 2017 termasuk All England, dan ia menjadi ratu dunia pertama dari Taiwan setelah Hong Kong Open 2016.
+
+[^4]: [Taipei Times](https://www.taipeitimes.com/News/front/archives/2021/08/02/2003761870) — Melaporkan skor dan lokasi final tunggal putri. Lihat juga liputan CNA tentang [medali perak tunggal putri](https://www.cna.com.tw/news/firstnews/202108010248.aspx) dan [medali emas ganda putra](https://www.cna.com.tw/news/firstnews/202107310270.aspx).
 
 - [Tai Tzu-ying menciptakan rekor dunia mempertahankan posisi 10 besar tunggal putri selama 12 tahun berturut-turut - TBO Taiwan](https://tbotaiwan.com/pride-of-taiwan-tai-tzu-ying-set-a-new-record-of-bwf-world-ranking/)
 - [Dari gadis jenius hingga ratu dunia 214 minggu, "transformasi gemilang" Tai Tzu-ying meninggalkan rekor 32 gelar tunggal putri - ETtoday](https://sports.ettoday.net/news/2788571)

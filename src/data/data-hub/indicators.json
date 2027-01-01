@@ -1898,14 +1898,14 @@
         "zh-TW": "研發經費占 GDP",
         "en": "R&D spending as share of GDP"
       },
-      "value": 4.1,
+      "value": 3.96,
       "format": "percent",
       "decimals": 2,
       "period": {
-        "zh-TW": "2024 年",
-        "en": "2024"
+        "zh-TW": "2025 年",
+        "en": "2025"
       },
-      "asOf": "2024-12-31",
+      "asOf": "2025-12-31",
       "compare": {
         "value": 3.59,
         "period": {
@@ -1918,25 +1918,26 @@
         [2021, 3.77],
         [2022, 3.93],
         [2023, 3.97],
-        [2024, 4.1]
+        [2024, 4.08],
+        [2025, 3.96]
       ],
       "source": {
         "agency": {
           "zh-TW": "國家科學及技術委員會",
           "en": "National Science and Technology Council"
         },
-        "url": "https://www.nstc.gov.tw/folksonomy/detail/96a29f2b-a5da-4784-ac8e-9ffbe33159e7?l=CH",
+        "url": "https://www.nstc.gov.tw/folksonomy/detail/eccab6a5-72fa-487a-a01a-0d5d31553f18?l=CH",
         "download": "https://wsts.nstc.gov.tw/stsweb/technology/TechnologyDataIndex.aspx?language=C"
       },
       "basis": "official",
       "cadence": "annual",
       "insight": {
-        "zh-TW": "全國研發經費首度破兆（10,493 億元），其中 85.8% 由民間部門出資。",
-        "en": "National R&D spending passed NT$1 trillion for the first time (NT$1.0493 trillion), 85.8% of it from the private sector."
+        "zh-TW": "全國研發經費 11,380 億元（年增 8.5%），其中 86.2% 由民間部門出資；因名目 GDP 成長 11.6%，占比較前一年略降。",
+        "en": "National R&D spending reached NT$1.138 trillion (up 8.5%), 86.2% from the private sector; the share dipped slightly as nominal GDP grew 11.6%."
       },
       "why": {
-        "zh-TW": "全國研發經費第一次破兆，民間部門出資 85.8%。企業出的錢多半投向自己的產品，基礎研究與其他產業能分到多少，要看政府出的那一成多。",
-        "en": "National R&D spending passed NT$1 trillion for the first time, 85.8% of it from the private sector. Company money mostly goes into company products; how much reaches basic research and other industries depends on the government's smaller share."
+        "zh-TW": "全國研發經費達 11,380 億元，民間部門出資 86.2%。企業出的錢多半投向自己的產品，基礎研究與其他產業能分到多少，要看政府出的那一成多。",
+        "en": "National R&D spending reached NT$1.138 trillion, 86.2% of it from the private sector. Company money mostly goes into company products; how much reaches basic research and other industries depends on the government's smaller share."
       },
       "articles": ["Technology/科技園區發展", "Technology/半導體產業"]
     },
@@ -2978,7 +2979,7 @@
         "zh-TW": "每人每年肉類供給量",
         "en": "Meat supply per person per year"
       },
-      "value": 86.8,
+      "value": 91.6,
       "format": "number",
       "decimals": 1,
       "unit": {
@@ -2986,26 +2987,26 @@
         "en": "kg"
       },
       "period": {
-        "zh-TW": "2024 年",
-        "en": "2024"
+        "zh-TW": "2025 年",
+        "en": "2025"
       },
-      "asOf": "2024-12-31",
+      "asOf": "2025-12-31",
       "source": {
         "agency": {
           "zh-TW": "農業部統計處",
           "en": "Ministry of Agriculture"
         },
-        "url": "https://www.moa.gov.tw/ws.php?id=2516830"
+        "url": "https://agrstat.moa.gov.tw/moasdweb/inquire/Indicator.aspx"
       },
       "basis": "official",
       "cadence": "annual",
       "insight": {
-        "zh-TW": "跟穀類（87.6 公斤）幾乎一樣多，是白米的兩倍；蔬菜 108.8、水果 104.3 公斤最多。",
-        "en": "Almost the same as cereals (87.6 kg) and twice the rice; vegetables (108.8 kg) and fruit (104.3 kg) top the list."
+        "zh-TW": "比前一年增加 5.9%，已是白米（41.8 公斤）的兩倍多；2024 年（86.8 公斤）已與穀類（87.6 公斤）幾乎一樣多。",
+        "en": "Up 5.9% from a year earlier and more than twice white rice (41.8 kg); by 2024 (86.8 kg) it already nearly matched all cereals (87.6 kg)."
       },
       "why": {
-        "zh-TW": "每人每年 86.8 公斤肉，按重量算已經跟穀類一樣多，是白米的兩倍。餐桌上的主角換了，台灣吃進去的熱量也只有三成是自己生產的。",
-        "en": "At 86.8 kg per person a year, meat now matches grains by weight and is twice the amount of white rice. The table has a new centrepiece, and only about 30% of the calories Taiwan eats are produced at home."
+        "zh-TW": "每人每年 91.6 公斤肉，按重量算是白米（41.8 公斤）的兩倍多。餐桌上的主角換了，台灣吃進去的熱量也只有三成是自己生產的。",
+        "en": "At 91.6 kg per person a year, meat is now more than twice the weight of white rice (41.8 kg). The table has a new centrepiece, and only about 30% of the calories Taiwan eats are produced at home."
       },
       "articles": ["Food/台灣滷肉飯", "Culture/神豬"],
       "threads": ["bowl"]

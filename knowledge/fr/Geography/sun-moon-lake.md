@@ -1,6 +1,6 @@
 ---
 title: "Le lac du Soleil et de la Lune : sous 18,18 mètres d'eau, le cœur de Taïwan submergé et révélé"
-description: "En 2026, le lac du Soleil et de la Lune est la plus grande batterie mondiale de pompage-turbinage, mais aussi le territoire ancestral perdu du peuple thao. Depuis que l'élévation du niveau de l'eau de 18,18 mètres, en 1934, a transformé sa géographie, ce lac, entre haut lieu touristique et cœur énergétique, porte un siècle de migrations ethniques et de miracles électriques."
+description: "En 2026, le lac du Soleil et de la Lune sert de réservoir supérieur au plus grand système de pompage-turbinage de Taïwan. C’est aussi le territoire ancestral perdu du peuple thao. Depuis que l'élévation du niveau de l'eau de 18,18 mètres, en 1934, a transformé sa géographie, ce lac, entre haut lieu touristique et cœur énergétique, porte un siècle de migrations ethniques et de miracles électriques."
 date: 2026-04-27
 author: 'Taiwan.md Contributors'
 category: 'Geography'

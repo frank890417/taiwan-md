@@ -13,9 +13,9 @@ readingTime: 8
 curation: 'incubating'
 curationReason: 'thin'
 translatedFrom: 'Geography/野柳.md'
-sourceCommitSha: '22286539e'
-sourceContentHash: 'sha256:061c7b5484113eed'
-sourceBodyHash: 'sha256:e080c9e068d13667'
+sourceCommitSha: '9b529b791'
+sourceContentHash: 'sha256:f3ff8d8975cb1b66'
+sourceBodyHash: 'sha256:e3274096a50d40af'
 translatedAt: '2026-11-05T02:49:40.819477+00:00'
 ---
 
@@ -28,7 +28,7 @@ Kini saat memasuki Taman Geologi Yehliu, wisatawan yang mencari Ratu Kepala past
 
 ### Dari "Tanjung Setan" ke "Kura-kura Yehliu"
 
-Pada era Pelayaran Besar, peta pelayaran orang Spanyol menandai tanjung menonjol ini sebagai "Punto Diablos", bermakna "Tanjung Setan". [^2] Kapal-kapal yang melintas perairan utara Taiwan saat itu sering tenggelam akibat arus bawah berbahaya dan karang tersembunyi yang padat, membuat para pelaut penuh rasa takut hormat. Menariknya, warga lokal yang tidak mengerti bahasa Spanyol salah mendengar "Diablos" (setan) sebagai "ia-los", yang kemudian berevolusi menjadi pengucapan bahasa Taiwan "Yehliu" (ia-liu). [^3]
+Pada era penjelajahan laut, para pelaut Spanyol menyebut tanjung ini “Punto Diablos”, yang berarti “Tanjung Setan”. Nama tersebut juga tercatat pada peta lama kawasan Taipei Raya yang dibuat oleh orang Belanda. [^2] Kapal-kapal yang melintas perairan utara Taiwan saat itu sering tenggelam akibat arus bawah berbahaya dan karang tersembunyi yang padat, membuat para pelaut penuh rasa takut hormat. Menariknya, warga lokal yang tidak mengerti bahasa Spanyol salah mendengar "Diablos" (setan) sebagai "ia-los", yang kemudian berevolusi menjadi pengucapan bahasa Taiwan "Yehliu" (ia-liu). [^3]
 
 Dari ketinggian, tanjung sepanjang sekitar 1.700 meter ini menyerupai seekor kura-kura raksasa yang menyelam ke laut, sehingga warga lokal menamainya "Kura-kura Yehliu". Pembentukan "kura-kura raksasa" ini dapat ditelusuri hingga 22 juta tahun lalu pada batupasir Lapisan Daliáo, dan terangkat 6 juta tahun lalu selama Orogeni Penghu. [^4] Seluruh Yehliu adalah gunung satu sisi yang condong 20 derajat ke tenggara, dinobatkan oleh para ahli geologi sebagai "tempat paling mirip Mars di darat", kekayaan lanskapnya layaknya museum alami.
 
@@ -52,7 +52,7 @@ Debat lebih mendalamnya: apakah kita harus campur tangan alam? Suatu survei 2014
 
 ### Dewa Penjaga "Dari Air, Melalui Api"
 
-Selain keajaiban geologi, jiwa Yehliu tercermin dalam budaya keagamaan uniknya. Setiap Cap Go Meh, Pura Baoan Yehliu menggelar upacara "Bersih Pelabuhan Dewa" (神明淨港) satu-satunya di seluruh Taiwan. Tradisi ini bermula 1820 (tahun ke-25 Jiaqing Dinasti Qing), saat sebuah perahu layar tanpa nahkoda membawa patung Dewa Pembuka Zhangzhou (開漳聖王) terbawa arus ke pelabuhan Yehliu, setelah warga menyambut patung itu, wabah penyakit tiba-tiba hilang. [^8]
+Selain keajaiban geologi, jiwa Yehliu tercermin dalam budaya keagamaan uniknya. Setiap Cap Go Meh, Pura Baoan Yehliu menggelar upacara "Bersih Pelabuhan Dewa" (神明淨港) satu-satunya di seluruh Taiwan. Menurut cerita setempat, pada 1820 (tahun ke-25 masa pemerintahan Jiaqing dari Dinasti Qing), sebuah kapal tanpa awak yang membawa patung Kaizhang Shengwang dan bahan bangunan terombang-ambing di luar pelabuhan Yehliu. Warga membawa patung itu ke darat dan mendirikan kuil untuk menempatkannya. Cerita lain mengaitkan awal ritual bersih pelabuhan dengan sebuah kapal karam pada akhir masa Qing. Atas petunjuk sang dewa, warga mengusung tandu suci ke dalam air saat Cap Go Meh untuk meninjau pelabuhan. [^8]
 
 Dalam upacara, orang-orang kuat mengangkang palanquin dewa melompat ke air pelabuhan yang dingin (bersih pelabuhan), lalu berjalan kaki telanjang di atas arang membara (lalu api), melambangkan "dari air, lewat api", memohon kelautan aman dan hasil tangkapan melimpah. [^9] Festival penuh kehidupan dan tangguh ini membentuk kontras tajam dengan Ratu Kepala yang diam-diam sirna di tepi pantai.
 
