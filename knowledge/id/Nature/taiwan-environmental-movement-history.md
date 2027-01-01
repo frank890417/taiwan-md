@@ -1,16 +1,16 @@
 ---
-title: 'Sejarah Gerakan Lingkungan Taiwan'
-description: 'Pada tahun 1982, mahasiswa Universitas Taiwan menentang pembangunan pabrik DuPont di Lukang, yang menandai dimulainya gerakan lingkungan di Taiwan; pada tahun 1986, Insiden Tiram Hijau mengungkap polusi logam berat di pesisir Tainan; pada tahun 1987, Aliansi Perlindungan Lingkungan didirikan; dan pada tahun 1988, "Parade Besar Anti-Nuklir Saya Cinta Taiwan" menarik puluhan ribu peserta. Pada tahun 2000, tumpahan minyak dari kapal kargo Amas merusak perairan Kenting; pada tahun 2018, pemerintah menerapkan pembatasan plastik, dan sejak tahun 2021, kedai minuman berantai melarang penggunaan sedotan plastik. Perairan Taiwan memiliki 32 spesies paus dan lumba-lumba, dengan sekitar 14.000 metrik ton sampah dibersihkan dari pesisir setiap tahunnya. Sejak saat itu, pola gerakan berubah dari aksi protes menjadi advokasi kebijakan dan pengawasan.'
+title: 'Sejarah Gerakan Lingkungan di Taiwan'
+description: 'Gerakan lingkungan Taiwan dimulai dari aksi anti-polusi tahun 1986, gerakan anti-nuklir, hingga advokasi kebijakan pengurangan plastik dan perlindungan laut saat ini.'
 date: 2026-03-20
 category: 'Nature'
 tags:
   [
-    'Gerakan Lingkungan',
-    'Perlindungan Lingkungan',
-    'Gerakan Sosial',
-    'Gerakan Anti-Nuklir',
-    'Polusi Udara',
-    'Perlindungan Laut',
+    'gerakan lingkungan',
+    'perlindungan lingkungan',
+    'gerakan sosial',
+    'gerakan anti-nuklir',
+    'polusi udara',
+    'perlindungan laut',
   ]
 subcategory: '保育與環境'
 author: 'Taiwan.md Contributors'
@@ -24,104 +24,104 @@ imageSource: 'https://commons.wikimedia.org/wiki/File:1995.9.3_%E5%85%A8%E5%9C%8
 readingTime: 12
 curation: 'incubating'
 translatedFrom: 'Nature/台灣環境運動史.md'
-sourceCommitSha: '66d82982de'
-sourceContentHash: 'sha256:cbbf72d4561854f5'
-sourceBodyHash: 'sha256:3fd7536d13ffa312'
-translatedAt: '2026-12-17T02:44:20.397190+00:00'
+sourceCommitSha: 'b3a481b613'
+sourceContentHash: 'sha256:616741013932a44f'
+sourceBodyHash: 'sha256:f615881e263c78f9'
+translatedAt: '2027-01-01T18:16:11+08:00'
+translatedBy: 'ollama:gemma4:26b'
 ---
 
-# Sejarah Gerakan Lingkungan Taiwan
+# Sejarah Gerakan Lingkungan di Taiwan
 
-Gerakan lingkungan Taiwan berkembang seiring proses demokratisasi, dimulai dari perlawanan anti-polusi awal 1980-an, secara bertahap membentuk jaringan aksi perlindungan lingkungan yang beragam. Gerakan-gerakan ini bukan sekadar perlindungan lingkungan semata, lebih dari itu memantau renungan mendalam masyarakat Taiwan terhadap model pembangunan, kualitas hidup, dan keadilan antargenerasi.
+Gerakan lingkungan di Taiwan berkembang seiring dengan proses demokratisasi, dimulai dari aksi protes anti-polusi pada awal 1980-an, dan secara bertahap membentuk jaringan aksi perlindungan lingkungan yang beragam. Gerakan-gerakan ini bukan sekadar perlindungan lingkungan semata, melainkan mencerminkan pemikiran mendalam masyarakat Taiwan mengenai model pembangunan, kualitas hidup, dan keadilan antargenerasi.
 
-## Fase Kemulakan: Perlawanan Anti-Polusi (1980-1990-an)
+## Masa Pertumbuhan: Protes Anti-Polusi (1980-an–1990-an)
 
-Titik awal gerakan lingkungan Taiwan dapat ditelusuri ke beberapa peristiwa polusi mayor pada 1980-an. Tahun 1982, mahasiswa Universitas Taiwan di Lukang menentang pembangunan pabrik DuPont, menjadi simbol awal gerakan lingkungan. Berikutnya terjadi perlawanan Houjin Wu-ching, gerakan anti-waduk Meinong, semuanya menampilkan respons langsung masyarakat terhadap polusi industri berat.
+Titik awal gerakan lingkungan di Taiwan dapat ditelusuri kembali ke beberapa peristiwa polusi besar pada tahun 1980-an. Pada tahun 1985, perusahaan Amerika, DuPont, mengajukan permohonan kepada Kementerian Ekonomi untuk mendirikan pabrik di Lukang; pada tahun 1986, Asosiasi Penyelamatan Diri Penduduk Lukang (鹿港居民組織自救會) meluncurkan "Gerakan Anti-DuPont", yang menjadi simbol awal gerakan lingkungan. Selanjutnya, protes terhadap pembangkit listrik tenaga gas ringan di Houjin dan gerakan anti-bendungan di Meinong menunjukkan reaksi langsung masyarakat terhadap polusi industri berat.
 
-Gerakan lingkungan masa ini bermuatan "anti-pembangunan" yang kental. Masyarakat menghadapi ancaman kesehatan langsung: polusi udara, kerusakan kualitas air, polusi logam berat tanah. Peristiwa "Tiram Hijau" 1986 mengungkap masalah polusi logam berat di pesisir Tainan, memicu perhatian nasional. Saat itu Taiwan berada di tahap take-off ekonomi, pemikiran "ekonomi dulu, lingkungan belakangan" mendominasi kebijakan, perlawanan lingkungan sering dipandang sebagai hambatan kemajuan.
+Gerakan lingkungan pada periode ini memiliki nuansa kuat "anti-pembangunan". Masyarakat menghadapi ancaman kesehatan secara langsung: polusi udara, penurunan kualitas air, dan polusi logam berat di tanah. Peristiwa Tiram Hijau (綠牡蠣事件) pada tahun 1986 mengungkap bahwa limbah logam dan cairan kimia telah mencemari muara Sungai Erren, yang merugikan budidaya tiram di sekitar Qiaotou, Kaohsiung, dan menarik perhatian nasional. Saat itu, Taiwan sedang berada dalam tahap pertumbuhan ekonomi yang pesat, di mana pola pikir "utamakan pembangunan ekonomi, baru perlindungan lingkungan" mendominasi pembuatan kebijakan, sehingga protes lingkungan sering dianggap sebagai penghambat kemajuan.
 
-Aliansi Perlindungan Lingkungan didirikan 1987, menjadi organisasi lingkungan berskala nasional pertama di Taiwan. Filosofi pendiriannya "meninggalkan Taiwan yang bersih untuk cucu-cicit", memantau renungan masyarakat saat itu terhadap harga pembangunan.
+Aliansi Perlindungan Lingkungan (環保聯盟) didirikan pada tahun 1987, menjadi organisasi perlindungan lingkungan nasional pertama di Taiwan. Pendiriannya mencerminkan refleksi masyarakat saat itu terhadap biaya dari sebuah pembangunan.
 
-## Garis Perlawanan Gerakan Anti-Nuklir yang Berkelanjutan
+## Garis Depan Gerakan Anti-Nuklir yang Berkelanjutan
 
-Gerakan anti-nuklir Taiwan bermula 1980-an, berlangsung lebih dari tiga dekade hingga kini. Pasca bencana nuklir Chernobyl 1985, suara anti-nuklir di Taiwan semakin keras. "Parade Besar Aku Cinta Taiwan Anti-Nuklir" 1988 menarik puluhan ribu peserta, menjadi tonggak penting sejarah gerakan lingkungan Taiwan.
+Gerakan anti-nuklir di Taiwan dimulai sejak 1980-an dan masih berlanjut selama lebih dari tiga puluh tahun. Setelah bencana nuklir Chernobyl pada tahun 1986, gelombang anti-nuklir di Taiwan menguat. Pada 24 April 1988, kelompok anti-nuklir mengadakan pawai anti-nuklir nasional pertama di Taipei dengan sekitar dua ribu peserta, yang menjadi tonggak penting dalam sejarah gerakan lingkungan Taiwan.
 
-Kontroversi PLTN-4 (Nuklir-4) menjadi medan perang utama gerakan anti-nuklir. Mulai dibangun 1999, diseal 2014, hingga referendum pembangunan ulang 2021, isu Nuklir-4 melintasi pemerintah berbeda, generasi berbeda. 2000 pemerintah Chen Shui-bian mengumumkan hentian pembangunan Nuklir-4, tapi terpaksa melanjutkan kembali di bawah tekanan legislatif dan partai oposisi. 2014 pemerintah Ma Ying-jeou memutuskan menyegel Nuklir-4, 2021 kasus referendum "Bangun Kembali Nuklir-4" ditolak, sementara menutup kontroversi ini.
+Kontroversi Pembangkit Listrik Tenaga Nuklir Unit ke-4 (Nuke 4) menjadi medan tempur utama gerakan anti-nuklir. Dimulai dari pembangunannya pada tahun 1999, penutupan pada tahun 2015, hingga referendum untuk memulai kembali pada tahun 2021, isu Nuke 4 melintasi berbagai pemerintahan dan generasi yang berbeda. Pada tahun 2000, pemerintahan Chen Shui-bian mengumumkan penghentian pembangunan Nuke 4, namun konstruksi dilanjutkan kembali di bawah tekanan Legislatif dan partai oposisi. Pada tahun 2014, pemerintahan Ma Ying-jeou memutuskan untuk menutup Nuke 4, dan pada tahun 2021, usulan referendum "Memulai Kembali Nuke 4" ditolak, yang untuk sementara memberikan titik akhir pada kontroversi ini.
 
-Ciri gerakan anti-nuklir adalah partisipasi lintas generasi. Dari para sarjana awal, ke Aliansi Ibu dan Profesor, organisasi mahasiswa, hingga generasi muda terkini, semua lapisan usia memiliki saluran partisipasi. Parade Besar Anti-Nuklir setiap Maret menjadi acara tahunan gerakan lingkungan Taiwan.
+Ciri khas gerakan anti-nuklir adalah partisipasi lintas generasi. Mulai dari para akademisi dan ahli di masa awal, kemudian Aliansi Profesor Ibu (媽媽教授聯盟), organisasi mahasiswa, hingga generasi muda dalam beberapa tahun terakhir, berbagai kelompok usia memiliki saluran untuk berpartisipasi. Pawai besar anti-nuklir sering diadakan pada musim semi dan sempat menjadi acara tahunan terbesar dalam gerakan lingkungan Taiwan.
 
-## Perlawanan Panjang Penanggulangan Polusi Udara
+## Perjuangan Panjang Pengendalian Polusi Udara
 
-Masalah polusi udara Taiwan mulai mendapat perhatian serius akhir 1990-an. Kawasan petrokimia tengah-selatan, PLTU, pabrik baja menimbulkan masalah kualitas udara serius. 2015 WHO menetapkan PM2.5 sebagai karsinogen golongan 1, perhatian masyarakat Taiwan terhadap polusi udara mencapai tingkatan baru.
+Masalah polusi udara di Taiwan mulai mendapat perhatian serius pada akhir 1990-an. Kawasan industri petrokimia, pembangkit listrik tenaga uap, dan pabrik baja di bagian tengah dan selatan menyebabkan masalah kualitas udara yang parah. Setelah International Agency for Research on Cancer (IARC) di bawah Organisasi Kesehatan Dunia (WHO) mengklasifikasikan polusi udara luar ruangan (dengan partikel tersuspensi sebagai komponen utama) sebagai karsinogen Kelas 1, perhatian masyarakat Taiwan terhadap polusi udara mencapai tingkat baru.
 
-PLTU Taichung menjadi fokus perlawanan polusi udara. PLTU batubara terbesar di dunia ini, setiap tahun memancarkan sekitar 55 juta ton CO2. Pemerintah daerah dan pusat berkali-kali bentrok soal kebijakan pengurangan batubara, memantau kompleksitas transisi energi.
+Pembangkit Listrik Tenaga Uap Taichung menjadi pusat perjuangan anti-polusi udara. Pabrik ini pernah menjadi salah satu pembangkit listrik tenaga batu bara terbesar di dunia dan merupakan pusat kontroversi pengurangan karbon di wilayah tengah. Konflik antara pemerintah daerah dan pemerintah pusat mengenai kebijakan pengurangan batu bara mencerminkan kompleksitas transisi energi.
 
-Masalah polusi udara Kaohsiung lebih kompleks. Daerah Dalinpu dikelilingi kawasan petrokimia, warga setempat jangka panjang menghadapi risiko kesehatan. 2018 Pemerintah Kota Kaohsiung memulai rencana relokasi desa Dalinpu, tapi kemajuan lambat, menunjukkan penyelesaian masalah keadilan lingkungan butuh kehendak politik lebih besar.
+Masalah polusi udara di wilayah Kaohsiung jauh lebih rumit. Wilayah Dalinpu dikelilingi oleh kawasan industri petrokimia, sehingga penduduk setempat menghadapi risiko kesehatan jangka panjang. Pada tahun 2016, Eksekutif Yuan menginstruksikan agar relokasi desa Dalinpu dimasukkan ke dalam perencanaan taman industri sirkulasi material baru; rencana taman tersebut disetujui pada tahun 2019, namun kemajuannya lambat, menunjukkan bahwa penyelesaian masalah keadilan lingkungan membutuhkan lebih banyak kemauan politik.
 
-Kabupaten Changhua karena berdekatan PLTU Taichung, ditambah polusi industri sendiri, kualitas udara tahunan buruk. Organisasi lingkungan setempat mendorong "Aliansi Besar Pengurangan Batubara Changhua", menuntut pemerintah aktif mengurangi pembangkitan batubara.
+Kabupaten Changhua sering kali memiliki kualitas udara yang buruk karena kedekatannya dengan Pembangkit Listrik Tenaga Uap Taichung serta polusi industri di wilayahnya sendiri. Kelompok seperti Aliansi Perlindungan Lingkungan Changhua terus turun ke jalan, dan pada tahun 2017, mereka bergabung dalam pawai besar anti-polusi udara di wilayah tengah.
 
-## Kebangkitan Kesadaran Perlindungan Lautan
+## Bangkitnya Kesadaran Perlindungan Laut
 
-Taiwan dikelilingi lautan, tapi perhatian terhadap perlindungan lautan relatif terlambat. 1990-an mulai, masalah polusi lautan bertahap mendapat perhatian. Peristiwa bocor minyak tanker MV Amorgos 2000 mencemari perairan Kenting parah, menjadi titik balik perlindungan lautan Taiwan.
+Taiwan dikelilingi oleh laut, namun perhatian terhadap perlindungan laut relatif datang belakangan. Sejak 1990-an, masalah polusi laut mulai mendapat perhatian. Pada tahun 2001, kandasnya kapal kargo Amas yang menyebabkan kebocoran minyak dan mencemari terumbu karang di kawasan konservasi ekologi Longkeng, Kenting, menjadi titik balik perlindungan laut di Taiwan.
 
-Masalah sampah lautan jadi fokus 2010-an. Menurut statistik EPA, pesisir Taiwan tiap tahun membersihkan sekitar 14.000 ton sampah, di mana produk plastik sekitar 70%. Data ini membuat masyarakat mulai menghadapi masalah "plastik lautan" dengan serius.
+Masalah sampah laut menjadi fokus pada tahun 2010-an. Volume pembersihan hingga kini masih sangat besar: menurut statistik Administrasi Pengelolaan Lingkungan Kementerian Lingkungan Hidup, pada tahun 2025 total sampah pesisir yang dibersihkan di seluruh Taiwan mencapai 84.000 metrik ton.
 
-Ekologi terumbu karang perairan Taiwan juga terancam. Terumbu karang Kenting, Pulau Hijau (Ludau), Pulau Anggrek (Lanyu) karena perubahan iklim, polusi, eksploitasi berlebihan mengalami pembelahan putih. Organisasi konservasi lautan mulai mendorong program restorasi terumbu karang, tapi efektivitasnya masih perlu diamati.
+Ekosistem terumbu karang di perairan Taiwan juga menghadapi ancaman. Terumbu karang di Kenting, Pulau Hijau (Lüdao), dan Pulau Orchid (Lanyu) mengalami pemutihan akibat perubahan iklim, polusi, dan eksploitasi berlebihan. Organisasi konservasi laut mulai mendorong program restorasi terumbu karang, namun efektivitasnya masih perlu dipantau.
 
-Konservasi paus dan lumba-lumba aspek penting lainnya. Perairan Taiwan ada 32 spesies paus/lumba-lumba, tapi aktivitas perikanan, kebisingan kapal, kerusakan habitat semuanya mengancam mereka. Persatuan Paus-Lumba-lumba Tionghoa (Chinese Cetacean Society) dll mendorong penyelamatan dan konservasi paus-lumba-lumba, serta mengadvokasi pembentukan kawasan perlindungan lautan.
+Konservasi mamalia laut adalah aspek penting lainnya. Data dari Administrasi Konservasi Laut menunjukkan bahwa dalam 20 tahun terakhir terdapat 32 spesies paus dan lumba-lumba di sekitar Taiwan, namun aktivitas perikanan, kebisingan kapal, dan kerusakan habitat menjadi ancaman bagi mereka. Organisasi seperti Asosiasi Paus dan Lumba-lumba Tiongkok (中華鯨豚協會) mendorong upaya penyelamatan dan konservasi mamalia laut serta mengadvokasi penetapan kawasan perlindungan laut.
 
-## Gerakan Pengurangan Plastik dengan Partisipasi Masyarakat Luas
+## Partisipasi Masyarakat dalam Gerakan Pengurangan Plastik
 
-2018 pemerintah mulai menerapkan "Kebijakan Pembatasan Plastik", minimarket tidak lagi menyediakan tas plastik gratis. Kebijakan ini memicu "Gerakan Pengurangan Plastik", dari peraturan pemerintah berubah jadi gerakan rakyat.
+Sejak tahun 2002, pemerintah telah membatasi penyediaan kantong plastik gratis di toko ritel besar, supermarket, dan minimarket, dan pada tahun 2018 memperluas pengawasan dari 7 kategori menjadi 14 kategori. Kebijakan ini memicu "Gerakan Pengurangan Plastik", yang berubah dari sekadar peraturan pemerintah menjadi gerakan masyarakat luas.
 
-Ciri gerakan pengurangan plastik adalah "gaya hidup". Berbeda dengan anti-nuklir, anti-polusi udara butuh pengetahuan profesional, pengurangan plastik adalah aksi lingkungan yang bisa dilakukan semua orang. Bawa tas belanja sendiri, gunakan gelas ramah lingkungan, tolak alat makan sekali pakai jadi budaya sosial baru.
+Ciri khas gerakan pengurangan plastik adalah sifatnya yang "merakyat". Berbeda dengan isu anti-nuklir atau polusi udara yang memerlukan pengetahuan profesional, pengurangan plastik adalah aksi lingkungan yang dapat diikuti oleh setiap orang. Membawa tas belanja sendiri, menggunakan gelas ramah lingkungan, dan menolak alat makan sekali pakai telah menjadi tren sosial baru.
 
-Organisasi lingkungan mendorong program "Lautan Tanpa Plastik", gabung pembersihan pantai, edukasi, advokasi kebijakan. Persatuan Perlindungan Liar (Society for Wilderness), Yayasan Pendidikan Lautan Arus Kuroshio (Kuroshio Ocean Education Foundation) dll rutin mengadakan aktivitas bersih pantai. Kegiatan ini menarik banyak relawan, termasuk karyawan perusahaan, organisasi mahasiswa, masyarakat umum.
+Kelompok lingkungan mendorong program "Lautan Tanpa Plastik", yang menggabungkan pembersihan pantai, edukasi, dan advokasi kebijakan. Organisasi seperti Wildlands Conservation Association (荒野保護協會) dan Yayasan Kebudayaan dan Pendidikan Kelautan Kuroshio (黑潮海洋文教基金會) secara rutin mengadakan kegiatan pembersihan pantai. Kegiatan ini menarik banyak sukarelawan, termasuk karyawan perusahaan, organisasi mahasiswa, hingga masyarakat umum.
 
-Minimarket, toko minuman jadi fokus implementasi kebijakan pengurangan plastik. 2021 mulai, minimarket rantai larang sedotan plastik, ganti sedotan kertas atau bahan terurai hayati. Meskipun awalnya memicu keluhan konsumen, tapi bertahap diterima.
+Sedotan adalah fokus implementasi lainnya. Mulai Juli 2019, departemen pemerintah, sekolah, pusat perbelanjaan, dan restoran cepat saji tidak diperbolehkan menyediakan sedotan plastik sekali pakai untuk konsumsi di tempat. Meskipun awalnya memicu keluhan konsumen, hal ini secara bertahap mulai diterima.
 
-## Ciri Baru Gerakan Lingkungan Kontemporer
+## Karakteristik Baru Gerakan Lingkungan Kontemporer
 
-Masuk abad 21, gerakan lingkungan Taiwan menampilkan beberapa ciri baru:
+Memasuki abad ke-21, gerakan lingkungan di Taiwan menunjukkan beberapa karakteristik baru:
 
-**Pluralisme isu**: Dari perlawanan polusi tunggal perluas ke perubahan iklim, keanekaragaman hayati, keadilan lingkungan dll. Aliansi Iklim Pemuda, Persatuan Perencanaan Lingkungan Taiwan dll organisasi baru, memperhatikan isu lingkungan lebih luas.
+**Diversifikasi Isu**: Meluas dari sekadar protes polusi tunggal menjadi isu perubahan iklim, keanekaragaman hayati, keadilan lingkungan, dan lain sebagainya. Organisasi baru seperti Aliansi Iklim Pemuda (青年氣候聯盟) dan Asosiasi Perencanaan Lingkungan Taiwan (台灣環境規劃協會) memperhatikan isu lingkungan yang lebih luas.
 
-**Regenerasi generasi**: Generasi muda lewat media sosial, aksi jalanan ikut gerakan lingkungan. Hari Aksi Iklim Global 2019, Taiwan juga ada mahasiswa respon "Mogok Sekolah Demi Iklim", menampilkan pewarisan kesadaran lingkungan antargenerasi.
+**Pergantian Generasi**: Generasi muda berpartisipasi dalam gerakan lingkungan melalui media sosial dan aksi jalanan. Pada Hari Aksi Iklim Global tahun 2019, siswa di Taiwan merespons dengan "Mogok demi Iklim" (為氣候罷課), menunjukkan adanya pewarisan kesadaran lingkungan antar generasi.
 
-**Wacana ilmiah**: Organisasi lingkungan lebih berat bukti ilmiah, bekerjasama akademisi monitoring lingkungan, penilaian risiko kesehatan. Pendorongan isu polusi udara massal memanfaatkan data kesehatan dan penelitian epidemiologi.
+**Diskursus Ilmiah**: Kelompok lingkungan kini lebih mengutamakan bukti ilmiah dan bekerja sama dengan akademisi untuk melakukan pemantauan lingkungan serta penilaian risiko kesehatan. Dorongan isu polusi udara banyak menggunakan data kesehatan dan penelitian epidemiologi.
 
-**Partisipasi kebijakan**: Dari mode perlawanan dulu beralih ke advokasi dan pengawasan kebijakan. Organisasi lingkungan aktif ikut penilaian dampak lingkungan, konsultasi kebijakan, berusaha mendorong reformasi di dalam sistem.
+**Partisipasi Kebijakan**: Beralih dari pola protes masa lalu menuju advokasi kebijakan dan pengawasan. Kelompok lingkungan secara aktif berpartisipasi dalam Analisis Mengenai Dampak Lingkungan (AMDAL), konsultasi kebijakan, dan mencoba mendorong reformasi di dalam sistem.
 
-**Koneksi internasional**: Organisasi lingkungan Taiwan mulai ikut jaringan lingkungan internasional, kerjasama pertukaran dengan organisasi lingkungan Asia-Pasifik. Perubahan iklim, perlindungan lautan dll isu global, mendorong gerakan lokal ke standar internasional.
+**Koneksi Internasional**: Kelompok lingkungan Taiwan mulai berpartisipasi dalam jaringan lingkungan internasional serta melakukan pertukaran dan kerja sama dengan organisasi lingkungan di kawasan Asia-Pasifik. Isu global seperti perubahan iklim dan perlindungan laut mendorong gerakan lokal untuk terhubung dengan dunia internasional.
 
 ## Tantangan dan Prospek
 
 Gerakan lingkungan di Taiwan menghadapi beberapa tantangan berkelanjutan:
 
-**Tekanan Pembangunan Ekonomi**: Dalam kompetisi global, menyeimbangkan perlindungan lingkungan dengan pertumbuhan ekonomi tetap menjadi hal yang sulit. Transisi energi dan transformasi industri memerlukan perencanaan jangka panjang serta konsensus sosial.
+**Tekanan Pembangunan Ekonomi**: Dalam kompetisi global, menjaga keseimbangan antara perlindungan lingkungan dan pertumbuhan ekonomi tetaplah sulit. Transisi energi dan transformasi industri membutuhkan perencanaan jangka panjang serta konsensus sosial.
 
-**Risiko Politisasi**: Isu lingkungan mudah dipolitisasi, yang dapat memengaruhi keberlanjutan kebijakan. Kebijakan energi nuklir adalah contoh nyata, di mana partai politik yang berbeda memiliki posisi yang berbeda saat berkuasa.
+**Risiko Politisasi**: Isu lingkungan mudah dipolitisasi, yang dapat memengaruhi keberlanjutan kebijakan. Kebijakan nuklir adalah contoh nyata, di mana partai politik yang berbeda memiliki posisi yang berbeda saat berkuasa.
 
-**Perbedaan Konsep Antargenerasi**: Terdapat perbedaan persepsi mengenai nilai-nilai lingkungan di antara generasi yang berbeda, yang memengaruhi basis sosial dalam mendorong kebijakan.
+**Perbedaan Pandangan Antargenerasi**: Terdapat perbedaan persepsi mengenai nilai-nilai lingkungan antar generasi, yang memengaruhi basis sosial dalam mendorong kebijakan.
 
-**Keterbatasan Sumber Daya**: Dibandingkan dengan perusahaan dan pemerintah, sumber daya organisasi lingkungan sangat terbatas, sehingga memengaruhi skala dan keberlanjutan aksi mereka.
+**Keterbatasan Sumber Daya**: Dibandingkan dengan perusahaan dan pemerintah, sumber daya kelompok lingkungan sangat terbatas, yang memengaruhi skala dan keberlanjutan aksi mereka.
 
-Gerakan lingkungan di Taiwan telah mengalami perkembangan selama empat dekade, berevolusi dari protes menentang polusi menjadi tindakan beragam yang mengejar pembangunan berkelanjutan. Proses ini mencerminkan pergeseran nilai-nilai sosial di Taiwan: dari mengejar pertumbuhan cepat menuju penekanan pada kualitas hidup; dari kepentingan pribadi menuju tanggung jawab antargenerasi. Langkah selanjutnya bagi gerakan lingkungan adalah bagaimana membangun mekanisme tata kelola lingkungan yang lebih efektif di dalam sistem demokrasi.
+Setelah empat puluh tahun berkembang, gerakan lingkungan di Taiwan telah berevolusi dari protes anti-polusi menjadi tindakan beragam untuk mengejar pembangunan berkelanjutan. Proses ini mencerminkan perubahan nilai-nilai masyarakat Taiwan: dari mengejar pertumbuhan cepat menuju penghormatan terhadap kualitas hidup; dari kepentingan pribadi menuju tanggung jawab antargenerasi. Langkah selanjutnya bagi gerakan lingkungan adalah bagaimana membangun mekanisme tata kelola lingkungan yang lebih efektif di dalam sistem demokrasi.
 
 **Bacaan Lanjutan**:
 
-- [Diskusi mengenai Taiwan dan Energi Nuklir](/id/society/taiwan-nuclear-debate) — Bagaimana gerakan anti-nuklir tumbuh dari gerakan lingkungan, dan kemudian disusun ulang oleh generasi iklim: sejarah lengkap debat tiga referendum selama empat puluh tahun
-- [Krisis Iklim Taiwan dan Transisi Net Zero](/id/nature/taiwan-climate-change-net-zero-transition) — Bagaimana kesadaran lingkungan bertransformasi menjadi kebijakan transisi net zero tingkat nasional dan restrukturisasi struktur energi
-- [Zebra](/id/people/chi-po-lin) — Film 《Melihat Taiwan》 tahun 2013 membuat seluruh Taiwan melihat bersama di bioskop mengenai harga dari sebuah pembangunan; setelah itu, sengketa lahan dan sedimen sungai dilanjutkan oleh masyarakat setempat
+- [Diskusi mengenai Taiwan dan Energi Nuklir](/id/society/taiwan-nuclear-debate) — Bagaimana gerakan anti-nuklir tumbuh dari gerakan lingkungan, dan bagaimana ia ditata ulang oleh generasi iklim: sejarah lengkap debat tiga referendum selama empat puluh tahun.
+- [Krisis Iklim Taiwan dan Transisi Net Zero](/id/nature/taiwan-climate-change-net-zero-transition) — Bagaimana kesadaran lingkungan bertransformasi menjadi kebijakan transisi net zero tingkat nasional dan restrukturisasi struktur energi.
+- [Zibalin (齊柏林)](/id/people/chi-po-lin) — Film "Seeing Taiwan" tahun 2013 membuat seluruh Taiwan melihat harga dari pembangunan di dalam bioskop; setelah itu, kontroversi mengenai wilayah negara dan sedimen sungai diambil alih oleh masyarakat setempat.
 
 ## Referensi
 
-- [Pusat Penelitian Lingkungan dan Tanah Taiwan](http://www.elt.org.tw/) — Penelitian sejarah dan perkembangan gerakan lingkungan Taiwan
-- [Aliansi Aksi Warga Hijau](https://www.gcaa.org.tw/) — Gerakan anti-nuklir dan advokasi kebijakan lingkungan
-- [Persatuan Perlindungan Liar](https://www.sow.org.tw/) — Konservasi alam dan pendidikan lingkungan
-- [Yayasan Perlindungan Lingkungan Aliansi Ibu Rumah Tangga](https://www.huf.org.tw/) — Lingkungan gaya hidup dan pengawasan kebijakan
-- [Persatuan Informasi Lingkungan Taiwan](https://e-info.org.tw/) — Berita lingkungan dan pelaporan isu
-- [Yayasan Penjamin Hak Lingkungan](https://www.erf.org.tw/) — Hukum lingkungan dan gugatan kepentingan umum
-- Data Statistik Badan Perlindungan Lingkungan Eksekutif Yuan — Data resmi kualitas udara, pengolahan limbah dll
-- 《Taiwan Environmental Movement Overview》, Ho Ming-shu, Ch'un-hsueh Publishing, 2006
-- 《Anti-Nuclear Movement and Taiwan Society》, Fan Yun et al., Taiwan Society Research Journal, 2014
+- [National Digital Library 〈Gerakan Anti-DuPont〉](https://tcmb.culture.tw/zh-tw/detail?id=28310087551&indexCode=MOCCOLLECTIONS) — Pengajuan pabrik tahun 1985 dan Asosiasi Penyelamatan Diri Lukang tahun 1986.
+- [Green Citizen Action League (綠色公民行動聯盟)](https://www.gcaa.org.tw/) — Gerakan anti-nuklir dan advokasi kebijakan lingkungan.
+- [Wildlands Conservation Association (荒野保護協會)](https://www.sow.org.tw/) — Konservasi alam dan edukasi lingkungan.
+- [Yayasan Perlindungan Lingkungan Aliansi Ibu Rumah Tangga (主婦聯盟環境保護基金會)](https://www.huf.org.tw/) — Lingkungan hidup sehari-hari dan pengawasan kebijakan.
+- [Taiwan Environmental Information Network (台灣環境資訊協會)](https://e-info.org.tw/) — Berita lingkungan dan pelaporan isu.
+- [Yayasan Perlindungan Hak Lingkungan (環境權保障基金會)](https://www.erf.org.tw/) — Hukum lingkungan dan litigasi kepentingan publik.
+- Data Statistik Administrasi Perlindungan Lingkungan, Eksekutif Yuan — Data resmi mengenai kualitas udara, pengelolaan limbah, dll.
+- _Green Democracy: A Study of Taiwan's Environmental Movement_, ditulis oleh He Ming-hsiu, Chunxue Publishing, 2006.

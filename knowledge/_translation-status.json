@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2027-01-02T00:00:13+08:00",
-    "zhCommitHead": "91e8e2ef83",
+    "lastUpdated": "2027-01-02T00:02:34+08:00",
+    "zhCommitHead": "1fe2f601d5",
     "totalZh": 1568,
     "activeLanguages": [
       "en",
@@ -21,8 +21,8 @@
     "summary": {
       "en": {
         "total_zh": 1568,
-        "fresh": 1063,
-        "stale": 268,
+        "fresh": 1064,
+        "stale": 267,
         "metadata_stale": 31,
         "missing": 206,
         "orphan": 0
@@ -114484,8 +114484,8 @@
           "sourceContentHash": "sha256:616741013932a44f",
           "sourceBodyHash": "sha256:f615881e263c78f9",
           "translatedAt": "2027-01-01T18:16:06+08:00",
-          "translationLastCommit": "fc7763f4",
-          "translationLastModified": "2026-12-17T11:38:31+08:00",
+          "translationLastCommit": "1fe2f601",
+          "translationLastModified": "2027-01-02T00:00:14+08:00",
           "inferred": false,
           "footnoteDefs": 0,
           "bytes": 18991,
@@ -204728,21 +204728,19 @@
         "en": {
           "path": "en/Food/pineapple-cake.md",
           "translatedFrom": "Food/鳳梨酥.md",
-          "sourceCommitSha": "22286539e",
-          "sourceContentHash": "sha256:9eb46329e221026d",
-          "sourceBodyHash": "sha256:d1a328d777682bdd",
-          "translatedAt": "2026-11-05T04:17:48.804114+00:00",
+          "sourceCommitSha": "c11680e457",
+          "sourceContentHash": "sha256:c873a6ab940692c6",
+          "sourceBodyHash": "sha256:abcbbb8f49afa967",
+          "translatedAt": "2027-01-01T18:15:40+08:00",
           "translationLastCommit": "d6466d0c",
           "translationLastModified": "2026-11-05T13:23:07+08:00",
           "inferred": false,
-          "footnoteDefs": 10,
-          "bytes": 11194,
+          "footnoteDefs": 9,
+          "bytes": 11919,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 4,
-          "diffSummary": "+15 -10"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ja": {
           "path": "ja/Food/pineapple-cake.md",
@@ -222012,8 +222010,8 @@
           "sourceContentHash": "sha256:07618c2d25141204",
           "sourceBodyHash": "sha256:316595e4e0bb67c6",
           "translatedAt": "2027-01-01T18:16:06+08:00",
-          "translationLastCommit": "8a235390",
-          "translationLastModified": "2027-01-01T00:52:51+08:00",
+          "translationLastCommit": "1fe2f601",
+          "translationLastModified": "2027-01-02T00:00:14+08:00",
           "inferred": false,
           "footnoteDefs": 9,
           "bytes": 14157,
@@ -288580,8 +288578,8 @@
           "sourceContentHash": "sha256:8725cba5827e48a2",
           "sourceBodyHash": "sha256:485529569dc2e21d",
           "translatedAt": "2027-01-01T18:16:06+08:00",
-          "translationLastCommit": "99e2295e",
-          "translationLastModified": "2026-11-17T10:10:56+08:00",
+          "translationLastCommit": "1fe2f601",
+          "translationLastModified": "2027-01-02T00:00:14+08:00",
           "inferred": false,
           "footnoteDefs": 11,
           "bytes": 15927,
