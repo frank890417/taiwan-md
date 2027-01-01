@@ -1,17 +1,17 @@
 ---
-title: 'Oyster Omelet: A Taste Evolution from Poverty to National Delicacy'
-description: 'Legends regarding the origin of oyster omelets date back to 1661, when Koxinga''s forces besieged Fort Zeelandia; due to food shortages, sweet potato starch batter and oysters were fried into "pan-fried cakes" as a substitute for grain. After the Zheng regime took control of Taiwan, oysters were included in tax collections, known as the "Oyster Tax." The batter is typically mixed with sweet potato starch and tapioca starch at a ratio of approximately 1:2; while northern styles often use bok choy, Tainan maintains its tradition of using bean sprouts. A notable crossover representative is the Huayuan Oyster Omelet Potato Chips launched in 1986, which has been on the market for 40 years with annual sales reaching 120 million bags and monthly peaks exceeding 10 million bags.'
+title: 'Oyster Omelette: The Taste Evolution from Poverty to National Delicacy'
+description: 'Legends trace oyster omelette''s origins to Koxinga''s 1661 siege of Zeelandia, where sweet potato batter and oysters were fried as "jian chui" (fried hammers) due to food shortages; later, the Zheng administration taxed oysters as "oyster tax." Made with sweet potato starch and potato starch in a 1:2 to 1:2.5 water ratio, regional styles vary from bok choy in the north to bean sprouts in Tainan. Its cultural reach extends to Huayuan''s oyster omelette flavored potato chips, a 40-year market staple.'
 date: 2026-04-26
 category: 'Food'
 tags:
   [
-    'Oyster Omelet',
-    'Taiwanese Snacks',
+    'Oyster Omelette',
+    'Taiwan Street Food',
     'History',
-    'Gourmet Food',
+    'Gastronomy',
     'Culture',
     'Koxinga',
-    'Starch Slurry',
+    'Starch Sauce',
     'Sauce',
     'Huayuan Potato Chips',
   ]
@@ -28,83 +28,84 @@ readingTime: 12
 curation: 'incubating'
 curationReason: 'thin'
 translatedFrom: 'Food/蚵仔煎.md'
-sourceCommitSha: 'f976b8001c'
-sourceContentHash: 'sha256:2d7f3f53fc22a03b'
-sourceBodyHash: 'sha256:dfebf81490e7a3d9'
-translatedAt: '2026-12-17T01:20:25.181659+00:00'
+sourceCommitSha: 'f6a4893888'
+sourceContentHash: 'sha256:899480c7ed8622f4'
+sourceBodyHash: 'sha256:106c8766cced1bcd'
+translatedAt: '2027-01-01T08:52:54+08:00'
+translatedBy: 'ollama:gemma4:26b'
 ---
 
-> **30-second overview**
-> Oyster omelet, Taiwan's beloved national snack, has an origin legend traceable to 1661, when Koxinga besieged Fort Zeelandia: facing food shortages, people improvised a "pan-fried lump" (煎鎚) by frying sweet potato starch slurry with oysters and dried shrimp as a stopgap measure[^1][^2]. The soul of its flavor lies not necessarily in plump oysters, but more in the starch "slurry" (_qian shui_) and the "sauce" — both born to mask poverty[^11]. In terms of technique, sweet potato starch provides the chewy bite, while tapioca starch contributes softness; a ratio of roughly 1:2 is the key to proper starch gelatinization[^3][^8]. Regional flavor differences abound: the north commonly uses bok choy; Tainan insists on bean sprouts; and miso or fermented tofu are each shop's secret ingredient in the sauce[^6][^9]. Oyster omelet has crossed from table to cultural crossover — Hua Yuan's oyster omelet potato chips have been selling for 40 years with annual sales exceeding 120 million bags, becoming a cross-generational flavor symbol of Taiwan[^12][^13].
+> **30-Second Overview**
+> The origins of this beloved Taiwanese national snack are legendary, tracing back to 1661 when Koxinga (Zheng Chenggong) besieged Zeelandia. Due to food shortages, a makeshift solution was created by frying sweet potato batter with oysters to serve as "jian chui" (fried hammers) [^1][^2]. Its gustatory soul lies not necessarily in the plump oysters, but rather in the layer of _qian shui_ (starch sauce) and savory sauce born from a need to mask poverty [^11]. In terms of preparation, sweet potato starch provides the "Q" (chewy) texture while potato starch adds tenderness; maintaining a flour-to-water ratio between 1:2 and 1:2.5 is the key to success [^3][^8]. Regional flavors vary, with the north often using bok choy while Tainan insists on bean sprouts; meanwhile, the use of miso or fermented bean curd in the sauce remains a secret recipe for many vendors [^6][^9]. Oyster omelette has moved from the dining table to cultural crossover—Huayuan's oyster omelette flavored potato chips have been a long-seller for 40 years, becoming a multi-generational taste symbol in Taiwan [^12][^13].
 
 ---
 
-### I. A Wartime Improvisation: From "Pan-Fried Lump" to "Oyster Omelet"
+### I. A Makeshift Measure Amidst War: From "Jian Chui" to Oyster Omelette
 
-In 1661, during the Zheng dynasty period, Koxinga led his forces to besiege the Dutch-held Fort Zeelandia. In the difficult circumstances of a stalled campaign and food shortages, legend holds that people mixed sweet potato starch slurry with locally abundant oysters and dried shrimp to pan-fry a "pan-fried lump," a stopgap that is considered the origin of the Taiwanese national snack we call "oyster omelet"[^1][^2].
+In 1661, during the Kingdom of Tungning period, Koxinga led his troops to besiege the Dutch-occupied Zeelandia. Amidst the stalemate and severe food shortages, stories circulated of locals mixing sweet potato batter with locally abundant oysters and dried shrimp to fry into "jian chui." This makeshift meal is regarded as the precursor to Taiwan's national snack, the oyster omelette [^1][^2].
 
-The historical context of oyster omelet can be traced to an even earlier oyster-farming culture. As far back as the Dutch colonial period, the _Dagregisters van Zeelandia_ contained records about oysters. After Koxinga took control of Taiwan, oysters were incorporated into the tax system under the name "oyster tax" (蠔稅)[^1]. Taiwan's oyster-farming techniques are said to have originated from mainland China; Lukang was reportedly where the bamboo-stake oyster farming method originated, with a history of more than 300 years. Another account holds that in 1719, people from Quanzhou brought oyster-farming techniques into Dongshi, Chiayi, making it another important oyster-cultivation hub[^1]. These historical threads together form the deep cultural foundation beneath this dish.
+The historical context of the oyster omelette can be traced back even further to oyster farming culture. As early as the Dutch colonial period, the _Diary of Zeelandia_ contained records regarding oysters. After Koxinga established his rule in Taiwan, he included oysters in the tax system, known as the "oyster tax" [^1]. Taiwan's oyster farming techniques are said to have originated from mainland China; Lukang was once the birthplace of bamboo-stake oyster cultivation, boasting a history of over 300 years. Other accounts suggest that in 1719, people from Quanzhou brought oyster farming technology to Dongshi, Chiayi, making it another major center for oyster production [^1]. These historical threads together form the deep cultural foundation of this dish.
 
-> **Curator's note**: The oyster omelet's origin story is a concrete example of "scarcity as a cradle for innovation." The wisdom of survival under adversity became, in turn, the taste foundation of a more prosperous era.
+> **Curator's Note**: The origin story of the oyster omelette is a concrete example of "scarcity as a breeding ground for innovation." The wisdom of seeking survival in adversity eventually became the flavor foundation for later eras of abundance.
 
-### II. The Science of Starch Slurry: The Gelatinization Art of Masking Poverty
+### II. The Science of Starch Sauce: The Art of Gelatinization Masking Poverty
 
-The central paradox of oyster omelet is this: **the dish is named after the oyster, but the dominant force in the flavor memory is actually the starch "slurry" and "sauce" — both born to mask poverty**[^11]. This food, which served as a substitute during wartime, has evolved in modern, materially abundant Taiwan into the most representative national street snack, its price even climbing — some night market prices have broken the hundred-NT$-dollar mark, sparking debate about whether a "national snack is no longer affordable for the common people"[^11]. The transformation from "poor people's food" to "national dish" reflects the contours of Taiwan's socioeconomic development.
+The core paradox of the oyster omelette is this: **While the dish is named after the oyster, the dominant element in the sensory memory is actually the layer of _qian shui_ (starch sauce) and savory sauce created to mask poverty** [^11]. This food, which served as a substitute during wartime, has evolved in modern, prosperous Taiwan into one of the most representative national snacks. In fact, prices have continued to climb, with some night market prices exceeding NT$100, sparking discussions about whether "national snacks are no longer for the common people" [^11]. This transition from "poor man's food" to "national delicacy" serves as a microcosm of Taiwan's socio-economic development.
 
-The preparation of oyster omelet appears simple, but behind it lies sophisticated balance and regional wisdom. The starch slurry mixture is key: traditionally sweet potato starch dominates, giving the oyster omelet its characteristic chewy bite; modern recipes add tapioca starch for transparency and softness, and some shops even add rice flour for crispy edges[^3][^4]. Scientifically, this is "gelatinization" (糊化作用) — starch molecules heated in the presence of water, their hydroxyl groups absorbing water and swelling, forming a viscous paste. The ratio of starch to water is typically kept at 1:2 to 1:2.5, ensuring the formation of a crispy-outside, soft-inside structure during frying, while avoiding over-gelatinization that produces a poor texture[^8][^14].
+While making an oyster omelette seems simple, it involves exquisite balance and regional wisdom. The preparation of the batter is critical: traditionally, sweet potato starch is used as the base to provide a chewy "Q" texture; modern recipes add potato starch (_taibai fen_) to increase translucency and tenderness, and some vendors even add rice flour to pursue a crispy edge [^3][^4]. Scientifically, this is the process of "gelatinization," where starch molecules absorb water and expand when heated due to their hydroxyl groups, forming a viscous paste. The ratio of flour to water is typically kept between 1:2 and 1:2.5 to ensure a structure that is crispy on the outside and soft on the inside while avoiding over-gelatinization, which would ruin the texture [^8][^14].
 
-| Starch Type         | Properties Provided    | Notes                                                                                         |
-| :------------------ | :--------------------- | :-------------------------------------------------------------------------------------------- |
-| Sweet potato starch | Chewy bite, resilience | Core of traditional oyster omelet; high water absorption, high viscosity after gelatinization |
-| Tapioca starch      | Transparency, softness | Improves visual appeal and smooth texture; gelatinizes at lower temperature                   |
-| Rice flour          | Crispy edges           | The secret of modern "crispy oyster omelet"; provides hard-crispy texture                     |
+| Starch Type                  | Characteristics Provided | Notes                                                                                                    |
+| :--------------------------- | :----------------------- | :------------------------------------------------------------------------------------------------------- |
+| Sweet Potato Starch          | Chewy, "Q" texture       | The core of traditional oyster omelettes; high water absorption and high viscosity after gelatinization. |
+| Potato Starch (_Taibai fen_) | Translucency, tenderness | Increases visual appeal and smoothness; has a lower gelatinization temperature.                          |
+| Rice Flour                   | Crispy edges             | The secret to modern "crispy-skin" oyster omelettes; provides a firm, crunchy texture.                   |
 
-### III. Regional Insistence on Eggs and Greens: The North-South Flavor Contest
+### III. Regional Persistence in Eggs and Vegetables: The Tug-of-War Between North and South
 
-On the choice of egg, early Taiwan commonly used duck eggs, because the yolks are large, the flavor is rich, and they were easy to obtain. As time progressed, mass production of chicken eggs became widespread, and with duck eggs increasingly redirected into processed products like salted eggs and century eggs, chicken eggs gradually replaced duck eggs as the mainstream choice for oyster omelet[^5]. This change reflects Taiwan's agriculture and dietary habits modernizing — from local sourcing to a broader market supply.
+Regarding the choice of eggs, early Taiwan primarily used duck eggs because they had larger yolks, a richer aroma, and were easily obtained. As times changed and large-scale chicken egg production became widespread—and as duck eggs were increasingly diverted to processed goods like salted eggs or century eggs—chicken eggs gradually replaced duck eggs as the mainstream choice for oyster omelettes [^5]. This shift reflects the modernization of Taiwan's agriculture and dietary habits, moving from local sourcing toward broader market supplies.
 
-As for the greens used, an interesting pattern of regional differences and cultural insistence emerges. In northern Taiwan, bok choy is the primary vegetable for oyster omelet, its mild sweetness complementing the savory oysters; in Tainan, bean sprouts are non-negotiable, because their crisp texture pairs better with the oyster omelet, and bean sprouts are available year-round with a stable supply. In winter, some shops may select crown daisy (tong hao) to add flavor[^6][^7]. These ingredient choices adapted to local conditions embody the distinctiveness of each region's food culture and its commitment to tradition.
+As for the accompanying vegetables, there are interesting regional differences and cultural preferences. In northern Taiwan, bok choy is the most common vegetable used in oyster omelettes; its mild sweetness complements the umami of the oysters. Conversely, Tainan insists on using bean sprouts, believing their crunchy texture is a better match for the dish, and noting that bean sprouts are available year-round with a stable supply. In winter, some vendors may choose crown daisy (_tonghao_) to add flavor [^6][^7]. This localized selection of ingredients embodies the uniqueness of regional food cultures and their adherence to tradition.
 
-### IV. The Soul Sauce: The Hidden Recipe of Miso and Fermented Tofu
+### IV. The Soul Sauce: Hidden Recipes of Miso and Fermented Bean Curd
 
-The key that makes oyster omelet's flavor distinctive is the "soul sauce" that elevates the whole dish. This sauce typically uses ketchup and sweet chili sauce as a base, with sugar and miso for seasoning[^9][^10]. Miso is the secret weapon in the oyster omelet sauce: in addition to providing a layered savory-umami quality, it also brings a mellow depth to the sauce — the hidden key ingredient at many night market oyster omelet stalls[^9]. The fermented flavor of miso complements the fresh sweetness of seafood, giving the sauce richer complexity. Different regions have their sauce characteristics: southern oyster omelet sauces tend to be sweeter, and their color appears more vivid red due to a higher ketchup ratio; some shops in Dongshi, Chiayi add fermented tofu (doufu ru), bringing a distinctive lingering sweetness to the sauce[^11]. These subtle differences give every oyster omelet a distinct regional stamp.
+The key to the unique flavor of an oyster omelette is the "soul sauce" that provides the finishing touch. This sauce is usually based on ketchup and sweet chili sauce, seasoned with sugar and miso [^9][^10]. The use of miso is a secret weapon: beyond providing layers of salty-savory depth, it brings a mellow richness to the sauce, serving as a hidden key for many night market stalls [^9]. The fermented flavor of miso complements the sweetness of the seafood, enriching the sauce's complexity. Different regions also have their own specialties; southern oyster omelette sauces tend to be sweeter and more bright red due to a higher proportion of ketchup; some vendors in the Dongshi area of Chiayi add fermented bean curd (_doufuru_), bringing a unique sweet aftertaste to the sauce [^11]. These subtle differences ensure that every serving of oyster omelette carries a distinct regional imprint.
 
 ### V. Cultural Crossover: From Table to Potato Chip National Symbol
 
-Oyster omelet in Taiwan has crossed from a signature street food into a cultural symbol. The most prominent example is "Hua Yuan Oyster Omelet Potato Chips." This product has been selling continuously for 40 years since its launch in 1986, with annual sales reaching 120 million bags — peak monthly sales exceeding ten million bags[^12][^13]. Interestingly, the inspiration for these potato chips originally came from Japanese "Hiroshima-yaki," but to appeal to the Taiwanese market, the flavor was ultimately named "oyster omelet"[^12]. The strategy of converting a local street food flavor into a snack expanded oyster omelet's cultural influence, making it a cross-generational flavor memory of Taiwan.
+In Taiwan, the oyster omelette has crossed over from a representative snack to a cultural symbol. The most prominent example is "Huayuan Oyster Omelette Flavored Potato Chips." Since its launch in 1986, this product has been a long-seller for 40 years; at its peak, Huayuan's total monthly sales can reach 10 million bags [^12]. Interestingly, the initial inspiration for these chips was Japanese _okonomiyaki_, but to better suit the Taiwanese market, it was ultimately named after the "oyster omelette" flavor [^12]. This strategy of transforming local snack flavors into snacks has expanded the cultural influence of the oyster omelette, making it a multi-generational taste memory in Taiwan.
 
-> **Curator's note**: Hua Yuan's potato chip success transformed oyster omelet from a piping-hot snack into a readily available cross-generational flavor memory — a vivid expression of a Taiwanese cultural symbol in contemporary society.
+> **Curator's Note**: The success of Huayuan potato chips allowed the oyster omelette to evolve from a steaming hot street food into an easily accessible, multi-generational taste memory—a brilliant modern manifestation of a Taiwanese cultural symbol.
 
-### VI. Conclusion: A Microcosm of Coexistence Between Land and People
+### VI. Conclusion: A Microcosm of Symbiosis Between Land and People
 
-From the "pan-fried lump" improvised to cope with food scarcity in Koxinga's era to the national dish beloved at home and abroad today, the evolution of oyster omelet is a microcosm of the Taiwanese people's shared growth with the land. It carries historical memory and also demonstrates the vitality of Taiwan's food culture in continuous innovation and adaptation. The next time you taste an oyster omelet, you can feel — in that crispy starch, those fresh-sweet oysters, and that distinctive sauce — the deep historical foundation behind this dish. Every food has a rich human story waiting to be found.
+From the "jian chui" born of necessity during Koxinga's era to today's globally popular delicacy, the evolution of the oyster omelette is a microcosm of the symbiotic relationship between the people of Taiwan and their land. It carries historical memory while demonstrating the vitality and adaptability of Taiwan's culinary culture. Next time you enjoy an oyster omelette, try to sense the deep historical foundation behind the dish through its crispy batter, sweet oysters, and unique sauce. Behind every great food lies a rich human story.
 
 ## References
 
-[^1]: [Cooking Taiwan: Taiwan's Oyster Farming Industry and Oyster Street Food](https://nhk.mercuries.com.tw/article.aspx?websn=6&id=1481) — Detailed introduction to the history, methods, and main production areas of Taiwan's oyster farming, along with records of Koxinga-era taxation on oysters; provides important background information for understanding the origin of oyster omelet.
+[^1]: [Cooking Taiwan: Taiwan's Oyster Industry and Oyster Snacks](https://nhk.mercuries.com.tw/article.aspx?websn=6&id=1481) — Provides a detailed introduction to the history, methods, and major production areas of oyster farming in Taiwan, mentioning tax records from Koxinga's era, providing important background for understanding the origins of the oyster omelette.
 
-[^2]: [SCMP: How oyster omelettes helped the Chinese win a war](https://www.scmp.com/lifestyle/food-drink/article/3120331/how-oyster-omelettes-helped-chinese-win-war) — Reports the legend of oyster omelet's origin during Koxinga's conflict with Dutch forces due to food shortage; illuminates the historical birth of oyster omelet from a historical perspective.
+[^2]: [SCMP: How oyster omelettes helped the Chinese win a war](https://www.scmp.com/lifestyle/food-drink/article/3120331/how-oyster-omelettes-helped-chinese-win-war) — Reports on the legend that the oyster omelette was invented during the conflict between Koxinga and the Dutch due to food shortages; this article explains the birth of the dish from a historical perspective.
 
-[^3]: [Liberty Times: Crispy Oyster Omelet Starch Ratio and Sauce Recipe Revealed — No Secrets Held Back](https://food.ltn.com.tw/article/12034) — Provides specific formulas and methods for oyster omelet starch (sweet potato starch, rice flour, tapioca starch) and sauce; important reference for understanding the craft of oyster omelet preparation.
+[^3]: [Liberty Times: Crispy Oyster Omelette Batter Ratios and Sauce Recipes Revealed! Delicious Secrets Shared](https://food.ltn.com.tw/article/12034) — Provides specific recipes and preparation methods for oyster omelette batter (sweet potato starch, rice flour, potato starch) and sauce; an important reference for understanding the craftsmanship of the dish.
 
-[^4]: [Wandering Map: Crispy Soul Starch Ratio, Fresh Ingredient Selection, and Six-Stage Frying Secrets](https://pltravel.tw/article-189) — In-depth exploration of the golden ratio of oyster omelet starch and techniques for achieving crispy texture; essential for understanding how oyster omelet's texture is formed.
+[^4]: [Chuzhou Map: Golden Ratio for Crispy Soul Batter, Fresh Ingredient Selection, and Six-Stage Frying Secrets](https://pltravel.tw/article-189) — Explores in depth the golden ratio for oyster omelette batter and techniques for achieving a crispy texture, which is crucial for understanding how the mouthfeel is formed.
 
-[^5]: [Li's Historical Stories: EP150 — Koxinga Fighting the Dutch Actually Produced Oyster Omelet! What Are the Differences Between Oyster Omelets Across Taiwan?](https://www.podcastrepublic.net/podcast/1533271443) — Discusses the historical evolution from early use of duck eggs to modern use of chicken eggs in oyster omelet, revealing the social and economic factors behind ingredient selection.
+[^5]: [Li's History Stories: EP150 Koxinga fought the Dutch and actually produced oyster omelettes! What are the differences between oyster omelettes across Taiwan?](https://www.podcastrepublic.net/podcast/1533271443) — Discusses the historical evolution of using duck eggs in early days to modern chicken eggs, revealing the socio-economic factors behind ingredient choices.
 
-[^6]: [Upstream: Tainan Oyster Omelet Uses Bean Sprouts](https://www.newsmarket.com.tw/blog/16512/) — Explores the differences in vegetable choices between northern and southern Taiwan oyster omelets, particularly the cultural phenomenon of Tainan's insistence on bean sprouts; demonstrates the distinctiveness of regional food cultures.
+[^6]: [Upstream: Tainan's Oyster Omelette Uses Bean Sprouts](https://www.newsmarket.com.tw/blog/16512/) — Explores the differences in vegetable choices for oyster omelettes between northern and southern Taiwan, specifically the cultural phenomenon of Tainan's insistence on bean sprouts, showcasing regional culinary uniqueness.
 
-[^7]: [PTT Historia: Re: [Inquiry] Changes and Historical Evolution of Taiwanese Cuisine](https://www.ptt.cc/bbs/historia/M.1705000467.A.1E4.html) — Discussion of the historical evolution of Taiwanese cuisine, including regional differences in oyster omelet vegetables, such as possible use of crown daisy in winter; provides broader historical context for the article.
+[^7]: [PTT Historia: Re: [Inquiry] Seeking advice on the changes and historical evolution of Taiwanese cuisine](https://www.ptt.cc/bbs/historia/M.1705000467.A.1E4.html) — Discusses the historical evolution of Taiwanese cuisine, mentioning regional differences in oyster omelette vegetables, such as the potential use of crown daisy in winter, providing broader historical context.
 
-[^8]: [YLLOT: How to Make Oyster Omelet — From Ingredient List to Hands-On Steps, a Beginner's Essential Guide](https://yllot.com/archives-164) — Provides practical experience on starch ratios (1:2 to 1:2.5) and explains the critical influence of water quantity on success or failure.
+[^8]: [YLLOT: How to make Oyster Omelette: From ingredient list to practical steps, a must-learn guide for beginners](https://yllot.com/archives-164) — Provides practical experience regarding batter ratios (1:2 to 1:2.5) and explains the critical impact of water content on success or failure.
 
-[^9]: [Amy's Private Kitchen: How to Make Oyster Omelet Sauce? Hey, Crazy — Master Xiao-Hei's Bonus Presentation](https://www.facebook.com/photo.php?fbid=1145563200266338) — Shares the preparation formula for oyster omelet sauce, including sweet chili sauce, seafood sauce, sugar, and miso, revealing the complex flavor origins of the sauce.
+[^9]: [Amy's Private Kitchen: How to make oyster omelette sauce? Customer, it's going to be great! Chef Xiaohei presents](https://www.facebook.com/photo.php?fbid=1145563200266338) — Shares a recipe for oyster omelette sauce, including ingredients like sweet chili sauce, Haishan sauce, sugar, and miso, revealing the complex flavor sources of the sauce.
 
-[^10]: [Shanping: Making Good Use of Sauces — Enhancing Dishes](https://www.secretchina.com/news/b5/2024/03/24/1058075.html) — Provides a simple formula for oyster omelet sauce, emphasizing the combination of miso, ketchup, and sugar; further explains the key elements of sauce seasoning.
+[^10]: [Shanping: Using sauces effectively to enhance your cooking](https://www.secretchina.com/news/b5/2024/03/24/1058075.html) — Provides a simple recipe for oyster omelette sauce, emphasizing the combination of miso, ketchup, and sugar, further explaining key elements of sauce seasoning.
 
-[^11]: [Lifetube: The Former Humble Street Food Now a Luxury? Netizens Hotly Debate "Which National Snack Breaking NT$100 Is Most Unbearable" — Champion Revealed, This "Soul Late-Night Snack" Is Immediately Attacked: Same Price as a Lunch Box — Way Too Pricey!](https://www.facebook.com/photo.php?fbid=1231356092414682) — Discusses the phenomenon of oyster omelet's rising price, shifting from a common person's snack to a relatively high-priced item, triggering public debate; provides social observation for the article's central paradox.
+[^11]: [Lifetube: Once a common snack, now a luxury? 💸 Netizens heatedly discuss "Which national snack's price hike is most unbearable" — The champion has arrived, this "soul midnight snack" is being criticized: Just like a lunch box, it's outrageously expensive!](https://www.facebook.com/photo.php?fbid=1231356092414682) — Discusses the rising prices of oyster omelettes and their transition from common snacks to relatively high-priced items, providing social observation for the article's core tension.
 
-[^12]: [Manager Today: How Hua Yuan's Oyster Omelet Potato Chip Has Sold for 40 Years! How Hua Yuan Maintains Sales Through Flavor Innovation](https://www.managertoday.com.tw/articles/view/69491) — Reports on the origin of Hua Yuan's oyster omelet potato chips (inspired by Hiroshima-yaki) and their long-sales miracle in the Taiwanese market.
+[^12]: [Manager: An oyster omelette potato chip has been a long-seller for 40 years! How Huayuan relies on innovative flavors](https://www.managertoday.com.tw/articles/view/69491) — Reports on the origin of Huayuan's oyster omelette flavored potato chips (inspired by okonomiyaki) and its long-selling miracle in the Taiwanese market.
 
-[^13]: [Instagram: Why Has One Oyster Omelet Potato Chip Stayed Popular for 40 Years?](https://www.instagram.com/p/DCB3WnvTblL/) — Provides sales data for Hua Yuan's oyster omelet potato chips: annual sales of 120 million bags, averaging 10 million bags sold per month.
+[^13]: [Instagram: 【Why has an oyster omelette potato chip been popular for 40 years?】](https://www.instagram.com/p/DCB3WnvTblL/) — A social media post from Manager, introducing the history of Huayuan's oyster omelette flavored potato chips being a long-seller for 40 years.
 
-[^14]: [What Scientific Principles Lie Behind Thickening, and How to Thicken to Different Concentrations?](https://www.zhihu.com/question/627155957) — In-depth explanation of the scientific principles of starch gelatinization, including the relationship between hydroxyl groups and hydrogen bonds, and the process of starch granule water absorption and swelling.
+[^14]: [What are the scientific principles behind thickening, and how to thicken to different concentrations?](https://www.zhihu.com/question/627155957) — Explains in depth the scientific principles of starch gelatinization, including the relationship between hydroxyl groups and hydrogen bonds, and the process of starch granules absorbing water and expanding.
