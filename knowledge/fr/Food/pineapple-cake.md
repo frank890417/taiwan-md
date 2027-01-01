@@ -1,96 +1,102 @@
 ---
-title: "Gâteau à l'ananas : des collations électorales au « lingot d'or » taïwanais d'une valeur de production de 25 milliards de dollars NT"
-description: "En 1945, la pâtisserie Yan Xinfafa de Taichung a transformé le gâteau traditionnel « dragon-phénix » en un petit gâteau à l'ananas. De la transition vers la garniture à la courge d'hiver dans les années 1970 face au déclin des exportations, au retour en 2009 de la marque SunnyHills à l'acidité authentique de l'ananas local, ce petit « lingot d'or » a, en quatre-vingts ans, toujours été lié au destin agricole de Taïwan. Aujourd'hui, sa valeur de production annuelle dépasse les 25 milliards de dollars NT et il est devenu la saveur la plus représentative de Taïwan dans l'esprit des visiteurs étrangers."
+title: "Gâteau à l'ananas (*fènglí sū*) : du goûter électoral au « lingot d'or » des souvenirs de Taïwan"
+description: "En 1945, la pâtisserie Yan Xin-fa de Taichung adapte le traditionnel gâteau de mariage en un petit gâteau à l'ananas. Entre la transition vers la pâte de courge hivernale dans les années 1970 et le retour aux saveurs acidulées de l'ananas local par SunnyHills en 2009, ce « lingot » a façonné le destin agricole de Taïwan, avec une valeur annuelle estimée à NT$25 milliards."
 date: 2026-04-24
 category: 'Food'
 tags:
   [
-    "Gâteau à l'ananas",
-    'Gastronomie taïwanaise',
-    'Cadeaux souvenirs',
-    'Transition agricole',
+    'fènglí sū',
+    'gastronomie taïwanaise',
+    'souvenirs',
+    'transition agricole',
     'SunnyHills',
-    'Yan Xinfafa',
+    'Yan Xin-fa',
   ]
 subcategory: '烘焙與甜點'
 author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-04-24
 lastHumanReview: false
+image: '/article-images/food/pineapple-cake-cut-open.webp'
+imageCredit: 'Ocdp / Wikimedia Commons'
+imageLicense: 'CC0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:Taiwanese_Pineapple_Cake_001.jpg'
 readingTime: 8
 curation: 'incubating'
 curationReason: 'thin'
 translatedFrom: 'Food/鳳梨酥.md'
-sourceCommitSha: '22286539e'
-sourceContentHash: 'sha256:9eb46329e221026d'
-sourceBodyHash: 'sha256:d1a328d777682bdd'
-translatedAt: '2026-11-05T01:56:28.579666+00:00'
+sourceCommitSha: 'c11680e457'
+sourceContentHash: 'sha256:c873a6ab940692c6'
+sourceBodyHash: 'sha256:abcbbb8f49afa967'
+translatedAt: '2027-01-01T08:53:02+08:00'
+translatedBy: 'ollama:gemma4:26b'
 ---
 
-> **En 30 secondes :** Le gâteau à l'ananas est un condensé de l'intersection entre l'agriculture taïwanaise et l'art de la pâtisserie. Fondé en 1945 par Yan Xinfafa à Taichung, il a évolué dans les années 1970 vers une garniture à la courge d'hiver en raison du déclin des exportations d'ananas, puis est revenu sur le devant de la scène après 2009 grâce à la démarche « ananas local » de SunnyHills. Aujourd'hui, ce petit lingot d'or dépasse les 25 milliards de dollars NT de valeur de production annuelle et est devenu la saveur la plus représentative de Taïwan dans l'esprit des visiteurs étrangers.
+> **Aperçu en 30 secondes :** Le _fènglí sū_ (gâteau à l'ananas) est un microcosme de la rencontre entre l'agriculture et l'art de la pâtisserie à Taïwan. Créé en 1945 par Yan Xin-fa à Taichung, il a évolué vers une garniture à la courge hivernale dans les années 1970 en raison des restrictions d'exportation d'ananas, avant de retrouver ses lettres de noblesse après 2009 grâce à la stratégie de l'« ananas local » de SunnyHills. Selon _Common Wealth Magazine_, sa valeur annuelle à Taïwan était estimée à environ NT$25 milliards en 2013. Ce petit lingot d'or est devenu, pour les voyageurs étrangers, l'une des saveurs les plus emblématiques de Taïwan.
 
-En septembre 1945, dans la « Yan Xinfafa Trading Company » (aujourd'hui la pâtisserie Yan Xinfafa) située sur la route Chenggong à Taichung, Yan Shumu, la deuxième génération de la famille, s'affairait à améliorer les grands gâteaux traditionnels de mariage. Pour une campagne électorale, il a imaginé une petite collation pratique pour accueillir les bénévoles et symbolisant le présage auspicieux du « wanglai » (prospérité) : il a réduit la taille de l'immense « gâteau phénix » et y a intégré la technique de croquette occidentale apprise au Japon, posant ainsi les bases du gâteau à l'ananas moderne[^1].
+En septembre 1945, au sein de la « Yan Xin-zhen Trading Company » (actuelle pâtisserie Yan Xin-fa) située sur la rue Chenggong à Taichung, le successeur de deuxième génération, Yan Shu-mu, s'affairait à améliorer les traditionnels grands gâteaux de mariage. Souhaitant préparer des collations pour accueillir ses collaborateurs dans le cadre d'une campagne électorale, il imagina un petit biscuit pratique symbolisant la chance (_wàng lái_) : il réduisit la taille du gigantesque « gâteau de mariage » (_fèng bǐng_) et y intégra une technique de pâte sablée de type cookie apprise au Japon. Ce fut l'embryon du _fènglí sū_ moderne[^1].
 
-### Du « gâteau phénix » au « lingot d'or » : une amélioration à travers le temps et l'espace
+### Du « gâteau de mariage » au « lingot d'or » : une amélioration à travers le temps
 
-La naissance du gâteau à l'ananas est essentiellement un « métissage » entre les techniques de pâtisserie orientales et occidentales. Yan Shumu avait étudié son art au Japon dans sa jeunesse et en était revenu avec une maîtrise de la confiserie japonaise. De retour à Taïwan, il a combiné la croque occidentale feuilletée et aérée avec la garniture traditionnelle taïwanaise à l'ananas, brisant ainsi l'image lourde des gâteaux han[^2]. L'amélioration ne se limitait pas à la réduction de la taille ; la véritable révolution résidait dans la texture : la garniture à l'ananas, autrefois fibreuse et coriace, était enveloppée dans une croque au riche parfum de lait, ce qui a rapidement popularisé cette collation dans le milieu de la pâtisserie de Taichung.
+La naissance du _fènglí sū_ est, par essence, un « métissage » des techniques de pâtisserie orientales et occidentales. Ayant étudié l'art de la pâtisserie au Japon durant sa jeunesse, Yan Shu-mu a combiné la pâte sablée occidentale avec la garniture traditionnelle à l'ananas de Taïwan dès son retour, brisant ainsi l'image pesante des gâteaux traditionnels chinois[^2]. Outre la réduction de taille, l'innovation majeure fut une révolution de la texture : l'ananas, dont les fibres étaient autrefois rudes, se retrouvait enveloppé dans une pâte riche et beurrée, permettant à cette douceur de se diffuser rapidement dans le milieu des pâtissiers de Taichung.
 
-La clé de l'accession du gâteau à l'ananas au rang de « dessert national » est cependant étroitement liée aux vicissitudes de l'agriculture taïwanaise.
+Cependant, l'ascension du _fènglí sū_ au rang de « dessert national » est intrinsèquement liée aux cycles de l'agriculture taïwanaise.
 
-### La courge d'hiver et l'ananas : une concerto de la transition des années 1970
+### Concerto de courge et d'ananas : la transition des années 1970
 
-Avant les années 1970, Taïwan était le deuxième exportateur mondial de conserves d'ananas. La variété locale « Kaiying », largement cultivée à l'époque, était très acide et riche en fibres, ce qui la rendait idéale pour la transformation. Mais avec l'intensification de la concurrence internationale, les commandes à l'exportation ont chuté drastiquement et de grandes quantités d'ananas sont restées invendues. Pour absorber cette production, les fabricants de gâteaux han ont commencé à développer des garnitures à l'ananas[^3].
+Avant les années 1970, Taïwan était le deuxième exportateur mondial de conserves d'ananas. À l'époque, la variété locale « Kāiyīng » était largement cultivée ; elle était très acide et fibreuse, ce qui la rendait idéale pour la transformation industrielle. Mais avec l'intensification de la concurrence internationale, les commandes d'exportation ont chuté, entraînant un surplus massif d'ananas invendus. Pour absorber cette production, les fabricants de gâteaux ont commencé à développer des garnitures à l'ananas[^3].
 
-« L'ananas local de l'époque avait des fibres trop grossières et la texture était désagréable en bouche, on disait qu'il "mordait la langue". » Les pâtissiers ont découvert que la courge d'hiver, cultivée en rotation pendant les périodes de jachère dans les champs taïwanais, était riche en eau et avait des fibres délicates ; mélangée à l'ananas, elle neutralisait l'acidité et créait une texture onctueuse et pâteuse[^4]. Cette « garniture ananas-courge d'hiver » est devenue le standard du gâteau à l'ananas taïwanais pendant les trente années suivantes, établissant la mémoire gustative collective d'un gâteau « sucré et fondant, qui ne colle pas aux dents ».
+« À l'époque, les fibres de l'ananas local étaient trop grossières et la texture n'était pas agréable en bouche », expliquent les pâtissiers. Ils découvrirent que la courge hivernale (_dōngguā_), cultivée en rotation pendant les périodes de jachère des champs taïwanais, possédait une teneur en eau suffisante et des fibres fines. En l'ajoutant à l'ananas, on pouvait neutraliser l'acidité et créer une texture onctueuse, semblable à une pâte[^4]. Cette « garniture ananas-courge » est devenue la norme pour les _fènglí sū_ taïwanais pendant les trente années suivantes, ancrant dans la mémoire collective le goût d'un produit « sucré sans coller aux dents ».
 
 ### La renaissance de l'ananas local : la révolution agricole de SunnyHills
 
-En 2009, dans un compound traditionnel (sanheyuan) au pied de la montagne Bagua à Nantou, le destin du gâteau à l'ananas a de nouveau basculé. Xu Mingren, le fondateur de SunnyHills, dirigeait auparavant une entreprise technologique à Taipei. Pour aider le thé et les ananas invendus de sa région natale, il a fait appel à son oncle Lan Shazhong et a décidé de remettre au goût du jour l'« ananas local » oublié par le marché[^5].
+C'est dans une maison traditionnelle à trois entrées (_sānhéyuàn_) au pied de la montagne Bagua, dans le comté de Nantou, que le destin du _fènglí sū_ a basculé une nouvelle fois. En 2007, face à l'invendus de ses feuilles de thé, Hsu Sheng-ming sollicita l'aide de son oncle à la retraite, Lan Sha-zhong, qui fabriquait des pâtisseries depuis un demi-siècle. Il fit également appel à son frère aîné, Hsu Ming-jen, dirigeant une entreprise technologique à Taipei, et à son cousin, Lan Hung-jen. Ce groupe fonda l'entreprise en 2008 et commença la production de _fènglí sū_ en 2009. Sur les conseils du consultant Hsieh Chen-shun, ils décidèrent d'utiliser exclusivement l'« ananas local »[^5].
 
-« Ce que nous voulions faire, c'était retrouver le goût originel de l'ananas. » SunnyHills a insisté pour utiliser des ananas locaux des variétés Kaiying n° 2 et n° 3, sans ajouter de courge d'hiver, préservant ainsi l'acidité fruitée marquée et la texture fibreuse[^6]. Cette stratégie « à contre-courant » a connu un succès inattendu dans la vague de demande pour des ingrédients naturels et locaux. Le prix d'achat de l'ananas local est passé de moins de 5 dollars NT par jin à 10 dollars NT, et les surfaces en contrat de culture se sont étendues à 270 hectares à travers Taïwan, transformant avec succès l'agriculture traditionnelle en une « agro-industrie » à haute valeur ajoutée[^7].
+![Cour intérieure d'une maison traditionnelle aux briques rouges et tuiles grises, avec des visiteurs circulant ou assis sous des abris sur les côtés](/article-images/food/sunnyhills-nantou-courtyard-house-2013.webp)
+_Cour de la maison traditionnelle de SunnyHills à Nantou, photographiée en avril 2013. Photo : [Fang-lan / Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Brick%5Fhouse%5Fof%5FSunny%5FHills.jpg), CC BY 2.0_
 
-### Valeur de production et courants : la saveur taïwanaise à la conquête du monde
+SunnyHills a choisi les variétés locales Kāiyīng n°2 et n°3, sans ajouter de courge hivernale. Lan Sha-zhong explique ce choix : « Parce qu'il y a de l'acidité et un véritable arôme de fruit »[^5]. Cette stratégie à contre-cour a rencontré un succès fulgurant dans une ère de recherche d'authenticité et de produits locaux. Le prix d'achat de l'ananas local est passé de moins de NT$5 la _jīn_ (environ 600g) à NT$10, et les surfaces de culture contractuelles se sont étendues à 270 hectares sur toute l'île, transformant avec succès une agriculture traditionnelle en une « entreprise agricole » à haute valeur ajoutée[^7].
 
-Selon les statistiques de 2025, la valeur de production annuelle de l'industrie du gâteau à l'ananas à Taïwan a dépassé les 25 milliards de dollars NT, consolidant sa place de premier cadeau souvenir du pays[^8]. Des marques historiques comme Jiade et Xiao Pan aux enseignes SunnyHills et Jiunanzhen, le gâteau à l'ananas a développé une diversité de courants :
+### Valeur et styles : la saveur taïwanaise qui s'exporte
 
-| Type                               | Caractéristiques de la garniture                              | Marques représentatives  |
-| ---------------------------------- | ------------------------------------------------------------- | ------------------------ |
-| **Gâteau à l'ananas traditionnel** | Mélange ananas et courge d'hiver, texture onctueuse et sucrée | Jiade, Guoyuan Yi, Li Gu |
-| **Gâteau à l'ananas local**        | Pur ananas, acidité élevée et texture fibreuse                | SunnyHills, Rizhao       |
-| **Saveurs innovantes**             | Ajout de jaune d'œuf (gâteau phénix), canneberges, etc.       | Xiao Pan, Yizhixuan      |
+Au début de l'année 2014, _Common Wealth Magazine_ estimait que la production annuelle de _fènglí sū_ à Taïwan s'élevait à environ NT$25 milliards en 2013[^8]. Des enseignes historiques comme Chia Te ou Xiao Pan aux marques plus modernes comme SunnyHills ou Chiu Chiu, le _fènglí sū_ a développé plusieurs styles :
 
-Avec l'expansion sur les marchés internationaux, le gâteau à l'ananas commence également à faire face au défi de l'« exportation culturelle ». Les tendances du marché en 2026 montrent que les consommateurs exigent de plus en plus la « transparence de l'origine » et des « recettes réduites en sucre »[^9]. Ce petit lingot d'or a dépassé le statut de simple cadeau souvenir : il porte le poids historique du passage de Taïwan d'une société agricole à une culture gastronomique raffinée.
+| Type                   | Caractéristiques de la garniture                        | Marques représentatives      |
+| :--------------------- | :------------------------------------------------------ | :--------------------------- |
+| **Traditionnel**       | Mélange courge et ananas, texture onctueuse et sucrée   | Chia Te, Kuo Yuan Yeh, Li Hu |
+| **Ananas local**       | Pur ananas, acidité élevée, texture fibreuse            | SunnyHills, Sunrise          |
+| **Saveurs innovantes** | Ajout de jaune d'œuf (_fènghuáng sū_), canneberge, etc. | Xiao Pan, Yi Zhi Xuan        |
 
-Derrière chaque gâteau à l'ananas se cachent les efforts des agriculteurs et pâtissiers taïwanais à chaque époque pour préserver cette intention de « wanglai » (prospérité).
+Avec l'expansion du marché international, le _fènglí sū_ fait face aux défis de la « diplomatie culturelle ». Les tendances du marché pour 2026 montrent que les consommateurs exigent une transparence accrue sur l'origine des produits et des recettes moins sucrées[^9]. Ce petit lingot d'or dépasse désormais le simple statut de souvenir : il porte le poids historique de la transition de Taïwan d'une société agricole vers une culture gastronomique raffinée.
 
-### La Fête culturelle du gâteau à l'ananas : de la spécialité locale à la carte de visite internationale
+Derrière chaque _fènglí sū_ se cachent les efforts des agriculteurs et des pâtissiers taïwanais qui, à chaque époque, ont œuvré pour préserver cette intention de « prospérité » (_wàng lái_).
 
-En 2006, la municipalité de Taipei a organisé la première « Fête culturelle du gâteau à l'ananas de Taipei », propulsant avec succès le gâteau à l'ananas, d'une pâtisserie traditionnelle, sur la scène internationale grâce à des concours, du marketing et du branding[^10]. Cet événement a accru la notoriété du gâteau à l'ananas et stimulé le développement des industries connexes, en faisant le cadeau souvenir « lingot d'or » incontournable pour les touristes visitant Taïwan. Le succès du gâteau à l'ananas a inspiré les différentes régions de Taïwan à développer des cadeaux souvenirs caractéristiques, devenant un modèle de revitalisation locale et de marketing culturel.
+### Festival culturel du _fènglí sū_ : d'un snack local à une carte de visite internationale
+
+En 2006, la municipalité de Taipei a organisé le premier « Festival culturel du _fènglí sū_ de Taipei ». Grâce à des compétitions, au marketing et au branding, elle a réussi à propulser ce gâteau traditionnel sur la scène internationale[^10]. Cet événement a non seulement accru la notoriété du produit, mais a également stimulé le développement des industries connexes, faisant du _fènglí sū_ le « lingot d'or » incontournable pour les touristes visitant Taïwan. Ce succès a inspiré une tendance de création de souvenirs locaux à travers toute l'île, devenant un modèle de revitalisation régionale et de marketing culturel.
 
 ## Lectures complémentaires
 
-- [La culture de la pâtisserie taïwanaise](/fr/food/taiwan-pastry-culture) — L'héritage des techniques de pâtisserie chinoise et l'évolution vers les desserts modernes : comprendre la transformation de la pâtisserie à Taïwan aux côtés du gâteau à l'ananas
-- [Nouilles au bœuf](/fr/food/beef-noodle-soup) — Un autre représentant de la « diplomatie populaire » qui définit la mémoire gustative de Taïwan, offrant un contraste entre saveurs locales et internationales avec le gâteau à l'ananas
-- [La modernisation de l'agriculture taïwanaise](/fr/economy/taiwan-agricultural-modernization) — Des difficultés de production et de vente à la transformation des entreprises agricoles : le gâteau à l'ananas est une étape clé de ce long parcours
+- [Culture de la pâtisserie taïwanaise](/fr/food/taiwan-pastry-culture) — L'ADN multicouche entre artisanat traditionnel et pâtisserie moderne ; découvrez la transformation des douceurs taïwanaises avec le _fènglí sū_.
+- [Noodle au bœuf](/fr/food/beef-noodle-soup) — Un autre représentant de la « diplomatie populaire » définissant la mémoire gustative de Taïwan, offrant un contraste intérieur/extérieur avec le _fènglí sū_.
+- [Modernisation de l'agriculture taïwanaise](/fr/economy/taiwan-agricultural-modernization) — Des difficultés de production à la transformation en entreprises agricoles ; le _fènglí sū_ est une étape clé de ce long parcours.
 
 ## Références
 
-[^1]: [Pâtisserie centenaire Yan Xinfafa — Histoire de la marque centenaire](https://www.ysfa.com.tw/article_d.php?lang=tw&tb=1&id=7) — Page officielle de l'histoire de la marque Yan Xinfafa, racontant le récit familial de 1945 où Yan Shumu a amélioré le gâteau de mariage pour des collations électorales, créant ainsi l'ancêtre du gâteau à l'ananas.
+[^1]: [Pâtisserie centenaire Yan Xin-fa — L'histoire d'une marque séculaire](https://www.ysfa.com.tw/article_d.php?lang=tw&tb=1&id=7) — Page officielle de l'histoire de la marque Yan Xin-fa, relatant le récit familial de 1945 où Yan Shu-mu a adapté les gâteaux de mariage pour répondre aux besoins des réceptions électorales, créant ainsi l'embryon du _fènglí sū_.
 
-[^2]: [TVBS News — L'invention du pain aux pommes viendrait en fait de Taichung](https://news.tvbs.com.tw/travel/1867651) — Reportage du 04-08-2022, retraçant le parcours d'amélioration de Yan Shumu, de son apprentissage au Japon à son retour à Taïwan où il a combiné la croque occidentale.
+[^2]: [TVBS News — L'invention du pain pomme viendrait de Taichung](https://news.tvbs.com.tw/travel/1867651) — Rapport du 04-08-2022, résumant le parcours de Yan Shu-mu au Japon et son retour à Taïwan pour combiner la pâte occidentale.
 
-[^3]: [ETtoday Santé — À l'origine, la garniture contenait de la courge d'hiver ! L'histoire de l'évolution du gâteau à l'ananas](https://health.ettoday.net/news/1246982) — Article du 31-08-2018 résumant le contexte industriel des années 1970, lorsque les exportations taïwanaises d'ananas se sont tournées vers le marché intérieur et que les pâtissiers ont développé des garnitures à l'ananas.
+[^3]: [ETtoday Health Cloud — À l'origine, la garniture était à la courge ! Histoire de l'évolution du _fènglí sū_](https://health.ettoday.net/news/1246982) — Rapport du 31-08-2018 sur le contexte industriel des années 1970, où l'exportation d'ananas a basculé vers le marché intérieur.
 
-[^4]: [食力 foodNEXT — La raison pour laquelle le gâteau à l'ananas est devenu un gâteau à la courge d'hiver](https://www.foodnext.net/news/newstrack/paper/4527) — Média spécialisé en alimentation analysant le principe des fibres grossières de l'ananas local et de la neutralisation de l'acidité par la courge d'hiver, retraçant l'origine technique de la recette de la « garniture ananas-courge d'hiver ».
+[^4]: [FoodNEXT — Pourquoi le _fènglí sū_ est devenu un gâteau à la courge](https://www.foodnext.net/news/newstrack/paper/4527) — Analyse d'un média spécialisé sur les principes de neutralisation de l'acidité par la courge face aux fibres rudes de l'ananas local.
 
-[^5]: [Taiwan Panorama — SunnyHills : la légende du gâteau à l'ananas au pied de la montagne Bagua](https://www.taiwan-panorama.com/Articles/Details?Guid=59960b88-840d-45d4-943e-4c5a3606e228) — Reportage approfondi de juillet 2012, détaillant le processus complet de l'entrepreneuriat de Xu Mingren et Lan Shazhong en 2009 depuis un compound traditionnel et leur décision de revenir à l'ananas local.
+[^5]: [Taiwan Glory Magazine — SunnyHills : La légende du _fènglí sū_ au pied de Bagua](https://www.taiwan-panorama.com/Articles/Details?Guid=59960b88-840d-45d4-943e-4c5a3606e228) — Reportage approfondi de juillet 2012 sur la création de l'entreprise en 2008 dans une maison traditionnelle et la décision d'utiliser l'ananas local.
 
-[^6]: [Mirror Media — Série sur les boutiques fondatrices du gâteau à l'ananas : même MacArthur est venu acheter des gâteaux](https://www.mirrormedia.mg/story/20200401bus004) — Interview du 10-04-2020, citant la philosophie d'entreprise de SunnyHills de « retrouver le goût originel de l'ananas » et les critères de sélection des variétés Kaiying n° 2 et n° 3.
+[^7]: [Taiwan Glory Magazine — SunnyHills : La légende du _fènglí sū_ au pied de Bagua (Idem note 5)](https://www.taiwan-panorama.com/Articles/Details?Guid=59960b88-840d-45d4-943e-4c5a3606e228) — Même reportage approfondi, détaillant l'augmentation du prix d'achat et l'ampleur des 270 hectares de culture contractuelle.
 
-[^7]: [Taiwan Panorama — SunnyHills : la légende du gâteau à l'ananas au pied de la montagne Bagua (même note 5)](https://www.taiwan-panorama.com/Articles/Details?Guid=59960b88-840d-45d4-943e-4c5a3606e228) — Même reportage approfondi, documentant les données concrètes de la hausse du prix d'achat de l'ananas local et des 270 hectares de surfaces en contrat de culture à travers Taïwan.
+[^8]: [Common Wealth Magazine — Le miracle du lingot d'or taïwanais](https://www.businesstoday.com.tw/article/category/154686/post/201402050004/) — Rapport du 05-02-2014, citant une enquête commandée par l'Association des pâtissiers de Taipei (NT$18,9 milliards en 2011) et l'estimation de la revue à environ NT$25 milliards pour 2013.
 
-[^8]: [Threads @mabangde2012 — Statistiques d'exportation d'ananas du Ministère de l'Agriculture 2025](https://www.threads.com/@mabangde2012/post/DRN7_nXEsaq) — Publication communautaire compilant l'annonce officielle du Ministère de l'Agriculture de 2025, indiquant que l'ananas est le fruit ayant le plus grand volume et la plus grande valeur d'exportation pour Taïwan. Cette source est une retranscription communautaire ; les données originales font foi selon les statistiques du Ministère de l'Agriculture.
+[^9]: [Société de Big Data — Rapport d'analyse du secteur de la pâtisserie taïwanaise 2025](https://big-data.com.tw/news/27-big-data-releases-2025-taiwan-bakery-awards-insight-report) — Rapport annuel de février 2025 révélant les tendances de consommation vers la transparence de l'origine et les recettes réduites en sucre.
 
-[^9]: [Big Data Company — Rapport d'analyse des Taiwan Bakery Awards 2025](https://big-data.com.tw/news/27-big-data-releases-2025-taiwan-bakery-awards-insight-report) — Rapport annuel sur le volume de conversations dans l'industrie de la pâtisserie du 27-02-2025, révélant les tendances de demande des consommateurs en matière de transparence de l'origine et de recettes réduites en sucre.
-
-[^10]: [Bureau du tourisme et de la communication de la municipalité de Taipei — Présentation de la Fête culturelle du gâteau à l'ananas de Taipei](https://www.travel.taipei/zh-tw/attraction/details/2117) — Page officielle du tourisme de Taipei résumant le parcours des concours, du marketing et de la promotion internationale de la première Fête culturelle du gâteau à l'ananas de Taipei depuis 2006.
+[^10]: [Bureau de la promotion touristique de la ville de Taipei — Présentation du Festival culturel du _fènglí sū_ de Taipei](https://www.travel.taipei/zh-tw/attraction/details/2117) — Page officielle du tourisme de Taipei détaillant le parcours des compétitions et du marketing international depuis 2006.
