@@ -11,23 +11,24 @@ lastVerified: 2026-05-16
 lastHumanReview: true
 image: '/images/food/braised-pork-rice.jpg'
 imageAlt: 'Lùròu fàn à Taichung'
-imageCredit: 'Wikimedia Commons, CC BY-SA'
+imageCredit: 'Mori Chan / Wikimedia Commons, CC BY 2.0'
 readingTime: 8
 translatedFrom: 'Food/台灣滷肉飯.md'
-sourceCommitSha: '7112a42174'
-sourceContentHash: 'sha256:5a36fc731bb1c77f'
-sourceBodyHash: 'sha256:f37c98b31389a204'
-translatedAt: '2026-12-23T20:50:55+08:00'
+sourceCommitSha: 'f9f6747c33'
+sourceContentHash: 'sha256:ceba9bde1a565ed7'
+sourceBodyHash: 'sha256:7f2932d84c47c1d7'
+translatedAt: '2027-01-01T21:37:29.228904+00:00'
+patchedBy: 'ollama:gemma4:26b'
 ---
 
 # Le _lùròu fàn_ de Taïwan
 
-> **Résumé en 30 secondes :** Le _lùròu fàn_ est un pilier de la mémoire culinaire populaire de Taïwan. Appelé « _lùròu fàn_ » au nord et « _ròuzào fàn_ » au sud, ses méthodes de préparation, sa découpe et son assaisonnement diffèrent — cette guerre de noms entre le nord et le sud cache en réalité une divergence des savoir-faire culinaires. En 2011, la version anglaise du Guide Michelin l'a erronément attribué à la province du Shandong en Chine, ce qui a poussé le gouvernement de la ville de Taipei à mener une campagne pour rétablir son nom correct[^3].
+> **Aperçu en 30 secondes :** Le _lùròu fàn_ est un pilier central de la mémoire culinaire populaire à Taïwan. Appelé « _lùròu fàn_ » au nord et « _ròuzào fàn_ » au sud, ce plat se distingue par des méthodes de préparation, des techniques de découpe et des assaisonnements différents — une véritable guerre des noms entre le nord et le sud qui cache une divergence des savoir-faire culinaires. En 2011, le guide Michelin en version anglaise a commis l'erreur d'affirmer qu'il était originaire du Shandong, en Chine, ce qui a poussé la municipalité de Taipei à promouvoir une rectification de son nom[^3].
 
 ![Lùròu fàn à Taichung](/images/food/braised-pork-rice.jpg)
-_Source de l'image : [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Braised_pork_rice_in_Taichung.jpg) | CC BY-SA | Photographe inconnu_
+_Source de l'image : [Mori Chan / Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Braised_pork_rice_in_Taichung.jpg) | CC BY 2.0_
 
-Un bol de _lùròu fàn_ est un vecteur de la mémoire collective du peuple taïwanais. Ce plat, d'apparence simple, a marqué l'histoire culinaire de Taïwan de manière indélébile. On en trouve dans tout le pays, et même son nom ainsi que sa recette font l'objet de débats passionnés[^1].
+Un bol de _lùròu fàn_ est un vecteur de la mémoire collective du peuple taïwanais. Ce plat, d'apparence ordinaire, a pourtant marqué l'histoire culinaire de Taïwan de manière indélébile. On trouve des établissements en vendant partout sur l'île, chacun revendiquant sa propre appellation et sa propre méthode de préparation[^1].
 
 ## Guerre des noms : _lùròu fàn_ vs _ròuzào fàn_
 
@@ -51,13 +52,13 @@ Les mères dans les villages de militaires (_juàncūn_) ont fusionné leurs tec
 
 Avec la démolition progressive des villages de militaires, ces savoir-faire se sont diffusés partout sur l'île. Par exemple, le _lùròu fàn_ servi par la propriétaire du restaurant de [牛肉麵](/fr/food/beef-noodle-soup/) Liu Shāndōng à Taipei conserve un goût prononcé rappelant le Shandong.
 
-## La controverse du « plat national » en 2011
+## La controverse du « riz national » de 2011
 
-En 2011, un débat sur le titre de « plat national taïwanais » a captivé l'île. Un média avait lancé un vote où le _lùròu fàn_ l'avait emporté face à des concurrents de taille comme le [牛肉麵](/fr/food/beef-noodle-soup/) ou l'[蚵仔煎](/fr/food/oyster-omelet/), recevant ainsi l'honneur du « plat national ». Ce résultat a suscité une vive polémique : ses partisans affirmaient qu'il représentait le mieux la culture populaire taïwanaise, tandis que ses détracteurs questionnaient ses racines historiques.
+En 2011, un débat concernant le « riz national de Taïwan » a captivé l'ensemble de l'île. À l'époque, un média avait lancé un vote populaire au cours duquel le _lùròu fàn_ avait battu de redoutables concurrents tels que les [nouilles au bœuf](/fr/food/beef-noodle-soup/) ou l'[_òzǐjiān_](/fr/food/oyster-omelet/) pour obtenir l'honneur de devenir le « riz national ». Ce résultat a déclenché une vive controverse : ses partisans estimaient que le _lùròu fàn_ était le meilleur représentant de la culture populaire taïwanaise, tandis que ses opposants remettaient en question ses origines historiques.
 
-Le cœur de la controverse résidait dans la définition même de la « représentativité ». Bien que le _lùròu fàn_ soit issu des migrants venus de Chine continentale, il s'est profondément intégré au quotidien des Taïwanais après des décennies d'adaptation locale. On le trouve partout : stands de rue, supérettes, restaurants gastronomiques et tables familiales. Cette omniprésence lui confère indéniablement les caractéristiques d'une « cuisine nationale ».
+Le cœur du débat résidait dans la définition même de la « représentativité ». Bien que l'origine du _lùròu fàn_ ne fasse pas l'objet d'un consensus, il s'est profondément intégré au quotidien des Taïwanais au fil de plusieurs décennies. On le retrouve partout : dans les stands de rue, les magasins de proximité, les restaurants gastronomiques et sur les tables familiales. Cette omniprésence et cette accessibilité lui confèrent effectivement les caractéristiques d'un « plat national ».
 
-En fin de compte, ce débat n'a pas apporté de réponse définitive, mais il a encouragé la société taïwanaise à réfléchir sur son identité culinaire. Qu'est-ce que le « goût taïwanais » ? Est-ce la cuisine pure des autochtones, ou une cuisine issue de l'évolution et du métissage ? Le cas du _lùròu fàn_ nous enseigne que l'identité culturelle n'est pas un choix binaire.
+En fin de compte, cette controverse n'a pas apporté de réponse définitive, mais elle a encouragé la société taïwanaise à réfléchir à l'identité de sa culture culinaire. Qu'est-ce que le « goût taïwanais » ? Est-ce la cuisine authentique des peuples autochtones, ou une cuisine innovante issue d'une évolution fusionnelle ? L'exemple du _lùròu fàn_ nous enseigne que l'identité culturelle n'est souvent pas un choix binaire entre le noir et le blanc.
 
 ## Mondialisation et exportation culturelle
 
@@ -79,10 +80,10 @@ De la nostalgie des mères dans les villages de militaires au déjeuner réconfo
 
 ## Lectures complémentaires
 
-- [Aperçu de la gastronomie taïwanaise](/food/台灣美食總覽) — Une carte complète, des autochtones au Michelin : pourquoi le _lùròu fàn_ est le dénominateur commun de l'alimentation à Taïwan.
-- [牛肉麵](/food/牛肉麵) — Un autre plat national souvent associé aux souvenirs des villages de militaires.
-- [Culture du petit-déjeuner taïwanais](/food/台灣早餐文化) — Des _shāobǐng yóutiáo_ aux burgers de riz, une autre facette du métissage culinaire à Taïwan.
-- [Déplacement du gouvernement national et reconstruction d'après-guerre](/history/國民政府遷台與戰後重建) — Le contexte historique de la naissance du _lùròu fàn_, lié au déplacement de 1,2 million de personnes vers le sud.
+- [Panorama de la gastronomie taïwanaise](/fr/food/taiwan-food-overview) — De l'alimentation des peuples autochtones aux guides Michelin : pourquoi le _lùròu fàn_ est le dénominateur commun de l'alimentation à Taïwan
+- [Nouilles au bœuf](/fr/food/beef-noodle-soup) — Un autre plat national souvent associé à la mémoire des villages de militaires (_juàncūn_)
+- [Culture du petit-déjeuner à Taïwan](/fr/food/taiwan-breakfast-culture) — Des _shāobǐng yóutiáo_ aux hamburgers et onigiris : une autre facette de la fusion culinaire taïwanaise
+- [Le transfert du gouvernement national à Taïwan et la reconstruction d'après-guerre](/fr/history/kmt-government-relocation-and-postwar-reconstruction) — Le contexte historique des changements alimentaires à Taïwan après la guerre, impliquant le transfert d'environ 1,2 million de militaires et de civils vers l'île
 
 ## Références
 
