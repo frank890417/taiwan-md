@@ -1,101 +1,112 @@
 ---
-title: 'Bánh bánh xe: Từ bánh Imagawa-yaki của thời Nhật thống trị đến vòng cong nhận diện Đài Loan của bánh đậu đỏ'
-description: "Một vụ bão 'Hàn lêm đậu đỏ' năm 2026 kích thích tranh cãi về ngôn ngữ và nhận diện. Bánh này, xuất phát từ thời Edo Nhật Bản, đã được đưa vào Đài Loan trong thời Nhật thống trị như một món ăn đắt giá. Sau thành công trong việc thử nghiệm đậu đỏ ở Wanda, Đắc Lịch, vào những năm 1960, bánh này đã thực sự 'lâm đất' và trở thành kỷ niệm đường phố bạn bè nhất của Đài Loan."
+title: 'Bánh xe (Chē lún bǐng): Từ "Imagawa-yaki" thời Nhật thuộc đến cung bậc bản sắc Đài Loan qua hạt đậu đỏ Vạn Đan'
+description: 'Cuộc tranh cãi về ngôn ngữ năm 2026 đã làm bùng nổ vấn đề bản sắc. Tìm hiểu hành trình từ món điểm tâm cao cấp "Imagawa-yaki" thời Edo trở thành món ăn đường phố bình dân nhất Đài Loan sau khi trồng thử nghiệm đậu đỏ thành công tại Vạn Đan, Bình Định vào thập niên 1960.'
 date: 2026-04-28
 category: 'Food'
-subcategory: '台灣小吃'
 tags:
   [
-    'Bánh bánh xe',
+    'Bánh xe',
     'Bánh đậu đỏ',
-    'Wanda',
-    'Đồ ăn vặt Đài Loan',
+    'Vạn Đan',
+    'Món ăn nhẹ Đài Loan',
     'Imagawa-yaki',
     'Văn hóa ẩm thực',
   ]
+subcategory: '台灣小吃'
 author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-04-28
 lastHumanReview: false
+image: '/article-images/food/wheel-pie-round-griddle-yilan-2016.webp'
+imageCredit: '測鏡者 / Wikimedia Commons'
+imageLicense: 'CC BY-SA 2.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:2016-12-18_a_street_vendor_making_Imagawayaki,_in_Taiwan.jpg'
 readingTime: 12
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Food/車輪餅.md'
-sourceCommitSha: 'be13f045'
-sourceContentHash: 'sha256:75886d0c9c5c9b1f'
-sourceBodyHash: 'sha256:b1f515f692de800c'
-translatedAt: '2026-07-25T09:23:02+08:00'
+sourceCommitSha: '9dd76a7e35'
+sourceContentHash: 'sha256:07618c2d25141204'
+sourceBodyHash: 'sha256:316595e4e0bb67c6'
+translatedAt: '2027-01-01T18:16:06+08:00'
+translatedBy: 'ollama:gemma4:26b'
 ---
 
-> **Tóm tắt 30 giây:**
-> Vào tháng 4 năm 2026, một cuộc tranh cãi về việc gọi bánh đậu đỏ có phải là thuật ngữ Trung Quốc hay không khiến cho bánh này nhầm nhà như một bối cảnh văn hóa. Thực ra, bánh này xuất phát từ Imagawa-yaki của thời Edo Nhật Bản, và trong thời Nhật thống trị đã là một món ăn đắt giá mà chỉ những người có thu nhập ổn định mới có thể thưởng thức. Cho đến những năm 1960, sau khi thử nghiệm thành công đậu đỏ ở Wanda, Đắc Lịch, bánh này mới trở thực sự 'lâm đất' và phát triển thành kỷ niệm đường phố bạn bè nhất của Đài Loan.
+> **Tóm tắt trong 30 giây:**
+> Tháng 4 năm 2026, một cuộc tranh cãi tại văn phòng về việc liệu tên gọi "Bánh đậu đỏ" (Hóng dòu bǐng) có phải là thuật ngữ của Trung Quốc hay không đã vô tình biến món ăn quốc dân này thành chiến trường văn hóa. Thực tế, bánh xe có nguồn gốc từ món "Imagawa-yaki" thời Edo tại Nhật Bản; khi du nhập vào Đài Loan trong thời kỳ Nhật thuộc, đây từng là món điểm tâm đắt đỏ mà chỉ số ít người mới có thể thưởng thức. Phải đến thập niên 1960, sau khi việc trồng thử nghiệm đậu đỏ thành công tại Vạn Đan, Bình Định, món ăn này mới thực sự "bén rễ", hình thành nên tên gọi và câu chuyện riêng biệt trên khắp các đường phố Đài Loan.
 
-"Bánh đậu đỏ là thuật ngữ Trung Quốc, người Đài Loan nên gọi nó là bánh bánh xe!"
+"Bánh đậu đỏ là tiếng Trung, người Đài Loan nên gọi là bánh xe!"
 
-Vào tháng 4 năm 2026, câu nói này đã gây ra một cuộc tranh cãi khẩn cấp trên Threads. Một nhân viên văn phòng bị đồng nghiệp chỉ trích vì gọi bánh này là "bánh đậu đỏ", và thậm chí đã khiến cô nàng đồng nghiệp phải rơi lệ. Tranh cãi ở phía trên là về nhu cầu chính trị về ngôn ngữ, nhưng phía sau đó là câu chuyện biến đổi qua ba thế kỷ của bánh này trong Đài Loan.
+Tháng 4 năm 2026, câu nói này đã gây ra một cuộc "hỗn loạn bánh đậu đỏ" dữ dội trên Threads. Một nhân viên văn phòng vì gọi món ăn này là "bánh đậu đỏ" mà bị đồng nghiệp chỉnh sửa, thậm chí tranh cãi đến mức khiến một nữ đồng nghiệp phải bật khóc tại chỗ[^1]. Tranh chấp bề ngoài có vẻ là sự lo âu về chính trị ngôn ngữ, nhưng ẩn sâu bên trong lại là lịch sử tiến hóa kéo dài cả thế kỷ, trải qua ba thế hệ của món ăn nhẹ này tại Đài Loan.
 
-Thực ra, bánh này trong chứng chỉ danh tính chính thức của Đài Loan, viết tên một cách trang trọng của Nhật Bản: Imagawa-yaki.
+Thực tế, trên "chứng minh thư" chính thức của món ăn này tại Đài Loan, nó mang một cái tên đậm chất Nhật Bản: Imagawa-yaki (今川燒).
 
-### Từ đồng địa Edo đến đường phố Taipei
+### Từ Kanda thời Edo đến đường phố Đài Bắc
 
-Vào cuối thế kỷ 19, khi người Nhật thống trị, loại bánh này xuất phát từ khu vực gần cầu Imagawa trong đồng địa Edo đã được đưa vào Đài Loan. Vào thời đó, đây là một "món ăn đắt giá" chắc chắn.
+Vào cuối thế kỷ 19, cùng với sự cai trị của người Nhật, món điểm tâm có nguồn gốc từ gần cầu Imagawa ở Kanda, Edo này đã du nhập vào Đài Loan. Vào thời điểm đó, đây không nghi ngờ gì chính là một loại "tráng miệng cao cấp".
 
-"Trong thời Nhật thống trị, người Đài Loan không sản xuất đậu đỏ nội địa, phải nhập khẩu từ nước ngoài, nên giá thành rất cao," một nhà dàn dựng về văn hóa ẩm thực Đài Loan cho biết. Bánh bọc đậu đỏ vỏ mềm mịn này đã là một món ăn mà chỉ những người có thu nhập ổn định mới có thể thưởng thức thỉnh thoáng như một sự thập thực[^2]. Khi đó, người Đài Loan nhìn vào những con bánh tròn trịa, in hoa vẽ hoa, và gọi nó là "Imagawa-yaki" hoặc "Taiko-yaki".
+![Các chiếc bánh xe xếp đầy trên khay nướng của xe đẩy, vài chiếc chưa được đậy lớp vỏ bánh, để lộ nhân màu tím và xanh](/article-images/food/wheel-pie-stall-taipei-2017.webp)
+_Tháng 4 năm 2017, một quầy bán bánh xe trên đường phố Đài Bắc. Ảnh: [Pedro Cambra / Wikimedia Commons](<https://commons.wikimedia.org/wiki/File:Taipei%5F-%5F2017%5F(30075938898).jpg>), CC BY 2.0_
 
-> **📝 Ghi chú của nhà dàn dựng**
-> Tên của một món ăn thường đánh dấu vị trí của nó khi xuất hiện trên một lãnh thổ mới.
+"Thời kỳ đầu Đài Loan không sản xuất đậu đỏ, tất cả đều phải nhập khẩu từ nước ngoài nên giá rất đắt." Một giám tuyển nghiên cứu văn hóa ẩm thực Đài Loan chỉ ra rằng, trong thời kỳ Nhật thuộc, món điểm tâm với lớp vỏ mềm mại và nhân đậu đỏ này là một sự hưởng thụ xa xỉ mà chỉ những tầng lớp có thu nhập ổn định mới thỉnh thoảng được thưởng thức[^2]. Người Đài Loan khi đó nhìn những chiếc bánh tròn trịa, in hoa văn và gọi chúng là "Imagawa-yaki" hoặc "Taiko-yaki".
 
-### Năm 1960: Cuộc cách mạnh "phổ cập" của đậu đỏ Wanda
+> **📝 Ghi chú của giám tuyển**
+> Tên gọi của một món ăn thường đánh dấu giá trị của nó khi mới đặt chân lên vùng đất này.
 
-Bánh bánh xe mới trở thành "món ăn vặt nhà nói" chính thức, điểm chuyển đo lại quan trọng xảy ra vào những năm 1960 tại Wanda, Đắc Lịch.
+### 1960: Cuộc cách mạng "bình dân hóa" đậu đỏ Vạn Đan
 
-Theo Hội Nông dân hương Vạn Đan (Wandan), huyện Bình Đông bắt đầu trồng đậu đỏ vào thập niên 1960 với giống địa phương “Zailai Zhong” được đưa về từ Alishan, huyện Gia Nghĩa[^3]. Chưa đầy ba năm sau khi trồng thử thành công ở Vạn Đan, đậu đỏ đã trở thành cây trồng thương phẩm sau vụ lúa thứ hai.
+Bước ngoặt quan trọng giúp bánh xe thực sự chuyển mình từ "Wagashi cao cấp" thành "món ăn quốc dân" diễn ra tại Vạn Đan, Bình Định vào thập niên 1960.
 
-Vào năm 1970 (năm 59 của Dân Quốc), một gian hàng nhỏ đã xuất hiện bên cạnh trường tiểu học Wanda, do Huang Nguến Đến khởi xuất phát từ cách màng đậu đỏ tươi nhất khu vực làm bánh[^4].
+Theo ghi chép của Hiệp hội Nông nghiệp Vạn Đan, việc trồng đậu đỏ tại huyện Bình Định bắt đầu từ những năm 1960, khi đó giống đậu đỏ "Zai lai zhong" (再來種) được đưa về từ núi Alishan, Gia Nghĩa[^3]. Sau khi người dân Vạn Đan thử nghiệm canh tác thành công trên đồng ruộng, chưa đầy ba năm sau, đậu đỏ đã trở thành cây trồng kinh tế xen canh sau vụ lúa thứ hai tại khu vực Vạn Đan.
 
-"Khách hàng mua bánh đậu đỏ, ăn xong bàn gần đó, thì rất thích 'chính mình!'" Câu chia lý giản đơn giản này đã khởi đầu cho truyền kỷ của bánh đậu đỏ Wanda[^5]. Gian hàng của Huang Nguến Đến sau này đã biến thành "Huang Gia Wanda Đậu đỏ Bánh" - một địa điểm nổi tiếng với lượng khách đông đảo, cũng làm cho chữ "Wanda" gắn liền với bánh đậu đỏ.
+Năm 1970, bên cạnh trường Tiểu học Vạn Đan xuất hiện một quầy hàng nhỏ, người sáng lập Hoàng Nguyên Lai (Huang Yuan-lai) bắt đầu dùng loại đậu đỏ tươi ngon nhất tại địa phương để làm điểm tâm[^4].
 
-### Năm 1980: Tự động hóa và sự xuất hiện của "bánh bánh xe"
+"Khách mua bánh đậu đỏ ăn ngay tại chỗ và khen ngợi: 'Jiù hē jiǎ!' (Ngon quá!)." Lời khen đơn giản đó đã mở ra huyền thoại về bánh đậu đỏ Vạn Đan[^5]. Quầy hàng nhỏ của ông Hoàng Nguyên Lai sau này đã phát triển thành thương hiệu "Bánh đậu đỏ Vạn Đan nhà họ Hoàng" nổi tiếng như hiện nay, đồng thời khiến cái tên "Vạn Đan" trở thành dấu ấn gắn liền với bánh đậu đỏ.
 
-Mặc dù Wanda đã làm phổ cập bánh đậu đỏ, nhưng chính xác là năm 1980 của thế kỷ 20, sự can thiệp của ngành công nghiệp máy móc Đài Loan đã làm cho nó phổ biến khắp các con đường.
+### 1980: Khuôn tự động và sự ra đời của "Bánh xe"
 
-Trong quá khứ, các mẫu bánh đậu đỏ được dùng là bằng sao tay, chỉ có thể nưởng được từ 10 đến 12 con cho một lần, và cũng chịu ảnh hưởng của nhiệt độ không đồng đều. Vào những năm 1980, các công ty ở Đài Loan phát triển ra các đĩa nưởng tròn tự động có thể xoay, hình dạng giống như một chiếc bánh lớn, và đó chính là nguyên nhân khiến thuật ngữ "bánh bánh xe" lan nhanh chóng tới miền Bắc Đài Loan[^6]. Loại bánh này không chỉ tăng tốc độ sản xuất mà còn làm cho lớp vỏ bánh phía ngoài tạo ra một lớp giòn tan như bánh quy, chính xác phân biệt với bánh "Imagawa-yaki" mềm mịn truyền thống của Nhật Bản.
+Mặc dù Vạn Đan đã giúp phổ biến bánh đậu đỏ, nhưng chính sự can thiệp của ngành công nghiệp máy móc Đài Loan vào thập niên 1980 mới thực sự khiến món ăn này "nở rộ khắp nơi" trên đường phố toàn Đài Loan.
 
-> **📝 Ghi chú của nhà dàn dựng**
-> Sự cải tiến công nghệ thường xuyên thay đổi ngôn ngữ. Khi đĩa nưởng quay tròn, nó trong mắt người dân thành thị không còn chỉ là phương tiện chứa đậu đỏ mà, là một "bánh xe" quay.
+Các khuôn bánh đậu đỏ thời kỳ đầu đa phần là khay gang đúc thủ công, mỗi lần chỉ nướng được 10 đến 12 chiếc và nhiệt độ không đều. Vào thập niên 1980, các nhà sản xuất Đài Loan đã phát triển loại khay nướng tròn tự động có thể xoay, hình dáng trông giống như một chiếc bánh xe khổng lồ. Đây chính là bối cảnh kỹ thuật giúp thuật ngữ "bánh xe" (chē lún bǐng) nhanh chóng lan rộng tại các khu vực đô thị phía Bắc[^6]. Loại khay nướng này không chỉ nâng cao sản lượng mà còn tạo ra lớp vỏ giòn tan như bánh quy ở phần rìa, chính thức tách biệt khỏi kiểu vỏ mềm mại truyền thống của "Imagawa-yaki" Nhật Bản.
 
-### Nhầm lẫn ngôn ngữ và độ sâu văn hóa
+> **📝 Ghi chú của giám tuyển**
+> Sự đổi mới công nghệ thường tái định hình ngôn ngữ. Khi khay nướng bắt đầu xoay, trong mắt người dân đô thị, nó không còn chỉ là vật chứa đựng đậu đỏ, mà là một "chiếc bánh xe" đang chuyển động.
 
-Quay lại vụ tranh cãi năm 2026. Người chỉ trích cho rằng "bánh đậu đỏ" là thuật ngữ Trung Quốc, vì nó "giản dị" đơn giản gọi tất cả các hương vị. Tuy nhiên, xem từ góc độ lịch sử, người Wanda đã gọi nó là bánh đậu đỏ cách đây 50 năm, và không chỉ không phải là thuật ngữ ngoại lai, mà còn là sự tự hào về sản phẩm địa phương.
+### Hiểu lầm ngôn ngữ và chiều sâu văn hóa
 
-"Chúng tôi từ nhỏ đã gọi là bánh đậu đỏ, việc này không liên quan đến chính trị, mà là với đậu đỏ của quê hương," một người Wanda 73 tuổi thốt lên một cách ngượng ngùng trên mạng xã hội[^7].
+Quay trở lại cuộc tranh cãi năm 2026. Những người chỉnh sửa cho rằng "bánh đậu đỏ" là thuật ngữ của Trung Quốc với lý do nó gọi tên một cách "phẳng hóa" tất cả các loại nhân. Tuy nhiên, xét từ bối cảnh lịch sử, người dân Vạn Đan đã gọi nó là bánh đậu đỏ từ 50 năm trước; đây không phải là ngoại lai, mà là niềm tự hào đối với ngành sản xuất địa phương.
 
-Ngày nay, bánh bánh xe không còn giới hạn chỉ là hương vị đậu đỏ. Từ truyền thống bơ, khoai lang, đến các hương vị đặc sản của Đài Loan như lá xà cải, trân châu đá, thậm chí là hạt dẻ phong cách Pháp, bánh này đã thể hiện khả năng hội nhập mạnh mẽ. Từ góc độ về bản sắc văn hóa, các nhà nghiên cứu đã xem xét sự khác biệt về tên gọi của "bánh đậu đỏ / bánh bánh xe" như một bằng chứng cụ thể về sự di chuyển của quyền lực và nhận diện qua các khu vực[^8].
+![Xe đẩy ven đường treo biển hiệu "Bánh đậu đỏ" và "Pizza Đài Loan", phía sau là xe taxi màu vàng](/article-images/food/red-bean-cake-cart-downtown-taichung.webp)
+_Một xe đẩy tại thành phố Đài Trung, biển hiệu ghi "Bánh đậu đỏ". Ảnh: [Lordcolus / Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Scene%5Fin%5Fdowntown%5FTaichung%5F04.jpg), CC BY 2.0_
 
-Từ bánh Imagawa-yaki đắt giá của Nhật Bản, đến bánh đậu đỏ của sân đường Wanda, rồi đến bánh bánh xe trên góc đường thành phố, qua một trăm năm, bánh này đã cuộn tròn một vòng cong văn hóa độc đáo trên vị giác của người Đài Loan. Khi bạn nắm bấc một miếng nóng hổi vào trong miệng, chắc chắn chúng ta có thể tạm thời bỏ qua tranh cãi về tên gọi, và chỉ thư giãn thưởng thức phần ngọt ngào vượt qua không gian thời gian.
+"Chúng tôi gọi là bánh đậu đỏ từ nhỏ, điều này không liên quan đến chính trị, nó liên quan đến hạt đậu đỏ của quê hương." Một người dân Vạn Đan sinh năm 1973 đã phản hồi một cách bất lực trên mạng xã hội[^7].
+
+Bánh xe ngày nay đã không còn giới hạn ở nhân đậu đỏ. Từ các vị truyền thống như bơ, khoai môn, đến các vị đặc trưng của Đài Loan như củ cải sợi, trà sữa trân châu, hay thậm chí là nấm truffle kiểu Pháp, món ăn này thể hiện khả năng dung hợp cực kỳ mạnh mẽ tại Đài Loan. Dưới góc độ bản sắc văn hóa, giới học thuật đã có những nghiên cứu coi sự khác biệt trong cách gọi "Bánh đậu đỏ / Bánh xe" là một mẫu vật cụ thể cho sự lưu động của quyền lực và bản sắc xuyên vùng miền[^8].
+
+Từ món "Imagawa-yaki" Nhật Bản đắt đỏ, đến "bánh đậu đỏ" trên những cánh đồng Bình Định, rồi đến "bánh xe" nơi góc phố đô thị, món ăn nhẹ này đã dùng một trăm năm để lăn một đường cong văn hóa độc đáo trên vị giác của người Đài Loan. Lần tới khi cắn một miếng nhân nóng hổi, có lẽ chúng ta nên tạm gác lại những tranh chấp về tên gọi để đơn thuần tận hưởng sự ngọt ngào xuyên không gian và thời gian đó.
 
 **Đọc thêm**
 
-- [Đồ ăn vặt Đài Loan](https://github.com/frank890417/taiwan-md/blob/main/knowledge/Food/台灣小吃.md) — Khám phá nguồn gốc và sự phát triển của ẩm thực đường phố Đài Loan.
-- [Văn hóa bánh kẹo Đài Loan](https://github.com/frank890417/taiwan-md/blob/main/knowledge/Food/台灣糕餅文化.md) — Từ nghi lễ truyền thống đến các món ăn hiện đại, xem sự chuyển đổi qua trăm năm của bánh kẹo ở Đài Loan.
-- [Văn hóa đêm thị trấo](https://github.com/frank890417/taiwan-md/blob/main/knowledge/Food/夜市文化.md) — Vị trí và sự cạnh tranh của bánh bánh xe và bánh đậu đỏ trên thị trấn đêm Đài Loan.
+- [Món ăn nhẹ Đài Loan](https://github.com/frank890417/taiwan-md/blob/main/knowledge/Food/台灣小吃.md) — Khám phá nguồn gốc đa dạng và sự tiến hóa của ẩm thực đường phố Đài Loan.
+- [Văn hóa bánh kẹo Đài Loan](https://github.com/frank890417/taiwan-md/blob/main/knowledge/Food/台灣糕餅文化.md) — Từ tế lễ truyền thống đến điểm tâm hiện đại, nhìn lại sự chuyển mình trăm năm của các loại bánh tại Đài Loan.
+- [Văn hóa chợ đêm](https://github.com/frank890417/taiwan-md/blob/main/knowledge/Food/夜市文化.md) — Vị thế và sự cạnh tranh của bánh xe và bánh đậu đỏ trong các chợ đêm tại Đài Loan.
 
 ## Tài liệu tham khảo
 
-[^1]: [Tạp chí City: Bánh bánh xe, bánh đậu đỏ, tranh cãi tên gọi lan truyền](https://city.gvm.com.tw/article/129254) — Báo cáo về vụ tranh cãi về tên gọi bánh đậu đỏ trên nền tảng xã hội vào tháng 4 năm 2026, cùng nghiên cứu nguồn gốc lịch sử.
+[^1]: [Tạp chí Viễn Kiến: Tranh cãi nảy lửa về nguồn gốc tên gọi Bánh xe và Bánh đậu đỏ](https://city.gvm.com.tw/article/129254) — Đưa tin về sự kiện tranh chấp tên gọi trên mạng xã hội vào tháng 4 năm 2026 và truy nguyên nguồn gốc lịch sử.
 
-[^2]: [TLife Tàu Kỵ: Ăn bánh đậu đỏ, hãy biết trước bánh bánh xe!](https://tlife.thsrc.com.tw/tw/article/1438) — Giới thiệu về nguồn gốc bánh bánh xe từ thời Nhật thống trị đưa vào Đài Loan, và vị trí xã hội của nó như một món ăn đắt giá.
+[^2]: [TLife Taiwan High Speed Rail: Ăn bánh đậu đỏ, trước tiên hãy hiểu về bánh xe!](https://tlife.thsrc.com.tw/tw/article/1438) — Giới thiệu bối cảnh du nhập món bánh xe vào Đài Loan từ thời Nhật thuộc và địa vị xã hội của nó như một món điểm tâm cao cấp thời kỳ đầu.
 
-[^3]: [Hội Nông dân hương Vạn Đan: Giới thiệu ngành đậu đỏ](https://www.pwfa.org.tw/pages/introduction-to-red-bean-industry) — Ghi lại quá trình đậu đỏ được trồng thử ở Vạn Đan rồi trở thành đặc sản địa phương.
+[^3]: [Hiệp hội Nông nghiệp Vạn Đan: Giới thiệu và lịch sử ngành đậu đỏ](https://www.pwfa.org.tw/pages/introduction-to-red-bean-industry) — Ghi chép chính thức về nguồn gốc trồng đậu đỏ tại Vạn Đan, từ khi thử nghiệm thành công vào thập niên 1960 đến khi trở thành đặc sản địa phương.
 
-[^4]: [Khám phá đường phố: Nơi sinh ra bánh đậu đỏ Wanda! 49 năm vận hành](https://today.line.me/tw/v3/article/NpnjKG) — Phỏng vấn chủ cửa hàng đầu tiên của bánh đậu đỏ Wanda, ghi lại câu chuyện kinh doanh và đặc sản từ năm 59 của Dân Quốc đến nay.
+[^4]: [Thực thượng ngoạn gia: Tổ nghề bánh đậu đỏ Vạn Đan! Tiệm ăn 49 năm tuổi](https://today.line.me/tw/v3/article/NpnjKG) — Phỏng vấn tiệm nhà họ Hoàng, cửa hàng khởi nghiệp bánh đậu đỏ Vạn Đan, ghi lại câu chuyện kinh doanh và đặc trưng hương vị từ năm 1970 đến nay.
 
-[^5]: [Trang tin sự kiện địa phương: Cảm giác của người dân Wanda – Bánh đậu đỏ](https://www.dfun.tw/?p=12739) — Phỏng vấn sâu sắc với người dân địa phương Wanda, mô tả cách bánh đậu đỏ trở thành kỷ niệm chung và trụ cột kinh tế của khu vực.
+[^5]: [Mạng tin tức Tiểu Địa Phương: Cảm giác về nơi chốn — Vạn Đan, Bình Định](https://www.dfun.tw/?p=12739) — Phỏng vấn sâu người dân địa phương Vạn Đan, mô tả cách bánh đậu đỏ trở thành ký ức tập thể và trụ cột ngành nghề của địa phương.
 
-[^6]: [Luận văn học: Bánh bánh xe và bánh Pancake – Vị trí văn hóa khác biệt](https://www.airitilibrary.com/Article/Detail/P20160811001-201310-201608110015-201608110015-365-372) — Giáo sư Nguyễn Lịch Xuân năm 2013 công bố, nghiên cứu về tên gọi khác biệt của bánh bánh xe tại Đài Loan, tiến trình công nghệ và triết ngôn văn hóa.
+[^6]: [Luận văn học thuật: Sự khác biệt văn hóa giữa Bánh xe và Pancake](https://www.airitilibrary.com/Article/Detail/P20160811001-201310-201608110015-201608110015-365-372) — Công bố bởi Giáo sư Khâu Lập Quyên (Chiu Li-chuan) năm 2013, thảo luận về sự khác biệt tên gọi, tiến hóa kỹ thuật và ẩn dụ văn hóa của bánh xe tại Đài Loan.
 
-[^7]: [Threads: Bánh đậu đỏ là của Đài Loan hay Nhật Bản?](https://www.threads.com/@jojoh.food/post/DRj4eeWjPrd/) — Thảo luận về vấn đề nhận diện "tên gọi bánh đậu đỏ" trên nền tảng xã hội, thu thập phản hồi của người dân địa phương về tên gọi và kỷ niệm.
+[^7]: [Threads: Bánh đậu đỏ là của Đài Loan hay của Nhật Bản?](https://www.threads.com/@jojoh.food/post/DRj4eeWjPrd/) — Thảo luận văn hóa trên nền tảng mạng xã hội, tập hợp ý kiến và ký ức của nhiều cư dân mạng địa phương về tên gọi "Bánh đậu đỏ".
 
-[^8]: [Sự hình thành văn hóa bánh đậu đỏ: Chuyển dịch quyền lực và bản sắc qua biên giới](https://ndltd.ncl.edu.tw/handle/62383881563079120266) — Luận văn thạc sĩ của Ling-huei Lee tại Đại học Quốc gia Cao Hùng về Khách sạn và Du lịch (2011), nghiên cứu cách imagawayaki của Nhật Bản được bản địa hóa thành bánh đậu đỏ Đài Loan.
+[^8]: [Luận văn học thuật: Văn hóa bánh đậu đỏ trong quá trình hình thành — Sự giao thoa quyền lực và chuyển dịch bản sắc](https://www.airitilibrary.com/Article/Detail/U0018-2007201117352200) — Luận văn thạc sĩ tại Viện Nghiên cứu Ngành Công nghiệp Văn hóa Ẩm thực Đài Loan, Đại học Khoa học và Nghệ thuật Ẩm thực Quốc lập Cao Hùng (Lý Linh Huệ, 2011), nghiên cứu cách Imagawa-yaki bản địa hóa thành bánh đậu đỏ sau khi du nhập vào Đài Loan.
 
-[^9]: [Bộ Nông nghiệp: Phân tích kinh tế và thương mại ngành đậu đỏ Đài Loan](https://www.moa.gov.tw/ws.php?id=4431) — Cung cấp số liệu thống kê chính thức về ngành đậu đỏ Đài Loan, phân tích biến động sản lượng và sức cạnh tranh trên thị trường.
+[^9]: [Bộ Nông nghiệp: Phân tích kinh tế sản xuất và tiêu thụ ngành đậu đỏ](https://www.moa.gov.tw/ws.php?id=4431) — Cung cấp dữ liệu thống kê chính thức về ngành đậu đỏ Đài Loan, phân tích biến động sản lượng và năng lực cạnh tranh thị trường.
