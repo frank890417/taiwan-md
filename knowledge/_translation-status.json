@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2027-01-01T20:51:25+08:00",
-    "zhCommitHead": "5237cb68de",
+    "lastUpdated": "2027-01-01T21:03:59+08:00",
+    "zhCommitHead": "b09c1d9fc9",
     "totalZh": 1568,
     "activeLanguages": [
       "en",
@@ -69,16 +69,16 @@
       },
       "id": {
         "total_zh": 1568,
-        "fresh": 1041,
-        "stale": 285,
+        "fresh": 1042,
+        "stale": 284,
         "metadata_stale": 38,
         "missing": 204,
         "orphan": 0
       },
       "pt": {
         "total_zh": 1568,
-        "fresh": 1057,
-        "stale": 273,
+        "fresh": 1058,
+        "stale": 272,
         "metadata_stale": 31,
         "missing": 207,
         "orphan": 0
@@ -119467,8 +119467,8 @@
           "sourceContentHash": "sha256:ad918d6eef305826",
           "sourceBodyHash": "sha256:cb165ab03c041ae3",
           "translatedAt": "2027-01-01T18:16:11+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "b09c1d9f",
+          "translationLastModified": "2027-01-01T20:51:25+08:00",
           "inferred": false,
           "footnoteDefs": 16,
           "bytes": 24538,
@@ -276492,21 +276492,19 @@
         "id": {
           "path": "id/Geography/sun-moon-lake.md",
           "translatedFrom": "Geography/日月潭.md",
-          "sourceCommitSha": "be13f045",
-          "sourceContentHash": "sha256:38e87349431f9040",
-          "sourceBodyHash": "sha256:6436714823ccf368",
-          "translatedAt": "2026-07-25T03:42:40+08:00",
+          "sourceCommitSha": "77814eb531",
+          "sourceContentHash": "sha256:c37d508587e344d4",
+          "sourceBodyHash": "sha256:85eacb2460a3eee8",
+          "translatedAt": "2027-01-01T18:16:11+08:00",
           "translationLastCommit": "e6b316f8",
           "translationLastModified": "2027-01-01T01:16:51+08:00",
           "inferred": false,
           "footnoteDefs": 27,
-          "bytes": 18161,
+          "bytes": 20956,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+6 -6"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "pt": {
           "path": "pt/Geography/sun-moon-lake.md",
@@ -307709,19 +307707,19 @@
         "pt": {
           "path": "pt/Culture/kaji-bag.md",
           "translatedFrom": "Culture/茄芷袋.md",
-          "sourceCommitSha": "4a95859b1",
-          "sourceContentHash": "sha256:ce021fd2a077ae57",
-          "sourceBodyHash": "sha256:ca35c2a9b4b8b4ff",
-          "translatedAt": "2026-09-12T19:57:16+08:00",
+          "sourceCommitSha": "e7deb3338a",
+          "sourceContentHash": "sha256:54af0b4ee04e98e5",
+          "sourceBodyHash": "sha256:f8bcb91156789872",
+          "translatedAt": "2027-01-01T12:54:40.105369+00:00",
           "translationLastCommit": "b699b5df",
           "translationLastModified": "2026-09-12T23:10:23+08:00",
           "inferred": false,
-          "footnoteDefs": 9,
-          "bytes": 19769,
+          "footnoteDefs": 32,
+          "bytes": 48381,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "footnote-loss (32→9)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "hi": {
           "path": "hi/Culture/kaji-bag.md",
