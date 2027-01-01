@@ -49,7 +49,7 @@ No final do século XIX, com a administração japonesa, este doce originário d
 
 O bolo de roda só passou de «wagashi de luxo» a «petisco nacional» graças a uma virada chave nos anos 1960 em Wandan, Pingtung.
 
-Segundo registos da Administração de Agricultura e Alimentos e da Associação de Agricultores de Wandan, o cultivo de feijão-vermelho em Pingtung começou nos anos 50 da República (anos 1960), com a introdução da variedade «Zailai zhong» (再來種) vinda de Alishan, Chiayi[^3]. Após o sucesso do teste de campo pelos agricultores de Wandan, em menos de três anos o feijão-vermelho tornou-se cultura de rotação após a segunda safra de arroz na região.
+Segundo a Associação de Agricultores de Wandan, o cultivo do feijão-azuki no condado de Pingtung começou na década de 1960 com a variedade local «Zailai Zhong», oriunda de Alishan, em Chiayi[^3]. Em menos de três anos após os ensaios bem-sucedidos em Wandan, o azuki tornou-se uma cultura comercial plantada após a segunda colheita de arroz.
 
 Em 1970 (ano 59 da República), surgiu uma pequena banca junto à Escola Primária de Wandan; o fundador Huang Yuan-lai começou a fazer o doce com o feijão-vermelho mais fresco da terra[^4].
 
@@ -86,7 +86,7 @@ Do caro «imagawayaki» japonês, ao «bolo de feijão-vermelho» dos campos de 
 
 [^2]: [TLife Taiwan High Speed Rail: Coma bolo de feijão-vermelho, conheça primeiro o bolo de roda!](https://tlife.thsrc.com.tw/tw/article/1438) — Introduz o contexto da chegada do bolo de roda a Taiwan no período colonial e seu estatuto inicial de sobremesa de luxo.
 
-[^3]: [Associação de Agricultores de Wandan: Introdução e história da indústria do feijão-vermelho](https://www.pwfa.org.tw/m/404-1023-1190.php?Lang=zh-tw) — Registo oficial da origem do cultivo de feijão-vermelho em Wandan, do sucesso experimental nos anos 1960 à consolidação como especialidade local.
+[^3]: [Associação de Agricultores de Wandan: apresentação do setor do feijão-azuki](https://www.pwfa.org.tw/pages/introduction-to-red-bean-industry) — Documenta o início do cultivo do feijão-azuki em Wandan e a sua evolução para uma especialidade local.
 
 [^4]: [Foodie Player: Ancestral do bolo de feijão-vermelho de Wandan! Loja de 49 anos](https://today.line.me/tw/v3/article/NpnjKG) — Entrevista à loja fundadora Huang de Wandan, registando a história desde a fundação no ano 59 da República até hoje, com características de sabor.
 
@@ -96,6 +96,6 @@ Do caro «imagawayaki» japonês, ao «bolo de feijão-vermelho» dos campos de 
 
 [^7]: [Threads: Bolo de feijão-vermelho é de Taiwan ou do Japão?](https://www.threads.com/@jojoh.food/post/DRj4eeWjPrd/) — Discussão cultural na rede social, recolhendo identificações e memórias de vários internautas locais sobre o nome «bolo de feijão-vermelho».
 
-[^8]: [Tese de mestrado: Cultura do bolo de feijão-vermelho em formação — poder transversal e transferência de identidade](https://ndltd.ncl.edu.tw/handle/62383881563079120266) — Tese do Departamento de Taiwanês da Universidade Normal, pesquisa sistemática sobre transferência de identidade e globalização do bolo de feijão-vermelho em Taiwan.
+[^8]: [A formação da cultura do bolo de feijão-vermelho: transferências de poder e identidade através das fronteiras](https://ndltd.ncl.edu.tw/handle/62383881563079120266) — Dissertação de mestrado de Ling-huei Lee na Universidade Nacional de Hotelaria e Turismo de Kaohsiung (2011), sobre a adaptação do imagawayaki japonês em bolo de feijão-vermelho taiwanês.
 
 [^9]: [Ministério da Agricultura: Análise económico-produtiva da indústria do feijão-vermelho](https://www.moa.gov.tw/ws.php?id=4431) — Fornece dados estatísticos oficiais da indústria do feijão-vermelho em Taiwan, analisando variação de produção e competitividade de mercado.
