@@ -1,6 +1,6 @@
 ---
-title: 'Aiyu: Ein Gelee aus Handarbeit und eine Biene, die nur für ihn arbeitet'
-description: 'Aiyu-Gelee wird ohne Kochen oder Zusatzstoffe hergestellt; durch einfaches Waschen der Samen entsteht bei Raumtemperatur ein Gel. Diese Geschichte verbindet historische Berichte über die Entdeckung mit moderner Forschung zu Enzymen und der Symbiose mit einer speziellen Wildbiene.'
+title: 'Aiyu: Ein Gelee, das von Hand gewaschen wird, und seine einzige Bestäuberbiene'
+description: "Aiyu-Gelee wird weder gekocht noch mit Gerinnungsmitteln versetzt; ein Gramm Samen wird mit dem Vierzig- bis Achtzigfachen an Wasser vermischt, zwei Minuten lang von Hand gewaschen oder langsam gerührt und geliert nach zehn Minuten Ruhezeit. Während die „Allgemeine Geschichte Taiwans“ die Geschichte eines Mannes aus Tong'an und seiner Tochter Aiyu zu Beginn der Daoguang-Ära festhielt, haben Labore zweihundert Jahre später gemessen, wie Kalziumionen und Enzyme Wasser in Gelee verwandeln – und dass die Samen auf das einzige Bestäuberinsekt der Aiyu-Pflanze angewiesen sind, eine kleine Biene. Dieser Artikel verbindet beide Welten."
 rationale:
   why_this_hook: '開場放農業部教材裡那份十分鐘食譜，讓讀者先看到「沒有火、沒有凝固劑」這個反直覺的事實，再回頭講連橫怎麼記載、實驗室怎麼量、種籽又是怎麼長出來的。'
   whats_excluded: '不寫愛玉冰的店家名單與排名，不寫各家配料與價格。日本與東南亞的消費不寫，手上沒有可掛腳註的一手來源。愛玉子的醫藥與保健功效不寫。'
@@ -15,9 +15,9 @@ tags:
     'Aiyu-Gelee',
     'Aiyu-Biene',
     'Ficus pumila',
-    'Kaohsiung',
+    'Chiayi',
     'Pektin',
-    'Geschichte Taiwans',
+    'Allgemeine Geschichte Taiwans',
   ]
 subcategory: '經典小吃'
 author: 'Taiwan.md Contributors'
@@ -31,20 +31,21 @@ imageLicense: 'CC BY 2.0'
 imageSource: 'https://commons.wikimedia.org/wiki/File:Making_aiyu_jelly_in_the_bucket.jpg'
 curation: 'incubating'
 translatedFrom: 'Food/愛玉.md'
-sourceCommitSha: '9d2957096d'
-sourceContentHash: 'sha256:5f892d97eb093a4a'
-sourceBodyHash: 'sha256:5fee3e8672eae145'
-translatedAt: '2026-11-23T11:07:44+08:00'
+sourceCommitSha: 'e68fab6574'
+sourceContentHash: 'sha256:97d5fb2bb839886c'
+sourceBodyHash: 'sha256:25358421d40964e6'
+translatedAt: '2026-12-31T22:56:11.394458+00:00'
+patchedBy: 'ollama:gemma4:26b'
 ---
 
-![Zwei Hände in Plastikhandschuhen reiben einen Stoffbeutel mit Aiyu-Samen in einem weißen Eimer; das Wasser im Eimer ist hellbraun](/article-images/food/aiyu-washing-bucket-2005.webp)
-_Das manuelle Waschen der Aiyu-Samen in einem Eimer, aufgenommen bei der Aiyu-Eisdiele Baolai 36, Oktober 2005. Foto: Ah Kun Wang kun hung, CC BY 2.0._
+![Zwei Hände in Plastikhandschuhen reiben in einem weißen Eimer einen Stoffbeutel mit Aiyu-Samen, das Wasser im Eimer ist hellbraun](/article-images/food/aiyu-washing-bucket-2005.webp)
+_Handwäsche der Aiyu-Samen in einem Eimer, aufgenommen in der Bao-Lai 36 Aiyu Eisdiele im Oktober 2005. Foto: Ah Kun (Wang kun hung), CC BY 2.0._
 
-> **30-Sekunden-Überblick:** Aiyu-Gelee (Aiyu-dong) entsteht, indem Aiyu-Samen in Wasser gerieben werden, wodurch das enthaltene Pektin, Enzyme und zweiwertige Ionen im Wasser bei Raumtemperatur zu einem Gel erstarren. Es muss weder gekocht noch mit Gerinnungsmitteln versetzt werden[^1][^4]. Die bekannteste schriftliche Erwähnung findet sich in Lian Hengs „Geschichte Taiwans“ (臺灣通史), die berichtet, dass ein Mann aus Tong'an zu Beginn der Daoguang-Ära in der Nähe des Flusses bei Houdaopu in Kaohsiung das Gelee entdeckte; seine Tochter hieß Aiyu[^3]. Die Samen der Aiyu-Pflanze können nur durch eine spezielle Biene, die ausschließlich sie bestäubt, wachsen[^2]. Da die Wildsammlung stetig abnimmt, führte die landwirtschaftliche Versuchsstation der Region Miaoli in den Jahren 2012 und 2013 zwei neue Sorten ein, deren Ertrag etwa das Dreifache der Wildform beträgt[^6].
+> **30-Sekunden-Überblick:** Aiyu-Gelee entsteht, indem man die Samen der Aiyu-Frucht in Wasser reibt, sodass das enthaltene Pektin, die Enzyme und die zweiwertigen Ionen im Wasser bei Raumtemperatur zu einer Geleeform gerinnen. Es muss weder gekocht noch ein Geliermittel hinzugefügt werden[^1][^4]. Die am weitesten verbreitete schriftliche Erwähnung findet sich in Lian Hengs 《臺灣通史》 (Geschichte Taiwans), wonach Anfang der Daoguang-Ära ein Mann aus Tong'an es an einem Bach in Houdaipu, Chiayi, entdeckte und seine Tochter Aiyu nannte[^3]. Die Samen der Aiyu-Frucht können nur durch ihren einzigen Bestäuber, die Aiyu-Biene, entstehen[^2]. Da das Sammeln in der Wildnis von Jahr zu Jahr abnahm, führte die landwirtschaftliche Versuchsstation der Region Miaoli in den Jahren 2012 und 2013 zwei neue Sorten ein, deren Ertrag etwa das Dreifache der Wildsorten beträgt[^6].
 
-Ein im September 2024 vom Institut für Biodiversität des Landwirtschaftsministeriums veröffentlichtes Lehrmaterial über „Aiyu“ enthält ein Rezept für die Verwendung eines Mixers: Ein Gramm Aiyu-Samen mit 40 bis 80 Teilen abgekochtem, abgekühltem Wasser oder Mineralwasser mischen und etwa zwei Minuten lang bei niedriger Geschwindigkeit rühren, wobei darauf zu achten ist, die Samen nicht zu zerstören. Die Masse wird durch einen mit einem Baumwolltuch bespannten Behälter gepresst, zehn Minuten ruhen gelassen, und nach vollständiger Gelierung ist das Aiyu-Gelee fertig[^1].
+Das im September 2024 vom Institut für Biodiversität des Landwirtschaftsministeriums veröffentlichte Lehrmaterial 〈愛玉〉 enthält ein Rezept für die Zubereitung mit einem Mixer: Ein Gramm Aiyu-Samen wird mit dem Vierzig- bis Achtzigfachen an abgekühltem, abgekochtem Wasser oder Mineralwasser vermischt und etwa zwei Minuten lang bei niedriger Geschwindigkeit gerührt; dabei ist darauf zu achten, dass die Samen nicht zerdrückt werden. Die Masse wird dann in einen mit einem Baumwolltuch ausgekleideten Behälter gegossen und herausgepresst. Nach zehn Minuten Ruhezeit ist das Ganze vollständig erstarrt – das ist das Aiyu-Gelee[^1].
 
-Dieses Rezept benötigt keine Hitze, keinen Zucker, kein Gelatine und kein Agar-Agar. Wasser ist anfangs flüssig und wird nach zehn Minuten zu einem Gelee. Während herkömmliches Fruchtpektin meist durch Erhitzen, Zugabe von Zucker und Säure geliert, bildet das Aiyu-Gel allein durch die Zugabe von Wasser bei Raumtemperatur eine Struktur[^4]. Wie dieses Gelee entsteht, liegt in den gewaschenen Samen verborgen.
+Dieses Rezept kommt ohne Feuer, ohne Zucker und ohne Gelatine oder Agar-Agar aus. Wasser wird hineingegossen und ist flüssig; nach zehn Minuten ist es fest geworden. Während das Pektin gewöhnlicher Früchte Hitze, Zucker und Säure benötigt, um zu gelieren, bildet sich das Aiyu-Gel allein durch die Zugabe von Wasser bei Raumtemperatur[^4]. Wie dieses Gelee entsteht, liegt das Geheimnis in jener Beutel voller Samen, die gerieben werden.
 
 ## Enzyme aus einer Handvoll Samen
 
