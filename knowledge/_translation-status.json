@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2027-01-01T19:58:24+08:00",
-    "zhCommitHead": "dd1ce6befc",
+    "lastUpdated": "2027-01-01T20:47:33+08:00",
+    "zhCommitHead": "dafcf30c25",
     "totalZh": 1568,
     "activeLanguages": [
       "en",
@@ -29,32 +29,32 @@
       },
       "ja": {
         "total_zh": 1568,
-        "fresh": 1050,
+        "fresh": 1051,
         "stale": 274,
         "metadata_stale": 40,
-        "missing": 204,
+        "missing": 203,
         "orphan": 0
       },
       "ko": {
         "total_zh": 1568,
-        "fresh": 1048,
+        "fresh": 1049,
         "stale": 279,
         "metadata_stale": 36,
-        "missing": 205,
+        "missing": 204,
         "orphan": 0
       },
       "es": {
         "total_zh": 1568,
-        "fresh": 1035,
-        "stale": 290,
+        "fresh": 1036,
+        "stale": 289,
         "metadata_stale": 31,
         "missing": 212,
         "orphan": 0
       },
       "fr": {
         "total_zh": 1568,
-        "fresh": 1025,
-        "stale": 295,
+        "fresh": 1026,
+        "stale": 294,
         "metadata_stale": 34,
         "missing": 214,
         "orphan": 0
@@ -94547,8 +94547,8 @@
           "sourceContentHash": "sha256:217896ae4da3fb6a",
           "sourceBodyHash": "sha256:e6d8b2e2c7ae3771",
           "translatedAt": "2027-01-01T10:16:55.353438+00:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "dafcf30c",
+          "translationLastModified": "2027-01-01T19:58:25+08:00",
           "inferred": false,
           "footnoteDefs": 51,
           "bytes": 68338,
@@ -119404,10 +119404,38 @@
           "status": "missing"
         },
         "ja": {
-          "status": "missing"
+          "path": "ja/Nature/taiwan-luoshan-wind.md",
+          "translatedFrom": "Nature/台灣的落山風.md",
+          "sourceCommitSha": "8438a99b60",
+          "sourceContentHash": "sha256:ad918d6eef305826",
+          "sourceBodyHash": "sha256:cb165ab03c041ae3",
+          "translatedAt": "2027-01-01T18:15:46+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 16,
+          "bytes": 24413,
+          "armorResidue": 0,
+          "hexEscape": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ko": {
-          "status": "missing"
+          "path": "ko/Nature/taiwan-luoshan-wind.md",
+          "translatedFrom": "Nature/台灣的落山風.md",
+          "sourceCommitSha": "8438a99b60",
+          "sourceContentHash": "sha256:ad918d6eef305826",
+          "sourceBodyHash": "sha256:cb165ab03c041ae3",
+          "translatedAt": "2027-01-01T18:15:50+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 16,
+          "bytes": 23455,
+          "armorResidue": 0,
+          "hexEscape": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "es": {
           "status": "missing"
@@ -281422,36 +281450,36 @@
         "es": {
           "path": "es/Culture/sky-lanterns-pingxi.md",
           "translatedFrom": "Culture/天燈.md",
-          "sourceCommitSha": "7112a42174",
-          "sourceContentHash": "sha256:8470312b4c27dab8",
-          "sourceBodyHash": "sha256:b3b8636ace4f1fd0",
-          "translatedAt": "2026-12-24T13:37:05.496354+00:00",
+          "sourceCommitSha": "c11680e457",
+          "sourceContentHash": "sha256:f026eb6500478d96",
+          "sourceBodyHash": "sha256:877c856abe071114",
+          "translatedAt": "2027-01-01T12:31:19.781831+00:00",
           "translationLastCommit": "09a5110e",
           "translationLastModified": "2026-12-24T23:14:37+08:00",
           "inferred": false,
-          "footnoteDefs": 36,
-          "bytes": 44307,
+          "footnoteDefs": 39,
+          "bytes": 47787,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "footnote-loss (39→36)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "fr": {
           "path": "fr/Culture/sky-lanterns-pingxi.md",
           "translatedFrom": "Culture/天燈.md",
-          "sourceCommitSha": "7112a42174",
-          "sourceContentHash": "sha256:8470312b4c27dab8",
-          "sourceBodyHash": "sha256:b3b8636ace4f1fd0",
-          "translatedAt": "2026-12-24T00:49:49.345005+00:00",
+          "sourceCommitSha": "c11680e457",
+          "sourceContentHash": "sha256:f026eb6500478d96",
+          "sourceBodyHash": "sha256:877c856abe071114",
+          "translatedAt": "2027-01-01T12:39:13.092455+00:00",
           "translationLastCommit": "16243ae5",
           "translationLastModified": "2026-12-24T09:48:42+08:00",
           "inferred": false,
-          "footnoteDefs": 36,
-          "bytes": 45767,
+          "footnoteDefs": 39,
+          "bytes": 49478,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "footnote-loss (39→36)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "vi": {
           "path": "vi/Culture/sky-lanterns-pingxi.md",
