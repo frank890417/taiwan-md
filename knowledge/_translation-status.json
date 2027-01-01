@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2027-01-02T01:49:50+08:00",
-    "zhCommitHead": "52e4060055",
+    "lastUpdated": "2027-01-02T03:34:07+08:00",
+    "zhCommitHead": "5090f9ef7d",
     "totalZh": 1568,
     "activeLanguages": [
       "en",
@@ -21,24 +21,24 @@
     "summary": {
       "en": {
         "total_zh": 1568,
-        "fresh": 1065,
-        "stale": 266,
+        "fresh": 1066,
+        "stale": 265,
         "metadata_stale": 31,
         "missing": 206,
         "orphan": 0
       },
       "ja": {
         "total_zh": 1568,
-        "fresh": 1049,
-        "stale": 276,
+        "fresh": 1050,
+        "stale": 275,
         "metadata_stale": 40,
         "missing": 203,
         "orphan": 0
       },
       "ko": {
         "total_zh": 1568,
-        "fresh": 1047,
-        "stale": 281,
+        "fresh": 1048,
+        "stale": 280,
         "metadata_stale": 36,
         "missing": 204,
         "orphan": 0
@@ -53,34 +53,34 @@
       },
       "fr": {
         "total_zh": 1568,
-        "fresh": 1026,
+        "fresh": 1027,
         "stale": 295,
         "metadata_stale": 34,
-        "missing": 213,
+        "missing": 212,
         "orphan": 0
       },
       "vi": {
         "total_zh": 1568,
-        "fresh": 1048,
+        "fresh": 1049,
         "stale": 283,
         "metadata_stale": 29,
-        "missing": 208,
+        "missing": 207,
         "orphan": 0
       },
       "id": {
         "total_zh": 1568,
-        "fresh": 1046,
-        "stale": 282,
+        "fresh": 1047,
+        "stale": 281,
         "metadata_stale": 38,
         "missing": 202,
         "orphan": 0
       },
       "pt": {
         "total_zh": 1568,
-        "fresh": 1058,
+        "fresh": 1059,
         "stale": 273,
         "metadata_stale": 31,
-        "missing": 206,
+        "missing": 205,
         "orphan": 0
       },
       "hi": {
@@ -93,8 +93,8 @@
       },
       "ar": {
         "total_zh": 1568,
-        "fresh": 1009,
-        "stale": 318,
+        "fresh": 1010,
+        "stale": 317,
         "metadata_stale": 30,
         "missing": 211,
         "orphan": 0
@@ -109,8 +109,8 @@
       },
       "de": {
         "total_zh": 1568,
-        "fresh": 1001,
-        "stale": 301,
+        "fresh": 1002,
+        "stale": 300,
         "metadata_stale": 59,
         "missing": 207,
         "orphan": 0
@@ -19542,19 +19542,19 @@
         "ko": {
           "path": "ko/Economy/delta-electronics-taiwan-power-giant.md",
           "translatedFrom": "Economy/台灣企業：台達電子.md",
-          "sourceCommitSha": "b1a5fea00",
-          "sourceContentHash": "sha256:0c0aec93dc48d894",
-          "sourceBodyHash": "sha256:85c567c76ec730ad",
-          "translatedAt": "2026-11-17T17:28:42.646430+00:00",
+          "sourceCommitSha": "16303b2ca8",
+          "sourceContentHash": "sha256:bcfbb8b3b2ae3c64",
+          "sourceBodyHash": "sha256:a85a4d4e46cd8c85",
+          "translatedAt": "2027-01-01T18:45:15.693286+00:00",
           "translationLastCommit": "f869d687",
           "translationLastModified": "2026-12-25T10:06:25+08:00",
           "inferred": false,
-          "footnoteDefs": 21,
-          "bytes": 21045,
+          "footnoteDefs": 62,
+          "bytes": 50713,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "footnote-loss (62→21)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "es": {
           "path": "es/Economy/delta-electronics-taiwan-power-giant.md",
@@ -19610,19 +19610,19 @@
         "id": {
           "path": "id/Economy/delta-electronics-taiwan-power-giant.md",
           "translatedFrom": "Economy/台灣企業：台達電子.md",
-          "sourceCommitSha": "b1a5fea00",
-          "sourceContentHash": "sha256:0c0aec93dc48d894",
-          "sourceBodyHash": "sha256:85c567c76ec730ad",
-          "translatedAt": "2026-11-17T17:47:22.568073+00:00",
+          "sourceCommitSha": "16303b2ca8",
+          "sourceContentHash": "sha256:bcfbb8b3b2ae3c64",
+          "sourceBodyHash": "sha256:a85a4d4e46cd8c85",
+          "translatedAt": "2027-01-01T19:19:16.037446+00:00",
           "translationLastCommit": "e45f5a4f",
           "translationLastModified": "2026-12-25T03:55:33+08:00",
           "inferred": false,
-          "footnoteDefs": 21,
-          "bytes": 22817,
+          "footnoteDefs": 62,
+          "bytes": 51409,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "footnote-loss (62→21)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "pt": {
           "path": "pt/Economy/delta-electronics-taiwan-power-giant.md",
@@ -19661,19 +19661,19 @@
         "ar": {
           "path": "ar/Economy/delta-electronics-taiwan-power-giant.md",
           "translatedFrom": "Economy/台灣企業：台達電子.md",
-          "sourceCommitSha": "b1a5fea00",
-          "sourceContentHash": "sha256:0c0aec93dc48d894",
-          "sourceBodyHash": "sha256:85c567c76ec730ad",
-          "translatedAt": "2026-11-17T17:02:21.395879+00:00",
+          "sourceCommitSha": "16303b2ca8",
+          "sourceContentHash": "sha256:bcfbb8b3b2ae3c64",
+          "sourceBodyHash": "sha256:a85a4d4e46cd8c85",
+          "translatedAt": "2027-01-01T18:14:27.033825+00:00",
           "translationLastCommit": "70251a5b",
           "translationLastModified": "2026-12-25T03:48:27+08:00",
           "inferred": false,
-          "footnoteDefs": 21,
-          "bytes": 32025,
+          "footnoteDefs": 62,
+          "bytes": 72605,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "footnote-loss (62→21)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ru": {
           "path": "ru/Economy/delta-electronics-taiwan-power-giant.md",
@@ -19695,19 +19695,19 @@
         "de": {
           "path": "de/Economy/delta-electronics-taiwan-power-giant.md",
           "translatedFrom": "Economy/台灣企業：台達電子.md",
-          "sourceCommitSha": "b1a5fea00",
-          "sourceContentHash": "sha256:0c0aec93dc48d894",
-          "sourceBodyHash": "sha256:85c567c76ec730ad",
-          "translatedAt": "2026-11-17T17:46:43.346163+00:00",
+          "sourceCommitSha": "16303b2ca8",
+          "sourceContentHash": "sha256:bcfbb8b3b2ae3c64",
+          "sourceBodyHash": "sha256:a85a4d4e46cd8c85",
+          "translatedAt": "2027-01-01T18:26:36.622106+00:00",
           "translationLastCommit": "70251a5b",
           "translationLastModified": "2026-12-25T03:48:27+08:00",
           "inferred": false,
-          "footnoteDefs": 21,
-          "bytes": 21240,
+          "footnoteDefs": 62,
+          "bytes": 53684,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "footnote-loss (62→21)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "th": {
           "status": "missing"
@@ -66536,8 +66536,8 @@
           "sourceContentHash": "sha256:1c8c3c3b86383672",
           "sourceBodyHash": "sha256:364f45299919ddf4",
           "translatedAt": "2027-01-01T18:16:06+08:00",
-          "translationLastCommit": "a008a436",
-          "translationLastModified": "2027-01-01T09:03:43+08:00",
+          "translationLastCommit": "5090f9ef",
+          "translationLastModified": "2027-01-02T01:49:50+08:00",
           "inferred": false,
           "footnoteDefs": 16,
           "bytes": 16183,
@@ -121966,21 +121966,19 @@
         "ja": {
           "path": "ja/Politics/taiwan-referendum-system.md",
           "translatedFrom": "Politics/台灣公投制度.md",
-          "sourceCommitSha": "857b5cae79",
-          "sourceContentHash": "sha256:544dab997033189a",
-          "sourceBodyHash": "sha256:85d978c739b4b76a",
-          "translatedAt": "2026-12-16T04:37:38.118827+00:00",
+          "sourceCommitSha": "129f9fe0f7",
+          "sourceContentHash": "sha256:6b1ac79288a716d5",
+          "sourceBodyHash": "sha256:9a4cf950e5266c22",
+          "translatedAt": "2027-01-01T18:44:50.058728+00:00",
           "translationLastCommit": "cf315147",
           "translationLastModified": "2026-12-28T12:31:35+08:00",
           "inferred": false,
           "footnoteDefs": 11,
-          "bytes": 20966,
+          "bytes": 21439,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ko": {
           "path": "ko/Politics/taiwan-referendum-system.md",
@@ -212886,7 +212884,21 @@
           "reason": "same-commit"
         },
         "fr": {
-          "status": "missing"
+          "path": "fr/Food/bubble-tea-goes-global.md",
+          "translatedFrom": "Food/珍珠奶茶全球化.md",
+          "sourceCommitSha": "9dd76a7e35",
+          "sourceContentHash": "sha256:efbafa3e1d0106b0",
+          "sourceBodyHash": "sha256:6cc8d1d7c4af6f3b",
+          "translatedAt": "2027-01-02T00:47:12+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 13,
+          "bytes": 15141,
+          "armorResidue": 0,
+          "hexEscape": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "vi": {
           "status": "missing"
@@ -217831,8 +217843,8 @@
           "sourceContentHash": "sha256:fa1ff7fef3f6bc04",
           "sourceBodyHash": "sha256:53116de9cf8881a7",
           "translatedAt": "2027-01-01T17:23:29.140195+00:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "5090f9ef",
+          "translationLastModified": "2027-01-02T01:49:50+08:00",
           "inferred": false,
           "footnoteDefs": 40,
           "bytes": 75082,
@@ -285972,8 +285984,8 @@
           "sourceContentHash": "sha256:59d1ab13eeb28409",
           "sourceBodyHash": "sha256:c2e78222b16b63d5",
           "translatedAt": "2027-01-01T18:16:06+08:00",
-          "translationLastCommit": "1c6403c3",
-          "translationLastModified": "2026-12-16T14:00:08+08:00",
+          "translationLastCommit": "5090f9ef",
+          "translationLastModified": "2027-01-02T01:49:50+08:00",
           "inferred": false,
           "footnoteDefs": 0,
           "bytes": 9925,
@@ -299273,7 +299285,21 @@
           "reason": "same-commit"
         },
         "pt": {
-          "status": "missing"
+          "path": "pt/Culture/yimin-festival-hakka.md",
+          "translatedFrom": "Culture/義民祭客家信仰如何動員一座城.md",
+          "sourceCommitSha": "99d02966f2",
+          "sourceContentHash": "sha256:e76245cd29f29e63",
+          "sourceBodyHash": "sha256:e7324a0e98d85835",
+          "translatedAt": "2027-01-01T17:50:21.045753+00:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 32,
+          "bytes": 51324,
+          "armorResidue": 0,
+          "hexEscape": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "hi": {
           "path": "hi/Culture/yimin-festival-hakka.md",
@@ -303718,7 +303744,21 @@
           "status": "missing"
         },
         "vi": {
-          "status": "missing"
+          "path": "vi/Culture/yuejin-lantern-festival.md",
+          "translatedFrom": "Culture/月津港燈節鹽水小鎮的夜間美術館.md",
+          "sourceCommitSha": "99d02966f2",
+          "sourceContentHash": "sha256:b9c45774948fb8fd",
+          "sourceBodyHash": "sha256:f3ea4fcafff26de7",
+          "translatedAt": "2027-01-01T19:08:39.812478+00:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 48,
+          "bytes": 67704,
+          "armorResidue": 0,
+          "hexEscape": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "id": {
           "path": "id/Culture/yuejin-lantern-festival.md",
@@ -307802,19 +307842,19 @@
         "en": {
           "path": "en/Culture/kaji-bag.md",
           "translatedFrom": "Culture/茄芷袋.md",
-          "sourceCommitSha": "4a95859b1",
-          "sourceContentHash": "sha256:ce021fd2a077ae57",
-          "sourceBodyHash": "sha256:ca35c2a9b4b8b4ff",
-          "translatedAt": "2026-09-11T16:30:38+08:00",
+          "sourceCommitSha": "e7deb3338a",
+          "sourceContentHash": "sha256:54af0b4ee04e98e5",
+          "sourceBodyHash": "sha256:f8bcb91156789872",
+          "translatedAt": "2027-01-01T18:36:38.751151+00:00",
           "translationLastCommit": "f52c0ecd",
           "translationLastModified": "2026-09-11T17:18:25+08:00",
           "inferred": false,
-          "footnoteDefs": 9,
-          "bytes": 19386,
+          "footnoteDefs": 32,
+          "bytes": 44276,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "footnote-loss (32→9)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ja": {
           "path": "ja/Culture/kaji-bag.md",
