@@ -22,10 +22,10 @@ readingTime: 10
 curation: 'incubating'
 curationReason: 'thin'
 translatedFrom: 'Culture/長輩圖.md'
-sourceCommitSha: '22286539e'
-sourceContentHash: 'sha256:a9ec01947f1e86fd'
-sourceBodyHash: 'sha256:5921893fd25166ac'
-translatedAt: '2026-11-05T06:25:01.057956+00:00'
+sourceCommitSha: 'f9f6747c3'
+sourceContentHash: 'sha256:68184281270ec9bd'
+sourceBodyHash: 'sha256:a9d2690be8c17f2e'
+translatedAt: '2026-12-31T18:45:00+00:00'
 ---
 
 > **Panorama en 30 segundos:**
@@ -58,11 +58,11 @@ En el contexto de las imágenes de saludo para mayores, las imágenes no se comb
 
 En lugar de escribir, los mayores a menudo dedican más tiempo a seleccionar cuidadosamente una imagen con el significado correcto.[^3] Para ellos, enviar una imagen de Buda equivale a encender una lámpara de paz por ti en un templo.
 
-### «Sigo aquí, te tengo en mis pensamientos»: confirmación de existencia en las plataformas sociales
+### «Sigo aquí, me acuerdo de ti»: confirmación de existencia en las plataformas sociales
 
-¿Por qué a los mayores les encanta enviar estas imágenes? Los psicólogos analizan que se trata de un comportamiento de «búsqueda de reconocimiento y pertenencia».[^4] Para los adultos mayores cuya vida social se reduce tras la jubilación, los grupos de LINE son un canal importante de conexión con la sociedad.
+¿Por qué a los mayores les encanta enviar estas imágenes? Un artículo de divulgación psicológica sostiene que esto cumple una función muy similar a la búsqueda de reconocimiento y sentido de pertenencia entre los jóvenes.[^4] Para los adultos mayores cuya vida social se reduce tras la jubilación, los grupos de LINE son un canal importante de conexión con la sociedad.
 
-«En realidad, para las personas mayores, escribir es lento y la vista no es buena; escribir "¿cómo estás?" puede tomarles cinco minutos», mencionó un usuario de Threads que compartía las palabras de su madre. Esa imagen llena de flores, en realidad, significa: «Hoy sigo vivo y te tengo en mis pensamientos».[^5]
+«En realidad, para las personas mayores, escribir es lento y la vista no es buena; escribir "¿cómo estás?" les toma cinco minutos», escribió un usuario de Threads. Esa imagen llena de flores y figuras de Buda, en realidad, significa: «Hoy sigo vivo y todavía me acuerdo de ti».[^5]
 
 En el momento en que envían el mensaje, su deseo de participar en el mundo de las generaciones más jóvenes ya se ha cumplido. Si respondes o qué respondes es, para ellos, algo secundario.
 
@@ -98,13 +98,13 @@ La próxima vez que tu teléfono suene al amanecer y veas ese «buenos días» b
 
 [^4]: [¿No entiendes las imágenes de saludo para mayores? Es porque solo piensas en ti mismo](https://onyourpsy.com/051001-2/) — Artículo especial de ¡Wow! Psicología (哇賽！心理學) 2016, que analiza las motivaciones de pertenencia y búsqueda de reconocimiento detrás de estas imágenes
 
-[^5]: [¿Por qué los mayores envían "imágenes de buenos días con flores de loto" cada mañana?](https://www.threads.com/@grandmafeelcool/post/DUc25IcAGhH/) — Relato en primera persona en Threads 2026, que documenta el significado de las imágenes de saludo para mayores como confirmación de existencia desde la perspectiva de una madre
+[^5]: [¿Por qué los mayores envían "imágenes de buenos días con flores de loto" cada mañana?](https://www.threads.com/@grandmafeelcool/post/DUc25IcAGhH/) — Relato en primera persona en Threads 2026, que interpreta las imágenes de saludo para mayores como una especie de «pase de lista digital»
 
 [^6]: [Terminador de imágenes de saludo para mayores - Tablón de humor](https://www.dcard.tw/f/funny/p/224375091) — Publicación en Dcard 2016, ejemplo del conflicto generacional de los jóvenes contra la inundación de imágenes de saludo para mayores
 
 [^7]: [¿Las imágenes de saludo para mayores están mal? Esas pequeñas imágenes que los adultos mayores aman y los jóvenes ridiculizan, en realidad son muy útiles](https://opinion.cw.com.tw/blog/profile/390/article/9375) — Comentario en profundidad en Independent Opinion @ CommonWealth (獨立評論@天下) 2020, que reinterpreta la función social de las imágenes de saludo para mayores
 
-[^8]: [Análisis profundo del fenómeno de la desinformación en grupos de mayores: causas en el contexto taiwanés](https://home.gamer.com.tw/artwork.php?sn=6127379) — Investigación en profundidad de Bahamut (巴哈姆特) 2025, que analiza los mecanismos de propagación de desinformación a través de imágenes de saludo para mayores en grupos familiares
+[^8]: [Análisis profundo del fenómeno de la desinformación en grupos de mayores: causas en el contexto taiwanés](https://home.gamer.com.tw/artwork.php?sn=6127379) — Artículo recopilatorio publicado en 2025 por un miembro de Bahamut (巴哈姆特) en su espacio personal de creación (no una investigación oficial de Bahamut), que aborda cómo se propaga la desinformación mediante imágenes de saludo para mayores en grupos familiares
 
 [^9]: [Imágenes y videos de saludo para mayores contienen noticias falsas sobre "subsidio de Año Nuevo de 12,000 TWD"; la policía ordena su retirada](https://tw.news.yahoo.com/%E9%95%B7%E8%BC%A9%E5%9C%96-%E5%BD%B1%E7%89%87%E8%97%8F-%E6%98%A5%E7%AF%80%E8%A3%9C%E5%8A%A91-2%E8%90%AC-%E5%81%87%E6%B6%88%E6%81%AF-121119947.html) — Caso de Yahoo News 2025, ejemplo de desinformación sobre subsidio de Año Nuevo propagada mediante imágenes de saludo para mayores y retirada por orden policial
 
