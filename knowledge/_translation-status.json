@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2027-01-01T22:10:04+08:00",
-    "zhCommitHead": "a6da7480b1",
+    "lastUpdated": "2027-01-01T22:18:11+08:00",
+    "zhCommitHead": "d098efabb8",
     "totalZh": 1568,
     "activeLanguages": [
       "en",
@@ -21,16 +21,16 @@
     "summary": {
       "en": {
         "total_zh": 1568,
-        "fresh": 1060,
-        "stale": 271,
+        "fresh": 1061,
+        "stale": 270,
         "metadata_stale": 31,
         "missing": 206,
         "orphan": 0
       },
       "ja": {
         "total_zh": 1568,
-        "fresh": 1044,
-        "stale": 281,
+        "fresh": 1045,
+        "stale": 280,
         "metadata_stale": 40,
         "missing": 203,
         "orphan": 0
@@ -109,10 +109,10 @@
       },
       "de": {
         "total_zh": 1568,
-        "fresh": 996,
+        "fresh": 997,
         "stale": 305,
         "metadata_stale": 59,
-        "missing": 208,
+        "missing": 207,
         "orphan": 0
       },
       "th": {
@@ -20642,19 +20642,19 @@
         "en": {
           "path": "en/Economy/taiwan-companies-chunghwa-telecom.md",
           "translatedFrom": "Economy/台灣企業：中華電信.md",
-          "sourceCommitSha": "3b1a0da451",
-          "sourceContentHash": "sha256:dd196b4a3bebe6fe",
-          "sourceBodyHash": "sha256:85923df8ecf92741",
-          "translatedAt": "2026-12-09T02:38:43.397180+00:00",
+          "sourceCommitSha": "b3a481b613",
+          "sourceContentHash": "sha256:35acbf6696f0fb78",
+          "sourceBodyHash": "sha256:b7ba27ebc5067484",
+          "translatedAt": "2027-01-01T18:15:40+08:00",
           "translationLastCommit": "c12fe722",
           "translationLastModified": "2026-12-09T10:44:09+08:00",
           "inferred": false,
-          "footnoteDefs": 5,
-          "bytes": 16324,
+          "footnoteDefs": 7,
+          "bytes": 16624,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "footnote-loss (7→5)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ja": {
           "path": "ja/Economy/taiwan-companies-chunghwa-telecom.md",
@@ -119506,8 +119506,8 @@
           "sourceContentHash": "sha256:ad918d6eef305826",
           "sourceBodyHash": "sha256:cb165ab03c041ae3",
           "translatedAt": "2027-01-01T18:15:55+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "d098efab",
+          "translationLastModified": "2027-01-01T22:10:05+08:00",
           "inferred": false,
           "footnoteDefs": 16,
           "bytes": 23952,
@@ -119636,7 +119636,21 @@
           "reason": "same-commit"
         },
         "de": {
-          "status": "missing"
+          "path": "de/Nature/taiwan-luoshan-wind.md",
+          "translatedFrom": "Nature/台灣的落山風.md",
+          "sourceCommitSha": "8438a99b60",
+          "sourceContentHash": "sha256:ad918d6eef305826",
+          "sourceBodyHash": "sha256:cb165ab03c041ae3",
+          "translatedAt": "2027-01-01T18:16:33+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 16,
+          "bytes": 23787,
+          "armorResidue": 0,
+          "hexEscape": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "th": {
           "status": "missing"
@@ -163850,19 +163864,19 @@
         "ja": {
           "path": "ja/People/su-wei-hsieh-wimbledon-champion.md",
           "translatedFrom": "People/謝淑薇.md",
-          "sourceCommitSha": "2a5b98d9cd",
-          "sourceContentHash": "sha256:e699feede1257135",
-          "sourceBodyHash": "sha256:86d8a4b7771c32c4",
-          "translatedAt": "2026-11-27T02:03:50.931179+00:00",
+          "sourceCommitSha": "4dda3c0f91",
+          "sourceContentHash": "sha256:8f72ee545483406c",
+          "sourceBodyHash": "sha256:7dfd1c1581af80f1",
+          "translatedAt": "2027-01-01T18:15:46+08:00",
           "translationLastCommit": "6d9868c8",
           "translationLastModified": "2026-12-25T07:50:35+08:00",
           "inferred": false,
-          "footnoteDefs": 5,
-          "bytes": 14221,
+          "footnoteDefs": 7,
+          "bytes": 15451,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "footnote-loss (7→5)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ko": {
           "path": "ko/People/su-wei-hsieh-wimbledon-champion.md",
@@ -281612,8 +281626,8 @@
           "sourceContentHash": "sha256:f026eb6500478d96",
           "sourceBodyHash": "sha256:877c856abe071114",
           "translatedAt": "2027-01-01T12:31:19.781831+00:00",
-          "translationLastCommit": "09a5110e",
-          "translationLastModified": "2026-12-24T23:14:37+08:00",
+          "translationLastCommit": "d098efab",
+          "translationLastModified": "2027-01-01T22:10:05+08:00",
           "inferred": false,
           "footnoteDefs": 39,
           "bytes": 47787,
