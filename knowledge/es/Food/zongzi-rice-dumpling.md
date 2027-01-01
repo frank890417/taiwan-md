@@ -1,17 +1,17 @@
 ---
-title: 'Zongzi (Dumplings de arroz)'
-description: 'El símbolo del Festival del Bote de Dragón en Taiwán; un zongzi superpone memorias de cuatro grupos étnicos: la distinción entre los zongzi del norte y del sur se basa en el método de preparación («cocidos al sur, al vapor al norte»), una preferencia que refleja la identidad regional más que la étnica. Tras 1949, los zongzi de Huzhou y de Guangdong llegaron con los militares y civiles de las provincias externas a los pueblos de militares (juncun). Los zongzi de Tainan se preparan únicamente con arroz glutinoso, cacahuetes y agua de hojas de curcuma; por otro lado, alimentos envueltos en hojas como el cinavu de la etnia Paiwan no tienen relación alguna con el Festival del Bote de Dragón. En 2025, las ventas de zongzi en el Mercado Agrícola del Norte superaron los 190,000 ejemplares, alcanzando un nuevo récord. La batalla anual entre el norte y el sur no trata sobre cuál es más sabroso, sino sobre la versión de la madre que cada uno guarda en su memoria: esta disputa de sabores es, en realidad, un microcosmos de la identidad.'
+title: 'Zongzi (Zongzi)'
+description: 'El símbolo del Festival del Bote de Dragón en Taiwán: un zongzi que superpone memorias de cuatro grupos étnicos. La distinción entre el norte y el sur se basa en "cocer al sur y蒸 al norte", una diferencia de identidad local más que étnica; tras 1949, los estilos de Huzhou y Guangdong llegaron con los militares y civiles de provincias exteriores; los zongzi de verduras de Tainan solo usan arroz glutinoso, cacahuetes y hojas de cardamomo; mientras que alimentos envueltos en hojas como el cinavu de los Paiwan no tienen relación con el festival. En 2025, las ventas de zongzi en la Granja de Taipei alcanzaron un récord de 190,000 unidades. La eterna batalla entre el norte y el sur no es sobre cuál es más rico, sino sobre la versión de la madre o abuela en cada memoria: la disputa del sabor es, en realidad, un microcosmos de la identidad.'
 date: 2026-04-05
 category: 'Food'
 tags:
   [
     'Festival del Bote de Dragón',
-    'Cultura gastronómica',
-    'Hoklo',
+    'cultura gastronómica',
+    'Minnan',
     'Hakka',
-    'Provincias externas',
-    'Indígenas',
-    'Comida festiva',
+    'provincias exteriores',
+    'pueblos indígenas',
+    'comida festiva',
   ]
 subcategory: '節慶飲食'
 author: 'Taiwan.md'
@@ -22,133 +22,136 @@ readingTime: 7
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Food/粽子.md'
-sourceCommitSha: '994ab45f81'
-sourceContentHash: 'sha256:417f55638e009ac3'
-sourceBodyHash: 'sha256:0a9c845f48a278d1'
-translatedAt: '2026-12-16T11:41:15.790920+00:00'
+sourceCommitSha: 'f6a4893888'
+sourceContentHash: 'sha256:4ddce053208b8cfd'
+sourceBodyHash: 'sha256:99dd5dc40734babb'
+translatedAt: '2027-01-01T08:53:00+08:00'
+translatedBy: 'ollama:gemma4:26b'
 ---
 
 # Zongzi
 
-## Visión general en 30 segundos
+## Resumen en 30 segundos
 
-En Taiwán no hay una respuesta única para los zongzi. En el norte se cuecen al vapor, en el sur se hierven; los que usan cáscara de bambú de bambú de bambú de bambú y los que usan hoja de melocotón son filosofías totalmente distintas; el zongzi de verduras que se sirve en el desayuno en Tainan y el _cinavu_ de la tribu Paiwan en ceremonias también se llaman «zongzi», aunque en realidad casi no tienen relación. Cada año, durante el Día del Duanwu, la «guerra de zongzi norte‑sur» es un programa fijo en la red de Taiwán: no se discute cuál es más sabroso, sino cuál es la versión de la mamá o la abuela que cada quien recuerda.[^1]
-
----
-
-## Un festival, cuatro recuerdos
-
-Los zongzi del Día del Duanwu en Taiwán nunca han significado solo «conmemorar a Qu Yuan».
-
-Taiwán es una isla de inmigrantes, y el zongzi es un índice de esa migración. En la era Ming‑Qing, los inmigrantes minnan y cantoneses del este trajeron los zongzi de sus lugares de origen; después de 1949, los recién llegados de Hunan, Zhejiang y Guangdong, que siguieron al gobierno al retirarse a la isla, aportaron otro conjunto de preparaciones totalmente diferentes. Antes de eso, los pueblos indígenas Paiwan, Rukai y Puyuma de las montañas ya tenían sus propios alimentos envueltos en hojas — no se llamaban zongzi y no tenían relación con el Día del Duanwu, sino que constituían una tradición mucho más antigua.[^2]
-
-Hoy, los zongzi que compras en Taiwán representan al menos cuatro recuerdos de grupos diferentes.
+En Taiwán no hay una respuesta estándar para el zongzi. En el norte se蒸 (al vapor) y en el sur se cuece; la filosofía de envolver con cáscaras de bambú de Guili o con hojas de cardamomo es completamente distinta. El zongzi de verduras que los tainanenses desayunan y el cinavu de las ceremonias Paiwan también se llaman "zong", pero en realidad no tienen casi ninguna relación. Cada año, durante el Festival del Bote de Dragón, la "batalla entre el norte y el sur" es un programa fijo en internet en Taiwán; lo que se disputa no es cuál es más sabroso, sino la versión de la madre o la abuela que cada uno guarda en su memoria. [^1]
 
 ---
 
-## Guerra norte‑sur: ¿qué se está peleando?
+## Un festival, cuatro memorias
 
-Cada mayo, la discusión más encendida en la red de Taiwán no es política, sino sobre zongzi.
+En Taiwán, el zongzi del Festival del Bote de Dragón nunca ha significado solo "conmemorar a Qu Yuan".
 
-La diferencia esencial se resume en un dicho: **norte al vapor, sur al hervido**.
+Taiwán es una isla de inmigrantes, y el zongzi es un índice de esa inmigración. Durante las dinastías Ming y Qing, los inmigrantes de las regiones Minnan y del este de Guangdong trajeron los zongzi de sus tierras natales; después de 1949, las personas de provincias exteriores (Hunan, Zhejiang, Guangdong) que llegaron a Taiwán con el gobierno trajeron otro grupo de métodos de preparación totalmente diferentes. Antes de esto, los pueblos Paiwan, Rukai y Bunun en las montañas ya tenían sus propios alimentos envueltos en hojas —que no se llaman zongzi y no tienen relación con el Festival del Bote de Dragón—, siendo una tradición mucho más antigua. [^2]
 
-En el norte, la preparación consiste en freír el arroz glutinoso largo y los ingredientes hasta que estén medio cocidos, una idea cercana a «envolver arroz frito en hoja de bambú y cocinar al vapor». El producto final tiene granos bien definidos, masticables y con el aroma seco de la hoja de bambú. Tradicionalmente se usa la cáscara de bambú de bambú de bambú (桂竹筍殼) — de color marrón claro, textura algo seca, abundante en las zonas montañosas del norte de Taiwán, fácil de obtener.[^3]
-
-En el sur, el método es inverso: el arroz glutinoso crudo y el relleno se envuelven juntos y se hierven directamente en agua hasta que estén cocidos. Al estar sumergidos en agua, los granos absorben el caldo y el sabor de la hoja, resultando suaves, húmedos y algo pegajosos. La hoja utilizada es una hoja de bambú larga, enrollada en forma triangular.[^4]
-
-No hay forma correcta o incorrecta, solo la cuestión de «¿de qué mamá eres?».
-
-> Según entrevistas, la preferencia entre zongzi norte y sur refleja principalmente la «identidad local», no la pertenencia a un grupo étnico.[^5]
+El zongzi que compres hoy en Taiwán sostiene detrás de sí la memoria de al menos cuatro grupos distintos.
 
 ---
 
-## El zongzi de verduras de Tainan: el más sencillo
+## La batalla entre el norte y el sur: ¿qué se disputa exactamente?
 
-Si visitas Tainan, una de las opciones de desayuno es el zongzi de verduras.
+Cada mayo, la discusión más intensa en internet en Taiwán no es política, sino sobre los zongzi.
 
-Sin carne, solo arroz glutinoso y cacahuetes, envuelto en hoja de melocotón, cocido en agua, acompañado de salsa de soja espesa y espolvoreado con polvo de cacahuete. El relleno es extremadamente simple, pero esa «simpleza» lo vuelve adictivo: el delicado aroma que libera la hoja de melocotón al cocinarse no puede ser replicado por la hoja de bambú ni por la cáscara de bambú de bambú. Los tainaneses lo llaman «zongzi de verduras», a veces también «zongzi de cacahuete», y es apto para vegetarianos.
+La diferencia central se resume en un lema: **cocer al sur y蒸 al norte**.
 
-Los zongzi de verduras de Ming‑he, en el distrito central‑oeste de Tainan, se venden a partir de las 5:30 a.m. y se agotan en menos de dos horas, ganándose el apodo de «zongzi agotado». Fundada en 1946 y transmitida por tres generaciones, la tienda Li utiliza arroz glutinoso blanco puro y cacahuetes, manteniendo el método de envoltura de cuatro capas de hoja de melocotón.[^6]
+El método del norte consiste en saltear primero el arroz glutinoso largo y los ingredientes hasta que estén medio cocidos; el concepto es similar a "envolver el arroz con aceite en hojas de bambú y cocinarlo al vapor". El resultado son granos de arroz bien separados, con textura firme y un aroma seco proveniente del bambú. Tradicionalmente se usan cáscaras de bambú Guili —de color amarillo pálido o blanco, de textura seca, abundantes en las zonas montañosas del norte de Taiwán y fáciles de obtener [^3][^13].
 
-Sin manjares de montaña ni mar, sin yema de huevo ni vieiras. Pero en Tainan, eso es lo que debería verse en la mañana del Día del Duanwu.
+El método del sur es el opuesto: el arroz glutinoso redondo crudo y el relleno se envuelven juntos y se hierven directamente en una olla hasta que están cocidos. Al estar sumergido por completo en agua, el grano absorbe el sabor del caldo y de las hojas, resultando en un arroz suave, húmedo y algo pegajoso. Se utilizan hojas de bambú alargadas para formar triángulos. [^4]
 
----
+No hay una forma correcta o incorrecta, solo la cuestión de "¿cuál es la versión de tu madre?".
 
-## Zongzi de los provinciales: la forma de la nostalgia
-
-Antes de 1949, en Taiwán casi nadie había escuchado hablar de los «zongzi de Huzhou».
-
-Ese año, los grandes grupos de militares y civiles que siguieron al gobierno a la isla llevaron el sabor de Jiangnan a los barrios de los soldados. El zongzi de Huzhou tiene forma rectangular alargada, más grande que el zongzi típico, y se rellena con panceta y yema de huevo salada dentro del arroz, sazonado con salsa de soja y vino blanco, con un sabor dulce‑salado al estilo Jiangnan. Los zongzi cantoneses son aún más lujosos: incluyen char siu, yema de huevo salada, camarones secos, semillas de loto y, a veces, castañas.[^7]
-
-Estos zongzi se transmitieron de generación en generación dentro de los barrios de los soldados. Lo que comenzó como un intento de recrear los sabores de la tierra natal se convirtió lentamente en parte del mapa gastronómico de Taiwán. Hoy, muchos establecimientos que llevan el nombre de «zongzi de Huzhou» o «zongzi cantón» suelen estar dirigidos por segunda o tercera generación de provinciales, que envuelven la memoria que sus abuelos no pudieron llevar consigo, pero que la comida les permite transportar.
+> Según las entrevistas, la diferencia de preferencia entre el norte y el sur refleja principalmente la "identidad local" más que la identidad étnica. [^5]
 
 ---
 
-## Alimentos envueltos en hoja de los pueblos indígenas: sin relación con el Día del Duanwu
+## El zongzi de verduras de Tainan: la versión más simple
 
-Los _cinavu_ de los Paiwan y los _abai_ de los Rukai y Puyuma parecen zongzi, pero no tienen nada que ver con el Día del Duanwu.
+Si vas a Tainan, una de las opciones para el desayuno es el zongzi de verduras (_caizong_).
 
-Tradicionalmente, _cinavu_ y _abai_ aparecen en ceremonias, festividades y reuniones familiares, representando respeto al cielo, a la tierra y gratitud a los ancestros. El proceso es: sobre una hoja de melocotón se coloca una capa de hoja falsa de _sour plum_ (假酸漿葉), se añaden mijo (o arroz glutinoso) y carne de cerdo, y se envuelve en forma rectangular para cocinar al vapor. La hoja falsa se adhiere ligeramente al arroz; al abrir la hoja de melocotón, se come junto con el arroz — es rica en fibra y ayuda a la digestión, según los pueblos indígenas, una sabiduría ancestral.[^8]
+No lleva carne, solo arroz glutinoso y cacahuetes; se envuelve en hojas de cardamomo, se hierve y se sirve con salsa de soja espesa y polvo de cacahuete. El relleno es extremadamente simple, pero es precisamente esa "simplicidad" lo que engancha: el aroma suave que desprende la hoja de cardamomo tras la cocción es algo que las hojas de bambú o de Guili no pueden ofrecer. Los tainanenses lo llaman "zongzi de verduras", a veces también "zongzi de cacahuete", y es apto para vegetarianos.
 
-La versión de los Amis se llama _alifongfong_ (阿里鳳鳳), popularmente «zongzi de los amantes» — no porque se consuma en San Valentín, sino porque es una «caja de almuerzo de amor» que la esposa prepara para el marido que sale de caza. Cuatro hojas de _lin‑tou_ se entrelazan, se rellenan con arroz glutinoso y carne de cerdo salada, y se sellan, creando un paquete que puede llevarse en la espalda.[^9]
+El establecimiento _Minghe Caizong_ en el distrito de West Central de Tainan abre a las 5:30 de la mañana y agota su stock en menos de dos horas, por lo que se le conoce como "el zongzi que se vende y se acaba". También hay tiendas antiguas en otros lugares del sur: _Caizong Li_, en el distrito de Lingya de Kaohsiung, fue fundado en 1946 y cuenta con tres generaciones de tradición, utilizando arroz glutinoso blanco puro y cacahuetes junto con delicadas hojas blancas. [^6]
 
-El campo de reforma agrícola de Taitung incluso organizó un «concurso nacional de sabores A Bai», donde cocineros de distintas aldeas presentaron sus versiones tradicionales; algunos lo describieron como el «torneo marcial del abai». [^10]
-
----
-
-## Cada Día del Duanwu, cuántos zongzi se venden en Taiwán
-
-La empresa agrícola de Taipeí (北農) es el barómetro del mercado de zongzi cada año.
-
-El 28 de abril de 2025, antes de que llegara el Día del Duanwu, las ventas de zongzi de 北農 ya superaban las 190 000 unidades, rompiendo el récord de 165 000 del año anterior, con un objetivo de 210 000 y una tasa de crecimiento anual estimada en torno al 30 %. Ese mismo día, en colaboración con una transmisión en vivo, se vendieron 14 000 unidades en menos de una hora, con 550 000 visualizaciones.[^11]
-
-Desde otra perspectiva: la cantidad de menciones de «zongzi» en redes sociales alcanzó 223 000 publicaciones en la temporada del Duanwu de 2023, y descendió a 165 000 en 2025; los investigadores señalan que una de las causas es la aparición de sabores innovadores como el «zongzi helado», que dispersó la conversación.[^12]
-
-Los zongzi siguen siendo el símbolo del Día del Duanwu en Taiwán, pero sus límites se están ampliando — desde el tradicional zongzi de carne hasta versiones gourmet de hoteles, desde el zongzi vegetariano hasta el zongzi de té verde helado; cada generación redefine qué debería ser un zongzi.
+Sin manjares exóticos, sin yema de huevo ni vieiras. Pero en Tainan, así es como debería ser una mañana del Festival del Bote de Dragón.
 
 ---
 
-## Por qué vale la pena contar esta historia
+## Zongzi de provincias exteriores: la forma de la nostalgia
 
-El debate sobre los zongzi en Taiwán parece una disputa de sabores, pero en esencia refleja la identidad.
+Antes de 1949, probablemente nadie en Taiwán había oído hablar del "zongzi de Huzhou".
 
-Si piensas que «el zongzi debería ser» de una forma determinada, es porque en la cocina donde creciste, en el Día del Duanwu, alguien extendía hojas de bambú sobre la mesa y moldeaba el arroz con la mano. Ese gesto, ese aroma, son tu coordenada.
+Ese año, la gran masa de militares y civiles que se trasladaron a Taiwán con el gobierno trajo los sabores de Jiangnan a los asentamientos (_juancun_) de la isla. El zongzi de Huzhou tiene una forma rectangular alargada con cuatro esquinas, es ligeramente más pequeño y envuelve panceta de cerdo y yema de huevo salada en arroz glutinoso, sazonado con soja y licor blanco, con un sabor dulce-salado típico de Jiangnan. El relleno del zongzi de Guangdong es aún más lujoso: cerdo _char siu_, yema de huevo salada, camarones secos, semillas de loto y, a veces, castañas. [^7]
 
-Zongzi del norte, zongzi del sur, zongzi hakka, zongzi de los provinciales, zongzi de verduras, zongzi de mijo — no hay uno que sea «más taiwanés», sino que cada uno es una historia real de la isla.
-
-Simplemente, nadie quiere perder.
+Estos zongzi se transmitieron generación tras generación en los asentamientos. Lo que al principio eran intentos de recrear el sabor de sus tierras natales, se convirtió gradualmente en parte del mapa gastronómico de Taiwán. Hoy, muchos locales en Taiwán que llevan el nombre de "zongzi de Huzhou" o "zongzi de Guangdong" suelen ser gestionados por la segunda o tercera generación de personas de provincias exteriores, preservando la memoria que sus abuelos no pudieron llevarse físicamente, pero sí a través de la comida.
 
 ---
 
-## Lecturas complementarias
+## Alimentos envueltos en hojas de los pueblos indígenas: sin relación con el festival
 
-- [¿Comes zongzi del sur o del norte en el Día del Duanwu? (Cocina·Taiwán)](https://ryoritaiwan.fcdc.org.tw/columns/175) — entrevistas a madres taiwanesas sobre las diferencias norte‑sur
-- [Zongzi de aldeas de Taitung: Ah‑pao, Chi‑na‑fu y DoReMi (Fanggezi)](https://vocus.cc/article/60ff6237fd89780001bd966c) — explicación de los alimentos envueltos en hoja de Paiwan, Rukai y Puyuma
-- [Tienda de zongzi de verduras Li en Tainan (historia antigua)](http://www.caizongli.com/) — fundada en 1946, tres generaciones de zongzi de verduras
-- [¿Cada bocado tiene una historia? Masticar los zongzi de Taiwán](https://www.buydirectlyfromfarmers.tw/catalogue/handmade-zongzi_6738/) — análisis histórico‑cultural de los zongzi taiwaneses
+El _cinavu_ de los Paiwan, y el _abai_ de los Rukai y Bunun, se parecen visualmente a un zongzi, pero no tienen ninguna relación con el Festival del Bote de Dragón.
+
+Tradicionalmente, el _cinavu_ y el _abai_ aparecen en ceremonias, festivales y reuniones familiares, representando el respeto al cielo, a la tierra y el agradecimiento a los ancestros. El método es: se coloca una capa de hojas de _Solanum pseudocapsicum_ sobre hojas de cardamomo, se añade mijo (o arroz glutinoso) y carne de cerdo, se envuelve en forma rectangular y se cocina al vapor. La fina hoja de _Solanum pseudocapsicum_ se adhiere al arroz y, al abrir la hoja de cardamomo, se consume junto con la hoja; es rica en fibra y ayuda a la digestión, algo que los miembros del clan consideran sabiduría ancestral. [^8]
+
+La versión de los Amis se llama _alifongfong_, conocida popularmente como el "zongzi de los amantes" —no porque se coma en San Valentín, sino porque es la "lonchera de amor" que las esposas preparan para sus maridos que salen a cazar. Se tejen cuatro hojas de _scaevola taccada_ (sin espinas) para formar una bolsa, se introduce el arroz glutinoso y la carne de cerdo salada, se sella y se convierte en un paquete de comida que se puede cargar a la espalda. [^9]
+
+La Estación de Mejora Agrícola de Taitung incluso organizó una "Competencia Nacional de Sabores de _A Bai_", donde los cocineros de varios pueblos compitieron con sus recetas tradicionales, algo descrito como "el gran torneo de artes marciales del mundo del _abai_". [^10]
 
 ---
 
-[^1]: 施冠宇，「節慶食物的分化與轉型：以臺灣粽子的發展為例」，國立臺灣大學，2015。https://tdr.lib.ntu.edu.tw/bitstream/123456789/4907/1/ntu-104-1.pdf
+## Cuántos zongzi se venden en Taiwán cada año
 
-[^2]: 「每一口都有事？咀嚼台灣粽的文化故事」：「最早應該是由明清時代中國大陸的閩粵移民，將粽子帶入台灣……1949 年後大量軍民遷台，外省粽子也隨之而來。」https://www.buydirectlyfromfarmers.tw/catalogue/handmade-zongzi_6738/
+Las ventas anuales de la Granja de Taipei (Taipei Agricultural Products Marketing Corporation) son el barómetro del mercado.
 
-[^3]: 「端午節南部粽、北部粽大不同怎麼區分？」，i 美食：「傳統北部粽用的是『桂竹筍殼』，偏白、乾爽，蒸起來香氣溫潤。」https://imec.imeifoods.com.tw/blogs/news/132722
+El 28 de abril de 2025, antes de que comenzara el festival, las ventas de zongzi en la Granja de Taipei ya habían superado las 190,000 unidades, rompiendo el récord de 165,000 de 2024, con un objetivo de alcanzar las 210,000 unidades y una tasa de crecimiento anual estimada del 30%. El día anterior (27 de abril), la Granja colaboró en una transmisión en vivo por internet, vendiendo 14,000 unidades en menos de una hora y alcanzando 550,000 visualizaciones. [^11]
 
-[^4]: 「北部粽、南部粽怎麼分辨？不只蒸煮法，從粽葉到食材都大不同」，自由時報美食版。https://food.ltn.com.tw/article/7405
+Desde otro ángulo: el volumen de discusión sobre "zongzi" en redes sociales fue de 223,000 publicaciones durante la temporada de 2023, pero bajó a 165,000 en 2025. Las observaciones del volumen en internet señalan tres posibles causas: el aumento continuo de los precios, un mayor interés por la salud que reduce el interés de las generaciones jóvenes y temas de seguridad alimentaria que afectan la confianza del consumidor (aunque este último se considera de impacto limitado). [^12]
 
-[^5]: 黃睦傑（引述）；料理‧台灣訪談整理：「根據訪談內容，這些媽媽們在包粽子的差別，多是北部粽或是南部粽製作過程之差異，而非族群的不同。而對這些粽子的差異偏好看出來台灣人在『地方』上有明顯的認同差異。」https://ryoritaiwan.fcdc.org.tw/columns/175
+El zongzi sigue siendo el símbolo del Bote de Dragón en Taiwán, pero sus fronteras se están expandiendo: desde los tradicionales zongzi de carne hasta versiones gourmet de hotel; desde los zongzi vegetarianos hasta los de helado de matcha. Cada generación está redefiniendo "qué debería ser un zongzi".
 
-[^6]: 明和菜粽官方資訊：每日清晨五點半開賣，兩小時內售完。菜粽李官網：「自 1946 年創立以來，經歷三代傳承，選用純白糯米和花生，搭配細緻的白葉。」http://www.caizongli.com/
+---
 
-[^7]: 「歷史趣聞：台灣的外省粽」，人間福報，2025 年 5 月 29 日：「1949 年遷台後，隨著政府來台的許多外省人，也將原鄉記憶裡的味道帶來了台灣。其中比較有名氣的，大概屬湖州粽子與廣東粽子。」https://nie.merit-times.com.tw/newsdetail_tw.php?id=10877
+## Por qué esto merece ser contado
 
-[^8]: 「臺東部落粽：阿粨、奇拿富和 DoReMi」，方格子，2021 年 7 月：「傳統上 cinavu 和 abai 常出現在祭典、節慶、親友團聚的場合，代表敬天、敬地、感謝祖先。……假酸漿葉薄薄的葉片裹著米、...」https://vocus.cc/article/60ff6237fd89780001bd966c
+La disputa sobre el zongzi en Taiwán es, superficialmente, una lucha de sabores, pero esencialmente es un microcosmos de la identidad.
 
-[^9]: 「阿里鳳鳳（阿美族情人粽）」，原住民族文化百科，農傳媒：「alifongfong 使用四片林投葉編織而成，林投葉有刺，得去除刺與葉梗才能使能使用。」https://www.agriharvest.tw/archives/57144/
+Sientes que un zongzi "debería ser" de cierta forma porque, en la cocina donde creciste, alguien extendía las hojas de bambú sobre la mesa y moldeaba el arroz con las manos. Ese gesto, ese aroma, es tu coordenada.
 
-[^10]: 同 [^8]：「臺東農改場還舉辦過『全國 A Bai 風味餐競賽』，邀請各地製作 abai、cinavu 的廚人，端出各部落自家典藏的口味一較高下，堪稱 abai 界的武林大會。」
+Zongzi del norte, del sur, Hakka, de provincias exteriores, vegetarianos, de mijo... no se trata de cuál es "más taiwanés", sino de que cada uno es una historia real que ha sucedido en esta isla.
 
-[^11]: 風傳媒，「北農端午粽買氣強強滾衝破 19 萬顆創歷史新高」，2025 年 4 月 28 日：「截至今（28）日，北農端午粽銷售已突破 19 萬粒，超越去年 16.5 萬粒成績，朝著 21 萬粒目標邁進，預計成長高達 3 成！」https://www.storm.mg/article/5364523
+Es solo que nadie quiere perder la discusión.
 
-[^12]: 時局，「從 22.3 萬到 16.5 萬：端午粽子聲量為何創新低？」，2025 年 5 月 28 日。https://cursit.com/csresearch-20250528-2
+---
+
+## Lectura complementaria
+
+- [¿Comes zongzi del sur o del norte en el Festival del Bote de Dragón? (Cocina · Taiwán)](https://ryoritaiwan.fcdc.org.tw/columns/175) — Entrevistas a madres taiwanesas sobre las diferencias entre el norte y el sur.
+- [Zongzi de los pueblos de Taitung: A-lek, Chinafu y DoReMi (方的格子)](https://vocus.cc/article/60ff6237fd89780001bd966c) — Detalles sobre los alimentos envueltos en hojas de los pueblos Paiwan, Rukai y Bunun.
+- [Tienda de zongzi Caizong Li](http://www.caizongli.com/) — Fundada en 1946, con tres generaciones de tradición en Kaohsiung.
+- [¿Cada bocado tiene una historia? Saboreando las historias culturales del zongzi taiwanés](https://www.buydirectlyfromfarmers.tw/catalogue/handmade-zongzi_6738/) — Un recorrido por el contexto histórico y cultural del zongzi en Taiwán.
+
+---
+
+[^1]: Shih Kuan-yu, "Diferenciación y transformación de la comida festiva: tomando como ejemplo el desarrollo del zongzi en Taiwán", Universidad Nacional de Taiwán, 2015. https://tdr.lib.ntu.edu.tw/bitstream/123456789/4907/1/ntu-104-1.pdf
+
+[^2]: "¿Cada bocado tiene una historia? Saboreando las historias culturales del zongzi taiwanés": "Originalmente, debió ser los inmigrantes Min y Yue de China continental durante las dinastías Ming y Qing quienes trajeron el zongzi a Taiwán... tras 1949, con la llegada masiva de militares y civiles, también llegaron los zongzi de provincias exteriores". https://www.buydirectlyfromfarmers.tw/catalogue/handmade-zongzi_6738/
+
+[^3]: "¿Cómo distinguir los zongzi del sur y del norte en el Festival del Bote de Dragón?", i Gourmet: https://imec.imeifoods.com.tw/blogs/news/132722
+
+[^13]: NOWnews, "¡Identifica el origen de tu zongzi con un vistazo! El vendedor estrella revela la clave: la diferencia entre norte y sur es enorme", 19 de junio de 2026: "El zongzi del norte usa 'cáscara de bambú Guili', es más blanco, seco y su aroma al vapor es suave". https://www.nownews.com/news/6848051
+
+[^4]: "¿Cómo diferenciar el zongzi del norte y del sur? No solo por la cocción, desde las hojas hasta los ingredientes son muy distintos", Liberty Times (Sección Gastronomía). https://food.ltn.com.tw/article/7405
+
+[^5]: Chang Yu-hsin, Cocina · Taiwán: "Según el contenido de las entrevistas, las diferencias en la preparación observadas en estas madres se deben principalmente a procesos de fabricación del norte o del sur, no a diferencias étnicas. A través de estas preferencias, se puede ver que los taiwaneses tienen una clara diferencia de identidad en cuanto a su 'lugar' de origen". https://ryoritaiwan.fcdc.org.tw/columns/175
+
+[^6]: Información oficial de Minghe Caizong: abre a las 5:30 cada mañana y se agota en dos horas. Sitio web oficial de Caizong Li: "Desde su fundación en 1946, tras tres generaciones de tradición, seleccionamos arroz glutinoso blanco puro y cacahuetes, acompañados de delicadas hojas blancas". http://www.caizongli.com/
+
+[^7]: "Curiosidades históricas: El zongzi de provincias exteriores en Taiwán", Renjian Fubao, 29 de mayo de 2025: "Tras el traslado a Taiwán en 1949, con la llegada de muchos habitantes de provincias exteriores junto al gobierno, también trajeron los sabores de sus tierras natales. Entre ellos, los más famosos son probablemente el zongzi de Huzhou y el de Guangdong". https://nie.merit-times.com.tw/newsdetail_tw.php?id=10877
+
+[^8]: "Zongzi de los pueblos de Taitung: A-lek, Chinafu y DoReMi", Fanggezì, julio de 2021: "Tradicionalmente, el cinavu y el abai aparecen en ceremonias, festivales y reuniones familiares para mostrar respeto al cielo, la tierra y agradecer a los ancestros... La fina hoja de _Solanum pseudocapsicum_ envuelve el arroz glutinoso o mijo; comerla junto con el grano aporta un aroma suave, aumenta la fibra y ayuda a la digestión y a aliviar la hinchazón". https://vocus.cc/article/60ff6237fd89780001bd966c
+
+[^9]: "Alifongfong (Zongzi de los amantes Amis)", Enciclopedia de la Cultura Indígena, Nongchanmei: "El _alifongfong_ se teje con cuatro hojas de _scaevola taccada_; estas hojas tienen espinas que deben retirarse junto con el tallo para poder usarlas". https://www.agriharvest.tw/archives/57144/
+
+[^10]: Igual que [^8]: "La Estación de Mejora Agrícola de Taitung también organizó la 'Competencia Nacional de Sabores de A Bai', invitando a cocineros de diversos pueblos para competir con sus recetas tradicionales, siendo considerado el gran torneo del mundo del _abai_".
+
+[^11]: Fengmedia, "Las ventas de zongzi en la Granja de Taipei se disparan superando las 190,000 unidades, un nuevo récord", 28 de abril de 2025: "Hasta el día de hoy (28), las ventas han superado las 190,000 unidades, superando los 165,000 del año pasado, con la meta de alcanzar las 210,000, ¡un crecimiento previsto del 30%!". https://www.storm.mg/article/5364523
+
+[^12]: Shiju, "¿De 223,000 a 165,000: Por qué el volumen de discusión sobre los zongzi ha caído a mínimos históricos?", 28 de mayo de 2025. https://cursit.com/csresearch-20250528-2
