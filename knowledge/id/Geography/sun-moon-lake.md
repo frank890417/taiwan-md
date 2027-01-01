@@ -1,16 +1,16 @@
 ---
-title: 'Danau Matahari-Bulan: Di Bawah Ketinggian Air 18,18 Meter, Jantung Taiwan yang Tenggelam dan Terlihat'
-description: 'Danau Matahari-Bulan pada 2026 berfungsi sebagai waduk atas bagi sistem penyimpanan energi hidro dengan pompa terbesar di Taiwan, sekaligus menjadi tanah leluhur yang hilang bagi suku Thao. Sejak kenaikan muka air 18,18 meter pada 1934 mengubah lanskap, danau ini di antara destinasi wisata dan jantung energi, memikul seratus tahun migrasi etnis dan keajaiban listrik.'
+title: 'Danau Sun Moon: Di Bawah Permukaan Air 18,18 Meter, Jantung Taiwan yang Tenggelam dan Terlihat'
+description: 'Danau Sun Moon pada tahun 2026 adalah baterai pembangkit listrik pompa-stasioner terbesar di Taiwan, sekaligus tanah leluhur suku Thao yang hilang. Sejak kenaikan permukaan air sebesar 18,18 meter pada tahun 1934 mengubah lanskapnya, danau ini telah memikul migrasi etnis dan keajaiban energi selama seabad di antara destinasi wisata dan pusat energi.'
 date: 2026-04-27
 category: 'Geography'
 tags:
   [
-    'Danau Matahari-Bulan',
-    'Suku Thao',
-    'Pompa Simpan Tenaga',
-    'Sejarah Taiwan',
-    'Wisata',
-    'Teknik Hidrolik',
+    'Danau Sun Moon',
+    'suku Thao',
+    'pembangkit listrik pompa-stasioner',
+    'sejarah Taiwan',
+    'pariwisata',
+    'teknik hidrolik',
   ]
 subcategory: '水文與水資源'
 author: 'Taiwan.md Contributors'
@@ -21,120 +21,121 @@ readingTime: 12
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Geography/日月潭.md'
-sourceCommitSha: 'be13f045'
-sourceContentHash: 'sha256:38e87349431f9040'
-sourceBodyHash: 'sha256:6436714823ccf368'
-translatedAt: '2026-07-25T03:42:40+08:00'
+sourceCommitSha: '77814eb531'
+sourceContentHash: 'sha256:c37d508587e344d4'
+sourceBodyHash: 'sha256:85eacb2460a3eee8'
+translatedAt: '2027-01-01T18:16:11+08:00'
+translatedBy: 'ollama:gemma4:26b'
 ---
 
 > **Ringkasan 30 Detik:**
-> Danau Matahari-Bulan memiliki identitas ganda: danau wisata paling populer di seluruh Taiwan, serta baterai pompa simpan tenaga terbesar yang menopang jaringan listrik nasional. Pada 1934, proyek tenaga listrik Jepang membuat muka air melonjak 18,18 meter, menenggelamkan sepenuhnya kampung lama dan sawah subur suku Thao, namun juga membuka sejarah pembangkitan tenaga air Taiwan yang berlangsung hampir seratus tahun. Kini, ia menopang sistem pompa simpan tenaga terbesar di seluruh Taiwan, di mana air danau bolak-balik di antara ketinggian 380 meter pada malam dan siang hari, menyediakan cadangan daya paling stabil bagi pulau ini.
+> Danau Sun Moon memiliki identitas ganda: danau wisata paling populer di seluruh Taiwan, serta baterai pompa-stasioner terbesar yang menopang jaringan listrik nasional. Pada tahun 1934, proyek kelistrikan Jepang menyebabkan permukaan air melonjak 18,18 meter, yang sepenuhnya menenggelamkan pemukiman lama dan lahan pertanian subur suku Thao, sekaligus menjadi tonggak penting dalam sejarah pembangkit listrik tenaga air di Taiwan. Saat ini, danau ini menopang sistem pembangkit listrik pompa-stasioner terbesar di Taiwan, di mana air bergerak naik-turun di antara perbedaan ketinggian 380 meter antara siang dan malam, menyediakan daya cadangan yang paling stabil bagi pulau ini.
 
-Pada Juni 1934, seiring penyelesaian Pembangkit Tenaga Air Danau Matahari-Bulan pertama (kini Pabrik Da Guan Satu), air Sungai Zhuoshui dialirkan ke danau alami yang semula sunyi ini. Saat itulah, muka air Danau Matahari-Bulan mulai naik perlahan namun pasti, hingga akhirnya 18,18 meter lebih tinggi dari permukaan danau asal. Kenaikan 18,18 meter ini merupakan perubahan drastis geografis dan budaya: danau yang semula berluas alami sekitar 5,75 kilometer persegi dengan kedalaman maksimum hanya sekitar 4,8 meter, setelah muka air dinaikkan, luasnya meluas menjadi sekitar 7,73 hingga 8,4 kilometer persegi (pada muka air penuh), kedalaman maksimum mencapai 27 meter, dan kapasitas penampungan air meningkat sekitar 6,72 kali lipat. "Shiyin Jiushe" (atau Desa Shuishe) tempat tinggal turun-temurun suku Thao serta "tian fu" (sawah terapung) yang subur tenggelam selamanya di dasar danau.[^1] [^2] [^12]
+Pada Juni 1934, seiring dengan selesainya Pembangkit Listrik Pertama Danau Sun Moon (sekarang Pembangkit Listrik Daguan No. 1), air dari Sungai Zhuoshui dialirkan ke dalam danau alami yang semula tenang ini. Pada saat itu, permukaan air Danau Sun Moon mulai naik secara perlahan namun pasti, hingga akhirnya mencapai ketinggian tepat 18,18 meter lebih tinggi dari permukaan danau aslinya. Kenaikan 18,18 meter ini merupakan perubahan drastis secara geografis dan budaya: danau yang awalnya memiliki luas alami sekitar 5,75 kilometer persegi dengan kedalaman maksimum hanya sekitar 4,8 meter, setelah kenaikan air, luasnya meluas menjadi sekitar 7,73 hingga 8,4 kilometer persegi (saat penuh), dengan kedalaman maksimum mencapai 27 meter, dan kapasitas tampung air meningkat drastis sekitar 6,72 kali lipat. "Pemukiman Lama Shiyin" (atau Desa Shuisha) yang dihuni suku Thao selama turun-temurun serta "Lahan Terapung" yang subur selamanya tenggelam di dasar air. [^1] [^2] [^12]
 
-### Sawah Terapung yang Hilang dan Suku yang Dipindahkan
+### Lahan Terapung yang Hilang dan Etnis yang Tergusur
 
-Bagi kebanyakan wisatawan, "keindahan" Danau Matahari-Bulan berasal dari hamparan biru luas itu; namun bagi suku Thao, itu adalah perpisahan paksa. Sebelum muka air naik, orang Thao memanfaatkan lumpur rumput yang ditumpuk di permukaan danau untuk bercocok tanam, membentuk lanskap "sawah terapung" yang unik. Sawah-sawah ini bisa seluas beberapa ribu meter persegi, bisa pula hanya 1 meter persegi, terikat di permukaan air atau terapung mengikuti angin. Penulis dinasti Qing, Lan Dingyuan, dalam _Ji Shui Sha Lian_ pernah berkata kagum: "Mengelilingi tepi semuanya air, orang tempatan menanam rumput sebagai ladang, terapung di permukaan air, bergerak bolak-balik mengikuti angin."[^3] [^13]
+Bagi kebanyakan wisatawan, "keindahan" Danau Sun Moon berasal dari hamparan air biru yang luas; namun bagi suku Thao, itu adalah sebuah perpisahan yang dipaksakan. Sebelum permukaan air naik, orang Thao menggunakan tumpukan lumpur rumput di atas permukaan danau untuk bertani, membentuk lanskap unik bernama "Lahan Terapung". Lahan terapung ini bisa berukuran besar hingga ribuan meter persegi atau sekecil 1 meter persegi, yang tertambat di permukaan air atau mengapung mengikuti angin. Cendekiawan Dinasti Qing, Lan Ding-yuan, mencatat pemandangan ini dalam _Ji Shui Sha Lian_: "Di pulau tidak ada lahan, di tepi banyak rumput merambat. Orang pribumi mengambil bambu dan kayu untuk membuat rakit, dipasang di atas air, menggunakan rumput sebagai penopang tanah untuk bertani, lalu menanam padi, yang disebut lahan terapung." [^3] [^13]
 
-Namun, untuk memenuhi kebutuhan listrik seluruh Taiwan, "pegunungan terpencil yang bergerak mengikuti angin" ini dikorbankan. Kenaikan muka air menenggelamkan kampung lama dan sawah terapung suku Thao, serta memaksa mereka beralih dari kehidupan pertanian dan perburuan/perikanan menuju pertunjukan wisata dan kerajinan tangan.[^4] Pada musim kemarau terakhir (misalnya 2021 saat muka air turun ke sekitar 738 meter), situs warisan Desa Shuishe yang tenggelam hampir seratus tahun kembali muncul ke permukaan, sisa dinding batu, alat-alat, hingga batu nisan era Daoguang Qing (178 tahun lalu), perahu kayu besar suku Thao, dan peninggalan lain muncul, bercerita tanpa suara tentang kenangan yang tenggelam dan sebaran luas situs pemukiman.[^5] [^14]
+Namun, demi memenuhi kebutuhan listrik seluruh Taiwan, surga tersembunyi dengan lahan terapung ini harus dikorbankan. Kenaikan permukaan air menenggelamkan pemukiman lama dan lahan terapung suku Thao, serta memaksa mereka beralih dari kehidupan pertanian dan berburu-meramu menjadi pelaku pertunjukan wisata dan kerajinan tangan. [^4] Dalam beberapa tahun terakhir saat kekeringan melanda (misalnya pada tahun 2021 ketika permukaan air turun ke sekitar 738 meter), situs Desa Shuisha yang telah tenggelam selama hampir satu abad muncul kembali ke permukaan. Sisa-sisa dinding batu dan peralatan terlihat, bahkan nisan dari era Daoguang Dinasti Qing (178 tahun yang lalu) serta sisa-sisa kano besar suku Thao muncul, menceritakan secara bisu tentang memori yang tenggelam dan distribusi situs pemukiman yang luas. [^5] [^14]
 
 > 📝 **Catatan Kurator:**
-> Saat kita mengagumi pemandangan danau dari tepi, kaki kita sebenarnya menginjak kehilangan suku lain. "Keindahan" Danau Matahari-Bulan, pada hakikatnya, adalah keajaiban teknik yang dibangun di atas pengorbanan.
+> Saat kita mengagumi keindahan danau dari tepi pantai, sebenarnya yang kita pijak adalah kehilangan dari etnis lain. "Keindahan" Danau Sun Moon pada hakikatnya adalah sebuah keajaiban teknik yang dibangun di atas pengorbanan.
 
-### "Baterai Pompa Simpan Tenaga" Terbesar Seluruh Taiwan
+### "Baterai Pompa-Stasioner" Terbesar di Taiwan
 
-Jika Anda mengunjungi Danau Matahari-Bulan di malam hari, mungkin akan menemukan air danau diam-diam "meninggi"——sistem pompa simpan tenaga terbesar seluruh Taiwan sedang beroperasi, mengirimkan air dari waduk hilir kembali ke danau untuk disimpan. Danau Matahari-Bulan bersama Waduk Mingtan dan Minghu di bawahnya, membentuk sistem siklus energi raksasa.
+Jika Anda mengunjungi Danau Sun Moon di tengah malam, Anda mungkin akan mendapati air danau sedang "tumbuh" secara diam-diam—sistem pembangkit listrik pompa-stasioner terbesar di Taiwan sedang beroperasi, memompa kembali air dari waduk di hilir ke dalam danau untuk disimpan. Danau Sun Moon bersama Waduk Mingtan dan Waduk Minghu di bawahnya membentuk sebuah sistem siklus energi yang masif.
 
-Proyek Pembangkit Tenaga Air Danau Matahari-Bulan (mulai 1919, selesai 1934) adalah tonggak penting modernisasi Taiwan. Proyek ini mencakup penahanan air di Wuba Wei (Wu Jie Ba) di hulu Sungai Zhuoshui, pembukaan terowongan pengair bawah tanah sepanjang sekitar 15 kilometer menembus Gunung Shuishe untuk mengalihkan air ke Danau Matahari-Bulan. Air ekor (tailrace) pembangkitan dialirkan ke Sungai Shuili. Untuk mengangkut material pembangunan pabrik tenaga, Stasiun Kereta Jiji pun lahir.[^15] Bendungan Shuishe di tepi danau (tinggi 30,3 meter) dan Bendungan Toushe (tinggi 10,08 meter) adalah fasilitas utama pengangkat muka air. Selain itu, sumur luap berbentuk "mata elang" di dekat Bendungan Shuishe adalah fasilitas keamanan penting, saat muka air terlalu tinggi akan membuang air berlebih melaluinya, mencegah luapan bendungan.[^16]
+Proyek pembangkit listrik tenaga air Danau Sun Moon (dimulai tahun 1919, selesai tahun 1934) adalah tonggak penting modernisasi Taiwan. Proyek ini mencakup penahanan air dari Bendungan Wujie di hulu Sungai Zhuoshui, serta penggalian terowongan pengaliran bawah tanah sepanjang sekitar 15 kilometer yang menembus Gunung Shuisha untuk mengalirkan air ke Danau Sun Moon. Air sisa setelah pembangkitan kemudian dialirkan ke Sungai Shuili. Untuk mengangkut material yang dibutuhkan dalam pembangunan pembangkit listrik, Jalur Kereta Api Jiji pun lahir sebagai konsekuensinya. [^15] Bendungan Shuisha (tinggi 30,3 meter) dan Bendungan Toushe (tinggi 10,08 meter) di tepi danau adalah fasilitas utama untuk menaikkan permukaan air. Selain itu, sumur peluap di dekat pantai Danau Sun Moon yang terletak di dekat Bendungan Shuisha, berbentuk seperti "lubang mata elang", merupakan fasilitas keamanan penting; ketika permukaan air terlalu tinggi, kelebihan air akan dibuang melaluinya untuk mencegah luapan bendungan. [^16]
 
-Pada malam hari di luar puncak beban, sistem memanfaatkan sisa daya untuk memompa air dari waduk bawah ke Danau Matahari-Bulan (waduk atas); saat siang hari puncak beban, air dilepaskan untuk pembangkitan. Kapasitas terpasang Pabrik Pembangkit Mingtan mencapai 1.602 MW, bahkan melebihi Pabrik Nuklir Satu.[^6] Operasi "bolak-balik atas-bawah" ini membuat muka air Danau Matahari-Bulan mengalami selisih hampir 2 meter setiap harinya. "Patung Sembilan Kodok Bertumpuk" yang awalnya dirancang untuk eduksi ekologi, kini menjadi "indikator kekurangan air" dan "denyut pembangkitan" paling intuitif di seluruh Taiwan.[^7]
+Pada tengah malam saat beban listrik rendah (off-peak), sistem menggunakan sisa listrik untuk memompa air dari kolam bawah kembali ke Danau Sun Moon (kolam atas); kemudian pada puncak penggunaan listrik di siang hari, air dilepaskan untuk menghasilkan listrik. Kapasitas terpasang Pembangkit Listrik Mingtan mencapai 1.602 MW, bahkan melebihi Pembangkit Listrik Tenaga Nuklir No. 1. [^6] Operasi "naik-turun" ini menyebabkan permukaan air Danau Sun Moon mengalami perbedaan ketinggian hampir 2 meter setiap harinya. Patung "Sembilan Katak Bertumpuk" yang terkenal awalnya dirancang untuk edukasi ekologi, namun kini telah menjadi "indikator kekurangan air" dan "denyut nadi pembangkit listrik" yang paling intuitif di Taiwan. [^7]
 
-Perlu dicatat, pada 1944 Pabrik Da Guan Satu pernah dibom musuh dan rusak, pembangkitan sempat terhenti. Tahun-tahun terakhir, Taiwan Power Company (Taipower) mendorong rencana peningkatan "Pompa Simpan Tenaga Versi 2.0", mendongkel badan bendungan Waduk Minghu sebesar 1,9 meter, menambah kapasitas penampungan hampir 1 juta ton (penuh mencapai 7,9 juta ton), diperkirakan setiap tahun dapat menambah pembangkitan 222,3 juta kWh, lebih memperkuat peran Danau Matahari-Bulan sebagai "baterai terbesar seluruh Taiwan". Total kapasitas terpasang Pabrik Da Guan Dua dan Pabrik Mingtan tetap sekitar 2,6 GW, Pabrik Mingtan saja 1.602 MW, pembangkitan tahunan sekitar 2,4 miliar kWh. Operasi pompa simpan menyebabkan muka air Waduk Minghu (waduk bawah) berubah hingga sekitar 28 meter per hari, membentuk pemandangan "pasang surut" lokal.[^17] [^18]
+Perlu dicatat bahwa pada tahun 1944, Pembangkit Listrik Daguan No. 1 pernah rusak akibat pengeboman oleh militer AS, yang menyebabkan penghentian sementara produksi listrik. Dalam beberapa tahun terakhir, Taipower telah mendorong rencana peningkatan "Pembangkit Listrik Pompa-Stasioner Versi 2.0", dengan meninggikan dinding Waduk Minghu di hilir sebesar 1,9 meter, menambah kapasitas tampung hampir 1 juta ton (kapasitas penuh mencapai 7,9 juta ton), yang diperkirakan dapat menghasilkan tambahan 222,3 juta kWh per tahun, guna memperkuat peran Danau Sun Moon sebagai "baterai terbesar di Taiwan". Kapasitas terpasang gabungan Pembangkit Listrik Daguan No. 2 dan Pembangkit Listrik Mingtan tetap sekitar 2,6 GW; Pembangkit Listrik Mingtan sendiri memiliki kapasitas 1.602 MW dengan produksi listrik tahunan sekitar 2,4 miliar kWh. Operasi pompa-stasioner menyebabkan perubahan permukaan air harian di Waduk Mingtan (kolam bawah) dapat mencapai sekitar 28 meter, menciptakan lanskap "pasang surut" lokal. [^17] [^18]
 
-| Nama Fasilitas      | Tahun Operasi | Kapasitas Terpasang | Peran                                                                                |
-| :------------------ | :------------ | :------------------ | :----------------------------------------------------------------------------------- |
-| Pabrik Da Guan Satu | 1934          | 110 MW              | Pembangkit tenaga air tradisional, membuka sejarah pembangkitan Danau Matahari-Bulan |
-| Pabrik Da Guan Dua  | 1985          | 1.000 MW            | Pompa simpan tenaga, bekerja sama dengan Waduk Minghu                                |
-| Pabrik Mingtan      | 1995          | 1.602 MW            | Pabrik pompa simpan tenaga terbesar seluruh Taiwan, inti penjadwalan energi          |
+| Nama Fasilitas             | Tahun Beroperasi | Kapasitas Terpasang | Peran                                                                                 |
+| :------------------------- | :--------------- | :------------------ | :------------------------------------------------------------------------------------ |
+| Daguan No. 1               | 1934             | 110 MW              | Pembangkit listrik tenaga air tradisional, memulai sejarah kelistrikan Danau Sun Moon |
+| Daguan No. 2               | 1985             | 1.000 MW            | Pembangkit listrik pompa-stasioner, bekerja sama dengan Waduk Minghu                  |
+| Pembangkit Listrik Mingtan | 1995             | 1.602 MW            | Pembangkit listrik pompa-stasioner terbesar di Taiwan, inti pengaturan energi         |
 
 ### Budaya Suku Thao dan Tanah Leluhur: Perubahan Pulau Lalu
 
-Danau Matahari-Bulan adalah tanah nenek moyang suku Thao, budaya dan legenda mereka erat kaitannya dengan danau ini. Paling terkenal adalah "Legenda Menjilat Rusa Putih": nenek moyang Thao asalnya tinggal di dataran Chianan atau dekat Gunung Alishan, karena berburu mengejar rusa putih melewati Pegunungan Tengah, akhirnya tiba di Tu Ting Zi (Puzi), rusa melompat ke danau, suku menemukan tempat ini ikan udang melimpah, tanah subur, lalu bermukim.[^19]
+Danau Sun Moon adalah tanah leluhur suku Thao, dengan budaya dan legenda yang terikat erat dengan danau ini. Yang paling terkenal adalah "Legenda Pengejaran Rusa Putih": nenek moyang suku Thao awalnya tinggal di Dataran Jianan atau dekat Gunung Alishan, namun karena berburu rusa putih mereka melintasi Pegunungan Tengah hingga akhirnya sampai di Tutingzai (Puzi). Rusa putih tersebut melompat ke dalam danau, dan orang-orang menemukan bahwa tempat ini kaya akan ikan dan udang serta tanahnya subur, sehingga mereka memutuskan untuk menetap. [^19]
 
-Pulau Lalu (Lalu, dulunya Pulau Zhuzi, Pulau Guanghua) dalam budaya Thao memiliki kedudukan tertinggi, adalah tempat leluhur tertinggi suku Thao, pohon _Mallotus paniculatus_ (tebu-tebu) di pulau melambangkan leluhur laki-laki. Sejarahnya penuh perubahan: pernah dihuni suku Thao dan orang Han, 1879 wabah penyakit menyebabkan suku berpencar (suatu opini mengatakan gazebo orang Han merusak feng shui). Masa pendudukan Jepang, di pulau dibangun Kuil Yu Dao (Yushima Jinja). Setelah muka air naik, luas pulau mengecil, pasca Gempa 921 sebagian tenggelam. Orang Thao aktif memperjuangkan pulangan hak penguasaan tanah leluhur, akhirnya menormalisasi nama menjadi Lalu, dan memindahkan patung Yue Lao (Dewa Penjodoh) dari Pulau Lalu ke Longfeng Gong di tepi danau, pulau dilarang keras dikunjungi orang awam, untuk menunjukan penghormatan kepada leluhur.[^20] [^21]
+Pulau Lalu (Lalu, sebelumnya disebut Zhuzaiyu atau Pulau Guanghua) memiliki status tertinggi dalam budaya suku Thao sebagai tanah leluhur tertinggi mereka; pohon Fanjia di pulau tersebut melambangkan leluhur laki-laki. Sejarahnya penuh dengan perubahan: pernah dihuni oleh suku Thao dan orang Han, namun wabah pada tahun 1879 menyebabkan penduduknya terpencar (satu versi menyebutkan bahwa paviliun segi enam milik orang Han merusak feng shui). Pada masa penjajahan Jepang, terdapat Kuil Shinto Yudao di pulau tersebut. Setelah permukaan air naik, luas pulau menyusut, dan sebagian tenggelam setelah gempa besar 921. Suku Thao secara aktif memperjuangkan pengembalian kendali atas tanah leluhur mereka, yang akhirnya berhasil menamai kembali tempat itu sebagai Lalu, serta memindahkan patung Dewa Penuaan (Yuexia Laoren) dari Pulau Lalu ke Kuil Longfeng di tepi pantai. Saat ini, masyarakat umum dilarang menginjakkan kaki di pulau tersebut sebagai bentuk penghormatan kepada leluhur. [^20] [^21]
 
-Budaya suku Thao masih banyak keunikan, misalnya keranjang leluhur (berisi pakaian perhiasan nenek moyang) dalam upacara siklus hidup semuanya harus disembah. Masa pendudukan Jepang, pertunjukan "Chu Yin" (suara alu) menjadi daya tarik wisata, namun juga membawa tekanan komersialisasi. Tahun-tahun terakhir saat kemarau, tepi danau pernah menampilkan kembali "Upacara Ayunan" (swing festival) suku Thao yang tercatat oleh antropolog 1958, dibangun di tanah kering yang terbuka, merekonstruksi pemandangan tepi danau dulu. Perlu dicatat, masa pendudukan Jepang pernah ada opini "suku Thao adalah cabang suku Tsou", namun bahasa, upacara, dll. perbedaannya jelas, baru 2001 suku Thao diakui resmi sebagai suku pribumi ke-10 Taiwan.[^22] [^23]
+Budaya suku Thao juga memiliki banyak keunikan lainnya, misalnya keranjang leluhur (yang berisi pakaian dan perhiasan nenek moyang) yang harus dipuja dalam ritual kehidupan. Pada masa penjajahan Jepang, pertunjukan "Chuyin" menjadi daya tarik wisata, namun hal ini juga membawa tekanan komersialisasi. Saat kekeringan baru-baru ini, di tepi danau sempat muncul kembali "Ritual Ayunan" (tradisi suku Thao) yang tercatat oleh antropolog pada tahun 1958, yang didirikan di atas tanah kering untuk menghadirkan kembali pemandangan tepi danau masa lalu. Perlu dicatat bahwa pada masa penjajahan Jepang terdapat anggapan bahwa "suku Thao adalah bagian dari suku Tsou", namun perbedaan bahasa dan ritual sangat nyata; baru pada tahun 2001 suku Thao secara resmi diakui sebagai penduduk asli ke-10 di Taiwan. [^22] [^23]
 
-### Muka Air dan Patung Sembilan Kodok: Denyut Alam dan Indikator Buatan
+### Permukaan Air dan Patung Sembilan Katak: Denyut Alam dan Indikator Manusia
 
-Patung Sembilan Kodok berada di Jalur Shui Wa Tou (antara Da Zhu Hu dan Ita Thao), kepala sembilan kodok masing-masing menunjuk ketinggian muka air berbeda, yang paling bawah 745,90 meter. Ketika sembilan kodok seluruhnya terlihat, tidak berarti Danau Matahari-Bulan kekurangan air parah, saat itu tingkat penampungan masih sekitar 60%, utamanya mencerminkan selisih harian 1 hingga 2 meter akibat pompa simpan tenaga serta kondisi air musiman. Tahun-tahun terakhir, 2015, 2020, 2021, 2023, 2026 berulang kali muncul sembilan kodok penuh terlihat hingga dasar lumpur terlihat, akhir Maret 2026 karena hujan musim semi sedikit dan pemakaian air pembangkitan besar, muka air turun ke sekitar 741,6 hingga 742 meter (jauh dari muka air penuh lebih 6 meter), Taipower memanfaatkan kesempatan untuk penggalian lumpur dan pembersihan.[^7] [^24]
+Patung Sembilan Katak Bertumpuk terletak di jalur pendakian Shuigua Tou (antara Danau Dazhu dan Idashao), di mana sembilan kepala katak mewakili ketinggian permukaan air yang berbeda, dengan katak paling bawah berada pada 745,90 meter. Ketika kesembilan katak terlihat sepenuhnya, itu tidak berarti Danau Sun Moon mengalami kekurangan air yang parah; saat itu tingkat penyimpanan air masih sekitar 60%, dan hal tersebut lebih mencerminkan perbedaan ketinggian 1 hingga 2 meter harian akibat pembangkit listrik pompa-stasioner serta kondisi air musiman. Dalam beberapa tahun terakhir, pada tahun 2015, 2020, 2021, 2023, dan 2026, pemandangan kesembilan katak yang terlihat sepenuhnya beserta lumpur di dasarnya sering muncul. Pada akhir Maret 2026, karena kurangnya hujan musim semi dan tingginya penggunaan air untuk pembangkit listrik, permukaan air turun ke sekitar 741,6 hingga 742 meter (lebih dari 6 meter dari kapasitas penuh), sehingga Taipower memanfaatkan kesempatan tersebut untuk melakukan pengerukan lumpur dan pembersihan. [^7] [^24]
 
-### Renang Lintas Ribuan Orang dan Lingkungan Wisata: Tarik Menarik Berkelanjutan
+### Renang Massal dan Lingkungan Wisata: Tarik-Ulur Keberlanjutan
 
-Setiap tahun sekitar bulan delapan kalender Jawa, Danau Matahari-Bulan menyambut momen paling gemparnya——Renang Lintas Ribuan Orang. Acara yang bermula 1983 ini, awalnya hanya 557 peserta, kini berkembang menjadi pesta internasional menarik puluhan ribu peserta tiap tahun. 1995, acara ini diakui Komite Olimpiade Internasional sebagai acara renang jarak jauh skala terbesar global.[^8] [^9] 2025, ke-43, pendaftar mencapai 24.736 orang (termasuk 361 peserta internasional dari 35 negara, 130 penyandang disabilitas), rekor baru terdekat. 2026 dijadwal September, kuota pendaftaran dibatasi sekitar 20 ribu.[^25]
+Setiap tahun sekitar bulan kedelapan kalender lunar, Danau Sun Moon menyambut momen paling ramai—Renang Massal Sepuluh Ribu Orang. Kegiatan yang dimulai pada tahun 1983 ini awalnya hanya diikuti oleh 557 orang, namun kini telah berkembang menjadi ajang internasional yang menarik puluhan ribu peserta setiap tahunnya. Pada tahun 1995, kegiatan ini diakui oleh Komite Olimpiade Internasional sebagai salah satu kegiatan renang jarak jauh terbesar di dunia. [^8] [^9] Untuk edisi ke-43 pada tahun 2025, jumlah pendaftar mencapai 24.736 orang (termasuk 361 perenang internasional dari 35 negara dan 130 perenang disabilitas), mencetak rekor tertinggi baru-baru ini. Kegiatan tahun 2026 direncanakan pada bulan September dengan batas pendaftaran sekitar 20.000 orang. [^25]
 
-Namun, pesta gempar ini juga membawa tantangan lingkungan. Pedagang setempat meski menyambut keramaian wisata, tapi LSM lingkungan dan sebagian warga khawatir, dalam waktu singkat ribuan orang masuk menimbulkan beban pada kualitas air.[^10] Tarik menarik antara "nilai ekonomi wisata" dan "kelestarian ekologi" inilah cerminan kondisi Danau Matahari-Bulan hari ini. Selain itu, penataan ulang tanah (1983) menyebabkan tanah suku Thao terpecah belah, pengembangan komersial (seperti hotel, proyek BOT) bertentangan dengan ibadah leluhur, beberapa analisis dampak lingkungan (AMDAL) pernah dikritik tidak menilai cukup dampak terhadap budaya Thao (seperti gangguan upacara).[^26]
+Namun, ajang besar ini juga membawa tantangan lingkungan. Meskipun pedagang lokal menyambut baik arus wisatawan, kelompok lingkungan dan sebagian penduduk merasa khawatir akan beban yang ditimbulkan oleh puluhan ribu orang yang datang dalam waktu singkat terhadap kualitas air. [^10] Tarik-ulur antara "nilai ekonomi wisata" dan "keberlanjutan ekologi" inilah yang menjadi gambaran tantangan yang dihadapi Danau Sun Moon saat ini. Selain itu, penataan ulang lahan (1983) menyebabkan fragmentasi tanah suku Thao, di mana pengembangan komersial (seperti hotel dan proyek BOT) berkonflik dengan ritual pemujaan leluhur; beberapa analisis dampak lingkungan untuk pengembangan tersebut pernah dikritik karena tidak sepenuhnya mengevaluasi dampak terhadap budaya suku Thao (seperti gangguan pada ritual). [^26]
 
-### Nuansa Terakhir: Di Antara Hari dan Bulan
+### Penutup: Di Antara Matahari dan Bulan
 
-"Gunung selatan air bulat seperti matahari, gunung utara air melengkung seperti setengah bulan." Cao Shigui dalam _Huan Hai Ri Ji_ mendefinisikan nama danau ini demikian.[^11] Danau Matahari-Bulan dahulu disebut Danau Shui Sha Lian, Danau Shuishe, Danau Long, dll. Kuil Wen Wu memiliki "Tangga Tahun" (366 anak tangga, satu tangga satu tahun, terukir dua puluh empat절气 dan nama orang terkenal), melambangkan berkah waktu.[^27]
+"Di selatan gunung airnya bulat seperti matahari, di utara gunung airnya melengkung seperti bulan sabit." Demikianlah Cao Shigui dalam _Huanhai Riji_ mendefinisikan nama danau ini pada masa Dinasti Qing. [^11] Danau Sun Moon dulunya dikenal dengan nama Danau Shuishalian, Danau Shuisha, Danau Long, dan lain sebagainya. Kuil Wenwu memiliki "Jalur Tangga Tahunan" (366 anak tangga, satu anak tangga untuk setiap tahun, diukir dengan istilah musim dan nama tokoh terkenal), yang melambangkan berkat waktu. [^27]
 
-Danau Matahari-Bulan hari ini, tetap berganti warna di antara matahari terbit dan terbenam, tapi danau pegunungan terpencil itu, sejak 1934 sudah tenggelam dalam sejarah. Ia adalah pembuluh darah energi, luka suku, juga vitrin wisata. Ia senantiasa mencari keseimbangan di antara kebutuhan energi, kelestarian ekologi, dan wilayah tradisional suku Thao. Saat kita nanti berdiri di Dermaga Shuishe, menatap Pulau Lalu berkabut di pagi hari, mungkin bisa mencoba mendengarkan suara di bawah muka air 18,18 meter itu——di sana ada bisikan leluhur suku Thao, juga denyut listrik pulau ini yang tak henti berdetak. Peninggalan dan upacara yang muncul saat kemarau, mengingatkan dasar danau masih menyimpan pemukiman dan kenangan yang tenggelam.
+Danau Sun Moon hari ini masih terus mengubah warnanya di antara matahari terbit dan matahari terbenam, namun kolam air di pegunungan dalam yang terisolasi itu telah tenggelam ke dalam sejarah sejak tahun 1934. Ia adalah arteri energi, luka bagi sebuah etnis, sekaligus jendela pariwisata. Ia sering kali harus mencari keseimbangan di antara kebutuhan energi, keberlanjutan ekologi, dan ranah tradisi suku Thao. Saat kita berdiri di dermaga Shuisha berikutnya, menatap Pulau Lalu yang diselimuti kabut pagi, mungkin kita bisa mencoba mendengarkan suara di bawah permukaan air 18,18 meter itu—di sana terdapat bisikan leluhur suku Thao, sekaligus denyut nadi listrik yang tak henti berdetak di pulau ini. Munculnya kembali situs atau ritual saat kekeringan mengingatkan kita bahwa di dasar danau masih tersimpan pemukiman dan memori yang tenggelam.
 
 ---
 
-### Referensi Sumber
+### Sumber Referensi
 
-[^1]: [日月潭水力發電工程 - 維基百科](https://zh.wikipedia.org/zh-tw/%E6%97%A5%E6%9C%88%E6%BD%AD%E6%B0%B4%E5%8A%9B%E9%9B%BB%E6%B0%A3%E5%B7%A5%E4%BA%8B) — Entri Wikipedia
+[^1]: [Proyek Pembangkit Listrik Tenaga Air Danau Sun Moon - Wikipedia](https://zh.wikipedia.org/zh-tw/%E6%97%A5%E6%9C%88%E6%BD%AD%E6%B0%B4%E5%8A%9B%E9%9B%BB%E6%B0%A3%E5%B7%A5%E4%BA%8B) — Entri Wikipedia
 
-[^2]: [水力發電 - 日月潭國家風景區管理處](https://www.sunmoonlake.gov.tw/Guides/Articles?a=35) — Lihat detail di tautan asli untuk data tambahan
+[^2]: [Pembangkit Listrik Tenaga Air - Pengelola Kawasan Pemandangan Nasional Danau Sun Moon](https://www.sunmoonlake.gov.tw/Guides/Articles?a=35) — Lihat informasi tambahan dalam tautan asli
 
-[^3]: [藍鼎元《紀水沙連》原文與翻譯 - 國語文學科中心](https://cerclearning.tp.edu.tw/column/datapage/150) — Lihat detail di tautan asli untuk data tambahan
+[^3]: [Teks Asli dan Terjemahan _Ji Shui Sha Lian_ oleh Lan Ding-yuan - Pusat Ilmu Bahasa Nasional](https://cerclearning.tp.edu.tw/column/datapage/150) — Lihat informasi tambahan dalam tautan asli
 
-[^4]: [邵族瀕於滅絕、文化承續困難的元兇 - 苦勞網](https://www.coolloud.org.tw/node/6549) — Lihat detail di tautan asli untuk data tambahan
+[^4]: [Penyebab Suku Thao Terancam Punah dan Kesulitan Keberlanjutan Budaya - Kulau Net](https://www.coolloud.org.tw/node/6549) — Lihat informasi tambahan dalam tautan asli
 
-[^5]: [日月潭旱象見底疑現邵族水社部落遺址 - 原住民族文化事業基金會](https://www.ipcf.org.tw/-/News/Detail?newsId=20210315225337695) — Lihat detail di tautan asli untuk data tambahan
+[^5]: [Fenomena Kekeringan Danau Sun Moon Menyingkap Situs Desa Shuisha Suku Thao - Yayasan Industri Budaya Penduduk Asli](https://www.ipcf.org.tw/-/News/Detail?newsId=20210315225337695) — Lihat informasi tambahan dalam tautan asli
 
-[^6]: [抽蓄發電原理與明潭電廠 - 國立臺灣大學能源中心](http://ccsd.ntu.edu.tw/26032306933561122530/26) — Tesis Universitas Nasional Taiwan
+[^6]: [Prinsip Pembangkit Listrik Pompa-Stasioner dan Pembangkit Listrik Mingtan - Pusat Energi Universitas Nasional Taiwan](http://ccsd.ntu.edu.tw/26032306933561122530/26) — Tesis Universitas Nasional Taiwan
 
-[^7]: [九蛙疊像：日月潭抽蓄發電水位變化的見證 - 維基百科](https://zh.wikipedia.org/zh-tw/%E6%97%A5%E6%9C%88%E6%BD%AD#%E4%B9%9D%E8%9B%99%E7%96%8A%E5%83%8F) — Entri Wikipedia
+[^7]: [Patung Sembilan Katak Bertumpuk: Saksi Perubahan Permukaan Air Pembangkit Listrik Pompa-Stasioner Danau Sun Moon - Wikipedia](https://zh.wikipedia.org/zh-tw/%E6%97%A5%E6%9C%88%E6%BD%AD#%E4%B9%9D%E8%9B%99%E7%96%8A%E5%83%8F) — Entri Wikipedia
 
-[^8]: [泳渡日月潭 2.8 萬人創紀錄 - 大紀元](https://www.epochtimes.com/b5/12/9/5/n3675861.htm) — Liputan The Epoch Times
+[^8]: [Renang Massal Danau Sun Moon Mencetak Rekor 28.000 Orang - Epoch Times](https://www.epochtimes.com/b5/12/9/5/n3675861.htm) — Laporan Epoch Times
 
-[^9]: [2.8 萬人泳渡日月潭 參賽人數歷年之最 - Yahoo 新聞](https://hk.news.yahoo.com/2-.-8%E8%90%AC%E4%BA%BA16%E6%97%A5%E6%B3%B3%E6%B8%A1%E6%97%A5%E6%9C%88%E6%BD%AD-%E5%8F%83%E8%B3%BD%E4%BA%BA%E6%95%B8%E6%AD%B7%E5%B9%B4%E4%B9%8B%E6%9C%80-115000192.html) — Liputan Yahoo News
+[^9]: [28.000 Orang Berenang di Danau Sun Moon, Jumlah Peserta Tertinggi Sepanjang Sejarah - Yahoo News](https://hk.news.yahoo.com/2-.-8%E8%90%AC%E4%BA%BA16%E6%97%A5%E6%B3%B3%E6%B8%A1%E6%97%A5%E6%9C%88%E6%BD%AD-%E5%8F%83%E8%B3%BD%E4%BA%BA%E6%95%B8%E6%AD%B7%E5%B9%B4%E4%B9%8B%E6%9C%80-115000192.html) — Laporan Yahoo News
 
-[^10]: [泳渡日月潭在地人反對：汙染一次變三次 - 環境資訊中心](https://e-info.org.tw/node/104165) — Lihat detail di tautan asli untuk data tambahan
+[^10]: [Penolakan Warga Lokal terhadap Renang Massal Danau Sun Moon: Polusi Sekali Menjadi Tiga Kali - Pusat Informasi Lingkungan](https://e-info.org.tw/node/104165) — Lihat informasi tambahan dalam tautan asli
 
-[^11]: [曹士桂《宦海日記》：山南水圓如日，山北水彎如半月 - 維基百科引用](https://zh.wikipedia.org/zh-tw/%E6%97%A5%E6%9C%88%E6%BD%AD#%E5%90%8D%E7%A8%B1%E5%85%B8%E6%95%85) — Entri Wikipedia
+[^11]: [Cao Shigui _Huanhai Riji_: Di selatan gunung airnya bulat seperti matahari, di utara gunung airnya melengkung seperti bulan sabit - Kutipan Wikipedia](https://zh.wikipedia.org/zh-tw/%E6%97%A5%E6%9C%88%E6%BD%AD#%E5%90%8D%E7%A8%B1%E5%85%B8%E6%95%85) — Entri Wikipedia
 
-[^12]: [日月潭水庫 - 經濟部水利署](https://www.wra.gov.tw/cp.aspx?n=14717) — Lihat detail di tautan asli untuk data tambahan
+[^12]: [Waduk Danau Sun Moon - Biro Pengairan Kementerian Ekonomi](https://www.wra.gov.tw/cp.aspx?n=14717) — Lihat informasi tambahan dalam tautan asli
 
-[^13]: [邵族浮田 - 台灣原住民族文化發展中心](https://www.tacp.gov.tw/home02.aspx?ID=$1001&IDK=2&EXEC=L) — Lihat detail di tautan asli untuk data tambahan
+[^13]: [Lahan Terapung Suku Thao - Pusat Pengembangan Budaya Penduduk Asli Taiwan](https://www.tacp.gov.tw/home02.aspx?ID=$1001&IDK=2&EXEC=L) — Lihat informasi tambahan dalam tautan asli
 
-[^14]: [日月潭乾旱見底 驚見178年前墓碑 - 自由時報](https://news.ltn.com.tw/news/life/breakingnews/3466606) — Liputan Liberty Times
+[^14]: [Nisan Era Daoguang di Danau Sun Moon, Pakar Menduga sebagai Artefak Kuno dan Tidak Menutup Kemungkinan Adanya Makam di Bawah Tanah - Liberty Times](https://news.ltn.com.tw/news/life/breakingnews/3518032) — Laporan mengenai penemuan nisan tahun ke-23 era Daoguang di bawah mercusuar Tutingzai, Idashao setelah penurunan permukaan air.
 
-[^15]: [集集線鐵路 - 維基百科](https://zh.wikipedia.org/zh-tw/%E9%9B%86%E9%9B%86%E7%B7%9A) — Entri Wikipedia
+[^15]: [Jalur Kereta Api Jiji - Wikipedia](https://zh.wikipedia.org/zh-tw/%E9%9B%86%E9%9B%86%E7%B7%9A) — Entri Wikipedia
 
-[^16]: [日月潭溢流井 - 交通部觀光署日月潭國家風景區管理處](https://www.sunmoonlake.gov.tw/zh-tw/attractions/detail/210) — Lihat detail di tautan asli untuk data tambahan
+[^16]: [Sumur Peluap Danau Sun Moon - Pengelola Kawasan Pemandangan Nasional Danau Sun Moon, Kementerian Pariwisata](https://www.sunmoonlake.gov.tw/zh-tw/attractions/detail/210) — Lihat informasi tambahan dalam tautan asli
 
-[^17]: [台電明湖水庫壩體加高 抽蓄發電2.0版上線 - 中央社](https://www.cna.com.tw/news/afe/202603200150.aspx) — Liputan Central News Agency
+[^17]: [Pembangkit Listrik Pompa-Stasioner Danau Sun Moon 2.0! Waduk Minghu Menambah Kapasitas - Liberty Times](https://news.ltn.com.tw/news/life/breakingnews/5363378) — Laporan mengenai Taipower yang meninggikan dinding Waduk Minghu sebesar 1,9 meter dan menambah kapasitas hampir 1 juta ton.
 
-[^18]: [明潭抽蓄水力發電廠 - 台灣電力公司](https://www.taipower.com.tw/tc/page.aspx?mid=238&cid=399&cchk=21974910-093f-427f-9462-171649969470) — Lihat detail di tautan asli untuk data tambahan
+[^18]: [Pembangkit Listrik Pompa-Stasioner Mingtan - Taiwan Power Company](https://www.taipower.com.tw/tc/page.aspx?mid=238&cid=399&cchk=21974910-093f-427f-9462-171649969470) — Lihat informasi tambahan dalam tautan asli
 
-[^19]: [邵族 - 維基百科](https://zh.wikipedia.org/zh-tw/%E9%82%B5%E6%97%8F) — Entri Wikipedia
+[^19]: [Suku Thao - Wikipedia](https://zh.wikipedia.org/zh-tw/%E9%82%B5%E6%97%8F) — Entri Wikipedia
 
-[^20]: [拉魯島 - 維基百科](https://zh.wikipedia.org/zh-tw/%E6%8B%89%E9%AD%AF%E5%B3%B6) — Entri Wikipedia
+[^20]: [Pulau Lalu - Wikipedia](https://zh.wikipedia.org/zh-tw/%E6%8B%89%E9%AD%AF%E5%B3%B6) — Entri Wikipedia
 
-[^21]: [拉魯島邵族祖靈地 - 原住民族委員會](https://www.cip.gov.tw/portal/docList.html?CID=39D0D94D48F78A17) — Lihat detail di tautan asli untuk data tambahan
+[^21]: [Tanah Leluhur Suku Thao di Pulau Lalu - Dewan Masyarakat Penduduk Asli](https://www.cip.gov.tw/portal/docList.html?CID=39D0D94D48F78A17) — Lihat informasi tambahan dalam tautan asli
 
-[^22]: [邵族杵音 - 文化部文化資產局](https://www.boch.gov.tw/home/zh-tw/culture/intangible/folk-arts/detail/132) — Lihat detail di tautan asli untuk data tambahan
+[^22]: [Chuyin Suku Thao - Biro Warisan Budaya, Kementerian Kebudayaan](https://www.boch.gov.tw/home/zh-tw/culture/intangible/folk-arts/detail/132) — Lihat informasi tambahan dalam tautan asli
 
-[^23]: [邵族認定為原住民族 - 維基百科](https://zh.wikipedia.org/zh-tw/%E9%82%B5%E6%97%8F#%E6%AD%B7%E5%8F%B2) — Entri Wikipedia
+[^23]: [Suku Thao Diakui sebagai Penduduk Asli - Wikipedia](https://zh.wikipedia.org/zh-tw/%E9%82%B5%E6%97%8F#%E6%AD%B7%E5%8F%B2) — Entri Wikipedia
 
-[^24]: [日月潭九蛙疊像全露 台電趁機清淤 - 聯合新聞網](https://udn.com/news/story/7325/7862550) — Liputan United Daily News
+[^24]: [Patung Sembilan Katak Danau Sun Moon Terlihat Sepenuhnya, Taipower Melakukan Pengerukan Lumpur - United News Agency](https://udn.com/news/story/7325/7862550) — Laporan United News Agency
 
-[^25]: [2025日月潭國際萬人泳渡報名人數創新高 - 交通部觀光署](https://www.taiwan.net.tw/m1.aspx?sNo=0001017&id=12316) — Lihat detail di tautan asli untuk data tambahan
+[^25]: [Jumlah Pendaftar Renang Massal Internasional Danau Sun Moon 2025 Mencetak Rekor Baru - Kementerian Pariwisata](https://www.taiwan.net.tw/m1.aspx?sNo=0001017&id=12316) — Lihat informasi tambahan dalam tautan asli
 
-[^26]: [日月潭開發爭議 - 環境資訊中心](https://e-info.org.tw/node/104165) — Lihat detail di tautan asli untuk data tambahan
+[^26]: [Kontroversi Pengembangan Danau Sun Moon - Pusat Informasi Lingkungan](https://e-info.org.tw/node/104165) — Lihat informasi tambahan dalam tautan asli
 
-[^27]: [文武廟年梯步道 - 日月潭國家風景區管理處](https://www.sunmoonlake.gov.tw/zh-tw/attractions/detail/212) — Lihat detail di tautan asli untuk data tambahan
+[^27]: [Tangga Tahunan Kuil Wenwu - Pengelola Kawasan Pemandangan Nasional Danau Sun Moon](https://www.sunmoonlake.gov.tw/zh-tw/attractions/detail/212) — Lihat informasi tambahan dalam tautan asli
