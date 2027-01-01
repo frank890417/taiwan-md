@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2027-01-01T14:05:06+08:00",
-    "zhCommitHead": "c1e7dc98a3",
+    "lastUpdated": "2027-01-01T14:06:39+08:00",
+    "zhCommitHead": "e72bc2deda",
     "totalZh": 1566,
     "activeLanguages": [
       "en",
@@ -69,8 +69,8 @@
       },
       "id": {
         "total_zh": 1566,
-        "fresh": 1032,
-        "stale": 292,
+        "fresh": 1033,
+        "stale": 291,
         "metadata_stale": 38,
         "missing": 204,
         "orphan": 0
@@ -287315,21 +287315,19 @@
         "id": {
           "path": "id/Culture/mengjia-longshan-temple.md",
           "translatedFrom": "Culture/艋舺龍山寺.md",
-          "sourceCommitSha": "42bc88bd02",
-          "sourceContentHash": "sha256:5ee0275f2bb2fa89",
-          "sourceBodyHash": "sha256:d989493925011e07",
-          "translatedAt": "2026-12-14T09:24:19+08:00",
+          "sourceCommitSha": "659be399d4",
+          "sourceContentHash": "sha256:b7fdd63a456eb0ba",
+          "sourceBodyHash": "sha256:905d42ac2b67aa21",
+          "translatedAt": "2027-01-01T06:05:55.194577+00:00",
           "translationLastCommit": "5581cbd0",
           "translationLastModified": "2026-12-14T15:58:34+08:00",
           "inferred": false,
           "footnoteDefs": 14,
-          "bytes": 29110,
+          "bytes": 29612,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+2 -2"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "pt": {
           "path": "pt/Culture/mengjia-longshan-temple.md",
@@ -307526,11 +307524,11 @@
           "sourceContentHash": "sha256:54af0b4ee04e98e5",
           "sourceBodyHash": "sha256:f8bcb91156789872",
           "translatedAt": "2027-01-01T04:17:21.027191+00:00",
-          "translationLastCommit": "efcfab55",
-          "translationLastModified": "2026-09-12T22:10:26+08:00",
+          "translationLastCommit": "e72bc2de",
+          "translationLastModified": "2027-01-01T14:05:06+08:00",
           "inferred": false,
           "footnoteDefs": 32,
-          "bytes": 47447,
+          "bytes": 47449,
           "armorResidue": 0,
           "hexEscape": 0,
           "status": "fresh",
