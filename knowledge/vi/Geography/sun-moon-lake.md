@@ -78,7 +78,7 @@ Tuy nhiên, sự kiện này cũng mang lại những thách thức về môi tr
 
 ### Dư âm: Giữa Nhật và Nguyệt
 
-"Phía nam núi nước tròn như mặt trời, phía bắc núi nước cong như nửa vầng trăng." Tào Sĩ Quế (Cao Shigui) thời Thanh đã định nghĩa tên gọi của hồ nước này trong tác phẩm _Hoạn Hải Nhật Ký_ như vậy. [^11] Hồ Nhật Nguyệt xưa kia còn có các tên gọi khác như hồ Thủy Sa Liên, hồ Thủy Xã, hồ Long Hồ... Tại Văn Võ Miếu có "Đường đi bậc thang năm tháng" (366 bậc, mỗi bậc tượng một năm, khắc các tiết khí và danh nhân), tượng trưng cho lời chúc phúc của thời gian. [^27]
+"Phía nam núi nước tròn như mặt trời, phía bắc núi nước cong như nửa vầng trăng." Tào Sĩ Quế (Cao Shigui) thời Thanh đã định nghĩa tên gọi của hồ nước này trong tác phẩm _Hoạn Hải Nhật Ký_ như vậy. [^11] Hồ Nhật Nguyệt xưa kia còn có các tên gọi khác như hồ Thủy Sa Liên, hồ Thủy Xã, hồ Long Hồ... Tại Văn Võ Miếu có "Đường đi bậc thang năm tháng" (366 bậc, mỗi bậc tượng trưng cho một ngày, khắc các tiết khí và danh nhân), tượng trưng cho lời chúc phúc của thời gian. [^27]
 
 Hồ Nhật Nguyệt ngày nay vẫn thay đổi sắc màu giữa bình minh và hoàng hôn, nhưng hồ nước sâu thẳm tách biệt với thế giới kia đã chìm vào lịch sử từ năm 1934. Nó là động mạch của năng lượng, là vết sẹo của tộc người, và cũng là cửa sổ của du lịch. Nó thường xuyên phải tìm kiếm sự cân bằng giữa nhu cầu năng lượng, sự bền vững sinh thái và lãnh thổ truyền thống của người Thao. Khi chúng ta đứng tại bến tàu Thủy Xã lần tới, nhìn về phía đảo Lalu đang mờ ảo trong sương sớm, có lẽ chúng ta nên thử lắng nghe âm thanh dưới mực nước 18,18 mét kia — nơi đó có tiếng thì thầm của tổ linh người Thao, và cũng có nhịp đập điện năng không ngừng nghỉ của hòn đảo này. Khi hạn hán xảy ra, các di tích hay nghi lễ tái hiện như một lời nhắc nhở rằng dưới đáy hồ vẫn còn những khu định cư và ký ức đang bị nhấn chìm.
 
@@ -138,4 +138,4 @@ Hồ Nhật Nguyệt ngày nay vẫn thay đổi sắc màu giữa bình minh v�
 
 [^26]: [Tranh chấp phát triển hồ Nhật Nguyệt - Trung tâm Thông tin Môi trường](https://e-info.org.tw/node/104165) — Xem thêm dữ liệu bổ sung trong liên kết gốc
 
-[^27]: [Đường đi bậc thang năm tháng tại Văn Võ Miếu - Ban quản lý Khu danh thắng quốc gia hồ Nhật Nguyệt](https://www.sunmoonlake.gov.tw/zh-tw/attractions/detail/212) — Xem thêm dữ liệu bổ sung trong liên kết gốc
+[^27]: [Đường đi bậc thang năm tháng tại Văn Võ Miếu - Ban quản lý Khu danh thắng quốc gia hồ Nhật Nguyệt](https://www.sunmoonlake.gov.tw/zh-tw/Attractions/Attractions?a=20&id=48) — Xem thêm dữ liệu bổ sung trong liên kết gốc

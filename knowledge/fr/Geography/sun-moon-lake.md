@@ -77,7 +77,7 @@ Cet événement majeur apporte toutefois aussi des défis environnementaux. Si l
 
 ### Résonance : entre soleil et lune
 
-« Au sud des montagnes, l'eau est ronde comme le soleil ; au nord, elle se courbe comme une demi-lune. » C'est ainsi que Cao Shigui, sous les Qing, définit le nom de ce lac dans son Journal d'une carrière administrative. [^11] Le lac du Soleil et de la Lune fut anciennement appelé lac Shuilian, lac Shuishe ou lac Longhu. Le temple Wenwu abrite un « escalier des années » de 366 marches, une marche par année, gravées des périodes solaires et de noms de personnalités, symbolisant les bénédictions du temps. [^27]
+« Au sud des montagnes, l'eau est ronde comme le soleil ; au nord, elle se courbe comme une demi-lune. » C'est ainsi que Cao Shigui, sous les Qing, définit le nom de ce lac dans son Journal d'une carrière administrative. [^11] Le lac du Soleil et de la Lune fut anciennement appelé lac Shuilian, lac Shuishe ou lac Longhu. Le temple Wenwu abrite un « escalier des années » de 366 marches, une marche par jour, gravées des périodes solaires et de noms de personnalités, symbolisant les bénédictions du temps. [^27]
 
 Aujourd'hui, le lac du Soleil et de la Lune continue de changer de couleur entre lever et coucher du soleil, mais l'étang montagnard isolé du monde a sombré dans l'histoire dès 1934. Il est artère énergétique, cicatrice ethnique et vitrine touristique. Il recherche sans cesse l'équilibre entre demande énergétique, durabilité écologique et territoire traditionnel thao. La prochaine fois que nous nous tiendrons sur le quai de Shuishe, face à l'île de Lalu enveloppée de brume matinale, nous pourrons peut-être tenter d'écouter les voix venues de sous ces 18,18 mètres d'eau : on y entend les murmures des esprits ancestraux thao, mais aussi le pouls électrique incessant de cette île. Lorsque les sécheresses font réapparaître des vestiges ou des rites, elles rappellent que le fond du lac conserve encore des villages et des mémoires submergés.
 
@@ -137,4 +137,4 @@ Aujourd'hui, le lac du Soleil et de la Lune continue de changer de couleur entre
 
 [^26]: [Controverses liées au développement du lac du Soleil et de la Lune - Environmental Information Center](https://e-info.org.tw/node/104165) — Voir les informations complémentaires dans le lien original
 
-[^27]: [Escalier des années du temple Wenwu - Administration de la zone panoramique nationale du lac du Soleil et de la Lune](https://www.sunmoonlake.gov.tw/zh-tw/attractions/detail/212) — Voir les informations complémentaires dans le lien original
+[^27]: [Escalier des années du temple Wenwu - Administration de la zone panoramique nationale du lac du Soleil et de la Lune](https://www.sunmoonlake.gov.tw/zh-tw/Attractions/Attractions?a=20&id=48) — Voir les informations complémentaires dans le lien original

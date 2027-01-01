@@ -78,7 +78,7 @@ Dieser Erfolg bringt jedoch ökologische Herausforderungen mit sich. Während lo
 
 ### Nachklang: Zwischen Sonne und Mond
 
-„Südlich des Berges ist das Wasser rund wie die Sonne, nördlich des Berges ist es gebogen wie der Halbmond.“ So definierte Cao Shigui in seinem Werk _Huanhai Riji_ im 19. Jahrhundert den Namen dieses Sees. [^11] Der Sun Moon Lake war früher als Shushalian-See, Shushe-See oder Longhu-See bekannt. Der Wenwu-Tempel besitzt den „Jianniti-Wanderweg“ (366 Stufen, eine Stufe pro Jahr, graviert mit Sonnenwenden und berühmten Persönlichkeiten), der als Segen für die Jahre symbolisiert. [^27]
+„Südlich des Berges ist das Wasser rund wie die Sonne, nördlich des Berges ist es gebogen wie der Halbmond.“ So definierte Cao Shigui in seinem Werk _Huanhai Riji_ im 19. Jahrhundert den Namen dieses Sees. [^11] Der Sun Moon Lake war früher als Shushalian-See, Shushe-See oder Longhu-See bekannt. Der Wenwu-Tempel besitzt den „Jianniti-Wanderweg“ (366 Stufen, eine Stufe pro Tag, graviert mit Sonnenwenden und berühmten Persönlichkeiten), der als Segen für die Jahre symbolisiert. [^27]
 
 Der Sun Moon Lake wechselt auch heute noch seine Farben zwischen Sonnenaufgang und Sonnenuntergang, doch jener isolierte Bergsee versank bereits 1934 in der Geschichte. Er ist eine Energieader, eine Narbe der Identität und ein Schaufenster des Tourismus. Er versucht ständig, das Gleichgewicht zwischen Energiebedarf, ökologischer Nachhaltigkeit und den Traditionen der Thao zu finden. Wenn wir das nächste Mal am Shushe-Pier stehen und auf die im Morgennebel liegende Lalu-Insel blicken, sollten wir versuchen, auf die Stimmen unter den 18,18 Metern Wasserspiegel zu hören – dort flüstern die Ahnen der Thao, und dort schlägt der unermüdliche elektrische Puls dieser Insel. Die Sichtbarkeit von Ruinen oder Ritualen während Dürreperioden erinnert uns daran, dass unter dem See noch immer Siedlungen und Erinnerungen ruhen.
 
@@ -138,4 +138,4 @@ Der Sun Moon Lake wechselt auch heute noch seine Farben zwischen Sonnenaufgang u
 
 [^26]: [Entwicklungskonflikte am Sun Moon Lake - Environmental Information Center](https://e-info.org.tw/node/104165) — Details siehe Originalquelle
 
-[^27]: [Jianniti-Wanderweg des Wenwu-Tempels - Sun Moon Lake National Scenic Area Administration](https://www.sunmoonlake.gov.tw/zh-tw/attractions/detail/212) — Details siehe Originalquelle
+[^27]: [Jianniti-Wanderweg des Wenwu-Tempels - Sun Moon Lake National Scenic Area Administration](https://www.sunmoonlake.gov.tw/zh-tw/Attractions/Attractions?a=20&id=48) — Details siehe Originalquelle

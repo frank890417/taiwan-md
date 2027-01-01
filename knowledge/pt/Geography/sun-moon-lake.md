@@ -137,4 +137,4 @@ O Sun Moon Lake de hoje ainda muda de cor entre o nascer e o pôr do sol, mas aq
 
 [^26]: [日月潭開發爭議 - 環境資訊中心](https://e-info.org.tw/node/104165) — Ver dados suplementares no link original
 
-[^27]: [文武廟年梯步道 - 日月潭國家風景區管理處](https://www.sunmoonlake.gov.tw/zh-tw/attractions/detail/212) — Ver dados suplementares no link original
+[^27]: [文武廟年梯步道 - 日月潭國家風景區管理處](https://www.sunmoonlake.gov.tw/zh-tw/Attractions/Attractions?a=20&id=48) — Ver dados suplementares no link original

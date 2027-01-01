@@ -137,4 +137,4 @@ Today’s Sun Moon Lake still changes color between sunrise and sunset, but the 
 
 [^26]: [Sun Moon Lake Development Controversies - Environmental Information Center](https://e-info.org.tw/node/104165) — See the original link for additional source details
 
-[^27]: [Wenwu Temple Year Steps - Sun Moon Lake National Scenic Area Administration](https://www.sunmoonlake.gov.tw/zh-tw/attractions/detail/212) — See the original link for additional source details
+[^27]: [Wenwu Temple Year Steps - Sun Moon Lake National Scenic Area Administration](https://www.sunmoonlake.gov.tw/zh-tw/Attractions/Attractions?a=20&id=48) — See the original link for additional source details
