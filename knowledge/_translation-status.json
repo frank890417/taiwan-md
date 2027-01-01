@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2027-01-01T21:03:59+08:00",
-    "zhCommitHead": "b09c1d9fc9",
+    "lastUpdated": "2027-01-01T21:20:51+08:00",
+    "zhCommitHead": "6a97ae4137",
     "totalZh": 1568,
     "activeLanguages": [
       "en",
@@ -85,18 +85,18 @@
       },
       "hi": {
         "total_zh": 1568,
-        "fresh": 1013,
-        "stale": 308,
+        "fresh": 1014,
+        "stale": 307,
         "metadata_stale": 35,
         "missing": 212,
         "orphan": 0
       },
       "ar": {
         "total_zh": 1568,
-        "fresh": 1008,
+        "fresh": 1009,
         "stale": 317,
         "metadata_stale": 30,
-        "missing": 213,
+        "missing": 212,
         "orphan": 0
       },
       "ru": {
@@ -68067,8 +68067,8 @@
           "sourceContentHash": "sha256:cd3356e665336847",
           "sourceBodyHash": "sha256:34ccac32a9623fe1",
           "translatedAt": "2027-01-01T11:19:29.594511+00:00",
-          "translationLastCommit": "5090b61b",
-          "translationLastModified": "2026-12-16T17:02:10+08:00",
+          "translationLastCommit": "6a97ae41",
+          "translationLastModified": "2027-01-01T21:04:00+08:00",
           "inferred": false,
           "footnoteDefs": 56,
           "bytes": 58023,
@@ -119498,7 +119498,21 @@
           "reason": "same-commit"
         },
         "ar": {
-          "status": "missing"
+          "path": "ar/Nature/taiwan-luoshan-wind.md",
+          "translatedFrom": "Nature/台灣的落山風.md",
+          "sourceCommitSha": "8438a99b60",
+          "sourceContentHash": "sha256:ad918d6eef305826",
+          "sourceBodyHash": "sha256:cb165ab03c041ae3",
+          "translatedAt": "2027-01-01T18:16:24+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 16,
+          "bytes": 34547,
+          "armorResidue": 0,
+          "hexEscape": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ru": {
           "status": "missing"
@@ -276528,21 +276542,19 @@
         "hi": {
           "path": "hi/Geography/sun-moon-lake.md",
           "translatedFrom": "Geography/日月潭.md",
-          "sourceCommitSha": "be13f045",
-          "sourceContentHash": "sha256:38e87349431f9040",
-          "sourceBodyHash": "sha256:6436714823ccf368",
-          "translatedAt": "2026-07-25T03:42:49+08:00",
+          "sourceCommitSha": "77814eb531",
+          "sourceContentHash": "sha256:c37d508587e344d4",
+          "sourceBodyHash": "sha256:85eacb2460a3eee8",
+          "translatedAt": "2027-01-01T18:16:20+08:00",
           "translationLastCommit": "e6b316f8",
           "translationLastModified": "2027-01-01T01:16:51+08:00",
           "inferred": false,
           "footnoteDefs": 27,
-          "bytes": 37477,
+          "bytes": 41740,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+6 -6"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ar": {
           "path": "ar/Geography/sun-moon-lake.md",
@@ -307711,11 +307723,11 @@
           "sourceContentHash": "sha256:54af0b4ee04e98e5",
           "sourceBodyHash": "sha256:f8bcb91156789872",
           "translatedAt": "2027-01-01T12:54:40.105369+00:00",
-          "translationLastCommit": "b699b5df",
-          "translationLastModified": "2026-09-12T23:10:23+08:00",
+          "translationLastCommit": "6a97ae41",
+          "translationLastModified": "2027-01-01T21:04:00+08:00",
           "inferred": false,
           "footnoteDefs": 32,
-          "bytes": 48381,
+          "bytes": 48383,
           "armorResidue": 0,
           "hexEscape": 0,
           "status": "fresh",
