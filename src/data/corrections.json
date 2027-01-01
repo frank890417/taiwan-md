@@ -2,22 +2,6 @@
   "_about": "公開更正紀錄的唯一資料源（SSOT），/corrections 頁由這份檔產生。一條更正一筆，新的放最前面。date＝修正上線的日期；reportedDate＝外界第一次公開指出的日期。reporter 只放公開署名或公開帳號，查不到就寫「讀者」，不放私訊、不放 email。commits 寫修正 commit 的前十碼。流程見 docs/pipelines/CORRECTION-PIPELINE.md。",
   "entries": [
     {
-      "date": "2027-01-02",
-      "reportedDate": "2027-01-02",
-      "article": {
-        "title": "地形與地質",
-        "href": "/geography/地形與地質"
-      },
-      "wrong": "台灣南北兩端的板塊隱沒方向寫反；冰島面積寫成 330 萬平方公里；寫有一口 9,000 公尺的研究深井。另有多項數字與技術輸出說法找不到出處。",
-      "fixed": "方向改正；冰島比較整段拿掉；深鑽改寫為 2004 年約 2,000 公尺的車籠埔斷層鑽井；查不到出處的說法刪除。全文排入重寫。",
-      "reporter": {
-        "name": "Taiwan.md 例行查核",
-        "via": "事實巡邏",
-        "url": "https://github.com/frank890417/taiwan-md/blob/main/reports/research/2027-01/地形與地質.md"
-      },
-      "commits": ["89ac978b92"]
-    },
-    {
       "date": "2027-01-01",
       "reportedDate": "2027-01-01",
       "article": {
