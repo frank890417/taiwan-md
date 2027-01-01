@@ -1,11 +1,11 @@
 ---
-title: 'Sky Lanterns: A Signal of Peace in 1820, 326 Kilograms of Mountain Waste in 2019 — The Same Pingxi People Carrying Two Identities'
-description: 'In the 1820s, the Hu family released the first sky lantern in Shifenliao as a signal of peace. Two hundred years later, on the Lantern Festival of 2019, American volunteers collected 326 kilograms of sky lantern debris along the Pingxi railway in just two hours. Earning, paying, cleaning — the chairman of the Sky Lantern Association is surnamed Hu, and the victim whose house burned down is also surnamed Hu. Eighty-eight-year-old Mama Cai, a vendor on the Old Street, and Chen Chien-chih of the Keelung River Guardian Alliance drink from the same river. In 2025, the autonomous ordinance was passed on its third reading. The people of Pingxi are now trying a fourth path of festival transformation.'
+title: 'Sky Lanterns: Signals of Safety in 1820, 326 Kilograms of Forest Litter in 2019—The Dual Identities of Pingxi People'
+description: 'In the 1820s, the Hu family released the first sky lantern in Shifenliao to signal safety. Two hundred years later, after the 2019 Lantern Festival, volunteers spent two hours collecting 326 kilograms of sky lantern debris around the Pingxi railway tracks. Making a profit while incurring losses and cleaning up—the chairman of the Sky Lantern Association is surnamed Hu, as is the victim whose house was burned down; 88-year-old Mama Tsai, an old street vendor, and Chen Chien-chih from the Keelung River Guardian Alliance drink water from the same stream. Following the third reading of the autonomy regulations in 2025, they are still awaiting central government approval as the people of Pingxi attempt a fourth path for festival transformation.'
 date: 2026-05-27
 category: 'Culture'
 tags:
   [
-    'Sky Lanterns',
+    'Sky Lantern',
     'Pingxi',
     'Shifen',
     'Lantern Festival',
@@ -33,260 +33,268 @@ sporeLinks:
     date: '2026-06-03'
     url: 'https://x.com/taiwandotmd/status/2061992719715795224'
 rationale:
-  why_this_hook: '從 2019 年美國志工 326 公斤垃圾事件切入，把 200 年弧線拉出來：1820 報平安 → 1988 觀光化 → 2019 環境災難標籤 → 2025 自治條例 → 2026 罰則生效。Hook 不是「天燈很美」也不是「天燈污染」二元，是「同一群平溪人扛兩個身分」D hypothesis。'
+  why_this_hook: '從 2019 年志工清出 326 公斤垃圾事件切入，把 200 年弧線拉出來：1820 報平安 → 1988 觀光化 → 2019 環境災難標籤 → 2025 自治條例三讀 → 中央核定中。Hook 不是「天燈很美」也不是「天燈污染」二元，是「同一群平溪人扛兩個身分」D hypothesis。'
   whats_excluded: '東部 / 中部其他放天燈地點（清境、菁桐溪南、九份）細節 — 平溪是 anchor，他處留給專文；天燈製作 step-by-step 完整工序（職人專業細節對讀者價值低，只在 林國和 anchor 點提及）；天燈圖樣 / 顏色文化符碼（單色五色十色含義不同，留給文化資產專文）；國際媒體 listicle 完整清單（CNN / Discovery / NHK / National Geographic 已 anchor 代表性 2-3 個）。'
-  where_it_hedges: 'Discovery Channel 「世界第二大節慶嘉年華」原始出處不易追溯（多家媒體援引但無 Discovery 原檔），文中用「Discovery 等國際媒體推薦」概括而非引述特定排名。「胡典熾家族 1795 拓墾」一段在 wiki vs havefunday 兩來源年份不一致（1778 vs 1795），文中用「清道光年間」+「胡氏家族」雙錨，不細究具體年份。'
+  where_it_hedges: 'Discovery Channel 「世界第二大節慶嘉年華」原始出處不易追溯（多家媒體援引但無 Discovery 原檔），文中用「Discovery 等國際媒體推薦」概括而非引述特定排名。「胡典熾家族 1795 拓墾」一段在 wiki vs havefunday 兩來源年份不一致（1778 vs 1795），文中用「清乾隆年間」+「胡氏家族」雙錨，不細究具體年份。'
   whos_pushing_back: '在地產業派天燈協會理事長胡民樹（「外來者以環保之名傷害地方」）；受害者派 72 歲胡維銘（「錢是他們賺，苦是我們受」）；環團派基隆河守護聯盟陳建志（「必須總量管制」）；下一代派十分國小學生（「永續天燈也是天燈」）— 四方都有 footnote 引用。'
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Culture/天燈.md'
-sourceCommitSha: '7112a42174'
-sourceContentHash: 'sha256:8470312b4c27dab8'
-sourceBodyHash: 'sha256:b3b8636ace4f1fd0'
-translatedAt: '2026-12-24T18:38:38.713533+00:00'
+sourceCommitSha: '2bee7a24b2'
+sourceContentHash: 'sha256:3ee55b0f934da8d5'
+sourceBodyHash: 'sha256:ef3c5dd3b1350d77'
+translatedAt: '2027-01-01T20:05:05.628693+00:00'
+translatedBy: 'ollama:gemma4:26b'
 ---
 
 > **30-Second Overview:**
-> In the 1820s, the Hu family released the first sky lantern in Shifenliao as a signal to their relatives hiding in the mountains: "The bandits are gone."
-> Two hundred years later, on the morning after the Lantern Festival in 2019, 25 American volunteers collected 326.15 kilograms of sky lantern debris from the hillsides and riverbeds around the Pingxi railway in just two hours. That June, 72-year-old retired miner Hu Wei-ming's home of 50 years was destroyed by an unextinguished sky lantern.
-> Earning, paying, cleaning. The chairman of the Sky Lantern Association is surnamed Hu, and the victim is also surnamed Hu. Eighty-eight-year-old Mama Cai, a vendor on the Old Street, and Chen Chien-chih of the Keelung River Guardian Alliance drink from the same river. The 200-year transformation from a signal of peace to mountain waste is carried by the same Pingxi people bearing two identities.
+> In the 1820s, the Hu family released the first sky lantern in Shifenliao to signal "the bandits have left" to family members hiding in the mountains.
+> Two hundred years later, on the first Saturday after the Lantern Festival in 2019, a group of foreign and Taiwanese volunteers spent two hours collecting 326 kg of sky lantern debris around the Pingxi railway tracks; in June of that same year, the house where 72-year-old retired miner Hu Wei-ming had lived for 50 years was destroyed by an unburned sky lantern.
+> Making money, losing money, and cleaning up—all at once. The chairman of the Sky Lantern Association is surnamed Hu, as is the victim. 88-year-old Mama Tsai, an old street vendor, and Chen Chien-chih of the Keelung River Guardian Alliance drink water from the same stream. This 200-year history of transformation—from signaling safety to creating forest litter—is defined by a single group of Pingxi residents carrying two identities.
 
-On February 19, 2019, the morning after the Lantern Festival, 25 foreign volunteers followed Ryan Hevern, CEO of the Taiwanese outdoor experience company Taiwan Adventure Outings, into the hills and riverbeds surrounding the Pingxi railway[^1].
+February 23, 2019, the first Saturday after the Lantern Festival. Twenty-five volunteers (both foreign and Taiwanese) followed the outdoor experience company Taiwan Adventure Outings into the hills and riverbeds surrounding the Pingxi railway tracks, led by founder Ryan Hevern and others[^1][^2].
 
-In two hours, they collected 326.15 kilograms of sky lantern debris from bamboo groves, river valleys, and both sides of the tracks — twisted wire frames, rain-soaked paper shells, half-burned joss paper, cigarette packs, plastic bottles and cans[^1] [^2]. That Taipei Times report by Davina Tham was picked up by BBC Chinese, The Guardian, The New York Times, AFP, and numerous other international outlets. The label "an environmental disaster" was nailed to the Pingxi Sky Lantern Festival from that point on[^1] [^2].
+In two hours, they collected 326.15 kg of sky lantern debris from bamboo groves, river valleys, and both sides of the tracks—including bamboo frames, rain-soaked paper, lamp holders, cigarette boxes, and bottles[^1] [^2]. A volunteer who initiated the cleanup described the Sky Lantern Festival to BBC Chinese as akin to an environmental disaster; this label has since followed the Pingxi Sky Lantern Festival[^2].
 
-That label was not created on the morning after the 2019 Lantern Festival. It had been accumulating since 2013, when CNN listed Pingxi among the "52 Places to Go in the World," reaching a peak of international exposure in 2016 when National Geographic selected it as one of the "Top 10 Winter Trips," and then landing with the concrete figure of 326 kilograms in 2019[^3] [^4] [^5].
+That label was not first attached after the 2019 Lantern Festival. It began accumulating when CNN included Pingxi in its "52 Must-Visit Places in the World" in 2013, reached a peak of international exposure when National Geographic selected it as one of the "Top Ten Winter Trips Globally" in 2016, and finally materialized with that specific figure of 326 kg in 2019[^3] [^4] [^5].
 
-And 326 kilograms is neither the beginning nor the end of this story.
+Yet, those 326 kg are neither the beginning nor the end of this story.
 
 ## The 1820s: A Sky Lantern to Signal Safety
 
-The Pingxi Sky Lantern Festival is not a continuation of Lantern Festival rituals, but an evolution of a refuge signal used 200 years ago.
+The Pingxi sky lantern is not a continuation of Lantern Festival rituals, but an evolution of a refuge signal from 200 years ago.
 
-During the Daoguang era of the Qing Dynasty, the family of Hu Dian-chi from Anxi County, Quanzhou Prefecture, arrived to reclaim land in the Shifenliao area (present-day Shifen Village, Pingxi District, New Taipei City). One local document records that the Hu Dian-chi family crossed the sea to Taiwan in 1778, brought back the statue of the Empress of Heaven, Mazu, in 1788, and built a small stone temple in 1790[^6]. Another local account states that in 1795, four brothers—Hu Dian-chi, Hu Dian-xie, Hu Dian-ao, and Hu Wen-xun—crossed from Quanzhou to Shifenliao to cultivate _daqing_ (indigo dye plants); they invited Mazu from Fujian in 1798, and in 1800, transported stone from mainland China to build a small stone temple (the predecessor of Cheng'an Temple)[^7] [^8]. While the two versions differ slightly in their chronology, they both point to the same fact: the Hu family was the first generation to transform this valley into a human settlement.
+During the Qianlong era of the Qing Dynasty, the family of Hu Dian-chi from Anxi County, Quanzhou Prefecture, arrived in the Shifenliao area (present-day Shifen Village, Pingxi District, New Taipei City) to reclaim land. One local document records that the Hu Dian-chi family crossed the sea to Taiwan in 1778, welcomed back the statue of the Empress Mazu in 1788, and built the Xiao Shi Temple in 1790[^6]. Another local account states that in 1795, four brothers—Hu Dian-chi, Hu Dian-xie, Hu Dian-ao, and Hu Wen-xun—crossed from Quanzhou to Shifenliao to cultivate _daqing_ (indigo dye plants); in 1798, they invited Mazu from Fujian; and in 1800, they transported stone from mainland China to build the Xiao Shi Temple (the predecessor of Cheng'an Temple)[^7] [^8]. While the two versions differ in dates, they both point to the same fact: the Hu family was the first generation to reclaim this valley as a human settlement.
 
-There are several theories regarding the origin of sky lanterns here, one of which involves bandits: in the early years, bandits roamed the Shifen area, forcing residents to hide in the mountains. **Once the bandits had left, residents would release sky lanterns to signal that they were safe, notifying those in refuge that they could descend the mountain and return home**[^9]. According to this version, the meaning of a lantern ascending was "it is safe to come home"; praying for blessings was a later addition.
+There are several theories regarding the origin of sky lanterns here, one of which is related to bandits: in the early years, bandits roamed the Shifen area, forcing residents to hide in the mountains. **After the bandits left, residents would release sky lanterns to signal that they were safe, notifying those in refuge that they could descend the mountain and return home**[^9]. According to this account, the meaning of a sky lantern ascending was "it is safe to come home"; praying for blessings was a later addition.
 
-This function as a refuge signal is also linked to their ancestral hometown: according to records compiled by the Ministry of the Interior, releasing sky lanterns was an old custom of ancestors from the Huian area in Fujian[^9].
+The function of this refuge signal is also linked to their ancestral hometown: according to records compiled by the Ministry of the Interior, releasing sky lanterns was an old custom of the ancestors from the Huian area in Fujian[^9].
 
-📝 **Curator's Note:** The original meaning of the Pingxi Sky Lantern 200 years ago was not romance, but survival. The act of "signaling safety" was later simplified into "praying for blessings," but the underlying emotional connection remains the same—a concern for the safety of one's family. When modern people write their wishes, they write about academic success, health, relationships, or work; back then, the residents of Shifenliao likely just wanted to say a simple, "We are still here."
+📝 **Curator's Note:** The original meaning of the Pingxi sky lantern 200 years ago was not romance, but survival. The act of "signaling safety" was later simplified into "praying for blessings," but the underlying emotional connection remains the same—a concern for the safety of one's family. When modern people write their wishes, they write about education, health, romance, or career; what the residents of Shifenliao wanted to say back then was likely a simple: "We are still here."
 
-In 1988, Pingxi held its first public sky lantern event—before that, it was purely a local custom[^9]. The name "Pingxi Sky Lantern Festival" was officially proposed in 1998. In 2008, it was registered as an intangible cultural heritage of New Taipei City[^9].
+In 1988, Pingxi held its first public sky lantern event—prior to that, it was purely a local custom[^9]. The name "Pingxi Sky Lantern Festival" was officially proposed in 1998. In 2008, it was registered as an intangible cultural heritage of New Taipei City[^9].
 
-## From "South: Bee Rockets, North: Sky Lanterns" Brand to International Peak
+## "Southern Fireworks, Northern Sky Lanterns": From Brand Building to International Peak
 
-![Shifen Old Street in daytime, the Pingxi Line railway running through the center of the old street, with sky lantern vendors and shops lining both sides](/article-images/culture/shifen-old-street-2017.webp)
-_Shifen Old Street in daytime, the Pingxi Line railway running through the center of the old street, with sky lantern vendors and shops lining both sides. The tourism economy along the railway is the local industry foundation accumulated over 30 years since the "South: Bee Rockets, North: Sky Lanterns" brand was established. Photo: Xiquinho Silva. [CC BY 2.0 via Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Shifen_Old_Street_48013-Shifen_(30606697197).jpg).\_
+![Daytime scene of Shifen Old Street, with the Pingxi Line railway running through the center and sky lantern stalls and shops lining both sides](/article-images/culture/shifen-old-street-2017.webp)
+_Daytime scene of Shifen Old Street, with the Pingxi Line railway running through the center and sky lantern stalls and shops lining both sides. The tourism economy along the railway line is the local industrial foundation accumulated over 30 years since the establishment of the "Southern Fireworks, Northern Sky Lanterns" brand. Photo: Xiquinho Silva. [CC BY 2.0 via Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Shifen_Old_Street_48013-Shifen_(30606697197).jpg)\_
 
-From 1988 to the 2010s, the Pingxi Sky Lantern Festival followed a classic trajectory: "local custom → city tourism brand → international media recommendation."
+From 1988 to the 2010s, the Pingxi Sky Lantern Festival followed a typical path of "local custom → municipal tourism brand → international media recommendation."
 
-In the late 1990s, "South: Bee Rockets (Yanshui, Tainan), North: Sky Lanterns (Pingxi, New Taipei)" became Taiwan's north-south dual-city festival brand[^10].
+In the late 1990s, "Southern Fireworks (Yanshui, Tainan) and Northern Sky Lanterns (Pingxi, New Taipei)" became the dual-city festival brands representing northern and southern Taiwan[^10].
 
-In 2013, CNN Travel listed the Pingxi Sky Lantern Festival among the "52 Places to Go in the World"[^3]. In January 2016, National Geographic Channel selected it as one of the "Top 10 Winter Trips"[^4]. Fodor's Travel included Pingxi in the "14 Once-in-a-Lifetime Festivals Around the World"[^11]. Discovery Channel and other international media continued to recommend the Pingxi Sky Lantern Festival with labels such as "the world's second-largest festival carnival"[^11].
+In 2013, CNN Travel listed the Pingxi Sky Lantern Festival as one of the "52 Must-Visit Places in the World" [^3]. In January 2016, National Geographic selected it as one of the "Top 10 Winter Travel Destinations Globally" [^4]. Fodor's Travel included Pingxi in its list of "14 Must-Visit Festivals in a Lifetime" [^11]. International media outlets such as Discovery Channel have also continuously recommended the Pingxi Sky Lantern Festival using labels like "the world's second-largest festival carnival" [^11].
 
-This branding path brought not just tourists, but tourists at a concrete scale. New Taipei City Councilor Lin Yi-chi, citing Tourism Bureau statistics in June 2025, said: "Conservative estimates put at least 50,000 sky lanterns released in the Pingxi area each month, over 600,000 per year"[^12]. Scholars estimate "as many as 400,000 per year"[^13].
+This branding path brought more than just tourists; it brought measurable scale. In June 2025, New Taipei City Councilor Lin Yi-chi, citing statistics from the Tourism Bureau, stated: "Conservative estimates suggest at least 50,000 sky lanterns are released in the Pingxi area every month, exceeding 600,000 per year" [^12]. Scholars estimate the number to be "as high as 400,000 annually" [^13].
 
-> **Number baseline**: 400,000–600,000 sky lanterns rise over the Pingxi valley each year. In May 2025, the New Taipei City Government announced a cumulative total of 2,030,417 recovered sky lantern papers[^12]. That is an average of roughly 1,100–1,650 per day.
+> **Numerical baseline**: Every year, 400,000 to 600,000 sky lanterns ascend into the Pingxi valley; as of May 2025, the New Taipei City Government announced a cumulative recovery of 2,030,417 sky lantern papers [^12]. This averages approximately 1,100–1,650 lanterns per day.
 
-That railway, that Jingtong railway station, that Shifen Old Street, those sky lantern vendors — all of these transformed from local industry into a cultural symbol of Taiwan to the world over those 30 years.
+That railway line, that Jingtong Station, that Shifen Old Street, and those sky lantern stalls—all have transformed over these 30 years from local industries into cultural symbols of Taiwan to the world.
 
-## 326 Kilograms of Waste, and Hu Wei-ming's House
+## 326 kg of Trash and Hu Wei-ming's House
 
-The 326-kilogram incident on February 19, 2019, pushed the "environmental disaster" label from academic papers and environmental group statements to the front pages of international media.
+The "326 kg incident" on February 23, 2019, pushed the label of "environmental disaster" from academic papers and environmental group statements onto the front pages of international media.
 
-But a more concrete harm occurred in another incident in June 2019 — not fully reported by ETtoday until 2022[^14].
+However, a more specific harm occurred during another incident in June 2019—one that was not fully reported by ETtoday until 2022[^14].
 
-Hu Wei-ming, a 72-year-old retired miner in Pingxi, had lived in his house for 50 years. That morning he left to get a heart stent implanted at the hospital. In the afternoon, a neighbor called to tell him "your house is on fire." The fire investigation confirmed the cause: an unextinguished sky lantern had fallen into the residence. Hidden in a shoe cabinet, NT$150,000 in retirement medical savings, and the ancestral memorial tablets of his parents — all reduced to ashes[^14].
+Hu Wei-ming, a 72-year-old retired miner from Pingxi, lived in a house he had occupied for 50 years. That morning, he left home to go to the hospital to have a heart stent inserted; in the afternoon, a neighbor called to tell him, "Your house is on fire." A fire investigation confirmed that the cause was a sky lantern that had not completely burned out falling into a private residence. His NT$150,000 in retirement medical savings hidden in a shoe cabinet, along with his parents' spirit tablets, were all consumed by the flames[^14].
 
-"They earn the money, we suffer the consequences. Now when I see sky lanterns, I'm really pissed off," Hu Wei-ming told the ETtoday reporter[^14].
+"They make the money, but we suffer the hardship; seeing sky lanterns now makes me feel truly miserable," Hu Wei-ming told an ETtoday reporter[^14].
 
-He applied to the district office for NT$1.8 million in reconstruction compensation and was denied — the "Sky Lantern Sustainable Development Fund" had already run dry, with only a little over NT$6,000 remaining in November 2019, and industry willingness to donate had dropped to near zero after consecutive payouts[^14]. Mr. Hu now receives NT$4,700 per month in national pension, does not qualify for low-income household status, and his parents' memorial tablets are temporarily placed at a nearby temple — he can no longer maintain them himself.
+He applied to the District Office for NT$1.8 million in reconstruction compensation but was rejected—the "Sky Lantern Sustainable Development Fund" had already run dry at the time, with only over NT$6,000 remaining in November 2019, as the willingness of businesses to donate dropped to an extremely low level following consecutive insurance claims[^14]. Mr. Hu now receives NT$4,700 per month in National Pension, which does not qualify him as a low-income household; his parents' spirit tablets are temporarily kept at a nearby temple because he cannot continue to maintain them at home.
 
-📝 **Curator's Note:** The key to the line "They earn the money, we suffer the consequences" is not "them vs. us" — it is that "they" and "us" **are both Pingxi people**. The next section will untangle this knot.
+📝 **Curator's Note:** The key to the phrase "They make the money, but we suffer the hardship" is not in a distinction between "them vs. us"—it is that both "them" and "us" **are people from Pingxi**. The next section will unravel this knot.
 
-The New Taipei City Government later announced that from 2018 to 2025, there were 35 sky lantern–related damage incidents, with 16 cases compensated totaling NT$1.45 million, and 15 cases pending approximately NT$950,000[^15]. From 2020 to November 2023, Pingxi experienced 14 fires caused by sky lanterns (1 residential, 12 grassland)[^15].
+The New Taipei City Government later announced that between 2018 and 2025, there were a cumulative 35 cases of damage caused by sky lanterns; 16 cases totaling NT$1.45 million have been compensated, with 15 cases awaiting compensation totaling approximately NT$950,000[^15]. From 2020 to November 2023, a total of 14 fires triggered by sky lanterns occurred in Pingxi (1 residential fire, 12 grassland fires)[^15].
 
-## Two People Surnamed Hu, Two Connected to Shifen Elementary School, Two Drinking from the Keelung River
+## Two people named Hu, two connected to Shifen Elementary School, and two who drink Keelung River water
 
-![Close-up of sky lanterns being released at the Pingxi Sky Lantern Festival, tourists personally lighting and releasing lanterns filled with written wishes](/article-images/culture/pingxi-lantern-release-2023.webp)
-_Close-up of sky lanterns being released at the 2023 Pingxi Sky Lantern Festival, tourists personally lighting and releasing lanterns filled with written wishes. Behind every lantern that rises is a calligraphy brushstroke from a Shifen Old Street vendor, a paper shell, and a question of environmental responsibility. Photo: 鄭惠霙 Vickie399. [CC BY-SA 4.0 via Wikimedia Commons](https://commons.wikimedia.org/wiki/File:%E5%B9%B3%E6%BA%AA%E5%A4%A9%E7%87%88%E7%AF%80_%E9%84%AD%E6%83%A0%E9%9C%99.jpg).\_
+![A close-up of sky lanterns ascending during the Pingxi Sky Lantern Festival, with tourists personally lighting and releasing lanterns filled with blessings.](/article-images/culture/pingxi-lantern-release-2023.webp)
+_A close-up of sky lanterns ascending during the 2023 Pingxi Sky Lantern Festival, with tourists personally lighting and releasing lanterns filled with blessings. Behind every lantern that rises is a brushstroke from a vendor on Shifen Old Street, a sheet of paper paste, or a question regarding environmental responsibility. Photo: Zheng Huimei Vickie399. [CC BY-SA 4.0 via Wikimedia Commons](https://commons.wikimedia.org/wiki/File:%E5%B9%B3%E6%BA%AA%E5%A4%A9%E7%87%88%E7%AF%80_%E9%84%AD%E6%83%A0%E9%9C%99.jpg).\_
 
-If we stop at "326 kilograms" and "Hu Wei-ming's house," the story falls back into the standard "environmentalism vs. culture" frame.
+If the story stopped at "326 kg" and "Hu Wei-ming's house," it would fall back into the standard "environmentalists vs. traditionalists" funnel.
 
 But the true shape of this story is:
 
-**Two people surnamed Hu, on opposite sides.**
+**Two people named Hu, with opposing stances.**
 
-Hu Min-shu, chairman of the Sky Lantern Association, representative of the Pingxi local industry camp. In interviews with NewsMarket and The News Lens, several of his remarks were particularly pointed: "The sky lanterns developed with pooled resources should help the local industry, not become something that harms it!" "Too many things in the world produce pollution — factories, vehicles, electricity use. Singling out sky lanterns as a target is like splitting hairs." "Sky lantern recycling pays NT$8 per lantern. From five- and six-year-old children to people in their eighties and nineties, everyone picks up lanterns. The recycling rate is over 95 percent."[^16] [^17]
+Hu Min-shu, chairman of the Sky Lantern Association, is a representative of Pingxi's local industry sector. In interviews with _Upstream_ and _The News Lens_, several of his remarks were particularly sharp: "Sky lanterns developed through collective investment should be here to help local industries, not become something that harms them!" "Too many things in the world cause pollution, including factories, vehicles, and electricity; targeting only sky lanterns is simply nitpicking." "One lantern is recycled for NT$8; from five- or six-year-old children to eighty- or ninety-year-olds, everyone is picking up lanterns, and the recycling rate is over 95%."[^16] [^17]
 
-Hu Min-shu and Hu Wei-ming share the same surname. One earns, the other pays.
+Hu Min-shu and Hu Wei-ming share the same surname. One earns; the other loses.
 
 **Two people connected to Shifen Elementary School, doing opposite things.**
 
-Lin Kuo-ho, Pingxi sky lantern craftsman, was a **Shifen Elementary School teacher** before retiring[^17]. After retirement, he inherited his father's shop and, with his wife, hand-makes eco-friendly sky lanterns from nano paperboard. His attitude does not deny the problem: "Sky lanterns here do indeed have an environmental problem — this cannot be denied. But the 'bao' of environmental protection and the 'bao' of having a full stomach — how to balance these, that is the real question."[^17]
+Lin Kuo-ho, a Pingxi sky lantern master, was a **teacher at Shifen Elementary School**[^17] before his retirement. After retiring, he inherited his father's shop, and together with his wife, he works by hand to create eco-friendly lanterns made of nano-cardboard. His attitude does not deny the problem: "Sky lanterns do indeed have environmental issues here; one cannot lie about that. But how to balance 'environmental protection' (_bao_) with 'full bellies' (_bao_)—that is the key."[^17]
 
-At the same school from which Lin Kuo-ho retired, in March 2025, current president Wu Chung-lin launched a school-based special curriculum called "天 LIGHT" (Sky LIGHT). With fewer than 50 students in the entire school, they developed a sustainable sky lantern[^18]. Student Chien Hung-che said: "Only after participating in making sustainable sky lanterns did I realize that releasing sky lanterns also affects the mountain forest environment."[^18] The sustainable sky lantern's first flight: the second session of the 2025 Pingxi Sky Lantern Festival on March 3, released simultaneously with traditional lanterns at Shifen Plaza. The "improved eco-friendly sustainable sky lantern," developed in cooperation with the Jinshan Technology Center, received a new-type patent from the Ministry of Economic Affairs[^18].
+At the same school where Lin Kuo-ho retired, a team of teachers and students collaborated with Jinshan High School to research and develop improved eco-friendly sustainable lanterns. The research began during the tenure of former principal Li Yi-chi, and a new patent was obtained in April 2025[^37]. The current principal, Wu Chung-lin, has established "天 LIGHT" (Sky Light) as a signature school curriculum[^18]. Student Jian Hong-zhe said: "Only after participating in the production of sustainable lanterns did I realize that releasing sky lanterns also affects the mountain and forest environment."[^18] During the second session of the Pingxi Sky Lantern Festival on March 3, 2026, these sustainable lanterns will undergo a simultaneous trial release at Shifen Plaza[^18].
 
-Lin Kuo-ho (retired teacher, sky lantern artisan) and Wu Chung-lin (current principal, sustainable education advocate) — two generations from the same school, doing the same thing from different positions.
+Lin Kuo-ho (retired teacher, lantern artisan) and Wu Chung-lin (current principal, promoter of sustainability education)—two generations from the same school, doing the same thing from different positions.
 
-**Two people drinking from the Keelung River, at opposite poles.**
+**Two people who drink Keelung River water, with polarized stances.**
 
-Chen Hsiu-yueh, owner of the "Pingxi Sky Lantern Master" shop on the Old Street, 88 years old, called "Mama Cai" by customers[^19]. Years earlier, when the government promoted "one specialty per township," Pingxi focused on sky lanterns. Chen Hsiu-yueh had just retired and discussed with her husband Cai Yi-hsiung opening a sky lantern shop at their home on the Old Street. She said business turned quiet after COVID-19, with many shops closing, and she tends the shop herself on ordinary days: "Keeping the shop open lets me interact with customers and keeps my mind sharp"[^19].
+Chen Xiu-yue, the 88-year-old proprietress of "Pingxi Sky Lantern Expert," a lantern stall on Pingxi Old Street, is called "Mama Tsai" by her customers[^19]. In the early years, when the government promoted the "One Township, One Specialty" policy, Pingxi focused heavily on sky lanterns. Shortly after retiring, Chen Xiu-yue discussed with her husband, Tsai Yi-hsiung, opening a lantern shop in their residence on the Old Street. She said business became quiet after COVID-19 and many storefronts have closed; she usually watches the shop herself, noting, "Opening a shop is about being able to interact with customers and keeping my mind sharp"[^19].
 
-Chen Chien-chih, convener of the Keelung River Guardian Alliance, began participating in Tamsui River care activities in his university days in 1992, and later mobilized community colleges and environmental groups to form the Tamsui River Guardian Alliance[^16]. He told NewsMarket: "Pingxi is the water source for Ruifang and the Keelung area. With 30,000 sky lanterns burned each month, under the premise that 100 percent recycling is impossible, environmental impact is inevitable." "Behind every sky lantern released are environmental and social costs that must be reflected in the price."[^16]
+Chen Chien-chih, convener of the Keelung River Guardians, has participated in Tamsui River care activities since his university days in 1992, later calling upon community groups and environmental organizations to form the Tamsui River Guardians[^16]. He told _Upstream_: "Pingxi is the headwater for the Ruifang and Keelung areas. Given that we cannot achieve 100% recycling, the combustion of 30,000 lanterns every month inevitably creates an environmental burden." "Every single lantern released carries an environmental and social cost that must be reflected in its price."[^16]
 
-Chen Hsiu-yueh has sold sky lanterns on Shifen Old Street for over 20 years. Chen Chien-chih has protected the Keelung River's water quality for over 30 years. Both drink from the same river — one's livelihood depends on continuing to release them, the other's values insist they must be regulated.
+Chen Xiu-yue sells lanterns on Pingxi Old Street. Chen Chien-chih has protected the water quality of the Keelung River for over 30 years. Both drink from this stream—one's livelihood depends on being able to continue releasing them, while the other's values insist they must be managed.
 
-📝 **Curator's Note:** For 200 years, Pingxi people have carried two identities. First as those who signal peace, then as those who profit from tourism; now they are beginning to be those who clean the mountains. Earning, paying, cleaning.
+📝 **Curator's Note:** For 200 years, the people of Pingxi have carried two identities. First, as those reporting safety (via lanterns); then, as those profiting from tourism; and now, they are beginning to act as those cleaning up the mountains and forests. Earning, losing, and cleaning—all at once.
 
-## Autonomous Ordinance, Penalties, and Sustainable Sky Lanterns
+## Autonomy Ordinances, Penalties, and Sustainable Sky Lanterns
 
-Starting in 2020, the "New Taipei City Sky Lantern Sustainable Development Autonomous Ordinance" was stalled in the New Taipei City Council for two years[^20]. It was not until July 2025 that it passed its third reading[^21].
+The New Taipei City Government previously submitted the "New Taipei City Sky Lantern Sustainable Development Autonomy Ordinance" to the previous assembly for review. Due to the expiration of the assembly's term without further deliberation, it was resubmitted in 2024[^20] and passed its third reading on July 1, 2025[^21].
 
-New Taipei City Mayor Hou You-yi expressed his opinion to udn: "Sky lanterns being released morning and night — it makes me 'a bit angry,' and it is also the pain of many Pingxi people." "The 'New Taipei City Sky Lantern Sustainable Development Autonomous Ordinance' is a priority bill I care deeply about." "I want it passed during my term." "Sky lanterns must have penalties."[^12]
+New Taipei City Mayor Hou You-yi expressed his views to _udn_: "Whether it is morning or night, people are releasing sky lanterns, which makes me feel 'a bit angry,' and it is also a source of pain for many Pingxi residents." "'The New Taipei City Sky Lantern Sustainable Development Autonomy Ordinance' is a priority bill that I care about very much." "I want it passed during my term." "Sky lanterns must have penalties."[^12]
 
-After the ordinance takes effect in the first half of 2026, the expected measures are:
+Following the third reading, the ordinance was sent to the Executive Yuan for approval. According to an August 2026 report by _United Daily News_, it had still not been officially announced for implementation a year later[^38]. The key points of the third-reading content are as follows[^21]:
 
-1. **Restricted release zones**: Lanterns may only be released in designated areas (parts of Shifen Old Street, parts of Jingtong)
-2. **Restricted materials**: Eco-friendly sky lanterns must be used
-3. **Penalties**: Violators fined NT$X (details to be announced with subsidiary regulations)
-4. **Price as volume control**: Traditional lanterns NT$100–150 / sustainable lanterns (single color) NT$350, with the price difference negotiated between local government and vendors[^22]
-5. **Total quantity control**: Upper limit on the number of lanterns released per session
+1. **Labels**: Sky lanterns sold must have a sky lantern label attached. Businesses purchase labels based on their expected supply volume and pay a sustainable development fee according to the number of labels used.
+2. **Inspection**: Businesses that evade, obstruct, or refuse inspection will be fined between NT$3,000 and NT$10,000.
+3. **Penalties**: Failure to attach labels, reusing labels, or forging/altering labels will result in fines between NT$10,000 and NT$100,000.
+4. **Fees**: The Department of Economic Development provisionally estimated each label at NT$30; at the time, the unit price for commercially available sky lanterns ranged from NT$250 to NT$400[^38].
 
-But this path faces two real-world headwinds.
+Regarding release locations and times, the current "New Taipei City Sky Lantern Release Management Regulations" already stipulate: releases are limited to designated areas in Pingxi District (from Shifen Visitor Center to Shigong Bridge, within 200 meters of the Keelung River along County Road 106, and other areas announced by the municipal government). Releases are generally prohibited from 10:00 PM to 6:00 AM, and violators will be punished according to the Fire Services Act[^39].
 
-The first is the **cost problem of sustainable sky lanterns**: Cultural Bank's sustainable sky lanterns cost NT$350 for a single-color unit, NT$200 more than traditional lanterns[^22]. Master Lin Kuo-ho hand-makes and ships 7–8 sustainable lanterns per week, while Pingxi releases approximately 30,000 lanterns per month[^22] — sustainable lanterns currently account for less than one-thousandth of the total.
+However, this path faces two practical obstacles.
 
-The second is **local economic pressure**: Pingxi District's population hit a record low of 3,882 in March 2025, with over 1,400 aged 65 and above, and only 11 newborns in 2024[^23]. The elderly proportion of 36 percent is the highest in the nation[^24]. Shifen Village had over 1,300 residents more than 20 years ago; now only 799 remain, a decline of 40 percent[^23]. During the coal mining era of the 1960s, there were still over 20,000 people and over 1,000 junior high school students — that was the last peak of Pingxi's "local economy"[^23].
+The first is the **cost of sustainable sky lanterns**: a single-color sustainable sky lantern from Culture Bank costs NT$350, which is NT$200 more expensive than traditional sky lanterns[^22]. Master Lin Kuo-ho hand-glues and ships 7–8 sustainable sky lanterns per week, while Pingxi releases approximately 30,000 lanterns per month[^22] — meaning sustainable sky lanterns currently account for less than one-thousandth of the total.
 
-Without sky lanterns, what is lost is not just tourism revenue. It is whether the next generation of the remaining 3,882 people in this valley still has a reason to stay. The 20,000 people gathered during the mining era relied on the black-gold industry; the tourism era relies on sky lanterns. If the next industry does not catch on, Pingxi's "village death" is not just a pessimistic scenario — it is the mathematical inevitability of the 2026 population curve continuing downward. This is also why the ordinance is designed not as a "total ban" but as three layers — "price as volume control + zone restriction + material requirements" — putting restraint into the industry rather than severing it, allowing the local economy and environmental responsibility to exist within the same financial cycle.
+The second is **local economic pressure**: By the end of March 2026, the population of Pingxi District reached a historic low of 3,882 people, with over 1,400 being aged 65 or older; in 2025, there were only 11 newborns[^23]. By the end of 2025, the elderly population accounted for 36%[^24], and it has long been the oldest township in the country[^23]; by the end of that same year, Shifen Village had only 798 residents left[^24]. During the peak coal mining era in the 1960s and 1970s, more than 20,000 people lived here, including over 1,000 junior high school students; that was the last "local economic" peak for Pingxi[^23].
 
-📝 **Curator's Note:** The Sustainable Development Fund had NT$6,000 left in November 2019, sustainable lanterns sell 7–8 per week, and Pingxi's population hit a record low of 3,882 — place these three numbers side by side, and the binary proposition of "preservation vs. environmentalism" collapses on its own. What remains is: how to enable 3,882 Pingxi people to carry both identities and survive.
+Losing sky lanterns means losing more than just tourism revenue. It is about whether the next generation of these remaining 3,882 people in this valley has a reason to stay. During the coal mining era, the gathering of 20,000 people relied on the "black gold" industry; during the tourism era, it relies on sky lanterns. If the next industry fails to take up the mantle, the "extinction of the village" in Pingxi will not just be a pessimistic scenario, but a mathematical certainty as the 2026 population curve continues its downward trajectory. The design of the ordinance manages the sales end through label fees rather than a total ban, applying restraint to the industry rather than cutting it off, allowing the local economy and environmental responsibility to exist within the same financial cycle.
 
-## Thailand Bans Flights, Korea Switches to LEDs, Portugal Uses Plastic Mallets
+📝 **Curator's Note:** In November 2019, the Sustainable Development Fund had only NT$6,000 left; sustainable sky lanterns sell 7–8 units per week; Pingxi's population hit a record low of 3,882 — by placing these three figures side-by-side, the binary proposition of "preservation vs. environmental protection" automatically dissolves. What remains is: how to enable these 3,882 Pingxi residents to carry both identities simultaneously to survive.
 
-At least three other places face the same tension as Pingxi.
+## Flight Bans in Thailand, LEDs in Korea, and Plastic Mallets in Portugal
 
-**Thailand's Loi Krathong / Yi Peng in Chiang Mai:** The November festival of hot-air balloons and floating lanterns. But in 2022, due to aviation safety, Thailand's Airports of Thailand banned sky lanterns around six major airports[^25]. Six districts in Chiang Mai (including Muang Chiang Mai, Hang Dong, Saraphi) imposed a month-long ban, resulting in 53 flight cancellations and 24 diversions[^25]. On the legal side, the Air Navigation Act stipulates that "releasing sky lanterns, rockets, fireworks, or lasers in aviation safety zones" is a criminal offense — **"causing aircraft damage or endangering flight safety" is punishable by death or life imprisonment, plus a fine of 600,000–800,000 baht**[^26]. Thailand's solution is "hard prohibition on aviation safety grounds."
+There are at least three other places facing similar tensions to Pingxi.
 
-**South Korea's Yeondeunghoe (Lantern-Lighting Festival):** Inscribed on UNESCO's Intangible Cultural Heritage list in 2020[^27]. The evolution path is very specific — traditional candles illuminating lotus lanterns were replaced with LED + battery packs. The reasons are safety (no fire risk), durability, and maintaining the traditional appearance[^28]. Over 100,000 lanterns parade through the streets of Seoul each year, every one of them LED — yet UNESCO recognizes it as intangible cultural heritage. "Ritual sense" and "physical pollution" can be decoupled; South Korea has proven this.
+**_Loi Krathong_ / _Yi Peng_ in Chiang Mai, Thailand**: An annual festival in November involving the release of sky lanterns and floating water lanterns. During the 2022 Water Lantern Festival, Airports of Thailand (AOT) banned sky lantern releases around six major airports, restricting six districts in Chiang Mai; AOT stated at the time that 53 flights had been canceled and 24 rescheduled due to the festival[^25]. Thai law also stipulates that illegal sky lantern releases near airports can result in up to five years in prison and a fine of 200,000 Thai baht, or both. Those who cause aircraft damage or endanger flight safety may face life imprisonment or the death penalty[^26]. Thailand's solution is "regional restrictions based on aviation safety."
 
-**Portugal's Festa de São João do Porto:** On the eve of the Feast of St. John on June 23, a tradition **over 600 years old**[^29]. Traditions include jumping over bonfires (saltar a fogueira, purifying the soul) and releasing hot-air balloons (small hot-air balloons called balão). But in the 1960s, a local toy factory modified the traditional "head-bonking" ritual into **soft plastic mallets** (replacing real garlic flowers)[^29]. A successful case of "retaining the symbol, replacing the material." Portugal did not cancel the St. John's Festival, did not ban hot-air balloons, did not ban bonfire jumping — but allowed certain details to evolve naturally into versions that do not harm people.
+**_Yeondeunghoe_ (Lotus Lantern Festival) in South Korea**: Inscribed on the UNESCO Intangible Cultural Heritage list in 2020[^27]. The evolutionary path is very specific—traditionally, candles were used to illuminate lotus lanterns, but they have now switched to LEDs and battery packs. The reasons are safety (no fire risk), durability, and maintaining a traditional appearance[^28]. Every year, over 100,000 lanterns parade through the streets of Seoul, each one being an LED—yet UNESCO recognizes it as intangible cultural heritage. South Korea has proven that "sense of ritual" can be decoupled from "physical pollution."
 
-The three comparison cases correspond to three different paths: Thailand took **legal compulsory prohibition**, Korea took **material electronic substitution**, and Portugal took **gradual ritual material evolution**.
+**_Festa de São João do Porto_ in Porto, Portugal**: Held on the eve of Saint John's Day, June 23, with a **history spanning over 600 years**[^29]. Traditions include jumping over bonfires (_saltar a fogueira_, to purify the soul) and releasing small hot air balloons (_balão_). However, in the 1960s, a local toy factory modified the traditional "head-knocking" ritual by introducing **plastic mallets** (replacing real garlic flowers)[^29]. This represents a successful evolution of "preserving symbolism while replacing materials." Portugal continues to hold the Saint John's Festival, does not ban hot air balloons, and does not ban jumping over bonfires, but allows certain details to evolve automatically into non-harmful versions.
 
-📝 **Curator's Note:** After the Pingxi autonomous ordinance takes effect in 2026, which path will Taiwan choose? It currently looks like a "Korea + Portugal hybrid" — material environmentalization (sustainable lanterns, Shifen Elementary School patent) + partial material replacement (electronic sky lantern hall trial) + zone/time restrictions (designated area release + penalties). Not Thailand's "total flight ban + death penalty threat."
+These three control groups correspond to three different paths: Thailand follows **aviation safety-based regional restrictions**, South Korea follows **material electronic replacement**, and Portugal follows **gradual ritual material evolution**.
 
-Next to Jingtong Railway Station is an "Electronic Sky Lantern Hall" converted from a former police substation, fitted with 200,000 LEDs simulating the effect of sky lanterns rising, each unit costing NT$150, with 3 waves per hour and 10 lanterns per wave[^30]. AR sky lanterns, drone recovery solutions (Huafan University tested a 3.5-kilogram drone capable of carrying 2 kilograms of debris, flying 350 meters / 4 kilometers, with 32 minutes of endurance, the most expensive unit under NT$20,000)[^31] — these are all candidate proposals for the "fourth path" that Taiwan is trying on its own.
+📝 **Curator's Note:** If the Pingxi Autonomy Ordinance is approved and implemented, which path will Taiwan choose? Currently, it looks like a "Korea + Portugal hybrid"—environmentally friendly materials (sustainable sky lanterns, Shifen Elementary School patents) + partial material replacement (attempts at the electronic sky lantern pavilion) + labeling and penalties at the point of sale. It is not like Thailand's approach of heavy criminal penalties and bans around airports based on aviation safety.
 
-## Pingxi People Carry Two Identities
+The "Electronic Sky Lantern Pavilion" near Jingtong Station uses glass curtains and nearly 150,000 LEDs to simulate sky lanterns; visitors can pay NT$150 to release one LED wishing lantern, with three waves per hour and 10 lanterns per wave[^30]. AR sky lanterns and drone recovery solutions (Huafan University tested a 3.5 kg drone capable of carrying 2 kg of debris, flying 350 meters / 4 km, with a 32-minute battery life, the most expensive unit costing less than NT$20,000)[^31]—these are all candidates for Taiwan's own "fourth path."
+
+## Pingxi People Carrying Two Identities
 
 Returning to that fire in June 2019.
 
-Hu Wei-ming, 72 years old; Hu Min-shu, chairman of the Sky Lantern Association — same surname.
+Hu Wei-ming is 72; Hu Min-shu is the chairman of the Sky Lantern Association—they share a surname.
 
-Lin Kuo-ho taught at Shifen Elementary School before retiring; now Shifen Elementary School principal Wu Chung-lin leads students in developing sustainable sky lanterns — two generations from the same school.
+Lin Kuo-ho taught at Shifen Elementary School before retiring; now, Wu Chung-lin, the principal of Shifen Elementary School, leads students in the continued development of sustainable sky lanterns—two generations from the same school.
 
-88-year-old Mama Cai has sold sky lanterns on Shifen Old Street for over 20 years; Keelung River Guardian Alliance's Chen Chien-chih has protected the Keelung River for over 30 years — same river.
+88-year-old Mama Tsai sells sky lanterns on Pingxi Old Street; Chen Chien-chih of the Keelung River Guardian Alliance has protected the waters of the Keelung River for over 30 years—the same river.
 
-The 200-year transformation narrative, written up to 2026, contains no "environmentalists vs. culture," no "local vs. outsider" — only the same group of people carrying two identities.
+A 200-year history of transformation written into 2026, without "environmental groups vs. culture" or "locals vs. outsiders"—only one group of people carrying two identities.
 
-The autonomous ordinance passed in 2025. Penalties arrive in 2026. The sky lanterns rising at the next Lantern Festival will no longer be the 326 kilograms of waste from 2019. But whether they are still the same lantern as the first one that lit up the valley in the 1820s depends on who the child writing the wish is, and what paper they write on.
+The autonomy ordinance passed its third reading in July 2025, but as of August 2026, it is still awaiting approval from the central government. Whether the sky lanterns rising during the next Lantern Festival will be different depends on when the ordinance takes effect. But whether that lantern is still the same one that first lit up the valley in the 1820s depends on which child writes the prayers and what kind of paper they use.
 
-These 200 years of sky lanterns are not a binary choice of "preservation vs. environmentalism." They are about whether Taiwan's festivals can find a fourth path — not pure preservation (accumulating pollution), not pure innovation (rupturing tradition), not pure termination (loss of cultural heritage).
+These 200 years of sky lanterns have not been a binary choice between "preservation vs. environmental protection." It is about whether Taiwan's festivals can find a "fourth way"—one that is not pure preservation (leading to accumulated pollution), not pure innovation (leading to the rupture of tradition), and not pure termination (leading to the disappearance of cultural heritage).
 
-The fourth path is: **the same group of people carrying two identities. Local industry and environmental responsibility do not split or oppose each other, but advance simultaneously, correct each other, and pass down through generations.**
+The fourth way is: **the same group of people carrying two identities. Local industry and environmental responsibility are not divided or in opposition, but are instead advanced simultaneously, mutually corrected, and passed down through generations.**
 
-South Korea's Yeondeunghoe proved it with LEDs + UNESCO. Portugal's Porto proved it with plastic mallets + bonfire jumping.
+South Korea's _Yeondeunghoe_ (lotus lantern festival) proved this through LED technology and UNESCO recognition. Porto, Portugal, proved it using plastic hammers and jumping bonfires.
 
-Pingxi is trying this fourth path. The valley at the next Lantern Festival will be the answer.
+Pingxi is testing this fourth way; the valley during the next Lantern Festival will be the answer.
 
-**Further Reading:**
+**Further Reading**:
 
-- [Taiwan Temple Festivals and Procession Culture](/en/culture/taiwan-temple-festivals-and-performance-troupes) — Like sky lanterns, another case of the tug-of-war between cultural heritage and environmental issues in folk festivals
-- [Traditional Festivals and Celebrations](/en/culture/traditional-festivals-and-celebrations) — The overall landscape of Taiwan's festivals, showing where sky lanterns sit among Lantern Festival and other celebrations
-- [Taiwan Religion and Temple Culture](/en/culture/taiwan-religion-and-temple-culture) — From the Mazu faith at Cheng'an Temple to the continuity of blessing symbols
-- [History of Taiwan's Railways](/en/history/taiwan-railway-history) — Why the Pingxi Line railway was able to turn this valley's lantern festival into an international brand
-- [Taiwan's Forest Ecosystems](/en/nature/taiwan-forest-ecosystems) — The actual impact of sky lantern debris on mountain forest systems
+- [Taiwanese Temple Fairs and Parade Culture](/en/culture/taiwan-temple-festivals-and-performance-troupes) — Like sky lanterns, another case of the tug-of-war between cultural heritage and environmental issues.
+- [Traditional Festivals and Celebrations](/en/culture/traditional-festivals-and-celebrations) — The overall landscape of Taiwanese festivals; see where sky lanterns fit among other celebrations during the Lantern Festival.
+- [Taiwanese Religion and Temple Culture](/en/culture/taiwan-religion-and-temple-culture) — From the _Mazu_ (sea goddess) faith at Cheng'an Temple to the continuity of prayer symbols.
+- [Taiwan's Railway History](/en/history/taiwan-railway-history) — Why the Pingxi Line railway allowed this valley's sky lantern festival to become an international brand.
+- [Taiwan's Forest Ecosystems](/en/nature/taiwan-forest-ecosystems) — The actual impact of sky lantern debris on forest systems.
 
-## Image Credits
+## Image Sources
 
-This article uses 3 Wikimedia Commons CC-licensed images, all cached in `public/article-images/culture/` to avoid hotlinking:
+This article uses 3 Wikimedia Commons CC-licensed images, all cached at `public/article-images/culture/` to prevent hotlinking:
 
-- **Pingxi Sky Lantern Festival night release** (hero) — Photo by Jirka Matousek ([Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Pingxi_Sky_Lantern_Festival_2014_in_Taiwan.jpg)), 2014. License: [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/).
-- **Shifen Old Street daytime** (scene-mid 1) — Photo by Xiquinho Silva ([Wikimedia Commons](<https://commons.wikimedia.org/wiki/File:Shifen_Old_Street_48013-Shifen_(30606697197).jpg>)), 2017. License: [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/).
-- **Sky lantern release close-up** (scene-mid 2) — Photo by 鄭惠霙 Vickie399 ([Wikimedia Commons](https://commons.wikimedia.org/wiki/File:%E5%B9%B3%E6%BA%AA%E5%A4%A9%E7%87%88%E7%AF%80_%E9%84%AD%E6%83%A0%E9%9C%99.jpg)), 2023. License: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+- **Night view of sky lanterns rising during the Pingxi Sky Lantern Festival** (hero) — Photo by Jirka Matousek ([Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Pingxi_Sky_Lantern_Festival_2014_in_Taiwan.jpg)), 2014. License: [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/).
+- **Shifen Old Street during the day** (scene-mid 1) — Photo by Xiquinho Silva ([Wikimedia Commons](<https://commons.wikimedia.org/wiki/File:Shifen_Old_Street_48013-Shifen_(30606697197).jpg>)), 2017. License: [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/).
+- **Close-up of a sky lantern rising** (scene-mid 2) — Photo by Vickie399 (鄭惠霙) ([Wikimedia Commons](https://commons.wikimedia.org/wiki/File:%E5%B9%B3%E6%BA%AA%E5%A4%A9%E7%87%88%E7%AF%80_%E9%84%AD%E6%83%A0%E9%9C%99.jpg)), 2023. License: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
 
 ## References
 
-[^1]: [Taipei Times — What happens when sky lanterns fall?](https://www.taipeitimes.com/News/feat/archives/2019/02/28/2003710540) — Davina Tham's February 28, 2019 report on 25 American volunteers collecting 326.15 kg of waste in two hours, including Ryan Hevern's quotes and a record of the action.
+[^1]: [Taipei Times — What happens when sky lanterns fall?](https://www.taipeitimes.com/News/feat/archives/2019/02/28/2003710540) — Davina Tham's report on February 28, 2019, documenting the action of 25 volunteers collecting 326.15 kg of trash in two hours.
 
-[^2]: [BBC Chinese — 撿到 326 公斤天燈殘骸的美國志工](https://www.bbc.com/zhongwen/trad/chinese-news-47442782) — BBC Chinese's 2019 report on foreign volunteers cleaning up sky lantern debris, the source of the "environmental disaster" label cited by international media.
+[^2]: [BBC Chinese — American volunteers collect 326 kg of sky lantern debris](https://www.bbc.com/zhongwen/trad/chinese-news-47442782) — A 2019 BBC Chinese report on foreign volunteers cleaning up sky lantern debris, citing international media sources that labeled it an "environmental disaster."
 
-[^3]: [CNN — At Pingxi Lantern Festival, wishes light up the Taiwan sky](https://edition.cnn.com/travel/article/taiwan-pingxi-lanterns/index.html) — CNN Travel's 2013 original listing of Pingxi among the "52 Places to Go in the World."
+[^3]: [CNN — At Pingxi Lantern Festival, wishes light up the Taiwan sky](https://edition.cnn.com/travel/article/taiwan-pingxi-lanterns/index.html) — The original CNN Travel article from 2013 listing Pingxi as one of the "52 Places to Go in the World."
 
-[^4]: [Focus Taiwan — National Geographic best winter trips](https://focustaiwan.tw/society/201601140005) — CNA English edition, January 2016 report on National Geographic's "Top 10 Winter Trips" selection.
+[^4]: [Focus Taiwan — National Geographic best winter trips](https://focustaiwan.tw/society/201601140005) — A January 2016 report by the English edition of Central News Agency regarding National Geographic's selection for "Top 10 Winter Travel Destinations Worldwide."
 
-[^5]: [Wikipedia — Pingxi Sky Lantern Festival](https://en.wikipedia.org/wiki/Pingxi_Sky_Lantern_Festival) — English Wikipedia entry for the Pingxi Sky Lantern Festival, compiling recommendation lists from CNN, National Geographic, Fodor's, Discovery, and other international media.
+[^5]: [Wikipedia — Pingxi Sky Lantern Festival](https://en.wikipedia.org/wiki/Pingxi_Sky_Lantern_Festival) — The English Wikipedia entry for the Pingxi Sky Lantern Festival, integrating recommendation lists from various international media including CNN, National Geographic, Fodor's, and Discovery.
 
-[^6]: [維基百科 — 十分寮成安宮](https://zh.wikipedia.org/zh-tw/%E5%8D%81%E5%88%86%E5%AF%AE%E6%88%90%E5%AE%89%E5%AE%AE) — Historical record of the Hu Dian-ch'i family crossing to Taiwan in 1778, welcoming Mazu in 1788, and building a small shrine in 1790.
+[^6]: [Wikipedia — Shifenliao Cheng'an Temple](https://zh.wikipedia.org/zh-tw/%E5%8D%81%E5%88%86%E5%AF%AE%E6%88%90%E5%AE%89%E5%AE%AE) — Historical records regarding the Hu Dian-chi family crossing the sea to Taiwan in 1778, welcoming Mazu in 1788, and building a small temple in 1790.
 
-[^7]: [嗨放 — 十分寮成安宮拜拜攻略](https://havefunday.com/taiwan-temple-post/shifen-cheng-an-temple-01/) — In-depth local guide specifying the four Hu brothers crossing from Quanzhou in 1795, welcoming Mazu in 1798, and transporting stone from the mainland to build a small stone shrine in 1800.
+[^7]: [Hi-Bang — Shifenliao Cheng'an Temple Worship Guide](https://havefunday.com/taiwan-temple-post/shifen-cheng-an-temple-01/) — An in-depth local guide stating that the four Hu Dian-chi brothers crossed from Quanzhou to Taiwan in 1795, welcomed Mazu in 1798, and transported stone from mainland China to build a small stone temple in 1800.
 
-[^8]: [台灣宗教文化地圖 — 平溪天燈節](https://taiwangods.moi.gov.tw/html/cultural/3_0011.aspx?i=6) — Ministry of the Interior official record of the origin of Pingxi sky lanterns: "According to elder oral accounts, they began during the Daoguang reign of the Qing dynasty" (primary government source).
+[^8]: [Taiwan Religious Culture Map — Pingxi Sky Lantern Festival](https://taiwangods.moi.gov.tw/html/cultural/3_0011.aspx?i=6) — Official Ministry of the Interior records stating that the origin of the Pingxi Sky Lantern Festival "is said by elders to have begun during the Daoguang era of the Qing Dynasty" (primary government source).
 
-[^9]: [台灣宗教文化地圖 — 平溪天燈節（同上）](https://taiwangods.moi.gov.tw/html/cultural/3_0011.aspx?i=6) — Same source, containing the complete timeline of the first public event in 1988, naming in 1998, and registration as intangible cultural heritage in 2008.
+[^9]: [Taiwan Religious Culture Map — Pingxi Sky Lantern Festival (Same as above)](https://taiwangods.moi.gov.tw/html/cultural/3_0011.aspx?i=6) — The same source, containing a complete timeline including its first public appearance in 1988, naming in 1998, and registration as an intangible cultural heritage in 2008.
 
-[^10]: [PanSci 泛科學 — 那些年，我們放的天燈從哪來？](https://pansci.asia/archives/106206) — PanSci in-depth report on the cultural festival-ization of the Pingxi Sky Lantern Festival, including the establishment of the "South: Bee Rockets, North: Sky Lanterns" brand.
+[^10]: [PanSci — Where did the sky lanterns we released all those years come from?](https://pansci.asia/archives/106206) — A PanSci in-depth report on the process of the Pingxi Sky Lantern Festival becoming a cultural festival, including the establishment of the "Southern Nankeng Cannons, Northern Sky Lanterns" brand.
 
-[^11]: [Wikipedia — Pingxi Sky Lantern Festival（同上）](https://en.wikipedia.org/wiki/Pingxi_Sky_Lantern_Festival) — Fodor's Travel "14 Once-in-a-Lifetime Festivals Around the World" + Discovery Channel "world's second-largest festival carnival" complete international media list compilation.
+[^11]: [Wikipedia — Pingxi Sky Lantern Festival (Same as above)](https://en.wikipedia.org/wiki/Pingxi_Sky_Lantern_Festival) — A complete compilation of international media lists, including Fodor's Travel's "14 Must-Visit Festivals in the World" and Discovery Channel's "World's Second Largest Festival Carnival."
 
-[^12]: [udn — 平溪天燈一個月放五萬盞 侯友宜也看不下去](https://udn.com/news/story/7323/8803135) — June 12, 2025 udn report on Councilor Lin Yi-chi questioning Mayor Hou You-yi, including the figures of 50,000 lanterns per month / over 600,000 per year / cumulative recovery of 2.03 million lanterns / autonomous ordinance + penalties, with complete quotes.
+[^12]: [udn — 50,000 sky lanterns released monthly in Pingxi; Hou You-yi cannot stand by](https://udn.com/news/story/7323/8803135) — A June 12, 2025 udn report on Councilor Lin Yi-chi's interpellation of Hou You-yi, including full quotes regarding 50,000 lanterns per month / over 600,000 per year / a cumulative 2.03 million recovered / local autonomy regulations + penalties.
 
-[^13]: [倡議家 — 每年放 40 萬顆天燈，平溪山林成垃圾場](https://ubrand.udn.com/ubrand/story/123637/8630304) — Scholar estimates of 400,000 sky lanterns released annually and analysis of mountain forest pollution problems.
+[^13]: [Advocates — 400,000 sky lanterns released annually turn Pingxi mountains into a landfill](https://ubrand.udn.com/ubrand/story/123637/8630304) — An analysis by scholars estimating the annual release of 400,000 sky lanterns and the resulting mountain forest pollution issues.
 
-[^14]: [ETtoday — 平溪人 50 年家被燒光](https://www.ettoday.net/news/20220411/2226813.htm) — April 11, 2022 complete report on 72-year-old Hu Wei-ming's house being destroyed by a sky lantern, including three direct quotes and details of the district office denying NT$1.8 million compensation and the Sustainable Fund running dry at NT$6,000.
+[^14]: [ETtoday — Pingxi resident's home burned down after 50 years](https://www.ettoday.net/news/20220411/2226813.htm) — A full report from April 11, 2022, on the incident where 72-year-old Hu Wei-ming's house was destroyed by sky lanterns, including three direct quotes and details regarding the rejection of NT$1.8 million in compensation from the District Office and the sustainability fund being depleted to NT$6,000.
 
-[^15]: [udn — 平溪天燈釀 35 件災損 永續發展資金見底](https://udn.com/news/story/7323/8842272) — New Taipei City Government announcement of 35 cumulative damage incidents from 2018–2025 + 14 fires from 2020–November 2023 (1 residential, 12 grassland) data.
+[^15]: [udn — Pingxi sky lanterns cause 35 damage incidents; sustainability development fund depleted](https://udn.com/news/story/7323/8842272) — New Taipei City Government announcement of data showing a cumulative 35 damage incidents from 2018-2025 + 14 fires (1 residential, 12 grasslands) between 2020 and November 2023.
 
-[^16]: [上下游 — 天燈點燃的愛恨情仇，平溪環保天燈推不動](https://www.newsmarket.com.tw/blog/128626/) — NewsMarket in-depth report, presenting the complete quotes of Hu Min-shu (Association Chairman) + Lin Kuo-ho (artisan) + Chen Chien-chih (environmental group) side by side.
+[^16]: [Upstream — The love-hate relationship of lighting sky lanterns: Pingxi's eco-friendly lanterns struggle to gain momentum](https://www.newsmarket.com.tw/blog/128626/) — In-depth report from Upstream, featuring complete quotes from three perspectives: Hu Min-shu (Association Chairman), Lin Kuo-ho (Artisan), and Chen Chien-chih (Environmental Group).
 
-[^17]: [關鍵評論網 — 專訪平溪天燈老師傅](https://www.thenewslens.com/article/61764) — Interview with Master Lin Kuo-ho on family heritage, including his former position at Shifen Elementary School and the complete original text of the "protection / full stomach" parallel argument.
+[^17]: [The News Lens — Interview with a veteran Pingxi sky lantern master](https://www.thenewslens.com/article/61764) — An interview regarding the family heritage of Master Lin Kuo-ho, including his full original statements regarding his tenure at Shifen Elementary School before retirement and the 'protect/satiate' debate.
 
-[^18]: [自由時報 — 十分國小研發永續天燈今晚升空](https://news.ltn.com.tw/news/NewTaipei/breakingnews/5357333) — March 2025 report on Shifen Elementary School's "天 LIGHT" school-based curriculum and cooperation with Jinshan Technology Center to develop sustainable sky lanterns, including quotes from Principal Wu Chung-lin and student Chien Hung-che.
+[^18]: [Liberty Times — Shifen Elementary School's sustainable sky lanterns to take flight tonight](https://news.ltn.com.tw/news/NewTaipei/breakingnews/5357333) — 2026-03-03 report on Shifen Elementary School's 'Sky LIGHT' curriculum and the trial release of sustainable sky lanterns, including quotes from Principal Wu Chung-lin and student Chien Hung-che.
 
-[^19]: [udn — 天燈故鄉 3 商圈](https://udn.com/news/story/7323/9424392) — April 6, 2026 udn report on 88-year-old "Mama Cai" Chen Hsiu-yueh selling sky lanterns on Shifen Old Street for over 20 years, including the historical context of the "one specialty per township" policy promoting the sky lantern industry.
+[^19]: [udn — Hometown of Sky Lanterns: 3 Business Districts](https://udn.com/news/story/7323/9424392) — 2026-04-06 udn report on the sky lantern shop of 88-year-old 'Mama Tsai' (Chen Hsiu-yueh) in Pingxi Old Street, including the historical context of promoting the sky lantern industry through the 'One Township, One Specialty' initiative.
 
-[^20]: [udn — 天燈對環境衝擊 / 自治條例卡關](https://udn.com/news/story/7314/7741946) — udn report on the political history of the "New Taipei City Sky Lantern Sustainable Development Autonomous Ordinance" being stalled in the Council for two years before its third reading in 2020.
+[^20]: [CNA — New Taipei City proposes autonomous regulations: Sky lanterns must have anti-counterfeit labels to be released; heavy fines for private sales](https://www.cna.com.tw/news/aloc/202403140369.aspx) — 2024-03-14 report stating that the city government had previously submitted this to the previous council, but it expired without further review.
 
-[^21]: [udn — 平溪天燈自治條例三讀通過（2025/7）](https://udn.com/news/story/7323/8803135) — The same udn report includes Mayor Hou You-yi's promise "I want it passed during my term" and the timeline of the 2025 autonomous ordinance passing its third reading.
+[^21]: [CNA — New Taipei Sky Lantern Ordinance passes third reading: Labels required for sale](https://www.cna.com.tw/news/aloc/202507010305.aspx) — 2025-07-01 report on the third reading approval and details regarding labels, inspections, and penalties.
 
-[^22]: [關鍵評論網 — 第一顆零碳排環保天燈 2.0 要花多少錢](https://www.thenewslens.com/article/90702) — Cost comparison of eco-friendly lanterns at NT$350 vs. traditional lanterns at NT$100–150 and analysis of the acceptance controversy.
+[^22]: [The News Lens — How much does the first zero-carbon eco-friendly sky lantern 2.0 cost?](https://www.thenewslens.com/article/90702) — An analysis of the pricing controversy and acceptance levels between eco-friendly lanterns at NT$350 versus traditional costs of NT$100–NT$150.
 
-[^23]: [udn — 偏鄉空洞化 / 燈火散去](https://udn.com/news/story/7266/9423969) — Pingxi population hitting a record low of 3,882 in March 2025, Shifen Village declining by 40 percent, compared to over 20,000 during the 1960s coal mining era.
+[^23]: [udn — Rural Depopulation / The Fading Lights](https://udn.com/news/story/7266/9423969) — April 2026 report noting that Pingxi's population hit a new low of 3,882 at the end of March, contrasting with only 11 newborns in the previous year and the era of coal mining.
 
-[^24]: [udn — 平溪老人破 36%](https://udn.com/news/story/7266/9173488) — Pingxi elderly proportion at 36 percent, the highest in the nation, with the aging index corresponding to local industry pressure.
+[^24]: [Pingxi District Office — 2025 Pingxi District Population Structure Analysis](https://www.pingxi.ntpc.gov.tw/userfiles/9530316/files/114%E5%B9%B4%E5%B9%B3%E6%BA%AA%E5%8D%80%E4%BA%BA%E5%8F%A3%E7%B5%90%E6%A7%8B%E5%88%86%E6%9E%90.pdf) — Population and elderly population proportions for the entire district and Shifen Village as of late 2025.
 
-[^25]: [Bangkok Post — Festival lantern ban announced (2022)](https://www.bangkokpost.com/thailand/general/2430254/festival-lantern-ban-announced) — 2022 Thailand Airports of Thailand ban on sky lanterns around six major airports, six Chiang Mai districts under month-long ban, 53 flight cancellations / 24 diversions specific data.
+[^25]: [The Nation — Sky Lantern Ban during Water Lantern Festival (2022)](https://www.nationthailand.com/thailand/general/40021744) — Airports Authority Thailand (AOT) bans sky lanterns around six major airports, with restrictions in six districts of Chiang Mai, and details on flight cancellations and rescheduling.
 
-[^26]: [Thaiger — Flying lanterns near airports punishable by death penalty](https://thethaiger.com/news/national/flying-lanterns-near-airports-in-thailand-is-punishable-by-death-penalty-warns-govt) — Thailand's Air Navigation Act stipulating that releasing sky lanterns near airports is punishable by death + 600,000–800,000 baht fine legal framework.
+[^26]: [Thai PBS: Prohibition of "Khom Loy" near airport radii](https://www.thaipbs.or.th/news/content/333916) — November 2023 report listing penalties from two laws: The Air Navigation Act imposes up to 5 years imprisonment and/or a fine of up to 200,000 Thai Baht on violators near airports; Article 18 of the Act on Certain Offences against Air Navigation imposes death, life imprisonment, or 15 to 20 years imprisonment, plus a fine of 600,000 to 800,000 Thai Baht ([unofficial English translation](https://aipalync.org/document/view/2044)).
 
-[^27]: [UNESCO ICH — Yeondeunghoe lantern-lighting festival](https://ich.unesco.org/en/RL/yeondeunghoe-lantern-lighting-festival-in-the-republic-of-korea-00882) — UNESCO's 2020 inscription of South Korea's Yeondeunghoe on the Intangible Cultural Heritage list (primary international organization source).
+[^27]: [UNESCO ICH — Yeondeunghoe lantern-lighting festival](https://ich.unesco.org/en/RL/yeondeunghoe-lantern-lighting-festival-in-the-republic-of-korea-00882) — Official record from UNESCO (primary international organization data) listing South Korea's Lotus Lantern Festival as an Intangible Cultural Heritage in 2020.
 
-[^28]: [Wikipedia — Yeondeunghoe](https://en.wikipedia.org/wiki/Yeondeunghoe) — South Korea's Yeondeunghoe evolution path from traditional candles to LED + battery packs, the current ritual status of over 100,000 LED lanterns parading through Seoul's streets.
+[^28]: [Wikipedia — Yeondeunghoe](https://en.wikipedia.org/wiki/Yeondeunghoe) — The evolutionary path of the Korean Lotus Lantern Festival from traditional candles to LED battery packs, and the current ritual status of over 100,000 LED lanterns parading through the streets of Seoul.
 
-[^29]: [Wikipedia — Festa de São João do Porto](https://en.wikipedia.org/wiki/Festa_de_S%C3%A3o_Jo%C3%A3o_do_Porto) — Portugal's Festa de São João do Porto over 600 years of history, the 1960s local toy factory modifying the "head-bonking" ritual into soft plastic mallets as an evolution case.
+[^29]: [Wikipedia — Festa de São João do Porto](https://en.wikipedia.org/wiki/Festa_de_S%C3%A3o_Jo%C3%A3o_do_Porto) — The 600+ year history of Porto's Saint John's Festival in Portugal, featuring a case study of how local toy factories in the 1960s evolved the 'head-knocking' ritual into using plastic mallets.
 
-[^30]: [新北市觀光旅遊網 — 菁桐電子天燈館](https://newtaipei.travel/zh-tw/attractions/detail/112529) — The Jingtong Electronic Sky Lantern Hall converted from a former police substation, with 200,000 LEDs simulating sky lanterns rising, each unit NT$150, 3 waves per hour, 10 lanterns per wave.
+[^30]: [New Taipei City Tourism Website — Jingtong Electronic Sky Lantern Pavilion](https://newtaipei.travel/zh-tw/attractions/detail/112529) — An electronic sky lantern pavilion featuring nearly 150,000 LEDs; release cost is NT$150, with 3 waves per hour and 10 lanterns per wave.
 
-[^31]: [倡議家 — 華梵無人機回收天燈](https://udn.com/news/story/7323/8629970) — Huafan University's 3.5-kilogram drone capable of carrying 2 kilograms of debris, flying 350 meters / 4 kilometers, with 32 minutes of endurance, the most expensive unit under NT$20,000, as an innovative mountain forest cleanup solution.
+[^31]: [Advocates — Huafan University's Drone Sky Lantern Recovery](https://udn.com/news/story/7323/8629970) — An innovative forest cleaning solution from Huafan University using a 3.5 kg drone capable of carrying 2 kg of debris, flying 350 meters / 4 km, with a 32-minute battery life; the most expensive unit costs less than NT$20,000.
 
-[^32]: [Wikipedia — Yi Peng festival](https://en.wikipedia.org/wiki/Yi_Peng_festival) — Complete background on Thailand's northern Yi Peng (same as Loi Krathong) sky lantern festival, as a comparison case to the Pingxi Sky Lantern Festival.
+[^32]: [Wikipedia — Yi Peng festival](https://en.wikipedia.org/wiki/Yi_Peng_festival) — Complete background on the Yi Peng (same as Loi Krathong) sky lantern festival in Northern Thailand, serving as a comparison to the Pingxi Sky Lantern Festival.
 
-[^33]: [台灣宗教文化地圖 — 平溪天燈節（同 ^8）](https://taiwangods.moi.gov.tw/html/cultural/3_0011.aspx?i=6) — Government religious and cultural map record of the complete "signaling peace" origin narrative from the 1820s Daoguang reign (primary government source).
+[^33]: [Taiwan Religious Culture Map — Pingxi Sky Lantern Festival (see ^8)](https://taiwangods.moi.gov.tw/html/cultural/3_0011.aspx?i=6) — The government's religious culture map provides the complete original narrative regarding the 1820s Daoguang era origins of 'reporting peace' (primary government source).
 
-[^34]: [新北市資源回收資訊網 — 平溪天燈節](https://recycle.ntpc.gov.tw/Article/Index/category24) — New Taipei City Government official policy information on promoting sky lantern recycling (primary government source).
+[^34]: [New Taipei City Resource Recycling Information Network — Pingxi Sky Lantern Festival](https://recycle.ntpc.gov.tw/Article/Index/category24) — Official policy information from the New Taipei City Government regarding sky lantern recycling efforts (primary government source).
 
-[^35]: [2026 新北市平溪天燈節官網](https://skylantern.ntpc.gov.tw/) — 2026 Pingxi Sky Lantern Festival official website (primary government source), including event scale and session scheduling.
+[^35]: [2026 New Taipei City Pingxi Sky Lantern Festival Official Website](https://skylantern.ntpc.gov.tw/) — The official website for the 2026 Pingxi Sky Lantern Festival (primary government source), including event scale and session schedules.
 
-[^36]: [PanSci 泛科學 — 天燈該不該被管制？](https://pansci.asia/archives/106791) — PanSci in-depth discussion of sky lantern regulation issues, complete analysis of the three-way tug-of-war between culture, economy, and environmental protection.
+[^36]: [PanSci — Should sky lanterns be regulated?](https://pansci.asia/archives/106791) — A deep discussion by PanSci on the regulation of sky lanterns, providing a complete analysis of the tug-of-war between culture, economy, and environmental protection.
+
+[^37]: [UDN — Pingxi Sky Lantern Festival lights up the night sky again; Shifen Elementary School tests sustainable sky lanterns](https://udn.com/news/story/6898/9357124) — CNA report; development began with a team led by former principal Li Yi-chi, and a new type of patent was obtained in April 2025.
+
+[^38]: [UDN — New Taipei Sky Lantern Autonomy Ordinance awaits central government approval](https://udn.com/news/story/7323/9680921) — August 2026 report regarding the central government's pending approval, estimated certification fees, and market unit prices.
+
+[^39]: [New Taipei City Sky Lantern Release Management Regulations](https://web.law.ntpc.gov.tw/Scripts/FLAWDAT0202.aspx?fcode=C0260006) — New Taipei City regulatory database providing current legal basis for release areas, times, specifications, and penalties.
