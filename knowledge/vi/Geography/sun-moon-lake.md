@@ -1,16 +1,16 @@
 ---
-title: 'Hồ Sao Mặt Trời: Dưới mực nước 18,18 mét, nơi bị ngập và được nhìn thấy của trái tim Đài Loan'
-description: 'Năm 2026, Hồ Sao Mặt Trời đóng vai trò hồ chứa trên của hệ thống thủy điện tích năng lớn nhất Đài Loan, đồng thời là đất của tổ tiên bị mất của người Thảo. Bắt đầu từ năm 1934, khi mực nước tăng 18,18 mét thay đổi địa hình, hồ nước này giữa lòng một kỷ niệm di cư dân cư và triển vọng điện lực bền vững.'
+title: 'Hồ Nhật Nguyệt: Trái tim Đài Loan bị nhấn chìm và được nhìn thấy dưới mực nước 18,18 mét'
+description: 'Năm 2026, hồ Nhật Nguyệt vừa là "viên pin" thủy điện tích năng lớn nhất Đài Loan, vừa là vùng đất tổ linh đã mất của người Thao. Từ năm 1934 khi mực nước dâng cao 18,18 mét làm thay đổi địa hình, hồ nước này đã mang trên mình sự di cư của các tộc người và kỳ tích năng lượng suốt một thế kỷ giữa vai trò điểm đến du lịch và trung tâm năng lượng.'
 date: 2026-04-27
 category: 'Geography'
 tags:
   [
-    'Hồ Sao Mặt Trời',
-    'người Thảo',
-    'hệ thống lưu trữ điện hút nhắc',
+    'Hồ Nhật Nguyệt',
+    'người Thao',
+    'thủy điện tích năng',
     'lịch sử Đài Loan',
     'du lịch',
-    'công trình thủy điện',
+    'kỹ thuật thủy lực',
   ]
 subcategory: '水文與水資源'
 author: 'Taiwan.md Contributors'
@@ -21,120 +21,121 @@ readingTime: 12
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Geography/日月潭.md'
-sourceCommitSha: 'be13f045'
-sourceContentHash: 'sha256:38e87349431f9040'
-sourceBodyHash: 'sha256:6436714823ccf368'
-translatedAt: '2026-07-26T11:16:39+08:00'
+sourceCommitSha: '77814eb531'
+sourceContentHash: 'sha256:c37d508587e344d4'
+sourceBodyHash: 'sha256:85eacb2460a3eee8'
+translatedAt: '2027-01-01T18:16:06+08:00'
+translatedBy: 'ollama:gemma4:26b'
 ---
 
-> **Tóm tắt 30 giây:**
-> Hồ Sao Mặt Trời có hai bản sắc: hồ du lịch được ưa chuộng nhất trên toàn Đài Loan, và pin lưu trữ điện hút nhắc lớn nhất hỗ trợ lưới điện quốc gia. Vào năm 1934, công trình điện lực Nhật Bản khiến mực nước tăng 18,18 mét, xóa sạch các làng cổ và đồng bằng của người Thảo, đồng thời khai sinh cuộc lịch sử thủy điện bền vững kéo hàng chục năm trên bờ biển Đài Loan. Ngày nay, hồ này là trụ cột năng lượng, trong đêm về và ngày mai, nước hồ xanh như nhau xanh xuôi qua đường ống từ đáy hồ xuống khoảng cách 380 mét so với mực nước, cung cấp lượng điện dự trữ ổn định nhất cho quốc gia này.
+> **Tóm tắt trong 30 giây:**
+> Hồ Nhật Nguyệt mang hai thân phận: một hồ nước du lịch được yêu thích nhất Đài Loan và một "viên pin" tích năng lớn nhất hỗ trợ lưới điện quốc gia. Năm 1934, các công trình điện lực thời Nhật Bản đã khiến mực nước dâng vọt 18,18 mét, nhấn chìm hoàn toàn các bản làng cũ và ruộng vườn màu mỡ của người Thao, đồng thời trở thành cột mốc quan trọng trong lịch sử thủy điện Đài Loan. Ngày nay, nơi đây duy trì hệ thống thủy điện tích năng lớn nhất Đài Loan; giữa đêm khuya và ban ngày, nước hồ luân chuyển qua lại giữa độ chênh cao 380 mét so với mực nước biển, cung cấp nguồn điện dự phòng ổn định nhất cho hòn đảo này.
 
-Vào tháng 6 năm 1934, khi nhà mái điện Hồ Sao Mặt Trời (nhà mái A đóng lại) hoàn thành, nước từ sông Nzuòu được thắng vào hồ tự nhiên yên tĩnh này. Lúc đó, mực nước hồ bắt đầu tăng dần kiên quyết, cuối cùng cao hơn mặt hồ gốc đến 18,18 mét. Khoảng tăng này là một cuộc cách mạng địa lý và văn hóa: hồ nước ban đầu diện tích khoảng 5,75 km², sâu nhất chỉ khoảng 4,8 mét, sau khi mực nước tăng, diện tích mở rộng lên khoảng 7,73 đến 8,4 km² (khi đầy), độ sâu lớn nhất đạt 27 mét, dung tích lưu trữ tăng gần 6,72 lần. Các làng cổ "Shih-yin-xu-xi" (hoặc Bờ Tắm Nước) và đồng bằng thực vật của người Thảo tuyệt đối chìm trong hồ nước.[^1] [^2] [^12]
+Tháng 6 năm 1934, cùng với việc hoàn thành nhà máy điện đầu tiên của hồ Nhật Nguyệt (nay là Nhà máy Đại Quan số 1), dòng nước từ sông Trọc Thủy (Zhuoshui) đã được dẫn vào hồ nước tự nhiên vốn đang tĩnh lặng này. Khoảnh khắc đó, mực nước hồ Nhật Nguyệt bắt đầu dâng lên một cách chậm rãi nhưng kiên định, cuối cùng cao hơn mặt hồ nguyên thủy tới 18,18 mét. Sự gia tăng 18,18 mét này là một biến động dữ dội về cả địa lý lẫn văn hóa: từ một hồ nước có diện tích tự nhiên khoảng 5,75 km² và độ sâu lớn nhất chỉ khoảng 4,8 mét, sau khi mực nước dâng lên, diện tích đã mở rộng ra khoảng 7,73 đến 8,4 km² (khi đầy nước), độ sâu tối đa đạt 27 mét, và dung tích trữ nước tăng mạnh khoảng 6,72 lần. "Cựu xã Thạch Ấn" (hay bản làng Thủy Xã) nơi người Thao sinh sống qua nhiều thế hệ cùng những "ruộng nổi" màu mỡ đã vĩnh viễn chìm xuống đáy nước. [^1] [^2] [^12]
 
-### Những đồng bằng bị xóa và bầy người bị dịch chuyển
+### Những ruộng nổi biến mất và sự di cư của tộc người
 
-Đối với đa số du khách, "đẹp" của Hồ Sao Mặt Trời nằm ở tấm vân hòn bạc rộng lớn; nhưng đối với người Thảo (Thao), đây là một cuộc chia tay bị ép buộc. Trước khi mực nước tăng, người Thảo dùng đất bùn xây đồng bằng trên mặt hồ, tạo nên cảnh quan "đồng bằng nổi" độc đáo. Những đồng bằng này có thể lên tới hàng nghìn mét vuông, nhỏ lại chỉ 1 mét vuông, cố định trên mặt nước hoặc trôi dạo theo gió. Thời kỳ Minh, nhà văn Lãu Đình Nguyên trong cuốn "Kỷ Nước Sa Liên" từng ngạc nhiên viết: "Quanh hồ là nước, người bản địa trồng cỏ làm đồng, nổi trên mặt nước, trôi dạo theo gió."[^3] [^13]
+Đối với hầu hết du khách, "vẻ đẹp" của hồ Nhật Nguyệt đến từ những làn sóng xanh biếc trải rộng; nhưng đối với người Thao (Thao), đó là một cuộc chia ly đầy cưỡng ép. Trước khi mực nước dâng cao, người Thao đã tận dụng bùn cỏ chất đống trên mặt hồ để canh tác, tạo nên cảnh quan "ruộng nổi" độc đáo. Những ruộng nổi này có thể lớn tới hàng nghìn mét vuông hoặc nhỏ chỉ 1 mét vuông, được cố định trên mặt nước hoặc trôi lững lờ theo gió. Văn nhân thời Thanh là Lam Đỉnh Nguyên (Lan Dingyuan) trong tác phẩm _Kỷ Thủy Sa Liên_ đã ghi lại cảnh tượng này: "Đảo không có ruộng, bờ nhiều cỏ dại. Người bản địa dùng tre gỗ kết thành bè, bắc trên mặt nước, dựa vào cỏ để giữ đất canh tác, rồi trồng lúa, gọi là ruộng nổi." [^3] [^13]
 
-Tuy nhiên, để đáp ứng nhu cầu điện cho toàn bộ Đài Loan, "thiên đường biên giới" này đã bị hy sinh. Mực nước lên dâng ngập tan các làng cổ và đồng bằng của người Thảo, buộc họ phải chuyển từ đời sống nông nghiệp và ngư nghiệp sang làm ẩm thực, thủ công cho du lịch biểu diễn.[^4] Gần đây, trong các thời kỳ khô (như năm 2021, mực nước giảm xuống khoảng 738 mét), các tìm tòi cổ vật đã bị ngập gần một trăm năm như "Bờ Tắm Nước" được phát hiện lại, những tường đá, dụng cụ còn sót lại hiện ra, thậm chí có bia kỵ trên đá từ thời kỳ Minh (trước 178 năm) và tàu gỗ lớn của người Thảo xuất hiện, lặng lẽ kể lại kỷ niệm đã bị xóa và phân bố rộng rãi của các khu tụ tập.[^5] [^14]
+Tuy nhiên, để đáp ứng nhu cầu điện năng của toàn Đài Loan, chốn bồng lai tiên cảnh với những ruộng nổi này đã phải hy sinh. Mực nước dâng cao nhấn chìm bản làng cũ và ruộng nổi của người Thao, cũng buộc họ phải chuyển từ lối sống nông nghiệp và săn bắt hái lượm sang biểu diễn du lịch và thủ công mỹ nghệ. [^4] Trong những năm hạn hán gần đây (ví dụ như năm 2021 khi mực nước giảm xuống khoảng 738 mét), di tích bản làng Thủy Xã bị chìm gần một thế kỷ đã tái hiện trước mắt thiên hạ; những bức tường đá, công cụ còn sót lại lộ ra, thậm chí có cả bia mộ từ thời Đạo Quang nhà Thanh (cách đây 178 năm) và các di tích thuyền độc mộc lớn của người Thao nổi lên, lặng lẽ kể về ký ức bị nhấn chìm và sự phân bố rộng khắp của các khu định cư cũ. [^5] [^14]
 
-> 📝 **Ghi chú của người hội họa:**
-> Khi chúng tôi ngồi bên bờ ngước nhìn hồ nước và núi non, chân mình đang đứng trên nền đất của một dân tộc khác đã mất. "Đẹp" của Hồ Sao Mặt Trời, thực ra là một phát triển kỹ thuật được xây dựng trên nền tảng hy sinh.
+> 📝 **Ghi chú của giám tuyển:**
+> Khi chúng ta đứng bên bờ chiêm ngưỡng cảnh sắc sơn thủy hữu tình, thực chất dưới chân ta chính là sự mất mát của một tộc người khác. "Vẻ đẹp" của hồ Nhật Nguyệt, về bản chất, là một kỳ tích kỹ thuật được xây dựng trên sự hy sinh.
 
-### Pin lưu trữ điện hút nhắc lớn nhất trên Đài Loan
+### "Viên pin tích năng" lớn nhất Đài Loan
 
-Nếu bạn đến Hồ Sao Mặt Trời vào ban đêm, có lẽ bạn sẽ nghe được hồ nước đang thầm thì "lớn lên" — hệ thống lưu trữ điện hút nhắc lớn nhất đang vận hành, nhỏ giọt nước từ khoang hồ xuống về lại để lưu trữ. Hồ Sao Mặt Trời và thác Mỹ Trà, khoang hồ Mỹ Hồ hợp tác thành một hệ thống xanh hoạt động điện năng khổng lồ.
+Nếu bạn ghé thăm hồ Nhật Nguyệt vào đêm khuya, có lẽ bạn sẽ nhận thấy nước hồ đang âm thầm "dâng cao" — hệ thống thủy điện tích năng lớn nhất Đài Loan đang vận hành, lặng lẽ đưa nước từ các hồ chứa hạ lưu trở lại tích trữ trong hồ. Hồ Nhật Nguyệt cùng với các hồ Minh Đàm (Mingtan) và Minh Hồ (Minghu) ở phía dưới tạo thành một hệ thống tuần hoàn năng lượng khổng lồ.
 
-Công trình thủy điện Hồ Sao Mặt Trời (bắt đầu năm 1919, hoàn thành 1934) là mốc quan trọng của sự hiện đại hóa Đài Loan. Công trình bao gồm việc xây đập từ nguồn nước sông Nzuòu ở tỉnh lẫn lộ, xây hầm thoát nước khoảng 15 km qua núi đất Bờ Tắm Nước đưa vào Hồ Sao Mặt Trời. Sau khi điện được sinh ra, nước thải được đưa vào sông Nước Lại. Để vận chuyển vật liệu xây dựng nhà mái, đường sắt đường sân bay xuyên thủy đã sinh ra. Đập bờ hồ (cao 30,3 mét) và đập đầu xóm (cao 10,08 mét) là các công trình chính giúp nâng mực nước. Ngoài ra, giếng tràn nước ở gần bờ hồ, hình dạng như "giếng tròn mắt chim hạc", là công trình an toàn quan trọng, khi mực nước quá cao sẽ qua đó xả nước dư thừa, tránh ngập đập.[^15] [^16]
+Công trình thủy điện hồ Nhật Nguyệt (khởi công năm 1919, hoàn thành năm 1934) là cột mốc quan trọng trong quá trình hiện đại hóa Đài Loan. Công trình bao gồm việc chặn nước tại đập Vũ Giới (Wujie) ở thượng nguồn sông Trọc Thủy, đào đường hầm dẫn nước ngầm dài khoảng 15 km xuyên qua núi Thủy Xã để đưa nước vào hồ Nhật Nguyệt. Sau khi phát điện, nước thải sẽ được dẫn vào suối Thủy Lý (Shuili). Để vận chuyển vật liệu xây dựng nhà máy, tuyến đường sắt Tập Tập (Jiji) đã ra đời từ đó. [^15] Đập Thủy Xã (cao 30,3 mét) và đập Đầu Xã (cao 10,08 mét) bên bờ hồ là những cơ sở chính để nâng mực nước. Ngoài ra, giếng tràn gần đập Thủy Xã, có hình dạng như "giếng trời mắt ưng", là một thiết bị an toàn quan trọng; khi mực nước quá cao, nó sẽ xả lượng nước dư thừa để tránh tràn đập. [^16]
 
-Vào ban đêm khi nhu cầu điện thấp, hệ thống sử dụng điện dư để kéo nước từ khoang hồ xuống (Mỹ Hồ) trở lại Hồ Sao Mặt Trời (khoang lên); vào ngày lành năng cao, lại xả nước ra điện. Nhà mái Mỹ Trà có công suất lên tới 1.602 MW, thậm chí vượt trội so với nhà mái nguyên tinh.[^6] Cách hoạt động "lên xuống" này khiến mực nước hồ thay đổi gần 2 mét mỗi ngày. Hình dáng "chín con ếch trùm" được thiết kế ban đầu để giáo dục sinh thái, ngày nay đã trở thành chỉ số trực quan nhất của "thiếu nước" và "nhịp tim điện" trên toàn Đài Loan.[^7]
+Vào đêm khuya lúc nhu cầu điện thấp, hệ thống sử dụng điện dư thừa để bơm nước từ hồ dưới lên hồ Nhật Nguyệt (hồ trên); đến giờ cao điểm ban ngày, nước lại được xả xuống để phát điện. Công suất lắp đặt của nhà máy điện Minh Đàm lên tới 1.602 MW, thậm chí vượt qua cả Nhà máy Điện Hạt nhân số 1. [^6] Sự vận hành "lên xuống tuần hoàn" này khiến mực nước hồ Nhật Nguyệt có sự chênh lệch gần 2 mét mỗi ngày. Hình ảnh "Chín con ếch xếp tầng" (Jiū wā dié xiàng) ban đầu được thiết kế để tuyên truyền sinh thái, nhưng nay đã trở thành "chỉ số thiếu nước" và "nhịp đập phát điện" trực quan nhất Đài Loan. [^7]
 
-Đáng chú ý, vào năm 1944, nhà mái A bị tàu chiến Mỹ phá hủy, khiến hoạt động điện tạm ngừng. Gần đây, điện lực đã triển khai chương trình nâng cấp "phiên bản 2.0 của lưu trữ điện hút nhắc", với việc đắp cao 1,9 mét đập lên khoang hồ Mỹ Hồ, tăng dung tích lưu trữ thêm gần 1 triệu mét khối (khi đầy đủ đạt 7,9 triệu mét khối), dự kiến sẽ tăng thêm 22,23 triệu kWh điện mỗi năm, củng cố vai trò của Hồ Sao Mặt Trời như "pin lưu trữ điện hút nhắc lớn nhất" của quốc gia. Tổng công suất của nhà mái B và Mỹ Trà vẫn khoảng 2,6 GW, trong đó nhà mái Mỹ Trà một đơn vị có công suất 1.602 MW, cung cấp điện khoảng 2,4 tỷ kWh mỗi năm. Hoạt động lưu trữ khiến mực nước khoang hồ Mỹ Hồ thay đổi có thể lên tới 28 mét mỗi ngày, tạo nên cảnh quan "lụt nhỏ" địa phương.[^17] [^18]
+Đáng chú ý là vào năm 1944, Nhà máy Đại Quan số 1 từng bị quân Mỹ ném bom hư hại, khiến việc phát điện bị gián đoạn một thời gian. Những năm gần đây, Đài Điện (Taipower) đã thúc đẩy kế hoạch nâng cấp "Thủy điện tích năng phiên bản 2.0", nâng cao thân đập hồ Minh Hồ thêm 1,9 mét, tăng thêm gần 1 triệu tấn dung tích trữ (khi đầy đạt 7,9 triệu tấn), dự kiến mỗi năm có thể phát thêm 222,3 triệu kWh, củng cố hơn nữa vai trò "viên pin lớn nhất Đài Loan" của hồ Nhật Nguyệt. Tổng công suất lắp đặt của Nhà máy Đại Quan số 2 và nhà máy Minh Đàm vẫn đạt khoảng 2,6 GW, trong đó riêng nhà máy Minh Đàm là 1.602 MW, sản lượng điện hàng năm khoảng 2,4 tỷ kWh. Việc vận hành tích năng khiến mực nước hồ Minh Đàm (hồ dưới) thay đổi tới khoảng 28 mét mỗi ngày, tạo nên cảnh quan "thủy triều" cục bộ. [^17] [^18]
 
-| Tên công trình | Năm khởi công | Công suất | Vai trò                                                                         |
-| :------------- | :------------ | :-------- | :------------------------------------------------------------------------------ |
-| Nhà mái A      | 1934          | 110 MW    | Điện thủy truyền thống, khai sinh lịch sử điện Hồ Sao Mặt Trời                  |
-| Nhà mái B      | 1985          | 1.000 MW  | Lưu trữ điện hút nhắc, hợp tác với khoang hồ Mỹ Hồ                              |
-| Nhà mái Mỹ Trà | 1995          | 1.602 MW  | Nhà mái lưu trữ điện hút nhắc lớn nhất Đài Loan, trung tâm điều phối năng lượng |
+| Tên cơ sở             | Năm đưa vào hoạt động | Công suất lắp đặt | Vai trò                                                                      |
+| :-------------------- | :-------------------- | :---------------- | :--------------------------------------------------------------------------- |
+| Nhà máy Đại Quan số 1 | 1934                  | 110 MW            | Thủy điện truyền thống, mở đầu lịch sử phát điện hồ Nhật Nguyệt              |
+| Nhà máy Đại Quan số 2 | 1985                  | 1.000 MW          | Thủy điện tích năng, phối hợp với hồ Minh Hồ                                 |
+| Nhà máy điện Minh Đàm | 1995                  | 1.602 MW          | Nhà máy thủy điện tích năng lớn nhất Đài Loan, hạt nhân điều tiết năng lượng |
 
-### Văn hóa Thảo và đất của tổ tiên: Đảo Lalu và sự thay đổi
+### Văn hóa người Thao và vùng đất tổ linh: Sự biến đổi của đảo Lalu
 
-Hồ Sao Mặt Trời là đất của tổ tiên người Thảo, văn hóa và truyền thuyết của họ gắn liền với hồ nước này. Điều kỳ diệu nhất là truyền thuyết "theo dõi nai trắng": người Thảo nguyên quốc sinh sống ở đồng bằng Nam Nha hoặc Alishan, khi thùng thịt chạy theo nai trắng xuyên qua dãy núi trung tâm, cuối cùng đến Puzi (Thây Nhơn), nai nhảy xuống hồ, người Thảo phát hiện vùng này rất giàu cá, tôm, đất đai thịnh vượng, do đó định cư lại tại đó.[^19]
+Hồ Nhật Nguyệt là vùng đất cư trú của người Thao, văn hóa và truyền thuyết của họ gắn bó chặt chẽ với hồ nước này. Nổi tiếng nhất là "Truyền thuyết đuổi hươu trắng": tổ tiên người Thao vốn sống ở đồng bằng Gia Nam hoặc gần núi Alishan, do săn đuổi hươu trắng mà băng qua dãy núi Trung Ương, cuối cùng đến được Thổ Đình Tử (Puzi); khi con hươu trắng nhảy xuống hồ, tộc người phát hiện nơi đây cá tôm phong phú, đất đai màu mỡ nên đã định cư tại đây. [^19]
 
-Đảo Lalu (Lalu, cũ tên là Đảo Zha-Zia, Bờ Sáng Đảo) có vị trí đặc biệt trong văn hóa người Thảo, là đất của tổ tiên cao nhất, trên đảo có cây bàng đa biểu tượng cho tổ tiên nam. Lịch sử của đảo trải qua nhiều thay đổi: từng có người Thảo và người Hán cùng sinh sống, vào năm 1879 dịch bệnh khiến dân tộc này tịch tác (một số cho rằng người Hán sánh xóm 6 góc phá vỡ năng lực). Thời kỳ Nhật Bản, đảo này từng xây dựng Đền Jinguji. Khi mực nước tăng, diện tích đảo thu nhỏ lại, sau đại dịch 921 một phần còn lại bị sâu xuống. Người Thảo tích cực xin đòn lại quyền kiểm soát đất của tổ tiên, cuối cùng đặt lại tên gọi Lalu, và đưa tượng Phật thánh của người Thảo trên đảo Lalu về bờ, xây dựng Đình Long Phước, toàn bộ đảo bị cấm người thường lên đảo để tôn trọng tổ tiên.[^20] [^21]
+Đảo Lalu (Lalu, trước đây gọi là Châu Tử Dự, đảo Quang Hoa) có vị thế tối cao trong văn hóa người Thao, là vùng đất tổ linh cao nhất của họ; cây vối trên đảo tượng trưng cho tổ linh nam giới. Lịch sử của đảo đầy biến động: từng có người Thao và người Hán sinh sống, dịch bệnh năm 1879 khiến tộc người phải tản cư (có thuyết nói do đình Lục Giác của người Hán làm hỏng phong thủy). Thời kỳ Nhật thuộc, trên đảo từng có đền thờ Ngọc Đảo (Tamashima Jinja). Sau khi mực nước dâng cao, diện tích đảo bị thu hẹp, và một phần đã bị chìm sau trận động đất 921. Người Thao đã tích cực đấu tranh để khôi phục quyền kiểm soát vùng đất tổ linh, cuối cùng đổi tên chính thức thành Lalu, đồng thời di dời tượng Nguyệt Hạ Lão Nhân từ đảo Lalu về chùa Long Phượng bên bờ hồ; trên đảo hoàn toàn cấm người ngoài lên đảo để thể hiện sự tôn trọng đối với tổ linh. [^20] [^21]
 
-Văn hóa người Thảo còn nhiều điều độc đáo khác, như "giỏ tổ tiên" (chứa quần áo trang sức của tổ tiên) cần tôn trọng trong lễ sinh nhật. Thời kỳ Nhật Bản, biểu diễn "cười vang" trở thành điểm hấp dẫn du lịch, nhưng cũng mang lại áp lực du lịch hóa. Gần đây, trong thời kỳ khô, bờ hồ đã tái hiện lại "lễ hội cầu ngày" (lễ hội truyền thống của người Thảo) được nhà nhân văn ghi chép năm 1958, trên những đồng bằng khô, xây dựng lại hình ảnh xưa của bờ hồ. Lưu ý rằng thời kỳ Nhật Bản có nhận định "người Thảo là một nhánh của người Zhou", nhưng sự khác biệt về ngôn ngữ và nghi lễ rất rõ rệt, chỉ vào năm 2001 người Thảo mới được công nhận là dân tộc nguyên thủy số 10 của Đài Loan.[^22] [^23]
+Văn hóa người Thao còn nhiều nét độc đáo khác, ví dụ như giỏ tổ linh (dùng đựng quần áo, trang sức của tổ tiên) đều phải được tế lễ trong các nghi thức vòng đời. Thời Nhật thuộc, điệu múa "Chủy Âm" (tiếng chày) trở thành điểm nhấn du lịch, nhưng cũng mang lại áp lực thương mại hóa. Trong những năm hạn hán gần đây, bên bờ hồ đã tái hiện lại "Lễ xích đu" (nghi lễ truyền thống của người Thao) mà các nhà nhân học từng ghi chép vào năm 1958, được dựng trên phần đất khô lộ ra, tái hiện cảnh tượng ven hồ xưa kia. Đáng chú ý là trong thời Nhật thuộc từng có quan điểm "người Thao là một nhánh của người Trâu" (Tsou), nhưng sự khác biệt về ngôn ngữ và nghi lễ là rất rõ ràng; phải đến năm 2001, người Thao mới chính thức được công nhận là tộc người bản địa thứ 10 của Đài Loan. [^22] [^23]
 
-### Mực nước và chín con ếch trùm: Nhịp sống tự nhiên và chỉ số con người
+### Mực nước và hình ảnh Chín con ếch: Nhịp đập tự nhiên và chỉ số nhân tạo
 
-Chín con ếch trùm nằm trên đường đi bộ đầu hồ (giữa hồ Trà Vì và đảo Thảo), chín con đầu ếch trùm vào các mức nước khác nhau, con dưới cùng là 745,90 mét. Khi chín con ếch xuất hiện đầy, không nhất thiết phản ánh mức độ thiếu nước nghiêm trọng của hồ, thời điệm vẫn còn khoảng 60% dung tích lưu trữ, chủ yếu phản ánh sự thay đổi hàng ngày 1 đến 2 mét của lưu trữ điện hút nhắc và thời tiết mùa. Gần đây, các năm 2015, 2020, 2021, 2023, 2026 đều gặp nhiều lần chín con ếch trùm hoàn toàn và nền đất mềm nhỏ lại hiện ra, vào tháng 3 năm 2026 do mưa xuân ít, nhu cầu điện lớn, mực nước giảm xuống khoảng 741,6 đến 742 mét (hơn 6 mét so với mức đầy), điện lực cũng tận dụng opportunità này để thực hiện vệ sinh sâu và làm sạch hồ.[^7] [^24]
+Hình ảnh "Chín con ếch xếp tầng" nằm trên đường đi bộ Thủy Oa Đầu (giữa Đại Trúc Hồ và Ita Sha), đầu của chín con ếch tương ứng với các mức mực nước ở độ cao khác nhau, con thấp nhất là 745,90 mét. Khi cả chín con ếch lộ ra hoàn toàn, điều đó không có nghĩa là hồ Nhật Nguyệt đang thiếu nước nghiêm trọng; lúc này tỷ lệ trữ nước vẫn vào khoảng 60%, chủ yếu phản ánh sự chênh lệch mực nước 1 đến 2 mét mỗi ngày do thủy điện tích năng và tình trạng nước theo mùa. Những năm gần đây, vào các năm 2015, 2020, 2021, 2023, 2026, đã nhiều lần xuất hiện cảnh tượng chín con ếch lộ ra hoàn toàn và bùn dưới chân đế cũng bị lộ; vào cuối tháng 3 năm 2026, do thiếu mưa xuân và nhu cầu nước phát điện lớn, mực nước giảm xuống còn khoảng 741,6 đến 742 mét (cách mức đầy hơn 6 mét), Đài Điện cũng đã tranh thủ thời điểm này để tiến hành nạo vét bùn và làm sạch. [^7] [^24]
 
-### Hội thi bơi dài quốc tế và môi trường du lịch: Cân bằng bền vững
+### Bơi vượt vạn người và môi trường du lịch: Sự giằng co bền vững
 
-Mỗi năm, vào thời gian gần đây lịch âm tháng 8, Hồ Sao Mặt Trời sẽ đón nhận thời điểm ồn ào nhất — hội thi bơi dài quốc tế. Sự kiện bắt đầu từ năm 1983, ban đầu chỉ có 557 người tham gia, nhưng đã phát triển thành sự kiện quy mô quốc tế thu hút hàng chục nghìn người tham gia hàng năm. Vào năm 1995, hội thi này được ỷ quyền bởi Hội đồng Olympic Quốc tế như sự kiện bơi dài quy mô lớn nhất trên thế giới.[^8] [^9] Năm 2025, lần thứ 43 của hội thi đã đăng ký 24.736 người (bao gồm 361 người quốc tế và 130 người khuyết tật), đạt mức cao mới trong thời gian qua. Năm 2026, hội thi dự kiến sẽ được tổ chức vào tháng 9, với giới hạn đăng ký khoảng 20.000 người.[^25]
+Vào khoảng tháng Tám âm lịch hàng năm, hồ Nhật Nguyệt đón nhận khoảnh khắc náo nhiệt nhất — lễ bơi vượt vạn người. Hoạt động bắt đầu từ năm 1983 này ban đầu chỉ có 557 người tham gia, nay đã phát triển thành sự kiện quốc tế thu hút hàng vạn người mỗi năm. Năm 1995, hoạt động này còn được Ủy ban Olympic Quốc tế công nhận là hoạt động bơi đường dài quy mô lớn nhất thế giới. [^8] [^9] Tại kỳ lễ thứ 43 vào năm 2025, số người đăng ký đạt 24.736 người (bao gồm 361 vận động viên quốc tế từ 35 quốc gia và 130 vận động viên khuyết tật), lập kỷ lục mới trong những năm gần đây. Hoạt động năm 2026 dự kiến tổ chức vào tháng 9, với số lượng đăng ký giới hạn khoảng 20.000 người. [^25]
 
-Tuy nhiên, sự kiện này cũng mang lại thách thức môi trường. Các doanh nghiệp địa phương dù chào đón sương đông du lịch, nhưng các tổ chức môi trường và một số cư dân lại lo ngại, rất nhiều người trong thời gian ngắn sẽ gây tác động xấu đến chất lượng nước.[^10] Sự kéo dài giữa "lợi ích kinh tế du lịch" và "bền vững sinh thái" chính là minh chứng của ngày nay đối mặt với Hồ Sao Mặt Trời. Ngoài ra, kế hoạch tái thiết đất đai (1983) dẫn đến sự chia cốt đất người Thảo, phát triển kinh doanh (như khách sạn, dự án BOT) và xung đột với nghi lễ tổ tiên, một số phản đáo môi trường được chỉ trích không đánh giá đầy đủ tác động đến văn hóa người Thảo (như làm ảnh hưởng đến nghi lễ).[^26]
+Tuy nhiên, sự kiện này cũng mang lại những thách thức về môi trường. Dù các hộ kinh doanh địa phương hoan nghênh dòng khách du lịch, nhưng các nhóm bảo vệ môi trường và một bộ phận cư dân lại lo ngại về gánh nặng mà hàng vạn người đổ về trong thời gian ngắn gây ra cho chất lượng nước. [^10] Sự giằng co giữa "giá trị du lịch" và "bền vững sinh thái" chính là hình ảnh thu nhỏ của những gì hồ Nhật Nguyệt đang đối mặt ngày nay. Ngoài ra, việc quy hoạch lại đất đai (năm 1983) đã dẫn đến sự phân chia đất đai của người Thao; các dự án phát triển thương mại (như khách sạn, dự án BOT) cũng xung đột với việc thờ cúng tổ linh, và một số đánh giá tác động môi trường bị chỉ trích là chưa đánh giá đầy đủ ảnh hưởng đối với văn hóa người Thao (như gây gián đoạn nghi lễ). [^26]
 
-### Hậu sự: Giữa ngày và tháng
+### Dư âm: Giữa Nhật và Nguyệt
 
-"Núi nam, hồ tròn như ngày; núi bắc, hồ uốn luồn như nửa tháng." Thời kỳ Minh, nhà văn Cao Thị Sĩ Kiếu trong cuốn "Nhật Ký Hải Trà" từng mô tả như vậy về tên gọi của hồ nước này.[^11] Hồ Sao Mặt Trời cổ tên là Hồ Nước Sa Liên, Hồ Bờ Tắm Nước, Hồ Rồng. Trước chùa Bảo Quân có "đường dây năm trăm bậc" (366 bậc, mỗi bậc một mùa, viết các ngày mùa và các nhà văn danh hiệu), biểu tượng cho lời chúc may mắn tuổi trẻ.[^27]
+"Phía nam núi nước tròn như mặt trời, phía bắc núi nước cong như nửa vầng trăng." Tào Sĩ Quế (Cao Shigui) thời Thanh đã định nghĩa tên gọi của hồ nước này trong tác phẩm _Hoạn Hải Nhật Ký_ như vậy. [^11] Hồ Nhật Nguyệt xưa kia còn có các tên gọi khác như hồ Thủy Sa Liên, hồ Thủy Xã, hồ Long Hồ... Tại Văn Võ Miếu có "Đường đi bậc thang năm tháng" (366 bậc, mỗi bậc tượng một năm, khắc các tiết khí và danh nhân), tượng trưng cho lời chúc phúc của thời gian. [^27]
 
-Ngày nay, Hồ Sao Mặt Trời vẫn đổi màu trong khoảnh khắc bình minh và hoàng hôn, nhưng kỷ quan tưởng tượng núi rừng yên tĩnh đã từng bị xóa vào năm 1934. Đây là mạch sống năng lượng, là vết thương của dân tộc, và cửa hàng trưng bày du lịch. Nó thường xuyên cân bằng giữa nhu cầu điện, bền vững sinh thái và các lĩnh vực truyền thống của người Thảo. Khi chúng ta đứng bên bờ hồ, nhìn thấy đảo Lalu phủ bởng sương mù vào buổi sáng, chúng ta có thể thử nghe tiếng gọi từ 18,18 mét dưới mực nước — đó là tiếng gọi của tổ tiên người Thảo, cũng như nhịp tim điện của quốc gia này vẫn đang nhịp nháy. Khi thiếu nước, các tìm tòi cổ vật hoặc nghi lễ lại xuất hiện, nhắc nhở rằng dưới đáy hồ vẫn còn những khu tụ tập đã bị ngập và kỷ niệm.
+Hồ Nhật Nguyệt ngày nay vẫn thay đổi sắc màu giữa bình minh và hoàng hôn, nhưng hồ nước sâu thẳm tách biệt với thế giới kia đã chìm vào lịch sử từ năm 1934. Nó là động mạch của năng lượng, là vết sẹo của tộc người, và cũng là cửa sổ của du lịch. Nó thường xuyên phải tìm kiếm sự cân bằng giữa nhu cầu năng lượng, sự bền vững sinh thái và lãnh thổ truyền thống của người Thao. Khi chúng ta đứng tại bến tàu Thủy Xã lần tới, nhìn về phía đảo Lalu đang mờ ảo trong sương sớm, có lẽ chúng ta nên thử lắng nghe âm thanh dưới mực nước 18,18 mét kia — nơi đó có tiếng thì thầm của tổ linh người Thao, và cũng có nhịp đập điện năng không ngừng nghỉ của hòn đảo này. Khi hạn hán xảy ra, các di tích hay nghi lễ tái hiện như một lời nhắc nhở rằng dưới đáy hồ vẫn còn những khu định cư và ký ức đang bị nhấn chìm.
 
 ---
 
 ### Nguồn tham khảo
 
-[^1]: [Công trình thủy điện Hồ Sao Mặt Trời - Wikipedia](https://zh.wikipedia.org/zh-tw/%E6%97%A5%E6%9C%88%E6%BD%AD%E6%B0%B4%E5%8A%9B%E9%9B%BB%E6%B0%A3%E5%B7%A5%E4%BA%8B) — Bài viết Wikipedia
+[^1]: [Công trình thủy điện hồ Nhật Nguyệt - Wikipedia](https://zh.wikipedia.org/zh-tw/%E6%97%A5%E6%9C%88%E6%BD%AD%E6%B0%B4%E5%8A%9B%E9%9B%BB%E6%B0%A3%E5%B7%A5%E4%BA%8B) — Mục từ Wikipedia
 
-[^2]: [Thủy điện - Cơ quan quản lý khu vực thiên nhiên và du lịch Hồ Sao Mặt Trời](https://www.sunmoonlake.gov.tw/Guides/Articles?a=35) — Tham khảo nội dung bổ sung từ liên kết gốc
+[^2]: [Thủy điện - Ban quản lý Khu danh thắng quốc gia hồ Nhật Nguyệt](https://www.sunmoonlake.gov.tw/Guides/Articles?a=35) — Xem thêm dữ liệu bổ sung trong liên kết gốc
 
-[^3]: [Blue Dinh Nguyen "Kỷ Nước Sa Liên" bản gốc và dịch - Trung tâm Văn học ngôn ngữ Hán](https://cerclearning.tp.edu.tw/column/datapage/150) — Tham khảo nội dung bổ sung từ liên kết gốc
+[^3]: [Nguyên văn và bản dịch "Kỷ Thủy Sa Liên" của Lam Đỉnh Nguyên - Trung tâm Ngôn ngữ và Văn học Quốc ngữ](https://cerclearning.tp.edu.tw/column/datapage/150) — Xem thêm dữ liệu bổ sung trong liên kết gốc
 
-[^4]: [Người Thảo gần như tuyệt chủng, vấn đề chuyển giao văn hóa - Trang web Công việc khó khăn](https://www.coolloud.org.tw/node/6549) — Tham khảo nội dung bổ sung từ liên kết gốc
+[^4]: [Nguyên nhân khiến văn hóa người Thao đứng trước nguy cơ tuyệt chủng và khó khăn trong kế thừa - Kuulou Net](https://www.coolloud.org.tw/node/6549) — Xem thêm dữ liệu bổ sung trong liên kết gốc
 
-[^5]: [Hồ Sao Mặt Trời khi khô, nghi ngờ phát hiện tìm tòi của làng Bờ Tắm Nước người Thảo - Quỹ phát triển văn hóa nguyên thủy](https://www.ipcf.org.tw/-/News/Detail?newsId=20210315225337695) — Báo Báo Tự do báo cáo
+[^5]: [Hiện tượng hạn hán tại hồ Nhật Nguyệt làm lộ di tích nghi vấn là bản làng Thủy Xã của người Thao - Quỹ Sự nghiệp Văn hóa Bản địa](https://www.ipcf.org.tw/-/News/Detail?newsId=20210315225337695) — Xem thêm dữ liệu bổ sung trong liên kết gốc
 
-[^6]: [Nguyên lý và nhà mái Mỹ Trà điện hút nhắc - Trung tâm Năng lượng Đại học Quốc gia Hà Nội](http://ccsd.ntu.edu.tw/26032306933561122530/26) — Luận văn Đại học Quốc gia Hà Nội
+[^6]: [Nguyên lý thủy điện tích năng và nhà máy điện Minh Đàm - Trung tâm Năng lượng Đại học Quốc lập Đài Loan](http://ccsd.ntu.edu.tw/26032306933561122530/26) — Luận văn Đại học Quốc lập Đài Loan
 
-[^7]: [Chín con ếch trùm: Chứng nhận biến đổi mực nước điện hút nhắc Hồ Sao Mặt Trời - Wikipedia](https://zh.wikipedia.org/zh-tw/%E6%97%A5%E6%9C%88%E6%BD%AD#%E4%B9%9D%E8%9B%99%E7%96%8A%E5%83%8F) — Bài viết Wikipedia
+[^7]: [Hình ảnh Chín con ếch xếp tầng: Chứng nhân cho sự thay đổi mực nước thủy điện tích năng hồ Nhật Nguyệt - Wikipedia](https://zh.wikipedia.org/zh-tw/%E6%97%A5%E6%9C%88%E6%BD%AD#%E4%B9%9D%E8%9B%99%E7%96%8A%E5%83%8F) — Mục từ Wikipedia
 
-[^8]: [Bơi dài Hồ Sao Mặt Trời 2,8 nghìn người thi đấu kỷ lục - Báo Tạp chí Kinh tế](https://www.epochtimes.com/b5/12/9/5/n3675861.htm) — Báo Tạp chí Kinh tế báo cáo
+[^8]: [28.000 người bơi vượt hồ Nhật Nguyệt lập kỷ lục - Đại Kỷ Nguyên](https://www.epochtimes.com/b5/12/9/5/n3675861.htm) — Báo cáo của Đại Kỷ Nguyên Thời Báo
 
-[^9]: [2,8 nghìn người bơi dài Hồ Sao Mặt Trời, số người tham gia cao nhất lịch sử - Yahoo Tin tức](https://hk.news.yahoo.com/2-.-8%E8%90%AC%E4%BA%BA16%E6%97%A5%E6%B3%B3%E6%B8%A1%E6%97%A5%E6%9C%88%E6%BD%AD-%E5%8F%83%E8%B3%BD%E4%BA%BA%E6%95%B8%E6%AD%B7%E5%B9%B4%E4%B9%8B%E6%9C%80-115000192.html) — Yahoo Tin tức báo cáo
+[^9]: [28.000 người tham gia bơi vượt hồ Nhật Nguyệt, số lượng người dự thi cao nhất lịch sử - Yahoo News](https://hk.news.yahoo.com/2-.-8%E8%90%AC%E4%BA%BA16%E6%97%A5%E6%B3%B3%E6%B8%A1%E6%97%A5%E6%9C%88%E6%BD%AD-%E5%8F%83%E8%B3%BD%E4%BA%BA%E6%95%B8%E6%AD%B7%E5%B9%B4%E4%B9%8B%E6%9C%80-115000192.html) — Báo cáo của Yahoo News
 
-[^10]: [Người dân địa phương phản đối bơi dài Hồ Sao Mặt Trời: Ýnh hưởng đến chất lượng nước lần nữa làm tác động ba lần - Trung tâm Thông tin Môi trường](https://e-info.org.tw/node/104165) — Tham khảo nội dung bổ sung từ liên kết gốc
+[^10]: [Người địa phương phản đối lễ bơi vượt hồ Nhật Nguyệt: Ô nhiễm một lần thành ba lần - Trung tâm Thông tin Môi trường](https://e-info.org.tw/node/104165) — Xem thêm dữ liệu bổ sung trong liên kết gốc
 
-[^11]: [Cao Thị Sĩ Kiếu "Nhật Ký Hải Trà": Núi nam, hồ tròn như ngày; núi bắc, hồ uốn luồn như nửa tháng - Trích dẫn Wikipedia](https://zh.wikipedia.org/zh-tw/%E6%97%A5%E6%9C%88%E6%BD%AD#%E5%90%8D%E7%A8%B1%E5%85%B8%E6%95%85) — Bài viết Wikipedia
+[^11]: [Tào Sĩ Quế "Hoạn Hải Nhật Ký": Phía nam núi nước tròn như mặt trời, phía bắc núi nước cong như nửa vầng trăng - Trích dẫn Wikipedia](https://zh.wikipedia.org/zh-tw/%E6%97%A5%E6%9C%88%E6%BD%AD#%E5%90%8D%E7%A8%B1%E5%85%B8%E6%95%85) — Mục từ Wikipedia
 
-[^12]: [Hồ Sao Mặt Trời - Cơ quan quản lý khu vực thiên nhiên và du lịch Hồ Sao Mặt Trời](https://www.wra.gov.tw/cp.aspx?n=14717) — Tham khảo nội dung bổ sung từ liên kết gốc
+[^12]: [Hồ chứa nước Nhật Nguyệt - Cục Thủy lợi Bộ Kinh tế](https://www.wra.gov.tw/cp.aspx?n=14717) — Xem thêm dữ liệu bổ sung trong liên kết gốc
 
-[^13]: [Đồng bằng nổi người Thảo - Trung tâm Phát triển Văn hóa nguyên thủy Đài Loan](https://www.tacp.gov.tw/home02.aspx?ID=$1001&IDK=2&EXEC=L) — Tham khảo nội dung bổ sung từ liên kết gốc
+[^13]: [Ruộng nổi của người Thao - Trung tâm Phát triển Văn hóa Bản địa Đài Loan](https://www.tacp.gov.tw/home02.aspx?ID=$1001&IDK=2&EXEC=L) — Xem thêm dữ liệu bổ sung trong liên kết gốc
 
-[^14]: [Hồ Sao Mặt Trời khi khô, kỵ trên đá từ thời Minh xuất hiện - Báo Tự do](https://news.ltn.com.tw/news/life/breakingnews/3466606) — Báo Tự do báo cáo
+[^14]: [Bia mộ thời Đạo Quang tại hồ Nhật Nguyệt, học giả suy đoán là cổ vật, không loại trừ có mộ dưới lòng đất - Tự Do Thời Báo](https://news.ltn.com.tw/news/life/breakingnews/3518032) — Báo cáo về việc xuất hiện bia mộ năm Đạo Quang thứ 23 phía dưới ngọn hải đăng Thổ Đình Tử, Ita Sha sau khi mực nước giảm.
 
-[^15]: [Đường sắt đường sân bay xuyên thủy - Wikipedia](https://zh.wikipedia.org/zh-tw/%E9%9B%86%E9%9B%86%E7%B7%9A) — Bài viết Wikipedia
+[^15]: [Tuyến đường sắt Tập Tập - Wikipedia](https://zh.wikipedia.org/zh-tw/%E9%9B%86%E9%9B%86%E7%B7%9A) — Mục từ Wikipedia
 
-[^16]: [Giếng tràn nước Hồ Sao Mặt Trời - Bộ Giao thông Vận tải Quốc gia, Cơ quan quản lý khu vực thiên nhiên và du lịch Hồ Sao Mặt Trời](https://www.sunmoonlake.gov.tw/zh-tw/attractions/detail/210) — Tham khảo nội dung bổ sung từ liên kết gốc
+[^16]: [Giếng tràn hồ Nhật Nguyệt - Ban quản lý Khu danh thắng quốc gia hồ Nhật Nguyệt, Cục Du lịch Bộ Giao thông](https://www.sunmoonlake.gov.tw/zh-tw/attractions/detail/210) — Xem thêm dữ liệu bổ sung trong liên kết gốc
 
-[^17]: [Đắp cao đập khoang hồ Mỹ Trà, nâng cấp phiên bản 2.0 của điện hút nhắc - Báo Trung hữu](https://www.cna.com.tw/news/afe/202603200150.aspx) — Báo Trung hữu báo cáo
+[^17]: [Thủy điện tích năng Nhật Nguyệt 2.0! Hồ Minh Hồ tăng dung tích trữ - Tự Do Thời Báo](https://news.ltn.com.tw/news/life/breakingnews/5363378) — Báo cáo về việc Đài Điện nâng cao thân đập hồ Minh Hồ thêm 1,9 mét, tăng gần 1 triệu tấn dung tích trữ.
 
-[^18]: [Nhà mái điện hút nhắc Mỹ Trà - Công ty Điện lực Đài Loan](https://www.taipower.com.tw/tc/page.aspx?mid=238&cid=399&cchk=21974910-093f-427f-9462-171649969470) — Tham khảo nội dung bổ sung từ liên kết gốc
+[^18]: [Nhà máy thủy điện tích năng Minh Đàm - Công ty Điện lực Đài Loan](https://www.taipower.com.tw/tc/page.aspx?mid=238&cid=399&cchk=21974910-093f-427f-9462-171649969470) — Xem thêm dữ liệu bổ sung trong liên kết gốc
 
-[^19]: [Người Thảo - Wikipedia](https://zh.wikipedia.org/zh-tw/%E9%82%B5%E6%97%8F) — Bài viết Wikipedia
+[^19]: [Người Thao - Wikipedia](https://zh.wikipedia.org/zh-tw/%E9%82%B5%E6%97%8F) — Mục từ Wikipedia
 
-[^20]: [Đảo Lalu - Wikipedia](https://zh.wikipedia.org/zh-tw/%E6%8B%89%E9%AD%AF%E5%B3%B6) — Bài viết Wikipedia
+[^20]: [Đảo Lalu - Wikipedia](https://zh.wikipedia.org/zh-tw/%E6%8B%89%E9%AD%AF%E5%B3%B6) — Mục từ Wikipedia
 
-[^21]: [Đất của tổ tiên người Thảo Đảo Lalu - Ủy ban Văn hóa nguyên thủy](https://www.cip.gov.tw/portal/docList.html?CID=39D0D94D48F78A17) — Tham khảo nội dung bổ sung từ liên kết gốc
+[^21]: [Đảo Lalu, vùng đất tổ linh của người Thao - Ủy ban Bản địa](https://www.cip.gov.tw/portal/docList.html?CID=39D0D94D48F78A17) — Xem thêm dữ liệu bổ sung trong liên kết gốc
 
-[^22]: [Cười vang người Thảo - Cơ quan Tài sản Văn hóa Bộ Văn hóa](https://www.boch.gov.tw/home/zh-tw/culture/intangible/folk-arts/detail/132) — Tham khảo nội dung bổ sung từ liên kết gốc
+[^22]: [Điệu múa Chủy Âm của người Thao - Cục Di sản Văn hóa, Bộ Văn hóa](https://www.boch.gov.tw/home/zh-tw/culture/intangible/folk-arts/detail/132) — Xem thêm dữ liệu bổ sung trong liên kết gốc
 
-[^23]: [Người Thảo được công nhận là dân tộc nguyên thủy - Wikipedia](https://zh.wikipedia.org/zh-tw/%E9%82%B5%E6%97%8F#%E6%AD%B7%E5%8F%B2) — Bài viết Wikipedia
+[^23]: [Người Thao được công nhận là tộc người bản địa - Wikipedia](https://zh.wikipedia.org/zh-tw/%E9%82%B5%E6%97%8F#%E6%AD%B7%E5%8F%B2) — Mục từ Wikipedia
 
-[^24]: [Chín con ếch trùm toàn phái, điện lực tận dụng opportunità vệ sinh hồ - Báo Tin tức hợp nhất](https://udn.com/news/story/7325/7862550) — Báo Tin tức hợp nhất báo cáo
+[^24]: [Hình ảnh Chín con ếch xếp tầng lộ hoàn toàn, Đài Điện tranh thủ nạo vét bùn - United News Network](https://udn.com/news/story/7325/7862550) — Báo cáo của United News Network
 
-[^25]: [Báo cáo hội thi bơi dài quốc tế Hồ Sao Mặt Trời 2025 đăng ký cao mới - Bộ Du lịch](https://www.taiwan.net.tw/m1.aspx?sNo=0001017&id=12316) — Tham khảo nội dung bổ sung từ liên kết gốc
+[^25]: [Số người đăng ký lễ bơi quốc tế vạn người hồ Nhật Nguyệt năm 2025 lập kỷ lục mới - Cục Du lịch Bộ Giao thông](https://www.taiwan.net.tw/m1.aspx?sNo=0001017&id=12316) — Xem thêm dữ liệu bổ sung trong liên kết gốc
 
-[^26]: [Tranh cãi phát triển Hồ Sao Mặt Trời - Trung tâm Thông tin Môi trường](https://e-info.org.tw/node/104165) — Tham khảo nội dung bổ sung từ liên kết gốc
+[^26]: [Tranh chấp phát triển hồ Nhật Nguyệt - Trung tâm Thông tin Môi trường](https://e-info.org.tw/node/104165) — Xem thêm dữ liệu bổ sung trong liên kết gốc
 
-[^27]: [Đường dây năm trăm bậc trước chùa Bảo Quân - Cơ quan quản lý khu vực thiên nhiên và du lịch Hồ Sao Mặt Trời](https://www.sunmoonlake.gov.tw/zh-tw/attractions/detail/212) — Tham khảo nội dung bổ sung từ liên kết gốc
+[^27]: [Đường đi bậc thang năm tháng tại Văn Võ Miếu - Ban quản lý Khu danh thắng quốc gia hồ Nhật Nguyệt](https://www.sunmoonlake.gov.tw/zh-tw/attractions/detail/212) — Xem thêm dữ liệu bổ sung trong liên kết gốc
