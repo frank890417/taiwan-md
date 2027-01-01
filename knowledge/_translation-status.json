@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2027-01-01T11:39:01+08:00",
-    "zhCommitHead": "b29e292c23",
+    "lastUpdated": "2027-01-01T12:08:33+08:00",
+    "zhCommitHead": "b361c5be94",
     "totalZh": 1566,
     "activeLanguages": [
       "en",
@@ -37,8 +37,8 @@
       },
       "ko": {
         "total_zh": 1566,
-        "fresh": 1041,
-        "stale": 286,
+        "fresh": 1042,
+        "stale": 285,
         "metadata_stale": 36,
         "missing": 203,
         "orphan": 0
@@ -94527,8 +94527,8 @@
           "sourceContentHash": "sha256:217896ae4da3fb6a",
           "sourceBodyHash": "sha256:e6d8b2e2c7ae3771",
           "translatedAt": "2027-01-01T01:51:24.540137+00:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "b361c5be",
+          "translationLastModified": "2027-01-01T11:39:02+08:00",
           "inferred": false,
           "footnoteDefs": 51,
           "bytes": 91114,
@@ -281241,19 +281241,19 @@
         "ko": {
           "path": "ko/Culture/sky-lanterns-pingxi.md",
           "translatedFrom": "Culture/天燈.md",
-          "sourceCommitSha": "7112a42174",
-          "sourceContentHash": "sha256:8470312b4c27dab8",
-          "sourceBodyHash": "sha256:b3b8636ace4f1fd0",
-          "translatedAt": "2026-12-24T01:43:27.806940+00:00",
+          "sourceCommitSha": "c11680e457",
+          "sourceContentHash": "sha256:f026eb6500478d96",
+          "sourceBodyHash": "sha256:877c856abe071114",
+          "translatedAt": "2027-01-01T03:39:29.836292+00:00",
           "translationLastCommit": "9632c8af",
           "translationLastModified": "2026-12-24T11:16:00+08:00",
           "inferred": false,
-          "footnoteDefs": 36,
-          "bytes": 38954,
+          "footnoteDefs": 39,
+          "bytes": 44369,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "footnote-loss (39→36)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "es": {
           "path": "es/Culture/sky-lanterns-pingxi.md",
