@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2027-01-01T11:31:59+08:00",
-    "zhCommitHead": "5d37dd7a04",
+    "lastUpdated": "2027-01-01T11:39:01+08:00",
+    "zhCommitHead": "b29e292c23",
     "totalZh": 1566,
     "activeLanguages": [
       "en",
@@ -21,9 +21,9 @@
     "summary": {
       "en": {
         "total_zh": 1566,
-        "fresh": 1056,
+        "fresh": 1057,
         "stale": 272,
-        "metadata_stale": 32,
+        "metadata_stale": 31,
         "missing": 206,
         "orphan": 0
       },
@@ -79281,21 +79281,19 @@
         "en": {
           "path": "en/Society/taiwan-defense-modernization.md",
           "translatedFrom": "Society/台灣國防與軍事現代化.md",
-          "sourceCommitSha": "d4120119f9",
-          "sourceContentHash": "sha256:193dd7f5a2964590",
+          "sourceCommitSha": "c46006f78a",
+          "sourceContentHash": "sha256:b4f4125a005acc7f",
           "sourceBodyHash": "sha256:f41a2b4e05b739cb",
-          "translatedAt": "2026-12-30T16:43:04+08:00",
+          "translatedAt": "2027-01-01T03:32:34.427967+00:00",
           "translationLastCommit": "226dd64b",
           "translationLastModified": "2026-12-30T16:46:18+08:00",
           "inferred": false,
           "footnoteDefs": 30,
-          "bytes": 44854,
+          "bytes": 44550,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -0"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ja": {
           "path": "ja/Society/taiwan-defense-modernization.md",
@@ -94512,8 +94510,8 @@
           "sourceContentHash": "sha256:217896ae4da3fb6a",
           "sourceBodyHash": "sha256:e6d8b2e2c7ae3771",
           "translatedAt": "2027-01-01T01:38:56.751301+00:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "b29e292c",
+          "translationLastModified": "2027-01-01T11:32:00+08:00",
           "inferred": false,
           "footnoteDefs": 51,
           "bytes": 81037,
