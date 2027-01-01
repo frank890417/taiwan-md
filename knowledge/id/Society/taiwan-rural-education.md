@@ -98,11 +98,11 @@ Jika Taiwan masih membicarakan pendidikan pedesaran sebagai "mengirim semangat k
 
 **Bacaan Lanjutan:**
 
-- [Mengajar untuk Taiwan (TFT)](/society/taiwan-teaching-tft) — Jika Anda ingin lebih dekat dengan kelahiran, kontroversi, dan dampak sepuluh tahun dari organisasi TFT ini, artikel ini akan melengkapi konteks tokoh dan organisasi.
-- [Sistem Pendidikan dan Budaya Kelulusan](/society/education-system-culture) — Pendidikan pedesaran bukanlah masalah terisolasi; ia terkait erat dengan bagaimana Taiwan secara keseluruhan mendefinisikan prestasi, kelulusan, dan kesuksesan.
-- [Krisis Penurunan Populasi di Taiwan](/society/taiwan-population-crisis) — Banyak sekolah kecil di pedesaan tidak hanya menanggung tekanan kebijakan pendidikan, tetapi juga perubahan jangka panjang akibat hilangnya populasi lokal dan memudarnya komunitas.
-- [Gerakan Revitalisasi Bahasa Masyarakat Adang Taiwan](/culture/indigenous-language-revival) — Inti dari pendidikan masyarakat adat bukan hanya pada kemampuan akademik, tetapi juga apakah bahasa, budaya, dan dunia kehidupan mereka dapat diterima oleh sekolah dengan sungguh-sungguh.
-- [Sekolah Campuran (Zha School)](/society/mixed-schools) — Kelompok pembanding untuk pendidikan di luar sistem utama: tidak berada di pedesaan, melainkan diadakan di kawasan kreatif, namun sama seperti pendidikan pedesaran dalam menangani "kemungkinan belajar di luar narasi arus utama."
+- [Mengajar untuk Taiwan (TFT)](/id/society/teach-for-taiwan/) — Jika Anda ingin lebih dekat dengan kelahiran, kontroversi, dan dampak sepuluh tahun dari organisasi TFT ini, artikel ini akan melengkapi konteks tokoh dan organisasi.
+- [Sistem Pendidikan dan Budaya Melanjutkan Studi](/id/society/education-system-and-admissions-culture/) — Pendidikan pedesaan berkaitan erat dengan cara masyarakat Taiwan memaknai prestasi akademik, kesempatan melanjutkan studi, dan kesuksesan.
+- [Krisis Angka Kelahiran Rendah di Taiwan](/id/society/taiwan-low-birth-rate-crisis/) — Banyak sekolah kecil di pedesaan tidak hanya menanggung tekanan kebijakan pendidikan, tetapi juga perubahan jangka panjang akibat hilangnya populasi lokal dan memudarnya komunitas.
+- [Gerakan Revitalisasi Bahasa Penduduk Asli Taiwan](/id/culture/indigenous-language-revitalization-movement/) — Inti dari pendidikan masyarakat adat bukan hanya pada kemampuan akademik, tetapi juga apakah bahasa, budaya, dan dunia kehidupan mereka dapat diterima oleh sekolah dengan sungguh-sungguh.
+- [ZA SHARE (雜學校)](/id/society/za-share/) — Pameran pendidikan alternatif ini berlangsung di kawasan kreatif, bukan di daerah pedesaan, dan menjadi pembanding bagi pendidikan pedesaan. Keduanya membuka kemungkinan belajar di luar arus utama.
 
 ## Referensi
 
