@@ -1,16 +1,16 @@
 ---
-title: "Cơm nước dầu: Từ gạo nếp 'phong cách' đến món bánh lên trĩu trọng sinh mệnh của lễ miếng"
-description: "Năm 2026, trên con phố Đài Loan, một bát cơm nước dầu vẫn là lựa chọn hàng đầu cho nhiều người kỷ niệm ngày mới. Món ăn này, xuất phát từ truyền thống di capor người Hàn, đã phát triển trên Đài Loan thành sự giao thoa giữa vị mặn và ngọt 'tỷ lệ người lão', hòa quyện gạo nếp và củ cải đỏ thành lời chúc phong phú nhất cho gia đình Đài Loan tại các điểm chuyển mình của cuộc đời."
+title: 'Yóufàn: Từ món xôi "khoe giàu" đến món quà đầy tháng mang sức nặng của sự sống'
+description: 'Trên đường phố Đài Loan năm 2026, một bát yóufàn vẫn là lựa chọn hàng đầu để chúc mừng sinh linh mới. Món ăn bắt nguồn từ truyền thống di dân Hán tộc này đã tiến hóa tại Đài Loan thành hương vị giao thoa mặn ngọt, trở thành lời chúc trọn vẹn nhất cho các gia đình trong những cột mốc quan trọng của cuộc đời.'
 date: 2026-04-28
 category: 'Food'
 tags:
   [
-    'cơm nước dầu',
-    'lễ miếng',
-    'đồ ăn vặt Đài Loan',
-    'văn hóa ẩm thực',
+    'Yóufàn',
+    'quà đầy tháng',
+    'ẩm thực Đài Loan',
+    'văn hóa ăn uống',
     'gạo nếp',
-    'văn hóa tiệc tùng',
+    'văn hóa bàn tiệc (bàn chō)',
   ]
 subcategory: '小吃'
 author: 'Taiwan.md Contributors'
@@ -21,98 +21,101 @@ readingTime: 10
 curation: 'incubating'
 curationReason: 'thin'
 translatedFrom: 'Food/油飯.md'
-sourceCommitSha: '22286539e'
-sourceContentHash: 'sha256:9645370116faf0ce'
-sourceBodyHash: 'sha256:e335b1f6c8cbb675'
-translatedAt: '2026-11-05T04:11:46.705159+00:00'
+sourceCommitSha: 'c11680e457'
+sourceContentHash: 'sha256:e41540cceb3d85d1'
+sourceBodyHash: 'sha256:f089c21f86e2a3ed'
+translatedAt: '2027-01-01T08:53:04+08:00'
+translatedBy: 'ollama:gemma4:26b'
 ---
 
-> **Tóm tắt 30 giây:**
-> Cơm nước dầu là món ăn ngọt tươi nhất của gạo nếp Đài Loan, là 'mối liên lạc xã hội đầu tiên' trong nghi lễ đời người Hàn, là trung tâm của lễ miếng. Nguồn gốc từ sở thích năm múa của người di cập, trên đất Đài Loan phát triển thành phương pháp trộn ướp độc đáo và vị trí trong bữa tiệc tùng. Từ Lâm Hợp Phát 100 năm tuổi ở Đị Hà Đường đến Phong Khú Hương ở Nhiên Hù, món ăn này mang trọng nặng niềm khao khát của người Đài Loan đối với sự hoàn thiện và thu hoạch, đồng thời phản ánh sự khác biệt vị giác riêng qua văn hóa Hakka và Nam Hải.
+> **Tóm tắt trong 30 giây:**
+> Yóufàn là món ăn làm từ gạo nếp tiêu biểu nhất của Đài Loan, đóng vai trò là "tấm danh thiếp xã giao đầu tiên" trong các nghi lễ vòng đời của người Hán và là cốt lõi của quà tặng đầy tháng. Bắt nguồn từ phong tục lễ tết của những người di dân thời kỳ đầu, món ăn này đã phát triển kỹ thuật "trộn" độc đáo và vị thế quan trọng trong các bữa tiệc bàn chō (bàn tiệc truyền thống) tại Đài Loan. Từ cửa hàng Lâm Hợp Phát (Lín Hé fā) trăm năm tại phố Địch Hóa đến Yóufàn Phong Cốc (Fēng gǔ) ở Tân Trúc, món ăn này mang theo khát vọng về sự viên mãn và bội thu của người dân Đài Loan, đồng thời thể hiện những sắc thái hương vị khác biệt giữa văn hóa người Khách Gia và người Mân Nam.
 
-## I. Nguồn gốc: Từ túc hàng người di cập đến hương vị đất Đài Loan
+## I. Nguồn gốc: Từ hành trang di dân đến hương vị trên đất Đài
 
-Tâm linh của cơm nước dầu — gạo nếp — lịch sử có thể xác xuất ngược về thời kỳ nền văn minhhỏi nước của Nam Trung Quốc. Nhà văn lịch sử Cà Văn Tông và nhà sử học Ong Gia Tâm trong cuốn "Lịch sử ẩm thực Đài Loan" chỉ ra rằng văn hóa ẩm thực Đài Loan được hình thành sâu sắc bởi môi trường tự nhiên và biến đổi dân cư[^1]. Khi người Hakka và Nam Hải di cập đến Đài Loan trong thời Minh và Hán, sự thói quen ăn uống dựa trên gạo nếp và trộn chiên với chất béo cũng vang vọng.
+Linh hồn của yóufàn — gạo nếp — có lịch sử bắt nguồn từ nền văn minh lúa nước ở miền Nam Trung Quốc. Trong tác phẩm _Lịch sử ăn uống của Đài Loan_, nhà văn lịch sử Tào Minh Tông (Cáo Míng zōng) và học giả lịch sử Ông Giai Âm (Wēng Jiā yīn) đã chỉ ra rằng sự hình thành văn hóa ẩm thực Đài Loan chịu ảnh hưởng sâu sắc bởi sự đan xen giữa môi trường tự nhiên và những biến động di dân[^1]. Cùng với làn sóng di dân Mân Nam và Khách Gia vượt biển đến Đài Loan vào thời Minh - Thanh, thói quen ăn uống lấy gạo nếp làm nền tảng kết hợp với mỡ để trộn đều cũng theo đó bén rễ.
 
-Trong "Yây Nhân", người dịch ghi nhận: "Người Đài Loan sinh con, ba triều đại có thể đầy tháng, dùng gạo nếp hấp cơm, trộn với dầu mặn và cá voi…"[^2]. Điều này chứng minh rằng từ thế kỷ 9, cơm nước dầu đã được nâng lên không chỉ là thức uống no lòng mà còn là vật phẩm hiến tặng có nghi lễ. Trên đất nước này, cơm nước dầu hấp thụ củ cải đỏ địa phương, dầu mặn và gừng cũ, phát triển thành vị ngon xưa có phong cách "cổ điển Đài Loan".
+Liên Hoành (Lián Héng) từng đề cập trong tác phẩm _Nhã Ngôn_ (Yǎ yán): "Tục Đài Loan khi sinh con, vào ngày thứ ba hoặc đầy tháng, dùng gạo nếp đồ xôi, trộn với dầu mè, thịt lợn..."[^2]. Tác phẩm _Nhã Ngôn_ được đăng tải định kỳ trên tờ báo nhỏ _Tam Lục Cửu_ (Sān liù jiǔ xiǎo bào) vào năm 1932, cho thấy ít nhất là vào đầu những năm 1930, việc dùng yóufàn để chúc mừng sinh con đã được Liên Hoành ghi nhận là "tục Đài"[^11]. Yóufàn không chỉ dùng để ăn no mà còn là "món quà" gửi tặng người thân và bạn bè. Trên mảnh đất Đài Loan này, yóufàn đã hấp thụ các nguyên liệu địa phương như hành tím, dầu mè đen và gừng già, tiến hóa thành hương vị "cổ truyền kiểu Đài" khác biệt hoàn toàn so với quê hương gốc.
 
-## II. Không phải là bánh: Một cuộc nhầm lẫn về 'chất béo' và 'cách làm'
+## II. Không phải Mễ Cao: Một sự nhầm lẫn về "dầu mỡ" và "kỹ thuật"
 
-"Đây không phải là bánh à?" đây là câu hỏi thường thấy từ du khách nước ngoài. Nhưng trong logic của món ăn truyền thống, cơm nước dầu và bánh là hai đường song song khác nhau.
+"Đây không phải là Mễ Cao (mì cảo/xôi ngọt) sao?" Đây là thắc mắc thường gặp của nhiều du khách từ nơi khác đến. Tuy nhiên, theo logic của ẩm thực Đài Loan truyền thống, yóufàn và mễ cao là hai đường thẳng song song hoàn toàn khác biệt.
 
-Chìa khóa nằm ở "cách tham gia của chất béo". Cơm nước dầu (Oily Rice) tên gọi xác đáng, là khi gạo nếp đã hấp chín, dùng tay ấm trộn vào lượng lớn dầu mặn củ cải đỏ và xương ớt, khiến mỗi hạt gạo đều được bao bọc chặt chẽ bởi chất béo, tạo thành màu nâu óng ánh đẹp mắt[^3]. Trong khi đó, bánh của Tây Ninh thường dùng gạo nếp trắng hấp chín vào bát, rồi rưới lên xương ớt cắt múi, chất béo là "gắn ngoài" lên cơm.
+Chìa khóa nằm ở "cách thức tham gia của dầu mỡ". Yóufàn (Oily Rice) đúng như tên gọi, sau khi gạo nếp được đồ chín, người ta sẽ tranh thủ lúc còn nóng để trộn đều một lượng lớn mỡ hành tím, mỡ lợn và nước kho, khiến mỗi hạt gạo đều được bao bọc chặt chẽ bởi lớp dầu, tạo nên màu nâu trong suốt bắt mắt[^3]. Trong khi đó, món mễ cao thường thấy ở Đài Nam là sau khi đồ chín gạo nếp trắng sẽ múc ra bát, rồi mới rưới lên trên lớp thịt kho có lẫn những miếng mỡ béo ngậy; tức là dầu mỡ được "phụ trợ" bên ngoài cơm.
 
-📝 Ghi chú của người dẫn chương: Cơm nước dầu là "sự hòa hợp nội tại", bánh là "sự xếp chồng ngoại vi"; dù cùng là món ăn từ gạo nếp, hai món này lại có tính cách đối lập nhau — một yên tĩnh, một năng động.
+📝 Ghi chú của người giám tuyển: Yóufàn là "sự hòa quyện nội tại", còn mễ cao là "sự chồng chất bề mặt"; dù cả hai đều là món gạo nếp nhưng tính cách một tĩnh, một động.
 
-## III. Gạo nếp 'phong cách': Tại sao lễ miếng lại gửi cơm nước dầu?
+## III. Gạo nếp "khoe giàu": Tại sao đầy tháng lại tặng yóufàn?
 
-Trong nghi lễ truyền thống Đài Loan, khi trẻ sinh ra đủ tháng một (lễ miếng), gia đình sẽ chia sẻ cơm nước dầu cho bạn bè và người thân. Trong những thời kỳ thiếu thốn, việc này không chỉ là chia sẻ niềm vui mà còn là một phát triển tế bào "hiển thị giủu".
+Trong phong tục truyền thống tại Đài Loan, khi đứa trẻ tròn một tháng tuổi (đầy tháng), cha mẹ sẽ gửi yóufàn đến người thân và bạn bè. Trong thời đại vật chất còn thiếu thốn trước đây, đây không chỉ là việc chia sẻ niềm vui mà còn là một hình thức "phô diễn tài lực" ngầm định.
 
-1. **Tính hiếm có của gạo nếp**: Trong quá khứ, Đài Loan chủ yếu trồng gạo nếp, năng suất gạo nếp thấp hơn và giá cao hơn so với gạo thông thường, là nguyên liệu chỉ được dùng trong các ngày lễ để ăn uống[^4].
-2. **Giá trị của chất béo**: Cơm nước dầu sử dụng lượng lớn dầu heo hoặc dầu mặn, trong quá khứ đây là minh chứng cho sự thuận lợi gia đình, khả năng cung cấp thức ăn giàu năng lượng và dinh dưỡng cao.
-3. **Tận đầu gà**: Theo bản ghi nhớ văn hóa quốc gia, trước khoảng năm 1980 (xấp xỉ 1985), lễ miếng không có tận đầu gà. Tận đầu gà được đưa vào "hộp lễ miếng" như một biểu tượng "sức mạnh nam giới", chỉ dần phổ biến trong thập kỷ 1980[^5].
+1. **Sự quý hiếm của gạo nếp**: Thời xưa, Đài Loan chủ yếu trồng lúa tại lai (lúa địa phương), sản lượng gạo nếp ít và giá thành cao, là loại "hàng cao cấp" chỉ dành cho các dịp lễ tết[^4].
+2. **Sự quý giá của dầu mỡ**: Yóufàn sử dụng một lượng lớn mỡ lợn hoặc dầu mè; trong quá khứ, điều này đại diện cho gia cảnh khá giả, có khả năng cung cấp thực phẩm giàu calo và dinh dưỡng cao.
+3. **Việc thêm đùi gà**: Lấy ví dụ về Yóufàn Phong Cốc ở Tân Trúc, khi làm yóufàn đầy tháng hộ khách hàng vào những năm đầu, họ không cho thêm đùi gà, mãi đến khoảng năm 1985 mới bắt đầu đưa vào[^5].
 
-📝 Ghi chú của người dẫn chương: Cơm nước dầu lễ miếng là "tấm thẻ xã hội đầu tiên" của đứa trẻ trong cuộc đời, dùng độ dính của gạo nếp và hương thơm của chất béo, tuyên bố thế giới về sự thành công của một sinh mệnh mới.
+📝 Ghi chú của người giám tuyển: Yóufàn đầy tháng là "tấm danh thiếp xã giao" đầu tiên trong cuộc đời đứa trẻ; nó dùng độ dẻo của gạo nếp và hương thơm của dầu mỡ để tuyên cáo với thế giới về sự hiện diện của một sinh linh mới.
 
-## IV. Tỷ lệ bí mật của người lão: Tám phần mặn, hai phần ngọt
+## IV. Tỷ lệ ẩn giấu của người sành ăn: Tám phần mặn, hai phần ngọt
 
-Nhiều người không biết, truyền thống cơm nước dầu lễ miếng không chỉ có vị mặn. Trong quá khứ, cơm nước dầu lễ miếng thường được xếp trong đĩa tròn to, và tỷ lệ "tám phần mặn, ba phần ngọt" được thiết kế[^3].
+Nhiều người không biết rằng yóufàn đầy tháng truyền thống không chỉ có vị mặn. Yóufàn đầy tháng ngày xưa thường được bày trên đĩa lớn, trong đĩa sẽ được sắp xếp theo tỷ lệ "bảy phần mặn, ba phần ngọt"[^3].
 
-Cách ăn của người lão thường chấp một miếng bánh ngọt kèm với một ngụm cơm nước dầu mặn, tạo thành tỷ lệ vàng đồng "tám phần mặn, hai phần ngọt". Cách ăn này khiến vị mặn có độ phức tạp được nhấn mạnh bằng vị ngọt nhẹ nhàng, tạo nên hương vị thanh khiết, là quyền lợi chỉ dành cho người bố và người mẹ già.
+Cách ăn của những "người sành ăn" thế hệ trước là lấy một miếng mễ cao ngọt nhỏ ăn kèm với một miếng yóufàn mặn lớn, tạo thành tỷ lệ vàng "tám phần mặn, hai phần ngọt". Cách ăn này giúp các tầng hương vị mặn trở nên thanh tao hơn dưới sự tôn lên của vị ngọt nhẹ; hương vị giao thoa mặn ngọt tuyệt diệu này từng là đặc quyền mà chỉ cha mẹ và người lớn tuổi mới được thưởng thức.
 
-## V. Dấu ấn văn hóa của các dân tộc: Hương vị Nam Hải vs. Hakka
+## V. Dấu ấn hương vị tộc người: Mân Nam vs. Khách Gia
 
-Trên đất Đài Loan, cơm nước dầu không chỉ có một hình thức, mà các dân tộc khác nhau để lại dấu ấn văn hóa riêng trên gạo nếp.
+Tại Đài Loan, yóufàn không chỉ có một diện mạo duy nhất; các tộc người khác nhau đã khắc ghi những dấu ấn văn hóa riêng lên món cơm nếp này.
 
-- **Cơm nước dầu Nam Hải**: Tập trung vào hương vị "dầu mặn" và "củ cải đỏ". Thường dùng gạo nếp địa phương, kết hợp với hương hoa, sợi tơ và gừng tôm, mang vị Q bẻng và từng hạt rời rạc[^6].
-- **Cơm nước dầu Hakka (Cơm khô)**: Người Hakka ở vùng美濃 gọi đây là "cơm khô". Khác với cách làm Nam Hải, cơm Hakka thường để gạo nếp và các nguyên liệu riêng biệt, các nguyên liệu thường có củ cải khô (khoai tây), đậu phộng và hẹ, tạo vị khô ráo và mặn nhẹ[^7].
+- **Yóufàn kiểu Mân Nam**: Nhấn mạnh vào hương thơm của "dầu mè đen" và "hành tím". Thường chọn loại gạo nếp dài bản địa Đài Loan, kết hợp với nấm hương, thịt sợi và tôm khô đã được phi thơm, cho cảm giác ăn dai giòn (Q) và từng hạt cơm tách rời rõ rệt[^6].
+- **Yóufàn kiểu Khách Gia (Phạn can - Fàn gān)**: Người Khách Gia ở các vùng như Mỹ Nông gọi đây là "Phạn can". Khác với kiểu Mân Nam, cách làm của người Khách Gia thường xử lý riêng biệt gạo nếp và các nguyên liệu kèm theo; trong phần nguyên liệu thường thấy có củ cải khô (thái phố), đậu phụ khô và hẹ, tạo nên một hương vị khô ráo và thơm mặn đặc trưng[^7].
 
-## VI. Trong văn hóa tiệc tùng: "Mông dầu súp" của đầu bếp trọng tâm
+## VI. Linh hồn trong văn hóa bàn tiệc: "Mô du thang" của Tổng phổ sư
 
-Trong bữa tiệc tùng của Đài Loan, cơm nước dầu thường xuất hiện ở giai đoạn giữa sau, chịu trách nhiệm "no bụng".
+Trong các bữa tiệc "bàn chō" tại Đài Loan, yóufàn thường xuất hiện ở giai đoạn giữa hoặc cuối bữa tiệc, đảm nhận trọng trách "làm no bụng" thực khách.
 
-Đầu bếp trọng tâm (chủ bếp tiệc tùng) thường gọi nghề mình là "mông dầu súp", và cơm nước dầu chính là món ăn thách thức nhất về kỹ năng của đầu bếp. Gạo nếp phải hấp đến từng hạt rời rạc, trộn chiên cần lực đều đặn, chắc chắn mỗi hạt gạo đều hấp thụ siro nhưng không bị mềm. Trong quá khứ, nếu khách hàng không ăn hết, cơm nước dầu cũng là món ăn được yêu thích nhất để "đóng gói lại"[^8].
+Tổng phổ sư (đầu bếp chính của bàn tiệc) thường tự gọi nghề nghiệp của mình là "mô du thang" (người nấu canh mỡ), và yóufàn chính là món ăn thử thách nhất công lực của họ. Gạo nếp phải được đồ sao cho từng hạt tách rời, khi trộn phải dùng lực đều tay để đảm bảo mỗi hạt gạo đều thấm đẫm nước sốt nhưng không bị nát. Trong các bữa tiệc xưa, nếu khách ăn không hết, yóufàn cũng là món "mang về" được yêu thích nhất[^8].
 
-## VII. Cửa hàng cổ và dấu ấn địa phương
+## VII. Những cửa hàng trăm năm và dấu ấn địa phương
 
-Trên đất Đài Loan, cơm nước dầu cũng là truyền thống giao lưu văn hóa:
+Tại Đài Loan, yóufàn cũng là vật mang ký ức địa phương:
 
-- **Lâm Hợp Phát 100 năm tuổi ở Đị Hà Đường**: Thành lập năm 1894, ẩn náu tại chợ Tượng Lưu ở Đị Hà Đường. Cơm nước dầu của họ nổi tiếng với "hương vị nhẹ nhàng, chất lượng ổn định", là kỷ niệm chung của người Bắc Đài.
-- **Phong Khú Hương ở Nhiên Hù**: Chứng kiến sự thay đổi về nghi lễ lễ miếng ở khu vực Nhiên Hù. Trước đây, cư dân sẽ mang nguyên liệu đến cửa hàng để làm việc, phản ánh cấu trúc xã hội hỗ trợ lẫn nhau trong kỷ niệm đầu năm[^5].
-- **Cơm nước dầu 100 năm tuổi của Thủy Tây**: Kế thừa bốn thế hệ, kiên trì vật liệu nguyên chất và nồi đồng lớn, là người bảo vệ văn hóa cơm nước dầu miền Bắc Đài Loan[^10].
+- **Lâm Hợp Phát (Lín Hé fā) phố Địch Hóa**: Thành lập năm 1894, nằm trong chợ Vĩnh Lạc, Đại Đạo Đình. Yóufàn của tiệm nổi tiếng với "hương thơm nội hàm, chất lượng ổn định", là ký ức chung của người dân Đài Bắc cũ[^9].
+- **Yóufàn Phong Cốc (Fēng gǔ) Tân Trúc**: Chứng kiến sự thay đổi của phong tục đầy tháng tại khu vực Tân Trúc. Người dân thời kỳ đầu thường tự chuẩn bị nguyên liệu rồi gửi vào xưởng để làm hộ, phản ánh cấu trúc xã hội tương trợ lẫn nhau giữa hàng xóm láng giềng ngày trước[^5].
+- **Yóufàn trăm năm Du Ký (Yóu jì) Đào Viên**: Truyền qua bốn thế hệ, kiên trì với nguyên liệu thật và kỹ thuật đảo chảo lớn, là người bảo vệ văn hóa yóufàn tại miền Bắc Đài Loan[^10].
 
-## VIII. Thách thức và chuyển mình: Từ đĩa tròn đến thùng giấy, từ dầu mặn đến dầu olive
+## VIII. Thách thức và biến đổi: Từ đĩa tròn đến hộp giấy, từ nhiều dầu đến giảm dầu
 
-Kèm theo tiến bộ của thời đại, cơm nước dầu cũng đang đối mặt với những thách thức hiện đại.
+Cùng với sự thay đổi của thời đại, yóufàn cũng đối mặt với những thách thức hiện đại hóa.
 
-- **Áp lực sức khỏe**: Cơm nước dầu truyền thống có lượng calo cao, trong bối cảnh ý thức sức khỏe ngày càng cao, đã xuất hiện các phiên bản giảm dầu, thậm chí dùng dầu thực vật.
-- **Bình đẳng giới**: Trong quá khứ, quy tắc ẩn danh "cơm nước dầu cho nam, bánh cho nữ" đang bị xé nứt. Ngày nay, các bố mẹ ngày càng chọn chọn theo sở thích, thậm chí có nhiều cô gái chọn cơm nước dầu đầy trái tim cho lễ miếng của mình.
+- **Cân nhắc về sức khỏe**: Lượng calo cao của yóufàn truyền thống, trước xu hướng nâng cao ý thức sức khỏe hiện nay, đã bắt đầu xuất hiện các phiên bản giảm dầu, thậm chí sử dụng dầu thực vật.
+- **Bình đẳng giới**: Quy luật ngầm "tặng yóufàn cho bé trai, tặng bánh kem cho bé gái" đang dần tan biến. Cha mẹ hiện đại lựa chọn nhiều hơn dựa trên sở thích, thậm chí có rất nhiều món quà đầy tháng cho bé gái cũng chọn yóufàn đầy ấm áp.
 
-📝 Ghi chú của người dẫn chương: Khi cơm nước dầu không còn gắn liền với giới tính, nó lại trở lại bản chất của món ăn — một phần sẻ chia sẻ niềm vui về sinh mệnh mới mà không phân biệt giới tính.
+📝 Ghi chú của người giám tuyển: Khi yóufàn không còn gắn liền với giới tính, nó ngược lại đã trở về với bản chất của ẩm thực — một sự chia sẻ thuần túy niềm vui chào đón sinh linh mới, vượt qua mọi rào cản giới tính.
 
 **Đọc thêm**:
 
-- [Đồ ăn vặt Đài Loan](/vi/food/taiwanese-street-food) — Bối cảnh văn hóa đồ ăn vặt Đài Loan mà cơm nước dầu thuộc về
-- [Đồ ăn vặt đường phố Đài Loan](/vi/food/taiwan-specialty-home-cooking) — Vị trí và bối cảnh của cơm nước dầu trong văn hóa tiệc tùng
+- [Ẩm thực Đài Loan](/vi/food/taiwanese-street-food) — Bối cảnh văn hóa ẩm thực Đài Loan mà yóufàn thuộc về
+- [Món ăn thủ công Đài Loan (Shǒulù cài)](/vi/food/taiwan-specialty-home-cooking) — Vị trí kỹ thuật của yóufàn trong văn hóa bàn chō và bối cảnh tiệc tùng
 
 ## Tài liệu tham khảo
 
-[^1]: [Nguồn gốc của danh hiệu "Quốc gia ẩm thực" từ đâu đến? Cà Văn Tông × Ong Gia Tâm về lịch sử ẩm thực Đài Loan](https://www.taiwan-panorama.com/ch/Articles/Details?Guid=fda3af25-f111-4fed-a0aa-fc0bad03c846) — Bài phỏng vấn của tạp chí Taiwan Panorama với nhà văn lịch sử Cà Văn Tông và nhà sử học Ong Gia Tâm về quá trình hình thành văn hóa ẩm thực Đài Loan.
+[^1]: [Cái tên Vương quốc Ẩm thực từ đâu mà có? Cuộc tìm kiếm lịch sử thực phẩm của Tào Minh Tông × Ông Giai Âm](https://www.taiwan-panorama.com/ch/Articles/Details?Guid=fda3af25-f111-4fed-a0aa-fc0bad03c846) — Bài phỏng vấn tạp chí Quang Hoa Đài Loan với nhà văn lịch sử Tào Minh Tông và học giả lịch sử Ông Giai Âm về khảo cứu lịch sử hình thành văn hóa ẩm thực Đài Loan.
 
-[^2]: [Nguồn gốc của cơm nước dầu](https://vocus.cc/article/64cb008bfd89780001964ef4) — Bản ghi lại bằng Vocus của người viết nghiên cứu gốc trong "Yây Nhân" về nghi lễ lễ miếng cơm nước dầu của người Đài Loan từ thế kỷ 9.
+[^2]: [Nguồn gốc của yóufàn](https://vocus.cc/article/64cb008bfd89780001964ef4) — Vocus tổng hợp nguyên văn ghi chép trong _Nhã Ngôn_ của Liên Hoành về phong tục yóufàn vào ngày thứ ba/đầy tháng tại Đài Loan.
 
-[^3]: [Vai trò của cơm nước dầu trong văn hóa ẩm thực người Đài Loan? Nó là gì?](https://news.readmoo.com/2025/02/04/taiwanese-oily-rice/) — Báo chí Readmoo tổng hợp sự khác biệt về cách làm cơm nước dầu và bánh, cũng như tỷ lệ vị ngọt mặn truyền thống.
+[^3]: ["Yóufàn đóng vai trò quan trọng như thế nào trong văn hóa ăn uống của người Đài Loan?"](https://news.readmoo.com/2025/02/04/taiwanese-oily-rice/) — Readmoo tổng hợp sự khác biệt kỹ thuật giữa yóufàn và mễ cao, cũng như cách làm truyền thống về tỷ lệ mặn ngọt.
 
-[^4]: [【100 năm hạnh nhân 02】Từ nhập khẩu thời thuộc đến món ăn gia đình: Lịch sử gạo Đài Loan](https://www.instagram.com/p/DWqzScgDMj9/) — Tài khoản Instagram @frank890417 tổng hợp lịch sử gạo Đài Loan từ thời thuộc đến ngày nay, bao gồm giá cả và so sánh giữa gạo nếp và gạo thông thường.
+[^4]: [【Sóng lúa trăm năm 02】Từ nhập khẩu thời thuộc địa đến lương thực chính tại gia: Sự tiến hóa của gạo Đài Loan](https://www.instagram.com/p/DWqzScgDMj9/) — Instagram @frank890417 tổng hợp lịch sử gạo Đài Loan từ thời thuộc địa trở thành lương thực chính, bao gồm so sánh giá gạo nếp và lúa tại lai.
 
-[^5]: [Lễ miếng của người Nhiên Hù "Phong Khú Hương"](https://tcmb.culture.tw/zh-tw/detail?indexCode=Culture_Place&id=482375) — Bảo tàng Văn hóa Quốc gia ghi nhận lịch sử miệng của Phong Khú Hương ở Nhiên Hù, bao gồm sự xuất hiện của tận đầu gà vào lễ miếng vào những năm 1980.
+[^5]: [Quà đầy tháng của người Tân Trúc "Yóufàn Phong Cốc"](https://tcmb.culture.tw/zh-tw/detail?indexCode=Culture_Place&id=482375) — Kho lưu trữ ký ức văn hóa quốc gia ghi lại lịch sử truyền miệng về Yóufàn Phong Cốc, bao gồm việc tiệm bắt đầu cho thêm đùi gà vào yóufàn đầy tháng khoảng năm 1985.
 
-[^6]: [Mỗi người đều có vị trí riêng của gia đình — Vị trí Đài Loan](https://ryoritaiwan.fcdc.org.tw/columns/7550) — Bài viết về ẩm thực Đài Loan tổng hợp công thức và đặc điểm vị của cơm nước dầu Nam Hải.
+[^6]: [Hương vị quê hương riêng biệt của mỗi người — Vị Đài](https://ryoritaiwan.fcdc.org.tw/columns/7550) — Chuyên mục ẩm thực Đài Loan tổng hợp công thức gia vị và đặc điểm cảm giác của yóufàn kiểu Mân Nam.
 
-[^7]: [Người美濃 gọi gạo nếp là "cơm khô": Vị đặc sắc của cơm nước dầu Hakka](https://www.facebook.com/photo.php?fbid=183866703838240) — Giới thiệu về cách làm và nguyên liệu của cơm khô Hakka ở美濃 (củ cải khô, đậu phộng, hẹ).
+[^7]: [Người Mỹ Nông gọi cơm nếp là "Phạn can": Đặc sắc của yóufàn Khách Gia mới](https://www.facebook.com/photo.php?fbid=183866703838240) — Nhà hàng Mễ Nông Diêu giới thiệu sự khác biệt về kỹ thuật và nguyên liệu (củ cải khô, đậu phụ khô, hẹ) của món Phạn can Khách Gia.
 
-[^8]: [Bữa tiệc rực rỡ đến tận cuối! Hãy tham gia tiệc tùng!](https://www.taiwan-panorama.com/Articles/Details?Guid=76b6356f-4849-4a01-98a1-c17ca8c92c9d) — Báo chí Taiwan Panorama báo cáo sâu về vai trò của đầu bếp trọng tâm (mông dầu súp) và vị trí của cơm nước dầu trong bữa tiệc tùng.
+[^8]: [Tiệc tùng linh đình! Ăn bàn chō nào!](https://www.taiwan-panorama.com/Articles/Details?Guid=76b6356f-4849-4a01-98a1-c17ca8c92c9d) — Tạp chí Quang Hoa Đài Loan báo cáo chuyên sâu về vai trò của Tổng phổ sư (mô du thang) trong văn hóa bàn chō Đài Loan và vị thế của yóufàn trong bữa tiệc.
 
-[^9]: [Cơm nước dầu Lâm Hợp Phát 100 năm tuổi ở Đị Hà Đường: Món ăn lễ miếng cổ kính](https://feitravel.tw/p-5069953240/) — Ghi chép món ăn truyền thống 100 năm tuổi của Lâm Hợp Phát, ẩn náu tại chợ Tượng Lưu ở Đị Hà Đường.
+[^9]: [Yóufàn Lâm Hợp Phát phố Địch Hóa: Chuyên doanh yóufàn đầy tháng trăm năm](https://feitravel.tw/p-5069953240/) — Ghi chép ẩm thực chợ Vĩnh Lạc tổng hợp lịch sử cửa hàng chuyên doanh yóufàn đầy tháng trăm năm được thành lập năm 1894 tại Đại Đạo Đình.
 
-[^10]: [Bốn thế hệ cơm nước dầu 100 năm tuổi hương vị đậm đà](https://www.ttv.com.tw/info/view.asp?id=53283) — Tài liệu của truyền hình Đài Loan "Tìm kiếm cảm xúc văn hóa Đài Loan" về cơm nước dầu 100 năm tuổi của Thủy Tây, kế thừa bốn thế hệ với phương pháp chất lượng và kỷ niệm địa phương.
+[^10]: [Món ngon giá rẻ, thơm mặn đậm đà của Yóufàn trăm năm bốn thế hệ](https://www.ttv.com.tw/info/view.asp?id=53283) — Đài thị (TTV) trong chương trình "Tìm kiếm sức mạnh cảm động của Đài Loan" đưa tin về sự kiên trì kỹ thuật và ký ức địa phương của Yóufàn trăm năm Du Ký tại Đào Viên.
+
+[^11]: [Nhã Ngôn | Kho lưu trữ ký ức văn hóa quốc gia](https://tcmb.culture.tw/zh-tw/detail?indexCode=Culture_Object&id=600204) — _Nhã Ngôn_ vốn là chuyên mục của Liên Hoành trên tờ _Tam Lục Cửu_, bắt đầu từ năm 1932.
