@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2027-01-02T06:05:35+08:00",
-    "zhCommitHead": "2f9aced328",
+    "lastUpdated": "2027-01-02T06:13:04+08:00",
+    "zhCommitHead": "5bf309ca90",
     "totalZh": 1568,
     "activeLanguages": [
       "en",
@@ -77,24 +77,24 @@
       },
       "pt": {
         "total_zh": 1568,
-        "fresh": 1062,
-        "stale": 271,
+        "fresh": 1063,
+        "stale": 270,
         "metadata_stale": 31,
         "missing": 204,
         "orphan": 0
       },
       "hi": {
         "total_zh": 1568,
-        "fresh": 1020,
-        "stale": 302,
+        "fresh": 1021,
+        "stale": 301,
         "metadata_stale": 35,
         "missing": 211,
         "orphan": 0
       },
       "ar": {
         "total_zh": 1568,
-        "fresh": 1014,
-        "stale": 314,
+        "fresh": 1015,
+        "stale": 313,
         "metadata_stale": 30,
         "missing": 210,
         "orphan": 0
@@ -109,8 +109,8 @@
       },
       "de": {
         "total_zh": 1568,
-        "fresh": 1004,
-        "stale": 298,
+        "fresh": 1005,
+        "stale": 297,
         "metadata_stale": 59,
         "missing": 207,
         "orphan": 0
@@ -163366,19 +163366,19 @@
         "hi": {
           "path": "hi/People/park-min-seo.md",
           "translatedFrom": "People/朴旻曙.md",
-          "sourceCommitSha": "1553701c77",
-          "sourceContentHash": "sha256:9b7fc7c2dcfd2ba4",
-          "sourceBodyHash": "sha256:88c017dc32e26447",
-          "translatedAt": "2026-12-16T10:38:41.043080+00:00",
+          "sourceCommitSha": "98b1dca84e",
+          "sourceContentHash": "sha256:c32f2ca7992e342d",
+          "sourceBodyHash": "sha256:5db5d35c343c8df5",
+          "translatedAt": "2027-01-02T00:47:31+08:00",
           "translationLastCommit": "00cf6f86",
           "translationLastModified": "2026-12-16T19:15:28+08:00",
           "inferred": false,
-          "footnoteDefs": 1,
-          "bytes": 9799,
+          "footnoteDefs": 4,
+          "bytes": 8491,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "footnote-loss (4→1)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ar": {
           "path": "ar/People/park-min-seo.md",
@@ -221314,19 +221314,19 @@
         "de": {
           "path": "de/Food/zongzi-rice-dumpling.md",
           "translatedFrom": "Food/粽子.md",
-          "sourceCommitSha": "994ab45f81",
-          "sourceContentHash": "sha256:417f55638e009ac3",
-          "sourceBodyHash": "sha256:0a9c845f48a278d1",
-          "translatedAt": "2026-12-16T23:21:29.978828+00:00",
+          "sourceCommitSha": "f6a4893888",
+          "sourceContentHash": "sha256:4ddce053208b8cfd",
+          "sourceBodyHash": "sha256:99dd5dc40734babb",
+          "translatedAt": "2027-01-02T00:47:45+08:00",
           "translationLastCommit": "9288d2d0",
           "translationLastModified": "2026-12-17T08:28:01+08:00",
           "inferred": false,
-          "footnoteDefs": 12,
-          "bytes": 15084,
+          "footnoteDefs": 13,
+          "bytes": 16439,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "footnote-loss (13→12)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "th": {
           "status": "missing"
@@ -286098,21 +286098,19 @@
         "ar": {
           "path": "ar/Culture/jiaobei-divination-blocks.md",
           "translatedFrom": "Culture/擲筊.md",
-          "sourceCommitSha": "e70aa70f00",
-          "sourceContentHash": "sha256:f8a1e86f13d5a657",
-          "sourceBodyHash": "sha256:ef724755039c89a7",
-          "translatedAt": "2026-12-16T13:09:53+08:00",
+          "sourceCommitSha": "9c58724929",
+          "sourceContentHash": "sha256:59d1ab13eeb28409",
+          "sourceBodyHash": "sha256:c2e78222b16b63d5",
+          "translatedAt": "2027-01-02T00:47:36+08:00",
           "translationLastCommit": "99adcddd",
           "translationLastModified": "2026-12-16T13:44:44+08:00",
           "inferred": false,
           "footnoteDefs": 0,
-          "bytes": 11516,
+          "bytes": 11865,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+6 -6"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ru": {
           "path": "ru/Culture/jiaobei-divination-blocks.md",
@@ -289372,21 +289370,19 @@
         "pt": {
           "path": "pt/Culture/taiwanese-homophone-taboos.md",
           "translatedFrom": "Culture/台灣諧音禁忌文化.md",
-          "sourceCommitSha": "b3d91b836c",
-          "sourceContentHash": "sha256:d88f480a1e1f7ae0",
-          "sourceBodyHash": "sha256:ab7935ab2e6c6ed8",
-          "translatedAt": "2026-12-04T21:31:30.665836+00:00",
+          "sourceCommitSha": "9c58724929",
+          "sourceContentHash": "sha256:1165d51cf1bbc3f7",
+          "sourceBodyHash": "sha256:124274fcb5974834",
+          "translatedAt": "2027-01-02T00:47:26+08:00",
           "translationLastCommit": "c84fa685",
           "translationLastModified": "2026-12-25T14:34:19+08:00",
           "inferred": false,
           "footnoteDefs": 0,
-          "bytes": 8689,
+          "bytes": 8452,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 2,
-          "diffSummary": "+4 -7"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "hi": {
           "path": "hi/Culture/taiwanese-homophone-taboos.md",
