@@ -23,10 +23,10 @@ imageSource: 'https://commons.wikimedia.org/wiki/File:60%E5%85%83%E8%87%BA%E9%90
 readingTime: 10
 curation: 'incubating'
 translatedFrom: 'Food/台灣鐵路便當.md'
-sourceCommitSha: '28abca0209'
-sourceContentHash: 'sha256:49502c21eef4977a'
-sourceBodyHash: 'sha256:99086673f8517f78'
-translatedAt: '2026-11-28T20:59:29.086750+00:00'
+sourceCommitSha: '9352584231'
+sourceContentHash: 'sha256:f16cb15dc6ba86d8'
+sourceBodyHash: 'sha256:2cd483214ef6a924'
+translatedAt: '2027-01-01T08:33:06+00:00'
 ---
 
 > **Tóm tắt trong 30 giây:** Cơm hộp Đường sắt Đài Loan không phải là món ăn được làm ra theo phong cách "cổ điển" rồi mới đưa lên tàu; nó ban đầu là giải pháp cho những chuyến đi dài, sau đó mới trở thành một hương vị mang tính Đài Loan qua việc bán hàng tại sân ga, bày bán trên toa xe, kỹ thuật bảo quản và ký ức của nhiều thế hệ hành khách. Năm 1914 đã có thương nhân bán cơm hộp đường sắt tại sân ga; năm 1956, do tàu tốc hành không có toa ăn, nguyên mẫu món cơm sườn đã ra đời; và việc xử lý "chiên trước rồi hầm" vào năm 1961 cũng cố định hóa hương vị mà nhiều người nhận ra.[^1]
@@ -51,13 +51,13 @@ Cơm hộp đường sắt du nhập vào Đài Loan trong thời kỳ Nhật B�
 
 Tài liệu triển lãm của Ban Tổ chức Bảo tàng Đường sắt Quốc gia nhắc nhở rằng ẩm thực đường sắt chưa bao giờ chỉ là một chiếc hộp cơm: toa xe, dịch vụ trà nước, bán hàng tại sân ga, nhà hàng ga và chỗ ở đều nằm trong cùng một hệ thống dịch vụ di động. Cơm hộp là phần dễ mang đi nhất, do đó cũng là thứ dễ cô đọng toàn bộ hệ thống thành một vật thể nhất.[^3]
 
-Sự tổng hợp của StoryStudio chỉ ra rằng từ năm 1949, nhà hàng đường sắt tại các ga Cao Hùng, Đài Nam, Đài Trung, Đài Bắc và Tùng Sơn đã sản xuất cơm hộp để bán trên tàu. Năm 1960, bộ phận "Tiểu Doanh" (小營) được thành lập, tiếp tục tích hợp việc bán cơm hộp. Sự chuyển đổi này không chỉ đơn thuần là thêm một món ăn, mà là biến những thức ăn rời rạc tại sân ga thành vật phẩm cố định mà hành khách có thể mong đợi.[^4]
+Sự tổng hợp của StoryStudio chỉ ra rằng sau chiến tranh, nhà hàng đường sắt tại các ga Cao Hùng, Đài Nam, Đài Trung, Đài Bắc và Tùng Sơn đã sản xuất cơm hộp để bán trên tàu. [^4] Theo tài liệu lịch sử của ngành đường sắt, Bộ phận Dịch vụ Tiểu Doanh (小營服務部) được thành lập vào tháng 10 năm 1949. Tháng 1 năm 1950, đơn vị trở thành Văn phòng Dịch vụ Tiểu Doanh (小營服務所), rồi được tổ chức lại thành Văn phòng Dịch vụ Ăn uống và Đi lại (餐旅服務所) vào tháng 6 năm 1951.[^15] Sự chuyển đổi này không chỉ đơn thuần là thêm một món ăn, mà là biến những thức ăn rời rạc tại sân ga thành vật phẩm cố định mà hành khách có thể mong đợi.
 
 📝 **Ghi chú của Người biên tập:** "Từ Nhật Bản truyền đến, Đài Loan cải tiến" vẫn còn chưa đủ. Cách nói chính xác hơn là: hệ thống, tên gọi và một số hình thức có nguồn gốc từ Nhật Bản, nhưng thứ thực sự khiến nó trở thành nét thường nhật của Đài Loan là dịch vụ đường sắt sau chiến tranh, khả năng tiêu dùng của hành khách và khẩu vị địa phương đã cùng nhau tái tạo lại nó.
 
 ### Bộ phận Tiểu Doanh: Biến từng hộp cơm thành một dây chuyền cung ứng
 
-Bộ phận "Tiểu Doanh" được thành lập năm 1960, tầm quan trọng không nằm ở cái tên nghe giống một quán ăn nhỏ, mà là vì nó đã đưa cơm hộp từ việc bán lẻ rời rạc lên thành một dây chuyền cung ứng có thể quản lý. Nhà hàng phải chuẩn bị nguyên liệu, chế biến, đóng gói, rồi mới giao cơm hộp đến các điểm bán trên tàu và trong ga. Hành khách nhìn thấy một chiếc hộp, nhưng đằng sau đó là sự phối hợp nhịp nhàng của bếp ăn, vận chuyển, phục vụ toa xe và nhân viên nhà ga.[^4]
+Quá trình chuyển từ Bộ phận Tiểu Doanh sang Văn phòng Dịch vụ Ăn uống và Đi lại đã giúp tổ chức việc bán cơm hộp thành một chuỗi cung ứng có thể quản lý. Nhà hàng phải chuẩn bị nguyên liệu, chế biến, đóng gói, rồi mới giao cơm hộp đến các điểm bán trên tàu và trong ga. Hành khách nhìn thấy một chiếc hộp, nhưng đằng sau đó là sự phối hợp nhịp nhàng của bếp ăn, vận chuyển, phục vụ toa xe và nhân viên nhà ga.[^4]
 
 Điều này cũng giải thích tại sao cơm hộp đường sắt không thể chỉ được hiểu bằng "đặc sản địa phương". Hương vị của nó chắc chắn chịu ảnh hưởng của khẩu vị địa phương, nhưng trước hết nó phải tuân theo lịch trình tàu: trễ một phút có thể lỡ chuyến. Nếu kéo dài thêm thời gian, sườn và gạo sẽ bộc lộ vấn đề bảo quản. Tiêu chuẩn hóa cơm hộp không phải là xóa bỏ sự khác biệt địa phương, mà là đảm bảo mỗi hộp đến đúng giờ.[^12]
 
@@ -171,7 +171,7 @@ Cơm hộp Đường sắt Đài Loan còn sót lại không phải vì nó mãi
 
 [^3]: [Triển lãm hợp tác giữa Bảo tàng Đường sắt Đài - Nhật: Kế hoạch hợp tác trao đổi 「Phong cách Nhật × Hương vị Đài Loan Văn hóa ẩm thực đường sắt Đài Loan」](https://www.nrm.gov.tw/News_Content.aspx?n=3307&s=232598) — Bài viết triển lãm chính thức năm 2025 của Phòng Chuẩn bị Bảo tàng Đường sắt Quốc gia, ghi chép 188 bộ triển lãm và bối cảnh trưng bày về toa ăn, bán hàng rong, trà nước và khách sạn đường sắt.
 
-[^4]: [Đồ ăn hộp tàu hỏa Đài Loan bắt đầu bán từ khi nào?](https://storystudio.tw/article/gushi/railway-bento) — Bài viết năm 2018 của StoryStudio, tổng hợp ekiben Nhật Bản, bán đồ ăn hộp Đài Loan sau năm 1949, bộ phận nhỏ năm 1960, đồ ăn hộp các ga địa phương và bối cảnh bán hàng năm 2016.
+[^4]: [Đồ ăn hộp tàu hỏa Đài Loan bắt đầu bán từ khi nào?](https://storystudio.tw/article/gushi/railway-bento) — StoryStudio, 2018: Giới thiệu ekiben Nhật Bản, bán đồ ăn hộp Đài Loan sau chiến tranh, cơm hộp ở ga địa phương và doanh số năm 2016.
 
 [^5]: [Hộp đồ ăn hộp Đài Loan hình tròn làm bằng nhôm](https://collections.nmth.gov.tw/CollectionContent.aspx?a=132&rno=2010.019.1782) — Trang藏品 của Bảo tàng Lịch sử Quốc gia Đài Loan, ghi chép kích thước hộp cơm, huy hiệu cục, nhãn 「Cấm sử dụng tư nhân」, và sự thay đổi vật liệu như mảnh gỗ, nhôm, xốp, hộp giấy.
 
@@ -192,3 +192,5 @@ Cơm hộp Đường sắt Đài Loan còn sót lại không phải vì nó mãi
 [^13]: [TRA Rice Box corrugated boxes in TRA EMC610 20101203.jpg](https://commons.wikimedia.org/wiki/File:TRA_Rice_Box_corrugated_boxes_in_TRA_EMC610_20101203.jpg) — Trang hình ảnh Wikimedia Commons, ghi chép năm 2010 bên trong toa EMU600 chồng 12 thùng đồ ăn hộp Đài Loan, tác giả Solomon203, cấp phép CC BY-SA 3.0.
 
 [^14]: [Hương vị hoài niệm──Văn hóa hộp cơm trending trở lại](https://www.taiwan-panorama.com/Articles/Details?Guid=3cd2ae7a-f0e1-4aa2-8696-9af844ba112c&CatId=10&postname=%E6%87%B7%E8%88%8A%E7%9A%84%E6%BB%8B%E5%91%B3%E2%94%80%E2%80%94%E4%BE%BF%E7%95%B6%E6%96%87%E5%8C%96%E5%86%8D%E6%B5%81%E8%A1%8C) — Trương Mộng Ruỵ, 《Quang Hoa Đài Loan》, 2003, ghi chép năm 2000 hộp cơm hoài niệm đường sắt Đài Loan cung cấp giới hạn một nghìn hộp, bán hết trong hai mươi phút, hoạt động tổng cộng bán ra khoảng chín mươi nghìn hộp.
+
+[^15]: [Lịch sử Văn phòng Dịch vụ Ăn uống và Đi lại](https://www.railway.gov.tw/tra-tip-web/tip/file/a5dab406-5318-4153-9227-c6e4dc89ae4d#page=12) — Ấn phẩm ngành đường sắt, trang 22, ghi các mốc thành lập và tổ chức lại của Bộ phận Tiểu Doanh.

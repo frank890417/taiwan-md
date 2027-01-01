@@ -23,10 +23,10 @@ imageSource: 'https://commons.wikimedia.org/wiki/File:60%E5%85%83%E8%87%BA%E9%90
 readingTime: 10
 curation: 'incubating'
 translatedFrom: 'Food/台灣鐵路便當.md'
-sourceCommitSha: '28abca0209'
-sourceContentHash: 'sha256:49502c21eef4977a'
-sourceBodyHash: 'sha256:99086673f8517f78'
-translatedAt: '2026-11-28T22:03:54.726813+00:00'
+sourceCommitSha: '9352584231'
+sourceContentHash: 'sha256:f16cb15dc6ba86d8'
+sourceBodyHash: 'sha256:2cd483214ef6a924'
+translatedAt: '2027-01-01T08:33:06+00:00'
 ---
 
 > **30-Sekunden-Überblick:** Das Taiwan Railways Bento wurde nicht erst als „traditionelles Gericht“ in den Zug gelegt; es war zuerst eine Lösung für Langstreckenreisen und entwickelte sich dann durch Verkaufsstellen am Bahnsteig, im Waggon, durch Haltbarkeitstechniken und die Erinnerungen der Generationen zu einem taiwanesischen Geschmack. Bereits 1914 verkauften Händler Bento an den Bahnhöfen; 1956 führte der Schnellzug ohne Speisewagen das Prototypgericht mit Rippchen ein; 1961 stabilisierte die Behandlung „zuerst frittiert, dann geschmort“ viele vertraute Geschmäcker. [^1]
@@ -51,13 +51,13 @@ Das Eisenbahn-Bento, das während der japanischen Kolonialzeit nach Taiwan einge
 
 Ausstellungsunterlagen des Nationalen Eisenbahnmuseums erinnern daran, dass die Eisenbahngastronomie nie nur eine Brotdose war: Speisewagen, Teeservice, Verkäufe am Bahnsteig, Bahnhofsrestaurants und Unterkünfte bildeten ein zusammenhängendes Mobilitätsangebot. Das Bento war der leichteste Teil, weshalb es das gesamte System in einem Objekt komprimierte. [^3]
 
-Die Zusammenstellung von StoryStudio weist darauf hin, dass die Taiwan Railways ab 1949 Bento in Restaurants an Bahnhöfen wie Kaohsiung, Tainan, Taichung und Taipei herstellte und diese in den Waggon verkaufte. Die Gründung der „Kleine Betriebsabteilung“ im Jahr 1960 integrierte den Verkauf weiter. Dieser Wandel war nicht nur die Hinzufügung eines Gerichts, sondern die Umwandlung loser Bahnhofsessen in ein festes Produkt, das Reisende erwarten konnten. [^4]
+Die Zusammenstellung von StoryStudio weist darauf hin, dass die Taiwan Railways nach dem Krieg Bento in Restaurants an Bahnhöfen wie Kaohsiung, Tainan, Taichung und Taipei herstellte und diese in den Waggon verkaufte. [^4] Laut einer Publikation der Eisenbahn wurde die Xiaoying-Serviceabteilung (小營服務部) im Oktober 1949 gegründet. Sie wurde im Januar 1950 zum Xiaoying-Servicebüro (小營服務所) und im Juni 1951 zum Amt für Gastronomie und Reiseservice (餐旅服務所). [^15] Dieser Wandel war nicht nur die Hinzufügung eines Gerichts, sondern die Umwandlung loser Bahnhofsessen in ein festes Produkt, das Reisende erwarten konnten.
 
 📝 **Kuratorische Anmerkung:** „Aus Japan importiert und in Taiwan verbessert“ ist zu simpel. Präziser gesagt: Das System, der Name und einige Formen stammen aus Japan; was es zum alltäglichen Teil Taiwans gemacht hat, war die Neuerschaffung durch den Nachkriegsbetrieb der Eisenbahn, die Konsumfähigkeit der Reisenden und die lokalen Geschmäcker.
 
 ### Die Kleine Betriebsabteilung: Vom losen Verkauf zur Lieferkette
 
-Die „Kleine Betriebsabteilung“, gegründet 1960, ist nicht wegen ihres Namens wichtig (der wie ein kleines Restaurant klingt), sondern weil sie das Bento vom losem Verkauf in eine verwaltbare Lieferkette überführte. Das Restaurant musste zuerst Zutaten vorbereiten, zubereiten und verpacken, bevor die Bento an Züge und Verkaufsstellen im Bahnhof geliefert wurden. Die Reisenden sahen eine Box, aber dahinter stand ein koordiniertes Ergebnis aus Küche, Transport, Zugbetrieb und Stationsdienst. [^4]
+Die Entwicklung von der Xiaoying-Serviceabteilung zum Amt für Gastronomie und Reiseservice half, den Bento-Verkauf in eine geregelte Lieferkette zu überführen. Das Restaurant musste zuerst Zutaten vorbereiten, zubereiten und verpacken, bevor die Bento an Züge und Verkaufsstellen im Bahnhof geliefert wurden. Die Reisenden sahen eine Box, aber dahinter stand ein koordiniertes Ergebnis aus Küche, Transport, Zugbetrieb und Stationsdienst. [^4]
 
 Dies erklärt auch, warum das Eisenbahn-Bento nicht nur als „lokales Spezialgericht“ verstanden werden kann. Obwohl der Geschmack von lokalen Geschmäckern beeinflusst wurde, musste es zuerst den Fahrplan befolgen: Eine Minute zu spät und man verpasst einen Zug. Bei zu viel Zeit würde Rippchen und Reis Probleme mit der Haltbarkeit bekommen. Die Standardisierung des Bento bedeutete nicht die Auslöschung lokaler Unterschiede, sondern die Gewährleistung, dass jede Box pünktlich ankam.
 
@@ -171,7 +171,7 @@ Das Taiwan Railways Bento bleibt nicht, weil es immer gleich war, sondern weil j
 
 [^3]: [Kooperationsprojekt zwischen dem Japan Railway Museum und Taiwan: Austausch-Sonderausstellung „Wafū × Taiwei – Die Esskultur der taiwanischen Eisenbahn“](https://www.nrm.gov.tw/News_Content.aspx?n=3307&s=232598) — Offizieller Ausstellungsartikel des Vorbereitungsbüros des National Railway Museum aus dem Jahr 2025; dokumentiert den Kontext von 188 Exponaten sowie die Präsentation von Speisewagen, Straßenverkäufern, Tee-Service und Eisenbahnherbergen.
 
-[^4]: [Wann begann der Verkauf von Taiwan Railway Bento?](https://storystudio.tw/article/gushi/railway-bento) — Artikel von StoryStudio aus dem Jahr 2018; fasst die Entwicklung vom japanischen Ekiben über den Verkauf von Taiwan Railway Bento nach 1949, die kleinen Betriebsabteilungen in den 1960er Jahren bis hin zu lokalen Bahnhof-Bento und dem Absatzkontext im Jahr 2016 zusammen.
+[^4]: [Wann begann der Verkauf von Taiwan Railway Bento?](https://storystudio.tw/article/gushi/railway-bento) — StoryStudio, 2018: Japanische Ekiben, Verkauf von Taiwan Railway Bento nach dem Krieg, lokale Bahnhofsbentos und der Absatz im Jahr 2016.
 
 [^5]: [Runde Aluminium-Bento-Box der Taiwan Railway](https://collections.nmth.gov.tw/CollectionContent.aspx?a=132&rno=2010.019.1782) — Sammlungsseite des National Taiwan Museum of History; dokumentiert Boxgrößen, das Behördenemblem, die Markierung „Nicht für den Privatgebrauch bestimmt“ sowie Materialänderungen von Holzspänen über Aluminium und Styropor bis hin zu Pappschachteln.
 
@@ -192,3 +192,5 @@ Das Taiwan Railways Bento bleibt nicht, weil es immer gleich war, sondern weil j
 [^13]: [TRA Rice Box corrugated boxes in TRA EMC610 20101203.jpg](https://commons.wikimedia.org/wiki/File:TRA_Rice_Box_corrugated_boxes_in_TRA_EMC610_20101203.jpg) — Wikimedia Commons Bildseite; zeigt 12 gestapelte Taiwan Railway Bento-Kartons im Inneren eines EMU600-Wagens im Jahr 2010, Autor Solomon203, lizenziert unter CC BY-SA 3.0.
 
 [^14]: [Ein nostalgischer Geschmack – Die Renaissance der Bento-Kultur](https://www.taiwan-panorama.com/Articles/Details?Guid=3cd2ae7a-f0e1-4aa2-8696-9af844ba112c&CatId=10&postname=%E6%87%B7%E8%88%8A%E7%9A%84%E6%BB%8B%E5%91%B3%E2%94%80%E2%80%94%E4%BE%BF%E7%95%B6%E6%96%87%E5%8C%96%E5%86%8D%E6%B5%81%E8%A1%8C) — Chang Meng-rui, „Taiwan Guanghua“, 2003; dokumentiert die limitierte Ausgabe von 1.000 nostalgischen Eisenbahn-Bentos im Jahr 2000, die innerhalb von 20 Minuten ausverkauft waren, sowie einen Gesamtabsatz von etwa 90.000 Stück während der Aktion.
+
+[^15]: [Geschichte des Amts für Gastronomie und Reiseservice](https://www.railway.gov.tw/tra-tip-web/tip/file/a5dab406-5318-4153-9227-c6e4dc89ae4d#page=12) — Publikation der Eisenbahn, Seite 22, mit den Daten zur Gründung und zu den Umbenennungen der Xiaoying-Serviceabteilung.

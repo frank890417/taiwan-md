@@ -23,10 +23,10 @@ imageSource: 'https://commons.wikimedia.org/wiki/File:60%E5%85%83%E8%87%BA%E9%90
 readingTime: 10
 curation: 'incubating'
 translatedFrom: 'Food/台灣鐵路便當.md'
-sourceCommitSha: '28abca0209'
-sourceContentHash: 'sha256:49502c21eef4977a'
-sourceBodyHash: 'sha256:99086673f8517f78'
-translatedAt: '2026-11-28T21:53:43.288351+00:00'
+sourceCommitSha: '9352584231'
+sourceContentHash: 'sha256:f16cb15dc6ba86d8'
+sourceBodyHash: 'sha256:2cd483214ef6a924'
+translatedAt: '2027-01-01T08:33:06+00:00'
 ---
 
 > **30-second overview:** The Taiwan Railway (TR) bento was not first made into a "retro flavor" before being placed on the railway; it was first a solution for long-distance travel, and only later, through platform hawking, carriage sales, preservation technology, and the memories of generations of passengers, did it become a taste identified as Taiwanese. In 1914, merchants were already selling railway bentos on platforms; in 1956, the Express had no dining car, which catalyzed the prototype of the spare rib and vegetable rice; in 1961, the "fried first, then braised" method solved preservation issues and fixed the flavor many recognize. [^1]
@@ -51,13 +51,13 @@ Railway bentos introduced to Taiwan during the Japanese colonial period carried 
 
 Exhibition materials from the National Taiwan Museum of Railways Preparatory Office remind us that railway dining was never just a rice box: dining cars, tea service, platform hawking, station restaurants, and accommodations were all part of the same mobile service system. The bento was the easiest part to take away, and thus the easiest way to condense the entire system into a single object. [^3]
 
-StoryStudio's compilation indicates that starting in 1949, TR produced bentos in railway restaurants at stations such as Kaohsiung, Tainan, Taichung, Taipei, and Songshan, transporting them to carriages for sale. In 1960, the "Xiaoying" (Small Camp) department was established to further integrate bento sales. This transformation was not merely adding a dish, but turning scattered platform food into a fixed object passengers could anticipate. [^4]
+StoryStudio's compilation indicates that after the war, TR produced bentos in railway restaurants at stations such as Kaohsiung, Tainan, Taichung, Taipei, and Songshan, transporting them to carriages for sale. [^4] According to the railway’s published history, the Xiaoying Service Department (小營服務部) opened in October 1949, became the Xiaoying Service Office (小營服務所) in January 1950, and was reorganized as the Catering and Travel Services Office (餐旅服務所) in June 1951. [^15] This transformation was not merely adding a dish, but turning scattered platform food into a fixed object passengers could anticipate.
 
 📝 **Curator's Note:** "Brought from Japan, improved in Taiwan" is still too simplistic. A more precise statement is: the system, name, and some forms had Japanese origins, but what truly made it a Taiwanese daily routine was the post-war railway service, passenger purchasing power, and local tastes reworking it together.
 
 ### The "Xiaoying" Department: Turning Individual Bentos into a Supply Line
 
-The "Xiaoying" department, established in 1960, was important not because the name sounded like a small restaurant, but because it moved bento sales from scattered vending to a manageable supply line. Restaurants had to prepare ingredients, cook, box, and then deliver the bentos to trains and in-station sales points. What passengers saw was a box; behind it was the result of kitchens, transport, train attendants, and station staff synchronizing their efforts. [^4]
+The transition from the Xiaoying department to the Catering and Travel Services Office helped organize bento sales into a manageable supply line. Restaurants had to prepare ingredients, cook, box, and then deliver the bentos to trains and in-station sales points. What passengers saw was a box; behind it was the result of kitchens, transport, train attendants, and station staff synchronizing their efforts. [^4]
 
 This also explains why railway bentos cannot be understood solely as "local specialties." While their flavors were indeed influenced by local tastes, they had to first obey the train schedule: being one minute late might mean missing a train. Leaving it for too long exposed preservation issues with the spare rib and rice. Standardization did not eliminate local differences; it first ensured that every box arrived at the correct time.
 
@@ -171,7 +171,7 @@ The TR bento remains not because it is always the same, but because every genera
 
 [^3]: [Taiwan-Japan Railway Museum Collaborative Project: "Japanese Style × Taiwanese Flavor: An Exchange Cooperation Exhibition on Taiwan Railway Food Culture"](https://www.nrm.gov.tw/News_Content.aspx?n=3307&s=232598) — An official 2025 exhibition article from the National Railway Museum Preparatory Office, documenting 188 sets of exhibits and the display context of dining cars, street vending, tea service, and railway inns.
 
-[^4]: [When did Taiwan Railway Bento start being sold?](https://storystudio.tw/article/gushi/railway-bento) — A 2018 article from StoryStudio, summarizing Japanese Ekiben, the sale of TRA bento after 1949, small depot operations in 1960, local station bentos, and sales trends through 2016.
+[^4]: [When did Taiwan Railway Bento start being sold?](https://storystudio.tw/article/gushi/railway-bento) — StoryStudio (2018): Japanese ekiben, postwar TRA bento sales, local station bentos, and sales in 2016.
 
 [^5]: [Aluminum Round TRA Bento Box](https://collections.nmth.gov.tw/CollectionContent.aspx?a=132&rno=2010.019.1782) — A collection page from the National Taiwan Museum of History, documenting bento box dimensions, agency emblems, "Do Not Use Privately" markings, and material changes including wood veneer, aluminum, polystyrene, and paper boxes.
 
@@ -192,3 +192,5 @@ The TR bento remains not because it is always the same, but because every genera
 [^13]: [TRA Rice Box corrugated boxes in TRA EMC610 20101203.jpg](https://commons.wikimedia.org/wiki/File:TRA_Rice_Box_corrugated_boxes_in_TRA_EMC610_20101203.jpg) — A Wikimedia Commons image page, documenting 12 boxes of TRA bento stacked inside an EMU600 carriage in 2010; author Solomon203, licensed under CC BY-SA 3.0.
 
 [^14]: [A Taste of Nostalgia: The Resurgence of Bento Culture](https://www.taiwan-panorama.com/Articles/Details?Guid=3cd2ae7a-f0e1-4aa2-8696-9af844ba112c&CatId=10&postname=%E6%87%B7%E8%88%8A%E7%9A%84%E6%BB%8B%E5%91%B3%E2%94%80%E2%80%94%E4%BE%BF%E7%95%B6%E6%96%87%E5%8C%96%E5%86%8D%E6%B5%81%E8%A1%8C) — Chang Meng-rui, "Taiwan Glory," 2003, recording that in 2000, a limited supply of 1,000 nostalgic Taiwan Railway bentos sold out within twenty minutes of release, with the total activity selling approximately 90,000 units.
+
+[^15]: [History of the Catering and Travel Services Office](https://www.railway.gov.tw/tra-tip-web/tip/file/a5dab406-5318-4153-9227-c6e4dc89ae4d#page=12) — Railway publication, page 22, documenting the dates of the Xiaoying department’s establishment and reorganization.

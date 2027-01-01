@@ -23,10 +23,10 @@ imageSource: 'https://commons.wikimedia.org/wiki/File:60%E5%85%83%E8%87%BA%E9%90
 readingTime: 10
 curation: 'incubating'
 translatedFrom: 'Food/台灣鐵路便當.md'
-sourceCommitSha: '28abca0209'
-sourceContentHash: 'sha256:49502c21eef4977a'
-sourceBodyHash: 'sha256:99086673f8517f78'
-translatedAt: '2026-11-28T21:02:17.970875+00:00'
+sourceCommitSha: '9352584231'
+sourceContentHash: 'sha256:f16cb15dc6ba86d8'
+sourceBodyHash: 'sha256:2cd483214ef6a924'
+translatedAt: '2027-01-01T08:33:06+00:00'
 ---
 
 > **Ringkasan 30 Detik:** Bento KA Taiwan tidak dibuat jadi "rasa kuno" dulu baru dimasukkan ke kereta api; ia dulu adalah solusi perjalanan jauh, baru kemudian di penjualan peron, penjualan gerbong, teknologi pengawetan, dan kenangan generasi penumpang, menjadi sebuah rasa Taiwan. Tahun 1914 sudah ada pedagang menjual bento kereta di peron; 1956 kereta ekspres tanpa gerbong makan melahirkan prototipe nasi iga sayur; 1961 teknik "goreng dulu bumbui lalu" memecahkan masalah pengawetan, sekaligus menegaskan rasa yang dikenali banyak orang.[^1]
@@ -51,13 +51,13 @@ Bento kereta api yang dibawa ke Taiwan masa penjajahan Jepang membawa bayang-bay
 
 Materi pameran Persiapan Museum Kereta Api Nasional mengingatkan, kuliner kereta api bukan sekadar kotak nasi: gerbong makan, layanan teh, penjualan peron, restoran stasiun, dan akomodasi, semuanya dalam satu sistem layanan pergerakan. Bento adalah bagian paling mudah dibawa, jadi paling mudah memadatkan seluruh sistem jadi satu benda.[^3]
 
-Penataan StoryStudio menunjukkan, sejak 1949 KA Taiwan memproduksi bento di restoran kereta api di stasiun Kaohsiung, Tainan, Taichung, Taipei, dan Songshan, lalu mengangkut ke kereta untuk dijual. 1960 didirikan "Bagian Xiao Ying", lebih lanjut mengintegrasikan penjualan bento. Perubahan ini bukan sekadar menambah satu hidangan, tapi mengubah makanan peron yang tersebar jadi benda tetap yang bisa diantisipasi penumpang.[^4]
+Penataan StoryStudio menunjukkan, setelah perang KA Taiwan memproduksi bento di restoran kereta api di stasiun Kaohsiung, Tainan, Taichung, Taipei, dan Songshan, lalu mengangkut ke kereta untuk dijual. [^4] Menurut sejarah yang diterbitkan pihak perkeretaapian, Bagian Layanan Xiao Ying (小營服務部) dibentuk pada Oktober 1949, menjadi Kantor Layanan Xiao Ying (小營服務所) pada Januari 1950, lalu ditata ulang sebagai Kantor Layanan Katering dan Perjalanan (餐旅服務所) pada Juni 1951.[^15] Perubahan ini bukan sekadar menambah satu hidangan, tapi mengubah makanan peron yang tersebar jadi benda tetap yang bisa diantisipasi penumpang.
 
 📝 **Catatan Kurator:** "Dibawa Jepang, diperbaiki Taiwan" masih terlalu datar. Lebih tepat: sistem, nama, dan sebagian bentuk punya asal Jepang, tapi yang benar-benar menjadikannya sehari-hari Taiwan, adalah layanan kereta api pasca-perang, daya beli penumpang, dan selera lokal yang bersama-sama membuatnya ulang.
 
 ### Bagian Xiao Ying: Mengubah Bento Jadi Satu Jalur Pasokan
 
-"Bagian Xiao Ying" yang didirikan 1960, pentingnya bukan karena namanya kedengarannya seperti warung kecil, tapi karena ia mendorong bento dari penjualan tersebar ke jalur pasokan terkelola. Restoran harus siapkan bahan, masak, kotakkan, lalu kirim bento ke kereta dan titik jual stasiun. Penumpang lihat satu kotak, di baliknya adalah dapur, transport, petugas kereta, dan petugas stasiun yang harus sinkron waktu.[^4]
+Peralihan dari Bagian Xiao Ying ke Kantor Layanan Katering dan Perjalanan membantu menata penjualan bento dalam jalur pasokan yang terkelola. Restoran harus siapkan bahan, masak, kotakkan, lalu kirim bento ke kereta dan titik jual stasiun. Penumpang lihat satu kotak, di baliknya adalah dapur, transport, petugas kereta, dan petugas stasiun yang harus sinkron waktu.[^4]
 
 Ini juga jelaskan kenapa bento kereta api tidak bisa hanya dipahami sebagai "khususan lokal". Rasanya memang terpengaruh selera lokal, tapi harus patuh dulu pada jadwal kereta: terlambat satu menit, bisa ketinggalan satu kelas. Disimpan terlalu lama, iga dan nasi akan menunjukkan masalah pengawetan. Standarisasi bento bukan menghapus perbedaan lokal, tapi memastikan tiap kotak tiba tepat waktu.
 
@@ -171,7 +171,7 @@ Bento KA Taiwan tersisa, bukan karena ia selalu sama, tapi karena tiap generasi 
 
 [^3]: [Proyek Kolaborasi Pameran Pertukaran Budaya "Wafuku × Taiwei: Budaya Kuliner Kereta Api Taiwan" antara Museum Kereta Api Jepang dan Taiwan](https://www.nrm.gov.tw/News_Content.aspx?n=3307&s=232598) — Artikel pameran resmi Kantor Persiapan Museum Kereta Api Nasional tahun 2025, mencatat konteks pajangan dari 188 set artefak serta kereta makan, pedagang asongan, layanan teh, dan penginapan kereta api.
 
-[^4]: [Kapan Bento Kereta Api Taiwan Mulai Dijual?](https://storystudio.tw/article/gushi/railway-bento) — Artikel StoryStudio tahun 2018, merangkum Ekiben Jepang, penjualan bento TRA setelah tahun 1949, unit operasional kecil pada tahun 1960, bento stasiun lokal, dan konteks penjualan hingga tahun 2016.
+[^4]: [Kapan Bento Kereta Api Taiwan Mulai Dijual?](https://storystudio.tw/article/gushi/railway-bento) — StoryStudio, 2018: Ekiben Jepang, penjualan bento TRA pascaperang, bento stasiun lokal, dan konteks penjualan pada 2016.
 
 [^5]: [Kotak Bento TRA Bulat Berbahan Aluminium](https://collections.nmth.gov.tw/CollectionContent.aspx?a=132&rno=2010.019.1782) — Halaman koleksi Museum Sejarah Nasional Taiwan, mencatat dimensi kotak makan, lambang otoritas, tanda "Dilarang untuk Penggunaan Pribadi", serta perubahan material dari kayu, aluminium, styrofoam, hingga kotak kertas.
 
@@ -192,3 +192,5 @@ Bento KA Taiwan tersisa, bukan karena ia selalu sama, tapi karena tiap generasi 
 [^13]: [TRA Rice Box corrugated boxes in TRA EMC610 20101203.jpg](https://commons.wikimedia.org/wiki/File:TRA_Rice_Box_corrugated_boxes_in_TRA_EMC610_20101203.jpg) — Halaman gambar Wikimedia Commons, mencatat tumpukan 12 kotak bento TRA di dalam gerbong EMU600 pada tahun 2010, penulis Solomon203, menggunakan lisensi CC BY-SA 3.0.
 
 [^14]: [Rasa Nostalgia──Popularitas Kembali Budaya Bento](https://www.taiwan-panorama.com/Articles/Details?Guid=3cd2ae7a-f0e1-4aa2-8696-9af844ba112c&CatId=10&postname=%E6%87%B7%E8%88%8A%E7%9A%84%E6%BB%8B%E5%91%B3%E2%94%80%E2%80%94%E4%BE%BF%E7%95%B6%E6%96%87%E5%8C%96%E5%86%8D%E6%B5%81%E8%A1%8C) — Chang Meng-rui, "Taiwan Guanghua", 2003, mencatat rekor pada tahun 2000 ketika bento nostalgia kereta api Taiwan dipasarkan secara terbatas sebanyak seribu kotak, terjual habis dalam dua puluh menit, dengan total penjualan kegiatan sekitar sembilan puluh ribu kotak.
+
+[^15]: [Sejarah Kantor Layanan Katering dan Perjalanan](https://www.railway.gov.tw/tra-tip-web/tip/file/a5dab406-5318-4153-9227-c6e4dc89ae4d#page=12) — Publikasi perkeretaapian, halaman 22, mencatat waktu pendirian dan reorganisasi Bagian Xiao Ying.

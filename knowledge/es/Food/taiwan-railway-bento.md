@@ -23,10 +23,10 @@ imageSource: 'https://commons.wikimedia.org/wiki/File:60%E5%85%83%E8%87%BA%E9%90
 readingTime: 10
 curation: 'incubating'
 translatedFrom: 'Food/台灣鐵路便當.md'
-sourceCommitSha: '28abca0209'
-sourceContentHash: 'sha256:49502c21eef4977a'
-sourceBodyHash: 'sha256:99086673f8517f78'
-translatedAt: '2026-11-28T22:40:15.740157+00:00'
+sourceCommitSha: '9352584231'
+sourceContentHash: 'sha256:f16cb15dc6ba86d8'
+sourceBodyHash: 'sha256:2cd483214ef6a924'
+translatedAt: '2027-01-01T08:33:06+00:00'
 ---
 
 > **Resumen en 30 segundos:** El bento del Tren de Taiwán no se convirtió en "sabor antiguo" para luego ser incorporado al ferrocarril; primero fue la solución para un viaje largo y, posteriormente, en las llamadas de venta en el andén, la venta en los vagones, las técnicas de conservación y la memoria de las generaciones de viajeros, se transformó en un sabor taiwanés. En 1914 ya había comerciantes vendiendo bentos ferroviarios en los andenes; en 1956, el tren rápido no tenía vagón restaurante, lo que dio origen al prototipo de arroz con costilla; en 1961, el proceso de "fritar primero y luego estofar" resolvió el problema de conservación y fijó el sabor que muchos reconocen. [^1]
@@ -51,13 +51,13 @@ El bento ferroviario introducido en Taiwán durante la época colonial japonesa 
 
 Los materiales de la exposición de la Oficina Preparatoria del Museo Ferroviario Nacional recuerdan que la alimentación ferroviaria nunca fue solo una caja de arroz: el vagón restaurante, el servicio de té, la venta en el andén, los restaurantes de la estación y el alojamiento formaban parte de un mismo sistema de servicios móviles. El bento es la parte más fácil de llevarse, por lo que también es la que mejor puede condensar todo el sistema en un solo objeto. [^3]
 
-Según la recopilación de StoryStudio, a partir de 1949, el Tren de Taiwán producía bentos en los restaurantes ferroviarios de las estaciones de Kaohsiung, Tainan, Taichung, Taipéi y Songshan, y los transportaba a los trenes para su venta. En 1960 se estableció el departamento "Xiaoying" (Pequeño Campamento), integrando aún más la venta de bentos. Esta transformación no fue simplemente añadir un plato más, sino convertir los alimentos dispersos del andén en un objeto fijo que los viajeros podían esperar. [^4]
+Según la recopilación de StoryStudio, tras la guerra, el Tren de Taiwán producía bentos en los restaurantes ferroviarios de las estaciones de Kaohsiung, Tainan, Taichung, Taipéi y Songshan, y los transportaba a los trenes para su venta. [^4] Según la historia publicada por el ferrocarril, el Departamento de Servicios Xiaoying (小營服務部) se fundó en octubre de 1949, pasó a ser la Oficina de Servicios Xiaoying (小營服務所) en enero de 1950 y se reorganizó como Oficina de Servicios de Restauración y Viajes (餐旅服務所) en junio de 1951. [^15] Esta transformación no fue simplemente añadir un plato más, sino convertir los alimentos dispersos del andén en un objeto fijo que los viajeros podían esperar.
 
 📝 **Nota del curador:** "Importado de Japón, mejorado en Taiwán" sigue siendo demasiado simplista. Una说法 más precisa es: el sistema, el nombre y algunas formas tienen origen japonés, pero lo que realmente lo convirtió en parte de la vida diaria en Taiwán fue el servicio ferroviario de posguerra, el poder adquisitivo de los viajeros y los sabores locales, que juntos lo reconfiguraron.
 
 ### El departamento "Xiaoying": convertir bentos individuales en una línea de suministro
 
-El departamento "Xiaoying" establecido en 1960 no es importante porque suene como un pequeño restaurante, sino porque transformó la venta dispersa de bentos en una línea de suministro gestionable. Los restaurantes debían primero preparar los ingredientes, cocinar y envasar, y luego llevar los bentos a los trenes y puntos de venta en las estaciones. Lo que el viajero ve es una caja, pero detrás hay el resultado de la sincronización simultánea de la cocina, el transporte, el personal del tren y el personal de la estación. [^4]
+La reorganización del departamento Xiaoying como Oficina de Servicios de Restauración y Viajes contribuyó a organizar la venta de bentos en una cadena de suministro. Los restaurantes debían primero preparar los ingredientes, cocinar y envasar, y luego llevar los bentos a los trenes y puntos de venta en las estaciones. Lo que el viajero ve es una caja, pero detrás hay el resultado de la sincronización simultánea de la cocina, el transporte, el personal del tren y el personal de la estación. [^4]
 
 Esto explica por qué el bento ferroviario no puede entenderse solo como un "producto local famoso". Su sabor, aunque influenciado por los gustos locales, debe obedecer primero al horario del tren: un minuto de retraso puede significar perder un tren. Si se deja reposar demasiado, la costilla y el arroz expondrán problemas de conservación. La estandarización del bento no elimina las diferencias locales, sino que primero asegura que cada caja llegue en el momento correcto.
 
@@ -171,7 +171,7 @@ El bento del Tren de Taiwán se quedó, no porque sea siempre igual, sino porque
 
 [^3]: [Proyecto de colaboración cultural entre Japón y Taiwán: Exposición de intercambio «Estilo Japonés × Sabor Taiwanés: Cultura Gastronómica del Ferrocarril de Taiwán»](https://www.nrm.gov.tw/News_Content.aspx?n=3307&s=232598) — Artículo oficial de la exposición de 2025 de la Oficina de Preparación del Museo Nacional del Ferrocarril, que registra el contexto de exhibición de 188 piezas, incluyendo vagones restaurante, vendedores ambulantes, servicio de té y hoteles ferroviarios.
 
-[^4]: [¿Cuándo empezaron a venderse los bentos del ferrocarril de Taiwán?](https://storystudio.tw/article/gushi/railway-bento) — Artículo de StoryStudio de 2018, que organiza la evolución desde el Ekiben japonés, la venta de bentos de la TRA después de 1949, las pequeñas oficinas de gestión en 1960, los bentos en estaciones locales y el contexto de ventas en 2016.
+[^4]: [¿Cuándo empezaron a venderse los bentos del ferrocarril de Taiwán?](https://storystudio.tw/article/gushi/railway-bento) — StoryStudio, 2018: Ekiben japonés, venta de bentos de la TRA en la posguerra, bentos de estaciones locales y ventas en 2016.
 
 [^5]: [Caja de bento de aluminio circular de la TRA](https://collections.nmth.gov.tw/CollectionContent.aspx?a=132&rno=2010.019.1782) — Página de colección del Museo Nacional de Historia de Taiwán, que registra las dimensiones de la caja, el emblema oficial, la marca «no usar para fines privados» y los cambios de materiales como madera, aluminio, poliestireno y cajas de papel.
 
@@ -192,3 +192,5 @@ El bento del Tren de Taiwán se quedó, no porque sea siempre igual, sino porque
 [^13]: [TRA Rice Box corrugated boxes in TRA EMC610 20101203.jpg](https://commons.wikimedia.org/wiki/File:TRA_Rice_Box_corrugated_boxes_in_TRA_EMC610_20101203.jpg) — Página de imagen de Wikimedia Commons, que registra 12 cajas de bentos de la TRA apiladas en el interior de un vagón EMU600 en 2010; autor Solomon203, bajo licencia CC BY-SA 3.0.
 
 [^14]: [Sabor nostálgico: El resurgimiento de la cultura del bento](https://www.taiwan-panorama.com/Articles/Details?Guid=3cd2ae7a-f0e1-4aa2-8696-9af844ba112c&CatId=10&postname=%E6%87%B7%E8%88%8A%E7%9A%84%E6%BB%8B%E5%91%B3%E2%94%80%E2%80%94%E4%BE%BF%E7%95%B6%E6%96%87%E5%8C%96%E5%86%8D%E6%B5%81%E8%A1%8C) — Chang Meng-rui, «Taiwan Guanghua», 2003, registra que en el año 2000 se ofrecieron de forma limitada mil bentos nostálgicos del ferrocarril de Taiwán, agotándose en veinte minutos y alcanzando un total de aproximadamente 90,000 unidades vendidas durante la actividad.
+
+[^15]: [Historia de la Oficina de Servicios de Restauración y Viajes](https://www.railway.gov.tw/tra-tip-web/tip/file/a5dab406-5318-4153-9227-c6e4dc89ae4d#page=12) — Publicación del ferrocarril, página 22, con las fechas de fundación y reorganización del departamento Xiaoying.

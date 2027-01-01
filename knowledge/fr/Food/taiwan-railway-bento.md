@@ -23,10 +23,10 @@ imageSource: 'https://commons.wikimedia.org/wiki/File:60%E5%85%83%E8%87%BA%E9%90
 readingTime: 10
 curation: 'incubating'
 translatedFrom: 'Food/台灣鐵路便當.md'
-sourceCommitSha: '28abca0209'
-sourceContentHash: 'sha256:49502c21eef4977a'
-sourceBodyHash: 'sha256:99086673f8517f78'
-translatedAt: '2026-11-28T23:52:17.248175+00:00'
+sourceCommitSha: '9352584231'
+sourceContentHash: 'sha256:f16cb15dc6ba86d8'
+sourceBodyHash: 'sha256:2cd483214ef6a924'
+translatedAt: '2027-01-01T08:33:06+00:00'
 ---
 
 > **Vue d'ensemble en 30 secondes :** Le bento de Taïwan n'a pas été d'abord conçu comme une « saveur ancienne » pour être ensuite intégré au chemin de fer ; il a d'abord été la solution à un long voyage, avant de devenir, à travers les ventes sur les quais, la vente dans les wagons, les techniques de conservation et la mémoire des voyageurs de génération en génération, une saveur taïwanaise. En 1914, des vendeurs proposaient déjà des bentos ferroviaires sur les quais ; en 1956, l'express rapide ne disposait pas de wagon-restaurant, ce qui a engendré le prototype du riz au porc et aux légumes ; en 1961, la technique de « friture suivie de braisage » a résolu les problèmes de conservation et a fixé le goût que beaucoup reconnaissent. [^1]
@@ -51,13 +51,13 @@ Le bento ferroviaire introduit à Taïwan pendant la période coloniale japonais
 
 Les documents d'exposition du Bureau préparatoire du Musée national des chemins de fer rappellent que l'alimentation ferroviaire n'a jamais été qu'un simple boîtier à riz : le wagon-restaurant, le service de thé, les ventes sur les quais, les restaurants de gare et l'hébergement faisaient partie d'un même service de mobilité. Le bento étant la partie la plus facile à emporter, il est aussi celui qui condense le mieux l'ensemble du système en un seul objet. [^3]
 
-Selon StoryStudio, à partir de 1949, Taïwan Railway produisait des bentos dans les restaurants ferroviaires des gares de Kaohsiung, Tainan, Taichung, Taipei et Songshan, pour les vendre ensuite dans les trains. En 1960, le département « Xiaoying » (Petit Camp) a été créé pour intégrer davantage la vente de bentos. Cette transformation ne consistait pas simplement à ajouter un plat, mais à transformer des aliments de quai dispersés en un objet fixe auquel les voyageurs pouvaient s'attendre. [^4]
+Selon StoryStudio, après la guerre, Taïwan Railway produisait des bentos dans les restaurants ferroviaires des gares de Kaohsiung, Tainan, Taichung, Taipei et Songshan, pour les vendre ensuite dans les trains. [^4] Selon l’historique publié par le chemin de fer, le Service Xiaoying (小營服務部) a été fondé en octobre 1949. Il est devenu le Bureau Xiaoying (小營服務所) en janvier 1950, puis le Bureau de restauration et de services aux voyageurs (餐旅服務所) en juin 1951. [^15] Cette transformation ne consistait pas simplement à ajouter un plat, mais à transformer des aliments de quai dispersés en un objet fixe auquel les voyageurs pouvaient s'attendre.
 
 📝 **Note du conservateur :** Dire « venu du Japon, amélioré à Taïwan » reste trop simpliste. Une formulation plus précise serait : le système, le nom et certaines formes ont des origines japonaises, mais ce qui l'a véritablement rendu quotidien à Taïwan, c'est le service ferroviaire d'après-guerre, le pouvoir d'achat des voyageurs et les saveurs locales qui l'ont reconstruit ensemble.
 
 ### Le département « Xiaoying » : transformer des bentos dispersés en une chaîne d'approvisionnement
 
-Le département « Xiaoying » (Petit Camp), créé en 1960, est important non pas parce que son nom évoque un petit restaurant, mais parce qu'il a fait passer le bento de la vente dispersée à une chaîne d'approvisionnement gérable. Les restaurants devaient d'abord préparer les ingrédients, les cuisiner, les mettre en boîte, puis acheminer les bentos vers les trains et les points de vente en gare. Ce que le voyageur voit est une boîte, mais derrière se trouve le résultat d'une synchronisation entre la cuisine, le transport, le service en train et le service de gare. [^4]
+Le passage du Service Xiaoying au Bureau de restauration et de services aux voyageurs a contribué à organiser la chaîne d’approvisionnement des bentos. Les restaurants devaient d'abord préparer les ingrédients, les cuisiner, les mettre en boîte, puis acheminer les bentos vers les trains et les points de vente en gare. Ce que le voyageur voit est une boîte, mais derrière se trouve le résultat d'une synchronisation entre la cuisine, le transport, le service en train et le service de gare. [^4]
 
 Cela explique pourquoi le bento ferroviaire ne peut être compris uniquement comme une « spécialité locale ». Son goût est certes influencé par les saveurs locales, mais il doit d'abord obéir à l'horaire du train : un retard d'une minute peut faire manquer un départ. Le laisser reposer trop longtemps expose le porc et le riz à des problèmes de conservation. La standardisation du bento ne consiste pas à effacer les différences locales, mais à garantir d'abord que chaque boîte arrive au bon moment.
 
@@ -171,7 +171,7 @@ Le bento de Taïwan Railway est resté non pas parce qu'il est toujours le même
 
 [^3]: [Exposition collaborative Taïwan-Japon « Style japonais × Saveurs taïwanaises : Culture culinaire des chemins de fer de Taïwan »](https://www.nrm.gov.tw/News_Content.aspx?n=3307&s=232598) — Article officiel de l'Office préparatoire du Musée national du chemin de fer en 2025, documentant les 188 pièces exposées et le contexte de présentation des wagons-restaurants, des vendeurs ambulants, du service de thé et des hôtels ferroviaires.
 
-[^4]: [Quand la vente des bentos ferroviaires à Taïwan a-t-elle commencé ?](https://storystudio.tw/article/gushi/railway-bento) — Article de StoryStudio (2018) synthétisant l'histoire des Ekiben japonais, la vente des bentos de la TRA après 1949, les petits bureaux d'exploitation en 1960, les bentos des gares locales et le contexte des ventes en 2016.
+[^4]: [Quand la vente des bentos ferroviaires à Taïwan a-t-elle commencé ?](https://storystudio.tw/article/gushi/railway-bento) — StoryStudio, 2018 : Ekiben japonais, vente de bentos de la TRA après la guerre, spécialités des gares locales et ventes en 2016.
 
 [^5]: [Boîte à bento circulaire en aluminium de la TRA](https://collections.nmth.gov.tw/CollectionContent.aspx?a=132&rno=2010.019.1782) — Page de collection du Musée national d'histoire de Taïwan, documentant les dimensions de la boîte, l'emblème de la compagnie, la mention « Ne pas utiliser à des fins privées », ainsi que l'évolution des matériaux (bois, aluminium, polystyrène, carton).
 
@@ -192,3 +192,5 @@ Le bento de Taïwan Railway est resté non pas parce qu'il est toujours le même
 [^13]: [TRA Rice Box corrugated boxes in TRA EMC610 20101203.jpg](https://commons.wikimedia.org/wiki/File:TRA_Rice_Box_corrugated_boxes_in_TRA_EMC610_20101203.jpg) — Page d'image de Wikimedia Commons, montrant 12 cartons de bentos de la TRA empilés à l'intérieur d'une voiture EMU600 en 2010, auteur Solomon203, sous licence CC BY-SA 3.0.
 
 [^14]: [Une saveur nostalgique : le renouveau de la culture du bento](https://www.taiwan-panorama.com/Articles/Details?Guid=3cd2ae7a-f0e1-4aa2-8696-9af844ba112c&CatId=10&postname=%E6%87%B7%E8%88%8A%E7%9A%84%E6%BB%8B%E5%91%B3%E2%94%80%E2%80%94%E4%BE%BF%E7%95%B6%E6%96%87%E5%8C%96%E5%86%8D%E6%B5%81%E8%A1%8C) — Chang Meng-rui, « Taiwan Guanghua », 2003, relatant l'offre limitée de mille bentos nostalgiques des chemins de fer taïwanais en 2000, épuisés en vingt minutes et totalisant environ 90 000 ventes lors de l'événement.
+
+[^15]: [Histoire du Bureau de restauration et de services aux voyageurs](https://www.railway.gov.tw/tra-tip-web/tip/file/a5dab406-5318-4153-9227-c6e4dc89ae4d#page=12) — Publication du chemin de fer, page 22, sur la création et les réorganisations successives du Service Xiaoying.
