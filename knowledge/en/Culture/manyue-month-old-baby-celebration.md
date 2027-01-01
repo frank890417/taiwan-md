@@ -1,16 +1,14 @@
 ---
-title: 'Full Moon Customs: From "Calling the Eagle" to Celebration Gifts, a Century of Evolution in Taiwan''s Childrearing Culture'
-description: 'In 2026 Taiwan, full moon gifts have evolved into exquisite French cakes and charitable cookies, yet they hide a dramatic cultural history of "snatching babies from eagles." From head-shaving rituals and "strengthening the courage" to the mysterious Hakka "Calling the Eagle," this is the story of Taiwan''s transition from family-oriented to social-oriented parenting.'
+title: 'Full Moon Customs: From "Calling the Eagle" to Miyue Gifts, a Century of Childrearing in Taiwan'
+description: 'In 2026 Taiwan, full moon gifts have evolved into exquisite French cakes and charitable cookies, yet they hide a cultural history of "snatching babies from eagles." From head-shaving rituals and "strengthening courage" to the ancient "Calling the Eagle" ritual, full moon customs trace Taiwan''s transition from family-oriented to social-oriented parenting.'
 date: 2026-06-25
 category: 'Culture'
 tags:
-  [
-    'Full Moon',
-    'Customs',
-    'Calling the Eagle',
-    'Head Shaving',
-    'Celebration Gifts',
-  ]
+  - 'Full Moon'
+  - 'Customs'
+  - 'Calling the Eagle'
+  - 'Head Shaving'
+  - 'Celebration Gifts'
 subcategory: '節慶與禮俗'
 author: 'Taiwan.md Contributors'
 featured: false
@@ -18,23 +16,23 @@ lastVerified: 2026-06-25
 lastHumanReview: false
 curation: 'incubating'
 translatedFrom: 'Culture/滿月習俗.md'
-sourceCommitSha: '69b3afd91'
-sourceContentHash: 'sha256:071279c0b606b84b'
-sourceBodyHash: 'sha256:1d9b4f6d77ed0f1e'
-translatedAt: '2026-08-04T17:32:11+08:00'
+sourceCommitSha: 'c11680e45'
+sourceContentHash: 'sha256:20fc4914964134ca'
+sourceBodyHash: 'sha256:8a8ea75c56cbd295'
+translatedAt: '2026-12-31T18:45:00+08:00'
 ---
 
 > **30-Second Overview:** Taiwan's full moon customs are undergoing a quiet revolution "from ritualistic weight to emotional connection." In the past, elders would shout at the sky to ward off eagles and protect the child through mystical means; today, parents use exquisite celebration gift boxes to transform the joy of new life into a display of cultural taste within their social circles. This article takes you through the evolution of childrearing rituals from an agricultural society to the digital age.
 
-"The owl (eagle) flies to the mountain, may the baby soon become an official; the owl flies high, may the baby be the top scholar."
+"The eagle (_chī-xiāo_) flies to the mountain, may the baby soon become an official; the eagle flies high, may the baby be the top scholar."
 
-In the rural Taiwan of the 1950s, on a baby's full month anniversary, elders would carry the child outdoors, tapping the ground with bamboo poles while shouting loudly toward the sky. This ritual, known as _hǎn lì-yú_ (喊利鷂) or _hǎn chī-xiāo_ (喊鴟鴞), sounds like a boisterous celebration, but for parents of that era, it was more of a "survival negotiation" with nature. In an age of underdeveloped medicine, surviving the first month was considered the baby's first major hurdle in life.
+In the rural Taiwan of the 1950s, on a baby's full month anniversary, elders would carry the child outdoors, tapping the ground with bamboo poles while shouting loudly toward the sky. This ritual, known as _hǎn chī-xiāo_ (喊鴟鴞, "calling the eagle"), sounds like a boisterous celebration, but for parents of that era, it was more of a "survival negotiation" with nature. In an age of underdeveloped medicine, surviving the first month was considered the baby's first major hurdle in life.
 
 📝 Curator's Note: Every ritual in full moon customs acts like an ancient "life insurance policy," contending against unknown perils.
 
 ## Snatching Babies from Eagles: The Mysterious "Calling the Eagle"
 
-In both Hakka and Southern Min traditions, _hǎn lì-yú_ (Hakka: _hamˇ li iquˇ_) is a highly visual custom. Early Taiwanese farming households often raised chickens, and their greatest fear was an eagle (_chī-xiāo_) diving down to snatch chicks. Folk tradition transformed this fear into protection for infants: by shouting loudly to drive away eagles, they symbolically drove away evil spirits and diseases that might harm the child [^1].
+In Taiwanese Hokkien, eagles are called _chī-xiāo_ (鴟鴞, standard reading `bā-hio̍h`, also pronounced `lāi-hio̍rh` in Tainan and `lāi-hiō` in Yilan)[^12], and folk full-month celebrations feature the _hǎn chī-xiāo_ (喊鴟鴞) custom, in which adults carry the infant outdoors and strike the ground with a bamboo chicken-herding stick (_jī-chuí_, 雞箠) while chanting[^13]. Hakka communities practice a corresponding ritual called _hǎn yào-pó_ (喊鷂婆, as Hakka _yào-pó_ means eagle or kite): the _Revised Miaoli County Gazetteer_ (《重修苗栗縣志》) records that in earlier times on the full-month day, an adult carried the baby in their arms or on their back around the house while someone nearby tapped the ground with a chicken whisk (雞祛) and called out blessings[^11]. Early Taiwanese farming households often raised chickens, and their greatest fear was an eagle diving down to snatch chicks. Folk tradition transformed this fear into protection for infants: by shouting loudly to drive away eagles, they symbolically drove away evil spirits and diseases that might harm the child[^1].
 
 This ritual was typically performed by older siblings or elders, who would strike the ground with bamboo poles with loud, vigorous movements. Interestingly, as the incantations evolved, the fear of driving away predators gradually shifted toward blessings. The chants, beyond hoping for the eagle to fly far away, prayed that the child might "become an official," "be a top scholar," or "become a father quickly" [^2]. This shift from "warding off evil" to "praying for blessings" represents one of the warmest qualitative changes in Taiwanese folklore.
 
@@ -56,7 +54,7 @@ Particularly in the _zuò dǎn_ (strengthening the courage) ritual, elders would
 
 Looking at the modern era, the most striking change in full moon customs lies in "food."
 
-Traditionally, a boy's birth was celebrated with _yóu-fàn_ (braised pork rice) and chicken legs, while a girl's birth was marked by _hóng-guī-guò_ (red tortoise cakes). The braised pork rice symbolized abundance, while the chicken leg represented robust vitality [^5]. However, with the prevalence of refrigerated delivery and changing lifestyles, modern parents' choices are no longer confined to gendered frameworks.
+In early rural Taiwan, on a baby's full month, the host family prepared _yóu-fàn_ (savory glutinous oil rice) and sesame-oil chicken wine to worship deities and ancestors, and kept part of the _hóng-guī-guǒ_ (red tortoise rice cakes) sent by the mother's natal family to give as return gifts to relatives and friends alongside sweet rice cake (_mǐ-gāo_) and oil rice[^13]. After Western baking became widespread, a common convention emerged of sending oil rice, red eggs, and chicken legs for a baby boy, and cakes for a baby girl[^5][^14], though some families also choose red tortoise cakes, flaky pastries, or _tāng-yuán_ (glutinous rice balls)[^9]. Beyond oil rice and chicken legs symbolizing abundant food and clothing[^2], red eggs and chicken legs also carry the folk meaning of fertility and having many offspring[^5]. With the spread of gender equality and refrigerated delivery, modern parents choosing full-month gifts are no longer bound by gendered frameworks[^14].
 
 In recent years, more and more new parents have opted for "room-temperature celebration gift boxes" or "charitable cookies" [^6]. Beyond the convenience of delivery, this reflects a modern parental value of linking their child's birth to "social good." French Madeleines and exquisite pound cakes are gradually replacing traditional braised pork rice as the most prominent features on social media.
 
@@ -78,7 +76,7 @@ From shouting at eagles in the sky to sharing photos of celebration cakes on sma
 
 Whether it is the ancient "firm head" or the modern "charitable gift box," these rituals all tell the child: this world is ready to welcome you.
 
-## Further Reading
+**Further Reading**:
 
 - [Complete Guide to Full Moon Rituals! Head Shaving, Bedside Worship, Natal Family Gifts - Bai Chu Hao Yun Lai](https://www.bailucky.com/full-month)
 - [Newborn Full Month Customs Summary: From Naming Taboos to Head Shaving and Celebration Gifts - Mama Baby](https://www.mababy.com/knowledge-detail?id=12565)
@@ -93,7 +91,7 @@ Whether it is the ancient "firm head" or the modern "charitable gift box," these
 
 [^4]: [0–4 Month Baby Life Rituals: Full Month, Head Shaving, One-Month Milestone—Comparing Past and Modern Practices - LINE TODAY](https://today.line.me/tw/v3/article/Pqkg6V) — Compares traditional and modern practices of full month head shaving and one-month milestones.
 
-[^5]: [What is a Full Month? Unveiling Celebration Customs! A Comparison of Tradition and Modernity - Isabelle](https://shop.isabelle.com.tw/pages/%E5%BD%8C%E6%9C%88%E7%BF%92%E4%BF%97) — Explains the gender symbolism of traditional gifts like braised pork rice and red tortoise cakes.
+[^5]: [What is a Full Month? Unveiling Celebration Customs! A Comparison of Tradition and Modernity - Isabelle](https://shop.isabelle.com.tw/pages/%E5%BD%8C%E6%9C%88%E7%BF%92%E4%BF%97) — Explains the customary gift distinction of oil rice, red eggs, and chicken legs for boys (symbolizing fertility and offspring) versus cakes for girls, as well as using red tortoise cakes for ancestor worship.
 
 [^6]: [When to Send Celebration Gift Boxes? Analysis of Full Month Customs, Red Envelope Rates, and 3 Major Pitfalls - GENNIE'S](https://www.gennies.com/zh-TW/blogs/postpartum-care/full-month-gift-timing-red-envelope) — Introduces trends in modern celebration gift boxes (including room-temperature and charitable options) and timing for gifting.
 
@@ -104,3 +102,11 @@ Whether it is the ancient "firm head" or the modern "charitable gift box," these
 [^9]: [Complete Guide to Full Moon Rituals! Head Shaving, Bedside Worship, Natal Family Gifts - Bai Chu Hao Yun Lai](https://www.bailucky.com/full-month) — Explains "strengthening courage" (stone pressing), the natal family's "head-to-toe gift" with the 卍 symbol, and related taboos.
 
 [^10]: [Full Month Red Envelope Rate Table! Congratulations Messages, Gift Recommendations, and Taboos - Qi Qi Notes](https://kikinote.net/55425) — Summarizes the amounts for full month red envelopes based on relationship closeness and modern gifting options.
+
+[^11]: [Liu Shu-chen, A Study on Traditional Childbirth Customs of Liudui Hakka](https://www.hakka.gov.tw/File/Attach/39701/File_75650.pdf) — Master's thesis at National Pingtung University of Science and Technology (2016, archived by the Hakka Affairs Council), citing the Revised Miaoli County Gazetteer on the Hakka full-month "calling the kite" ritual and chants.
+
+[^12]: [Ministry of Education Dictionary of Frequently-Used Taiwanese Taigi: Chī-xiāo](https://sutian.moe.edu.tw/zh-hant/su/7881/) — Official Taiwanese Hokkien dictionary defining "鴟鴞" as eagle/raptor, with main pronunciation bā-hio̍h and regional variants lāi-hiō (Yilan) and lāi-hio̍rh (Tainan).
+
+[^13]: [Academia Historica Taiwan Historica Dictionary of Taiwanese Folklore Artifacts: Full Month](http://dict.th.gov.tw/term/index/2355) — Documents traditional full-month worship with oil rice and chicken wine, carrying the baby outdoors with a bamboo chicken-herding stick to chant "calling the eagle," and sharing maternal red tortoise cakes alongside sweet rice cake and oil rice as return gifts.
+
+[^14]: [Ministry of the Interior Rituals and Honors Portal: Modern Citizen Childbirth Rites](https://www.moi.gov.tw/cl.aspx?n=3124) — Official guidebook compiled by the Ministry of the Interior noting the convention of sending oil rice for boys and cakes for girls at full month, and the modern gender-equal practice of choosing freely regardless of sex.
