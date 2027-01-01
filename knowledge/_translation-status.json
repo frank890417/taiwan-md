@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2027-01-01T12:08:33+08:00",
-    "zhCommitHead": "b361c5be94",
+    "lastUpdated": "2027-01-01T12:27:22+08:00",
+    "zhCommitHead": "1bbeb1924a",
     "totalZh": 1566,
     "activeLanguages": [
       "en",
@@ -61,16 +61,16 @@
       },
       "vi": {
         "total_zh": 1566,
-        "fresh": 1038,
-        "stale": 291,
+        "fresh": 1039,
+        "stale": 290,
         "metadata_stale": 29,
         "missing": 208,
         "orphan": 0
       },
       "id": {
         "total_zh": 1566,
-        "fresh": 1031,
-        "stale": 293,
+        "fresh": 1032,
+        "stale": 292,
         "metadata_stale": 38,
         "missing": 204,
         "orphan": 0
@@ -94547,8 +94547,8 @@
           "sourceContentHash": "sha256:217896ae4da3fb6a",
           "sourceBodyHash": "sha256:e6d8b2e2c7ae3771",
           "translatedAt": "2027-01-01T02:22:44.298590+00:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "1bbeb192",
+          "translationLastModified": "2027-01-01T12:08:34+08:00",
           "inferred": false,
           "footnoteDefs": 51,
           "bytes": 74966,
@@ -281292,19 +281292,19 @@
         "vi": {
           "path": "vi/Culture/sky-lanterns-pingxi.md",
           "translatedFrom": "Culture/天燈.md",
-          "sourceCommitSha": "7112a42174",
-          "sourceContentHash": "sha256:8470312b4c27dab8",
-          "sourceBodyHash": "sha256:b3b8636ace4f1fd0",
-          "translatedAt": "2026-12-23T14:34:25.641255+00:00",
+          "sourceCommitSha": "c11680e457",
+          "sourceContentHash": "sha256:f026eb6500478d96",
+          "sourceBodyHash": "sha256:877c856abe071114",
+          "translatedAt": "2027-01-01T04:09:05.618305+00:00",
           "translationLastCommit": "624dbefc",
           "translationLastModified": "2026-12-23T23:19:49+08:00",
           "inferred": false,
-          "footnoteDefs": 36,
-          "bytes": 53301,
+          "footnoteDefs": 39,
+          "bytes": 54860,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "footnote-loss (39→36)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "id": {
           "path": "id/Culture/sky-lanterns-pingxi.md",
@@ -307524,19 +307524,19 @@
         "id": {
           "path": "id/Culture/kaji-bag.md",
           "translatedFrom": "Culture/茄芷袋.md",
-          "sourceCommitSha": "4a95859b1",
-          "sourceContentHash": "sha256:ce021fd2a077ae57",
-          "sourceBodyHash": "sha256:ca35c2a9b4b8b4ff",
-          "translatedAt": "2026-09-12T19:57:13+08:00",
+          "sourceCommitSha": "e7deb3338a",
+          "sourceContentHash": "sha256:54af0b4ee04e98e5",
+          "sourceBodyHash": "sha256:f8bcb91156789872",
+          "translatedAt": "2027-01-01T04:17:21.027191+00:00",
           "translationLastCommit": "efcfab55",
           "translationLastModified": "2026-09-12T22:10:26+08:00",
           "inferred": false,
-          "footnoteDefs": 9,
-          "bytes": 18144,
+          "footnoteDefs": 32,
+          "bytes": 47447,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "footnote-loss (32→9)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "pt": {
           "path": "pt/Culture/kaji-bag.md",
