@@ -1,14 +1,9 @@
 ---
-title: 'Lançar os blocos de madeira: por trás da probabilidade de 50%, ouvir a voz dos deuses'
-description: 'Ritual popular de comunicação entre humanos e deuses, um par de blocos de madeira em forma de meia-lua responde aos fiéis com blocos sagrados, blocos risonhos e blocos yin; o artesão de Chiayi Huang Yi-xun insiste em fabricar os blocos com a ponta do bambu espinhoso, da coleta, exposição ao sol, secagem à sombra até o corte, levando anos, incorporando o significado de "reter a virtude". O centro de gravidade dos blocos faz com que a face plana fique para cima com probabilidade ligeiramente maior, o bloco sagrado cai em cerca de 50% a 52%; o Grande Concurso de Lançamento de Blocos do Templo Citiangong de Guilai em Pingtung em 2026 desafia com prêmio de NT$3 milhões por 20 blocos sagrados consecutivos, até agora o máximo foi apenas 17 blocos. A ciência pode explicar a probabilidade e o bloqueio em pé, mas a fé acolhe a ansiedade das pessoas em decisões como mudança de casa, casamento, etc., fazendo o som nítido da queda tornar-se a afirmação para seguir em frente.'
+title: 'Jiaobei: Ouvindo a voz dos deuses por trás da probabilidade de 50%'
+description: 'O ritual de comunicação entre humanos e divindades através de dois blocos em meia-lua; o artesão Huang Yi-hsun (黃奕薰), de Chiayi, preserva a tradição de fabricar Jiaobei com raízes de bambu espinhoso, um processo que leva anos para simbolizar a "preservação da virtude". Embora a física explique as probabilidades e o equilíbrio, a fé acolhe a incerteza em decisões como mudanças ou casamentos.'
 date: 2026-03-27
 category: 'Culture'
-tags:
-  [
-    'Crença popular',
-    'Artesanato tradicional',
-    'Lançamento de blocos de madeira',
-  ]
+tags: ['Fé popular', 'Artesanato tradicional', 'Jiaobei']
 subcategory: '宗教與民俗'
 author: 'Taiwan.md Contributors'
 featured: false
@@ -17,60 +12,61 @@ lastHumanReview: false
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'Culture/擲筊.md'
-sourceCommitSha: 'e70aa70f00'
-sourceContentHash: 'sha256:f8a1e86f13d5a657'
-sourceBodyHash: 'sha256:ef724755039c89a7'
-translatedAt: '2026-12-16T05:42:16.396581+00:00'
+sourceCommitSha: '9c58724929'
+sourceContentHash: 'sha256:59d1ab13eeb28409'
+sourceBodyHash: 'sha256:c2e78222b16b63d5'
+translatedAt: '2027-01-02T00:47:26+08:00'
+translatedBy: 'ollama:gemma4:26b'
 ---
 
-> **Visão geral em 30 segundos:**
-> Erguer os jiaobei é o ritual de "comunicação humano-divino" mais difundido nas crenças populares de Taiwan. Este par de blocos de madeira em forma de meia-lua não carrega apenas o interesse estatístico da probabilidade, mas também é um ofício tradicional à beira da extinção. Através da insistência do artesão de Chiayi, Huang Yi-hsun, nos "jiaobei de raiz de bambu", podemos ver como os taiwaneses, por meio da matéria, trocam com os deuses suas inquietudes e esperanças mais íntimas.
+> **Resumo de 30 segundos:**
+> O _Jiaobei_ (擲筊) é o ritual de "comunicação entre humanos e divindades" mais difundido na fé popular de Taiwan. Estes dois blocos de madeira em forma de meia-lua não carregam apenas curiosidades estatísticas, mas representam também um artesanato tradicional à beira do desaparecimento. Através da persistência do artesão Huang Yi-hsun (黃奕薰), de Chiayi, com os "Jiaobei de raiz de bambu" (_zhutou jiao_), podemos ver como os taiwaneses utilizam a matéria para trocar suas incertezas e esperanças com as divindades.
 
-Em julho de 2024, no estúdio de Huang Yi-hsun, de 71 anos, no distrito de Minxiong, condado de Chiayi, ele estava curvado, revirando uma pilha de raízes de bambu espinhoso cobertas de terra. Não procurava madeira comum, mas raízes de bambu enterradas no solo por anos, de densidade de fibra extremamente alta. Este par de blocos de madeira em forma de meia-lua, aparentemente comum, é na vida dos taiwaneses o árbitro final para decisões sobre mudança de casa, troca de emprego e até casamento.
+Em julho de 2024, em um estúdio no vilarejo de Liujiao, condado de Chiayi, Huang Yi-hsun (黃奕薰), de 71 anos, estava curvado, procurando entre um monte de raízes de bambu espinhoso cobertas de terra. Ele não buscava madeira comum, mas sim as raízes de bambu enterradas no solo por vários anos, que possuem uma densidade de fibras extremamente alta. Para os taiwaneses, estes dois blocos de madeira aparentemente simples são os juízes finais em decisões sobre mudanças de residência, transições de carreira ou até mesmo grandes eventos matrimoniais.
 
-### A arte que ficou na Alemanha: o pacto milenar dentro da raiz de bambu
+### A arte da preservação da virtude: um pacto milenar nas raízes do bambu
 
-A maioria das pessoas entra nos templos e pega aleatoriamente os copos de jiaobei de plástico produzidos em massa nas fábricas, ou réplicas baratas de madeira prensada. Mas aos olhos de Huang Yi-hsun, aqueles são apenas "mercadorias", não "veículos de fé". Ele insiste em usar a "raiz de bambu", que deve ser a junção do rizoma subterrâneo com a raiz do bambu espinhoso, e deve ter crescido de forma simétrica.
+A maioria das pessoas, ao entrar em um templo, utiliza _Jiaobei_ de plástico produzidos em massa por fábricas ou réplicas de madeira barata. Mas, aos olhos de Huang Yi-hsun, esses são apenas "mercadorias", e não "veículos de fé". Ele insiste em usar o "_zhutou_" (bambu), que deve ser a junção entre o caule subterrâneo e a raiz do bambu espinhoso, crescendo de forma simétrica.
 
-"O que faço não é mercadoria, é o porta-voz da fé." Huang Yi-hsun suspirou em entrevista à FTV News: um bom par de jiaobei de raiz de bambu, da coleta, exposição ao sol, secagem à sombra até o corte, costuma levar anos. Em taiwanês, "bambu" (tik) e "virtude" (tik) são homófonos, por isso os jiaobei de raiz de bambu receberam o significado profundo de "reter a virtude (reter o bambu)". Não é apenas artesanato, é uma forma de reverência aos deuses.
+Para Huang Yi-hsun fabricar um par de bons _Jiaobei_ de raiz de bambu, desde a coleta, exposição ao sol e secagem à sombra até o corte, costumam ser necessários vários anos. Em dialeto taiwanês, as palavras para "bambu" (_zhu_) e "virtude" (_de_) possuem uma sonoridade semelhante; por isso, os _Jiaobei_ de raiz de bambu recebem o significado profundo de "_liude_" (留德), que significa "preservar a virtude" (um trocadilho com "manter o bambu"). Isso não é apenas artesanato, mas uma forma de reverência às divindades.
 
-📝 Nota do curador: Enquanto buscamos a rapidez das respostas, o artesão busca a espessura do material, pois sabe que apenas a raiz de bambu que resiste a mil marteladas pode suportar as preces mais pesadas dos fiéis.
+📝 **Nota do Curador:** Enquanto buscamos respostas rápidas, os artesãos buscam a densidade do material, pois sabem que apenas as raízes de bambu temperadas pelo tempo podem carregar os pedidos mais pesados dos fiéis.
 
-### A ciência do jiaobei sagrado: a probabilidade é realmente só 50%?
+### A ciência do _Shengjiao_: a probabilidade é realmente de apenas 50%?
 
-Do ponto de vista matemático, erguer os jiaobei parece um problema simples de distribuição binomial. Um lado plano e outro convexo é "jiaobei sagrado" (concordância), dois planos é "jiaobei sorridente" (incerto ou alegre), dois convexos é "jiaobei yin" (negação). Teoricamente, a probabilidade de obter jiaobei sagrado deveria ser 50%.
+Do ponto de vista matemático, o ato de lançar o _Jiaobei_ parece ser um simples problema de distribuição binomial. Um lado plano e um lado convexo resultam em "_Shengjiao_" (聖筊 - concordância); dois lados planos resultam em "_Xiaojiao_" (笑筊 - incerteza ou algo engraçado/irrelevante); e dois lados convexos resultam em "_Yinjiao_" (陰筊 - negação). Teoricamente, a probabilidade de obter um _Shengjiao_ deve ser de 50%.
 
-No entanto, segundo pesquisas do PanSci e de vários prêmios juvenis de ciência, como a forma dos copos de jiaobei não é um corpo geométrico perfeito, seu centro de gravidade tende para o lado convexo. Quando caem, a probabilidade de o lado plano ficar para cima é na verdade ligeiramente maior que a do convexo (cerca de 53% a 56%). Isso significa que, sob as leis da física, a probabilidade de os deuses concederem o "jiaobei sagrado" é na verdade mais generosa do que imaginamos, caindo entre 50% e 52%.
+No entanto, os blocos não são perfeitamente simétricos, então a probabilidade de caírem com faces específicas pode não ser exatamente metade. Mesmo que haja um desvio, desde que as duas peças sejam semelhantes, a chance de um _Shengjiao_ (um lado plano e um convexo) permanece muito próxima de 50%.
 
-Este pequeno desvio físico, em casos extremos, transforma-se em lendas espantosas. O Citiangong de Guilai, em Pingtung, realiza todo Ano Novo Lunar um "Grande Concurso de Jiaobei"; em 2026, o grande prêmio subiu para 3 milhões de dólares taiwaneses em dinheiro, com a condição de erguer 20 jiaobei sagrados consecutivos. Pela probabilidade, isso é aproximadamente um em um milhão (1/2^20) — um milagre. Até hoje, o recorde do templo permanece em 17 jiaobei, um pico de sorte que até professores de matemática dificilmente explicam.
+Além da probabilidade, existem lendas impressionantes. O Templo Guilai Citian (歸來慈天宮), em Pingtung, realiza anualmente um "Grande Concurso de Jiaobei" durante o Festival da Primavera. Em 2026, o prêmio principal foi aumentado para NT$3 milhões, com a condição de que o participante consiga lançar 20 _Shengjiao_ consecutivos. Estatisticamente, isso seria um milagre de uma em um milhão (1/2²⁰). Até hoje, o recorde do templo permanece em 17 lançamentos consecutivos — um ápice de sorte que até um professor de matemática teria dificuldade em explicar.
 
-### O jiaobei em pé: quando a física falha temporariamente
+### _Lijiao_: quando a física falha temporariamente
 
-Nas notícias dos templos de Taiwan, nada causa mais sensação do que o "jiaobei em pé" — os copos caem e, pela ponta ou pela borda lateral, equilibram-se verticalmente, sem tombar.
+Nas notícias sobre templos em Taiwan, nada causa mais impacto do que o "_Lijiao_" (立筊) — quando, após caírem, os blocos se equilibram sobre suas pontas ou bordas, permanecendo de pé.
 
-Especialistas em folclore costumam interpretá-lo como "instrução importante dos deuses" ou "manifestação do poder divino". Mas na explicação científica, isso geralmente se relaciona com o atrito do piso, o desgaste das bordas dos copos e o ângulo de rotação no arremesso. Ainda assim, quando fiéis em extrema ansiedade veem um par de jiaobei em pé, aquele impacto visual "sobrenatural" muitas vezes se converte instantaneamente em poderoso conforto psicológico.
+Especialistas em folclore geralmente interpretam isso como uma "instrução importante" da divindade ou uma demonstração de "poder divino". Contudo, sob uma explicação científica, isso costuma estar relacionado ao atrito do chão, ao nível de desgaste das bordas dos blocos e ao ângulo de rotação no lançamento. Apesar disso, quando um fiel em meio à ansiedade vê os blocos parados verticalmente, o impacto visual "sobrenatural" pode se transformar instantaneamente em um poderoso conforto psicológico.
 
-"O jiaobei em pé não é comum; representa que os deuses não falam, ou que seu pedido é excessivo." Um zelador experiente compartilhou em rede social: o jiaobei em pé às vezes é os deuses alertando os fiéis: você fez a pergunta errada, ou já tem a resposta no coração, por que perguntar de novo?
+"O _Lijiao_ não é comum; ele representa que a divindade não quer falar ou que seu pedido é excessivo", compartilhou um zelador de templo experiente em uma rede social. O _Lijiao_ às vezes serve como um lembrete: você fez a pergunta errada, ou já tem a resposta no coração, então por que perguntar novamente?
 
-📝 Nota do curador: A ciência explica por que o jiaobei fica em pé; a fé explica por que precisamos que ele fique em pé.
+📝 **Nota do Curador:** A ciência explica por que o bloco fica de pé, mas a fé explica por que precisamos que ele fique de pé.
 
-### Desafios e controvérsias: o cabo de guerra entre ecologia e tradição
+### Desafios e controvérsias: o embate entre ecologia e tradição
 
-Com a ascensão da consciência ecológica, os jiaobei também enfrentam o desafio da modernização. Os jiaobei tradicionais de raiz de bambu, pela dificuldade de coleta e porque cavar as raízes pode prejudicar a conservação de solo e água, tornam-se cada vez mais escassos. Substituem-nos os de plástico, duráveis e baratos, mas que perdem aquela "temperatura de conexão com a terra".
+Com o aumento da consciência ambiental, o uso do _Jiaobei_ enfrenta desafios de modernização. Os tradicionais blocos de raiz de bambu tornaram-se escassos devido à dificuldade de coleta e ao fato de que a escavação de raízes pode prejudicar a conservação do solo. Em seu lugar, surgiram materiais plásticos que, embora duráveis e de baixo custo, carecem da "temperatura" da conexão com a terra.
 
-Além disso, nos últimos anos muitos templos vinculam os jiaobei a altos prêmios em dinheiro, gerando controvérsia sobre a "comercialização da fé". Críticos acham que isso transforma o solene ritual de consulta em apostas disfarçadas. Defensores veem nisso um "mal necessário" para atrair jovens aos templos e fazê-los conhecer a cultura tradicional.
+Além disso, nos últimos anos, muitos templos vincularam o lançamento de _Jiaobei_ a grandes prêmios em dinheiro, gerando controvérsias sobre a "comercialização da fé". Críticos argumentam que isso transforma um ritual solene de consulta em uma forma disfarçada de jogo de azar. Por outro lado, defensores acreditam que esta é um "mal necessário" para atrair os jovens aos templos e apresentá-los à cultura tradicional.
 
-### Final: o som nítido do pouso
+### Conclusão: o som nítido do impacto
 
-Quando aquele par de copos vermelhos salta, gira no piso de granilha e por fim emite o nítido "clac", todo o templo parece prender a respiração naquele instante.
+Quando o par de _Jiaobei_ vermelhos quica e gira no chão de granilite, emitindo finalmente um estalido nítido, é como se todo o templo prendesse a respiração naquele instante.
 
-Independente de como a ciência explique aqueles 50% de probabilidade, ou de como o artesão se apegue aos veios da raiz de bambu, para o fiel ajoelhado no tapete, aquele jiaobei sagrado é a afirmação mais calorosa do mundo. Em uma vida moderna cheia de incertezas, ainda precisamos deste par de blocos em meia-lua, no som nítido do pouso, a nos dizer: não tenha medo, tente.
+Não importa como a ciência explique a probabilidade de 50%, ou quão obstinado o artesão seja com a textura da raiz de bambu; para o fiel ajoelhado no tapete, aquele som de _Shengjiao_ é a afirmação mais calorosa do mundo. Em uma vida moderna cheia de incertezas, ainda precisamos desses blocos em forma de meia-lua para que, através do som nítido ao tocar o chão, nos digam: "Não tenha medo, tente".
 
 ## Referências
 
-- [Jiaobei - Instrumento religioso - Rede Nacional de Informação Religiosa](https://religion.moi.gov.tw/Knowledge/Content?ci=2&cid=345)（fonte primária）
-- [Mestre de jiaobei de raiz de bambu Huang Yi-hsun insiste em pesquisar jiaobei de raiz de bambu há mais de 30 anos - FTV News](https://www.ftvnews.com.tw/news/detail/2024721W0065)（fonte primária）
-- [A probabilidade do jiaobei sagrado é maior do que você imagina - PanSci](https://pansci.asia/archives/93303)
-- [Grande Concurso de Jiaobei do Citiangong de Guilai, Pingtung - Yahoo Notícias](https://tw.news.yahoo.com/%E5%B1%8F%E6%9D%B1%E6%AD%B8%E4%BE%86%E6%85%88%E5%A4%A9%E5%AE%AE%E6%93%B2%E7%AD%8A%E5%A4%A7%E8%B3%BD-092443164.html)
-- [Jiaobei de raiz de bambu à beira da extinção: o esforço e o resgate de Huang Yi-hsun - Transmissão de Artesanato online](https://magazine.ncfta.gov.tw/News_Content2.aspx?n=3131&sms=12605&s=82594)
-- [A prática e a transformação do jiaobei na vida folclórica - Rede de Patrimônio Cultural Chinês](https://www.chinesefolklore.org.cn/web/?NewsID=21245)
+- [Jiao - Objetos Religiosos - Rede Nacional de Informações Religiosas](https://religion.moi.gov.tw/Knowledge/Content?ci=2&cid=345) (Fonte primária)
+- [O mestre de Jiaobei de raiz de bambu, Huang Yi-hsun, persiste em sua pesquisa por mais de 30 anos - Notícias da PTS (repostado pelo Yahoo)](https://tw.news.yahoo.com/%E7%AB%B9%E9%A0%AD%E7%AD%8A%E5%B8%AB%E5%82%85%E9%BB%83%E5%A5%95%E8%96%B0-%E5%A0%85%E6%8C%81%E7%A0%94%E7%A9%B6%E7%AB%B9%E9%A0%AD%E7%AD%8A%E8%B6%85%E9%81%8E30%E5%B9%B4-082306428.html) (Fonte primária)
+- [A probabilidade de um Shengjiao é maior do que você imagina - PanSci](https://pansci.asia/archives/93303)
+- [Concurso de Jiaobei do Templo Guilai Citian, Pingtung - Yahoo Notícias](https://tw.news.yahoo.com/%E5%B1%8F%E6%9D%B1%E6%AD%B8%E4%BE%86%E6%85%88%E5%A4%A9%E5%AE%AE%E6%93%B2%E7%AD%8A%E5%A4%A7%E8%B3%BD-092443164.html)
+- [O Jiaobei de raiz de bambu à beira do desaparecimento: o esforço e a preservação de Huang Yi-hsun - ICH Online](https://magazine.ncfta.gov.tw/News_Content2.aspx?n=3131&sms=12605&s=82594)
+- [Práticas e evoluções do Jiaobei na vida folclórica - Rede de Patrimônio Cultural da China](https://www.chinesefolklore.org.cn/web/?NewsID=21245)

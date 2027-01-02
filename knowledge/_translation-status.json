@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2027-01-02T07:33:18+08:00",
-    "zhCommitHead": "0c34f63200",
+    "lastUpdated": "2027-01-02T08:03:03+08:00",
+    "zhCommitHead": "4afa5b7e9f",
     "totalZh": 1568,
     "activeLanguages": [
       "en",
@@ -69,24 +69,24 @@
       },
       "id": {
         "total_zh": 1568,
-        "fresh": 1052,
-        "stale": 278,
+        "fresh": 1053,
+        "stale": 277,
         "metadata_stale": 37,
         "missing": 201,
         "orphan": 0
       },
       "pt": {
         "total_zh": 1568,
-        "fresh": 1064,
+        "fresh": 1065,
         "stale": 269,
         "metadata_stale": 31,
-        "missing": 204,
+        "missing": 203,
         "orphan": 0
       },
       "hi": {
         "total_zh": 1568,
-        "fresh": 1021,
-        "stale": 301,
+        "fresh": 1022,
+        "stale": 300,
         "metadata_stale": 35,
         "missing": 211,
         "orphan": 0
@@ -68150,19 +68150,19 @@
         "hi": {
           "path": "hi/Lifestyle/history-of-taiwan-mrt-development.md",
           "translatedFrom": "Lifestyle/台灣捷運發展史.md",
-          "sourceCommitSha": "480f878ed5",
-          "sourceContentHash": "sha256:d899977bf03dba22",
-          "sourceBodyHash": "sha256:f811f7974ab8aa39",
-          "translatedAt": "2026-12-16T22:15:18.950859+00:00",
+          "sourceCommitSha": "f2eda12b94",
+          "sourceContentHash": "sha256:cd3356e665336847",
+          "sourceBodyHash": "sha256:34ccac32a9623fe1",
+          "translatedAt": "2027-01-01T23:52:43.776598+00:00",
           "translationLastCommit": "8f8e5a88",
           "translationLastModified": "2026-12-17T07:04:56+08:00",
           "inferred": false,
-          "footnoteDefs": 0,
-          "bytes": 65671,
+          "footnoteDefs": 56,
+          "bytes": 106855,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "footnote-loss (56→0)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ar": {
           "path": "ar/Lifestyle/history-of-taiwan-mrt-development.md",
@@ -217901,8 +217901,8 @@
           "sourceContentHash": "sha256:fa1ff7fef3f6bc04",
           "sourceBodyHash": "sha256:53116de9cf8881a7",
           "translatedAt": "2027-01-01T23:10:38.328883+00:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "4afa5b7e",
+          "translationLastModified": "2027-01-02T07:33:19+08:00",
           "inferred": false,
           "footnoteDefs": 40,
           "bytes": 65939,
@@ -217949,7 +217949,21 @@
           "reason": "same-commit"
         },
         "pt": {
-          "status": "missing"
+          "path": "pt/Food/taiwan-strawberry-season.md",
+          "translatedFrom": "Food/台灣的草莓季.md",
+          "sourceCommitSha": "f0f0d9d462",
+          "sourceContentHash": "sha256:fa1ff7fef3f6bc04",
+          "sourceBodyHash": "sha256:53116de9cf8881a7",
+          "translatedAt": "2027-01-01T23:42:09.636982+00:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 40,
+          "bytes": 62963,
+          "armorResidue": 0,
+          "hexEscape": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "hi": {
           "status": "missing"
@@ -275868,19 +275882,19 @@
         "id": {
           "path": "id/Geography/houtong-cat-village.md",
           "translatedFrom": "Geography/猴硐.md",
-          "sourceCommitSha": "be13f045",
-          "sourceContentHash": "sha256:da37ca4aa7f65da7",
-          "sourceBodyHash": "sha256:e86f8f550c13eab0",
-          "translatedAt": "2026-09-17T15:07:08.921221+00:00",
+          "sourceCommitSha": "2bee7a24b2",
+          "sourceContentHash": "sha256:5e0d78d268be1197",
+          "sourceBodyHash": "sha256:4860ab4c0ac55818",
+          "translatedAt": "2027-01-01T23:33:47.650181+00:00",
           "translationLastCommit": "d72e19d8",
           "translationLastModified": "2026-11-19T01:19:26+08:00",
           "inferred": false,
-          "footnoteDefs": 36,
-          "bytes": 40695,
+          "footnoteDefs": 40,
+          "bytes": 48647,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "footnote-loss (40→36)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "pt": {
           "path": "pt/Geography/houtong-cat-village.md",
@@ -286010,8 +286024,8 @@
           "sourceContentHash": "sha256:59d1ab13eeb28409",
           "sourceBodyHash": "sha256:c2e78222b16b63d5",
           "translatedAt": "2027-01-02T00:47:07+08:00",
-          "translationLastCommit": "08b504cd",
-          "translationLastModified": "2026-12-16T14:09:12+08:00",
+          "translationLastCommit": "4afa5b7e",
+          "translationLastModified": "2027-01-02T07:33:19+08:00",
           "inferred": false,
           "footnoteDefs": 0,
           "bytes": 8544,
@@ -289316,8 +289330,8 @@
           "sourceContentHash": "sha256:1165d51cf1bbc3f7",
           "sourceBodyHash": "sha256:124274fcb5974834",
           "translatedAt": "2027-01-02T00:47:07+08:00",
-          "translationLastCommit": "c84fa685",
-          "translationLastModified": "2026-12-25T14:34:19+08:00",
+          "translationLastCommit": "4afa5b7e",
+          "translationLastModified": "2027-01-02T07:33:19+08:00",
           "inferred": false,
           "footnoteDefs": 0,
           "bytes": 8850,
