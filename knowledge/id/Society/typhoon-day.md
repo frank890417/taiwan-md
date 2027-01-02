@@ -1,6 +1,6 @@
 ---
 title: 'Libur Topan: Libur Siapa, Kerja Siapa'
-description: 'Pada akhir Juli 2001, saat Topan Tao-chi menerjang, seorang guru di Sekolah Dasar Qingshan, Kabupaten Changhua, bernama Xu Bi-lan, gugur dalam tugas setelah terjatuh ke selokan demi melindungi murid-muridnya. Peristiwa ini mendorong pemerintah untuk menetapkan sistem libur topan yang lebih jelas. Keputusan untuk meliburkan kerja ditentukan oleh masing-masing wali kota atau bupati; sebuah penelitian menemukan bahwa setiap satu hari tambahan libur dapat meningkatkan rata-rata persentase suara pemilihan kembali sebesar 2%. Namun, survei yes123 terhadap 1.330 pekerja menunjukkan bahwa 81% tetap bekerja seperti biasa saat hari topan; dalam survei dari bank tenaga kerja 1111, sebanyak 37,7% dari mereka yang masuk kerja tidak menerima gaji sama sekali. Hampir 800.000 pekerja migran asing terkadang bahkan tidak menerima pemberitahuan sama sekali. Libur ini tidak pernah menjadi libur bagi semua orang.'
+description: 'Pada akhir Juli 2001, badai Taochi melanda dan guru Xu Bi-lan dari SD Qingshan di Kabupaten Changhua gugur saat melindungi siswanya, mendorong pemerintah membentuk sistem libur topan yang lebih jelas. Keputusan libur ditentukan oleh wali kota/bupati, dengan studi menunjukkan setiap hari libur yang tepat meningkatkan peluang terpilih kembali sebesar 2%. Namun survei yes123 terhadap 1.333 pekerja menemukan 81% tetap bekerja saat topan; survei 1111 Manpower menunjukkan 37,7% pekerja tidak digaji saat libur topan. Hampir 800.000 pekerja migran asing terkadang bahkan tidak menerima pemberitahuan. Libur ini tidak pernah menjadi milik semua orang.'
 date: 2026-05-09
 category: 'Society'
 tags:
@@ -23,201 +23,204 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Society/颱風假.md'
-sourceCommitSha: '33cbec658d'
-sourceContentHash: 'sha256:a1f455d597d80f3d'
-sourceBodyHash: 'sha256:8d3f66b5c4593a14'
-translatedAt: '2026-12-09T02:49:49.199792+00:00'
+sourceCommitSha: '2bee7a24b2'
+sourceContentHash: 'sha256:e24d629cf777df93'
+sourceBodyHash: 'sha256:5336490e6186898b'
+translatedAt: '2027-01-02T14:21:59+08:00'
+translatedBy: 'ollama:gemma4:26b'
 ---
 
-# Cuti Badai: Milik Siapa, Kerja Siapa
+# Libur Topan: Libur Siapa, Kerja Siapa
 
-> **Ringkasan 30 detik:** Guru Sekolah Negeri Qingshan di Changhua, Xu Biolan, tewas akibat badai pada 2001, mengguncang masyarakat Taiwan dan mendorong pemerintah untuk mendirikan sistem cuti badai yang lebih jelas. Namun, lebih dari dua puluh tahun kemudian, survei yes123 terhadap 1.330 pekerja menunjukkan bahwa 81% pernah bekerja di hari badai, dan data 1111 Bank Tenaga Kerja justru mengungkapkan bahwa 37.7% tidak mendapatkan gaji sama sekali. Setiap musim panas, saat kepala kota mengumumkan libur, lembaran pengumuman ini menyembunyikan masalah yang lebih dalam: cuti ini, sepanjang masa, bukan milik semua orang.
+> **Ringkasan 30 Detik:** Gugurnya guru Xu Bi-lan dari SD Qingshan, Kabupaten Changhua, pada hari topan di tahun 2001 mengguncang masyarakat Taiwan dan mendorong pemerintah membentuk sistem libur topan yang lebih jelas. Namun dua puluh tahun kemudian, survei yes123 terhadap 1.333 pekerja menemukan bahwa 81% tetap bekerja seperti biasa saat topan, dan survei 1111 Manpower menunjukkan bahwa 37,7% pekerja tidak menerima gaji saat libur topan. Setiap musim panas, pada saat wali kota atau bupati mengumumkan penghentian kerja, kebijakan ini menutupi masalah yang lebih dalam: libur ini tidak pernah menjadi milik semua orang.
 
-## Jal Saluran Tempat Guru Itu Tidak Bisa Lewat
+## Parit yang Tidak Bisa Dilewati Sang Guru
 
-Hari badai Taohsi mengunjungi kami, akhir Juli 2001, di Sekolah Negeri Qingshan, Changhua. [^1]
+Pada hari Topan Taochi melanda di akhir Juli 2001, guru Xu Bi-lan berada di SD Qingshan, Kabupaten Changhua. [^1]
 
-Badai sedang "Taohsi" mendarat di Hualien, bergerak ke arah barat, dan hujan di Changhua sangat lebat. Untuk melindungi keselamatan siswa, Xu Biolan sedang bergerak di kampus, tiba-tiba jatuh ke saluran air, dan dicoret oleh banjir yang kuat.
+Topan tingkat menengah "Taochi" mendarat di Hualien dan bergerak ke arah barat, menyebabkan hujan deras di Kabupaten Changhua. Demi melindungi keselamatan siswa, saat sedang bergerak di lingkungan sekolah, Xu Bi-lan tidak sengaja jatuh ke dalam parit dan terseret oleh arus banjir yang kuat.
 
-Dia tewas. Presiden Chen Shui-bian saat itu secara pribadi datang ke ruang duka untuk berduka cita. Kejadian ini mengguncang masyarakat Taiwan, dan pemerintah pun tidak bisa mengabaikan pertanyaannya: apakah sebaiknya libur di hari badai? Apa kriterianya? Siapa yang berhak memutuskan?
+Beliau gugur dalam tugas. Presiden saat itu, Chen Shui-bian (陳水扁), datang langsung ke rumah duka untuk memberikan penghormatan. Kecelakaan ini mengguncang masyarakat Taiwan dan memaksa pemerintah untuk menghadapi pertanyaan: haruskah ada libur saat hari topan, apa standar pemberian libur tersebut, dan siapa yang berwenang memutuskannya?
 
-Namun, sebelum bertanya "siapa yang berhak memutuskan", Taiwan sudah memiliki jawaban regulasi. Sudah pada **Juli 1974**, Kantor Urusan Kepegawaian dan Sumber Daya Manusia Kabinet Kabinet telah menerbitkan "Pedoman Pelaksanaan Penghentian Kantor dan Sekolah saat Bencana Alam Terjadi". Aturan sudah ada, hanya saja belum dianggap serius, sampai seorang guru tidak bisa melewati sebuah saluran air. [^2]
-
----
-
-## Keputusan Libur, Kepala Kota Selalu Bertaruh
-
-Setelah kejadian Xu Biolan, pemerintah secara bertahap membangun standar keputusan yang lebih jelas. Pada **22 Januari 2013**, Kabinet Kabinet mengganti nama versi lama menjadi "Prosedur Pelaksanaan Penghentian Kantor dan Sekolah saat Bencana Alam Terjadi", dan memasukkan cuti badai ke dalam kerangka bencana alam yang terpadu. [^3]
-
-Ambang pemicu saat ini ada dua kelompok: angin mencapai tingkat 7 atau lebih, atau angin kencana mencapai tingkat 10 atau lebih; atau curah hujan 24 jam di daerah pegunungan melebihi 200 mm, dan di dataran rendah melebihi 350 mm. Namun, yang sebenarnya mengambil keputusan, adalah kepala kota dan kabupaten — bukan pusat.
-
-Desain ini tumbuh menjadi bentuk yang tidak terduga saat diterapkan.
-
-Setiap kali kepala kota mengumumkan, mereka sedang bertaruh. Studi kuantitatif politik terhadap 35 kejadian badai antara 2005 hingga 2015, yang memasukkan data badai dan hasil pemilu ke dalam model regresi, mengontrol tingkat pengangguran, tingkat kejahatan, tingkat pendidikan, dan struktur demografi, mencapai kesimpulan berikut: setiap hari cuti badai yang tepat, rata-rata meningkatkan suara saat pemilihan ulang sebesar **2%**. [^4]
-
-Kebijakan yang langsung terasa oleh pemilih adalah kebijakan politik. Cuti badai adalah salah satu isu di Taiwan yang membuat semua orang merasakan dampak kebijakan secara bersamaan — jika tepat, semua orang lega; jika salah, semua orang tidak senang. Namun, studi juga menemukan bahwa keputusan yang salah (memberi cuti secara berlebihan atau sebaliknya) tidak memberikan hukuman pemilu yang signifikan bagi yang sedang berjalan. Ini mengatakan apa? Ini mengatakan bahwa pemilih melihat "tepat" — bukan "pertanggungjawaban". Oleh karena itu, strategi optimal bagi tokoh politik adalah: menunggu kota tetangga mengumumkan lebih dulu.
-
-Permainan ini mencapai puncaknya selama badai Kai-mi pada 2024 — pertama kalinya sejak 2001, seluruh pulau secara bersamaan libur selama dua hari berturut-turut. Karena letak dan topografi, Yunlin selalu memiliki jumlah hari cuti badai terbanyak dalam bertahun-tahun, mencapai **47 hari**; Miaoli memiliki jumlah terendah di pulau, hanya **31 hari**. [^5]
+Namun sebelum bertanya "siapa yang berwenang", Taiwan sebenarnya sudah memiliki jawaban regulasi. Sejak **Juli 1974**, Biro Administrasi Personalia, Eksekutif Yuan telah mengeluarkan "Pedoman Penghentian Pekerjaan dan Kegiatan Belajar Mengajar Saat Terjadi Bencana Alam". Aturan tersebut sebenarnya sudah ada, hanya saja tidak dianggap serius sampai seorang guru tidak bisa melewati sebuah parit. [^2]
 
 ---
 
-## Namun, Aritmetika Ini Sama Sekali Tidak Melihat Satu Orang Pun
+## Keputusan Libur: Wali Kota dan Bupati Selalu Bertaruh
 
-Survei yes123 terhadap 1.330 pekerja: 81% pernah bekerja di hari badai, di mana **65% adalah karena diminta oleh atasan**. [^6]
+Setelah insiden Xu Bi-lan, pemerintah secara bertahap membangun standar pengambilan keputusan yang lebih jelas. Pada **22 Januari 2013**, Eksekutif Yuan mengubah nama "Peraturan Penghentian Pekerjaan dan Kegiatan Belajar Mengajar Saat Terjadi Bencana Alam" (yang ditetapkan tahun 2000) menjadi "Peraturan Penghentian Kerja dan Kegiatan Belajar Mengajar Saat Terjadi Bencana Alam", memasukkan libur topan ke dalam kerangka kerja terpadu untuk berbagai bencana alam. [^3]
 
-Versi 1111 Bank Tenaga Kerja lebih spesifik: 76% pekerja pernah bekerja di hari badai, di mana 53.5% menerima gaji penuh, namun **37.7% tidak mendapatkan gaji sama sekali**. 43.1% tidak memiliki perlindungan apa pun, 12.2% hanya mendapatkan penghargaan lisan. [^7]
+Ambang batas pemicu peraturan saat ini terdiri dari dua set: kekuatan angin mencapai tingkat 7 atau lebih, atau hembusan angin (gust) mencapai tingkat 10 atau lebih; atau curah hujan kumulatif selama 24 jam di daerah pegunungan melebihi 200 mm, dan di dataran rendah melebihi 350 mm. Namun, pemegang keputusan yang sebenarnya adalah wali kota dan bupati di setiap kota terkelola dan kabupaten—bukan pemerintah pusat.
 
-Kedua survei ini menggambarkan kehidupan sehari-hari cuti badai di Taiwan. Saat kepala kota mengumumkan libur, lebih dari sepertiga pekerja keluar di tengah badai, tanpa kompensasi tambahan sepeser pun.
+Desain ini dalam praktiknya menghasilkan bentuk yang tidak terduga.
 
-Lima industri dengan tingkat kehadiran tertinggi: PR besar **90%**, ritel dan eceran **88.6%**, kesehatan dan teknologi medis **86.7%**, pariwisata dan hotel **85.7%**, pertanian dan perikanan **83.3%**. Daftar ini hampir identik dengan direktori pekerja kelas bawah dan layanan dasar di Taiwan. [^8]
+Setiap kali wali kota atau bupati mengumumkan libur, mereka sedang bertaruh. Sebuah studi kuantitatif ilmu politik yang menganalisis sampel pemilihan 35 wali kota/bupati menggunakan catatan libur topan dari tahun 2005 hingga 2015, memasukkan data topan dan hasil pemilu ke dalam model regresi, serta mengontrol tingkat pengangguran, tingkat kriminalitas, tingkat pendidikan, dan demografi, menghasilkan kesimpulan berikut: setiap satu hari tambahan libur topan yang diberikan secara tepat, rata-rata persentase suara untuk terpilih kembali meningkat sebesar **2%**. [^4]
 
-> **📝 Catatan Editor**
+Keputusan kebijakan yang dirasakan langsung oleh pemilih adalah politik. Libur topan adalah salah satu dari sedikit isu di Taiwan yang memungkinkan semua orang merasakan efek kebijakan secara bersamaan—jika diberikan dengan tepat, semua orang lega; jika salah, semua orang kecewa. Namun studi tersebut juga menemukan bahwa keputusan yang salah (salah memberikan libur atau tidak memberi libur saat seharusnya) tidak memberikan hukuman elektoral yang signifikan bagi petahana. Apa artinya ini? Artinya pemilih melihat "ketepatan pemberiannya", bukan "akuntabilitas". Oleh karena itu, strategi optimal bagi politisi adalah: menunggu kota atau kabupaten tetangga mengumumkan terlebih dahulu.
+
+Permainan ini mencapai puncaknya selama Topan Gaemi pada tahun 2024—mencetak rekor pertama sejak 2001 di mana seluruh pulau mendapatkan libur serentak selama dua hari berturut-turut. Karena lokasi dan topografinya, Kabupaten Yilan memiliki akumulasi hari libur topan terbanyak sepanjang sejarah, mencapai **47 hari**; sedangkan Kabupaten Miaoli memiliki yang paling sedikit di daratan utama, hanya **31 hari**. [^5]
+
+---
+
+## Namun Perhitungan Ini Sama Sekali Tidak Melihat Seseorang
+
+Situs pencarian kerja yes123 melakukan survei terhadap 1.333 pekerja pada tahun 2025: 81% pernah bekerja seperti biasa saat hari topan, di mana **65% di antaranya adalah permintaan atasan**. [^6]
+
+Versi dari 1111 Manpower lebih spesifik: 76% pekerja pernah masuk kerja saat hari topan. Mengenai mereka yang tidak masuk kerja saat libur topan, 53,5% menyatakan perusahaan tetap membayar gaji penuh, 8,7% memberikan setengah gaji, dan **37,7% tidak mendapatkan gaji sama sekali**. Dalam hal penghargaan atau bantuan atas kehadiran, 43,1% tidak menerima apa pun, dan 12,2% hanya mendapat pujian lisan. [^7]
+
+Kedua survei ini menggambarkan realitas harian libur topan di Taiwan. Pada saat wali kota atau bupati mengumumkan penghentian kerja, ada orang yang tetap keluar rumah di tengah topan, dan ada juga lebih dari sepertiga pekerja yang tidak mendapatkan gaji jika mereka mengambil libur.
+
+Lima sektor dengan proporsi kehadiran tertinggi: Hubungan Masyarakat (PR) **90%**, Grosir & Ritel **88,6%**, Medis & Bioteknologi **86,7%**, Perhotelan & Restoran **85,7%**, serta Pertanian, Perikanan, & Peternakan **83,3%**. Daftar ini hampir merupakan katalog pekerja kerah biru dan industri jasa tingkat bawah di Taiwan. [^8]
+
+> **📝 Catatan Kurator**
 >
-> Narasi yang beredar adalah "cuti badai memberi orang Taiwan waktu untuk istirahat di rumah". Narasi ini membelah masyarakat Taiwan sepanjang garis kelas: pekerja kantor di kantor menunggu pengumuman libur, sementara pekerja ritel, pertanian, perikanan, dan restoran tetap keluar di tengah badai yang sama. Desain sistem tidak salah, namun anggapannya adalah: "orang yang dapat cuti memiliki kantor untuk tidak pergi". Orang-orang di pasar tradisional, kolam ikan, dan restoran, sepanjang masa tidak termasuk dalam asumsi ini.
+> Narasi yang umum adalah "libur topan membuat orang Taiwan beristirahat di rumah". Narasi ini membelah masyarakat secara presisi melalui garis kelas: karyawan kantor kerah putih menunggu pemberitahuan libur di rumah, sementara pekerja di sektor grosir-ritel, pertanian-perikanan, dan kuliner tetap harus keluar rumah di tengah topan yang sama. Desain sistemnya tidak salah, tetapi asumsinya adalah: orang yang "libur" memiliki kantor untuk tidak didatangi. Orang-orang di kios grosir, tambak ikan, dan restoran, tidak pernah termasuk dalam asumsi ini.
 
 ---
 
-## Pekerja Migran adalah Lapisan Terendam dalam Struktur Ini
+## Pekerja Migran Adalah Lapisan Paling Tak Terlihat dalam Struktur Ini
 
-Taiwan saat ini memiliki **sekitar 800.000 pekerja migran asing**, kebanyakan bekerja di sektor manufaktur, konstruksi, dan pertanian serta perikanan — justru industri dengan tingkat kehadiran tertinggi di hari badai. [^9]
+Ada hampir **800.000 pekerja migran asing** di Taiwan, yang sebagian besar terkonsentrasi di industri manufaktur, konstruksi, serta pertanian, perikanan, dan peternakan—di mana sektor pertanian-perikanan-peternakan juga masuk dalam lima besar tingkat kehadiran saat hari topan. [^8][^9]
 
-Kondisi yang mereka hadapi jauh lebih kompleks dari yang ditunjukkan data. Kebanyakan pekerja migran bekerja dengan sistem gaji bulanan, sehingga cuti yang tidak dibayar akan langsung memengaruhi jumlah uang yang bisa mereka kirim ke kampung halaman setiap bulan. Selain itu, karena hambatan bahasa dan regulasi, mengklaim hak "pengunduran diri" atau mengajukan tunjangan cuti badai hampir mustahil dilakukan. Belum lagi, pekerjaan mereka hampir seluruhnya dilakukan di tempat — tidak ada pilihan kerja dari rumah. Yang paling dasar, keputusan cuti badai di ambil di tingkat lokal, sehingga pekerja migran terkadang bahkan tidak menerima notifikasi sama sekali.
+Situasi yang mereka hadapi lebih kompleks daripada yang ditunjukkan oleh data. Mayoritas pekerja migran menggunakan sistem gaji bulanan; penghentian kerja yang berujung pada pemotongan gaji akan berdampak langsung pada jumlah uang yang dikirim ke kampung halaman setiap bulan. Ditambah dengan hambatan bahasa dan regulasi, hampir mustahil bagi mereka untuk secara proaktif menggunakan "hak untuk menghindar" atau mengajukan tunjangan libur topan. Ini belum termasuk fakta bahwa pekerjaan mereka hampir seluruhnya memerlukan kehadiran fisik—tidak ada opsi bekerja dari rumah (WFH). Yang lebih mendasar adalah, keputusan libur topan dibuat di tingkat lokal, sehingga pekerja migran terkadang bahkan tidak menerima pemberitahuan.
 
-Regulasi Kementerian Ketenagianan tertulis dengan jelas: kehadiran di hari badai "sebaiknya tidak memotong gaji dan tidak boleh dianggap sebagai kelalaian serta tidak boleh ada sanksi seperti memotong bonus kehadiran penuh". Pelanggar dapat dikenakan denda antara NT$20.000 hingga NT$1.000.000. Namun, kata "sebaiknya" hanyalah saran, bukan kewajiban. Dayatahan eksekusi terbatas. [^10]
+Penjelasan dari Kementerian Tenaga Kerja adalah: pada hari topan, "pekerja yang tidak hadir, majikan sebaiknya tidak memotong upah, dan tidak boleh menganggapnya sebagai mangkir", serta tidak boleh memotong bonus kehadiran penuh atau memberikan sanksi merugikan lainnya. Jika majikan tidak mengikuti pedoman tersebut sehingga melanggar ketentuan upah dan jam kerja dalam _Labor Standards Act_ (Undang-Undang Standar Tenaga Kerja), mereka dapat dikenakan denda antara NT$20.000 hingga NT$1 juta. Namun, kata "sebaiknya" bersifat saran, bukan paksaan. Kekuatan eksekusinya terbatas. [^10]
 
-96% pekerja mendukung agar cuti badai menjadi cuti berbayar yang diatur dalam undang-undang, termasuk 64% perusahaan. Namun, kemajuan reformasi hukum sangat lambat, karena "mungkin akan mempengaruhi layanan penting" adalah alasan birokrasi yang serba bisa untuk menunda.
+96% pekerja mendukung agar libur topan dilegalkan sebagai cuti berbayar, termasuk 64% perusahaan yang juga mendukung. Namun kemajuan revisi undang-undang sangat lambat, karena alasan "mungkin berdampak serius pada layanan esensial" sering menjadi alasan administratif untuk menunda-nunda.
 
-> **✦** Temuan bahwa "setiap hari cuti badai yang tepat meningkatkan suara pemilu sebesar 2%" akurat menggambarkan logika politik cuti badai, namun tidak disebutkan: apakah suara dari 81% pekerja yang masih bekerja termasuk dalam perhitungan?
-
----
-
-## Berapa Kerugian yang Hilang dalam Satu Hari? Berapa Pun Jawabannya Bergantung pada Cara Menghitungnya
-
-Sebelum dan sesudah setiap cuti badai, berbagai media rutin mengutip angka "kerugian sebesar NT$31–31,5 miliar per hari". Angka ini bagaimana diperoleh?
-
-Logika perhitungannya adalah: berdasarkan PDB Taiwan sebesar NT$23 triliun pada 2023, dibagi dengan 365 hari, diperoleh nilai harian sebesar sekitar NT$63 miliar, lalu dikurangi bagian yang masih beroperasi meskipun badai (pabrik semikonduktor yang terus beroperasi, sebagian konsumsi domestik), sehingga kerugian bersihnya sekitar NT$31,5 miliar. [^11]
-
-Seorang jurnalis senior, Huang Yangming, menghitungnya dari sudut pandang ekspor: total ekspor Taiwan pada 2023 melebihi US$430 miliar, dengan ekspor harian melebihi US$1 miliar, saja dari komponen ini sudah melebihi NT$31 miliar. Kedua metode menghasilkan angka yang hampir sama, namun dengan perspektif yang berlawanan — satu ingin mengatakan "janganlah sembarangan memberi cuti", yang lain ingin mengatakan "biaya cuti yang tinggi". [^12]
-
-Masalah dari aritmetika ini bukan pada angkanya, tetapi pada kolom yang hilang: apakah biaya nyawa dari pekerja yang bekerja di hari badai sudah dimasukkan? Apakah saluran air di Changhua pada 2001 itu termasuk dalam NT$31,5 miliar?
+> **✦** "Setiap satu hari tambahan libur topan yang diberikan secara tepat, rata-rata persentase suara untuk terpilih kembali meningkat sebesar 2%." Temuan ini mendeskripsikan dengan tepat bahasa politik dari libur topan, namun yang tidak dikatakan adalah: apakah 81% orang yang tetap bekerja itu suaranya ikut dihitung?
 
 ---
 
-## Sejarah Cuti Badai adalah Pelajaran Nyawa
+## Berapa Kerugian dalam Sehari? Algoritma Berbeda, Jawaban Pun Berbeda
 
-Statistik lengkap cuti badai di Taiwan mengungkapkan lapisan cerita lain.
+Setiap kali menjelang atau setelah libur topan, berbagai media secara rutin mengutip angka "kerugian satu hari sebesar NT$31,0 miliar hingga NT$31,5 miliar". Dari mana angka ini berasal?
 
-Sejak 2001, hanya **14 kali** seluruh pulau secara bersamaan memberi cuti badai (hingga Juli 2024). Cuti berturut-turut terpanjang adalah saat badai Morak pada 2009, dengan 10 kota yang libur selama 3 hari. Cuti badai lebih sering diberikan pada hari kerja, bukan akhir pekan seperti yang beredar di internet. [^13]
+Logika perhitungannya pada dasarnya adalah: menggunakan PDB tahun 2023 sebesar NT$23 triliun sebagai dasar, dibagi 365 hari, menghasilkan nilai produksi harian sekitar NT$63 miliar, kemudian dikurangi bagian yang tetap beroperasi saat topan (pabrik semikonduktor yang beroperasi terus-menerus, sebagian konsumsi domestik), sehingga didapat kerugian bersih sekitar NT$31,5 miliar. [^11]
 
-| Rekor                                     | Angka           | Penjelasan                  |
-| ----------------------------------------- | --------------- | --------------------------- |
-| Jumlah cuti badai seluruh pulau           | 14 kali         | 2001 hingga Juli 2024       |
-| Cuti berturut-turut terpanjang            | 3 hari          | Badai Morak, 10 kota        |
-| Pertama kali cuti dua hari berturut-turut | 2024            | Badai Kai-mi                |
-| Kota dengan cuti terbanyak                | Yunlin, 47 hari | Akibat topografi dan lokasi |
-| Kota dengan cuti terendah (pulau)         | Miaoli, 31 hari | Efek penghalang geografis   |
+Jurnalis senior Huang Yang-ming menghitung ulang dari sudut pandang ekspor: total nilai ekspor tahun 2023 melebihi US$430 miliar, dengan ekspor harian melebihi US$1 miliar, yang hanya dari poin ini saja sudah mencapai lebih dari NT$31 miliar. Kedua algoritma menghasilkan angka yang mirip; Huang Yang-ming menyatakan bahwa ia hanya merapikan sumbernya, untuk mengingatkan para tokoh publik agar tidak lagi mengutip angka lama sebesar NT$20 miliar dari tahun 2005. [^12]
 
-Kesulitan koordinasi antar kota belum pernah teratasi. Pembagian administratif tidak sesuai dengan lingkaran komuter, sehingga tempat tinggal, tempat kerja, dan tempat sekolah bisa memiliki standar cuti yang berbeda. Skenario "orang tua harus bekerja, anak-anak libur di rumah" terjadi setiap beberapa tahun dan menjadi sorotan di media sosial. Setiap kota pernah mencoba kolaborasi penanggulangan bencana regional, namun jalur badai dan topografi membuat sinkronisasi hampir mustahil. [^14]
-
-Sistem ini beroperasi di sepanjang batas administratif abad ke-20, namun badai tidak mengikuti batas administratif.
+Masalah dari perhitungan ini bukan pada angkanya sendiri, melainkan pada kolom yang hilang: apakah biaya nyawa orang-orang yang bekerja saat hari topan sudah dihitung? Apakah parit tempat guru Xu Bi-lan gugur pada tahun 2001 termasuk dalam bagian dari NT$31,5 miliar tersebut?
 
 ---
 
-## Luka di Sektor Pertanian: Badai Tidak Mengikuti Batas Administratif, Tapi Kerusakan Dihitung per Kota
+## Sejarah Libur Topan Adalah Pelajaran tentang Nyawa Manusia
 
-Diskusi tentang cuti badai biasanya berfokus pada pekerja kantor di kota, namun setiap tahun, yang paling langsung dilukai oleh badai adalah sektor pertanian.
+Statistik lengkap mengenai libur topan di Taiwan menceritakan lapisan cerita yang lain.
 
-Menurut Kementerian Pertanian, kerusakan pertanian Taiwan pada 2023 sebesar **NT$2,427,6 juta**, di mana badai menyumbang **77.16%**, sekitar NT$1,87 miliar; pada 2024, kerusakan semakin ekstrim, total kerusakan pertanian sebesar **NT$5,265,1 juta**, dengan badai menyumbang **98.88%**, hampir seluruhnya disebabkan oleh tiga badai (Kai-mi, Shantuo, Kangwei). [^13a]
+Sejak tahun 2001, jumlah kali seluruh pulau mendapatkan libur topan secara serentak hanya **14 kali** (hingga Juli 2024). Topan Morakot pada tahun 2009 pernah membuat 10 kabupaten/kota libur selama 3 hari berturut-turut; selama Topan Krathon pada Oktober 2024, Kota Kaohsiung dan Kabupaten Pingtung libur selama 4 hari berturut-turut, memecahkan rekor. [^13c] Libur topan lebih banyak terjadi pada hari kerja, bukan "banyak libur di akhir pekan" seperti yang beredar di internet. [^13]
 
-Badai Danas pada 2025, kerusakan pertanian sebesar **NT$250 juta**: Tainan paling banyak (NT$92,9 juta), pisang rusak sebesar NT$22,9 juta, 445.000 ekor ayam meninggal, **2.454 tiang listrik rusak**, mencatat rekor. [^13b]
+| Rekor                                                  | Angka                    | Penjelasan                         |
+| :----------------------------------------------------- | :----------------------- | :--------------------------------- |
+| Frekuensi libur serentak seluruh pulau                 | 14 kali                  | Tahun 2001 hingga Juli 2024        |
+| Libur terlama berturut-turut                           | 4 hari                   | Topan Krathon, Kaohsiung, Pingtung |
+| Kasus pertama libur dua hari serentak seluruh pulau    | Tahun 2024               | Topan Gaemi                        |
+| Kabupaten/kota dengan libur terbanyak                  | Kabupaten Yilan 47 hari  | Disebabkan topografi dan lokasi    |
+| Kabupaten/kota dengan libur tersedikit (daratan utama) | Kabupaten Miaoli 31 hari | Efek penghalang geografis          |
 
-Pisang, papaya, jeruk, dan jamur adalah korban tetap setiap tahun. Pingtung, Chiayi, Yunlin, dan Tainan adalah peta kota yang selalu muncul di daftar. Petani di kota-kota ini sudah tahu hasilnya sebelum pengumuman cuti badai. Saat pengumuman libur dikeluarkan, mereka sedang mengikat tangkai pisang dengan lakban pertanian, atau menarik keranjang telur ke tepi sungai, atau berdiri di tengah sawah tanpa berbuat apa-apa.
+Kesulitan koordinasi antar kabupaten/kota hingga kini belum teratasi. Pembagian administratif tidak dirancang sesuai dengan area komuter; standar libur di tempat tinggal, tempat kerja, dan tempat sekolah bisa berbeda-beda. Skenario seperti "orang tua harus bekerja, anak libur di rumah" akan memicu perdebatan di media sosial setiap beberapa tahun sekali. Berbagai kota telah mencoba koordinasi regional, tetapi jalur topan dan topografi membuat sinkronisasi hampir mustahil. [^14]
 
-Kerusakan ini tidak masuk dalam perhitungan nilai harian PDB yang mencolok, namun adalah wajah yang paling dilupakan dalam diskusi cuti badai.
+Sistem beroperasi mengikuti batas administratif abad ke-20, namun topan tidak mengikuti batas administratif.
 
-## Mie Instan dan Kolak Sawi: Itu adalah Sistem Lain
+---
 
-Di luar sistem resmi, masyarakat Taiwan juga mengoperasikan sistem kesepakatan adat sebelum badai.
+## Kerugian Pertanian: Topan Tidak Mengikuti Batas Administratif, Tapi Kerugian Dihitung Per Kabupaten
 
-Seorang seniman visual, Li Youzong, mengatakan bahwa tiga puluh tahun yang lalu di Taiwan, badai hampir selalu diikuti dengan pemadaman listrik dan air. Pada malam sebelum badai, ibu-ibu akan mengisi bak mandi dengan air, mengisi mesin air minum, pergi ke toko kelontong untuk membeli baterai dan lilin; para ibu-ibu pergi ke pasar untuk menyimpan makanan, persiapan kue kering, kalengan, dan mie instan. Setelah pemadaman listrik, panci listrik tidak bisa digunakan, seluruh keluarga memasak sup ikan kalengan dengan telur, dan tetangga bertukar mie instan dengan berbagai rasa — inilah asal usul "mie badai". Ia mengatakan kebiasaan ini "terukir dalam tulang kami, adalah simbol dari pengalaman hidup yang pernah kami jalani". [^15]
+Diskusi mengenai libur topan terpusat pada pekerja kerah putih di perkotaan dan kantor, tetapi setiap tahun yang paling langsung dihantam oleh topan adalah sektor pertanian.
 
-Menurut analisis jejak koran United News Network pada 2023–2025, bahan yang paling sering dibeli sebelum badai adalah beras, mie, dan noodles; keempat adalah mie instan; keenam adalah air minum. Kalimat "laci penuh = perasaan aman penuh" dengan tepat menangkap logika yang lebih tua: jangan percaya pada sistem apa pun untuk melindungimu, lindungi dirimu sendiri dulu. [^16]
+Menurut statistik Kementerian Pertanian, total kerugian bencana pertanian Taiwan pada tahun 2023 adalah **NT$24,276 miliar**, di mana topan menyumbang **77,16%** atau sekitar NT$18,7 miliar; tahun 2024 bahkan lebih ekstrem, total kerugian pertanian mencapai **NT$52,651 miliar**, dengan topan menyumbang **98,88%**, yang hampir seluruhnya disebabkan oleh tiga topan (Gaemi, Krathon, Kong-rey). [^13a]
 
-Seiring peningkatan kualitas listrik dan air, generasi remaja tidak lagi mengalami pemadaman listrik saat badai, sehingga ingatan kolektif ini mengalami pemutusan generasional yang cepat. Namun, fenomena pasar yang dikosongkan dua hari sebelum badai tidak pernah hilang. Kritik terhadap efektivitas cuti badai bisa dibahas, namun mie badai adalah bahasa yang semua orang mengerti.
+Pada tahun 2025, Topan Danas menyebabkan kerugian pertanian sebesar **NT$2,5 miliar**: Tainan mengalami kerugian terbanyak (NT$929 juta), kerugian pisang mencapai NT$229 juta, kematian 445.000 ekor ayam, dan **2.454 tiang listrik rusak**, mencetak rekor sejarah. [^13b]
 
-> **📝 Catatan Editor**
+Pisang, pepaya, jeruk, dan rebung adalah korban tetap setiap tahunnya. Pingtung, Chiayi, Yunlin, dan Tainan adalah peta wilayah bencana yang selalu muncul setiap tahun. Para petani di kabupaten/kota ini sudah mengetahui akhir ceritanya bahkan sebelum pengumuman libur topan dikeluarkan. Pada saat yang sama dengan pengumuman penghentian kerja, mereka sedang sibuk mengikat batang pisang dengan selotip pertanian, menarik keranjang tiram ke daratan, atau hanya berdiri diam di pematang sawah menunggu nasib.
+
+Kerugian ini tidak masuk dalam perhitungan rata-rata harian PDB yang mencolok, tetapi inilah wajah yang paling sering diabaikan dalam diskusi mengenai libur topan.
+
+## Mi Topan dan Menimbun Kubis: Itu Adalah Sistem yang Berbeda
+
+Di luar sistem resmi ini, orang Taiwan secara bersamaan menjalankan protokol rakyat sebelum topan tiba.
+
+Pekerja visual Li You-tsung mengatakan bahwa tiga puluh tahun lalu di Taiwan, topan hampir selalu disertai dengan pemadaman air dan listrik. Pada malam sebelum topan, seorang ibu akan mengisi penuh bak mandi, mengisi penuh dispenser air, pergi ke toko kelontong untuk membeli baterai dan lilin; para ibu juga pergi ke pasar untuk menimbun bahan makanan, menyiapkan biskuit, makanan kaleng, dan mi instan. Setelah listrik padam dan penanak nasi tidak bisa digunakan, seluruh keluarga memasak mi kuah dengan kalengan ikan makarel saus tomat ditambah telur, lalu bertukar rasa mi instan dengan tetangga—inilah asal mula "Mi Topan". Ia mengatakan kebiasaan ini "terukir dalam tulang kami, merupakan simbol dari kehidupan yang pernah kami lalui". [^15]
+
+Berdasarkan analisis volume pencarian internet oleh _United News Agency (udn) "Internet Thermometer"_ selama dua tahun terakhir (2023-2025), barang yang paling sering diborong sebelum topan adalah beras sebagai peringkat pertama, mi instan peringkat keempat, dan air minum peringkat keenam. Kalimat "tangki beras penuh = rasa aman penuh" menangkap logika kuno dengan tepat: jangan percaya pada sistem apa pun untuk melindungimu, lindungi dirimu sendiri terlebih dahulu. [^16]
+
+Seiring dengan perbaikan infrastruktur listrik dan air, generasi delapan dan sembilan (generasi muda) sebagian besar tidak lagi mengalami pemadaman listrik saat topan, sehingga memori kolektif ini sedang mengalami kesenjangan generasi yang cepat. Namun fenomena supermarket yang ludes diborong dua hari sebelum topan tidak pernah hilang. Efektivitas sistem libur topan mungkin bisa diperdebatkan, tetapi "Mi Topan" adalah bahasa yang dipahami semua orang.
+
+> **📝 Catatan Kurator**
 >
-> Sistem cuti badai resmi dan budaya mie badai adat adalah dua jawaban untuk masalah yang sama. Sistem resmi mencoba mengelola dampak badai melalui hukum dan keputusan administratif, sementara budaya mie badai langsung melanggar sistem, menukar stok makanan untuk perasaan aman. Kedua jawaban ini berdampingan, menunjukkan bahwa ingatan Taiwan tentang badai lebih dalam dari pada kepercayaan pada sistem.
+> Sistem libur topan resmi dan budaya Mi Topan rakyat adalah dua jawaban untuk masalah yang sama. Yang pertama mencoba mengelola dampak topan melalui hukum dan keputusan administratif, sementara yang kedua secara langsung melewati sistem apa pun dengan menukar penimbunan makanan demi rasa aman. Keberadaan kedua jawaban ini menunjukkan bahwa ingatan orang Taiwan terhadap topan lebih dalam daripada kepercayaan mereka terhadap sistem apa pun.
 
 ---
 
-## Sisi Negatif Cuti Badai: Mengapa Ada yang Bilang "Jangan Libur"
+## Sisi Lain Libur Topan: Mengapa Ada yang Bilang "Jangan Berikan Libur"
 
-Kata-kata "Chairman Lin Bo-feng dari Three Circles mengatakan cuti badai satu hari mengakibatkan kerugian sebesar NT$31,5 miliar" selalu diangkat untuk dibahas di sekitar musim badai, di baliknya adalah posisi dari dunia bisnis: cuti badai adalah keniscayaan, Taiwan adalah ekonomi yang berorientasi ekspor, pabrik yang berhenti satu hari berarti kerugian, klien tidak sabmenunggu, pesanan akan hilang.
+Pernyataan "Ketua Asosiasi San-San mengatakan libur topan merugikan NT$31,5 miliar per hari" selalu muncul dalam diskusi setiap musim topan. Di baliknya terdapat posisi dari dunia bisnis: libur topan adalah barang mewah; Taiwan memiliki ekonomi yang berorientasi ekspor; pabrik berhenti satu hari berarti kerugian, pelanggan tidak bisa menunggu, dan pesanan akan hilang.
 
-Posisi ini tidak salah, namun ia memilih aritmetika yang menguntungkan dirinya sendiri. Dalam aritmetika yang sama, tidak ada 81% pekerja yang bekerja di hari badai, tidak ada 37.7% pekerja yang tidak mendapatkan gaji sama sekali, tidak ada pedagang yang berdiri di bawah payung sambil berjalan melintasi genangan air ke pasar tradisional.
+Posisi ini tidak salah, tetapi mereka memilih perhitungan yang menguntungkan diri mereka sendiri. Dalam perhitungan yang sama, tidak ada 81% pekerja yang tetap masuk saat topan, tidak ada 37,7% orang yang tidak digaji saat libur, dan tidak ada para pedagang pasar grosir yang berjalan menembus genangan air dengan payung.
 
-Pendekatan Jepang adalah jalur berbeda: di sebagian wilayah, cuti badai secara otomatis terpicu setelah Badan Meteorologi pusat menerbitkan peringatan khusus, dan pemerintah daerah menjalankannya sesuai standar, bukan keputusan kasus-kasus oleh tokoh politik. Sistem Hong Kong lebih langsung: menggantung bola angin level 8, semua institusi otomatis memicu prosedur libur, tidak perlu kepala kantor mengumumkan secara individual.
+Cara Jepang adalah jalan lain: di beberapa wilayah, libur topan dipicu secara otomatis setelah Badan Meteorologi Jepang mengeluarkan peringatan khusus; pemerintah daerah menjalankan standar tersebut, bukan berdasarkan penilaian kasus per kasus oleh politisi. Mekanisme Hong Kong lebih langsung: saat sinyal angin nomor 8 digantung, berbagai institusi secara otomatis memulai prosedur penghentian kerja dan sekolah tanpa perlu diumumkan secara individual oleh pejabat.
 
-Sistem Taiwan adalah campuran: ada kondisi pemicu hukum, namun keputusan akhir berada di tangan kepala kota. Desain ini mempertahankan fleksibilitas lokal, sekaligus ruang bagi pertimbangan politik. Siapa yang mendapatkan manfaat, siapa yang terus bekerja, setiap kali diputuskan diam-diam di ruang ini. [^14a]
+Sistem Taiwan bersifat campuran: ada kondisi pemicu yang ditetapkan hukum, tetapi keputusan akhir ada di tangan wali kota atau bupati. Desain ini mempertahankan fleksibilitas lokal sekaligus menyisakan ruang bagi penilaian politik. Siapa yang mendapat manfaat dan siapa yang harus tetap bekerja, selalu diputuskan secara diam-diam dalam ruang ini. [^14a]
 
-## 2001 di Changhua, dan Regulasi 2026
+## Changhua Tahun 2001, dan Regulasi Tahun 2026
 
-Setelah Xu Biolan tewas, pemerintah memang bertindak. Namun, ada jarak diam di antara "bertindak" dan "berubah".
+Setelah gugurnya guru Xu Bi-lan, pemerintah memang bertindak. Namun antara "bertindak" dan "berubah", terdapat jarak yang sunyi.
 
-Kerangka hukum terbentuk, standar keputusan jelas, dan prosedur pengumuman oleh kepala kota lebih terbuka. Namun, pada tahun 2026, saat badai datang, pekerja ritel dan eceran masih keluar di tengah badai yang sama, pekerja migran masih diminta bekerja tanpa notifikasi, dan 37.7% pekerja masih tidak mendapatkan gaji sama sekali.
+Kerangka regulasi telah dibangun, standar keputusan telah diperjelas, dan prosedur pengumuman wali kota/bupati menjadi lebih transparan. Namun pada tahun 2026 ini, saat topan datang, karyawan grosir-ritel masih harus keluar rumah di tengah topan yang sama, pekerja migran masih diminta bekerja dalam kondisi tidak menerima pemberitahuan, dan 37,7% pekerja tetap tidak mendapatkan gaji saat libur topan.
 
-Titik tolak sistem adalah kematian seorang guru. Namun, batas perubahan sistem selalu berhenti di antara sektor publik dan kantor resmi.
+Titik awal sistem ini adalah kematian seorang guru. Namun batas perubahan sistem selalu berhenti pada batas sektor publik dan kantor formal.
 
-Xu Biolan adalah guru sekolah negeri, termasuk dalam kelompok yang dilindungi oleh sistem. Justru karena kehilangannya, guru-guru di lain waktu mendapatkan perlindungan hukum yang lebih jelas saat badai. Kisahnya kemudian dimasukkan ke dalam penjelasan kebijakan, dilaporkan di koran, dan dimasukkan ke dalam materi pendidikan penanggulangan bencana di sekolah.
+Guru Xu Bi-lan saat itu adalah seorang guru sekolah negeri, salah satu kelompok yang akhirnya dilindungi oleh sistem—justru karena kematiannya, para guru setelahnya memiliki perlindungan regulasi yang lebih jelas saat hari topan. Kisahnya kemudian dimasukkan ke dalam penjelasan kebijakan, ditulis dalam laporan media, dan masuk ke dalam materi mitigasi bencana di sekolah.
 
-Namun, setiap musim panas, saat membuka ponsel dan melihat pengumuman libur, 81% orang yang tidak sedang menunggu notifikasi itu. [^17]
+Namun setiap musim panas, pada saat membuka ponsel dan melihat pengumuman penghentian kerja, 81% orang tersebut tidak sedang menunggu pemberitahuan ini. [^17]
 
 ## Bacaan Lanjutan
 
-- [Badai](/id/nature/typhoons-in-taiwan) — Dari penglihatan badai oleh para pelaut di Pescadores pada masa Dinasti Qing hingga desa Xiaoliu pada 2009, panorama empat abad kebersamaan Taiwan dan badai
-- [Hari Libur Nasional](/id/society/national-holidays) — Sejarah politik kalender merah, melihat "milik siapa, kerja siapa" dari perspektif sistem
-- Business Weekly <Badai Benar-Benar Bisa Membahagiakan Pemilih yang Suka Kenyamanan Kecil? Hasil Survei Menunjukkan: Hanya Jika Cuti Diberikan dengan Benar> — Analisis kuantitatif politik keputusan cuti badai
-- Karikatur <Musim Badai Tiba, Apa yang Ditunggu dalam Undang-Undang Cuti Berbayar?> — Perspektif pekerja terhadap pengesahan cuti badai
+- [Topan](/id/nature/typhoons-in-taiwan) — Dari menyaksikan badai oleh leluhur Dinasti Qing di Penghu hingga Desa Xiaolin tahun 2009, panorama empat ratus tahun koeksistensi Taiwan dengan topan
+- [Hari Libur Nasional](/id/society/national-holidays) — Sejarah politik angka merah di kalender, melihat "libur siapa, kerja siapa" dari sisi sistem
+- Business Weekly 〈Apakah libur topan benar-benar bisa menyenangkan pemilih yang mencari kebahagiaan kecil? Hasil statistik menunjukkan: hanya jika diberikan dengan tepat〉— Analisis kuantitatif ilmu politik dalam keputusan libur topan
+- Labor News 〈Musim topan tiba, apa yang ditunggu dari legislasi cuti bencana berbayar?〉— Perspektif pekerja dalam advokasi legislasi libur topan
 
 ## Referensi
 
-[^1]: Initium Media, <Bagaimana "Cuti Badai" Lahir: Tragedi 24 Tahun Lalu Mengubah Cara Berpikir Taiwan tentang Penanggulangan Bencana>, https://www.storm.mg/articles/1080271
+[^1]: Feng Media, 〈Bagaimana "Libur Topan" Terbentuk: Tragedi 24 Tahun Lalu yang Mengubah Pemikiran Mitigasi Bencana Taiwan〉, https://www.storm.mg/articles/1080271
 
-[^2]: The News Lens, <Mengapa Ada "Cuti Badai"? Semua Bisa Dilacak pada 23 Tahun Lalu, Seorang Guru Tewas>, https://new.storm.mg/lifestyle/5265333
+[^2]: Feng Life, 〈Mengapa ada "Libur Topan"? Semua karena gugurnya beliau 23 tahun lalu〉, https://new.storm.mg/lifestyle/5265333
 
-[^3]: Wikipedia, <Prosedur Pelaksanaan Penghentian Kantor dan Sekolah saat Bencana Alam Terjadi>, https://zh.wikipedia.org/wiki/天然災害停止上班及上課作業辦法
+[^3]: Wikipedia, 〈Peraturan Penghentian Kerja dan Kegiatan Belajar Mengajar Saat Terjadi Bencana Alam〉, https://zh.wikipedia.org/wiki/天然災害停止上班及上課作業辦法
 
-[^4]: Business Weekly, <Badai Benar-Benar Bisa Membahagiakan Pemilih yang Suka Kenyamanan Kecil? Hasil Survei Menunjukkan: Hanya Jika Cuti Diberikan dengan Benar>, https://www.businessweekly.com.tw/focus/blog/20743; lihat juga perpustakaan online Academia Sinica, <Studi tentang Keputusan Cuti Badai>, https://www.airitilibrary.com/Article/Detail/15618080-N202405300006-00002
+[^4]: Business Weekly, 〈Apakah libur topan benar-benar bisa menyenangkan pemilih yang mencari kebahagiaan kecil? Hasil statistik menunjukkan: hanya jika diberikan dengan tepat〉, https://www.businessweekly.com.tw/focus/blog/20743; lihat juga Huayi Online Library, 〈Studi tentang Pengambilan Keputusan Libur Topan〉, https://www.airitilibrary.com/Article/Detail/15618080-N202405300006-00002
 
-[^5]: The News Lens, <Sejak 2001, Hanya 14 Kali Seluruh Pulau Taiwan Memberi Cuti Badai>, https://www.thenewslens.com/article/205647; iBuyRanking, <Peringkat Probabilitas Cuti Badai di Berbagai Kota Taiwan dalam 10 Tahun Terakhir>, https://ibuyranking.blogspot.com/2024/10/typhoon-day.html
+[^5]: Critical Politics, 〈Hanya 14 kali seluruh pulau Taiwan mendapatkan libur topan sejak 2001〉, https://www.thenewslens.com/article/205647; iBuyRanking, 〈Peringkat probabilitas libur topan di berbagai kabupaten/kota di Taiwan dalam 10 tahun terakhir〉, https://ibuyranking.blogspot.com/2024/10/typhoon-day.html
 
-[^6]: Epoch Times Taiwan, <Survei: 80% Pekerja Pernah Bekerja di Hari Badai, Lima Industri Teratas Sangat Menyakitkan>, https://epochtimes.com.tw/n445585/調查-8成勞工曾颱風天到班-五大行業好辛勞
+[^6]: TVBS News, Survei yes123 "Survei Kerja saat Hari Topan dan Mitigasi Bencana Perusahaan" (Agustus 2025), https://news.tvbs.com.tw/life/3250553
 
-[^7]: FTNN News Network, <Survei: 50% Bos Memberi Gaji Penuh di Hari Badai>, https://www.ftnn.com.tw/news/467148
+[^7]: FTNN News, 〈Survei: Lima Puluh Persen Bos Memberikan Gaji Penuh Saat Libur Topan〉, https://www.ftnn.com.tw/news/467148
 
-[^8]: CTWANT, <80% Pekerja Masih Bekerja di Hari Cuti Badai! Lima Industri Paling Menyakitkan Terungkap>, http://www.ctwant.com/article/440391; The Initium News, <Bekerja Tanpa Henti di Tengah Hujan dan Angin! Empat Industri yang Paling Menyakitkan Terungkap>, https://tw.nextapple.com/life/20250822/C00DE9809B179D8E59BEADA06473B111
+[^8]: CTWANT, 〈80% Pekerja Tetap Bekerja Saat Libur Topan! 5 Sektor Pekerjaan yang Paling Menderita Terungkap〉, http://www.ctwant.com/article/440391; Ettoday News, 〈Tetap Bekerja Tak Peduli Hujan dan Angin! 4 Sektor Pekerjaan yang Menyedihkan Terungkap〉, https://tw.nextapple.com/life/20250822/C00DE9809B179D8E59BEADA06473B111
 
-[^9]: 21manpower, <Pekerja Migran | Saat Badai Mendatang, Perlu Diperkuat Keselamatan Kerja>, https://www.21manpower.com.tw/migrant-workers/2295/
+[^9]: 21manpower, 〈Pekerja Migran Asing | Topan Melanda, Imbau Perkuat Langkah Keselamatan Kerja〉, https://www.21manpower.com.tw/migrant-workers/2295/
 
-[^10]: Kementerian Ketenagianan, <Peraturan Terkait Cuti Badai>, https://www.mol.gov.tw/1607/1632/1640/33257/post; Karikatur, <Musim Badai Tiba, Apa yang Ditunggu dalam Undang-Undang Cuti Berbayar?>, https://www.coolloud.org.tw/node/97010
+[^10]: Situs Informasi Global Kementerian Tenaga Kerja, 〈Regulasi Terkait Libur Topan〉, https://www.mol.gov.tw/1607/1632/1640/20430/post; Labor News, 〈Musim topan tiba, apa yang ditunggu dari legislasi cuti bencana berbayar?〉, https://www.coolloud.org.tw/node/97010
 
-[^11]: Sanli News Network, <Perhitungan Kerugian Cuti Badai sebesar NT$31,5 Miliar>, https://setn.com/News.aspx?NewsID=1541010; ETtoday Finansial, https://finance.ettoday.net/news/2828678
+[^11]: Sanli News, 〈Perhitungan Kerugian Libur Topan NT$31,5 Miliar〉, https://setn.com/News.aspx?NewsID=1541010; ETtoday Finance, https://finance.ettoday.net/news/2828678
 
-[^12]: NOWnews, <Data Diperbarui! Huang Yangming: Memberi Cuti Badai Satu Hari, Kerugian Taiwan Melebihi “Angka Ini” dalam Rupiah Taiwan>, https://www.nownews.com/news/6480095
+[^12]: NOWnews, 〈Pembaruan Data! Huang Yang-ming: Jika libur topan satu hari, kerugian Taiwan melebihi "angka ini" New Taiwan dollar〉, https://www.nownews.com/news/6480095
 
-[^13]: The News Lens, <Sejak 2001, Hanya 14 Kali Seluruh Pulau Taiwan Memberi Cuti Badai>, https://www.thenewslens.com/article/205647; iBuyRanking, <Peringkat Probabilitas Cuti Badai di Berbagai Kota Taiwan dalam 10 Tahun Terakhir>, https://ibuyranking.blogspot.com/2024/10/typhoon-day.html
+[^13]: Critical Politics, 〈Hanya 14 kali seluruh pulau Taiwan mendapatkan libur topan sejak 2001〉, https://www.thenewslens.com/article/205647; iBuyRanking, 〈Peringkat probabilitas libur topan di berbagai kabupaten/kota di Taiwan dalam 10 tahun terakhir〉, https://ibuyranking.blogspot.com/2024/10/typhoon-day.html
 
-[^13a]: Kementerian Pertanian, Statistik Kerusakan Bencana Pertanian, https://eng.moa.gov.tw/ws.php?id=2502354; DPR, <Kerusakan Bencana Pertanian dalam 10 Tahun Terakhir>, https://www.ly.gov.tw/Pages/Detail.aspx?nodeid=33368&pid=185093
+[^13a]: Situs Informasi Global Kementerian Pertanian, Statistik Kerugian Bencana Pertanian, https://eng.moa.gov.tw/ws.php?id=2502354; Legislatif Yuan, 〈Kerugian Bencana Pertanian Negara Kita dalam 10 Tahun Terakhir〉, https://www.ly.gov.tw/Pages/Detail.aspx?nodeid=33368&pid=185093
 
-[^13b]: Taipei Times, "Kerusakan Akibat Badai Mencapai NT$2,5 Miliar: Kementerian Pertanian", https://www.taipeitimes.com/News/taiwan/archives/2025/07/13/2003840217
+[^13b]: Taipei Times, "Typhoon caused NT$2.5bn losses: MOA", https://www.taipeitimes.com/News/taiwan/archives/2025/07/13/2003840217
 
-[^14]: vocus, <Sistem "Cuti Badai" di Taiwan: Sebuah Area yang Berpotongan antara Penanggulangan Bencana, Administrasi, dan Politik>, https://vocus.cc/article/69158ba4fd89780001675c23
+[^13c]: U Weekly, 〈Libur Topan 4/10 / Kaohsiung dan Pingtung benar-benar libur 4 hari berturut-turut! Krathon menyelimuti lebih dari 60 jam... 2 alasan Chen Chi-mai untuk melanjutkan penghentian kerja dan sekolah〉, https://www.businesstoday.com.tw/article/category/183016/post/202410030001/
 
-[^14a]: vocus, <Sistem "Cuti Badai" di Taiwan: Sebuah Area yang Berpotongan antara Penanggulangan Bencana, Administrasi, dan Politik>, https://vocus.cc/article/69158ba4fd89780001675c23; lihat juga analisis perbandingan kebijakan cuti badai oleh Business Weekly, https://www.businessweekly.com.tw/focus/blog/20743
+[^14]: vocus, 〈Sistem "Libur Topan" di Taiwan: Zona abu-abu antara mitigasi bencana, administrasi, dan politik〉, https://vocus.cc/article/69158ba4fd89780001675c23
 
-[^15]: UHO Health & Wellness, <Mengapa Orang Taiwan Suka Makan Mie Instan di Hari Badai? Tiga Generasi Remaja Membagikan Kenangan>, https://www.uho.com.tw/article-64790.html; Initium Media, <Belanja di Pasar Saat Badai! Mengapa Orang Taiwan Suka Makan Mie Instan>, https://storm.mg/lifestyle/5264370
+[^14a]: vocus, 〈Sistem "Libur Topan" di Taiwan: Zona abu-abu antara mitigasi bencana, administrasi, dan politik〉, https://vocus.cc/article/69158ba4fd89780001675c23; lihat juga Analisis Perbandingan Kebijakan Libur Topan Business Weekly, https://www.businessweekly.com.tw/focus/blog/20743
 
-[^16]: United News Network, <Apa yang Harus Disiapkan Saat Badai? Mengungkapkan 10 Barang yang Paling Sering Dibeli>, https://udn.com/news/story/7266/8982945
+[^15]: UHO Health, 〈"Orang Taiwan Terbiasa Makan Mi Instan Saat Topan?" Beliau Mengungkap Memori Kolektif Generasi Ketujuh〉, https://www.uho.com.tw/article-64790.html; Feng Media, 〈Pasar Diserbu Saat Topan! Mengapa Orang Taiwan "Terbiasa Makan Mi Instan"〉, https://storm.mg/lifestyle/5264370
 
-[^17]: Survei yes123, dikutip dari Epoch Times Taiwan, https://epochtimes.com.tw/n445585/調查-8成勞工曾颱風天到班-五大行業好辛勞
+[^16]: United News Agency, 〈Apa yang diborong saat topan? Sepuluh barang wajib yang paling dicari terungkap〉, https://udn.com/news/story/7266/8982945
+
+[^17]: Survei yes123, dikutip dari TVBS News, https://news.tvbs.com.tw/life/3250553
