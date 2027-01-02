@@ -31,10 +31,11 @@ relatedDiary: ['2026-06-13-183725-深度研究-台灣國片']
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Art/台灣電影.md'
-sourceCommitSha: '1fd605b8a4'
-sourceContentHash: 'sha256:801c0bf77fbb44e8'
+sourceCommitSha: '6ca1aeab3c'
+sourceContentHash: 'sha256:c2dec27e636e8229'
 sourceBodyHash: 'sha256:d018fcf42d34d25c'
-translatedAt: '2026-12-05T09:51:33.684368+00:00'
+translatedAt: '2027-01-02T06:38:40.581841+00:00'
+patchedBy: 'ollama:gemma4:26b'
 ---
 
 # El cine nacional de Taiwán: la persona que habla junto a la pantalla, y una historia de cine que murió y volvió a vivir
@@ -289,16 +290,17 @@ Este artículo utiliza 4 imágenes, todas almacenadas en caché en `public/artic
 - [Hou Hsiao-hsien en la ceremonia del León de Oro de Venecia 1989](https://commons.wikimedia.org/wiki/File:1989_Venice_film_festival_Hou_Hsiao-hsien_winner_of_the_Gold_Lion.jpg) — Foto: Gorup de Besanez, CC BY-SA 4.0
 - [Ang Lee en el Festival de Venecia 2009](https://commons.wikimedia.org/wiki/File:Ang_Lee_-_66%C3%A8me_Festival_de_Venise_%28Mostra%29.jpg) — Foto: nicolas genin, CC BY-SA 2.0
 
-## Lecturas recomendadas
+## Lecturas adicionales
 
-- [Hou Hsiao-hsien](/es/people/hou-hsiao-hsien): ganador del León de Oro de Venecia, maestro del plano secuencia que llevó el 228 a la pantalla
-- [Edward Yang](/es/people/yang-dechang): observador urbano con dos obras en el Top 100 de Sight & Sound
-- [Tsai Ming-liang](/es/people/tsai-ming-liang): ganador del León de Oro de Venecia, quien llevó el cine lento al Louvre
-- [Ang Lee](/es/people/ang-lee): de Taiwán a Hollywood, dos veces ganador del Oscar a mejor director
-- [Wei Te-sheng](/es/people/wei-te-sheng-taiwanese-epic-filmmaker): rodó «Cape No. 7» en cinco idiomas, el hombre que revivió el cine nacional
-- [Premios Golden Horse](/es/art/golden-horse-awards): de aceptar solo películas en mandarín a un premio de cine sinohablante sin restricciones de nacionalidad, las películas taiwanesas a menudo pierden en su propia casa, y la puerta nunca se cerró de nuevo
-- [El país invisible](/es/art/invisible-nation): en el documental de Ko Ching-wen, otra forma de ver Taiwán
-- [Sensibilidad taiwanesa: ¿tenemos que esperar a que los coreanos den «me gusta» antes de atrevernos a decir que nuestras casas antiguas son bellas?](/es/culture/taiwanese-sensibility): la victoria de «Ciudad triste» en el León de Oro de 1989 y su taquilla en Taipéi ocurrieron el mismo año: el reconocimiento internacional y la resonancia local no tienen por qué ser mutuamente excluyentes
+- [Hou Hsiao-hsien](/es/people/hou-hsiao-hsien): el maestro del plano secuencia que ganó el León de Oro en Venecia y llevó el incidente del 228 a la gran pantalla.
+- [Edward Yang](/es/people/yang-dechang): observador urbano cuyas dos obras han entrado en la lista de las mejores películas de la historia de _Sight & Sound_.
+- [Tsai Ming-liang](/es/people/tsai-ming-liang): ganador del León de Oro en Venecia, cuyas películas de ritmo pausado han llegado al Museo del Louvre.
+- [Ang Lee](/es/people/ang-lee): de Taiwán a Hollywood, dos veces ganador del Óscar al Mejor Director.
+- [Wei Te-sheng](/es/people/wei-te-sheng-taiwanese-epic-filmmaker): el hombre que rodó 《Cape No. 7》 en cinco idiomas y revivió el cine local.
+- [Premios Golden Horse](/es/art/golden-horse-awards): de premiar solo películas en mandarín a ser un galardón para el cine en lengua china sin importar la nacionalidad; debido a esto, las películas taiwanesas suelen perder en casa, pero las puertas nunca se han vuelto a cerrar.
+- [Magic Mom](/art/魔法阿媽): largometraje de animación dibujada a mano de Taiwán de 1998; fue seleccionada como mejor película del año en el Festival de Cine de Taipéi en la edición donde faltó el premio Golden Horse a la Mejor Película de Animación.
+- [The Unseen Nation](/es/art/invisible-nation): otra forma de ver a Taiwán a través del documental de Ke Jing-wen.
+- [Sensibilidad taiwanesa: ¿esperamos a que los coreanos den un "me gusta" antes de atrevernos a decir que nuestra casa antigua es hermosa?](/es/culture/taiwanese-sensibility): el León de Oro de 《A City of Sadness》 en 1989 ocurrió el mismo año que su taquilla en Taipéi; el reconocimiento internacional y la resonancia local no son necesariamente excluyentes.
 
 [^1]: [Benshi de cine - Wikipedia](https://zh.wikipedia.org/wiki/%E9%9B%BB%E5%BD%B1%E8%BE%AF%E5%A3%AB) — En 1930, Taiwán tenía 41 benshi japoneses, 19 benshi taiwaneses, unos 60 en total; para ejercer había que aprobar el examen de la sección de policía de la prefectura y obtener la licencia.
 

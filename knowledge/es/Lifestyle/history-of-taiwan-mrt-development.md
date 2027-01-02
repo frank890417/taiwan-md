@@ -1,289 +1,296 @@
 ---
-title: 'Historia del desarrollo del metro de Taiwán: una evolución urbana escrita con sangre y dinero'
-description: 'El metro de las áreas metropolitanas de Taiwán es una teoría de la evolución escrita con sangre y dinero: antes de la inauguración de la línea Muzha en 1996, se produjeron dos incendios en trenes; el litigio con la empresa francesa Matra se prolongó durante más de doce años; el gobierno de la ciudad de Taipéi perdió el juicio en 2005 y tuvo que indemnizar con NT$1,64 mil millones; en 2015, una viga de acero de 209 toneladas de la línea verde del metro de Taichung se desplomó en hora punta, cobrándose 4 vidas. Incluso el metro de Taipéi, el de mayor volumen de pasajeros, no pudo cubrir sus costos operativos de NT$18 mil millones con sus ingresos de taquilla de NT$16,74 mil millones en 2019, dependiendo de la publicidad y los alquileres para obtener ganancias. En toda la isla, las líneas ya en operación han costado más de NT$1 billón, y hay más de 20 líneas en construcción o evaluación, que requerirán otros NT$1,1 billones— Taiwán está apostando los ingresos fiscales de los próximos 30 años por una visión urbana incierta.'
+title: 'Historia del desarrollo del MRT en Taiwán: El precio del billete de Taipei no ha subido en treinta años, compensando la diferencia con publicidad y alquileres comerciales'
+description: 'En 1999, tras la apertura completa de la línea Xindian, se erigió una placa frente a la estación Taipei Power Company para conmemorar a los trabajadores que sufrieron la enfermedad por descompresión durante la excavación de túneles; ocho de ellos no lograron un acuerdo de compensación hasta 2023. En 2025, el MRT de Taipei transportará 2.1 millones de personas al día y, solo con el transporte, seguirá teniendo un déficit de NT$1,690 millones, que deberá cubrirse mediante publicidad y alquileres. Los activos electromecánicos de Kaohsiung han sido asumidos por el gobierno municipal, Taichung se sostiene gracias al aumento de capital del gobierno municipal, y la línea azul aún en construcción requerirá casi NT$100,000 millones adicionales. Más allá del precio del billete, los costos financieros y las secuelas humanas son asumidos de distintas maneras por cada ciudad.'
 date: 2026-03-23
+image: '/article-images/lifestyle/xindian-line-workers-cenotaph-2009.webp'
+imageCredit: 'Howard61313 / Wikimedia Commons'
+imageLicense: 'CC BY-SA 3.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:The_cenotaph_of_Taipei_Metro_Xindian_Line_decompression_sickness_workers_20090709.jpg'
 category: 'Lifestyle'
 tags:
   [
-    'metro',
     'MRT',
-    'transporte',
+    'Metro',
+    'Transporte',
     'Taipéi',
     'Kaohsiung',
     'Taoyuan',
     'Taichung',
-    'desarrollo urbano',
-    'vida cotidiana',
-    'seguridad laboral',
-    'finanzas',
+    'Desarrollo urbano',
+    'Vida cotidiana',
+    'Seguridad laboral',
+    'Finanzas',
   ]
 subcategory: '交通與移動'
 author: 'Taiwan.md'
 featured: true
-lastVerified: 2026-10-08
+lastVerified: 2026-12-24
 lastHumanReview: false
-readingTime: 15
+researchReport: 'reports/research/2026-12/b1-07.md'
+readingTime: 16
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Lifestyle/台灣捷運發展史.md'
-sourceCommitSha: '480f878ed5'
-sourceContentHash: 'sha256:d899977bf03dba22'
-sourceBodyHash: 'sha256:f811f7974ab8aa39'
-translatedAt: '2026-12-16T17:28:47.171155+00:00'
+sourceCommitSha: 'f2eda12b94'
+sourceContentHash: 'sha256:cd3356e665336847'
+sourceBodyHash: 'sha256:34ccac32a9623fe1'
+translatedAt: '2027-01-02T07:48:38.860065+00:00'
+translatedBy: 'ollama:gemma4:26b'
 ---
 
-# Historia del desarrollo del metro de Taiwán: una evolución urbana escrita con sangre y dinero
+# Historia del desarrollo del metro en Taiwán: las tarifas de Taipei Metro no han subido en treinta años, compensando el déficit con publicidad y alquileres
 
-> **Resumen de 30 segundos:** El metro de Taiwán ha costado más de 1 billón de NT$ en 30 años, pero ni siquiera el metro de Taipéi, el de mayor afluencia, logra beneficios sin los ingresos publicitarios.
-> Desde el pleito multimillonario de 1,64 mil millones contra la francesa Matra, hasta la viga de 209 toneladas que mató en Taichung,
-> esta es una historia de ambición, coste y aprendizaje.
+> **Resumen en 30 segundos:** El metro de Taipéi ha operado desde 1996 sin aumentar sus tarifas; en 2025, su actividad principal de transporte registró pérdidas de NT$1.69 mil millones, las cuales se compensaron con ingresos por publicidad y alquileres para lograr un superávit. Los activos electromecánicos del metro de Kaohsiung fueron recomprados por el gobierno municipal, el metro de Taoyuan pasó de pérdidas a ganancias tras superar la pandemia, y el metro de Taichung aún espera una inyección de capital por parte del gobierno municipal. El coste de construcción de las nuevas líneas sigue aumentando; solo la Línea Azul de Taichung requerirá un presupuesto adicional de casi NT$100 mil millones. Este artículo comienza con un monumento conmemorativo a los trabajadores situado frente a la estación Taipei Da Dian Lou, para analizar quién paga el metro y qué les sucedió a quienes lo construyeron.
 
-El 10 de abril de 2015 a las 16:58, en el cruce de la carretera Beitun y la carretera Wenxin en la ciudad de Taichung, una viga de acero del metro que pesaba 209 toneladas se desplomó desde media altura. La viga aplastó dos coches, causando 4 muertos y 4 heridos.
+En 2016, Chen Shun-ming viajaba en metro hacia la estación Taipei Da Dian Lou cuando vio un monumento. Con la oscuridad tras la ventana del tren, comentó: «No tengo ningún recuerdo de qué tramo excavamos nosotros». Veintitrés años atrás, a los 46 años, estaba perforando túneles a tres o cuatro pisos de profundidad en la línea Xindian, y más tarde contrajo la enfermedad por descompresión. [^1]
 
-Ocurrió en hora punta de regreso a casa, pero la obra solo tenía conos de tráfico como «protección», sin corte de vía ni control de tráfico. Lo más absurdo: el plan de mantenimiento del tráfico establecía que «la construcción de vigas de caja de acero debe realizarse entre las 23:30 y las 05:30», pero la constructora empezó el montaje y el izado de las vigas por la mañana, y solo a las 15:15 envió un fax a la Oficina de Transporte avisando —no solicitando— que a las 16:00 izaría.
+El monumento se encuentra fuera de la salida 2; tiene letras doradas grabadas sobre una superficie de piedra negra. Los trabajadores de su misma aldea sentían que aquello parecía una «lápida para obreros», pero Chen Shun-ming decía con una sonrisa: «Ni siquiera están nuestros nombres escritos ahí». [^1]
 
-Esta tragedia paralizó la línea verde del metro de Taichung durante cuatro meses; la línea finalmente abrió en abril de 2021. Es como un espejo que refleja la verdadera cara del desarrollo del metro en Taiwán: ambición desmedida, coste asombroso y un proceso doloroso de aprendizaje a partir de los errores.
+La inscripción indica que la obra requería el «uso del método de trabajo por presión de aire», lo que provocó que «decenas de compañeros de trabajo contrajeran la enfermedad por descompresión», convirtiéndose en el primer caso importante de enfermedad profesional en una obra pública en Taiwán. La firma pertenece a la Oficina de Ingeniería del Sur de la Oficina de Ingeniería del Metro del Gobierno Municipal de Taipéi, con fecha grabada del 11 de noviembre del año 88 de la República de China. [^2] Fue precisamente este día, en 1999, cuando se inauguró toda la línea Xindian. [^3]
 
-## La batalla de Matra: la cara matrícula de la primera línea de metro de Taiwán
+## Los trabajadores salían del pozo tras solo cinco o diez minutos
 
-El 28 de marzo de 1996 abrió la línea Muzha: el año uno del metro de Taiwán comenzó oficialmente. Pero el inicio estuvo lleno de amargura.
+Chen Shun-ming trabajaba en el lote 221 de la línea Xindian. En 1993, el agua subterránea inundó la obra y las capas de tierra colapsaron, por lo que la unidad de construcción cambió al método de aire comprimido, introduciendo una presión atmosférica de 1,3 kg en el túnel para detener las filtraciones de agua. [^1] Cuando una persona permanece mucho tiempo bajo alta presión, el nitrógeno se disuelve en el cuerpo; al salir, debe realizar una descompresión gradual, de lo contrario, el nitrógeno formará burbujas dentro del organismo. [^4]
 
-La empresa francesa Matra firmó en 1988 el contrato para la línea Muzha con la Oficina del Metro de Taipéi; luego los contratistas de obra civil se retrasaron, alargando el plazo de Matra, que exigió una indemnización de más de 2 mil millones. El arbitraje y los juicios duraron más de doce años; la defensa final del gobierno municipal fue que la pretensión de Matra había prescrito, pero el Tribunal Supremo falló en 2005 contra la ciudad, condenándola a pagar capital e intereses: unos 1.640 millones.
+El trabajador Lo Yi-hsiang dijo posteriormente a SET News: «En condiciones normales, deberíamos haber permanecido allí 30 minutos, pero solo nos quedábamos entre 5 y 10 minutos antes de salir». [^5] Según el relato de Chen Shun-ming, debido al retraso en el progreso, era necesario acelerar el trabajo; incluso hubo personas que pasaron catorce horas al día dentro del pozo. Entre la línea Xindian y la línea Banqiao-Zhonghe-Luzhou, un total de 44 trabajadores contrajeron la enfermedad. [^1] El reportaje de SET News indicaba que los trabajadores pensaban que sufrían de gota o reumatismo, lo que retrasó su búsqueda de atención médica. Lee Shih-hsien comentó: «Siempre pensé que era por el cansancio excesivo; no sabía que se trataba de este problema (enfermedad por descompresión)». [^5]
 
-Al margen del pleito, la propia línea Muzha tropezó. En mayo y septiembre de 1993, durante las pruebas, dos veces ardieron vagones: fallos de integración del sistema hacían que un eje frenara mientras el otro seguía rodando, los frenos se bloqueaban, los neumáticos se sobrecalentaban por rozamiento y prendían fuego; la confianza ciudadana tocó fondo. A finales de mayo de 1996, solo dos meses tras la apertura, Matra se retiró sin previo aviso por disputas contractuales e impidió a sus subcontratistas vender repuestos al metro de Taipéi; la línea sufrió un gran apagón. El entonces alcalde Chen Shui-bian (陳水扁) proclamó: «¡Si Matra no tira, tiramos nosotros!».
+Entre 1997 y 1999, aproximadamente 25 trabajadores de la línea Xindian recibieron sucesivamente de los contratistas una indemnización por acuerdo de NT$700,000 cada uno. [^54] En 1998, la empresa Xinya Construction, que formaba parte del consorcio, y la empresa japonesa Aoki Construction acordaron con otras ocho personas que, siempre que se inspeccionara y determinara que se trataba de una enfermedad profesional, recibirían igualmente NT$700,000. Este pago no llegó a realizarse. [^6]
 
-> **📝 Nota del curador**
-> Al irse, Matra se llevó los manuales de mantenimiento clave y las contraseñas del software. El metro de Taipéi tuvo que desarrollar su propia capacidad de operación y mantenimiento sin apoyo del fabricante original. «Tiramos nosotros» no fue solo un eslogan.
+Posteriormente, el Hospital Tri Service determinó que estas ocho personas padecían una enfermedad profesional, por lo que presentaron una demanda basándose en dicho diagnóstico. [^6] Veinte años después de la inauguración de la línea Xindian, solicitaron sucesivamente evaluaciones a través del gobierno local ante el Ministerio de Trabajo; en 2020, el Ministerio de Trabajo determinó que siete de ellos padecían una enfermedad profesional, y en 2022 dictaminó que la enfermedad de la octava persona fue causada por el desempeño de sus funciones. En 2021, el Tribunal de Distrito de Taipei falló en su contra alegando que el plazo de prescripción para la reclamación había expirado. [^8] En marzo de 2023, el Tribunal Superior revocó la sentencia y ordenó a Xinya pagar NT$350,000 por persona, con la otra mitad a cargo de Aoki; sin embargo, esta última empresa ya había cancelado su registro. La sentencia también dictaminó que la Dirección del Metro de Taipei no tenía responsabilidad solidaria. [^6]
 
-¿Valió la pena esa lección de 1.640 millones? Hoy, mirando atrás, la línea Muzha (actual línea Wenhu) demostró algo crucial: **los taiwaneses pueden construir metro.** A pesar de los tropiezos, echó a andar y lleva 30 años funcionando.
+El caso llegó al Tribunal Supremo y se resolvió mediante una mediación exitosa de NT$500,000 por persona, noticia que se publicó el 15 de diciembre de 2023. El trabajador Chen Ting-an declaró: «No es suficiente, pero no hay otra opción; tememos que si seguimos con el juicio volvamos a perder, y nuestra enfermedad ya se ha arrastrado durante más de 20 años». [^7] Al mes siguiente, la Administración de Seguridad y Salud Ocupacional del Ministerio de Trabajo emitió un comunicado de prensa utilizando la expresión «conclusión satisfactoria». [^8]
 
-## El milagro de la línea Tamsui: el verdadero punto de partida de la cultura del metro
+## Una red de transporte de NT$441,700 millones, financiada a partes iguales por el gobierno central y local
 
-En 1997, la línea Tamsui entró en servicio y el metro de Taipéi despegó de verdad.
+La línea Xindian formaba parte de la red inicial del Metro de Taipei. El Ejecutivo aprobó este plan en 1986 y, al año siguiente, se fundó la Oficina del Metro de la Municipalidad de Taipei; con el fin de ahorrar tiempo, se decidió que todas las líneas comenzaran su construcción simultáneamente. La planificación de la red inicial contemplaba 86,8 km y 81 estaciones, con un presupuesto especial para tres fases que sumaba un total de NT$441,700 millones. Según el cálculo realizado en aquel entonces por la Oficina de Contabilidad de la ciudad de Taipei, esta cifra equivalía aproximadamente a dos años y medio del presupuesto general municipal de Taipei. El gobierno central subvencionó la mitad, mientras que el resto fue asumido conjuntamente por la ciudad de Taipei y la provincia de Taiwán. [^9]
 
-A diferencia de la tecnología francesa de la línea Muzha, la línea Tamsui se reconstruyó sobre la antigua línea secundaria Tamsui del ferrocarril de Taiwán (TRA), y el derecho de vía ya existente sumado a la experiencia acumulada por los ingenieros taiwaneses permitió por fin a los taiwaneses probar el sabor de un «metro de clase mundial» —vagones con aire acondicionado, paneles electrónicos, puntualidad en las llegadas, diseño sin barreras.
+La primera línea en entrar en servicio fue la línea Wuzhou en marzo de 1996, seguida al año siguiente por la línea Danshui. El 24 de diciembre de 1998, se inauguraron simultáneamente el tramo norte de la línea Zhonghe y la línea Xindian. El tramo sur de la línea Xindian se abrió al público el 11 de noviembre de 1999, completando así la apertura de toda la línea principal. El 24 de diciembre de ese mismo año, el tramo entre Longshan Temple y Ximen de la línea Banqiao, junto con el tramo entre Ximen y el Ayuntamiento de la línea Nangang, se inauguraron el mismo día. [^3][^9] Para el año 2000, las rutas operativas sumaban unos 57 km, con casi 700,000 pasajeros diarios. [^9]
 
-Lo más importante, la línea Tamsui estableció la singular «civilización del metro» de Taiwán. Prohibición de comer y beber en todos los vagones, con multas de hasta NT$7,500 para los infractores; en las escaleras mecánicas todos se paran a la derecha; el interior de los vagones es tan silencioso como una biblioteca. Estas reglas que hoy parecen obvias fueron en los años 90 un experimento social revolucionario.
+La línea Wuzhou también obligó a la ciudad de Taipei a pagar una suma que solo se confirmó tras finalizar la obra. La empresa francesa Mattala, encargada del sistema electromecánico, firmó el contrato en 1988; sin embargo, los retrasos de los subcontratistas de la obra civil prolongaron el periodo de trabajo de Mattala, lo que derivó en un conflicto legal que pasó de un arbitraje comercial a los tribunales. En 2005 se dictó una sentencia definitiva por un monto de aproximadamente NT$1,640 millones, incluyendo el capital y los intereses. [^10] Los detalles sobre cómo Mattala se retiró y cómo el Metro de Taipei aprendió a realizar sus propios mantenimientos se explican en el artículo sobre la [línea Wenhu](/es/geography/wenhu-line).
 
-> **💡 ¿Sabías que...**
-> La prohibición de comer y beber en el metro de Taipéi es una de las normativas más estrictas del mundo en metro. Según el artículo 50 de la 《大眾捷運法》 (Ley de Tránsito Rápido Masivo), quien coma o beba en zona prohibida se enfrenta a una multa de entre NT$1,500 y NT$7,500; el límite está marcado por la línea amarilla frente a los torniquetes de entrada. Pero es precisamente esa firmeza la que ha convertido la limpieza de los vagones del metro de Taipéi en la impresión más duradera para los visitantes internacionales.
+## El Metro de Taipéi transporta 2,1 millones de personas al día, pero sigue perdiendo dinero solo con los billetes
 
-Un dato clave del éxito de la línea Tamsui: conectaba las zonas residenciales más densas de Taipéi (Beitou, Shilin, Datong) con el centro, generando una enorme demanda de desplazamientos. Cuando solo existía la línea Muzha, el metro de Taipéi transportaba apenas 40 000 personas al día; con la incorporación de la línea Tamsui la cifra subió a 85 000, y solo cuando la red fue añadiendo líneas una tras otra el volumen de pasajeros despegó de verdad.
+En 2025, el Metro de Taipéi transportó una media diaria de 2,102 millones de pasajeros, sumando un total anual de 770 millones de personas. [^11] Ese mismo año, su actividad principal de transporte registró pérdidas de NT$1.690 millones. Sin embargo, los negocios secundarios como la publicidad, los servicios por contrato y las inversiones financieras aportaron un total de NT$2.146 millones, lo que permitió a la empresa obtener un superávit final de NT$456 millones. En mayo de 2026, incluso hubo anunciantes que colgaron muestras gratuitas de productos para el cuidado de la piel en los pasamanos de los vagones para que los pasajeros se las llevaran directamente. [^12]
 
-**Ventaja geográfica + aprendizaje técnico + construcción cultural = milagro de la línea Tamsui.** Esta fórmula fue imitada después por incontables ciudades, pero muy pocas lograron replicarla con éxito.
+![Andén de la estación Taipei Metro Taipéi Power Company Building](/article-images/lifestyle/taipower-building-station-platform-2026.webp)
+_Andén de la estación Taipei Metro Taipéi Power Company Building, tomada en julio de 2026. Photo: [ZKang123 / Wikimedia Commons](https://commons.wikimedia.org/wiki/File:G08_Taipower_Building_Station_Platforms_20260725_133146.jpg), CC BY-SA 4.0_
 
-## La red en cruz de la línea Bannan: el giro estratégico del metro de Taipéi
+El año con mayor volumen de pasajeros fue 2019, antes de la pandemia; ese año, los ingresos por venta de billetes fueron de NT$16.740 millones, mientras que los costes operativos rondaron los NT$18.000 millones, lo que significa que su actividad principal también dio pérdidas. El Metro de Taipéi compensa estas pérdidas con sus negocios secundarios, siendo la publicidad en las estaciones su mayor fuente de ingresos, que ese mismo año ascendió a unos NT$2.500 millones. [^13] El presidente del Metro de Taipéi, Tung Jui-pin, también afirmó en 2017 que, durante los veinte años de funcionamiento, solo gracias a la publicidad y al alquiler de locales comerciales se habían logrado convertir las pérdidas en superávit. [^16]
 
-1999: abre la línea Bannan y Taipéi tiene por fin su primer «esqueleto» de metro en cruz.
+Las tarifas no han cambiado en treinta años. Al explicar su decisión de no subir los precios en 2024, el Metro de Taipéi presentó una comparativa: desde que comenzó el servicio, el Índice de Precios al Consumo ha subido un 34%, mientras que los salarios en el sector de transporte y almacenamiento han aumentado un 51,2%. En aquel momento, la empresa optó por reducir los descuentos para clientes habituales, pasando de ofrecer entre un 10% y un 30% de descuento a uno de entre el 5% y el 15%, lo que se estimó afectaría a 300.000 viajeros. [^14]
 
-El valor estratégico de la línea Bannan va más allá del transporte. Atraviesa el eje este-oeste más vital de Taipéi —desde Banqiao, Ximending, estación principal de Taipéi, Zhongxiao Fuxing hasta Nangang—, hilando los núcleos comercial, político y de transporte. Y empezó a «redefinir» el mapa inmobiliario de Taipéi.
+Sin embargo, los costes no dejan de subir. El gasto en electricidad pasó de NT$1.837 millones en 2021 a NT$2.817 millones en 2024. Además, el Metro de Taipéi debe pagar anualmente un alquiler al Gobierno Municipal de Taipéi; sumando los años de la pandemia y el año 2025, el gobierno municipal ha aceptado aplazar pagos de alquiler que acumulan NT$8.923 millones, de los cuales todavía quedan pendientes NT$4.820 millones a finales de 2024. [^15] De cara a los próximos treinta años, la empresa también debe dotar un fondo de reposición de aproximadamente NT$130.000 millones [^14] para renovar los vehículos y los equipos electromecánicos obsoletos. [^16]
 
-«Junto al metro» se convirtió en la palabra clave más potente de los anuncios inmobiliarios; el centro de gravedad de la ciudad comenzó a desplazarse hacia el eje del metro.
+En cuanto a la puntualidad, el servicio es estable: en 2024, el Metro de Taipéi recorrió una media de 23 millones de kilómetros-vagón por viaje y solo registró un retraso superior a cinco minutos; en todo el año hubo cinco incidentes, uno menos que el anterior, lo que supone su mejor resultado desde que comenzó la operación. [^17] En marzo de 2026, al cumplirse treinta años de servicio, Hu Cheng-lun, director de la Oficina de Planificación de Operaciones del Metro de Taipéi, declaró a la PTS: «Debido a que no se han ajustado las tarifas en estos 30 años de gestión, nuestra actividad principal efectivamente presenta pérdidas». [^18]
 
-2008: el metro de Taipéi supera los 3.000 millones de pasajeros acumulados. Dejó de ser «novedad» para ser infraestructura vital de los taipenses.
+## 1,700 trabajadores tailandeses vivían en un dormitorio de Gangshan
 
-Pero los datos realmente impactantes vienen a continuación.
+Cuando se aprobó la Línea Rojo-Naranja de Kaohsiung en 1995, el proyecto estaba originalmente a cargo del Gobierno Municipal de Kaohsiung, pero tres años después se cambió al modelo BOT (Build-Operate-Transfer) con participación privada, donde una empresa privada realizaba la construcción y operaba durante un periodo determinado. [^19] El coste total de la obra al finalizar fue de NT$183,963 millones; la inversión gubernamental y las tareas a cargo del gobierno ascendieron a NT$153,159 millones, mientras que la inversión privada fue de NT$30,804 millones, aproximadamente una sexta parte. [^20]
 
-## La paradoja del metro de Taipéi: ni el metro más exitoso de Taiwán gana dinero con su negocio principal
+La noche del domingo 21 de agosto de 2005, trabajadores tailandeses de las obras del Metro de Kaohsiung protestaron en un dormitorio en Gangshan, y durante el proceso se produjo un incendio provocado. [^21][^22] En aquel edificio de cinco plantas vivían 1,700 personas; según informó el _Taipei Times_, en el dormitorio estaba prohibido beber alcohol, usar teléfonos móviles o ver programas de televisión tailandeses, y los trabajadores debían usar fichas para comprar cosas en la tienda del dormitorio. La noche del incidente, el personal de gestión impidió que un trabajador usara su móvil y, según los informes, incluso lo golpearon con una vara de descarga eléctrica. [^21] Los trabajadores también denunciaron que la agencia de empleo Huapan les debía horas extras, pagando solo 46 horas por cada 100 horas trabajadas. En las negociaciones del día siguiente, Huapan aceptó 14 de las 16 demandas presentadas. [^22]
 
-El metro de Taipéi es el de mayor afluencia de la isla y de los pocos que ganan dinero; antes de la pandemia movía unos 2 millones de pasajeros/día. Pero hay un hecho desconocido: **el negocio principal del metro de Taipéi pierde dinero.**
+El Consejo de Administración del Trabajo solicitó posteriormente al Gobierno Municipal de Kaohsiung que investigara el caso y multó a la compañía del Metro de Kaohsiung con NT$300,000 debido a la insuficiencia de personal para la gestión de la vida de los trabajadores extranjeros por parte del Gobierno Municipal de Kaohsiung. [^23] En 2011, el Control Yuan aprobó una resolución de corrección contra el Consejo Ejecutivo, la Comisión de Ingeniería, el Consejo de Administración del Trabajo, el Ministerio de Transporte y Comunicaciones y el Gobierno Municipal de Kaohsiung, señalando que el gobierno municipal impulsó el proyecto basándose en estimaciones infladas del volumen de pasajeros y de la tasa de autofinanciación; también señaló que la decisión del Consejo de Administración del Trabajo en 2003 de flexibilizar la introducción de trabajadores extranjeros por parte de los operadores BOT era problemática. [^19]
 
-El gerente general Huang Qing-xin (黃清信) explicó en 2022 con el informe financiero en mano: en 2019, año de mayor afluencia, la taquilla ingresó 16.740 millones NT$, pero el coste operativo fue de 18.000 millones, **pérdida operativa de 1.260 millones NT$\*\*.
+La Línea Rojo-Naranja abrió todos sus tramos en septiembre de 2008, pero cuatro años después, la compañía del Metro de Kaohsiung estaba al borde del colapso. De su capital de NT$10,000 millones, para finales de 2012 solo quedaban NT$1,300 millones; perdía aproximadamente NT$200 millones cada mes y se estimaba que su valor neto llegaría a cero en julio del año siguiente. El informe del Centro de Presupuesto del Legislativo indicaba que, además de pagar los intereses de los préstamos a largo plazo, la empresa debía amortizar mensualmente la depreciación y las regalías. En 2013, el gobierno municipal y la compañía del metro modificaron el contrato para que el gobierno asumiera anticipadamente los activos electromecánicos valorados en NT$26,377 millones, estimándose que el coste total para el gobierno sería de NT$27,137 millones. Ese mismo año de la modificación contractual, el Metro de Kaohsiung pasó a registrar ligeros beneficios. [^20]
 
-¿Cómo obtiene beneficios entonces? **Negocios accesorios.** En 2019, publicidad en estaciones ≈ 2.500 millones NT$, alquileres de cajeros automáticos y operadores telecom ≈ 500 millones; gracias a estos anexos, el metro cerró 2018 y 2019 con pequeños beneficios de 640 y 830 millones respectivamente. O sea: el metro de Taipéi se sostiene con los carteles publicitarios y los cajeros de sus estaciones.
+Tras la asunción de los equipos por parte del gobierno municipal, el número de pasajeros fue aumentando gradualmente. En 2025, el volumen medio diario de pasajeros del Metro de Kaohsiung alcanzó las 195,352 personas, superando el récord previo a la pandemia; la empresa atribuyó este incremento a los conciertos y al abono mensual de transporte TPASS. [^24] En junio de ese mismo año, la Oficina de Transporte de la Ciudad de Kaohsiung anunció que el metro había pasado de pérdidas a beneficios, con un superávit de aproximadamente NT$70 millones, siendo la primera vez desde la pandemia. [^25] Una vez que el tren ligero circular completó su anillo, el volumen diario de pasajeros aumentó de unas 21,000 a 39,200 personas, y en las horas punta ya se veía gente incapaz de subir al tren en las estaciones más populares. [^26]
 
-> **⚠️ Verdad contra intuitiva**
-> Según _New Talk_ (新新聞), solo 7 metros del mundo son rentables: Hong Kong, Tokio, Singapur, Taipéi… El puesto de Taipéi también depende de publicidad y alquileres, no de la taquilla.
+## Taoyuan ha liquidado sus préstamos bancarios, mientras Taichung sigue esperando la inyección de capital del gobierno municipal
 
-Esta «paradoja del metro de Taipéi» revela una realidad cruel: **si ni el metro de Taipéi sobrevive sin publicidad, los metros de las demás ciudades están condenados a ser deficitarios.**
+Antes de que el Metro de Taoyuan (Taoyuan Airport MRT) entrara en servicio en 2017, ya había acumulado una pérdida de NT$1.805 mil millones debido a los retrasos en las obras. Entre su apertura y 2019, obtuvo un beneficio de NT$680 millones, pero con la llegada de la pandemia, los ingresos mensuales disminuyeron en promedio unos NT$100 millones; la empresa anunció en octubre de 2022 que sus pérdidas acumuladas ascendían a NT$3.488 millones. [^27] El Taoyuan Airport MRT había solicitado préstamos bancarios por casi NT$1.100 millones para mantener sus operaciones, los cuales liquidó en abril de 2025; ese mismo año, su volumen de pasajeros superó los 46 millones de personas y obtuvo un excedente de casi NT$680 millones. [^28] Asimismo, en enero de 2025, canceló la tarifa preferencial de NT$10 para toda la línea que había implementado durante más de seis años, lo que supone un ahorro de aproximadamente NT$180 millones anuales en subsidios. [^29]
 
-| Primero en afluencia pero en rojo (afluencia 2019) | Balance 2022 de _New Talk_ |
-| -------------------------------------------------- | -------------------------- |
-| Metro de Taipéi 2 millones/día                     | Negocio principal -1.260 M |
-| Metro de Kaohsiung 180.000/día                     | Acumulado -750 M           |
-| Metro aeropuerto Taoyuan 40.000/día                | Acumulado -2.000 M         |
-| Metro de Taichung 26.000/día                       | Primer año -600 M          |
+El Metro de Taichung entró oficialmente en servicio en abril de 2021 y, hasta ahora, solo cuenta con la Línea Verde. El plan presentado por la empresa del Metro de Taichung para 2027 estima ingresos de NT$546 millones frente a gastos de NT$1.277 millones, lo que significa que por cada dólar ganado debe gastar más de dos. En 2025, su volumen de pasajeros diarios fue de aproximadamente 47.000 personas. La Oficina de Transporte afirma que es difícil que una sola línea sea autosuficiente, por lo que el gobierno municipal proporcionará subsidios. [^30]
 
-## La lección de Kaohsiung: el difícil experimento del sur
+La empresa del Metro de Taichung señala que, según la fórmula de tarifas, el precio base de la Línea Verde debería ser de NT$10 por kilómetro; sin embargo, dado que el gobierno municipal considera que el metro es un medio de transporte esencial para la vida diaria, la tarifa aprobada es de solo NT$4, y la empresa absorbe la diferencia. Para finales de 2025, sus pérdidas acumuladas alcanzarán los NT$3.570 millones, por lo que el gobierno municipal inyectará otros NT$2.000 millones en capital repartidos en tres años. El presidente de la junta, Yen Pang-chieh, afirmó que se seguirán registrando pérdidas anuales y que en 2028 se presentará una política financiera para solicitar subsidios tarifarios. [^31]
 
-2008: abren las líneas roja y naranja del metro de Kaohsiung; nace la segunda ciudad con metro de Taiwán. Pero su suerte difiere radicalmente de Taipéi.
+El tren ligero de Nuevo Taipéi ilustra otro tipo de riesgo: que el número de pasajeros estimado inicialmente no se materialice. El objetivo del Tren Ligero Danhai era de 44.000 pasajeros diarios en 2021, pero en el primer trimestre de 2025 la cifra real fue de 15.600. Por su parte, el Tren Ligero Ankeng registró 5.230 pasajeros diarios en el mismo trimestre, frente a un objetivo de 69.000 para el año 2041. [^32] Para financiar la construcción del metro en la ciudad de Nuevo Taipéi, además del presupuesto público, se recurrió inicialmente al endeudamiento, con la intención de reembolsarlo mediante los ingresos netos de la operación, el desarrollo de terrenos y el aumento de la recaudación fiscal. Sin embargo, una auditoría reveló que, para finales de 2025, estos ingresos solo alcanzaron el 24.86% de lo previsto, siendo el desarrollo de terrenos en las estaciones apenas un 3.2%. [^33]
 
-La afluencia de diseño era 500.000/día; la real, antes de la pandemia, alcanzó apenas 180.000 —el 36 % del objetivo. Causas estructurales: menor densidad poblacional, altísima tenencia de motos, red de autobuses alimentadores deficiente. Y, clave, los kaohsiungueses ya están acostumbrados a ir en moto puerta a puerta; el problema de la «última milla» es especialmente grave en Kaohsiung.
+## La viga de acero que debía izarse de noche, se izó de día
 
-La empresa del metro llegó al borde de la quiebra. 2013: el gobierno municipal se vio forzado a modificar el contrato BOT, recuperando anticipadamente los activos de sistemas y asumiendo la carga que pesaba sobre la concesionaria; equivalió a una transfusión directa de fondos públicos.
+El 10 de abril de 2015, una viga de caja de acero en la obra de la Línea Verde de Taichung se desplomó, causando la muerte de tres trabajadores y una mujer que conducía por la zona, además de dejar a cuatro personas heridas. Según el plan, esta operación debía realizarse durante la noche, tras el cierre de los carriles. [^34]
 
-Pero Kaohsiung no se rindió. El tranvía circular (ligero) abrió por tramos desde 2015 y cerró el anillo en 2024. Con coste muy inferior (tranvía ≈ 1.000 M NT$/km vs metro ≈ 5.000 M NT$/km) densificó la red, y junto a las YouBike fue tejiendo un modelo multimodal «metro + tranvía + bici».
+La sentencia del Tribunal de Distrito de Taichung en agosto de 2018 estipuló que, para evitar el vuelco, esta viga de acero curva debía utilizar un armazón de soporte temporal y las obras debían realizarse de noche. Sin embargo, el personal responsable actuó de forma negligente: no instalaron los soportes ni presentaron un cambio en el plan; simplemente utilizaron una notificación de obra para cambiar el horario de nocturno a diurno. [^35] El gobierno municipal de Taichung resumió el contenido de la sentencia ese mismo día, detallando la segunda parte de lo ocurrido: se utilizó una grúa en lugar del armazón de soporte y se soltaron las cuerdas de izado antes de tiempo, lo que provocó un desplazamiento del centro de gravedad de la viga y su posterior colapso. [^36]
 
-La experiencia de Kaohsiung demuestra: **el metro no es panacea; necesita políticas integrales de transporte, planificación urbana y transformación de hábitos de vida.**
+Ocho personas fueron condenadas a penas de entre ocho meses y un año y seis meses por delitos como homicidio por negligencia profesional. [^36] Un subingeniero de la unidad de ingeniería del Metro de Taipéi fue condenado a ocho meses, siete personas de la empresa de construcción y estructuras de acero recibieron penas suspendidas, dos fueron declaradas inocentes, y la subcontratista Jinyi fue multada con NT$200,000; todo el caso aún es susceptible de apelación. [^34] El tribunal tuvo en cuenta que la empresa de estructuras de acero de China Steel ya había llegado a un acuerdo con los familiares, con una indemnización total de más de NT$60 millones. [^35] El contratista Yuanyang enfatizó durante el debate que no sabía que habría operaciones con grúas ese día, pero la esposa del operario de la grúa fallecido acusó a la empresa de intentar evadir su responsabilidad. [^37]
 
-## Metro aeropuerto y Taoyuan: doble reto de puerta internacional y desplazamiento diario
+Dos años después de la apertura de la Línea Verde, ocurrió otro incidente. El 10 de mayo de 2023, el brazo de una grúa de una obra junto a la vía cayó sobre los raíles, siendo impactado por un tren en movimiento, lo que resultó en una muerte y más de diez heridos. La compañía del Metro de Taichung declaró que, desde que el personal a bordo detectó la anomalía tras el arranque del tren hasta el impacto, solo transcurrieron 13 segundos. [^38] En febrero de 2025, el Tribunal de Distrito de Taichung declaró culpables al operador y al señalizador; uno fue condenado a un año y dos meses de prisión y el otro a un año, ambos con la pena suspendida durante tres años. El responsable de la obra no fue procesado por falta de pruebas. [^39]
 
-2017: abre el metro aeropuerto de Taoyuan; Taiwán tiene por fin un ferrocarril «de categoría internacional» hacia su puerta principal. De la estación de Taipéi al aeropuerto en 35 minutos, resolviendo el viejo talón de Aquiles del «transporte de la puerta internacional».
+## Hay más líneas de metro, pero la proporción de uso de autobús y metro es casi la misma
 
-En la estación de Taipéi ofrece «facturación anticipada»: el viajero factura equipaje y obtiene tarjeta de embarque en la ciudad, y va ligero al aeropuerto en metro.
+El Ministerio de Transporte realiza encuestas desde 2009 sobre qué medios de transporte utiliza la población en sus desplazamientos diarios. Ese año, por cada cien viajes realizados por los ciudadanos de Taipéi, 39,5 fueron en transporte público; en 2024, esa cifra fue de 38,3. En estos quince años, Taipéi ha sumado líneas como Luzhou, Xinzhuang, Xinyi y Songshan. [^3] Taichung ha añadido una línea verde, pero la cifra pasó de 9,1 a 9,0. El promedio nacional también descendió de 16,3 a 15,2. No se trata de una línea recta; las cifras de Taipéi y del promedio nacional fueron más altas durante la década de 2010, cayeron consecutivamente en las encuestas de 2020 y 2022, y volvieron a subir ligeramente en 2024. [^40]
 
-Pero el metro aeropuerto también expuso otro riesgo: **depender en exceso de un cliente cautivo**. Antes de la pandemia, los viajeros del aeropuerto representaban el 60 % de los ingresos. Con la pandemia, la afluencia diaria cayó de 70.000 a 40.000 y las pérdidas acumuladas rondan 2.000 millones NT$. El gerente general Cheng De-fa (鄭德發) dijo: «Un mes de aeropuerto cerrado supone al menos 100 millones menos de ingresos.»
-
-Más embarazoso aún: la línea tiene «estaciones fantasma». La estación Hengshan (橫山) en el primer semestre de 2022 promedió 300 entradas/día; en media hora pasan 3 trenes sin que nadie suba ni baje. Fuera, la marquesina del bus marca «último bus pasado»; alrededor, solar cubierto de maleza.
-
-Este paisaje plantea una pregunta cruel: **¿estamos construyendo metro o elefantes blancos?**
-
-## La tragedia de Taichung: tras la caída de la viga de 209 toneladas
-
-Volvamos a la tragedia inicial.
-
-El informe de investigación del accidente de la viga de la línea verde de Taichung se lee como un manual de desastres de seguridad laboral:
-
-- Los apoyos hidráulicos de la grúa no tenían tablones para repartir la carga; el asfalto cedió y se hundió.
-- El centro de gravedad de la viga curva estaba descentrado; el «momento excéntrico» excesivo provocó torsión y vuelco.
-- La obra solo tenía conos, sin corte de vía ni control de tráfico.
-- La norma exigía obra nocturna, pero se trabajó en hora punta diurna.
-- El hermano del capataz fallecido Xie Guang-hui (謝光輝) denunció que pidieron montar apoyos y el contratista se negó.
-
-4 víctimas: Su Jia-zhen (蘇家蓁, 42), Xie Guang-hui (謝光輝, 57), Du Ya-you (杜亞有, 60), Liang Xiao-kai (梁孝凱, 26). El más joven, Liang, tenía 26 años, plena flor de la vida.
-
-Consecuencias legales: en primera instancia (2018), el subdirector de ingeniería de la Oficina de Ingeniería Civil 2 del metro de Taipéi, Wang Qi-sen (王起森), 8 meses de cárcel; Chen Song-yan (陳松嚴) de la empresa Yuan Yang y Du Fang-ming (杜芳明) de China Steel Structure, junto a otros 5, entre 10 meses y 1 año y medio, todos con suspensión de pena; la empresa Ruiyi Engineering (瑨益工程) multada con 200.000 NT$. El juez consideró, entre otros atenuantes, que China Steel Structure ya había indemnizado a todas las familias.
-
-**Sentencia de primera instancia: 4 vidas cambiadas por penas en suspenso y 200.000 NT$ de multa.**
-
-El 25 de abril de 2021 la línea verde de Taichung abrió por fin. Primer año: ≈ 26.000 pasajeros/día; la previsión original era 80.000.
-
-> **📝 Nota del curador**
-> Cuando ocurrió el accidente de la viga en Taichung, la línea circular (orbital) de Nuevo Taipéi estaba izando vigas de caja similares. La diferencia: la circular aplicó estrictamente «obra nocturna + corte de vía». Misma técnica, distinta gestión, decidió entre la vida y la muerte.
-
-## El secreto de la puntualidad: la revolución de calidad de 13,92 millones de km
-
-Tras esas lecciones de sangre y lágrimas, el sector del metro taiwanés vivió una «revolución de calidad» poco advertida.
-
-Según informes, a agosto de 2023 el metro de Taipéi alcanza un promedio de **13,92 millones de km** entre incidentes de retraso superior a 5 minutos. ¿Qué tan asombroso es?
-
-Comparación: en 2016, el MRT de Singapur tenía uno cada 160.000 km, el MTR de Hong Kong cada 520.000 km, y el de Taipéi cada 800.000 km. En 2022, Singapur mejoró a 2,09 millones de km.
-
-La puntualidad de todas las líneas del metro de Taipéi supera consistentemente el **99 %**, entre las mejores del mundo. Esta «cultura de la puntualidad» cambió la percepción del tiempo de los taiwaneses: «el próximo tren llega en 3 minutos» pasó de promesa oral a hecho fiable.
-
-¿Cómo se logró? _Asia News Network_ (亞洲新聞台) resumió en 2018 cinco claves:
-
-1. **Reuniones técnicas semanales**: más de 7.000 POE (procedimientos operativos estandarizados) compilados.
-2. **Simulacros periódicos**: capacidad de respuesta a crisis.
-3. **Mantenimiento programado riguroso**: supervisión jerárquica para garantizar calidad.
-4. **Plantilla estable**: los 5.700 empleados del metro de Taipéi tienen una antigüedad media de ~10 años, el doble que en SMRT de Singapur.
-5. **Identificación ciudadana**: bajo esa calidad, la gente responde con mayor civismo al viajar.
-
-> **✦** «Cada tren que llega a su hora cuenta en silencio: esta isla se toma en serio la vida pública.»
-
-## El gran salto del metro en toda la isla: la apuesta de más de 2 billones
-
-Hoy Taiwán vive la «era del gran metro».
-
-Según _New Talk_ (2022), los metros ya abiertos costaron más de 1 billón NT$; hay más de 20 líneas en construcción o evaluación, con otros 1,1 billones previstos, totalizando ~500 km —equivalente a construir 3 veces la red actual de Taipéi.
-
-| Inversión descomunal                             | Realidad operativa cruel                         |
-| ------------------------------------------------ | ------------------------------------------------ |
-| Abiertas + en construcción/eval. > 2 billones    | Solo Taipéi gana (y su negocio principal pierde) |
-| 20+ líneas en construcción/eval.                 | Kaohsiung: -750 M en 2 años de pandemia          |
-| Metro subterráneo de alta capacidad ≈ 5.000 M/km | Metro aeropuerto Taoyuan: -2.000 M acumulados    |
-
-En los programas electorales de alcaldes y magistrados, «metro, tranvía» es el artículo estrella. Un veterano político dice: «Hoy prometer metro o tranvía solo suma votos, nunca resta.»
-
-La pregunta: ¿esas nuevas líneas tienen demanda real?
-
-Tomemos el tranvía Danhai (淡海輕軌) de Nuevo Taipéi: la evaluación inicial estimaba 44.000/día; en 2021 la realidad fue 19.000, menos de la mitad. Porque el desarrollo poblacional de la nueva ciudad Danhai quedó muy por debajo: en 1992 se preveía 300.000 habitantes para 2014; luego se redujo el perímetro y se rebajó a 130.000; realmente viven 40.000 y pico.
-
-> **⚠️ Alerta de experto**
-> El director del Centro de Transporte Ferroviario de la Universidad Nacional Cheng Kung (成功大學), Li Yu-xin (李宇欣), señala: los gobiernos locales suelen encargar estudios de factibilidad y planificación integral a consultoras con la mentalidad de «voy a construir metro»; las consultoras no contrarían la «visión» del cliente y ante escenarios inviables listan «condiciones de viabilidad» (p. ej. desarrollar zona industrial, reducir plazas de aparcamiento). «Pero durante la construcción y operación se ignoran esos supuestos, y la afluencia resulta inflada.»
-
-## La resistencia del reino de la moto: por qué el metro no cambia los hábitos de movilidad
-
-Hay un fenómeno desconcertante: Taiwán gastó 1 billón en metro, pero el parque de coches y motos sigue creciendo.
-
-La red del metro de Taipéi es densísima, pero la cuota de transporte público pasó del 39,5 % (2009) al 40,4 % (2020) —casi sin cambio. El exministro de Transporte Ho Chen-tan (賀陳旦) analiza: «Incluso en el gran Taipéi, solo una parte de los usuarios de bus se pasó al metro; la cuota global sigue en el 40 %.»
-
-En Kaohsiung es peor. Tras la apertura del metro, la cuota de transporte público subió del 9,1 % (2009) al 9,3 % (2016) —todavía por debajo del 18 % nacional de entonces. En el mismo periodo, los coches en Kaohsiung pasaron de 790.000 a 930.000, +140.000 unidades.
-
-Taichung y Taoyuan llevan años por debajo de la media nacional en cuota de transporte público.
-
-¿Por qué? La subdirectora del Centro de Transporte Inteligente e Innovación de la Universidad Feng Chia (逢甲大學), Zhong Hui-yu (鍾慧諭), lo clava: **«¡Falta de política de gestión del coche y la moto!»**
-
-Explica que ni Taipéi ni Kaohsiung aplicaron medidas adecuadas de gestión vehicular tras construir metro. El metro dio una opción nueva, pero la vieja sigue siendo demasiado cómoda.
-
-**Solo construir metro no cambia los hábitos. Hace falta «zanahoria + palo»: el metro es la zanahoria, la gestión del coche/moto es el palo.** Taipéi reforzó grúas y estacionamiento de pago en calle y el parque de coches bajó de verdad; pero la mayoría de ciudades solo dieron la zanahoria.
-
-## El destino de los perdedores: ¿quién paga la factura de más de 2 billones?
-
-Si ni el metro de Taipéi gana sin publicidad, los demás están condenados a perder; ¿quién paga?
-
-Respuesta: **todos los contribuyentes.**
-
-Si el déficit supera el capital, el gobierno local inyecta capital = lo paga la ciudadanía. Especialmente el metro aeropuerto de Taoyuan, que abarca Taipéi, Nuevo Taipéi y Taoyuan; una futura ampliación de capital requeriría aprobación de tres concejos municipales —detrás hay un complejo juego político.
-
-Un veterano del sector apunta: «Ahí entra la política: si la mayoría en los concejos de Taipéi y Nuevo Taipéi es de partido distinto al alcalde de Taoyuan, pueden negarse a inyectar dinero para salvar al metro de Taoyuan, que entonces afrontaría una crisis.»
-
-El director del Departamento de Ciencias de la Gestión del Transporte de la Universidad Cheng Kung, Zheng Yong-xiang (鄭永祥), lo resume: «La raíz es que no hay suficiente gente»: la planificación urbana debe integrarse desde el inicio; alrededor del metro debe haber actividad económica para generar afluencia; si no, la deuda la pagan las generaciones futuras.
-
-**Taiwán está apostando los impuestos de los próximos 30 años a una visión urbana incierta.**
-
-## La cúpula de luz de Formosa Boulevard: el metro como hito cultural
-
-Pero el valor del metro no es solo transporte. También son hitos culturales de la ciudad.
-
-La «Cúpula de Luz» de la estación Formosa Boulevard (美麗島) en Kaohsiung, obra del maestro italiano del vidrio Narcissus Quagliata, es presentada por la empresa del metro como la mayor obra de arte en vidrio de una sola pieza del mundo. En 2012, el sitio de viajes BootsnAll la eligió la 2.ª estación de metro más bella del mundo.
-
-La estación Tamsui (淡水) en Taipéi es sinónimo de ocio festivo; los alrededores de la estación Zhongshan (中山) han creado una singular calle de librerías y espacios culturales. Estas estaciones no son solo nodos de transporte, son símbolos de identidad urbana.
-
-Desde otro ángulo, el metro taiwanés es también un caso de éxito de «experimento civilizatorio». El orden silencioso en los vagones, la prohibición total de comer, la cultura de la puntualidad —todo ello se ha convertido en vitrina internacional del «poder blando» de Taiwán.
-
-> **💡 Perspectiva internacional**
-> Cuando el metro de Singapur entró en bache, pidió ayuda al de Taipéi; este envió un equipo encabezado por un vicepresidente con experiencia de mantenimiento. El metro de Taipéi pasó de «alumno» en los 90 a «profesor» de otras ciudades en los 2010. Ese cambio de rol marca la madurez de Taiwán en infraestructuras públicas.
-
-## Perspectivas: una red en expansión y desafíos futuros
-
-Para 2026, el sistema de metro de Taiwán continúa expandiéndose:
-
-1. **Nuevas aperturas en 2026**: Línea Sanyin de Nuevo Taipéi (operación de prueba a partir del 30 de junio).
-2. **En construcción**: Línea Verde de Taoyuan (se espera que la primera fase finalice en 2026), los tramos norte y sur de la Línea Circular de Taipéi, la Línea Wandai de Nuevo Taipéi, la Línea Amarilla de Kaohsiung y la Línea Azul de Taichung (el taller de mantenimiento comenzará su construcción en junio de 2025).
-3. **En planificación**: Metro de Keelung, tranvía de Hsinchu y metro de Tainan.
-
-```tw-map
-El metro de las tres áreas metropolitanas del norte, centro y sur funcionando según el horario del 6 de agosto de 2026
-Área metropolitana de Taipéi: TRTC, MRT Aeropuerto, Metro de Nuevo Taipéi | rail | 121.5,25.05,10.6 | 2026-08-06 8 | rsys=trtc,tymc,ntm
-Kaohsiung: Metro y tranvía | rail | 120.3,22.64,11.2 | 2026-08-06 8 | rsys=krtc,klrt
-Taichung: Línea Verde del metro | rail | 120.65,24.16,11.4 | 2026-08-06 8 | rsys=tmrt
-Fuente: Mini Taiwan Pulse (Migu); horarios TDX del Ministerio de Transporte
+```tw-slope
+En quince años se han construido varias líneas de metro; entre las seis grandes ciudades, solo la proporción de transporte público en Kaohsiung ha aumentado (%)
+2009 | 2024
+Taipéi | 39,5 | 38,3
+Nuevo Taipéi | 29,0 | 29,0
+Taoyuan | 13,8 | 12,9
+*Kaohsiung | 9,1 | 10,2
+Taichung | 9,1 | 9,0
+Tainan | 6,5 | 4,9
+Fuente: Tabla 3 de 《Resumen del análisis de la encuesta sobre el uso diario de medios de transporte por parte de la ciudadanía en el año 113》 de la Oficina de Estadística del Ministerio de Transporte
 ```
 
-Una tendencia interesante es que las nuevas líneas emplean cada vez más sistemas de conducción autónoma. Desde el sistema VAL de la Línea Wuzhi hasta la operación totalmente automatizada de la Línea Circular, Taiwán está pasando de «importar tecnología extranjera» a desarrollar una «capacidad de integración propia».
-
-Sin embargo, el verdadero desafío reside en cómo responderá el sistema de metro cuando Taiwán entre en una sociedad de superenvejecimiento. ¿Podrán las instalaciones de accesibilidad seguir el ritmo de la demanda? ¿Son razonables los mecanismos de ajuste de tarifas? Y la pregunta más fundamental: ante la tendencia de disminución de la población, ¿cuánto tiempo podrán mantenerse los volúmenes de pasajeros en estas rutas?
+De las seis grandes ciudades, solo Kaohsiung presenta una cifra superior a la de 2009; además, 2024 es la primera vez que esta encuesta supera el 10%. El gobierno municipal de Kaohsiung considera que la consolidación del tren ligero ha impulsado este cambio. [^25] Sin embargo, esta tabla mide todo el transporte público, por lo que una disminución en el número de pasajeros de autobús también reduciría la cifra; no debe interpretarse directamente como que el metro no sea útil. La observación que hizo el exministro de Transporte, He Chen-dan, en 2022 fue que la situación en el área metropolitana de Taipéi «solo consiste en que una parte de los ciudadanos que antes usaban autobús se ha pasado al metro». [^13]
 
 > **📝 Nota del curador**
-> Hace 30 años, Taiwán no tenía ni un kilómetro de metro. Hoy, el metro es la carta de presentación más convincente de la civilización urbana de Taiwán. Cada vagón silencioso y ordenado, cada andén limpio y luminoso, narra cómo esta isla ha aprendido a desarrollar una «vida pública».
->
-> El coste ha sido de más de NT$2 billones y varias vidas humanas. ¿Ha valido la pena el precio? No hay una respuesta estándar para esta pregunta. Pero, al menos, hemos afrontado el coste con honestidad.
+> La misma encuesta incluye otra tabla que mide el uso de motocicletas y automóviles. En Taipéi, la cifra bajó de 43,3 a 37,0, mientras que a nivel nacional subió ligeramente de 71,4 a 72,0. Si solo se mira la columna de transporte público, se podría pensar que en Taipéi nada ha cambiado en quince años; solo al comparar ambas tablas se observa que la proporción de motocicletas y automóviles ha disminuido en Taipéi. [^40]
 
-Desde los NT$1.640 millones pagados en concepto de formación a Matra (Francia), pasando por las 4 vidas perdidas tras la caída de una viga de acero en Taichung, hasta llegar al sistema de metro actual, famoso por su puntualidad: la historia del desarrollo del metro en Taiwán es una teoría de la evolución urbana escrita con sangre y dinero.
+Desde julio de 2023, el gobierno central promueve el pase mensual TPASS. El Ministerio de Transporte considera que, junto con la recuperación pospandemia, esto ha permitido que la proporción de transporte público dejara de caer y volviera a subir en 2024, aumentando 0,9 puntos porcentuales respecto a 2022, aunque sin alcanzar los niveles de 2020. Ese mismo año, la proporción de vehículos ligeros alcanzó su máximo histórico en las encuestas; según explica Chen Hui-hsin, directora de la Oficina de Estadística, esto se debe a que la gente no usó mucho el transporte público durante la pandemia y los coches comprados en aquel entonces «aún son muy nuevos». [^41] El pase mensual para la región de Taipéi, Nuevo Taipéi, Taoyuan y Keelung requiere aproximadamente NT$6.000 millones al año, y más de la mitad depende de las subvenciones del gobierno central. Dado que el presupuesto general del gobierno central para principios de 2026 aún no se ha aprobado, Hsieh Ming-hung, director de la Oficina de Transporte de la ciudad de Taipéi, señaló que si las subvenciones centrales no pueden utilizarse sin problemas, los fondos actuales solo alcanzarán, como máximo, hasta mayo o junio. [^42]
 
-Esto demuestra una cosa: una sociedad puede aprender de sus errores y puede construir mejores sistemas a partir de costes dolorosos. Pero el requisito previo es que debemos afrontar esos costes con honestidad, en lugar de olvidarlos.
+## El tramo subterráneo de la Línea Azul de Taichung aún está en fase de diseño y el presupuesto total ha aumentado en NT$100.000 millones
 
-## Lecturas complementarias
+El 1 de diciembre de 2026, el gobierno municipal de Taichung envió al Ministerio de Transporte su primer plan de modificación para la Línea Azul, elevando el presupuesto total de NT$161.514 millones[^44] a NT$261.497 millones, con un retraso en el plazo de construcción de 29 meses.[^43] Cuando se aprobó el estudio de viabilidad de esta línea en octubre de 2018, la estimación era de NT$98.149 millones.[^55] No solo ocurre en Taichung; los presupuestos de otras tres líneas también están al alza.
 
-- [Cultura de la moto en Taiwán](/es/lifestyle/taiwan-scooter-culture) — cómo el mayor competidor del metro moldea la vida urbana
+| Línea                       | Aprobación original (millones de NT$) | Plan modificado (millones de NT$) | Incremento | Estado actual disponible                                                                         |
+| --------------------------- | ------------------------------------- | --------------------------------- | ---------- | ------------------------------------------------------------------------------------------------ |
+| Línea Azul de Taichung      | 161.514                               | 261.497                           | 61,9%      | Plan modificado en proceso de revisión[^43]                                                      |
+| Línea Amarilla de Kaohsiung | 144.237                               | 236.858                           | 64,2%      | Aprobado por el Yuan Ejecutivo en octubre de 2025[^45]                                           |
+| Línea Verde de Taoyuan      | 98.264                                | 121.616                           | 23,8%      | Plan modificado no aprobado[^46]                                                                 |
+| Wandan Fase I               | 74.178                                | 84.801                            | 14,3%      | Plan modificado en revisión (noviembre de 2025), finalización prevista para finales de 2027[^47] |
+
+En conjunto, las tres primeras líneas requerirán un gasto adicional de aproximadamente NT$216.000 millones. Al explicar las razones del aumento de costes, la Oficina de Ingeniería del Metro de Taichung mencionó la escasez de trabajadores migrantes, la falta de equipos especializados en tunelación (TBM) y el incremento de los riesgos de construcción; los salarios representan aproximadamente el 30% de los conceptos de obra, y las tarifas de mercado para el personal técnico han subido notablemente. El presupuesto de algunos conceptos principales de ingeniería ha aumentado entre un 60% y un 90%, mientras que los costes de fontanería, electricidad y control ambiental se han más que duplicado.[^48] Por su parte, la Línea Verde de Taoyuan se ha enfrentado sucesivamente a hallazgos de restos arqueológicos, la pandemia y el aumento del precio de los materiales de construcción; el plan original preveía la apertura en dos etapas en 2024 y 2028, pero el plan modificado lo pospone a 2030 y 2032.[^46]
+
+El grupo parlamentario del Partido Progresista Democrático (DPP) en el concejo municipal de Taichung tiene una opinión distinta: sostiene que el gobierno municipal ha retrasado el cronograma al cambiar las rutas, los talleres y la ubicación de las estaciones, lo que ha provocado la explosión de los costes.[^48] El Ministerio de Transporte, sin embargo, afirma que el cambio de ruta en el tramo de Shalu y la decisión de pasar de subterráneo a elevado son responsabilidad del gobierno municipal de Taichung; desde que el ayuntamiento presentó la planificación integral hasta la aprobación por parte del Yuan Ejecutivo, el proceso de revisión tomó unos dos años y diez meses, sin que hubiera retrasos humanos.[^43]
+
+La controversia también recae en una etapa anterior: la propia estimación. Cuando el Centro de Presupuesto del Legislativo realizó un estudio en 2015 sobre proyectos de construcción pública con «valor añadido transregional», advirtió que utilizar la tasa de autofinanciación (cuánto puede recuperar el proyecto de los costes de construcción) para decidir la prioridad y el nivel de subsidio podría inducir a los gobiernos locales a exagerar sus fuentes de ingresos.[^49] Li Yu-hsin, director del Centro de Transporte Ferroviario de la Universidad Nacional de Cheng Kung, señaló en una entrevista en 2022 que los informes de viabilidad enumeran ciertas condiciones para que el proyecto sea factible, «pero durante el proceso de construcción y operación de la infraestructura de transporte, estas premisas suelen ignorarse, lo que hace que las cifras de demanda de pasajeros se consideren infladas».[^13]
+
+## De Dingpu a Yingge, la línea Sanying se integra en la red vial
+
+El 30 de junio de 2026, se inauguró la línea Sanying de Nuevo Taipéi, con una extensión de 14,29 km y 12 estaciones, conectando Dingpu en Tucheng con Sanxia e Yingge; el presupuesto revisado fue de NT$55.491 millones. [^50] Tras un periodo de prueba gratuito hasta finales de agosto, [^56] el volumen acumulado de pasajeros superó los 1,7 millones de personas. [^51] Dos meses después, la línea Tamsui-Xinyi de Taipéi sumó una estación hacia el este: la estación Guangci/Fengtiangong se puso en funcionamiento el 30 de agosto. [^52]
+
+![El puente de tres arcos de la línea Sanying sobre el río Dahan](/article-images/lifestyle/sanying-line-dahan-river-bridge-2026.webp)
+_Puente del río Dahan de la línea Sanying, junio de 2026. Foto: [Sinsyuan / Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Sanying_Line_Dahan_River_Bridge_20260630.jpg), CC BY-SA 4.0_
+
+El siguiente paso podría ser la apertura anticipada del tramo norte de la línea Verde de Taoyuan, que comprende siete estaciones desde el Distrito Cultural y Artístico hasta Kengkou; el gobierno municipal tiene como objetivo la inauguración para finales de 2026, aunque hasta mediados de diciembre aún no se ha anunciado una fecha oficial. [^53] Se espera que la primera fase de la línea Wandan de Taipéi finalice a finales de 2027, [^47] mientras que la Oficina de Ingeniería del Metro de Taichung declaró en junio de 2026 que el objetivo para la línea Azul es completar su construcción en 2034. [^48]
+
+```tw-map
+El metro de las tres áreas metropolitanas del norte, centro y sur funcionando según los horarios del 6 de agosto de 2026
+Área metropolitana de Taipéi: TRTC, Airport MRT, Nuevo Taipéi Metro | rail | 121.5,25.05,10.6 | 2026-08-06 8 | rsys=trtc,tymc,ntm
+Kaohsiung: Metro y Tren Ligero | rail | 120.3,22.64,11.2 | 2026-08-06 8 | rsys=krtc,klrt
+Taichung: Metro Línea Verde | rail | 120.65,24.16,11.4 | 2026-08-06 8 | rsys=tmrt
+Fuente: Mini Taiwan Pulse (Migu); Horarios TDX del Ministerio de Transporte
+```
+
+En la parte posterior de la estela situada frente a la estación de la Torre de la Administración de Electricidad (Taipéi), se menciona que la Asociación de Trabajadores Enfermos y Víctimas de Accidentes Laborales y el Comité de Acción Legislativa de los Trabajadores lucharon juntos por sus derechos; el gobierno municipal proporcionó subsidios médicos y coordinó las indemnizaciones de los contratistas para «asegurar que los trabajadores recibieran la atención adecuada», señalando además que la salud y el esfuerzo sacrificados por los obreros «permitieron la puesta en marcha de la línea Xindian». [^2] La estela fue erigida en 1999. La compensación para ocho trabajadores, entre ellos Chen Ting-an, no se llegó a acordar hasta 2023. [^7]
+
+**Lecturas adicionales**:
+
+- [Línea Wenhu](/es/geography/wenhu-line) — El incendio del tren en la línea Wuzhou, la evacuación de Mattala y la capacidad de mantenimiento propia de la TRTC se detallan en este artículo.
+- [Metro de Taichung](/es/geography/taichung-metro) — El proceso completo de la línea Verde, desde los fallos durante el periodo de prueba y las suspensiones del servicio hasta su inauguración oficial.
+- [Cultura de la motocicleta en Taiwán](/es/lifestyle/taiwan-scooter-culture) — Dado que la proporción de transporte público ha sido históricamente baja, el otro gran protagonista es la motocicleta.
+- [El sistema de autobuses en Taiwán](/es/lifestyle/taiwan-bus-system) — En el Gran Taipéi, una parte de los pasajeros del metro utilizaba originalmente el autobús; este artículo trata sobre ese sector.
 
 ## Referencias
 
-- [Informe anual de la empresa del metro de Taipéi (2024)](https://www.metro.taipei/)
-- [Estadísticas operativas de la empresa del metro de Kaohsiung](https://corp.krtc.com.tw/)
-- [Red de consulta estadística del MOTC: volumen mensual de pasajeros de sistemas de tránsito masivo](https://stat.motc.gov.tw/)
-- [Accidente de la viga de la línea verde del metro de Taichung - Wikipedia](https://zh.wikipedia.org/zh-tw/臺中捷運綠線鋼梁墜落事故)
-- [13,92 millones de km entre retrasos >5 min - The Critical Review Network](https://www.thenewslens.com/article/193682)
-- [El pozo del metro 1: toda Taiwán loca por el metro, >2 billones para construir una pila de perdedores - New Talk](https://new7.storm.mg/article/4499383)
-- [Línea Muzha: Matra gana, Taipéi debe pagar 1.640 M - Epoch Times](https://www.epochtimes.com/b5/5/7/23/n995027.htm)
-  > [Cómo el metro de Taipéi se convirtió en «metro ensamblado» - Alleyway Sociology](https://twstreetcorner.org/)
-- [Yuan Legislativo: plan de modificación del contrato y transferencia anticipada de activos del metro de Kaohsiung](https://www.ly.gov.tw/Pages/Detail.aspx?nodeid=10077&pid=139625)
-- [Empresa del Metro de Taipéi - Reglamento de prohibición de comer y beber en el sistema](https://www.metro.taipei/News_Content.aspx?n=566DA580861CEE77&sms=87415A8B9CE81B16&s=CBB430D2363C29FC)
-- [30 años del metro de Taipéi: incendios, retirada de técnicos de Matra - TVBS](https://news.tvbs.com.tw/life/3161302)
-- [Incendios, reventones por objetos extraños: la línea Muzha tuvo un destino azaroso antes de abrir - United Daily News Time](https://time.udn.com/udntime/story/122833/7899496)
-- [Hitos históricos de afluencia del metro de Taipéi - TVBS](https://news.tvbs.com.tw/life/1094779)
-- [Sentencia de primera instancia del caso de la viga del metro de Taichung - PTS News](https://news.pts.org.tw/article/404511)
-- [Estación Formosa Boulevard - Wikipedia](https://zh.wikipedia.org/zh-tw/%E7%BE%8E%E9%BA%97%E5%B3%B6%E7%AB%99)
-- [Línea Sanying de Nuevo Taipéi - Wikipedia](https://zh.wikipedia.org/zh-tw/%E6%96%B0%E5%8C%97%E6%8D%B7%E9%81%8B%E4%B8%89%E9%B6%AF%E7%B7%9A)
-- [Línea azul del metro de Taichung - Wikipedia](https://zh.wikipedia.org/zh-tw/%E8%87%BA%E4%B8%AD%E6%8D%B7%E9%81%8B%E8%97%8D%E7%B7%9A)
+[^1]: [Mirror Media: Reportaje especial sobre trabajadores del metro con enfermedad por descompresión](https://www.mirrormedia.mg/story/20161028pol002) — Entrevista de octubre de 2016 a trabajadores enfermos como Chen Shun-ming, que documenta el cambio al método de trabajo presurizado en el lote 221 debido a filtraciones de agua en 1993, las horas de trabajo acelerado en los túneles y la enfermedad de 44 trabajadores, acompañándolo de regreso a la estación de la Torre de Taipéi para ver el monumento conmemorativo.
+
+[^2]: [Wikimedia Commons: Fotografía del monumento conmemorativo de los trabajadores con enfermedad por descompresión de la línea Xindian del Metro](https://commons.wikimedia.org/wiki/File:The_cenotaph_of_Taipei_Metro_Xindian_Line_decompression_sickness_workers_20090709.jpg) — Fotografía de la placa tomada en 2009, donde se puede leer claramente el texto completo de la inscripción, el sello de la Oficina de Ingeniería de la Sección Sur del Departamento de Ingeniería del Metro del Gobierno de la Ciudad de Taipei y la fecha del 11 de noviembre de 1999.
+
+[^3]: [TVBS: Cronología de los 30 años de apertura del Metro de Taipei](https://news.tvbs.com.tw/life/3161302) — Enumera las fechas de apertura de cada línea, incluyendo la línea Wuzhou el 28 de marzo de 1996, la línea Danshui en 1997, la línea Xindian completa el 11 de noviembre de 1999, y las líneas Luzhou, Xinzhuang, Xinyi y Songshan entre 2010 y 2014. [Taipei Metro: Cronología](https://www.metro.taipei/cp.aspx?n=b27e7bc8cbbcda61) registra las fechas de apertura por tramos de la línea Zhonghe y la línea Xindian, así como los tramos de las líneas Banqiao y Nangang que abrieron a finales de 1999.
+
+[^4]: [Mirror Media: Por qué los trabajadores del metro contraen enfermedad por descompresión sin bucear](https://www.mirrormedia.mg/story/20161027pol001) — Explica el principio de cómo el nitrógeno se disuelve en el cuerpo bajo alta presión y forma burbujas debido a una descompresión demasiado rápida, y registra que un total de 44 personas enfermaron en las líneas Xindian y Banan.
+
+[^5]: [Sanli News: 45 trabajadores del metro padecen enfermedad por descompresión](https://www.setn.com/news/213327) — Reportaje de enero de 2017 donde se menciona por nombre a los trabajadores Luo Yi-xiang, Li Shi-xian y Xu Sheng-qing, describiendo la falta de tiempo para la descompresión y sus padecimientos; el número de enfermos contabilizado en el informe es de 45 personas.
+
+[^6]: [Liberty Times: Sentencia favorable para 8 trabajadores de la línea Xindian con enfermedad por descompresión; empresa debe indemnizar tras apelación](https://news.ltn.com.tw/news/society/breakingnews/4254103) — Reportaje del 28 de marzo de 2023 sobre el fallo del Tribunal Superior, detallando los dos acuerdos de 1997 y 1998 y los motivos de la indemnización de NT$350,000 en la segunda instancia.
+
+[^7]: [PTS News: 8 trabajadores del Metro de Taipei con enfermedad por descompresión reciben NT$500,000 cada uno tras mediación](https://news.pts.org.tw/article/671717) — Reportaje del 15 de diciembre de 2023 sobre el resultado de la mediación del Tribunal Supremo, que incluye conversaciones de los trabajadores Chen Ding-an y Li Shi-xian con el mediador Wang Cong-ming.
+
+[^8]: [Administración de Seguridad y Salud Ocupacional del Ministerio de Trabajo: Caso de indemnización por enfermedad por descompresión de 8 trabajadores en la ingeniería del Metro de Taipei](https://www.osha.gov.tw/48110/48417/48423/161734/post) — Comunicado de prensa del 3 de enero de 2024, que explica las solicitudes de peritaje de las ocho personas en 2019 y 2021, la aceptación de los informes periciales por parte del tribunal y el acuerdo de la empresa Xinya para indemnizar a cada persona con NT$500,000.
+
+[^9]: [Oficina de Contabilidad del Gobierno de la Ciudad de Taipei: Boletín Estadístico Municipal No. 60](https://www-ws.gov.taipei/001/Upload/367/relfile/46908/7951021/f5bf9249-b76f-4aea-805f-0ddb4d8391d7.pdf) — Estadísticas oficiales de junio de 2000 que registran la aprobación de la red inicial, el año de fundación del Departamento de Metro, el kilometraje, el número de estaciones, un presupuesto de NT$441,100 millones, la proporción de gastos compartidos entre el gobierno central y local, y el volumen de pasajeros de la época.
+
+[^10]: [Da Ji Yuan (reimpresión de Liberty Times): Mattala gana juicio contra la línea Wuzhou; Taipei debe pagar NT$1.64 mil millones](https://www.epochtimes.com/b5/5/7/23/n995027.htm) — Reportaje de julio de 2005 que detalla el contrato firmado en 1988, los retrasos en la obra civil, el arbitraje de 1993 y la estimación del monto total de la indemnización incluyendo capital e intereses.
+
+[^11]: [Oficina de Contabilidad del Gobierno de la Ciudad de Taipei: Informe Estadístico Municipal No. 1374](https://www-ws.gov.taipei/001/Upload/367/relfile/46908/9572775/b4fa5fb9-57f2-43f2-89ea-e5384a06de83.pdf) — Publicado el 6 de mayo de 2026, enumera el número de pasajeros y los ingresos operativos del Metro de Taipei de 2021 a 2025, con un promedio diario de 2.102 millones de personas en 2025.
+
+[^12]: [TVBS: Primera vez que el Metro de Taipei ofrece 'regalos por sujetar los pasamanos' en los vagones](https://news.tvbs.com.tw/life/3208192) — Reportaje del 19 de mayo de 2026 sobre una controversia publicitaria en los vagones, citando estadísticas del Metro de Taipei para explicar las pérdidas del negocio de transporte principal y la inyección de fondos de los negocios secundarios en 2025.
+
+[^13]: [The New News: El frenesí por el metro en Taiwán; ¿por qué tras invertir más de NT$2 billones se construyen tantos activos deficitarios?](https://new7.storm.mg/article/4499383) — Reportaje de investigación de septiembre de 2022 que entrevista al gerente general del Metro de Taipei, Huang Ching-hsin, al exministro de Transporte, He Chen-dan, y a Li Yu-hsin de la Universidad de éxito de éxito (NCKU), proporcionando los ingresos y gastos del Metro de Taipei en 2019.
+
+[^14]: [Comunicado de prensa de Taipei Metro: El metro no ajustará las tarifas](https://www.metro.taipei/News_Content.aspx?n=30CCEFD2A45592BF&sms=72544237BBE4C5F6&s=829A7697640A6CD2) — Publicado el 29 de noviembre de 2024, explica la resolución de la junta directiva de no aumentar las tarifas y ajustar los descuentos para clientes frecuentes, enumerando también el aumento de precios, salarios y la carga del fondo de reposición.
+
+[^15]: [Comunicado de prensa de Taipei Metro: El negocio principal del metro perdió NT$259 millones entre enero y abril de este año](https://www.metro.taipei/News_Content.aspx?n=30CCEFD2A45592BF&sms=72544237BBE4C5F6&s=6659A558D2DFDB93) — Publicado el 6 de junio de 2025, revela los cambios en los costos de electricidad de 2021 a 2024, el monto acumulado de alquileres pagados con retraso y el saldo pendiente por pagar.
+
+[^16]: [Liberty Times: NT$1 billon para construir 5 líneas y 117 estaciones del Metro de Taipei, el negocio de transporte sigue perdiendo dinero tras 20 años](https://news.ltn.com.tw/news/politics/breakingnews/2113994) — Reporte de junio de 2017 donde el presidente de la compañía del Metro de Taipei, Dong Rui-bin, explica que el fondo de reposición se utiliza para renovar vehículos y sistemas electromecánicos, y que la rentabilidad proviene de la publicidad y los alquileres de las zonas comerciales.
+
+[^17]: [Ministerio de Transporte: Anuario de Transporte 2024, panorama operativo del sistema de metro en el área metropolitana de Taipéi](https://www.motc.gov.tw/ch/app/yearbook/doc?id=21&year=113&module=directory&detailNo=2&serno=13773&type=s) — Anuario oficial que registra la fiabilidad del sistema del Metro de Taipei en 2024, el número de retrasos superiores a cinco minutos, el kilometraje operativo y el volumen de pasajeros diario promedio.
+
+[^18]: [PTS News: 30º aniversario de la operación de la línea Wuzhou, el primer metro del país](https://news.pts.org.tw/article/801094) — Reporte del 28 de marzo de 2026 donde Hu Zheng-lun, director de la oficina de planificación de la compañía del Metro de Taipei, habla sobre la falta de ajuste en las tarifas y las pérdidas en el negocio principal, además de discutir los costos de electricidad y personal.
+
+[^19]: [Newspunk: El Controlado (Control Yuan) aprueba caso de corrección sobre el Metro de Kaohsiung](https://newtalk.tw/news/view/2011-06-14/15193) — Reporte del 14 de junio de 2011 que resume las medidas correctivas del Control Yuan respecto al cambio al modelo BOT, la sobreestimación del volumen de pasajeros y la tasa de autofinanciamiento, y la flexibilización de la introducción de mano de obra extranjera.
+
+[^20]: [Legislativo: Plan de transferencia anticipada de activos electromecánicos mediante enmienda de contrato del Metro de Kaohsiung](https://www.ly.gov.tw/Pages/Detail.aspx?nodeid=10077&pid=139625) — Estudio especializado del Legislativo que detalla el reparto entre el gobierno y el sector privado de los fondos para la obra total, el valor neto del Metro de Kaohsiung, las pérdidas mensuales, el proceso de enmienda del contrato y el monto asumido por el gobierno municipal.
+
+[^21]: [Taipei Times: Reportaje de portada del 23 de agosto de 2005](https://www.taipeitimes.com/News/front/archives/2005/08/23/2003268802) — Reporte en inglés sobre el desarrollo de las protestas en los dormitorios de Gangshan, describiendo la escala de los dormitorios, la prohibición de alcohol y teléfonos móviles, el sistema de fichas y la respuesta de la empresa Huapan.
+
+[^22]: [Asociación Internacional de Trabajadores de Taiwán retransmite China Post: Disturbios de trabajadores tailandeses en Kaohsiung](https://tiwa.org.tw/%E6%96%B0%E8%81%9E-thai-laborers-riot-in-kaohsiung/) — Reporte en inglés del 23 de agosto de 2005 que registra las 16 demandas presentadas por los trabajadores, las quejas sobre el pago de horas extras y los resultados de la negociación.
+
+[^23]: [Ministerio de Trabajo: Comunicado de prensa del 5 de septiembre de 2005](https://www.mol.gov.tw/1607/1632/1640/14123/post) — Explicación de la entonces Comisión de Administración del Trabajo sobre la investigación a Metro Kaohsiung y Huapan, detallando los motivos por los cuales el Gobierno Municipal de Kaohsiung impuso una multa de NT$300,000 el 29 de agosto.
+
+[^24]: [Commercial Times: El Metro de Kaohsiung alcanza un nuevo récord con más de 195,000 pasajeros diarios en 2025](https://www.ctee.com.tw/news/20260101700545-431401) — Reporte del 1 de enero de 2026 que cita estadísticas de la compañía del Metro de Kaohsiung para comparar el volumen de pasajeros diarios de 2025 con los de 2019 y explicar las razones del crecimiento.
+
+[^25]: [CNA: La ciudad de Kaohsiung completa la evaluación anual de transporte ferroviario; el metro pasa de pérdidas a ganancias por primera vez tras la pandemia](https://www.cna.com.tw/news/aloc/202506270258.aspx) — Reporte del 27 de junio de 2025 que registra un superávit de aproximadamente NT$70 millones para el Metro de Kaohsiung y las declaraciones de la Oficina de Transporte sobre el aumento de la tasa de uso del transporte público por encima del 10%.
+
+[^26]: [Epoch Times: El volumen anual de pasajeros del Tren Ligero de Kaohsiung supera los 13.33 millones en 2025, alcanzando un nuevo récord](https://www.epochtimes.com/b5/26/2/13/n14697510.htm) — Reporte del 13 de febrero de 2026 que compara el promedio de pasajeros diarios antes y después de la apertura de la sección de Chengyuan, citando a la Oficina de Metro sobre la saturación en horas punta.
+
+[^27]: [Anuncio de la Compañía del Metro de Taoyuan: Explicación de las finanzas de la empresa y la política de tarifas](https://www.tymetro.com.tw/tymetro-new/tw/_pages/news/show-1673-6.html) — Anuncio del 5 de octubre de 2022 que desglosa las pérdidas previas a la operación, los superávits de 2017 a 2019 y las pérdidas acumuladas tras la pandemia.
+
+[^28]: [Juwen Tianxia: El Metro de Taoyuan pasa de pérdidas a ganancias con un volumen de pasajeros récord](https://www.bigmedia.com.tw/article/1795572005175) — Reporte del 25 de noviembre de 2026 que cita al alcalde de Taoyuan, Chang Shan-cheng, y las declaraciones del gobierno municipal, enumerando los superávits de 2023 a 2026, el pago de préstamos y los cambios en el valor neto.
+
+[^29]: [CTS News: El Metro de Taoyuan acumula pérdidas de NT$3.2 billones; se cancela la tarifa preferencial de NT$10 en toda la línea](https://news.cts.com.tw/cts/life/202410/202410162389648.html) — Reporte del 16 de octubre de 2024 que explica cuándo y por qué se cancelará el descuento de NT$10 vigente desde octubre de 2018, así como la reducción estimada de la carga financiera.
+
+[^30]: [Liberty Times: El Metro de Taichung pierde NT$40 por cada pasajero transportado](https://news.ltn.com.tw/news/Taichung/breakingnews/5593789) — Reporte del 2 de octubre de 2026 sobre el interrogatorio del concejal Chen Yu-rong, citando los ingresos, gastos y volumen de pasajeros del plan operativo del próximo año del Metro de Taichung, junto con las respuestas del director de transporte y la compañía del metro.
+
+[^31]: [Liberty Times: Es posible que el próximo año se agote el capital social; Taichung Metro propondrá políticas financieras para solicitar subsidios de tarifas](https://news.ltn.com.tw/news/Taichung/breakingnews/5531094) — Reporte del 6 de agosto de 2026, donde el presidente de la junta, Yen Pang-chieh, explica el aumento de capital en tres años, el capital social y la planificación de subsidios para 2028.
+
+[^32]: [Legislativo: El volumen de pasajeros del tren ligero aún no alcanza el objetivo](https://www.ly.gov.tw/Pages/Detail.aspx?nodeid=56070&pid=253053) — Informe de evaluación presupuestaria del Legislativo que enumera anualmente el volumen diario objetivo y el volumen diario real de los trenes ligeros de Kaohsiung, Danhai y Ankeng, con datos hasta marzo de 2025.
+
+[^33]: [Oficina de Auditoría de la Ciudad de Nuevo Taipéi: Informe de auditoría del cierre de cuentas de la Ciudad de Nuevo Taipéi para el año fiscal 114](https://www.bas.ntpc.gov.tw/uploaddowndoc?file=bas11%2F202608041538150.pdf&filedisplay=114%E5%B9%B4%E5%BA%A6%E6%96%B0%E5%8C%97%E5%B8%82%E7%B8%BD%E6%B1%BA%E7%AE%97%E6%9A%A8%E9%99%84%E5%B1%AC%E5%96%AE%E4%BD%8D%E6%B1%BA%E7%AE%97%E5%8F%8A%E7%B6%9C%E8%A8%88%E8%A1%A8%E5%AF%A9%E6%A0%B8%E5%A0%B1%E5%91%8A.pdf&flag=doc) — Informe de auditoría publicado en 2026 que registra una tasa de realización de ingresos acumulados del 24.86% para los proyectos de construcción ferroviaria de Nuevo Taipéi y las razones por las cuales el desarrollo no cumplió con las expectativas.
+
+[^34]: [ETtoday: Sentencia de culpabilidad para 8 personas en el caso del colapso de la viga de acero del Metro de Taichung que dejó 4 muertos](https://www.ettoday.net/news/20180828/1245729.htm) — Reporte del 28 de agosto de 2018, que registra las categorías de los fallecidos y heridos, la normativa sobre la obligación de cerrar carriles para obras nocturnas, las penas impuestas a cada acusado y la posibilidad de apelar.
+
+[^35]: [China Times: Colapso de viga de acero en Taichung Metro deja 4 muertos; 8 funcionarios y empresarios sentenciados](https://www.chinatimes.com/realtimenews/20180828002265-260402) — Reporte del 28 de agosto de 2018, que resume la determinación judicial sobre los soportes, el cambio de trabajos nocturnos a diurnos y la actuación negligente, así como los montos de las indemnizaciones por acuerdo.
+
+[^36]: [Portal de Seguridad Vial 168 del Ministerio de Transporte: Respuesta del gobierno municipal de Taichung sobre el veredicto de primera instancia del accidente de la viga de caja de acero en la Línea Verde de Taichung Metro](https://168.motc.gov.tw/theme/news/post/1906121103928) — Comunicado de prensa del Gobierno Municipal de Taichung del 28 de agosto de 2018, que organiza las causas directas del colapso de la viga basándose en la acusación y el veredicto, detallando los cargos y el rango de las penas.
+
+[^37]: [TVBS: El colapso de la viga de caja de acero de Taichung Metro provoca un accidente; juez declara culpables a 8 personas](https://news.tvbs.com.tw/local/981946) — Reporte del 28 de agosto de 2018, que registra el descontento de la esposa del proveedor de grúas fallecido ante la sentencia y las penas más severas.
+
+[^38]: [PTS News: La caída del brazo de la grúa provoca accidente en Taichung Metro; Xingfufa desmantela torre de construcción](https://news.pts.org.tw/article/651199) — Reporte de agosto de 2023 sobre las operaciones de desmantelamiento de la torre de construcción, con un repaso al accidente del 10 de mayo; la página enumera dos estadísticas de víctimas: una muerte y diez heridos, o una muerte y trece heridos.
+
+[^39]: [ICRT: Trabajadores del accidente de grúa en el Metro de Taichung reciben sentencias suspendidas](https://www.icrt.com.tw/info_details.php?mlevel1=6&mlevel2=12&news_id=278316) — Reporte en inglés del 25 de febrero de 2025, que explica cómo el tren chocó contra el brazo de la grúa, las penas de prisión y las suspensiones de ejecución para dos trabajadores, y la posibilidad de apelar.
+
+[^40]: [Departamento de Estadística del Ministerio de Transporte: Resumen del análisis de la encuesta sobre el uso diario de medios de transporte por parte de la ciudadanía en el año 113](https://www.motc.gov.tw/ch/app/data/doc?id=56&module=survey&detailNo=1389089679046873088&serno=202506190000&type=s) — Publicado en junio de 2025, la Tabla 3 enumera la cuota de mercado del transporte público en comparación con el número de viajes realizados a nivel nacional y en cada condado/ciudad desde 2009 hasta 2024.
+
+[^41]: [CNA: Recuperación post-pandemia e impulso del TPASS elevan la cuota de mercado del transporte público en 0.9 puntos porcentuales](https://www.cna.com.tw/news/ahel/202506200237.aspx) — Reporte del 20 de junio de 2025, donde Chen Hui-hsin, director del Departamento de Estadística del Ministerio de Transporte, explica el aumento de la proporción de transporte público y el nuevo máximo en la proporción de vehículos ligeros.
+
+[^42]: [Mirror Media: ¿Cuánto tiempo podrá sostenerse el TPASS?](https://www.mirrormedia.mg/story/20260112edi008) — Reporte del 11 de enero de 2026, que explica el presupuesto anual para los abonos mensuales de la región Ke-Bei-Bei-Tao (Keelung, Nueva Taipéi, Taipéi y Taoyuan), la proporción de subsidios del gobierno central y el tiempo que los fondos actuales de la ciudad de Taipéi pueden cubrir.
+
+[^43]: [Commercial Times: La Línea Azul de Taichung Metro se retrasa; se planea aumentar el presupuesto total en casi NT$100 mil millones](https://www.ctee.com.tw/news/20261218700121-439901) — Reporte del 18 de diciembre de 2026, que registra el plan revisado informado por el gobierno municipal de Taichung el 1 de diciembre, el incremento de los fondos, la extensión de meses, el tiempo de revisión de la planificación integral y las explicaciones del viceministro de transporte Wu Sheng-yuan.
+
+[^44]: [Liberty Times: Los fondos a cargo del gobierno central para la Línea Azul de Taichung Metro aumentan en NT$22.28 mil millones](https://news.ltn.com.tw/news/life/breakingnews/4568169) — Reporte del 31 de enero de 2024 sobre la aprobación de la planificación integral de la Línea Azul, comparando los NT$98.149 mil millones del estudio de viabilidad con los NT$161.514 mil millones aprobados.
+
+[^45]: [Departamento de Ingeniería del Metro del Gobierno Municipal de Kaohsiung: Explicación de la planificación de la línea urbana (Línea Amarilla)](https://mtbu.kcg.gov.tw/KaohsiungMetro/ApprovedRoutes/yellow/yellow02.html) — Página oficial de la ruta, que enumera las fechas de aprobación de la planificación integral de 2022 y el plan revisado del 21 de octubre de 2025, así como el presupuesto total de construcción.
+
+[^46]: [PChome Noticias: El progreso de la Línea Verde del Metro de Taoyuan se retrasa, se propone un aumento de presupuesto de NT$ 23.352 millones](https://news.pchome.com.tw/society/tyenews/20260809/index-78624669504213343002.html) — Reporte del 9 de agosto de 2026 que cita el informe de la Oficina de Auditoría de la ciudad de Taoyuan, explicando los ajustes presupuestarios, las causas del retraso y el progreso de las aclaraciones solicitadas a la Administración de Ferrocarriles.
+
+[^47]: [Liberty Times: El plan de corrección de la Fase 1 de la Línea Wandan se reactiva tras 2 años de espera](https://news.ltn.com.tw/news/Taipei/breakingnews/5257413) — Reporte del 25 de noviembre de 2025, que registra el ajuste del presupuesto de la primera fase de NT$ 74.178 millones a NT$ 84.801 millones, así como la expectativa de finalización para finales de 2027.
+
+[^48]: [CNA: La Línea Azul del Metro de Taichung requiere un presupuesto adicional de cien mil millones](https://www.cna.com.tw/news/aloc/202606070142.aspx) — Reporte del 7 de junio de 2026, que presenta las críticas del grupo parlamentario del Partido Progresista en el concejo municipal junto con las explicaciones de la Oficina de Ingeniería del Metro sobre salarios, trabajadores migrantes, equipos de tunelación y objetivos de finalización.
+
+[^49]: [Legislativo: Usar la tasa de autofinanciación como criterio de prioridad para proyectos puede generar riesgos morales](https://www.ly.gov.tw/Pages/Detail.aspx?nodeid=10071&pid=139504) — Informe de investigación del Centro de Presupuesto del Yuan Legislativo de agosto de 2015, que analiza los incentivos de los gobiernos locales para exagerar sus fuentes de ingresos autofinanciables bajo un sistema de valor añadido interregional.
+
+[^50]: [Oficina de Ingeniería del Metro del Gobierno de la Ciudad de Nueva Taipei: Descripción de la ruta de la Línea Sanying](https://www.dorts.ntpc.gov.tw/about/route/1MJjdJr7dAv6) — Página oficial de la ruta, que registra 14,29 km, 12 estaciones, el inicio de las obras principales en 2016, la apertura al servicio el 30 de junio de 2026 y los presupuestos ajustados.
+
+[^51]: [CTV retransmite CNA: La Línea Sanying del Metro comenzará a cobrar tarifas en septiembre](https://news.cts.com.tw/cna/local/202609/202609013073805.html) — Reporte del 1 de septiembre de 2026, donde la Compañía del Metro de Nueva Taipei anuncia el volumen acumulado de pasajeros durante las pruebas operativas, las cinco estaciones principales y las tarifas.
+
+[^52]: [CTV News: Apertura oficial de las estaciones Guangci / Fengtian](https://news.cts.com.tw/cts/general/202608/202608303073104.html) — Reporte del 30 de agosto de 2026, que registra la situación del día de la inauguración de las nuevas estaciones de la extensión oriental de la Línea Tamsui-Xinyi.
+
+[^53]: [La Presse: El nuevo metro de Taiwán está a punto de abrir](https://www.storm.mg/lifestyle/11190297) — Reporte del 17 de diciembre de 2026, que resume los objetivos de apertura por fases para las siete estaciones del tramo norte de la Línea Verde de Taoyuan, aclarando que aún no se ha anunciado la fecha oficial de operación.
+
+[^54]: [Mirror Media: ¿Qué están reclamando realmente los trabajadores accidentados del Metro de Nueva Taipei?](https://www.mirrormedia.mg/story/20161103pol006) — Reporte de noviembre de 2016, que registra que entre 1997 y 1999, aproximadamente 25 trabajadores de la Línea Xindian recibieron NT$ 700.000 cada uno, 7 trabajadores de la Línea Banqiao recibieron NT$ 1.000.000 como indemnización, y en 2016 aún quedaban 6 personas sin compensación.
+
+[^55]: [NOWnews: Retraso en la aprobación de la Línea Azul del Metro de Taichung, respuesta de Cheng Wen-tsan](https://www.nownews.com/news/6356701) — Reporte del 31 de enero de 2024, que registra la aprobación por parte del Ejecutivo el 3 de octubre de 2018 del informe de estudio de viabilidad de la Línea Azul, con un presupuesto total de NT$ 98.149 millones.
+
+[^56]: [United Daily News: La Línea Sanying del Metro abre el 30 de junio, viajes gratuitos durante 2 meses](https://udn.com/news/story/7323/9591381) — Reporte del 27 de junio de 2026, que explica que desde el día de la inauguración hasta el 31 de agosto se podrá viajar gratis utilizando tarjetas electrónicas.
