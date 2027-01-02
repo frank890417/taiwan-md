@@ -3,13 +3,46 @@ const summary = document.querySelector('#summary');
 const off = document.querySelector('#off');
 const terms = document.querySelector('#terms');
 const buttons = document.querySelectorAll('button');
+// 內嵌框架各跑一份，有標到字的會另外回報，跟最外層加總。
+const frames = new Map();
+let seq = 0;
+function merge(top) {
+  const found = new Map();
+  let count = top.count,
+    eligible = top.eligible;
+  for (const term of top.terms) found.set(term.id, { ...term });
+  for (const frame of frames.values()) {
+    count += frame.count;
+    eligible += frame.eligible;
+    for (const term of frame.terms) {
+      const seen = found.get(term.id);
+      if (seen) seen.count += term.count;
+      else found.set(term.id, { ...term });
+    }
+  }
+  const terms = [...found.values()].sort((a, b) => b.count - a.count);
+  return { ...top, count, eligible, terms };
+}
 async function init() {
   const [tab] = await api.tabs.query({ active: true, currentWindow: true });
+  let top;
+  api.runtime.onMessage.addListener((msg, sender) => {
+    if (msg.type !== 'twmd-frame' || sender.tab?.id !== tab.id) return;
+    if (msg.seq !== seq) return;
+    frames.set(sender.frameId, msg);
+    if (top) render(merge(top));
+  });
   async function update(mode) {
-    const state = await api.tabs.sendMessage(tab.id, {
+    frames.clear();
+    top = null;
+    top = await api.tabs.sendMessage(tab.id, {
       type: 'twmd-reader',
       mode,
+      seq: ++seq,
     });
+    render(merge(top));
+  }
+  function render(state) {
     off.checked = state.off;
     off.onchange = async () => {
       try {

@@ -1,6 +1,6 @@
 # Taiwan.md 用語保存計畫｜送出清單
 
-1.0.1，桌面版。2026-12-29 起只上 Chrome，Edge 與 Firefox 暫停送審，兩者的 1.0.1 尚未實測。1.0.0 會讓部分 React 網頁出錯，不要再送。送出前先確認[介紹頁](https://taiwan.md/terminology/extension/)和[隱私權政策](https://taiwan.md/terminology/extension/privacy/)均回 HTTP 200，並完成下方各家對應瀏覽器的試裝。帳號、商店條款、費用、發行範圍及送審由帳號持有人確認。
+1.0.2，桌面版。2026-12-29 起只上 Chrome，Edge 與 Firefox 暫停送審，兩者的 1.0.1、1.0.2 尚未實測。1.0.0 會讓部分 React 網頁出錯，不要再送。1.0.2 改了什麼見 [README](../README.md#102動態網站)。送出前先確認[介紹頁](https://taiwan.md/terminology/extension/)和[隱私權政策](https://taiwan.md/terminology/extension/privacy/)均回 HTTP 200，並完成下方各家對應瀏覽器的試裝。帳號、商店條款、費用、發行範圍及送審由帳號持有人確認。
 
 ## 檔案與貼文欄位
 
@@ -12,7 +12,7 @@
 
 截圖為 1280×800 實拍，示範文章是為此擴充功能撰寫的測試頁。Firefox 商店共用一組截圖，可為每張補中英說明。英文說明配合實際畫面，初版操作介面使用繁中。Chrome 與 Edge 可依語系上傳同一組畫面。商店欄位對照如下。[Chrome 圖像規格](https://developer.chrome.com/docs/webstore/images/) [Edge 商店欄位與圖像規格](https://learn.microsoft.com/en-us/microsoft-edge/extensions/publish/publish-extension) [Firefox 商店文案與截圖](https://extensionworkshop.com/documentation/develop/create-an-appealing-listing/)
 
-- [雙語文案](listing.json)中，`zh_TW` 是主文案，`en` 是英文。複製各欄的文字內容。`name` 與 `summary` 已編進 ZIP；`description` 貼到商店的詳細說明欄。名稱、短描述、詳述的繁中長度為 16、42、355 字，英文為 21、112、1,102 字，皆含標點與空格。Chrome manifest 名稱最多 75 字、短描述最多 132 字。Edge 詳述為 250–10,000 字。AMO 短描述最多 250 字。Chrome 公開文件說明了詳細描述欄，但未列本文所用欄位的數字上限，貼入時再核對表單計數。[Chrome manifest 欄位](https://developer.chrome.com/docs/extensions/reference/manifest) [Chrome 商店文案欄位](https://developer.chrome.com/docs/webstore/cws-dashboard-listing)
+- [雙語文案](listing.json)中，`zh_TW` 是主文案，`en` 是英文。複製各欄的文字內容。`name` 與 `summary` 已編進 ZIP；`description` 貼到商店的詳細說明欄。名稱、短描述、詳述的繁中長度為 16、42、358 字，英文為 21、112、1,130 字，皆含標點、空格與換行。Chrome manifest 名稱最多 75 字、短描述最多 132 字。Edge 詳述為 250–10,000 字。AMO 短描述最多 250 字。Chrome 公開文件說明了詳細描述欄，但未列本文所用欄位的數字上限，貼入時再核對表單計數。[Chrome manifest 欄位](https://developer.chrome.com/docs/extensions/reference/manifest) [Chrome 商店文案欄位](https://developer.chrome.com/docs/webstore/cws-dashboard-listing)
 - **網站／官方網址**　`https://taiwan.md/terminology/extension/`
 - **支援網址**　`https://taiwan.md/contribute/#form`
 - **隱私權政策網址**　`https://taiwan.md/terminology/extension/privacy/`
@@ -20,9 +20,9 @@
 - **截圖說明，詞條提示**　「查看台灣說法、語境與詞條連結。」／ `See Taiwan usage, context, and a dictionary link.`
 - **搜尋詞**　`台灣用語`、`台灣華語`、`繁體中文`、`用語對照`／ `Taiwan Mandarin`、`Traditional Chinese`、`Chinese terminology`、`reading aid`。Edge 每語系逐個填入。Chrome 用名稱與自然文案，AMO 用描述並按欄位提供情況選用標籤。
 - **單一用途**　`Show Taiwan Mandarin equivalents and usage notes in the current web page, with optional local replacement and restoration.`
-- **網站存取原因**　`The extension automatically highlights selected terms on top-level HTTP and HTTPS pages and can replace eligible terms in the current view. Matching uses the bundled dictionary on the device. No page content is retained or transmitted.`
+- **網站存取原因**　`The extension automatically highlights selected terms on HTTP and HTTPS pages, including frames embedded in them, and can replace eligible terms in the current view. Matching uses the bundled dictionary on the device. No page content is retained or transmitted.`
 - **storage 原因**　`storage.local only saves hostnames the user explicitly pauses so the extension can leave those sites in their original wording. The preference stays in that browser profile.`
-- **遠端程式與資料申報**　Remote code 選 No。依擴充功能 1.0.1 的行為，資料蒐集類型全部不勾，資料使用聲明依實際行為確認。Firefox 同樣在 manifest 宣告 `required: ["none"]`。[Firefox 內建資料同意](https://extensionworkshop.com/documentation/develop/firefox-builtin-data-consent/)
+- **遠端程式與資料申報**　Remote code 選 No。依擴充功能 1.0.2 的行為，資料蒐集類型全部不勾，資料使用聲明依實際行為確認。Firefox 同樣在 manifest 宣告 `required: ["none"]`。[Firefox 內建資料同意](https://extensionworkshop.com/documentation/develop/firefox-builtin-data-consent/)
 - **審核備註**　`No account is required. Open a regular HTTP(S) page with a plain paragraph containing 服務器 and 軟件. The original text is highlighted after refresh. Hover for the usage note. Open the toolbar popup to select Replace or Original and to see the list of terms found on the page. The site pause checkbox persists only the hostname in local extension storage. The interface is in Traditional Chinese.`
 
 ## Chrome Web Store
