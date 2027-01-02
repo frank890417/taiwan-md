@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2027-01-02T18:34:36+08:00",
-    "zhCommitHead": "4de15164c0",
+    "lastUpdated": "2027-01-02T18:39:25+08:00",
+    "zhCommitHead": "18126b661c",
     "totalZh": 1568,
     "activeLanguages": [
       "en",
@@ -69,8 +69,8 @@
       },
       "id": {
         "total_zh": 1568,
-        "fresh": 1062,
-        "stale": 268,
+        "fresh": 1063,
+        "stale": 267,
         "metadata_stale": 37,
         "missing": 201,
         "orphan": 0
@@ -106518,19 +106518,19 @@
         "id": {
           "path": "id/Society/typhoon-day.md",
           "translatedFrom": "Society/颱風假.md",
-          "sourceCommitSha": "33cbec658d",
-          "sourceContentHash": "sha256:a1f455d597d80f3d",
-          "sourceBodyHash": "sha256:8d3f66b5c4593a14",
-          "translatedAt": "2026-12-09T02:49:49.199792+00:00",
+          "sourceCommitSha": "2bee7a24b2",
+          "sourceContentHash": "sha256:e24d629cf777df93",
+          "sourceBodyHash": "sha256:5336490e6186898b",
+          "translatedAt": "2027-01-02T14:21:59+08:00",
           "translationLastCommit": "0221d83b",
           "translationLastModified": "2026-12-09T11:01:55+08:00",
           "inferred": false,
-          "footnoteDefs": 20,
-          "bytes": 23281,
+          "footnoteDefs": 21,
+          "bytes": 25840,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "footnote-loss (21→20)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "pt": {
           "path": "pt/Society/typhoon-day.md",
@@ -206071,8 +206071,8 @@
           "sourceContentHash": "sha256:fcb125a1f20b423d",
           "sourceBodyHash": "sha256:fe7cd414394373d8",
           "translatedAt": "2027-01-02T14:20:54+08:00",
-          "translationLastCommit": "c630e477",
-          "translationLastModified": "2026-12-01T14:28:01+08:00",
+          "translationLastCommit": "18126b66",
+          "translationLastModified": "2027-01-02T18:34:36+08:00",
           "inferred": false,
           "footnoteDefs": 17,
           "bytes": 19218,
@@ -287791,8 +287791,8 @@
           "sourceContentHash": "sha256:b7fdd63a456eb0ba",
           "sourceBodyHash": "sha256:905d42ac2b67aa21",
           "translatedAt": "2027-01-02T09:02:31.588269+00:00",
-          "translationLastCommit": "e2196dac",
-          "translationLastModified": "2026-12-15T11:07:45+08:00",
+          "translationLastCommit": "18126b66",
+          "translationLastModified": "2027-01-02T18:34:36+08:00",
           "inferred": false,
           "footnoteDefs": 14,
           "bytes": 23773,
