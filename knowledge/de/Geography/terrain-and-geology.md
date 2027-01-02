@@ -1,13 +1,13 @@
 ---
 title: 'Topografie und Geologie'
-description: 'An der Front der Plattenkollision bewahrt Taiwan, diese etwa 6 Millionen Jahre junge Insel, über 200 Millionen Jahre alte Gesteine. Die Philippinische-Meer-Platte bewegt sich jährlich 8,2 cm nordwestwärts, das Zentralgebirge hebt sich jährlich um 5 bis 8 mm, was fünf große Gebirgszüge, 36 aktive Verwerfungen und über 150 natürliche Thermalquellengebiete formt; jährlich ereignen sich landesweit etwa 40.000 Erdbeben, davon rund 1.000 spürbare. Vom Taroko-Marmor bis zu den Schlammthermalquellen von Guanziling – die heftige Geologie ist sowohl Katastrophenquelle als auch Forschungs-, Tourismus- und Geothermieressource; die Taiwaner können nur lernen, auf dieser stetig wachsenden Insel mit der Erde zu koexistieren.'
+description: 'Taiwan liegt an der Grenze zwischen der Eurasischen Platte und der Philippinischen Platte, wobei die Subduktionsrichtungen entgegengesetzt sind, was zu Gebirgsbildungen führt. Diese junge Insel bewahrt Gesteine aus über 200 Millionen Jahren, verfügt über 36 aktive Verwerfungen und zahlreiche Thermalquellen. Von Marmor in Taroko bis zum Schlammheilbad in Guanziling – die Geologie ist sowohl eine Gefahrenquelle als auch eine Ressource für Tourismus und Geothermie.'
 date: 2026-03-23
 category: 'Geography'
 tags:
   [
     'Geografie',
     'Geologie',
-    'Plattenbewegung',
+    'Plattentektonik',
     'Gebirgsbildung',
     'Erdbeben',
     'Thermalquellen',
@@ -21,267 +21,224 @@ readingTime: 8
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Geography/地形與地質.md'
-sourceCommitSha: '4a44b19885'
-sourceContentHash: 'sha256:1c19912f3b7cdf1b'
-sourceBodyHash: 'sha256:ff4a4e3156ba7d86'
-translatedAt: '2026-12-16T13:09:56+08:00'
+sourceCommitSha: '8888166d80'
+sourceContentHash: 'sha256:0cb39d3c42b2b43b'
+sourceBodyHash: 'sha256:52fdc177d6d1e143'
+translatedAt: '2027-01-02T06:31:21+08:00'
+translatedBy: 'ollama:gemma4:26b'
 ---
 
-> **30-Sekunden-Überblick:** Taiwan ist einer der jüngsten Gebirgsbildungsgürtel der Welt, bewahrt gleichzeitig jedoch Gesteine, die über 200 Millionen Jahre alt sind.
-> Die Philippinische-Meer-Platte stößt mit 8,2 cm pro Jahr zusammen, was Taiwan die schnellste Gebirgsbildungsrate der Welt, die dichteste Thermalquellenkonzentration
-> und jährlich fast 40.000 Erdbeben beschert – diese 36.197 km² große Insel ist ein Mikrokosmos der intensivsten geologischen Aktivität der Erde.
+> **30-Sekunden-Überblick:** Taiwan ist eine der jüngsten Gebirgszonen der Welt, bewahrt jedoch gleichzeitig uraltes Gestein aus über 200 Millionen Jahren.
+> Die Philippinische Platte bewegt sich mit etwa 8,2 cm pro Jahr nach Nordwesten[^1], was in der Kollisionszone Hochgebirge, Erdbeben, aktive Verwerfungen und Thermalquellen hervorruft.
+> Diese 36.197 km² große Insel ist ein Ort extrem intensiver geologischer Aktivitäten auf der Erde.
 
 # Topografie und Geologie
 
-Am Morgen des 3. April 2024 um 7:58 Uhr ereignete sich vor der Küste Hualiens ein Erdbeben der Stärke 7,2 nach Richter. Erschüttert wurde nicht nur der Alltag der Taiwaner, sondern auch der fortwährende „Schöpfungsprozess“ dieser Insel.
+Am 3. April 2024 um 07:58 Uhr ereignete sich vor der Küste von Hualien ein schweres Erdbeben der Magnitude 7,2 auf der Richterskala. Es erschütterte den Alltag der Menschen in Taiwan und erinnerte sie erneut daran: Der „Schöpfungsprozess“ dieser Insel ist noch nicht abgeschlossen.
 
-**Taiwan ist zwar einer der jüngsten Gebirgsbildungsgürtel der Welt, bewahrt gleichzeitig jedoch Gesteine, die über 200 Millionen Jahre alt sind – in dieser 6 Millionen Jahre alten Insel schlummert ein Gedächtnis, das älter ist als die Dinosaurier.**
+**Obwohl Taiwan eine der jüngsten Gebirgszonen der Welt ist, bewahrt es gleichzeitig Gesteine, die über 200 Millionen Jahre alt sind – in dieser erst 6 Millionen Jahre alten Insel verbergen sich Erinnerungen, die älter als die Dinosaurier sind.**
 
-> **📝 Anmerkung der Kuratoren**
-> Im Vergleich zu den 4,6 Milliarden Jahren Erdgeschichte ist das 6 Millionen Jahre alte Taiwan tatsächlich ein Säugling. Doch dieses Kind erbte bei seiner Geburt ein altes „Skelett“ – jene 200 Millionen Jahre alten Gesteine, die vom Rand des eurasischen Kontinents abgerissen wurden. Dieses Zeitversatzgefühl ist genau der faszinierende Kern von Taiwans Geologie.
+> **📝 Notiz des Kurators**
+> Im Vergleich zu den 4,6 Milliarden Jahren der Erde ist Taiwan mit 6 Millionen Jahren tatsächlich ein Baby. Doch dieses Baby wurde mit einem uralten „Skelett“ geboren – jenen 200 Millionen Jahre alten Gesteinen, die vom Rand des eurasischen Kontinents abgerissen wurden. Diese zeitliche Diskrepanz macht die Geologie Taiwans so faszinierend.
 
-## Der weltweit intensivste Schauplatz der Plattenkollision
+## Schauplatz einer der intensivsten Plattenkollisionen weltweit
 
-### 8,2 cm gewaltiger Wandel
+### Der Wandel von 8,2 Zentimetern
 
-Taiwan liegt an der konvergenten Grenze der Eurasischen Platte und der Philippinischen-Meer-Platte. Letztere bewegt sich mit 8,2 cm pro Jahr nordwestwärts – diese Zahl mag winzig erscheinen, ist in geologischer Hinsicht jedoch „ultrahochgeschwindig“.
+Taiwan liegt an der Konvergenzzone zwischen der Eurasischen Platte und der Philippinischen Platte. Die Philippinische Platte bewegt sich mit einer Geschwindigkeit von 8,2 cm pro Jahr nach Nordwesten – eine Zahl, die klein erscheinen mag, geologisch gesehen jedoch „Superschwindigkeit“ bedeutet.
 
-Um die Erschütterung dieser Geschwindigkeit zu begreifen: Fingernägel wachsen etwa 3,6 cm pro Jahr, die Plattenbewegung ist also mehr als doppelt so schnell. Über 6 Millionen Jahre kumuliert entspricht das 492 km – fast der Distanz von Taipeh nach Kaohsiung.
+Um diese Geschwindigkeit zu verdeutlichen: Ihr Fingernagel wächst etwa 3,6 cm pro Jahr. Das bedeutet, die Platte bewegt sich mehr als doppelt so schnell wie Ihr Fingernagel.
 
-> **💡 Wussten Sie schon**
-> Laut präzisen GPS-Beobachtungen hebt sich das Zentralgebirge jährlich um etwa 5–8 mm, was es zu einer der weltweit am schnellsten aufsteigenden Gebirgsregionen bedeutet. Das heißt, der Hauptgipfel des Yushan (Jadeberg) könnte in Ihrer Lebenszeit um etwa 50 cm „wachsen“.
+### Komplexe Kollisionsmuster
 
-### Komplexes Kollisionsmuster
+Dieser seit 6 Millionen Jahren andauernde „Zeitlupen-Autounfall“ zeigt in verschiedenen Regionen Taiwans unterschiedliche Merkmale:
 
-Diese seit 6 Millionen Jahren andauernde „Zeitlupen-Kollision“ zeigt in verschiedenen Regionen Taiwans unterschiedliche Charakteristika:
+- **Nördliches Taiwan**: Die Philippinische Platte subduziert nach Norden unter die Eurasische Platte und bildet den Ryūkyū-Graben sowie den Ryūkyū-Inselbogen[^1].
+- **Südliches Taiwan**: Die Eurasische Platte subduziert nach Osten unter die Philippinische Platte und bildet den Manila-Graben sowie den Luzon-Inselbogen[^1].
+- **Die Hauptinsel Taiwans**: Die beiden großen Platten kollidieren frontal, was zur Bildung einer typischen Inselbogen-Kontinent-Kollisionszone führt.
 
-- **Nördlich von Hualien**: Die Eurasische Platte taucht ostwärts unter die Philippinische-Meer-Platte ab und bildet den Ryukyu-Graben
-- **Südlich von Hualien**: Die Philippinische-Meer-Platte taucht westwärts unter die Eurasische Platte ab und bildet den Manila-Graben
-- **Taiwan-Hauptinsel**: Die beiden Großplatten kollidieren frontal und bilden einen typischen Inselbogen-Kontinent-Kollisionsgürtel
+Dass die Subduktionsrichtungen an den Nord- und Südenden entgegengesetzt sind und in der Mitte eine Kollision stattfindet, ist eine seltene Kombination. Geologen bezeichnen Taiwan als „natürliches geologisches Labor“, da hier alle klassischen Prozesse der Plattentektonik beobachtet werden können.
 
-Ein solch komplexes dreidimensionales Kollisionsmuster ist weltweit äußerst selten. Geologen bezeichnen Taiwan als „natürliches geologisches Labor“, weil sich hier alle klassischen Prozesse der Plattentektonik beobachten lassen.
-
-## Das zeitlich-räumliche Puzzle der Geologie
+## Ein geologisches Puzzle aus Raum und Zeit
 
 ### Alte Seele, junger Körper
 
-Taiwans geologisches Alterspanne reicht vom Perm des Paläozoikums (vor ca. 250 Millionen Jahren) bis zum Holozän (Gegenwart). Die ältesten Gesteine verteilen sich hauptsächlich am Ostrand des Zentralgebirges und umfassen:
+Die geologische Zeitskala Taiwans erstreckt sich über einen gewaltigen Zeitraum vom Perm (vor etwa 250 Millionen Jahren) bis zum Holozän (heute). Die ältesten Gesteine befinden sich hauptsächlich am östlichen Rand des Zentralen Gebirges, darunter:
 
-**Danan'ao-Schiefer-Gruppe**:
+**Die Dan'ao-Schiefergruppe**:
 
-- **Kaikang-Gneis**: Aus Sedimentgestein metamorph, mit grobkörnigem Quarz und Glimmer
-- **Taroko-Marmor**: Taiwans berühmtester metamorpher Kalkstein, formt spektakuläre Schluchtenlandschaften
-- **Changchun-Schiefer**: Tiefgrünes Blattgestein, reich an Chlorit und Epidot
+- **Kainan-Gǎng-Gneis**: Metamorph aus Sedimentgestein entstanden, mit grobkörnigem Quarz und Glimmer.
+- **Taroko-Marmor**: Taiwans berühmtestes metamorphes Kalksteingestein, das spektakuläre Canyon-Landschaften formt.
+- **Changchun-Schiefer**: Tiefgrün geschichtetes Gestein, reich an Chlorit und Epidot.
 
-> **⚠️ Streitpunkt**
-> Über das genaue Alter von Taiwans ältesten Gesteinen bestehen in der Fachwelt weiterhin unterschiedliche Meinungen. Manche Forschungen datieren sie ins Paläozoikum, doch andere Wissenschaftler zweifeln, ob die Metamorphose das Gesteinsalter „zurückgesetzt“ haben könnte, was die Bestimmung des wahren Alters erschwert.
+> **⚠️ Kontroverser Standpunkt**
+> Über das exakte Alter der ältesten Gesteine Taiwans gibt es in der Fachwelt unterschiedliche Meinungen. Einige Studien datieren sie bis in das Paläozoikum zurück, während andere Wissenschaftler bezweifeln, dass die Metamorphose das Alter der Gesteine „zurückgesetzt“ haben könnte, was eine genaue Bestimmung erschwert.
 
-Diese alten Gesteine durchliefen mehrere Gebirgsbildungsphasen:
+Diese alten Gesteine haben mehrere Gebirgsbildungsphasen durchlaufen:
 
-- **Nan'ao-Orogenese** (vor ca. 85 Millionen Jahren): Bildete das ursprüngliche metamorphe Grundgebirge
-- **Peng-Lai-Orogenese** (vor 6 Millionen Jahren bis heute): Formte die heutige Topografie Taiwans
+- **Nanao-Orogenese** (vor etwa 85 Millionen Jahren): Formung des ursprünglichen metamorphen Fundaments.
+- **Penglai-Orogenese** (vor 6 Millionen Jahren bis heute): Gestaltung der heutigen Topografie Taiwans.
 
-### Lebende Fossilien der geologischen Zeit
+### Lebende Fossilien der Erdzeitalter
 
-Die Entstehungszeiten der fünf großen Gebirgszüge Taiwans unterscheiden sich gewaltig:
+Die Entstehungszeiten der fünf großen Gebirgszüge Taiwans variieren stark:
 
-| Gebirgszug      | Geologisches Zeitalter | Entstehungszeit   | Hauptgestein                   |
-| --------------- | ---------------------- | ----------------- | ------------------------------ |
-| Zentralgebirge  | Paläozoikum-Mesozoikum | 250–65 Mio. Jahre | Metamorphgestein               |
-| Xueshan-Gebirge | Paläogen               | 58–25 Mio. Jahre  | Sedimentgestein                |
-| Yushan-Gebirge  | Paläogen               | 58–20 Mio. Jahre  | Schiefer, Phyllit              |
-| Alishan-Gebirge | Neogen                 | 25–1,9 Mio. Jahre | Sandstein, Schiefer            |
-| Küstengebirge   | Neogen-Quartär         | 25–2 Mio. Jahre   | Vulkangestein, Sedimentgestein |
+| Gebirge           | Geologisches Zeitalter | Entstehungszeit   | Hauptgestein              |
+| :---------------- | :--------------------- | :---------------- | :------------------------ |
+| Zentrales Gebirge | Paläozoikum–Mesozoikum | 250–65 Mio. Jahre | Metamorphite              |
+| Xueshan-Gebirge   | Paläogen               | 58–25 Mio. Jahre  | Sedimentgestein           |
+| Yushan-Gebirge    | Paläogen               | 58–20 Mio. Jahre  | Schiefer, Phyllit         |
+| Alishan-Gebirge   | Neogen                 | 25–1,9 Mio. Jahre | Sandstein, Tonschiefer    |
+| Küstengebirge     | Neogen–Quartär         | 25–2 Mio. Jahre   | Vulkanit, Sedimentgestein |
 
-## Alltag im Erdbebenkönigreich
+## Alltag im Königreich der Erdbeben
 
-### Erstaunliche Zahlen
+### Ein ständiges Ereignis
 
-Die jährliche Erdbebenzahl in Taiwan übersteigt bei weitem die Vorstellung der meisten Menschen. Laut Statistik der Zentralen Wetterbehörde:
+In Taiwan treten so viele Erdbeben auf, dass die meisten Menschen sie kaum bemerken. Kleine Beben gibt es fast täglich, und spürbare Erschütterungen gehören zum Leben dazu. Seit dem großen 921-Erdbeben im Jahr 1999 sind erdbebensicheres Bauen und Katastrophenschutzübungen in ganz Taiwan fest etabliert.
 
-- **Gesamterdbeben**: jährlich ca. 40.000
-- **Spürbare Erdbeben**: ca. 1.000
-- **Schädliche Erdbeben**: seit 1901 insgesamt 102
+### 36 aktive Verwerfungen
 
-Das bedeutet, Taiwan erlebt durchschnittlich täglich etwa 110 Erdbeben, alle 8,8 Stunden ein spürbares. Allein im Jahr des 921-Großerbebens 1999 wurden 49.928 Erdbeben registriert.
-
-> **📝 Anmerkung der Kuratoren**
-> Diese Zahlen sollen nicht Angst machen, sondern eine Tatsache verdeutlichen: Taiwaner leben tatsächlich täglich mit Erdbeben „zusammen“. Unsere Bautechnik, Frühwarnsysteme, ja sogar die alltägliche Einstellung haben sich bereits an diese Umgebung des „dynamischen Gleichgewichts“ angepasst.
-
-### Die Wahrheit über 36 aktive Verwerfungen
-
-Die neueste Erhebung des Zentrums für Geologische Erkundung und Bergbaumanagement des Wirtschaftsministeriums weist 36 aktive Verwerfungen in Taiwan aus, darunter 2021 neu hinzugekommene:
+Die Karte der aktiven Verwerfungen des Zentrums für geologische Untersuchungen und Bergbauverwaltung des Wirtschaftsministeriums listet 36 aktive Verwerfungen auf[^2], von denen im Jahr 2021 drei hinzugefügt wurden[^3]:
 
 - **Chuxiang-Verwerfung** (Landkreis Nantou)
-- **Kouxiaoli-Verwerfung** (Stadt Tainan)
+- **Koxiaoli-Verwerfung** (Stadt Tainan)
 - **Chegualin-Verwerfung** (Stadt Kaohsiung)
 
-Diese Verwerfungen sind keine „Gefahrensymbole“, sondern Belege für Taiwans geologische Vitalität. Sie fungieren wie „Überdruckventile“ der Erdkruste und geben die durch Plattenpressung aufgestaute Energie in Maßen ab.
+Aktive Verwerfungen sind Stellen, an denen es erneut zu Verschiebungen und Erdbeben kommen kann. Bewohner in der Nähe sollten ihre genaue Position vorab prüfen.
 
-## Das Thermalquellenwunder im Thermalquellenkönigreich
+## Geothermische Wunder im Königreich der Thermalquellen
 
-### Erstaunliche Dichte natürlicher Thermalquellen
+### Überall präsent
 
-Taiwan verfügt über mehr als 150 natürliche Thermalquellengebiete; flächenmäßig gerechnet liegt die Thermalquellendichte weltweit an der Spitze. Zum Vergleich:
+Die Thermalquellen Taiwans verteilen sich über die vulkanischen Gebiete im Norden, die Ausläufergebirge im Westen, das Zentrale Gebirge und den Osten. Ihre Eigenschaften variieren je nach Gesteinsschicht und Wärmequelle.
 
-- **Island**: 330.000 km², ca. 250 Thermalquellengebiete
-- **Japan**: 378.000 km², ca. 3.000 Thermalquellengebiete
-- **Taiwan**: 36.000 km², 150+ Thermalquellengebiete
+### Geologische Ursachen der vier Hauptquellentypen
 
-> **📊 Datenquelle**
-> Die Daten zur Thermalquellenverteilung stammen vom Tourismusbüro des Verkehrsministeriums, der Flächenvergleich basiert auf offiziellen Statistiken der jeweiligen Länder.
-
-### Geologische Genese der vier Hauptquellentypen
-
-Taiwans Thermalquellenchemie steht in engem Zusammenhang mit der geologischen Struktur:
+Die chemische Zusammensetzung der Thermalquellen in Taiwan steht in engem Zusammenhang mit der geologischen Struktur:
 
 **Schwefelquellen** (Datun-Vulkangruppe):
 
-- Genese: Vulkanische Aktivität erzeugt Schwefelwasserstoffgas
-- Repräsentanten: Beitou, Yangmingshan
-- Merkmal: Schwefelgeruch, wirksam bei Hautkrankheiten
+- Ursache: Schwefelwasserstoffgas aus vulkanischer Aktivität.
+- Beispiele: Beitou, Yangmingshan.
+- Merkmal: Schwefelgeruch.
 
-**Natronquellen** (Verwerfungszonen):
+**Natriumbikarbonatquellen** (Verwerfungszonen):
 
-- Genese: Grundwasser steigt entlang zerklüfteter Verwerfungszonen auf, löst Mineralien aus dem Gestein
-- Repräsentanten: Wulai, Zhiben, Jiaoxi
-- Merkmal: Farb- und geruchlos, hautverschönernd
+- Ursache: Grundwasser steigt entlang von Bruchzonen der Verwerfungen auf und löst Mineralien aus dem Gestein.
+- Beispiele: Wulai, Zhiben, Jiaoxi.
+- Merkmal: Meist klar und farblos.
 
 **Chloridquellen** (Küstenregionen):
 
-- Genese: Uraltes Meerwasser in Gesteinsschichten eingeschlossen, durch Erdwärme erhitzt
-- Repräsentanten: Ruihe, Antong
-- Merkmal: Salzhaltig, wirksam bei Neuralgien
+- Ursache: Altes Meerwasser wurde in den Gesteinsschichten eingeschlossen und durch Geothermie erwärmt.
+- Beispiele: Ruisui, Antong.
+- Merkmal: Salzgehalt.
 
-**Schlammthermalquellen** (Guanziling):
+**Schlammquellen** (Guanziling):
 
-- Genese: Vermischung von unterirdischen Tonschichten mit Thermalwasser
-- Merkmal: Weltweit nur drei Vorkommen, äußerst selten
+- Ursache: Vermischung von unterirdischen Tonschieferlagen mit Thermalwasser.
+- Merkmal: Die einzige Schlammquelle Taiwans[^4].
 
-## Im Rampenlicht der internationalen geologischen Forschung
+## Ein Blick in die Verwerfung
 
-### „Lehrbuchfall“ der Plattentektonik
+Nach der Verschiebung der Chelongpu-Verwerfung im Jahr 1999 startete ein Forschungsteam ein Tiefbohrprogramm. Der Bohrung A erreichte Ende 2004 eine Tiefe von etwa 2.000 Metern und entdeckte in etwa 1.111 Metern Tiefe eine Verwerfungszone[^5]. So konnten die Spuren der Erdbeben in Segmenten für die Forschung an die Oberfläche gebracht werden.
 
-Taiwans geologische Phänomene liefern der globalen Wissenschaftsgemeinschaft unschätzbare Forschungsmaterialien:
+## Geologische Gefahren und menschliche Anpassung
 
-**Taiwan-Tiefbohrprojekt**:
+### Weisheit im Umgang mit Katastrophen
 
-- Tiefe: 9.000 m
-- Ziel: Erforschung der Tiefenstruktur der Plattenkollision
-- Kooperation: Geologen aus USA, Japan, Deutschland beteiligt
+Im Laufe des langfristigen Zusammenlebens mit geologischen Gefahren hat das Volk in Taiwan eine einzigartige Anpassungskultur entwickelt:
 
-**GPS-Präzisionsbeobachtungsnetz**:
+**Traditionelle Bauweise**:
 
-- Stationszahl: über 400
-- Genauigkeit: Millimeterbereich
-- Ergebnis: Aufbau des weltweit dichtesten Überwachungsnetzes für Krustenverformung
-
-### Export von Katastrophenschutztechnologie
-
-Taiwans Entwicklungen im Erdbebenfrühwarnsystem und Katastrophenschutz sind zu internationalen Vorbildern geworden:
-
-**Erdbebenfrühwarnsystem**:
-
-- Reaktionszeit: 3–10 Sekunden
-- Abdeckung: 100 % der Insel
-- Technologieexport: Übernommen von Japan, Philippinen, Mexiko u. a.
-
-**Aktive-Verwerfungs-Erkundungstechnik**:
-
-- Grabenaushub: Untersuchung paläoseismischer Aufzeichnungen
-- Geländeversatz: Analyse von Verwerfungsaktivität mittels Luftbildauswertung
-- Technologietransfer: Unterstützung südostasiatischer Länder beim Aufbau von Verwerfungsdatenbanken
-
-> **💡 Wussten Sie schon**
-> Nach dem 921-Großerdbeben wurden Taiwans erdbebensichere Bautechniken in internationale Baunormen aufgenommen; viele Länder wenden für wichtige Bauwerke den „Taiwan-Standard“ an.
-
-## Geologische Katastrophen und menschliche Anpassung
-
-### Weisheit des Zusammenlebens mit Katastrophen
-
-Im langjährigen Prozess des Zusammenlebens mit geologischen Katastrophen haben die Taiwaner eine einzigartige Anpassungskultur entwickelt:
-
-**Traditionelle Bauweisheit**:
-
-- Holzkonstruktion: Gute Erdbebentauglichkeit, kann seismische Energie absorbieren
-- Fundamentgestaltung: Tiefgründung, Plattenfundamente für weiche Böden
-- Siedlungsstandortwahl: Vermeidung von Verwerfungszonen, Hangrutschgebieten, Überschwemmungszonen
+- Holzkonstruktionen: Gute Erdbebenresistenz, da sie seismische Energie absorbieren können.
+- Fundamentdesign: Tiefgründige oder Plattenfundamente zur Anpassung an weiche Böden.
+- Siedlungsplanung: Vermeidung von Verwerfungszonen, Erdrutschgebieten und Überschwemmungsflächen.
 
 **Moderne Katastrophenschutzsysteme**:
 
-- Schutzsystem: Dreistufige Katastrophenschutzorganisation von Zentral- bis Lokalregierung
-- Frühwarnmechanismen: Erdbeben-, Starkregen-, Murgang-Frühwarnsysteme
-- Bürgerbildung: Katastrophenschutzunterricht ab der Grundschule
+- Schutzsystem: Dreistufige Organisation vom Zentrum bis zur lokalen Ebene.
+- Warnmechanismen: Frühwarnsysteme für Erdbeben, Starkregen und Schlammlawinen.
+- Bürgerbildung: Katastrophenschutzunterricht bereits ab der Grundschule.
 
-### Wandel von Bedrohung zu Ressource
+### Transformation von Bedrohung zu Ressource
 
-Taiwan beginnt zunehmend, geologische Eigenschaften von „Bedrohungen“ in „Ressourcen“ umzuwandeln:
+Taiwan wandelt seine geologischen Eigenschaften schrittweise von einer „Bedrohung“ in eine „Ressource“ um:
 
 **Geotourismus**:
 
-- Geoparks: Yehliu, Yushan, Taroko u. a.
-- Bildungswert: Beste Freiluftklassenzimmer für Erdwissenschaften
-- Wirtschaftlicher Nutzen: Geotourismus-Jahresumsatz über 10 Mrd. NT$
+- Geoparks: Sehenswürdigkeiten wie Yehliu, Yushan und Taroko.
+- Bildungswert: Beste Freiluftklassenzimmer für die Erdkunde.
 
-**Geothermieenergie-Erschließung**:
+**Entwicklung geothermischer Energie**:
 
-- Stromerzeugungspotenzial: geschätzt 1.000 MW
-- Demonstrationsprojekt: Geothermiekraftwerk Chingshui
-- Zukunftsvision: Wichtige Quelle grüner Energie
+- Demonstrationsprojekt: Das Qingshui-Geothermiekraftwerk.
+- Zukunftsvision: Ein wichtiger Bestandteil der grünen Energiequellen werden.
 
-> **⚠️ Streitpunkt**
-> Obwohl Geothermie Potenzial birgt, stehen technische Hürden, Umweltverträglichkeitsprüfungen und indigene Rechte im Weg. Wie Entwicklung und Schutz in Balance gebracht werden können, bedarf weiterer gesellschaftlicher Diskussion.
+> **⚠️ Kontroverser Standpunkt**
+> Obwohl die Geothermie Potenzial bietet, steht sie vor Herausforderungen wie technischer Machbarkeit, Umweltverträglichkeitsprüfungen und den Rechten der indigenen Bevölkerung. Wie die Balance zwischen Erschließung und Schutz gehalten wird, erfordert eine fortlaufende gesellschaftliche Debatte.
 
-## Zukünftige geologische Evolution
+## Die zukünftige geologische Entwicklung
 
-### Taiwan „wächst“ noch
+### Taiwan „wächst“ noch immer
 
-Die Plattenkollision hält an, Taiwans geologische Evolution ist bei Weitem nicht abgeschlossen:
+Die Plattenkollision hält bis heute an; die geologische Entwicklung Taiwans ist noch lange nicht beendet:
 
-**Kurzfristige Evolution** (kommende 100 Jahre):
+**Kurzfristige Entwicklung (nächste 100 Jahre)**:
 
-- Zentralgebirge hebt sich weiter
-- Westliche Ebene sedimentiert weiter
-- Östliche Küstenlinie verändert sich weiter
+- Fortgesetzte Hebung des Zentralen Gebirges.
+- Weitere Ablagerungen in der westlichen Tiefebene.
+- Kontinuierliche Veränderung der Ostküstenlinie.
 
-**Langfristige Evolution** (kommende Millionen Jahre):
+**Langfristige Entwicklung (nächste Millionen Jahre)**:
 
-- Luzon-Inselbogen könnte vollständig in Taiwan integriert werden
-- Taiwan könnte sich ostwärts ausdehnen
-- Neue Vulkanaktivität könnte auftreten
+- Der Luzon-Inselbogen könnte vollständig mit Taiwan verschmelzen.
+- Taiwan könnte sich nach Osten ausdehnen.
+- Neue vulkanische Aktivitäten könnten auftreten.
 
 **Einfluss des Klimawandels**:
 
-- Extreme Niederschläge beschleunigen Erosion
-- Meeresspiegelanstieg beeinflusst Küstenmorphologie
-- Thermalquellenressourcen könnten beeinträchtigt werden
+- Extremregen beschleunigt die Erosion.
+- Der Anstieg des Meeresspiegels beeinflusst die Küstentopografie.
+- Thermalquellen könnten beeinträchtigt werden.
 
 ### Nachhaltiges Management geologischer Ressourcen
 
-Angesichts der rasant wandelnden Umwelt überlegt Taiwan, wie geologische Ressourcen nachhaltig genutzt werden können:
+Angesichts der sich schnell verändernden Umwelt überlegt Taiwan, wie geologische Ressourcen nachhaltig genutzt werden können:
 
 **Forschungsrichtungen**:
 
-- Erhöhung der Erdbebenvorhersagegenauigkeit
-- Entwicklung sauberer Geothermie
-- Aufbau geologischer Risikobewertung unter Klimawandel
+- Erhöhung der Genauigkeit von Erdbebenvorhersagen.
+- Entwicklung sauberer geothermischer Energie.
+- Aufbau geologischer Risikobewertungen für den Klimawandel.
 
-**Internationale Kooperation**:
+**Internationale Zusammenarbeit**:
 
-- Teilnahme am zirkumpazifischen Erdbebenüberwachungsnetz
-- Austausch von Katastrophenschutzerfahrung und -technologie
-- Förderung des Schutzes geologischer Vielfalt
+- Teilnahme am pazifischen Erdbebenüberwachungsnetzwerk.
+- Austausch von Erfahrungen und Techniken im Katastrophenschutz.
+- Förderung des Schutzes der geologischen Vielfalt.
 
-Taiwans Topografie und Geologie sind das Ergebnis von 6 Millionen Jahren intensivster Naturschöpfung. Jedes Erdbeben, jede Thermalquelle, jeder Berggipfel erzählt das grandiose Epos der Plattenkollision.
+Die Topografie und Geologie Taiwans sind das Ergebnis der intensivsten Schöpfung der Natur in den letzten 6 Millionen Jahren. Jedes Erdbeben, jede Thermalquelle und jeder Berggipfel erzählt das gewaltige Epos der Plattenkollision.
 
-Auf dieser „sich bewegenden Insel“ sind wir sowohl Zeugen geologischer Wunder als auch Lernende, die mit der Erde tanzen. Unser Land unter den Füßen zu verstehen, ist nicht nur wissenschaftliches Wissen, sondern die fundamentale Weisheit, mit der Taiwaner ihren Platz in der Welt behaupten.
+Auf dieser „beweglichen Insel“ sind wir sowohl Zeugen geologischer Wunder als auch Lernende im Tanz mit der Erde. Das Verständnis des Bodens unter unseren Füßen ist eine lebensnotwendige Aufgabe für die Menschen in Taiwan.
 
 ---
 
 ## Referenzen
 
-- [Zentrum für Geologische Erkundung und Bergbaumanagement des Wirtschaftsministeriums](https://www.gsmma.gov.tw/)
-- [Erdbebenmess- und -berichtszentrum der Zentralen Wetterbehörde](https://scweb.cwa.gov.tw/)
+[^1]: [Geologie Taiwans (Wikipedia)](https://zh.wikipedia.org/zh-tw/%E8%87%BA%E7%81%A3%E5%9C%B0%E8%B3%AA) — Geschwindigkeit der Philippinischen Platte und Subduktionsrichtungen an den Nord- und Südenden Taiwans.
+
+[^2]: [Aktive Verwerfungen (Zentrum für geologische Untersuchungen und Bergbauverwaltung des Wirtschaftsministeriums)](https://fault.gsmma.gov.tw/) — Überarbeitete Karte der aktiven Verwerfungen von 2021, insgesamt 36 Stück.
+
+[^3]: [Aktive Verwerfungen in Taiwan (Wikipedia)](https://zh.wikipedia.org/zh-tw/%E8%87%BA%E7%81%A3%E6%B4%BB%E5%8B%95%E6%96%B7%E5%B1%A4) — Im Jahr 2021 hinzugefügte Verwerfungen: Chuxiang, Koxiaoli und Chegualin.
+
+[^4]: [Guanziling Thermalquellen (Wikipedia)](https://zh.wikipedia.org/zh-tw/%E9%97%9C%E5%AD%90%E5%B6%BA%E6%BA%AB%E6%B3%89) — Schwarzer, schlammiger Quelltyp, die einzige Schlammquelle Taiwans.
+
+[^5]: [Tiefbohrforschung an der Chelongpu-Verwerfung (Akademisches Archiv der National Taiwan University)](https://scholars.lib.ntu.edu.tw/handle/123456789/37518) — Bohrung A in ca. 2.000 m Tiefe; Verwerfungszone bei etwa 1.111 m.
+
+- [Zentrum für geologische Untersuchungen und Bergbauverwaltung des Wirtschaftsministeriums](https://www.gsmma.gov.tw/)
+- [Erdbebenbermittelungszentrum der Zentralen Meteorologischen Behörde](https://scweb.cwa.gov.tw/)
 - [Geologie Taiwans (Wikipedia)](https://zh.wikipedia.org/zh-tw/%E5%8F%B0%E7%81%A3%E5%9C%B0%E8%B3%AA)
-- [Verbreitungskarte aktiver Verwerfungen Taiwans](https://fault.gsmma.gov.tw/)
-- [Thermalquellenressourcen des Tourismusbüros des Verkehrsministeriums](https://www.taiwan.net.tw/)
+- [Karte der aktiven Verwerfungen in Taiwan](https://fault.gsmma.gov.tw/)
+- [Thermalquellenressourcen des Tourismusministeriums](https://www.taiwan.net.tw/)

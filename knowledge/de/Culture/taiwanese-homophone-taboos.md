@@ -1,9 +1,9 @@
 ---
-title: 'Taiwanische Homophon-Tabukultur: Warum die Zahl „Vier“ die Gesellschaft dazu bringt, Stockwerke zu überspringen?'
-description: 'Aufblasbare Aufzugsknöpfe springen von der 3. direkt in die 5. Etage, und Kellner bezeichnen eine Gruppe von vier Gästen als „3+1“, da die Aussprache von „Vier“ dem Wort für „Tod“ ähnelt, was zu einer kollektiven Vermeidung in der Gesellschaft führt. Das Linkou Chang Gung Memorial Hospital in Guishan, Taoyuan, nutzt den Ortsnamen geschickt aus; ein Nummernschild mit der Aufschrift „AMG-8888“ wurde 2017 für NT$ 889.000 versteigert. Bei Hochzeitsgeldumschlägen wird auf gerade Zahlen geachtet, während die Zahlen „4“ und „8“ gemieden werden. Während die Sensibilität gegenüber der Zahl „Vier“ im Norden weniger stark ausgeprägt ist als im Süden, vermeiden kommerzielle Einrichtungen sie einheitlich als Sicherheitsmaßnahme. Von Stockwerken und Speisekarten bis hin zu den Beträgen in Geldumschlägen – Zahlen sind nicht nur Ziffern, sondern Träger von Hoffnungen und Ängsten.'
+title: 'Taiwans Tabu-Kultur der Homophone: Warum die „Vier“ die gesamte Gesellschaft dazu bringt, Stockwerke zu überspringen?'
+description: 'Aufstiege in Aufzügen springen von Etage 3 direkt auf 5; Kellner sprechen von „3+1 Gästen“, da die „Vier“ ähnlich wie das Wort für „Tod“ klingt. Ein Nummernschild mit „AMG-8888“ wurde 2017 für NT$ 889.000 versteigert. Hochzeitsgeldbriefe bevorzugen gerade Zahlen und vermeiden „4“ und „8“. Während die Sensibilität gegenüber der „Vier“ im Norden weniger ausgeprägt ist als im Süden, meiden Geschäftslokale sie einheitlich; Zahlen sind hier Träger von Hoffnung und Furcht.'
 date: 2026-03-21
 category: 'Culture'
-tags: ['Taiwanische Kultur', 'Volksglaube', 'Homophon-Kultur', 'Zahlen-Tabus']
+tags: ['Taiwan-Kultur', 'Volksglaube', 'Homophon-Kultur', 'Zahlen-Tabus']
 subcategory: '節慶與禮俗'
 author: 'Taiwan.md'
 featured: false
@@ -11,77 +11,74 @@ lastVerified: 2026-03-21
 lastHumanReview: false
 curation: 'incubating'
 translatedFrom: 'Culture/台灣諧音禁忌文化.md'
-sourceCommitSha: 'b3d91b836c'
-sourceContentHash: 'sha256:d88f480a1e1f7ae0'
-sourceBodyHash: 'sha256:ab7935ab2e6c6ed8'
-translatedAt: '2026-12-04T21:32:57.512670+00:00'
+sourceCommitSha: '9c58724929'
+sourceContentHash: 'sha256:1165d51cf1bbc3f7'
+sourceBodyHash: 'sha256:124274fcb5974834'
+translatedAt: '2027-01-02T06:31:21+08:00'
+translatedBy: 'ollama:gemma4:26b'
 ---
 
-> **30-Sekunden-Überblick**: In Taiwan führt das Homophon „vier“ = „Tod“ dazu, dass die gesamte Gesellschaft diese Zahl kollektiv meidet – Aufzüge springen vom 3. direkt in den 5. Stock, in Restaurants fragen Kellner statt „vier Personen“ nach „3+1 Personen“. Gleichzeitig lassen Glück bringende Homophone Nummernschilder wie 8888 auf 890.000 NT$ steigen, und auch bei Hochzeits-Geldgeschenken gibt es eine komplexe Zahlenlehre.
+> **30-Sekunden-Überblick**: In Taiwan führt die klangliche Ähnlichkeit zwischen „Vier“ (sì) und „Tod“ (sǐ) dazu, dass die gesamte Gesellschaft diese Zahl kollektiv meidet. Aufzüge springen von der 3. direkt auf die 5. Etage, und in Restaurants fragen Kellner nach „3+1 Personen“. Gleichzeitig sorgen glücksbringende Homophone dafür, dass Nummernschilder mit „8888“ für hohe Summen ersteigert werden, während bei Hochzeitsgeldbriefen eine komplexe Numerologie gilt.
 
-Wenn Sie als Ausländer zum ersten Mal nach Taiwan kommen, sind Sie vielleicht im Aufzug verwirrt: Warum springen die Knöpfe vom 3. Stock direkt in den 5.? Betreten Sie ein Restaurant und der Kellner fragt „Wie viele Personen?“, antworten Sie „Vier“, worauf er „Gut, 3+1 Personen“ sagt. Willkommen in Taiwans Welt der Homophon-Tabus – einem Ort, an dem die gesamte Gesellschaft Zahlen neu ordnet, um ungünstig klingende Laute zu vermeiden.
+Wenn Sie als Ausländer zum ersten Mal in Taiwan sind, könnten Sie im Aufzug verwirrt sein: Warum springt die Taste von der 3. direkt auf die 5. Etage? Wenn Sie ein Restaurant betreten und der Kellner fragt „Wie viele Personen?“, antworten Sie mit „Vier“, er erwidert jedoch: „Alles klar, 3+1 Personen“. Willkommen in der Welt der taiwanesischen Homophon-Tabus – einem Ort, an dem die Gesellschaft Zahlen neu arrangiert, um unheilvolle Klänge zu vermeiden.
 
-## Die „Vier“ als öffentlicher Feind Nr. 1
+## Die „Vier“ als Volksfeind
 
-In Taiwan gibt es keine Zahl, die mehr gemieden wird als die „Vier“. Denn im Chinesischen klingen „vier“ (sì) und „Tod“ (sǐ) bis auf den Tonfall identisch – diese subtile Ähnlichkeit reicht aus, um die ganze Gesellschaft kollektiv auszuweichen.
+In Taiwan gibt es keine Zahl, die stärker gemieden wird als die „Vier“. Da im Chinesischen die Aussprache von „Vier“ (sì) und „Tod“ (sǐ) sich lediglich im Ton unterscheidet, reicht diese subtile Ähnlichkeit aus, um eine kollektive Vermeidung in der gesamten Gesellschaft auszulösen.
 
-Das offensichtlichste Beispiel ist die Stockwerksnummerierung von Gebäuden. Betreten Sie irgendein Hochhaus in Taiwan, werden Sie feststellen: Auf den Aufzugsknöpfen fehlt die „4“, es geht direkt vom 3. in den 5. Stock. Nicht nur der 4. Stock wird übersprungen, sondern oft auch 14., 24., 34. Stock – weil sie alle die Unglückszahl enthalten.
+Das offensichtlichste Beispiel ist die Etagenkennzeichnung in Gebäuden. Betritt man einige Hochhäuser in Taiwan, stellt man fest, dass es auf den Aufzugstasten keine „4“ gibt, sondern die Anzeige von der 3. direkt zur 5. Etage springt. Nicht nur das 4. Stockwerk, auch die 14., 24. und 34. Etage werden oft übersprungen, da sie alle diese unheilvolle Zahl enthalten.
 
-Der Fall des Linkou-Chang-Gung-Spitals ist noch interessanter. Dieses bekannte Spital liegt zwar im Bezirk Guishan der Stadt Taoyuan, besteht aber auf dem Namen „Linkou Chang Gung“. Warum? Weil „Schildkröte“ (guī) unglücklich klingt, in medizinischen Einrichtungen ein absolutes Tabu. Also „leiht“ sich das Spital lieber den Namen des benachbarten Bezirks Linkou in Neu-Taipeh, statt „Guishan-Spital“ genannt zu werden.
+## Die Kunst der Sprache im Restaurant
 
-## Sprachkunst in Restaurants
+Die Dienstleistungsbranche in Taiwan hat eine geschickte sprachliche Technik entwickelt, um Homophon-Tabus zu umgehen. Wenn Sie mit einer Gruppe von vier Personen in ein Restaurant gehen, wird der Kellner nicht direkt „vier Personen“ sagen, sondern stattdessen „3+1 Personen“. Einige Restaurants vermeiden auf ihrer Speisekarte sogar das „Gericht Nr. 4“ und springen direkt zum „Gericht Nr. 5“.
 
-Taiwans Dienstleistungsbranche hat ein raffiniertes Repertoire an Sprachtricks entwickelt, um Homophon-Tabus zu umgehen. Wenn Sie zu viert essen gehen, sagt der Kellner nicht „vier Personen“, sondern „3+1 Personen“. Manche Restaurants lassen auf der Speisekarte sogar das „Menü Nr. 4“ aus und springen direkt zu „Menü Nr. 5“.
+Diese Vorsicht beschränkt sich nicht nur auf Zahlen. In vielen Situationen vermeiden Menschen Wörter, die durch Homophone negative Assoziationen wecken könnten. Beim Schenken wählt man beispielsweise keine Uhren (da das Wort für „Uhr schenken“ ähnlich wie „das Lebensende begleiten“ klingt) und auch keine Birnen (da das Wort für „Birne“ ähnlich wie „Trennung“ klingt).
 
-Diese Vorsicht beschränkt sich nicht auf Zahlen. In vielen Situationen vermeiden Menschen Wörter, die negative Assoziationen wecken könnten. Zum Beispiel verschenkt man keine Uhren („eine Uhr schenken“ sòng zhōng klingt wie „das Ende bestatten“ sòng zhōng), auch keine Birnen („Birne“ lí klingt wie „Trennung“ lí).
+## Die Rekordauktionen von Nummernschildern
 
-## Rekordpreise bei Nummernschildern
+Während das Vermeiden der „Vier“ dazu dient, Unheil abzuwenden, ist das Streben nach glücksbringenden Zahlen ein Versuch, Reichtum anzuziehen. In Taiwan sind die Zahlen auf einem Nummernschild nicht nur Identifikationsmerkmale, sondern Symbole für Status und Glück.
 
-Wenn das Meiden der „Vier“ dem Trübsal-Entgehen dient, so ist das Erjagen von Glückszahlen dem Reichtum-Winken gewidmet. In Taiwan sind Zahlen auf Nummernschildern nicht nur Identifikationszeichen, sondern Symbole für Status und Schicksal.
+Besonders beliebt ist „8888“, da die Aussprache von „Acht“ (bā) dem Wort für „Wohlstand/Reichtum entwickeln“ (fā) nahekommt. Im Jahr 2017 ersteigerte ein Besitzer das Kennzeichen „AMG-8888“ für NT$ 889.000, was damals einen Rekordwert darstellte. Auch „5888“ (ich werde reich werden) oder „9999“ (Dauerhaftigkeit) sind äußerst begehrte Kombinationen.
 
-Am begehrtesten ist „8888“, weil „acht“ (bā) wie „reich werden“ (fā) klingt. 2017 ersteigerte ein Autobesitzer das Kennzeichen „AMG-8888“ um 889.000 NT$, ein damaliger Rekord. Auch „5888“ (ich werde reich reich reich), „9999“ (ewig und ewig) sind heiß begehrt.
+Interessanterweise unterliegt die Homophon-Kultur auch einem Wandel. Die Zahlenfolge „87“ klingt im Taiwanesi ähnlich wie das Wort für „Idiot“ (pe̍h-tshi). Dies wird oft zur Spottrede über Menschen genutzt, doch es gibt durchaus Menschen, die gezielt nach Kennzeichen wie „8787“ suchen.
 
-Interessant: Die Homophon-Kultur „wechselt die Dynastie“. „87“ klingt ähnlich wie das taiwanische Wort für „Idiot“ (白癡, pe̍h-tshi) und wird oft benutzt, um andere aufzuziehen; trotzdem mögen manche Leute Kennzeichen mit „8787“.
+## Die Numerologie der Hochzeitsgeldbriefe (Hongbao)
 
-## Die Zahlenlehre bei Hochzeits-Geldgeschenken
+Die Bedeutung, die Taiwaner Zahlen beimessen, erreicht in der Kultur der Hochzeitsgeldbriefe ihren Höhepunkt. Ein Geldbrief sollte nicht nur eine gerade Zahl sein (da das Gute paarweise kommt), sondern auch bestimmte Zahlen strikt vermeiden, was zu komplexen Rechenregeln führt.
 
-Taiwanesische Penibilität bei Zahlen gipfelt in der Hochzeits-Geldgeschenk-Kultur. Rotumschläge müssen nicht nur gerade Beträge enthalten (gute Dinge gehen paarweise), sondern auch bestimmte Zahlen meiden – ein komplexes Regelwerk.
+Häufige Beträge für Hochzeitsgeldbriefe sind: 1200, 1600, 2000, 2200, 2600, 3200, 3600, 6000, 6600 usw. Man stellt fest, dass diese Zahlen zwei Merkmale haben: Sie sind alle gerade und sie vermeiden die „4“ sowie die „8“.
 
-Übliche Beträge: 1200, 1600, 2000, 2200, 2600, 3200, 3600, 6000, 6600 usw. Zwei Merkmale fallen auf: alles gerade Zahlen, und „4“ wie „8“ werden vermieden.
+Warum wird sogar die „8“ vermieden? Obwohl „Acht“ positiv mit Reichtum assoziiert wird, kann der Klang in bestimmten Kontexten auch mit Begriffen für „Abschied“ oder „Trennung“ assoziiert werden. Daher springt der Betrag bei Hochzeitsgeldbriefen oft direkt von NT$ 3.600 auf NT$ 6.000; die dazwischenliegenden Beträge wie 4.000 oder 5.000 sind natürlich tabu.
 
-Warum auch die „8“? Zwar bedeutet „acht“ „reich werden“, aber in manchen Kontexten kann „8“ auch an „weg“ (bāi) oder „trennen“ (bié) erinnern – was Trennung andeutet. Deshalb springt der Betrag von 3600 direkt auf 6000, die dazwischenliegenden 4000, 5000 sind ohnehin tabu.
+Ein interessantes Detail am Rande: Wenn bei der Hochzeitsfeier Hochzeitsgebäck an die Gäste verteilt wird, legen manche Menschen zusätzlich 600 NT$ zum Geldbriefbetrag hinzu – als „Gebäckgeld“ –, was die feinsinnige Rücksichtnahme der Taiwaner im sozialen Austausch widerspiegelt.
 
-Ein weiteres Detail: Wenn das Brautpaar Freudenkuchen an die Gäste verteilt, legen manche noch 600 NT$ oben drauf – als „Kuchen-Geld“, ein Beweis für die Feinfühligkeit taiwanesischer Beziehungsgepflogenheiten.
+## Das subtile Gleichgewicht zwischen Nord und Süd
 
-## Subtile Nord-Süd-Unterschiede
+Es ist anzumerken, dass es regionale Unterschiede bei den Homophon-Tabus gibt. Die Sensibilität gegenüber der Verbindung von „Vier“ und „Tod“ ist im Norden weniger stark ausgeprägt als im Süden. Auch die Tabus der kantonesischstämmigen Bevölkerung sind oft strenger als die der Hakka. Dies spiegelt die sprachkulturelle Vielfalt der verschiedenen Bevölkerungsgruppen in Taiwan wider.
 
-Erwähnenswert: Homophon-Tabus zeigen regionale Unterschiede. Im Norden ist die Empfindlichkeit gegenüber „vier“ und „Tod“ schwächer als im Süden; Kantonesen haben strengere Tabus als Hakka. Das spiegelt die sprachkulturellen Unterschiede unter Taiwans vielfältigen Ethnien wider.
+In der Geschäftswelt wendet man meist den „kleinsten gemeinsamen Nenner“ an, um die Gefühle aller Gruppen zu berücksichtigen: Da einige Menschen darauf achten könnten, vermeidet man die Zahlen einheitlich, um unnötige Komplikationen zu vermeiden.
 
-In Geschäftsräumen wendet man zum Schutz aller Gruppen meist den „größten gemeinsamen Nenner“ an – da manche darauf achten, vermeidet man es einheitlich, lieber einmal zu viel vorsichtig als einmal zu wenig.
+## Alte Weisheit in der modernen Gesellschaft
 
-## Altes Wissen in moderner Gesellschaft
+Warum hält das technologisch hoch entwickelte Taiwan an diesen scheinbar „abergläubischen“ Gewohnheiten fest? Die Antwort liegt wohl in der kulturellen Trägheit.
 
-Im technologisch hochentwickelten modernen Taiwan – warum halten sich diese scheinbar „abergläubischen“ Gewohnheiten? Die Antwort liegt vielleicht in der Trägheit der Kultur.
+Homophon-Tabus sind nicht nur persönlicher Glaube, sondern ein gesellschaftliches Einverständnis. Wenn die gesamte Gesellschaft diesen Regeln folgt, wirkt ein Verstoß eher befremdlich. Ein Gebäude, das als „4. Stock“ gekennzeichnet ist, könnte den Verkauf oder die Vermietung beeinträchtigen; ein Nummernschild mit „444“ wird beim Weiterverkauf zweifellos schwierig zu vermarkten sein.
 
-Homophon-Tabus sind nicht nur individueller Glaube, sondern ein gesellschaftlicher Konsens. Wenn die ganze Gesellschaft diese Regeln befolgt, wirkt ein Verstoß dagegen umso auffälliger. Ein Gebäude mit ausgewiesener „4. Etage“ könnte Vermietung und Verkauf beeinträchtigen; ein Nummernschild mit „444“ lässt sich beim Wiederverkauf kaum loswerden.
+Wichtiger noch ist, dass diese Tabus oft sehr kostengünstig sind. Eine Etage zu überspringen, „3+1 Personen“ zu sagen oder ein glücksbringendes Nummernschild zu wählen, erfordert kaum zusätzliche Ressourcen, verleiht den Beteiligten jedoch ein Gefühl der psychologischen Sicherheit.
 
-Wichtiger noch: Diese Tabus kosten fast nichts. Eine Stockwerksnummer auszulassen, „3+1 Personen“ zu sagen, ein Glücks-Kennzeichen zu wählen – das erfordert kaum zusätzliche Ressourcen, gibt den Beteiligten aber psychologische Sicherheit.
+## Neue Chancen für den kulturellen Export
 
-## Neue Chancen für kulturellen Export
+Interessanterweise beginnt die Homophon-Kultur mit der globalen Expansion taiwanischer Unternehmen auch, internationale Märkte zu beeinflussen. Einige multinationale Unternehmen vermeiden bei der Gestaltung von Produktmodellen gezielt Zahlen, die auf dem chinesischsprachigen Markt negative Assoziationen wecken könnten.
 
-Interessant: Mit der internationalen Expansion taiwanesischer Unternehmen beginnt die Homophon-Kultur, globale Märkte zu beeinflussen. Manche multinationale Konzerne vermeiden bei Produktbezeichnungen bewusst Zahlen, die im chinesischen Markt negative Assoziationen wecken könnten.
+Dieses Phänomen lässt die taiwanesische Homophon-Kultur von einem „lokalen Merkmal“ zu einem Teil der „kulturellen Soft Power“ werden, die globale Geschäftsstrategien beeinflusst.
 
-Damit wandelt sich Taiwans Homophon-Kultur vom „lokalen Spezifikum“ zu einem Teil „kultureller Soft Power“, der globale Geschäftsstrategien mitprägt.
+Wenn Sie das nächste Mal in Taiwan einen Aufzug benutzen und sehen, dass die Etagenanzeige von 3 direkt auf 5 springt, denken Sie daran: Sie sind Zeuge des beharrlichen Überlebens einer alten Kultur in der modernen Gesellschaft. Dies ist nicht nur Aberglaube, sondern ein tiefer Glaube einer ganzen Gemeinschaft an die Macht der Sprache – der Glaube, dass das Gesagte wahr wird, weshalb man gute Worte wählt und schlechte vermeidet.
 
-Wenn Sie das nächste Mal in Taiwan in einen Aufzug steigen und sehen, wie die Knöpfe direkt von 3 auf 5 springen, denken Sie daran: Sie bezeugen das zähe Überleben einer alten Kultur in moderner Gesellschaft. Das ist nicht bloß Aberglaube, sondern der tiefe Glaube eines ganzen Volkes an die Macht der Sprache – man glaubt, dass Gesagtes wahr wird, also wählt man gute Worte und meidet schlechte.
-
-Auf dieser von Homophon-Tabus durchzogenen Insel sind Zahlen nicht bloß Zahlen, sondern Träger von Hoffnung und Furcht.
+Auf dieser Insel voller Homophon-Tabus sind Zahlen nicht bloß Zahlen, sondern Träger von Hoffnung und Furcht.
 
 ## Referenzen
 
-- [Das Tabu der Vier – Wikipedia](https://zh.wikipedia.org/wiki/四的禁忌)
-- [Wissen erweitern! Auch Nummernschild-Homophone haben „Dynastiewechsel“ – 8888 ist out, 8787 beliebt](https://theme.udn.com/theme/story/6774/2816580)
-- [Telefonnummer des Bezirksamts Songshan in Taipeh lautet „87878787“, das Netz schmunzelt](https://news.ltn.com.tw/news/Taipei/breakingnews/5386364) — Liberty Times, 29.03.2026: „87“ klingt wie das taiwanische Wort für „Idiot“
-- [Wie viel in den Hochzeits-Umschlag 2026? Aktuelle Preistabelle, Zahlen-Tabus, Glückwunsch-Formulierungen](https://www.businessweekly.com.tw/focus/blog/3016539)
-- [Guishan oder Linkou? Das Ineinander von Taoyuan und Neu-Taipeh hat Hintergründe](https://www.chinatimes.com/realtimenews/20210123001049-260405)
-- [Das „Linkou-Chang-Gung-Spital“ liegt eigentlich in Guishan, Taoyuan](https://blog.udn.com/glwang/108403013)
+- [Das Tabu der Vier - Wikipedia](https://zh.wikipedia.org/wiki/四的禁忌)
+- [Wissen erweitern! Auch bei Nummernschildern gibt es einen Wandel: 8888 ist zu altmodisch, 8787 wird geliebt](https://theme.udn.com/theme/story/6774/2816580)
+- [Das Telefon „87878787“ im Bezirk Songshan, Taipeh – Das Internet lacht: Eine neue Art zu beleidigen!](https://news.ltn.com.tw/news/Taipei/breakingnews/5386364) — Liberty Times, 2026-03-29, „87“ klingt ähnlich wie das taiwanesische Wort für „Idiot“
+- [Wie viel sollte man 2026 in einen Hochzeitsgeldbrief stecken? Aktuelle Tabelle der Geldbrief-Preise, Zahlen-Tabus und Grußformeln](https://www.businessweekly.com.tw/focus/blog/3016539)
