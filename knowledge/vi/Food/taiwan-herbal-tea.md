@@ -64,7 +64,7 @@ Trọng tâm của bảng này không phải để dạy người dùng cách ph
 
 ![Cỏ lợn cây con và chuỗi hoa, Wikimedia Commons ảnh CC BY 2.0](<https://commons.wikimedia.org/wiki/Special:FilePath/Bidens_pilosa_plant9_(14975779970).jpg>)
 
-_Hình 3 | Cỏ lợn (Bidens pilosa) cây con. Tác giả ảnh Harry Rose, sử dụng giấy phép CC BY 2.0, tuân theo yêu cầu của tác giả gốc về cách ghi danh. [Xem tệp và giấy phép](<https://commons.wikimedia.org/wiki/File:Bidens_pilosa_plant9_(14975779970).jpg>)\_
+_Hình 3 | Cỏ lợn (Bidens pilosa) cây con. Tác giả ảnh Harry Rose, sử dụng giấy phép CC BY 2.0, tuân theo yêu cầu của tác giả gốc về cách ghi danh. [Xem tệp và giấy phép](<https://commons.wikimedia.org/wiki/File:Bidens_pilosa_plant9_(14975779970).jpg>)_
 
 Hình ảnh thực vật trên Wikimedia Commons cung cấp một cửa vào kiến thức công cộng khác. Ảnh thảo mộc sử dụng CC0, ảnh cá tanh cỏ của tác giả phát hành vào công cộng, ảnh cỏ lợn sử dụng CC BY 2.0. Bài viết này chỉ sử dụng chúng như các ví dụ về hình thức và giấy phép, không sử dụng ảnh như là bằng chứng nhận dạng dược liệu, cũng không hiểu nhầm giấy phép tự do thành tự do hái. [^9] [^10] [^11]
 
@@ -154,4 +154,4 @@ Dưới đây chỉ liệt kê những tệp ảnh thực vật ba bức của b
 
 [^10]: [Wikimedia Commons：File:Houttuynia cordata Chameleon.jpg](https://commons.wikimedia.org/wiki/File:Houttuynia_cordata_Chameleon.jpg) — Ảnh thực vật họ cá tanh cỏ，tác giả HelloMojo đã phát hành vào công cộng.
 
-[^11]: [Wikimedia Commons：File:Bidens pilosa plant9 (14975779970).jpg](https://commons.wikimedia.org/wiki/File:Bidens_pilosa_plant9_(14975779970) — Xem thêm tại liên kết gốc để biết thông tin bổ sung dữ liệu
+[^11]: [Wikimedia Commons：File:Bidens pilosa plant9 (14975779970).jpg](<https://commons.wikimedia.org/wiki/File:Bidens_pilosa_plant9_(14975779970).jpg>) — Xem thêm tại liên kết gốc để biết thông tin bổ sung dữ liệu

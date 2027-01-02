@@ -89,7 +89,7 @@ L'histoire des marchés de nuit de Taïwan remonte à 200 ans. À l'époque, les
 
 Cet ADN de « restauration mobile » est encore gravé dans la culture des marchés de nuit aujourd'hui.
 
-En 1963, l'Université Fengjia s'est déplacée de Beitun à Xitun (Taichung), apportant avec elle 20 000 étudiants. Des stands alimentaires ont commencé à apparaître sur Wenhua Road, se développant progressivement pour devenir le plus grand marché de nuit de Taïwan.
+En août 1962, l’Institut d’ingénierie et de commerce Fengjia, devenu depuis l’université Fengjia, a engagé son déménagement de Beitun à Xitun, à Taichung. Les cours ont commencé sur le nouveau campus de la rue Wenhua le 19 février 1963.[^15] L’affluence étudiante a attiré des stands de restauration dans la rue, où s’est peu à peu développé le plus grand marché de nuit de Taïwan.
 
 Ce n'est pas un hasard. L'essor des marchés de nuit est toujours lié à la « concentration de flux » : les temples (fidèles), les universités (étudiants), les nœuds de transport (voyageurs) ou les zones résidentielles (habitants).
 
@@ -228,3 +228,5 @@ Les données gouvernementales ci-dessous vous permettent de vérifier ou d'infir
 [^13]: [ETtoday Real Estate : Le marché de Liuhe passe de 175 à 11 stands avant de revenir à la pleine capacité](https://house.ettoday.net/news/3106297) — Interview de janvier 2026 avec le directeur général Zhan Jinhann sur l'évolution du nombre de stands et de la clientèle avant et après la pandémie.
 
 [^14]: [CNA : Le nombre de vendeurs de rue atteint son niveau historique le plus bas](https://www.cna.com.tw/news/afe/202406010093.aspx) — Rapport de juin 2024 basé sur l'enquête de l'Administration de la Statistique : fin juin 2023, 233 000 étals, soit une baisse de 23,95 % par rapport à fin août 2018 ; les chiffres de la perte de 74 000 étals et 118 000 employés figurent dans le [communiqué de presse de l'Administration de la Statistique](https://srda.sinica.edu.tw/file/c57753aa-5b13-4984-bb8c-b158ac05b7c0).
+
+[^15]: [Université Fengjia : Histoire de sa fondation](https://s3.ap-southeast-1.amazonaws.com/web-content.fcu.edu.tw/wp-content/uploads/sites/91/2021/05/14150358/%E4%B8%80%E8%87%B4%E6%80%A7%E8%A6%8F%E5%AE%9A.pdf#page=85) — Consigne le début du déménagement à Xitun en août 1962. [Archives de l’université Fengjia : Rétrospective des anniversaires de l’établissement](https://fcuarchives.blogspot.com/2007/12/blog-post_8078.html) Indique que les cours ont commencé à Xitun le 19 février 1963.

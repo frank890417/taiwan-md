@@ -70,7 +70,7 @@ Sejarah pasar malam Taiwan dapat ditelusuri 200 tahun lalu. Saat itu imigran Han
 
 DNA "kuliner bergerak" ini tetap terukir dalam budaya pasar malam hingga hari ini.
 
-Pada 1963, Universitas Feng Chia (逢甲大學) pindah dari Beitun, Taichung ke Xitun, membawa 20.000 mahasiswa. Jalan Wenhua (文華路) mulai muncul kios makanan, dan berkembang menjadi pasar malam terbesar Taiwan saat ini.
+Pada Agustus 1962, Sekolah Tinggi Teknik dan Bisnis Feng Chia, yang kini menjadi Universitas Feng Chia, mulai pindah dari Beitun ke Xitun, Taichung. Perkuliahan di kampus baru di Jalan Wenhua (文華路) dimulai pada 19 Februari 1963.[^15] Lalu lintas mahasiswa menarik pedagang makanan ke jalan itu, dan kawasan tersebut lambat laun berkembang menjadi pasar malam terbesar di Taiwan.
 
 Ini bukan kebetulan. Kemunculan pasar malam selalu berkaitan dengan "kumpulan aliran orang": kuil (jemaah), universitas (mahasiswa), hub transportasi (penumpang), kawasan perumahan (penduduk).
 
@@ -187,3 +187,5 @@ Data terbuka pemerintah di bawah ini memungkinkan Anda memverifikasi, atau memba
 [^3]: [FoodNext: Jumlah Pedagang Turun Hampir 100.000 Kios dalam 5 Tahun, Mengapa Ekonomi Pasar Malam Taiwan Terjadi Restrukturalisasi Struktural?](https://www.foodnext.net/column/columnist/paper/6351135395) — FoodNext menganalisis penyebab restrukturalisasi struktural karena penurunan jumlah pedagang Taiwan hampir 100.000 kios dalam lima tahun
 
 [^4]: [Mage: Daftar Lengkap 37 Restoran Bib Gourmand Michelin Taipei 2025](https://margaret.tw/taipei-bib-gourmand-2018/) — Merangkum daftar rekomendasi Bib Gourmand Michelin Taipei 2025, termasuk 7 makanan pinggir jalan pasar malam
+
+[^15]: [Universitas Feng Chia: Riwayat pendirian](https://s3.ap-southeast-1.amazonaws.com/web-content.fcu.edu.tw/wp-content/uploads/sites/91/2021/05/14150358/%E4%B8%80%E8%87%B4%E6%80%A7%E8%A6%8F%E5%AE%9A.pdf#page=85) — Mencatat awal pemindahan ke Xitun pada Agustus 1962. [Arsip Universitas Feng Chia: Kilas balik peringatan hari jadi](https://fcuarchives.blogspot.com/2007/12/blog-post_8078.html) Mencatat awal perkuliahan di Xitun pada 19 Februari 1963.

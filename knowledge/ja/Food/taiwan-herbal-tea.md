@@ -64,7 +64,7 @@ _図2｜魚腥草属植物の葉形と斑葉品種。画像作者 HelloMojo、�
 
 ![咸豐草植株と花序、Wikimedia Commons CC BY 2.0画像](<https://commons.wikimedia.org/wiki/Special:FilePath/Bidens_pilosa_plant9_(14975779970).jpg>)
 
-_図3｜咸豐草（Bidens pilosa）植株。画像作者 Harry Rose、CC BY 2.0ライセンス採用、原作者の要求に従い著者名を表示。[ファイルとライセンスを表示](<https://commons.wikimedia.org/wiki/File:Bidens_pilosa_plant9_(14975779970).jpg>)\_
+_図3｜咸豐草（Bidens pilosa）植株。画像作者 Harry Rose、CC BY 2.0ライセンス採用、原作者の要求に従い著者名を表示。[ファイルとライセンスを表示](<https://commons.wikimedia.org/wiki/File:Bidens_pilosa_plant9_(14975779970).jpg>)_
 
 Wikimedia Commons上の植物写真は、別の公共知識の入口を提供している。仙草写真はCC0、魚腥草写真は作者がパブリックドメインに公開、咸豐草写真はCC BY 2.0である。本文はこれらを外観とライセンス例としてのみ使用し、写真を薬材鑑定の証拠とせず、自由ライセンスを自由採集と誤解しない。[^9] [^10] [^11]
 
@@ -154,4 +154,4 @@ Wikimedia Commons上の植物写真は、別の公共知識の入口を提供し
 
 [^10]: [Wikimedia Commons：File:Houttuynia cordata Chameleon.jpg](https://commons.wikimedia.org/wiki/File:Houttuynia_cordata_Chameleon.jpg) — 魚腥草属植物写真、作者 HelloMojo がパブリックドメインに公開。
 
-[^11]: [Wikimedia Commons：File:Bidens pilosa plant9 (14975779970).jpg](https://commons.wikimedia.org/wiki/File:Bidens_pilosa_plant9_(14975779970) — 詳細は元のリンク内文資料補充を参照
+[^11]: [Wikimedia Commons：File:Bidens pilosa plant9 (14975779970).jpg](<https://commons.wikimedia.org/wiki/File:Bidens_pilosa_plant9_(14975779970).jpg>) — 詳細は元のリンク内文資料補充を参照

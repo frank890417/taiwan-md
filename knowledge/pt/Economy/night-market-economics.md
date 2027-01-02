@@ -89,7 +89,7 @@ A história dos mercados noturnos de Taiwan remonta a 200 anos atrás. Naquela �
 
 Esse DNA de "gastronomia móvel" ainda está gravado na cultura dos mercados noturnos.
 
-Em 1963, a Universidade Fengjia mudou-se de Beitun para Xitun, em Taichung, trazendo 20 mil estudantes. Barracas de comida começaram a surgir na Wenhua Rd, desenvolvendo-se gradualmente no maior mercado noturno de Taiwan hoje.
+Em agosto de 1962, a Faculdade de Engenharia e Comércio Fengjia, atual Universidade Fengjia, iniciou a transferência de Beitun para Xitun, em Taichung. As aulas no novo campus da Rua Wenhua começaram em 19 de fevereiro de 1963.[^15] A circulação de estudantes atraiu barracas de comida para a rua, e ali surgiu aos poucos o que hoje é o maior mercado noturno de Taiwan.
 
 Isso não é coincidência. O surgimento de mercados noturnos está sempre ligado à "concentração de fluxo de pessoas": templos (fiéis), universidades (estudantes), centros de transporte (viajantes) e áreas residenciais (moradores).
 
@@ -228,3 +228,5 @@ Os dados governamentais abaixo permitem que você verifique ou conteste os argum
 [^13]: [ETtoday Real Estate: Mercado Noturno Liuhe cai de 175 para 11 barracas e volta à capacidade total](https://house.ettoday.net/news/3106297) — Entrevista de janeiro de 2026 com o diretor geral Jan Jin-han sobre as mudanças no número de barracas e proporção de clientes antes e depois da pandemia.
 
 [^14]: [CNA: Número de barracas atinge o nível mais baixo da história](https://www.cna.com.tw/news/afe/202406010093.aspx) — Reportagem de junho de 2024 baseada em dados do Departamento de Estatística: até o final de junho de 2023, havia 233 mil barracas, uma redução de 23,95% em relação a agosto de 2018; os números de redução de 74 mil barracas e 118 mil trabalhadores constam no [comunicado de imprensa do Departamento de Estatística](https://srda.sinica.edu.tw/file/c57753aa-5b13-4984-bb8c-b158ac05b7c0).
+
+[^15]: [Universidade Fengjia: História da fundação](https://s3.ap-southeast-1.amazonaws.com/web-content.fcu.edu.tw/wp-content/uploads/sites/91/2021/05/14150358/%E4%B8%80%E8%87%B4%E6%80%A7%E8%A6%8F%E5%AE%9A.pdf#page=85) — Registra o início da transferência para Xitun em agosto de 1962. [Arquivo da Universidade Fengjia: Retrospectiva dos aniversários da instituição](https://fcuarchives.blogspot.com/2007/12/blog-post_8078.html) Registra o início das aulas em Xitun em 19 de fevereiro de 1963.

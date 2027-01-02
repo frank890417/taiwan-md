@@ -1,6 +1,6 @@
 ---
 title: 'Yehliu : sur le cap du Diable, un couronnement et un crépuscule de « reine » contre la montre'
-description: "En 1962, une fracture accidentelle de la roche a « couronné » la Tête de reine de Yehliu, mais ce site géologique de classe mondiale disparaît à raison de 2 centimètres par an. Du « cap du Diable » (Punto Diablos) des marins espagnols au symbole culturel désormais protégé par tous, l'histoire de Yehliu n'est pas seulement une curiosité géologique : c'est le récit de la manière dont les Taïwanais ont appris à lâcher prise entre les lois implacables de la nature et l'attachement sentimental."
+description: "En 1962, une fracture accidentelle de la roche a « couronné » la Tête de reine de Yehliu, mais ce site géologique de classe mondiale continue de s’éroder. Du « cap du Diable » (Punto Diablos) des marins espagnols au symbole culturel désormais protégé par tous, l'histoire de Yehliu n'est pas seulement une curiosité géologique : c'est le récit de la manière dont les Taïwanais ont appris à lâcher prise entre les lois implacables de la nature et l'attachement sentimental."
 date: 2026-04-26
 category: 'Geography'
 tags: ['Yehliu', 'Tête de reine', 'Géopark', 'Wanli', 'Lin Tianzhen']
@@ -13,14 +13,14 @@ readingTime: 8
 curation: 'incubating'
 curationReason: 'thin'
 translatedFrom: 'Geography/野柳.md'
-sourceCommitSha: '9b529b791'
-sourceContentHash: 'sha256:f3ff8d8975cb1b66'
-sourceBodyHash: 'sha256:e3274096a50d40af'
-translatedAt: '2026-11-05T06:39:52.113769+00:00'
+sourceCommitSha: 'dcb7762876'
+sourceContentHash: 'sha256:23685788e2dee0ea'
+sourceBodyHash: 'sha256:c8a785e274c7ca1d'
+translatedAt: '2027-01-01T08:30:49+00:00'
 ---
 
 > **En bref (30 secondes) :**
-> Le Géopark de Yehliu n'est pas seulement une destination touristique du nord de Taïwan : c'était autrefois le « cap du Diable » (Punto Diablos) que les marins espagnols redoutaient. Sa plus célèbre attraction, la « Tête de reine », n'est pas éternelle : la circonférence de son cou est passée de 220 centimètres il y a vingt ans à moins de 120 centimètres aujourd'hui. Cet article vous emmène dans ce paysage décrit comme « ce qui ressemble le plus à Mars sur terre », vous fait découvrir la chaleur humaine du pêcheur héroïque Lin Tianzhen, et interroge pourquoi les efforts humains pour « figer le temps » à l'aide de la nanotechnologie doivent finalement s'incliner devant les lois d'érosion de la nature.
+> Le Géopark de Yehliu n'est pas seulement une destination touristique du nord de Taïwan : c'était autrefois le « cap du Diable » (Punto Diablos) que les marins espagnols redoutaient. Sa plus célèbre attraction, la « Tête de reine », n'est pas éternelle : la circonférence de son cou est passée d’environ 220 centimètres en 1994 à 116,59 centimètres lors de la mesure d’octobre 2024. Cet article vous emmène dans ce paysage décrit comme « ce qui ressemble le plus à Mars sur terre », vous fait découvrir la chaleur humaine du pêcheur héroïque Lin Tianzhen, et interroge pourquoi les efforts humains pour « figer le temps » à l'aide de la nanotechnologie doivent finalement s'incliner devant les lois d'érosion de la nature.
 
 Le 18 mars 1964, d'énormes vagues déferlaient sur la côte de Yehliu, dans le district de Wanli. Un étudiant universitaire en visite dans la région fut emporté par les flots. Lin Tianzhen, un pêcheur qui tenait un petit restaurant sur place, se jeta dans la mer sans hésiter pour le sauver, mais tous deux périrent noyés. Cette histoire fut par la suite intégrée dans les manuels scolaires de l'école primaire sous le titre « Le pêcheur héroïque » (〈義勇的漁夫〉), devenant un souvenir partagé par d'innombrables Taïwanais.[^1]
 
@@ -40,7 +40,7 @@ La star incontestée de Yehliu est sans conteste la « Tête de reine ». Mais r
 
 Cependant, ce couronnement fut dès l'origine un « compte à rebours ». Le cou de la Tête de reine est en grès, tandis que la tête contient des concrétions calcaires plus dures : cette « érosion différentielle » a créé sa beauté, mais aussi scellé son destin tragique.
 
-« Si un séisme d'une intensité de niveau 3 ou plus frappe la région de Taipei, la Tête de reine pourrait voir son cou se briser immédiatement ! » a averti Yang Ching-chien, directeur général du Géopark de Yehliu.[^5] Les données montrent que la circonférence du cou était encore de 220 centimètres il y a vingt ans, qu'elle était passée à 144 centimètres en 2006, et qu'en 2023 elle était inférieure à 118 centimètres.[^6] Les experts estiment que, sans intervention humaine, la Tête de reine pourrait se briser naturellement d'ici 10 à 15 ans, son cou ne supportant plus le poids de la tête.
+« Si un séisme d'une intensité de niveau 3 ou plus frappe la région de Taipei, la Tête de reine pourrait voir son cou se briser immédiatement ! » a averti Yang Ching-chien, directeur général du Géopark de Yehliu.[^5] Selon les mesures de l’administration de la zone panoramique nationale de la côte nord et de Guanyinshan, le tour de cou de la Tête de reine était d’environ 220 centimètres en 1994 et de 116,59 centimètres en octobre 2024.[^6]
 
 ### La lutte de la nanotechnologie pour « figer le temps »
 
@@ -76,7 +76,7 @@ Peut-être qu'un jour, la reine baissera effectivement la tête pour son salut f
 
 [^5]: [La Tête de reine de Yehliu face au risque de rupture du cou](https://www.taiwan-panorama.com/Articles/Details?Guid=4b275ff0-c4ff-4dc3-bb58-93c0e8ba0d18&CatId=7&postname=%E9%87%8E%E6%9F%B3%E5%A5%B3%E7%8E%8B%E9%A0%AD-%E5%8A%9B%E6%8A%97%E6%96%B7%E9%A0%B8%E5%8D%B1%E6%A9%9F) — Taiwan Panorama：Article du magazine Taiwan Panorama
 
-[^6]: [Le chef-d'œuvre de la nature : la Tête de reine menacée de rupture](https://www.peopo.org/news/634394) - PeoPo 公民新聞
+[^6]: [Évolution du tour de cou de la Tête de reine de Yehliu](https://news.tvbs.com.tw/life/4037068) — TVBS rapporte les mesures du tour de cou relevées par l’administration de la côte nord en 1994 et en octobre 2024.
 
 [^7]: [Le célèbre site du Géopark de Yehliu sur la côte nord, la « Tête de reine », menacée de rupture imminente](https://www.cy.gov.tw/News_Content.aspx?n=125&s=12857) — Communiqué du Contrôle Yuan：Communiqué officiel du Yuan de contrôle
 
