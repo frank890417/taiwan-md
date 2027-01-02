@@ -31,10 +31,11 @@ relatedDiary: ['2026-06-13-183725-深度研究-台灣國片']
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Art/台灣電影.md'
-sourceCommitSha: '1fd605b8a4'
-sourceContentHash: 'sha256:801c0bf77fbb44e8'
+sourceCommitSha: '6ca1aeab3c'
+sourceContentHash: 'sha256:c2dec27e636e8229'
 sourceBodyHash: 'sha256:d018fcf42d34d25c'
-translatedAt: '2026-12-05T11:50:26.118824+00:00'
+translatedAt: '2027-01-02T06:24:13.674905+00:00'
+patchedBy: 'ollama:gemma4:26b'
 ---
 
 # Taiwan's Domestic Cinema: The Voice Beside the Screen and a History of a Film That Died and Came Back to Life
@@ -291,14 +292,15 @@ This article uses 4 images, all cached in `public/article-images/art/` to avoid 
 
 ## Further Reading
 
-- [Hou Hsiao-hsien](/en/people/hou-hsiao-hsien): The master of long takes who won the Venice Golden Lion and brought the February 28 Incident to the silver screen
-- [Edward Yang](/en/people/yang-dechang): The urban observer whose two works entered the _Sight & Sound_ greatest films of all time list
-- [Tsai Ming-liang](/en/people/tsai-ming-liang): Venice Golden Lion winner who brought slow cinema into the Louvre
-- [Ang Lee](/en/people/ang-lee): From Taiwan to Hollywood, a two-time Oscar winner for Best Director
+- [Hou Hsiao-hsien](/en/people/hou-hsiao-hsien): The long-take master who won the Venice Golden Lion and brought the February 28 Incident to the silver screen
+- [Edward Yang](/en/people/yang-dechang): The urban observer with two works featured in _Sight & Sound_'s greatest films of all time
+- [Tsai Ming-liang](/en/people/tsai-ming-liang): Venice Golden Lion winner whose slow cinema has entered the Louvre
+- [Ang Lee](/en/people/ang-lee): From Taiwan to Hollywood, a two-time Academy Award winner for Best Director
 - [Wei Te-sheng](/en/people/wei-te-sheng-taiwanese-epic-filmmaker): The man who filmed _Cape No. 7_ in five languages and revitalized local Taiwanese cinema
-- [Golden Horse Awards](/en/art/golden-horse-awards): From accepting only Mandarin films to becoming a Chinese-language film award that ignores nationality; as a result, Taiwanese films often lose on home turf, though the doors have never been closed again
-- [Invisible Nation](/en/art/invisible-nation): Another way of seeing Taiwan through Ge Jingwen's documentary
-- [Taiwanese Sentimentality: Do we need Koreans to "like" something first before we dare say our old houses are beautiful?](/en/culture/taiwanese-sensibility): The 1989 Venice Golden Lion win for _A City of Sadness_ occurred in the same year as its Taipei box office release; international recognition and local resonance are not necessarily a zero-sum game
+- [Golden Horse Awards](/en/art/golden-horse-awards): From only accepting Mandarin films to becoming a nationality-neutral Chinese-language film award; as a result, Taiwanese films often lose on home turf, yet the doors have never been closed again
+- [_Magic Sister_ (魔法阿媽)](/en/art/grandma-and-her-ghosts): A 1998 Taiwanese hand-drawn animated feature; in the year when the Golden Horse for Best Animated Film was absent, it was selected as the Best Film at the Taipei Film Festival
+- [_Invisible Nation_ (看不見的國家)](/en/art/invisible-nation): Another way of seeing Taiwan through Ge Jing-wen's documentary
+- [Taiwanese Sentimentality: Do we need Koreans to "like" something first before we dare say our old houses are beautiful?](/en/culture/taiwanese-sensibility): The 1989 Venice Golden Lion win for _A City of Sadness_ occurred in the same year as its Taipei box office success, proving that international recognition and local resonance are not necessarily a zero-sum game
 
 [^1]: [Film Commentators - Wikipedia](https://zh.wikipedia.org/wiki/%E9%9B%BB%E5%BD%B1%E8%BE%AF%E5%A3%AB) — In 1930, Taiwan had approximately 60 commentators, including 41 Japanese and 19 Taiwanese; practitioners were required to pass an examination by the Prefectural Police Department to obtain a license.
 
