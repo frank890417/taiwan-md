@@ -64,7 +64,9 @@ Diese Tabelle dient nicht dazu, Tee zuzubereiten, sondern erinnert Leser daran: 
 
 ![Sägegras-Pflanze und Blütenstand, Wikimedia Commons CC BY 2.0 Bild](<https://commons.wikimedia.org/wiki/Special:FilePath/Bidens_pilosa_plant9_(14975779970).jpg>)
 
-_Abbildung 3｜Sägegras-Pflanze (Bidens pilosa). Foto von Harry Rose, lizenziert unter CC BY 2.0, mit Namensnennung gemäß Autor.[Datei und Lizenz anzeigen](<https://commons.wikimedia.org/wiki/File:Bidens_pilosa_plant9_(14975779970).jpg>)_
+_Abbildung 3｜Sägegras-Pflanze (Bidens pilosa). Foto von Harry Rose, lizenziert unter CC BY 2.0, mit Namensnennung gemäß Autor._
+
+[Datei und Lizenz anzeigen](<https://commons.wikimedia.org/wiki/File:Bidens_pilosa_plant9_(14975779970).jpg>)
 
 Wikimedia Commons-Pflanzenfotos bieten eine weitere Form des Wissens. Das Klee-Foto ist CC0, das Fischdorn-Foto wurde vom Autor gemeinfrei veröffentlicht, das Sägegras-Foto ist CC BY 2.0. Dieser Artikel verwendet sie nur als Beispiel für Äußere und Lizenz, nicht als Beweis für medizinische Bestimmung, und verwechselt keine freie Lizenz mit freiem Sammeln.[^9] [^10] [^11]
 

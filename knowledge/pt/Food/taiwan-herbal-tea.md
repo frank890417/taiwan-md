@@ -64,7 +64,9 @@ O foco desta tabela não é ensinar a misturar chá, mas lembrar que o conhecime
 
 ![Planta e inflorescência de picão-preto, imagem CC BY 2.0 do Wikimedia Commons](<https://commons.wikimedia.org/wiki/Special:FilePath/Bidens_pilosa_plant9_(14975779970).jpg>)
 
-_Figura 3｜Picão-preto (Bidens pilosa). Foto de Harry Rose, licença CC BY 2.0, com atribuição ao autor conforme exigido. [Ver arquivo e licença](<https://commons.wikimedia.org/wiki/File:Bidens_pilosa_plant9_(14975779970).jpg>)_
+_Figura 3｜Picão-preto (Bidens pilosa). Foto de Harry Rose, licença CC BY 2.0, com atribuição ao autor conforme exigido._
+
+[Ver arquivo e licença](<https://commons.wikimedia.org/wiki/File:Bidens_pilosa_plant9_(14975779970).jpg>)
 
 O Wikimedia Commons oferece outra porta de conhecimento público. A foto da erva-de-são-joão é CC0, a da erva-de-peixe foi liberada pelo autor para domínio público, a do picão-preto é CC BY 2.0. Este artigo as usa apenas como exemplos de aparência e licença, não como prova de identificação de matéria-prima medicinal, nem confunde licença livre com liberdade de coleta.[^9] [^10] [^11]
 

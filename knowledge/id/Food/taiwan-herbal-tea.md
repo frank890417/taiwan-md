@@ -64,7 +64,9 @@ Fokus tabel ini bukan mengajarkan racik teh, tapi mengingatkan: pengetahuan teh 
 
 ![Tanaman rumput jarum dengan mayang, gambar Wikimedia Commons CC BY 2.0](<https://commons.wikimedia.org/wiki/Special:FilePath/Bidens_pilosa_plant9_(14975779970).jpg>)
 
-_Gambar 3｜Rumput jarum (Bidens pilosa) tanaman. Fotografer Harry Rose, lisensi CC BY 2.0, wajib cantumkan nama per permintaan asli. [Lihat berkas & lisensi](<https://commons.wikimedia.org/wiki/File:Bidens_pilosa_plant9_(14975779970).jpg>)_
+_Gambar 3｜Rumput jarum (Bidens pilosa) tanaman. Fotografer Harry Rose, lisensi CC BY 2.0, wajib cantumkan nama per permintaan asli._
+
+[Lihat berkas & lisensi](<https://commons.wikimedia.org/wiki/File:Bidens_pilosa_plant9_(14975779970).jpg>)
 
 Foto tanaman Wikimedia Commons buka pintu pengetahuan publik lain. Foto rumput putih pakai CC0, foto daun singkong dilepaskan penulis ke domain publik, foto rumput jarum pakai CC BY 2.0. Artikel ini hanya jadikan contoh penampilan & lisensi, **bukan** bukti penentuan bahan obat, **juga tidak** salah artikan lisensi bebas jadi bebas memetik.[^9] [^10] [^11]
 
