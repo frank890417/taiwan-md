@@ -130,4 +130,4 @@ translatedBy: 'ollama:gemma4:26b'
 
 [^26]: [르웨탄 개발 논란 - 환경정보센터](https://e-info.org.tw/node/104165) — 원문 링크 내 보충 자료 참조
 
-[^27]: [문무묘 연계 산책로 - 르웨탄 국가풍경구 관리처](https://www.sunmoonlake.gov.tw/zh-tw/attractions/detail/212) — 원문 링크 내 보충 자료 참조
+[^27]: [문무묘 연계 산책로 - 르웨탄 국가풍경구 관리처](https://www.sunmoonlake.gov.tw/zh-tw/Attractions/Attractions?a=20&id=48) — 원문 링크 내 보충 자료 참조

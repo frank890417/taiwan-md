@@ -130,4 +130,4 @@ translatedBy: 'ollama:gemma4:26b'
 
 [^26]: [日月潭の開発を巡る論争 - 環境資訊中心](https://e-info.org.tw/node/104165) — 詳細については元のリンク内の補足資料を参照
 
-[^27]: [文武廟年梯歩道 - 日月潭国家風景区管理処](https://www.sunmoonlake.gov.tw/zh-tw/attractions/detail/212) — 詳細については元のリンク内の補足資料を参照
+[^27]: [文武廟年梯歩道 - 日月潭国家風景区管理処](https://www.sunmoonlake.gov.tw/zh-tw/Attractions/Attractions?a=20&id=48) — 詳細については元のリンク内の補足資料を参照

@@ -78,7 +78,7 @@ Namun, ajang besar ini juga membawa tantangan lingkungan. Meskipun pedagang loka
 
 ### Penutup: Di Antara Matahari dan Bulan
 
-"Di selatan gunung airnya bulat seperti matahari, di utara gunung airnya melengkung seperti bulan sabit." Demikianlah Cao Shigui dalam _Huanhai Riji_ mendefinisikan nama danau ini pada masa Dinasti Qing. [^11] Danau Sun Moon dulunya dikenal dengan nama Danau Shuishalian, Danau Shuisha, Danau Long, dan lain sebagainya. Kuil Wenwu memiliki "Jalur Tangga Tahunan" (366 anak tangga, satu anak tangga untuk setiap tahun, diukir dengan istilah musim dan nama tokoh terkenal), yang melambangkan berkat waktu. [^27]
+"Di selatan gunung airnya bulat seperti matahari, di utara gunung airnya melengkung seperti bulan sabit." Demikianlah Cao Shigui dalam _Huanhai Riji_ mendefinisikan nama danau ini pada masa Dinasti Qing. [^11] Danau Sun Moon dulunya dikenal dengan nama Danau Shuishalian, Danau Shuisha, Danau Long, dan lain sebagainya. Kuil Wenwu memiliki "Jalur Tangga Tahunan" (366 anak tangga, satu anak tangga untuk setiap hari, diukir dengan istilah musim dan nama tokoh terkenal), yang melambangkan berkat waktu. [^27]
 
 Danau Sun Moon hari ini masih terus mengubah warnanya di antara matahari terbit dan matahari terbenam, namun kolam air di pegunungan dalam yang terisolasi itu telah tenggelam ke dalam sejarah sejak tahun 1934. Ia adalah arteri energi, luka bagi sebuah etnis, sekaligus jendela pariwisata. Ia sering kali harus mencari keseimbangan di antara kebutuhan energi, keberlanjutan ekologi, dan ranah tradisi suku Thao. Saat kita berdiri di dermaga Shuisha berikutnya, menatap Pulau Lalu yang diselimuti kabut pagi, mungkin kita bisa mencoba mendengarkan suara di bawah permukaan air 18,18 meter itu—di sana terdapat bisikan leluhur suku Thao, sekaligus denyut nadi listrik yang tak henti berdetak di pulau ini. Munculnya kembali situs atau ritual saat kekeringan mengingatkan kita bahwa di dasar danau masih tersimpan pemukiman dan memori yang tenggelam.
 
@@ -138,4 +138,4 @@ Danau Sun Moon hari ini masih terus mengubah warnanya di antara matahari terbit 
 
 [^26]: [Kontroversi Pengembangan Danau Sun Moon - Pusat Informasi Lingkungan](https://e-info.org.tw/node/104165) — Lihat informasi tambahan dalam tautan asli
 
-[^27]: [Tangga Tahunan Kuil Wenwu - Pengelola Kawasan Pemandangan Nasional Danau Sun Moon](https://www.sunmoonlake.gov.tw/zh-tw/attractions/detail/212) — Lihat informasi tambahan dalam tautan asli
+[^27]: [Tangga Tahunan Kuil Wenwu - Pengelola Kawasan Pemandangan Nasional Danau Sun Moon](https://www.sunmoonlake.gov.tw/zh-tw/Attractions/Attractions?a=20&id=48) — Lihat informasi tambahan dalam tautan asli

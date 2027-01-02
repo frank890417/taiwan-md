@@ -138,4 +138,4 @@ El lago Sun Moon de hoy sigue cambiando sus colores entre el amanecer y el atard
 
 [^26]: [Controversias sobre el desarrollo del lago Sun Moon - Centro de Información Ambiental](https://e-info.org.tw/node/104165) — Información complementaria en el enlace original
 
-[^27]: [Sendero de la Escalera Anual del Templo Wenwu - Administración del Paisaje Nacional del Lago Sun Moon](https://www.sunmoonlake.gov.tw/zh-tw/attractions/detail/212) — Información complementaria en el enlace original
+[^27]: [Sendero de la Escalera Anual del Templo Wenwu - Administración del Paisaje Nacional del Lago Sun Moon](https://www.sunmoonlake.gov.tw/zh-tw/Attractions/Attractions?a=20&id=48) — Información complementaria en el enlace original

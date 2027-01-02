@@ -138,4 +138,4 @@ Aujourd'hui, le lac Sun Moon change encore de couleurs entre l'aube et le crépu
 
 [^26]: [Controverses sur le développement du lac Sun Moon - Centre d'information environnementale](https://e-info.org.tw/node/104165) — Voir les compléments d'information dans le lien original
 
-[^27]: [Escalier Nian Ti du temple Wénwǔ - Bureau de gestion du paysage national du lac Sun Moon](https://www.sunmoonlake.gov.tw/zh-tw/attractions/detail/212) — Voir les compléments d'information dans le lien original
+[^27]: [Escalier Nian Ti du temple Wénwǔ - Bureau de gestion du paysage national du lac Sun Moon](https://www.sunmoonlake.gov.tw/zh-tw/Attractions/Attractions?a=20&id=48) — Voir les compléments d'information dans le lien original
