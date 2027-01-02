@@ -64,7 +64,7 @@ The point of this table is not to teach people how to mix tea, but to remind rea
 
 ![Bidens pilosa plant and inflorescence, Wikimedia Commons CC BY 2.0 Image](<https://commons.wikimedia.org/wiki/Special:FilePath/Bidens_pilosa_plant9_(14975779970).jpg>)
 
-_Figure 3 | Bidens pilosa (Beggar's Ticks) plant. Image by Harry Rose, licensed under CC BY 2.0, with name indicated as required by the original author. [View File and License](<https://commons.wikimedia.org/wiki/File:Bidens_pilosa_plant9_(14975779970).jpg>)\_
+_Figure 3 | Bidens pilosa (Beggar's Ticks) plant. Image by Harry Rose, licensed under CC BY 2.0, with name indicated as required by the original author. [View File and License](<https://commons.wikimedia.org/wiki/File:Bidens_pilosa_plant9_(14975779970).jpg>)_
 
 Plant photos on Wikimedia Commons provide another entry point for public knowledge. The Platostoma palustre photo is CC0, the Houttuynia cordata photo is released to the public domain by the author, and the Bidens pilosa photo is CC BY 2.0. This article uses them only as examples of appearance and licensing, not as proof of medicinal material identification, nor does it mistake free licensing for free foraging. [^9] [^10] [^11]
 
@@ -154,4 +154,4 @@ Below only lists the file pages, authors, and licenses for the three plant image
 
 [^10]: [Wikimedia Commons: File:Houttuynia cordata Chameleon.jpg](https://commons.wikimedia.org/wiki/File:Houttuynia_cordata_Chameleon.jpg) — Photo of Houttuynia cordata plant, author HelloMojo released to public domain.
 
-[^11]: [Wikimedia Commons: File:Bidens pilosa plant9 (14975779970).jpg](https://commons.wikimedia.org/wiki/File:Bidens_pilosa_plant9_(14975779970) — See original link content for supplementary data
+[^11]: [Wikimedia Commons: File:Bidens pilosa plant9 (14975779970).jpg](<https://commons.wikimedia.org/wiki/File:Bidens_pilosa_plant9_(14975779970).jpg>) — See original link content for supplementary data
