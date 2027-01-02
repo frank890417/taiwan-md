@@ -64,7 +64,9 @@ El punto de esta tabla no es enseñar a preparar el té, sino recordar al lector
 
 ![Planta e inflorescencia de Xianfengcao (Bidens pilosa), imagen CC BY 2.0 de Wikimedia Commons](<https://commons.wikimedia.org/wiki/Special:FilePath/Bidens_pilosa_plant9_(14975779970).jpg>)
 
-_Fig. 3 | Planta de Xianfengcao (Bidens pilosa). Autor de la imagen: Harry Rose, bajo licencia CC BY 2.0, con atribución de nombre según lo solicitado por el autor original. [Ver archivo y licencia](<https://commons.wikimedia.org/wiki/File:Bidens_pilosa_plant9_(14975779970).jpg>)_
+_Fig. 3 | Planta de Xianfengcao (Bidens pilosa). Autor de la imagen: Harry Rose, bajo licencia CC BY 2.0, con atribución de nombre según lo solicitado por el autor original._
+
+[Ver archivo y licencia](<https://commons.wikimedia.org/wiki/File:Bidens_pilosa_plant9_(14975779970).jpg>)
 
 Las fotos de plantas en Wikimedia Commons ofrecen otra entrada al conocimiento público. La foto de la hierba de césped es CC0, la de Yuexingcao fue puesta en dominio público por el autor, y la de Xianfengcao es CC BY 2.0. Este artículo solo las utiliza como ejemplos de apariencia y licencia, no considera las fotos como prueba de identificación de materiales medicinales ni interpreta erróneamente la licencia libre como permiso para recolectar libremente. [^9] [^10] [^11]
 
