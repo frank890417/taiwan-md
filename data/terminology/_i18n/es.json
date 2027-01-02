@@ -7776,6 +7776,11 @@
     "origin": "Añadir a la otra persona a una lista negra. En China se dice 「拉黑」(añadir a la lista negra), mientras que en Taiwán se dice 「封鎖」. Es el término estándar en aplicaciones de redes sociales de China como WeChat y QQ.",
     "textHash": "1ac667f978a9"
   },
+  "拔乾": {
+    "gloss": "base de maquillaje que reseca",
+    "glossHash": "9e890f08ce89",
+    "model": "chatgpt"
+  },
   "招募": {
     "gloss": "reclutamiento de personal",
     "glossHash": "379a57b4f932",
@@ -8026,6 +8031,11 @@
     "glossHash": "245596b9a90d",
     "model": "gemma4:12b"
   },
+  "搓泥": {
+    "gloss": "formación de bolitas al superponer cosméticos",
+    "glossHash": "d8b27bc70a93",
+    "model": "chatgpt"
+  },
   "搜尋引擎": {
     "gloss": "motor de búsqueda",
     "glossHash": "822f214097e5",
@@ -8190,6 +8200,11 @@
     "notes": "Fuente: caris-events/invade (CC0)",
     "origin": "Indica que alguien está agotado física y mentalmente, o que algún objeto está cerca de un estado de 「解體」(desintegración), 「撐不住」(no poder aguantar) o 「無法承受」(incapaz de soportar). En China, se utiliza el término 「散架」.",
     "textHash": "3bf467ea4116"
+  },
+  "散粉": {
+    "gloss": "polvos fijadores sueltos",
+    "glossHash": "cd758ea9ab97",
+    "model": "chatgpt"
   },
   "整合式開發環境": {
     "gloss": "entorno de desarrollo integrado",
@@ -9309,6 +9324,11 @@
     "notes": "Hong Kong también usa 「薯片」: es un caso del tipo 「中港同形、台灣獨行」 (China y Hong Kong comparten la forma y Taiwán va por su cuenta), y al juzgar si algo es vocabulario de origen chino hay que tener presente un posible origen hongkonés.",
     "origin": "La traducción de potato chips se bifurcó entre Taiwán y China: Taiwán, 「洋芋片」 (洋芋 es el nombre taiwanés antiguo de la patata); China, 「薯片」. La 「薯片」 de Hong Kong tiene la misma forma que la de China, y los lectores taiwaneses la ven tanto en las series hongkonesas como en los envases de aperitivos chinos. Marcas como Lay's mantienen 「洋芋片」 en sus envases de Taiwán, un ejemplo de cómo la localización de productos conserva el léxico propio."
   },
+  "洗面奶": {
+    "gloss": "leche limpiadora facial",
+    "glossHash": "31bd739f49a0",
+    "model": "chatgpt"
+  },
   "洗髮水": {
     "gloss": "champú para el cabello",
     "glossHash": "eae31291b673",
@@ -9652,6 +9672,11 @@
     "gloss": "Parent category",
     "glossHash": "070e336e9381",
     "model": "gemma4:12b"
+  },
+  "爽膚水": {
+    "gloss": "tónico facial",
+    "glossHash": "46e61d98b557",
+    "model": "chatgpt"
   },
   "片語": {
     "gloss": "Phrase",
@@ -15054,6 +15079,11 @@
     "gloss": "scalper",
     "glossHash": "bf9a1d54d377",
     "model": "gemma4:12b"
+  },
+  "黃皮": {
+    "gloss": "tono de piel amarillento",
+    "glossHash": "36e8bcfba69a",
+    "model": "chatgpt"
   },
   "黏貼": {
     "gloss": "paste",

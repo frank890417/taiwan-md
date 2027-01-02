@@ -7775,6 +7775,11 @@
     "origin": "Memasukkan pihak lain ke dalam daftar hitam. Tiongkok menyebut 「拉黑」(memasukkan ke daftar hitam), Taiwan menyebut 「封鎖」. Istilah standar untuk perangkat lunak komunitas Tiongkok seperti WeChat dan QQ.",
     "textHash": "1ac667f978a9"
   },
+  "拔乾": {
+    "gloss": "alas bedak yang membuat kulit terasa kering",
+    "glossHash": "9e890f08ce89",
+    "model": "chatgpt"
+  },
   "招募": {
     "gloss": "perekrutan anggota atau staf",
     "glossHash": "379a57b4f932",
@@ -8025,6 +8030,11 @@
     "glossHash": "245596b9a90d",
     "model": "gemma4:12b"
   },
+  "搓泥": {
+    "gloss": "kosmetik menggumpal saat ditumpuk dan digosok",
+    "glossHash": "d8b27bc70a93",
+    "model": "chatgpt"
+  },
   "搜尋引擎": {
     "gloss": "mesin pencari",
     "glossHash": "822f214097e5",
@@ -8189,6 +8199,11 @@
     "notes": "Sumber: caris-events/invade (CC0)",
     "origin": "Menunjukkan bahwa seseorang merasa lelah secara fisik dan mental, atau suatu benda mendekati kondisi 「解體」(terurai), 「撐不住」(tidak sanggup bertahan), atau 「無法承受」(tidak dapat menanggung), yang di Tiongkok disebut dengan 「散架」(hancur/runtuh).",
     "textHash": "3bf467ea4116"
+  },
+  "散粉": {
+    "gloss": "bedak tabur pengunci riasan",
+    "glossHash": "cd758ea9ab97",
+    "model": "chatgpt"
   },
   "整合式開發環境": {
     "gloss": "lingkungan pengembangan terintegrasi",
@@ -9308,6 +9323,11 @@
     "notes": "Hong Kong juga memakai 「薯片」: kata ini termasuk tipe 「中港同形、台灣獨行」 (Tiongkok dan Hong Kong sama bentuk, Taiwan berjalan sendiri); saat menilai kata dari Tiongkok, perhatikan kemungkinan asal Hong Kong.",
     "origin": "Percabangan terjemahan potato chips di Taiwan dan Tiongkok: Taiwan 「洋芋片」 (洋芋 adalah nama lama gaya Taiwan untuk kentang), Tiongkok 「薯片」. 「薯片」 gaya Hong Kong sama bentuk dengan Tiongkok, dan pembaca Taiwan melihatnya baik di drama Hong Kong maupun pada kemasan camilan Tiongkok. Kemasan merek seperti Lay's di Taiwan tetap memakai 「洋芋片」, contoh pelokalan barang yang mempertahankan istilah."
   },
+  "洗面奶": {
+    "gloss": "susu pembersih wajah",
+    "glossHash": "31bd739f49a0",
+    "model": "chatgpt"
+  },
   "洗髮水": {
     "gloss": "sampo",
     "glossHash": "eae31291b673",
@@ -9650,6 +9670,11 @@
     "gloss": "Kategori induk",
     "glossHash": "070e336e9381",
     "model": "gemma4:12b"
+  },
+  "爽膚水": {
+    "gloss": "toner wajah",
+    "glossHash": "46e61d98b557",
+    "model": "chatgpt"
   },
   "片語": {
     "gloss": "Frasa",
@@ -15051,6 +15076,11 @@
     "gloss": "calo tiket",
     "glossHash": "bf9a1d54d377",
     "model": "gemma4:12b"
+  },
+  "黃皮": {
+    "gloss": "rona kulit cenderung kekuningan",
+    "glossHash": "36e8bcfba69a",
+    "model": "chatgpt"
   },
   "黏貼": {
     "gloss": "tempel",

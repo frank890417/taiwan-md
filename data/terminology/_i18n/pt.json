@@ -7776,6 +7776,11 @@
     "origin": "Adicionar a outra pessoa à lista negra. A China diz 「拉黑」 (adicionar à lista negra), Taiwan diz 「封鎖」. É o termo padrão em aplicativos de redes sociais da China, como WeChat e QQ.",
     "textHash": "1ac667f978a9"
   },
+  "拔乾": {
+    "gloss": "base que deixa a pele ressecada",
+    "glossHash": "9e890f08ce89",
+    "model": "chatgpt"
+  },
   "招募": {
     "gloss": "recrutamento",
     "glossHash": "379a57b4f932",
@@ -8026,6 +8031,11 @@
     "glossHash": "245596b9a90d",
     "model": "gemma4:12b"
   },
+  "搓泥": {
+    "gloss": "formação de bolinhas ao sobrepor cosméticos",
+    "glossHash": "d8b27bc70a93",
+    "model": "chatgpt"
+  },
   "搜尋引擎": {
     "gloss": "mecanismo de busca",
     "glossHash": "822f214097e5",
@@ -8190,6 +8200,11 @@
     "notes": "Fonte: caris-events/invade (CC0)",
     "origin": "Indica que alguém está exausto física e mentalmente, ou que algum objeto está próximo de um estado de 「解體」(desintegração), 「撐不住」(não conseguir aguentar) ou 「無法承受」(incapaz de suportar). Em China, o termo usado é 「散架」.",
     "textHash": "3bf467ea4116"
+  },
+  "散粉": {
+    "gloss": "pó solto fixador de maquiagem",
+    "glossHash": "cd758ea9ab97",
+    "model": "chatgpt"
   },
   "整合式開發環境": {
     "gloss": "ambiente de desenvolvimento integrado",
@@ -9310,6 +9325,11 @@
     "notes": "Hong Kong também usa 「薯片」: esta palavra é do tipo 「中港同形、台灣獨行」 (China e Hong Kong com a mesma forma, Taiwan por conta própria); ao julgar se uma palavra veio da China, convém lembrar a possível origem em Hong Kong.",
     "origin": "Bifurcação na tradução de potato chips entre Taiwan e China: Taiwan 「洋芋片」 (洋芋 é o nome antigo taiwanês da batata), China 「薯片」. O 「薯片」 de Hong Kong tem a mesma forma que o da China, e o leitor taiwanês o vê tanto em séries de Hong Kong quanto em embalagens de salgadinhos chineses. As embalagens em Taiwan de marcas como Lay's mantêm 「洋芋片」, exemplo de localização de produto que preserva o termo."
   },
+  "洗面奶": {
+    "gloss": "leite de limpeza facial",
+    "glossHash": "31bd739f49a0",
+    "model": "chatgpt"
+  },
   "洗髮水": {
     "gloss": "shampoo",
     "glossHash": "eae31291b673",
@@ -9653,6 +9673,11 @@
     "gloss": "Categoria pai",
     "glossHash": "070e336e9381",
     "model": "gemma4:12b"
+  },
+  "爽膚水": {
+    "gloss": "tônico facial",
+    "glossHash": "46e61d98b557",
+    "model": "chatgpt"
   },
   "片語": {
     "gloss": "Expressão ou frase curta",
@@ -15056,6 +15081,11 @@
     "gloss": "cambista",
     "glossHash": "bf9a1d54d377",
     "model": "gemma4:12b"
+  },
+  "黃皮": {
+    "gloss": "tom de pele amarelado",
+    "glossHash": "36e8bcfba69a",
+    "model": "chatgpt"
   },
   "黏貼": {
     "gloss": "colar",

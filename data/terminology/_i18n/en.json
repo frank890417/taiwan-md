@@ -7770,6 +7770,11 @@
     "origin": "Adding the other party to a blacklist. China uses 「拉黑」 (adding to a blacklist), while Taiwan uses 「封鎖」. These are the standard terms used in Chinese social media platforms such as WeChat and QQ.",
     "textHash": "1ac667f978a9"
   },
+  "拔乾": {
+    "gloss": "foundation that leaves skin feeling dry",
+    "glossHash": "9e890f08ce89",
+    "model": "chatgpt"
+  },
   "招募": {
     "gloss": "recruit",
     "glossHash": "379a57b4f932",
@@ -8019,6 +8024,11 @@
     "glossHash": "245596b9a90d",
     "model": "gemma4:12b"
   },
+  "搓泥": {
+    "gloss": "pilling when layering skincare or makeup",
+    "glossHash": "d8b27bc70a93",
+    "model": "chatgpt"
+  },
   "搜尋引擎": {
     "gloss": "search engine",
     "glossHash": "822f214097e5",
@@ -8183,6 +8193,11 @@
     "notes": "Source: caris-events/invade (CC0)",
     "origin": "Indicates that a person is physically and mentally exhausted, or that an object is approaching a state of 「解體」(disintegration), 「撐不住」(unable to hold on), or 「無法承受」(unable to bear it).",
     "textHash": "3bf467ea4116"
+  },
+  "散粉": {
+    "gloss": "loose setting powder",
+    "glossHash": "cd758ea9ab97",
+    "model": "chatgpt"
   },
   "整合式開發環境": {
     "gloss": "Integrated Development Environment (IDE)",
@@ -9303,6 +9318,11 @@
     "notes": "Hong Kong also uses 「薯片」. The word is of the type 「中港同形、台灣獨行」 (China and Hong Kong share a form, Taiwan goes its own way), so when judging China-origin wording, keep in mind that it may come from Hong Kong.",
     "origin": "How potato chips parted ways in translation: Taiwan 「洋芋片」 (洋芋 = an old Taiwanese name for the potato), China 「薯片」. Hong Kong's 「薯片」 has the same form as China's, and Taiwanese readers will see it both in Hong Kong dramas and on Chinese snack packaging. Brands such as Lay's keep 「洋芋片」 on their packaging in Taiwan, an example of product localisation holding on to local wording."
   },
+  "洗面奶": {
+    "gloss": "milky facial cleanser",
+    "glossHash": "31bd739f49a0",
+    "model": "chatgpt"
+  },
   "洗髮水": {
     "gloss": "shampoo",
     "glossHash": "eae31291b673",
@@ -9646,6 +9666,11 @@
     "gloss": "parent category",
     "glossHash": "070e336e9381",
     "model": "gemma4:12b"
+  },
+  "爽膚水": {
+    "gloss": "facial toner",
+    "glossHash": "46e61d98b557",
+    "model": "chatgpt"
   },
   "片語": {
     "gloss": "phrase",
@@ -15045,6 +15070,11 @@
     "gloss": "scalper",
     "glossHash": "bf9a1d54d377",
     "model": "gemma4:12b"
+  },
+  "黃皮": {
+    "gloss": "yellow-leaning skin tone",
+    "glossHash": "36e8bcfba69a",
+    "model": "chatgpt"
   },
   "黏貼": {
     "gloss": "paste",
