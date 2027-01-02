@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2027-01-02T16:45:18+08:00",
-    "zhCommitHead": "9a5c99ff10",
+    "lastUpdated": "2027-01-02T16:56:15+08:00",
+    "zhCommitHead": "6417954066",
     "totalZh": 1568,
     "activeLanguages": [
       "en",
@@ -109,8 +109,8 @@
       },
       "de": {
         "total_zh": 1568,
-        "fresh": 1015,
-        "stale": 287,
+        "fresh": 1016,
+        "stale": 286,
         "metadata_stale": 59,
         "missing": 207,
         "orphan": 0
@@ -36214,8 +36214,8 @@
           "sourceContentHash": "sha256:7205134c9995ec0a",
           "sourceBodyHash": "sha256:f7b5f4393c21183a",
           "translatedAt": "2027-01-02T08:20:20.009751+00:00",
-          "translationLastCommit": "c8c8918c",
-          "translationLastModified": "2026-12-17T05:10:31+08:00",
+          "translationLastCommit": "64179540",
+          "translationLastModified": "2027-01-02T16:45:19+08:00",
           "inferred": false,
           "footnoteDefs": 69,
           "bytes": 75333,
@@ -48704,19 +48704,19 @@
         "de": {
           "path": "de/Technology/submarine-cables-taiwan-lifeline.md",
           "translatedFrom": "Technology/海底電纜.md",
-          "sourceCommitSha": "d37ecb07e6",
-          "sourceContentHash": "sha256:121953198bcb8a9e",
-          "sourceBodyHash": "sha256:3d42c74e703bf4e0",
-          "translatedAt": "2026-12-24T00:37:59.529319+00:00",
+          "sourceCommitSha": "f8531d6419",
+          "sourceContentHash": "sha256:cbe42b0da4290113",
+          "sourceBodyHash": "sha256:16ec0020047f62de",
+          "translatedAt": "2027-01-02T08:46:00.512883+00:00",
           "translationLastCommit": "190d24ac",
           "translationLastModified": "2026-12-24T09:29:34+08:00",
           "inferred": false,
-          "footnoteDefs": 51,
-          "bytes": 49782,
+          "footnoteDefs": 52,
+          "bytes": 50818,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "footnote-loss (52→51)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "th": {
           "status": "missing"
@@ -90786,8 +90786,8 @@
           "sourceContentHash": "sha256:c1799647bb903291",
           "sourceBodyHash": "sha256:d33f4da214503945",
           "translatedAt": "2027-01-02T07:12:48.561773+00:00",
-          "translationLastCommit": "59bf6b68",
-          "translationLastModified": "2026-11-19T01:13:18+08:00",
+          "translationLastCommit": "64179540",
+          "translationLastModified": "2027-01-02T16:45:19+08:00",
           "inferred": false,
           "footnoteDefs": 34,
           "bytes": 78874,
