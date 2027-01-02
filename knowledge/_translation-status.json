@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2027-01-02T18:39:25+08:00",
-    "zhCommitHead": "18126b661c",
+    "lastUpdated": "2027-01-02T18:43:52+08:00",
+    "zhCommitHead": "b2dbdd0f77",
     "totalZh": 1568,
     "activeLanguages": [
       "en",
@@ -77,8 +77,8 @@
       },
       "pt": {
         "total_zh": 1568,
-        "fresh": 1075,
-        "stale": 264,
+        "fresh": 1076,
+        "stale": 263,
         "metadata_stale": 30,
         "missing": 199,
         "orphan": 0
@@ -76502,8 +76502,8 @@
           "sourceContentHash": "sha256:23f0857124ec46cb",
           "sourceBodyHash": "sha256:72b984e45939e00e",
           "translatedAt": "2027-01-02T14:21:10+08:00",
-          "translationLastCommit": "41a7fd98",
-          "translationLastModified": "2026-12-12T14:49:27+08:00",
+          "translationLastCommit": "b2dbdd0f",
+          "translationLastModified": "2027-01-02T18:39:25+08:00",
           "inferred": false,
           "footnoteDefs": 9,
           "bytes": 33384,
@@ -106535,19 +106535,19 @@
         "pt": {
           "path": "pt/Society/typhoon-day.md",
           "translatedFrom": "Society/颱風假.md",
-          "sourceCommitSha": "33cbec658d",
-          "sourceContentHash": "sha256:a1f455d597d80f3d",
-          "sourceBodyHash": "sha256:8d3f66b5c4593a14",
-          "translatedAt": "2026-12-09T04:04:13.245661+00:00",
+          "sourceCommitSha": "2bee7a24b2",
+          "sourceContentHash": "sha256:e24d629cf777df93",
+          "sourceBodyHash": "sha256:5336490e6186898b",
+          "translatedAt": "2027-01-02T14:22:14+08:00",
           "translationLastCommit": "170ee817",
           "translationLastModified": "2026-12-09T12:04:34+08:00",
           "inferred": false,
-          "footnoteDefs": 20,
-          "bytes": 25382,
+          "footnoteDefs": 21,
+          "bytes": 25815,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "footnote-loss (21→20)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "hi": {
           "path": "hi/Society/typhoon-day.md",
@@ -153995,8 +153995,8 @@
           "sourceContentHash": "sha256:4a574a082cebf5f4",
           "sourceBodyHash": "sha256:4ffdf0aadf293922",
           "translatedAt": "2027-01-02T14:21:10+08:00",
-          "translationLastCommit": "1e037d1a",
-          "translationLastModified": "2026-12-31T08:57:11+08:00",
+          "translationLastCommit": "b2dbdd0f",
+          "translationLastModified": "2027-01-02T18:39:25+08:00",
           "inferred": false,
           "footnoteDefs": 11,
           "bytes": 28078,
