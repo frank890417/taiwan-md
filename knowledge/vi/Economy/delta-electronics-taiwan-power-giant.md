@@ -1,207 +1,323 @@
 ---
-title: 'Tập đoàn Đài Loan: Delta Electronics'
-description: 'Sinh viên lưu vong rời Phúc Kiến từ năm 13 tuổi, đến Đài Loan với cậu vào năm 1971 và thành lập công ty với vốn 30 vạn; Delta Electronics đã phát triển từ linh kiện TV trở thành nhà cung cấp nguồn điện lớn nhất toàn cầu, và tên của người sáng lập còn bay lên vũ trụ.'
+title: 'Doanh nghiệp Đài Loan: Delta Electronics'
+description: 'Trong thời kỳ tiêu thụ điện năng tại Đài Loan tăng trưởng nhanh chóng và thường xuyên xảy ra tình trạng mất điện, ông Trịnh Sùng Hoa (Zheng Chonghua) đã gọi điện phàn nàn với công ty điện lực. Sau đó, khi ngồi tại nhà suy ngẫm, ông quyết định sản xuất các bộ nguồn tiết kiệm điện hơn. Delta Electronics bắt đầu sản xuất nguồn xung từ năm 1983, biến việc tiết kiệm năng lượng thành một hoạt động kinh doanh toàn cầu, đồng thời thu phí carbon 300 USD trên mỗi tấn đối với các đơn vị kinh doanh nội bộ của mình. Hơn bốn mươi năm sau, các trung tâm dữ liệu AI đang tranh nhau đặt hàng bộ nguồn của hãng, giúp doanh thu năm 2025 lập kỷ lục mới; trong khi lượng phát thải tại các cơ sở của Delta đã giảm 67% so với năm 2021, thì lượng phát thải trên toàn chuỗi giá trị lại tăng thêm 46%.'
 date: 2026-03-22
+image: '/article-images/economy/delta-electronics-dps-350fb-power-supply.webp'
+imageCredit: 'Raimond Spekking / Wikimedia Commons'
+imageLicense: 'CC BY-SA 4.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:Delta_Electronics_DPS-350FB_A-2094.jpg'
 category: 'Economy'
 tags:
   [
     'Kinh tế',
     'Doanh nghiệp',
-    'Quản lý năng lượng',
-    'Công nghệ xanh',
+    'Quản lý nguồn điện',
+    'Công nghệ năng lượng xanh',
     'Tự động hóa công nghiệp',
     'ESG',
   ]
 subcategory: '企業列傳'
 author: 'Taiwan.md'
 featured: true
-lastVerified: 2026-03-22
+lastVerified: 2026-12-25
 lastHumanReview: false
+researchReport: 'reports/research/2026-12/b3-07.md'
 readingTime: 15
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Economy/台灣企業：台達電子.md'
-sourceCommitSha: 'b1a5fea0'
-sourceContentHash: 'sha256:0c0aec93dc48d894'
-sourceBodyHash: 'sha256:85c567c76ec730ad'
-translatedAt: '2026-10-04T06:36:38+08:00'
+sourceCommitSha: '16303b2ca8'
+sourceContentHash: 'sha256:bcfbb8b3b2ae3c64'
+sourceBodyHash: 'sha256:a85a4d4e46cd8c85'
+translatedAt: '2027-01-02T09:11:39.307205+00:00'
+translatedBy: 'ollama:gemma4:26b'
 ---
 
-> **Tóm tắt 30 giây:** Năm 1971, một sinh viên lưu vong rời bỏ cha mẹ ở Phúc Kiến khi mới 13 tuổi và đến Đài Loan cùng cậu; người này đã gây quỹ 30 vạn để thành lập Delta Electronics tại Tân Trang.
-> Sản xuất nguồn điện chuyển mạch vào năm 1983, trở thành nhà cung cấp nguồn điện lớn nhất toàn cầu vào giữa những năm 1990, với doanh thu 554,9 tỷ NTD vào năm 2025.
-> Tên của ông cũng bay lên vũ trụ: tiểu hành tinh 168126 được đặt tên là "Trịnh Sùng Hoa" (Chengbruce).
+> **Tóm tắt trong 30 giây:** Delta Electronics bắt đầu hoạt động từ năm 1971 tại một ngôi nhà nhỏ ở Tân Trang (Xinzhuang), chuyên sản xuất linh kiện tivi. Năm 1983, do tình trạng mất điện thường xuyên xảy ra tại Đài Loan, người sáng lập Trịnh Sùng Hoa (Cheng Chih-hua) đã bắt đầu sản xuất bộ nguồn xung (switching power supply) tiết kiệm điện hơn.
+> Hơn bốn mươi năm sau, lĩnh vực kinh doanh tiết kiệm điện này đã gặp gỡ làn sóng trung tâm dữ liệu AI, giúp doanh thu năm 2025 đạt mức kỷ lục 554,89 tỷ Đài tệ.
+> Mặc dù Delta đã giảm thiểu được lượng phát thải carbon tại các cơ sở của mình, nhưng lượng phát thải trên toàn chuỗi giá trị lại tăng 46% so với năm 2021. Bài viết này nói về cách một công ty tìm ra những người sẵn sàng chi trả cho việc tiết kiệm điện, cũng như những thách thức nảy sinh khi quy mô tiết kiệm điện được mở rộng.
+>
+> Có một ngày, ông Trịnh Sùng Hoa ngồi tại nhà và tự hỏi tại sao tình trạng mất điện lại thường xuyên xảy ra ở Đài Loan như vậy. Những năm đó, sức mua của người dân tăng cao, tivi, tủ lạnh, máy giặt và điều hòa bán rất chạy khiến hệ thống cung cấp điện không chịu nổi, ông thậm chí đã từng gọi điện phàn nàn với công ty điện lực[^1].
+>
+> Sau khi phàn nàn, ông quyết định tự mình hành động. Ông nhớ lại rằng, ngày hôm đó khi ở nhà, ông đã nghĩ: "Nên làm ra một số sản phẩm để thay đổi hiện trạng này", và thế là ông bắt đầu nghiên cứu bộ nguồn, trước tiên tìm kiếm một vài khách hàng nhỏ để dùng thử, rồi dần dần phát triển lên[^1].
+>
+> Công ty của ông, Delta Electronics, khởi nghiệp từ các cuộn cảm tivi và máy biến áp trung gian[^2]. Năm 1983, Delta bắt đầu sản xuất bộ nguồn xung, giúp doanh thu năm đó tăng trưởng 87,5%[^3]. Sự không hài lòng của một người dùng điện đối với việc mất điện, sau này đã phát triển thành một ngành kinh doanh nguồn điện tầm cỡ thế giới.
 
-Vào ngày 4 tháng 4 năm 1971, tại thị trấn Tân Trang, huyện Đài Bắc, Trịnh Sùng Hoa, người đã ngoài ba mươi tuổi, rời công ty điện tử chính xác Mỹ (TRW), gây quỹ 30 vạn để thành lập Delta, với chỉ 15 nhân viên sáng lập, sản xuất cuộn dây TV và máy biến áp trung tuần[^1]. Nhà xưởng là căn nhà nhỏ do cha của người trẻ chuẩn bị đi du học ở nước ngoài để lại; ông này yêu cầu anh trả tiền thuê nhà vào cuối tháng mà không nhận cọc[^2]. Người trẻ này, người đã rời xa cha mẹ vì nội chiến Quốc-Cộng và đến Đài Loan với cậu như một sinh viên lưu vong khi mới 13 tuổi[^3], lúc đó còn chưa biết mình đang khởi động một công ty sẽ thay đổi ngành điện lực.
+## Quảng cáo nhà xưởng trên cột điện
 
-55 năm sau, từ nguồn điện cho máy chủ của máy tính cá nhân, trung tâm dữ liệu đám mây, đến các bộ phận hệ thống truyền động xe điện, Delta Electronics đã âm thầm trở thành "cơ sở hạ tầng vô hình" của cuộc sống số hiện đại.
+Năm 13 tuổi, Trịnh Sùng Hoa (Trịnh Chong-hua) phải rời xa cha mẹ do cuộc Nội chiến Trung Quốc, theo cậu mình từ Phúc Kiến đến Đài Loan và trở thành một học sinh lưu vong[^4]. Năm 1959, ông tốt nghiệp khoa Điện - Điện tử tại Đại học Thành Công[^5], bắt đầu làm việc tại hãng hàng không Asia Airways ở Đài Nam để sửa chữa đồng hồ đo máy bay, sau đó gia nhập nhà máy của tập đoàn TRW (một công ty điện tử chính xác của Mỹ) tại Thụ Lâm. Ông thăng tiến dần và trở thành giám đốc quản lý chất lượng cao nhất tại ba nhà máy của tập đoàn này[^6].
 
-**Nhưng điều đáng kinh ngạc nhất trong câu chuyện này không phải là con số doanh thu, mà là cách một người biến "bảo vệ môi trường" từ khẩu hiệu đạo đức thành năng lực cạnh tranh thương mại.**
+![Chân dung bán thân của người sáng lập Delta Electronics, Trịnh Sùng Hoa](/article-images/economy/delta-electronics-founder-bruce-cheng-2014.webp)
+_Người sáng lập Delta Electronics, Trịnh Sùng Hoa, chụp vào tháng 9 năm 2014. Photo: [SSR2000 / Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Taiwanese_Entrepreneur_Bruce_Cheng,_the_founder_of_Delta_Electronics,_Inc..JPG), CC BY-SA 4.0_
 
-## Doanh nhân Đài Loan trên vũ trụ
+Ông có hai điều không thể chấp nhận được tại công ty Mỹ này. Điều thứ nhất là cắt giảm nhân sự. Các tổng giám đốc do phía Mỹ cử sang thay đổi rất thường xuyên, hễ sau đó lượng đơn hàng giảm xuống là họ lập tức tiến hành sa thải quy mô lớn, từ công nhân vận hành cho đến giám đốc quản lý chất lượng đều không tránh khỏi[^6].
 
-Vào ngày 1 tháng 4 năm 2006, đài thiên văn Lộc Lâm của Đại học Trung ương Đài Loan đã phát hiện ra một tiểu hành tinh mang số 168126. Tiểu hành tinh này được chính thức đặt tên là "Trịnh Sùng Hoa" (Chengbruce) vào năm 2008[^4]—nó sẽ bay mãi trong vũ trụ, mang theo tên của một doanh nhân Đài Loan.
+Điều thứ hai là nước thải. Khi đi tu nghiệp tại Mỹ, ông thấy các nhà máy ở Mỹ tích trữ nước thải xi mạ trong những bể lớn, cứ vài giờ lại thêm hóa chất để xử lý và phải kiểm tra kỹ lưỡng nhiều lần trước khi xả ra môi trường. Sau khi kết thúc khóa học trở về Thụ Lâm, ông phát hiện nước thải tại nhà máy ở Đài Loan chảy thẳng xuống các ruộng lúa gần đó mà không hề qua xử lý[^7]. Khi ông đi hỏi sếp người Mỹ, đối phương trả lời: "Vì luật pháp của các anh không quy định, nên công ty không lập ngân sách, không có tiền để làm những việc này."[^8]
 
-Đây không phải là sự phù phiếm mua bằng tiền. Trịnh Sùng Hoa đã tài trợ cho dự án kính thiên văn hai mét của đài thiên văn Lộc Lâm, xây dựng lại đài thiên văn tại Khoa khoa học Đại học Trung ương và thành lập "Hội thảo Thiên văn học trẻ Delta Electronics". Trong "Năm Thiên văn toàn cầu" năm 2009, ông còn giữ vai trò "Đại sứ bầu trời"[^5].
+Đêm đó Trịnh Sùng Hoa mất ngủ. Ngày hôm sau, ông nói với vị tổng giám đốc người nước ngoài rằng nếu xảy ra tai nạn chết người, người chịu trách nhiệm sẽ bị kết án rất nặng. Vị tổng giám đốc mặt cắt không còn giọt máu, bảo ông hãy "mau chóng chi tiền mà làm đi!". Ông đã tìm đến một công ty điện nước, dùng những phương pháp thủ công để xây dựng nên hệ thống xử lý nước thải[^7]. Ông chia sẻ rằng, kể từ khi bắt đầu khởi nghiệp sau này, ông luôn tự nhủ: "Ít nhất, bản thân mình phải làm thật tốt!"[^8]
 
-Tại sao một nhà sản xuất nguồn điện lại đầu tư vào khoa học cơ bản? Trịnh Sùng Hoa nói rằng ông yêu thiên văn và bị bầu trời bao la cảm động: "So với vũ trụ, con người thật quá nhỏ bé."[^5]
+Địa điểm khởi nghiệp đến một cách tình cờ. Vào một ngày Chủ nhật nọ, khi đi xem nhà máy tăng ca, ông nhìn thấy mẩu quảng cáo cho thuê nhà xưởng trên một cột điện. Vì tò mò nên ông đã đi hỏi và tình cờ gặp một thanh niên đang chuẩn bị ra nước ngoài du học. Căn nhà nhỏ nhắn, vừa vặn để mở một xưởng sản xuất nhỏ. Đối phương nói rằng chỉ cần trả tiền thuê nhà vào cuối mỗi tháng, không cần đặt cọc[^9]. Hai người họ "chỉ dùng một tờ giấy cũ để ký hợp đồng"[^10].
 
-> **📝 Ghi chú của biên tập viên**
-> Tiểu hành tinh "Trịnh Sùng Hoa" quay quanh Mặt Trời khoảng 1.510 ngày, tức khoảng 4,1 năm[^4]. Lý do đặt tên là vì ông đã bảo vệ môi trường tự nhiên bằng công nghệ tiết kiệm năng lượng và các bài giảng công khai, đồng thời thúc đẩy giáo dục đại học của Đài Loan.
-> Tư duy dài hạn này giải thích tại sao Delta có thể duy trì vị thế dẫn đầu về đổi mới công nghệ trong nửa thế kỷ.
+Năm 1971, Trịnh Sùng Hoa huy động số vốn NT$300.000, thành lập Delta tại đường Dân An, Tân Trang với 15 nhân viên. Khách hàng đầu tiên là Tatung, hợp tác sản xuất các dòng tivi đen trắng do người dân trong nước tự thiết kế và phát triển, đạt doanh số hàng triệu chiếc trong vòng 5 năm[^2].
 
-## Từ linh kiện TV đến người quản lý điện trong kỷ nguyên AI
+## Từ chiếc hộp lớn trở thành ổ bánh mì nhỏ
 
-Câu chuyện quay trở lại nhà máy Tân Trang. Khi Delta được thành lập vào năm 1971, họ chủ yếu sản xuất cuộn dây TV và máy biến áp trung tuần—các linh kiện của thời kỳ TV đen trắng. Trịnh Sùng Hoa đã học kỹ thuật tại Khoa Điện tử Đại học Thành Công, từng là kỹ sư thiết bị hàng không vũ trụ tại Hãng hàng không Châu Á, sau đó làm kỹ sư tại công ty Mỹ TRW[^3].
+Công việc của bộ nguồn (power supply) rất đơn giản: chuyển đổi dòng điện từ ổ cắm trên tường thành dòng điện mà máy móc có thể tiêu thụ được. Quá trình biến đổi này chắc chắn sẽ có tổn thất, và phần năng lượng bị mất đi đó sẽ chuyển hóa thành nhiệt năng.
 
-Điều thực sự thay đổi vận mệnh của Delta là **sự ra mắt sản xuất nguồn điện chuyển mạch (nguồn điện switching) vào năm 1983**[^6]. Trịnh Sùng Hoa hồi tưởng lại rằng lúc đó TV, tủ lạnh, máy giặt, điều hòa bán rất chạy, hệ thống cấp điện ở Đài Loan không chịu nổi và thường xuyên bị mất điện; ông ngồi ở nhà nghĩ nên làm ra sản phẩm nào để thay đổi hiện tượng này, và bắt đầu nghiên cứu bộ nguồn[^7].
+Các bộ nguồn tuyến tính (linear power supply) kiểu cũ có cấu tạo đơn giản, chi phí thấp và khó hỏng, nhưng nhược điểm là muốn đầu ra công suất lớn hơn thì phải sử dụng lõi sắt lớn hơn và nhiều hơn. Ngược lại, bộ nguồn xung (switching power supply) dựa vào việc chuyển mạch tốc độ cao của các linh kiện điện tử để biến áp; tuy cấu tạo phức tạp và chi phí cao hơn, nhưng với cùng một mức công suất đầu ra, chúng có kích thước nhỏ hơn và hiệu suất chuyển đổi cao hơn[^11].
 
-Nguồn điện chuyển mạch có kích thước nhỏ gọn và hiệu suất cao. Nguồn điện Delta giao cho máy tính Apple lần đầu tiên đạt hiệu suất chuyển đổi năng lượng là 65%, sau đó nguồn điện máy chủ đã đạt tới 96%[^8]. Khi máy tính cá nhân nổi lên, Delta đã đứng đúng trên làn gió này.
+Trịnh Sùng Hoa (T.C. Cheng) chú trọng vào hiệu suất: Vào những năm 1970 và 1980, lượng điện tiêu thụ hàng năm của Đài Loan tăng trưởng trung bình 7%, khiến nguồn cung điện năng trở nên căng thẳng. Ý tưởng của ông là việc cải thiện hệ thống truyền tải và phân phối điện, cũng như khuyến khích các hộ gia đình và nhà máy sử dụng thiết bị điện hiệu suất cao, sẽ nhanh chóng và kinh tế hơn so với việc xây dựng thêm các nhà máy điện[^3].
 
-**Báo Kim Chuẩn (Jin Quan) năm 2004 đưa tin rằng, vào năm 1996, Delta đã là nhà cung cấp nguồn điện lớn nhất toàn cầu**[^9].
+Tuy nhiên, khách hàng lại quan tâm đến một vấn đề khác. Vào thời điểm đó, máy tính cá nhân đang có xu hướng trở nên nhẹ hơn, tiết kiệm không gian hơn và cần giải quyết vấn đề tản nhiệt, vì vậy họ đang có kế hoạch chuyển sang dùng bộ nguồn xung[^3]. Lý tưởng về tiết kiệm điện và nhu cầu của các nhà sản xuất máy tính tình cờ lại cùng hướng về một loại linh kiện. Thập kỷ thứ hai của Delta đã chuyển dịch từ thị trường tivi sang thị trường máy tính, với khách hàng trải dài khắp các tập đoàn máy tính lớn trên thế giới, đạt mức tăng trưởng trung bình 43% mỗi năm[^12]. Năm 1988, doanh thu vượt mốc 100 triệu USD và cùng năm đó công ty chính thức niêm yết cổ phiếu[^13]. Trịnh Sùng Hoa mô tả rằng, các bộ nguồn trước đây giống như một chiếc hộp lớn, sau đó trở thành một ổ bánh mì nhỏ, và ngày càng được làm nhỏ hơn nữa[^14].
 
-Sứ mệnh kinh doanh "Bảo vệ môi trường, tiết kiệm năng lượng, yêu Trái đất" được đặt ra cùng lúc với quyết định đầu tư vào nguồn điện chuyển mạch của Trịnh Sùng Hoa; khi sản phẩm nguồn điện chuyển mạch của Delta bắt đầu cung cấp vào năm 1983, đến năm 2000, hiệu suất của tất cả các sản phẩm nguồn điện đều vượt quá 90%[^10]. Trong thời đại mà khái niệm ESG chưa phổ biến, việc đưa tiết kiệm năng lượng vào sứ mệnh kinh doanh có vẻ như là không chuyên nghiệp.
+Hiệu suất cứ thế tăng dần theo từng nấc thang. Một bài báo đưa tin về bài diễn thuyết của Trịnh Sùng Hoa năm 2016 cho biết, bộ nguồn xung mà Delta sản xuất năm 1983 có hiệu suất là 65%, đến năm 2000 đã nâng lên mức 90%[^15]. Đến năm 2025, một mẫu nguồn máy chủ công suất 5.500W của Delta đã đạt được chứng nhận "Ruby" — cấp độ cao nhất mới được thiết lập bởi 80 PLUS. Theo thông tin từ Delta công bố tại Hội chợ Công nghiệp Hannover, đây là sản phẩm đầu tiên trên thế giới đạt mức này, với hiệu suất đỉnh cao lên tới 97,5%[^16]. Tính theo cách đơn giản nhất, nếu đưa vào 100 độ điện, thì mẫu đời cũ sẽ mất đi 35 độ, trong khi mẫu mới này chỉ mất 2,5 độ trong điều kiện tối ưu.
 
-Nhìn lại nhiều thập kỷ sau, đây là chiến lược sáng suốt nhất của Delta.
+Delta cũng tìm kiếm công nghệ tại các trường đại học. Năm 1987, Trịnh Sùng Hoa đã quen biết với Lý Trạch Nguyên (Fred C. Lee) từ Trung tâm Điện tử Công suất của Viện Công nghệ Virginia (Virginia Tech). Lý Trạch Nguyên nhớ lại rằng Trịnh Sùng Hoa rất kiên trì và luôn muốn hợp tác. Hai người là cựu sinh viên khoa Điện của Đại học Thành Công[^5][^17]. Lý Trạch Nguyên đã thành lập trung tâm này tại Virginia Tech vào năm 1983[^17]. Đến năm 1989, phòng thí nghiệm điện tử công suất của Delta đã được thành lập tại khu khoa học của trường đại học này[^18].
 
-## Đế chế nguồn điện vô hình nhưng hiện hữu khắp nơi
+Về việc Delta vươn lên vị trí số một thế giới vào năm nào thì vẫn còn những ý kiến khác nhau. Tạp chí 《今周刊》 (Next Magazine) viết vào năm 2004 rằng, ngay từ năm 1996, công ty đã là nhà sản xuất bộ nguồn lớn nhất toàn cầu[^12]. Trong khi đó, một báo cáo của 《環球企業家》 (Global Entrepreneur) năm 2013 lại tính mốc thời gian bắt đầu từ năm 2002[^19].
 
-Delta Electronics ngày nay là một đế chế thương mại quy mô nào?
+Cũng trong bài viết của 《今周刊》, sự trì trệ của Delta vào thời điểm đó cũng được đề cập: Trong thập kỷ thứ ba, khi chuyển hướng sang mảng màn hình hiển thị, tốc độ tăng trưởng của công ty chậm hơn nhiều so với các đối thủ cùng ngành. Bài báo chỉ trích Trịnh Sùng Hoa vì quá thận trọng và bảo thủ trong mọi việc, chỉ lo giữ vững địa bàn hiện có mà không mở rộng quy mô thị trường, dẫn đến việc rất khó giữ chân được các nhân tài chuyên môn[^20].
 
-Năm 2025, doanh thu toàn năm của Delta đạt 554,9 tỷ NTD, tăng 31,76%, lập kỷ lục mới[^11]. Trang web chính thức của Delta liệt kê quy mô với 165 cơ sở vận hành, 55 cơ sở sản xuất và 73 trung tâm nghiên cứu phát triển[^12].
+## Sợi dây điện trong máy chơi game
 
-| Quý 4 năm 2025                      | Cả năm 2025            |
-| :---------------------------------- | :--------------------- |
-| Doanh thu 161,6 tỷ NTD (kỷ lục mới) | Doanh thu 554,9 tỷ NTD |
-| Tăng trưởng 41,51%                  | Tăng trưởng 31,76%     |
+Để bảo vệ môi trường trở thành một công việc kinh doanh, trước hết phải có khách hàng sẵn sàng đặt hàng cho nó. Và khách hàng mà Delta Electronics đã chờ đợi được chính là Sony của Nhật Bản.
 
-Điều đáng kinh ngạc hơn là sự thay đổi do làn sóng AI mang lại: trong ba quý đầu năm 2025, các sản phẩm nguồn điện liên quan đến AI chiếm 23% tổng doanh thu của Delta, tăng gấp sáu lần so với năm trước; nguồn điện cho máy chủ AI chiếm khoảng một nửa doanh thu nguồn điện máy chủ của Delta[^11].
+Năm 2000, Sony yêu cầu Delta thiết kế một loại máy biến áp, và chỉ sau khi quá trình kiểm chứng hoàn tất, họ mới yêu cầu chuyển sang sử dụng thiếc hàn không chì. Trịnh Sùng Hoa (Trịnh Chonghua) cho biết, Delta đã sử dụng loại này từ lâu, hơn nữa nhà cung cấp mà ông chọn cũng giống hệt như Sony. Sony vô cùng kinh ngạc và đã giao nốt một nửa số đơn hàng còn lại cho Delta[^21]. Vào thời điểm đó, chi phí của thiếc hàn không chì cao gấp mười lần so với loại có chì, và chính Trịnh Sùng Hoa là người đã kiên quyết yêu cầu chuyển đổi trước một dây chuyền sản xuất trong nội bộ công ty[^22].
+
+Năm kế tiếp, tức là vào mùa cao điểm xuất hàng trước kỳ nghỉ Giáng sinh năm 2001, chính phủ Hà Lan đã phát hiện một lượng nhỏ kim loại nặng cadmium bất hợp pháp trong dây điện của bộ điều khiển máy chơi game PlayStation thuộc sở hữu của Sony. Sony đã ráo riết tìm kiếm các nhà cung cấp linh kiện không độc hại, và kết quả là họ phát hiện ra chỉ có Delta mới có thể cung cấp được. Năm 2002, Sony đã đặt một đơn hàng trị giá 40 triệu USD[^23].
+
+> **✦** 「Mọi công nghệ xanh mới đều cần những kẻ ngốc kiên trì thúc đẩy, vậy thì tôi thà làm kẻ ngốc còn hơn.」 (Trịnh Sùng Hoa, phỏng vấn tạp chí 《Vision》 năm 2005) [^22]
+
+Vị Chủ tịch tự nhận mình là kẻ ngốc này rất giỏi tính toán về điện năng. Có một lần tại sân bay, ông tình cờ gặp lại một người bạn học đại học đang làm việc tại hãng Kỹ thuật (Applied Materials). Chỉ sau vài câu hỏi thăm xã giao, ông đã bắt đầu quảng bá về bóng đèn tiết kiệm năng lượng và thực hiện phép tính ngay tại chỗ cho đối phương thấy: Nếu toàn bộ người dân Đài Loan đều chuyển sang dùng bóng đèn tiết kiệm năng lượng, ít nhất có thể giảm bớt việc xây dựng một nhà máy điện hạt nhân[^24].
+
+Sau này, ông đã áp dụng cách tính tương tự vào chính sản phẩm của công ty mình. Năm 2006, ông chia sẻ với tạp chí 《今周刊》 (Next Magazine): 「Mỗi năm chúng tôi bán ra 160 triệu bộ nguồn. Nếu mỗi năm nâng cao hiệu suất chuyển đổi thêm 1%, lượng điện tiết kiệm được trong một năm có thể giúp thế giới giảm bớt từ hai đến ba nhà máy điện hạt nhân, đó chính là đóng góp của chúng tôi cho toàn thế giới.」[^25]
+
+Đây là con số ước tính của riêng ông, dù lý lẽ rất rõ ràng: lượng điện tiết kiệm được từ một bộ nguồn là rất nhỏ, nhưng khi nhân với 160 triệu bộ, nó sẽ trở thành một con số ở quy mô nhà máy điện. Năm 2008, tạp chí 《今周刊》 cũng từng thực hiện một phép tính: Trong năm trước đó, Delta đã sản xuất 180 triệu bộ nguồn, giúp tiết kiệm được 3,65 tỷ kWh điện mỗi năm[^26].
+
+Năm 2008, giới thiên văn học quốc tế đã đặt tên cho một tiểu hành tinh là Chengbruce, mã số 168126, do Đài thiên văn Lộc Lâm phát hiện vào năm 2006. Lý do đặt tên được ghi nhận là vì ông đã sử dụng các công nghệ tiết kiệm năng lượng và các bài diễn thuyết công khai để bảo vệ môi trường tự nhiên[^27].
+
+## Nhà xưởng với chi phí 55.000 Đài tệ mỗi ping
+
+Quy tắc tiết kiệm điện cũng được ông Trịnh Sùng Hoa (Morse Chang) áp dụng ngay tại chính những ngôi nhà của mình. Từ năm 2004, ông quy định tất cả các nhà xưởng mới xây dựng của tập đoàn đều phải được thiết kế theo các chỉ số công trình xanh[^28]. Để chuẩn bị cho nhà máy mới tại Khu khoa học Nam Đài (Southern Taiwan Science Park), ông đã dẫn dắt các quản lý cấp cao đi khảo sát tại Thái Lan và nhiều nơi khác[^29].
+
+Năm 2006, nhà máy tại Đài Nam đã giành được chứng nhận "Công trình xanh cấp độ Vàng" đầu tiên trên toàn Đài Loan, vượt qua tất cả chín chỉ số đánh giá, giúp tiết kiệm tổng cộng 31% năng lượng và giảm một nửa lượng nước sử dụng hàng ngày. Chi phí xây dựng là 55.000 Đài tệ mỗi ping, cao hơn khoảng 10% so với mức 50.000 Đài tệ của các tòa nhà thông thường[^28].
+
+Tính đến năm 2016, Delta đã xây dựng được 22 tòa nhà xanh[^30]. Các công trình cũ cũng được cải tạo tương tự; sau khi trụ sở chính toàn cầu tại tòa nhà Thụy Quang (Ruiguang) điều chỉnh hệ thống chiếu sáng, điều hòa không khí và hệ thống tái tạo năng lượng của thang máy, chi phí tiền điện đã giảm xuống còn một nửa[^30]. Khi nói về thành tích tiết kiệm năng lượng của tập đoàn vào năm 2017, ông Trịnh Sùng Hoa cho biết ngay cả chính người nhà của mình cũng không tin: "Họ mang hóa đơn tiền điện đến cho tôi xem, và thực sự là đã làm được điều đó."[^31]
+
+Việc thử nghiệm và chạy thử (burn-in) các sản phẩm nguồn điện cũng tiêu tốn rất nhiều điện năng. Delta đã tự thiết kế một hệ thống thu hồi năng lượng riêng, giúp có thể tái thu hồi hơn 95% lượng điện sử dụng vào năm 2016[^32].
+
+## 300 USD mỗi tấn, thu về hàng tháng
+
+Nhà máy có thể xây dựng từng tòa một, nhưng để các đơn vị kinh doanh phân tán khắp thế giới có thể giảm phát thải carbon hàng ngày, cần phải có một phương pháp khác. Cách làm của Delta là biến lượng phát thải carbon thành một khoản tiền trong báo cáo của các cấp quản lý.
+
+Ban đầu, Delta đã thử nghiệm một phiên bản không thu tiền thật. Từ năm 2014, tham chiếu thị trường carbon và quy định tại các khu vực khác nhau, công ty đã từng bước thiết lập "giá bóng" (shadow price) cho lượng phát thải carbon ở mỗi vùng để làm căn cứ khi đưa ra quyết định giảm phát thải. Đến năm 2017, mức giá này được thống nhất trên toàn cầu là 50 USD mỗi tấn[^33].
+
+Từ năm 2021, công ty bắt đầu thu tiền thật với mức giá đồng nhất trên toàn cầu là 300 USD mỗi tấn[^34]. Cùng năm đó, mức phí carbon mà Cục Bảo vệ Môi trường Đài Loan đang hoạch định chỉ là 100 TWD mỗi tấn, trong khi mức giá tự quy định của Delta sau khi quy đổi đã vượt quá NT$8,300[^35]. Chủ tịch Hội đồng quản trị đương nhiệm khi đó là ông Hải Anh Tuấn (Hai Ying-chun) tiết lộ rằng mức giá này thực tế là khá đắt, mục đích là để các đơn vị kinh doanh cảm thấy "đau", đồng thời tích lũy đủ nguồn vốn để thực hiện các nghiên cứu quy mô lớn hơn[^36].
+
+Phương pháp gây ra sự "đau đớn" này rất cụ thể: phí carbon được ghi trực tiếp vào báo cáo quản lý hàng tháng và gắn liền với chỉ số hiệu quả công việc (KPI) của những người đứng đầu các tập đoàn kinh doanh[^37]. Số tiền thu được sẽ được đưa vào một quỹ chuyên dụng, sau đó các nhà máy sẽ lập đề án để xin cấp vốn nhằm sử dụng cho điện tái tạo, tiết kiệm năng lượng và nghiên cứu phát triển carbon thấp[^34]. Mỗi năm có khoảng 500 đề án như vậy[^38].
+
+Năm 2022 là năm đầu tiên hệ thống này được triển khai đầy đủ, lượng phát thải trực tiếp và gián tiếp tại các địa điểm toàn cầu của Delta đã giảm 13,5% so với năm 2021. Đến năm 2023, con số này giảm 39% so với năm 2021. Chỉ riêng trong năm 2023, công ty đã thực hiện 410 phương án tiết kiệm năng lượng, trong đó có 377 phương án sử dụng quỹ phí carbon, giúp tiết kiệm được hơn 48 triệu kWh điện[^39].
+
+Có những phương án trông rất khiêm tốn, ví dụ như tại các nhà máy, ký túc xá và tòa nhà văn phòng, Delta vốn đã lắp đèn LED 18W, nhưng họ dùng quỹ phí carbon để thay thế bằng loại đèn 11W có độ sáng tương đương. Tổng cộng đã thay được 152.000 bóng đèn, giúp tiết kiệm trung bình 6,588 triệu kWh mỗi năm. Tại các nhà máy ở Trung Quốc đại lục, công ty cũng cải tạo thêm 120 quạt gió, giúp tiết kiệm thêm 648.000 kWh mỗi năm[^40]. Chỉ chênh lệch 7W mỗi bóng đèn, nhưng khi thay thế tới 150.000 bóng, con số tiết kiệm được lên đến hàng triệu kWh.
+
+> **📝 Ghi chú của người biên tập**
+> Điểm thông minh của hệ thống này nằm ở trình tự: đơn vị phát thải phải trả tiền trước, sau đó mới dùng các đề án để xin lại tiền. Tiết kiệm điện từ một đức tính tốt đã trở thành một khoản ngân sách có thể tranh thủ được; các giám đốc nhà máy không nhất thiết phải là những người hoạt động vì môi trường, họ vẫn có lý do chính đáng để thay thế một chiếc quạt gió cũ.
+
+Delta cũng đã công bố gia nhập RE100 vào năm 2021, cam kết sử dụng 100% năng lượng tái tạo tại tất cả các địa điểm trên toàn cầu vào năm 2030. Đây là doanh nghiệp đầu tiên trong ngành sản xuất công nghệ cao tại Đài Loan đặt thời hạn mục tiêu vào năm 2030[^41].
+
+## Những mảng kinh doanh xanh thua lỗ
+
+Không phải mọi sản phẩm tiết kiệm năng lượng đều mang lại lợi nhuận, và năng lượng mặt trời đã từng khiến Delta Electronics chịu tổn thất nặng nề.
+
+Năm 2004, Delta đầu tư thành lập Wang Neng Solar để sản xuất pin năng lượng mặt trời[^42]. Hệ thống năng lượng mặt trời công suất 1MW lắp đặt trên mái nhà thi đấu chính của Đại hội Thể thao Thế giới Kaohsiung (World Games) cũng do Delta đảm nhận xây dựng[^43], với 8.844 tấm pin năng lượng mặt trời được trải trên mái nhà theo thiết kế của kiến trúc sư Toyo Ito[^44]. Trịnh Sùng Hoa (Morris Chang) cho biết, chỉ sau chín tháng vận hành, hệ thống đã đạt mức sản lượng điện là 1,1 triệu kWh như thỏa thuận trong hợp đồng một năm[^42].
+
+![Cấu trúc mái nhà thi đấu chính của Đại hội Thể thao Thế giới Kaohsiung](/article-images/economy/kaohsiung-world-games-stadium-roof-2009.webp)
+_Cấu trúc mái nhà thi đấu chính của Đại hội Thể thao Thế giới Kaohsiung, chụp vào tháng 1 năm 2009. Photo: [Peellden / Wikimedia Commons](https://commons.wikimedia.org/wiki/File:WorkdGame2009_Stadium_roof.jpg), CC BY-SA 3.0_
+
+Tuy nhiên, tình hình kinh tế đã không diễn biến thuận lợi. Năm 2011, Wang Neng chịu khoản lỗ sau thuế là NT$2,5 tỷ; Delta nắm giữ khoảng 60% cổ phần nên đã phải ghi nhận khoản lỗ đầu tư là NT$1,5 tỷ. Trong ba quý đầu năm 2012, công ty tiếp tục lỗ thêm NT$1,279 tỷ, nhưng vào thời điểm đó, Trịnh Sùng Hoa vẫn bày tỏ sự lạc quan và kiên nhẫn chờ đợi thị trường[^45]. Đến cuối tháng 5 năm 2013, Wang Neng đã được sáp nhập vào công ty cùng ngành là Sino-American Solar[^46].
+
+Bài học từ mảng xe điện (EV) lại đến gần hơn. Vào tháng 2 năm 2026, Chủ tịch Hội đồng quản trị Trịnh Bình (Cheng Ping) xác nhận rằng hai khu nhà máy ô tô tại Thái Lan sẽ được thu gọn lại thành một, nhằm dành không gian trống để chuyển sang sản xuất các sản phẩm cho trung tâm dữ liệu và nguồn điện. Mảng kinh doanh xe điện đã lỗ NT$840 triệu trong quý 4 năm 2025, đồng thời công ty cũng ghi nhận thêm khoản giảm giá trị tài sản là NT$1,3 tỷ, bao gồm các hạng mục như tự động hóa tòa nhà và đầu tư linh kiện tại Đức. Ông nói: "Mảng xe điện có thể sẽ chưa khởi sắc trong vòng 1 đến 2 năm tới."[^47]
+
+## Vị khách tiêu thụ điện năng khủng khiếp nhất đã gõ cửa
+
+Khi bàn giao quyền lực vào năm 2012, Trịnh Sùng Hoa (Morris Chang) đã cúi chào sâu và trao micro cho tân Chủ tịch Hội đồng quản trị Hải Anh Tuấn (Hai Ying-chun), cùng tân Tổng giám đốc là con trai cả Trịnh Bình (Cheng Ping)[^48]. Vào thời điểm đó, bài toán nan giải của Delta là lợi nhuận gia công quá mỏng; trong mô hình OEM, dù hiệu suất sản xuất có được nâng cao đến đâu thì biên lợi nhuận gộp vẫn rất thấp[^49]. Ngay từ trước khi nhậm chức, Trịnh Bình đã hoạch định cho Delta của mười năm sau: chuyển mình từ gia công sang thương hiệu riêng, từ linh kiện đơn lẻ tiến tới hệ thống và các giải pháp toàn diện. Năm 2024, khi ông tiếp quản vị trí Chủ tịch, thứ đón chờ ông chính là AI[^50].
+
+Máy chủ AI tiêu thụ điện năng cực kỳ lớn. Sau khi dòng điện được đưa vào máy chủ, nó phải trải qua nhiều tầng hạ áp mới đạt đến mức điện áp mà chip có thể sử dụng; việc giảm thiểu tổn thất trong quá trình này chính là thành quả từ kỹ năng đã được rèn luyện suốt 40 năm của Delta. Tạp chí 《Digital Age》 viết vào năm 2024 rằng, thị phần của Delta trong mảng nguồn máy chủ toàn cầu đạt tới 50%[^51].
+
+| Delta Electronics           | Con số                                     |
+| :-------------------------- | :----------------------------------------- |
+| Doanh thu năm 2025          | NT$ 554,89 tỷ, tăng 31,76% so với cùng kỳ  |
+| Doanh thu nửa đầu năm 2026  | NT$ 342,609 tỷ, tăng 41,02% so với cùng kỳ |
+| Chi phí vốn năm 2025        | NT$ 46,6 tỷ                                |
+| Dự báo chi phí vốn năm 2026 | Vượt NT$ 70 tỷ                             |
+
+_Nguồn dữ liệu: 《Taipei Times》 tháng 1 năm 2026[^52], báo cáo của RECCESSARY về buổi họp báo cáo kết quả kinh doanh quý 2 năm 2026 của Delta[^53]._
+
+Trong ba quý đầu năm 2025, các nguồn điện liên quan đến AI chiếm 23% doanh thu của Delta, gấp sáu lần so với cùng kỳ năm trước[^52]. Đến quý 2 năm 2026, các sản phẩm liên quan đến AI đã chiếm hơn 25% doanh thu[^53]. Việc mở rộng nhà máy cũng theo đó mà tăng tốc. Trịnh Bình cho biết, việc lựa chọn địa điểm và thời gian xây dựng nhà xưởng rất dài, không thể đợi đến khi có đơn hàng mới bắt đầu xây dựng[^53].
+
+![Ngoại quan nhà máy Delta Electronics tại Trung Lịch](/article-images/economy/delta-electronics-zhongli-plant-2021.webp)
+_Nhà máy Delta Electronics tại Trung Lịch, chụp vào tháng 1 năm 2021. Photo: [Tzuhsun Hsu / Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Delta_Zhongli_plants_20210126.jpg), CC BY-SA 2.0_
+
+Bước tiếp theo là thay đổi phương thức cung cấp điện cho các phòng máy. Máy biến áp trạng thái rắn (solid-state transformer) mà Delta trưng bày vào năm 2025 có thể chuyển đổi trực tiếp dòng điện xoay chiều trung thế thành dòng điện một chiều 800V với hiệu suất đạt 98,5%[^54]. Vào tháng 7 năm 2026, Trịnh Bình dự báo rằng các sản phẩm 800V sẽ được sản xuất hàng loạt vào quý 3, và việc xuất xưởng quy mô lớn thực sự sẽ diễn ra vào năm 2027[^53].
+
+Cơ quan Năng lượng Quốc tế (IEA) ước tính nhu cầu điện năng của các trung tâm dữ liệu toàn cầu sẽ tăng hơn gấp đôi vào năm 2030, đạt mức 945 TWh, tương đương với tổng lượng điện tiêu thụ hiện tại của Nhật Bản[^55].
+
+## Tự giảm 67%, nhưng chuỗi giá trị tăng 46%
+
+Vị thế của Delta Electronics trong vấn đề này được thể hiện rất rõ ràng qua các tài liệu công bố của chính tập đoàn, với hai con số đi theo hai hướng hoàn toàn trái ngược nhau.
+
+Năm 2025, lượng phát thải trực tiếp từ điện năng tiêu thụ tại các địa điểm trên toàn cầu của Delta là 70.688 tấn, giảm 67,4% so với năm 2021. Tuy nhiên, ngay câu tiếp theo trong cùng một tài liệu cho biết, lượng phát thải trong chuỗi giá trị là 25,565 triệu tấn, tăng 46,2% so với năm 2021. Tài liệu cũng lưu ý rằng lượng phát thải của năm 2025 hiện vẫn đang trong quá trình xác nhận bởi bên thứ ba, và kết quả sau khi xác nhận sẽ được xem tại 《Báo cáo Bền vững Delta 2025》[^56].
+
+Phần lớn nhất nằm ở phía khách hàng. Trong số 25,565 triệu tấn đó, có 19,49 triệu tấn đến từ "việc sử dụng sản phẩm đã bán", chiếm khoảng ba phần tư[^57]. Sau khi sản phẩm được giao đến tay khách hàng, lượng phát thải trong quá trình sử dụng cũng phải được tính vào chuỗi giá trị của Delta. Tài liệu này chỉ liệt kê các con số phân loại của năm 2025 mà không giải thích rõ loại hình nào đã gây ra phần tăng thêm so với năm 2021, cũng như không nói rõ có bao nhiêu phần là do doanh số bán hàng tăng lên.
+
+Con số tự giảm 67,4% của chính tập đoàn cũng cần phải xem xét cách tính toán; đây là con số theo "phân loại thị trường". Các biện pháp cắt giảm bao gồm lắp đặt điện mặt trời trong nhà máy, ký hợp đồng mua trực tiếp điện tái tạo, và mua thêm khoảng 247 triệu kWh chứng chỉ năng lượng tái tạo[^58]. Nếu tính theo "phân loại khu vực", con số sẽ dựa trên hệ số phát thải trung bình của lưới điện địa phương, nên việc mua bao nhiêu chứng chỉ cũng không ảnh hưởng[^59]. Chuyển sang phân loại theo khu vực, lượng phát thải năm 2025 của Delta là 594.017 tấn, cao hơn mức 515.823 tấn của năm trước đó[^60]. Tổng điện năng tiêu thụ của tập đoàn cũng tăng từ 820 triệu kWh năm 2024 lên 940 triệu kWh, trong khi tỷ trọng điện tái tạo tăng từ 84% lên 91%[^61].
+
+Mục tiêu của Delta là giảm 25% lượng phát thải chuỗi giá trị vào năm 2030 so với năm 2021[^56]. Dựa trên các con số của năm 2025, tập đoàn đang ở cách xa mục tiêu hơn so với thời điểm bắt đầu.
+
+Tuy nhiên, Delta cũng có một con số khác để đưa ra: Trịnh Sùng Hoa (Morris Chang) cho biết từ năm 2010 đến năm 2023, các sản phẩm và giải pháp tiết kiệm năng lượng do Delta cung cấp đã giúp khách hàng toàn cầu tiết kiệm lũy kế khoảng 45,5 tỷ kWh điện[^62]. Câu hỏi ở đây là về lượng điện được sử dụng ít đi, trong khi câu hỏi về phát thải chuỗi giá trị là về tổng lượng phát thải ra. Cả hai câu trả lời đều có thể cùng tồn tại: Khách hàng đã sử dụng ít điện hơn rất nhiều, nhưng tổng lượng phát thải của toàn bộ chuỗi giá trị vẫn tăng lên.
 
 > **⚠️ Quan điểm gây tranh cãi**
-> Một số nhà phân tích cho rằng Delta đang quá phụ thuộc vào làn sóng AI và có thể đối mặt với tình trạng dư thừa công suất khi bong bóng AI vỡ.
-> Nhưng ban quản lý Delta kiên định rằng AI mang lại nhu cầu cơ cấu, chứ không phải sự đầu cơ chu kỳ.
+> Thị trường cũng đang đặt nghi vấn về cái giá phải trả cho việc tiêu thụ năng lượng và nước cao của các trung tâm dữ liệu AI. Phản hồi của Trịnh Bình (Zheng Ping) tại cuộc họp báo cáo kết quả kinh doanh vào tháng 7 năm 2026 là, mặc dù có những ý kiến trái chiều, nhưng sức nóng của đầu tư và xây dựng vẫn không hề giảm bớt[^53]. Delta cũng đang đặt cược vào pin nhiên liệu; dây chuyền sản xuất thử nghiệm cho năm 2026 đã bắt đầu giao hàng, và dây chuyền sản xuất hàng loạt đầu tiên dự kiến sẽ được xây dựng vào năm 2027[^53].
 
-## Cơ hội và thách thức dưới làn sóng AI
+## Lại có người đang bàn về áp lực cung ứng điện
 
-Với sự bùng nổ của ứng dụng trí tuệ nhân tạo, nhu cầu điện năng của các trung tâm dữ liệu toàn cầu tăng đột biến, khiến các gã khổng lồ công nghệ bắt đầu xây dựng các siêu trung tâm dữ liệu tiêu thụ điện tính bằng Gigawatt (GW). Một cơ sở 1 GW hoạt động hết công suất trong cả năm sẽ tiêu thụ 8,76 tỷ kWh mỗi năm.
+Trong buổi họp báo cáo kết quả kinh doanh ngày 30 tháng 7 năm 2026, Trịnh Bình (Zheng Ping) cũng đề cập rằng hiện nay mọi giới đều đang đối mặt với áp lực cung ứng điện, trong đó lưới điện siêu nhỏ (microgrid), tự sản tự tiêu và nhu cầu điện xanh đều là những chủ đề nóng hổi[^53].
 
-**Thách thức nằm ở tốc độ tiến hóa của công nghệ.** Các chip AI thế hệ mới đặt ra những yêu cầu chưa từng có đối với quản lý năng lượng. Delta đang phát triển hệ thống nguồn điện một chiều cao áp 800 volt và hệ thống DC ±400 volt, dự kiến sẽ sản xuất hàng loạt vào nửa cuối năm 2026[^11].
+Hơn bốn mươi năm trước, cha của ông đã gọi điện cho công ty điện lực vì sự cố nhảy aptomat, sau đó quyết định chế tạo một bộ nguồn tiết kiệm điện hơn[^1]. Công việc kinh doanh đó ban đầu lớn lên cùng với máy tính cá nhân, sau đó là máy chủ, và hiện nay là các phòng máy AI.
 
-Theo báo cáo của Đài Bắc Thời báo (Taipei Times), các nhà máy của Delta tại Đài Loan, Thái Lan và Hoa Kỳ đang hoạt động hết công suất; sau khi mở thêm ba nhà máy ở Thái Lan vào cuối năm 2025, họ sẽ tiếp tục mở rộng năng lực trong năm nay[^11].
+Delta Electronics đã chứng minh rằng tiết kiệm điện có thể là một ngành kinh doanh tốt, đồng thời cũng để lại một bài toán chưa có lời giải hoàn chỉnh: Khi mỗi bộ nguồn đều trở nên tiết kiệm điện hơn, làm thế nào để tổng lượng tiêu thụ điện năng cũng giảm xuống? Công ty đã đặt ra thời hạn cho câu trả lời này vào năm 2030; hiện tại đang chậm trễ bao nhiêu, tất cả đều được ghi rõ trong các tài liệu công khai của chính họ[^56].
 
-**Nhưng sức cạnh tranh của Delta không chỉ nằm ở năng lực sản xuất, mà còn ở khả năng tích hợp hệ thống.** Họ không chỉ là nhà cung cấp linh kiện, mà còn là nhà sản xuất hệ thống có thể cung cấp giải pháp hoàn chỉnh. Khi các nhà sản xuất ô tô cần hệ thống truyền động xe điện, Delta có thể cung cấp giải pháp trọn gói từ bộ sạc trên xe đến mô-tơ điều khiển. Khi trung tâm dữ liệu cần cải tạo tiết kiệm năng lượng, Delta có thể cung cấp dịch vụ một cửa từ nguồn điện đến điều hòa không khí.
+**Đọc thêm**:
 
-## Triết lý kinh doanh về tiết kiệm năng lượng: Biến bảo vệ môi trường thành năng lực cạnh tranh
-
-Con số đáng kinh ngạc nhất của Delta không phải là doanh thu, mà là sự đóng góp của họ cho việc tiết kiệm năng lượng toàn cầu. Trịnh Sùng Hoa nói rằng từ năm 2010 đến 2023, các sản phẩm và giải pháp hiệu suất cao do Delta xuất xưởng đã giúp khách hàng toàn cầu tiết kiệm tổng cộng khoảng 45,5 tỷ kWh điện, tương đương với giảm gần 23,84 triệu tấn carbon[^13].
-
-**Điểm mấu chốt là Delta đã biến sự bền vững từ khẩu hiệu thành mô hình kinh doanh.**
-
-Vào tháng 3 năm 2021, Delta công bố tham gia RE100, cam kết sử dụng 100% năng lượng tái tạo tại các cơ sở toàn cầu vào năm 2030, là doanh nghiệp tiên phong trong ngành sản xuất công nghệ cao của Đài Loan thực hiện cam kết này[^14] (TSMC đã tham gia vào năm 2020 và là doanh nghiệp thứ 5 ở Đài Loan[^15]). Việc định giá carbon nội bộ còn bắt đầu sớm hơn: ban đầu sử dụng "giá bóng" không thu phí thực tế vào năm 2014, và từ năm 2021 trở đi đã tính phí carbon nội bộ với mức 300 USD mỗi tấn cho các đơn vị kinh doanh; năm 2022, năm áp dụng trọn vẹn đầu tiên, lượng phát thải trực tiếp và gián tiếp thấp hơn 13,5% so với mức năm 2021, và năm 2023 thấp hơn 39% so với mức năm 2021[^16][^21].
-
-> **📊 Nguồn dữ liệu**
-> Theo báo cáo của CSR@Thiên Hạ, phí carbon thu được cũng được Delta đầu tư vào năng lượng tái tạo.
-> Một công ty con đã nhận hóa đơn phí carbon vào năm 2021 và phát hiện số tiền vượt quá dự kiến, quyết định xin tài trợ hơn 20 triệu USD cho các dự án giảm thiểu carbon, và giảm 38% phát thải trong năm tiếp theo[^16].
-
-Theo ước tính của công ty Energy Innovation, mỗi 1% cải thiện hiệu suất nguồn điện máy chủ có thể giúp tiết kiệm khoảng 1 Megawatt tại mỗi trung tâm dữ liệu[^17]. Đây không phải là lời kêu gọi đạo đức, mà là toán học—trong thời đại chi phí năng lượng toàn cầu tăng cao, tiết kiệm năng lượng chính là năng lực cạnh tranh.
-
-## Sự trỗi dậy của gã khổng lồ sản xuất theo hợp đồng (ODM)
-
-Thách thức lớn nhất của Delta là làm thế nào để cân bằng giữa tư duy gia công và sự đổi mới thương hiệu. Trong giai đoạn 1980-2000, họ chủ yếu là nhà cung cấp ODM cho các tập đoàn đa quốc gia, điều này mang lại đơn hàng ổn định nhưng cũng hạn chế quyền tự quyết về phát triển công nghệ.
-
-Bước ngoặt xảy ra khi bước vào thế kỷ 21. Delta bắt đầu đầu tư mạnh vào thương hiệu riêng "DELTA", đồng thời duy trì hoạt động gia công. Chiến lược hai hướng này giúp họ vừa duy trì dòng tiền, vừa tích lũy giá trị thương hiệu.
-
-Trên thị trường nguồn điện công nghiệp toàn cầu, Delta được xếp ngang hàng với các nhà cung cấp chính như TDK Lambda của Nhật Bản[^18]. Những thành tựu này chứng minh rằng doanh nghiệp Đài Loan không chỉ có thể làm gia công mà còn có thể xây dựng lợi thế thương hiệu trong các lĩnh vực thâm dụng công nghệ.
-
-> **💡 Bạn có biết không**
-> Hệ thống năng lượng mặt trời 1MW trên mái nhà của sân vận động Thế vận hội Cao Hùng năm 2009 do Delta thi công[^1].
-> 8.844 tấm pin mặt trời được lắp đặt trên mái nhà do Itō Toyo (伊東豊雄) thiết kế,
-> là hệ thống phát điện năng lượng mặt trời đơn lẻ có quy mô lớn nhất thế giới vào thời điểm đó[^19].
-
-## Cảm hứng từ một giọt nước thải
-
-Niềm tin bảo vệ môi trường của Trịnh Sùng Hoa bắt nguồn từ một trải nghiệm cá nhân khi làm việc tại TRW trước khi thành lập công ty. Công ty đã cử ông sang Mỹ để đào tạo, và ông phát hiện ra các nhà máy ở Mỹ thu gom nước thải mạ thiếc, xử lý bằng hóa chất rồi mới xả ra; nhưng khi trở về Đài Loan, ông nhận thấy các nhà máy tương tự không làm vậy vì luật pháp Đài Loan không quy định. Trải nghiệm đó đã thôi thúc ông: "Ít nhất, bản thân mình phải làm tốt!"[^7].
-
-50 năm sau, ý nghĩ này đã trở thành năng lực cạnh tranh cốt lõi của Delta. Khi thế giới theo đuổi mục tiêu phát thải ròng bằng 0, công nghệ tiết kiệm năng lượng của Delta không chỉ là sản phẩm, mà còn là công cụ để nhân loại ứng phó với biến đổi khí hậu.
-
-**Bảo vệ môi trường không phải là chi phí, mà là nguồn lực cạnh tranh.** Câu nói này nghe có vẻ lý tưởng vào năm 2000, nhưng đã trở thành lẽ thường trong kinh doanh vào năm 2026.
-
-## Sự kế thừa thông minh
-
-Năm 2012, Trịnh Sùng Hoa, ở tuổi 75, tuyên bố nghỉ hưu tại cuộc họp cổ đông; ông Hải Anh Tuấn (Hai Yingjun) tiếp quản vị trí Chủ tịch, và con trai cả là Trịnh Bình (Chengping) đảm nhận Giám đốc điều hành[^6]. Đây là một trường hợp chuyển giao ổn định hiếm thấy trong giới doanh nghiệp Đài Loan. Sau khi tốt nghiệp bằng quản lý tại Mỹ ở tuổi 27, Trịnh Bình đã bắt đầu từ vị trí trưởng nhóm cấp cơ sở tại nhà máy của Delta ở Trung Quốc, ngủ ký túc xá và ăn tại căng tin nhân viên như những công nhân bình thường[^20].
-
-Dưới thế hệ của Trịnh Bình, Delta tiếp tục làm sâu sắc hơn sứ mệnh "Bảo vệ môi trường, tiết kiệm năng lượng, yêu Trái đất", đồng thời tăng cường chuyển đổi số và ứng dụng AI. Vào tháng 12 năm 2024, Delta đã đưa vào sử dụng phòng thí nghiệm khoa học Net Zero tại Khu công nghệ cao Đài Nam, trở thành nền tảng thử nghiệm điện phân hydro và pin nhiên liệu bằng nước cấp triệu watt đầu tiên của Đài Loan.
-
-Điều này cho thấy Delta không chỉ thực hiện các chiến lược hiện có, mà còn đang chuẩn bị cho cuộc cách mạng năng lượng của thế hệ tiếp theo.
-
-1. **4/4/1971** — Trịnh Sùng Hoa gây quỹ 30 vạn thành lập Delta Electronics tại Tân Trang
-2. **1975** — Tái cơ cấu thành công ty cổ phần
-3. **1983** — Sản xuất nguồn điện chuyển mạch hàng loạt
-4. **1988** — Niêm yết cổ phiếu
-5. **1996** — Là nhà cung cấp nguồn điện lớn nhất toàn cầu (Báo Kim Chuẩn năm 2004)
-6. **2008** — Tiểu hành tinh 168126 được đặt tên là "Trịnh Sùng Hoa"
-7. **2012** — Trịnh Sùng Hoa nghỉ hưu, Hải Anh Tuấn làm Chủ tịch, Trịnh Bình làm Giám đốc điều hành
-8. **2021** — Tham gia RE100, cam kết 100% năng lượng tái tạo vào năm 2030
-
-## Một lát cắt của một thời đại
-
-Câu chuyện về Delta Electronics là một hình ảnh thu nhỏ hoàn hảo cho quá trình nâng cấp và chuyển đổi của ngành sản xuất Đài Loan. Nó thể hiện cách các doanh nghiệp Đài Loan đã chuyển từ tư duy gia công sang đổi mới công nghệ, từ cạnh tranh chi phí sang tạo ra giá trị, và từ hoạt động địa phương sang bố cục toàn cầu.
-
-Quan trọng hơn, Delta đã chứng minh rằng "sản xuất" và "phát triển bền vững" không phải là đối lập, mà có thể bổ sung cho nhau. Trong thời đại toàn cầu theo đuổi phát thải ròng bằng 0, công nghệ xanh mà Delta bắt đầu bố trí từ 20 năm trước đã trở thành lợi thế phòng thủ lớn nhất của họ.
-
-**Một sinh viên lưu vong rời nhà đến Đài Loan khi mới 13 tuổi, đã xây dựng một đế chế nguồn điện trong nửa thế kỷ, và còn khiến tên mình bay lên vũ trụ.**
-
-Câu chuyện này dạy chúng ta rằng Đài Loan không chỉ là "hòn đảo sản xuất", mà còn là "hòn đảo đổi mới". Trong cuộc cách mạng công nghệ của thế hệ tiếp theo, chúng ta có lý do để mong đợi nhiều truyền thuyết như Delta.
-
-Khi AI định hình lại thế giới và biến đổi khí hậu tái định nghĩa các quy tắc kinh doanh, Delta Electronics đã sẵn sàng. Họ đã chứng minh trong 50 năm rằng: lợi thế cạnh tranh thực sự không nằm ở việc làm rẻ hơn, mà là ở việc làm thông minh hơn.
-
-Trong một thế giới đòi hỏi hiệu quả hơn, xanh hơn và thông minh hơn, Delta Electronics không chỉ là hình mẫu của doanh nghiệp Đài Loan, mà còn là động lực thúc đẩy tiến bộ công nghệ của nhân loại.
-
----
+- [Top 50 doanh nghiệp hàng đầu Đài Loan](/vi/economy/top-50-companies-taiwan) — Vị thế của Delta trên bảng xếp hạng vốn hóa thị trường chứng khoán Đài Loan, cùng các phương thức chuyển giao quyền lực trong doanh nghiệp gia đình.
+- [Chuỗi cung ứng phần cứng AI](/vi/technology/ai-hardware-supply-chain) — Sau khi tháo rời một máy chủ AI, ngoài bộ nguồn và hệ thống tản nhiệt, còn có những nhà sản xuất Đài Loan nào khác?
+- [NVIDIA tại Đài Loan](/vi/technology/nvidia-in-taiwan) — Trong chuỗi cung ứng Đài Loan mà Jensen Huang (Hoàng Nhân Hôn) từng đích danh nhắc tới có cả Delta, NVIDIA đã gắn kết với Đài Loan như thế nào?
+- [Chuỗi cung ứng AI thiết lập nhà máy tại nước ngoài](/vi/technology/ai-supply-chain-overseas-manufacturing) — Bối cảnh việc Delta mở rộng quy mô nhà máy tại Hoa Kỳ và Ấn Độ.
+- [Phát triển chuỗi ngành công nghiệp xe điện Đài Loan](/vi/technology/taiwan-electric-vehicle-industry-chain) — Trong thị trường mà Delta đang cắt giảm năng lực sản xuất, các nhà sản xuất Đài Loan đang đứng ở vị trí nào?
+- [Trịnh Sùng Hoa (T.S. Meng)](/people/鄭崇華) — Chính là người sáng lập Delta: Từ một sinh viên lưu vong đến kỹ sư sợ sai lầm, và sự tự nhận về việc chuyển giao quyền lực quá muộn trong những năm cuối đời.
 
 ## Tài liệu tham khảo
 
-[^1]: [Delta Electronics thành lập 45 năm Trịnh Sùng Hoa: Đổi mới và kiên trì là con đường duy nhất - Far Eastern](https://www.gvm.com.tw/article/18667) — Trịnh Sùng Hoa tự kể việc rời TRW vào năm 1971, gây quỹ 30 vạn tại dân an lộ Tân Trang thành lập Delta, với 15 nhân viên sáng lập, sản xuất cuộn dây TV và máy biến áp trung tuần; hệ thống 1MW trên mái nhà sân vận động Thế vận hội Cao Hùng do Delta thi công.
+[^1]: [Biến đổi khí hậu ảnh hưởng toàn cầu, nhưng Đài Loan lại đang ngủ quên! - Vision](https://www.gvm.com.tw/article/21347) — Phỏng vấn chuyên sâu cuối năm 2015, Trịnh Sùng Hoa hồi tưởng về việc các thiết bị gia dụng bán chạy gây ra tình trạng nhảy điện khi thảo luận về Hội nghị Thượng đỉnh Khí hậu Paris, việc ông phàn nàn với công ty điện lực, cũng như ý tưởng chế tạo bộ nguồn tại nhà.
 
-[^2]: [Câu chuyện khởi nghiệp của Trịnh Sùng Hoa - Kim Chuẩn](https://www.businesstoday.com.tw/article/category/183008/post/202411010001/) — Căn nhà nhỏ ở Tân Trang là do người cha chuẩn bị đi du học để lại, ông yêu cầu anh trả tiền thuê vào cuối tháng mà không nhận cọc.
+[^2]: [Delta Electronics: Giá trị gia tăng cao, tăng trưởng nhờ năng lượng xanh - Vision](https://www.gvm.com.tw/article/18667) — Trịnh Sùng Hoa tự thuật về quá trình khởi nghiệp: Năm 1971 ông huy động vốn NT$300.000 để thành lập Delta tại đường Dân An, Tân Trang với 15 nhân viên, chuyên sản xuất cuộn dây tivi và máy biến áp trung áp, khách hàng đầu tiên là Tatung.
 
-[^3]: [Trịnh Sùng Hoa - Wikipedia](https://zh.wikipedia.org/zh-tw/%E9%84%AD%E5%B4%87%E8%8F%AF) — Sinh năm 1936 tại Kiến Cẩm, Phúc Kiến; đến Đài Loan học tại Trường Trung học Cơ sở Đài Trung vào năm 1949 cùng với người cậu là giáo viên; tốt nghiệp Khoa Điện tử Đại học Thành Công, từng làm kỹ sư thiết bị hàng không vũ trụ tại Hãng hàng không Châu Á, và kỹ sư tại công ty Mỹ TRW.
+[^3]: [Delta Electronics: Giá trị gia tăng cao, tăng trưởng nhờ năng lượng xanh - Vision](https://www.gvm.com.tw/article/18667) — Trịnh Sùng Hoa giải thích lý do đầu tư vào nguồn xung: Lượng điện tiêu thụ tăng 7% mỗi năm gây áp lực lên cung ứng điện, trong khi máy tính cá nhân đang chuyển sang dùng nguồn xung; đưa vào sản xuất năm 1983, doanh thu năm đó tăng trưởng 87,5%.
 
-[^4]: [168126 Chengbruce - Cơ sở dữ liệu thiên thể NASA JPL](https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html#/?sstr=168126) — Được Q.-z. Ye và T.-C. Yang phát hiện vào ngày 1 tháng 4 năm 2006 tại đài thiên văn Lộc Lâm; chu kỳ quỹ đạo là 1.510 ngày; công bố đặt tên vào tháng 5 năm 2008.
+[^4]: [Nhân vật Hội nghị Thượng đỉnh: Chủ tịch Delta Electronics Trịnh Sùng Hoa - Vision](https://www.gvm.com.tw/article/12855) — Báo cáo nhân vật số tháng 12 năm 2008, ghi lại việc Trịnh Sùng Hoa rời xa cha mẹ từ năm 13 tuổi để theo cậu sang Đài Loan làm du học sinh lưu vong.
 
-[^5]: [Trịnh Sùng Hoa xuất bản sách mới - NOWnews](https://www.nownews.com/news/5993569) — Đài thiên văn Lộc Lâm phát hiện tiểu hành tinh 168126 và đặt tên là Trịnh Sùng Hoa; ông giữ vai trò "Đại sứ bầu trời" trong Năm Thiên văn toàn cầu năm 2009; Trịnh Sùng Hoa nói về thiên văn: "So với vũ trụ, con người thật quá nhỏ bé".
+[^5]: [Thách thức thế kỷ 21: Bảo vệ môi trường, tiết kiệm năng lượng và kinh doanh bền vững - Kỷ niệm 80 năm Khoa Điện - Thông tin Đại học Thành Công](https://eecs.ncku.edu.tw/var/file/20/1020/img/2201/149480795.pdf) — Trịnh Sùng Hoa tự thuật trong tập kỷ yếu của khoa về việc tốt nghiệp khoa Điện - Thông tin thuộc Đại học Thành Công vào năm Dân Quốc thứ 48.
 
-[^6]: [Biên niên sử Delta - Trang web chính thức của Delta](https://www.deltaww.com/zh-TW/company/milestones-awards) — Sản xuất nguồn điện chuyển mạch hàng loạt vào năm 1983; niêm yết cổ phiếu vào năm 1988; Hải Anh Tuấn tiếp quản Chủ tịch, Trịnh Bình làm Giám đốc điều hành vào năm 2012.
+[^6]: [Lão làng công nghệ 87 tuổi đi lên từ thợ sửa máy bay tại Tainan và quản lý chất lượng nhà máy - Common Week](https://www.businesstoday.com.tw/article/category/183008/post/202411010001/) — Báo cáo năm 2024 về kinh nghiệm của Trịnh Sùng Hoa từ hãng hàng không Asia Airlines đến nhà máy TRW Thụ Lâm, cũng như phong cách cắt giảm nhân sự thường thấy ở các doanh nghiệp nước ngoài.
 
-[^7]: [Phỏng vấn đặc biệt của Trịnh Sùng Hoa tại Paris - Far Eastern](https://www.gvm.com.tw/article/21347) — TRW cử ông sang Mỹ đào tạo, và ông thấy các nhà máy ở Mỹ xử lý nước thải mạ thiếc sau khi trung hòa; "Ít nhất, bản thân mình phải làm tốt!"; bắt đầu làm nguồn điện vào năm 1983 do Đài Loan thường xuyên mất điện.
+[^7]: [Xây dựng công trình xanh cùng Delta không khó và cũng không đắt hơn - Vision](https://www.gvm.com.tw/article/35761) — Trích đoạn sách năm 2016, Trịnh Sùng Hoa viết dưới ngôi thứ nhất về quá trình ông phát hiện nước thải tại TRW chưa được xử lý và thuyết phục Tổng giám đốc chi tiền để cải thiện.
 
-[^8]: [Delta đón tuổi 50 - Thời đại số](https://www.bnext.com.tw/article/61852/deltaww-startup-history) — Trịnh Sùng Hoa: Nguồn điện giao cho máy tính Apple ban đầu hiệu suất là 65%, hiện tại nguồn điện máy chủ đạt tới 96%.
+[^8]: [Biến đổi khí hậu ảnh hưởng toàn cầu, nhưng Đài Loan lại đang ngủ quên! - Vision](https://www.gvm.com.tw/article/21347) — Trong cùng một bài phỏng vấn, Trịnh Sùng Hoa thuật lại lý do sếp người Mỹ không lập ngân sách cho nước thải, và nguyên tắc khởi nghiệp mà ông đã thiết lập từ đó.
 
-[^9]: [Giai đoạn phát triển của Delta - Kim Chuẩn (2004)](https://www.businesstoday.com.tw/article/category/80394/post/200402260040/) — "Ngay từ năm 1996, Delta đã là nhà cung cấp nguồn điện lớn nhất toàn cầu".
+[^9]: [Lão làng công nghệ 87 tuổi đi lên từ thợ sửa máy bay tại Tainan và quản lý chất lượng nhà máy - Common Week](https://www.businesstoday.com.tw/article/category/183008/post/202411010001/) — Trịnh Sùng Hoa kể lại quá trình thuê căn phòng nhỏ ở Tân Trang: Quảng cáo cho thuê trên cột điện, một người trẻ đang chuẩn bị đi du học, và không cần tiền đặt cọc.
 
-[^10]: [Báo cáo bền vững Delta năm 2020](https://filecenter.deltaww.com/about/download/2020_Delta_ESG_Report_CH.pdf) — Trịnh Sùng Hoa ký tên: Đặt ra sứ mệnh kinh doanh "Bảo vệ môi trường, tiết kiệm năng lượng, yêu Trái đất" cùng lúc khi đầu tư vào nguồn điện chuyển mạch; sản phẩm chính thức cung cấp cho khách hàng từ năm 1983, tất cả các sản phẩm nguồn điện đạt hiệu suất trên 90% vào năm 2000.
+[^10]: [Từ xưởng nhỏ 15 người đến tập đoàn đa quốc gia trị giá 800 tỷ, Trịnh Sùng Hoa nói về con đường khởi nghiệp của Delta - Digital Age](https://www.bnext.com.tw/article/61852/deltaww-startup-history) — Báo cáo năm 2021, ghi lại việc Trịnh Sùng Hoa dùng một tờ giấy rách để ký hợp đồng thuê nhà với chủ nhà khi chưa đóng tiền đặt cọc.
 
-[^11]: [Delta Electronics báo cáo doanh thu quý 4 kỷ lục - Đài Bắc Thời báo](https://www.taipeitimes.com/News/biz/archives/2026/01/14/2003850546) — Doanh thu Quý 4 năm 2025 là 161,6 tỷ NTD, tăng trưởng 41,51%; cả năm là 554,89 tỷ NTD, tăng trưởng 31,76%; trong ba quý đầu năm 2025, nguồn điện liên quan đến AI chiếm 23% doanh thu, nguồn điện máy chủ AI chiếm khoảng một nửa doanh thu nguồn điện máy chủ; HVDC 800V; mở thêm ba nhà máy ở Thái Lan.
+[^11]: [Hiểu tường tận về bộ nguồn xung (Switching Power Supply) - T-Kobo](https://www.techbang.com/posts/10434-read-and-understand-switching-power-supply-the-avatar-to-current-with-a-trip-to-the-power-supply-of-the-brigade-computer-king-95-fully-understood) — Giải thích kỹ thuật năm 2012, so sánh sự khác biệt giữa nguồn tuyến tính và nguồn xung về cấu tạo, chi phí, kích thước và hiệu suất chuyển đổi.
 
-[^12]: [Về Delta - Trang web chính thức của Delta](https://www.deltaww.com/zh-TW/company/about-delta) — 165 cơ sở vận hành, 55 cơ sở sản xuất, 73 trung tâm nghiên cứu phát triển.
+[^12]: [Delta Electronics truyền con? hay truyền hiền? - Common Week](https://www.businesstoday.com.tw/article/category/80394/post/200402260040/) — Báo cáo năm 2004 tổng kết quá trình chuyển đổi qua ba thập kỷ của Delta, viết về việc vào năm 1996 công ty đã là nhà sản xuất bộ nguồn lớn nhất thế giới.
 
-[^13]: [Delta Electronics giúp khách hàng tiết kiệm điện từ năm 2010-2023 - Thông tấn xã Trung ương](https://www.cna.com.tw/news/afe/202410280239.aspx) — Trịnh Sùng Hoa: Tổng cộng đã giúp khách hàng toàn cầu tiết kiệm khoảng 45,5 tỷ kWh điện, tương đương giảm gần 23,84 triệu tấn carbon.
+[^13]: [Delta Electronics: Giá trị gia tăng cao, tăng trưởng nhờ năng lượng xanh - Vision](https://www.gvm.com.tw/article/18667) — Trịnh Sùng Hoa tự thuật doanh thu từ năm 1983 đến 1988 tăng trưởng gấp 9 lần, đạt mốc vượt 100 triệu USD vào năm 1988 và tiến hành niêm yết.
 
-[^14]: [Delta Electronics tham gia RE100 - Tự do Tài kinh](https://ec.ltn.com.tw/article/breakingnews/3468782) — Công bố vào ngày 16 tháng 3 năm 2021, là doanh nghiệp đầu tiên trong ngành sản xuất công nghệ cao của Đài Loan cam kết đạt mục tiêu RE100 vào năm 2030.
+[^14]: [Từ xưởng nhỏ 15 người đến tập đoàn đa quốc gia trị giá 800 tỷ, Trịnh Sùng Hoa nói về con đường khởi nghiệp của Delta - Digital Age](https://www.bnext.com.tw/article/61852/deltaww-startup-history) — Trịnh Sùng Hoa dùng hình ảnh thùng lớn và bánh mì nhỏ để mô tả sự thay đổi về kích thước của các bộ nguồn.
 
-[^15]: [TSMC tham gia RE100 - Greenpeace](https://www.greenpeace.org/taiwan/press/19690/) — TSMC chính thức tham gia RE100 vào ngày 27 tháng 7 năm 2020, là doanh nghiệp thứ 5 ở Đài Loan tham gia.
+[^15]: [Trịnh Sùng Hoa đến diễn thuyết tại Đại học Y khoa Trung Quốc - Baishanteng News](https://n.yam.com/Article/20160406643564) — Báo cáo bài diễn thuyết tháng 4 năm 2016, viết về việc hiệu suất nguồn Delta đã tăng từ 65% năm 1983 lên 90% vào năm 2000.
 
-[^16]: [Trưởng Châu Chí Hồng của Delta Electronics về sự bền vững: Định giá carbon nội bộ đẩy nhanh RE100 - CSR@Thiên Hạ](https://csr.cw.com.tw/article/44044) — Áp dụng giá bóng vào năm 2014, bắt đầu thu phí thực tế với mức 300 USD mỗi tấn từ năm 2021; một công ty con xin tài trợ hơn 20 triệu USD cho các dự án giảm thiểu carbon, giảm 38% phát thải trong năm tiếp theo.
+[^16]: [Hiệu suất năng lượng ở mức độ công nhận cao nhất - Hannover Messe](https://www.hannovermesse.de/en/news/news-articles/energy-efficiency-at-the-highest-recognized-level) — Báo cáo từ triển lãm Hannover Messe tháng 7 năm 2025, cho biết bộ nguồn dự phòng máy chủ 5.500W của Delta tự nhận là đơn vị đầu tiên trên thế giới đạt chứng nhận 80 PLUS Ruby, với hiệu suất đỉnh cao lên tới 97,5%.
 
-[^17]: [Texas Instruments hợp tác với Delta - Báo Công nghệ Tân Báo](https://technews.tw/2021/09/23/texas-instruments-joins-hands-with-delta-to-attack-the-third-generation-semiconductor-market/) — Energy Innovation ước tính mỗi 1% cải thiện hiệu suất có thể tiết kiệm 1 Megawatt tại mỗi trung tâm dữ liệu.
+[^17]: [Fred Lee nghỉ hưu sau sự nghiệp 40 năm - Virginia Tech News](https://news.vt.edu/articles/2017/07/eng-FredLeeretirement.html) — Báo cáo từ phía nhà trường thuộc Đại học Virginia Tech năm 2017, ghi chép về bằng cử nhân Khoa Điện tại Đại học Quốc gia Thành Công của phóng viên Lý Trạch Nguyên và việc thành lập Trung tâm Điện tử Công suất vào năm 1983.
 
-[^18]: [Thị trường nguồn điện công nghiệp - MarketsandMarkets](https://www.marketsandmarkets.com/ResearchInsight/industrial-power-supply-market.asp) — Các nhà cung cấp chính bao gồm TDK Lambda, Delta Electronics.
+[^18]: [Phỏng vấn Tiến sĩ Fred C. Lee - Delta](https://brandnews.deltaww.com/EN/SpecialDetail/12427) — Ấn phẩm chính thức của Delta phỏng vấn Lý Trạch Nguyên, thảo luận về quá trình quen biết Trịnh Sùng Hoa vào năm 1987 và việc thiết lập phòng thí nghiệm tại Đại học Virginia Tech vào năm 1989.
 
-[^19]: [Sân vận động Thế vận hội Cao Hùng - Thông tấn xã Trung ương](https://www.cna.com.tw/news/ahel/202607145002.aspx) — Được thiết kế bởi Itō Toyo (伊東豊雄), mái nhà lắp đặt 8.844 tấm pin mặt trời, là hệ thống phát điện năng lượng mặt trời đơn lẻ có quy mô lớn nhất thế giới vào thời điểm đó.
+[^19]: [Hành trình tự cứu của Delta: Nhà cung cấp linh kiện chuyển mình sang giải pháp hệ thống - Chinatimes](https://news.cnyes.com/news/id/2065984) — Đăng tải lại báo cáo từ tờ Global Entrepreneurship năm 2013, viết về việc Delta trở thành nhà sản xuất bộ nguồn chuyển mạch hàng đầu thế giới kể từ năm 2002.
 
-[^20]: [Trịnh Bình kế nhiệm - Kim Chuẩn](https://www.businesstoday.com.tw/article/category/80394/post/201207050008/) — Tại cuộc họp cổ đông năm 2012, Trịnh Sùng Hoa nghỉ hưu, Hải Anh Tuấn làm Chủ tịch, Trịnh Bình làm Giám đốc điều hành; Trịnh Bình sau khi học bằng quản lý ở Mỹ đã bắt đầu từ vị trí trưởng nhóm cấp cơ sở tại nhà máy Trung Quốc.
+[^20]: [Delta truyền tử? Truyền hiền? - Next Magazine](https://www.businesstoday.com.tw/article/category/80394/post/200402260040/) — Cùng một bài báo năm 2004, đưa ra những chỉ trích về sự tăng trưởng chậm lại và phong cách điều hành bảo thủ của Delta.
 
-[^21]: [Báo cáo định giá carbon nội bộ của Delta Electronics](https://filecenter.deltaww.com/about/download/esg/%E5%8F%B0%E9%81%94%E5%85%A7%E9%83%A8%E7%A2%B3%E5%AE%9A%E5%83%B9%E5%A0%B1%E5%91%8A%E6%9B%B8.pdf) — Phát thải trực tiếp và gián tiếp (theo thị trường) giảm 13,5% năm 2022 và 39,0% năm 2023, cả hai đều so với năm 2021
+[^21]: [Delta giúp Trái Đất giảm bớt hai nhà máy điện hạt nhân mỗi năm - Next Magazine](https://www.businesstoday.com.tw/article/category/80392/post/200610190039/) — Bài phỏng vấn hỏi đáp năm 2006, Trịnh Sùng Hoa hồi tưởng về việc Sony yêu cầu thay đổi sang sử dụng thiếc hàn không chì cho máy biến áp vào năm 2000, sau đó là quá trình bổ sung đơn hàng.
 
-### Tham khảo mở rộng
+[^22]: [Delta Electronics: Mọi sản phẩm đều bắt đầu từ bảo vệ môi trường - Common Wealth Magazine](https://www.gvm.com.tw/article/10207) — Báo cáo số tháng 6 năm 2005, viết về việc Trịnh Sùng Hoa vẫn quyết định thay đổi một dây chuyền sản xuất ngay cả khi chi phí thiếc hàn không chì cao gấp mười lần, đồng thời ghi lại quan điểm "thà làm kẻ ngốc" của ông.
 
-- [Sức mạnh thực sự: Trịnh Sùng Hoa và trí tuệ kinh doanh của Delta - Blog Lai](https://www.books.com.tw/products/0010457862)
+[^23]: [Cuộc cách mạng công nghiệp xanh - Next Magazine](https://www.businesstoday.com.tw/article/category/80393/post/200804170015/) — Báo cáo năm 2008 về toàn bộ sự việc dây điện máy chơi game Sony bị phát hiện có chứa cadmium, cũng như đơn hàng trị giá 40 triệu USD mà Delta nhận được từ đó.
+
+[^24]: [Trịnh Sùng Hoa: Nhà truyền giáo tiết kiệm năng lượng và bảo vệ môi trường - Common Wealth Magazine](https://www.gvm.com.tw/article/9719) — Báo cáo nhân vật số tháng 10 năm 2004, ghi lại giai thoại về việc Trịnh Sùng Hoa quảng bá bóng đèn tiết kiệm điện cho các bạn học cũ tại sân bay và tính toán lượng điện tiết kiệm được ngay tại chỗ.
+
+[^25]: [Delta giúp Trái Đất giảm bớt hai nhà máy điện hạt nhân mỗi năm - Next Magazine](https://www.businesstoday.com.tw/article/category/80392/post/200610190039/) — Cùng một bài phỏng vấn năm 2006, Trịnh Sùng Hoa dùng doanh số bán hàng hàng năm để ước tính quy mô tiết kiệm điện từ việc nâng cao hiệu suất nguồn điện.
+
+[^26]: [Cuộc cách mạng công nghiệp xanh - Next Magazine](https://www.businesstoday.com.tw/article/category/80393/post/200804170015/) — Cùng một bài báo năm 2008, ước tính lượng điện năng có thể tiết kiệm được trong một năm từ các bộ nguồn mà Delta đã xuất xưởng trong năm trước đó.
+
+[^27]: [168126 Chengbruce - Cơ sở dữ liệu tiểu hành tinh NASA JPL](https://ssd-api.jpl.nasa.gov/sbdb.api?sstr=168126&discovery=1) — Ghi lại hồ sơ phát hiện và lý do đặt tên cho tiểu hành tinh 168126, ngày công bố đặt tên là 20/05/2008.
+
+[^28]: [Hình mẫu toàn Đài Loan: Nhà máy xanh của Delta tại Tainan - Common Wealth Magazine](https://www.gvm.com.tw/article/11535) — Báo cáo số tháng 2 năm 2007, ghi chép về việc nhà máy Tainan đạt được chứng nhận công trình xanh cấp độ Vàng đầu tiên, cùng chi phí xây dựng và hiệu quả tiết kiệm năng lượng, nước.
+
+[^29]: [Trịnh Sùng Hoa: Nhà truyền giáo tiết kiệm năng lượng và bảo vệ môi trường - Common Wealth Magazine](https://www.gvm.com.tw/article/9719) — Báo cáo số tháng 10 năm 2004, ghi lại việc Trịnh Sùng Hoa đưa các quản lý cấp cao đi khảo sát công trình xanh tại Thái Lan và các nơi khác cho nhà máy mới tại Khu khoa học Nam Đài Loan.
+
+[^30]: [Xây dựng công trình xanh cùng Delta: Không khó cũng không đắt hơn - Common Wealth Magazine](https://www.gvm.com.tw/article/35761) — Bài viết năm 2016, thống kê việc Delta đã xây dựng 22 công trình xanh trong mười năm, và sau khi cải tạo tòa nhà Ruiguang, chi phí tiền điện đã giảm được một nửa.
+
+[^31]: [Phỏng vấn độc quyền / Trịnh Sùng Hoa với khối tài sản 44 tỷ Đài tệ: Hoài cổ, khiêm tốn và kiên trì mục tiêu vừa tạo lợi nhuận vừa tiết kiệm năng lượng - ETtoday](https://finance.ettoday.net/news/1028450) — Bài phỏng vấn vào tháng 10 năm 2017, ông Trịnh Sùng Hoa thảo luận về các thành tựu tiết kiệm năng lượng trong nội bộ tập đoàn.
+
+[^32]: [Trịnh Sùng Hoa đến diễn thuyết tại Đại học Y Dược Trung Quốc - FanShengTeng News](https://n.yam.com/Article/20160406643564) — Báo cáo về bài diễn thuyết năm 2016, viết về hệ thống thu hồi năng lượng của thiết bị kiểm tra và đốt cháy (burn-in) Delta có thể thu hồi hơn 95% lượng điện tiêu thụ.
+
+[^33]: [Báo cáo định giá carbon nội bộ của Delta Electronics](https://filecenter.deltaww.com/about/download/esg/%E5%8F%B0%E9%81%94%E5%85%A7%E9%83%A8%E7%A2%B3%E5%AE%9A%E5%83%B9%E5%A0%B1%E5%91%8A%E6%9B%B8.pdf) — Tài liệu công bố tự nguyện được Delta phát hành vào tháng 2 năm 2025, ghi lại việc thiết lập dần dần mức giá bóng (shadow price) từ năm 2014 và thống nhất ở mức 50 USD mỗi tấn vào năm 2017.
+
+[^34]: [Báo cáo định giá carbon nội bộ của Delta Electronics](https://filecenter.deltaww.com/about/download/esg/%E5%8F%B0%E9%81%94%E5%85%A7%E9%83%A8%E7%A2%B3%E5%AE%9A%E5%83%B9%E5%A0%B1%E5%91%8A%E6%9B%B8.pdf) — Cùng một báo cáo giải thích về mức phí carbon nội bộ đồng nhất toàn cầu là 300 USD bắt đầu từ năm 2021, cũng như mục đích sử dụng quỹ phí carbon.
+
+[^35]: [Giá carbon nội bộ của Delta thu mức 300 USD, đưa ra hơn 200 phương án tiết kiệm năng lượng - Digital Age](https://www.bnext.com.tw/article/66245/delta-how-to-net-zero) — Báo cáo tháng 11 năm 2021, quy đổi 300 USD của Delta thành NT$8,339 và đối chiếu với mức 100 Đài tệ mỗi tấn mà Cục Bảo vệ Môi trường dự kiến vào thời điểm đó.
+
+[^36]: [Delta quyết tâm theo đuổi năng lượng xanh thực thụ! Đã bắt đầu thu phí carbon từ các đơn vị kinh doanh nội bộ tập đoàn - Digital Age (Cấp phép bởi CNA)](https://www.bnext.com.tw/article/66500/delta-green-carbon-charge) — Báo cáo tháng 12 năm 2021, Chủ tịch đương nhiệm Hải Anh Tuấn giải thích mục đích của việc áp mức phí carbon cao.
+
+[^37]: [Báo cáo định giá carbon nội bộ của Delta Electronics](https://filecenter.deltaww.com/about/download/esg/%E5%8F%B0%E9%81%94%E5%85%A7%E9%83%A8%E7%A2%B3%E5%AE%9A%E5%83%B9%E5%A0%B1%E5%91%8A%E6%9B%B8.pdf) — Báo cáo giải thích cách thức đưa phí carbon vào báo cáo quản lý và liên kết với hiệu suất công việc của cấp quản lý.
+
+[^38]: [Báo cáo định giá carbon nội bộ của Delta Electronics](https://filecenter.deltaww.com/about/download/esg/%E5%8F%B0%E9%81%94%E5%85%A7%E9%83%A8%E7%A2%B3%E5%AE%9A%E5%83%B9%E5%A0%B1%E5%91%8A%E6%9B%B8.pdf) — Báo cáo thống kê số lượng đề xuất nhận được hàng năm từ cơ chế phí carbon nội bộ.
+
+[^39]: [Báo cáo định giá carbon nội bộ của Delta Electronics](https://filecenter.deltaww.com/about/download/esg/%E5%8F%B0%E9%81%94%E5%85%A7%E9%83%A8%E7%A2%B3%E5%AE%9A%E5%83%B9%E5%A0%B1%E5%91%8A%E6%9B%B8.pdf) — Báo cáo liệt kê mức độ giảm phát thải carbon của các năm 2022, 2023 so với năm 2021, cũng như số lượng phương án tiết kiệm năng lượng và lượng điện tiết kiệm được trong năm 2023.
+
+[^40]: [Báo cáo định giá carbon nội bộ của Delta Electronics](https://filecenter.deltaww.com/about/download/esg/%E5%8F%B0%E9%81%94%E5%85%A7%E9%83%A8%E7%A2%B3%E5%AE%9A%E5%83%B9%E5%A0%B1%E5%91%8A%E6%9B%B8.pdf) — Các trường hợp tiết kiệm năng lượng tại nhà máy trong báo cáo, liệt kê số lượng thay thế đèn LED và cải tạo quạt EC cùng lượng điện tiết kiệm được hàng năm.
+
+[^41]: [Delta gia nhập RE100 - Liberty Financial](https://ec.ltn.com.tw/article/breakingnews/3468782) — Báo cáo tháng 3 năm 2021 về việc Delta tuyên bố gia nhập RE100 và cam kết đạt mục tiêu vào năm 2030.
+
+[^42]: [Thách thức của thế kỷ 21: Bảo vệ môi trường, tiết kiệm năng lượng và quản trị bền vững - 80 năm Khoa Điện Kỹ thuật Đại học Thành Công](https://eecs.ncku.edu.tw/var/file/20/1020/img/2201/149480795.pdf) — Trịnh Sùng Hoa viết bài cho tập san kỷ niệm của khoa cũ, thảo luận về thành tích phát điện từ việc đầu tư vào Wang Neng Optoelectronics và hệ thống năng lượng mặt trời tại nhà thi đấu chính của Đại hội Thể thao Thế giới năm 2004.
+
+[^43]: [Delta: Giá trị gia tăng cao, năng lượng xanh thúc đẩy tăng trưởng - Vision Magazine](https://www.gvm.com.tw/article/18667) — Trịnh Sùng Hoa tự thuật về việc Delta đã xây dựng hệ thống năng lượng mặt trời 1MW trên mái nhà thi đấu Cao Hùng của Đại hội Thể thao Thế giới.
+
+[^44]: [Báo cáo về Nhà thi đấu chính của Đại hội Thể thao Thế giới Cao Hùng - CNA](https://www.cna.com.tw/news/ahel/202607145002.aspx) — Báo cáo tháng 7 năm 2026, giới thiệu nhà thi đấu chính do Kengo Kuma thiết kế và 8,844 tấm pin năng lượng mặt trời trên mái nhà.
+
+[^45]: [Trịnh Sùng Hoa: Năng lượng mặt trời đầy biến động, lạc quan chờ đợi thị trường - Financial Weekly](https://www.moneyweekly.com.tw/Magazine/Info/%E7%90%86%E8%B2%A1%E5%91%A8%E5%88%8A/19881) — Báo cáo tháng 12 năm 2012 về khoản lỗ của Wang Neng trong năm trước đó và ba quý đầu năm hiện tại, cũng như quan điểm của Trịnh Sùng Hoa về thương vụ sáp nhập.
+
+[^46]: [Neo Solar hoàn tất sáp nhập - Taipei Times](https://www.taipeitimes.com/News/biz/archives/2013/06/01/2003563662) — Báo cáo ngày 1 tháng 6 năm 2013 cho biết việc sáp nhập giữa Neo Solar và Wang Neng đã chính thức hoàn tất vào ngày hôm trước.
+
+[^47]: [Delta Electronics chuyển hướng sang AI: Cắt giảm mạnh dây chuyền sản xuất xe điện, ghi nhận lỗ 1,3 tỷ NT$ - Minbao](https://www.peoplenews.tw/articles/economic-news/18589) — Báo cáo từ buổi họp công bố kết quả kinh doanh ngày 26 tháng 2 năm 2026, đề cập đến việc hợp nhất hai nhà máy ô tô tại Thái Lan, khoản lỗ quý của mảng xe điện và việc giảm giá trị tài sản.
+
+[^48]: [Trịnh Bình: Con đường kế nghiệp đầy trắc trở suốt 20 năm - Common Week](https://www.businesstoday.com.tw/article/category/80394/post/201207050008/) — Báo cáo tháng 7 năm 2012 về bối cảnh chuyển giao thế hệ tại Delta, với Hải Anh Tuấn giữ chức Chủ tịch và Trịnh Bình giữ chức Giám đốc điều hành.
+
+[^49]: [Trịnh Bình: Con đường kế nghiệp đầy trắc trở suốt 20 năm - Common Week](https://www.businesstoday.com.tw/article/category/80394/post/201207050008/) — Báo cáo năm 2012 thảo luận về tình cảnh lợi nhuận biên thấp của mô hình gia công tại Delta và sự cần thiết phải chuyển sang xây dựng thương hiệu.
+
+[^50]: [Thế hệ thứ hai kín tiếng nhất Trịnh Bình: Dựa vào đâu để khiến Delta Electronics được thị trường định giá lại - Digital Age](https://www.bnext.com.tw/article/91743/delta-drei-era) — Báo cáo tháng 8 năm 2026 về chiến lược dài hạn của Trịnh Bình và việc ông tiếp nhận chức Chủ tịch vào năm 2024.
+
+[^51]: [Hiểu rõ các công nghệ then chốt của Delta qua một bài viết - Digital Age](https://www.bnext.com.tw/article/77288/delta-ai-power) — Báo cáo tháng 3 năm 2024 về các cấp độ hạ áp trong cung cấp điện cho máy chủ, cũng như thị phần của Delta trong mảng nguồn máy chủ.
+
+[^52]: [Delta Electronics đạt doanh thu quý 4 cao kỷ lục - Taipei Times](https://www.taipeitimes.com/News/biz/archives/2026/01/14/2003850546) — Báo cáo tháng 1 năm 2026 về doanh thu cả năm 2025 của Delta, cũng như tỷ trọng doanh thu từ các nguồn liên quan đến AI trong ba quý đầu năm.
+
+[^53]: [Họp công bố kết quả kinh doanh Delta: Tỷ trọng doanh thu AI vượt 25% - RECCESSARY](https://www.reccessary.com/zh-tw/news/delta-2026-q2-earnings-call) — Báo cáo họp công bố kết quả kinh doanh ngày 30 tháng 7 năm 2026, bao gồm doanh thu nửa đầu năm, chi phí vốn, tiến độ sản phẩm 800V và pin nhiên liệu, cùng nhận định của Trịnh Bình về áp lực cung cấp điện.
+
+[^54]: [Delta trưng bày kiến trúc điện lực 800 VDC thế hệ mới tại triển lãm OCP - TechNews](https://technews.tw/?p=1453991) — Báo cáo tháng 10 năm 2025 về hiệu suất của máy biến áp trạng thái rắn của Delta trong việc chuyển đổi dòng điện xoay chiều trung thế thành dòng điện một chiều 800 volt.
+
+[^55]: [Nhu cầu tính toán AI tăng vọt, có thể khiến lượng điện tiêu thụ của các trung tâm dữ liệu toàn cầu tăng gấp đôi vào năm 2030 - TechNews](https://technews.tw/2025/04/14/ai-to-more-than-double-global-datacenter-electricity-use-by-2030/) — Tổng hợp dự báo của Cơ quan Năng lượng Quốc tế về mức tiêu thụ điện của các trung tâm dữ liệu trong báo cáo tháng 4 năm 2025.
+
+[^56]: [Tình hình thực hiện thúc đẩy phát triển bền vững năm 2025 của Delta](https://filecenter.deltaww.com/ir/download/govern/ch/2025_chi_The%20Implementation%20of%20ESG.pdf) — Tài liệu công bố theo quy định niêm yết của Delta, liệt kê hai loại khí thải so với năm cơ sở 2021 và mục tiêu năm 2030; dữ liệu năm 2025 đang trong quá trình xác nhận.
+
+[^57]: [Tình hình thực hiện thúc đẩy phát triển bền vững năm 2025 của Delta](https://filecenter.deltaww.com/ir/download/govern/ch/2025_chi_The%20Implementation%20of%20ESG.pdf) — Bảng phân loại Phạm vi 3 của tài liệu, lượng phát thải từ việc sử dụng sản phẩm đã bán là 19.490 nghìn tấn, tổng cộng là 25.565 nghìn tấn.
+
+[^58]: [Tình hình thực hiện thúc đẩy phát triển bền vững năm 2025 của Delta](https://filecenter.deltaww.com/ir/download/govern/ch/2025_chi_The%20Implementation%20of%20ESG.pdf) — Tài liệu giải thích các phương thức chính để giảm thiểu theo từng phân khúc thị trường, bao gồm 246.990 nghìn kWh chứng chỉ năng lượng tái tạo không kèm theo điện năng.
+
+[^59]: [Tham vấn công khai Phạm vi 2 (Bản tiếng Trung phồn thể) - GHG Protocol](https://ghgprotocol.org/sites/default/files/2025-12/GHG-Protocol-Scope2-Public-Consultation-Traditional-Chinese.pdf) — Tài liệu tham vấn năm 2025 của Nghị định thư Kiểm kê Khí nhà kính, trích dẫn định nghĩa về phương pháp tiếp cận theo địa điểm (theo khu vực) của các tiêu chuẩn hiện hành.
+
+[^60]: [Tình hình thực hiện thúc đẩy phát triển bền vững năm 2025 của Delta](https://filecenter.deltaww.com/ir/download/govern/ch/2025_chi_The%20Implementation%20of%20ESG.pdf) — Tài liệu liệt kê lượng phát thải trực tiếp và phát thải từ điện năng tại các địa điểm toàn cầu năm 2024 và 2025, theo khu vực lần lượt là 515.823 và 594.017 tấn.
+
+[^61]: [Tình hình thực hiện thúc đẩy phát triển bền vững năm 2025 của Delta](https://filecenter.deltaww.com/ir/download/govern/ch/2025_chi_The%20Implementation%20of%20ESG.pdf) — Tài liệu liệt kê lượng điện tiêu thụ và tỷ lệ điện tái tạo tại các địa điểm trên toàn cầu trong năm 2024 và 2025.
+
+[^62]: [Trịnh Sùng Hoa nhận giải thưởng Lý Quốc Đỉnh - CNA](https://www.cna.com.tw/news/afe/202410280239.aspx) — Báo cáo tháng 10 năm 2024, Trịnh Sùng Hoa thảo luận về lượng điện năng tích lũy mà các sản phẩm của Delta đã giúp tiết kiệm cho khách hàng từ năm 2010 đến năm 2023.

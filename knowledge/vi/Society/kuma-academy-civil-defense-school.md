@@ -1,13 +1,6 @@
 ---
 title: 'Học viện Gấu Đen: Một trường dân phòng hy vọng rằng một ngày nó sẽ không còn cần thiết'
 description: 'Năm 2021, năm tình nguyện viên ngồi nói chuyện năm tiếng đồng hồ tại một quán cà phê, quyết định dạy người Đài Loan cách đối phó với chiến tranh — sau khi tổ chức một vài sự kiện, họ nợ khoảng năm trăm ngàn đô la. Năm sau, Nga tấn công Ukraine, Tào Hứng Thành tặng sáu trăm triệu, kêu gọi huấn luyện ba triệu "Gấu Đen anh hùng" trong ba năm. Nó dạy cách dùng tourniquet, sơ tán, phòng chống thông tin giả, công khai phác thảo "tuyệt đối không phải huấn luyện dân quân"; càng dạy nghiêm túc, nó càng bị Trung Quốc đưa vào danh sách độc lập Đài Loan, và bị coi là quả bóng chính trị trên đảo. Một trường được sinh ra từ chiến tranh, nhưng hy vọng rằng một ngày nó sẽ không còn cần thiết.'
-curation: 'incubating'
-curationReason: 'unverified'
-translatedFrom: 'Society/黑熊學院.md'
-sourceCommitSha: 'be13f045'
-sourceContentHash: 'sha256:f79e860b49a16b41'
-sourceBodyHash: 'sha256:dd6e524ad9f23527'
-translatedAt: '2026-08-09T09:26:48+08:00'
 date: 2026-06-21
 category: 'Society'
 tags:
@@ -28,11 +21,19 @@ readingTime: 20
 featured: false
 lastVerified: 2026-06-21
 lastHumanReview: false
-researchReport: reports/research/2026-06/黑熊學院.md
-image: /article-images/society/kuma-academy-blue-magpie-drill-2024.webp
-imageCredit: Tan Xudong / Voice of America
-imageLicense: Public Domain
-imageSource: https://commons.wikimedia.org/wiki/File:%E9%BB%91%E7%86%8A%E5%AD%B8%E9%99%A2%E8%97%8D%E9%B5%B2%E8%A1%8C%E5%8B%95_20240127.jpg
+researchReport: 'reports/research/2026-06/黑熊學院.md'
+image: '/article-images/society/kuma-academy-blue-magpie-drill-2024.webp'
+imageCredit: 'Tan Xudong / Voice of America'
+imageLicense: 'Public Domain'
+imageSource: 'https://commons.wikimedia.org/wiki/File:%E9%BB%91%E7%86%8A%E5%AD%B8%E9%99%A2%E8%97%8D%E9%B5%B2%E8%A1%8C%E5%8B%95_20240127.jpg'
+curation: 'incubating'
+curationReason: 'unverified'
+translatedFrom: 'Society/黑熊學院.md'
+sourceCommitSha: 'b34d32e6f2'
+sourceContentHash: 'sha256:c1799647bb903291'
+sourceBodyHash: 'sha256:d33f4da214503945'
+translatedAt: '2027-01-02T08:03:56.746801+00:00'
+patchedBy: 'ollama:gemma4:26b'
 ---
 
 # Học viện Gấu Đen: Một trường dân phòng hy vọng rằng một ngày nó sẽ không còn cần thiết
@@ -166,24 +167,25 @@ Nguồn: Nghiên cứu so sánh toàn xã hội quốc phòng ISDP, phân tích 
 
 Đi qua bài học Ukraine, tiêu chuẩn Phần Lan, cơ cùng Đài Loan riêng, cái trường học ấy muốn tới tận cùng thực sự, được viết ở lý do thành lập của chính nó, cái tận cùng ấy là một tận cùng hy vọng chính nó sẽ biến mất.
 
-## Một Trường Hy Vọng Rằng Một Ngày Nó Sẽ Biến Mất
+## Một ngôi trường hy vọng chính mình sẽ biến mất
 
-Học viện Gấu Đen viết mục đích thành lập thành một câu rất lạ: "Mục đích thành lập là hy vọng rằng một ngày, Đài Loan không còn cần Học viện Gấu Đen."[^34]
+Học viện Gấu Đen đã viết mục đích thành lập của mình bằng một câu nói rất khác thường: "Mục đích thành lập là hy vọng một ngày nào đó, Đài Loan không còn cần đến Học viện Gấu Đen nữa."[^34]
 
-Thế giới có rất ít tổ chức viết "hy vọng một ngày dùng không tới mình" vào lý do. Một công ty muốn sống, một cơ quan muốn lớn, nhưng lý tưởng cao nhất của Học viện Gấu Đen, là Đài Loan một ngày kia không còn cần ai đi dạy tourniquet, dạy trốn không tấn công, dạy cách giữ sáng suốt trong thông tin giả. Nó sinh ra vì mối đe dọa chiến tranh, lại xây phương pháp toàn bộ trên "khả năng", chứ không phải "sợ hãi". Trung Quốc muốn người Đài Loan vừa sợ vừa vô dụng, trả lời của Học viện Gấu Đen, là để một nhân viên văn phòng ba mươi tuổi, có thể ở đất bùn và mưa, quấn chặt một tourniquet một cách chắc chắn.
+Trên thế giới hiếm có tổ chức nào đưa việc "hy vọng một ngày nào đó bản thân sẽ không còn được dùng tới" vào tôn chỉ hoạt động. Một công ty muốn tồn tại, một cơ quan muốn lớn mạnh, nhưng nguyện vọng cao cả nhất của Học viện Gấu Đen là một ngày nào đó Đài Loan không còn cần ai phải dạy cách sử dụng băng garô, dạy cách trú ẩn khi có không kích, hay dạy cách giữ tỉnh táo giữa cơn bão tin giả. Nó ra đời từ mối đe dọa chiến tranh, nhưng lại xây dựng toàn bộ phương pháp luận dựa trên "năng lực" thay vì "nỗi sợ hãi". Trung Quốc muốn người dân Đài Loan vừa sợ hãi vừa bất lực, và câu trả lời của Học viện Gấu Đen là giúp một nhân viên văn phòng ngoài ba mươi tuổi có thể thắt chặt một chiếc băng garô thật chuẩn xác giữa bùn đất và mưa gió.
 
-Đây không phải một trường dạy người sợ hãi, ngược lại. Nó càng thành công, thì càng bị bên kia danh sách, bị đảo trong chính trị; nhưng nó thực sự tích luỹ, là vài vạn bình dân lập lòng thêm có một chút công nghệ, và tim thêm giảm một chút vô dụng. Thành công của nó không nên dùng con số ba triệu để đo, nên dùng một câu hỏi khác để đo: khi một người Đài Loan bình thường nghĩ tới "ngày tồi tệ nhất", anh ta chỉ có thể chờ đợi, hay anh ta biết rằng mình thực sự có thể làm được một số thứ.
+Đây không phải là một ngôi trường dạy người ta biết sợ hãi, mà hoàn toàn ngược lại. Nó càng thành công, càng dễ bị phía bên kia eo biển đưa vào danh sách đen, càng dễ bị cuốn vào vòng xoáy chính trị trong đảo; nhưng thứ mà nó thực sự đang tích lũy chính là chút kỹ năng dư ra trong tay của hàng vạn người bình thường, và chút cảm giác bất lực bớt đi trong lòng họ. Thành công của nó không nên được đo bằng con số ba triệu, mà nên được đo bằng một câu hỏi khác: Khi một người Đài Loan bình thường nghĩ về "ngày tồi tệ nhất", liệu họ chỉ biết chờ đợi, hay họ biết rằng thực ra mình có thể làm được một vài điều.
 
-Quay lại cánh cỏ dưới mưa nhỏ. Nhân viên văn phòng cầm tourniquet ấy, cô học được một động tác cấp cứu, cũng là một tư thế: ngay cả ngày tồi tệ nhất tới, tôi cũng không muốn đứng có chết. Còn Học viện Gấu Đen để tất cả đó thề lời ước, là một ngày cô không còn dùng tourniquet nó; tới ngày ấy, trường học nó sẽ chí có thể, từ Đài Loan biến mất.
+Quay trở lại thảm cỏ dưới cơn mưa nhỏ ấy. Người nhân viên văn phòng đang nắm chặt chiếc băng garô đã học được một động tác sơ cứu, và cũng là một thái độ sống: Ngay cả khi ngày tồi tệ nhất đến, tôi cũng sẽ không đứng nhìn mà bất lực. Và lời nguyện ước mà Học viện Gấu Đen dành cho tất cả những điều này là, sẽ có một ngày cô ấy không bao giờ phải dùng đến chiếc băng garô đó nữa; và đến ngày đó, ngôi trường này sẽ tự nguyện biến mất khỏi Đài Loan.
 
 ---
 
-**Bài mở rộng**:
+**Đọc thêm**:
 
-- [Thẩm Bá Dương](/vi/people/puma-shen) — Đồng sáng lập Học viện Gấu Đen và Chủ tịch Danh dự, nghiên cứu chiến tranh nhận thức Trung Quốc Cộng sản, sau lại bị Trung Quốc "phạm tội chia cắt quốc gia" khởi tố
-- [Chiến tranh Nhận thức](/vi/society/cognitive-warfare-against-taiwan) — Toàn cảnh chiến tranh thông tin Trung Quốc Cộng sản đối với Đài Loan, bối cảnh đầy đủ của một mô-đun trong khóa cơ bản Học viện Gấu Đen
-- [Quốc phòng Đài Loan và Hiện đại hoá Quân sự](/vi/society/taiwan-defense-modernization) — Quan hệ bổ sung giữa dân phòng và toàn dân quốc phòng, một cách hiểu khác "dân phòng không phải toàn dân quốc phòng"
-- [Nhìn Không Thấy Quốc Gia](/vi/art/invisible-nation) — Phim tài liệu dùng người Đài Loan lên khóa dân phòng kết cuối, chính là bản video của khóa học Học viện Gấu Đen này
+- [Thẩm Bá Dương](/vi/people/puma-shen) — Đồng sáng lập và Viện trưởng danh dự của Học viện Gấu Đen, chuyên gia nghiên cứu về chiến tranh nhận thức của ĐCSTQ, sau đó bị Trung Quốc lập hồ sơ điều tra với tội danh "chia cắt quốc gia".
+- [Chiến tranh nhận thức](/vi/society/cognitive-warfare-against-taiwan) — Bối cảnh đầy đủ của một trong bốn mô-đun thuộc Khóa Cơ bản của Học viện Gấu Đen, phác họa toàn cảnh cuộc chiến thông tin của ĐCSTQ đối với Đài Loan.
+- [Quốc phòng và Hiện đại hóa Quân sự Đài Loan](/vi/society/taiwan-defense-modernization) — Mối quan hệ bổ trợ giữa dân phòng và quốc phòng toàn dân, giúp hiểu thêm về khía cạnh khác của nhận định "dân phòng không phải là quốc phòng".
+- [Quốc gia vô hình](/vi/art/invisible-nation) — Bộ phim tài liệu kết thúc bằng cảnh người Đài Loan tham gia lớp học dân phòng, chính là phiên bản hình ảnh của khóa học tại Học viện Gấu Đen.
+- [Khả năng chống chịu toàn xã hội: Khi Ma Tổ bị cắt cáp thông tin nhưng liên lạc không mất, tiếng còi báo động ở hương Quang Phục lại bị át bởi máy phát điện](/vi/society/whole-of-society-defense-resilience) — Ủy ban thuộc Phủ Tổng thống mà Lưu Văn đã tham gia, trong hai năm qua đã chia dân phòng thành sáu nhiệm vụ cụ thể nào.
 
 ## Nguồn Hình Ảnh
 
