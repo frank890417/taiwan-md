@@ -25,23 +25,23 @@ En 2024, Yuan Goang-ming representó a Taiwán en la Bienal de Venecia con "Ever
 
 Taiwán comenzó a participar en la Bienal de Venecia desde 1995, en 2024 Yuan Goang-ming representó a Taiwán con "Everyday War", exhibiendo obras de video e instalación en el Palazzo delle Prigioni, explorando el estado de habitar contemporáneo y la conciencia de guerra. Artistas participantes anteriores incluyen importantes creadores como Lee Mingwei, Wu Chi-tsung y Charwei Tsai.
 
-📖 Lectura adicional: [Arte Contemporáneo de Taiwán](/art/arte-contemporaneo) ｜ [Arte de Nuevos Medios de Taiwán](/art/arte-de-nuevos-medios-taiwanes)
+📖 Lectura adicional: [Arte Contemporáneo de Taiwán](/es/art/contemporary-art/) ｜ [Arte de Nuevos Medios de Taiwán](/es/art/taiwan-new-media-art/)
 
 ### [[Bienal de Taipei]] - Bastión del Arte Contemporáneo Asiático
 
 El Museo de Arte de Taipei ha organizado la [Bienal de Taipei](bienal-de-taipei) desde 1998, invitando a curadores de renombre internacional a colaborar con artistas taiwaneses. En 2020 invitó a Bruno Latour a curar "You and I Don't Live on the Same Planet", mostrando la importante posición de Taiwán en la red artística global.
 
-### [Arte de Nuevos Medios](/art/arte-de-nuevos-medios) - Fusión Vanguardista de Tecnología y Arte
+### [Arte de Nuevos Medios](/es/art/taiwan-new-media-art/) - Fusión Vanguardista de Tecnología y Arte
 
-Artistas como Yuan Goang-ming, Wang Fujui y Tu Wei-cheng disfrutan de reputación internacional en videoarte, arte sonoro e instalación interactiva. Combinando las ventajas de la [industria de semiconductores](/technology/industria-de-semiconductores), el [arte de nuevos medios](/art/arte-experimental-y-de-nuevos-medios-taiwanes) de Taiwán muestra visión de futuro en los campos del arte digital y la creación con [IA inteligencia artificial](/technology/industria-de-ia-inteligencia-artificial).
+Artistas como Yuan Goang-ming, Wang Fujui y Tu Wei-cheng disfrutan de reputación internacional en videoarte, arte sonoro e instalación interactiva. Combinando las ventajas de la [industria de semiconductores](/es/technology/taiwan-semiconductor-industry/), el [arte de nuevos medios](/art/arte-experimental-y-de-nuevos-medios-taiwanes) de Taiwán muestra visión de futuro en los campos del arte digital y la creación con [IA inteligencia artificial](/es/technology/artificial-intelligence-industry/).
 
-📖 Lectura adicional: [Arte de Nuevos Medios de Taiwán](/art/arte-de-nuevos-medios-taiwanes) ｜ [Arte Experimental y de Nuevos Medios de Taiwán](/art/arte-experimental-y-de-nuevos-medios-taiwanes)
+📖 Lectura adicional: [Arte de Nuevos Medios de Taiwán](/es/art/taiwan-new-media-art/) ｜ [Arte Experimental y de Nuevos Medios de Taiwán](/art/arte-experimental-y-de-nuevos-medios-taiwanes)
 
 ### [[Renacimiento de la Artesanía Tradicional]] - Interpretación Contemporánea de Habilidades Antiguas
 
-Cerámica, escultura en madera, textiles y otras [artes tradicionales](/art/arte-tradicional-taiwanes) son reinterpretadas por artistas contemporáneos, como la escultura en madera de Ju Ming y las creaciones de vidrio de Yang Hui-shan, abriendo un nuevo lenguaje artístico mientras mantienen las raíces culturales.
+Cerámica, escultura en madera, textiles y otras [artes tradicionales](/es/art/traditional-arts-of-taiwan/) son reinterpretadas por artistas contemporáneos, como la escultura en madera de Ju Ming y las creaciones de vidrio de Yang Hui-shan, abriendo un nuevo lenguaje artístico mientras mantienen las raíces culturales.
 
-📖 Lectura adicional: [Arte Tradicional de Taiwán](/art/arte-tradicional-taiwanes)
+📖 Lectura adicional: [Arte Tradicional de Taiwán](/es/art/traditional-arts-of-taiwan/)
 
 ### [[Mercado de Arte e Industria de Galerías]] - Ecología Activa de Coleccionismo
 

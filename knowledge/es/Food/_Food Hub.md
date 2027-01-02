@@ -15,23 +15,23 @@ _Fuente de la imagen: [Wikimedia Commons](https://commons.wikimedia.org/wiki/Fil
 
 ## Mapa Cultural del Gusto
 
-La riqueza de la gastronomía taiwanesa proviene de su inclusividad. Aquí no hay linajes puros, solo fusiones maravillosas. Desde el caldo de un tazón de [sopa de fideos con carne](/food/sopa-de-fideos-con-carne), puedes saborear la nostalgia de los veteranos de Shandong y también sentir la dulzura de los ingredientes locales taiwaneses. Ese caldo estofado lleva la nostalgia por el hogar, la ternura de la carne cuenta la historia de echar raíces en tierra extranjera, y la textura de los fideos simboliza la tenacidad y esperanza de la vida.
+La riqueza de la gastronomía taiwanesa proviene de su inclusividad. Aquí no hay linajes puros, solo fusiones maravillosas. Desde el caldo de un tazón de [sopa de fideos con carne](/es/food/beef-noodle-soup/), puedes saborear la nostalgia de los veteranos de Shandong y también sentir la dulzura de los ingredientes locales taiwaneses. Ese caldo estofado lleva la nostalgia por el hogar, la ternura de la carne cuenta la historia de echar raíces en tierra extranjera, y la textura de los fideos simboliza la tenacidad y esperanza de la vida.
 
-📖 Lectura adicional: [Sopa de Fideos con Carne](/food/sopa-de-fideos-con-carne)
+📖 Lectura adicional: [Sopa de Fideos con Carne](/es/food/beef-noodle-soup/)
 
-La invención del [té de burbujas](/food/te-de-burbujas) es la personificación perfecta del espíritu innovador de Taiwán. Cuando Liu Han-chieh de Chun Shui Tang en Taichung agregó perlas de tapioca al té con leche en la década de 1980, probablemente no imaginó que este destello de inspiración cambiaría los hábitos alimentarios de todo el mundo. Hoy, estas perlas elásticas han conquistado paladares en todo el mundo, generando más de cinco mil millones de dólares en valor anual para Taiwán, convirtiéndose en una de las exportaciones culturales más exitosas de Taiwán.
+La invención del [té de burbujas](/es/food/bubble-tea/) es la personificación perfecta del espíritu innovador de Taiwán. Cuando Liu Han-chieh de Chun Shui Tang en Taichung agregó perlas de tapioca al té con leche en la década de 1980, probablemente no imaginó que este destello de inspiración cambiaría los hábitos alimentarios de todo el mundo. Hoy, estas perlas elásticas han conquistado paladares en todo el mundo, generando más de cinco mil millones de dólares en valor anual para Taiwán, convirtiéndose en una de las exportaciones culturales más exitosas de Taiwán.
 
-📖 Lectura adicional: [Té de Burbujas](/food/te-de-burbujas) ｜ [Cultura del Té](/food/cultura-del-te)
+📖 Lectura adicional: [Té de Burbujas](/es/food/bubble-tea/) ｜ [Cultura del Té](/es/food/golden-age-echoes-taiwan-tea-culture/)
 
 La historia del arroz con carne estofada es aún más conmovedora y humilde. Ese pequeño tazón de arroz, cubierto con salsa de carne estofada abundante, acompañado de un huevo estofado y algunas rodajas de rábano encurtido, es el sabor casero más familiar para los taiwaneses. No tiene un empaque lujoso, no tiene ingredientes caros, pero tiene el poder emocional más profundo. No importa a qué rincón del mundo vayas, mientras pienses en el aroma del arroz con carne estofada, pensarás en la calidez del hogar.
 
 ## Teatro de Vida en el Mercado Nocturno
 
-Los [mercados nocturnos](/food/cultura-del-mercado-nocturno) de Taiwán no son solo un paraíso gastronómico, sino también un microcosmos de la vida popular. Más de trescientos mercados nocturnos en toda la isla hacen de Taiwán la región con la mayor densidad de mercados nocturnos del mundo, con un promedio de 1,3 mercados nocturnos por cada cien mil personas. Cuando cae la noche y se encienden las luces, estos bulliciosos mercados comienzan a latir como los capilares de la ciudad, inyectando energía infinita a la noche taiwanesa.
+Los [mercados nocturnos](/es/food/night-market-culture/) de Taiwán no son solo un paraíso gastronómico, sino también un microcosmos de la vida popular. Más de trescientos mercados nocturnos en toda la isla hacen de Taiwán la región con la mayor densidad de mercados nocturnos del mundo, con un promedio de 1,3 mercados nocturnos por cada cien mil personas. Cuando cae la noche y se encienden las luces, estos bulliciosos mercados comienzan a latir como los capilares de la ciudad, inyectando energía infinita a la noche taiwanesa.
 
 En la multitud del Mercado Nocturno de Shilin, puedes ver a diferentes generaciones de taiwaneses compartiendo el mismo espacio: abuelos llevando a sus nietos a comprar pasteles de huevo, parejas jóvenes haciendo fila para salchicha grande envolviendo salchicha pequeña, turistas extranjeros fotografiando emocionados la escena bulliciosa del mercado nocturno. Cada puesto es un pequeño escenario, los vendedores realizan con habilidad las proezas de freír, saltear y cocinar, y los clientes son la audiencia más fiel. La tortilla de ostras chisporrotea en la plancha, el té de burbujas se balancea en el vaso, y el mercado nocturno se convierte en la sala de exposición cultural más cálida de Taiwán.
 
-📖 Lectura adicional: [Cultura del Mercado Nocturno](/food/cultura-del-mercado-nocturno) ｜ [Comida Callejera Taiwanesa](/food/comida-callejera-taiwanesa)
+📖 Lectura adicional: [Cultura del Mercado Nocturno](/es/food/night-market-culture/) ｜ [Comida Callejera Taiwanesa](/es/food/taiwanese-street-food/)
 
 ## De las Plantaciones de Té al Mundo Entero
 
@@ -41,9 +41,9 @@ Cuando el té agitado a mano se convirtió en el paisaje más común en las call
 
 ## Fusión Cultural en la Mesa
 
-La mesa taiwanesa es la manifestación más vívida de la fusión cultural. El [arroz de bambú de los pueblos indígenas](/food/cultura-alimentaria-indigena-taiwanesa) emana la fragancia del bosque de montaña, el vino de mijo lleva la bendición de los espíritus ancestrales, esa es la memoria gustativa más primitiva y preciosa de esta tierra. El sabor salado y rico de la cocina hakka refleja la sabiduría de vida frugal y trabajadora de [los hakka](/culture/cultura-y-lengua-hakka), verduras saladas salteadas con cerdo, intestinos con jengibre, salteado hakka, cada plato tiene profundas connotaciones culturales.
+La mesa taiwanesa es la manifestación más vívida de la fusión cultural. El [arroz de bambú de los pueblos indígenas](/es/food/taiwan-indigenous-foodways/) emana la fragancia del bosque de montaña, el vino de mijo lleva la bendición de los espíritus ancestrales, esa es la memoria gustativa más primitiva y preciosa de esta tierra. El sabor salado y rico de la cocina hakka refleja la sabiduría de vida frugal y trabajadora de [los hakka](/es/culture/hakka-culture-and-language/), verduras saladas salteadas con cerdo, intestinos con jengibre, salteado hakka, cada plato tiene profundas connotaciones culturales.
 
-📖 Lectura adicional: [Cultura Alimentaria Indígena Taiwanesa](/food/cultura-alimentaria-indigena-taiwanesa)
+📖 Lectura adicional: [Cultura Alimentaria Indígena Taiwanesa](/es/food/taiwan-indigenous-foodways/)
 
 La cocina de los pueblos militares es otro tipo de milagro cultural. Después de 1949, los inmigrantes de varias provincias del continente trajeron la memoria de la comida casera para establecerse en Taiwán, pero en un entorno con ingredientes limitados, tuvieron que reinterpretar el sabor de su tierra natal con ingredientes taiwaneses. Así, los panqueques de cebolleta de Shandong se volvieron más crujientes, el tofu mapo de Sichuan adquirió la suavidad del tofu taiwanés, el tofu apestoso de Hunan se fusionó con el espíritu innovador taiwanés; estos cambios no fueron compromisos, sino creación.
 
