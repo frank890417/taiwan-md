@@ -64,7 +64,9 @@ _그림 2｜어성초속 식물의 잎 모양과 반점 품종. 사진 작가 He
 
 ![함풍초와 꽃차례, 위키미디어 커먼즈 CC BY 2.0 이미지](<https://commons.wikimedia.org/wiki/Special:FilePath/Bidens_pilosa_plant9_(14975779970).jpg>)
 
-_그림 3｜함풍초(Bidens pilosa). 사진 작가 Harry Rose, CC BY 2.0 라이선스 적용, 원작자의 요구에 따라 성명을 표기. [파일 및 라이선스 보기](<https://commons.wikimedia.org/wiki/File:Bidens_pilosa_plant9_(14975779970).jpg>)\_
+_그림 3｜함풍초(Bidens pilosa). 사진 작가 Harry Rose, CC BY 2.0 라이선스 적용, 원작자의 요구에 따라 성명을 표기._
+
+[파일 및 라이선스 보기](<https://commons.wikimedia.org/wiki/File:Bidens_pilosa_plant9_(14975779970).jpg>)
 
 위키미디어 커먼즈의 식물 사진은 또 다른 공공 지식의 진입구를 제공한다. 선초 사진은 CC0, 어성초 사진은 작가가 퍼블릭 도메인으로 공개, 함풍초 사진은 CC BY 2.0을 적용한다. 본고는 외형과 라이선스 예시로만 사용하며, 사진을 약재 감정의 증명으로 간주하지 않으며, 자유 라이선스를 자유 채취로 오해하지 않는다. [^9] [^10] [^11]
 

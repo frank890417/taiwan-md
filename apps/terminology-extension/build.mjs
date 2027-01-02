@@ -5,7 +5,7 @@ import { dictionary, extraExceptions } from './dictionary.mjs';
 import { storeArtwork } from './store-artwork.mjs';
 
 process.chdir(fileURLToPath(new URL('.', import.meta.url)));
-const { total, rules } = await dictionary();
+const { total, rules, hints } = await dictionary();
 if (!rules.length) throw Error('詞庫沒有偵測規則');
 const phrases = rules
   .filter(
@@ -122,7 +122,9 @@ with zipfile.ZipFile(sys.argv[1],'w') as archive:
 }
 console.log({
   total,
-  detected: rules.length,
+  rules: rules.length,
+  detected: rules.length - hints.size,
   replace: rules.filter((r) => r.replace).length,
+  hints: hints.size,
   shortcuts: phrases.length,
 });

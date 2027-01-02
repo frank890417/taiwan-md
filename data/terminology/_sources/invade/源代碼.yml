@@ -1,0 +1,14 @@
+word    : 源代碼
+bopomofo: ㄩㄢˊ ㄉㄞˋ ㄇㄚˇ
+
+category: TECHNOLOGY
+
+description: |
+  軟體的 source code。
+
+examples:
+  - words      : [原始碼]
+    correct    : |
+      專案的{{原始碼}}已公開。
+    incorrect  : |
+      專案的{{源代碼}}已公開。

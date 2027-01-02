@@ -20,6 +20,29 @@ const html = `<!doctype html><html lang="zh-Hant"><meta charset="utf-8"><title>�
 <p id="gloss">香港譯<b>軟件</b></p><p id="tv">公視頻道與收視頻率</p>
 <code>軟件</code><textarea>軟件</textarea><blockquote>軟件</blockquote>
 <div id="edit">可編輯的軟件</div><div id="fuzz"></div></body></html>`;
+// 照抄 invade.tw 首頁「侵略性詞彙字典」的十二張卡（2027-01-02 截圖），版面同樣是一格一個詞。
+const cards = [
+  ['視頻', '影片、視頻'],
+  ['高清', '高畫質、高音質'],
+  ['學渣', '吊車尾、後段班'],
+  ['大面積', '大範圍'],
+  ['抽風', '故障、發神經'],
+  ['魔怔', '著魔、走火入魔'],
+  ['拉滿', '十足、爆表'],
+  ['酸奶', '優格'],
+  ['牛逼', '厲害'],
+  ['實時', '即時'],
+  ['社牛', '熱情'],
+  ['走心', '在意'],
+];
+const cardsHtml = `<!doctype html><html lang="zh-Hant"><meta charset="utf-8"><title>侵略性詞彙字典</title>
+<body style="font:16px/1.6 sans-serif"><div class="ts-header">侵略性詞彙字典</div>
+<div class="ts-grid" style="display:grid;grid-template-columns:repeat(4,1fr);gap:12px">${cards
+  .map(
+    ([word, correct]) =>
+      `<div class="column"><a href="#${word}" class="ts-box"><div class="ts-content"><div class="ts-text is-bold">${word}</div><div class="ts-text is-secondary">${correct}</div></div></a></div>`,
+  )
+  .join('')}</div></body></html>`;
 const server = createServer((req, res) => {
   res.setHeader('content-type', 'text/html; charset=utf-8');
   // 比照 GitHub 這類嚴格的網站，確認提示框與標示不靠頁面放行樣式。
@@ -27,7 +50,7 @@ const server = createServer((req, res) => {
     'content-security-policy',
     "default-src 'none'; style-src 'unsafe-hashes' 'sha256-none'; script-src 'none'",
   );
-  res.end(html);
+  res.end(req.url === '/cards' ? cardsHtml : html);
 }).listen(0, '127.0.0.1');
 await new Promise((done) => server.once('listening', done));
 const base = `http://127.0.0.1:${server.address().port}/`;
@@ -266,6 +289,31 @@ try {
   assert.ok(timing.mark < 1500, JSON.stringify(timing));
   assert.deepEqual(errors, []);
   check('大頁面與零頁面錯誤');
+
+  const sheet = await context.newPage();
+  await sheet.goto(base + 'cards');
+  await sheet.waitForFunction(
+    (n) => [...CSS.highlights].reduce((sum, [, set]) => sum + set.size, 0) >= n,
+    cards.length,
+  );
+  const lines = await sheet.evaluate(() =>
+    Object.fromEntries(
+      [...CSS.highlights].map(([name, set]) => [
+        name,
+        [...set].map((r) =>
+          r.startContainer.data.slice(r.startOffset, r.endOffset),
+        ),
+      ]),
+    ),
+  );
+  for (const [word] of cards)
+    assert.ok(
+      lines[word === '視頻' ? 'twmd-swap' : 'twmd-context'].includes(word),
+      word + ' ' + JSON.stringify(lines),
+    );
+  if (process.env.CARDS_SHOT)
+    await sheet.screenshot({ path: process.env.CARDS_SHOT });
+  check('invade.tw 十二張卡的詞都標到，視頻可換，其餘看語境');
 } finally {
   await context.close();
   server.close();

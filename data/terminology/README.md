@@ -93,11 +93,14 @@ detection:
 
 ### 已萃取（`_sources/` 目錄）
 
-| 來源                     | 詞對數 | 強項                            | URL                                                         |
-| ------------------------ | ------ | ------------------------------- | ----------------------------------------------------------- |
-| 藍光濾波研究所           | ~1,089 | IT/電腦（含維基百科 CGroup/IT） | https://corettainformation.blogspot.com/p/blog-page_15.html |
-| ThunderKO C2T            | ~500   | IT + 商務 + 學術論文            | https://thunderko.com/c2t/                                  |
-| 《大陸用語檢索手冊》1997 | ~250   | 日常/教育/經濟/國名（歷史快照） | http://www.hintoninfo.com.tw/Upload/mag/words.pdf           |
+| 來源                     | 詞對數 | 強項                             | URL                                                         |
+| ------------------------ | ------ | -------------------------------- | ----------------------------------------------------------- |
+| 藍光濾波研究所           | ~1,089 | IT/電腦（含維基百科 CGroup/IT）  | https://corettainformation.blogspot.com/p/blog-page_15.html |
+| ThunderKO C2T            | ~500   | IT + 商務 + 學術論文             | https://thunderko.com/c2t/                                  |
+| 《大陸用語檢索手冊》1997 | ~250   | 日常/教育/經濟/國名（歷史快照）  | http://www.hintoninfo.com.tw/Upload/mag/words.pdf           |
+| 笨他侵略 invade          | 383    | 網路流行語、資訊、日常（含例句） | https://github.com/caris-events/invade                      |
+
+invade 的文字段落以 CC0 公眾領域釋出（原始碼 MIT），不強制署名；我們仍在引用的詞檔 `sources` 放 repo 網址、`notes` 寫「來源：caris-events/invade (CC0)」。逐條比對與不收的詞見 `reports/terminology-review/2027-01-02-invade-compare.md`。
 
 ### 開源工具（可整合詞庫）
 

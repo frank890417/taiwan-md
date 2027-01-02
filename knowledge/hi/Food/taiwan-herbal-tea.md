@@ -64,7 +64,9 @@ _चित्र 2｜यु शिंग काओ प्रजाति के 
 
 ![शिएन फेंग काओ (咸豐草) का पौधा और पुष्पक्रम, Wikimedia Commons CC BY 2.0 छवि](<https://commons.wikimedia.org/wiki/Special:FilePath/Bidens_pilosa_plant9_(14975779970).jpg>)
 
-_चित्र 3｜शिएन फेंग काओ (Bidens pilosa) का पौधा। चित्रकार Harry Rose, CC BY 2.0 लाइसेंस के तहत, मूल लेखक के अनुरोधानुसार श्रेय दिया गया है। [फ़ाइल और लाइसेंस देखें](<https://commons.wikimedia.org/wiki/File:Bidens_pilosa_plant9_(14975779970).jpg>)\_
+_चित्र 3｜शिएन फेंग काओ (Bidens pilosa) का पौधा। चित्रकार Harry Rose, CC BY 2.0 लाइसेंस के तहत, मूल लेखक के अनुरोधानुसार श्रेय दिया गया है।_
+
+[फ़ाइल और लाइसेंस देखें](<https://commons.wikimedia.org/wiki/File:Bidens_pilosa_plant9_(14975779970).jpg>)
 
 Wikimedia Commons पर पौधों की तस्वीरें सार्वजनिक ज्ञान का एक अन्य द्वार प्रदान करती हैं। सिएन काओ की तस्वीर CC0 है, यु शिंग काओ की तस्वीर लेखक द्वारा सार्वजनिक डोमेन में जारी की गई है, और शिएन फेंग काओ की तस्वीर CC BY 2.0 है। इस लेख में इनका उपयोग केवल दिखावट और लाइसेंस के उदाहरण के रूप में किया गया है; इन तस्वीरों को औषधीय पहचान का प्रमाण नहीं माना जाना चाहिए, और न ही मुक्त लाइसेंस को मुफ्त संग्रह (free foraging) के रूप में समझा जाना चाहिए।[^9] [^10] [^11]
 
@@ -154,4 +156,4 @@ National Museum of Natural Science ने "हृदय की शीतलत�
 
 [^10]: [Wikimedia Commons: File:Houttuynia cordata Chameleon.jpg](https://commons.wikimedia.org/wiki/File:Houttuynia_cordata_Chameleon.jpg) — यु शिंग काओ प्रजाति की तस्वीर, लेखक HelloMojo द्वारा सार्वजनिक डोमेन में जारी।
 
-[^11]: [Wikimedia Commons: File:Bidens pilosa plant9 (14975779970).jpg](https://commons.wikimedia.org/wiki/File:Bidens_pilosa_plant9_(14975779970) — अधिक जानकारी के लिए मूल लिंक के भीतर डेटा देखें।
+[^11]: [Wikimedia Commons: File:Bidens pilosa plant9 (14975779970).jpg](<https://commons.wikimedia.org/wiki/File:Bidens_pilosa_plant9_(14975779970).jpg>) — अधिक जानकारी के लिए मूल लिंक के भीतर डेटा देखें।

@@ -11,7 +11,7 @@ const versions = JSON.parse(
   ),
 ).packages;
 const dependencies = Object.fromEntries(
-  ['sharp', 'yaml'].map((name) => [
+  ['opencc-js', 'sharp', 'yaml'].map((name) => [
     name,
     versions['node_modules/' + name].version,
   ]),
@@ -29,6 +29,7 @@ const files = [
   ...[
     'build.mjs',
     'dictionary.mjs',
+    'hints.mjs',
     'store-artwork.mjs',
     'engine.js',
     'reader.js',

@@ -1,8 +1,14 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { dictionary } from './dictionary.mjs';
+import {
+  dropHints,
+  hintExceptions,
+  keepHints,
+  reviewedHints,
+} from './hints.mjs';
 import createMatcher from './engine.js';
-const { rules } = await dictionary();
+const { rules, hints, skipped } = await dictionary();
 const match = createMatcher(rules);
 const convert = (text) =>
   match(text)
@@ -93,7 +99,8 @@ test('跨詞湊出來的字不標，正常用法照標', () => {
   ])
     assert.deepEqual(match(text), [], text);
   for (const [text, word] of [
-    ['觀看短視頻平台', '視頻'],
+    ['上傳視頻平台', '視頻'],
+    ['觀看短視頻平台', '短視頻'],
     ['搭出租車回家', '出租車'],
     ['操作系統更新', '操作系統'],
     ['寬帶上網', '寬帶'],
@@ -107,4 +114,137 @@ test('跨詞湊出來的字不標，正常用法照標', () => {
     ['移動端應用', '移動端'],
   ])
     assert.equal(match(text)[0]?.rule.from, word, text);
+});
+
+// invade.tw 首頁「侵略性詞彙字典」的十二張卡（2027-01-02 截圖）。
+const cards = [
+  ['視頻', '影片、視頻'],
+  ['高清', '高畫質、高音質'],
+  ['學渣', '吊車尾、後段班'],
+  ['大面積', '大範圍'],
+  ['抽風', '故障、發神經'],
+  ['魔怔', '著魔、走火入魔'],
+  ['拉滿', '十足、爆表'],
+  ['酸奶', '優格'],
+  ['牛逼', '厲害'],
+  ['實時', '即時'],
+  ['社牛', '熱情'],
+  ['走心', '在意'],
+];
+test('截圖十二張卡的詞都標到，原本不認的十個只提示', () => {
+  for (const [word] of cards) assert.equal(match(word)[0]?.rule.from, word);
+  for (const [word] of cards.slice(2)) {
+    assert.ok(hints.has(word), word);
+    assert.equal(convert(word), word);
+  }
+  for (const [text, word] of [
+    ['他是班上的學渣', '學渣'],
+    ['全台大面積停電', '大面積'],
+    ['網站又抽風了', '抽風'],
+    ['你魔怔了吧', '魔怔'],
+    ['氛圍感拉滿', '拉滿'],
+    ['一杯酸奶', '酸奶'],
+    ['這也太牛逼了', '牛逼'],
+    ['數據實時更新', '實時'],
+    ['我是社牛', '社牛'],
+    ['這次真的很走心', '走心'],
+  ])
+    assert.ok(
+      match(text).some((h) => h.rule.from === word && !h.replace),
+      text,
+    );
+});
+
+test('台灣正文常見的用法不提示', () => {
+  for (const text of [
+    // 量尺在 knowledge/ 找到的台灣用例
+    '抽風機把盒子裡的氣壓抽得比外面低',
+    '大面積的玻璃帷幕',
+    '台灣山上大面積種植的多半是果梅',
+    '為了擴大面積、和人共用農機',
+    '墾丁珊瑚大面積白化',
+    '只能走心死捐贈',
+    '景美女中的原始設計圖',
+    '檢調用的法條',
+    '24位新演員',
+    '在寮國採收的茶',
+    '股票變成壁紙',
+    '土地增值稅',
+    '比特幣風險聲明',
+    '字節跳動',
+    '政務委員林萬億',
+    '高湯加醬油',
+    '這批文物',
+    '走起路來有點外八',
+    '把供應鏈接起來',
+    '兩天內核貸',
+    '神像完好無損',
+    '菠蘿麵包',
+    '炸雞排',
+    '筆記本',
+    '業績強強滾',
+    '金馬最佳動畫片',
+    '三角函數',
+    '酸奶油',
+    // 中國的機關與職稱，換成台灣說法會改錯意思
+    '國家主席習近平',
+    '人大代表',
+  ])
+    assert.deepEqual(
+      match(text).map((h) => h.rule.from),
+      [],
+      text,
+    );
+});
+
+test('提示詞含可換的詞：換完對的交給可換規則，換完不對的整個詞提示', () => {
+  assert.equal(convert('Google視頻'), 'Google影片');
+  assert.deepEqual(
+    match('視頻會議').map((h) => [h.rule.from, h.replace]),
+    [['視頻會議', false]],
+  );
+  assert.equal(convert('視頻會議'), '視頻會議');
+});
+
+test('提示名單寫的詞都在詞庫，也真的起作用', () => {
+  for (const [word, reason] of Object.entries(dropHints))
+    assert.equal(skipped.get(word), reason, word);
+  for (const word of [
+    ...keepHints,
+    ...reviewedHints,
+    ...Object.keys(hintExceptions),
+  ])
+    assert.ok(hints.has(word), word);
+  // 例外蓋不到詞本身，否則這個詞永遠標不到。
+  for (const [word, list] of Object.entries(hintExceptions))
+    for (const s of list) assert.ok(!word.includes(s), word + ' ' + s);
+});
+
+test('逐字比對的結果跟舊的單一正規表示式相同', () => {
+  const words = rules.map((r) => r.from);
+  const pattern = new RegExp(
+    [...words]
+      .sort((a, b) => b.length - a.length)
+      .map((w) => w.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'))
+      .join('|'),
+    'gu',
+  );
+  const bare = createMatcher(
+    words.map((from) => ({ from, exceptions: [], solid: true })),
+  );
+  let seed = 11;
+  const rand = (n) => (seed = (seed * 48271) % 2147483647) % n;
+  for (let i = 0; i < 3000; i++) {
+    const text = Array.from({ length: 1 + rand(6) }, () => {
+      const w = words[rand(words.length)];
+      return [w, w.slice(1), w + '的', w.slice(0, -1)][rand(4)];
+    }).join('');
+    assert.deepEqual(
+      bare(text).map((h) => [h.start, h.rule.from]),
+      [...text.matchAll(pattern)].map((m) => [m.index, m[0]]),
+      text,
+    );
+    assert.equal(bare.test(text), pattern.test(text), text);
+    pattern.lastIndex = 0;
+  }
 });

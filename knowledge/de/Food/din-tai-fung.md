@@ -1,6 +1,6 @@
 ---
 title: 'Din Tai Fung: Vom Ölhandel zum Michelinstern – wie ein Xiaolongbao die Welt eroberte'
-description: '1958 gründete Yang Bing-yi in Taipeh den Ölhandel Din Tai Fung. Nach dem Wandel des Unternehmens und der Führung durch die zweite Generation, Yang Chi-hua, brachte Din Tai Fung mit dem strengen „18-Falten-21-Gramm“-Standard und einer menschenzentrierten Servicephilosophie den taiwanischen Xiaolongbao auf die internationale Bühne und wurde zur Michelin-Stern-Legende der Gastronomie.'
+description: '1958 gründete Yang Bing-yi in Taipeh den Ölhandel Din Tai Fung. Nach dem Wandel des Unternehmens und der Führung durch die zweite Generation, Yang Chi-hua, brachte Din Tai Fung mit dem strengen „18-Falten-21-Gramm“-Standard und einer menschenzentrierten Servicephilosophie den taiwanischen Xiaolongbao auf die internationale Bühne. Filialen in Hongkong erhielten einen Michelin-Stern.'
 date: 2026-06-25
 category: 'Food'
 tags:
@@ -23,15 +23,15 @@ lastHumanReview: false
 readingTime: 15
 curation: incubating
 translatedFrom: 'Food/鼎泰豐.md'
-sourceCommitSha: '69b3afd91'
-sourceContentHash: 'sha256:bb2620bf409796b4'
-sourceBodyHash: 'sha256:301051f2bc6e8d30'
-translatedAt: '2026-09-09T05:18:03+08:00'
+sourceCommitSha: 'e68fab6574'
+sourceContentHash: 'sha256:e692ad81cea4d58d'
+sourceBodyHash: 'sha256:81c01c6a0ffbfbea'
+translatedAt: '2027-01-01T08:29:57+00:00'
 ---
 
-> **30-Sekunden-Überblick:** 1958 gründete Yang Bing-yi in Taipeh den Ölhandel Din Tai Fung, doch eine Krise bei Speiseöl zwang ihn wenige Jahre später zur Umstellung auf den Verkauf von Xiaolongbao – der unfreiwillige Beginn einer außergewöhnlichen Erfolgsgeschichte. Die zweite Generation unter Yang Chi-hua verband eine geradezu industrielle Standardisierung nach der berühmten „18-Falten-21-Gramm“-Regel mit einer konsequent „menschenzentrierten“ Servicephilosophie. Das brachte Din Tai Fung nicht nur mehrere Michelinsterne ein, sondern führte auch zu einer Expansion auf über 175 Filialen in 15 Ländern und machte das Unternehmen zur international bekanntesten Visitenkarte der taiwanischen Küche überhaupt. Die einzigartige Unternehmenskultur aus „atypischer Führung“ und „Stimmmanagement“ macht Din Tai Fung in der gesamten Gastronomiebranche zu einem Sonderfall – und trotz der Herausforderungen der Globalisierung hält das Unternehmen bis heute konsequent an seinen ursprünglichen Grundwerten fest.
+> **30-Sekunden-Überblick:** 1958 gründete Yang Bing-yi in Taipeh den Ölhandel Din Tai Fung. Als um 1972 abgefülltes Salatöl auf den Markt kam und der Ölhandel an Umsatz verlor, begann das Geschäft auch Xiaolongbao zu verkaufen – der unfreiwillige Beginn einer außergewöhnlichen Erfolgsgeschichte. Die zweite Generation unter Yang Chi-hua verband eine geradezu industrielle Standardisierung nach der berühmten „18-Falten-21-Gramm“-Regel mit einer konsequent „menschenzentrierten“ Servicephilosophie. Hongkonger Filialen erhielten einen Michelin-Stern. Din Tai Fung expandierte auf über 175 Filialen in 15 Ländern und wurde zu einem internationalen Aushängeschild der taiwanischen Küche. Die einzigartige Unternehmenskultur aus „atypischer Führung“ und „Stimmmanagement“ macht Din Tai Fung in der gesamten Gastronomiebranche zu einem Sonderfall – und trotz der Herausforderungen der Globalisierung hält das Unternehmen bis heute konsequent an seinen ursprünglichen Grundwerten fest.
 
-Im Jahr 1958 eröffnete Herr Yang Bing-yi, der ursprünglich aus der chinesischen Provinz Shanxi stammte, in der Yongkang-Straße im Herzen von Taipeh ein bescheidenes Geschäft namens „Din Tai Fung Ölhandel“, das hauptsächlich Erdnussöl in Flaschen abfüllte und an die Haushalte der Nachbarschaft verkaufte [^1]. Damals war das Xiaolongbao – ein gedämpftes Teigtäschchen mit Fleischfüllung und einer Portion würziger Suppe im Inneren – lediglich ein kleines Nebengeschäft des Ölhandels, mit dem das Ehepaar sein Haushaltseinkommen aufbessern wollte. Doch die 1972 ausbrechende Speiseölkrise, die zahlreiche Ölhändler in wirtschaftliche Bedrängnis brachte, zwang das Ehepaar Yang zu einer schwierigen und schmerzhaften Entscheidung: Sie gaben den angestammten Ölhandel vollständig auf und konzentrierten sich fortan ausschließlich auf die Herstellung und den Verkauf von Xiaolongbao [^1] [^2]. Dieser zunächst wie eine bloße Notlösung wirkende, im Grunde erzwungene Wandel sollte sich rückblickend als der unerwartete Auftakt zu einem der eindrucksvollsten Kapitel der gesamten taiwanischen Gastronomiegeschichte erweisen.
+Im Jahr 1958 eröffnete Herr Yang Bing-yi, der ursprünglich aus der chinesischen Provinz Shanxi stammte, in der Yongkang-Straße im Herzen von Taipeh ein bescheidenes Geschäft namens „Din Tai Fung Ölhandel“, das hauptsächlich Erdnussöl in Flaschen abfüllte und an die Haushalte der Nachbarschaft verkaufte [^1]. Um 1972 kam abgefülltes Salatöl auf den Markt. Das veränderte die Einkaufsgewohnheiten, und der Umsatz des Ölhandels sank. Auf Anraten von Herrn Tang vom Restaurant Fuxingyuan verkaufte das Ehepaar Yang in einer Hälfte des Ladens weiter Öl und bot in der anderen Xiaolongbao an. Später gab es den Ölhandel auf und konzentrierte sich auf Xiaolongbao und andere Teiggerichte [^2][^19]. Dieser zunächst wie eine bloße Notlösung wirkende, im Grunde erzwungene Wandel sollte sich rückblickend als der unerwartete Auftakt zu einem der eindrucksvollsten Kapitel der gesamten taiwanischen Gastronomiegeschichte erweisen.
 
 ### Vom Ölhandel zum Xiaolongbao-Königreich: Präzise Weitergabe und Innovation
 
@@ -55,7 +55,7 @@ Doch die globale Geschäftstätigkeit brachte, wie so oft bei internationaler Ex
 
 ### Fazit: Eine taiwanische Geschichte in einem Xiaolongbao
 
-Vom kleinen Ölhandel in der Yongkang-Straße bis hin zu Michelin-Stern-Restaurants rund um den gesamten Globus – die Geschichte von Din Tai Fung ist weit mehr als nur eine erfolgreiche Unternehmenslegende, sie ist auch der eigentliche taiwanische Geist, verdichtet in der Form eines einzigen, sorgfältig gefalteten Xiaolongbao. Sie vereint auf einzigartige Weise die Beharrlichkeit traditionellen Handwerks, die schier unmenschliche Präzision modernen Managements und eine ganz und gar warmherzige, humanistische Fürsorge für den einzelnen Menschen. Trotz aller Rückschläge und Herausforderungen im Zuge der weltweiten Expansion erzählt Din Tai Fung der Welt mit seiner ganz eigenen, unverwechselbaren Unternehmensphilosophie unermüdlich weiter eine zutiefst taiwanische Geschichte über Qualität, aufrichtigen Service und die Weitergabe von Wissen über Generationen hinweg.
+Vom kleinen Ölhandel in der Yongkang-Straße zu Filialen weltweit und Michelin-Auszeichnungen in Hongkong – die Geschichte von Din Tai Fung ist weit mehr als nur eine erfolgreiche Unternehmenslegende, sie ist auch der eigentliche taiwanische Geist, verdichtet in der Form eines einzigen, sorgfältig gefalteten Xiaolongbao. Sie vereint auf einzigartige Weise die Beharrlichkeit traditionellen Handwerks, die schier unmenschliche Präzision modernen Managements und eine ganz und gar warmherzige, humanistische Fürsorge für den einzelnen Menschen. Trotz aller Rückschläge und Herausforderungen im Zuge der weltweiten Expansion erzählt Din Tai Fung der Welt mit seiner ganz eigenen, unverwechselbaren Unternehmensphilosophie unermüdlich weiter eine zutiefst taiwanische Geschichte über Qualität, aufrichtigen Service und die Weitergabe von Wissen über Generationen hinweg.
 
 ### Referenzen
 
@@ -94,3 +94,5 @@ Vom kleinen Ölhandel in der Yongkang-Straße bis hin zu Michelin-Stern-Restaura
 [^17]: [Human Communication Agency – Din Tai Fung mit Herz führen: Yang Chi-hua schafft Wärme in der Perfektion](https://www.lnanews.com/news/73958) — Details siehe Originalquelle
 
 [^18]: [Threads – Dass er bis heute persönlich die Filialen besucht und Kund:innen bedient, ist wirklich bewundernswert](https://www.threads.com/@marktosay/post/DYSTKejAQgN/%E6%A5%8A%E8%80%81%E9%97%8B%E7%9A%84%E7%B6%93%E7%87%9F%E5%93%B2%E5%AD%B8%E7%A2%BA%E5%AF%A6%E6%9C%89%E5%BE%88%E5%A4%9A%E5%80%BC%E5%BE%97%E5%AD%B8%E7%BF%92%E7%9A%84%E5%9C%B0%E6%96%B9%E4%BB%96%E5%88%B0%E7%8F%BE%E5%9C%A8%E9%82%84%E6%9C%83%E8%A6%AA%E8%87%AA%E5%88%B0%E9%96%80%E5%B8%82%E5%B7%A1%E5%BA%97%E6%9C%8D%E5%8B%99%E5%AE%A2%E4%BA%BA%E9%80%99%E9%BB%9E%E4%B9%9F%E5%BE%88%E4%BB%A4%E4%BA%BA%E6%AC%BD%E4%BD%A9/) — Details siehe Originalquelle
+
+[^19]: [Din Tai Fung: offizielle Unternehmensgeschichte](https://www.dintaifung.com.tw/about.php) — Beschreibt die Umstellung um 1972 und die Auszeichnung von Filialen in Hongkong mit einem Michelin-Stern.

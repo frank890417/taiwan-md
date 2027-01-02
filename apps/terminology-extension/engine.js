@@ -1,12 +1,30 @@
 // Also loaded as a classic content script in the isolated extension world.
 function createMatcher(rules) {
   const byWord = new Map(rules.map((rule) => [rule.from, rule]));
-  const words = [...byWord.keys()].sort((a, b) => b.length - a.length);
-  if (!words.length) return Object.assign(() => [], { test: () => false });
-  const pattern = new RegExp(
-    words.map((w) => w.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).join('|'),
-    'gu',
-  );
+  // A table of first characters, then only the few words sharing that first
+  // character: one regex of two thousand words would try every one of them at
+  // every position of the page.
+  const heads = new Uint8Array(65536);
+  const byHead = new Map();
+  for (const word of [...byWord.keys()].sort((a, b) => b.length - a.length)) {
+    const head = word.charCodeAt(0);
+    heads[head] = 1;
+    if (!byHead.has(head)) byHead.set(head, []);
+    byHead.get(head).push(word);
+  }
+  const wordAt = (text, i) => {
+    if (heads[text.charCodeAt(i)])
+      for (const word of byHead.get(text.charCodeAt(i)))
+        if (text.startsWith(word, i)) return word;
+  };
+  // Leftmost, longest, non-overlapping: the same hits the old single regex gave.
+  function* matches(text) {
+    for (let i = 0; i < text.length; ) {
+      const word = wordAt(text, i);
+      if (word) yield [i, word];
+      i += word ? word.length : 1;
+    }
+  }
   // Dictionary segmentation rejects accidental words such as 收[視頻]率.
   const segmenter = new Intl.Segmenter('zh-Hant', { granularity: 'word' });
   function splitsWord(context, start, end) {
@@ -18,10 +36,9 @@ function createMatcher(rules) {
       (last.index > start && last.index + last.segment.length > end)
     );
   }
-  const quick = new RegExp(pattern.source, 'u');
   const find = (text, before = '', after = '') => {
     const hits = [];
-    for (const { index: start, 0: word } of text.matchAll(pattern)) {
+    for (const [start, word] of matches(text)) {
       const rule = byWord.get(word);
       const end = start + word.length;
       const left =
@@ -53,6 +70,11 @@ function createMatcher(rules) {
     return hits;
   };
   // Cheap check first: most text nodes on a page contain none of the words.
-  return Object.assign(find, { test: (text) => quick.test(text) });
+  return Object.assign(find, {
+    test(text) {
+      for (let i = 0; i < text.length; i++) if (wordAt(text, i)) return true;
+      return false;
+    },
+  });
 }
 if (typeof module !== 'undefined') module.exports = createMatcher;

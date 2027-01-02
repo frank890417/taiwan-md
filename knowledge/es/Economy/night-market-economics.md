@@ -77,7 +77,7 @@ La historia de los mercados nocturnos de Taiwán se remonta a hace 200 años. En
 
 Este ADN de «gastronomía móvil» sigue grabado en la cultura de los mercados nocturnos hasta hoy.
 
-En 1963, la Universidad Feng Chia se trasladó de Beitun a Xitun en Taichung, trayendo consigo a 20.000 estudiantes. En la calle Wenhua empezaron a aparecer puestos de comida, que evolucionaron gradualmente hasta convertirse en el mercado nocturno más grande de Taiwán.
+En agosto de 1962, el Instituto de Ingeniería y Comercio Feng Chia, hoy Universidad Feng Chia, inició su traslado de Beitun a Xitun, en Taichung. El 19 de febrero de 1963 comenzaron las clases en el nuevo campus de la calle Wenhua.[^15] La afluencia de estudiantes atrajo puestos de comida a la calle, que con el tiempo se convirtió en el mercado nocturno más grande de Taiwán.
 
 Esto no es casualidad. El auge de los mercados nocturnos siempre está relacionado con la «concentración de flujo humano»: templos (fieles), universidades (estudiantes), nudos de transporte (viajeros) o zonas residenciales (residentes).
 
@@ -194,3 +194,5 @@ Los siguientes datos abiertos del gobierno pueden servir para verificar o refuta
 [^3]: [Shili: El número de puestos ha disminuido casi 100.000 en 5 años, ¿por qué la economía de los mercados nocturnos de Taiwán está sufriendo una reestructuración estructural?](https://www.foodnext.net/column/columnist/paper/6351135395) — Un análisis de Shili sobre las razones de la reestructuración estructural que ha reducido el número de puestos en Taiwán en casi 100.000 en cinco años.
 
 [^4]: [Mag: Lista completa de los 37 tesoros gastronómicos Michelin Bib Gourmand Taipéi 2025](https://margaret.tw/taipei-bib-gourmand-2018/) — Recopilación de la lista de recomendaciones Michelin Bib Gourmand para Taipéi en 2025, que incluye 7 puestos de comida callejera en mercados nocturnos.
+
+[^15]: [Universidad Feng Chia: Historia de su fundación](https://s3.ap-southeast-1.amazonaws.com/web-content.fcu.edu.tw/wp-content/uploads/sites/91/2021/05/14150358/%E4%B8%80%E8%87%B4%E6%80%A7%E8%A6%8F%E5%AE%9A.pdf#page=85) — Documenta el inicio del traslado a Xitun en agosto de 1962. [Archivo de la Universidad Feng Chia: Retrospectiva de los aniversarios de la institución](https://fcuarchives.blogspot.com/2007/12/blog-post_8078.html) Documenta el inicio de las clases en Xitun el 19 de febrero de 1963.

@@ -1,0 +1,14 @@
+word    : 移動硬盤
+bopomofo: ㄧˊ ㄉㄨㄥˋ ㄧㄥˋ ㄆㄢˊ
+
+category: HARDWARE
+
+description: |
+  指可接到電腦的外接硬碟。
+
+examples:
+  - words      : [外接硬碟]
+    correct    : |
+      請把備份存到{{外接硬碟}}。
+    incorrect  : |
+      請把備份存到{{移動硬盤}}。

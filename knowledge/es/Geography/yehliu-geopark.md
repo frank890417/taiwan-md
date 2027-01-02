@@ -1,6 +1,6 @@
 ---
 title: 'Yehliu: en el cabo del diablo, una coronación y una despedida de la «reina» en una carrera contra el tiempo'
-description: 'En 1962, una fractura rocosa accidental coronó la «Cabeza de Reina» de Yehliu, pero este paisaje de clase mundial se desvanece a un ritmo de 2 centímetros al año. Desde el «cabo del diablo» que divisaron los españoles hasta convertirse en un símbolo cultural protegido por toda la ciudadanía, la historia de Yehliu no es solo una maravilla geológica, sino el proceso mediante el cual los taiwaneses aprenden a soltar entre la ley natural y el apego emocional.'
+description: 'En 1962, una fractura rocosa accidental coronó la «Cabeza de Reina» de Yehliu, pero este paisaje de clase mundial sigue sufriendo los efectos de la meteorización. Desde el «cabo del diablo» que divisaron los españoles hasta convertirse en un símbolo cultural protegido por toda la ciudadanía, la historia de Yehliu no es solo una maravilla geológica, sino el proceso mediante el cual los taiwaneses aprenden a soltar entre la ley natural y el apego emocional.'
 date: 2026-04-26
 category: 'Geography'
 tags:
@@ -14,14 +14,14 @@ readingTime: 8
 curation: 'incubating'
 curationReason: 'thin'
 translatedFrom: 'Geography/野柳.md'
-sourceCommitSha: '9b529b791'
-sourceContentHash: 'sha256:f3ff8d8975cb1b66'
-sourceBodyHash: 'sha256:e3274096a50d40af'
-translatedAt: '2026-11-05T06:39:46.659527+00:00'
+sourceCommitSha: 'dcb7762876'
+sourceContentHash: 'sha256:23685788e2dee0ea'
+sourceBodyHash: 'sha256:c8a785e274c7ca1d'
+translatedAt: '2027-01-01T08:30:49+00:00'
 ---
 
 > **Panorama en 30 segundos:**
-> El parque geológico de Yehliu no es solo un destino turístico en el norte de Taiwán; fue en su tiempo el temido «Punto Diablos» (cabo del diablo) para los navegantes españoles. Su famosa «Cabeza de Reina» no es eterna: el perímetro de su cuello ha pasado de 220 centímetros hace veinte años a menos de 120 centímetros en la actualidad. Este artículo te adentrará en este paisaje descrito como «lo más parecido a Marte en tierra firme», te permitirá conocer la calidez humana del pescador heroico Lin Tian-zhen y explorará por qué los esfuerzos humanos por «detener el envejecimiento» con nanotecnología deben, en última instancia, rendirse ante la ley natural de la decadencia.
+> El parque geológico de Yehliu no es solo un destino turístico en el norte de Taiwán; fue en su tiempo el temido «Punto Diablos» (cabo del diablo) para los navegantes españoles. Su famosa «Cabeza de Reina» no es eterna: el perímetro de su cuello ha pasado de unos 220 centímetros en 1994 a 116,59 centímetros en la medición de octubre de 2024. Este artículo te adentrará en este paisaje descrito como «lo más parecido a Marte en tierra firme», te permitirá conocer la calidez humana del pescador heroico Lin Tian-zhen y explorará por qué los esfuerzos humanos por «detener el envejecimiento» con nanotecnología deben, en última instancia, rendirse ante la ley natural de la decadencia.
 
 El 18 de marzo de 1964, enormes olas azotaban la costa de Wanlin, en Yehliu. Un estudiante universitario que visitaba la zona cayó accidentalmente al mar. Lin Tian-zhen, un pescador que regentaba un pequeño puesto de comida en los alrededores, se lanzó al agua sin dudar para rescatarlo, y ambos perdieron la vida trágicamente. Esta historia se incluyó posteriormente en los libros de texto de educación primaria con el título «El pescador heroico», convirtiéndose en un recuerdo compartido por innumerables taiwaneses.[^1]
 
@@ -41,7 +41,7 @@ La estrella más brillante de Yehliu es, sin duda, la «Cabeza de Reina». Pero 
 
 Sin embargo, esta coronación fue desde el principio una «cuenta atrás». El cuello de la Cabeza de Reina es de arenisca, mientras que la cabeza contiene un núcleo calcáreo más duro; esta «erosión diferencial» creó su belleza, pero también selló su tragedia.
 
-«Si ocurre un terremoto de intensidad 3 o superior en la región de la Nueva Taipéi metropolitana, ¡la Cabeza de Reina podría perder el cuello de inmediato!», advirtió Yang Jing-qian, gerente general del parque geológico de Yehliu.[^5] Los datos muestran que el perímetro del cuello de la Cabeza de Reina era de 220 centímetros hace veinte años, se redujo a 144 centímetros en 2006 y en 2023 era ya inferior a 118 centímetros.[^6] Los expertos estiman que, sin intervención humana, la Cabeza de Reina podría fracturarse de forma natural en un plazo de 10 a 15 años, incapaz de soportar el peso de la cabeza.
+«Si ocurre un terremoto de intensidad 3 o superior en la región de la Nueva Taipéi metropolitana, ¡la Cabeza de Reina podría perder el cuello de inmediato!», advirtió Yang Jing-qian, gerente general del parque geológico de Yehliu.[^5] Según las mediciones de la administración del Área Escénica Nacional de la Costa Norte y Guanyinshan, el perímetro del cuello de la Cabeza de Reina era de unos 220 centímetros en 1994 y de 116,59 centímetros en octubre de 2024.[^6]
 
 ### La lucha por «detener el envejecimiento» con nanotecnología
 
@@ -77,7 +77,7 @@ Quizá algún día la reina incline la cabeza y se despida. Pero hasta entonces,
 
 [^5]: [La Cabeza de Reina de Yehliu lucha contra la crisis de fractura del cuello](https://www.taiwan-panorama.com/Articles/Details?Guid=4b275ff0-c4ff-4dc3-bb58-93c0e8ba0d18&CatId=7&postname=%E9%87%8E%E6%9F%B3%E5%A5%B3%E7%8E%8B%E9%A0%AD-%E5%8A%9B%E6%8A%97%E6%96%B7%E9%A0%B8%E5%8D%B1%E6%A9%9F) — Panorama de Taiwán: artículo especial de Panorama de Taiwán
 
-[^6]: [La obra maestra de la naturaleza: la crisis de fractura del cuello de la Cabeza de Reina](https://www.peopo.org/news/634394) — PeoPo Ciudadanos en Línea
+[^6]: [Evolución del perímetro del cuello de la Cabeza de Reina de Yehliu](https://news.tvbs.com.tw/life/4037068) — TVBS recoge las mediciones del cuello realizadas por la administración de la Costa Norte en 1994 y octubre de 2024.
 
 [^7]: [La famosa «Cabeza de Reina» del parque geológico de Yehliu en la costa norte de nuestro país, en peligro inminente de fractura del cuello](https://www.cy.gov.tw/News_Content.aspx?n=125&s=12857) — Comunicado de prensa del Yuan de Supervisión: informe de corrección del Yuan de Supervisión
 
