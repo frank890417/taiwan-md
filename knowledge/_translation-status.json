@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2027-01-02T12:45:20+08:00",
-    "zhCommitHead": "2ef8a1b2dd",
+    "lastUpdated": "2027-01-02T13:20:00+08:00",
+    "zhCommitHead": "a576478a56",
     "totalZh": 1568,
     "activeLanguages": [
       "en",
@@ -21,40 +21,40 @@
     "summary": {
       "en": {
         "total_zh": 1568,
-        "fresh": 1075,
-        "stale": 257,
+        "fresh": 1077,
+        "stale": 255,
         "metadata_stale": 31,
         "missing": 205,
         "orphan": 0
       },
       "ja": {
         "total_zh": 1568,
-        "fresh": 1059,
-        "stale": 268,
+        "fresh": 1061,
+        "stale": 267,
         "metadata_stale": 40,
-        "missing": 201,
+        "missing": 200,
         "orphan": 0
       },
       "ko": {
         "total_zh": 1568,
-        "fresh": 1055,
-        "stale": 276,
+        "fresh": 1057,
+        "stale": 275,
         "metadata_stale": 36,
-        "missing": 201,
+        "missing": 200,
         "orphan": 0
       },
       "es": {
         "total_zh": 1568,
-        "fresh": 1044,
-        "stale": 284,
+        "fresh": 1046,
+        "stale": 282,
         "metadata_stale": 31,
         "missing": 209,
         "orphan": 0
       },
       "fr": {
         "total_zh": 1568,
-        "fresh": 1036,
-        "stale": 286,
+        "fresh": 1037,
+        "stale": 285,
         "metadata_stale": 34,
         "missing": 212,
         "orphan": 0
@@ -69,48 +69,48 @@
       },
       "id": {
         "total_zh": 1568,
-        "fresh": 1056,
-        "stale": 274,
+        "fresh": 1057,
+        "stale": 273,
         "metadata_stale": 37,
         "missing": 201,
         "orphan": 0
       },
       "pt": {
         "total_zh": 1568,
-        "fresh": 1068,
+        "fresh": 1069,
         "stale": 268,
         "metadata_stale": 31,
-        "missing": 201,
+        "missing": 200,
         "orphan": 0
       },
       "hi": {
         "total_zh": 1568,
-        "fresh": 1023,
-        "stale": 299,
+        "fresh": 1024,
+        "stale": 298,
         "metadata_stale": 35,
         "missing": 211,
         "orphan": 0
       },
       "ar": {
         "total_zh": 1568,
-        "fresh": 1017,
+        "fresh": 1018,
         "stale": 312,
         "metadata_stale": 30,
-        "missing": 209,
+        "missing": 208,
         "orphan": 0
       },
       "ru": {
         "total_zh": 1568,
-        "fresh": 1041,
-        "stale": 293,
+        "fresh": 1042,
+        "stale": 292,
         "metadata_stale": 30,
         "missing": 204,
         "orphan": 0
       },
       "de": {
         "total_zh": 1568,
-        "fresh": 1009,
-        "stale": 293,
+        "fresh": 1010,
+        "stale": 292,
         "metadata_stale": 59,
         "missing": 207,
         "orphan": 0
@@ -23929,7 +23929,21 @@
           "reason": "same-commit"
         },
         "ko": {
-          "status": "missing"
+          "path": "ko/Economy/taitra.md",
+          "translatedFrom": "Economy/外貿協會.md",
+          "sourceCommitSha": "0f09bfd362",
+          "sourceContentHash": "sha256:5945efbd925616b0",
+          "sourceBodyHash": "sha256:d6888eee7d990965",
+          "translatedAt": "2027-01-02T06:30:38+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 13,
+          "bytes": 16759,
+          "armorResidue": 0,
+          "hexEscape": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "es": {
           "path": "es/Economy/taitra.md",
@@ -23986,7 +24000,21 @@
           "reason": "same-commit"
         },
         "pt": {
-          "status": "missing"
+          "path": "pt/Economy/taitra.md",
+          "translatedFrom": "Economy/外貿協會.md",
+          "sourceCommitSha": "0f09bfd362",
+          "sourceContentHash": "sha256:5945efbd925616b0",
+          "sourceBodyHash": "sha256:d6888eee7d990965",
+          "translatedAt": "2027-01-02T06:31:02+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 13,
+          "bytes": 17078,
+          "armorResidue": 0,
+          "hexEscape": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "hi": {
           "path": "hi/Economy/taitra.md",
@@ -24006,7 +24034,21 @@
           "reason": "same-commit"
         },
         "ar": {
-          "status": "missing"
+          "path": "ar/Economy/taitra.md",
+          "translatedFrom": "Economy/外貿協會.md",
+          "sourceCommitSha": "0f09bfd362",
+          "sourceContentHash": "sha256:5945efbd925616b0",
+          "sourceBodyHash": "sha256:d6888eee7d990965",
+          "translatedAt": "2027-01-02T06:31:11+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 13,
+          "bytes": 23463,
+          "armorResidue": 0,
+          "hexEscape": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ru": {
           "status": "missing"
@@ -31169,21 +31211,19 @@
         "ko": {
           "path": "ko/Economy/taiwan-machine-tool-industry.md",
           "translatedFrom": "Economy/台灣機械工具產業.md",
-          "sourceCommitSha": "d828e6e640",
-          "sourceContentHash": "sha256:74fc634acab51c40",
-          "sourceBodyHash": "sha256:f5ecba58cc661bc1",
-          "translatedAt": "2026-12-17T02:51:02.664443+00:00",
+          "sourceCommitSha": "99d02966f2",
+          "sourceContentHash": "sha256:30460e475513eb73",
+          "sourceBodyHash": "sha256:4744ccba919f17de",
+          "translatedAt": "2027-01-02T04:56:03.857839+00:00",
           "translationLastCommit": "99d02966",
           "translationLastModified": "2026-12-29T13:34:52+08:00",
           "inferred": false,
           "footnoteDefs": 9,
-          "bytes": 25365,
+          "bytes": 27009,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 3,
-          "diffSummary": "+8 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "es": {
           "path": "es/Economy/taiwan-machine-tool-industry.md",
@@ -40666,19 +40706,19 @@
         "fr": {
           "path": "fr/Technology/open-source-and-g0v.md",
           "translatedFrom": "Technology/開源社群與g0v.md",
-          "sourceCommitSha": "fbc4a394b2",
-          "sourceContentHash": "sha256:49bc798dac7c0848",
-          "sourceBodyHash": "sha256:3eab141a44932c8b",
-          "translatedAt": "2026-12-07T04:09:52.102882+00:00",
+          "sourceCommitSha": "1b8aee2ab6",
+          "sourceContentHash": "sha256:f8a81f63a14fbffb",
+          "sourceBodyHash": "sha256:0247040afa5d5a23",
+          "translatedAt": "2027-01-02T04:59:19.385731+00:00",
           "translationLastCommit": "1b8aee2a",
           "translationLastModified": "2026-12-30T08:57:15+08:00",
           "inferred": false,
-          "footnoteDefs": 8,
-          "bytes": 19597,
+          "footnoteDefs": 11,
+          "bytes": 22327,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "footnote-loss (11→8)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "vi": {
           "path": "vi/Technology/open-source-and-g0v.md",
@@ -118537,7 +118577,21 @@
           "reason": "same-commit"
         },
         "ja": {
-          "status": "missing"
+          "path": "ja/Nature/taiwan-bald-cypress.md",
+          "translatedFrom": "Nature/台灣的落羽松.md",
+          "sourceCommitSha": "e7c1217028",
+          "sourceContentHash": "sha256:293aae3ab854a6a2",
+          "sourceBodyHash": "sha256:385fd99f00a5c40c",
+          "translatedAt": "2027-01-02T04:46:50.159937+00:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 37,
+          "bytes": 50373,
+          "armorResidue": 0,
+          "hexEscape": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ko": {
           "status": "missing"
@@ -118603,8 +118657,8 @@
           "sourceContentHash": "sha256:293aae3ab854a6a2",
           "sourceBodyHash": "sha256:385fd99f00a5c40c",
           "translatedAt": "2027-01-02T03:05:14.997998+00:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "a576478a",
+          "translationLastModified": "2027-01-02T12:45:20+08:00",
           "inferred": false,
           "footnoteDefs": 37,
           "bytes": 50165,
@@ -122170,8 +122224,8 @@
           "sourceContentHash": "sha256:6b1ac79288a716d5",
           "sourceBodyHash": "sha256:9a4cf950e5266c22",
           "translatedAt": "2027-01-02T04:27:02.363470+00:00",
-          "translationLastCommit": "cf315147",
-          "translationLastModified": "2026-12-28T12:31:35+08:00",
+          "translationLastCommit": "a576478a",
+          "translationLastModified": "2027-01-02T12:45:20+08:00",
           "inferred": false,
           "footnoteDefs": 11,
           "bytes": 21385,
@@ -122217,21 +122271,19 @@
         "ru": {
           "path": "ru/Politics/taiwan-referendum-system.md",
           "translatedFrom": "Politics/台灣公投制度.md",
-          "sourceCommitSha": "857b5cae79",
-          "sourceContentHash": "sha256:544dab997033189a",
-          "sourceBodyHash": "sha256:85d978c739b4b76a",
-          "translatedAt": "2026-12-16T04:45:13.228202+00:00",
+          "sourceCommitSha": "129f9fe0f7",
+          "sourceContentHash": "sha256:6b1ac79288a716d5",
+          "sourceBodyHash": "sha256:9a4cf950e5266c22",
+          "translatedAt": "2027-01-02T05:09:13.827474+00:00",
           "translationLastCommit": "cf315147",
           "translationLastModified": "2026-12-28T12:31:35+08:00",
           "inferred": false,
           "footnoteDefs": 11,
-          "bytes": 32106,
+          "bytes": 33138,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "de": {
           "path": "de/Politics/taiwan-referendum-system.md",
@@ -123721,21 +123773,19 @@
         "es": {
           "path": "es/Politics/2026-taipei-mayoral-election.md",
           "translatedFrom": "Politics/2026 台北市長選舉.md",
-          "sourceCommitSha": "585ff6641f",
-          "sourceContentHash": "sha256:5ee08ef5ece0c6f2",
-          "sourceBodyHash": "sha256:e251eb6f5210e07d",
-          "translatedAt": "2026-12-13T12:20:08.967688+00:00",
+          "sourceCommitSha": "129f9fe0f7",
+          "sourceContentHash": "sha256:ea49fb5a29bf42f8",
+          "sourceBodyHash": "sha256:5df47ca6d4d6b685",
+          "translatedAt": "2027-01-02T04:56:47.468616+00:00",
           "translationLastCommit": "cf315147",
           "translationLastModified": "2026-12-28T12:31:35+08:00",
           "inferred": false,
           "footnoteDefs": 7,
-          "bytes": 12727,
+          "bytes": 12774,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "fr": {
           "path": "fr/Politics/2026-taipei-mayoral-election.md",
@@ -180983,21 +181033,19 @@
         "ja": {
           "path": "ja/People/chu-ching-wu.md",
           "translatedFrom": "People/朱經武.md",
-          "sourceCommitSha": "a9322956ed",
-          "sourceContentHash": "sha256:79c87fb84a11dd9d",
-          "sourceBodyHash": "sha256:619ef92c56c46024",
-          "translatedAt": "2026-11-27T02:21:52.581769+00:00",
+          "sourceCommitSha": "2273636957",
+          "sourceContentHash": "sha256:403cc5dfbd893ddc",
+          "sourceBodyHash": "sha256:758deb8ff00fd440",
+          "translatedAt": "2027-01-02T06:30:32+08:00",
           "translationLastCommit": "22736369",
           "translationLastModified": "2026-12-28T12:00:13+08:00",
           "inferred": false,
           "footnoteDefs": 5,
-          "bytes": 13677,
+          "bytes": 14144,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 3,
-          "diffSummary": "+11 -11"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ko": {
           "path": "ko/People/chu-ching-wu.md",
@@ -210951,21 +210999,19 @@
         "hi": {
           "path": "hi/Food/aiyu.md",
           "translatedFrom": "Food/愛玉.md",
-          "sourceCommitSha": "9d2957096d",
-          "sourceContentHash": "sha256:5f892d97eb093a4a",
-          "sourceBodyHash": "sha256:5fee3e8672eae145",
-          "translatedAt": "2026-11-23T14:30:43+08:00",
+          "sourceCommitSha": "e68fab6574",
+          "sourceContentHash": "sha256:97d5fb2bb839886c",
+          "sourceBodyHash": "sha256:25358421d40964e6",
+          "translatedAt": "2027-01-02T05:05:47.883809+00:00",
           "translationLastCommit": "eb69e3eb",
           "translationLastModified": "2026-11-23T16:44:56+08:00",
           "inferred": false,
           "footnoteDefs": 8,
-          "bytes": 40948,
+          "bytes": 41863,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+3 -3"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ar": {
           "path": "ar/Food/aiyu.md",
@@ -215741,21 +215787,19 @@
         "id": {
           "path": "id/Food/da-chang-bao-xiao-chang.md",
           "translatedFrom": "Food/大腸包小腸.md",
-          "sourceCommitSha": "33cbec658d",
-          "sourceContentHash": "sha256:3f97cae5733af4e2",
-          "sourceBodyHash": "sha256:3e8a8c6a8e1706a0",
-          "translatedAt": "2026-12-09T01:30:34.748421+00:00",
+          "sourceCommitSha": "659be399d4",
+          "sourceContentHash": "sha256:32d0959d55c15682",
+          "sourceBodyHash": "sha256:ded58fd43537b74a",
+          "translatedAt": "2027-01-02T05:02:26.845106+00:00",
           "translationLastCommit": "3f5ae1a1",
           "translationLastModified": "2026-12-09T10:17:24+08:00",
           "inferred": false,
           "footnoteDefs": 10,
-          "bytes": 22263,
+          "bytes": 22843,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "pt": {
           "path": "pt/Food/da-chang-bao-xiao-chang.md",
@@ -274512,19 +274556,19 @@
         "en": {
           "path": "en/Geography/terrain-and-geology.md",
           "translatedFrom": "Geography/地形與地質.md",
-          "sourceCommitSha": "4a44b19885",
-          "sourceContentHash": "sha256:1c19912f3b7cdf1b",
-          "sourceBodyHash": "sha256:ff4a4e3156ba7d86",
-          "translatedAt": "2026-12-16T06:49:19.539750+00:00",
+          "sourceCommitSha": "8888166d80",
+          "sourceContentHash": "sha256:0cb39d3c42b2b43b",
+          "sourceBodyHash": "sha256:52fdc177d6d1e143",
+          "translatedAt": "2027-01-02T06:30:28+08:00",
           "translationLastCommit": "65c95c1b",
           "translationLastModified": "2026-12-16T15:01:27+08:00",
           "inferred": false,
-          "footnoteDefs": 0,
-          "bytes": 13400,
+          "footnoteDefs": 5,
+          "bytes": 12803,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "footnote-loss (5→0)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ja": {
           "path": "ja/Geography/terrain-and-geology.md",
@@ -274563,19 +274607,19 @@
         "es": {
           "path": "es/Geography/terrain-and-geology.md",
           "translatedFrom": "Geography/地形與地質.md",
-          "sourceCommitSha": "4a44b19885",
-          "sourceContentHash": "sha256:1c19912f3b7cdf1b",
-          "sourceBodyHash": "sha256:ff4a4e3156ba7d86",
-          "translatedAt": "2026-12-16T06:47:45.832301+00:00",
+          "sourceCommitSha": "8888166d80",
+          "sourceContentHash": "sha256:0cb39d3c42b2b43b",
+          "sourceBodyHash": "sha256:52fdc177d6d1e143",
+          "translatedAt": "2027-01-02T06:30:42+08:00",
           "translationLastCommit": "66a7430b",
           "translationLastModified": "2026-12-16T14:58:26+08:00",
           "inferred": false,
-          "footnoteDefs": 0,
-          "bytes": 16847,
+          "footnoteDefs": 5,
+          "bytes": 14343,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "footnote-loss (5→0)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "fr": {
           "path": "fr/Geography/terrain-and-geology.md",
@@ -279543,21 +279587,19 @@
         "en": {
           "path": "en/Culture/yanshui-beehive-fireworks.md",
           "translatedFrom": "Culture/鹽水蜂炮.md",
-          "sourceCommitSha": "e70aa70f00",
-          "sourceContentHash": "sha256:2cedbbfcbfc952b5",
-          "sourceBodyHash": "sha256:d7c1a96e25224b11",
-          "translatedAt": "2026-12-16T19:42:26.327582+00:00",
+          "sourceCommitSha": "7b3a1fbbb0",
+          "sourceContentHash": "sha256:4cdac70013059ed5",
+          "sourceBodyHash": "sha256:8abfc1f6218a0351",
+          "translatedAt": "2027-01-02T04:46:30.379719+00:00",
           "translationLastCommit": "e5d0dfe1",
           "translationLastModified": "2026-12-17T05:27:52+08:00",
           "inferred": false,
           "footnoteDefs": 9,
-          "bytes": 17309,
+          "bytes": 16678,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+0 -12"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ja": {
           "path": "ja/Culture/yanshui-beehive-fireworks.md",
@@ -279742,21 +279784,19 @@
         "de": {
           "path": "de/Culture/yanshui-beehive-fireworks.md",
           "translatedFrom": "Culture/鹽水蜂炮.md",
-          "sourceCommitSha": "e70aa70f00",
-          "sourceContentHash": "sha256:2cedbbfcbfc952b5",
-          "sourceBodyHash": "sha256:d7c1a96e25224b11",
-          "translatedAt": "2026-12-16T19:10:33.007591+00:00",
+          "sourceCommitSha": "7b3a1fbbb0",
+          "sourceContentHash": "sha256:4cdac70013059ed5",
+          "sourceBodyHash": "sha256:8abfc1f6218a0351",
+          "translatedAt": "2027-01-02T05:10:35.883746+00:00",
           "translationLastCommit": "32f397c1",
           "translationLastModified": "2026-12-17T03:39:20+08:00",
           "inferred": false,
           "footnoteDefs": 9,
-          "bytes": 17921,
+          "bytes": 17923,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+0 -12"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "th": {
           "status": "missing"
