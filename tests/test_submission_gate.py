@@ -206,3 +206,28 @@ def test_comment_leads_with_three_things():
     assert head.count("怎麼補：") == 3 and "4. " not in head
     assert head.index("**腳註**") < head.index("**配圖**") < head.index("**正確性**")
     assert out.count("<details>") == out.count("</details>") == 1
+
+
+def test_quality_warnings_cover_viz_description_unverified(repo):
+    """2027-01-01 元旦新制教訓：無封面、無圖、數據型無 dataviz、待查證都要被提醒（不擋）。"""
+    table = "| 項目 | 數字 |\n| --- | --- |\n" + "".join(f"| 項目{i} | {i} |\n" for i in range(5))
+    draft = short_article().replace(
+        "title: 測試", "title: 測試\ndescription: " + "長" * 200 + "\ncategory: Society\ncurationReason: unverified"
+    ) + "\n" + table
+    head = repo({PATH: draft})
+    fails, manual, notes, stats = gate.check_article(head, PATH, False)
+    assert fails == {}
+    assert stats["封面"] == "無" and stats["圖表模組"] == 0
+    for label in ("沒有封面圖", "OG 預覽會是純文字", "沒有視覺化模組", "description 200 字"):
+        assert any(label in x for x in notes), label
+    assert any("待查證" in x for x in manual)
+    assert any("敘述審核" in x for x in manual)
+
+
+def test_viz_module_cap_and_data_article_with_viz(repo):
+    viz = "".join(f"```tw-stat\n{i} | 數字\n來源：測試，2027\n```\n\n" for i in range(5))
+    head = repo({PATH: article(viz), **IMAGES})
+    fails, _, notes, stats = gate.check_article(head, PATH, False)
+    assert fails == {} and stats["圖表模組"] == 5 and stats["封面"] == "有"
+    assert any("超過單篇上限 4 個" in x for x in notes)
+    assert not any("沒有封面圖" in x for x in notes)

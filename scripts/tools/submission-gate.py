@@ -45,6 +45,15 @@ MIN_CJK = 2000
 MIN_SECTIONS = 6
 MIN_PARAGRAPHS = 20
 MIN_IMAGES = 1  # 含封面
+# 2027-01-01 元旦新制教訓：無封面圖的文章 OG 是純文字、分享出去沒圖。
+# 封面與配圖數量維持提醒（不擋投稿），但提醒要講明後果與分級建議。
+RECOMMENDED_IMAGES = ((4500, 3), (2000, 2))  # (中文字數門檻, 建議圖數含封面)
+# dataviz：單篇上限同 docs/editorial/graph.md §九（精選文 8）。
+MAX_VIZ_MODULES, MAX_VIZ_MODULES_FEATURED = 4, 8
+# 數據型文章判定：有資料表，或制度/經濟類且數字密集。敘事型文章不因年份多被誤報。
+DATA_CATEGORIES = {"Economy", "Society", "Politics", "Technology"}
+DATA_TABLE_ROWS, DATA_NUMBERS = 5, 40
+DESC_MIN, DESC_MAX = 50, 160  # description 同時是 OG 與搜尋摘要
 MAX_PROSE_SCORE = 6
 MAX_EMDASH, MAX_SEMICOLON = 15, 12  # 同 ci-deploy 既有硬門檻
 # 大改＝新增中文字 ≥ 1500 且占改後全文 ≥ 40%
@@ -460,6 +469,63 @@ def check_article(ref: str, path: str, network: bool):
             fail("配圖", f"第 {n} 行的圖沒看到授權。在圖的下一行寫 `_圖說。Photo: 作者 / 出處, CC BY 4.0_`。")
     if len(good) < MIN_IMAGES:
         notes.append(f"可用的配圖 {len(good)} 張（含封面），建議至少 {MIN_IMAGES} 張。")
+    if not fm.get("image", (0, ""))[1]:
+        notes.append(
+            "沒有封面圖：frontmatter 缺 `image:`，分享連結的 OG 預覽會是純文字、沒有圖。"
+            "建議補一張開放授權封面，並填 `imageCredit`／`imageLicense`／`imageSource`。"
+        )
+    for cjk_at, want in RECOMMENDED_IMAGES:
+        if n_cjk >= cjk_at:
+            if len(good) < want:
+                notes.append(f"全文 {n_cjk} 字，配圖 {len(good)} 張，建議至少 {want} 張（含封面），讓長文有呼吸點。")
+            break
+
+    # dataviz 模組（fenced block 在 parse 時被拿掉，從原文數）
+    n_viz = len(re.findall(r"^```tw-[a-z-]+", text, re.M))
+    featured = fm.get("featured", (0, ""))[1].lower() == "true"
+    viz_cap = MAX_VIZ_MODULES_FEATURED if featured else MAX_VIZ_MODULES
+    if n_viz > viz_cap:
+        notes.append(
+            f"視覺化模組 {n_viz} 個，超過單篇上限 {viz_cap} 個（docs/editorial/graph.md §九）。"
+            "一張圖回答一個資料關係，多出來的通常是把腳註畫出來。"
+        )
+    table_rows = sum(1 for _, s in main if s.lstrip().startswith("|"))
+    n_numbers = len(re.findall(r"\d[\d,]*(?:\.\d+)?", "\n".join(s for _, s in main)))
+    category = fm.get("category", (0, ""))[1]
+    data_heavy = table_rows >= DATA_TABLE_ROWS or (
+        category in DATA_CATEGORIES and n_numbers >= DATA_NUMBERS
+    )
+    if n_viz == 0 and data_heavy:
+        notes.append(
+            f"這篇有資料表 {table_rows} 列、數字 {n_numbers} 個，但沒有視覺化模組。"
+            "建議至少加 1 個（趨勢用 `tw-line`、兩點對照用 `tw-slope`、關鍵數字用 `tw-stat`，"
+            "選型見 docs/editorial/graph.md），數字逐項掛來源。"
+        )
+
+    # description 同時是 OG 與搜尋摘要
+    desc = fm.get("description", (0, ""))[1]
+    if desc and not DESC_MIN <= len(desc) <= DESC_MAX:
+        notes.append(
+            f"description {len(desc)} 字，建議 {DESC_MIN}–{DESC_MAX} 字："
+            "太短講不清這篇在講什麼，太長在 OG 與搜尋結果會被截斷。"
+        )
+
+    # 待查證一致性：標了未查證就要有人在合併前認領未核對的腳註
+    curation_reason = fm.get("curationReason", (0, ""))[1]
+    human_reviewed = fm.get("lastHumanReview", (0, ""))[1].lower() not in ("", "false")
+    if curation_reason == "unverified" or "待查證" in text:
+        if human_reviewed:
+            notes.append("文章標待查證，但 lastHumanReview 已填：請確認標記是否該移除，避免讀者與維護者看到矛盾狀態。")
+        else:
+            manual.append(
+                "文章標待查證（curationReason: unverified）且尚無人工審閱紀錄："
+                "合併前請維護者在 PR 列出未核對的腳註編號並逐條核對，或明講先上線、之後補核對的期限。"
+            )
+    manual.append(
+        "敘述審核（機器判不了，請人工或 Semiont 看）：每個制度或數字段落有沒有先講跟誰有關、"
+        "讀者實際感受到什麼；有沒有真實場景或故事開段，而不是只有制度說明。"
+        "清單見 docs/editorial/QUALITY-CHECKLIST.md「生活視角與故事」。"
+    )
 
     # AI 腔（沿用 article-health）
     with tempfile.TemporaryDirectory() as td:
@@ -497,7 +563,8 @@ def check_article(ref: str, path: str, network: bool):
     else:
         manual.append("這次沒有連網，連結、引語、數字都沒比對。")
     stats = {"腳註": main_footnotes, "來源網站": len(domains), "字": n_cjk, "小節": n_sec,
-             "段": n_par, "圖": len(good), "AI腔分數": score}
+             "段": n_par, "圖": len(good), "封面": "有" if fm.get("image", (0, ""))[1] else "無",
+             "圖表模組": n_viz, "AI腔分數": score}
     return fails, manual, notes, stats
 
 
