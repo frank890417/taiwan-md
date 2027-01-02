@@ -23,8 +23,8 @@ imageSource: 'https://commons.wikimedia.org/wiki/File:60%E5%85%83%E8%87%BA%E9%90
 readingTime: 10
 curation: 'incubating'
 translatedFrom: 'Food/台灣鐵路便當.md'
-sourceCommitSha: '9352584231'
-sourceContentHash: 'sha256:f16cb15dc6ba86d8'
+sourceCommitSha: 'bae30514be'
+sourceContentHash: 'sha256:cebf3de2b80b60b6'
 sourceBodyHash: 'sha256:2cd483214ef6a924'
 translatedAt: '2027-01-01T08:33:06+00:00'
 ---
@@ -193,4 +193,4 @@ _Фото: Внутри вагона электропоезда ТРЖД сер�
 
 [^14]: [Вкус ностальгии — возрождение культуры бенто](https://www.taiwan-panorama.com/Articles/Details?Guid=3cd2ae7a-f0e1-4aa2-8696-9af844ba112c&CatId=10&postname=%E6%87%B7%E8%88%8A%E7%9A%84%E6%BB%8B%E5%91%B3%E2%94%80%E2%80%94%E4%BE%BF%E7%95%B6%E6%96%87%E5%8C%96%E5%86%8D%E6%B5%81%E8%A1%8C) — Чжан Мэнжуй, «Тайваньское сияние» (Taiwan Guanghua), 2003 год; фиксирует запись о том, что в 2000 году ограниченная серия ностальгических бенто на тайваньских железных дорогах объемом в 1000 штук была распродана за 20 минут, а всего в рамках акции было продано около 90 000 штук.
 
-[^15]: [История бюро питания и обслуживания путешественников](https://www.railway.gov.tw/tra-tip-web/tip/file/a5dab406-5318-4153-9227-c6e4dc89ae4d#page=12) — Издание железной дороги, страница 22, указывает даты создания и реорганизации отдела «Сяоин».
+[^15]: [История бюро питания и обслуживания путешественников](https://www.trc.com.tw/tra-tip-web/tip/file/a5dab406-5318-4153-9227-c6e4dc89ae4d#page=12) — Издание железной дороги, страница 23, указывает даты создания и реорганизации отдела «Сяоин». В веб-версии Taiwan Railways 136 также отражена хронология за [1949](https://event.gvm.com.tw/2024_taichungrailway/CHT/files/basic-html/page338.html), [1950](https://event.gvm.com.tw/2024_taichungrailway/CHT/files/basic-html/page340.html), [1951](https://event.gvm.com.tw/2024_taichungrailway/CHT/files/basic-html/page341.html).

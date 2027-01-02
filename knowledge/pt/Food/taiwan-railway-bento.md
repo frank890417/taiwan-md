@@ -23,8 +23,8 @@ imageSource: 'https://commons.wikimedia.org/wiki/File:60%E5%85%83%E8%87%BA%E9%90
 readingTime: 10
 curation: 'incubating'
 translatedFrom: 'Food/台灣鐵路便當.md'
-sourceCommitSha: '9352584231'
-sourceContentHash: 'sha256:f16cb15dc6ba86d8'
+sourceCommitSha: 'bae30514be'
+sourceContentHash: 'sha256:cebf3de2b80b60b6'
 sourceBodyHash: 'sha256:2cd483214ef6a924'
 translatedAt: '2027-01-01T08:33:06+00:00'
 ---
@@ -193,4 +193,4 @@ O bento da TRA permaneceu, não porque seja sempre igual, mas porque cada geraç
 
 [^14]: [Um Sabor Nostálgico — O Renascimento da Cultura do Bento](https://www.taiwan-panorama.com/Articles/Details?Guid=3cd2ae7a-f0e1-4aa2-8696-9af844ba112c&CatId=10&postname=%E6%87%B7%E8%88%8A%E7%9A%84%E6%BB%8B%E5%91%B3%E2%94%80%E2%80%94%E4%BE%BF%E7%95%B6%E6%96%87%E5%8C%96%E5%86%8D%E6%B5%81%E8%A1%8C) — Zhang Mengrui, "Taiwan Guanghua", 2003, registrando que em 2000 a oferta limitada de bentos nostálgicos das ferrovias de Taiwan foi de mil unidades, esgotando-se em vinte minutos e totalizando cerca de noventa mil vendas durante o evento.
 
-[^15]: [História do Escritório de Serviços de Alimentação e Viagens](https://www.railway.gov.tw/tra-tip-web/tip/file/a5dab406-5318-4153-9227-c6e4dc89ae4d#page=12) — Publicação da ferrovia, página 22, com as datas de criação e reorganização do Departamento Xiaoying.
+[^15]: [História do Escritório de Serviços de Alimentação e Viagens](https://www.trc.com.tw/tra-tip-web/tip/file/a5dab406-5318-4153-9227-c6e4dc89ae4d#page=12) — Publicação da ferrovia, página 23, com as datas de criação e reorganização do Departamento Xiaoying. A edição web de Taiwan Railways 136 também documenta a cronologia de [1949](https://event.gvm.com.tw/2024_taichungrailway/CHT/files/basic-html/page338.html), [1950](https://event.gvm.com.tw/2024_taichungrailway/CHT/files/basic-html/page340.html), [1951](https://event.gvm.com.tw/2024_taichungrailway/CHT/files/basic-html/page341.html).

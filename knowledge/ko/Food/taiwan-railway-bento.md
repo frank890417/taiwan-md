@@ -16,8 +16,8 @@ imageSource: 'https://commons.wikimedia.org/wiki/File:60%E5%85%83%E8%87%BA%E9%90
 readingTime: 10
 curation: 'incubating'
 translatedFrom: 'Food/台灣鐵路便當.md'
-sourceCommitSha: '9352584231'
-sourceContentHash: 'sha256:f16cb15dc6ba86d8'
+sourceCommitSha: 'bae30514be'
+sourceContentHash: 'sha256:cebf3de2b80b60b6'
 sourceBodyHash: 'sha256:2cd483214ef6a924'
 translatedAt: '2027-01-01T08:33:06+00:00'
 ---
@@ -186,4 +186,4 @@ _그림: 2010년 대만 철도 EMU600형 전동차 EMC610 차량 내벽에 12상
 
 [^14]: [추억의 맛──도시락 문화 다시 유행](https://www.taiwan-panorama.com/Articles/Details?Guid=3cd2ae7a-f0e1-4aa2-8696-9af844ba112c&CatId=10&postname=%E6%87%B7%E8%88%8A%E7%9A%84%E6%BB%8B%E5%91%B3%E2%94%80%E2%80%94%E4%BE%BF%E7%95%B6%E6%96%87%E5%8C%96%E5%86%8D%E6%B5%81%E8%A1%8C) — 장멍루이(張夢瑞), 《대만 광화》, 2003, 2000년 대만 철도 추억 도시락 한정 1000개 공급, 발매 20분 만에 매진, 행사 총 약 9만 개 판매 기록.
 
-[^15]: [식음·여행서비스소의 역사](https://www.railway.gov.tw/tra-tip-web/tip/file/a5dab406-5318-4153-9227-c6e4dc89ae4d#page=12) — 철도 측 간행물 22쪽에 소영서비스부의 출범과 이후 개편 시기가 기록되어 있다.
+[^15]: [식음·여행서비스소의 역사](https://www.trc.com.tw/tra-tip-web/tip/file/a5dab406-5318-4153-9227-c6e4dc89ae4d#page=12) — 철도 측 간행물 23쪽에 소영서비스부의 출범과 이후 개편 시기가 기록되어 있다. 웹판 《Taiwan Railways 136》에도 연혁이 기록되어 있다: [1949](https://event.gvm.com.tw/2024_taichungrailway/CHT/files/basic-html/page338.html), [1950](https://event.gvm.com.tw/2024_taichungrailway/CHT/files/basic-html/page340.html), [1951](https://event.gvm.com.tw/2024_taichungrailway/CHT/files/basic-html/page341.html).

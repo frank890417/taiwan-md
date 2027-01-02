@@ -23,8 +23,8 @@ imageSource: 'https://commons.wikimedia.org/wiki/File:60%E5%85%83%E8%87%BA%E9%90
 readingTime: 10
 curation: 'incubating'
 translatedFrom: 'Food/台灣鐵路便當.md'
-sourceCommitSha: '9352584231'
-sourceContentHash: 'sha256:f16cb15dc6ba86d8'
+sourceCommitSha: 'bae30514be'
+sourceContentHash: 'sha256:cebf3de2b80b60b6'
 sourceBodyHash: 'sha256:2cd483214ef6a924'
 translatedAt: '2027-01-01T08:33:06+00:00'
 ---
@@ -193,4 +193,4 @@ _चित्र: 2010 ताइवान रेलवे EMU600 प्रका
 
 [^14]: [उदासीन स्वाद──बेंटो संस्कृति फिर से लोकप्रिय](https://www.taiwan-panorama.com/Articles/Details?Guid=3cd2ae7a-f0e1-4aa2-8696-9af844ba112c&CatId=10&postname=%E6%87%B7%E8%88%8A%E7%9A%84%E6%BB%8B%E5%91%B3%E2%94%80%E2%80%94%E4%BE%BF%E7%95%B6%E6%96%87%E5%8C%96%E5%86%8D%E6%B5%81%E8%A1%8C) — चांग मेंग-रुई, 《ताइवान पैनोरमा》, 2003, 2000 में ताइवान रेलवे उदासीन बेंटो की 1,000 सीमित आपूर्ति, बिक्री शुरू होने के 20 मिनट के भीतर बिक जाने, कुल लगभग 90,000 बिकने का रिकॉर्ड दर्ज करता है।
 
-[^15]: [खानपान और यात्रा सेवा कार्यालय का इतिहास](https://www.railway.gov.tw/tra-tip-web/tip/file/a5dab406-5318-4153-9227-c6e4dc89ae4d#page=12) — रेलवे के प्रकाशन के पृष्ठ 22 पर शियाओयिंग विभाग की स्थापना और पुनर्गठन की तारीखें दर्ज हैं।
+[^15]: [खानपान और यात्रा सेवा कार्यालय का इतिहास](https://www.trc.com.tw/tra-tip-web/tip/file/a5dab406-5318-4153-9227-c6e4dc89ae4d#page=12) — रेलवे के प्रकाशन के पृष्ठ 23 पर शियाओयिंग विभाग की स्थापना और पुनर्गठन की तारीखें दर्ज हैं। Taiwan Railways 136 के वेब संस्करण में भी इन वर्षों का इतिहास दर्ज है: [1949](https://event.gvm.com.tw/2024_taichungrailway/CHT/files/basic-html/page338.html), [1950](https://event.gvm.com.tw/2024_taichungrailway/CHT/files/basic-html/page340.html), [1951](https://event.gvm.com.tw/2024_taichungrailway/CHT/files/basic-html/page341.html).

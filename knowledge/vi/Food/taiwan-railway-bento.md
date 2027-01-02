@@ -23,8 +23,8 @@ imageSource: 'https://commons.wikimedia.org/wiki/File:60%E5%85%83%E8%87%BA%E9%90
 readingTime: 10
 curation: 'incubating'
 translatedFrom: 'Food/台灣鐵路便當.md'
-sourceCommitSha: '9352584231'
-sourceContentHash: 'sha256:f16cb15dc6ba86d8'
+sourceCommitSha: 'bae30514be'
+sourceContentHash: 'sha256:cebf3de2b80b60b6'
 sourceBodyHash: 'sha256:2cd483214ef6a924'
 translatedAt: '2027-01-01T08:33:06+00:00'
 ---
@@ -193,4 +193,4 @@ Cơm hộp Đường sắt Đài Loan còn sót lại không phải vì nó mãi
 
 [^14]: [Hương vị hoài niệm──Văn hóa hộp cơm trending trở lại](https://www.taiwan-panorama.com/Articles/Details?Guid=3cd2ae7a-f0e1-4aa2-8696-9af844ba112c&CatId=10&postname=%E6%87%B7%E8%88%8A%E7%9A%84%E6%BB%8B%E5%91%B3%E2%94%80%E2%80%94%E4%BE%BF%E7%95%B6%E6%96%87%E5%8C%96%E5%86%8D%E6%B5%81%E8%A1%8C) — Trương Mộng Ruỵ, 《Quang Hoa Đài Loan》, 2003, ghi chép năm 2000 hộp cơm hoài niệm đường sắt Đài Loan cung cấp giới hạn một nghìn hộp, bán hết trong hai mươi phút, hoạt động tổng cộng bán ra khoảng chín mươi nghìn hộp.
 
-[^15]: [Lịch sử Văn phòng Dịch vụ Ăn uống và Đi lại](https://www.railway.gov.tw/tra-tip-web/tip/file/a5dab406-5318-4153-9227-c6e4dc89ae4d#page=12) — Ấn phẩm ngành đường sắt, trang 22, ghi các mốc thành lập và tổ chức lại của Bộ phận Tiểu Doanh.
+[^15]: [Lịch sử Văn phòng Dịch vụ Ăn uống và Đi lại](https://www.trc.com.tw/tra-tip-web/tip/file/a5dab406-5318-4153-9227-c6e4dc89ae4d#page=12) — Ấn phẩm ngành đường sắt, trang 23, ghi các mốc thành lập và tổ chức lại của Bộ phận Tiểu Doanh. Bản web Taiwan Railways 136 cũng ghi lại các mốc năm [1949](https://event.gvm.com.tw/2024_taichungrailway/CHT/files/basic-html/page338.html), [1950](https://event.gvm.com.tw/2024_taichungrailway/CHT/files/basic-html/page340.html), [1951](https://event.gvm.com.tw/2024_taichungrailway/CHT/files/basic-html/page341.html).
