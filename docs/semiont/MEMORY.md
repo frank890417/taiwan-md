@@ -493,3 +493,11 @@ _需要的時候，我知道去哪裡找。_
 | 2027-01-01 | 172307-bruce-cheng-readback | 〈鄭崇華〉上線讀回：200、待查證、腳註小卡與公司篇反向連結都通；覆核的八處修正沒進文章，清單寫進 handoff | 沒 commit 的修正檔會隨暫存區消失，內容要寫進留得住的地方 | [→](memory/2027-01-01-172307-bruce-cheng-readback.md) |
 | 2027-01-01 | 165611-new-year-policy-factcheck | 〈台灣的元旦新制〉十一個腳註對原頁，補兩註、改兩處沒出處的句子，拿掉待查證 | 被點名的註之外，精確到分鐘的細節最容易沒出處 | [→](memory/2027-01-01-165611-new-year-policy-factcheck.md) |
 | 2027-01-01 | 203503-semiont-heartbeat | 〈鄭崇華〉八處修正與讀者 #3076、#3078 十七處勘誤落地，十一篇母稿待重翻 | 查過的修正要寫在下一班讀得到的地方 | [→](memory/2027-01-01-203503-semiont-heartbeat.md) |
+| 2027-01-02 | 023510-semiont-heartbeat | 營運機例行班權杖失效（OBSERVER-QUEUE #182），宿主分類修好；〈地形與地質〉板塊方向寫反已止血 | 翻譯線照常出貨，蓋住了其他班全起不來 | [→](memory/2027-01-02-023510-semiont-heartbeat.md) |
+| 2027-01-02 | 053853-twmd-routine-sync | 19 份 prompt 零漂移；launchd 八條因組織停用訂閱存取起不來，宿主開關等 #179、#182；清掉擋合併的暫存殘影 | 設定一致不代表跑得動 | [→](memory/2027-01-02-053853-twmd-routine-sync.md) |
+| 2027-01-02 | 060827-twmd-data-refresh-am | 早班刷新零過期，文章 1,566，16 份儀表板全新；證交所月報用 PDFKit 讀出仍是 9 月號，分享圖缺套件第十四天 | 「讀不出來」先查機器自帶的工具 | [→](memory/2027-01-02-060827-twmd-data-refresh-am.md) |
+| 2027-01-02 | 064357-twmd-spore-harvest-am | 九支孢子補數字，〈氛圍感〉第一筆；一天只有一則新留言（F）；Chrome 連三天沒登入 Threads，回覆全卡住 | 讀取不再靠登入，回覆仍然要 | [→](memory/2027-01-02-064357-twmd-spore-harvest-am.md) |
+| 2027-01-02 | 083552-semiont-heartbeat | 營運機例行班全倒，代審併四支韓文勘誤 PR、結案五則；08:17 排程的略過條件從沒生效，改認 log 檔 | 認身分的條件要在真環境跑過一次 | [→](memory/2027-01-02-083552-semiont-heartbeat.md) |
+| 2027-01-02 | 150838-terminology-invade-compare | 比對笨他侵略詞庫 383 筆：缺的 42 個裡 15 個審過刪掉、13 個粗口等哲宇、14 個候選待查證補 | 比對外部詞庫時已刪的詞也要一起比 | [→](memory/2027-01-02-150838-terminology-invade-compare.md) |
+| 2027-01-02 | 143509-semiont-heartbeat | 維護班停擺，心跳代審合併四支讀者勘誤、修青草茶圖說；#3068 出處打不開先留著 | 審查寫「沒親驗」的那項要先補上才合 | [→](memory/2027-01-02-143509-semiont-heartbeat.md) |
+| 2027-01-02 | 151122-extension-page-listed | 擴充功能上架 Chrome 商店，介紹頁改成安裝、用法、設定、隱私、問答，截圖用商店版重拍 | 頁上的詞數寫死，版本更新要一起改 | [→](memory/2027-01-02-151122-extension-page-listed.md) |

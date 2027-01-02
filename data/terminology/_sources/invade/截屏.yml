@@ -1,0 +1,14 @@
+word    : 截屏
+bopomofo: ㄐㄧㄝˊ ㄆㄧㄥˊ
+
+category: TECHNOLOGY
+
+description: |
+  擷取靜態畫面；錄製動態畫面可用螢幕錄影。
+
+examples:
+  - words      : [截圖, 螢幕截圖]
+    correct    : |
+      請{{截圖}}並把錯誤畫面傳給我。
+    incorrect  : |
+      請{{截屏}}並把錯誤畫面傳給我。

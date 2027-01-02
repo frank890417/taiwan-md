@@ -1,11 +1,11 @@
 ---
-title: 'Chu Ching-wu: Penemu Bersama Superkonduktivitas Suhu Tinggi Tc=93K yang Menembus Suhu Nitrogen Cair pada 1987'
-description: 'Penemu bersama di bidang superkonduktivitas suhu tinggi. Lahir di Hunan dan tumbuh besar di Taiwan, ia memperoleh gelar doktor di Amerika Serikat setelah lulus dari Departemen Fisika Universitas Nasional Chung Hua (NCKU). Sejak tahun 1979, ia membangun tim penelitian superkonduktor di University of Houston. Pada Januari 1987, ia menemukan yttrium barium tembaga oksida dengan suhu kritis mencapai 93K, yang untuk pertama kalinya menembus ambang batas suhu nitrogen cair, membawa superkonduktivitas suhu tinggi dari laboratorium elit menuju kelayakan industri. Ia menjabat sebagai Rektor Hong Kong University of Science and Technology dari tahun 2001 hingga 2009. Pada Maret 2026, saat berusia 84 tahun, ia masih mempublikasikan terobosan baru Tc=151K di jurnal Proceedings of the National Academy of Sciences (PNAS), AS, menunjukkan dedikasinya yang tak pernah lepas dari kurva kenaikan suhu tersebut.'
+title: 'Chu Ching-wu: Penemu Bersama Superkonduktor Suhu Tinggi Tc=93K yang Menembus Ambang Nitrogen Cair pada 1987'
+description: 'Penemu bersama di bidang superkonduktor suhu tinggi. Lahir di Hunan dan tumbuh besar di Taiwan, ia meraih gelar doktor di Amerika Serikat setelah lulus dari Departemen Fisika National Cheng Kung University, lalu membangun tim penelitian superkonduktor di University of Houston sejak 1979. Pada Januari 1987, ia menemukan yttrium barium copper oxide dengan suhu kritis mencapai 93K, yang pertama kali menembus ambang nitrogen cair dan membawa superkonduktor suhu tinggi dari laboratorium elit menuju kelayakan industri. Menjabat sebagai Rektor Hong Kong University of Science and Technology (HKUST) dari 2001 hingga 2009, pada Maret 2026 di usia 84 tahun, ia masih menerbitkan terobosan baru Tc=151K di jurnal PNAS, menunjukkan dedikasinya yang tak pernah lepas dari kurva kenaikan suhu tersebut.'
 date: 2026-03-19
 category: 'People'
 tags:
   [
-    'Sains dan Akademis',
+    'Sains dan Akademik',
     'Fisikawan',
     'Superkonduktor',
     'HKUST',
@@ -20,84 +20,85 @@ readingTime: 7
 curation: 'incubating'
 curationReason: 'thin'
 translatedFrom: 'People/朱經武.md'
-sourceCommitSha: 'a9322956ed'
-sourceContentHash: 'sha256:79c87fb84a11dd9d'
-sourceBodyHash: 'sha256:619ef92c56c46024'
-translatedAt: '2026-11-27T02:28:31.776031+00:00'
+sourceCommitSha: '2273636957'
+sourceContentHash: 'sha256:403cc5dfbd893ddc'
+sourceBodyHash: 'sha256:758deb8ff00fd440'
+translatedAt: '2027-01-02T00:47:21+08:00'
+translatedBy: 'ollama:gemma4:26b'
 ---
 
-# Chu Ching-wu: Melampaui Suhu Nitrogen Cair pada 1987, Penemu Bersama Superkonduktor Suhu Tinggi Tc=93K
+# Chu Ching-wu: Penemu Bersama Superkonduktor Suhu Tinggi Tc=93K yang Menembus Ambang Nitrogen Cair pada 1987
 
-> **Ringkasan 30 detik:** Chu Ching-wu lahir 1941 di Hunan, lulus Jurusan Fisika Universitas Cheng Kung lalu pergi ke AS, memperoleh doktor fisika dari Universitas California San Diego. [^1] Januari 1987, tim Universitas Houston-nya bersama Wu Mao-kun (Universitas Alabama) bersama-sama menemukan yttrium barium copper oxide (YBCO) Tc=93K, pertama kali melampaui suhu nitrogen cair (77K), membuka era superkonduktor suhu tinggi. [^2] Juli 2001–2009 menjabat Rektor Universitas Sains dan Teknologi Hong Kong. [^3] Maret 2026 menerbitkan terobosan baru Tc=151K di PNAS, [^4] saat masih aktif meneliti pada usia 84 tahun.
+> **Ringkasan 30 Detik:** Chu Ching-wu lahir di Hunan pada tahun 1941, pergi ke Amerika Serikat setelah lulus dari Departemen Fisika National Cheng Kung University, dan meraih gelar doktor fisika dari University of California, San Diego. [^1] Pada Januari 1987, timnya di University of Houston bersama Wu Mao-kun (University of Alabama) secara bersamaan menemukan yttrium barium copper oxide (YBCO) dengan Tc=93K, yang pertama kali menembus ambang suhu nitrogen cair (77K) dan membuka era superkonduktor suhu tinggi. [^2] Ia menjabat sebagai Rektor Hong Kong University of Science and Technology dari Juli 2001 hingga 2009. [^3] Pada Maret 2026, ia menerbitkan terobosan baru Tc=151K di PNAS, [^4] dan di usia 84 tahun, ia tetap aktif melakukan penelitian.
 
-## 1941, dari Hunan ke Taiwan
+## 1941, Dari Hunan ke Taiwan
 
-Chu Ching-wu lahir 1941 di Hunan, masa kecil ikut keluarga pindah ke Taiwan, kuliah di Jurusan Fisika Universitas Cheng Kung. Lulus lalu pergi ke AS, pertama ke Universitas Fordham meraih gelar magister, lalu masuk Universitas California San Diego, meraih doktor fisika. [^1]
+Chu Ching-wu lahir di Hunan pada tahun 1941, kemudian pindah bersama keluarganya ke Taiwan saat masih kecil dan menempuh pendidikan di Departemen Fisika National Cheng Kung University. Setelah lulus, ia pergi ke Amerika Serikat, terlebih dahulu meraih gelar magister di Fort Hays State University, lalu melanjutkan ke University of California, San Diego untuk meraih gelar doktor fisika. [^1]
 
-1979, ia resmi menjadi profesor Jurusan Fisika Universitas Houston, membentuk tim penelitian superkonduktor, memulai penelitian superkonduktor yang berlangsung hampir setengah abad.
+Pada tahun 1979, ia resmi menjadi profesor di Departemen Fisika University of Houston dan membentuk tim penelitian superkonduktor, memulai riset superkonduksi yang berlangsung selama hampir setengah abad.
 
-Universitas Houston bukan institusi penelitian fisika terkemuka saat itu, tapi pilihan itu justru memberi Chu Ching-wu ruang lebih luas menentukan arah penelitian sendiri. Ia tidak bekerja di dalam kerangka aliran yang sudah mapan di universitas ternama, melainkan di lingkungan yang relatif bebas, mendorong penelitian superkonduktor ke ketinggian suhu yang tidak pernah diperkirakan.
+University of Houston bukanlah institusi penelitian fisika paling terkemuka pada saat itu, namun pilihan ini memberi Chu Ching-wu ruang yang lebih besar untuk membangun arah penelitiannya sendiri. Ia tidak bekerja di dalam kerangka mazhab yang sudah ada di universitas ternama, melainkan di lingkungan yang relatif bebas, mendorong penelitian superkonduktor ke ketinggian suhu yang tidak pernah diharapkan oleh siapa pun.
 
-## YBCO Tc=93K: Terobosan Sinkron yang Melampaui Ambang Cairan Nitrogen
+## YBCO Tc=93K: Terobosan Simultan Melampaui Ambang Nitrogen Cair
 
-Pada Januari 1987, tim Universitas Houston yang dipimpin Chu Ching-wu menemukan suhu kritis yttrium barium copper oxide (YBCO) mencapai 93 K, pertama kali melebihi titik didih nitrogen cair (77 K). Hampir bersamaan, tim Universitas Alabama di bawah kepemimpinan Wu Mau-kun mencapai terobosan yang sama: kedua tim secara paralel menaklukkan ambang ini.[^2]
+Pada Januari 1987, tim Chu Ching-wu di University of Houston menemukan bahwa suhu kritis yttrium barium copper oxide (YBCO) mencapai 93K, pertama kalinya melampaui titik didih nitrogen cair (77K). Hampir pada saat yang bersamaan, tim yang dipimpin oleh Wu Mao-kun dari University of Alabama meraih terobosan yang sama: kedua tim secara paralel menaklukkan ambang batas ini. [^2]
 
-Angka ini bermakna: 77 K adalah suhu nitrogen cair. Nitrogen cair puluhan kali lebih murah dari helium cair, sehingga Tc di atas 77 K berarti bahan superkonduktor suhu tinggi dapat didinginkan dengan nitrogen cair, menurunkan biaya praktis secara drastis. Temuan ini memicu "demam superkonduktivitas" di kalangan fisika, dan laboratorium di seluruh dunia berlomba-lomba mengejarnya.
+Makna dari angka ini adalah: 77K merupakan suhu nitrogen cair. Nitrogen cair puluhan kali lebih murah daripada helium cair; Tc yang melebihi 77K berarti material superkonduktor suhu tinggi dapat didinginkan dengan nitrogen cair, sehingga biaya praktisnya turun drastis. Penemuan ini memicu "demam superkonduksi" di dunia fisika, dengan laboratorium di seluruh dunia berlomba-lomba untuk mengikutinya.
 
-Hasilnya diterbitkan di _Physical Review Letters_, dikutip puluhan ribu kali.[^2]
+Hasil penelitian tersebut diterbitkan dalam _Physical Review Letters_ dan telah dikutip puluhan ribu kali. [^2]
 
-Chu Ching-wu dan Wu Mau-kun hampir secara bersamaan meraih terobosan ini; dua tim independen mencapai kesimpulan yang sama pada waktu yang berdekatan, sebuah kasus klasik "penemuan paralel" dalam sejarah sains: hal itu sekaligus menunjukkan bahwa jawaban untuk masalah ini pada titik waktu tersebut sudah "matang", dan logika percepatan terobosan ilmiah di bawah dorongan kompetisi.
+Chu Ching-wu dan Wu Mao-kun meraih terobosan ini hampir secara bersamaan. Dua tim independen yang mencapai kesimpulan yang sama dalam waktu yang berdekatan merupakan kasus klasik "penemuan paralel" dalam sejarah sains: hal ini menunjukkan bahwa jawaban atas masalah tersebut telah "matang" pada titik waktu itu, sekaligus menunjukkan logika percepatan terobosan ilmiah yang didorong oleh kompetisi.
 
-Terobosan superkonduktivitas 1987 memicu gelombang "demam superkonduktivitas": _The New York Times_ melaporkannya di halaman depan, pertemuan tahunan American Physical Society menampilkan adegan yang media sebut "Woodstock of Physics", di mana ratusan fisikawan menunggu hingga malam untuk mendengar data eksperimen terbaru. Reaksi sosial ini menunjukkan satu hal: terobosan ilmiah pada momen tertentu mampu menembus lingkaran akademis dan langsung memasuki imajinasi publik; superkonduktivitas suhu tinggi adalah salah satu contohnya.
+Terobosan superkonduksi tahun 1987 memicu gelombang "demam superkonduksi": _The New York Times_ memberitakannya di halaman depan, dan pertemuan tahunan American Physical Society menampilkan pemandangan yang disebut media sebagai "Woodstock of Physics", di mana ratusan fisikawan menunggu laporan data eksperimen terbaru hingga larut malam. Reaksi sosial ini membuktikan satu hal: pada momen-momen tertentu, terobosan ilmiah dapat menembus lingkaran akademik dan langsung masuk ke dalam imajinasi publik, dan superkonduktor suhu tinggi adalah salah satunya.
 
-## Rektor HKUST: Juli 2001–2009
+## Rektor HKUST: Juli 2001 hingga 2009
 
-Pada 1 Juli 2001, Chu Ching-wu menjabat sebagai rektor kedua Hong Kong University of Science and Technology (HKUST), berakhir pada 2009.[^3] Selama jabatannya, ia mendorong pengembangan bidang ilmu fisika, meningkatkan posisi HKUST di kancah akademis internasional. Setelah mengakhiri jabatannya, ia kembali ke Universitas Houston melanjutkan penelitian.
+Pada 1 Juli 2001, Chu Ching-wu menjabat sebagai Rektor kedua Hong Kong University of Science and Technology (HKUST) hingga tahun 2009. [^3] Selama masa jabatannya, ia mendorong pengembangan bidang sains fisika dan meningkatkan posisi HKUST di dunia akademik internasional. Setelah masa jabatan berakhir, ia kembali ke University of Houston untuk melanjutkan penelitiannya.
 
-Peran rektor HKUST mengubah Chu Ching-wu dari seorang peneliti menjadi pembangun kelembagaan. Selama masa jabatannya, ia terus memperkuat identitas HKUST sebagai universitas berorientasi penelitian, dengan kemajuan di tiga bidang: fisika, teknik, dan bisnis. Lompatan ini (dari mengukur suhu kritis di laboratorium, ke merencanakan strategi universitas di kantor administrasi) adalah transisi paling tidak biasa dalam karirnya, dan membuktikan kemampuannya tidak terbatas pada desain eksperimen.
+Peran sebagai Rektor HKUST mengubah Chu Ching-wu dari seorang peneliti menjadi pembangun institusi. Selama menjabat, ia terus memperkuat posisi universitas sebagai universitas berbasis riset, dengan kemajuan di tiga bidang: fisika, teknik, dan bisnis. Transisi ini (dari mengukur suhu kritis di laboratorium ke merencanakan strategi universitas di kantor administrasi) adalah transformasi paling tidak biasa dalam kariernya, yang juga menunjukkan bahwa kemampuannya tidak terbatas pada desain eksperimen saja.
 
-## Tc=151 K: Terobosan Baru di PNAS 2026
+## Tc=151K: Terobosan Baru PNAS 2026
 
-Pada Maret 2026, Chu Ching-wu dan rekan-rekannya menerbitkan makalah tentang superkonduktor kuprat yang telah dikenal, HgBa₂Ca₂Cu₃O₈₊δ (Hg1223), di _Proceedings of the National Academy of Sciences_ (PNAS). Setelah memberi tekanan pada sampel lalu melepaskannya dengan cepat pada suhu rendah, mereka mencapai suhu transisi superkonduksi hingga 151 K pada tekanan ambien.[^4] Suhu ini masih lebih rendah daripada suhu sublimasi es kering (sekitar 195 K pada tekanan satu atmosfer), sehingga sampel perlu didinginkan lebih jauh.
+Pada Maret 2026, Chu Ching-wu dan para kolaborator menerbitkan makalah di _Proceedings of the National Academy of Sciences_ (PNAS). Mereka memberikan tekanan pada superkonduktor oksida tembaga yang telah diketahui, HgBa₂Ca₂Cu₃O₈₊δ (Hg1223), lalu melepaskan tekanan tersebut dengan cepat pada suhu rendah, sehingga suhu kritis superkonduksi material tersebut pada tekanan atmosfer mencapai maksimum 151 K. [^4] Angka ini masih di bawah suhu sublimasi es kering pada satu atmosfer (sekitar 195 K), sehingga masih memerlukan kondisi pendinginan yang lebih rendah.
 
-Tc dari 93 K (1987) ke 151 K (2026), kemajuan 39 tahun ini menunjukkan penelitian superkonduktivitas suhu tinggi belum mencapai ujungnya. Setiap rekor Tc baru membuka kembali pertanyaan: "Apakah superkonduktor suhu ruang mungkin?" Begitu superkonduktor suhu ruang terealisasi, akan mengubah biaya infrastruktur di banyak bidang secara fundamental: transmisi daya, transportasi magnetik melayang, komputasi kuantum, dan lain-lain.
+Dari Tc=93K (1987) menjadi 151K (2026), kemajuan selama 39 tahun ini menunjukkan bahwa penelitian superkonduktor suhu tinggi belum mencapai titik akhir. Setiap rekor Tc baru membuka kembali pertanyaan: "Mungkinkah superkonduksi suhu ruang terjadi?". Begitu superkonduktor suhu ruang terwujud, hal itu akan mengubah secara total biaya infrastruktur di berbagai bidang seperti transmisi listrik, transportasi maglev, hingga komputasi kuantum.
 
-Saat hasil ini diterbitkan, Chu Ching-wu berusia 84 tahun, masih memimpin laboratorium di Universitas Houston.
+Saat hasil ini diterbitkan, Chu Ching-wu berusia 84 tahun dan masih memimpin laboratorium di University of Houston.
 
 ## Identitas Akademik dan Penghargaan
 
-Chu Ching-wu adalah anggota Akademi Ilmu Pengetahuan Nasional AS, anggota Akademi Seni dan Ilmu Pengetahuan AS, dan pada 1994 terpilih menjadi anggota Akademia Sinica. [^1] Beliau telah menerbitkan lebih dari 700 makalah akademik, dan lama dianggap sebagai calon Nobel Fisika.
+Chu Ching-wu adalah anggota _National Academy of Sciences_ Amerika Serikat, anggota _American Academy of Arts and Sciences_, dan terpilih sebagai anggota Academia Sinica pada tahun 1994. [^1] Ia telah menerbitkan lebih dari 700 makalah akademik dan dalam jangka panjang dianggap sebagai kandidat peraih Nobel Fisika.
 
-700 makalah tersebut mencakup rentang dari terobosan superkonduktivitas 1987 hingga hasil terbaru PNAS 2026, jumlah dan rentang waktu ini di kalangan fisikawan eksperimen termasuk langka. Angka ini tidak hanya merepresentasikan produktivitas, melainkan kemampuan sebuah laboratorium untuk mempertahankan kapasitas penelitian depan pada masalah yang sama (bagaimana meningkatkan suhu kritis) selama hampir setengah abad.
+700 makalah yang mencakup rentang waktu dari terobosan superkonduksi tahun 1987 hingga hasil terbaru PNAS tahun 2026 adalah jumlah dan rentang waktu yang langka bagi seorang fisikawan eksperimental. Ini bukan sekadar soal produktivitas, melainkan representasi dari sebuah laboratorium yang selama hampir setengah abad mampu mempertahankan kemampuan penelitian mutakhir pada masalah yang sama (bagaimana meningkatkan suhu kritis).
 
-Chu Ching-wu lama dinominasikan oleh pihak luar sebagai calon Nobel Fisika, namun status calon ini merupakan spekulasi eksternal, bukan konfirmasi resmi. Nobel Fisika 1987 untuk superkonduktivitas suhu tinggi akhirnya diberikan pada tahun yang sama kepada fisikawan Swiss Bednorz dan Müller (para pelopor penemuan superkonduktor kuprat), terobosan YBCO Chu Ching-wu dianggap sebagai kemajuan kunci yang mengikuti segera setelahnya, namun tidak mendapat pengakuan setara.
+Chu Ching-wu telah lama dicalonkan oleh pihak luar sebagai kandidat Nobel Fisika, namun status kandidat tersebut adalah spekulasi publik dan bukan konfirmasi resmi. Nobel Fisika untuk superkonduktor suhu tinggi pada tahun 1987 akhirnya diberikan kepada fisikawan Swiss, Bednorz dan Müller (atas pekerjaan pionir mereka dalam menemukan superkonduktor oksida tembaga); terobosan YBCO oleh Chu Ching-wu dianggap sebagai kemajuan krusial yang menyusul setelahnya, namun belum mendapatkan pengakuan yang setara.
 
-Penghargaan akademiknya yang terkonfirmasi meliputi: anggota Akademia Sinica (1994), anggota Akademi Ilmu Pengetahuan Nasional AS, anggota Akademi Seni dan Ilmu Pengetahuan AS.
+Penghargaan akademiknya meliputi: Anggota Academia Sinica (1994), Anggota _National Academy of Sciences_ AS, dan Anggota _American Academy of Arts and Sciences_.
 
-**Kebiasaan penyebutan → Bacaan lebih presisi**: Chu Ching-wu sering disebut "Bapak Superkonduktivitas Suhu Tinggi", tapi gelar ini perlu penempatan yang presisi: ia adalah penemu bersama YBCO Tc=93K (bersama Wu Maokun), sedangkan Bednorz dan Müller adalah para pelopor superkonduktivitas kuprat yang lebih awal. "Bapak" dalam konteks ini merujuk pada "orang yang menembus ambang praktis suhu nitrogen cair", bukan penemu arah penelitian superkonduktivitas suhu tinggi itu sendiri.
+**Pernyataan Umum $\rightarrow$ Pembacaan yang Lebih Akurat**: Chu Ching-wu sering disebut sebagai "Bapak Superkonduktor Suhu Tinggi", namun gelar ini memerlukan penempatan yang presisi: ia adalah penemu bersama YBCO Tc=93K (bersamaan dengan Wu Mao-kun), sementara Bednorz dan Müller adalah pionir superkonduktor oksida tembaga yang lebih awal. "Bapak" dalam konteks ini merujuk pada "orang yang menembus ambang praktis suhu nitrogen cair", bukan penemu arah penelitian superkonduktor suhu tinggi itu sendiri.
 
-> 🎙️ **Catatan Kurator**: Angka 1987 Januari itu (93K) dalam sejarah fisika bermakna bukan karena nilai absolutnya seberapa tinggi, melainkan karena melampaui satu ambang aplikasi konkret. Tc > 77K = nitrogen cair bisa dipakai = biaya turun dari "hanya laboratorium terdepan" ke "layak industri". Lonjakan ini mengubah seluruh bayangan hilir penelitian superkonduktivitas.
+> 🎙️ **Catatan Kurator**: Makna angka Januari 1987 (93K) dalam sejarah fisika bukan terletak pada seberapa tinggi nilai absolutnya, melainkan karena ia melampaui ambang batas aplikasi yang konkret. Tc > 77K = nitrogen cair dapat digunakan = biaya turun dari "hanya untuk laboratorium elit" menjadi "layak secara industri". Lompatan ini mengubah seluruh imajinasi hilir penelitian superkonduksi.
 >
-> Masa jabatan Chu Ching-wu sebagai rektor HKUST (2001-2009) menambah peran pembangun pendidikan tinggi Asia di samping identitasnya sebagai fisikawan keturunan Taiwan. Kedua identitas ini bersamaan padanya, mewakili jejak tipikal aliran bakat saintek Taiwan di era 1970-2000an: dasar dibangun di Taiwan, penelitian di AS, membangun kelembagaan di wilayah Asia lain.
+> Masa jabatan Chu Ching-wu sebagai Rektor HKUST (2001-2009) memberinya peran tambahan sebagai pembangun pendidikan tinggi di Asia, di luar identitasnya sebagai fisikawan keturunan Taiwan. Koeksistensi kedua identitas ini dalam dirinya mewakili lintasan tipikal mobilitas talenta sains dan teknologi Taiwan di tingkat global pada era 1970-2000-an: fondasi dibentuk di Taiwan, riset dilakukan di Amerika Serikat, dan pembangunan institusi dilakukan di wilayah Asia lainnya.
 >
-> Pada Maret 2026, ia masih menerbitkan makalah di PNAS saat berusia 84 tahun, hal itu sendiri adalah pernyataan tentang daya hidup ilmiah: penelitian superkonduktivitas belum berakhir, ia pun tidak.
+> Pada Maret 2026, di usia 84 tahun ia masih menerbitkan makalah PNAS; hal ini sendiri adalah sebuah pernyataan tentang vitalitas sains: penelitian superkonduksi belum berakhir, begitu pula dirinya.
 >
-> Dari Fisika Universitas Cheng Kung ke Universitas California San Diego, Universitas Houston ke HKUST, jalur karir Chu Ching-wu adalah prototipe standar aliran global bakat saintek Taiwan, sekaligus karena 93K tahun 1987 menjadi pengecualian non-standar. Kisahnya membuktikan: jalur standar bisa menuju hasil non-standar, prasyaratnya adalah menumpukan waktu yang cukup lama pada masalah yang tepat.
+> Dari fisika National Cheng Kung University ke UC San Diego, dari University of Houston ke HKUST hingga ke PNAS, jalur karier Chu Ching-wu adalah model standar mobilitas global talenta sains Taiwan, namun di saat yang sama menjadi pengecualian non-standar karena angka 93K pada tahun 1987 tersebut. Kisahnya menunjukkan: jalur standar dapat membawa hasil yang tidak standar, asalkan seseorang menginvestasikan waktu yang cukup lama pada masalah yang tepat.
 
-Dari Hunan ke Taiwan, Universitas Cheng Kung ke Universitas California San Diego, Universitas Houston ke HKUST, dan menuju PNAS, karir Chu Ching-wu melintasi hampir setengah abad penelitian superkonduktivitas: Tc dari 93K ke 151K, ia selalu berada di sisi kurva peningkatan suhu itu.
+Dari Hunan ke Taiwan, dari National Cheng Kung University ke UC San Diego, dari University of Houston ke HKUST hingga ke PNAS, perjalanan hidup Chu Ching-wu mencakup hampir setengah abad penelitian superkonduksi: dari Tc 93K menjadi 151K, ia selalu berada di samping kurva kenaikan suhu tersebut.
 
-Antara terobosan 1987 dan makalah PNAS 2026 berjarak 39 tahun. Dalam 39 tahun itu, puncak dan lembah penelitian superkonduktivitas bergantian berkali-kali, banyak fisikawan yang saat itu masuk bidang ini sudah beralih ke topik lain; Chu Ching-wu tidak. Investasi jangka panjang pada satu masalah tunggal ini, adalah salah satu ciri paling khasnya di kalangan fisikawan.
+Antara terobosan tahun 1987 dan makalah PNAS tahun 2026 terdapat selisih 39 tahun. Selama 39 tahun ini, puncak dan lembah penelitian superkonduksi telah berganti berkali-kali; banyak fisikawan yang memasuki bidang ini pada masa itu telah beralih ke subjek lain; namun Chu Ching-wu tidak. Dedikasi jangka panjang terhadap satu masalah tunggal inilah yang menjadi salah satu karakteristik paling unik darinya di antara para fisikawan lainnya.
 
-**Bacaan Lanjutan**: [Chu Ching-wu — Wikipedia](https://zh.wikipedia.org/wiki/朱經武) ｜ [ETHW: Milestone Superkonduktivitas Suhu Tinggi (1987)](https://ethw.org/Milestones:High-Temperature_Superconductivity,_1987)
+**Bacaan Lanjutan**: [Chu Ching-wu — Wikipedia](https://zh.wikipedia.org/wiki/朱經武) ｜ [ETHW: Milestone Superkonduktor Suhu Tinggi](https://ethw.org/Milestones:High-Temperature_Superconductivity,_1987)
 
 ## Referensi
 
-[^1]: [Wikipedia: Chu Ching-wu](https://zh.wikipedia.org/wiki/朱經武) — Mengonfirmasi lahir 1941, lulusan Fisika Universitas Cheng Kung, doktor Universitas California San Diego, profesor Universitas Houston, anggota Akademia Sinica (1994). · [Buku Tahunan TWAS 2016: Chu Ching-wu](https://twas.org/sites/default/files/twas_yearbook_2016_r_0.pdf#page=181)
+[^1]: [Wikipedia: Chu Ching-wu](https://zh.wikipedia.org/wiki/朱經武) — Mengonfirmasi kelahiran tahun 1941, Departemen Fisika National Cheng Kung University, doktor dari UC San Diego, profesor di University of Houston, dan anggota Academia Sinica (1994). · [World Academy of Sciences "Yearbook 2016": Chu Ching-wu](https://twas.org/sites/default/files/twas_yearbook_2016_r_0.pdf#page=181)
 
-[^2]: [ETHW: Milestone Suprkonduktor Suhu Tinggi (1987)](https://ethw.org/Milestones:High-Temperature_Superconductivity,_1987) — Mengonfirmasi terobosan YBCO Tc=93K Januari 1987, ditemukan bersama Chu Ching-wu (Univ. Houston) dan Wu Maokun (Univ. Alabama), diterbitkan di Physical Review Letters.
+[^2]: [ETHW: Milestone Superkonduktor Suhu Tinggi (1987)](https://ethw.org/Milestones:High-Temperature_Superconductivity,_1987) — Mengonfirmasi terobosan YBCO Tc=93K pada Januari 1987, ditemukan bersama oleh Chu Ching-wu (University of Houston) dan Wu Mao-kun (University of Alabama), diterbitkan dalam _Physical Review Letters_.
 
-[^3]: [HKUST: Pelantikan rektor kedua](https://hkust.edu.hk/sites/default/files/2025-09/Prof%20Paul%20Ching-Wu%20Chu%20was%20appointed%20the%20second%20HKUST%20President.pdf#page=1) — Mencatat pelantikan Chu sebagai presiden kedua pada 1 Juli 2001. · [Universitas Houston: Chu kembali pada 2009](https://www.uh.edu/news-events/stories/2009articles/november2009/1118paulchu.php)
+[^3]: [Hong Kong University of Science and Technology: Pengumuman Pelantikan Rektor Kedua](https://hkust.edu.hk/sites/default/files/2025-09/Prof%20Paul%20Ching-Wu%20Chu%20was%20appointed%20the%20second%20HKUST%20President.pdf#page=1) — Mencatat bahwa Chu Ching-wu menjabat sebagai Rektor kedua pada 1 Juli 2001. · [University of Houston: Kembali bertugas setelah purnatugas tahun 2009](https://www.uh.edu/news-events/stories/2009articles/november2009/1118paulchu.php)
 
-[^4]: [Deng et al. (2026), PNAS](https://doi.org/10.1073/pnas.2536178123) — Melaporkan suhu transisi hingga 151 K pada tekanan ambien setelah pelepasan tekanan secara cepat. · [China Times News: Terobosan Tc=151K Chu Ching-wu di PNAS 2026](https://www.chinatimes.com/realtimenews/20260330004531-260408)
+[^4]: [Deng et al. (2026), PNAS](https://doi.org/10.1073/pnas.2536178123) — Menjelaskan bahwa setelah Hg1223 diberikan tekanan dan dilepaskan dengan cepat, suhu transisi superkonduksinya pada tekanan atmosfer mencapai maksimum 151 K. · [China Times: Terobosan Tc=151K Chu Ching-wu di PNAS tahun 2026](https://www.chinatimes.com/realtimenews/20260330004531-260408)
 
-[^5]: [Akademia Sinica: Data Anggota Chu Ching-wu](https://db1x.sinica.edu.tw/textdb/academicians/02.php?func=22&_op=?ID:M075) — Konfirmasi keanggotaan dan catatan kontribusi akademik.
+[^5]: [Academia Sinica: Data Anggota Academia Sinica Chu Ching-wu](https://db1x.sinica.edu.tw/textdb/academicians/02.php?func=22&_op=?ID:M075) — Konfirmasi status anggota dan catatan kontribusi akademik.

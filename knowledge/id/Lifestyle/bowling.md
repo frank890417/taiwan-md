@@ -1,12 +1,12 @@
 ---
-title: 'Bowling: Dari Klub Militer AS ke Enam Emas Asian Games Bangkok, Bangkit dan Runtuhnya Bowling "Flying Saucer" Taiwan'
-description: 'Pada 1990-an, bowling adalah olahraga nasional paling gila di Taiwan. Berbekal teknik "Flying Saucer" (UFO Ball) ciptaan sendiri, Taiwan meraih enam medali emas di Asian Games Bangkok 1998, jumlah bowling center di seluruh Taiwan pernah melebihi 600, dengan pendapatan harian mencapai 300.000 yuan.'
+title: 'Boling: Dari Klub Militer AS hingga Enam Medali Emas Asian Games Bangkok, Pasang Surut dan Gema Teknik UFO Ball Taiwan'
+description: 'Pasang surut kerajaan UFO Ball bermula dari teknik putaran horizontal unik yang dikembangkan atlet Taiwan di tengah kondisi lintasan yang buruk pada 1980-an. Pada Asian Games Bangkok 1998, boling menyumbangkan 6 medali emas; di masa kejayaannya, terdapat lebih dari 600 pusat boling di seluruh Taiwan dengan pendapatan harian mencapai NT$200.000 hingga NT$300.000. Namun, seiring penyesuaian teknik internasional dan munculnya hiburan internet, pusat-pusat boling mulai tutup; pada Juni 2026, Lapangan Boling Yuanshan yang telah beroperasi hampir enam dekade berhenti beroperasi, menandai berakhirnya sebuah era.'
 date: 2026-06-27
 category: 'Lifestyle'
 tags:
   [
-    'Bowling',
-    'Bola Flying Saucer',
+    'Boling',
+    'UFO Ball',
     'Asian Games Bangkok',
     'Tseng Su-fen',
     'Sejarah Olahraga Taiwan',
@@ -16,86 +16,97 @@ author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-06-27
 lastHumanReview: false
+image: '/article-images/lifestyle/yuanshan-bowling-center-2026.webp'
+imageCredit: 'Outlookxp / Wikimedia Commons'
+imageLicense: 'CC BY 4.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:%E5%9C%93%E5%B1%B1%E4%BF%9D%E9%BD%A1%E7%90%83%E9%A4%A8%E4%B8%80%E6%99%AF.jpg'
 readingTime: 10
 curation: 'incubating'
 translatedFrom: 'Lifestyle/保齡球.md'
-sourceCommitSha: '03b3aaae8'
-sourceContentHash: 'sha256:f310a917a5ec92ad'
-sourceBodyHash: 'sha256:9b87440ff4268438'
-translatedAt: '2026-08-04T14:12:35+08:00'
+sourceCommitSha: 'f6a4893888'
+sourceContentHash: 'sha256:1c8c3c3b86383672'
+sourceBodyHash: 'sha256:364f45299919ddf4'
+translatedAt: '2027-01-01T18:16:11+08:00'
+translatedBy: 'ollama:gemma4:26b'
 ---
 
 > **Ringkasan 30 Detik:**
-> 1990-an adalah era keemasan bowling Taiwan. Saat itu orang Taiwan berbekal teknik "Bola Flying Saucer" (UFO Ball) ciptaan sendiri yang melanggar biomekanika, berjaya di panggung internasional seolah tidak ada halangan, dan Asian Games Bangkok 1998 bahkan mencatatkan rekor gemilang enam emas dalam satu edisi. Di puncaknya, seluruh Taiwan memiliki lebih dari 600 bowling center, menjadi pusat sosial dan kompetisi terpenting saat itu. Namun, seiring bangunya hiburan internet dan teknik itu dibongkar oleh lawan internasional, olahraga yang pernah membuat pulau ini bergemetar perlahan berubah menjadi kenangan kolektif yang penuh kenangan.
+> Era 1990-an adalah masa keemasan boling di Taiwan. Saat itu, masyarakat Taiwan menggunakan teknik "UFO Ball" (bola UFO) yang diciptakan sendiri dan melawan prinsip biomekanika untuk mendominasi ajang internasional; pada Asian Games Bangkok 1998, mereka mencetak rekor gemilang dengan enam medali emas dalam satu edisi. Di masa puncaknya, terdapat lebih dari 600 pusat boling di seluruh Taiwan, menjadikannya pusat sosial dan kompetisi terpenting saat itu. Namun, seiring bangkitnya hiburan internet dan teknik ini berhasil dipatahkan oleh standar internasional, olahraga yang pernah membangkitkan semangat pulau ini telah perlahan berubah menjadi sebuah memori kolektif yang nostalgik.
 
 ---
 
-## Dari Olahraga Bangsawan ke Rakyat: Era Satu Game Tukar Enam Mangkok Mie Daging Sapi
+## Demokratisasi Olahraga Aristokrat: Era di Mana Satu Permainan Setara dengan Enam Mangkuk Mi Daging Sapi
 
-1946, pasca Perang Dunia II, pasukan AS yang bertugas di Taiwan membawa bowling ke wilayah militer Zuoying dan "China Friendship Club" di Taipei. [^13] Saat itu, ini adalah olahraga eksklusif bagi pejabat tinggi dan nama-nama besar. 1963, bowling center swasta pertama Taiwan "Rongxing Bowling Center" dibuka di Jalan Nanjing Barat, Taipei (lokasi kini adalah Eslite Life Nanjing West), menandai bowling masuk ke kalangan masyarakat. [^13]
+Pada tahun 1946, militer Amerika Serikat yang ditempatkan di Taiwan membawa olahraga boling ke distrik militer Zuoying dan "China Friendship Society" di Taipei. [^13] Saat itu, ini adalah olahraga aristokrat yang hanya diikuti oleh pejabat tinggi dan kaum elit. Pada tahun 1963, pusat boling swasta pertama di Taiwan, "Lapangan Boling Rongxing", dibuka di Nanjing West Road, Taipei (sekarang lokasi Eslite Spectrum Nanxi), menandai masuknya boling ke masyarakat umum. [^13]
 
-Di era itu, "mahal"nya bowling nyata: satu game berharga 20 yuan, sedangkan satu mangkok mie daging sapi hanya 3 yuan, gaji bulanan fresh graduate sekitar 1.200 yuan. [^13] Artinya, main dua game saja sudah menghabiskan gaji sehari. Baru 1966, Pusat Boling Yuanshan dibuka dengan investasi 30 juta dolar Taiwan baru, memiliki 36 lorong otomatis penuh, benar-benar membuka babak agung bowling Taiwan. [^12][^13]
+Pada era tersebut, istilah "mahal" untuk boling sangatlah nyata: satu permainan berharga NT$20, sementara semangkuk mi daging sapi hanya seharga NT$3, dan gaji bulanan pekerja baru di masyarakat sekitar NT$1.200. [^13] Dengan kata lain, bermain dua permainan saja sudah menghabiskan gaji satu hari kerja. Hingga akhirnya pada tahun 1966, Lapangan Boling Yuanshan dibuka dengan investasi sebesar NT$30 juta dan memiliki 36 lintasan otomatis, yang benar-benar membuka babak besar bagi sejarah boling di Taiwan. [^12][^13]
 
-## Datangnya Flying Saucer: Jalan Keluar yang Ditempuh di Atas "Lorong Rusak"
+## Kedatangan UFO: Cara Bertahan Hidup yang Terasah di "Lintasan Buruk"
 
-"Bowling itu main dengan hati tenang tapi serius, tapi waktu muda terlalu ingin menang, justru menjaga ketenangan itu paling sulit." [^1] Pemain profesional Chi Chao-hang (紀兆航) merenung begitu. Namun di 1980-an, perawatan lorong di Taiwan umumnya buruk, pola olesan minyak tidak merata, teknik hook tradisional sulit dipakai. [^13] Untuk bertahan di lingkungan buruk itu, pemain Taiwan mengasah teknik mirip melempar dadu (Hokkien: sip-pat-á). [^2][^13]
+"Boling adalah tentang bermain dengan hati yang tenang, tetapi saat muda kita terlalu ingin menang; menjaga ketenangan justru adalah hal tersulit." [^1] Begitulah perenungan atlet profesional Chi Chao-hang. Namun pada 1980-an, pemeliharaan lintasan di Taiwan umumnya buruk dan distribusi minyak tidak merata, sehingga teknik _curveball_ tradisional sulit diterapkan. [^13] Untuk bertahan hidup dalam kondisi lingkungan yang buruk tersebut, para atlet Taiwan mengembangkan teknik yang menyerupai gerakan melempar dadu (_sip-pat-á_ dalam bahasa Hokkien). [^2][^13]
 
-Bola Flying Saucer (UFO Ball) mewajibkan pemain saat melepaskan bola telapak tangan menghadap ke bawah, memanfaatkan putaran cepat lengan dan jari, membuat bola berputar mendatar seperti kompas. [^3] Teknik ini menghasilkan kekuatan hancur ke samping yang melebihi bola berat, memicu reaksi rantai strike total saat mengenai pin. [^4] 1983, Chu Yu-tien (朱有田) memenangkan kejuaraan AMF World Cup di Meksiko, menjadi emas pertama Taiwan dalam pertandingan olahraga dunia dalam catatan resmi. [^14] Sambutan meriah saat pulangnya melambangkan bangkitnya "Kerajaan Bola Flying Saucer" secara resmi.
+UFO Ball (bola UFO) mengharuskan pemain memposisikan telapak tangan menghadap ke bawah pada saat pelepasan bola, menggunakan putaran ekstrem dari lengan dan jari untuk membuat bola berputar secara horizontal seperti gasing. [^3] Teknik ini mampu menghasilkan daya hancur lateral yang melampaui berat bola itu sendiri, sehingga saat mengenai pin, akan memicu reaksi berantai _strike_ (semua pin jatuh). [^4] Pada tahun 1983, Chu Yu-tien memenangkan kejuaraan AMF World Cup di Meksiko, menjadi medali emas kompetisi olahraga dunia pertama bagi Taiwan sejak catatan resmi dimulai. [^14] Kemeriahan kepulangannya ke tanah air saat itu melambangkan kebangkitan resmi "Kerajaan UFO Ball".
 
-📝 Catatan Kurator: Bola Flying Saucer adalah jalan keluar yang dibuka paksa orang Taiwan dengan kreativitas dan ketangguhan di tengah keterbatasan sumber daya.
+📝 Catatan Kurator: UFO Ball adalah jalan hidup yang ditembus oleh orang Taiwan melalui kreativitas dan ketangguhan di tengah keterbatasan sumber daya.
 
-## Asian Games Bangkok: Kejayaan Emas dengan Pendapatan Harian 300.000
+## Asian Games Bangkok: Masa Keemasan dengan Pendapatan Harian NT$300.000
 
-Asian Games Bangkok 1998 adalah momen paling gemilang dalam sejarah bowling Taiwan. Kontingen Taiwan (bertanding sebagai Chinese Taipei) meraih 19 medali emas, enam di antaranya dari boling: tunggal, ganda, dan tim lima pemain putra, serta trio, tim lima pemain, dan masters putri. [^5] Pemenang emas putra tunggal saat itu Wu Fu-lung (吳福龍) bahkan menerima telegram selamat dari Wakil Presiden. [^6]
+Asian Games Bangkok 1998 adalah momen paling gemilang dalam sejarah boling Taiwan. Delegasi Taipei Tionghoa meraih 19 medali emas, di mana cabang boling menyumbangkan 6 medali, termasuk emas untuk nomor tunggal putra, ganda putra, beregu lima orang putra, serta beregu tiga orang, lima orang, dan _leader_ putri. [^5] Pemenang medali emas tunggal putra saat itu, Wu Fu-lung, bahkan menerima telegram ucapan selamat dari Wakil Presiden. [^6]
 
-Kegilaan itu tercermin dalam angka ekonomi: investasi bowling center 30 lorong sekitar 30 juta yuan, tapi di puncak 1990-an pendapatan harian bisa mencapai 200.000–300.000 yuan, modal balik hanya butuh setahun. [^13] Di bowling center sering ada "Permainan Pin Merah" — jika pin merah muncul di posisi 1 dan pemain strike, game itu gratis atau dapat hadiah. [^13] Bowling center zaman itu bukan hanya arena kompetisi, tapi juga pusat sosial 24 jam non-stop. [^8]
+![Di dalam sebuah pusat boling di Zhonghe, seseorang sedang membungkuk untuk melempar bola boling merah](/article-images/lifestyle/zhonghe-bowling-alley-interior-2006.webp)
+_Lintasan di Lapangan Boling Xin Qiaofu, Kota Zhonghe, Kabupaten Taipei (sekarang Distrik Zhonghe, Kota Baru Taipei) tahun 2006. Foto: [Alexsh / Wikimedia Commons](https://commons.wikimedia.org/wiki/File:BowlingAlleyTPC1.jpg), CC BY-SA 3.0_
 
-## Putri Flying Saucer: Tseng Su-fen dan Akhir Era Tersebut
+Kegilaan ini tercermin dalam data ekonomi: investasi untuk membangun pusat boling dengan 30 lintasan membutuhkan sekitar NT$30 juta, namun pada masa puncaknya di tahun 1990-an, pendapatan harian dapat mencapai NT$200.000 hingga NT$300.000, dengan periode pengembalian modal hanya satu tahun. [^13] Di dalam pusat boling sering terdapat "permainan pin merah"—jika pin nomor 1 berwarna merah dan pemain berhasil melakukan _strike_, permainan tersebut gratis atau mendapatkan hadiah. [^13] Saat itu, pusat boling bukan sekadar arena kompetisi, melainkan pusat sosial yang buka 24 jam tanpa henti. [^8]
 
-Di antara para pahlawan, paling tak terlupakan adalah "Putri Flying Saucer" Tseng Su-fen (曾素芬). Ia memenangkan gelar juara AMF World Cup 1997 di Kairo, menjadi satu-satunya pemain putri Taiwan yang masuk World Bowling Hall of Fame. [^9] Namun, legenda itu berakhir mendadak 2002. Tseng Su-fen yang baru berusia 28 tahun bunuh diri karena masalah asmara, mengejutkan seluruh Taiwan. [^10]
+## Putri UFO: Tseng Su-fen dan Akhir dari Sebuah Era
 
-Kepergiannya seolah meramalkan senja era keemasan. 11 Mei 1992 dini hari, kebakaran besar di Bowling Center Ziqiang, Zhonghe, menewaskan 20 orang, menghancurkan citra keamanan umum bowling center. [^15][^16] Seiring penyesuaian pola olesan minyak di arena internasional untuk membongkar teknik Flying Saucer, serta bangkitnya hiburan internet, bowling center mulai tutup satu per satu. [^11][^13] Juni 2026, Pusat Boling Yuanshan yang beroperasi hampir 60 tahun tiba-tiba tutup tanpa pemberitahuan, melambangkan berakhirnya sebuah era. [^12][^13]
+Di antara banyak pahlawan, yang paling tak terlupakan adalah "Putri UFO" Tseng Su-fen. Ia meraih mahkota juara di AMF World Cup Kairo tahun 1997, menjadikannya satu-satunya atlet wanita Taiwan yang masuk ke dalam Hall of Fame Boling Dunia. [^9] Namun, legenda tersebut terhenti secara tragis pada tahun 2002. Tseng Su-fen, yang baru berusia 28 tahun, mengakhiri hidupnya karena masalah pribadi, sebuah berita yang mengguncang seluruh Taiwan. [^10]
 
-📝 Catatan Kurator: Yang kita rindukan bukan bola 15 pon itu, tapi era murni saat tiga-lima teman berkumpul di samping lorong, bersorak seharian demi satu strike.
+![Reruntuhan bangunan setelah kebakaran di Lapangan Boling Ziqiang, Zhonghe](/article-images/lifestyle/ziqiang-bowling-alley-ruins-2010.webp)
+_Reruntuhan Lapangan Boling Ziqiang di Zhonghe pada Februari 2010. Foto: [Nicemanpower / Wikimedia Commons](https://commons.wikimedia.org/wiki/File:%E8%87%AA%E5%BC%B7%E4%BF%9D%E9%BD%A1%E7%90%83%E9%A4%A8%E9%81%BA%E8%B7%A120100221.jpg), Public domain_
 
-## Tantangan dan Kelahiran Kembali: Dari Arena Kompetisi ke Ruang Semua Usia
+Kepergiannya seolah meramalkan berakhirnya masa keemasan. Sebelumnya, pada dini hari tanggal 11 Mei 1992, kebakaran besar pernah melanda Lapangan Boling Ziqiang di Zhonghe yang menyebabkan 20 orang tewas, menghancurkan citra keamanan publik pusat boling tersebut. [^15][^16] Seiring dengan penyesuaian pola minyak lintasan oleh ajang internasional untuk mematahkan teknik UFO Ball, serta bangkitnya hiburan internet, satu per satu lampu di pusat-pusat boling mulai padam. [^11][^13] Pada Juni 2026, Lapangan Boling Yuanshan yang telah beroperasi hampir enam dekade berhenti beroperasi tanpa peringatan, melambangkan berakhirnya sebuah era. [^12][^13]
 
-Bowling masa kini menghadapi tantangan ganda. Asian Games Hangzhou 2023 tidak memasukkannya sebagai cabang resmi, membuatnya perlahan pudar dari panggung kompetisi internasional. [^13] Chi Chao-hang mengamati, model usaha bowling center kini bergeser dari murni kompetisi ke ruang hiburan semua usia yang menggabungkan berbagai hiburan, seperti model "Satu Tiket Main Habis" yang diterapkan E7Play (dahulu Flying Dragon Bowling Center). [^1][^7][^13]
+📝 Catatan Kurator: Yang kita rindukan bukanlah bola seberat 15 pon itu, melainkan masa murni ketika beberapa teman berkumpul di samping lintasan dan bersorak sepanjang malam demi sebuah _strike_.
 
-Meskipun bowling tidak lagi jadi headline berita olahraga, ia tetap berputar diam di beberapa sudut. Bagi orang Taiwan yang mengalami 1990-an, suara benturan bola ke pin yang jernih itu, selalu menjadi suara Strike paling nyaring di kenangan masa muda.
+## Tantangan dan Kelahiran Kembali: Dari Arena Kompetisi Menjadi Ruang Multi-generasi
+
+Olahraga boling saat ini menghadapi tantangan ganda. Asian Games Hangzhou 2023 tidak memasukkannya sebagai nomor resmi, yang membuatnya perlahan memudar dari panggung kompetisi internasional. [^13] Chi Chao-hang mengamati bahwa model bisnis pusat boling saat ini sedang beralih dari sekadar arena kompetisi menjadi ruang multi-generasi yang menggabungkan berbagai hiburan, seperti model "bayar sekali main sepuasnya" yang diterapkan oleh E7Play (sebelumnya Lapangan Boling Feilong). [^1][^7][^13]
+
+Meskipun boling tidak lagi menjadi berita utama di media olahraga, ia tetap berputar dengan tenang di beberapa sudut. Bagi orang Taiwan yang melewati era 1990-an, suara dentuman bola yang menghantam pin akan selalu menjadi suara _strike_ paling nyaring dalam memori masa muda mereka.
 
 ---
 
-## Referensi Sumber
+## Sumber Referensi
 
-[^1]: [Era Keemasan Bowling Taiwan Jadi Air Mata Zaman, Chi Chao-hang Gunakan Internet Promosi Agar Masuk ke Bowling Center](https://joumedia.pccu.edu.tw/article.php?id=2183) — Hua Kang Fusion Media 2025 Wawancara Liao Yong-xiang dengan Chi Chao-hang
+[^1]: [Era Keemasan Boling Taiwan Menjadi Air Mata Zaman; Chi Chao-hang Menggunakan Internet untuk Promosi agar Masyarakat Kembali ke Pusat Boling](https://joumedia.pccu.edu.tw/article.php?id=2183) — Huagang Multimedia 2025 Wawancara Liao Yung-hsiang dengan Chi Chao-hang
 
-[^2]: [Bola Flying Saucer… Dari Ciptaan Sendiri Dibongkar Hingga Kebangkitan Kembali](https://sports.ltn.com.tw/news/paper/29826) — Liberty Times 2005 Laporan Khusus Versi Olahraga
+[^2]: [UFO Ball... Dari Teknik Orisinal yang Dipatahkan hingga Kebangkitan](https://sports.ltn.com.tw/news/paper/29826) — Liberty Times 2005 Laporan Khusus Edisi Olahraga Liberty
 
-[^3]: [Taiwan Menciptakan Bola Flying Saucer, Terkenal ke Dunia](https://www.merit-times.com.tw/NewsPage.aspx?unid=113079) — Meritorious News 2009 Kolom Li Yu-zheng
+[^3]: [Taiwan Menemukan UFO Ball, Mendunia](https://www.merit-times.com.tw/NewsPage.aspx?unid=113079) — Humanistic Report 2009 Kolom Li Yu-cheng
 
-[^4]: [Bola Flying Saucer Asal Taiwan yang Pernah Gempar Dunia, Apa Saja Keunikan dan Daya Tariknya?](https://www.facebook.com/bowlingmen/videos/1515557145839087/) — Facebook Gunung-gunung Zhu Gong 2024 Penjelasan Video
+[^4]: [Apa Sebenarnya Karakteristik dan Pesona UFO Ball asal Taiwan yang Pernah Populer di Seluruh Dunia?](https://www.facebook.com/bowlingmen/videos/1515557145839087/) — Facebook Gun Gun Zhu Gong 2024 Penjelasan Video
 
-[^5]: [Bangkok 1998: Taiwan meraih enam medali emas dalam boling](https://www.nownews.com/news/6257390) — NOWnews Today News 2023 Karangan Lu Hao-wei
+[^5]: [Asian Games Hangzhou / Kilas Balik 1998 Bangkok: Rekor Terbaik dengan 19 Emas, Boling Menyapu 6 Emas Namun Justru Dihapus](https://www.nownews.com/news/6257390) — NOWnews 2023 Artikel Lu Hao-wei
 
-[^6]: [Wakil Presiden Kirim Telegram Selamat ke Kontingen Asian Games, Wu Fu-lung Berjaya Raih Emas Putra Tunggal Bowling Asian Games Bangkok 1998](https://www.president.gov.tw/NEWS/5152) — Kantor Presiden Republik Tiongkok (Taiwan) 1998 Pers Rilis
+[^6]: [Telegram Ucapan Selamat dari Wakil Presiden untuk Perwakilan Asian Games Saya, Wu Fu-lung, yang Berhasil Meraih Medali Emas Boling Tunggal Putra di Asian Games Bangkok 1998](https://www.president.gov.tw/NEWS/5152) — Kantor Kepresidenan Republik Tiongkok (Taiwan) Siaran Pers 1998
 
-[^7]: [Era Keemasan Bowling Taiwan](https://www.peopo.org/news/802246) — PeoPo Warga Jurnalisme 2025 Tulisan Sendiri Chi Chao-hang
+[^7]: [Era Keemasan Boling Taiwan](https://www.peopo.org/news/802246) — PeoPo Citizen News 2025 Kontribusi Pribadi Chi Chao-hang
 
-[^8]: [Mengapa Bowling Tidak Lagi Populer? Bowling Center Tutup Satu per Satu, Jadi Air Mata Zaman](https://www.gvm.com.tw/article/130878) — Global Views Monthly 2026 Khusus Bangkit Runtuh Industri
+[^8]: [Mengapa Boling Tidak Lagi Populer? Pusat Boling Satu per Satu Padam, Menjadi Air Mata Zaman](https://www.gvm.com.tw/article/130878) — Majalah View 2026 Tinjauan Khusus Pasang Surut Industri
 
-[^9]: [Juara Dunia Bowling Taipei Tionghoa Tseng Su-fen Bunuh Diri Malam Tadi](https://sports.sohu.com/55/71/sports_news164757155.shtml) — Sohu Sports 2002 Berita Breaking News
+[^9]: [Juara Dunia Boling Chinese Taipei Tseng Su-fen Bunuh Diri Semalam](https://sports.sohu.com/55/71/sports_news164757155.shtml) — Sohu Sports Laporan Berita Terkini 2002
 
-[^10]: [Digelar "Putri Flying Saucer"! Tak Disangka Ia Bunuh Diri 2002](https://www.facebook.com/UDNtime/posts/1193200476347019/) — Facebook United Daily News Time Travel 2026 Posting Kenangan
+[^10]: [Dijuluki "Putri UFO"! Tak Disangka Ia Mengakhiri Hidup pada Tahun 2002](https://www.facebook.com/UDNtime/posts/1193200476347019/) — Facebook United Daily News Times 2026 Postingan Kilas Balik
 
-[^11]: [Bangkit Runtuhnya Bowling Menjaga Kenangan Masa Muda](https://enews.ccu.edu.tw/p/405-1089-64556,c179.php?Lang=zh-tw) — National Chung Cheng University Chung Cheng E-News 2024 Berita Mahasiswa
+[^11]: [Pasang Surut Boling Menjaga Memori Masa Muda](https://enews.ccu.edu.tw/p/405-1089-64556,c179.php?Lang=zh-tw) — Laporan E-News Chung Cheng National University 2024 Berita Mahasiswa
 
-[^12]: [Pusat Boling Yuanshan tutup setelah hampir 60 tahun](https://www.nownews.com/news/6846404) — NOWnews, 2026: pusat boling ini dibuka pada 1966 dengan investasi 30 juta dolar Taiwan baru dan kemudian berhenti beroperasi.
+[^12]: [Kabar Mengejutkan Lapangan Boling Yuanshan Padam! Kenangan 60 Tahun Masuk ke Dalam Sejarah](https://www.nownews.com/news/6846404) — NOWnews 2026, Mencatat pembukaan tahun 1966 dengan investasi NT$30 juta dan berita penutupan
 
-[^13]: [Sejarah Bangkit Runtuh 60 Tahun Bowling Taiwan: Dari Olahraga Bangsawan ke Air Mata Zaman](https://m.youtube.com/watch?v=i7WGrfWthns) — YouTube Masuk ke Sejarah 2024 Dokumenter
+[^13]: [60 Tahun Pasang Surut Boling Taiwan: Dari Olahraga Aristokrat Menjadi Air Mata Zaman](https://m.youtube.com/watch?v=i7WGrfWthns) — YouTube Melangkah ke Sejarah Dokumenter 2024
 
-[^14]: [Chu Yu-tien Menang Kejuaraan AMF World Cup Bowling Putra di Meksiko 1983](https://www.facebook.com/lonertravel/posts/1060006102799545/) — Facebook Lonely Traveler 2024 Posting Kenangan Sejarah
+[^14]: [Chu Yu-tien Memenangkan Kejuaraan Dunia AMF Bowling Putra di Meksiko pada Tahun 1983](https://www.facebook.com/lonertravel/posts/1060006102799545/) — Facebook Lone Traveler 2024 Postingan Kilas Balik Sejarah
 
-[^15]: [Kebakaran Bowling Center Ziqiang](https://zh.wikipedia.org/zh-tw/%E8%87%AA%E5%BC%B7%E4%BF%9D%E9%BD%A1%E7%90%83%E9%A4%A8) — Entri Wikipedia Bahasa Tionghoa 1992 Bencana Bowling Center Zhonghe
+[^15]: [Kebakaran Lapangan Boling Ziqiang](https://zh.wikipedia.org/zh-tw/%E8%87%AA%E5%BC%B7%E4%BF%9D%E9%BD%A1%E7%90%83%E9%A4%A8) — Entri Wikipedia Bahasa Mandarin Bencana Lapangan Boling Zhonghe 1992
 
-[^16]: [Bowling Center Menewaskan 20 Nyawa, Kemudian Beredar Kisah Mistis | Kejadian Bowling Center Ziqiang 1992](https://time.udn.com/udntime/story/122833/6903311) — UDN News Time Travel 2023 Tinjauan Bencana
+[^16]: [Setelah Insiden Lapangan Boling Merenggut 20 Nyawa, Muncul Kabar Kejadian Supranatural | Peristiwa Lapangan Boling Ziqiang 1992](https://time.udn.com/udntime/story/122833/6903311) — UDN Times 2023 Tinjauan Bencana

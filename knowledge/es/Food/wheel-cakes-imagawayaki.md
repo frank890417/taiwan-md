@@ -1,99 +1,112 @@
 ---
-title: 'Pastel de rueda: de la «Imagawa-yaki» japonesa a la identidad taiwanesa del frijol rojo de Wandan'
-description: 'En 2026, una "revuelta del pastel de frijol rojo" desató una controversia sobre la identidad lingüística. Este costoso dulce, originario del periodo Edo y traído durante la ocupación japonesa, ¿cómo pasó de la «Imagawa-yaki» a convertirse en el recuerdo popular de bajo costo en las calles de Taiwán tras el éxito del cultivo de frijol rojo en Wandan, Pingtung, en la década de 1960?'
+title: 'Chelunbing: de la "Imagawa-yaki" del periodo colonial al arco de identidad taiwanesa de Wandan'
+description: 'En 2026, una disputa lingüística sobre el "Hongdoubing" desató un debate de identidad. Descubre cómo este dulce evolucionó de un manjar japonés a la comida callejera más popular de Taiwán.'
 date: 2026-04-28
 category: 'Food'
 tags:
-  - 'pastel de rueda'
-  - 'pastel de frijol rojo'
-  - 'Wandan'
-  - 'antojitos de Taiwán'
-  - 'Imagawa-yaki'
-  - 'cultura gastronómica'
+  [
+    'Chelunbing',
+    'Hongdoubing',
+    'Wandan',
+    'snacks de Taiwán',
+    'Imagawa-yaki',
+    'cultura gastronómica',
+  ]
 subcategory: '台灣小吃'
 author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-04-28
 lastHumanReview: false
+image: '/article-images/food/wheel-pie-round-griddle-yilan-2016.webp'
+imageCredit: '測鏡者 / Wikimedia Commons'
+imageLicense: 'CC BY-SA 2.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:2016-12-18_a_street_vendor_making_Imagawayaki,_in_Taiwan.jpg'
 readingTime: 12
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Food/車輪餅.md'
-sourceCommitSha: 'be13f045'
-sourceContentHash: 'sha256:75886d0c9c5c9b1f'
-sourceBodyHash: 'sha256:b1f515f692de800c'
-translatedAt: '2026-06-12T00:53:42+08:00'
+sourceCommitSha: '9dd76a7e35'
+sourceContentHash: 'sha256:07618c2d25141204'
+sourceBodyHash: 'sha256:316595e4e0bb67c6'
+translatedAt: '2027-01-02T00:47:07+08:00'
+translatedBy: 'ollama:gemma4:26b'
 ---
 
-> **Resumen de 30 segundos:**  
-> En abril de 2026, una discusión en una oficina sobre si «pastel de frijol rojo» es un término chino provocó que este antojito nacional se convirtiera inesperadamente en un campo de batalla cultural. En realidad, el pastel de rueda proviene de la «Imagawa-yaki» japonesa del periodo Edo; durante la ocupación japonesa era un dulce caro reservado a unos pocos. No fue sino hasta la década de 1960, cuando el cultivo de frijol rojo tuvo éxito en Wandan, Pingtung, que este dulce realmente echó raíces y adquirió su propio nombre e historia en las calles de Taiwán.
+> **Resumen en 30 segundos:**
+> En abril de 2026, una discusión de oficina sobre si el término "Hongdoubing" era de origen chino convirtió a este snack nacional en un inesperado campo de batalla cultural. En realidad, el chelunbing tiene su origen en la "Imagawa-yaki" de la era Edo de Japón; cuando llegó a Taiwán durante el periodo colonial japonés, era un dulce costoso reservado para unos pocos. No fue hasta la década de 1960, tras el éxito de los cultivos de prueba de judías rojas en Wandan, Pingtung, que este dulce "echó raíces" y desarrolló su propio nombre e historia en las calles de Taiwán.
 
-«¡El pastel de frijol rojo es una palabra, los taiwaneses deberíamos llamarlo pastel de rueda!»
+«¡El hongdoubing es un término del dialecto chino, los taiwaneses deberían llamarlo chelunbing!»
 
-En abril de 2026, esa frase desató una encendida «revuelta del pastel de frijol rojo» en Threads. Un empleado de oficina fue corregido por llamar a este dulce «pastel de frijol rojo», lo que llevó a que una compañera de trabajo rompiera a llorar en el acto[^1]. La controversia aparente sobre el vocabulario encierra, en su fondo, la historia centenaria de este antojito, que ha atravesado tres generaciones en Taiwán.
+En abril de 2026, esta frase desató el intenso «caos del hongdoubing» en Threads. Un empleado de oficina fue corregido por un colega tras llamar a este dulce "hongdoubing", lo que derivó en una discusión tan fuerte que una compañera rompió a llorar en el acto[^1]. Aunque la controversia parecía ser una ansiedad política sobre el lenguaje, en el fondo escondía la historia de evolución de este snack en Taiwán a lo largo de un siglo y tres generaciones.
 
-De hecho, en los documentos oficiales de Taiwán, este dulce lleva un nombre cargado de estilo japonés: Imagawa-yaki (今川燒).
+En realidad, en el documento de identidad oficial de este dulce en Taiwán, figura un nombre con aroma japonés: Imagawa-yaki (今川燒).
 
-### De la zona de Kanda en Edo a las calles de Taipéi
+### De Kanda, Edo, a las calles de Taipéi
 
-A finales del siglo XIX, con la llegada del dominio japonés, este pastel, originario de los alrededores del puente Imagawa en Kanda, Edo, fue introducido en Taiwán. En aquel entonces, era un auténtico «postre de lujo».
+A finales del siglo XIX, bajo el dominio japonés, este dulce —originario de las cercanías del puente Imagawa en Kanda, Edo— llegó a Taiwán. En aquel entonces, era, sin lugar a dudas, un «postre de lujo».
 
-«En los primeros años de la ocupación, Taiwán no cultivaba frijol rojo; todo tenía que importarse, lo que lo hacía extremadamente caro», señala una curadora de cultura gastronómica taiwanesa. Durante la ocupación, este pastel relleno de frijol rojo y con una masa esponjosa era un lujo ocasional al alcance solo de las clases con ingresos fijos[^2]. Los taiwaneses de la época, al ver la masa redonda y decorada con patrones, la llamaban «Imagawa-yaki» o «Taiko-yaki».
+![Varias piezas de chelunbing dispuestas en la plancha de un puesto callejero; algunas aún no han sido cubiertas con la masa, dejando ver el relleno de color púrpura y verde](/article-images/food/wheel-pie-stall-taipei-2017.webp)
+_Un puesto de chelunbing en las calles de Taipéi, abril de 2017. Foto: [Pedro Cambra / Wikimedia Commons](<https://commons.wikimedia.org/wiki/File:Taipei%5F-%5F2017%5F(30075938898).jpg>), CC BY 2.0_
 
-> **📝 Nota de la curadora**  
-> El nombre de un pastel suele marcar el valor que tenía al llegar a esa tierra.
+«En los primeros tiempos, Taiwán no producía judías rojas; todas tenían que importarse y el precio era muy alto». Un curador especializado en la cultura gastronómica de Taiwán señala que, durante el periodo colonial japonés, este dulce de masa suave relleno de judías rojas era un lujo que solo las clases con ingresos fijos podían permitirse ocasionalmente[^2]. Los taiwaneses de la época, al ver la masa redonda y decorada con patrones, lo llamaban "Imagawa-yaki" o "Taiko-yaki".
 
-### 1960: la revolución de la «popularización» del frijol rojo en Wandan
+> **📝 Nota del curador**
+> El nombre de un dulce suele marcar el estatus que tenía al llegar a esta tierra.
 
-El pastel de rueda pasó de ser un «dulce japonés de alta categoría» a un «antojito nacional» gracias a un punto de inflexión en la década de 1960 en Wandan, Pingtung.
+### 1960: La revolución de la «popularización» con las judías de Wandan
 
-Según la Asociación de Agricultores de Wandan, el cultivo de judías azuki en el condado de Pingtung comenzó en los años sesenta con la variedad local «Zailai Zhong», procedente de Alishan, en Chiayi[^3]. Menos de tres años después del éxito de los ensayos de campo en Wandan, el azuki ya se cultivaba para la venta tras la segunda cosecha de arroz.
+El punto de inflexión clave para que el chelunbing pasara de ser un «dulce japonés de lujo» a un «snack nacional» ocurrió en Wandan, Pingtung, durante la década de 1960.
 
-En 1970 (año 59 de la era republicana), surgió un pequeño puesto junto a la escuela primaria de Wandan, fundado por Huang Yuan‑lai, que empezó a elaborar el pastel con los frijoles rojos más frescos de la zona[^4].
+Según los registros de la Asociación Agraria de Wandan, el cultivo de judías rojas en el condado de Pingtung comenzó en la década de 1960, introduciendo una variedad llamada "Zailai-zhong" proveniente de Alishan, en Chiayi[^3]. Tras el éxito de los cultivos de prueba por parte de los habitantes de Wandan, en menos de tres años, las judías rojas se convirtieron en un cultivo económico de rotación tras la cosecha de arroz.
 
-«Los clientes compraban el pastel de frijol rojo y lo comían al lado, exclamando ‘¡Qué delicia!’», recuerda un testigo. Ese simple elogio dio inicio a la leyenda del pastel de frijol rojo de Wandan[^5]. El puesto de Huang evolucionó hasta convertirse en el popular «Pastel de frijol rojo Huang de Wandan», asociando de forma permanente el nombre de Wandan con este dulce.
+En 1970, apareció un pequeño puesto junto a la escuela primaria de Wandan; su fundador, Huang Yuan-lai, comenzó a elaborar dulces utilizando las judías rojas más frescas de la zona[^4].
 
-### 1980: moldes automatizados y el nacimiento de la “rueda”
+«Los clientes compraban el hongdoubing y lo comían allí mismo, alabando: "Jiu-ga-jia!" (¡Está delicioso!)». Este sencillo elogio dio inicio a la leyenda del hongdoubing de Wandan[^5]. El pequeño puesto de Huang Yuan-lai evolucionó hasta convertirse en el actual y popular «Huang Jia Wandan Hongdoubing», haciendo que el nombre «Wandan» se asociara directamente con este dulce.
 
-Aunque Wandan había popularizado el pastel de frijol rojo, lo que realmente lo hizo florecer en todas las calles de Taiwán fue la incorporación de la industria mecánica en la década de 1980.
+### 1980: Moldes automáticos y el nacimiento del «chelun» (rueda)
 
-Los moldes tradicionales eran planchas de hierro fundido, capaces de hornear solo 10‑12 unidades a la vez y con distribución de calor desigual. En los años 80, fabricantes taiwaneses desarrollaron bandejas giratorias circulares automatizadas, cuya forma recordaba a una gran rueda; este es el origen técnico del término «pastel de rueda», que se difundió rápidamente en los distritos urbanos del norte[^6]. Estas bandejas no solo aumentaron la producción, sino que también dieron al borde del pastel una textura crujiente similar a la de una galleta, separándolo definitivamente del estilo japonés esponjoso de la Imagawa-yaki.
+Aunque Wandan popularizó el hongdoubing, lo que permitió su expansión masiva por todas las calles de Taiwán fue la intervención de la industria mecánica taiwanesa en la década de 1980.
 
-> **📝 Nota de la curadora**  
-> La innovación tecnológica suele remodelar el lenguaje. Cuando la bandeja empezó a girar, dejó de ser solo un vehículo para el frijol rojo y se convirtió en una «rueda» en la imaginación urbana.
+Los moldes de hongdoubing de los primeros tiempos eran mayoritariamente planchas de hierro fundido hechas a mano, que solo permitían cocinar entre 10 y 12 piezas a la vez y con un calor desigual. En la década de 1980, fabricantes taiwaneses desarrollaron planchas de cocción circulares automatizadas y giratorias, cuya forma recordaba a una gran rueda de carro; este es el trasfondo técnico por el cual el término "chelunbing" (pastel de rueda) se extendió rápidamente en las zonas metropolitanas del norte[^6]. Este tipo de plancha no solo aumentó la producción, sino que también dotó al borde de la masa de una textura crujiente similar a la de una galleta, separándose definitivamente de la suave "Imagawa-yaki" tradicional japonesa.
 
-### Confusiones lingüísticas y la profundidad cultural
+> **📝 Nota del curador**
+> La innovación tecnológica suele remodelar el lenguaje. Cuando la plancha empezó a girar, ante los ojos de los habitantes de la ciudad, dejó de ser solo un soporte para las judías y se convirtió en una «rueda» en movimiento.
 
-Regresemos a la controversia de 2026. Quienes corrigieron el término argumentaron que «pastel de frijol rojo» es una expresión china que homogeniza todos los sabores. Sin embargo, desde la perspectiva histórica, los habitantes de Wandan ya lo llamaban pastel de frijol rojo cincuenta años antes; no es un préstamo extranjero, sino un motivo de orgullo local.
+### Malentendidos lingüísticos y profundidad cultural
 
-«Desde niños llamamos pastel de frijol rojo; no tiene nada que ver con la política, sino con el frijol rojo de nuestra tierra», comentó un residente de Wandan nacido en 1953 en una conversación en redes sociales[^7].
+Volviendo a la controversia de 2026. Quienes realizaron la corrección argumentaban que "hongdoubing" (pastel de judía roja) era un término chino porque categorizaba de forma "plana" todos los sabores. Sin embargo, desde una perspectiva histórica, la gente de Wandan ya lo llamaba así hace 50 años; esto no es un término extranjero, sino un motivo de orgullo para la industria local.
 
-Hoy en día, el pastel de rueda ya no se limita al sabor de frijol rojo. Desde la clásica mantequilla y taro, hasta combinaciones propias de Taiwán como rábanos rallados, té de perlas, e incluso trufas francesas, este dulce muestra una gran capacidad de adaptación. Desde el punto de vista de la identidad cultural, estudios académicos ya consideran la diferencia de denominación «pastel de frijol rojo / pastel de rueda» como un caso concreto de flujos de poder e identidad transregional[^8].
+![Un puesto callejero con carteles que dicen "Hongdoubing" y "Pizza Taiwanesa", con un taxi amarillo al fondo](/article-images/food/red-bean-cake-cart-downtown-taichung.webp)
+_Un puesto en el centro de Taichung con un cartel que dice "Hongdoubing". Foto: [Lordcolus / Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Scene%5Fin%5Fdowntown%5FTaichung%5F04.jpg), CC BY 2.0_
 
-De la costosa Imagawa-yaki japonesa, al frijol rojo cultivado en los campos de Pingtung, y finalmente a la esquina de la ciudad, este antojito ha trazado, en cien años, una singular curva de identidad cultural en el paladar taiwanés. La próxima vez que muerdas ese relleno humeante, quizá podamos dejar a un lado la disputa de nombres y simplemente disfrutar de la dulzura que trasciende el tiempo.
+«Nosotros lo hemos llamado hongdoubing desde pequeños; esto no tiene nada que ver con la política, sino con las judías rojas de nuestra tierra», respondió con resignación un residente de Wandan nacido en 1973 en las redes sociales[^7].
 
-**Lecturas complementarias**
+El chelunbing de hoy ya no se limita al sabor de judía roja. Desde los clásicos de crema o taro, hasta el rábano rallado típico de Taiwán, té de burbujas o incluso trufa francesa, este dulce muestra una enorme capacidad de inclusión en Taiwán. Desde el punto de vista de la identidad cultural, diversos estudios académicos consideran la diferencia de nombres entre "hongdoubing" y "chelunbing" como un espécimen concreto del flujo de poder e identidad entre regiones[^8].
 
-- [Antojitos de Taiwán](https://github.com/frank890417/taiwan-md/blob/main/knowledge/Food/台灣小吃.md) — Explora la diversidad de orígenes y evoluciones de la comida callejera en Taiwán.
-- [Cultura de pasteles y galletas en Taiwán](https://github.com/frank890417/taiwan-md/blob/main/knowledge/Food/台灣糕餅文化.md) — Desde los rituales tradicionales hasta los postres modernos, observa la transformación centenaria de la repostería taiwanesa.
-- [Cultura de los mercados nocturnos](https://github.com/frank890417/taiwan-md/blob/main/knowledge/Food/夜市文化.md) — El papel del pastel de rueda y del pastel de frijol rojo en los mercados nocturnos de Taiwán y su competencia.
+Desde el costoso "Imagawa-yaki" japonés, pasando por el "hongdoubing" de los campos de Pingtung, hasta llegar al "chelunbing" de las esquinas urbanas, este snack ha rodado durante cien años una trayectoria cultural única en el paladar de los taiwaneses. La próxima vez que muerdas ese relleno caliente, quizás podamos dejar de lado la disputa por el nombre y simplemente disfrutar de esa dulzura que trasciende el tiempo y el espacio.
+
+**Lecturas adicionales**
+
+- [Snacks de Taiwán](https://github.com/frank890417/taiwan-md/blob/main/knowledge/Food/台灣小吃.md) — Explora los diversos orígenes y la evolución de la comida callejera en Taiwán.
+- [Cultura de la repostería en Taiwán](https://github.com/frank890417/taiwan-md/blob/main/knowledge/Food/台灣糕餅文化.md) — Desde los rituales tradicionales hasta los dulces modernos: la transformación centenaria de la pastelería taiwanesa.
+- [Cultura de los mercados nocturnos](https://github.com/frank890417/taiwan-md/blob/main/knowledge/Food/夜市文化.md) — El estatus y la competencia del chelunbing y el hongdoubing en los mercados nocturnos de Taiwán.
 
 ## Referencias
 
-[^1]: [遠見雜誌：車輪餅、紅豆餅名字由來網吵翻](https://city.gvm.com.tw/article/129254) — Informe de abril de 2026 sobre la controversia en plataformas sociales respecto al nombre del pastel de frijol rojo y su origen.
+[^1]: [Magazine View: La disputa por los nombres Chelunbing y Hongdoubing agita las redes](https://city.gvm.com.tw/article/129254) — Informa sobre el incidente de controversia de nombres en plataformas sociales en abril de 2026 y rastrea sus raíces históricas.
 
-[^2]: [TLife 台灣高鐵：吃紅豆餅，先認識車輪餅！](https://tlife.thsrc.com.tw/tw/article/1438) — Presenta el contexto histórico de la introducción del pastel durante la ocupación japonesa y su posición social como postre de lujo.
+[^2]: [TLife Taiwan High Speed Rail: ¡Antes de comer hongdoubing, conoce el chelunbing!](https://tlife.thsrc.com.tw/tw/article/1438) — Introduce el trasfondo de la llegada del chelunbing a Taiwán durante el periodo colonial japonés y su estatus social como postre de lujo en los inicios.
 
-[^3]: [Asociación de Agricultores de Wandan: panorama del cultivo de azuki](https://www.pwfa.org.tw/pages/introduction-to-red-bean-industry) — Documenta los orígenes del cultivo de azuki en Wandan y su consolidación como producto local.
+[^3]: [Asociación Agraria de Wandan: Introducción e historia de la industria de la judía roja](https://www.pwfa.org.tw/pages/introduction-to-red-bean-industry) — Registro oficial sobre el origen del cultivo de judías rojas en Wandan, desde el éxito de las pruebas en la década de 1960 hasta su consolidación como producto local.
 
-[^4]: [食尚玩家：萬丹紅豆餅始祖！49年老店](https://today.line.me/tw/v3/article/NpnjKG) — Entrevista al fundador Huang Yuan‑lai, que documenta la evolución del puesto desde su apertura en el año 59 de la era republicana.
+[^4]: [Food Traveler: ¡El ancestro del hongdoubing de Wandan! Una tienda con 49 años de historia](https://today.line.me/tw/v3/article/NpnjKG) — Entrevista a la tienda fundadora Huang Jia en Wandan, registrando su historia de negocio y características de sabor desde su fundación en 1970.
 
-[^5]: [小地方新聞網：我的地方感─屏東萬丹](https://www.dfun.tw/?p=12739) — Testimonios locales que describen cómo el pastel de frijol rojo se convirtió en memoria colectiva y pilar económico de la comunidad.
+[^5]: [Xiao Difang News: Mi sentido de pertenencia — Wandan, Pingtung](https://www.dfun.tw/?p=12739) — Entrevista profunda con residentes de Wandan que describe cómo el hongdoubing se convirtió en la memoria colectiva y el pilar industrial local.
 
-[^6]: [學術論文：車輪餅和 Pancake 的品味異文化](https://www.airitilibrary.com/Article/Detail/P20160811001-201310-201608110015-201608110015-365-372) — Estudio de 2013 del profesor Chiu Li‑chuan sobre la evolución del nombre, la tecnología y los símbolos culturales del pastel de rueda en Taiwán.
+[^6]: [Artículo académico: Diferencias interculturales entre el chelunbing y el pancake](https://www.airitilibrary.com/Article/Detail/P20160811001-201310-201608110015-201608110015-365-372) — Publicado por la profesora Chiu Li-chuan en 2013, analiza las diferencias de nomenclatura, evolución técnica y metáfora cultural del chelunbing en Taiwán.
 
-[^7]: [Threads：紅豆餅是台灣的還是日本的？](https://www.threads.com/@jojoh.food/post/DRj4eeWjPrd/) — Discusión en la plataforma social que recoge opiniones de usuarios locales sobre la identidad del nombre del pastel de frijol rojo.
+[^7]: [Threads: ¿El hongdoubing es taiwanés o japonés?](https://www.threads.com/@jojoh.food/post/DRj4eeWjPrd/) — Discusión cultural en plataformas sociales que recoge los recuerdos e identidades de varios usuarios locales respecto al nombre "hongdoubing".
 
-[^8]: [La formación de la cultura de los pasteles de frijol rojo: poder e identidad a través de las fronteras](https://ndltd.ncl.edu.tw/handle/62383881563079120266) — Tesis de maestría de Ling-huei Lee en la Universidad Nacional de Hostelería y Turismo de Kaohsiung (2011), sobre cómo el imagawayaki japonés se adaptó en Taiwán y dio origen al pastel de judía roja.
+[^8]: [Artículo académico: La cultura del hongdoubing en formación — Poder transfronterizo y transferencia de identidad](https://www.airitilibrary.com/Article/Detail/U0018-2007201117352200) — Tesis de maestría del Instituto de Industria de la Cultura Gastronómica de Taiwán, Universidad Nacional de Gastronomía y Hotelería de Kaohsiung (Li Ling-hui, 2011), que explora cómo el Imagawa-yaki se localizó como hongdoubing tras llegar a Taiwán.
 
-[^9]: [農業部：紅豆產業產銷經濟分析](https://www.moa.gov.tw/ws.php?id=4431) — Estadísticas oficiales sobre la producción y el mercado del frijol rojo en Taiwán.
+[^9]: [Ministerio de Agricultura: Análisis económico de la producción y comercialización de la industria de la judía roja](https://www.moa.gov.tw/ws.php?id=4431) — Proporciona datos estadísticos oficiales sobre la industria de la judía roja en Taiwán, analizando cambios en la producción y competitividad de mercado.

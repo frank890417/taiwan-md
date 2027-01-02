@@ -1,9 +1,9 @@
 {
-  "generated": "2027-01-01",
+  "generated": "2027-01-02",
   "generator": "scripts/tools/article-census.py",
-  "head": "71ed8cba2",
+  "head": "2f9aced32",
   "scope": "knowledge/{Category}/*.md（中文 SSOT；不含 knowledge/{lang}/ 譯文與 _ hub）",
-  "n": 1563,
+  "n": 1566,
   "thresholds": {
     "a_fn_floor": 5,
     "a_cjk_floor": 2000,
@@ -27,8 +27,8 @@
   "traffic_sources": {
     "ga": {
       "file": "public/api/dashboard-analytics.json:ga.topArticles7d",
-      "start": "2026-12-04",
-      "end": "2027-01-01",
+      "start": "2026-12-05",
+      "end": "2027-01-02",
       "days": 28,
       "rows": 20,
       "metric": "views",
@@ -41,14 +41,14 @@
     "C": "沒有可用封面圖",
     "D": "內文簡陋（該進 REWRITE），依流量排序"
   },
-  "tier_counts": { "A": 12, "B": 28, "C": 722, "D": 158 },
-  "curation_counts": { "none": 164, "incubating": 1396, "verified": 3 },
-  "curation_reason_counts": { "none": 646, "unverified": 653, "thin": 97 },
-  "cover_counts": { "local": 841, "none": 722 },
-  "c_subtypes": { "C3": 604, "C2": 99, "C1": 19 },
+  "tier_counts": { "A": 12, "B": 28, "C": 723, "D": 158 },
+  "curation_counts": { "none": 165, "incubating": 1398, "verified": 3 },
+  "curation_reason_counts": { "none": 646, "unverified": 655, "thin": 97 },
+  "cover_counts": { "local": 843, "none": 723 },
+  "c_subtypes": { "C3": 605, "C2": 99, "C1": 19 },
   "distribution": {
     "all": {
-      "n": 1554,
+      "n": 1557,
       "cjk": {
         "p5": 1363,
         "p10": 1632,
@@ -57,8 +57,8 @@
         "p50": 4233,
         "p75": 4945,
         "p90": 5917,
-        "n": 1554,
-        "mean": 3958.8
+        "n": 1557,
+        "mean": 3959.0
       },
       "fn_defs": {
         "p5": 0,
@@ -68,47 +68,47 @@
         "p50": 15,
         "p75": 26,
         "p90": 47,
-        "n": 1554,
+        "n": 1557,
         "mean": 20.7
       }
     },
     "walked_rewrite": {
-      "n": 543,
+      "n": 548,
       "cjk": {
         "p5": 1957,
-        "p10": 2556,
-        "p25": 4482,
-        "p33": 4634,
-        "p50": 4864,
+        "p10": 2535,
+        "p25": 4414,
+        "p33": 4632,
+        "p50": 4860,
         "p75": 5570,
-        "p90": 7243,
-        "n": 543,
-        "mean": 4987.4
+        "p90": 7183,
+        "n": 548,
+        "mean": 4972.1
       },
       "fn_defs": {
-        "p5": 8,
+        "p5": 7,
         "p10": 10,
         "p25": 17,
-        "p33": 22,
+        "p33": 21,
         "p50": 32,
         "p75": 48,
         "p90": 62,
-        "n": 543,
-        "mean": 35.3
+        "n": 548,
+        "mean": 35.1
       }
     },
     "no_evidence": {
-      "n": 821,
+      "n": 820,
       "cjk": {
         "p5": 1279,
-        "p10": 1496,
+        "p10": 1500,
         "p25": 2136,
-        "p33": 2626,
+        "p33": 2627,
         "p50": 3545,
         "p75": 4652,
         "p90": 5334,
-        "n": 821,
-        "mean": 3515.2
+        "n": 820,
+        "mean": 3517.3
       },
       "fn_defs": {
         "p5": 0,
@@ -118,22 +118,22 @@
         "p50": 12,
         "p75": 16,
         "p90": 23,
-        "n": 821,
-        "mean": 13.5
+        "n": 820,
+        "mean": 13.6
       }
     },
     "incubating": {
-      "n": 1396,
+      "n": 1398,
       "cjk": {
         "p5": 1331,
         "p10": 1616,
-        "p25": 2482,
+        "p25": 2476,
         "p33": 3028,
-        "p50": 4283,
+        "p50": 4281,
         "p75": 4962,
         "p90": 5956,
-        "n": 1396,
-        "mean": 3972.4
+        "n": 1398,
+        "mean": 3972.5
       },
       "fn_defs": {
         "p5": 0,
@@ -141,35 +141,35 @@
         "p25": 10,
         "p33": 11,
         "p50": 15,
-        "p75": 25,
+        "p75": 26,
         "p90": 46,
-        "n": 1396,
+        "n": 1398,
         "mean": 20.5
       }
     },
     "recent_45d": {
-      "n": 382,
+      "n": 380,
       "cjk": {
-        "p5": 1972,
-        "p10": 2535,
-        "p25": 4234,
-        "p33": 4400,
-        "p50": 4696,
-        "p75": 5125,
+        "p5": 2031,
+        "p10": 2860,
+        "p25": 4249,
+        "p33": 4401,
+        "p50": 4698,
+        "p75": 5127,
         "p90": 5724,
-        "n": 382,
-        "mean": 4557.6
+        "n": 380,
+        "mean": 4594.7
       },
       "fn_defs": {
-        "p5": 9,
+        "p5": 10,
         "p10": 11,
         "p25": 14,
         "p33": 14,
         "p50": 16,
         "p75": 21,
         "p90": 40,
-        "n": 382,
-        "mean": 20.5
+        "n": 380,
+        "mean": 20.7
       }
     }
   },
@@ -326,7 +326,7 @@
         "category": "Art",
         "curation": "incubating",
         "curationReason": null,
-        "reason": "標記於 2026-08-05 之後走過 REWRITE 2026-08-06；腳註 49、字數 7833、專業引用分 48.2",
+        "reason": "標記於 2026-08-05 之後走過 REWRITE 2026-08-06；腳註 49、字數 7833、專業引用分 49.0",
         "cover": "local",
         "cjk": 7833,
         "fn": 49
@@ -403,7 +403,7 @@
         "category": "History",
         "curation": "incubating",
         "curationReason": null,
-        "reason": "標記於 2026-12-17 之後走過 FACTCHECK 2026-12-20；腳註 16、字數 5333、專業引用分 73.7",
+        "reason": "標記於 2026-12-17 之後走過 FACTCHECK 2026-12-20；腳註 16、字數 5333、專業引用分 77.9",
         "cover": "local",
         "cjk": 5333,
         "fn": 16
@@ -1065,10 +1065,10 @@
         "category": "Geography",
         "curation": "incubating",
         "curationReason": "unverified",
-        "reason": "3 軸弱：腳註 0、零媒體、段落 38 段／中位 19 字",
+        "reason": "4 軸弱：字數 2103、腳註 5、零媒體、段落 32 段／中位 22 字",
         "cover": "none",
-        "cjk": 2637,
-        "fn": 0
+        "cjk": 2103,
+        "fn": 5
       },
       {
         "path": "knowledge/Geography/水往上流.md",
@@ -1857,10 +1857,10 @@
         "category": "People",
         "curation": null,
         "curationReason": null,
-        "reason": "3 軸弱：字數 2095、腳註 5、零媒體",
+        "reason": "3 軸弱：字數 2125、腳註 7、零媒體",
         "cover": "none",
-        "cjk": 2095,
-        "fn": 5
+        "cjk": 2125,
+        "fn": 7
       },
       {
         "path": "knowledge/People/賴聲川.md",
@@ -2483,6 +2483,7 @@
     "knowledge/Culture/生活詞彙地圖.md",
     "knowledge/Food/會客菜.md",
     "knowledge/Politics/議員制度.md",
+    "knowledge/People/盧廣仲.md",
     "knowledge/About/台灣官方網站資源.md",
     "knowledge/About/文章如何誕生.md",
     "knowledge/About/看見台灣引言集.md",
@@ -2813,6 +2814,7 @@
     "knowledge/Nature/台灣海洋生態與珊瑚礁保育.md",
     "knowledge/Nature/台灣溫泉與地熱.md",
     "knowledge/Nature/台灣的紫斑蝶.md",
+    "knowledge/Nature/台灣的落山風.md",
     "knowledge/Nature/台灣石虎保育.md",
     "knowledge/Nature/台灣鳥類窗殺議題.md",
     "knowledge/Nature/國家公園.md",
@@ -2897,7 +2899,6 @@
     "knowledge/People/王小棣.md",
     "knowledge/People/王建民.md",
     "knowledge/People/白先勇.md",
-    "knowledge/People/盧廣仲.md",
     "knowledge/People/盧彥勳.md",
     "knowledge/People/盧秀燕.md",
     "knowledge/People/翁啟惠.md",
@@ -11654,6 +11655,16 @@
       "d": 0,
       "f": 0
     },
+    "knowledge/Nature/台灣的落山風.md": {
+      "c": "none",
+      "cr": false,
+      "i": 0,
+      "il": 0,
+      "ir": 0,
+      "m": 0,
+      "d": 0,
+      "f": 0
+    },
     "knowledge/Nature/台灣的落羽松.md": {
       "c": "local",
       "cr": true,
@@ -14987,12 +14998,12 @@
     "knowledge/People/郭雪湖.md": {
       "c": "local",
       "cr": true,
-      "i": 5,
-      "il": 5,
+      "i": 4,
+      "il": 4,
       "ir": 0,
       "m": 5,
       "d": 2,
-      "f": 0
+      "f": 1
     },
     "knowledge/People/鄧雨賢.md": {
       "c": "local",
@@ -15043,6 +15054,16 @@
       "m": 0,
       "d": 0,
       "f": 0
+    },
+    "knowledge/People/鄭崇華.md": {
+      "c": "local",
+      "cr": true,
+      "i": 3,
+      "il": 3,
+      "ir": 0,
+      "m": 1,
+      "d": 1,
+      "f": 2
     },
     "knowledge/People/鄭愁予.md": {
       "c": "local",
@@ -16822,6 +16843,16 @@
       "ir": 0,
       "m": 0,
       "d": 0,
+      "f": 0
+    },
+    "knowledge/Society/台灣的元旦新制.md": {
+      "c": "local",
+      "cr": true,
+      "i": 5,
+      "il": 5,
+      "ir": 0,
+      "m": 4,
+      "d": 4,
       "f": 0
     },
     "knowledge/Society/台灣的年級生世代.md": {

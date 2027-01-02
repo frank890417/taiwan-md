@@ -1,6 +1,6 @@
 ---
 title: 'História do Movimento Ambiental em Taiwan'
-description: "Em 1982, estudantes da Universidade Nacional de Taiwan protestaram contra a instalação de uma fábrica da DuPont em Lukang, dando início ao movimento ambiental em Taiwan; em 1986, o incidente das ostras verdes revelou a poluição por metais pesados na costa de Tainan; em 1987, foi fundada a Aliança Ambiental e, em 1988, a 'Grande Marcha Anti-Nuclear Eu Amo Taiwan' atraiu dezenas de milhares de pessoas. Em 2000, o vazamento de óleo do navio cargueiro Amas causou danos severos às águas de Kenting; em 2018, o governo implementou restrições ao uso de plásticos e, a partir de 2021, as redes de cafeterias proibiram canudos de plástico. As águas de Taiwan abrigam 32 espécies de cetáceos e cerca de 14.000 toneladas de lixo são recolhidas das costas anualmente, com o movimento evoluindo de um modelo de protesto para advocacia política e supervisão."
+description: 'O movimento ambiental de Taiwan evoluiu de protestos contra a poluição nos anos 80 para o advocacy de políticas e vigilância, abrangendo desde a luta antinuclear até a proteção marinha e redução de plásticos.'
 date: 2026-03-20
 category: 'Nature'
 tags:
@@ -8,7 +8,7 @@ tags:
     'Movimento ambiental',
     'Proteção ambiental',
     'Movimentos sociais',
-    'Movimento anti-nuclear',
+    'Movimento antinuclear',
     'Poluição do ar',
     'Proteção marinha',
   ]
@@ -24,104 +24,104 @@ imageSource: 'https://commons.wikimedia.org/wiki/File:1995.9.3_%E5%85%A8%E5%9C%8
 readingTime: 12
 curation: 'incubating'
 translatedFrom: 'Nature/台灣環境運動史.md'
-sourceCommitSha: '66d82982de'
-sourceContentHash: 'sha256:cbbf72d4561854f5'
-sourceBodyHash: 'sha256:3fd7536d13ffa312'
-translatedAt: '2026-12-17T02:44:32.719112+00:00'
+sourceCommitSha: 'b3a481b613'
+sourceContentHash: 'sha256:616741013932a44f'
+sourceBodyHash: 'sha256:f615881e263c78f9'
+translatedAt: '2027-01-01T18:16:15+08:00'
+translatedBy: 'ollama:gemma4:26b'
 ---
 
 # História do Movimento Ambiental em Taiwan
 
-O movimento ambiental em Taiwan desenvolveu-se acompanhando o processo de democratização, a partir dos protestos antipoluição do início dos anos 1980, formando gradualmente uma rede diversificada de ações ambientais. Esses movimentos não se limitam à proteção ambiental pura e simples, mas refletem o pensamento profundo da sociedade taiwanesa sobre o modelo de desenvolvimento, a qualidade de vida e a justiça intergeracional.
+O movimento ambiental em Taiwan desenvolveu-se paralelamente ao processo de democratização; começando com os protestos contra a poluição no início da década de 1980, formou gradualmente uma rede diversificada de ações de proteção ambiental. Esses movimentos não são apenas simples atos de preservação da natureza, mas refletem reflexões profundas da sociedade taiwanesa sobre modelos de desenvolvimento, qualidade de vida e justiça intergeracional.
 
-## Fase inicial: protestos antipoluição (1980-1990)
+## Fase de Germinação: Protestos contra a Poluição (Décadas de 1980-1990)
 
-O ponto de partida do movimento ambiental em Taiwan remonta a vários incidentes graves de poluição nos anos 1980. Em 1982, estudantes da Universidade de Taiwan opuseram-se à instalação de uma fábrica da DuPont em Lukang, tornando-se um símbolo precoce do movimento ambiental. Seguiram-se a luta contra a Quinta Leve de Houjin e o movimento de Meinong contra a barragem, que demonstraram a reação direta da população contra a poluição da indústria pesada.
+O ponto de partida do movimento ambiental em Taiwan pode ser rastreado até vários incidentes de poluição significativos na década de 1980. Em 1985, a empresa americana DuPont solicitou ao Ministério da Economia a instalação de uma fábrica em Lukang (鹿港); em 1986, a Associação de Autoajuda dos Residentes de Lukang organizou o "Movimento Anti-DuPont", tornando-se um símbolo precoce do movimento ambiental. Em seguida, os protestos contra o uso de combustíveis leves em Houjin (後勁) e o movimento contra a barragem em Meinong (美濃) demonstraram a reação direta da população à poluição causada pela indústria pesada.
 
-Neste período, o movimento ambiental tinha forte matiz "antidesenvolvimento". A população enfrentava ameaças diretas à saúde: poluição do ar, deterioração da qualidade da água, contaminação do solo por metais pesados. O incidente das ostras verdes de 1986 expôs o problema da poluição por metais pesados na costa de Tainan, gerando atenção nacional. Na época, Taiwan encontrava-se na fase de descolagem econômica, e a mentalidade de "primeiro o desenvolvimento econômico, depois a proteção ambiental" dominava a formulação de políticas; os protestos ambientais eram frequentemente vistos como obstáculos ao progresso.
+O movimento ambiental deste período tinha um forte caráter "anti-desenvolvimento". O público enfrentava ameaças diretas à saúde: poluição do ar, deterioração da qualidade da água e contaminação do solo por metais pesados. O incidente das "ostras verdes" de 1986 revelou que resíduos metálicos e líquidos industriais estavam poluindo a foz do rio Erren (二仁溪), prejudicando as ostras cultivadas perto de Qiaotou (茄萣), em Kaohsiung, o que atraiu atenção nacional. Na época, Taiwan estava na fase de ascensão econômica, e a mentalidade de "primeiro o desenvolvimento econômico, depois a proteção ambiental" dominava a formulação de políticas; os protestos ambientais eram frequentemente vistos como obstáculos ao progresso.
 
-A Aliança Ambiental (環保聯盟) foi fundada em 1987, tornando-se a primeira organização ambiental de âmbito nacional em Taiwan. Seu princípio fundador era "deixar um Taiwan limpo para filhos e netos", refletindo a reflexão da sociedade de então sobre o custo do desenvolvimento.
+A Aliança para a Proteção Ambiental (環保聯盟) foi fundada em 1987, tornando-se a primeira organização ambiental de âmbito nacional em Taiwan. Sua criação refletiu a reflexão da sociedade da época sobre o custo do desenvolvimento.
 
-## A frente contínua do movimento antinuclear
+## A Linha de Frente Contínua do Movimento Antinuclear
 
-O movimento antinuclear em Taiwan iniciou nos anos 1980 e prossegue há mais de trinta anos. Após o desastre nuclear de Chernobyl em 1985, as vozes antinucleares em Taiwan intensificaram-se. A "Grande Marcha Eu Amo Taiwan Antinuclear" de 1988 atraiu dezenas de milhares de participantes, tornando-se um marco importante na história do movimento ambiental taiwanês.
+O movimento antinuclear em Taiwan começou na década de 1980 e continua há mais de trinta anos. Após o desastre nuclear de Chernobyl em 1986, as vozes contra a energia nuclear intensificaram-se em Taiwan. Em 24 de abril de 1988, grupos antinucleares realizaram a primeira grande marcha nacional contra a energia nuclear em Taipé, com cerca de duas mil pessoas participando, tornando-se um marco importante na história do movimento ambiental do país.
 
-A controvérsia sobre a Usina Nuclear 4 (核四) tornou-se o campo de batalha central do movimento antinuclear. Desde o início da construção em 1999, passando pelo selamento em 2014, até o referendo de reativação em 2021, a questão da Usina Nuclear 4 atravessou diferentes governos e diferentes gerações. Em 2000, o governo de Chen Shui-bian anunciou a paralisação da construção, mas retomou-a sob pressão do Yuan Legislativo e dos partidos de oposição. Em 2014, o governo de Ma Ying-jeou decidiu selar a usina; em 2021, o referendo pela "reativação da Usina Nuclear 4" foi rejeitado, pondo temporariamente um ponto final nessa controvérsia.
+A controvérsia sobre a Usina Nuclear de Quatro (核四) tornou-se o campo de batalha central do movimento antinuclear. Desde o início da construção em 1999, passando pelo selamento em 2015 e o referendo de reinicialização em 2021, a questão da Usina de Quatro atravessou diferentes governos e gerações. Em 2000, o governo de Chen Shui-bian anunciou a interrupção da construção, mas as obras foram retomadas sob pressão do Legislativo e da oposição. Em 2014, o governo de Ma Ying-jeou decidiu selar a usina; em 2021, a proposta de referendo para a "reinicialização da Usina de Quatro" foi rejeitada, colocando um ponto final temporário nesta controvérsia.
 
-A característica do movimento antinuclear é a participação intergeracional. Desde os primeiros acadêmicos e especialistas, passando pela Aliança de Mães Professoras, associações estudantis, até a geração jovem dos últimos anos, diferentes faixas etárias possuem canais de participação. A grande marcha antinuclear anual de março tornou-se o grande evento anual do movimento ambiental em Taiwan.
+Uma característica do movimento antinuclear é a participação intergeracional. Desde acadêmicos e especialistas nas fases iniciais até a Aliança de Professoras-Mães (媽媽教授聯盟), clubes estudantis e, mais recentemente, a geração jovem, há canais de participação para diferentes faixas etárias. As grandes marchas contra o uso de energia nuclear ocorrem frequentemente na primavera, sendo outrora um dos eventos anuais mais importantes do movimento ambiental em Taiwan.
 
-## A longa batalha contra a poluição do ar
+## A Longa Batalha contra a Poluição do Ar
 
-O problema da poluição do ar em Taiwan começou a receber atenção no final dos anos 1990. As áreas petroquímicas, usinas termelétricas e siderúrgicas do centro-sul causavam sérios problemas de qualidade do ar. Após a Organização Mundial da Saúde classificar o PM2.5 como carcinógeno de grupo 1 em 2015, a atenção da sociedade taiwanesa para a poluição do ar atingiu novo patamar.
+A questão da poluição do ar em Taiwan começou a receber atenção especial no final da década de 1990. Zonas industriais petroquímicas, usinas termelétricas e siderúrgicas no centro e sul do país causavam sérios problemas de qualidade do ar. Após a Agência Internacional de Pesquisa sobre o Câncer (IARC), sob a Organização Mundial da Saúde, classificar a poluição do ar externo (sendo as partículas em suspensão um componente importante) como carcinógeno do Grupo 1, a preocupação da sociedade taiwanesa com a poluição do ar atingiu um novo patamar.
 
-A Usina Termelétrica de Taichung tornou-se o foco dos protestos contra a poluição do ar. Esta, a maior usina a carvão do mundo, emite cerca de 55 milhões de toneladas de dióxido de carbono por ano. Governos locais e o governo central entraram em conflito múltiplas vezes sobre políticas de redução do carvão, refletindo a complexidade da transição energética.
+A usina termelétrica de Taichung tornou-se o foco dos protestos contra a poluição do ar. Foi uma das maiores usinas de carvão do mundo e o centro da controvérsia sobre a redução de carbono na região central. Conflitos recorrentes entre os governos locais e o governo central sobre políticas de redução de uso de carvão refletem a complexidade da transição energética.
 
-O problema da poluição do ar na região de Kaohsiung é ainda mais complexo. A área de Dalinpu encontra-se cercada por zonas industriais petroquímicas, e os moradores locais enfrentam riscos de saúde de longo prazo. Em 2018, o governo municipal de Kaohsiung iniciou o plano de realocação da vila de Dalinpu, mas o progresso é lento, demonstrando que a solução de problemas de justiça ambiental requer mais vontade política.
+Em Kaohsiung, o problema é ainda mais complexo. A região de Dalin-Pulin (大林蒲) está cercada por zonas industriais petroquímicas, e os residentes locais enfrentam riscos de saúde de longo prazo. Em 2016, o Executivo instruiu que a realocação da vila de Dalin-Pulin fosse incluída no planejamento de um novo parque industrial de reciclagem de novos materiais; o plano do parque foi aprovado em 2019, mas o progresso tem sido lento, demonstrando que a resolução de questões de justiça ambiental exige maior vontade política.
 
-O condado de Changhua, pela proximidade com a Usina Termelétrica de Taichung e pela própria poluição industrial, apresenta má qualidade do ar crônica. Grupos ambientais locais promoveram a "Grande Aliança de Redução de Carvão de Changhua", exigindo que o governo reduza ativamente a geração termelétrica a carvão.
+O condado de Changhua (彰化), devido à proximidade com a usina termelétrica de Taichung e à sua própria poluição industrial, apresenta frequentemente uma má qualidade do ar. Grupos como a Aliança para a Proteção Ambiental de Changhua continuam a protestar nas ruas, unindo-se à grande marcha contra a poluição do ar no centro do país em 2017.
 
-## O despertar da consciência de proteção marinha
+## A Ascensão da Consciência de Proteção Marinha
 
-Taiwan é cercada pelo mar por todos os lados, mas a atenção à proteção marinha veio relativamente tarde. A partir dos anos 1990, os problemas de poluição marinha começaram a ser notados. O vazamento de óleo do navio Amorgos em 2000 causou grave poluição nas águas de Kenting, tornando-se um ponto de virada na proteção marinha de Taiwan.
+Taiwan é cercada por mar, mas a importância dada à proteção marinha surgiu de forma relativamente tardia. A partir da década de 1990, os problemas de poluição marinha começaram a ganhar atenção. Em 2001, o encalhe e vazamento de óleo do cargueiro Amas (阿瑪斯號) contaminou gravemente os recifes de coral na reserva ecológica de Longkeng (龍坑), em Kenting, tornando-se um ponto de virada para a proteção marinha em Taiwan.
 
-O problema dos resíduos marinhos tornou-se foco nos anos 2010. Segundo estatísticas da Administração de Proteção Ambiental, as costas de Taiwan recolhem anualmente cerca de 14.000 toneladas de lixo, dos quais produtos plásticos representam cerca de 70%. Esses dados levaram a sociedade a enfrentar o problema do "plástico marinho".
+A questão dos resíduos marinhos tornou-se um foco na década de 2010. O volume de limpeza continua sendo enorme: segundo estatísticas da Agência de Gestão Ambiental do Ministério do Meio Ambiente, foram limpas 84 mil toneladas de resíduos costeiros em todo o país em 2025.
 
-Os ecossistemas de recifes de coral nos mares de Taiwan também enfrentam ameaças. Os recifes de Kenting, Ilha Verde (綠島) e Ilha das Orquídeas (蘭嶼) sofrem branqueamento devido às mudanças climáticas, poluição e superexploração. Organizações de conservação marinha iniciaram projetos de restauração de corais, mas a eficácia ainda está por ser observada.
+Os ecossistemas de recifes de coral nas águas de Taiwan também enfrentam ameaças. Os corais de Kenting, Green Island (綠島) e Lanyu (蘭嶼) sofrem branqueamento devido às mudanças climáticas, poluição e exploração excessiva. Organizações de conservação marinha começaram a promover projetos de restauração de corais, mas a eficácia ainda aguarda observação.
 
-A conservação de cetáceos é outra faceta importante. Os mares de Taiwan abrigam 32 espécies de cetáceos, mas atividades pesqueiras, ruído de embarcações e destruição de habitats ameaçam-nas. A Associação de Cetáceos de Taiwan (中華鯨豚協會) e outras organizações promovem resgate e conservação de cetáceos, e advogam a criação de áreas marinhas protegidas.
+A conservação de cetáceos é outra vertente importante. Registros da Administração de Conservação Marinha mostram que existem 32 espécies de baleias e golfinhos ao redor de Taiwan nos últimos 20 anos, mas atividades pesqueiras, ruído de navios e destruição de habitats representam ameaças para elas. Organizações como a Associação de Baleias e Golfinhos da China (中華鯨豚協會) promovem o resgate e a conservação dessas espécies, além de advogarem pela criação de áreas marinhas protegidas.
 
-## A participação popular no movimento de redução de plástico
+## Participação Popular no Movimento de Redução de Plásticos
 
-Em 2018, o governo começou a implementar a "restrição ao plástico" (限塑令), proibindo lojas de rede de fornecer sacolas plásticas gratuitamente. Essa política desencadeou o "movimento de redução de plástico", transformando-se de uma determinação governamental em um movimento de toda a população.
+Desde 2002, o governo restringe o fornecimento gratuito de sacolas plásticas em grandes redes de varejo, supermercados e lojas de conveniência; em 2018, o controle foi expandido de 7 para 14 categorias de produtos. Essa política deu origem ao "Movimento de Redução de Plásticos", transformando um decreto governamental em um movimento popular.
 
-A característica do movimento de redução de plástico é a "cotidianização". Em contraste com questões como antinuclear e antipoluição do ar, que exigem conhecimento especializado, a redução de plástico é uma ação ambiental na qual todos podem participar. Levar a própria sacola de compras, usar copo reutilizável, recusar talheres descartáveis tornaram-se nova moda social.
+A característica deste movimento é a sua "cotidianidade". Diferente de temas como energia nuclear ou poluição do ar, que exigem conhecimento técnico, a redução de plástico é uma ação ambiental que todos podem realizar. Levar a própria sacola de compras, usar copos reutilizáveis e recusar utensílios descartáveis tornaram-se novos hábitos sociais.
 
-Organizações ambientais promovem o plano "Oceano Sem Plástico" (無塑海洋), combinando limpeza de praias, educação e divulgação, e advocacia política. A Sociedade de Proteção da Natureza (荒野保護協會), a Fundação Cultural e Educacional Corrente Negra (黑潮海洋文教基金會) e outras organizações realizam regularmente atividades de limpeza de praias, atraindo grande número de voluntários, incluindo funcionários de empresas, associações estudantis e público em geral.
+Grupos ambientais promovem o projeto "Oceanos sem Plástico", combinando limpeza de costas, educação e advocacy de políticas. Organizações como a Wilderness Society (荒野保護協會) e a Fundação de Educação Cultural Marinha Kuroshio (黑潮海洋文教基金會) organizam regularmente atividades de limpeza de praias. Essas ações atraem um grande número de voluntários, incluindo funcionários de empresas, clubes estudantis e o público em geral.
 
-Lojas de conveniência e lojas de bebidas agitadas à mão (手搖飲) tornaram-se foco de implementação das políticas de redução de plástico. A partir de 2021, lojas de rede de bebidas proibiram canudos plásticos, substituindo-os por canudos de papel ou materiais biodegradáveis. Embora tenha gerado reclamações de consumidores no início, foi gradualmente aceito.
+Os canudos são outro ponto central da implementação. Desde julho de 2019, órgãos governamentais, escolas, lojas de departamento, centros comerciais e redes de fast-food não podem fornecer canudos de plástico descartáveis para consumo no local. Embora tenha gerado reclamações iniciais dos consumidores, a medida foi gradualmente aceita.
 
-## Novas características do movimento ambiental contemporâneo
+## Novas Características do Movimento Ambiental Contemporâneo
 
-Entrado o século XXI, o movimento ambiental em Taiwan apresenta várias novas características:
+Ao entrar no século XXI, o movimento ambiental em Taiwan apresenta algumas novas características:
 
-**Diversificação de temas**: Expandiu-se do protesto contra poluição única para mudanças climáticas, biodiversidade, justiça ambiental e outras dimensões. A Aliança Jovem pelo Clima (青年氣候聯盟), a Associação de Planejamento Ambiental de Taiwan (台灣環境規劃協會) e outras organizações emergentes preocupam-se com temas ambientais mais amplos.
+**Diversificação de temas**: Expansão de protestos contra poluição isolada para áreas como mudanças climáticas, biodiversidade e justiça ambiental. Novas organizações, como a Aliança Climática da Juventude (青年氣候聯盟) e a Associação de Planejamento Ambiental de Taiwan (台灣環境規劃協會), focam em questões ambientais mais amplas.
 
-**Alternância geracional**: A geração jovem participa de movimentos ambientais através de mídias sociais e ações de rua. No Dia Global de Ação Climática de 2019, Taiwan também teve estudantes respondendo à "greve pelo clima", demonstrando a transmissão intergeracional da consciência ambiental.
+**Sucessão geracional**: A geração jovem participa dos movimentos através das redes sociais e ações de rua. No Dia Global da Ação Climática de 2019, estudantes em Taiwan responderam com o movimento "Greve pelo Clima", demonstrando a transmissão da consciência ambiental entre gerações.
 
-**Discurso cientificizado**: Organizações ambientais dão mais valor a evidências científicas, colaborando com a academia em monitoramento ambiental e avaliação de riscos à saúde. A promoção das questões de poluição do ar utilizou amplamente dados de saúde e estudos epidemiológicos.
+**Discurso científico**: Os grupos ambientais dão mais importância às evidências científicas, colaborando com a academia para realizar monitoramento ambiental e avaliação de riscos à saúde. A promoção de questões sobre poluição do ar utiliza amplamente dados de saúde e estudos epidemiológicos.
 
-**Participação em políticas**: Mudança do modelo de protesto do passado para advocacia e fiscalização de políticas. Organizações ambientais participam ativamente de avaliações de impacto ambiental e consultas políticas, tentando impulsionar reformas dentro do sistema.
+**Participação em políticas**: Transição do modelo de protesto passado para o advocacy de políticas e vigilância. Grupos ambientais participam ativamente de avaliações de impacto ambiental e consultas políticas, tentando promover reformas dentro do sistema institucional.
 
-**Vínculos internacionais**: Organizações ambientais de Taiwan começaram a participar de redes ambientais internacionais, intercambiando e cooperando com organizações da Ásia-Pacífico. Questões globais como mudanças climáticas e proteção marinha impulsionam a conexão dos movimentos locais com o internacional.
+**Conexão internacional**: Grupos ambientais taiwaneses começaram a participar de redes internacionais, trocando experiências e colaborando com organizações da região Ásia-Pacífico. Temas globais como mudanças climáticas e proteção marinha impulsionam o alinhamento dos movimentos locais com o cenário internacional.
 
 ## Desafios e Perspectivas
 
-O movimento ambiental de Taiwan enfrenta vários desafios persistentes:
+O movimento ambiental em Taiwan enfrenta vários desafios contínuos:
 
-**Pressão do desenvolvimento económico**: Na competição global, o equilíbrio entre proteção ambiental e crescimento económico continua difícil. A transição energética e a transição industrial requerem planeamento a longo prazo e consenso social.
+**Pressão pelo desenvolvimento econômico**: No contexto da competição global, o equilíbrio entre proteção ambiental e crescimento econômico ainda é difícil. A transição energética e a transformação industrial exigem planejamento de longo prazo e consenso social.
 
-**Risco de politização**: As questões ambientais são facilmente politizadas, afetando a continuidade das políticas. A política nuclear é um exemplo claro, com diferentes partidos a adotarem posições diferentes quando no poder.
+**Risco de politização**: Questões ambientais são facilmente politizadas, o que afeta a continuidade das políticas. A política nuclear é um exemplo claro, com posições distintas dependendo do partido no poder.
 
-**Diferenças geracionais de conceção**: Diferentes gerações têm percepções diferentes dos valores ambientais, afetando a base social para a promoção de políticas.
+**Diferenças conceituais geracionais**: Existem variações na percepção dos valores ambientais entre diferentes gerações, o que influencia a base social para a implementação de políticas.
 
-**Limitações de recursos**: Em comparação com empresas e governo, os grupos ambientalistas têm recursos limitados, afetando a escala e a sustentabilidade das suas ações.
+**Limitação de recursos**: Em comparação com empresas e o governo, os grupos ambientais possuem recursos limitados, o que afeta a escala e a continuidade de suas ações.
 
-O movimento ambiental de Taiwan passou por quarenta anos de desenvolvimento, evoluindo de lutas contra a poluição para ações diversificadas em busca de desenvolvimento sustentável. Este processo reflete a mudança nos valores da sociedade taiwanesa: da busca por crescimento rápido para a valorização da qualidade de vida; do interesse individual para a responsabilidade intergeracional. O próximo passo do movimento ambiental será como estabelecer mecanismos de governação ambiental mais eficazes dentro do sistema democrático.
+Após quarenta anos de desenvolvimento, o movimento ambiental em Taiwan evoluiu de protestos contra a poluição para ações diversificadas em busca do desenvolvimento sustentável. Esse processo reflete uma mudança nos valores da sociedade taiwanesa: da busca pelo crescimento rápido para a valorização da qualidade de vida; do interesse individual para a responsabilidade intergeracional. O próximo passo do movimento ambiental será como estabelecer mecanismos de governança ambiental mais eficazes dentro do sistema democrático.
 
-**Leitura complementar**:
+**Leituras complementares**:
 
-- [Taiwan e a discussão sobre energia nuclear](/pt/society/taiwan-nuclear-debate) — Como o movimento antinuclear nasceu do movimento ambiental e foi reconfigurado na geração climática: a história completa do debate de quarenta anos e três referendos
-- [Crise climática de Taiwan e transição para zero líquido](/pt/nature/taiwan-climate-change-net-zero-transition) — Como a consciência ambiental se transformou em políticas nacionais de transição para zero líquido e reestruturação da matriz energética
-- [Chi Po-lin](/pt/people/chi-po-lin) — Em 2013, 《看見台灣》 fez todo Taiwan ver nos cinemas o custo do desenvolvimento; depois, as controvérsias sobre terras nacionais e a Asia Cement foram assumidas por pessoas de várias regiões
+- [Discussões sobre Taiwan e energia nuclear](/pt/society/taiwan-nuclear-debate) — Como o movimento antinuclear surgiu do movimento ambiental e foi reconfigurado pela geração climática: a história completa dos debates em três referendos ao longo de quarenta anos.
+- [Crise climática e transição para o zero líquido em Taiwan](/pt/nature/taiwan-climate-change-net-zero-transition) — Como a consciência ambiental se transforma em políticas nacionais de emissão líquida zero e na reestruturação da matriz energética.
+- [Zibalin (齊柏林)](/pt/people/chi-po-lin) — Em 2013, o filme "Seeing Taiwan" fez todo o país testemunhar nos cinemas o custo do desenvolvimento; as controvérsias subsequentes sobre território e sedimentos foram assumidas por cidadãos de várias regiões.
 
 ## Referências
 
-- [Centro de Pesquisa Ambiental e de Terra de Taiwan](http://www.elt.org.tw/) — Pesquisa sobre história e desenvolvimento do movimento ambiental em Taiwan
-- [Aliança de Ação Cidadã Verde](https://www.gcaa.org.tw/) — Movimento antinuclear e advocacia de políticas ambientais
-- [Sociedade de Proteção da Natureza](https://www.sow.org.tw/) — Conservação da natureza e educação ambiental
-- [Fundação de Proteção Ambiental da Aliança de Donas de Casa](https://www.huf.org.tw/) — Ambientalismo cotidiano e fiscalização de políticas
-- [Associação de Informação Ambiental de Taiwan](https://e-info.org.tw/) — Notícias ambientais e reportagens temáticas
-- [Fundação de Garantia dos Direitos Ambientais](https://www.erf.org.tw/) — Direito ambiental e litígios de interesse público
-- Dados estatísticos da Administração de Proteção Ambiental do Yuan Executivo — Dados oficiais sobre qualidade do ar, tratamento de resíduos, etc.
-- _Visão Geral do Movimento Ambiental em Taiwan_ (台灣環境運動概論), de Ho Ming-shu (何明修), Editora Qunxue (群學出版社), 2006
-- _Movimento Antinuclear e Sociedade Taiwanesa_ (反核運動與台灣社會), de Fan Yun (范雲) et al., Revista de Pesquisa Social de Taiwan (台灣社會研究雜誌社), 2014
+- [Arquivo de Memória Cultural Nacional: 〈Movimento Anti-DuPont〉](https://tcmb.culture.tw/zh-tw/detail?id=28310087551&indexCode=MOCCOLLECTIONS) — A solicitação de fábrica em 1985 e a Associação de Autoajuda de Lukang em 1986.
+- [Aliança para a Ação Cidadã Verde (Green Citizen)](https://www.gcaa.org.tw/) — Movimento antinuclear e advocacy de políticas ambientais.
+- [Wilderness Society (荒野保護協會)](https://www.sow.org.tw/) — Conservação da natureza e educação ambiental.
+- [Fundação de Proteção Ambiental da Liga de Donas de Casa](https://www.huf.org.tw/) — Proteção ambiental cotidiana e vigilância de políticas.
+- [Associação de Informação Ambiental de Taiwan](https://e-info.org.tw/) — Notícias ambientais e reportagens sobre temas do setor.
+- [Fundação para a Garantia dos Direitos Ambientais](https://www.erf.org.tw/) — Direito ambiental e litígios de interesse público.
+- Dados estatísticos da Agência de Proteção Ambiental do Executivo — Dados oficiais sobre qualidade do ar, tratamento de resíduos, etc.
+- _Green Democracy: A Study of Taiwan's Environmental Movement_, escrito por He Ming-xiu (何明修), editora Qunxue, 2006.

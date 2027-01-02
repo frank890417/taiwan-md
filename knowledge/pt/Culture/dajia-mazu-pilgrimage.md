@@ -1,15 +1,15 @@
 ---
-title: 'Peregrinação de Inspeção Territorial de Mazu de Dajia: Um Espetáculo Religioso Móvel de Um Milhão de Pessoas e Experimento de Sociedade Civil'
-description: 'A peregrinação de inspeção territorial de Mazu de Dajia, que a cada terceiro mês lunar varre Taiwan, não é apenas um festival folclórico aclamado pelo Discovery como um dos três maiores eventos religiosos do mundo, mas também um prodígio sociológico contemporâneo que entrelaça poder histórico, memória étnica e uma poderosa rede de ajuda mútua cívica.'
+title: 'Procissão de Mazu de Dajia: Um evento religioso de milhões de pessoas e um experimento de sociedade civil'
+description: 'A procissão de Mazu de Dajia, que percorre Taiwan todo o mês de março do calendário lunar, é mais do que um festival folclórico reconhecido pela Discovery como um dos três maiores eventos religiosos do mundo; é um fenômeno sociológico contemporâneo que entrelaça poder histórico, memória étnica e uma poderosa rede de ajuda mútua civil.'
 date: 2026-08-13
 category: 'Culture'
 tags:
   [
     'Mazu de Dajia',
-    'Peregrinação de Inspeção Territorial',
+    'Procissão de Mazu',
     'Templo Zhenlan',
-    'Crença Popular',
-    'Sociedade Civil',
+    'Crença popular',
+    'Sociedade civil',
     'Cultura de Taiwan',
   ]
 subcategory: '宗教與民俗'
@@ -20,76 +20,75 @@ lastHumanReview: false
 readingTime: 15
 curation: 'incubating'
 translatedFrom: 'Culture/大甲媽祖遶境.md'
-sourceCommitSha: '9d6f6678a'
-sourceContentHash: 'sha256:c6ff5ec261e11e72'
-sourceBodyHash: 'sha256:9ca9ab3653bc089e'
-translatedAt: '2026-09-12T11:18:08+08:00'
+sourceCommitSha: '9dd76a7e35'
+sourceContentHash: 'sha256:8725cba5827e48a2'
+sourceBodyHash: 'sha256:485529569dc2e21d'
+translatedAt: '2027-01-02T00:47:26+08:00'
+translatedBy: 'ollama:gemma4:26b'
 ---
 
-> **Visão geral em 30 segundos:** A cada terceiro mês lunar, mais de um milhão de devotos, com incenso nas mãos ou vestidos com roupas leves, seguem a liteira sagrada de Mazu do Templo Zhenlan de Dajia, em Taichung, embarcando em uma penitência a pé de nove dias e oito noites, cobrindo centenas de quilômetros. Este evento, aclamado pela mídia internacional como um dos três maiores espetáculos religiosos do mundo, a "Peregrinação de Inspeção Territorial de Mazu de Dajia", há muito transcendeu a esfera da simples crença popular. É um experimento de sociedade civil que conecta líderes locais de condados e cidades do centro de Taiwan, dissolve diferenças de classe e, através da cultura das "barracas de lanche gratuitas" oferecidas ao longo do percurso, demonstra perfeitamente a forte coesão e o espírito de ajuda mútua da sociedade de base de Taiwan.
+> **Resumo em 30 segundos:** Todos os anos, no terceiro mês do calendário lunar, milhões de fiéis, portando incensos ou vestindo roupas leves, seguem o palanquim da divindade Mazu do Templo Zhenlan, em Dajia, Taichung, em uma peregrinação de nove dias e oito noites que percorre centenas de quilômetros. Este evento, a "Procissão de Mazu de Dajia", reconhecido pela mídia internacional como um dos três maiores eventos religiosos do mundo, transcendeu o âmbito da simples crença popular. É um experimento de sociedade civil que conecta diversas regiões do centro de Taiwan, elimina diferenças de classe e demonstra perfeitamente a forte coesão social e o espírito de ajuda mútua da base da sociedade taiwanesa através da cultura dos "Postos de Lanches" (diǎnxīndān), onde oferendas são feitas gratuitamente ao longo do caminho.
 
-Se fosse para escolher, no calendário anual de Taiwan, o ritual coletivo mais impactante e com maior capacidade de mobilização, a "Mazu Louca" do terceiro mês lunar seria, sem dúvida, a vencedora[^3]. Quando o som dos gongos de bronze do Templo Zhenlan de Dajia ressoa, milhões de devotos e todo tipo de trupes de apresentação se reúnem em uma fila humana interminável, embarcando em uma jornada a pé de mais de 300 quilômetros que atravessa os quatro condados e cidades de Taichung, Changhua, Yunlin e Chiayi[^8]. Este evento, listado pelo canal de mídia internacionalmente renomado Discovery como um dos três maiores espetáculos religiosos do mundo, não apenas carrega centenas de anos de memória histórica, mas também evoluiu na sociedade contemporânea para um fenômeno cultural e social único[^4].
+Se você tivesse que escolher um ritual coletivo com o maior impacto e poder de mobilização no calendário anual de Taiwan, a "Loucura de Mazu" no mês de março do calendário lunar seria, sem dúvida, a escolha certa[^3]. Quando os gongos do Templo Zhenlan, em Dajia, ressoam, milhões de fiéis e diversos grupos de performance (zhèntóu) convergem para formar uma longa fila humana interminável, iniciando uma jornada de peregrinação a pé de mais de 300 quilômetros que atravessa as cidades de Taichung, Changhua, Yunlin e Chiayi[^8]. Este festival, listado pelo canal Discovery como um dos três maiores eventos religiosos do mundo, não apenas carrega memórias históricas de séculos, mas também evoluiu para um fenômeno cultural e social único na sociedade contemporânea[^4].
 
-No entanto, se virmos a Peregrinação de Inspeção Territorial de Mazu de Dajia apenas como uma superstição religiosa tradicional ou uma competição local de boas-vindas aos deuses, perderemos seu valor moderno mais essencial. Esta penitência de nove dias e oito noites é, na verdade, um experimento de sociedade civil em grande escala, profundamente enraizado na vida do povo comum de Taiwan.
+No entanto, se você considerar a Procissão de Mazu de Dajia apenas como uma superstição religiosa tradicional ou um festival local, perderá seu valor moderno mais central. Esta peregrinação de nove dias e oito noites é, na verdade, um grande experimento de sociedade civil profundamente enraizado na vida cotidiana de Taiwan.
 
-## Raízes Históricas e Evolução da Rede de Poder Sagrado
+## Raízes históricas e a evolução da rede de poder divino
 
-A história da Peregrinação de Inspeção Territorial de Mazu de Dajia remonta aos anos de Yongzheng da dinastia Qing[^8]. Segundo registros documentais e a compilação do Mapa Cultural Religioso de Taiwan do Ministério do Interior, por volta de 1730 (oitavo ano de Yongzheng), Lin Yongxing, natural de Meizhou, Fujian, trouxe consigo o incenso de Mazu que venerava para se estabelecer no Forte de Dajia, em Taiwan; subsequentemente, devotos locais e gentry gradualmente estabeleceram o próspero Templo Zhenlan[^8].
+A história da Procissão de Mazu de Dajia remonta ao período de Yongzheng da Dinastia Qing[^8]. De acordo com registros históricos e o mapeamento do Mapa de Cultura Religiosa de Taiwan do Ministério do Interior, por volta de 1730 (o oitavo ano do reinado de Yongzheng), Lin Yong-xing, um nativo de Meizhou, Fujian, trouxe consigo a chama sagrada de Mazu para se estabelecer em Dajiabao, em Dajia. Posteriormente, os fiéis e as elites locais estabeleceram gradualmente o Templo Zhenlan, que se tornou um centro de grande devoção[^8].
 
-No desenvolvimento histórico inicial, o incenso e o status do Templo Zhenlan não eram, desde o início, os supremos. Pesquisas de estudiosos apontam que a razão pela qual Mazu de Dajia promovia ativamente atividades de peregrinação e inspeção territorial de longa distância, em parte, devia-se à busca de poder sagrado e conexão de rotas voltadas para o exterior (como o Templo Chaotian de Beigang ou outros templos ancestrais), consolidando assim sua posição na rede religiosa regional e ampliando a fidelidade dos devotos[^2]. Com o passar do tempo, a rota de inspeção territorial evoluiu de locais específicos iniciais para o atual percurso fixo de nove dias e oito noites rumo ao Templo Fengtian de Xingang; cada templo e cada vila ao longo do caminho estabeleceram, no eixo vertical da história, densas relações de aliança política, étnica e econômica.
+No início do seu desenvolvimento histórico, o prestígio e a influência do Templo Zhenlan não eram absolutos. Estudos acadêmicos indicam que uma das razões pelas quais Mazu de Dajia promoveu ativamente peregrinações de longa distância foi para consolidar sua posição na rede religiosa regional e aumentar a fidelidade dos fiéis, buscando validação espiritual e conectando rotas com outros templos importantes (como o Templo Chaotian em Beigang)[^2]. Com o passar do tempo, as rotas de procissão evoluíram de locais específicos para o itinerário fixo de nove dias e oito noites que leva ao Templo Fengtian, em Xingang. Cada templo e cada vila visitados ao longo do caminho estabeleceram alianças políticas, étnicas e econômicas densas na linha do tempo histórica.
 
-## Barracas de Lanche Gratuitas e a Economia do Dom Móvel
+## Os "Postos de Lanches" e a economia gratuita em movimento
 
-Para observadores estrangeiros ou a geração mais jovem que participam pela primeira vez da Peregrinação de Inspeção Territorial de Mazu de Dajia, o mais chocante e inacreditável costuma não ser a solenidade da liteira sagrada, mas a cultura ininterrupta de "conexão kármica gratuita" ao longo do percurso[^3].
+Para observadores estrangeiros ou para as gerações mais jovens que participam da procissão pela primeira vez, o que costuma causar maior choque e espanto não é a majestade do palanquim divino, mas a cultura de "conexão gratuita" (jiéyuán) que se estende por todo o caminho[^3].
 
-Ao longo das extensas estradas por onde passa a comitiva de inspeção territorial, frequentemente se veem "barracas de lanche" instaladas espontaneamente por moradores locais, empresas e até grupos de voluntários. Desde arroz frito na hora, zongzi de carne, macarrão de arroz, até sopa de feijão-mungo refrescante, frutas, bebidas esportivas, e até postos de massagem gratuitos e água para lavar os pés, todos esses suprimentos são custeados do próprio bolso pelos devotos e oferecidos gratuitamente a todos os "caminhantes devotos" (peregrinos) que nunca viram antes.
+Ao longo das estradas percorridas pela procissão, é comum ver os "Postos de Lanches" (diǎnxīndān) estabelecidos espontaneamente por residentes locais, empresas e até grupos de voluntários. De arroz temperado (yóufàn), bolinhos de arroz (ròuzòng) e macarrão de arroz (mǐfěn) a sopas refrescantes de feijão verde, frutas, bebidas esportivas, e até estações gratuitas de massagem e lavagem de pés; todos esses suprimentos são pagos pelos próprios fiéis e oferecidos sem custo para os peregrinos (xiāngdīngjiǎo) que passam por ali.
 
-Essa generosa doação sem esperar retorno não se baseia em nenhuma ordem administrativa oficial ou troca comercial, mas origina-se de uma psicologia religiosa profunda de cumprimento de votos e de uma tradição de ajuda mútua. Os devotos acreditam firmemente que "dar é mais abençoado do que receber", e através da doação de trabalho e comida expressam gratidão à divindade, ao mesmo tempo em que acumulam méritos para si e suas famílias. Essa economia do dom móvel, em uma sociedade moderna altamente capitalizada, parece particularmente estranha e calorosa; em poucos dias, ela quebra a desconfiança entre as pessoas, transformando toda a rota de inspeção territorial em uma utopia repleta de ajuda mútua e confiança.
+Essa generosidade desinteressada não se baseia em ordens administrativas oficiais ou trocas comerciais, mas nasce de uma profunda psicologia religiosa de cumprimento de promessas e da tradição de ajuda mútua. Os fiéis acreditam firmemente que "é mais abençoado dar do que receber", expressando gratidão à divindade através da oferta de trabalho e alimentos, enquanto acumulam méritos espirituais para si e para suas famílias. Essa economia gratuita em movimento parece extraordinariamente peculiar e calorosa em uma sociedade moderna altamente capitalista; em poucos dias, ela rompe as barreiras entre as pessoas, transformando toda a rota da procissão em uma utopia de ajuda mútua e confiança.
 
-## Dissolução de Classes e Microcosmo da Sociedade Democrática Contemporânea
+## Dissolução de classes e um microcosmo da sociedade democrática contemporânea
 
-Outra característica sociológica fascinante da Peregrinação de Inspeção Territorial de Mazu de Dajia reside na dissolução temporária das classes sociais cotidianas.
+Outra característica sociológica fascinante da Procissão de Mazu de Dajia é a sua dissolução temporária das classes sociais cotidianas.
 
-Na fila a pé que se estende por centenas de quilômetros, empresários, figuras proeminentes da política e negócios, professores universitários, operários de fábrica, taxistas e idosos aposentados todos vestem as mesmas roupas leves, enfrentando o mesmo sol escaldante e chuva e vento. Aqui, ninguém se importa com seu status social, riqueza ou nível educacional; a única coisa que determina se você consegue persistir são suas pernas e sua perseverança.
+Na longa fila de peregrinos que caminha centenas de quilômetros, empresários, figuras políticas e comerciais, professores universitários, operários de fábricas, motoristas de táxi e idosos aposentados vestem todos as mesmas roupas leves, enfrentando o mesmo sol forte e as mesmas chuvas. Aqui, ninguém se importa com seu status social, riqueza ou nível de escolaridade; a única coisa que determina se você conseguirá continuar é a força de suas pernas e sua perseverança.
 
-Essa experiência coletiva de "desclassificação" gera nos participantes um forte senso de identidade e consciência de comunidade. Muitos políticos também veem a participação na inspeção territorial como um importante ritual político para demonstrar proximidade com o povo e conexão com a base; contudo, não importa como os políticos circulem entre eles, quem verdadeiramente dita o ritmo deste grande evento são sempre as massas populares que caminham silenciosamente nas laterais da fila, escrevendo a história com seus próprios pés.
+Essa experiência coletiva de "desclassificação" gera nos participantes um forte senso de identidade e comunidade. Muitos políticos veem a participação na procissão como um ritual importante para demonstrar proximidade com o povo; no entanto, independentemente de como os políticos circulem pelo evento, quem realmente dita o ritmo desta celebração são sempre as pessoas comuns que caminham silenciosamente ao lado da fila, escrevendo a história com seus próprios pés.
 
-## Onda Digital e Renascimento Moderno do Folclore Tradicional
+## A onda digital e o renascimento moderno do folclore tradicional
 
-Ao entrar no século XXI, a Peregrinação de Inspeção Territorial de Mazu de Dajia também迎来了 uma transformação tecnológica e digital intensa. A era em que se dependia apenas de boca a boca ou manuais em papel para saber a posição da comitiva já passou; a Peregrinação de Mazu de Dajia de hoje é aclamada como "a atividade religiosa com maior conteúdo tecnológico da face da Terra".
+Ao entrar no século XXI, a Procissão de Mazu de Dajia também passou por uma intensa transformação tecnológica e digital. A era em que se dependia apenas da tradição oral ou de manuais de papel para localizar os grupos ficou para trás; hoje, a procissão é considerada uma das atividades religiosas com "maior densidade tecnológica da Terra".
 
-Os devotos não apenas podem, através do aplicativo móvel oficial "Templo Zhenlan" ou sistemas de posicionamento GPS, acompanhar a qualquer momento a posição em tempo real da liteira sagrada de Mazu com precisão de metros, como também podem assistir a transmissões ao vivo ininterruptas de 24 horas nas principais plataformas sociais. Essa combinação perfeita entre folclore tradicional e alta tecnologia moderna não apenas reduziu drasticamente a barreira de participação para a geração mais jovem, como também atraiu grande número de turistas nacionais e estrangeiros a participar remotamente através de dispositivos digitais, fazendo com que a cultura religiosa local de Taiwan chegue com sucesso ao palco internacional.
+Os fiéis não só podem acompanhar a localização em tempo real do palanquim de Mazu através do aplicativo móvel "Dajia Mazu" ou sistemas de GPS, como também podem assistir a transmissões ao vivo 24 horas por dia em diversas plataformas de redes sociais. Essa combinação perfeita entre o folclore tradicional e a alta tecnologia não apenas reduziu drasticamente as barreiras para a participação das gerações mais jovens, mas também atraiu um grande número de turistas nacionais e internacionais que participam remotamente via dispositivos digitais, permitindo que a cultura religiosa local de Taiwan alcance o palco internacional.
 
-## Conclusão: A Marca Móvel do Espírito de Taiwan
+## Conclusão: A marca fluida do espírito de Taiwan
 
-Esta grande migração de um milhão de pessoas a cada terceiro mês lunar há muito transcendeu o simples ritual de oração por bênçãos. É um fóssil vivo da memória histórica de Taiwan, um ensaio democrático de compromisso e conexão mútua entre etnias e sociedades locais, e o maior palco onde o povo de base demonstra inclusão, generosidade e resiliência.
+Esta migração de milhões de pessoas todos os anos, no terceiro mês do calendário lunar, já ultrapassou o simples ritual de oração. É um fóssil vivo da memória histórica de Taiwan, um exercício democrático de compromisso e conexão entre grupos étnicos e a sociedade local, e o maior palco onde o povo comum demonstra inclusão, generosidade e resiliência.
 
-Quando a liteira sagrada de Mazu passa lentamente por ruas e vielas cercada por dezenas de milhares de pessoas, o som ensurdecedor dos fogos de artifício e os gritos intermináveis de "Jìn ō! Jìn ō!" (Avante! Avante!) não são apenas um chamado devoto à divindade, mas também a declaração coletiva do povo desta ilha de Taiwan, que vez após vez, no vento e na chuva, consolida consensos e continua a avançar.
+Quando o palanquim de Mazu passa lentamente pelas ruas cercado por multidões, o som ensurdecedor dos fogos de artifício e os gritos incessantes de "Jìn o! Jìn o!" (Avante! Avante!) não são apenas um chamado fervoroso à divindade, mas uma declaração coletiva das pessoas desta ilha de Taiwan, que repetidamente constroem consenso e continuam seguindo em frente, mesmo sob chuva e vento.
 
 ---
 
 ## Referências
 
-[^1]: [Mazu e Sua Família: Pegadas Históricas e Renascimento Cultural da Peregrinação de Um Milhão](https://www.twreporter.org/topics/mazu-pilgrimage) — Reportagem especial do The Reporter analisa profundamente a evolução histórica e o significado social contemporâneo de atividades de peregrinação como a de Mazu de Dajia e Mazu de Baishatun.
+[^1]: [Mazu e sua família: as pegadas históricas e o renascimento cultural da peregrinação de milhões de pessoas](https://www.twreporter.org/topics/mazu-pilgrimage) — Uma reportagem especial que analisa profundamente a evolução histórica e o significado social contemporâneo das atividades de peregrinação, como a de Mazu de Dajia e Mazu de Baishatun.
 
-[^2]: [Hong Yingfa / O Entrelace do Indivíduo e do Público: Mudanças Ritualísticas da Peregrinação de Mazu de Dajia](https://www.twreporter.org/a/opinion-dajia-mazu-pilgrimages-ritual-change) — O estudioso Hong Yingfa analisa detalhadamente as mudanças históricas e o significado das rotas espaciais da peregrinação de Mazu de Dajia nos rituais religiosos.
+[^2]: [Hong Ying-fa / O entrelaçamento do individual e do público: as mudanças rituais na peregrinação de Mazu de Dajia](https://www.twreporter.org/a/opinion-dajia-mazu-pilgrimages-ritual-change) — O acadêmico Hong Ying-fa analisa detalhadamente as transformações históricas nos rituais religiosos e o significado das rotas espaciais da peregrinação de Mazu de Dajia.
 
-[^3]: [Caminhando com Mazu de Dajia: Vivenciando a Sociedade Simples Preservada na Inspeção Territorial](https://www.cw.com.tw/article/5089193) — Reportagem aprofundada da Revista CommonWealth sobre a cultura das barracas de lanche gratuitas no local da inspeção territorial de Mazu de Dajia e o sabor humano simples da sociedade de base de Taiwan.
+[^3]: [Seguindo a Mazu de Dajia: experimentando a simplicidade social deixada na procissão](https://www.cw.com.tw/article/5089193) — Uma reportagem profunda da revista _天下 (天下雜誌)_ sobre a cultura dos postos de lanches e o calor humano da base da sociedade taiwanesa durante a procissão.
 
-[^4]: [Peregrinação de Inspeção Territorial de Mazu do Templo Zhenlan de Dajia - Mapa Cultural Religioso de Taiwan](https://taiwangods.moi.gov.tw/html/landscape/1_0011.aspx?i=39) — O Mapa Cultural Religioso oficial do Ministério do Interior registra a origem, evolução histórica e valor de patrimônio cultural da inspeção territorial de Mazu de Dajia.
+[^4]: [Procissão de Mazu do Templo Zhenlan de Dajia - Mapa de Cultura Religiosa de Taiwan](https://taiwangods.moi.gov.tw/html/landscape/1_0011.aspx?i=39) — O mapa oficial de cultura religiosa do Ministério do Interior registra as origens, o desenvolvimento histórico e o valor do patrimônio cultural da procissão de Mazu de Dajia.
 
-[^5]: [A "Economia de Mazu" da Inspeção Territorial do Templo Zhenlan de Dajia Perturbada pela Pandemia](https://newslab.pts.org.tw/news/222) — A Rede de Notícias da PTS explora o enorme valor econômico e impacto social por trás da penitência de nove dias e oito noites de um milhão de pessoas de Mazu de Dajia.
+[^5]: [A "Economia de Mazu" interrompida pela pandemia na Procissão de Mazu de Dajia](https://newslab.pts.org.tw/news/222) — A _PTS News_ explora o enorme valor econômico e o impacto social gerados pela peregrinação de nove dias e oito noites de milhões de pessoas.
 
-[^6]: [Site Global da Fundação Templo Zhenlan de Dajia](https://www.dajiamazu.org.tw/) — O site oficial do Templo Zhenlan de Dajia fornece informações oficiais sobre a história da crença em Mazu, planejamento de rotas de inspeção territorial e atividades anuais.
+[^6]: [Site Global da Fundação Templo Zhenlan de Dajia](https://www.dajiamazu.org.tw/) — O site oficial do Templo Zhenlan fornece informações oficiais sobre a história da crença em Mazu, o planejamento das rotas de procissão e eventos anuais.
 
-[^7]: [Mad About Mazu: A Paixão e a Filantropia das Peregrinações](https://www.taiwan-panorama.com/en/Articles/Details?Guid=723424aa-fc92-4323-bccc-1fb32408464d&CatId=10&postname=Mad%20About%20Mazu%3A-The%20Passion%20and%20Philanthropy%20of%20Pilgrimages) — Reportagem especial da edição em inglês da Revista Taiwan Panorama sobre a paixão, caridade pública e espírito de dedicação voluntária da peregrinação de Mazu de Dajia.
+[^7]: [Mad About Mazu: The Passion and Philanthropy of Pilgrimages](https://www.taiwan-panorama.com/en/Articles/Details?Guid=723424aa-fc92-4323-bccc-1fb32408464d&CatId=10&postname=Mad%20About%20Mazu%3A-The%20Passion%20and%20Philanthropy%20of%20Pilgrimages) — Reportagem especial da edição em inglês da revista _Taiwan Glory_ sobre a paixão, a filantropia e o espírito de voluntariado na peregrinação de Mazu de Dajia.
 
-[^8]: [Peregrinação de Mazu do Templo Zhenlan, Dajia - Versão Inglesa do Mapa Cultural Religioso de Taiwan](https://taiwangods.moi.gov.tw/html/landscape_en/1_0011.aspx?i=39) — Materiais oficiais em inglês do Ministério do Interior registram o contexto histórico da construção do templo e da peregrinação de Mazu de Dajia desde 1730.
+[^8]: [Mazu Pilgrimage from Zhenlan Temple, Dajia - Mapa de Cultura Religiosa de Taiwan (Edição em Inglês)](https://taiwangods.moi.gov.tw/html/landscape_en/1_0011.aspx?i=39) — Dados oficiais em inglês do Ministério do Interior registram o contexto histórico da construção do templo e das peregrinações de Mazu desde 1730.
 
-[^9]: [Peregrinação de Mazu de Dajia - Wikipédia](https://en.wikipedia.org/wiki/Dajia_Mazu_Pilgrimage) — A Wikipédia registra detalhadamente a escala da inspeção territorial de Mazu de Dajia, avaliações da mídia internacional (canal Discovery listou como um dos três maiores eventos religiosos do mundo) e o fluxo do evento.
+[^9]: [Dajia Mazu Pilgrimage - Wikipedia](https://en.wikipedia.org/wiki/Dajia_Mazu_Pilgrimage) — Entrada da Wikipédia em inglês, organizando os processos da procissão, os palanquins e a organização dos grupos.
 
-[^10]: [Os Três Maiores Eventos Religiosos do Mundo em Taiwan! Origem e Lenda da Inspeção Territorial de Mazu de Dajia](https://www.youtube.com/watch?v=2EDDzGOJLNI) — Especial em áudio e vídeo que organiza completamente o contexto histórico da inspeção territorial de Mazu de Dajia, a relação entre o Templo Zhenlan e o Templo Chaotian e o impacto social.
+[^10]: [Os três maiores eventos religiosos do mundo estão em Taiwan! A origem e a lenda da Procissão de Mazu de Dajia](https://www.youtube.com/watch?v=2EDDzGOJLNI) — Um especial audiovisual que detalha o contexto histórico da procissão, as conexões entre o Templo Zhenlan e o Templo Chaotian, e seu impacto social.
 
-[^11]: [【Podcast】Histórias dos Taiwaneses com Mazu: A Liteira de Mazu de Dajia em Sua Casa, Cinzas de Incenso de Mazu de Beigang Protegendo Soldados](https://www.twreporter.org/a/podcast-2023-04-26) — Podcast do The Reporter entrevista trabalhadores de história local e jornalistas, discutindo a preservação da liteira de Mazu de Dajia e memórias de fé familiar.
-
-[^12]: [Observação Sociológica e Transformação Contemporânea da Atividade de Peregrinação de Inspeção Territorial de Mazu de Dajia](https://www.facebook.com/sinicaedu/posts/%E5%A6%82%E4%BD%95%E5%9C%A8%E9%98%B2%E7%96%AB%E8%88%87%E6%B0%91%E4%BF%97%E6%B4%BB%E5%8B%95%E4%B8%AD%E5%8F%96%E5%BE%97%E6%9C%80%E5%A4%A7%E5%85%AC%E7%B4%85%E6%95%B8-%E4%B9%9F%E8%A8%B1%E5%8F%AF%E4%BB%A5%E5%85%88%E4%BA%86%E8%A7%A3%E7%82%BA%E4%BD%95%E8%A6%81%E9%80%B2%E9%66%89%E7%82%BA%E4%BD%95%E8%A6%81%E7%B9%9E%。%82%/) — Estudiosos do Instituto de Etnologia da Academia Sinica discutem o espaço ritual, organizações de líderes locais e pactos sociais da peregrinação de Mazu de Dajia.
+[^11]: [【Podcast】Histórias de taiwaneses e Mazu: O palanquim de Dajia está na casa dele; as cinzas de Mazu de Beigang protegem o soldado](https://www.twreporter.org/a/podcast-2023-04-26) — Um podcast da _Reporter_ com entrevistas a historiadores locais e jornalistas, discutindo a preservação do palanquim de Dajia e a memória da fé familiar.

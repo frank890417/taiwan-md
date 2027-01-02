@@ -1,6 +1,6 @@
 ---
-title: 'Empresa taiwanesa: Chunghwa Telecom'
-description: 'El 1 de julio de 1996, la Dirección General de Telecomunicaciones del Ministerio de Transporte y Comunicaciones se reorganizó como Chunghwa Telecom. Esta empresa estatal que monopolizaba la red fija completó su privatización en agosto de 2005, cuando la participación pública cayó por debajo del 50 %. En 2024, los ingresos alcanzaron NT$230,030 millones, con una cuota de mercado de telefonía local superior al 90 %, aunque los ingresos de voz de red fija han caído a un dígito como proporción de los ingresos totales. La brecha se cubre con el crecimiento interanual del 46 % en la nube, el 62 % en centros de datos (IDC) y el 56 % en ciberseguridad. De proveer «tuberías» a integrar «soluciones», esta transformación de identidad tomó unos diez años, y los competidores se han extendido desde otras telecos a gigantes tecnológicos internacionales como Google y Amazon.'
+title: 'Empresas de Taiwán: Chunghwa Telecom'
+description: 'El 1 de julio de 1996, la división operativa de la Dirección General de Telecomunicaciones del Ministerio de Transporte se transformó en Chunghwa Telecom; esta empresa estatal completó su privatización en agosto de 2005 al reducir la participación pública por debajo del 50%. Con unos ingresos de aproximadamente NT$230.000 millones en 2024 y una cuota de mercado de telefonía fija superior al 90%, sus servicios de voz tradicionales siguen disminuyendo, mientras que en el cuarto trimestre de 2024 la nube creció un 46%, el IDC un 62% y la ciberseguridad un 56%. Su transición de proveedor de «conductos» a integrador de «soluciones» tomó cerca de una década, enfrentándose ahora a competidores que van desde operadores locales hasta gigantes tecnológicos como Google y Amazon.'
 date: 2026-03-20
 category: 'Economy'
 tags:
@@ -20,160 +20,168 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Economy/台灣企業：中華電信.md'
-sourceCommitSha: '3b1a0da451'
-sourceContentHash: 'sha256:dd196b4a3bebe6fe'
-sourceBodyHash: 'sha256:85923df8ecf92741'
-translatedAt: '2026-12-09T10:27:50.575222+00:00'
+sourceCommitSha: 'b3a481b613'
+sourceContentHash: 'sha256:35acbf6696f0fb78'
+sourceBodyHash: 'sha256:b7ba27ebc5067484'
+translatedAt: '2027-01-02T06:30:42+08:00'
+translatedBy: 'ollama:gemma4:26b'
 ---
 
-> **Panorama en 30 segundos**
+> **Resumen en 30 segundos**
 >
-> Chunghwa Telecom es la mayor operadora de telecomunicaciones de Taiwán. Desde su creación en 1996, ha atravesado una transformación que la llevó del monopolio estatal a la competencia abierta. En 2024 registró ingresos por 230.030 millones de dólares taiwaneses, una capitalización de mercado cercana al billón de dólares taiwaneses y alrededor de 30.000 empleados. No solo controla más del 90% del mercado de telefonía fija de Taiwán, sino que también ha desplegado inversiones en tecnologías emergentes como 5G, nube e IA, lo que la convierte en un actor clave de la infraestructura digital taiwanesa.
+> Chunghwa Telecom es el mayor operador de telecomunicaciones de Taiwán. Desde su fundación en 1996, ha experimentado una transformación desde un monopolio estatal hacia un mercado de competencia abierta. En 2024, sus ingresos fueron de aproximadamente NT$230.000 millones y cuenta con unos 30.000 empleados. Posee una cuota de mercado de telefonía fija superior al 90% y está expandiendo su presencia en tecnologías emergentes como 5G, la nube e IA, siendo un motor clave de la infraestructura digital de Taiwán.
 
 ## Por qué es importante
 
-La evolución de Chunghwa Telecom, desde el monopolio estatal original de las telecomunicaciones hasta convertirse en una empresa líder que hoy enfrenta los desafíos de la transformación digital, resume la modernización del sector de telecomunicaciones de Taiwán.
+La trayectoria de Chunghwa Telecom, desde su origen como monopolio estatal hasta convertirse en una empresa líder que enfrenta los retos de la transformación digital, es un microcosmos de la modernización del sector de las telecomunicaciones en Taiwán.
 
-Una parte sustancial de la “resiliencia digital” de Taiwán se apoya en la infraestructura de Chunghwa Telecom. Durante la pandemia de COVID-19, fue precisamente esta red de banda ancha la que sostuvo el trabajo remoto en toda la isla; la cobertura de las estaciones base 5G también proporcionó una base física confiable para la construcción de ciudades inteligentes.
+Gran parte de la «resiliencia digital» de Taiwán se basa en la infraestructura de Chunghwa Telecom. Durante la pandemia de COVID-19, fue su red de banda ancha la que sostuvo el teletrabajo en toda la isla; asimismo, la cobertura de sus estaciones base 5G proporciona la base física necesaria para el desarrollo de las ciudades inteligentes.
 
-Que una sola empresa pueda dar cuenta de la transición de las telecomunicaciones taiwanesas desde el monopolio hacia la competencia y luego hacia la era 5G la convierte en un caso imprescindible para observar la transformación industrial de Taiwán. Ese papel infraestructural determina que sus próximos pasos no solo afecten a la propia compañía, sino también a la orientación general del desarrollo digital taiwanés.
+El hecho de que una sola empresa haya sido testigo de los cambios de Taiwán —desde el monopolio hasta la competencia y la llegada de la era 5G— la convierte en un caso de estudio indispensable para observar la transformación industrial del país. Este papel de infraestructura determina que sus próximos pasos no solo afecten a la propia empresa, sino que influyan en la dirección del desarrollo digital de todo Taiwán.
 
-## Panorama de la empresa
+## Descripción de la empresa
 
-Chunghwa Telecom Co., Ltd. fue fundada el 1 de julio de 1996, a partir de la reorganización de la Dirección General de Telecomunicaciones del Ministerio de Transportes y Comunicaciones, y se constituyó como empresa estatal. En 2005 completó su privatización.
+Chunghwa Telecom Co., Ltd. se fundó el 1 de julio de 1996 tras la reestructuración de la división operativa de la Dirección General de Telecomunicaciones del Ministerio de Transporte, completando su privatización en 2005.
 
-La sede central de la compañía se encuentra en el distrito de Xinyi, en Taipéi, y cuenta con cientos de puntos de servicio en todo Taiwán. Además de sus servicios tradicionales de telecomunicaciones, en los últimos años Chunghwa Telecom se ha transformado para invertir en tecnologías emergentes como computación en la nube, ciberseguridad, internet de las cosas e inteligencia artificial.
+La sede central de la compañía se encuentra en el distrito de Zhongzheng, en la calle Xinyi, ciudad de Taipéi, y cuenta con cientos de puntos de servicio en todo Taiwán. Además de los servicios de telecomunicaciones tradicionales, Chunghwa Telecom se ha transformado en los últimos años para incursionar en sectores tecnológicos emergentes como la computación en la nube, la ciberseguridad, el Internet de las cosas (IoT) y la inteligencia artificial (IA).
 
-El desplazamiento de su centro de negocios refleja los cambios estructurales del mercado taiwanés de telecomunicaciones: mientras los servicios tradicionales de voz y mensajería SMS retroceden, la demanda de digitalización empresarial ha compensado la brecha de ingresos. Pasar de proveer “tuberías” de conectividad a integrar “soluciones” tomó a Chunghwa Telecom alrededor de una década.
+El cambio en su enfoque de negocio refleja cambios estructurales en el mercado de telecomunicaciones de Taiwán: mientras que los servicios tradicionales de voz y SMS decaen, la demanda de digitalización empresarial está cubriendo el vacío de ingresos. Chunghwa Telecom tardó aproximadamente diez años en completar esta transición de ser un simple proveedor de «conductos» a un integrador de «soluciones».
 
-## Datos clave: lo que muestran las cifras
+## Datos clave: las cifras hablan
 
-Las cifras financieras de Chunghwa Telecom en 2024 reflejan la capacidad de una operadora histórica para mantener una rentabilidad estable bajo múltiples presiones de mercado.
+Las cifras financieras de Chunghwa Telecom en 2024 reflejan la capacidad de un operador veterano para mantener una rentabilidad sólida bajo múltiples presiones de mercado.
 
-Aunque el negocio tradicional de telefonía fija se ha contraído, tres áreas emergentes —nube, IDC y ciberseguridad— crecieron respectivamente 46%, 62% y 56% interanual, suficiente para compensar la caída de las llamadas de voz.
+Aunque el negocio de red fija tradicional se ha contraído, los tres sectores emergentes —nube, IDC y ciberseguridad— crecieron en el cuarto trimestre de 2024 un 46%, 62% y 56% respectivamente, convirtiéndose en los motores de crecimiento que compensan la caída de las llamadas de voz.
 
-Su escala, con una capitalización de mercado cercana al billón de dólares taiwaneses, alrededor de 30.000 empleados y una utilidad por acción de 4,8 dólares taiwaneses, permite a Chunghwa Telecom conservar una posición dominante en el sector taiwanés de telecomunicaciones, aun cuando la competencia ya se ha extendido desde otras operadoras locales hacia proveedores internacionales de nube.
+Con unos 30.000 empleados y un beneficio por acción de NT$4,8, Chunghwa Telecom mantiene su dominio en el sector de las telecomunicaciones en Taiwán, incluso cuando la competencia se ha extendido desde sus pares del sector hasta los proveedores globales de la nube.
 
 **Escala operativa (datos de 2024)**
 
-- Ingresos anuales: 230.030 millones de dólares taiwaneses (fuente: estados financieros de Chunghwa Telecom, 2024)
-- Capitalización de mercado: cercana a 930.000 millones de dólares taiwaneses, la mayor del sector de telecomunicaciones de Taiwán (fuente: Economic Daily News, 2024)
-- Número de empleados: alrededor de 30.000 personas (fuente: sitio oficial de Chunghwa Telecom, 2024)
-- Utilidad por acción: 4,8 dólares taiwaneses, por encima del extremo superior de la proyección financiera anual (fuente: United Daily News, enero de 2025)
+- Ingresos anuales: NT$230.010 millones (Fuente: Informes financieros de Chunghwa Telecom, 2024)
+- Número de empleados: aproximadamente 30.000 (Fuente: Sitio web oficial de Chunghwa Telecom, 2024)
+- Beneficio por acción: NT$4,8, superando el objetivo alto de la previsión anual (Fuente: United Daily News, enero de 2025)
 
-**Posición de mercado**
+**Posición en el mercado**
 
-- Usuarios de telefonía local: 9,061 millones de líneas, con una cuota de mercado superior al 90%[^2]
-- Usuarios de banda ancha HiNet: 4,399 millones[^2]
-- Usuarios de comunicaciones móviles: alrededor de 12 millones, la mayor operadora móvil de Taiwán
-- Número de estaciones base 5G: el mayor de Taiwán, con una cobertura líder frente a sus competidores
+- Usuarios de telefonía fija: 8,887 millones de líneas, con una cuota de mercado del 91,4% (Informe anual de 2024) [^6]
+- Usuarios de banda ancha HiNet: aproximadamente 3,74 millones (a finales de diciembre de 2024) [^4]
+- Usuarios de banda ancha móvil: 11,291 millones de líneas, excluyendo IoT (Informe anual de 2024), con una cuota de mercado del 38% y liderazgo en el sector [^6]
+- Estaciones base 5G: la mayor cantidad en Taiwán, con una tasa de cobertura líder en la industria.
 
 **Desempeño en innovación**
 
-- El negocio IDC creció 62% interanual, los servicios en la nube 46% y los servicios de ciberseguridad 56% (informe de resultados operativos del cuarto trimestre de 2024 de Chunghwa Telecom)[^4]
-- Los ingresos del grupo de negocios para clientes empresariales crecieron 24,1% interanual, impulsados principalmente por los servicios ICT
-- Primera solución integrada de puerto inteligente con drones 5G en Taiwán
+- El negocio de IDC creció un 62%, los servicios en la nube un 46% y los servicios de ciberseguridad un 56% (resultados operativos del cuarto trimestre de 2024 de Chunghwa Telecom, comparados con el mismo trimestre del año anterior) [^4]
+- En el cuarto trimestre de 2024, los ingresos del grupo de clientes corporativos aumentaron un 10,2%, impulsados principalmente por los negocios de TIC [^4]
+- Pioneros en Taiwán con una solución integrada de puerto inteligente mediante drones 5G.
 
-## Trayectoria: la transformación del monopolio a la competencia
+## Historia: la metamorfosis del monopolio a la competencia
 
-### Período estatal (1996-2005)
+### Periodo estatal (1996-2005)
 
-El antecedente de Chunghwa Telecom puede remontarse a la Administración de Telecomunicaciones de Taiwán, fundada en 1949, posteriormente renombrada Dirección General de Telecomunicaciones del Ministerio de Transportes y Comunicaciones[^1]. El 1 de julio de 1996, para acompañar la política de liberalización de las telecomunicaciones, la Dirección General de Telecomunicaciones fue reorganizada como Chunghwa Telecom Co., Ltd. y se convirtió en una empresa estatal.
+Los antecedentes de Chunghwa Telecom se remontan a la Administración de Telecomunicaciones de Taiwán (臺灣電信管理局) [^7], fundada en 1949 y dependiente de la Dirección General de Telecomunicaciones del Ministerio de Transporte. El 1 de julio de 1996, para alinearse con las políticas de liberalización de las telecomunicaciones, la división operativa se transformó en Chunghwa Telecom Co., Ltd., convirtiéndose en una empresa estatal.
 
-Durante este período, Chunghwa Telecom disfrutó de una posición monopólica en telefonía fija y fue el único proveedor de servicios de telecomunicaciones de Taiwán. Aunque carecía de presión competitiva, la compañía aprovechó esos años para ampliar su inversión en infraestructura, sentando una base sólida para la posterior competencia abierta.
+En los inicios de esta transformación, Chunghwa Telecom seguía siendo el principal proveedor de servicios de red fija. El mercado de la telefonía móvil, por su parte, ya contaba con varios operadores ofreciendo servicios 2G desde 1997. Durante este periodo, la empresa continuó invirtiendo en infraestructura, sentando las bases para la competencia posterior.
 
-### Período de competencia abierta (2005-2010)
+### Periodo de competencia abierta (2005-2010)
 
-En agosto de 2005, la venta de acciones por parte del gobierno redujo la participación pública por debajo del 50%, con lo que se completó formalmente la privatización[^2]. Posteriormente continuaron las ventas de acciones, y la participación estatal —del Ministerio de Finanzas y del Fondo Nacional de Desarrollo— se sitúa actualmente alrededor del 35%. Con la entrada al mercado de competidores como Taiwan Mobile y Far EasTone Telecommunications, Chunghwa Telecom enfrentó una presión competitiva sin precedentes.
+En agosto de 2005, el gobierno realizó una venta de acciones que redujo la participación pública por debajo del 50%, completando formalmente su privatización [^2]. Tras esto, se continuaron las ventas de acciones; según el registro de accionistas al 11 de julio de 2026, el Ministerio de Transporte mantiene una participación del 35,29% [^5]. En el momento de la privatización, otros operadores como Taiwan Mobile y Far EasTone ya competían con Chunghwa Telecom en el mercado móvil desde hacía años.
 
-En esta etapa, Chunghwa Telecom atravesó una conversión de identidad: de “monopolista” a “competidor”. La empresa comenzó a dar mayor importancia a la calidad del servicio, la experiencia del cliente y la capacidad de innovación, y desarrolló una mentalidad de gestión orientada al mercado.
+Durante esta etapa, Chunghwa Telecom vivió un cambio de identidad de «monopolista» a «competidor». La empresa comenzó a priorizar la calidad del servicio, la experiencia del cliente y la capacidad de innovación, estableciendo una mentalidad de gestión orientada al mercado.
 
-### Período de transformación digital (2010 hasta hoy)
+### Periodo de transformación digital (2010-presente)
 
-Ante la masificación de los teléfonos inteligentes, el surgimiento de generaciones nativas de internet y el desarrollo de la economía digital, Chunghwa Telecom inició su transformación digital: dejó de ser un simple “proveedor de tuberías” para convertirse en un “integrador de servicios digitales”. La compañía invirtió en infraestructura de red de nueva generación y desarrolló soluciones empresariales, lo que permitió que los servicios ICT, fuera de los ingresos tradicionales de telecomunicaciones, se convirtieran en una nueva fuente de ingresos.
+Ante la popularización de los smartphones, el auge de la generación nativa digital y el desarrollo de la economía digital, Chunghwa Telecom inició su transformación digital, pasando de ser un simple «proveedor de conductos» a un «integrador de servicios digitales». La empresa invirtió en infraestructura de red de nueva generación y desarrolló soluciones para empresas, logrando que los servicios de TIC (Tecnologías de la Información y Comunicación), ajenos al negocio principal de telecomunicaciones, se convirtieran en una nueva fuente de ingresos.
 
-## Influencia global: el puente que conecta Taiwán con el mundo
+## Influencia global: el puente de Taiwán con el mundo
 
-### Red internacional de cables submarinos
+### Redes internacionales de cables submarinos
 
-Chunghwa Telecom ha invertido y participado en la construcción de múltiples cables submarinos internacionales, incluidos sistemas importantes como Asia Pacific Cable Network 2 (APCN-2), South-East Asia–Middle East–Western Europe 3 (SEA-ME-WE 3) y Trans-Pacific Express (TPE). Estas inversiones no solo aseguran la estabilidad de la conexión entre Taiwán y el mundo, sino que también hacen de Taiwán un importante nodo digital de la región Asia-Pacífico.
+Chunghwa Telecom invierte y participa en la construcción de múltiples cables submarinos de fibra óptica internacionales, incluyendo sistemas importantes como APCN-2 (Asia-Pacific Cable Network 2), SEA-ME-WE 3 (South East Asia - Middle East - Western Europe 3) y TPE (Trans-Pacific Express). Estas inversiones no solo garantizan la estabilidad de la conexión entre Taiwán y el resto del mundo, sino que también posicionan a Taiwán como un centro digital crucial en la región de Asia-Pacífico.
 
-### Despliegue empresarial en el exterior
+### Expansión corporativa en el extranjero
 
-Chunghwa Telecom ha establecido filiales u oficinas en Estados Unidos, Japón, Vietnam, Tailandia y otros lugares, ofreciendo servicios locales de telecomunicaciones a empresas taiwanesas y ayudando a compañías internacionales a entrar en el mercado de Taiwán. En particular en el Sudeste Asiático, Chunghwa Telecom ha apoyado a empresas taiwanesas en el establecimiento de servicios locales de telecomunicaciones y también ha exportado cierto grado de tecnología ICT y experiencia en integración de sistemas.
+Chunghwa Telecom ha establecido filiales o sucursales en lugares como Estados Unidos, Japón, Vietnam y Tailandia, proporcionando servicios de telecomunicaciones locales a las empresas taiwanesas y ayudando a las empresas internacionales a entrar en el mercado de Taiwán. Especialmente en el sudeste asiático, la empresa ayuda a los empresarios taiwaneses a establecer sus servicios de telecomunicaciones locales, exportando también un nivel considerable de tecnología TIC y experiencia en integración de sistemas.
 
-### Participación en estándares técnicos
+### Participación en estándares tecnológicos
 
-Como representante de Taiwán, Chunghwa Telecom participa en la elaboración de estándares internacionales de telecomunicaciones, abarcando ámbitos tecnológicos emergentes como 5G, IoT e IA, para asegurar que el desarrollo tecnológico taiwanés se mantenga conectado con el entorno internacional.
+Como representante de Taiwán, Chunghwa Telecom participa en la definición de estándares internacionales de telecomunicaciones que abarcan áreas tecnológicas emergentes como 5G, IoT e IA, asegurando que el desarrollo tecnológico de Taiwán esté alineado con los estándares globales.
 
-## Capacidad de innovación: liderar la transformación digital de Taiwán
+## Capacidad de innovación: liderando la transformación digital de Taiwán
 
 ### Construcción del ecosistema 5G
 
-Chunghwa Telecom fue una de las primeras adjudicatarias de licencias 5G en Taiwán y ha colaborado con socios industriales para desarrollar escenarios de aplicación 5G en manufactura inteligente, salud inteligente y ciudades inteligentes, impulsando la transformación digital de la industria taiwanesa.
+Chunghwa Telecom fue uno de los primeros adjudicatarios de las licencias 5G en Taiwán y colabora con socios industriales para desarrollar escenarios de aplicación 5G, tales como fabricación inteligente, medicina inteligente y ciudades inteligentes, impulsando la transformación digital de la industria taiwanesa.
 
-### IA y servicios en la nube
+### Servicios de IA y la nube
 
-A través de centros de datos en la nube y plataformas de IA construidos por la propia empresa, Chunghwa Telecom ofrece a clientes empresariales soluciones integrales de transformación digital. Su asistente de IA, “servicio al cliente inteligente”, y sus sistemas ERP en la nube se han convertido en herramientas importantes para la digitalización de las pequeñas y medianas empresas taiwanesas.
+A través de sus propios centros de datos en la nube y plataformas de IA, Chunghwa Telecom ofrece soluciones integrales de transformación digital a clientes corporativos. Su asistente de IA «Servicio al Cliente Inteligente» y su sistema ERP en la nube se han convertido en herramientas esenciales para la digitalización de las pequeñas y medianas empresas en Taiwán.
 
 ### Sistema de protección de ciberseguridad
 
-Chunghwa Telecom ha construido un sistema de protección de ciberseguridad que abarca desde el monitoreo de amenazas y las pruebas de penetración hasta la respuesta a incidentes, ofreciendo servicios de ciberseguridad a organismos gubernamentales y clientes empresariales. El crecimiento anual de 56% de sus servicios de ciberseguridad muestra la fuerte demanda de apoyo profesional en esta área por parte de las empresas taiwanesas durante su proceso de digitalización.
+La empresa ha establecido un sistema de protección de ciberseguridad que abarca desde el monitoreo de amenazas y pruebas de penetración hasta la respuesta ante incidentes, proporcionando servicios de seguridad a organismos gubernamentales y clientes corporativos. Sus servicios de ciberseguridad crecieron un 56% en el cuarto trimestre de 2024, lo que demuestra la fuerte demanda de apoyo profesional en seguridad por parte de las empresas taiwanesas durante su proceso de digitalización.
 
-## Responsabilidad social: reducir la brecha digital
+## Responsabilidad social: reduciendo la brecha digital
 
-### Construcción de banda ancha en zonas rurales y remotas
+### Construcción de banda ancha en zonas remotas
 
-Aunque los beneficios comerciales sean limitados, Chunghwa Telecom sigue invirtiendo en la construcción de banda ancha en zonas rurales y remotas, para asegurar que la brecha digital entre zonas urbanas y rurales no se amplíe. Este espíritu de “servicio universal” refleja el sentido de responsabilidad social heredado de su origen como empresa estatal.
+A pesar de que el beneficio comercial sea limitado, Chunghwa Telecom sigue invirtiendo en la construcción de redes de banda ancha en zonas rurales para asegurar que la brecha digital entre la ciudad y el campo no se amplíe. Este espíritu de «servicio universal» refleja su sentido de responsabilidad social derivado de sus orígenes como empresa estatal.
 
 ### Promoción de la educación digital
 
-A través de la plataforma “HiNet Digital Learning” y diversos cursos de alfabetización digital, Chunghwa Telecom ayuda a la ciudadanía a adaptarse a la era digital. En particular durante la pandemia de COVID-19, ofreció gratuitamente recursos de enseñanza en línea para apoyar las necesidades de educación a distancia en todo Taiwán.
+A través de la plataforma «HiNet Digital Learning» y diversos cursos de alfabetización digital, Chunghwa Telecom ayuda a la población a adaptarse a la era digital. Especialmente durante la pandemia de COVID-19, proporcionó recursos de enseñanza en línea de forma gratuita para apoyar la necesidad de educación a distancia en todo Taiwán.
 
-### Sostenibilidad ambiental
+### Desarrollo sostenible y medio ambiente
 
-Chunghwa Telecom se ha comprometido a alcanzar la neutralidad de carbono en 2030, invirtiendo en centros de datos verdes e instalaciones de energía renovable. El consumo eléctrico de sus miles de estaciones base en todo Taiwán es el principal objetivo de reducción de carbono. Como mayor operador de infraestructura de telecomunicaciones de Taiwán, sus prácticas ambientales tienen un efecto demostrativo para todo el sector.
+Chunghwa Telecom se ha comprometido a alcanzar las emisiones netas cero para 2045, invirtiendo en centros de datos ecológicos e instalaciones de energía renovable; el consumo eléctrico de sus miles de estaciones base en Taiwán es el principal objetivo para la reducción de carbono. Como el mayor operador de infraestructura de telecomunicaciones de Taiwán, sus prácticas ambientales sirven de modelo para toda la industria.
 
-## Desafíos
+## Desafíos actuales
 
 ### Declive de los negocios tradicionales
 
-Con la difusión del software de comunicación y los cambios en los estilos de vida, los negocios tradicionales de telefonía local y de larga distancia han retrocedido durante años consecutivos. En 2024, los ingresos por voz de la red fija ya habían caído a un porcentaje de un solo dígito dentro de los ingresos totales. Aunque todavía generan un flujo de caja mensual estable, esta tendencia difícilmente pueda revertirse.
+Con la popularización de las aplicaciones de mensajería y los cambios en los estilos de vida, los servicios tradicionales de telefonía fija y de larga distancia han disminuido año tras año. Aunque la telefonía fija sigue generando un flujo de caja estable cada mes, la tendencia a la baja es difícil de revertir.
 
-### Presión de inversión en 5G
+### Presión por la inversión en 5G
 
-La construcción de redes 5G requiere una gran inversión de capital, pero el modelo de negocios aún está en fase de exploración. Aunque existen pedidos para redes privadas empresariales 5G y aplicaciones de manufactura inteligente, en el mercado de consumo todavía no se ha consolidado una aplicación decisiva. Mantener la rentabilidad mientras se invierte en infraestructura es uno de los grandes desafíos de Chunghwa Telecom.
+La construcción de redes 5G requiere una enorme inversión de capital, pero el modelo de negocio aún se encuentra en fase de exploración. Aunque existen pedidos para redes privadas 5G corporativas y aplicaciones de fabricación inteligente, las «aplicaciones estrella» para el mercado de consumo aún no han madurado. El gran desafío para Chunghwa Telecom es cómo mantener la rentabilidad mientras invierte masivamente en infraestructura.
 
 ### Necesidad de transformación del talento
 
-El paso desde tecnologías tradicionales de telecomunicaciones hacia nuevos campos como IA, nube y ciberseguridad requiere una gran cantidad de talento con capacidades interdisciplinarias. Entre los aproximadamente 30.000 empleados de Chunghwa Telecom, muchas competencias centrales están vinculadas a la operación y mantenimiento de redes fijas o a las comunicaciones móviles. Cómo cubrir esas brechas mediante programas de capacitación y contratación externa es un desafío de recursos humanos de mediano y largo plazo.
+La transición de las tecnologías de telecomunicaciones tradicionales hacia nuevos campos como la IA, la nube y la ciberseguridad requiere una gran cantidad de talento con capacidades multidisciplinarias. De los aproximadamente 30.000 empleados de Chunghwa Telecom, muchos tienen como competencia principal el mantenimiento de redes fijas o la telefonía móvil; cómo cubrir esta brecha mediante programas de formación y contratación externa es un reto de recursos humanos a medio y largo plazo.
 
 ### Intensificación de la competencia
 
-La competencia que enfrenta Chunghwa Telecom ya no proviene únicamente de otras operadoras como Taiwan Mobile o Far EasTone Telecommunications. Los servicios en la nube de gigantes tecnológicos internacionales como Google y Amazon, así como los nuevos proveedores OTT, también están dividiendo el mercado de ingresos tradicionales por conectividad de Chunghwa Telecom. En el mercado de la nube, la escala y la inversión en investigación y desarrollo de estos proveedores extranjeros superan ampliamente a las de Chunghwa Telecom.
+La competencia que enfrenta Chunghwa Telecom ya no se limita a sus pares locales como Taiwan Mobile o Far EasTone; los servicios en la nube de gigantes tecnológicos internacionales como Google y Amazon, así como los nuevos operadores OTT, están disputando su tradicional cuota de ingresos por conectividad. En el mercado de la nube, la escala y la inversión en I+D de estos operadores extranjeros superan con creces a las de Chunghwa Telecom.
 
-## Perspectivas futuras
+## Perspectivas de futuro
 
-### Estrategia de prioridad a la IA
+### Estrategia de prioridad en IA
 
-Chunghwa Telecom anunció que en 2025 “activará el futuro con IA” y planea introducir tecnologías de IA en todos sus procesos de negocio. Desde el servicio al cliente y la operación y mantenimiento de redes hasta el desarrollo de nuevos productos, la IA se convertirá en el núcleo de la ventaja competitiva de la empresa.
+Chunghwa Telecom ha anunciado que en 2025 «impulsará el futuro mediante la IA», con planes para integrar tecnología de inteligencia artificial en todos sus procesos de negocio. Desde el servicio al cliente y el mantenimiento de redes hasta el desarrollo de nuevos productos, la IA se convertirá en el núcleo de su ventaja competitiva.
 
 ### Ecosistema, internacionalización y sostenibilidad
 
-Otra dirección de Chunghwa Telecom es la estrategia de “plataforma abierta”: mediante API, permitirá que más empresas desarrollen servicios innovadores sobre su infraestructura, transformándose de una operadora de telecomunicaciones aislada en un nodo central de una plataforma ecosistémica. En el mercado internacional, la empresa planea exportar al Sudeste Asiático la experiencia de transformación digital acumulada en Taiwán y convertirse en un proveedor regional de servicios ICT. La sostenibilidad también ha sido incorporada como objetivo central: además del compromiso de neutralidad de carbono, la compañía impulsa la inclusión digital para asegurar que los grupos vulnerables no queden excluidos de la ola de digitalización.
+Otro eje de Chunghwa Telecom es su estrategia de «plataforma abierta»: permitir que más operadores desarrollen servicios innovadores basados en su infraestructura mediante APIs, transformándose de un operador aislado en el nodo central de un ecosistema. En cuanto al mercado internacional, la empresa planea exportar la experiencia acumulada en transformación digital hacia el sudeste asiático para convertirse en un proveedor regional de servicios TIC. La sostenibilidad también es un objetivo central: además del compromiso de emisiones netas cero, la empresa promueve la inclusión digital para asegurar que los grupos vulnerables no queden excluidos de la ola de la digitalización.
 
-La historia de Chunghwa Telecom es una síntesis de tres décadas en las que la industria taiwanesa de comunicaciones pasó del monopolio a la competencia y luego a la transformación. Desde la fibra óptica en zonas rurales y remotas hasta la salud inteligente 5G, el próximo paso de esta empresa también influirá en la dirección general de la infraestructura digital de Taiwán.
+La historia de Chunghwa Telecom es el reflejo de los treinta años de evolución de la industria de las comunicaciones en Taiwán: del monopolio a la competencia y, finalmente, hacia la transformación. Desde la fibra óptica en zonas remotas hasta la medicina inteligente 5G, el siguiente paso de esta empresa también marcará el rumbo de toda la infraestructura digital de Taiwán.
 
 ---
 
+**Lectura adicional**:
+
+- [Aduanas de Taiwán y EZ WAY](/es/lifestyle/ezway) — Otro caso de gobernanza donde el Estado no posee la mayoría de las acciones pero la operación real recae en el sector privado: la red comercial de la Administración de Aduanas, con una participación del Ministerio de Finanzas del 36,11%.
+
 ## Referencias
 
-[^1]: [Museo Digital de Telecomunicaciones — Historia del desarrollo de las telecomunicaciones en Taiwán](https://telecom.nstm.gov.tw/Development) — Proceso desde la creación de la Administración de Telecomunicaciones de Taiwán (1949) hasta la reestructuración de Chunghwa Telecom
+[^1]: [Museo Digital de Telecomunicaciones — Historia del desarrollo de las telecomunicaciones en Taiwán](https://telecom.nstm.gov.tw/Development) — Desde la fundación de la Administración de Telecomunicaciones de Taiwán (1949) hasta la reestructuración de Chunghwa Telecom.
 
-[^2]: [Wikipedia — Chunghwa Telecom](https://zh.wikipedia.org/zh-tw/%E4%B8%AD%E8%8F%AF%E9%9B%BB%E4%BF%A1) — Cronología de la privatización, estructura accionaria e historia de la empresa
+[^2]: [Wikipedia — Chunghwa Telecom](https://zh.wikipedia.org/zh-tw/%E4%B8%AD%E8%8F%AF%E9%9B%BB%E4%BF%A1) — Cronología de la privatización, estructura accionarial e historia de la empresa.
 
-[^3]: [Chunghwa Telecom — Acerca de Chunghwa](https://www.cht.com.tw/zh-tw/home/cht/about-cht/introduction/about-cht) — Misión de la empresa, alcance de sus negocios y hitos de desarrollo
+[^3]: [Chunghwa Telecom — Acerca de Chunghwa](https://www.cht.com.tw/zh-tw/home/cht/about-cht/introduction/about-cht) — Propósito de la fundación, alcance del negocio y hitos de desarrollo.
 
-[^4]: [Chunghwa Telecom — Informe de resultados operativos del cuarto trimestre de 2024](https://www.cht.com.tw/) — Desempeño financiero y datos operativos de 2024
+[^4]: [Chunghwa Telecom — Resultados operativos del cuarto trimestre de 2024](https://www.cht.com.tw/zh-tw/home/cht/messages/2025/0123-1350) — Ingresos anuales, tasa de crecimiento de negocios en el cuarto trimestre y número de clientes de banda ancha.
 
-[^5]: [Chunghwa Telecom — Principales accionistas](https://www.cht.com.tw/zh-tw/home/cht/investors/shareholder-services/shareholder) — Estado actual de la proporción de participación del gobierno (Ministerio de Finanzas, National Development Fund)
+[^5]: [Chunghwa Telecom — Principales accionistas](https://www.cht.com.tw/zh-tw/home/cht/investors/shareholder-services/shareholder) — Participación del Ministerio de Transporte del 35,29% (Registro de accionistas al 11 de julio de 2026).
+
+[^6]: [Informe anual de Chunghwa Telecom 2024](https://www.cht.com.tw/home/cht/-/media/web/pdf/investors/annual-report/2024/2024_annual-report_cn.pdf?sc_lang=zh-tw) — Número de usuarios de telefonía fija y banda ancha móvil, y cuota de mercado.
+
+[^7]: [Investigación y Estudios del Gobierno de la Ciudad de Taoyuan (PDF)](https://ws.tycg.gov.tw/Download.ashx?n=MDEu5bCB6Z2i6Iez56ys6LKz56ugLnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvMTExL3JlbGZpbGUvMTQ2MjcvMTA2NjgxNS9mZWYwMDBjYi0zOTIyLTQwZWQtYmM1Ny01ZGM2NTNjZTA0MzcucGRm) — Fundación de la Administración de Telecomunicaciones de Taiwán en 1949, dependiente de la Dirección General de Telecomunicaciones del Ministerio de Transporte.

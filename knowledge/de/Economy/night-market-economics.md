@@ -89,7 +89,7 @@ Die Geschichte der taiwanischen Nachtmärkte reicht 200 Jahre zurück. Damals wa
 
 Diese DNA der „mobilen Gastronomie“ ist bis heute in der Nachtmarktkultur verankert.
 
-Im Jahr 1963 zog die Feng Chia Universität von Beitun nach Xitun um und brachte 20.000 Studenten mit. An der Wenhua Road entstanden erste Essensstände, die sich schrittweise zum heute größten Nachtmarkt Taiwans entwickelten.
+Im August 1962 leitete die Hochschule für Ingenieurwesen und Wirtschaft Feng Chia, die heutige Feng Chia University, ihren Umzug von Beitun nach Xitun in Taichung ein. Am 19. Februar 1963 begann der Unterricht am neuen Standort an der Wenhua Road.[^15] Die Studierenden lockten Essensstände an die Straße, und daraus entwickelte sich nach und nach Taiwans heute größter Nachtmarkt.
 
 Dies war kein Zufall. Der Aufstieg von Nachtmärkten ist stets mit „Menschenströmen“ verbunden: Tempel (Gläubige), Universitäten (Studenten), Verkehrsknotenpunkte (Reisende) oder Wohngebiete (Anwohner).
 
@@ -228,3 +228,5 @@ Die folgenden Open-Government-Daten ermöglichen es Ihnen, die Argumente dieses 
 [^13]: [ETtoday Real Estate Cloud: Liuhe-Nachtmarkt von 175 auf 11 Stände und zurück zur vollen Belegung](https://house.ettoday.net/news/3106297) — Ein Interview vom Januar 2026 mit dem Generalsekretär des Liuhe-Nachtmarkts über die Veränderung der Standanzahl und Kundenstruktur vor und nach der Pandemie.
 
 [^14]: [Central News Agency: Anzahl der Verkaufsstände auf historischem Tiefstand](https://www.cna.com.tw/news/afe/202406010093.aspx) — Ein Bericht vom Juni 2024 basierend auf den Daten des Statistikamtes: Ende Juni 2023 gab es 233.000 Stände, ein Rückgang von 23,95 % gegenüber Ende August 2018; die Zahlen zum Rückgang um 74.000 Stände und 118.000 Beschäftigte finden sich in der [Pressemitteilung des Statistikamtes](https://srda.sinica.edu.tw/file/c57753aa-5b13-4984-bb8c-b158ac05b7c0).
+
+[^15]: [Feng Chia University: Gründungsgeschichte](https://s3.ap-southeast-1.amazonaws.com/web-content.fcu.edu.tw/wp-content/uploads/sites/91/2021/05/14150358/%E4%B8%80%E8%87%B4%E6%80%A7%E8%A6%8F%E5%AE%9A.pdf#page=85) — Dokumentiert den Beginn des Umzugs nach Xitun im August 1962. [Feng Chia University Archives: Rückblick auf die Hochschuljubiläen](https://fcuarchives.blogspot.com/2007/12/blog-post_8078.html) Dokumentiert den Unterrichtsbeginn in Xitun am 19. Februar 1963.

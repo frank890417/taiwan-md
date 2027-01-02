@@ -1,7 +1,7 @@
 ---
 title: 'reports/ INDEX — auto-generated'
 description: '頂層 *.md 按 9 type bucket × 月份 雙軸索引 + 子目錄 status summary'
-last_generated: 2027-01-01 06:07
+last_generated: 2027-01-02 06:07
 generator: scripts/tools/generate-reports-index.py
 ssot: reports/reports-archival-audit-2026-05-27.md §4 Layer 3
 type: auto-index
@@ -12,13 +12,13 @@ type: auto-index
 > **本 file 由 `scripts/tools/generate-reports-index.py` 完全 overwrite**。
 > 不要人工編輯（會被下一次 cron 覆蓋）。
 >
-> Last generated: **2027-01-01 06:07** · 頂層 \*.md 共 **385** files · SSOT: [reports-archival-audit-2026-05-27.md §4 Layer 3](reports-archival-audit-2026-05-27.md)
+> Last generated: **2027-01-02 06:07** · 頂層 \*.md 共 **386** files · SSOT: [reports-archival-audit-2026-05-27.md §4 Layer 3](reports-archival-audit-2026-05-27.md)
 
 ## 📦 子目錄 status
 
 | Subdir                           | Files | Size     | 用途                                                 |
 | -------------------------------- | ----: | -------- | ---------------------------------------------------- |
-| `research/`                      |  2302 | 75.4 MB  | REWRITE-PIPELINE Stage 1 canonical (year-month 分槽) |
+| `research/`                      |  2308 | 75.6 MB  | REWRITE-PIPELINE Stage 1 canonical (year-month 分槽) |
 | `staging/`                       |   283 | 4.6 MB   | —                                                    |
 | `assets/`                        |   187 | 16.0 MB  | —                                                    |
 | `evaluation/`                    |   173 | 4.9 MB   | —                                                    |
@@ -51,6 +51,7 @@ type: auto-index
 | `share-copy-ux-2026-12-10/`      |     7 | 268.9 KB | —                                                    |
 | `term-og-shots/`                 |     7 | 1.4 MB   | —                                                    |
 | `maintainer-2026-12-29/`         |     6 | 103.6 KB | —                                                    |
+| `maintainer-2027-01-01/`         |     6 | 104.2 KB | —                                                    |
 | `babel-jobs/`                    |     5 | 246.4 KB | —                                                    |
 | `babel-patches/`                 |     5 | 3.4 MB   | —                                                    |
 | `ios-terminology-shots/`         |     5 | 2.8 MB   | —                                                    |
@@ -62,12 +63,12 @@ type: auto-index
 | `og-tile-share-2026-12-06/`      |     4 | 431.1 KB | —                                                    |
 | `terminology-trends/`            |     4 | 45.0 KB  | —                                                    |
 | `taiwantoday-archive/`           |     3 | 37.8 KB  | —                                                    |
-| `404-monitor/`                   |     2 | 222.0 KB | —                                                    |
+| `404-monitor/`                   |     2 | 218.9 KB | —                                                    |
 | `article-staging/`               |     2 | 104.9 KB | —                                                    |
 | `audit/`                         |     2 | 50.6 KB  | —                                                    |
 | `fork-census/`                   |     2 | 40.1 KB  | —                                                    |
 | `harvest/`                       |     2 | 14.3 KB  | Harvest engine 紀錄                                  |
-| `newsroom/`                      |     2 | 199.9 KB | —                                                    |
+| `newsroom/`                      |     2 | 200.8 KB | —                                                    |
 | `orphan-rescue/`                 |     1 | 52.5 KB  | —                                                    |
 | `visual/`                        |     1 | 5.7 KB   | Visual smoke test 基線 (partial gitignored)          |
 
@@ -292,8 +293,9 @@ type: auto-index
 - `2026-04-12` [NMTH-overseas-semiont-analysis-2026-04-12](NMTH-overseas-semiont-analysis-2026-04-12.md)
 - `2026-04-11` [TFT-semiont-analysis-2026-04-11](TFT-semiont-analysis-2026-04-11.md)
 
-### ops (195)
+### ops (196)
 
+- `2027-01-01` [incremental-shadow-arfr-2027-01-01](incremental-shadow-arfr-2027-01-01.md) — 影子增量建置：ar／fr 六頁沿用舊檔的成因假說
 - `2026-12-31` [source-grade-unlisted-pbs-2026-12-31](source-grade-unlisted-pbs-2026-12-31.md)
 - `2026-12-31` [terminology-reading-expansion-2026-12-31](terminology-reading-expansion-2026-12-31.md)
 - `2026-12-30` [design-professional-citation-score-2026-12-30](design-professional-citation-score-2026-12-30.md) — Design: 專業引用分（來源信任等級加權）
@@ -498,6 +500,11 @@ type: auto-index
   - `????` [README](README.md)
   - `????` [impact-2026-data-sources](impact-2026-data-sources.md)
   - `????` [punct-cleanup-dispatch-prompts](punct-cleanup-dispatch-prompts.md)
+
+### 2027-01 (1 files)
+
+- Type breakdown: ops: 1
+  - `2027-01-01` [incremental-shadow-arfr-2027-01-01](incremental-shadow-arfr-2027-01-01.md)
 
 ### 2026-12 (49 files)
 

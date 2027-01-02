@@ -19,27 +19,20 @@ lastHumanReview: false
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'Culture/鹽水蜂炮.md'
-sourceCommitSha: 'e70aa70f00'
-sourceContentHash: 'sha256:2cedbbfcbfc952b5'
-sourceBodyHash: 'sha256:d7c1a96e25224b11'
-translatedAt: '2026-12-16T19:10:33.007591+00:00'
+sourceCommitSha: '7b3a1fbbb0'
+sourceContentHash: 'sha256:4cdac70013059ed5'
+sourceBodyHash: 'sha256:8abfc1f6218a0351'
+translatedAt: '2027-01-02T05:10:35.883746+00:00'
+patchedBy: 'ollama:gemma4:26b'
 ---
 
-[Bild: Yanshi Fengpao entfaltet sich in der Nacht vor den Menschen; im Vordergrund sind Teilnehmer mit Schutzausrüstung zu sehen. Eingebettet in die Markdown-Datei]
+> **30-Sekunden-Überblick:** Das Yanshui Bee Firework Festival verbindet den Kult um den Gott Guandi, die Handwerkskunst der „Kanonenstadt“ und die Laternenfest-Prozession auf einer einzigen Straße. Die allgemein anerkannte Legende über die Abwehr von Epidemien ist nur eine Ebene davon; das heutige Fest muss sich zudem mit der Weitergabe der Tradition der Kanonenstadt, der Kommerzialisierung, der Sicherheit bei Massenansammlungen und der Luftverschmutzung auseinandersetzen. Es ist daher weder ein reines Feuerwerk noch ein antikes Ritual, das unverändert bewahrt werden darf.
 
-_Bild: Die Szene von Yanshi Fengpao. Bildquelle: Festaktivitätsseite des Bezirksamt Yanshi, Stadt Tainan, aus offiziellen Aktivitätsmaterialien[^5]._
+Im Jahr 1885 bestand die Krise in den lokalen Legenden von Yanshui nicht aus einer Feuerwerksshow, sondern aus der Angst vor Cholera und lang anhaltenden Epidemien. Am 27. Juni 2008 wurde das Yanshui Bee Firework Festival vom Bureau of Cultural Heritage des Kulturministeriums als Brauchtum registriert. Auch heute noch wird in den Straßen von Yanshui rund um das Laternenfest die „Kanonenstadt“ vor die Sänfte des Gottes geschoben, woraufhin tausende Raketen gleichzeitig in den Himmel schießen. [^1] [^2]
 
-[Bild: Sicherheitsaufklärung und Schutzausrüstung der Kanonenstadt von Yanshi Fengpao. Eingebettet in die Markdown-Datei]
+Dieses Szenario lässt sich leicht als ein Meer aus orange-rotem Licht fotografieren: Menschenmengen tragen Schutzhelme, Träger schieben die Sänfte in das Feuerwerk hinein, und die Raketen schießen aus der Kanonenstadt aus allen Richtungen hervor. Doch das wirklich Besondere am Yanshui Bee Firework Festival liegt genau darin, dass es nicht einfach nur ein „Feuerwerk zum Anschauen“ ist. Für die Menschen in Yanshui ist die Kanonenstadt eine Opfergabe für Guandiye; die Explosionen sind Teil des Rituals und die Straßen dienen als Ort der Wiedervereinigung der lokalen Gemeinschaft.
 
-_Bild: Die Kanonenstadt und die Schutzausrüstung. Bildquelle: Offizielle Festveranstaltungsdokumente des Bezirksamts Yanshi, Stadt Tainan._
-
-> **30-Sekunden-Zusammenfassung:** Yanshi Fengpao verknüpft die Verehrung des Guan Di, die Kanonenbaukunst und den Umzug zum Laternenfest an einer einzigen Straße. Die allgemein anerkannte Ursprungsgeschichte der Seuchenabwehr ist nur eine Schicht; heute steht das Fengpao vor Herausforderungen wie der Weitergabe der Kanonenherstellung, der Kommerzialisierung, der kollektiven Sicherheit und der Luftverschmutzung; es ist daher weder reines Feuerwerk noch ein alter Ritus, der unverändert erhalten werden kann.
-
-Im Jahr 1885 war die lokale Legende von Yanshi kein Feuerwerksvorfall, sondern die Angst, die durch Cholera und anhaltende Epidemien hinterlassen wurde. Am 27. Juni 2008 wurde Yanshi Fengpao vom Kulturministerium als Volksbrauchtum registriert. Bis heute wird in den Straßen von Yanshi rund um das Laternenfest die Kanonenstadt vor dem heiligen Wagen platziert, wobei Tausende von Raketen gleichzeitig abgefeuert werden. [^1] [^2]
-
-Dieses Bild lässt sich leicht als orangeroter Schein einfangen: Menschen tragen Schutzhelme, Träger schieben den heiligen Wagen durch das Feuer, und die Fengpao schießen aus allen Richtungen der Holzkonstruktion. Was Yanshi Fengpao jedoch wirklich besonders macht, ist gerade, dass es nicht „für Zuschauer gedacht“ ist. Für die Bewohner von Yanshi ist die Kanonenstadt ein Opfer für Guan Di; die Explosion ist Teil des Rituals, und die Straße ist der Ort, an dem sich die lokale Gemeinschaft neu versammelt.
-
-> **Das Paradoxon von Yanshi Fengpao: Die Touristen sehen das Feuerwerk; die Einwohner bewahren die Regeln.**
+> **Das kontraintuitivste am Yanshui Bee Firework Festival: Touristen sehen die Feuerkraft, während die Bewohner die Regeln bewahren.**
 
 ## Die Kanonenstadt ist kein Feuerwerksgestell, sondern ein temporäres Handwerksprojekt
 
@@ -81,21 +74,17 @@ Daher ist nicht nur der Beobachtungsort das Problem. Wer die Kanonenstadt berüh
 
 Wenn man die Träger nur als „mutige Menschen“ bezeichnet, geht man etwas Wichtiges verloren: Sie treten nicht auf, um dem Publikum zu beweisen, dass sie keine Angst haben; sie übernehmen eine Rolle zwischen dem heiligen Wagen und der lokalen Gemeinschaft. Die gesamte Ausrüstung ist sowohl Schutzausrüstung als auch die äußere Erscheinung des Rituals.
 
-## Wenn lokale Glaubensvorstellungen zu Großveranstaltungen werden: Wer sorgt dafür, dass es weitergeht?
+## Wenn lokale Glaubenspraktiken zu Großveranstaltungen werden: Wer trägt die Verantwortung für ihre Fortführung?
 
-Yanshi Fengpao wurde um 2000 zu einer großen Touristenattraktion ausgebaut und erhielt dadurch eine größere Sichtbarkeit. Der Grund für die Kulturerbe-Registrierung betont jedoch seine Lokalität, die regelmäßige Durchführung und die Verankerung im Leben der Bewohner. Diese beiden Beschreibungen stehen nicht notwendigerweise im Widerspruch zueinander, aber sie lenken das Ereignis in verschiedene Richtungen: Der Tourismus benötigt einen spektakulären Höhepunkt; das lokale Ritual erfordert eine respektierte Ordnung. [^1]
+Um das Jahr 2000 herum wurde Yanshui Fengpao als große Tourismusattraktion gefördert und erlangte dadurch eine weitaus größere Sichtbarkeit. Die Begründung für die Registrierung als Kulturerbe betont hingegen dessen lokale Verwurzelung, die regelmäßige Durchführung und die tiefe Integration in das Leben der Bewohner. Diese beiden Beschreibungen stehen nicht zwangsläufig im Widerspruch zueinander, lenken die Veranstaltung jedoch in unterschiedliche Richtungen: Der Tourismus benötigt spektakuläre Höhepunkte, während lokale Rituale auf eine respektierte Ordnung angewiesen sind. [^1]
 
-Die öffentliche Sicherheit ist daher keine Fußnote am Ende des Artikels. Die Leitlinien der Stadt Tainan verlangen von den Bezirksämtern Yanshi, dass sie 30 Tage vor der Veranstaltung die Genehmigung bei den zuständigen Behörden gemäß den Vorschriften für die Sicherheitsverwaltung großer Menschenansammlungen beantragen. Dies bedeutet, dass das heutige Fengpao gleichzeitig Gott, Bewohner, Touristen, Feuerwehr und Verwaltungsbeamte berücksichtigen muss. [^4]
+Die öffentliche Sicherheit ist daher keine bloße Randnotiz am Ende eines Artikels. Die Leitlinien der Stadtverwaltung von Tainan schreiben vor, dass das Bezirksamt von Yanshui das Wu-Miao-Tempelmanagement dazu anhalten muss, 30 Tage vor der Veranstaltung die Genehmigung bei den zuständigen Behörden gemäß den Sicherheitsvorschriften für Großveranstaltungen mit Menschenansammlungen zu beantragen. Dies bedeutet, dass das heutige Fengpao gleichzeitig den Anforderungen von Gottheiten, Bewohnern, Touristen, der Feuerwehr, dem Verkehr und der Verwaltung gerecht werden muss. [^4]
 
-Auch die ökologischen Kosten dürfen nicht durch das orangefarbene Feuerlicht verdeckt werden. Ein Forschungsprotokoll der National Yang-Ming University dokumentiert, dass in bestimmten Perioden des Fengpao der durchschnittliche Tagesstaubgehalt 5 Stunden lang bei 443,9 μg/m³ und polyzyklische aromatische Kohlenwasserstoffe (PAK) bei 33,9 ng/m³ lag. Die Gesamtstaubexposition von Teilnehmern über 3,5 Stunden betrug 2865,9 μg/m³. Dies sind spezifische Daten aus dieser Studie und sollten nicht direkt auf die Gesundheitsergebnisse aller Jahre oder aller Menschen geschlossen werden, aber sie zeigen, dass „Stimulation“ auch Exposition bedeutet. [^6]
+Auch die ökologischen Kosten dürfen nicht vom orangefarbenen Feuerglanz verdeckt werden. Eine Zusammenfassung einer Studie der National Yang Ming Chiao Tung University hält fest, dass während spezifischer Fengpao-Zeiträume die durchschnittliche Gesamtschwebestaubkonzentration am Boden über einen Zeitraum von 5 Stunden bei 443,9 μg/m³ lag, wobei die Konzentration an polyzyklischen aromatischen Kohlenwasserstoffen 33,9 ng/m³ betrug. Die Gesamtexposition gegenüber Schwebestaub für Teilnehmer betrug über einen Zeitraum von 3,5 Stunden 2865,9 μg/m³. Dies sind spezifische Zeiträume und Stichproben der Studie; man sollte daraus keine direkten Rückschlüsse auf die gesundheitlichen Folgen für alle Jahre oder alle Personen ziehen, aber es reicht aus, um zu verdeutlichen, dass „Reizung“ gleichzeitig auch „Exposition“ bedeutet. [^6]
 
-Eine andere Studie der National Cheng Kung University analysierte die Zusammensetzung der durch Fengpao freigesetzten Luftschadstoffe und identifizierte Kaliumionen, Magnesiumionen und Nitrat als Nachverfolgungskomponenten; es wurde beobachtet, dass die Konzentration von Schwebstoffen während des Fengpao etwa doppelt so hoch war wie normal. Berichte früherer Umweltüberwachungen zeigten ebenfalls, dass der Spitzenwert der Schwebstoffe während der Fengpao-Abgabe weit über dem Tagesdurchschnitt lag. [^7] [^8]
+Eine weitere Studie der National Cheng Kung University analysierte die Zusammensetzung der Luftschadstoffe, die beim Fengpao freigesetzt werden, und wies darauf hin, dass Kalium-, Magnesium- und Nitrat-Ionen als Tracer-Komponenten dienen können. Zudem wurde beobachtet, dass die Konzentration von Feinstaub während des Fengpao etwa doppelt so hoch war wie üblicherweise. Auch frühere Monitoring-Berichte des Umweltministeriums wiesen darauf hin, dass die stündlichen Spitzenwerte der Feinstaubkonzentration während der Hochphase des Fengpao weit über dem täglichen Hintergrundwert lagen. [^7] [^8]
 
-📝 Notiz des Kurators: **Die Bewahrung eines Brauchtums ist keine Rechtfertigung für Risiken, sondern die Fähigkeit, zu entscheiden, wie man es weiterführt, nachdem man die Kosten kennt.**
-
-[Bild: Die Hauptkanonenstadt von Yanshi Fengpao bei Nacht. Eingebettet in die Markdown-Datei]
-
-_Bild: Szene der Abgabe der Hauptkanonenstadt. Bildquelle: Offizielle Dokumente des Bezirksamtes Tainan für Yanshi Fengpao._
+📝 Kuratorische Notiz: **Die Bewahrung von Volksbräuchen bedeutet nicht, Risiken zu rechtfertigen, sondern Menschen die Fähigkeit zu geben, nach Kenntnis der Kosten selbst zu entscheiden, wie sie diese Tradition fortführen wollen.**
 
 ## Was die Menschen von Yanshi bewahren wollen, ist vielleicht mehr als nur eine Nacht
 

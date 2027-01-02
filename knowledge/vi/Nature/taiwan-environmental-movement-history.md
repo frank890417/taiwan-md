@@ -1,16 +1,16 @@
 ---
 title: 'Lịch sử phong trào môi trường tại Đài Loan'
-description: 'Năm 1982, sinh viên Đại học Quốc gia Đài Loan phản đối việc DuPont xây dựng nhà máy tại Lộc Cảng đã mở đầu cho phong trào môi trường tại Đài Loan; năm 1986, sự kiện hàu xanh làm lộ ra tình trạng ô nhiễm kim loại nặng tại vùng biển ven Tainan; năm 1987, Liên minh Bảo vệ Môi trường được thành lập; năm 1988, cuộc tuần hành "Tôi yêu Đài Loan - Chống hạt nhân" đã thu hút hàng vạn người tham gia. Năm 2000, sự cố tràn dầu từ tàu chở hàng Amas đã gây thiệt hại nặng nề cho vùng biển Kenting; năm 2018, chính phủ thực hiện lệnh hạn chế nhựa, và từ năm 2021, các chuỗi cửa hàng đồ uống bắt đầu cấm sử dụng ống hút nhựa. Vùng biển Đài Loan có 32 loài cá voi và động vật thân mềm, mỗi năm các khu vực ven biển thu gom khoảng 14.000 tấn rác thải; từ đó phong trào đã chuyển dịch từ mô hình đấu tranh sang vận động chính sách và giám sát.'
+description: 'Phong trào môi trường Đài Loan khởi nguồn từ cuộc phản đối nhà máy DuPont năm 1986, phát triển qua các giai đoạn phản hạt nhân, chống ô nhiễm không khí và bảo vệ đại dương, chuyển dịch từ đấu tranh sang vận động chính sách.'
 date: 2026-03-20
 category: 'Nature'
 tags:
   [
-    'Phong trào môi trường',
-    'Bảo vệ môi trường',
-    'Phong trào xã hội',
-    'Phong trào chống hạt nhân',
-    'Ô nhiễm không khí',
-    'Bảo tồn biển',
+    'phong trào môi trường',
+    'bảo vệ môi trường',
+    'phong trào xã hội',
+    'phong trào phản hạt nhân',
+    'ô nhiễm không khí',
+    'bảo tồn biển',
   ]
 subcategory: '保育與環境'
 author: 'Taiwan.md Contributors'
@@ -24,104 +24,104 @@ imageSource: 'https://commons.wikimedia.org/wiki/File:1995.9.3_%E5%85%A8%E5%9C%8
 readingTime: 12
 curation: 'incubating'
 translatedFrom: 'Nature/台灣環境運動史.md'
-sourceCommitSha: '66d82982de'
-sourceContentHash: 'sha256:cbbf72d4561854f5'
-sourceBodyHash: 'sha256:3fd7536d13ffa312'
-translatedAt: '2026-12-17T03:23:56.338208+00:00'
+sourceCommitSha: 'b3a481b613'
+sourceContentHash: 'sha256:616741013932a44f'
+sourceBodyHash: 'sha256:f615881e263c78f9'
+translatedAt: '2027-01-01T18:16:06+08:00'
+translatedBy: 'ollama:gemma4:26b'
 ---
 
-# Lịch sử phong trào môi trường Đài Loan
+# Lịch sử phong trào môi trường tại Đài Loan
 
-Phong trào môi trường Đài Loan phát triển song hành với quá trình dân chủ hóa, bắt đầu từ các cuộc đấu tranh chống ô nhiễm đầu những năm 1980, dần hình thành mạng lưới hành động bảo vệ môi trường đa dạng. Những phong trào này không chỉ đơn thuần là bảo vệ môi trường, mà còn phản ánh sự suy nghĩ sâu sắc của xã hội Đài Loan về mô hình phát triển, chất lượng cuộc sống và công lý thế hệ.
+Phong trào môi trường tại Đài Loan phát triển song hành cùng tiến trình dân chủ hóa, bắt đầu từ các cuộc đấu tranh chống ô nhiễm vào đầu những năm 1980, dần dần hình thành nên một mạng lưới hành động bảo vệ môi trường đa dạng. Những phong trào này không chỉ đơn thuần là bảo vệ môi trường, mà còn phản ánh những suy tư sâu sắc của xã hội Đài Loan về mô hình phát triển, chất lượng cuộc sống và công bằng giữa các thế hệ.
 
-## Giai đoạn nảy mầm: Cuộc đấu tranh chống ô nhiễm (những năm 1980–1990)
+## Giai đoạn manh nha: Đấu tranh chống ô nhiễm (Thập niên 1980-1990)
 
-Điểm khởi đầu của phong trào môi trường Đài Loan có thể truy nguyên về những năm 1980 qua một vài sự kiện ô nhiễm nghiêm trọng. Năm 1982, sinh viên Đại học Đài Loan tại Lộc Cảng phản đối DuPont thiết lập nhà máy, trở thành biểu tượng sớm của phong trào môi trường. Tiếp theo là cuộc đấu tranh Hậu Kế–Ngũ Khinh, cuộc vận động chống đập nước Mỹ Nung, tất cả đều thể hiện phản ứng trực tiếp của dân chúng trước ô nhiễm công nghiệp nặng.
+Điểm khởi đầu của phong trào môi trường Đài Loan có thể truy nguyên từ một số sự kiện ô nhiễm nghiêm trọng trong thập niên 1980. Năm 1985, tập đoàn DuPont của Mỹ đã nộp đơn xin Bộ Kinh tế cho phép xây dựng nhà máy tại Lộc Cảng (Lukang), dẫn đến việc Hội tự cứu cư dân Lộc Cảng phát động "Phong trào phản đối DuPont" vào năm 1986, trở thành biểu tượng thời kỳ đầu của phong trào môi trường. Tiếp sau đó là các cuộc đấu tranh chống khí hóa lỏng tại Hậu Kính (Houjin) và phong trào phản đối đập thủy điện tại Mỹ Nông (Meinong), tất cả đều thể hiện sự phản kháng trực tiếp của người dân trước ô nhiễm từ công nghiệp nặng.
 
-Phong trào môi trường giai đoạn này mang đậm màu sắc «phản đối phát triển». Dân chúng đối mặt với những đe dọa sức khỏe trực tiếp: ô nhiễm không khí, suy thoái chất lượng nước, ô nhiễm kim loại nặng trong đất. Sự kiện Hàu Xanh năm 1986 bóc phơi vấn đề ô nhiễm kim loại nặng ven biển Đài Nam, gây chú ý toàn quốc. Lúc bấy giờ Đài Loan đang ở giai đoạn cất cánh kinh tế, tư duy «phát triển kinh tế trước, bảo vệ môi trường sau» chủ đạo quyết định chính sách, các cuộc đấu tranh môi trường thường bị xem là cản trở tiến bộ.
+Phong trào môi trường trong giai đoạn này mang đậm màu sắc "phản phát triển". Người dân phải đối mặt với những mối đe dọa trực tiếp đến sức khỏe: ô nhiễm không khí, suy thoái chất lượng nước và ô nhiễm kim loại nặng trong đất. Sự kiện "hàu xanh" năm 1986 đã phơi bày tình trạng ô nhiễm chất thải kim loại và hóa chất tại cửa sông Nhị Nhân (Erren), khiến các vùng nuôi hàu gần Già Địch (Jiadé) ở Cao Hùng bị thiệt hại nặng nề, thu hút sự chú ý của toàn quốc. Vào thời điểm đó, Đài Loan đang trong giai đoạn kinh tế cất cánh, tư duy "ưu tiên phát triển kinh tế, sau mới bảo vệ môi trường" đã chi phối việc hoạch định chính sách, khiến các cuộc đấu tranh môi trường thường bị xem là rào cản đối với sự tiến bộ.
 
-Liên minh Bảo vệ Môi trường thành lập năm 1987, trở thành tổ chức môi trường đầu tiên có quy mô toàn quốc tại Đài Loan. Triết lý sáng lập là «Dành cho con cháu một Đài Loan sạch đẹp», phản ánh sự suy ngẫm của xã hội lúc bấy giờ về cái giá của sự phát triển.
+Liên minh Bảo vệ Môi trường (Environmental Protection Union) được thành lập vào năm 1987, trở thành tổ chức bảo vệ môi trường quy mô toàn quốc đầu tiên tại Đài Loan. Sự ra đời của tổ chức này phản ánh sự thức tỉnh của xã hội về cái giá phải trả cho sự phát triển.
 
-## Đường chiến liên tục của phong trào phản hạt nhân
+## Chiến tuyến bền bỉ của phong trào phản hạt nhân
 
-Phong trào phản hạt nhân Đài Loan khởi đầu từ thập niên 1980, trải qua hơn ba thập kỷ vẫn đang diễn ra. Sau thảm họa Chernobyl năm 1985, làn sóng phản hạt nhân tại Đài Loan dâng cao. "Đại diễu hành Yêu Đài Loan, Phản hạt nhân" năm 1988 thu hút hàng vạn người, trở thành cột mốc quan trọng trong lịch sử phong trào môi trường Đài Loan.
+Phong trào phản hạt nhân tại Đài Loan bắt đầu từ những năm 1980 và vẫn tiếp diễn suốt hơn ba thập kỷ qua. Sau thảm họa hạt nhân Chernobyl năm 1986, làn sóng phản đối hạt nhân tại Đài Loan càng trở nên mạnh mẽ. Ngày 24 tháng 4 năm 1988, các nhóm phản hạt nhân lần đầu tiên tổ chức cuộc tuần hành phản hạt nhân quy mô toàn quốc tại Đài Bắc với khoảng 2.000 người tham gia, trở thành một cột mốc quan trọng trong lịch sử phong trào môi trường Đài Loan.
 
-Tranh议 Nhà máy Hạt nhân số 4 (Hạt nhân 4) thành chiến trường cốt lõi. Từ khi khai công 1999, phong tỏa 2014, đến trưng cầu dân ý khởi động lại 2021, vấn đề Hạt nhân 4 kéo dài qua nhiều chính quyền, nhiều thế hệ. Năm 2000, chính quyền Trần Thủy Biên tuyên bố dừng xây Hạt nhân 4, nhưng dưới áp lực Viện Lập pháp và đảng đối lập buộc phải tiếp tục. Năm 2014, chính quyền Mã Anh Cửu quyết định phong tỏa; 2021, án trưng cầu "Khởi động lại Hạt nhân 4" bị bác, tạm chấm dứt tranh议.
+Tranh chấp về Nhà máy điện hạt nhân số 4 (Nuclear Plant No. 4) đã trở thành chiến trường cốt lõi của phong trào này. Từ khi bắt đầu xây dựng vào năm 1999, đến khi bị đóng cửa vào năm 2015, rồi đến cuộc trưng cầu dân ý tái khởi động vào năm 2021, vấn đề hạt nhân số 4 đã kéo dài qua nhiều chính phủ và các thế hệ khác nhau. Năm 2000, chính quyền Trần Thủy Biển (Chen Shui-bian) tuyên bố ngừng xây dựng nhà máy này, nhưng sau đó phải tiếp tục thi công dưới áp lực từ Lập pháp viện và các đảng đối lập. Năm 2014, chính quyền Mã Anh Cửu (Ma Ying-jeou) quyết định đóng cửa nhà máy, và đến năm 2021, phương án trưng cầu dân ý "tái khởi động hạt nhân số 4" đã bị bác bỏ, tạm thời khép lại tranh cãi này.
 
-Phong trào phản hạt nhân có đặc điểm tham gia xuyên thế hệ: từ học giả, chuyên gia sớm, đến Liên minh Giáo sư Mẹ, hội nhóm sinh viên, rồi thế hệ trẻ gần đây — mọi lứa tuổi đều có lối tham gia. Đại diễu hành Loại bỏ hạt nhân hàng năm tháng 3 thành sự kiện lớn thường niên của phong trào môi trường Đài Loan.
+Đặc điểm của phong trào phản hạt nhân là sự tham gia xuyên thế hệ. Từ các học giả, chuyên gia thời kỳ đầu, đến Liên minh Giáo sư làm mẹ (Mothers' Alliance of Professors), các câu lạc bộ sinh viên, cho đến thế hệ trẻ hiện nay, mọi tầng lớp độ tuổi đều có kênh để tham gia. Các cuộc tuần hành phản hạt nhân thường diễn ra vào mùa xuân và từng là sự kiện môi trường thường niên lớn nhất tại Đài Loan.
 
-## Cuộc kháng chiến dài kì chống ô nhiễm không khí
+## Cuộc chiến dài kỳ chống ô nhiễm không khí
 
-Vấn đề ô nhiễm không khí của Đài Loan bắt đầu được chú trọng từ cuối thập niên 1990. Các khu công nghiệp hóa học, nhà máy nhiệt điện, nhà máy thép ở Trung - Nam bộ gây ra vấn đề nghiêm trọng về chất lượng không khí. Sau khi Tổ chức Y tế Thế giới (WHO) xếp PM2.5 vào nhóm chất gây ung thư nhóm 1 năm 2015, sự quan tâm của xã hội Đài Loan đối với ô nhiễm không khí đạt đến mức độ mới.
+Vấn đề ô nhiễm không khí tại Đài Loan bắt đầu được chú trọng từ cuối những năm 1990. Các khu công nghiệp hóa dầu, nhà máy nhiệt điện và nhà máy thép ở miền Trung và miền Nam đã gây ra tình trạng chất lượng không khí nghiêm trọng. Sau khi Cơ quan Nghiên cứu Ung thư Quốc tế thuộc Tổ chức Y tế Thế giới (WHO) xếp ô nhiễm không khí ngoài trời (với thành phần chính là bụi mịn) vào nhóm tác nhân gây ung thư nhóm 1 năm 2013, sự quan tâm của xã hội Đài Loan đối với ô nhiễm không khí đã đạt đến một tầm cao mới.
 
-Nhà máy nhiệt điện Đài Trung trở thành tâm điểm của các cuộc chống đối ô nhiễm không khí. Cây nhiệt điện đốt than lớn nhất thế giới này thải ra khoảng 55 triệu tấn CO2 mỗi năm. Chính quyền địa phương và chính quyền trung ương đã nhiều lần xung đột trong chính sách giảm than, phản ánh sự phức tạp của chuyển đổi năng lượng.
+Nhà máy nhiệt điện Đài Trung trở thành tâm điểm của các cuộc đấu tranh chống ô nhiễm không khí. Đây từng là một trong những nhà máy đốt than lớn nhất thế giới và là trung tâm của các tranh chấp giảm phát thải carbon tại miền Trung. Sự xung đột giữa chính quyền địa phương và chính quyền trung ương trong các chính sách cắt giảm than đã phản ánh tính phức tạp của quá trình chuyển đổi năng lượng.
 
-Vấn đề ô nhiễm không khí ở khu vực Cao Hùng phức tạp hơn. Khu vực Đại Lâm Phổ bị bao quanh bởi khu công nghiệp hóa học, người dân địa phương phải đối mặt với rủi ro sức khỏe lâu dài. Năm 2018, Chính phủ thành phố Cao Hùng khởi động kế hoạch di dời làng Đại Lâm Phổ, nhưng tiến độ chậm chạp, cho thấy việc giải quyết vấn đề công lý môi trường cần nhiều hơn ý chí chính trị.
+Vấn đề ô nhiễm không khí tại khu vực Cao Hùng còn phức tạp hơn. Khu vực Đại Lâm Bố (Dalinfu) bị bao quanh bởi các khu công nghiệp hóa dầu, khiến cư dân địa phương phải đối mặt với rủi ro sức khỏe lâu dài. Năm 2016, Hành chính viện đã chỉ đạo đưa việc di dời làng Đại Lâm Bố vào quy hoạch Khu công nghiệp tuần hoàn vật liệu mới; kế hoạch khu công nghiệp đã được phê duyệt vào năm 2019 nhưng tiến độ còn chậm, cho thấy việc giải quyết vấn đề công bằng môi trường cần nhiều ý chí chính trị hơn nữa.
 
-Tỉnh Chương Hoá do gần nhà máy nhiệt điện Đài Trung, cộng với ô nhiễm công nghiệp bản địa, chất lượng không khí thường niên kém. Các tổ chức bảo vệ môi trường địa phương thúc đẩy "Liên minh giảm than Chương Hoá", yêu cầu chính phủ tích cực giảm phát điện than.
+Huyện Chương Hóa (Changhua) do nằm gần nhà máy nhiệt điện Đài Trung cùng với ô nhiễm công nghiệp nội tại nên chất lượng không khí thường xuyên ở mức kém. Các nhóm như Liên minh Bảo vệ Môi trường Chương Hóa đã liên tục xuống đường, tiêu biểu là cuộc tuần hành chống ô nhiễm không khí quy mô lớn tại miền Trung vào năm 2017.
 
-## Nhận thức bảo vệ biển trỗi dậy
+## Sự trỗi dậy của ý thức bảo tồn đại dương
 
-Đài Loan bốn mặt giáp biển, nhưng sự quan tâm đến bảo vệ biển đến tương đối muộn. Kể từ thập niên 1990, vấn đề ô nhiễm biển dần nhận được sự chú ý. Sự kiện rò rỉ dầu của tàu hàng Amorgos năm 2000 gây ô nhiễm nghiêm trọng cho vùng biển Cạn Đinh, trở thành bước ngoặt cho công tác bảo vệ biển của Đài Loan.
+Đài Loan được bao quanh bởi biển cả, nhưng sự chú trọng đến bảo tồn đại dương diễn ra tương đối muộn. Từ những năm 1990, vấn đề ô nhiễm biển dần nhận được sự quan tâm. Năm 2001, vụ mắc cạn và tràn dầu của tàu chở hàng Amas đã khiến các rặng san hô tại Khu bảo tồn sinh thái Long Khâu (Longkeng), Khẩn Đinh (Kenting) bị ô nhiễm nghiêm trọng, trở thành bước ngoặt cho công tác bảo vệ biển tại Đài Loan.
 
-Vấn đề rác thải biển trở thành tâm điểm trong thập niên 2010. Theo thống kê của Cục Bảo vệ Môi trường, các bờ biển Đài Loan hàng năm dọn được khoảng 14.000 tấn rác, trong đó sản phẩm nhựa chiếm khoảng bảy phần mười. Con số này khiến xã hội bắt đầu đối mặt thẳng thắn với vấn đề «rác thải nhựa biển».
+Vấn đề rác thải đại dương trở thành tâm điểm trong thập niên 2010. Lượng rác cần xử lý vẫn ở mức rất lớn: theo thống kê của Cục Quản lý Môi trường thuộc Bộ Môi trường, năm 2025 toàn Đài Loan đã thu dọn được 84.000 tấn rác thải ven biển.
 
-Hệ sinh thái san hô ở biển Đài Loan cũng đối mặt với đe dọa. San hô tại Cạn Đinh, Lục Đảo, Lan Nhự bị tẩy trắng do biến đổi khí hậu, ô nhiễm và khai thác quá mức. Các tổ chức bảo tồn biển bắt đầu đẩy mạnh các kế hoạch phục hồi san hô, nhưng hiệu quả vẫn còn cần theo dõi.
+Hệ sinh thái san hô tại các vùng biển Đài Loan cũng đang đối mặt với hiểm họa. San hô tại Khẩn Đinh, Lục Đảo (Green Island) và Lan Dự (Orchid Island) đang bị tẩy trắng do biến đổi khí hậu, ô nhiễm và khai thác quá mức. Các tổ chức bảo tồn biển đã bắt đầu thúc đẩy các dự án phục hồi san hô, nhưng hiệu quả vẫn cần được quan sát thêm.
 
-Bảo tồn cá heo là một khía cạnh quan trọng khác. Biển Đài Loan có 32 loài cá heo, nhưng hoạt động đánh cá, tiếng ồn tàu thuyền và phá hủy môi trường sống đều đe dọa đến chúng. Các tổ chức như Hiệp hội Cá heo Đài Loan thúc đẩy công tác cứu hộ và bảo tồn cá heo, đồng thời vận động thành lập các khu bảo tồn biển.
+Bảo tồn động vật có vú dưới nước (cá voi và cá heo) là một khía cạnh quan trọng khác. Hồ sơ từ Cục Bảo tồn Đại dương cho thấy trong gần 20 năm qua, đã có 32 loài cá voi và cá heo xuất hiện quanh vùng biển Đài Loan, nhưng các hoạt động đánh bắt cá, tiếng ồn tàu thuyền và sự phá hủy môi trường sống đang đe dọa chúng. Các tổ chức như Hiệp hội Cá heo Trung Hoa (Chinese White Dolphin Association) đang thúc đẩy công tác cứu hộ và bảo tồn, đồng thời vận động thiết lập các khu bảo tồn biển.
 
-## Phong trào giảm nhựa: Toàn dân tham gia
+## Sự tham gia của toàn dân vào phong trào giảm nhựa
 
-2018, chính phủ thi hành "lệnh hạn nhựa", chuỗi cửa hàng ngừng cấp miễn phí túi nhựa. Chính sách này khởi xướng "phong trào giảm nhựa", từ quy định pháp lý thành phong trào toàn dân.
+Từ năm 2002, chính phủ đã bắt đầu hạn chế việc cung cấp túi ni lông miễn phí tại các cửa hàng bán lẻ, siêu thị và cửa hàng tiện lợi; đến năm 2018, đối tượng kiểm soát đã được mở rộng từ 7 loại lên 14 loại. Chính sách này đã tạo ra một "phong trào giảm nhựa", chuyển hóa từ một quy định pháp luật thành một phong trào của toàn dân.
 
-Đặc trưng của phong trào là "gắn đời sống". Khác với chống hạt nhân, chống ô nhiễm không khí — cần chuyên môn — giảm nhựa là hành động môi trường ai cũng làm được. Tự mang túi, dùng cốc tái dùng, từ chối đồ dùng một lần thành xu hướng mới.
+Đặc điểm của phong trào giảm nhựa là tính "đời thường". So với các vấn đề đòi hỏi kiến thức chuyên môn như phản hạt nhân hay chống ô nhiễm không khí, giảm nhựa là hành động bảo vệ môi trường mà bất kỳ ai cũng có thể tham gia. Tự mang túi mua sắm, sử dụng cốc cá nhân và từ chối đồ dùng một lần đã trở thành một xu hướng xã hội mới.
 
-Các tổ chức môi trường đẩy mạnh "đại dương không nhựa", kết hợp dọn bờ biển, truyền thông, kiến nghị chính sách. Hiệp hội Bảo vệ Thiên nhiên Hoang dã, Quỹ Hắc Triều (Kuroshio) và các đơn vị khác thường tổ chức dọn rác biển. Hoạt động hút nhiều tình nguyện viên: nhân viên doanh nghiệp, CLB học sinh, người dân.
+Các nhóm môi trường đang thúc đẩy dự án "Đại dương không nhựa", kết hợp giữa dọn dẹp bờ biển, giáo dục tuyên truyền và vận động chính sách. Các tổ chức như Hiệp hội Bảo vệ Hoang dã (Wilderness Society) và Quỹ Văn hóa Giáo dục Đại dương Hắc Triều (Black Tide Ocean Conservation Foundation) thường xuyên tổ chức các hoạt động làm sạch bãi biển, thu hút đông đảo tình nguyện viên bao gồm nhân viên doanh nghiệp, sinh viên và người dân.
 
-Siêu thị tiện lợi, quán trà sữa là trọng điểm thi hành. Từ 2021, chuỗi đồ uống cấm ống hút nhựa, đổi sang ống giấy hoặc vật liệu phân hủy sinh học. Ban đầu gây phàn nàn, nhưng dần được chấp nhận.
+Ống hút là một trọng điểm thực hiện khác. Từ tháng 7 năm 2019, các cơ quan chính phủ, trường học, trung tâm thương mại và các cửa hàng thức ăn nhanh không được phép cung cấp ống hút nhựa dùng một lần khi khách dùng bữa tại chỗ. Mặc dù ban đầu gặp phải sự phàn nàn từ người tiêu dùng, nhưng dần dần thói quen này đã được chấp nhận rộng rãi.
 
-## Các đặc điểm mới của phong trào môi trường đương đại
+## Những đặc điểm mới của phong trào môi trường đương đại
 
-Sau khi bước vào thế kỷ 21, phong trào môi trường Đài Loan thể hiện một số đặc điểm mới:
+Bước sang thế kỷ 21, phong trào môi trường Đài Loan thể hiện một số đặc điểm mới:
 
-**Đa dạng hóa vấn đề**: Từ đấu tranh chống ô nhiễm đơn lẻ mở rộng sang các khía cạnh như biến đổi khí hậu, đa dạng sinh học, công lý môi trường. Các tổ chức mới nổi như Liên minh Khí hậu Thanh niên, Hiệp hội Quy hoạch Môi trường Đài Loan quan tâm đến các vấn đề môi trường rộng lớn hơn.
+**Đa dạng hóa chủ đề**: Mở rộng từ các cuộc đấu tranh chống ô nhiễm đơn lẻ sang các khía cạnh như biến đổi khí hậu, đa dạng sinh học và công bằng môi trường. Các tổ chức mới nổi như Liên minh Khí hậu Thanh niên hay Hiệp hội Quy hoạch Môi trường Đài Loan đang quan tâm đến các vấn đề môi trường rộng lớn hơn.
 
-**Thay thế thế hệ**: Thế hệ trẻ tham gia phong trào bảo vệ môi trường thông qua mạng xã hội và hành động đường phố. Năm 2019, Ngày Hành động Khí hậu Toàn cầu, tại Đài Loan cũng có học sinh hưởng ứng 「為氣候罷課」, thể hiện sự kế thừa ý thức môi trường qua các thế hệ.
+**Sự chuyển giao thế hệ**: Thế hệ trẻ tham gia phong trào bảo vệ môi trường thông qua mạng xã hội và các hành động đường phố. Trong Ngày Hành động Khí hậu Toàn cầu năm 2019, sinh viên Đài Loan cũng hưởng ứng phong trào "Bãi khóa vì khí hậu", cho thấy sự kế thừa ý thức môi trường giữa các thế hệ.
 
-**Hóa luận述 khoa học**: Các tổ chức bảo vệ môi trường ngày càng chú trọng bằng chứng khoa học, hợp tác với giới học thuật tiến hành giám sát môi trường, đánh giá rủi ro sức khỏe. Việc thúc đẩy vấn đề ô nhiễm không khí sử dụng lượng lớn dữ liệu y tế và nghiên cứu dịch tễ học.
+**Luận điểm khoa học**: Các nhóm môi trường chú trọng hơn vào bằng chứng khoa học, hợp tác với giới học thuật để thực hiện giám sát môi trường và đánh giá rủi ro sức khỏe. Việc thúc đẩy các vấn đề ô nhiễm không khí đã sử dụng rộng rãi dữ liệu sức khỏe và nghiên cứu dịch tễ học.
 
-**Tham chính sách**: Từ mô hình đấu tranh trong quá khứ chuyển sang kiến nghị và giám sát chính sách. Các tổ chức bảo vệ môi trường tích cực tham gia đánh giá tác động môi trường, tư vấn chính sách, cố gắng thúc đẩy cải cách trong thể chế.
+**Tham gia chính sách**: Chuyển dịch từ mô hình đấu tranh phản kháng trong quá khứ sang vận động và giám sát chính sách. Các nhóm môi trường tích cực tham gia vào đánh giá tác động môi trường, tư vấn chính sách, cố gắng thúc đẩy cải cách trong khuôn khổ thể chế.
 
-**Liên kết quốc tế**: Các tổ chức bảo vệ môi trường Đài Loan bắt đầu tham gia mạng lưới môi trường quốc tế, trao đổi hợp tác với các tổ chức bảo vệ môi trường khu vực Á - Thái Bình Dương. Các vấn đề toàn cầu như biến đổi khí hậu, bảo vệ biển, thúc đẩy phong trào tại chỗ hòa nhập với quốc tế.
+**Kết nối quốc tế**: Các nhóm môi trường Đài Loan bắt đầu tham gia vào mạng lưới môi trường quốc tế, giao lưu và hợp tác với các tổ chức môi trường khu vực châu Á - Thái Bình Dương. Các vấn đề toàn cầu như biến đổi khí hậu và bảo tồn biển đã thúc đẩy các phong trào địa phương kết nối với thế giới.
 
-## Thách thức và Triển vọng
+## Thách thức và triển vọng
 
-Phong trào môi trường tại Đài Loan đang đối mặt với một số thách thức dai dẳng:
+Phong trào môi trường Đài Loan đang đối mặt với một số thách thức dai dẳng:
 
-**Áp lực phát triển kinh tế**: Trong bối cảnh cạnh tranh toàn cầu, việc cân bằng giữa bảo vệ môi trường và tăng trưởng kinh tế vẫn còn nhiều khó khăn. Quá trình chuyển đổi năng lượng và chuyển đổi cơ cấu công nghiệp đều đòi hỏi những kế hoạch dài hạn cùng sự đồng thuận của xã hội.
+**Áp lực phát triển kinh tế**: Trong bối cảnh cạnh tranh toàn cầu, việc cân bằng giữa bảo vệ môi trường và tăng trưởng kinh tế vẫn là một bài toán khó. Chuyển đổi năng lượng và chuyển đổi công nghiệp đều cần những quy hoạch dài hạn và sự đồng thuận xã hội.
 
-**Rủi ro chính trị hóa**: Các vấn đề môi trường dễ bị chính trị hóa, gây ảnh hưởng đến tính liên tục của các chính sách. Chính sách hạt nhân là một ví dụ điển hình, khi các đảng phái khác nhau cầm quyền sẽ có những lập trường khác biệt.
+**Rủi ro chính trị hóa**: Các vấn đề môi trường dễ bị chính trị hóa, gây ảnh hưởng đến tính liên tục của chính sách. Chính sách hạt nhân là một ví dụ điển hình, khi các đảng phái khác nhau có lập trường khác nhau khi cầm quyền.
 
-**Sự khác biệt về quan niệm giữa các thế hệ**: Nhận thức về giá trị môi trường có sự khác biệt giữa các thế hệ, điều này ảnh hưởng đến nền tảng xã hội trong việc thúc đẩy chính sách.
+**Sự khác biệt về quan niệm thế hệ**: Nhận thức về giá trị môi trường giữa các thế hệ khác nhau có thể ảnh hưởng đến nền tảng xã hội trong việc thúc đẩy chính sách.
 
-**Hạn chế về nguồn lực**: So với các doanh nghiệp và chính phủ, các tổ chức bảo vệ môi trường có nguồn lực hạn chế, gây ảnh hưởng đến quy mô và tính bền vững của các hoạt động.
+**Hạn chế về nguồn lực**: So với các doanh nghiệp và chính phủ, nguồn lực của các nhóm môi trường còn hạn chế, gây ảnh hưởng đến quy mô và tính bền vững của các hành động.
 
-Trải qua bốn mươi năm phát triển, phong trào môi trường Đài Loan đã tiến hóa từ những cuộc đấu tranh chống ô nhiễm thành các hành động đa dạng nhằm theo đuổi sự phát triển bền vững. Quá trình này phản ánh sự chuyển biến trong các giá trị xã hội của Đài Loan: từ việc theo đuổi tăng trưởng nhanh chóng sang coi trọng chất lượng cuộc sống; từ lợi ích cá nhân sang trách nhiệm với thế hệ tương lai. Bước tiếp theo của phong trào môi trường sẽ là làm thế nào để thiết lập được cơ chế quản trị môi trường hiệu quả hơn trong khuôn khổ thể chế dân chủ.
+Trải qua 40 năm phát triển, phong trào môi trường Đài Loan đã tiến hóa từ những cuộc đấu tranh chống ô nhiễm thành các hành động đa dạng nhằm theo đuổi sự phát triển bền vững. Quá trình này phản ánh sự thay đổi trong giá trị quan của xã hội Đài Loan: từ theo đuổi tăng trưởng nhanh chóng sang coi trọng chất lượng cuộc sống; từ lợi ích cá nhân sang trách nhiệm giữa các thế hệ. Bước tiếp theo của phong trào môi trường sẽ là làm thế nào để xây dựng một cơ chế quản trị môi trường hiệu quả hơn trong khuôn khổ thể chế dân chủ.
 
 **Đọc thêm**:
 
-- [Các cuộc thảo luận về Đài Loan và năng lượng hạt nhân](/vi/society/taiwan-nuclear-debate) — Cách phong trào phản đối hạt nhân nảy sinh từ phong trào môi trường, và cách nó được tái định hình trong thế hệ khí hậu: Lịch sử tranh luận đầy đủ qua ba cuộc trưng cầu dân ý trong bốn mươi năm.
-- [Khủng hoảng khí hậu và chuyển đổi phát thải ròng bằng không tại Đài Loan](/vi/nature/taiwan-climate-change-net-zero-transition) — Cách nhận thức về môi trường chuyển hóa thành chính sách chuyển đổi phát thải ròng bằng không (net-zero) cấp quốc gia và tái cơ cấu cấu trúc năng lượng.
-- [Qi Bo Lin (齊柏林)](/vi/people/chi-po-lin) — Bộ phim 《Nhìn thấy Đài Loan》 năm 2013 đã khiến cả Đài Loan cùng chứng kiến cái giá của sự khai thác tại các rạp chiếu phim; những tranh chấp về đất đai và bùn cát sau đó đã được người dân ở khắp nơi tiếp quản.
+- [Thảo luận về Đài Loan và năng lượng hạt nhân](/vi/society/taiwan-nuclear-debate) — Cách phong trào phản hạt nhân nảy sinh từ phong trào môi trường, và cách nó được tái định hình trong thế hệ khí hậu: Lịch sử tranh luận đầy đủ qua ba cuộc trưng cầu dân ý trong 40 năm.
+- [Khủng hoảng khí hậu và chuyển đổi Net Zero tại Đài Loan](/vi/nature/taiwan-climate-change-net-zero-transition) — Cách ý thức môi trường chuyển hóa thành chính sách chuyển đổi Net Zero cấp quốc gia và tái cấu trúc cơ cấu năng lượng.
+- [Zebra (齊柏林)](/vi/people/chi-po-lin) — Năm 2013, bộ phim "Nhìn thấy Đài Loan" đã khiến cả nước cùng nhìn thấy cái giá của sự phát triển trong rạp chiếu phim; sau đó, các tranh chấp về đất đai và bùn cát đã được người dân khắp nơi tiếp quản.
 
 ## Tài liệu tham khảo
 
-- [Trung tâm Nghiên cứu Môi trường và Đất đai Đài Loan](http://www.elt.org.tw/) — Nghiên cứu lịch sử và phát triển phong trào môi trường Đài Loan
-- [Liên minh Hành động Công dân Xanh](https://www.gcaa.org.tw/) — Phong trào phản hạt nhân và chủ trương chính sách môi trường
-- [Hội Bảo vệ Thiên nhiên Hoang dã](https://www.sow.org.tw/) — Bảo tồn thiên nhiên và giáo dục môi trường
-- [Quỹ Bảo vệ Môi trường Liên minh Chủ phụ](https://www.huf.org.tw/) — Môi trường sống và giám sát chính sách
-- [Hiệp hội Thông tin Môi trường Đài Loan](https://e-info.org.tw/) — Tin tức môi trường và báo cáo chuyên đề
-- [Quỹ Bảo đảm Quyền Môi trường](https://www.erf.org.tw/) — Pháp luật môi trường và tố tụng công ích
-- Số liệu thống kê Cục Bảo vệ Môi trường Hành chính viện — Chất lượng không khí, xử lý chất thải và các dữ liệu chính thức khác
-- 《台灣環境運動概論》，Hà Minh Tu (何明修)著，Nhà xuất bản Qunxue (群學出版社)，2006
-- 《反核運動與台灣社會》，Phạm Vân (范雲)等著，Tạp chí Nghiên cứu Xã hội Đài Loan (台灣社會研究雜誌社)，2014
+- [Kho lưu trữ ký ức văn hóa quốc gia 〈Phong trào phản đối DuPont〉](https://tcmb.culture.tw/zh-tw/detail?id=28310087551&indexCode=MOCCOLLECTIONS) — Đơn xin xây dựng nhà máy năm 1985 và Hội tự cứu Lộc Cảng năm 1986.
+- [Liên minh Hành động Công dân Xanh (Green Citizen Action Alliance)](https://www.gcaa.org.tw/) — Phong trào phản hạt nhân và vận động chính sách môi trường.
+- [Hiệp hội Bảo vệ Hoang dã (Wilderness Society)](https://www.sow.org.tw/) — Bảo tồn thiên nhiên và giáo dục môi trường.
+- [Quỹ Bảo vệ Môi trường Liên minh Nội trợ (Consumers' Foundation)](https://www.huf.org.tw/) — Bảo vệ môi trường đời sống và giám sát chính sách.
+- [Hiệp hội Thông tin Môi trường Đài Loan](https://e-info.org.tw/) — Tin tức và báo cáo các vấn đề môi trường.
+- [Quỹ Bảo đảm Quyền Môi trường](https://www.erf.org.tw/) — Luật môi trường và kiện tụng vì lợi ích công cộng.
+- Dữ liệu thống kê của Cục Bảo vệ Môi trường, Hành chính viện — Các dữ liệu chính thức về chất lượng không khí, xử lý rác thải, v.v.
+- _Nghiên cứu về phong trào môi trường Đài Loan: Dân chủ xanh_, tác giả Hà Minh Tu (He Ming-xiu), Nhà xuất bản Qunxue, 2006.

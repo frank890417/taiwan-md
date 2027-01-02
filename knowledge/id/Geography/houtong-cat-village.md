@@ -1,17 +1,17 @@
 ---
-title: 'Houtong: Lensa yang Menyelamatkan Kota Gunung, justru Memperkaya Tempat Pembuangan Kucing; TNVR yang Memperbaiki, adalah Kebaikan yang Tak Bisa Diakhiri Pariwisata'
-description: 'Tahun 2009, fotografer Chien Pei-ling (Nyonya Kucing) memasuki sebuah kota gunung di jalur Pingxi New Taipei yang terlupakan 19 tahun setelah pabrik tambang Rui San berhenti produksi pada 1990. Lensa miliknya mengubah Houtong menjadi salah satu enam destinasi menonton kucing terbaik dunia versi CNN 2013. Namun gelar "Surga Kucing" justru melahirkan tempat pembuangan kucing terbesar di seluruh Taiwan — wabah panleukopenia kucing 2012, setidaknya 10 kasus penganiayaan kucing pada 2013, kasus pembuangan kucing 2022 didenda 110 ribu. Nyonya Kucing pensiun pada 2014 meninggalkan kata-kata: "Tidak henti mengeksploitasi kucing, mengeksploitasi saya, mengeksploitasi Houtong". Januari 2026, TNVR mengurangi populasi 200-300 kucing menjadi 30+, Mirror Media melaporkan dengan bingkai "punahnya desa". Namun yang hilang bukan desa kucing, melainkan "model revitalisasi daerah yang didukung oleh IP influencer tunggal".'
+title: 'Houtong: Lensa yang Menyelamatkan Kota Pegunungan, Namun Memperburuk Masalah Penelantaran Kucing; TNR Memperbaiki Kebaikan yang Tidak Bisa Diselesaikan oleh Pariwisata'
+description: 'Pada tahun 2007, fotografer Chien Pei-ling (Madam Cat) memasuki sebuah kota pegunungan di Ruifang, New Taipei, yang telah terdiam selama 17 tahun setelah tambang Ruisan berhenti beroperasi pada tahun 1990. Lensa kameranya mengubah Houtong menjadi salah satu dari enam destinasi wisata kucing terbaik dunia versi CNN tahun 2013. Namun, julukan "Surga Kucing" ini justru melahirkan tempat penelantaran kucing terbesar di Taiwan — wabah distemper kucing meletus pada 2012, setidaknya ada 10 kasus penyiksaan kucing pada 2013, dan sebuah kasus penelantaran kucing pada 2022 menghasilkan denda total NT$140.000 bagi dua pemiliknya. Pada tahun 2014, Madam Cat memutuskan untuk mundur dengan meninggalkan pesan: "Berhenti mengonsumsi kucing, mengonsumsi saya, dan mengonsumsi Houtong". Pada Januari 2026, program TNVR berhasil mengendalikan populasi dari 200-300 ekor menjadi sekitar 30+ ekor, namun majalah Weekly Magazine memberitakannya dengan narasi "pemusnahan desa". Namun yang hilang bukanlah desa kucing tersebut, melainkan "model regenerasi lokal yang hanya ditopang oleh satu IP influencer tunggal".'
 date: 2026-05-27
 category: 'Geography'
 tags:
   [
     'Houtong',
     'Desa Kucing',
-    'Tambang Rui San',
-    'Nyonya Kucing',
+    'Tambang Ruisan',
+    'Madam Cat',
     'TNVR',
-    'Revitalisasi Daerah',
-    'Permukiman Sungai Keelung',
+    'Regenerasi Lokal',
+    'Pemukiman Sungai Keelung',
     'Paradoks Influencer',
   ]
 subcategory: '城市與人文地理'
@@ -25,284 +25,292 @@ imageCredit: 'CharlieDigital / Wikimedia Commons'
 imageLicense: 'CC BY-SA 4.0'
 imageSource: 'https://commons.wikimedia.org/wiki/File:Stairway_to_Keelung_River_near_Houtong_Cat_Village_20160401.jpg'
 rationale:
-  why_this_hook: '從 2014/7 貓夫人退出聲明切入，把 17 年弧線拉出來：2009 走進光復里 → 2013 CNN → 2012 貓瘟 + 2013 虐貓 + 棄養潮 → 2014 退出 → 2024 貓公所 → 2026 貓口剩 30+。Hook 不是「貓村消失是悲歌」也不是「溫柔革命的勝利」二元，是「鏡頭救起 / 鏡頭餵肥 / TNR 收尾」反身性悖論 (D anchor)。'
+  why_this_hook: '從 2014/7 貓夫人退出聲明切入，把 19 年弧線拉出來：2007 走進光復里 → 2013 CNN → 2012 貓瘟 + 2013 虐貓 + 棄養潮 → 2014 退出 → 2024 貓公所 → 2026 貓口剩 30+。Hook 不是「貓村消失是悲歌」也不是「溫柔革命的勝利」二元，是「鏡頭救起 / 鏡頭餵肥 / TNR 收尾」反身性悖論 (D anchor)。'
   whats_excluded: '九份茶藝觀光 + 金瓜石黃金博物園 + 平溪天燈節 三個 sibling 礦業遺址轉型只在 meta-thesis 帶過，不展開細節（各自有專文）；田代島 / 青島 / Torre Argentina / Disneyland 四個國際對照只用其結構性差異不細展發展史；瑞三鑛業李建興家族戰前政商網絡（含黨政關係）；猴硐礦工文史館 2019 周朝南等退休礦工自力集資完整故事（值得獨立 People 條目）。'
   where_it_hedges: 'v1 [^1] 寫「1990 年 7 月瑞三鑛業正式停產」實為 1990/5/1 瑞山本坑關閉，內文用「1990 年 5 月 1 日」更正並 footnote 引一手報導。「整煤廠 1920 啟用 / 李建興 1934 創設瑞三」兩個年代並存（前者基隆炭礦株式會社建廠，後者李建興承租改組），內文雙錨呈現避免單一年代誤導。「貓口高峰 200-300 隻」採媒體偏低估算，動保處 2016 公布 240、2017/6 達 274 顯示實際更高，內文用「兩、三百隻」概括。'
   whos_pushing_back: '光復里里長周晉億主張「貓公所應該負責繁殖植晶片管理」（提案被動保社群跟農業部反對）；2026 滅村框架的鏡週刊報導；觀光業者擔心遊客減少；本地人「猴硐從不是貓天堂」立場 — 四方都有 footnote 引用。'
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Geography/猴硐.md'
-sourceCommitSha: 'be13f045'
-sourceContentHash: 'sha256:da37ca4aa7f65da7'
-sourceBodyHash: 'sha256:e86f8f550c13eab0'
-translatedAt: '2026-09-17T15:07:08.921221+00:00'
+sourceCommitSha: '2bee7a24b2'
+sourceContentHash: 'sha256:5e0d78d268be1197'
+sourceBodyHash: 'sha256:4860ab4c0ac55818'
+translatedAt: '2027-01-01T23:33:47.650181+00:00'
+translatedBy: 'ollama:gemma4:26b'
 ---
 
 > **Ringkasan 30 Detik:**
-> 2009, fotografer Chien Pei-ling (Nyonya Kucing) memasuki sebuah kota pegunungan di jalur Pingxi New Taipei yang terlupakan 19 tahun setelah tambang Ruisan berhenti operasi pada 1990. Lensa mengubah Houtong menjadi salah satu "Enam Tempat Wisata Panas di Mana Kucing Berkuasa" versi CNN 2013.
-> Tapi gelar "Surga Kucing" itu melahirkan tempat pembuangan kucing terbesar di seluruh Taiwan — 2012 wabah panleukopenia membunuh banyak kucing dalam seminggu, 2013 minimal 10 kasus penganiayaan kucing, 2022 kasus pembuangan kuchen didenda 110 ribu. 2014 Nyonya Kucing mundur, meninggalkan kalimat "tidak henti mengonsumsi kucing, mengonsumsi aku, mengonsumsi Houtong".
-> Januari 2026, TNVR menurunkan populasi 200–300 ekor kucing menjadi 30-an ekor, Mirror Weekly melaporkan dengan bingkai "musnahnya desa". Tapi yang hilang bukan desa kucing, melainkan "model revitalisasi lokal yang ditopang oleh satu IP influencer tunggal".
+> Pada tahun 2007, fotografer Jian Peiling (Madame Cat) memasuki sebuah kota pegunungan di Ruifang, New Taipei, yang telah terdiam selama 17 tahun setelah tambang Ruisan berhenti beroperasi pada tahun 1990. Melalui lensanya, Houtong berubah menjadi salah satu dari "Enam Destinasi Wisata Kucing Terbaik di Dunia" versi CNN pada tahun 2013.
+> Namun, gelar "Surga Kucing" ini justru melahirkan tempat pembuangan kucing terbesar di Taiwan — pada tahun 2012 terjadi wabah distemper yang menyebabkan banyak kematian dalam satu minggu, setidaknya ada 10 kasus penyiksaan kucing pada tahun 2013, dan sebuah kasus pembuangan kucing pada tahun 2022 mengakibatkan dua pemilik kucing didenda total NT$140.000. Madame Cat mengundurkan diri pada tahun 2014, meninggalkan pesan: "Terus-menerus mengeksploitasi kucing, mengeksploitasi saya, dan mengeksploitasi Houtong."
+> Pada Januari 2026, program TNVR berhasil menekan populasi dari 200–300 ekor kucing menjadi hanya sekitar 30 ekor, namun majalah Weekly News melaporkannya dengan bingkai narasi "Kepunahan Desa". Namun, yang menghilang bukanlah desa kucing tersebut, melainkan "model pengembangan lokal yang ditopang oleh satu IP influencer tunggal."
 
-24 Juli 2014, "Nyonya Kucing" Chien Pei-ling meninggalkan pesan di Facebook: "**Terus-menerus menggunakan artikel-artikel ini untuk mengonsumsi kucing, mengonsumsi aku, mengonsumsi Houtong, pada akhirnya seperti sinetron gosip berantai, siapa yang kasihan? Kelompok kucing itu, kasihan adalah kelompok orang Houtong yang tiap hari berjuang untuk hidup.**" Lalu dia tulis: "**Mulai Juli kami resmi keluar dari sini.**"[^1]
+Pada 24 Juli 2014, "Madame Cat" Jian Peiling meninggalkan sebuah pesan di Facebook: "**Terus-menerus menggunakan artikel-artikel ini untuk mengeksploitasi kucing, mengeksploitasi saya, dan mengeksploitasi Houtong, yang akhirnya berujung pada rentetan gosip layaknya sinetron; siapa yang sebenarnya dikasihani? Mereka adalah para kucing itu, dan yang dikasihani adalah orang-orang Houtong yang bekerja keras setiap hari demi menyambung hidup.**" Ia kemudian menulis: "**Mulai bulan Juli, kami resmi mengundurkan diri dari sini.**" [^1]
 
-Itu tahun kelima brand "Desa Kucing" Houtong. Dari Oktober 2009 ia meluncurkan kampanye "Ada Kucing Temani, Houtong Paling Indah", ia curahkan 5 tahun. Di tengahnya, November 2013, CNN Travel memasukkan kota pegunungan ini ke daftar "Enam Tempat Wisata Panas di Mana Kucing Berkuasa"[^2].
+Itu adalah tahun kelima merek "Desa Kucing" Houtong berjalan. Terhitung sejak ia memulai kampanye 「Ada kucing menemani, Houtong yang terindah」 pada Oktober 2009, ia telah mendedikasikan waktu selama 5 tahun. Di tengah masa itu, pada November 2013, CNN Travel memasukkan kota pegunungan ini ke dalam daftar "Enam Destinasi Wisata Kucing Terbaik di Dunia" [^2].
 
-Pasca mundurnya, Houtong "terus berkembang dengan baik, bahkan semakin baik"[^3] — ini ucapannya sendiri nanti di wawancara _Culture Journal_[^3]. Tapi kalimat selanjutnya yang sama dia ucapkan: "**Manusia sudah terurus dengan baik, barulah hewan mungkin jadi lebih baik.**"[^3]
+Setelah ia mundur, Houtong terus "berkembang dengan sangat baik, bahkan menjadi semakin baik" [^3] — sebagaimana yang ia katakan sendiri dalam wawancara dengan 《Culture Journal》. Namun, ia juga mengatakan kalimat lanjutannya: "**Hanya jika manusia sudah disejahterakan, hewan baru bisa menjadi lebih baik.**" [^3]
 
-Ketegangan cerita ini bukan pada romansa "desa kucing menyelamatkan kota pegunungan", juga bukan pada nyanyian sedih "musnahnya desa". Tapi pada: lensa yang menyelamatkan kota pegunungan, sekaligus memakan korban tempat pembuangan kucing. TNVR kemudian yang menutup "kebaikan yang tak berhenti-henti".
+Ketegangan dalam cerita ini bukan terletak pada romantisme "desa kucing yang menghidupkan kembali kota pegunungan", bukan pula pada elegi "kepunahan desa". Melainkan pada fakta bahwa: lensa kamera yang menyelamatkan kota pegunungan tersebut, di saat yang sama juga memberi makan tempat pembuangan kucing. Program TNVR di kemudian hari menjadi upaya untuk mengakhiri "kebaikan yang tidak terkendali" ini.
 
-## Hari ketika lubang tambang utama Ruisan digantungkan "huo pai zi" terakhir
+## Hari Terakhir Papan Nama "Huo Pai Tsai" Digantung di Tambang Ruisan
 
-Untuk memahami semua cerita Houtong yang datang kemudian, harus memulai dari hari ini.
+Untuk memahami seluruh kisah Houtong di kemudian hari, semuanya harus dimulai dari hari ini.
 
-Pada 1 Mei 1990, lubang tambang utama Ruisan ditutup secara resmi[^4]. Para penambang hari itu menggantung "huo pai zi" terakhir — sebuah papan kayu yang menandai penambang mana yang masih di dalam lubang dan mana yang sudah keluar. "Orang ada, papan ada" adalah kalimat inti di dinding Museum Sejarah Penambang Houtong hari ini[^5].
+Pada 1 Tanggal 5 1990, tambang Ruisan resmi ditutup[^4]. Pada hari itu, para penambang menggantungkan "Huo Pai Tsai" (papan nama api) untuk terakhir kalinya — sebuah papan kayu yang menandai penambang mana yang sedang berada di dalam lubang tambang dan mana yang sudah keluar. "Selama orangnya ada, papan itu tetap ada" adalah kalimat inti yang terpampang di dinding Museum Sejarah Penambang Houtong saat ini[^5].
 
-Sejarah perusahaan Ruisan Kuangye dapat ditelusuri mundur ke tahun 1920. Tahun itu, segmen jalur kereta api Yilan dari Ruifang ke Houtong dibuka, dan Keelung Tankuang Kabushiki Kaisha membangun pabrik pencucian batubara modern di sisi timur Stasiun Houtong (pendahulu Pabrik Pengolahan Batubara Ruisan yang kemudian)[^6]. Pada 1934 (Showa 9), gugusan Mitsui menganggap sumber tambang habis dan menyerah penambangan, magnat pertambangan Li Jianxing menyewa dan mendirikan "Perusahaan Pertambangan Ruisan", menjadi direktur umum[^7]. Dari 1934 hingga 1990, Ruisan menggali batu bara di lembah ini selama 56 tahun.
+Sejarah perusahaan Ruisan Mining dapat ditarik mundur hingga tahun 1920. Pada tahun tersebut, jalur kereta api Yilan bagian Ruifang ke Houtong resmi beroperasi, dan Keelung Coal Mine Co., Ltd. membangun pabrik pencucian batubara modern di sisi timur Stasiun Houtong (pendahulu dari Pabrik Pembersihan Batubara Ruisan saat ini)[^6]. Pada tahun 1934 (Showa 9), Mitsui Group memutuskan untuk menghentikan penambangan karena sumber mineral dianggap telah habis. Tokoh raksasa industri pertambangan, Li Jianxing, kemudian menyewa lahan tersebut dan mendirikan "Perusahaan Pertambangan Ruisan", serta menjabat sebagai manajer umum[^7]. Dari tahun 1934 hingga 1990, Ruisan telah menggali batubara di lembah ini selama 56 tahun.
 
-Tahun 1970 adalah puncak bagi permukiman ini. Produksi tambang utama Ruisan mencapai puncaknya, pada masa puncak produksi batu bara mencapai satu per tujuh dari seluruh Taiwan[^4]. Lebih dari 1.500 penambang, dengan 500 orang masuk lubang setiap hari, populasi seluruh kota termasuk permukiman penambang sekitarnya pernah mencapai lebih dari 25.000 jiwa[^8].
+Tahun 1970 merupakan masa puncak bagi pemukiman ini. Produksi tambang Ruisan mencapai masa kejayaannya, di mana pada periode tersebut jumlah produksi batubaranya mencakup seper tujuh dari total produksi di seluruh Taiwan[^4]. Dengan lebih dari 1.500 penambang dan sekitar 500 orang yang masuk ke lubang tambang setiap harinya, populasi seluruh kota, termasuk pemukiman penambang di sekitarnya, pernah mencapai puncaknya hingga lebih dari 25.000 orang[^8].
 
-Pada 1 Mei 1990, permukiman ini sudah dikikis lapis demi lapis oleh kebakaran hutan, bencana tambang, dan kekeringan lapisan batu bara. Setelah berhenti produksi, penambang bubar, permukiman menua, toko-toko tutup. "Selain kucing, kamu hampir tidak melihat orang muda" — ini adalah deskripsi pemandangan saat Chien Pei-ling pertama kali mengunjungi Desa Guangfu pada 2009[^9]. Di antaranya ada 19 tahun kekosongan.
+Menjelang tanggal 1 Tanggal 5 1990 tersebut, pemukiman ini telah perlahan-lahan terkikis oleh kebakaran hutan, kecelakaan tambang, dan habisnya lapisan batubara. Setelah produksi dihentikan, para penambang membubarkan diri, pemukiman menjadi menua, dan toko-toko mulai tutup. Saat Jian Peiling pertama kali datang ke Desa Guangfu pada tahun 2007[^10], sudah 17 tahun berlalu sejak penghentian produksi tersebut.
 
-📝 **Catatan Kurator:** Ruisan berhenti produksi 1990, Nyonya Kucing berkunjung 2009, di tengah 19 tahun tidak ada yang menulis tentang Houtong. Masalah struktural narasi "Desa Kucing Menyelamatkan Kota Gunung" adalah ia berpura-pura memori 19 tahun itu dapat ditutupi oleh lensa seorang fotografer.
+📝 **Catatan Kurator:** Ruisan berhenti beroperasi pada tahun 1990, sementara Madame Cat baru datang membawa kameranya pada tahun 2007; dalam rentang waktu ini, sangat sedikit orang yang memperhatikan Houtong. Masalah struktural dari narasi "Desa Kucing Menghidupkan Kembali Kota Pegunungan" adalah ia berpura-pura bahwa ingatan selama 17 tahun tersebut dapat ditutupi oleh lensa seorang fotografer.
 
-## Lensa Seorang Fotografer Masuk ke Guangfu Li pada 2009
+## Lensa Seorang Fotografer, Memasuki Guangfu Li pada Tahun 2007
 
-Chien Pei-ling, lahir 1969 di Taoyuan, fotografer, suaminya adalah dokter hewan[^10]。2007 dia pertama kali ke Houtong Guangfu Li membantu mengambil materi untuk website suaminya, sejak 2008-2009 mulai mencatat secara intensif dan menyebarkannya lewat blog[^10]。Di lensa dia, kucing jalanan berkeliaran di antara reruntuhan tambang, orang tua duduk di pinggang gang memanaskan diri。Tidak ada wisatawan, tidak ada toko, tidak ada infrastruktur pariwisata。
+Jian Peiling, lahir di Taoyuan pada tahun 1969, adalah seorang fotografer; suaminya adalah seorang dokter hewan[^10]. Pada tahun 2007, ia pertama kali mengunjungi Guangfu Li di Houtong untuk mengambil materi bagi situs web suaminya, dan mulai mendokumentasikannya secara intensif serta menyebarkannya melalui blog sejak tahun 2008-2009[^10]. Dalam lensanya, kucing jalanan melintas di antara reruntuhan dinding desa tambang, sementara para lansia berjemur matahari di mulut gang. Tidak ada turis, tidak ada toko, dan tidak ada infrastruktur pariwisata.
 
-31 Oktober 2009, acara pecinta kucing "Ada Kucing Teman, Houtong Paling Indah" diadakan di Guangfu Li, ini titik awal brand "Desa Kucing Houtong"[^11]。
+Pada 31 Oktober 2009, kegiatan pecinta kucing bertajuk "Dengan Kucing Menyertai, Houtong Paling Indah" diselenggarakan di Guangfu Li, yang menjadi titik awal dari merek "Desa Kucing Houtong"[^9][^11].
 
-Dari titik awal ini, kurva naik tajam。
+Dimulai dari titik ini, kurvanya melonjak tajam.
 
-- Januari 2010: pengunjung bulanan ~500 orang[^12]
-- H2 2010: puluhan ribu per bulan
-- November 2013 daftar CNN dipublikasikan: wisatawan tahunan mendekati 1 juta[^12]
-- 2016: ~870 ribu orang
-- Jan-Sep 2017: naik 12% dibanding periode sama[^12]
+- Januari 2010: Pengunjung bulanan sekitar 500 orang[^12]
+- Desember 2010: Pengunjung bulanan sekitar 50.000 orang[^12]
+- November 2013: Daftar CNN diumumkan
+- 2019: Sekitar 1 juta wisatawan setiap tahunnya[^37]
 
-Pemerintah Kota New Taipei mengambil alih dan memperluas, proyek Nyonya Kucing naik jadi brand sektor publik, 30 Maret 2013 dibangunkan dengan dana 18 juta New Taiwan Dollar jembatan bersama manusia-kucing pertama di dunia "Jembatan Kucing" selesai[^13]。Jembatan sepanjang 60 meter melintasi stasiun kereta, penampilan meniru nuansa terowongan tambang batubara, bentuk kucing berwarna coklat kopi, meraih Pengharga Emas Teknik[^13]。
+Pemerintah Kota New Taipei mengambil alih untuk perluasan, proyek Madame Cat ditingkatkan menjadi merek sektor publik, dan pada 30 Maret 2013, jembatan penyeberangan pertama di dunia yang digunakan bersama oleh manusia dan kucing, "Jembatan Kucing", selesai dibangun dengan biaya NT$18 juta[^13]. Jembatan sepanjang 60 meter ini melintasi stasiun kereta api, dengan desain luar yang meniru citra terowongan tambang batubara berbentuk kucing berwarna cokelat, serta memenangkan penghargaan emas teknik[^13].
 
-Judul liputan CNN adalah "Six travel hotspots where cats rule" (Enam Tempat Wisata Panas di Mana Kucing Berkuasa)[^2]。Isinya menulis "Daya tarik asli Houtong adalah koloni kucing 120 ekor"[^2]。Di daftar yang sama ada: Roma Largo di Torre Argentina (penampungan kucing liar situs kuno), Tashirojima Miyagi Jepang, Ainoshima Fukuoka, Kalkan Turki, Rumah Hemingway Florida。
+Judul laporan CNN yang melakukan penilaian tersebut adalah "Six travel hotspots where cats rule" (Enam destinasi wisata populer di mana kucing berkuasa)[^2]. Isi laporannya menuliskan bahwa "daya tarik sejati Houtong adalah sebuah koloni berisi 120 ekor kucing"[^2]. Dalam daftar yang sama, terdapat juga: Largo di Torre Argentina di Roma (tempat penampungan kucing liar di situs kuno), Tashirojima di Miyagi Jepang, Aoshima di Fukuoka, Kalkan di Turki, dan rumah masa kecil Hemingway di Florida.
 
-📝 **Catatan Kurator:** Liputan CNN memakai kata "rule", "outshine", "lure" — kata-kata yang mengubah kucing jadi spectacle (objek tontonan)。Semua masalah di cerita selanjutnya, berkaitan dengan framing ini。Kucing di Tashirojima Jepang adalah keturunan kucing rumah tangga yang dibawa abad 1600 untuk budidaya sutera mencegah tikus, warga pulau tidak mengembangkan pariwisata, tidak ada toko restoran; kucing Houtong adalah kucing yang "diproduksi" oleh pariwisata[^14]。
+📝 **Catatan Kurator:** Kata-kata yang digunakan dalam laporan CNN tersebut adalah "rule" (berkuasa), "outshine" (mengungguli), dan "lure" (memikat) — kosakata yang mengubah kucing menjadi sebuah _spectacle_ (tontonan/pemandangan). Semua masalah dalam cerita selanjutnya berkaitan dengan pembingkaian (_framing_) ini. Kucing di Tashirojima, Jepang, adalah keturunan kucing domestik yang dibawa masuk untuk mencegah tikus saat masa budidaya ulat sutra di masa lalu, dan di pulau tersebut juga menjual suvenir kucing; sementara penduduk yang tidak sengaja mengembangkan pariwisata melalui kucing dan tidak memiliki restoran maupun toko adalah Aoshima di Prefektur Ehime[^14]. Sedangkan kucing-kucing di Houtong adalah hasil "produksi" pariwisata.
 
-## Kota Pegunungan yang Diselamatkan Kamera, Tempat Pembuangan Kucing yang Digemukkan Kamera
+## Kota Pegunungan yang Diselamatkan Kamera, Tempat Pembuangan Kucing yang Diberi Makan oleh Kamera
 
-2–3 tahun setelah dipilih CNN, Houtong memasuki masa pembuangan massal[^15].
+Masalah penelantaran hewan sudah muncul bahkan sebelum CNN melakukan penilaian; pada Juni 2010, telah ada laporan mengenai lonjakan drastis pembuangan kucing di Houtong[^39], dan hingga tahun 2019 pun masih ada pemilik yang datang untuk membuang kucing mereka[^37].
 
-7 Juli 2012, wabah panleukopenia kucing meledak. Dalam seminggu tiga ekor kucing dewasa dan beberapa anak kucing meninggal, diduga karena sumber infeksi dibawa orang yang membuang kucing — saat itu mayoritas kucing liar belum divaksinasi menyeluruh[^16].
+Pada 7 Juli 2012, wabah distemper kucing meletus. Dalam waktu satu minggu, tiga ekor kucing dewasa ditambah beberapa anak kucing mati, yang diduga berasal dari sumber infeksi yang dibawa oleh orang yang menelantarkan hewan tersebut — pada saat itu, sebagian besar kucing jalanan belum mendapatkan vaksinasi lengkap[^16].
 
-Juni 2013, minimal 10 kasus penganiayaan kucing[^15]. «Kasus penganiayaan kucing sering terjadi di Desa Kucing, banyak kucing liar hilang tanpa jejak, beberapa ditemukan dalam kondisi terluka atau dikaniayakan sampai mati, bahkan ada kucing yang dibelah perutnya»[^15].
+Pada Juni 2013, terjadi setidaknya 10 insiden penyiksaan kucing[^15]. 「Insiden penyiksaan kucing sering terjadi di desa kucing, banyak kucing liar menghilang tanpa alasan; beberapa ditemukan dalam kondisi terluka atau mati karena disiksa, bahkan ada kucing yang mengalami mutilasi perut」[^15].
 
-April 2022, satu kasus pembuangan kucing tertangkap CCTV. Seorang wanita berinisial Huang karena kucingnya terlalu galak membuangnya di Houtong bersama pacarnya, kemudian berbohong bahwa hanya pacarnya yang membuang. Dinas Perlindungan Hewan memeriksa CCTV dan terbukti keduanya bersalah. Masing-masing didenda 30 ribu, wanita Huang karena tidak vaksin rabies + tidak sterilisasi didenda tambahan 80 ribu, total 110 ribu[^17].
+Pada April 2022, sebuah kasus pembuangan kucing terekam oleh kamera pengawas. Seorang wanita bermarga Huang bersama pacarnya menelantarkan kucing di Houtong karena menganggap kucing tersebut terlalu agresif, namun kemudian ia berbohong dengan mengatakan bahwa hanya pacarnya yang membuang kucing itu sendirian. Departemen Perlindungan Hewan baru menyadari bahwa mereka adalah kaki tangan setelah memeriksa rekaman kamera pengawas. Wanita bermarga Huang didenda total NT$110.000 karena penelantaran, tidak memberikan vaksin rabies, dan tidak melakukan sterilisasi; pacarnya didenda NT$30.000 karena penelantaran, sehingga total denda keduanya adalah NT$140.000[^17].
 
-Alasan «kucing terlalu galak» diletakkan berdampingan dengan nominal 110 ribu itu, adalah sisi kebalikan struktural dari brand «surga kucing» — ia memberitahu setiap pemilik kucing yang tidak sanggup merawat: ada tempat untuk membuang.
+Alasan "kucing rumahan terlalu agresif" jika disandingkan dengan jumlah denda NT$140.000 tersebut, merupakan sisi struktural yang berlawanan dari merek "surga kucing" — hal ini memberi tahu setiap orang yang tidak sanggup lagi memelihara kucing: ada tempat di mana mereka bisa dibuang.
 
-Dokter hewan bertahun-tahun memperingatkan, banyak wisatawan untuk menarik perhatian kucing memberi makan camilan daging berlemak tinggi garam dan fosfor, ini beban besar bagi ginjal kucing, menyebabkan banyak kucing muda mengalami gagal ginjal[^18]. Rata-rata umur kucing liar hanya 3–5 tahun (kucing rumah 12–16 tahun), musim dingin Houtong lembab dingin kucing sering sakit saluran napas[^15].
+Selama bertahun-tahun, dokter hewan telah memperingatkan bahwa banyak wisatawan memberikan camilan pasta daging yang tinggi garam dan tinggi fosfor demi menarik perhatian kucing agar mendekat. Hal ini memberikan beban yang sangat besar pada ginjal kucing, menyebabkan banyak kucing mengalami gagal ginjal di usia muda[^18]. Harapan hidup rata-rata kucing liar hanya 3–5 tahun (dibandingkan kucing rumahan yang mencapai 12–16 tahun), dan selama musim dingin di Houtong yang lembap dan dingin, kucing sering menderita infeksi saluran pernapasan[^15].
 
-Relawan lokal Nyonya Kucing (istri kepala li Guangfu) pernah dalam liputan mendalam Wowo berkata ke wisatawan «jangan beri camilan tinggi garam», tanggapan wisatawan: **«Kalau begitu suruh yang di bawah jangan jual, kami tidak akan beli!»**[^19] Relawan penyelamatan Hei Mei Mao Xiao-pei mengutip kata ayahnya dulu: **«Anjing saja diberi makan begitu, kucing bisa makan berapa.»**[^19]
+Laporan Wuo-Wuo pada tahun 2016 menyebutkan bahwa pewarna makanan dapat menyebabkan gagal ginjal pada kucing. Di area sekitar istri kepala desa setempat dan relawan bernama Ga Furen, wisatawan kemudian diizinkan memberi makan kucing, namun hanya disarankan agar tidak menggunakan pakan berwarna-warni. Meski begitu, masih ada wisatawan yang membantah: 「**Kalau begitu suruh penjual di bawah untuk tidak menjualnya, maka kami tidak akan membelinya!**」 Relawan penyelamat Black Coal Cat, Xiao-pei, juga menyampaikan kembali perkataan ayahnya saat mulai memberi makan kucing dahulu: 「**Anjing saja diberi makan seperti ini, memangnya kucing bisa makan seberapa banyak.**」[^19]
 
-Para relawan penyelamatan itu bukan pelaku pariwisata, melainkan orang yang tinggal di lembah ini, menyaksikan kucing satu per satu mati gagal ginjal.
+Para relawan penyelamat tersebut bukanlah pelaku industri pariwisata, melainkan orang-orang yang tinggal di lembah ini, yang menyaksikan kucing-kucing mati satu per satu akibat gagal ginjal.
 
-Penelitian akademik mencatat tegangan ini. Lin Hong-qi dalam tesis magister Universitas Nasional Taiwan 2016 berjudul «Bangkitnya Kota Kucing: Pembentukan Lanskap Wisata Kucing Houtong Kota New Taipei» menunjuk proses komodifikasi / simbolisasi / antropomorfisasi ekonomi kucing «mengpinggirkan sebagian warga, hewan lain (seperti anjing), kucing sakit dan dibuang, serta kenangan dan identitas desa tambang»[^20].
+Penelitian akademis mencatat ketegangan ini. Yeh Wen-chi dalam 《貓城崛起：新北市猴硐貓觀光地景的形構》 (Tesis Magister Universitas Nasional Taiwan 2016) menunjukkan bahwa komodifikasi, simbolisasi, dan konstruksi antropomorfisme dari ekonomi kucing, 「juga menyebabkan marginalisasi sebagian penduduk, anjing dan hewan lainnya, kucing sakit dan kucing yang dibuang, serta memori dan identitas desa tambang」[^20].
 
-## Mengapa Nyonya Kucing Keluar — "Houtong Bukanlah Surga Kucing"
+## Mengapa Madame Cat Mundur — 「Houtong Tidak Pernah Menjadi Surga Kucing」
 
-Kembali ke postingan Facebook bulan Juli 2014 itu.
+Kembali ke unggahan Facebook pada Juli 2014 tersebut.
 
-Versi lengkapnya begini: "**Tidak henti-hentinya memakai artikel-artikel ini untuk mengonsumsi kucing, mengonsumsi saya, mengonsumsi Houtong, akhirnya seperti sinetron gosip berantai, siapa yang kasihan? Itu kelompok kucing, kasihan adalah mereka sekelompok orang Houtong yang setiap hari berjuang untuk hidup.**" "**Mulai Juli kami resmi keluar dari sini.**"[^1]
+Versi lengkapnya adalah sebagai berikut: 「**Terus-menerus menggunakan artikel-artikel ini untuk mengeksploitasi kucing, mengeksploitasi saya, dan mengeksploitasi Houtong, yang akhirnya berujung pada rentetan gosip layaknya sinetron, siapa yang malang? Mereka adalah para kucing itu, dan yang malang adalah orang-orang Houtong yang berjuang setiap hari demi kehidupan.**」 「**Mulai bulan Juli, kami secara resmi mundur dari sini.**」[^1]
 
-Apa yang terjadi di tengah jalan?
+Apa yang terjadi di antaranya?
 
-Tahun 2014 ia dikritik "mengirim kucing ke tempat penampungan" "mengonsumsi kucing tapi tidak menyelamatkan kucing". 5 tahun pengabdian berakumulasi hingga musim panas itu, memilih untuk keluar[^21].
+Pada tahun 2014, ia dikritik karena "menyerahkan kucing ke tempat penampungan" dan "mengeksploitasi kucing tanpa menyelamatkannya". Pengabdian selama 5 tahun mencapai puncaknya pada musim panas tahun itu, dan ia memilih untuk mundur[^21].
 
-Dalam wawancara bulan September 2014 pasca keluar, ia mengucapkan kalimat yang diabaikan lama: "**Kucing Houtong memang kucing liar, bukan kucing rumah, tidak bisa memaksa standar perawatan kucing rumah ke atas kucing liar.**"[^22]
+Dalam sebuah wawancara setelah pengunduran dirinya pada September 2014, ia mengucapkan satu kalimat yang telah lama diabaikan: 「**Kucing-kucing di Houtong pada dasarnya adalah kucing jalanan, bukan kucing peliharaan, sehingga standar perawatan kucing peliharaan tidak dapat dipaksakan kepada kucing jalanan.**」[^22]
 
-Makna kalimat ini terletak pada, ia menggulingkan seluruh premis "Houtong seharusnya surga kucing". Dunia kucing liar beda dengan kucing rumah — kucing liar memang liar, tidak divaksin, tidak pakai kalung, rata-rata umur pendek. Memaksa "standar perawatan kucing rumah" ke atas kucing liar, itu sendiri adalah ilusi yang diciptakan narasi pariwisata.
+Makna dari kalimat ini terletak pada fakta bahwa ia meruntuhkan seluruh premis bahwa "Houtong seharusnya menjadi surga bagi kucing". Dunia kucing jalanan berbeda dengan kucing peliharaan — kucing jalanan pada dasarnya adalah hewan yang liar, tidak divaksinasi, tidak memakai kalung, dan memiliki rata-rata usia harapan hidup yang pendek. Memaksakan "standar perawatan kucing peliharaan" kepada kucing jalanan itu sendiri merupakan ilusi yang diciptakan oleh narasi pariwisata.
 
-Ia kemudian dalam wawancara 《文化一周 Culture Journal》 berkata: "**Saya kira dulu tanpa saya tidak bisa, ternyata setelah keluar Houtong justru berkembang baik, bahkan semakin baik.**" "**Manusia diperlakukan baik, barulah hewan mungkin lebih baik.**"[^3]
+Dalam wawancara dengan 《Culture Journal》 di kemudian hari, ia mengatakan: 「**Saya pernah berpikir bahwa mereka tidak bisa bertahan tanpa saya, namun setelah mundur, saya baru menyadari bahwa Houtong tetap berkembang dengan baik, bahkan menjadi semakin baik.**」 「**Hanya ketika manusia dirawat dengan baik, hewan-hewan tersebut baru mungkin bisa menjadi lebih baik.**」[^3]
 
-Membaca kedua bagian ini berdampingan — "tanpa saya tidak bisa vs semakin baik" + "manusia diperlakukan baik, barulah hewan mungkin lebih baik" — adalah refleksinya terhadap narasi romantis "satu lensa tunggal menyelamatkan sebuah kota gunung". Lensa bisa menyelamatkan sebuah kota gunung, lensa tidak bisa mengakhiri kebaikan yang ia ciptakan.
+Membaca kedua bagian ini secara bersamaan — "Tidak bisa bertahan tanpa saya vs menjadi semakin baik" + "Hanya ketika manusia dirawat dengan baik, hewan-hewan tersebut baru mungkin bisa menjadi lebih baik" — adalah refleksinya terhadap narasi romantis tentang "satu lensa kamera yang menghidupkan sebuah kota pegunungan". Lensa kamera dapat menyelamatkan sebuah kota pegunungan, tetapi lensa kamera tidak dapat menyelesaikan kebaikan yang dipicunya.
 
-![Pemandangan lembah sungai Keelung kota gunung, dari dekat stasiun Houtong melihat dari atas jembatan, jalur Pingxi melewati lembah sungai](/article-images/geography/houtong-keelung-river-2016.webp)
-_Pemandangan lembah sungai Keelung, menatap kota gunung dari tangga pandang dekat Houtong — jalur kereta Pingxi melewati lembah sungai, latar belakang adalah puncak gunung yang redup ke dalam kabut. Nasib kota gunung ini dari 1990 pabrik Ruisan berhenti produksi sampai 2009 lensa Nyonya Kucing sampai 2026 populasi kucing tersisa 30+, semuanya tak terpisahkan dari sungai ini, jalur kereta ini, pegunungan ini yang membentuk pemandangan. Foto: CharlieDigital. [CC BY-SA 4.0 via Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Stairway_to_Keelung_River_near_Houtong_Cat_Village_20160401.jpg)._
+![Tangga batu di dekat Houtong menuju tepi sungai Keelung, beberapa wisatawan berjalan menyusuri tangga menuju pantai berbatu di pinggir sungai](/article-images/geography/houtong-keelung-river-2016.webp)
+_Tangga batu di dekat Houtong menuju tepi sungai Keelung, wisatawan berjalan menyusuri tangga menuju pantai berbatu di pinggir sungai. Photo: CharlieDigital. [CC BY-SA 4.0 via Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Stairway_to_Keelung_River_near_Houtong_Cat_Village_20160401.jpg)._
 
-## Perbaikan TNVR — Dari 189 Ekor Disuntik KB hingga Kucing "Dorayaki" Jadi Kepala Pertama Kantor Kucing
+## Perbaikan TNVR — Dari 189 Kucing yang Disterilkan hingga Kepala Kantor Kucing Pertama, "Dorayaki"
 
-Juni 2015, Dinas Perlindungan Hewan Kota New Taipei memulai TNVR (Penangkapan, Sterilisasi, Adopsi, Pengembalian) untuk kucing liar Houtong dan melakukan pencatatan[^23].
+Pada Juni 2015, Departemen Perlindungan Hewan Kota New Taipei mulai melakukan TNVR (Trap, Neuter, Vaccinate, Return/Tangkap, Steril, Vaksinasi, Kembalikan) bagi kucing jalanan di Houtong dan membuat daftar manajemen[^23].
 
-Kurva kemajuannya sebagai berikut:
+Kurva kemajuannya adalah sebagai berikut:
 
-- November 2015: Selesai 189 ekor sterilisasi[^23]
-- Paruh pertama 2016: 240 ekor terdaftar (menunjukkan aliran kucing dibuang berlanjut)[^23]
-- Juni 2017: 274 ekor (aliran kucing dibuang berlanjut)[^23]
+- November 2015: Menyelesaikan sterilisasi terhadap 189 ekor[^23]
+- Semester pertama 2016: 240 ekor terdaftar (menunjukkan kucing yang dibuang masih terus masuk)[^23]
+- Juni 2017: 274 ekor (kucing yang dibuang terus mengalir masuk)[^23]
 - April 2024: 172 ekor terdaftar[^24]
-- Januari 2026: 30+ ekor[^25]
+- Januari 2026: Lebih dari 30 ekor[^25]
 
-Dari 274 menjadi 30+ butuh 8 tahun. Di antaranya didorong oleh sterilisasi, adopsi, dan waktu penuaan alami kucing.
+Butuh waktu 8 tahun untuk turun dari 274 menjadi 30+. Selama periode ini, proses tersebut bergantung pada sterilisasi, adopsi, dan waktu alami penuaan kucing.
 
-![Kucing liar Houtong close-up, seekor kucing calico hitam-putih-oranye di jalan menoleh ke kamera, latar belakang tangga batu lembab](/article-images/geography/houtong-calico-cat-2015.webp)
-_Kucing liar Houtong 2015 — Seekor kucing calico hitam-putih-oranye menoleh di depan tangga batu. Sejak Dinas Perlindungan Hewan Kota New Taipei meluncurkan TNVR 2015 hingga kini, setiap kucing terdaftar memiliki nomor dan catatan mikrochip, inilah hal yang benar-benar bisa ditinggalkan kota pegunungan Houtong di luar brand 'Surga Kucing'. Foto: Sun Taro. CC BY-SA 2.0 via Wikimedia Commons._
+![Close-up kucing jalanan Houtong, seekor kucing calico hitam-putih-jingga menoleh ke arah kamera di jalanan, dengan latar belakang tangga batu yang lembap](/article-images/geography/houtong-calico-cat-2015.webp)
+_Kucing jalanan Houtong tahun 2015 — seekor kucing calico hitam-putih-jingga menoleh ke arah kamera di depan tangga batu. Sejak Departemen Perlindungan Hewan Kota New Taipei meluncurkan TNVR pada tahun 2015 hingga saat ini, setiap kucing yang terdaftar memiliki nomor identifikasi dan catatan chip; selain merek "Surga Kucing", inilah hal nyata yang dapat ditinggalkan oleh kota pegunungan Houtong ini. Photo: Sun Taro. CC BY-SA 2.0 via Wikimedia Commons._
 
-2021 Dinas Perlindungan Hewan Kota New Taipei mendirikan 'Kantor Persiapan Kantor Kucing Houtong', bekas asrama lama Kereta Api Taiwan, dinding luar dicat warna 'Emas Ruifang', menjawab lanskap pertambangan[^26]. 29 April 2024 resmi diresmikan, kucing oranye 'Dorayaki' terpilih jadi kepala pertama[^27]. Saat itu populasi kucing terdaftar 172 ekor.
+Pada tahun 2021, Departemen Perlindungan Hewan Kota New Taipei mendirikan "Kantor Persiapan Kantor Kucing Houtong", yang sebelumnya merupakan asrama lama Taiwan Railways Administration (TRA). Dinding luarnya dicat dengan warna "Emas Ruifang" untuk merujuk pada lanskap industri pertambangan[^26]. Pada 29 April 2024, kantor ini resmi diresmikan, dan kucing oranye bernama "Dorayaki" terpilih melalui pemungutan suara sebagai kepala kantor pertama[^27]. Saat itu, jumlah kucing yang terdaftar adalah 172 ekor.
 
-Dinding luar memiliki papan elektronik menampilkan lokasi kucing, internal terhubung ke 8 rumah hewan untuk adopsi. Nama 'Kantor Kucing' ini menempatkan 'Kantor' (unit administrasi lokal) bersebelahan dengan 'Kucing' — memandang kucing liar sebagai 'penduduk' dalam arti administrasi lokal.
+Dinding luarnya memiliki papan elektronik yang menampilkan lokasi kucing, sementara bagian dalamnya menghubungkan ke 8 shelter hewan untuk proses adopsi. Nama "Kantor Kucing" (Mao Gongsuo) menyandingkan kata "Gongsuo" (unit administrasi lokal) dengan "Kucing" — memandang kucing jalanan sebagai "penduduk" dalam pengertian administratif lokal.
 
-26 Maret 2025, perbaikan besar-besaran Jembatan Kucing dimulai ulang. Penguatan struktur jembatan + penggantian balok baja + pelat aluminium cat oven + cat anti karat komponen + perbaikan pencahayaan + perbaikan tempat lompat dan duduk kucing[^28]. Terbatas regulasi keselamatan Kereta Api Taiwan, mayoritas dikerjakan malam (jam 1-4 dini hari) hanya 3 jam kerja per hari.
+Pada 26 Maret 2025, perbaikan skala besar pada Jembatan Kucing dimulai kembali. Pekerjaan meliputi penguatan struktur jembatan + pembaruan balok baja + pengecatan panel aluminium + penghilangan karat dan pengecatan komponen + perbaikan pencahayaan + perbaikan platform lompat dan kursi kucing[^28]. Karena batasan regulasi keselamatan TRA, sebagian besar pekerjaan dilakukan pada malam hari (pukul 01:00–04:00 pagi) dengan waktu kerja hanya 3 jam setiap harinya.
 
-📝 **Catatan Kurator:** 'Huo Paizi' adalah papan kayu yang digantung penambang di mulut tambang, menandai apakah orang masih di dalam tambang. 'Mikrochip' adalah penanda digital yang ditanam TNVR ke setiap kucing terdaftar. Keduanya mengubah hal yang tidak bisa diwisatakan (nyawa penambang / nyawa kucing liar) menjadi bukti keberadaan yang terlihat.
+📝 **Catatan Kurator:** "Huopaizai" adalah papan kayu yang digantung penambang di mulut tambang untuk menandai apakah seseorang masih berada di dalam tambang. "Chip" adalah penanda digital yang ditanamkan melalui TNVR pada setiap kucing yang terdaftar. Keduanya mengubah hal-hal yang tidak dapat dikomodifikasi secara wisata (hidup mati penambang / kehidupan kucing jalanan) menjadi bukti keberadaan yang terlihat.
 
-Tetapi awal 2026 muncul sinyal balik tak terduga. Kantor Kucing yang dikelola swasta atas tugas pemerintah kota, karena sengketa manajemen lingkungan 'pihak pengelola putus kontrak lebih awal'[^25] — 'Setelah lokasi ditutup, jalur perawatan dan wisata juga mengalami putusnya kelanjutan'[^25]. Seluruh infrastruktur TNVR + adopsi + edukasi butuh tenaga dan dana berkelanjutan, bagian ini tidak seperti Museum Sejarah Penambang yang ditopang sendiri oleh orang lokal.
+Namun, pada awal 2026 muncul sinyal balik yang tak terduga. Kantor Kucing yang dikelola oleh pihak swasta atas mandat pemerintah kota mengalami "pemutusan kontrak lebih awal" oleh operator karena kontroversi manajemen lingkungan[^25] — "Setelah titik lokasi ditutup, jalur perawatan dan rute wisata juga mengalami diskontinuitas"[^25]. Infrastruktur lengkap dari TNVR + adopsi + edukasi ini membutuhkan tenaga kerja dan pendanaan yang berkelanjutan, bagian yang tidak dapat ditopang secara mandiri oleh warga lokal seperti halnya Museum Sejarah Penambang. Mulai 1 Februari 2026, Departemen Perlindungan Hewan Kota New Taipei menyerahkan pengoperasian kembali Kantor Kucing kepada Taiwan Society for the Prevention of Cruelty to Animals (TSPCA), bekerja sama dengan kelompok sukarelawan lokal "Houtong Cat Lovers Society" untuk merawat kucing-kucing tersebut[^38].
 
-## Polarisasi "Desa Kucing Musnah" vs "Kantor Kucing Harus Memperbiakkan" — Tahun 2026
+## 「Desa Kucing Akan Menghilang」vs「Kantor Kucing Seharusnya Melakukan Pembiakan」 — Perpecahan Ekstrem di Tahun 2026
 
-Pada 21 Januari 2026, Mirror Weekly melaporkan "Desa Kucing Houtong Takut 'Musnah'! Dari Puncak 300 Ekor Anjlok Hanya Tersisa 30 Ekor", tiga penyebab utamanya adalah kebijakan sterilisasi TNVR, penuaan alami kucing, serta wisatawan memberi daging giling asal-usul tidak jelas yang memengaruhi kesehatan[^25]. Bulan yang sama, TVBS, ETtoday, TaiSounds, CTWANT mengikuti melaporkan[^29]. A Day Magazine 2026/1/23 mengambil posisi lebih tegas: "Desa Kucing Houtong Akan Hilang: Pernah Dinilai CNN Sebagai 'Destinasi Wisata Kucing Dunia', Tapi Hewan Sebenarnya Bukanlah Mainan Manusia"[^30].
+Pada 21 Januari 2026, Mirror Media melaporkan bahwa 「Desa Kucing Houtong terancam 'punah'! Dari masa kejayaan 300 ekor, kini anjlok menjadi hanya 30 ekor」. Tiga penyebab utamanya adalah kebijakan sterilisasi TNR, penuaan alami kucing, dan pemberian makanan berupa pasta daging yang tidak jelas oleh wisatawan yang memengaruhi kesehatan[^25]. Pada bulan yang sama, TVBS, ETtoday, TaiSounds, dan CTWANT turut memberitakan hal ini[^29]. A Day Magazine pada 23/1/2026 mengambil posisi yang lebih tegas: 「Desa Kucing Houtong Segera Menghilang: Pernah dinilai oleh CNN sebagai 『Destinasi Wisata Penggemar Kucing Dunia』, namun hewan sebenarnya tidak seharusnya menjadi mainan manusia」[^30].
 
-Kepala Desa Guangfu Zhou Jin-yi mengajukan sebuah proposal — Kantor Kucing seharusnya bertanggung jawab memperbiakkan kucing dengan manajemen implant mikrochip[^31].
+Kepala Lingkungan Guangfu, Chou Chin-yi, mengajukan sebuah solusi — Kantor Kucing seharusnya bertanggung jawab untuk membiakkan kucing dan menanamkan chip untuk manajemen[^31].
 
-Proposal ini seketika memicu protes dari komunitas perlindungan hewan dan masyarakat.
+Proposal ini segera memicu reaksi keras dari komunitas perlindungan hewan dan masyarakat.
 
-Masyarakat yang pernah mengadopsi kucing berkata: "**Kantor Kucing karena adalah basis pendidikan perlindungan hewan, juga melakukan TNVR dan adopsi kucing liar, demi ciri khas justru memulai pembiakan, sudah melanggar tujuan pendirian Kantor Kucing.**" "**Kucing Houtong berkurang, menandakan semakin sedikit kucing yang terlantar, tidak mengerti mengapa hal baik seperti ini justru dianggap tidak sesuai harapan masyarakat?**"[^31]
+Warga yang telah mengadopsi kucing menyatakan: 「**Karena Kantor Kucing adalah basis edukasi perlindungan hewan, serta melakukan TNR bagi kucing liar dan program adopsi, maka memulai pembiakan demi menjaga ciri khas justru melanggar tujuan awal pendirian Kantor Kucing.**」「**Berkurangnya jumlah kucing di Houtong berarti semakin sedikit kucing yang hidup terlantar; saya tidak mengerti mengapa hal baik seperti ini dianggap tidak sesuai dengan ekspektasi masyarakat?**」[^31]
 
-Wakil Kepala Biro Perlindungan Hewan Kementerian Pertanian Chen Zhong-xing menyatakan: "**Secara umum kucing tidak boleh dibiakkan secara pribadi, kecuali mengajukan permohonan ke dinas perlindungan hewan setempat, dan mengajukan rencana pembiakan serta rencana pengelolaan lokasi yang rinci, juga harus sesuai peraturan 'Peraturan Pengelolaan Usaha Hewan Peliharaan Khusus', baru setelah disetujui boleh dibiakkan.**"[^31] Kerangka hukum secara tegas menghalangi arah "membiakkan kucing untuk menambah stok".
+Wakil Direktur Departemen Perlindungan Hewan Kementerian Pertanian, Chen Chung-hsing, menyatakan sikap: 「**Secara umum, kucing tidak boleh dibiakkan secara pribadi, kecuali jika mengajukan permohonan kepada otoritas perlindungan hewan setempat, serta menyertakan rencana pembiakan yang terperinci dan rencana manajemen lokasi, yang juga harus sesuai dengan ketentuan 『Peraturan Manajemen Bisnis Hewan Peliharaan Tertentu』, dan baru boleh dilakukan setelah mendapatkan persetujuan.**」[^31] Kerangka hukum secara jelas menutup kemungkinan arah "pembiakan kucing demi mengisi stok".
 
-Makna dari polarisasi ini bukan siapa benar siapa salah, melainkan ia membuka secara formal pertanyaan "Apa sebenarnya Houtong itu".
+Makna dari perpecahan ini bukanlah tentang siapa yang benar atau salah, melainkan karena hal ini secara resmi membuka pertanyaan mengenai 「Sebenarnya apa itu Houtong」.
 
-Jika Houtong adalah "Desa Kucing" — maka populasi kucing turun ke 30 ekor adalah krisis, proposal pembiakan kepala desa secara logis berlaku (meskipun secara hukum tidak bisa).
+Jika Houtong adalah sebuah 「Desa Kucing」 — maka penurunan jumlah kucing menjadi 30 ekor adalah sebuah krisis, dan proposal pembiakan dari kepala lingkungan tersebut masuk akal secara logika (meskipun tidak diperbolehkan secara hukum).
 
-Jika Houtong adalah "Basis Praktik Kebijakan TNVR + Pusat Pendidikan Perlindungan Hewan" — maka populasi kucing turun dari 300 ke 30 adalah keberhasilan kebijakan, proposal kepala desa melanggar tujuan awal.
+Jika Houtong adalah 「Basis Implementasi Kebijakan TNVR + Pusat Edukasi Perlindungan Hewan」 — maka penurunan jumlah kucing dari 300 menjadi 30 adalah sebuah keberhasilan kebijakan, dan proposal kepala lingkungan tersebut melanggar tujuan awal.
 
-Jika Houtong adalah "Permukiman Warisan Pertambangan + Kota Pegunungan" — maka kucing hanyalah identitas tertentu tempat ini selama 17 tahun terakhir, identitas selanjutnya harus tumbuh kembali dari museum sejarah penambang, pabrik pengolahan batubara, dan lanskap lembah sungai.
+Jika Houtong adalah 「Pemukiman Situs Warisan Pertambangan + Kota Pegunungan」 — maka kucing hanyalah salah satu identitas tempat ini selama hampir 17 tahun terakhir, dan identitas berikutnya harus tumbuh kembali dari Museum Sejarah Penambang, pabrik pembersihan batubara, serta lanskap lembah sungai.
 
-Tiga jawaban sesuai dengan tiga "langkah selanjutnya" yang berbeda.
+Ketiga jawaban tersebut merujuk pada tiga "langkah selanjutnya" yang berbeda.
 
-Museum Sejarah Penambang, Pabrik Pengolahan Batubara 2022 + 2025, Empat Perkampungan Sungai Keelung
+## Museum Sejarah Penambang, Pabrik Pembersihan Batubara 2022 + 2026, dan Empat Klaster Sungai Keelung
 
-Petunjuk identitas berikutnya sudah ada di sana.
+Petunjuk mengenai identitas berikutnya sudah ada di sana.
 
-Pada 2019, Zhou Chao-nan dan para penambang pensiun lainnya menggalang dana menggunakan pensiun lansia sekitar 3.000+ yuan per bulan untuk menyewa dan mengubah gedung lama kantor Ruisan Benkuang, menjadi pemandu wisata sendiri, dan mendirikan «Museum Sejarah Penambang Houtong»[^32]. Mereka menuliskan slogan lisan dari dalam tambang dan kebijaksanaan hidup ke dinding — «Bekerja di tambang harus waspada, untuk diri sendiri, untuk tambang, untuk keluarga.» «Masuk tambang menggali tanah dan arang, nyawa tersisa separuh, separuh yang tersisa tetap harus berjuang, mau berjuang mati satu orang, tidak berjuang mati satu keluarga.» «Pohon acacia berteriak, orang harus segera lari.»[^5] Itu adalah suara nyata lembah ini sebelum 1990.
+Pada tahun 2019, Chou Chao-nan dan para pensiunan penambang lainnya menggunakan dana pensiun lansia mereka yang berjumlah lebih dari NT$3.000 per bulan untuk mengumpulkan dana guna menyewa dan merenovasi kantor lama Tambang Rui San menjadi museum, serta bertindak sebagai pemandu wisata sendiri, lalu mendirikan 「Museum Sejarah Penambang Houtong」[^32]. Mereka menuliskan slogan lisan dan kearifan hidup dari dalam lubang tambang di dinding — 「**Bekerja di dalam lubang harus waspada, demi diri sendiri, demi tambang, dan demi keluarga.**」 「**Masuk ke lubang menggali batubara, nyawa tersisa setengah; tersisa setengah karena harus berjuang, berjuanglah agar tidak mati sia-sia, jangan sampai satu keluarga menderita karena kematianmu.**」 「**Jika kayu Xiangsi merintih, orang harus segera pergi.**」[^5] Itulah suara nyata dari lembah ini sebelum tahun 1990.
 
-September 2022, Pabrik Pengolahan Batubara Ruisan setelah 3 tahun restorasi, dengan semangat «memulihkan lama seperti lama» dibuka kembali, memperoleh Pengharga Emas Proyek Publik 2022, tahun pertama menarik hampir 500.000 kunjungan[^33]. 2025 memulai restorasi tahap kedua, total biaya 1,14 miliar yuan (pusat 57 juta + daerah 57 juta), fokus pada restorasi ruang sisa mesin dan peralatan serta pemandangan luar[^34].
+Pada tahun 2022, tahap pertama restorasi Pabrik Pembersihan Batubara Rui San selesai dan dibuka untuk umum, serta memenangkan Penghargaan Emas Pekerjaan Umum; hingga Oktober 2024, pabrik ini telah menarik hampir 500.000 kunjungan[^33]. Proyek tahap kedua mulai dikerjakan pada 21 Oktober 2024 dengan total anggaran NT$114 juta (NT$57 juta dari pemerintah pusat + NT$57 juta dari pemerintah daerah)[^33], dan dijadwalkan beroperasi pada Oktober 2026 untuk menghubungkan kembali mesin pembalik (_skip hoist_), tanjakan pengangkutan batubara, dan kereta ember batubara[^34].
 
-Melihat «Museum Sejarah Penambang (bangunan mandiri) + Pabrik Pengolahan Batubara (investasi bersama pusat-daerah) + Jembatan Kucing (18 juta) + Kantor Kucing» berdampingan — investasi infrastruktur 16 tahun terakhir di Houtong, adalah sedikit contoh perkampungan warisan pertambangan Taiwan yang memiliki siklus lengkap fase 1 (viral) → fase 2 (perbaikan) → fase 3 (identitas multibudaya).
+Jika melihat secara berdampingan antara 「Museum Sejarah Penambang (dibangun secara mandiri) + Pabrik Pembersihan Batubara (investasi bersama pusat dan daerah) + Jembatan Kucing (NT$18 juta) + Kantor Kucing」 — investasi infrastruktur yang terakumulasi di Houtong selama 16 tahun terakhir merupakan salah satu dari sedikit contoh situs warisan pertambangan di Taiwan yang memiliki siklus lengkap: fase 1 (menjadi viral) → fase 2 (restorasi) → fase 3 (identitas beragam).
 
-Memperluas pandangan ke hulu Sungai Keelung, akan terlihat empat perkampungan saudara dengan pilihan berbeda:
+Jika memperluas sudut pandang dan menyusuri hulu Sungai Keelung, Anda akan melihat empat klaster saudara dengan pilihan jalur yang berbeda:
 
-**Jinguashi** mengambil jalur ekomuseum «Taman Museum Emas» (mulai 2004), mengintegrasikan kawasan perumahan bergaya Jepang, warisan pertambangan, dan ekologi alam menjadi ekomuseum.
+**Jinguashi** mengambil jalur museum ekologi 「Golden Museum of Jewelry」 (sejak 2004), mengintegrasikan area asrama bergaya Jepang, situs pertambangan, dan ekosistem alam menjadi sebuah _eco-museum_.
 
-**Jiufen** mengambil jalur «wisata jalan belanja», di mana jalan tua dan kenangan tambang batubara ditutupi lapisan bayangan rumah teh, toko ubi bulat, dan _Spirited Away_ karya Hayao Miyazaki.
+**Jiufen** mengambil jalur 「wisata jalanan toko」, di mana memori tambang batubara tertutup oleh lapisan kedai teh, toko _taro ball_, dan bayang-bayang film 《Spirited Away》 karya Hayao Miyazaki.
 
-**Pingxi** mengambil jalur «doa lampion langit», dari perkampungan pertambangan berubah jadi landmark doa pergantian tahun, namun 2026 menghadapi tekanan transformasi material ramah lingkungan.
+**Pingxi** mengambil jalur 「lampion doa」, bertransformasi dari klaster pertambangan menjadi ikon tempat berdoa saat tahun baru, namun menghadapi tekanan transformasi menuju material yang ramah lingkungan pada tahun 2026.
 
-**Houtong** mengambil jalur «IP influencer tunggal» — lensa seorang fotografer menyelamatkan sebuah kota gunung, lalu TNVR datang mengakhiri «kebaikan yang tak bisa berhenti».
+**Houtong** mengambil jalur 「IP selebritas internet tunggal」 — lensa seorang fotografer menghidupkan kembali sebuah kota pegunungan, kemudian program TNVR harus datang untuk mengakhiri "kebaikan yang tak kunjung berhenti" ini.
 
-Tidak ada yang merupakan «jawaban benar». Keempatnya adalah empat contoh pembangunan daerah perkampungan warisan pertambangan Taiwan.
+Tidak ada satu pun yang merupakan "jawaban yang benar". Keempatnya adalah empat contoh revitalisasi lokal dari klaster situs warisan pertambangan di Taiwan.
 
-📝 **Catatan Kurator:** Keunikan Houtong terletak pada satu-satunya yang jelas melewati siklus lengkap fase 1 (viral) → fase 2 (penutupan), meninggalkan catatan yang bisa dipelajari. Termasuk bagian yang benar (kontrol TNVR + kelahiran kembali pabrik pengolahan + museum mandiri), juga bagian yang salah (gelombang pengabaian + kerusakan wisatawan + kelelahan Nyonya Kucing dikonsumsi).
+📝 **Catatan Kurator:** Keistimewaan Houtong terletak pada fakta bahwa ia adalah satu-satunya tempat yang telah melewati siklus lengkap fase 1 (menjadi viral) → fase 2 (penyelesaian), meninggalkan catatan yang dapat dipelajari. Ini mencakup bagian yang dilakukan dengan benar (kontrol TNVR + kebangkitan Pabrik Pembersihan Batubara + pembangunan mandiri Museum Sejarah Penambang), serta bagian yang salah (gelombang penelantaran hewan + kerusakan oleh wisatawan + kelelahan akibat eksploitasi terhadap Madame Cat).
 
-## Dari Papan Api ke Cip, Identitas Berikutnya Kota Pegunungan
+## Dari Lencana Api hingga Chip: Identitas Berikutnya bagi Kota Pegunungan Ini
 
-Pada hari penutupan Tambang Ruisan tahun 1990, para penambang menggantung papan api terakhir mereka. 「人在牌子就在」 adalah narasi inti museum sejarah hari ini — sebuah papan kayu menyaksikan apakah seseorang selamat atau tidak.
+Pada hari penutupan Tambang Ruisan pada tahun 1990, para penambang menggantungkan lencana api terakhir mereka. "Selama orangnya ada, lencananya pun ada" adalah inti dari narasi museum sejarah hari ini — sebuah papan kayu menjadi saksi apakah seseorang berhasil selamat atau tidak.
 
-Pada saat peluncuran Kantor Kucing tahun 2024, setiap kucing terdaftar ditanami cip, setara dengan versi digital papan api.
+Saat Kantor Kucing dibuka pada tahun 2024, kucing-kucing yang terdaftar sudah lama ditanami chip[^40], yang setara dengan versi digital dari lencana api tersebut.
 
-Namun pada 2026, Houtong hanya menyisakan 30 lebih 「貓的火牌仔」 yang masih mengirim sinyal.
+Namun, pada tahun 2026, di Houtong hanya tersisa sekitar 30 "lencana api kucing" yang masih memancarkan sinyal.
 
-Papan penambang adalah bukti 「apakah orang ada atau tidak」; cip kucing adalah catatan 「kita tahu kehidupan ini masih di sini」。 Keduanya sama-sama mengubah hal-hal yang tidak bisa dijadikan objek wisata (hidup mati penambang / kehidupan kucing liar) menjadi bukti keberadaan yang terlihat.
+Lencana penambang adalah bukti tentang "ada atau tidaknya seseorang"; chip kucing adalah catatan bahwa "kami tahu kehidupan ini masih ada di sini". Keduanya mengubah hal-hal yang tidak dapat dikomodifikasi melalui pariwisata (hidup mati penambang / nyawa kucing jalanan) menjadi bukti keberadaan yang dapat terlihat.
 
-Yang benar-benar hilang bukan desa kucing, melainkan 「model regenerasi daerah yang diandalkan pada IP influencer tunggal」.
+Yang benar-benar menghilang bukanlah desa kucing, melainkan "model regenerasi lokal yang hanya mengandalkan satu IP selebritas internet".
 
-Nyonya Kucing saat mundur tahun 2014 berkata 「manusia ditangani dengan baik, barulah hewan mungkin lebih baik」. 「Manusia」 yang ia bicarakan saat itu adalah orang-orang Houtong yang dihancurkan oleh narasi wisata selama 5 tahun — termasuk dia sendiri.
+Saat Madame Cat mundur pada tahun 2014, ia mengatakan, "Hanya jika manusianya terurus dengan baik, hewan-hewan baru bisa menjadi lebih baik." "Manusia" yang ia maksud saat itu adalah penduduk Houtong yang selama lima tahun terakhir telah tertekan oleh narasi pariwisata — termasuk dirinya sendiri.
 
-Identitas berikutnya — mungkin adalah museum sejarah penambang yang dibangun Chou Chao-nan dan rekan-rekannya, mungkin tahap kedua pabrik pengolahan batubara 2025, mungkin sesuatu yang belum ditemukan — harus tumbuh dari samping lebih dari 30 cip ini. Bermula dari bukan desa kucing, tapi juga bukan untuk memusnahkan keberadaan kucing. Melainkan membiarkan kota pegunungan ini di luar 「kucing」, menemukan kembali kenangan 19 tahun sebelum 1990 yang diabaikan, dan kemungkinan yang belum terbuka setelah 2026.
+Identitas berikutnya — mungkin berupa museum sejarah penambang yang diperjuangkan oleh Zhou Chao-nan dan rekan-rekannya, mungkin berupa tahap kedua pabrik pembersihan batubara yang baru saja dioperasikan, atau mungkin sesuatu yang belum ditemukan — harus tumbuh dari samping 30 lebih chip tersebut. Ini bukan bermaksud berangkat dari narasi "desa kucing", namun juga bukan untuk melenyapkan keberadaan kucing. Tujuannya adalah agar kota pegunungan ini, di luar faktor "kucing", dapat menemukan kembali memori era pertambangan yang sempat terabaikan, serta berbagai kemungkinan yang belum terbentang setelah tahun 2026.
 
-Itu adalah air sungai Keelung yang sama.
+Itu adalah air dari sungai Keelung yang sama.
 
 **Bacaan Lanjutan**:
 
-- [Jinguashi](/id/geography/jinguashi) — saudara kembar di hulu sungai Keelung, jalur ekomuseum transformasi situs tambang menjadi 「Taman Museum Emas」
-- [Sejarah Kereta Api Taiwan](/id/history/taiwan-railway-history) — jalur Pingxi beroperasi 1920 menjadi fondasi fisik tulang punggung wisata jalur Houtong / Pingxi / Jingdong / Shifen
-- [Budaya Hewan Tersesat Taiwan](/id/society/stray-animal-culture) — konteks Taiwan bukti kebijakan TNVR, Houtong adalah salah satu kasus sukses yang sedikit
-- [Kebun Binatang dan Etika Hewan Pameran](/id/society/zoo-and-exhibition-animal-ethics) — 「wisata kucing」 dengan tekanan etika hewan yang sama seperti kebun binatang / akuarium
-- [Lampion Udara](/id/culture/sky-lanterns-pingxi) — Festival Lampion Pingxi sama-sama menghadapi tekanan transformasi permukiman situs tambang antara 「ekonomi lokal vs pelestarian hewan / tanggung jawab lingkungan」
+- [Jinguashi](/id/geography/jinguashi) — Pemukiman bersaudara di hulu sungai Keelung yang sama, sebuah situs warisan pertambangan yang bertransformasi menjadi jalur museum ekologi "Golden Wild Ecosystem Park".
+- [Sejarah Kereta Api Taiwan](/id/history/taiwan-railway-history) — Jalur kereta api Pingxi beroperasi penuh pada tahun 1921, yang merupakan fondasi fisik bagi tulang punggung pariwisata rute Houtong / Pingxi / Jingtong / Shifen.
+- [Budaya Hewan Terlantar di Taiwan](/id/society/stray-animal-culture) — Konteks Taiwan dalam pembuktian kebijakan TNVR; Houtong adalah salah satu kasus yang berhasil.
+- [Etika Kebun Binatang dan Hewan Pertunjukan](/id/society/zoo-and-exhibition-animal-ethics) — Ketegangan etika hewan pada "wisata kucing" serupa dengan ketegangan di kebun binatang atau akuarium.
+- [Lampion Langit](/id/culture/sky-lanterns-pingxi) — Festival Lampion Pingxi juga menghadapi ketegangan transformasi pemukiman situs pertambangan antara "ekonomi lokal vs perlindungan hewan / tanggung jawab lingkungan".
 
 ## Sumber Gambar
 
-Artikel ini menggunakan 3 gambar berlisensi CC Wikimedia Commons, semuanya di-cache di `public/article-images/geography/` untuk menghindari hotlinking:
+Artikel ini menggunakan 3 gambar berlisensi Wikimedia Commons CC, semuanya telah di-cache di `public/article-images/geography/` untuk menghindari hotlinking:
 
-- **Pemandangan Kota Pegunungan Lembah Sungai Keelung** (hero) — Foto CharlieDigital ([Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Stairway_to_Keelung_River_near_Houtong_Cat_Village_20160401.jpg)), 1 April 2016. Lisensi: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
-- **Kucing Jalanan Houtong Secara Detail** (scene-mid 1) — Foto Sun Taro ([Wikimedia Commons](<https://commons.wikimedia.org/wiki/File:2015-05-03_feral_calico_cat_at_Houtong_(cropped_2022).jpg>)), 3 Mei 2015. Lisensi: [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/).
-- **Siluet Jalanan Houtong** (scene-mid 2) — Foto lienyuan lee ([Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Houtong_Cat_Street_%E4%BE%AF%E7%A1%90%E8%B2%93%E8%A1%97_-_panoramio.jpg)), 2015. Lisensi: [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/).
+- **Tangga batu di tepi sungai Keelung** (hero) — Fotografi oleh CharlieDigital ([Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Stairway_to_Keelung_River_near_Houtong_Cat_Village_20160401.jpg)), 1 April 2016. Lisensi: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+- **Close-up kucing jalanan Houtong** (scene-mid 1) — Fotografi oleh Sun Taro ([Wikimedia Commons](<https://commons.wikimedia.org/wiki/File:2015-05-03_feral_calico_cat_at_Houtong_(cropped_2022).jpg>)), 3 Mei 2015. Lisensi: [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/).
+- **Siluet pemandangan jalan Houtong** (scene-mid 2) — Fotografi oleh lienyuan lee ([Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Houtong_Cat_Street_%E4%BE%AF%E7%A1%90%E8%B2%93%E8%A1%97_-_panoramio.jpg)), tahun 2015. Lisensi: [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/).
 
 ## Referensi
 
-[^1]: [Pernyataan Penarikan Facebook Nyonya Kucing — Salinan Liberty Times](https://news.ltn.com.tw/news/society/breakingnews/1063418) — Pada 24 Juli 2014, Chien Pei-ling meninggalkan di Facebook teks asli: 'Tidak henti mengeksploitasi kucing, mengeksploitasi aku, mengeksploitasi Houtong' 'Mulai Juli kami secara resmi keluar dari sini', Liberty Times melaporkan dengan kutipan kata demi kata.
+[^1]: [Pernyataan Mundur Madame Cat di Facebook — Transkripsi Liberty Times](https://news.ltn.com.tw/news/society/breakingnews/1063418) — Pada 24/7/2014, Jian Peiling meninggalkan pesan di Facebook yang berbunyi "Berhenti mengonsumsi kucing, mengonsumsi saya, mengonsumsi Houtong" dan "Mulai Juli kami resmi mundur dari sini". Kutipan asli ini dilaporkan kata demi kata oleh Liberty Times.
 
-[^2]: [CNN — Enam Tempat Wisata Panas di Mana Kucing Berkuasa](https://www.cnn.com/travel/article/where-cats-outshine-sights) — CNN Travel November 2013 memasukkan Houtong ke dalam 'Enam Destinasi Wisata Kucing Terbaik Dunia' teks asli, daftar mencakup Roma Largo di Torre Argentina, Pulau Tashiro Jepang, Ainoshima, Kalkan Turki, Rumah Ernest Hemingway di Florida.
+[^2]: [CNN — Enam destinasi wisata populer di mana kucing berkuasa](https://www.cnn.com/travel/article/where-cats-outshine-sights) — CNN Travel pada 11/2013 memasukkan Houtong ke dalam "Enam Destinasi Wisata Kucing Terbaik di Dunia". Daftar tersebut mencakup Largo di Torre Argentina di Roma, Tashirojima dan Aoshima di Jepang, Kalkan di Turki, serta Rumah Hemingway di Florida.
 
-[^3]: [Refleksi Nyonya Kucing Pasca Keluar — Culture Journal](https://medium.com/%E6%96%87%E5%8C%96%E4%B8%80%E5%91%A8-culture-journal/1346-%E8%B2%93%E5%A4%AB%E4%BA%BA-%E7%B0%A1%E4%BD%A9%E7%8E%B2-%E5%A4%A9%E6%99%82%E5%9C%B0%E5%88%A9%E4%BF%83%E7%8C%B4%E7%A1%90-%E7%9B%BC-%E5%B0%8A%E9%87%8D%E5%8B%95%E7%89%A9-%E7%B2%BE%E7%A5%9E%E7%95%99%E7%95%B6%E5%9C%B0-745b76cc341d) — Wawancara refleksi pasca keluar, berisi ucapan asli: 'Saya pernah mengira tanpa saya tidak bisa' 'Manusia harus diperlakukan dengan baik terlebih dahulu, baru hewan bisa lebih baik'.
+[^3]: [Refleksi Setelah Mundur dari Madame Cat — Culture Journal](https://medium.com/%E6%96%87%E5%8C%96%E4%B8%80%E5%91%A8-culture-journal/1346-%E8%B2%93%E5%A4%AB%E4%BA%BA-%E7%B0%A1%E4%BD%A9%E7%8E%B2-%E5%A4%A9%E6%99%82%E5%9C%B0%E5%88%A9%E4%BF%83%E7%8C%B4%E7%A1%90-%E7%9B%BC-%E5%B0%8A%E9%87%8D%E5%8B%95%E7%89%A9-%E7%B2%BE%E7%A5%9E%E7%95%99%E7%95%B6%E5%9C%B0-745b76cc341d) — Wawancara refleksi setelah pengunduran diri, mencakup kutipan asli "Saya pernah berpikir bahwa tanpa saya semua tidak akan berjalan" dan "Hanya ketika manusia dirawat dengan baik, hewan baru bisa menjadi lebih baik".
 
-[^4]: [Penutupan Tambang Ruisan pada 1 Mei 1990 — PTS Pulau Kita](https://ourisland.pts.org.tw/content/11309) — PTS Pulau Kita melaporkan Tambang Ruisan ditutup resmi pada 1 Mei 1990, produksi puncak pada 1970 mencapai satu per tujuh total Taiwan, 1.500 lebih pekerja tambang, kronologi lengkap (koreksi v1 'henti produksi bulan Juli').
+[^4]: [Penutupan Tambang Ruisan 1/5/1990 — PTS Our Island](https://ourisland.pts.org.tw/content/11309) — Laporan PTS Our Island mengenai penutupan resmi Tambang Ruisan pada 1 Mei 1990, puncak produksi pada tahun 1970 yang mencakup seper tujuh dari seluruh Taiwan, dan kronologi lengkap dengan lebih dari 1.500 penambang (revisi v1 "berhenti produksi pada bulan Juli").
 
-[^5]: [Slogan Mulut Tambang & Panduan Museum Sejarah Penambang Houtong — Pulau Museum](https://www.tmaroc.org.tw/2023article46/) — Wawancara mendalam Pulau Museum 2023 berisi kumpulan slogan lisan penambang lengkap: 'Manusia ada, papan nama ada', 'Bekerja di dalam tambang harus hati-hati', 'Kayu Cinta Berdengung', dipandu oleh Zhou Chaonan.
+[^5]: [Slogan Mulut Tambang dan Panduan Museum Sejarah Penambang Houtong — Museum Island](https://www.tmaroc.org.tw/2023article46/) — Wawancara mendalam Museum Island tahun 2023 yang mencakup kumpulan lengkap slogan lisan penambang seperti "Jika orang ada, papan tanda pun ada", "Berhati-hatilah saat bekerja di dalam lubang", dan "Pohon Xiangsi sedang meratap", dipandu oleh Zhou Chaonan.
 
-[^6]: [Sejarah Pabrik Pengolahan Batubara Ruisan — Bank Ingatan Budaya Nasional](https://tcmb.culture.tw/zh-tw/detail?indexCode=Culture_Place&id=313163) — Bank Ingatan Budaya Nasional mendetailkan kronologi lengkap: 1920 jalur Yilan dibuka + Keelung Coal Mining Co. membangun pabrik pencucian batubara modern + 1934 Li Jianxing melalui penyewaan mereorganisasi Tambang Ruisan.
+[^6]: [Sejarah Pabrik Pencucian Batubara Ruisan — National Digital Memory Bank](https://tcmb.culture.tw/zh-tw/detail?indexCode=Culture_Place&id=313163) — National Digital Memory Bank merinci kronologi lengkap mulai dari pembukaan jalur Yilan tahun 1920 + pembangunan pabrik pencucian batubara modern oleh Keelung Coal Mine Co., Ltd. + restrukturisasi Tambang Ruisan melalui penyewaan oleh Li Jianxing pada tahun 1934.
 
-[^7]: [Li Jianxing Wikipedia](https://zh.wikipedia.org/zh-tw/%E6%9D%8E%E5%BB%BA%E8%88%88) — Magnat pertambangan Li Jianxing pada 1934 menyewa hak tambang yang ditinggalkan konsorsium Mitsui untuk mendirikan perusahaan Tambang Ruisan, latar belakang keluarga.
+[^7]: [Li Jianxing Wikipedia](https://zh.wikipedia.org/zh-tw/%E6%9D%8E%E5%BB%BA%E8%88%88) — Latar belakang keluarga raksasa pertambangan Li Jianxing yang mendirikan perusahaan Tambang Ruisan dengan menyewa hak tambang yang ditinggalkan oleh Mitsui Group pada tahun 1934.
 
-[^8]: [Kurva Populasi Houtong & Era Tambang Batubara — Li Wenwen](https://litwenblog.com/ruifang-houtongcoal/) — Pada era kolonial Jepang, setelah pabrik pengolahan batubara 1920 pertumbuhan pesat, puncak penambangan 1960an-1970an populasi mencapai 25.000 lebih, setelah 1990 berhenti produksi turun di bawah 1.000.
+[^8]: [Kurva Populasi Houtong dan Era Batubara — Li Wenwen](https://litwenblog.com/ruifang-houtongcoal/) — Pertumbuhan cepat setelah pembangunan pabrik pencucian batubara tahun 1920 selama masa penjajahan Jepang; puncak penambangan pada 1960-an hingga 70-an dengan populasi mencapai lebih dari 25.000 orang, lalu turun menjadi kurang dari 1.000 orang setelah penghentian produksi pada 1990.
 
-[^9]: [Wikipedia — Desa Kucing Houtong](https://zh.wikipedia.org/zh-tw/%E7%8C%B4%E7%A1%90%E8%B2%93%E6%9D%91) — Mencakup kunjungan pertama Chien Pei-ling ke Desa Guangfu 2009, peluncuran acara 'Ada Kucing Teman, Houtong Paling Indah' 31 Oktober 2009, setidaknya 10 kasus penyalahgunaan kucing Juni 2013, gelombang pengabaian awal, dan latar belakang lengkap.
+[^9]: [Wikipedia — Desa Kucing Houtong](https://zh.wikipedia.org/zh-tw/%E7%8C%B4%E7%A1%90%E8%B2%93%E6%9D%91) — Mencakup latar belakang lengkap seperti peluncuran kegiatan "Dengan Kucing Mendampingi, Houtong Paling Indah" pada 31/10/2009, setidaknya 10 insiden penyiksaan kucing pada Juni 2013, dan gelombang penelantaran hewan di masa awal.
 
-[^10]: [Wikipedia — Chien Pei-ling](https://zh.wikipedia.org/zh-tw/%E7%B0%A1%E4%BD%A9%E7%8E%B2) — Nyonya Kucing Chien Pei-ling lahir 1969 di Taoyuan, fotografer, suami dokter hewan, kunjungan pertama ke Desa Guangfu untuk liputan 2007, pencatatan intensif sejak 2008-2009, latar belakang lengkap.
+[^10]: [Wikipedia — Jian Peiling](https://zh.wikipedia.org/zh-tw/%E7%B0%A1%E4%BD%A9%E7%8E%B2) — Latar belakang lengkap Madame Cat, Jian Peiling, yang lahir di Taoyuan tahun 1969, seorang fotografer, suaminya adalah seorang dokter hewan, kunjungan pertama ke Guangfu Li untuk riset pada tahun 2007, dan mulai melakukan dokumentasi intensif sejak 2008-2009.
 
-[^11]: [Wikipedia — Desa Kucing Houtong (sama ^9)](https://zh.wikipedia.org/zh-tw/%E7%8C%B4%E7%A1%90%E8%B2%93%E6%9D%91) — Catatan peluncuran acara cinta kucing 'Ada Kucing Teman, Houtong Paling Indah' 31 Oktober 2009.
+[^11]: [Wikipedia — Desa Kucing Houtong (sama dengan ^9)](https://zh.wikipedia.org/zh-tw/%E7%8C%B4%E7%A1%90%E8%B2%93%E6%9D%91) — Catatan peluncuran kegiatan pecinta kucing "Dengan Kucing Mendampingi, Houtong Paling Indah" pada 31/10/2009.
 
-[^12]: [Studi Kota Farseeing — Kurva Pengunjung Houtong](https://city.gvm.com.tw/article/87327) — Data kurva lengkap dari sekitar 500 pengunjung Januari 2010 hingga mendekati 1 juta wisatawan pada 2017.
+[^12]: [PTS Our Island — Surga Kucing Nyata atau Palsu](https://ourisland.pts.org.tw/content/221) — Mengutip statistik dari Biro Pariwisata Kota New Taipei: pada Januari 2010 jumlah wisatawan adalah 500 orang, dan meningkat menjadi 50.000 orang pada Desember tahun yang sama.
 
-[^13]: [Jaringan Pariwisata Kota New Taipei — Jembatan Kucing Houtong](https://newtaipei.travel/zh-tw/attractions/detail/112430) — Diresmikan 30 Maret 2013, biaya 18 juta, jembatan gantung bersama manusia-kucing pertama di dunia, citra terowong tambang batubara + bentuk kucing warna kopi, data lengkap Pengharga Emas Teknik.
+[^13]: [Situs Web Pariwisata Kota New Taipei — Jembatan Kucing Houtong](https://newtaipei.travel/zh-tw/attractions/detail/112430) — Data lengkap mengenai peresmian pada 30/3/2013, biaya konstruksi NT$18 juta, jembatan penyeberangan pertama di dunia yang digunakan bersama manusia dan kucing, imajinasi terowongan batubara + bentuk kucing berwarna cokelat, serta penghargaan kualitas teknik.
 
-[^14]: [The Pet City — Perbandingan Pulau Kucing Jepang vs Houtong](https://thepetcity.co/article/65682/) — Pulau Tashiro 1600an membawa kucing rumah tangga untuk mencegah tikus pada budidaya sutera / Pulau Aoshima 1617 simbiosis industri ikan sardin / 'Penduduk pulau tidak pernah mengembangkan pariwisata secara aktif' analisis perbandingan dengan Houtong yang lahir dari pariwisata.
+[^14]: [The Pet City — Perbandingan Pulau Kucing Jepang vs Houtong](https://thepetcity.co/article/65682/) — Memperkenalkan penggunaan kucing domestik di Tashirojima untuk membasmi tikus di peternakan ulat sutra dan penjualan suvenir kucing, serta penduduk Aoshima yang tidak sengaja mengembangkan pariwisata melalui kucing tanpa adanya restoran atau toko.
 
-[^15]: [Wikipedia — Desa Kucing Houtong (sama ^9)](https://zh.wikipedia.org/zh-tw/%E7%8C%B4%E7%A1%90%E8%B2%93%E6%9D%91) — Mencakup data lengkap: gelombang pengabaian awal menyebabkan banyak kucing liar terinfeksi mati, setidaknya 10 kasus penyalahgunaan kucing Juni 2013, rata-rata umur harapan kucing liar 3-5 tahun.
+[^15]: [Wikipedia — Desa Kucing Houtong (sama dengan ^9)](https://zh.wikipedia.org/zh-tw/%E7%8C%B4%E7%A1%90%E8%B2%93%E6%9D%91) — Mencakup data lengkap seperti banyaknya kucing jalanan yang terinfeksi dan mati akibat gelombang penelantaran di masa awal, setidaknya 10 insiden penyiksaan kucing pada Juni 2013, dan rata-rata usia kucing jalanan adalah 3-5 tahun.
 
-[^16]: [Pusat Informasi Lingkungan — Houtong 2012/7 Wabah Penyakit Kucing](https://e-info.org.tw/node/105755) — 7 Juli 2012, dalam seminggu tiga kucing dewasa ditambah beberapa kucing muda meninggal, diduga karena dibuang oleh orang membawa sumber infeksi, laporan lengkap.
+[^16]: [Pusat Informasi Lingkungan — Wabah Distemper Kucing di Houlong, Juli 2012](https://e-info.org.tw/node/105755) — Laporan lengkap mengenai kematian tiga kucing dewasa ditambah beberapa anak kucing dalam satu minggu pada 7 Juli 2012, yang diduga berasal dari sumber infeksi akibat pembuangan kucing oleh manusia.
 
-[^17]: [CNA — Kasus Pembuangan Kucing oleh Wanita Huang Total Denda 110 Ribu](https://www.cna.com.tw/news/asoc/202205240202.aspx) — April 2022, wanita berkeluarga Huang karena kucing terlalu galak dibuang bersama pacarnya, tertangkap kamera pengawasan, dinas perlindungan hewan memeriksa catatan aplikasi, total denda 110 ribu, kronologi lengkap.
+[^17]: [CNA — Kasus Pembuangan Kucing: Wanita Bermarga Huang Didenda NT$110.000, Pacarnya Didenda NT$30.000](https://www.cna.com.tw/news/asoc/202205240202.aspx) — Kronologi lengkap mengenai wanita bermarga Huang yang denda NT$110.000 dan pacarnya didenda NT$30.000 karena bersama-sama membuang kucing yang dianggap terlalu galak, sebagaimana terekam dalam kamera pengawas.
 
-[^18]: [Studi Kota Farseeing — Wisatawan Makanan Ringan Tinggi Garam Gagal Ginjal](https://city.gvm.com.tw/article/129169) — Dokter hewan memperingatkan makanan daging tinggi garam/tinggi fosfor membebani ginjal kucing, banyak kucing muda sudah gagal ginjal, latar belakang lengkap.
+[^18]: [Vision City Studies — Gagal Ginjal Akibat Camilan Tinggi Garam pada Wisatawan](https://city.gvm.com.tw/article/129169) — Latar belakang lengkap mengenai peringatan dokter hewan tentang beban ginjal pada kucing akibat makanan basah tinggi garam/fosfor, yang menyebabkan banyak kucing mengalami gagal ginjal di usia muda.
 
-[^19]: [Wuo-Wuo "Kecantikan dan Kesedihan Desa Kucing" Seri](https://wuo-wuo.com/topics/stray-animals/63-houtong-cat-village-series/506-beauty-and-sadness-role-debut-cat-village) — Percakapan relawan lokal Gū-fūren vs wisatawan "Lalu suruh yang di bawah jangan menjual", kutipan relawan penyelamatan kucing hitam Xiao-pei "Anjing saja diberi makan begitu, kucing bisa makan berapa", laporan mendalam seri.
+[^19]: [Wuo-Wuo 「Keindahan dan Kesedihan Desa Kucing」 Series](https://wuo-wuo.com/topics/stray-animals/63-houtong-cat-village-series/506-beauty-and-sadness-role-debut-cat-village) — Laporan tahun 2016 mengenai Nyonya Ji yang memberi makan kucing, imbauannya kepada wisatawan agar tidak menggunakan pakan berwarna-warni, bantahan dari wisatawan, serta penjelasan Xiao Pei tentang alasan ayahnya mulai memberi makan kucing.
 
-[^20]: [Lin Hong-qi — Bangkitnya Kota Kucing: Pembentukan Lanskap Wisata Kucing Houtong Kota New Taipei](https://www.airitilibrary.com/Article/Detail/U0001-0202201614380900) — Tesis Magister Universitas Nasional Taiwan 2016, analisis akademis komodifikasi/penandaan/pemanusiaan ekonomi kucing + "peminggiran sebagian warga, hewan lain (seperti anjing), kucing sakit dan dibuang, kenangan dan identitas desa tambang" pembahasan lengkap.
+[^20]: [Yeh Wen-chi — Kebangkitan Kota Kucing: Pembentukan Lanskap Wisata Kucing di Houlong, Kota New Taipei](https://tdr.lib.ntu.edu.tw/handle/123456789/4002) — Tesis magister dari Institut Arsitektur dan Perencanaan Kota, Universitas Nasional Taiwan tahun 2016, yang menganalisis komodifikasi, simbolisasi, dan antropomorfisme ekonomi kucing, serta marginalisasi sebagian penduduk, hewan lain, kucing sakit, kucing buangan, dan memori desa tambang.
 
-[^21]: [Nyonya Kucing 2014/7 Kontroversi Keluar — Housefun](https://news.housefun.com.tw/news/article/68885877293.html) — Jian Pei-ling setelah 5 tahun pengabdian karena kontroversi (dituduh mengkomodifikasi kucing / tidak mau menyelamatkan kucing / mengirim kucing ke penampungan) timbul niat mundur, latar belakang lengkap.
+[^21]: [Nyonya Kucing Mundur dari Kontroversi Juli 2014 — Housefun](https://news.housefun.com.tw/news/article/68885877293.html) — Latar belakang lengkap mengenai keputusan Jian Pei-ling untuk mundur setelah 5 tahun mengabdi karena kontroversi (tuduhan mengeksploitasi kucing / tidak mau menyelamatkan kucing / mengirim kucing ke tempat penampungan).
 
-[^22]: [Nyonya Kucing 2014/9 Wawancara Pasca Keluar — Housefun](https://news.housefun.com.tw/news/article/68885877293.html) — Teks asli pendapat pasca keluar "Kucing Houtong awalnya memang kucing liar, bukan kucing rumah", koreksi konsep membedakan kucing liar vs kucing rumah.
+[^22]: [Wawancara Nyonya Kucing Setelah Mundur September 2014 — Housefun](https://news.housefun.com.tw/news/article/68885877293.html) — Pernyataan asli mengenai posisinya setelah mundur bahwa "Kucing di Houlong pada dasarnya adalah kucing jalanan, bukan kucing peliharaan", serta koreksi konsep yang membedakan antara kucing jalanan vs kucing peliharaan.
 
-[^23]: [TaiSounds — Data Lengkap TNVR Houtong](https://www.taisounds.com/news/content/94/237355) — Dinas Perlindungan Hewan Kota New Taipei Juni 2015 memulai TNVR, November 2015 menyelesaikan 189 ekor sterilisasi, semester pertama 2016 240 ekor, Juni 2017 mencapai 274 ekor, data kurva lengkap.
+[^23]: [TaiSounds — Data Lengkap TNVR Houlong](https://www.taisounds.com/news/content/94/237355) — Data kurva lengkap mengenai inisiasi TNVR oleh Departemen Perlindungan Hewan Kota New Taipei pada Juni 2015, penyelesaian sterilisasi 189 ekor pada November 2015, 240 ekor pada paruh pertama 2016, dan mencapai 274 ekor pada Juni 2017.
 
-[^24]: [CNA — Kantor Kucing 2024/4/29 Peluncuran](https://www.cna.com.tw/news/aloc/202404290169.aspx) — Setelah 3 tahun persiapan peluncuran resmi, kucing oranye "Dorayaki" dipilih sebagai kepala pertama, saat itu populasi kucing terdaftar 172 ekor.
+[^24]: [CNA — Peresmian Kantor Kucing pada 29 April 2024](https://www.cna.com.tw/news/aloc/202404290169.aspx) — Peresmian resmi setelah persiapan selama 3 tahun, pemilihan kucing oranye "Dorayaki" sebagai kepala kantor pertama, dengan jumlah kucing yang terdaftar saat itu sebanyak 172 ekor.
 
-[^25]: [Mirror Weekly — Desa Kucing Houtong Takut "Musnah"](https://www.mirrormedia.mg/story/20260121edi014) — 21 Januari 2026 melaporkan "Puncak 300 ekor anjlok tersisa 30 ekor" 3 penyebab utama (TNR sterilisasi + penuaan alami + kerusakan pemberian makan wisatawan) + "Penyedia Kantor Kucing Hentikan Kontrak Lebih Awal" + "Terjadi Putusnya Alur Perawatan dan Wisata" situasi lengkap.
+[^25]: [Mirror Media — Desa Kucing Houlong Terancam "Punah"](https://www.mirrormedia.mg/story/20260121edi014) — Laporan tanggal 21 Januari 2026 mengenai situasi terkini yang lengkap: penurunan drastis dari 300 ekor menjadi hanya 30 ekor karena tiga alasan utama (sterilisasi TNR + penuaan alami + bahaya pemberian makan oleh wisatawan) + "pemutusan kontrak lebih awal oleh pengelola Kantor Kucing" + "terputusnya jalur perawatan dan wisata".
 
-[^26]: [Dinas Perlindungan Hewan Kota New Taipei — Kantor Persiapan Kantor Kucing Houtong](https://www.ahiqo.ntpc.gov.tw/cht/index.php?code=list&flag=detail&ids=23&article_id=3901) — Didirikan 2021, dulunya asrama lama Kereta Api Taiwan, dinding eksterior warna "Emas Ruifang" menjawab lanskap pertambangan.
+[^26]: [Departemen Perlindungan Hewan Kota New Taipei — Kantor Persiapan Kantor Kucing Houlong](https://www.ahiqo.ntpc.gov.tw/cht/index.php?code=list&flag=detail&ids=23&article_id=3901) — Didirikan pada tahun 2021, merupakan bekas asrama kereta api Taiwan, dengan warna dinding luar bernuansa "emas Ruifang" untuk merespons lanskap industri pertambangan.
 
-[^27]: [CNA — Kantor Kucing "Dorayaki" Kepala Pertama (Sama ^24)](https://www.cna.com.tw/news/aloc/202404290169.aspx) — Artikel yang sama berisi papan elektronik dinding eksterior menampilkan lokasi kucing + menghubungkan 8 fungsi adopsi Rumah Hewan.
+[^27]: [CNA — Kepala Kantor Pertama Kantor Kucing "Dorayaki" (Sama dengan ^24)](https://www.cna.com.tw/news/aloc/202404290169.aspx) — Sama dengan artikel sebelumnya, mencakup papan elektronik di dinding luar yang menunjukkan lokasi kucing + penjelasan fungsi adopsi untuk 8 rumah hewan.
 
-[^28]: [Situs Pariwisata Kota New Taipei — Jembatan Kucing 2025 Perbaikan Dibuka Kembali](https://newtaipei.travel/zh-tw/news/detail/3263) — 26 Maret 2025 perbaikan besar dibuka kembali, konstruksi malam jam 1-4 dini hari setiap hari 3 jam jam kerja, catatan proyek lengkap.
+[^28]: [Situs Web Pariwisata Kota New Taipei — Perbaikan Jembatan Kucing Dimulai Kembali 2025](https://newtaipei.travel/zh-tw/news/detail/3263) — Catatan proyek lengkap mengenai dimulainya perbaikan skala besar pada 26 Maret 2025, dengan pengerjaan malam hari selama 3 jam setiap harinya antara pukul 01:00 hingga 04:00 dini hari.
 
-[^29]: [TVBS — 200 Ekor Sekarang Tersisa 30 Ekor](https://news.tvbs.com.tw/local/3104028) — Januari 2026 laporan lanjutan kerangka "Populasi Kucing Anjlok", termasuk TVBS / ETtoday / TaiSounds / CTWANT melaporkan bersamaan bulan yang sama.
+[^29]: [TVBS — Dari 200 Ekor Kini Tersisa 30 Ekor](https://news.tvbs.com.tw/local/3104028) — Laporan lanjutan Januari 2026 dengan kerangka "penurunan tajam populasi kucing", mencakup laporan yang berjalan bersamaan dari TVBS / ETtoday / TaiSounds / CTWANT pada bulan yang sama.
 
-[^30]: [A Day Magazine — Desa Kucing Houtong Akan Hilang](https://www.adaymag.com/2026/01/23/houtong-cat-village-controversy.html) — 23 Januari 2026 komentar mendalam dengan sikap tegas: "Hewan sebenarnya tidak boleh menjadi mainan manusia" kerangka.
+[^30]: [A Day Magazine — Desa Kucing Houlong Akan Segera Menghilang](https://www.adaymag.com/2026/01/23/houtong-cat-village-controversy.html) — Komentar mendalam dengan posisi yang tegas: kerangka berpikir "hewan sebenarnya tidak seharusnya menjadi mainan manusia".
 
-[^31]: [Penganjur — Apakah Kantor Kucing Harus Berkembang Biak](https://ubrand.udn.com/ubrand/story/123652/9276555) — Kepala Desa Guangfu Zhou Jinyi mengusulkan 'Kantor Kucing harus bertanggung jawab atas pengelolaan penanaman chip dan pembiakan' + Masyarakat membantah 'melanggar tujuan pendirian Kantor Kucing' + Wakil Direktur Kementerian Pertanian Chen Zhongxing menyatakan 'Kucing tidak boleh dibiakkan secara pribadi' — kumpulan kontroversi lengkap.
+[^31]: [Advocator — Haruskah Shelter Kucing Melakukan Pembiakan](https://ubrand.udn.com/ubrand/story/123652/9276555) — Kumpulan kontroversi lengkap yang mencakup usulan Kepala Desa Guangfu Li, Zhou Jinyi, bahwa "Shelter kucing harus bertanggung jawab atas pembiakan dan manajemen chip" + bantahan warga bahwa hal tersebut "bertentangan dengan tujuan awal pendirian shelter" + pernyataan Wakil Direktur Departemen Pertanian, Chen Zhongxing, bahwa "kucing tidak boleh dibiakkan secara pribadi".
 
-[^32]: [Taiwan Tersenyum — Museum Sejarah Penambang Houtong](https://smiletaiwan.cw.com.tw/article/8270) — Majalah bulanan Taiwan Tersenyum 2023 melaporkan Zhou Chaonan dan penambang pensiun lain menggunakan pensiun lanjut usia lebih dari 3.000 yuan per bulan untuk mendanai penyewaan dan renovasi kantor lama Ruisan Benkuang, serta menjadi pemandu wisata sendiri — cerita lengkap.
+[^32]: [Smiling Taiwan — Museum Sejarah Penambang Houtong](https://smiletaiwan.cw.com.tw/article/8270) — Laporan berkala Smiling Taiwan 2023 mengenai kisah lengkap para pensiunan penambang seperti Zhou Chaonan yang mengumpulkan dana dari pensiun lansia sebesar lebih dari NT$3.000 per bulan untuk menyewa dan merenovasi kantor lama Tambang Rui San guna dijadikan museum serta menjadi pemandu wisata sendiri.
 
-[^33]: [UDN — Pembukaan Ulang Tahap Pertama Pabrik Pengolahan Batubara Ruisan](https://udn.com/news/story/7323/6424633) — Dibuka September 2022, 3 tahun restorasi dengan semangat 'memulihkan sebagaimana semula', Pengharga Emas Proyek Publik 2022, menarik hampir 500.000 kunjungan pada tahun pertama — catatan lengkap.
+[^33]: [Siaran Pers Biro Pariwisata New Taipei City (21.10.113) — Peletakan Batu Pertama Proyek Tahap Kedua Pabrik Pembersihan Batubara](https://newtaipei.travel/file/2978) — Peletakan batu pertama tahap kedua pada Oktober 2024 dengan total biaya NT$114 juta; setelah pembukaan tahap pertama pada tahun 2022, telah menarik hampir 500.000 pengunjung dan memenangkan Penghargaan Emas Teknik Publik.
 
-[^34]: [UDN — Pengerukan Tahap Kedua Pabrik Pengolahan Batubara](https://udn.com/news/story/7323/8306882) — Pengerukan tahap kedua restorasi 2025, total biaya 1,14 miliar yuan (pusat 570 juta + daerah 570 juta), fokus restorasi ruang sisa mesin dan perencanaan pemandangan luar ruang.
+[^34]: [Common Week — Pengoperasian Tahap Kedua Pabrik Pembersihan Batubara Rui San Houtong](https://www.businesstoday.com.tw/article/category/183031/post/202610120015/) — Akan dioperasikan pada 9 Oktober 2026, mencakup detail konten restorasi.
 
-[^35]: [Wikipedia: Tempat Perlindungan Kucing Torre Argentina](https://en.wikipedia.org/wiki/Torre_Argentina_Cat_Sanctuary) — Kucing liar berkumpul di kompleks kuil Largo di Torre Argentina setelah dieksavasi 1929, relawan mengambil alih sterilisasi sejak 1994, sekitar 150 kucing menempati situs Roma Kuno, dibuka untuk pengunjung harian 12:00-16:30 gratis — model sanctuary (vs model spectacle Houtong).
+[^35]: [Torre Argentina Cat Sanctuary Wikipedia](https://en.wikipedia.org/wiki/Torre_Argentina_Cat_Sanctuary) — Model sanctuary (dibandingkan dengan model tontonan/spectacle Houtong) di mana kucing liar berkumpul di area kuil Largo di Torre Argentina setelah ekskavasi tahun 1929, relawan mengambil alih program spay/neuter sejak 1994, sekitar 150 kucing tinggal di situs Romawi Kuno, dan terbuka untuk kunjungan gratis wisatawan setiap hari pukul 12:00-16:30.
 
-[^36]: [VICE — Program Kucing Liar Disneyland](https://www.vice.com/en/article/disneyland-has-a-feral-cat-problem-1013/) — Disneyland menjalankan TNR sejak 2001, Circle D Ranch internal mengambil alih 'pengendalian tikus' dengan pendekatan pragmatis sejak 2007, dibandingkan dengan jalur spectacle Houtong.
+[^36]: [VICE — Program kucing liar Disneyland](https://www.vice.com/en/article/disneyland-has-a-feral-cat-problem-1013/) — Disneyland telah menjalankan TNR sejak tahun 2001, dan sejak tahun 2007 Circle D Ranch internal mengambil alih melalui jalur pragmatis "pengendalian tikus", dibandingkan dengan jalur tontonan/spectacle di Houtong.
+
+[^37]: [Liberty Times: Houtong Populer hingga CNN! Media Asing Menunjukkan Masalah Terbesar Desa Kucing](https://news.ltn.com.tw/news/world/breakingnews/2752019) — Laporan April 2019, mencatat bahwa Houtong menarik sekitar 1 juta wisatawan setiap tahunnya.
+
+[^38]: [UDN: Kerja Sama 3 Pihak Shelter Kucing Houtong New Taipei](https://udn.com/news/story/7470/9337378) — Laporan 22 Februari 2026, Taiwan Society for the Prevention of Cruelty to Animals mulai mengoperasikan kembali shelter kucing sejak 1 Februari.
+
+[^39]: [Epoch Times (Artikel CNA): Pembuangan Kucing di Jalanan Kucing Houtong Melonjak, Berisiko Menyebabkan Penyakit Menular](https://www.epochtimes.com/b5/10/6/21/n2944070.htm) — Laporan 21 Juni 2010.
+
+[^40]: [PTS News: Wabah Kematian Distemper Kucing Terdeteksi di Houtong, Departemen Perlindungan Hewan Melakukan Disinfeksi dan Vaksinasi](https://news.pts.org.tw/article/421348) — Laporan Januari 2019, Departemen Perlindungan Hewan New Taipei City menyatakan bahwa ke-286 kucing yang terdaftar telah dipasangi chip dan mendapatkan vaksinasi.

@@ -1,101 +1,112 @@
 ---
-title: 'Boliche: dos clubes dos militares dos EUA aos seis ouros nos Jogos Asiáticos de Bangcoc, a ascensão e queda da "bola UFO" de Taiwan'
-description: 'Nos anos 1990, o boliche era o esporte nacional mais frenético de Taiwan. Graças à técnica autodesenvolvida de "bola UFO", Taiwan conquistou seis ouros nos Jogos Asiáticos de Bangcoc de 1998, e o número de casas de boliche em toda a ilha ultrapassou 600, com faturamento diário de até 300 mil novos dólares taiwaneses.'
+title: 'Boliche: do clube dos militares americanos ao hexacampeonato nos Jogos Asiáticos de Bangcoc — a ascensão, queda e o eco do "UFO Ball" em Taiwan'
+description: 'A história da ascensão e queda do reino do UFO Ball começou com atletas taiwaneses desenvolvendo um estilo de rotação horizontal único para compensar pistas mal conservadas nos anos 1980. Nos Jogos Asiáticos de Bangcoc em 1998, o boliche rendeu 6 medalhas de ouro; no auito, havia mais de 600 centros de boliche em Taiwan, com receitas diárias de NT$200 mil a NT$300 mil. Com a evolução técnica internacional e o entretenimento digital, as luzes dos centros foram se apagando; em junho de 2026, o emblemático Boliche Yuanshan encerrou suas atividades após seis décadas, simbolizando o fim de uma era.'
 date: 2026-06-27
 category: 'Lifestyle'
 tags:
   [
-    'boliche',
-    'bola UFO',
+    'Boliche',
+    'UFO Ball',
     'Jogos Asiáticos de Bangcoc',
     'Tseng Su-fen',
-    'história do esporte em Taiwan',
+    'História do Esporte em Taiwan',
   ]
 subcategory: '休閒與娛樂'
 author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-06-27
 lastHumanReview: false
+image: '/article-images/lifestyle/yuanshan-bowling-center-2026.webp'
+imageCredit: 'Outlookxp / Wikimedia Commons'
+imageLicense: 'CC BY 4.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:%E5%9C%93%E5%B1%B1%E4%BF%9D%E9%BD%A1%E7%90%83%E9%A4%A8%E4%B8%80%E6%99%AF.jpg'
 readingTime: 10
 curation: 'incubating'
 translatedFrom: 'Lifestyle/保齡球.md'
-sourceCommitSha: '03b3aaae8'
-sourceContentHash: 'sha256:f310a917a5ec92ad'
-sourceBodyHash: 'sha256:9b87440ff4268438'
-translatedAt: '2026-08-04T14:12:36+08:00'
+sourceCommitSha: 'f6a4893888'
+sourceContentHash: 'sha256:1c8c3c3b86383672'
+sourceBodyHash: 'sha256:364f45299919ddf4'
+translatedAt: '2027-01-01T18:16:15+08:00'
+translatedBy: 'ollama:gemma4:26b'
 ---
 
-> **Visão geral em 30 segundos:**
-> Os anos 1990 foram a era de ouro do boliche em Taiwan. Na época, os taiwaneses, valendo-se da técnica autodesenvolvida e "contrária à biomecânica" da "bola UFO" (UFO Ball), dominaram os palcos internacionais; nos Jogos Asiáticos de Bangcoc de 1998, conquistaram o feito inédito de seis ouros em uma única edição. No auge, a ilha contava com mais de 600 casas de boliche, que se tornaram os mais importantes centros de convívio social e competição. Contudo, com o surgimento do entretenimento on-line e o "desvendamento" da técnica no cenário internacional, esse esporte que um dia fez a ilha ferver transformou-se gradualmente em uma memória coletiva nostálgica.
+> **Resumo em 30 segundos:**
+> A década de 1990 foi a era de ouro do boliche em Taiwan. Na época, os taiwaneses dominavam o cenário internacional com a técnica autoral e biomecanicamente controversa do "UFO Ball" (bola disco), alcançando um recorde brilhante de seis medalhas de ouro nos Jogos Asiáticos de Bangcoc em 1998. No auge, o país contava com mais de 600 centros de boliche, que serviam como os principais núcleos de socialização e competição. Contudo, com a ascensão do entretenimento digital e a neutralização da técnica pelos padrões internacionais, este esporte, que já fez a ilha vibrar, transformou-se gradualmente em uma memória coletiva nostálgica.
 
 ---
 
-## A popularização de um esporte aristocrático: a época em que uma partida custava seis tigelas de macarrão com carne
+## A democratização de um esporte aristocrático: a era em que uma partida custava seis tigelas de macarrão com carne
 
-Em 1946, após o fim da Segunda Guerra Mundial, os militares estadunidenses estacionados em Taiwan introduziram o boliche na área militar de Zuoying e no "China Friendship Society" de Taipé.[^13] Naquele tempo, era um esporte restrito a altas autoridades e celebridades. Em 1963, a primeira casa de boliche de capital privado de Taiwan, a "Rongxing Bowling Alley", inaugurou-se na Nanjing West Road, em Taipé (o endereço atual é a Eslite Spectrum Nanjing West), marcando a entrada do boliche no meio civil.[^13]
+Em 1946, as forças militares dos EUA estacionadas em Taiwan introduziram o boliche no distrito militar de Zuoying e no "China Friendship Club" em Taipé. [^13] Na época, era um esporte aristocrático, restrito a altos oficiais e figuras influentes. Em 1963, a abertura do "Boliche Rong-xing" na Nanjing West Road, em Taipé (onde hoje funciona a Eslite Spectrum Nanxi), marcou a entrada do boliche no setor privado. [^13]
 
-Naquela época, o "caro" do boliche era tangível: uma partida custava 20 dólares, enquanto uma tigela de macarrão com carne custava apenas 3 dólares, e o salário mensal de um recém-ingresso no mercado de trabalho era de cerca de 1200 dólares.[^13] Em outras palavras, jogar duas partidas consumia o salário de um dia inteiro. Somente em 1966, quando o Yuanshan Bowling Alley inaugurou-se com um investimento de 30 milhões de novos dólares taiwaneses e 36 pistas totalmente automáticas, é que se abriu verdadeiramente o grande capítulo do boliche em Taiwan.[^12][^13]
+Naquela época, o custo do boliche era tangível: uma partida custava NT$20, enquanto uma tigela de macarrão com carne (_niu rou mian_) custava apenas NT$3; um trabalhador iniciante recebia cerca de NT$1.200 por mês. [^13] Em outras palavras, jogar duas partidas consumia o salário de um dia inteiro. Foi somente em 1966, com a inauguração do Boliche Yuanshan — que investiu NT$30 milhões e possuía 36 pistas automáticas — que o capítulo grandioso do boliche em Taiwan realmente começou. [^12][^13]
 
-## A chegada da bola UFO: o caminho de sobrevivência lapidado em "pistas ruins"
+## O pouso do disco: um modo de sobrevivência forjado em "pistas ruins"
 
-"O boliche é manter a calma e jogar a sério, mas quando se é jovem e se quer muito ganhar, manter a calma é justamente o mais difícil."[^1] Assim reflete o atleta profissional Chi Chao-hang. Mas, nos anos 1980, a manutenção das pistas em Taiwan era geralmente precária, com padrões de óleo irregulares, o que dificultava a execução das bolas curvas tradicionais.[^13] Para sobreviverem em um ambiente adverso, os atletas taiwaneses desenvolveram uma técnica que lembra o lançamento de dados (em taiwanês: _sip-pat-á_).[^2][^13]
+"O boliche exige manter a mente calma para jogar com seriedade, mas quando somos jovens, queremos tanto vencer que manter essa calma acaba sendo o mais difícil." [^1] Assim reflete o atleta profissional Ji Chao-hang. No entanto, na década de 1980, a manutenção das pistas em Taiwan era geralmente precária e a distribuição de óleo era irregular, dificultando o uso do tradicional _hook ball_ (bola curva). [^13] Para sobreviver nessas condições adversas, os atletas taiwaneses desenvolveram uma técnica que lembrava o ato de lançar dados (_sip-pat-á_ em dialeto taiwanês). [^2][^13]
 
-A bola UFO exige que, no momento do lançamento, a palma da mão vire para baixo, utilizando a torção em altíssima velocidade do braço e dos dedos para fazer a bola girar horizontalmente como um pião.[^3] Esse estilo consegue gerar um poder de destruição lateral superior ao das bolas pesadas; ao atingir os pinos, desencadeia uma reação em cadeia de derrubada total.[^4] Em 1983, Chu Yu-tien venceu o AMF World Cup no México, conquistando a primeira medalha de ouro de Taiwan em uma competição esportiva mundial nos registros oficiais.[^14] A recepção triunfal em seu retorno simbolizou a ascensão formal do "Reino da Bola UFO".
+O UFO Ball exigia que o atleta mantivesse a palma da mão voltada para baixo no momento do lançamento, utilizando uma torção ultraveloz do braço e dos dedos para fazer a bola girar horizontalmente como um pião. [^3] Esse estilo gerava uma força de impacto lateral superior à de bolas pesadas, provocando uma reação em cadeia que derrubava todos os pinos (_strike_). [^4] Em 1983, Chu Yu-tien conquistou o título da Copa do Mundo AMF no México, tornando-se o primeiro medalhista de ouro de Taiwan em competições mundiais desde os registros oficiais. [^14] A euforia de seu retorno ao país simbolizou a ascensão oficial do "Reino do UFO Ball".
 
-📝 Nota do curador: A bola UFO é uma saída que os taiwaneses, em meio à escassez de recursos, abriram à força com criatividade e resiliência.
+📝 **Nota do Curador:** O UFO Ball foi um caminho de sobrevivência que os taiwaneses abriram com criatividade e resiliência diante da escassez de recursos.
 
-## Jogos Asiáticos de Bangcoc: a era de ouro do faturamento diário de 300 mil
+## Jogos Asiáticos de Bangcoc: a era de ouro com receita diária de NT$300 mil
 
-Os Jogos Asiáticos de Bangcoc de 1998 foram o momento mais brilhante da história do boliche em Taiwan. A delegação de Taiwan (competindo como Taipé Chinesa) conquistou 19 medalhas de ouro, seis delas no boliche: individual, duplas e equipes de cinco no masculino, e trios, equipes de cinco e Masters no feminino.[^5] Na época, o campeão do individual masculino, Wu Fu-lung, chegou a receber um telegrama de felicitações do vice-presidente.[^6]
+Os Jogos Asiáticos de Bangcoc em 1998 representaram o momento mais radiante na história do boliche em Taiwan. A delegação de Taiwan conquistou 19 medalhas de ouro, sendo que o boliche contribuiu com 6 delas: ouro nas modalidades masculina individual, em duplas e em quintetos, além das categorias feminina de trio, quinteto e mestres. [^5] O vencedor do individual masculino na época, Wu Fu-lung, chegou a receber uma mensagem de felicitações do Vice-Presidente. [^6]
 
-Esse frenesi refletia-se nos números econômicos: investir em uma casa de boliche de 36 pistas custava cerca de 30 milhões de dólares, mas, no auge dos anos 1990, o faturamento diário podia atingir 2 a 3 milhões de dólares, com payback em apenas um ano.[^13] Nas casas de boliche, era comum o "jogo da garrafa vermelha" — se a garrafa vermelha aparecesse na posição 1 e o jogador fizesse um _strike_, a partida saía de graça ou ganhava um prêmio.[^13] As casas de boliche da época não eram apenas arenas de competição, mas centros sociais que funcionavam 24 horas sem fechar.[^8]
+![Dentro de um centro de boliche em Zhonghe, alguém se agacha para lançar uma bola vermelha](/article-images/lifestyle/zhonghe-bowling-alley-interior-2006.webp)
+_Pistas do Boliche Xin Qiao Fu, em Zhonghe, condado de Taipei (atual distrito de Zhonghe, Nova Taipei), em 2006. Foto: [Alexsh / Wikimedia Commons](https://commons.wikimedia.org/wiki/File:BowlingAlleyTPC1.jpg), CC BY-SA 3.0_
 
-## A princesa da bola UFO: Tseng Su-fen e o fim de uma era
+Esse frenesi refletia-se nos dados econômicos: investir em um centro com 30 pistas exigia cerca de NT$30 milhões, mas no auge da década de 1990, a receita diária podia chegar a NT$200 mil ou NT$300 mil, permitindo o retorno do investimento em apenas um ano. [^13] Era comum encontrar o "jogo do pino vermelho" nos centros — se um pino vermelho aparecesse na posição 1 e resultasse em um _strike_, a partida era gratuita ou o cliente ganhava um prêmio. [^13] Naquela época, os centros de boliche não eram apenas arenas esportivas, mas centros sociais que funcionavam 24 horas por dia. [^8]
 
-Entre tantos heróis, a mais inesquecível é a "Princesa da Bola UFO", Tseng Su-fen. Em 1997, ela conquistou o título do AMF World Cup no Cairo, tornando-se a única atleta feminina de Taiwan a entrar no Hall da Fama Mundial do Boliche.[^9] Contudo, a lenda teve um fim abrupto em 2002. Aos 28 anos, Tseng Su-fen tirou a própria vida por problemas sentimentais, chocando toda a ilha.[^10]
+## A Princesa do UFO: Tseng Su-fen e o fim de uma era
 
-Sua partida pareceu prenunciar o ocaso da era de ouro. Na madrugada de 11 de maio de 1992, um grande incêndio no Zijiang Bowling Alley, em Zhonghe, causou 20 mortes, abalando severamente a imagem de segurança pública das casas de boliche.[^15][^16] Com o ajuste dos padrões de óleo nas pistas internacionais para neutralizar a bola UFO, somado ao avanço do entretenimento on-line, as casas de boliche começaram a apagar as luzes uma a uma.[^11][^13] Em junho de 2026, o Yuanshan Bowling Alley, que operava há quase seis décadas, encerrou as atividades sem aviso prévio, simbolizando o fim de uma era.[^12][^13]
+Entre tantos heróis, a mais memorável foi a "Princesa do UFO", Tseng Su-fen (曾素芬). Ela conquistou o título mundial na Copa do Mundo AMF no Cairo em 1997, tornando-se a única atleta mulher de Taiwan incluída no Hall da Fama do Boliche Mundial. [^9] No entanto, a lenda interrompeu-se abruptamente em 2002. Aos 28 anos, Tseng Su-fen tirou a própria vida devido a problemas pessoais, chocando todo o país. [^10]
 
-📝 Nota do curador: O que sentimos falta não é daquela bola de 15 libras, mas daquela época inocente em que três ou cinco amigos se reuniam ao lado da pista e comemoravam a noite inteira por um _strike_.
+![Ruínas de um edifício após o incêndio no Boliche Ziqiang, em Zhonghe](/article-images/lifestyle/ziqiang-bowling-alley-ruins-2010.webp)
+_Ruínas do Boliche Ziqiang, em Zhonghe, em fevereiro de 2010. Foto: [Nicemanpower / Wikimedia Commons](https://commons.wikimedia.org/wiki/File:%E8%87%AA%E5%BC%B7%E4%BF%9D%E9%BD%A1%E7%90%83%E9%A4%A8%E9%81%BA%E8%B7%A120100221.jpg), Domínio público_
 
-## Desafios e renascimento: da arena competitiva ao espaço para todas as idades
+Sua partida pareceu prever o crepúsculo da era de ouro. Antes disso, na madrugada de 11 de maio de 1992, um grande incêndio no Boliche Ziqiang, em Zhonghe, causou a morte de 20 pessoas, abalando gravemente a imagem de segurança pública dos centros de boliche. [^15][^16] Com o ajuste do padrão de óleo nas pistas internacionais para neutralizar o UFO Ball e a ascensão do entretenimento digital, os centros de boliche começaram a apagar suas luzes, um por um. [^11][^13] Em junho de 2026, o Boliche Yuanshan, que operou por quase seis décadas, encerrou suas atividades sem aviso prévio, simbolizando o fim de uma era. [^12][^13]
 
-Hoje, o boliche enfrenta um duplo desafio. Os Jogos Asiáticos de Hangzhou de 2023 não o incluíram como prova oficial, fazendo-o desaparecer gradualmente do palco competitivo internacional.[^13] Chi Chao-hang observa que o modelo de gestão das casas de boliche atuais está mudando da competição pura para espaços de entretenimento multigeracional, como o modelo "pague um, jogue à vontade" adotado pelo E7Play (antigo Feilong Bowling Alley).[^1][^7][^13]
+📝 **Nota do Curador:** O que sentimos falta não é daquela bola de 15 libras, mas daquela época de inocência, em que amigos se reuniam ao lado das pistas e celebravam um _strike_ a noite toda.
 
-Embora o boliche não ocupe mais as manchetes esportivas, ele continua girando silenciosamente em alguns cantos. Para os taiwaneses que viveram os anos 1990, o som nítido da bola derrubando os pinos continua sendo o _strike_ mais alto nas memórias da juventude.
+## Desafios e renascimento: da arena competitiva ao espaço multiuso
+
+O boliche hoje enfrenta desafios duplos. O fato de não ter sido incluído como esporte oficial nos Jogos Asiáticos de Hangzhou em 2023 fez com que ele perdesse espaço no cenário competitivo internacional. [^13] Ji Chao-hang observa que o modelo de gestão dos centros atuais está mudando de uma competição pura para espaços multiuso voltados para todas as idades, como o modelo "pague um valor e jogue à vontade" adotado pelo E7Play (antigo Boliche Feilong). [^1][^7][^13]
+
+Embora o boliche não seja mais manchete nos jornais esportivos, ele ainda gira silenciosamente em alguns cantos. Para os taiwaneses que viveram a década de 1990, o som nítido da bola colidindo com os pinos continua sendo o _strike_ mais alto de suas memórias de juventude.
 
 ---
 
 ## Fontes de referência
 
-[^1]: [A era de ouro do boliche em Taiwan virou lágrimas do tempo; Chi Chao-hang usa a internet para promover e atrair o público às pistas](https://joumedia.pccu.edu.tw/article.php?id=2183) — Hua Kang Integrated Media 2025, entrevista de Liao Yong-xiang com Chi Chao-hang
+[^1]: [A era de ouro do boliche em Taiwan tornou-se uma lágrima do tempo; Ji Chao-hang usa a internet para promover e atrair o público aos centros](https://joumedia.pccu.edu.tw/article.php?id=2183) — Entrevista de Liao Yung-hsiang ao Ji Chao-hang para Huagang Media, 2025
 
-[^2]: [Bola UFO… da criação única ao desvendamento e renascimento](https://sports.ltn.com.tw/news/paper/29826) — Liberty Times 2005, reportagem especial da seção de esportes
+[^2]: [UFO Ball... da invenção original à neutralização técnica e seu renascimento](https://sports.ltn.com.tw/news/paper/29826) — Reportagem especial da seção de esportes do Liberty Times, 2005
 
-[^3]: [Taiwan inventa a bola UFO e faz nome no mundo](https://www.merit-times.com.tw/NewsPage.aspx?unid=113079) — Meritori News 2009, coluna de Li Yu-zheng
+[^3]: [Taiwan inventa o UFO Ball e ganha fama mundial](https://www.merit-times.com.tw/NewsPage.aspx?unid=113079) — Coluna de Li Yu-cheng no Humanistic Report, 2009
 
-[^4]: [Qual é exatamente a característica e o encanto da bola UFO, originária de Taiwan e que já varreu o mundo?](https://www.facebook.com/bowlingmen/videos/1515557145839087/) — Facebook "Gun Gun Zhu Gong" 2024, vídeo explicativo
+[^4]: [Quais são as características e o charme do UFO Ball, que surgiu em Taiwan e encantou o mundo?](https://www.facebook.com/bowlingmen/videos/1515557145839087/) — Explicação em vídeo do Facebook Guanguan Zhugong, 2024
 
-[^5]: [Bangcoc 1998: Taiwan conquista seis medalhas de ouro no boliche](https://www.nownews.com/news/6257390) — NOWnews 2023, reportagem de Lu Hao-wei
+[^5]: [Jogos Asiáticos de Hangzhou / Retrospectiva: O melhor de 1998 em Bangcoc, com 19 ouros; boliche varreu 6 medalhas, mas foi excluído](https://www.nownews.com/news/6257390) — Reportagem de Lu Hao-wei para NOWnews, 2023
 
-[^6]: [Vice-presidente envia telegrama parabenizando a delegação dos Jogos Asiáticos; Wu Fu-lung conquista corajosamente o ouro no individual masculino de boliche nos Jogos Asiáticos de Bangcoc de 1998](https://www.president.gov.tw/NEWS/5152) — Gabinete da Presidência da República da China 1998, comunicado de imprensa
+[^6]: [Vice-Presidente envia mensagem de felicitações ao atleta Wu Fu-lung, da delegação de Taiwan, pela conquista do ouro no individual masculino de boliche nos Jogos Asiáticos de Bangcoc em 1998](https://www.president.gov.tw/NEWS/5152) — Comunicado de imprensa da Presidência da República da China (Taiwan), 1998
 
-[^7]: [A era de ouro do boliche em Taiwan](https://www.peopo.org/news/802246) — PeoPo Citizen Journalism 2025, artigo do próprio Chi Chao-hang
+[^7]: [A era de ouro do boliche em Taiwan](https://www.peopo.org/news/802246) — Contribuição pessoal de Ji Chao-hang para PeoPo Citizen News, 2025
 
-[^8]: [Por que o boliche deixou de ser popular? Casas de boliche fecham uma após outra, tornando-se lágrimas da época](https://www.gvm.com.tw/article/130878) — Global Views Monthly 2026, reportagem especial sobre ascensão e queda da indústria
+[^8]: [Por que o boliche não é mais popular? Os centros de boliche estão se apagando, tornando-se uma lágrima do tempo](https://www.gvm.com.tw/article/130878) — Especial de retrospectiva industrial da revista Business Weekly, 2026
 
-[^9]: [Campeã mundial de boliche de Taipé Chinesa, Tseng Su-fen, cometeu suicídio ontem à noite](https://sports.sohu.com/55/71/sports_news164757155.shtml) — Sohu Sports 2002, notícia de última hora
+[^9]: [A campeã mundial de boliche de Taipé Chinesa, Tseng Su-fen, cometeu suicídio ontem à noite](https://sports.sohu.com/55/71/sports_news164757155.shtml) — Notícia de última hora do Sohu Sports, 2002
 
-[^10]: [Consagrada "Princesa da Bola UFO"! Mas ela tirou a própria vida em 2002](https://www.facebook.com/UDNtime/posts/1193200476347019/) — Facebook "United Daily News Retrospect" 2026, postagem de retrospectiva
+[^10]: [Apelidada de "Princesa do UFO"! Infelizmente, ela tirou a própria vida em 2002](https://www.facebook.com/UDNtime/posts/1193200476347019/) — Postagem de retrospectiva do Facebook United Daily News Times, 2026
 
-[^11]: [Ascensão e queda do boliche, guardando as memórias da juventude](https://enews.ccu.edu.tw/p/405-1089-64556,c179.php?Lang=zh-tw) — National Chung Cheng University Chung Cheng E-News 2024, notícia estudantil
+[^11]: [A ascensão e queda do boliche preservam memórias da juventude](https://enews.ccu.edu.tw/p/405-1089-64556,c179.php?Lang=zh-tw) — Notícia estudantil da Chung Cheng E-News da Universidade Nacional Chung Cheng, 2024
 
-[^12]: [Boliche Yuanshan encerra atividades após quase 60 anos](https://www.nownews.com/news/6846404) — NOWnews, 2026: a casa de boliche abriu em 1966 com investimento de 30 milhões de novos dólares taiwaneses e depois encerrou as atividades.
+[^12]: [Notícias de fechamento repentino do Boliche Yuanshan! 60 anos de memórias entram para a história](https://www.nownews.com/news/6846404) — NOWnews, 2026; registra a abertura em 1966 com investimento de NT$30 milhões e o anúncio do encerramento
 
-[^13]: [História de 60 anos de ascensão e queda do boliche em Taiwan: do esporte aristocrático às lágrimas da época](https://m.youtube.com/watch?v=i7WGrfWthns) — YouTube "Walk Into History" 2024, documentário
+[^13]: [60 anos de ascensão e queda do boliche em Taiwan: de esporte aristocrático a lágrima do tempo](https://m.youtube.com/watch?v=i7WGrfWthns) — Documentário "Entrando na História" no YouTube, 2024
 
-[^14]: [Chu Yu-tien venceu em 1983 no México o campeonato masculino do AMF World Cup de boliche](https://www.facebook.com/lonertravel/posts/1060006102799545/) — Facebook "Lonely Traveler" 2024, postagem de retrospectiva histórica
+[^14]: [Chu Yu-tien venceu o campeonato mundial de boliche AMF masculino no México em 1983](https://www.facebook.com/lonertravel/posts/1060006102799545/) — Postagem histórica do Facebook Lonely Traveler, 2024
 
-[^15]: [Incêndio no Zijiang Bowling Alley](https://zh.wikipedia.org/zh-tw/%E8%87%AA%E5%BC%B7%E4%BF%9D%E9%BD%A1%E7%90%83%E9%A4%A8) — Verbete da Wikipédia em chinês 1992, desastre da casa de boliche de Zhonghe
+[^15]: [O incêndio no Boliche Ziqiang](https://zh.wikipedia.org/zh-tw/%E8%87%AA%E5%BC%B7%E4%BF%9D%E9%BD%A1%E7%90%83%E9%A4%A8) — Artigo da Wikipédia em chinês sobre o desastre no centro de Zhonghe em 1992
 
-[^16]: [Incêndio em casa de boliche mata 20; depois ainda surgiram histórias de fantasmas | O incidente do Zijiang Bowling Alley em 1992](https://time.udn.com/udntime/story/122833/6903311) — United Daily News Retrospect 2023, retrospectiva do desastre
+[^16]: [Após o incêndio que matou 20 pessoas, surgiram relatos de eventos sobrenaturais no boliche | O incidente do Boliche Ziqiang em 1992](https://time.udn.com/udntime/story/122833/6903311) — Retrospectiva de desastres da UDN Times, 2023

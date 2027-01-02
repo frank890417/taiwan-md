@@ -1,6 +1,6 @@
 ---
 title: 'Park Min-seo'
-description: 'Anggota pemandu sorak asal Korea Selatan yang bergabung dengan Wing Stars dengan nama "Mingo" sebagai bagian dari strategi pemain asing. Klub mengumumkan kehadirannya dalam konferensi pers pembentukan tim, di mana laporan tersebut juga menyebutkan komposisi tim dan pelatihan di Korea, menunjukkan bahwa pemain asing bukan sekadar eksposur individu, melainkan bagian dari rangkaian panggung dan proses pelatihan yang menyeluruh; pernyataannya ditulis sebagai deklarasi debut yang sangat percaya diri. Maknanya adalah menempatkan pemandu sorak asal Korea ke dalam narasi kandang di Taiwan Selatan—bukan sekadar menyalin model popularitas di wilayah utara, melainkan membangun kembali kepercayaan dan daya ingat penonton terhadap pemain asing dalam lingkungan kandang yang berbeda.'
+description: 'Pemandu sorak asal Korea, Park Min-seo (Mingo), berpartisipasi dalam pelatihan pembentukan Wing Stars dari Tsingshan Group pada tahun 2023 bersama An Ji-hyeon dan Ryu Hyeon-ju untuk mengajarkan sorakan ala Korea. Pada 15 Januari 2024, Kueitian Wenchuang mengumumkan keterlibatan resminya sebagai Direktur Pertunjukan dalam konferensi pers pembentukan tim, sementara An Ji-hyeon menjabat sebagai Direktur Sorakan. Ia mengumumkan nomor punggung 90, membentuk jajaran musim baru bersama An Ji-hyeon dan 13 anggota terpilih lainnya.'
 date: 2026-05-13
 category: 'People'
 tags:
@@ -8,44 +8,45 @@ tags:
     'Tokoh Populer',
     'Park Min-seo',
     'Mingo',
-    'Korea Selatan',
+    'Korea',
     'Pemandu Sorak',
-    'Wing Stars',
+    'TSG Hung Ying',
     'Wing Stars',
     'CPBL',
   ]
 subcategory: '流行人物'
 author: 'Taiwan.md Contributors'
 featured: false
-lastVerified: 2026-05-13
+lastVerified: 2026-12-27
 lastHumanReview: false
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'People/朴旻曙.md'
-sourceCommitSha: '1553701c77'
-sourceContentHash: 'sha256:9b7fc7c2dcfd2ba4'
-sourceBodyHash: 'sha256:88c017dc32e26447'
-translatedAt: '2026-12-16T10:38:14.999308+00:00'
+sourceCommitSha: '98b1dca84e'
+sourceContentHash: 'sha256:c32f2ca7992e342d'
+sourceBodyHash: 'sha256:5db5d35c343c8df5'
+translatedAt: '2027-01-02T00:47:21+08:00'
+translatedBy: 'ollama:gemma4:26b'
 ---
 
-> **Ringkasan 30 Detik:** Media dan data publik klub sering memperkenalkan anggota Korea ini sebagai 'Mingo/Park Min-seo (朴珉曙)'. Ia muncul dalam susunan cheerleader asing TSG Hawks Wing Stars setelah pembentukan, bersama An Ji-hyun (安芝儇) dan lainnya membentuk barisan pertunjukan kuat klub.
+> **Ringkasan 30 Detik:** Park Min-seo (Mingo) telah berpartisipasi dalam pelatihan sebelum Wing Stars resmi terbentuk. Pada 15 Januari 2024, Kueitian Wenchuang mengumumkan keterlibatan resminya dalam tim pemandu sorak dan menunjuknya sebagai Direktur Pertunjukan. [^2][^4]
 
-TSG Hawks setelah menetapkan brand cheerleader Wing Stars, secara bertahap mengubah 'cheerleader asing' dari topik sekali jalan menjadi susunan yang dapat dioperasikan. Berdasarkan rangkuman media seperti ETtoday Sports Cloud di konferensi pers pembentukan, klub mengumumkan bergabungnya 'Mingo' Korea Park Min-seo (朴珉曙); liputan juga menyebutkan susunan tim dan paket training camp di Korea, menunjukkan ini bukan sekadar eksposur personal, melainkan satu rangkaian lengkap proses panggung dan pelatihan. [Sumber: ETtoday Sports Cloud (Dongsen New Media)][^1]
+## Dari Pelatih Pelatihan Menjadi Anggota Resmi
 
-Penempatan posisinya di forum publik pun berkesan 'profesional kompetisi'. Liputan konferensi pers yang sama mengutip ucapannya, menggambarkan suasana sebagai deklarasi debut penuh keyakinan, yang relatif menonjol dalam narasi pemasaran cheerleader CPBL. [Sumber: ETtoday Sports Cloud (Dongsen New Media)][^1]
+Pada tahun 2023, Tsingshan Group melakukan seleksi anggota pendiri untuk Wing Stars. Pada minggu pertama pelatihan, peserta mengikuti kursus dasar seperti menyanyi dan ekspresi verbal; mulai minggu kedua, teknik sorakan ala Korea diajarkan oleh tim pelatih yang dipimpin oleh [An Ji-hyeon](/id/people/ahn-ji-hyun/), Park Min-seo, dan Ryu Hyeon-ju. Saat itu, Park Min-seo sudah berpartisipasi dalam pelatihan, dan baru bergabung secara resmi sebagai anggota tim pada tahun berikutnya. [^1][^2]
 
-## Posisi dalam Sistem TSG Hawks
+## Pembagian Tugas Saat Pembentukan Tim
 
-Berbeda dengan pola 'hanya hadir di media sosial', Wing Stars menghubungkan operasional kandang klub, pelatihan, dan ritme penampilan publik. Park Min-seo (朴旻曙) dalam struktur ini menempati posisi cheerleader asing yang dapat dinaikkan ke panggung konferensi pers dan menanggung amplifikasi topik: ia tidak hanya perlu tampil, tetapi juga memahami ekspektasi dan pengawasan penggemar Taiwan terhadap 'gaya dukungan Korea'.
+Pada 15 Januari 2024, Wing Stars mengadakan konferensi pers pembentukan tim, yang juga dihadiri oleh pitcher TSG Hung Ying dari [Chinese Professional Baseball League (CPBL)](/id/culture/chinese-professional-baseball-league/), Chen Yu-hung. Dalam pertemuan tersebut, Kueitian Wenchuang mengumumkan bahwa Park Min-seo menjabat sebagai Direktur Pertunjukan, sedangkan An Ji-hyeon menjabat sebagai Direktur Sorakan. Nomor punggung yang diumumkan oleh Park Min-seo adalah nomor 90. Jajaran musim baru terdiri dari dua anggota asal Korea dan 13 orang yang lolos dari proses seleksi. [^2][^4]
 
-Karena nama cheerleader asing di media berbahasa Tionghoa sering memiliki varian karakter atau perbedaan transliterasi, disarankan bagi pembaca untuk merujuk pada naskah asli klub dan liputan media utama saat melakukan pengecekan silang.
+Pengumuman resmi TSG Hung Ying memperkenalkan dirinya dengan nama "Park Min-seo" (朴旻曙). Laporan berita pada hari itu juga menggunakan penulisan "Park Min-seo" (朴珉曙), di mana kedua penulisan tersebut merujuk pada orang yang sama, yaitu Mingo. [^2][^3][^4]
 
-## Makna Tokoh Populer
+## Referensi
 
-Kepentingan Park Min-seo terletak pada penempatannya 'cheerleader Korea' dalam narasi TSG Hawks, klub kandang selatan Taiwan: bukan meniru template popularitas stadion utara yang sudah ada, melainkan membangun kembali kepercayaan dan titik ingatan penonton terhadap cheerleader asing di dalam politik kandang dan lingkungan media yang berbeda.
+[^1]: [TSG Hung Ying, 〈Pertempuran Pra-Final Seleksi Akhir Pemandu Sorak Wing Stars dari Tsingshan Group! Pemungutan Suara STAR Populer Dimulai〉](https://www.tsghawks.com/%E5%8F%B0%E9%8B%BC%E9%9B%86%E5%9C%98wing-stars%E5%95%A6%E5%95%A6%E9%9A%8A%E6%9C%80%E7%B5%82%E6%B1%BA%E9%81%B8%E5%89%8D%E5%93%A8%E6%88%B0%EF%BC%81-%E4%BA%BA%E6%B0%A3star%E7%A5%A8%E9%81%B8%E9%96%8B/) — 21 November 2023, mencatat partisipasi Park Min-seo dalam pelatihan pendirian tim.
 
-## Referensi / Sumber
+[^2]: [TSG Hung Ying, 〈Pembentukan Tim Pemandu Sorak Wing Stars, Tim Ke-4 Tsingshan〉](https://www.tsghawks.com/%E5%8F%B0%E9%8B%BC%E7%AC%AC4%E9%9A%8Awing-stars%E5%95%A6%E5%95%A6%E9%9A%8A%E6%88%90%E8%BB%8D-%E9%9B%84%E9%B7%B9%E6%8A%95%E6%89%8B%E9%99%B3%E5%AE%87%E5%AE%8F%E7%8D%BB%E7%A5%9D%E8%A4%94/) — 15 Januari 2024, mencatat bergabungnya Park Min-seo secara resmi, jabatan, dan nomor punggung.
 
-[^1]: ETtoday Sports Cloud (Dongsen New Media), 'Cheerleader Asing Terkuat TSG Hawks Tambah Lagi Mingo Keluarkan Pernyataan Berani: Buktikan Aku Adalah Batas Tertinggi', meliput konten dan ucapannya di konferensi pers terkait TSG Hawks Wing Stars, https://sports.ettoday.net/news/2664696
+[^3]: [FTV News, 〈Dua Dewi Hallyu Tiba! An Ji-hyeon + "Kekuatan Baru Hallyu" Muncul, Pemandu Sorak Tsingshan Resmi Terbentuk〉](https://www.ftvnews.com.tw/news/detail/2024115A07M1) — 15 Januari 2024, melaporkan jajaran anggota tim, menggunakan penulisan "Park Min-seo" (朴旻曙) dan "Park Min-seo" (朴珉曙) dalam artikel yang sama.
 
-Bacaan latar belakang lain (ringkasan tokoh, entri mungkin terus diperbarui): halaman Wikipedia 'Park Min-seo (朴旻曙)', https://zh.wikipedia.org/wiki/%E6%9C%B4%E6%97%BB%E6%9B%99
+[^4]: [ETtoday Sports Cloud, 〈Pemandu Sorak Asing Terkuat Tsingshan Bertambah Satu Lagi, Mingo Berujar: Saya Akan Membuktikan Bahwa Saya adalah Standar Tertinggi〉](https://sports.ettoday.net/news/2664696) — 15 Januari 2024, menyebutkan An Ji-hyeon sebagai Direktur Sorakan, Mingo sebagai Direktur Pertunjukan, dan 13 anggota pendiri; teks berita menuliskan "Park Min-seo" (朴珉曙).

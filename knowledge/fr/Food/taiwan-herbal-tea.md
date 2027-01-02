@@ -64,7 +64,9 @@ L'objectif de ce tableau n'est pas d'apprendre à préparer le thé, mais de rap
 
 ![Plante et inflorescence de Bidens pilosa, image CC BY 2.0 Wikimedia Commons](<https://commons.wikimedia.org/wiki/Special:FilePath/Bidens_pilosa_plant9_(14975779970).jpg>)
 
-_Fig. 3 | Plante de Bidens pilosa (herbe de Xianfeng). Auteur de l'image : Harry Rose, sous licence CC BY 2.0, nom de l'auteur indiqué selon sa demande. [Voir le fichier et la licence](<https://commons.wikimedia.org/wiki/File:Bidens_pilosa_plant9_(14975779970).jpg>)\_
+_Fig. 3 | Plante de Bidens pilosa (herbe de Xianfeng). Auteur de l'image : Harry Rose, sous licence CC BY 2.0, nom de l'auteur indiqué selon sa demande._
+
+[Voir le fichier et la licence](<https://commons.wikimedia.org/wiki/File:Bidens_pilosa_plant9_(14975779970).jpg>)
 
 Les photos de plantes sur Wikimedia Commons offrent une autre porte d'entrée vers le savoir public. La photo de l'herbe de l'herbe est sous licence CC0, celle de l'herbe au goût de poisson est placée dans le domaine public par l'auteur, et celle de l'herbe de Xianfeng est sous licence CC BY 2.0. Cet article ne les utilise que comme exemples d'apparence et de licence, sans considérer les photos comme une preuve d'identification des matières médicinales, ni interpréter la licence libre comme une autorisation de cueillette libre. [^9] [^10] [^11]
 
@@ -154,4 +156,4 @@ Seuls les pages de fichiers, les auteurs et les licences des trois images de pla
 
 [^10]: [Wikimedia Commons : File:Houttuynia cordata Chameleon.jpg](https://commons.wikimedia.org/wiki/File:Houttuynia_cordata_Chameleon.jpg) — Photo de plante du genre Houttuynia, auteur HelloMojo placé dans le domaine public.
 
-[^11]: [Wikimedia Commons : File:Bidens pilosa plant9 (14975779970).jpg](https://commons.wikimedia.org/wiki/File:Bidens_pilosa_plant9_(14975779970) — Voir les compléments de données dans le contenu du lien original
+[^11]: [Wikimedia Commons : File:Bidens pilosa plant9 (14975779970).jpg](<https://commons.wikimedia.org/wiki/File:Bidens_pilosa_plant9_(14975779970).jpg>) — Voir les compléments de données dans le contenu du lien original

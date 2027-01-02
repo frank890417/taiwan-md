@@ -1,8 +1,8 @@
 {
-  "lastUpdated": "2026-12-31T22:07:56.983Z",
+  "lastUpdated": "2027-01-01T22:07:52.854Z",
   "generator": "scripts/core/generate-dashboard-alerts.mjs",
   "note": "derived 警報層 — CONSCIOUSNESS §警報 的機械接管 (audit 2026-06-10 A-3)",
-  "count": 3,
+  "count": 4,
   "alerts": [
     {
       "id": "immune-status",
@@ -15,23 +15,31 @@
     {
       "id": "memory-index-rows",
       "severity": "yellow",
-      "message": "MEMORY.md 索引 inline 199 rows > 80 — 跑 memory-index-rollup.py --apply（2026-07-05 起已實作，owner=distill-weekly）",
+      "message": "MEMORY.md 索引 inline 212 rows > 80 — 跑 memory-index-rollup.py --apply（2026-07-05 起已實作，owner=distill-weekly）",
       "source": "MEMORY.md",
       "owner": "twmd-distill-weekly",
       "firstSeen": "2026-12-30"
     },
     {
+      "id": "routine-silent-twmd-babel-nightly",
+      "severity": "yellow",
+      "message": "routine twmd-babel-nightly 沉默死亡：2027-01-01T16:30 fire 後 5.6h 零 git 痕跡（fire≠完成，收屍看 working tree）；下次排程 01-03 00:30（台北），還有 18 小時",
+      "source": "routine-live-state.json × git log",
+      "owner": "twmd-babel-nightly",
+      "firstSeen": "2027-01-01"
+    },
+    {
       "id": "data-hub-stale",
       "severity": "yellow",
-      "message": "資料台灣 8/66 個指標的數字過期：nhi-coverage（年資料，期間到 2024-12-31，已 731 天）、rd-gdp（年資料，期間到 2024-12-31，已 731 天）、ghg-emissions（年資料，期間到 2024-12-31，已 731 天）、museums（年資料，期間到 2024-12-31，已 731 天）、isbn-titles（年資料，期間到 2024-12-31，已 731 天） 等 8 個 — 照出處網址找新一期，改 src/data/data-hub/indicators.json；清單 python3 scripts/tools/data-hub-check.py --stale",
+      "message": "資料台灣 6/66 個指標的數字過期：nhi-coverage（年資料，期間到 2024-12-31，已 732 天）、ghg-emissions（年資料，期間到 2024-12-31，已 732 天）、museums（年資料，期間到 2024-12-31，已 732 天）、isbn-titles（年資料，期間到 2024-12-31，已 732 天）、domestic-film-share（年資料，期間到 2024-12-31，已 732 天） 等 6 個 — 照出處網址找新一期，改 src/data/data-hub/indicators.json；清單 python3 scripts/tools/data-hub-check.py --stale",
       "source": "data-hub-check.py × src/data/data-hub/indicators.json",
       "owner": "twmd-data-refresh",
       "firstSeen": "2026-10-23"
     }
   ],
   "summary": {
-    "ok": 10,
-    "alert": 3,
+    "ok": 9,
+    "alert": 4,
     "unchecked": 3
   },
   "checks": [
@@ -89,7 +97,7 @@
     },
     {
       "id": "routine-liveness",
-      "status": "ok",
+      "status": "alert",
       "source": "routine-liveness-check.py"
     },
     {

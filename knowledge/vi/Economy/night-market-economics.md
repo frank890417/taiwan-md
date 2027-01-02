@@ -89,7 +89,7 @@ Lịch sử chợ đêm Đài Loan có thể bắt nguồn từ 200 năm trướ
 
 DNA của kiểu "ẩm thực di động" này vẫn còn in đậm trong văn hóa chợ đêm cho đến ngày nay.
 
-Năm 1963, Đại học Phùng Giáp chuyển từ Bắc Đồn, Đài Trung sang Tây Đồn, mang theo 20.000 sinh viên. Các sạp ăn bắt đầu xuất hiện trên đường Văn Hoa, dần dần phát triển thành chợ đêm có quy mô lớn nhất Đài Loan như hiện nay.
+Tháng 8 năm 1962, Học viện Công thương Phùng Giáp, nay là Đại học Phùng Giáp, bắt đầu chuyển cơ sở từ Bắc Đồn sang Tây Đồn, Đài Trung. Các lớp học tại cơ sở mới trên đường Văn Hoa bắt đầu vào ngày 19 tháng 2 năm 1963.[^15] Sinh viên qua lại thu hút các hàng ăn đến đường Văn Hoa, và khu vực này dần trở thành chợ đêm lớn nhất Đài Loan hiện nay.
 
 Đây không phải là sự trùng hợp. Sự trỗi dậy của chợ đêm luôn liên quan đến "sự tập trung dòng người": đền chùa (tín đồ), trường đại học (sinh viên), nút giao thông (lữ khách), khu dân cư (cư dân).
 
@@ -228,3 +228,5 @@ Những dữ liệu mở từ chính phủ dưới đây có thể giúp bạn t
 [^13]: [ETtoday Bất động sản: Chợ đêm Lục Hợp từ 175 sạp xuống còn 11 sạp rồi quay lại trạng thái đầy đủ](https://house.ettoday.net/news/3106297) — Phỏng vấn Tổng quản lý chợ đêm Lục Hợp Chiêm Kim Hàn vào tháng 1 năm 2026, bàn về sự thay đổi số lượng sạp và tỷ lệ khách hàng trước và sau đại dịch.
 
 [^14]: [Trung Xã Xã: Số lượng sạp hàng chạm mức thấp nhất lịch sử](https://www.cna.com.tw/news/afe/202406010093.aspx) — Báo cáo tháng 6 năm 2024 của Tổng cục Thống kê: Tính đến cuối tháng 6 năm 112 (2023), số sạp là 233.000, giảm 23,95% so với cuối tháng 8 năm 107 (2018); con số giảm 74.000 sạp và 118.000 lao động được dẫn từ [Thông cáo báo chí của Tổng cục Thống kê](https://srda.sinica.edu.tw/file/c57753aa-5b13-4984-bb8c-b158ac05b7c0).
+
+[^15]: [Đại học Phùng Giáp: Lịch sử thành lập](https://s3.ap-southeast-1.amazonaws.com/web-content.fcu.edu.tw/wp-content/uploads/sites/91/2021/05/14150358/%E4%B8%80%E8%87%B4%E6%80%A7%E8%A6%8F%E5%AE%9A.pdf#page=85) — Ghi nhận việc bắt đầu chuyển cơ sở sang Tây Đồn vào tháng 8 năm 1962. [Lưu trữ Đại học Phùng Giáp: Triển lãm nhìn lại các dịp kỷ niệm thành lập trường](https://fcuarchives.blogspot.com/2007/12/blog-post_8078.html) Ghi nhận các lớp học tại Tây Đồn bắt đầu ngày 19 tháng 2 năm 1963.

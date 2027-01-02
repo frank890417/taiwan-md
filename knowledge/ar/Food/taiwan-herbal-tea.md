@@ -64,7 +64,9 @@ _الصورة 2│ شكل أوراق نبات هوتونيا والصنف الم
 
 ![نبات بيدينز مع النورة، صورة من ويكيميديا كومنز تحت رخصة CC BY 2.0](<https://commons.wikimedia.org/wiki/Special:FilePath/Bidens_pilosa_plant9_(14975779970).jpg>)
 
-_الصورة 3│ عشب الحمة (Bidens pilosa). المصور Harry Rose، تحت رخصة CC BY 2.0، مع ذكر اسم المؤلف كما طلب. [عرض الملف والرخصة](<https://commons.wikimedia.org/wiki/File:Bidens_pilosa_plant9_(14975779970).jpg>)\_
+_الصورة 3│ عشب الحمة (Bidens pilosa). المصور Harry Rose، تحت رخصة CC BY 2.0، مع ذكر اسم المؤلف كما طلب._
+
+[عرض الملف والرخصة](<https://commons.wikimedia.org/wiki/File:Bidens_pilosa_plant9_(14975779970).jpg>)
 
 صور النباتات على ويكيميديا كومنز توفر مدخلًا آخر للمعرفة العامة. صورة الميسينا تحت رخصة CC0، صورة هوتونيا أطلقها مصورها للملكية العامة، صورة عشب الحمة تحت رخصة CC BY 2.0. هذا المقال يستخدمها فقط كأمثلة للمظهر والرخصة، ولا يعتبر الصور إثباتًا لتحديد المواد الطبية، ولا يفسر الرخص الحرة كتصريح بالقطف الحر. [^9] [^10] [^11]
 
@@ -154,4 +156,4 @@ _الصورة 3│ عشب الحمة (Bidens pilosa). المصور Harry Rose، 
 
 [^10]: [ويكيميديا كومنز: File:Houttuynia cordata Chameleon.jpg](https://commons.wikimedia.org/wiki/File:Houttuynia_cordata_Chameleon.jpg) — صورة نبات هوتونيا، المصور HelloMojo أطلقها للملكية العامة.
 
-[^11]: [ويكيميديا كومنز: File:Bidens pilosa plant9 (14975779970).jpg](https://commons.wikimedia.org/wiki/File:Bidens_pilosa_plant9_(14975779970) — راجع البيانات التكميلية في الرابط الأصلي
+[^11]: [ويكيميديا كومنز: File:Bidens pilosa plant9 (14975779970).jpg](<https://commons.wikimedia.org/wiki/File:Bidens_pilosa_plant9_(14975779970).jpg>) — راجع البيانات التكميلية في الرابط الأصلي

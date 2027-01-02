@@ -1,0 +1,14 @@
+word    : 視頻會議
+bopomofo: ㄕˋ ㄆㄧㄣˊ ㄏㄨㄟˋ ㄧˋ
+
+category: TECHNOLOGY
+
+description: |
+  透過網路傳輸影音開會。
+
+examples:
+  - words      : [視訊會議]
+    correct    : |
+      我們下午開{{視訊會議}}。
+    incorrect  : |
+      我們下午開{{視頻會議}}。

@@ -36,10 +36,11 @@ sporeLinks:
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Technology/大宇雙劍.md'
-sourceCommitSha: 'be13f045'
-sourceContentHash: 'sha256:99d1ed1be7085b4c'
-sourceBodyHash: 'sha256:6aa8eb64a1458368'
-translatedAt: '2026-09-23T04:15:47+08:00'
+sourceCommitSha: 'eaad962a87'
+sourceContentHash: 'sha256:9c8e98348d5660f5'
+sourceBodyHash: 'sha256:266fc36f9d419849'
+translatedAt: '2027-01-02T00:19:59.468118+00:00'
+patchedBy: 'ollama:gemma4:26b'
 ---
 
 > **30-Sekunden-Zusammenfassung:** Im Jahr 1990 versammelten sich Studenten in der Guanghua Mall, um technische Handbücher zu suchen und abwechselnd einen Computer zu nutzen, um das erste chinesische Wuxia-RPG _Xuanyuan Jian_ zu erschaffen. Fünf Jahre später schrieb ein 26-jähriger junger Mann seine gebrochenen Herzensschmerzen in das Ende von _Xian Jian Qi Xia Zhuan_, und am ersten Tag wurden zehntausend Exemplare verkauft. Diese beiden Spiele wurden später als „Die zwei Schwerter von Dagu“ bezeichnet, erstreckten sich über dreißig Jahre, produzierten TV-Serien und Filme mit einem kumulierten Verkauf von über einer Million Exemplaren. Im September 2024 verkaufte Dagu die IP für 500 Millionen TWD; im Juni 2025 wechselte die Xuanyuan Jian IP von Huandong an Chengdu Xingyue Chenshi; am 3. November 2025 wurde der Kernbetrieb von Dagu in „Star Fusion Group“ umbenannt, wobei Halbleiter 65 % ausmachten. Doch für eine ganze Generation von Spielern war dieser Nachmittag, als sie zum ersten Mal vor dem DOS-Fenster weinten, unbezahlbar.
@@ -144,52 +145,48 @@ Xuanyuan Jian hatte auch Fernsehadaptionen versucht. Die Serie _Xuanyuan Jian: B
 
 ---
 
-## Die Vorstandssitzung: Zwei Ankündigungen zum Verkauf der Schwerter
+## Jene Vorstandssitzung: Zwei Bekanntmachungen über den Verkauf der „Zwei Schwerter“
 
-Am 14. Mai 2024 genehmigte der Vorstand von Dagu Information die Lizenzierung der IP von _Xian Jian Qi Xia Zhuan_ (weltweit außer China) und _Xuanyuan Jian_ (weltweit). Zehn Tage später trat Tsai Ming-hong, der Vater von Xuanyuan Jian und ehemaliger Generalmanager von Dagu, zurück. Er hatte 36 Jahre lang bei dem Unternehmen gearbeitet. Er wurde bereits nach seinem Highschoolabschluss im Jahr 1988 vom Gründer Li Yongjin eingeladen; seine Mitarbeiternummer war 004, was bedeutete, dass er von Tag eins an dabei war. Zehn Tage nach seinem Weggang übernahm die Vizepräsidentin Chen Yaotian das Amt des Generalmanagers.
+Am 14. Mai 2024 genehmigte der Vorstand von Softstar (Dagu) dem Vorsitzenden die Veräußerung der IP von _Xianjian Qixia Zhuan_ (weltweit außer dem chinesischen Festland) und _Xuanyuan Jian_ (weltweit)[^16]. Zehn Tage später trat Tsai Ming-hong, der „Vater von Xuanyuan Jian“ und ehemalige General Manager von Softstar, aus dem Unternehmen zurück, in dem er 36 Jahre lang tätig gewesen war. Er war bereits 1988 nach seinem Highschool-Abschluss vom Gründer Lee Yung-chin zu Softstar eingeladen worden; mit der Mitarbeiternummer 004 war er quasi von Tag eins an dabei[^21]. Zehn Tage nach dem Ausscheiden von Tsai Ming-hong wurde die stellvertretende General Managerin Chen Yao-tien zur General Managerin befördert.
 
-Am 11. September 2024 gab Dagu offiziell bekannt: Die globale IP von _Xuanyuan Jian_ wurde für 10,45 Millionen US-Dollar (ca. 300 Millionen TWD) an Huandong (Hongkong) Technology Ltd. verkauft; die globale IP von _Xian Jian Qi Xia Zhuan_ (weltweit außer China) wurde für 18,3 Millionen RMB plus 38 Millionen Aktien (ca. 200 Millionen TWD) an der Tochtergesellschaft SuperNova Overseas des Zhongshou Group übertragen. [^16]
+Am 11. September 2024 gab Softstar offiziell bekannt: Die weltweite IP von _Xuanyuan Jian_ wurde für 10,45 Millionen US-Dollar (ca. NT$300 Millionen) an Huandong (Hong Kong) Technology Co., Ltd. übertragen; die weltweite IP von _Xianjian Qixia Zhuan_ (außerhalb des chinesischen Festlands) wurde für 18,3 Millionen Renminbi plus 38 Millionen Aktien (ca. NT$200 Millionen) an SuperNova Overseas übertragen, eine zu 100 % im Besitz der CMGE (China Mobile Games & Entertainment Group) befindliche Tochtergesellschaft[^16].
 
-Die beiden Schwerter wurden insgesamt für 500 Millionen TWD verkauft.
+Zwei Schwerter, insgesamt NT$500 Millionen.
 
-Warum wurde verkauft? Chen Yaotian war direkt: „Wir können nicht noch 5 bis 8 Jahre damit verbringen, ein Schwert zu schleifen, das wir nicht wissen, ob es nützlich ist.“ [^17] _Xian Jian Qi_ wurde mit Unreal Engine entwickelt und erreichte kumulativ 1,04 Millionen Exemplare auf allen Plattformen, aber der Verkauf von über 500.000 war gerade noch genug, um die Kosten zu decken. _Xuanyuan Jian VII_ wurde ebenfalls mit einer Top-Engine als „erstes Next-Gen 3A für den chinesischen Markt“ bezeichnet, aber sowohl in Bezug auf Bewertungen als auch Verkäufe ein Desaster. Dagu hatte in seinen sechs Jahren in der eigenen Forschung 850 Millionen TWD investiert, von denen nur das Horror-Spiel _Ghost Bridge_ mit einem Budget von 25 Millionen Exemplaren für 150.000 Exemplare die Kosten deckte. [^19]
+Warum der Verkauf? Chen Yao-tien kam zum Punkt: „Wir können es uns nicht länger leisten, erneut fünf bis acht Jahre damit zu verbringen, an einem Schwert zu feilen, bei dem wir nicht einmal wissen, ob es am Ende überhaupt funktioniert.“[^17] _Xianjian Qixia Zhuan VII_ wurde mit der Unreal Engine entwickelt und erreichte über alle Plattformen hinweg kumulierte Verkäufe von 1,04 Millionen Einheiten, doch erst nach über 500.000 verkauften Exemplaren war die Gewinnschwelle gerade so erreicht. _Xuanyuan Jian VII_ wurde ebenfalls mit einer High-End-Engine entwickelt und als „das erste Next-Gen-Engine-AAA-Spiel des chinesischsprachigen Marktes“ bezeichnet, scheiterte jedoch sowohl bei den Kritiken als auch bei den Verkaufszahlen kläglich. In den letzten sechs Jahren investierte Softstar NT$850 Millionen in die eigene Forschung und Entwicklung; dabei war das Horrorgame _Bridge of Ghost_ mit einem Budget von nur NT$25 Millionen das einzige, das mit 150.000 verkauften Einheiten die Gewinnschwelle erreichte[^19].
 
-Der Vorstandsvorsitzende Tu Jun-guang veröffentlichte am selben Tag einen eintausend Wörter langen Facebook-Beitrag. Er gab zu, dass „die beiden klassischen IPs schon lange verfallen waren“, als er 2014 bei Dagu übernahm, und er habe nie von dem sogenannten „Glanz der zwei Schwerter“ gehört. Als Antwort auf die Beschimpfungen schrieb er:
+Der Vorsitzende Tu Chun-kuang veröffentlichte am selben Tag der Bekanntmachung einen tausend Wörter umfassenden Facebook-Post. Er räumte ein, dass als er Softstar 2014 übernahm, „die beiden klassischen IPs bereits seit langem verfallen waren“ und er „von dem sogenannten ‚Glanz der zwei Schwerter‘ noch nie etwas gesehen hatte“. Angesichts des massiven Gegenwinds schrieb er:
 
-> „Ja, ihr habt Recht, das sind wahre Spieler.“
+> „Ja, ihr habt recht, ihr seid wahre Spieler.“
 >
-> „Wir machen Spiele, und wir wollen weiterhin Spiele machen.“
+> „Wir machen weiterhin Spiele, und wir wollen auch weiterhin Spiele machen.“
 >
-> „Was ist mit den 500 Mitarbeitern? Jeder hat ein Leben zu leben. Wenn ich keine Veränderung bewirke, bin ich dann fair gegenüber den Kollegen, die noch Leidenschaft für das Spielen haben?“ [^19]
+> „Für die 500 Mitarbeiter unter uns trägt jeder Einzelne eine Lebensverantwortung. Wenn ich keine Veränderungen herbeiführe, wie kann ich dann meinen Kollegen, die gute Spiele machen wollen, und den jungen Menschen, die immer noch voller Leidenschaft für Spiele sind, gerecht werden?“[^19]
 
-Der Beitrag wurde über 1.400 Mal geteilt. Die Diskussionen auf Bahamut und PTT explodierten sofort. Einige beschimpften Dagu dafür, sein Erbe zu verkaufen; andere sagten, es hätte früher aufgegeben werden sollen; viele andere posteten einfach einen Screenshot des ersten Xian Jian mit dem Kommentar „Tränen der Zeit“.
+Der Beitrag wurde über 1.400 Mal geteilt. Die Diskussionsstränge auf Bahamut und PTT explodierten förmlich. Einige beschimpften Softstar dafür, das „Familienerbe zu verkaufen“, andere sagten, man hätte es längst aufgeben sollen; noch mehr Menschen posteten lediglich stillschweigend einen Screenshot aus dem ersten _Xianjian_-Teil mit dem Kommentar: „Tränen der Ära“.
 
-> **⚠️ Kontroverse Sichtweise**
-> Als Tu Jun-guang seinen eintausend Wörter langen Beitrag veröffentlichte, war Tsai Ming-hong erst zehn Tage zuvor gegangen. Ein Mensch, der von Tag eins an dabei war (1988), und ein Manager, der 2014 übernahm – sie trugen die Verantwortung für das Wort „Dagu“ unterschiedlich. Tu’s eintausend Wörter waren eine Antwort des CEO an Aktionäre und Mitarbeiter; die Spieler beschimpften ihn dafür, sein Erbe zu verkaufen, weil für die Spieler das Schwert ein Beweis ihrer Jugend war. Beide Seiten hatten Recht, aber sie sprachen über unterschiedliche Dinge.
+> **⚠️ Kontroverser Standpunkt**
+> Als Tu Chun-kuang seinen tausend Wörter umfassenden Text veröffentlichte, war Tsai Ming-hong gerade erst seit zehn Tagen ausgeschieden. Jemand, der seit dem ersten Tag im Jahr 1988 dabei war, trägt eine andere Verantwortung für das Wort „Softstar“ als jemand, der erst 2014 die Nachfolge antrat. Tus Text ist die Erklärung eines CEO gegenüber Aktionären und Mitarbeitern; die Gaming-Community beschimpft ihn wegen des „Verkaufs des Familienerbes“, denn für die Spieler sind die Schwerter ein Beweis ihrer Jugend. Beide Seiten haben recht, aber sie sprechen über unterschiedliche Dinge.
 
----
+## Nach dem Verkauf der zwei Schwerter: Zweiter IP-Weiterverkauf und Umbenennung der Dagu-Gruppe
 
-## Nach dem Verkauf der Schwerter: Zweite Veräußerung der IP und Umbenennung von Dagu
+Der Verkauf für 500 Millionen NT$ war erst der Anfang einer drastischen Entwicklung.
 
-Der Verkauf für 500 Millionen war nur der Anfang des Driftens.
+Am 24. Juni 2025 fand in Chengdu eine Pressekonferenz statt. Nur neun Monate nachdem Huandong (Hongkong) Technology die Rechte an _Xuanyuan Jian_ erworben hatte, verkaufte das Unternehmen die weltweiten permanenten IP-Rechte von _Xuanyuan Jian_ bereits an die Chengdu Xingyue Chenshi Culture Development Co., Ltd. Am selben Tag wurde zudem bekannt gegeben: Das erste Werk wird die Animationsserie 《軒轅劍參：雲和山的彼端》 sein, in die 100 Millionen Renminbi investiert werden; der Animationsfilm unter der Regie von Lu Yang und dem Drehbuch von Yu Yang soll Ende 2027 in China erscheinen[^22]. Dass die IP bereits nach neun Monaten erneut verkauft wurde, war eine Wendung, die im September 2024 von keinem der Käufer angekündigt worden war.
 
-Am 24. Juni 2025 gab es eine Pressekonferenz in Chengdu. Huandong (Hongkong) Technology, das Xuanyuan Jian erst neun Monate besessen hatte, verkaufte die globale permanente IP von Xuanyuan Jian an Chengdu Xingyue Chenshi Culture Development Co., Ltd. Am selben Tag wurde bekannt gegeben: Die erste Produktion war die Animation der Serie _Xuanyuan Jian San: Beyond Yunhe Mountain_, für die 100 Millionen RMB investiert wurden; der Animationsfilm wurde von Lu Yang inszeniert und von Yu Yang geschrieben, mit Planungen für eine Veröffentlichung in China Ende 2027. Der IP wurde nach neun Monaten erneut verkauft – ein Szenario, das alle Käufer im September 2024 nicht angekündigt hatten.
+Innerhalb von neun Monaten wechselte der Besitzer der IP, die für 300 Millionen NT$ erworben worden war, bereits zum ersten Mal.
 
-Die IP, die für 300 Millionen TWD gekauft worden war, wechselte ihren Besitzer noch einmal in neun Monaten.
+Auf der Seite von _Xian Jian_ startete das Unternehmen CMGE am 19. Februar 2025 die offizielle Beta-Phase von 《仙劍世界》: mit Entwicklungskosten von 300 Millionen Renminbi, einer nahtlosen Open World von 384 Quadratkilometern, dem „240 Man Tian Xing Studio“ und über 10 Millionen Vorregistrierungen[^23]. Das Setting der Welt ist eine Zeitschleife nach der Zerstörung der Welt des „Di Jie“ im Jahr 33 des _Xian Jian_-Kalenders – diesmal stirbt sogar die Welt selbst. Doch im Jahr 2025 sank der Gesamtumsatz der CMGE Group um 27,98 %, mit einem Nettoverlust von 1,477 Milliarden Renminbi; die Mitarbeiterzahl schrumpfte von 710 auf 260. Die Einnahmen aus _Xian Jian World_ blieben hinter den Erwartungen zurück[^24].
 
-Was Xian Jian betrifft, so veröffentlichte Zhongshou am 19. Februar 2025 eine Betaversion von _Xian Jian World_: 300 Millionen RMB Entwicklungskosten, eine nahtlose offene Welt von 384 Quadratkilometern, ein Team von 240 Sternen-Studios und über 10 Millionen Vorbestellungen. Die Welt war im „Zeitzyklus nach der Zerstörung durch die Katastrophe des Xian Jian Kalenders“ angesiedelt – dieses Mal starb sogar die Welt selbst. Aber Zhongshou verzeichnete im Jahr 2025 einen Umsatzrückgang von 27,98 % und einen Nettoverlust von 1,477 Milliarden RMB; die Mitarbeiterzahl sank von 710 auf 260. Die Einnahmen von _Xian Jian World_ entsprachen nicht den Erwartungen. [^24]
+Eine noch tiefgreifendere Wende vollzog sich bei der Dagu-Gruppe selbst.
 
-Eine tiefere Wende ereignete sich bei Dagu selbst.
+Am 3. November 2025 beschloss der Vorstand von Dagu eine Umbenennung: **Star Fusion Group** (光聚晶電聯合股份有限公司). Das Halbleitergeschäft macht nun 65 % des Anteils aus, während Softstar (Dagu Information) zu einer Tochtergesellschaft mit demselben Namen wird. Das Wirtschaftsministerium genehmigte dies offiziell am 7. Januar 2026[^25]. Die nach der Umbenennung bestehende Gruppe umfasst 11 Tochtergesellschaften, 30 Enkelunternehmen und 3.600 Mitarbeiter. Das Geschäftsspektrum erstreckt sich über Halbleiter (Taiwan Mask, Guanghuan, Yangzhi), Energie (Hezheng, Sanjiang), Cybersicherheit (Anrui, Anyao) und Content (Dagu, Xingyu).
 
-Am 3. November 2025 genehmigte der Vorstand von Dagu die Umbenennung: **Star Fusion Group**. Der Halbleiteranteil betrug 65 %, und Dagu Information wurde zu einer Tochtergesellschaft mit demselben Namen. Am 7. Januar 2026 wurde dies offiziell vom Ministerium für Wirtschaft genehmigt. Die umbenannte Gruppe bestand aus 11 Tochtergesellschaften, 30 Enkelunternehmen und 3.600 Mitarbeitern, tätig in Halbleitern (Taiwan Light Mask, Linghuang, Yangzhi), Energie (Hezheng, Sanjiang), Cybersicherheit (Anrui, Anyao) und Inhalt (Dagu, Xingyu).
+Tu Jun-guang sagte in einem Interview mit Mirror Weekly im Dezember 2025:
 
-Tu Jun-guang sagte im Interview mit _Mirror Weekly_ im Dezember 2025:
+> „Erst durch den Einstieg in die Halbleiterbranche wurde mir klar, wie groß der Unterschied zur Spieleindustrie ist.“[^25]
 
-> „Erst in der Halbleiterindustrie weiß man, wie viel Unterschied es zur Spieleindustrie gibt.“ [^25]
-
-Vierunddreißig Jahre nach der Gründung von Dagu durch Li Yongjin in einem Büro im achten Stock an der Chongqing North Road in Taipeh mit drei Mitarbeitern und 1 Million Kapital wurde am 3. November 2025 das Kernunternehmen Dagu Information nicht mehr existieren.
-
----
+Seit der Gründung von Dagu durch Li Yong-jin im Jahr 1988 in einem Büro im 8. Stock in der Chongqing North Road in Taipeh mit drei Mitarbeitern und einem Stammkapital von 1 Million NT$ sind 37 Jahre vergangen. Als Unternehmen, dessen Kern das Gaming war, existierte Dagu Information am 3. November 2025 nicht mehr als Muttergesellschaft.
 
 ## „Ling'er muss sterben“ und „Es wird niemals ein tragisches Ende sein“
 
@@ -256,6 +253,18 @@ Der geteilte Computer existierte längst nicht mehr. Die zehntausend Kopien vom 
 Das DOS-Fenster wurde seit dreißig Jahren geschlossen. Aber dieser Nachmittag existiert noch immer.
 
 ---
+
+## Die legendären „Zwei Schwerter“ sind heute noch spielbar
+
+Man muss nicht mehr auf dem Gebrauchtmarkt sein Glück versuchen, um die Spiele von damals zu finden. Im Jahr 2021 brachte Softstar die DOS-Klassiker der beiden Schwerter Stück für Stück auf Steam, sodass sie heute auf modernen Windows-PCs geöffnet werden können.
+
+Zuerst kehrte _Xuanyuan Jian_ zurück: Am 3. Februar 2021 gab Softstar bekannt, dass die DOS-Trilogie am 8. Februar auf Steam erscheinen würde. Dies umfasste das Original _Xuanyuan Jian_ von 1990, _Xuanyuan Jian Er_ von 1994 sowie das erste Spin-off _Xuanyuan Jian Waizhuan: Feng Zhi Wu_. Zusätzlich gab es die „Xuanyuan Jian Golden Memorial Edition“, die drei Spiele und eine Auswahl an Musik enthielt.[^29] Der erste Teil wurde nicht separat veröffentlicht, sondern war zusammen mit _Xuanyuan Jian Er_ erhältlich und unterstützte lediglich traditionelles Chinesisch.[^30]
+
+Zwei Monate später waren die _Xian Jian_-Spiele an der Reihe. Im April 2021 wurden das erste _Xian Jian Qi Xia Zhuan_ sowie die Teile zwei, drei und das Spin-off zu drei erscheinen. Das Paket des ersten Teils enthielt zwei Versionen: „Xian Jian Qi Xia Zhuan DOS-Version“ und „Xian Jian Qi Xia Zhuan 98 Rouqing Pian“, zwischen denen man vor dem Start wählen konnte; die Spielstände beider Versionen waren nicht kompatibel.[^31] Wer sehen wollte, wie jener Nachmittag im Jahr 1995 originalgetreu aussah, sollte die DOS-Version wählen. Die Interface-Sprachen auf der Shop-Seite beschränkten sich auf traditionelles und vereinfachtes Chinesisch.[^32]
+
+Im August desselben Jahres erschien auch das am besten bewertete Werk der Reihe, _Xuanyuan Jian San Waizhuan: Tian Zhi Hen_, auf Steam, wobei man zwischen grafischen und traditionellen Kampf-Interfaces wechseln konnte.[^33] _Xuanyuan Jian San: Yun He Shan De Bi Duan_, das Seth auf seiner Reise von Venedig nach Osten begleitet, wurde im Juli 2023 in einer neuen Version auf Steam veröffentlicht. Dieses unterstützt englische Benutzeroberflächen und Untertitel und enthält zudem die chinesischen Kapitel, die zuvor in der Mobilversion hinzugefügt worden waren.[^34] Am 4. Dezember 2024 erschien die Nintendo Switch-Version in Asien; neben der digitalen Version gab es auch eine physische Special Edition inklusive Artbook und Soundtrack.[^35]
+
+Beim ersten Start der DOS-Version ist die Auflösung, wie zuvor erwähnt, 320×200 Pixel bei 256 Farben – auf heutigen Bildschirmen ist jedes einzelne Pixel deutlich sichtbar. Die Dialogfelder erscheinen Feld für Feld, und man muss selbst eine Taste drücken, um weiterzulesen. Es war genau dieser Rhythmus, der die Finger der Spieler damals innehalten ließ.
 
 ## Weiterführende Lektüre
 
@@ -334,3 +343,17 @@ Dieser Text verwendet 1 CC-lizenzierte Abbildung und 2 Fair Use Editorial Commen
 [^27]: [Wikipedia: Xian Jian Qi Xia Zhuan Neu](https://zh.wikipedia.org/zh-tw/%E6%96%B0%E4%BB%99%E5%89%91%E5%A5%87%E4%BE%A0%E4%BC%A0) — Das versteckte Ende in _Xian Jian Qi Xia Zhuan Neu_ im Jahr 2001, als Reaktion auf den kollektiven Protest der Spieler. Aber „egal welches Ende, Zhao Ling'er und Lin Yue'ru konnten nur einer leben“.
 
 [^28]: [Chinese Encyclopedia: Die Liebe der Schmetterlinge](https://www.newton.com.tw/wiki/%E8%9D%B6%E6%88%80) — Songtexte von Xiao Peng (Zhang Jinpeng), komponiert von Lin Kunxin, gesungen von Candy (Zhou Lijing). Das jahrelange Internetgerücht über die „Liu Yifei-Version“ wurde vom Texter Zhang Jinpeng und dem Netizen korrigiert. Die Szene der Wiedergabe zeigt Caiyi, die ihr Leben opfert, um ihren Mann Liu Jinyuan zu retten.
+
+[^29]: [Bahamut GNN: Die klassischen DOS-Trilogien von „Xuan-Yuan Sword“ erscheinen zeitgleich auf Steam als „Xuan-Yuan Sword Golden Memorial Edition“](https://gnn.gamer.com.tw/detail.php?sn=210279) — Ein Bericht vom 3. Februar 2021 besagt, dass die offiziellen Ankündigungen für „Xuan-Yuan Sword“ (enthält „Xuan-Yuan Sword II“), „Xuan-Yuan Sword II“ und „Xuan-Yuan Sword Side Story: Dance of the Maple Leaf“ für den 8. Februar auf Steam geplant sind, zusammen mit der Golden Memorial Edition, die alle drei Titel sowie eine Auswahl an Musik enthält.
+
+[^30]: [Steam Store: Xuan-Yuan Sword II](https://store.steampowered.com/app/1508740/) — Entwickelt von Softstar Entertainment und dem DOMO Studio. In der Produktbeschreibung heißt es: „Dieses Spiel enthält ‚Xuan-Yuan Sword‘ (nur in traditionellem Chinesisch verfügbar)“. Es wird eingeführt, dass der erste Teil das 1990 vom DOMO Studio entwickelte Werk ist, welches den Beginn der Serie markiert.
+
+[^31]: [Bahamut GNN: Der erste Teil von „Sword and Fairy“ sowie die Teile zwei, drei und die Side Story erscheinen Mitte April auf Steam](https://gnn.gamer.com.tw/detail.php?sn=213195) — Ein Bericht vom 7. April 2021 besagt, dass der von Softstar auf Steam veröffentlichte erste Teil zwei Versionen umfasst: „Sword and Fairy 98: Romantic Edition“ und „Sword and Fairy DOS-Version“. Nutzer können vor dem Start frei wählen, wobei die Speicherstände nicht kompatibel sind.
+
+[^32]: [Steam Store: Sword and Fairy](https://store.steampowered.com/app/1546570/) — Entwickelt und veröffentlicht von Softstar. Das Veröffentlichungsdatum auf der Shopseite ist der 14. April 2021. Die Benutzeroberfläche unterstützt traditionelles und vereinfachtes Chinesisch. Urheberrechtshinweis: „© 1995 - 2021 SOFTSTAR ENTERTAINMENT INC.“.
+
+[^33]: [Bahamut GNN: Das rundenbasierte RPG „Xuan-Yuan Sword III Side Story: The Scar of Heaven“ ist offiziell auf Steam verfügbar](https://gnn.gamer.com.tw/detail.php?sn=219692) — Ein Bericht vom 19. August 2021 besagt, dass „The Scar of Heaven“, das ursprünglich im Dezember 2000 erschien, am selben Tag auf Steam veröffentlicht wurde. Es bietet zwei Kampf-Interfaces (Grafik und Tradition) sowie Unterstützung für das Achievement-System.
+
+[^34]: [Steam Store: Xuan-Yuan Sword III: Mists Beyond the Mountains](https://store.steampowered.com/app/1638230/) — Entwickelt vom DOMO Studio und Softstar, veröffentlicht von CubeGame und Gamirror Games. Veröffentlicht am 25. Juli 2023. Die Benutzeroberfläche und die Untertitel unterstützen Englisch sowie traditionelles und vereinfachtes Chinesisch. In den Änderungshinweisen wird aufgeführt: „China Episode, originally added in mobile version“.
+
+[^35]: [T-News: 25. Jubiläum von „Xuan-Yuan Sword III: Mists Beyond the Mountains“, physische Nintendo Switch Memorial Edition für Ende dieses Jahres bestätigt](https://www.techbang.com/posts/117795-sword-25-nintendo-switch) — Ein Bericht vom 26. August 2024 besagt, dass die digitale und physische Version für Switch in Asien am 4. Dezember 2024 erscheinen werden. Die physische Memorial Edition enthält ein restauriertes A4-Artbook, einen digitalen Guide und den Original-Soundtrack.

@@ -1,16 +1,16 @@
 ---
-title: 'You fan : du glutineux « ostentatoire » au cadeau de naissance qui porte le poids de la vie'
-description: "En 2026, dans les rues de Taïwan, un bol de you fan reste le choix privilégié de beaucoup pour célébrer une naissance. Ce plat, issu de la tradition des immigrants hans et qui a évolué à Taïwan vers un « ratio gourmet » mêlant le salé et le sucré, combine le riz glutineux et l'oignon vert frit pour former le vœu le plus solide que les familles taïwanaises adressent aux tournants de la vie."
+title: 'Youfan : du riz gluant « ostentatoire » au cadeau de naissance chargé de vie'
+description: 'En 2026, le youfan reste un choix privilégié pour célébrer une naissance à Taïwan, un plat mêlant sucré et salé issu des traditions migratoires.'
 date: 2026-04-28
 category: 'Food'
 tags:
   [
-    'you fan',
-    'mí yuè',
-    'taïwan street food',
-    'culture culinaire',
-    'riz glutineux',
-    'culture du banquet',
+    'Youfan',
+    'mois de naissance',
+    'cuisine de rue de Taïwan',
+    'culture alimentaire',
+    'riz gluant',
+    'culture Ban-tse',
   ]
 subcategory: '小吃'
 author: 'Taiwan.md Contributors'
@@ -21,98 +21,101 @@ readingTime: 10
 curation: 'incubating'
 curationReason: 'thin'
 translatedFrom: 'Food/油飯.md'
-sourceCommitSha: '22286539e'
-sourceContentHash: 'sha256:9645370116faf0ce'
-sourceBodyHash: 'sha256:e335b1f6c8cbb675'
-translatedAt: '2026-11-05T04:46:14.509956+00:00'
+sourceCommitSha: 'c11680e457'
+sourceContentHash: 'sha256:e41540cceb3d85d1'
+sourceBodyHash: 'sha256:f089c21f86e2a3ed'
+translatedAt: '2027-01-01T18:16:00+08:00'
+translatedBy: 'ollama:gemma4:26b'
 ---
 
-> **En 30 secondes :**
-> Le you fan (_huile de riz_) est le plat de riz glutineux le plus emblématique de Taïwan. C'est la « première carte de visite sociale » dans les rites de passage hans et le cœur du cadeau de naissance (_mí yuè_). Issu des coutumes du Nouvel An des premiers immigrants, il a développé à Taïwan une technique unique de mélange et une place centrale dans les banquets. Du centenaire Lin Hefaa de la rue Dihua au Fenggu You fan de Hsinchu, ce plat porte l'aspiration des Taïwanais à la plénitude et à l'abondance, et se décline en saveurs radicalement différentes dans les cultures hakka et hoklo.
+> **Aperçu en 30 secondes :**
+> Le _youfan_ (油飯) est l'un des plats de riz gluant les plus emblématiques de Taïwan. Il constitue la « première carte de visite sociale » dans les rites de passage de la culture han, et le cœur des cadeaux offerts lors du premier mois de vie d'un enfant (_miyue_). Issu des coutumes festives des premiers migrants, il a développé à Taïwan une technique unique de mélange et une place centrale dans les banquets _ban-tse_. Des centenaires Lin Hefa de la rue Dihua au célèbre Fenggu Youfan de Hsinchu, ce plat porte l'aspiration des Taïwanais à la plénitude et à l'abondance, tout en affichant des saveurs distinctes entre les cultures Hakka et Hoklo.
 
-## I. Origines : du baluchon de l'immigrant aux saveurs de la terre taïwanaise
+## I. Origines : des bagages des migrants aux saveurs de la terre taïwanaise
 
-L'âme du you fan — le riz glutineux — plonge ses racines dans la civilisation rizicole du sud de la Chine. L'écrivain spécialiste d'histoire culturelle Zao Mingzong et l'historien Weng Jiayin soulignent dans _L'histoire de Taïwan par l'assiette_ (_Chī de Táiwān Shǐ_) que la formation de la culture culinaire taïwanaise a été profondément façonnée par l'interaction entre l'environnement naturel et les vagues migratoires[^1]. Avec l'arrivée des immigrants hoklo et hakka sous les dynasties Ming et Qing, cette habitude alimentaire — du riz glutineux cuit à la vapeur, puis sauté avec de la graisse — s'est enracinée sur l'île.
+L'âme du _youfan_ — le riz gluant — trouve ses racines dans la civilisation rizicole du sud de la Chine. Les écrivains et historiens Tsao Ming-tsung (曹銘宗) et Weng Chia-yin (翁佳音) soulignent dans l'ouvrage _L'histoire de l'alimentation à Taïwan_ que la culture culinaire de l'île a été profondément façonnée par l'interaction entre l'environnement naturel et les vagues migratoires[^1]. Avec l'arrivée des migrants Hoklo (Minnan) et Hakka durant les dynasties Ming et Qing, cette habitude alimentaire consistant à utiliser du riz gluant comme base, mélangé avec des matières grasses, s'est enracinée.
 
-Lian Heng, dans ses _Propos élégants_ (_Yǎyán_), a écrit : « La coutume taïwanaise, à la naissance d'enfant, au troisième jour ou au mois révolu, est de cuire du riz glutineux à la vapeur, puis de le mélanger avec de l'huile de sésame, du porc… »[^2]. Cela prouve qu'à la fin de la dynastie Qing et au début de la période républicaine, le you fan s'était déjà élevé du simple aliment de subsistance au rang de « cadeau » doté de fonctions rituelles et sacrificielles. Sur le sol taïwanais, le you fan a absorbé les saveurs locales — oignon vert frit, sésame noir et gingembre vieilli — pour évoluer vers un « goût d'autrefois taïwanais » distinct de celui de la terre d'origine.
+Lian Heng (連橫), dans ses écrits _Ya-yen_ (雅言), mentionnait déjà : « Selon la coutume de Taïwan, lors de la naissance d'un enfant, au troisième jour ou au premier mois, on prépare un riz à la vapeur de riz gluant, mélangé avec de l'huile de sésame et du porc... »[^2]. Les _Ya-yen_, publiés en série dans le journal _Sanliu Jiu Xiaobao_ en 1932, montrent qu'au moins au début des années 1930, offrir du _youfan_ pour célébrer une naissance était déjà considéré comme une « coutume de Taïwan »[^11]. Le _youfan_ ne servait pas seulement à rassasier, mais faisait office de « cadeau » distribué aux proches. Sur cette terre de Taïwan, le plat a absorbé les ingrédients locaux tels que l'échalote, l'huile de sésame noir et le vieux gingembre, évoluant vers un goût traditionnel taïwanais (_guzaowei_) radicalement différent de celui des terres d'origine.
 
-## II. Ce n'est pas du _mǐ gāo_ : un malentendu sur la « graisse » et la « technique »
+## II. Ce n'est pas du _migao_ : une confusion entre « matières grasses » et « technique »
 
-« Ce n'est pas du _mǐ gāo_ (gâteau de riz) ? » C'est la question que posent souvent les visiteurs de l'extérieur. Mais dans la logique de la cuisine taïwanaise traditionnelle, le you fan et le _mǐ gāo_ sont deux lignes parallèles bien distinctes.
+« N'est-ce pas du _migao_ (gâteau de riz) ? » est une question récurrente chez les visiteurs étrangers. Pourtant, dans la logique de la cuisine taïwanaise traditionnelle, le _youfan_ et le _migao_ sont deux lignes parallèles distinctes.
 
-La clé réside dans « la manière dont la graisse intervient ». Le you fan (_riz huileux_) porte bien son nom : le riz glutineux, une fois cuit à la vapeur, est mélangé à chaud avec une grande quantité de graisse de porc aux oignons verts frits et de sauce braisée, de sorte que chaque grain est enveloppé de graisse, prenant une teinte brunâtre limpide et translucide[^3]. Le _mǐ gāo_ courant à Tainan, en revanche, consiste en du riz glutineux blanc cuit à la vapeur, servi dans un bol puis nappé de sauce au porc gras braisé — la graisse est « externe », posée par-dessus le riz.
+La clé réside dans la « manière dont les matières grasses interviennent ». Le _youfan_ (littéralement « riz huileux ») porte bien son nom : une fois le riz gluant cuit à la vapeur, on y incorpore à chaud une grande quantité d'huile de porc aux échalotes et de jus de braisage (_luzhou_), permettant à chaque grain d'être étroitement enveloppé par le gras, lui donnant un aspect brun translucide[^3]. À l'inverse, le _migao_ typique de Tainan consiste à servir du riz gluant blanc cuit à la vapeur dans un bol, sur lequel on verse ensuite des dés de porc braisés et de la graisse ; ici, la matière grasse est un « ajout externe » au riz.
 
-> **Note du commissaire :** Le you fan est une « fusion intérieure », le _mǐ gāo_ est une « superposition extérieure » ; bien que tous deux soient des plats de riz glutineux, leurs caractères sont l'un statique, l'autre dynamique.
+📝 Note du conservateur : Le _youfan_ est une « fusion intériorisée », tandis que le _migao_ est une « superposition extérieure » ; bien qu'ils partagent le même ingrédient de base, leurs tempéraments sont respectivement calmes et dynamiques.
 
-## III. Le riz glutineux comme signe d'ostentation : pourquoi offre-t-on du you fan pour la naissance ?
+## III. Le riz gluant ostentatoire : pourquoi offrir du _youfan_ pour un premier mois ?
 
-Dans la coutume traditionnelle taïwanaise, lorsqu'un enfant atteint l'âge d'un mois (_mí yuè_), les parents distribuent du you fan à leurs proches et amis. En des temps de pénurie matérielle, ce n'était pas seulement un partage de joie, mais aussi une démonstration implicite de « richesse ».
+Dans les coutumes traditionnelles de Taïwan, lorsqu'un enfant atteint l'âge d'un mois (_miyue_), les parents distribuent du _youfan_ à leur entourage. À l'époque où les ressources étaient rares, il ne s'agissait pas seulement de partager la joie, mais aussi d'une forme implicite de « démonstration de richesse ».
 
-1. **La rareté du riz glutineux** : Autrefois, Taïwan cultivait principalement du riz _zàilái_ (riz non glutineux) ; le riz glutineux, moins abondant et plus coûteux, était un « produit de luxe » réservé aux fêtes[^4].
-2. **La valeur de la graisse** : Le you fan utilise une grande quantité de graisse de porc ou d'huile de sésame, ce qui, dans le passé, signalait une famille aisée, capable de fournir une nourriture riche en calories et en nutriments.
-3. **L'évolution de la cuisse de poulet** : Selon les archives de la Mémoire culturelle nationale, le you fan de naissance ne contenait à l'origine pas de cuisse de poulet. La cuisse, symbole de « vigueur virile », n'a commencé à être systématiquement incluse dans les coffrets de naissance qu'aux alentours des années 1980 (vers 1985)[^5].
+1. **La rareté du riz gluant** : Autrefois, Taïwan cultivait principalement du riz blanc ordinaire (_zailai-mi_). La production de riz gluant était moindre et son prix élevé, en faisant un « produit de luxe » réservé aux festivités[^4].
+2. **La préciosité des graisses** : L'utilisation massive d'huile de porc ou d'huile de sésame dans le _youfan_ symbolisait une situation familiale aisée, capable de fournir des aliments riches en calories et en nutriments.
+3. **L'ajout de la cuisse de poulet** : Prenons l'exemple du Fenggu Youfan à Hsinchu ; lors de la préparation de commandes pour les célébrations de naissance, on n'ajoutait pas de cuisse de poulet autrefois ; ce n'est qu'aux alentours de 1985 que cette pratique a commencé[^5].
 
-> **Note du commissaire :** Le you fan de naissance est la première « carte de visite sociale » de l'enfant ; par l'adhérence du riz glutineux et le parfum de la graisse, il annonce au monde l'arrivée d'une nouvelle vie.
+📝 Note du conservateur : Le _youfan_ de premier mois est la première « carte de visite sociale » de l'enfant. Par la viscosité du riz et l'arôme des graisses, il annonce au monde l'arrivée d'une nouvelle vie.
 
-## IV. Le ratio caché des gourmets : huit parts de salé, deux parts de sucré
+## IV. Le ratio secret des gourmets : 8 parts de salé pour 2 parts de sucré
 
-Beaucoup l'ignorent, mais le you fan de naissance traditionnel n'est pas uniquement salé. Autrefois, il était généralement servi sur un grand plateau rond, disposé selon un ratio « sept parts de salé, trois parts de sucré »[^3].
+Beaucoup ignorent que le _youfan_ traditionnel de premier mois n'est pas uniquement salé. Autrefois, ces plats étaient servis dans de grands plateaux circulaires, composés selon un ratio de « sept parts de salé et trois parts de sucré »[^3].
 
-Les aînés, fins gourmets, prenaient une petite bouchée de gâteau de riz sucré qu'ils accompagnaient d'une grande bouchée de you fan salé, formant le ratio d'or « huit parts de salé, deux parts de sucré ». Cette manière de manger permettait à la complexité des saveurs salées de s'exprimer avec plus de subtilité, rehaussée par une pointe de douceur — un délice entremêlé de salé et de sucré qui était autrefois le privilège exclusif des parents et des aînés.
+La méthode des anciens gourmets consistait à prendre une petite bouchée de _migao_ sucré accompagnée d'une grande bouchée de _youfan_ salé, créant ainsi le ratio d'or « huit parts de salé et deux parts de sucré ». Cette façon de manger permettait aux nuances du salé de s'exprimer avec plus d'élégance grâce au soutien de la douceur. Ce mélange subtit de saveurs était autrefois un privilège réservé aux parents et aux aînés.
 
-## V. L'empreinte gustative des groupes ethniques : Hoklo contre Hakka
+## V. Empreintes culturelles : Hoklo vs Hakka
 
-À Taïwan, le you fan ne se décline pas en une seule version ; les différents groupes ethniques ont imprimé leur marque culturelle sur le riz glutineux.
+À Taïwan, le _youfan_ n'a pas qu'un seul visage ; chaque groupe ethnique y a gravé sa propre empreinte culturelle.
 
-- **You fan hoklo** : Met l'accent sur les arômes du « sésame noir » et de l'« oignon vert frit ». On utilise généralement du riz glutineux long cultivé localement à Taïwan, accompagné de champignons parfumés sautés, de lanières de viande et de crevettes séchées, pour une texture élastique (_Q tán_) et des grains bien distincts[^6].
-- **You fan hakka (_fàn gān_)** : Les Hakkas de Meinong et d'autres localités appellent ce plat « _fàn gān_ » (riz sec). Contrairement à la version hoklo, la préparation hakka traite souvent le riz glutineux et les garnitures séparément. Les garnitures incluent couramment des radis séchés (_cài pǔ_), du tofu séché et de la ciboule chinoise, offrant une saveur plus sèche et plus salée, relevée d'épices[^7].
+- **Youfan Hoklo (Minnan)** : Met l'accent sur les arômes de l'huile de sésame noir et des échalotes. On utilise généralement du riz gluant local, accompagné de champignons, de lanières de porc et de crevettes séchées sautées, offrant une texture élastique (_Q_) où chaque grain est bien distinct[^6].
+- **Youfan Hakka (_fàngān_)** : Les Hakka de régions comme Meinong l'appellent _fàngān_. Contrairement au style Hoklo, la méthode Hakka consiste souvent à traiter le riz gluant et les garnitures séparément. On y trouve fréquemment du radis séché (_caipu_), du tofu séché et de la ciboulette, offrant une saveur plus sèche et intensément salée[^7].
 
-## VI. L'âme de la culture du banquet : le « _mō yóu tāng_ » du chef itinérant
+## VI. L'âme des banquets : le « Mo-you-tang » du chef de banquet
 
-Dans les banquets taïwanais (_bānzhuō_), le you fan apparaît généralement en milieu ou en fin de repas, assumant le rôle de « plat de satiété ».
+Lors des banquets _ban-tse_ à Taïwan, le _youfan_ apparaît généralement en milieu ou fin de repas, assumant la mission cruciale de « rassasier les convives ».
 
-Le chef itinérant (_zǒng pù shī_) désigne souvent sa profession par l'expression « _mō yóu tāng_ » (toucher le bouillon gras), et le you fan est précisément le plat qui met le plus à l'épreuve son savoir-faire. Le riz glutineux doit être cuit à la vapeur jusqu'à ce que chaque grain soit distinct ; lors du sauté, le mouvement doit être régulier, veillant à ce que chaque grain absorbe pleinement le bouillon sans devenir mou. Dans les banquets d'autrefois, si les invités ne pouvaient pas finir, ce plat était aussi le plus souvent « emporté » dans des boîtes[^8].
+Le _zǒngpùshī_ (chef principal des banquets) appelle souvent sa profession _mōyóutāng_ (celui qui touche l'huile), et le _youfan_ est précisément le plat qui met à l'épreuve ses compétences. Le riz gluant doit être cuit à la vapeur de manière à ce que chaque grain reste distinct, et le mélange lors de la cuisson doit être parfaitement uniforme pour garantir que chaque grain absorbe le jus sans devenir collant ou informe. Dans les anciens banquets, si les invités ne finissaient pas leur assiette, le _youfan_ était le plat « à emporter » le plus prisé[^8].
 
-## VII. Maisons centenaires et empreintes locales
+## VII. Établissements centenaires et mémoire locale
 
-À Taïwan, le you fan est aussi un vecteur de mémoire locale :
+À Taïwan, le _youfan_ est aussi un vecteur de mémoire locale :
 
-- **Lin Hefaa de la rue Dihua** : Fondée en 1894, cette maison se cache dans le marché de Yongle à Dadaocheng. Son you fan est réputé pour son « arôme discret et sa qualité stable », constituant la mémoire commune des vieux habitants de Taipei[^9].
-- **Fenggu You fan de Hsinchu** : Témoin de l'évolution des coutumes de naissance dans la région de Hsinchu. Les habitants apportaient autrefois leurs propres ingrédients pour les faire préparer par l'usine, reflétant la structure sociale d'entraide entre voisins d'autrefois[^5].
-- **You Ji You fan centenaire de Taoyuan** : Transmis sur quatre générations, cette maison s'en tient à des ingrédients authentiques et au brassage en grand chaudron, en gardienne de la culture du you fan dans le nord de Taïwan[^10].
+- **Lin Hefa (rue Dihua)** : Fondé en 1894, niché dans le marché Yongle de Dadaocheng. Son _youfan_ est réputé pour son « arôme discret et sa qualité constante », constituant un souvenir commun pour les anciens habitants de Taipei[^9].
+- **Fenggu Youfan (Hsinchu)** : Témoin de l'évolution des coutumes de naissance dans la région de Hsinchu. Autrefois, les résidents apportaient leurs propres ingrédients pour que l'usine s'occupe de la préparation, reflétant la structure sociale d'entraide entre voisins[^5].
+- **Youfan centenaire de Youji (Taoyuan)** : Transmis sur quatre générations, cet établissement maintient l'usage de produits authentiques et un mélange en grande marmite, se positionnant comme le gardien de la culture du _youfan_ dans le nord de Taïwan[^10].
 
-## VIII. Défis et mutations : du plateau rond au carton, de l'huile de sésame à l'huile d'olive
+## VIII. Défis et évolutions : de l'assiette ronde à la boîte en carton, du gras au léger
 
-Avec l'évolution des temps, le you fan fait aussi face aux défis de la modernité.
+Avec les changements d'époque, le _youfan_ fait face aux défis de la modernité.
 
-- **Les considérations de santé** : La haute teneur en calories du you fan traditionnel a conduit, avec la montée de la conscience sanitaire moderne, à l'apparition de versions réduites en graisses, voire utilisant des huiles végétales.
-- **L'égalité des genres** : La règle implicite d'autrefois — « you fan pour les garçons, gâteau pour les filles » — est en train de se dissoudre. Les parents modernes choisissent davantage selon leurs préférences, et beaucoup de filles reçoivent elles aussi, pour leur cadeau de naissance, un you fan empreint de chaleur.
+- **Considérations de santé** : Face à la montée de la conscience sanitaire, les versions moins grasses, voire utilisant des huiles végétales, commencent à apparaître pour remplacer la haute teneur calorique traditionnelle.
+- **Égalité des sexes** : La règle tacite consistant à « offrir du _youfan_ pour un garçon et du gâteau pour une fille » s'effrite. Les parents modernes choisissent davantage selon leurs goûts, et de nombreux cadeaux de naissance pour les filles incluent désormais ce chaleureux _youfan_.
 
-> **Note du commissaire :** Lorsque le you fan n'est plus lié au genre, il revient à l'essence même du plat — une joie pure de partager une nouvelle vie, au-delà de toute distinction de genre.
+📝 Note du conservateur : Lorsque le _youfan_ n'est plus lié au genre, il revient à son essence culinaire — un partage pur de la joie d'une nouvelle vie, par-delà les genres.
 
-**Pour aller plus loin** :
+**Lectures complémentaires** :
 
-- [Taïwan street food](/fr/food/taiwanese-street-food) — Le contexte culturel de la street food taïwanaise à laquelle appartient le you fan
-- [Cuisine taïwanaise traditionnelle](/fr/food/taiwan-specialty-home-cooking) — La place technique du you fan dans la culture du banquet et le déroulement du repas
+- [Cuisine de rue de Taïwan](/fr/food/taiwanese-street-food) — Le contexte culturel de la cuisine de rue auquel appartient le _youfan_.
+- [Cuisine artisanale de Taïwan (_shǒulùcài_)](/fr/food/taiwan-specialty-home-cooking) — La place technique du _youfan_ dans la culture des banquets et son contexte festif.
 
 ## Références
 
-[^1]: [D'où vient le nom de « royaume de la gastronomie » ? Zao Mingzong × Weng Jiayin, enquête historique sur les origines alimentaires](https://www.taiwan-panorama.com/ch/Articles/Details?Guid=fda3af25-f111-4fed-a0aa-fc0bad03c846) — Entrevue du _Taiwan Panorama_ avec l'écrivain spécialiste d'histoire culturelle Zao Mingzong et l'historien Weng Jiayin sur les recherches historiques de la formation de la culture culinaire taïwanaise.
+[^1]: [D'où vient le nom du royaume gastronomique ? Enquête historique sur l'alimentation à Taïwan par Tsao Ming-tsung et Weng Chia-yin](https://www.taiwan-panorama.com/ch/Articles/Details?Guid=fda3af25-f111-4fed-a0aa-fc0bad03c846) — Entretien avec les historiens sur la formation de la culture alimentaire taïwanaise.
 
-[^2]: [Origines du you fan](https://vocus.cc/article/64cb008bfd89780001964ef4) — Article de Vocus compilant le texte original de Lian Heng dans ses _Propos élégants_ concernant la coutume du you fan au troisième jour ou au mois révolu à Taïwan.
+[^2]: [Origines du _youfan_](https://vocus.cc/article/64cb008bfd89780001964ef4) — Compilation des écrits de Lian Heng dans _Ya-yen_ concernant les coutumes de naissance à Taïwan.
 
-[^3]: [Quel rôle important joue le « you fan » dans la culture alimentaire taïwanaise ?](https://news.readmoo.com/2025/02/04/taiwanese-oily-rice/) — Readmoo compilant les différences techniques entre le you fan et le _mǐ gāo_, ainsi que la méthode traditionnelle du ratio salé-sucré.
+[^3]: ["Le rôle important du _youfan_ dans la culture alimentaire taïwanaise ?"](https://news.readmoo.com/2025/02/04/taiwanese-oily-rice/) — Analyse des différences techniques entre _youfan_ et _migao_, ainsi que des méthodes traditionnelles de dosage salé-sucré.
 
-[^4]: [【Centenaire des vagues de riz 02】De l'importation coloniale à l'aliment de base quotidien : l'évolution du riz à Taïwan](https://www.instagram.com/p/DWqzScgDMj9/) — Instagram @frank890417 compilant l'histoire du riz à Taïwan, de l'importation à l'époque coloniale à l'aliment de base quotidien, incluant la comparaison des prix du riz glutineux et du riz _zàilái_.
+[^4]: [【Vagues de riz centenaires 02】De l'importation coloniale à l'aliment de base : l'évolution du riz à Taïwan](https://www.instagram.com/p/DWqzScgDMj9/) — Histoire de l'évolution du riz taïwanais, incluant la comparaison des prix entre le riz gluant et le riz blanc.
 
-[^5]: [Le cadeau de naissance des habitants de Hsinchu : « Fenggu You fan »](https://tcmb.culture.tw/zh-tw/detail?indexCode=Culture_Place&id=482375) — Archives de la Mémoire culturelle nationale sur l'histoire orale du Fenggu You fan de Hsinchu, incluant l'évolution de l'ajout de la cuisse de poulet dans les coffrets de naissance dans les années 1980.
+[^5]: [Le cadeau de naissance des habitants de Hsinchu « Fenggu Youfan »](https://tcmb.culture.tw/zh-tw/detail?indexCode=Culture_Place&id=482375) — Histoire orale de l'établissement Fenggu à Hsinchu, mentionnant l'ajout de cuisse de poulet vers 1985.
 
-[^6]: [Le goût de la région natale propre à chacun — la saveur taïwanaise](https://ryoritaiwan.fcdc.org.tw/columns/7550) — Colonne « Cuisiner Taïwan » compilant la recette d'épices et les caractéristiques gustatives du you fan hoklo.
+[^6]: [La saveur locale propre à chacun — Le goût taïwanais](https://ryoritaiwan.fcdc.org.tw/columns/7550) — Détails sur les épices et la texture du _youfan_ style Hoklo.
 
-[^7]: [Les habitants de Meinong appellent le riz glutineux « _fàn gān_ » : les caractéristiques du nouveau you fan hakka](https://www.facebook.com/photo.php?fbid=183866703838240) — La cuisine hakka de Meinong présente les différences de technique et les ingrédients du _fàn gān_ hakka (radis séché, tofu séché, ciboule chinoise).
+[^7]: [Les habitants de Meinong appellent le riz gluant « _fàngān_ » : caractéristiques du nouveau _youfan_ Hakka](https://www.facebook.com/photo.php?fbid=183866703838240) — Présentation des différences techniques et des ingrédients (radis, tofu, ciboulette) du _fàngān_.
 
-[^8]: [Le faste des banquets ! Festin de _bānzhuō_ !](https://www.taiwan-panorama.com/Articles/Details?Guid=76b6356f-4849-4a01-98a1-c17ca8c92c9d) — Reportage approfondi du _Taiwan Panorama_ sur le rôle du chef itinérant (_mō yóu tāng_) dans la culture du banquet taïwanais et la place du you fan dans le repas.
+[^8]: [Le faste des banquets ! Mangeons un _ban-tse_ !](https://www.taiwan-panorama.com/Articles/Details?Guid=76b6356f-4849-4a01-98a1-c17ca8c92c9d) — Reportage approfondi sur le rôle du chef (_mōyóutāng_) et la place du _youfan_ dans les banquets taïwanais.
 
-[^9]: [Lin Hefaa de la rue Dihua : you fan de naissance centenaire](https://feitravel.tw/p-5069953240/) — Chronique gastronomique du marché de Yongle compilant l'histoire de Lin Hefaa, fondée en 1894, maison centenaire de you fan de naissance cachée dans le marché de Yongle à Dadaocheng.
+[^9]: [Lin Hefa de la rue Dihua : Spécialiste centenaire du _youfan_ de naissance](https://feitravel.tw/p-5069953240/) — Histoire de l'établissement fondé en 1894 au marché Yongle.
 
-[^10]: [You fan centenaire transmis sur quatre générations : un délice salé et savoureux à petit prix](https://www.ttv.com.tw/info/view.asp?id=53283) — Reportage de la TTV « À la recherche de l'émotion taïwanaise » sur le You Ji You fan centenaire de Taoyuan, transmis sur quatre générations, et son attachement aux techniques traditionnelles et à la mémoire locale.
+[^10]: [Quatre générations de _youfan_ centenaire, un délice salé et riche](https://www.ttv.com.tw/info/view.asp?id=53283) — Reportage sur la persévérance technique et la mémoire locale du Youji à Taoyuan.
+
+[^11]: [Ya-yen | Mémoire culturelle nationale](https://tcmb.culture.tw/zh-tw/detail?indexCode=Culture_Object&id=600204) — La chronique originale de Lian Heng dans le journal _Sanliu Jiu Xiaobao_, débutant en 1932.
