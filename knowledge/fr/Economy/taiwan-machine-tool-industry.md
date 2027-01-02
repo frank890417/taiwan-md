@@ -1,15 +1,19 @@
 ---
 title: "L'industrie taïwanaise des machines-outils"
-description: "La « Vallée d'Or », située à environ 60 km de la montagne Dadu à Taichung, regroupe 1 500 fabricants de machines de précision et des dizaines de milliers de fournisseurs, constituant le cluster de machines de précision ayant la valeur ajoutée par unité de surface la plus élevée au monde. En 1954, Taichung Machinery a commencé avec des décortiqueuses de riz ; après une restructuration suite à une dette de NT$6,7 milliards en 1998, l'entreprise s'est redressée en 2013. Le groupe Yuya s'est imposé comme le troisième plus grand fabricant mondial de machines-outils grâce à ses acquisitions. Un rapport du ministère de l'Économie de 2024 indique que les exportations taïwanaises de machines-outils sont passées de la 5e à la 7e place mondiale. En 2026, le TMTS abordera le thème de la fabrication durable grâce à l'IA, alors que le secteur fait toujours face à la dépréciation du yen et à la concurrence à bas prix de la Chine."
+description: "La « Vallée d'Or », située à environ 60 km du mont Dadu à Taichung, regroupe 1 500 fabricants de machines de précision et des dizaines de milliers de fournisseurs, constituant le cluster de machines de précision ayant la valeur ajoutée par unité de surface la plus élevée au monde. Fondée en 1954 sur la base de décortiqueuses de riz, l'entreprise Taichung Machinery a traversé une restructuration suite à une dette de NT$6,7 milliards en 1998 avant de s'en sortir en 2013 ; le groupe Yuya s'est imposé comme le troisième plus grand fabricant mondial de machines-outils grâce à ses acquisitions. Selon un rapport du ministère de l'Économie de 2024, les exportations taïwanaises de machines-outils sont passées de la 5e à la 7e place mondiale. Alors que le TMTS 2026 portera sur la fabrication durable optimisée par l'IA, le secteur reste confronté à la dépréciation du yen et à la concurrence à bas prix de la Chine."
 date: 2026-04-11
+image: '/article-images/economy/taipei-machine-tool-show-2017-victor-taichung-booth.webp'
+imageCredit: '總統府 / Wikimedia Commons'
+imageLicense: 'CC BY 2.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:03.11_%E7%B8%BD%E7%B5%B1%E5%87%BA%E5%B8%AD%E3%80%8C2017%E5%8F%B0%E5%8C%97%E5%9C%8B%E9%9A%9B%E5%B7%A5%E5%85%B7%E6%A9%9F%E5%B1%95%E8%A6%BD%E6%9C%83%E3%80%8D%EF%BC%8C%E4%B8%A6%E8%81%BD%E5%8F%96%E5%BB%A0%E5%95%86%E7%8F%BE%E5%A0%B4%E8%A7%A3%E8%AA%AA_(32987219170).jpg'
 category: 'Economy'
 tags:
   [
     'machines-outils',
     'machines de précision',
-    'montagne Dadu',
+    'mont Dadu',
     'Taichung',
-    'secteur manufacturier',
+    'industrie manufacturière',
     'TMTS',
     'cluster industriel',
     '2026',
@@ -24,35 +28,39 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Economy/台灣機械工具產業.md'
-sourceCommitSha: 'd828e6e640'
-sourceContentHash: 'sha256:74fc634acab51c40'
-sourceBodyHash: 'sha256:f5ecba58cc661bc1'
-translatedAt: '2026-12-17T03:33:55.718566+00:00'
+sourceCommitSha: '99d02966f2'
+sourceContentHash: 'sha256:30460e475513eb73'
+sourceBodyHash: 'sha256:4744ccba919f17de'
+translatedAt: '2027-01-02T02:55:49.049847+00:00'
+patchedBy: 'ollama:gemma4:26b'
 ---
 
 # L'industrie des machines-outils à Taïwan
 
-## Un charpentier de Hemei, dans un atelier en tôle, en 1954
+## Un menuisier de Hemei à Changhua et l'abri en tôle de 1954
 
-Pour comprendre l'industrie des machines-outils à Taïwan, il faut commencer par un homme nommé **Huang Chi-huang**.
+Pour comprendre l'industrie taïwanaise des machines-outils, il faut commencer par un homme nommé **Huang Chi-huang**.
 
-Huang Chi-huang est issu d'une famille de charpentiers de Hemei, dans le comté de Changhua. Apprenti sous l'ère japonaise, il s'associe après-guerre avec Li Dao-dong pour ouvrir un petit atelier dans un hangar en tôle à Taichung. Leur premier produit : des **décortiqueuses de riz**, des machines agricoles servant à séparer le grain de la bale. En 1954, ils enregistrent officiellement leur société sous le nom de **Taichung Machinery Works**.
+Issu d'une famille de menuisiers à Hemei, dans le comté de Changhua, Huang Chi-huang a fait ses classes comme apprenti durant la période de l'occupation japonaise. Après la guerre, avec son associé Li Tao-tung, il a ouvert une petite usine dans un abri en tôle à Taichung, fabriquant initialement des décortiqueuses de riz — des machines agricoles servant à extraire l'enveloppe du grain. En 1954, ils ont officiellement enregistré cette entreprise sous le nom de **Taichung Machinery Works Co., Ltd.** [^1]
 
-Du charpentier à la décortiqueuse, puis aux machines-outils — ce parcours n'a rien d'un plan préétabli. C'est **la demande qui les a poussés à avancer, étape par étape**. Les agriculteurs leur ont demandé de fabriquer des équipements plus complexes ; ils ont appris le moulage, le tournage, le rectifiage, et ont commencé à produire des raboteuses à tête — l'un des outils d'usinage métallique les plus élémentaires. Ces machines vendues, des ateliers ont passé commande de tours CNC et de centres d'usinage vertical.
+Ce passage de menuisier à fabricant de décortiqueuses, puis de machines-outils, n'a pas été planifié ; il a été **dicté par la demande, étape après étape**. Une fois les décortiqueuses maîtrisées, les agriculteurs ont commencé à demander s'ils pouvaient fabriquer des objets plus complexes. Ils ont alors appris la fonderie, le tournage et le meulage pour produire des raboteuses à genouillère (_shou-tou paochuang_), l'une des machines de transformation des métaux les plus fondamentales. Le succès de ces raboteuses a permis d'attirer des commandes pour des tours CNC et des centres d'usinage verticaux.
 
-Dans les années 1990, Taichung Machinery Works était devenu **la première marque de mécanique de précision du monde chinois**, avec des exportations sur tous les continents.
+![Instructions de fabrication collées sur la porte d'une machine, une personne regarde de profil à l'avant-gauche](/article-images/economy/taipei-machine-tool-show-2017-turning-center.webp)
+_La présidente Tsai Ing-wen visite un centre de tournage multi-axes lors du Taipei International Machine Tool Show en 2017, le 11 mars 2017. Photo : [Présidence / Wikimedia Commons](https://commons.wikimedia.org/wiki/File:03.11%5F%E7%B8%BD%E7%B5%B1%E5%87%BA%E5%B8%AD%E3%80%8C2017%E5%8F%B0%E5%8C%97%E5%9C%8B%E9%9A%9B%E5%B7%A5%E5%85%B7%E6%A9%9F%E5%B1%95%E8%A6%BD%E6%9C%83%E3%80%8D%EF%BC%8C%E4%B8%A6%E8%81%BD%E5%8F%96%E5%BB%A0%E5%95%86%E7%8F%BE%E5%A0%B4%E8%A7%A3%E8%AA%AA%5F(32526896024).jpg, CC BY 2.0_
 
-Puis la crise financière asiatique de 1998 a tout emporté.
+Dans les années 1990, Taichung Machinery Works était devenue la « première marque de mécanique de précision du monde chinois », exportant ses produits dans le monde entier.
 
-L'action de l'entreprise a chuté de **120 dollars taïwanais** à un cours inférieur à 10 dollars — ce que l'on appelle localement une « action œuf-ravioli ». La société accumulait **6,7 milliards de dollars taïwanais de dettes** et entrait en redressement. La famille fondatrice, des milliers d'employés, toute la chaîne d'approvisionnement en mécanique de précision du centre de Taïwan : tous emportés dans une tourmente dont personne ne savait s'il serait possible de s'extraire.[^2]
+Puis, la crise financière asiatique de 1998 a frappé.
 
-Il leur a fallu quinze ans.
+L'action de Taichung Machinery Works s'est effondrée, passant de **NT$120** à ce que l'on appelle des « actions œufs et raviolis » (un prix inférieur à NT$10). L'entreprise accumulait une dette de **NT$6,7 milliards** et est entrée en restructuration. La famille fondatrice, des milliers d'employés et toute la chaîne d'approvisionnement de la mécanique de précision du centre de l'île ont été emportés par cette tempête, plongeant la région dans une période d'incertitude totale. [^2]
 
-En 2013, le tribunal de Taichung a prononcé la **fin officielle du redressement de Taichung Machinery Works** — cinq années avant le calendrier prévu. En 2019, l'entreprise a inauguré son nouveau siège mondial dans le Parc d'innovation technologique en mécanique de précision de la Zone Scientifique Centrale : un bâtiment à **3,5 milliards de dollars taïwanais**, doté d'un design contemporain à faible empreinte environnementale et d'une atmosphère artistique. La deuxième génération de la famille Huang et l'équipe de redressement ont mis 21 ans à hisser une entreprise au bord de l'effondrement vers un niveau encore plus élevé qu'avant.
+Il leur a fallu 15 ans pour s'en sortir.
 
-Cette histoire n'est pas un film de motivation. C'est le reflet de toute l'industrie des machines-outils taïwanaise : **elle n'a jamais été stable, mais elle n'est jamais vraiment morte non plus**.
+En 2013, le tribunal de district de Taichung a statué sur la **réussite de la restructuration de Taichung Machinery Works**, soit cinq ans plus tôt que prévu initialement. En 2019, l'entreprise a construit son siège mondial de **NT$3,5 milliards** dans le parc d'innovation technologique de mécanique de précision du parc scientifique de Taichung (Colloquium de la zone de science et technologie de Taichung), arborant un design moderne, écologique et une atmosphère artistique. La deuxième génération de la famille Huang, accompagnée de l'équipe de restructuration, a mis 21 ans pour ramener cette entreprise qui avait failli disparaître à un niveau supérieur.
 
-> **En 30 secondes** : Taïwan est le 7e exportateur mondial de machines-outils (passé de la 5e à la 7e place en 2024). L'industrie est concentrée sur 60 km le long de la « Vallée d'Or » du mont Dadu à Taichung, où 1 500 fabricants de mécanique de précision et des dizaines de milliers de sous-traitants forment le cluster industriel à plus haute valeur ajoutée par unité de surface au monde. Les acteurs principaux sont le groupe FFG (3e fabricant mondial de machines-outils, derrière DMG Mori et Yamazaki Mazak), Taichung Machinery Works (fondée en 1954, restructurée après 6,7 milliards de dettes en 1998, sortie de redressement en 2013) et Tongtai Machine & Tool (qui a fondé l'alliance M-Team en 2011). Le salon TMTS 2026 s'est tenu du 25 au 28 mars 2026 au Centre international des congrès de Taichung, sous le thème « Fabrication durable augmentée par l'IA », avec plus de 4 500 stands et 750 exposants. Les défis structurels actuels : la dépréciation du yen, la guerre des prix chinoise (centres d'usinage à 40 000 USD contre 110 000 USD pour Taïwan), et la pression de la transformation vers la fabrication intelligente.
+Cette histoire n'est pas un simple récit d'inspiration ; c'est le microcosme de l'industrie taïwanaise des machines-outils : **elle n'a jamais été stable, mais elle n'est jamais vraiment morte**.
+
+> **Aperçu en 30 secondes** : Taïwan est le 7e exportateur mondial de machines-outils (tombant de la 5e à la 7e place en 2024). L'industrie mondiale est concentrée dans l'agglomération de 60 km de la « Vallée d'Or » du mont Dadu à Taichung, comprenant 1 500 fabricants de mécanique de précision et des dizaines de milliers de fournisseurs ; c'est le cluster de mécanique de précision ayant la valeur ajoutée par unité de surface la plus élevée au monde. Les entreprises clés incluent le groupe Yuya (3e fabricant mondial de machines-outils, après DMG Mori du Japon/Allemagne et Yamazaki du Japon), Taichung Machinery Works (fondée en 1954, restructuration d'une dette de NT$6,7 milliards en 1998, sortie de restructuration en 2013) et Tungtai Machine Tool (qui a mené l'alliance M-Team en 2011). Le salon TMTS (Taipei International Machine Tool Show) se tiendra du 25 au 28 mars 2026 au Taichung International Convention Center, sous le thème « L'IA au service de la fabrication durable », avec plus de 4 500 stands et 750 exposants. Les défis structurels actuels de l'industrie sont la dépréciation du yen, la stratégie de prix bas de la Chine (un centre d'usinage coûte environ NT$40 000 contre NT$110 000 à Taïwan) et la pression de la transition de la fabrication en sous-traitance vers la fabrication intelligente.
 
 ## La Vallée d'Or : 60 km, la plus forte densité au monde
 

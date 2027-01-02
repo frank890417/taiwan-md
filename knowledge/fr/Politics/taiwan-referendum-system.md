@@ -25,10 +25,11 @@ rationale:
   where_it_hedges: '歷次公投的票數與投票率採維基百科彙整表（該表逐案標明來源為中選會），2026 年第 22 案的成案經過採遠見與壹蘋新聞對中選會審議結果的報導，投票結果採中選會 12 月 4 日新聞稿，開票時間的估計是主委在記者會的預估，不是保證。'
   whos_pushing_back: '主張公投門檻應再降低、讓多數民意更容易成案的一方，以及主張公投容易被動員與假訊息帶走、門檻不該放太寬的一方。'
 translatedFrom: 'Politics/台灣公投制度.md'
-sourceCommitSha: '857b5cae79'
-sourceContentHash: 'sha256:544dab997033189a'
-sourceBodyHash: 'sha256:85d978c739b4b76a'
-translatedAt: '2026-12-16T04:38:19.187395+00:00'
+sourceCommitSha: '129f9fe0f7'
+sourceContentHash: 'sha256:6b1ac79288a716d5'
+sourceBodyHash: 'sha256:9a4cf950e5266c22'
+translatedAt: '2027-01-02T04:16:50.596384+00:00'
+patchedBy: 'ollama:gemma4:26b'
 ---
 
 # Le système de référendum à Taïwan : inscrit dans la Constitution dès 1947, une loi attendue pendant 56 ans
@@ -101,20 +102,20 @@ C'est ainsi que se présente la situation de 2026 : le 28 novembre, jour des él
 
 Le 4 décembre, la commission de la CEC a examiné les résultats. Pour les 20 003 835 électeurs inscrits sur la proposition n° 22, il y a eu 7 434 677 voix « pour » et 4 557 768 voix « contre ». Les voix « pour » étant supérieures aux voix « contre » et représentant 37,17 % du total des électeurs (dépassant le seuil d'un quart, soit 5 000 959 voix), la CEC a annoncé l'adoption de la proposition. [^11]
 
-## Pourquoi cette trajectoire est mémorable
+## Pourquoi cette ligne mérite d'être retenue
 
-En analysant chaque controverse, on s'aperçoit que le système de référendum à Taïwan cherche constamment à équilibrer trois éléments.
+Si l'on examine chaque débat, le système de référendum à Taïwan ne cherche en réalité qu'à équilibrer trois éléments de manière répétée.
 
-D'un côté, il y a les seuils : en 2004 et 2008, le problème était la rigueur excessive des seuils qui empêchait la validation malgré une mobilisation ; après 2017, le problème s'est déplacé vers l'autre extrémité, où une faible participation peut invalider un consensus massif, comme en 2025. De l'autre côté, il y a la capacité logistique : l'année des dix scrutins a saturé les bureaux de vote, menant à la séparation de 2019, laquelle a ensuite été critiquée pour le manque d'intérêt politique qu'elle générait, menant au retour du couplage en 2025. Enfin, il y a l'accessibilité de l'opinion (« qui peut faire entrer son idée sur le bulletin »), qui dépend des signatures papier ou électroniques et du vote par correspondance, deux points toujours en attente de régulation complète. [^6]
+À l'un des plateaux de la balance se trouve le seuil : le problème des six propositions de 2004 et 2008 résidait dans un seuil trop strict, où la mobilisation électorale ne suffisait pas à franchir la barre ; après le passage au système du quart en 2017, le problème s'est déplacé de l'autre côté, car une faible participation combinée à un taux d'approbation élevé peut toujours conduire à l'échec, comme ce fut le cas pour la 21e proposition en 2025. L'autre plateau concerne la capacité logistique électorale : l'année où dix propositions ont eu lieu le même jour a poussé la capacité d'accueil des bureaux de vote à ses limites, entraînant le découplage de 2019 ; après ce découplage, l'intérêt médiatique pour les référendums ayant été remis en question, on est revenu au couplage en 2025. Le troisième élément est la question de « savoir quelle opinion peut se traduire par un bulletin de vote », ce qui dépend de l'obligation ou non d'utiliser du papier pour les pétitions et de la possibilité de voter hors de sa circonscription, deux points qui attendent toujours des lois précisant leurs modalités d'application. [^6]
 
-Ces trois enjeux ne sont jamais purement techniques ; ils sont systématiquement rejoués sur la scène politique. Les traces laissées par le système sont identifiables : l'année de la réforme, l'article modifié, le taux de participation et la nature du seuil (quart ou moitié). Aligner ces chiffres chronologiquement permet de comprendre comment cette île apprend à utiliser la démocratie directe tout en ajustant continuellement son propre contenant.
+Ces trois éléments ne sont jamais de simples questions techniques ; ils sont recalculés à chaque fois sur l'échiquier politique. Les traces laissées par le système sont faciles à identifier : l'année de la réforme, l'article modifié, le taux de participation, et si le seuil est d'un quart ou d'un demi. En classant ces chiffres par année, on observe le processus par lequel cette île apprend à utiliser la démocratie directe tout en ajustant son propre contenant.
 
-**Lectures complémentaires** :
+**Lectures complémentaires :**
 
-- [Le système de la CEC](/fr/politics/central-election-commission) — L'institution qui gère le parcours du référendum, de la proposition au vote.
-- [Histoire des seuils de droit de vote](/fr/politics/voting-rights-threshold-history) — La ligne qui définit qui peut entrer dans l'urne, elle aussi fruit d'évolutions constantes.
+- [Le système de la CEC](/fr/politics/central-election-commission) — L'organisme qui gère le parcours des propositions de référendum, de la soumission et de la pétition jusqu'au vote.
+- [Historique des seuils du droit de vote](/fr/politics/voting-rights-threshold-history) — La ligne qui détermine qui est qualifié pour entrer dans un bureau de vote a elle aussi été modifiée au fil du temps.
 - [Élections locales 2026](/fr/politics/2026-local-elections-taiwan/) — L'autre moitié du scrutin du 28 novembre.
-- [Débats sur le nucléaire à Taïwan](/fr/society/taiwan-nuclear-debate) — Le sujet même de la proposition n° 22 : les enjeux nucléaires se jouent étape par étape, et la condition d'un « consensus social » est intégrée dans ce vote couplé.
+- [Débats sur Taïwan et l'énergie nucléaire](/fr/society/taiwan-nuclear-debate) — Concernant la 22e proposition elle-même : le dossier de la centrale de Chinshan est examiné étape par étape, et la condition d'un « consensus social » a été intégrée au vote du même jour.
 
 ## Références
 
