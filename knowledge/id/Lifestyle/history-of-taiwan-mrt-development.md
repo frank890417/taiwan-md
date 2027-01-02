@@ -1,7 +1,11 @@
 ---
-title: 'Sejarah Perkembangan MRT Taiwan: Teori Evolusi Kota yang Ditulis dengan Darah dan Uang'
-description: 'MRT di kawasan metropolitan Taiwan adalah teori evolusi yang ditulis dengan darah dan uang: sebelum pembukaan Jalur Wuzhou pada tahun 1996, terjadi dua kali insiden kebakaran kereta; sengketa hukum dengan perusahaan Prancis Matra berlangsung selama lebih dari dua belas tahun, hingga Pemerintah Kota Taipei kalah dalam gugatan dan harus membayar ganti rugi sebesar NT$1,64 miliar pada tahun 2005; pada tahun 2015, balok baja seberat 209 ton di Jalur Hijau Taichung jatuh pada jam sibuk dan merenggut 4 nyawa. Bahkan Taipei MRT yang memiliki volume penumpang tertinggi pun tidak mampu menutupi biaya operasional sebesar NT$18 miliar dari pendapatan kotak tiket sebesar NT$16,74 miliar pada tahun 2019, sehingga harus mengandalkan keuntungan dari iklan dan sewa ruang. Seluruh jalur yang telah beroperasi di Taiwan telah menghabiskan lebih dari NT$1 triliun, sementara ada lebih dari 20 rute lainnya yang sedang dalam tahap konstruksi dan evaluasi dengan investasi tambahan sebesar NT$1,1 triliun—Taiwan sedang mempertaruhkan pendapatan pajak 30 tahun ke depan demi sebuah visi kota yang belum pasti.'
+title: 'Sejarah Perkembangan MRT Taiwan: Tarif Taipei Metro Tidak Naik Selama Tiga Puluh Tahun, Menutup Defisit Melalui Iklan Stasiun dan Sewa Toko'
+description: 'Pada tahun 1999, setelah seluruh jalur Xindian Line beroperasi, sebuah prasasti didirikan di luar Stasiun Taipei Power Engineering Building untuk memperingati para pekerja yang menderita penyakit dekompresi saat penggalian terowongan; delapan di antaranya baru mencapai kesepakatan kompensasi pada tahun 2023. Pada tahun 2025, Taipei Metro mengangkut 2,1 juta orang per hari, namun tetap mengalami kerugian sebesar NT$1,69 miliar hanya dari sektor transportasi saja, sehingga harus ditutup dengan pendapatan iklan dan sewa toko. Aset mekanikal dan elektrikal di Kaohsiung diambil alih oleh pemerintah kota, Taichung bergantung pada penambahan modal oleh pemerintah kota, sementara pembangunan Blue Line yang belum selesai memerlukan biaya tambahan hampir NT$100 miliar. Selain tarif, beban finansial dan pengorbanan tersebut ditanggung oleh pihak yang berbeda di setiap kota.'
 date: 2026-03-23
+image: '/article-images/lifestyle/xindian-line-workers-cenotaph-2009.webp'
+imageCredit: 'Howard61313 / Wikimedia Commons'
+imageLicense: 'CC BY-SA 3.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:The_cenotaph_of_Taipei_Metro_Xindian_Line_decompression_sickness_workers_20090709.jpg'
 category: 'Lifestyle'
 tags:
   [
@@ -12,7 +16,7 @@ tags:
     'Kaohsiung',
     'Taoyuan',
     'Taichung',
-    'Pembangunan Kota',
+    'Pembangunan Perkotaan',
     'Kehidupan',
     'Keselamatan Kerja',
     'Keuangan',
@@ -20,270 +24,271 @@ tags:
 subcategory: '交通與移動'
 author: 'Taiwan.md'
 featured: true
-lastVerified: 2026-10-08
+lastVerified: 2026-12-24
 lastHumanReview: false
-readingTime: 15
+researchReport: 'reports/research/2026-12/b1-07.md'
+readingTime: 16
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Lifestyle/台灣捷運發展史.md'
-sourceCommitSha: '480f878ed5'
-sourceContentHash: 'sha256:d899977bf03dba22'
-sourceBodyHash: 'sha256:f811f7974ab8aa39'
-translatedAt: '2026-12-18T18:44:11.701739+00:00'
+sourceCommitSha: 'f2eda12b94'
+sourceContentHash: 'sha256:cd3356e665336847'
+sourceBodyHash: 'sha256:34ccac32a9623fe1'
+translatedAt: '2027-01-02T06:50:31.772412+00:00'
+translatedBy: 'ollama:gemma4:26b'
 ---
 
-# Sejarah Pengembangan MRT Taiwan: Sebuah Teori Evolusi Kota yang Ditulis dengan Darah dan Uang
+# Sejarah Perkembangan MRT Taiwan: Harga Tiket MRT Taipei Tidak Naik Selama Tiga Puluh Tahun, Mengandalkan Iklan Stasiun dan Sewa Toko untuk Menutup Defisit
 
-> **Ringkasan 30 Detik:** Selama 30 tahun, sistem MRT Taiwan telah menghabiskan lebih dari NT$1 triliun, namun Taipei MRT—yang memiliki volume penumpang tertinggi—masih harus mengandalkan pendapatan iklan untuk meraih keuntungan.
-> Dari gugatan bernilai NT$1,64 miliar oleh Matra di Prancis, hingga jatuhnya balok baja 209 ton di Taichung,
-> ini adalah kisah tentang ambisi, harga yang dibayar, dan proses belajar dari kesalahan.
+> **Ringkasan 30 Detik:** MRT Taipei telah beroperasi sejak tahun 1996 tanpa pernah menaikkan harga tiket. Pada tahun 2025, bisnis transportasi utamanya mengalami kerugian sebesar NT$1,69 miliar, namun berhasil mencatat surplus berkat pendapatan dari iklan, sewa toko, dan lainnya. Aset mekanikal dan elektrikal MRT Kaohsiung telah dibeli kembali oleh pemerintah kota, sementara MRT Taoyuan berhasil beralih dari rugi menjadi untung setelah melewati masa pandemi. Di sisi lain, MRT Taichung masih menunggu penambahan modal dari pemerintah kota. Biaya pembangunan rute-rute baru terus melonjak naik; hanya untuk Jalur Biru Taichung saja diperlukan tambahan dana hampir NT$100 miliar. Artikel ini dimulai dari sebuah monumen peringatan pekerja yang berdiri di luar Stasiun Taipei Power Building, untuk melihat dari mana uang MRT berasal dan apa yang dialami oleh orang-orang yang membangunnya.
 
-Pada pukul 16:58 tanggal 10 April 2015, sebuah balok baja MRT seberat 209 ton jatuh dari udara di persimpangan Wenshin Road dan Beitun Road, Taichung City. Balok baja itu menghancurkan dua mobil, menyebabkan 4 orang tewas dan 4 orang terluka.
+Pada tahun 2016, Chen Shun-ming naik MRT menuju Stasiun Taipei Power Building dan melihat sebuah monumen. Di balik jendela kereta yang gelap, ia berkata: "Saya sama sekali tidak ingat bagian mana yang saya gali." Dua puluh tiga tahun yang lalu, saat ia berusia 46 tahun, ia sedang membongkar terowongan di kedalaman tiga hingga empat lantai di bawah tanah Jalur Xindian, dan kemudian ia menderita penyakit penyelam. [^1]
 
-Saat kejadian, adalah jam sibuk sore hari, namun lokasi konstruksi hanya menggunakan kerucut lalu lintas sebagai "perlindungan," tanpa penutupan jalan atau pengaturan lalu lintas. Yang lebih absurd, rencana pemeliharaan transportasi menyatakan bahwa "konstruksi balok baja harus dilakukan antara pukul 23:30 hingga 05:30 dini hari," padahal pihak konstruksi sudah memulai pemasangan dan pengangkatan rangka baja pada pagi hari itu, baru mengirimkan faks pemberitahuan kepada Dinas Transportasi pada pukul 15:15 untuk menginformasikan bahwa akan dilakukan pengangkatan pada jam 4—bukan permohonan, melainkan sekadar pemberitahuan.
+Monumen tersebut berada di luar pintu keluar nomor dua, dengan tulisan emas di atas permukaan batu hitam. Para pekerja dari desa yang sama merasa itu tampak seperti "batu nisan pekerja", namun Chen Shun-ming berkata sambil tertawa: "Nama kami tidak ada di sana." [^1]
 
-Tragedi ini menyebabkan Jalur Hijau MRT Taichung ditutup total selama empat bulan, dan baru beroperasi pada April 2021. Ia juga berfungsi sebagai cermin yang merefleksikan wajah sebenarnya dari pengembangan MRT Taiwan: ambisi yang gila, harga yang mengejutkan, dan proses belajar yang sulit dari kesalahan.
+Inskripsi pada monumen tersebut menuliskan bahwa proyek tersebut perlu "menggunakan metode kerja tekanan udara", yang menyebabkan "puluhan rekan kerja menderita penyakit dekompresi", menjadikannya kasus kecelakaan kerja besar pertama dalam proyek publik di Taiwan. Tanda tangan pada monumen tersebut adalah Kantor Proyek Wilayah Selatan, Biro Teknik MRT Pemerintah Kota Taipei, dengan tanggal terukir 11 November tahun ke-88 Republik Tiongkok (Taiwan). [^2] Jalur Xindian sendiri baru beroperasi penuh pada seluruh lini pada tanggal yang sama di tahun 1999. [^3]
 
-## Pertarungan Matra: Biaya Mahal Pendidikan MRT Pertama di Taiwan
+## Pekerja Hanya Berada di Lubang Selama Lima hingga Sepuluh Menit Sebelum Keluar
 
-Pada tanggal 28 Maret 1996, Jalur Muzha dibuka: tahun pertama MRT Taiwan secara resmi dimulai. Namun, permulaan ini penuh dengan kepahitan.
+Chen Shun-ming bekerja pada proyek tender 221 Jalur Xindian. Pada tahun 1993, air tanah mengalir masuk ke lokasi konstruksi dan menyebabkan tanah runtuh, sehingga unit konstruksi mengubah metode kerja menggunakan teknik tekanan udara (compressed air method), dengan memasukkan tekanan atmosfer sebesar 1,3 kg ke dalam terowongan untuk menahan rembesan air. [^1] Jika seseorang berada di bawah tekanan tinggi dalam waktu lama, nitrogen akan larut ke dalam tubuh; saat keluar, mereka harus melakukan dekompresi secara perlahan, jika tidak, nitrogen akan membentuk gelembung di dalam tubuh. [^4]
 
-Perusahaan Prancis Matra menandatangani kontrak untuk membangun Jalur Muzha dengan Dinas MRT Kota Taipei pada tahun 1988. Kemudian, kontraktor sipil mengalami keterlambatan konstruksi yang turut memperpanjang jadwal kerja Matra, sehingga Matra menuntut kompensasi lebih dari NT$2 miliar. Arbitrase dan gugatan ini berlangsung selama lebih dari dua belas tahun; pembelaan terakhir pemerintah kota adalah bahwa hak klaim Matra telah kedaluwarsa. Mahkamah Agung memutuskan pada tahun 2005 bahwa pemerintah kota kalah, dengan total sekitar NT$1,64 miliar termasuk bunga.
+Pekerja Luo Yi-hsiang kemudian mengatakan kepada SET News: "Secara normal seharusnya duduk selama 30 menit, tetapi kami hanya duduk selama 5 hingga 10 menit lalu keluar." [^5] Menurut pernyataan Chen Shun-ming, hal ini disebabkan oleh keterlambatan kemajuan proyek sehingga harus mengejar target pekerjaan, bahkan ada orang yang berada di dalam lubang selama empat belas jam sehari. Gabungan antara Jalur Xindian dan Jalur Banan, terdapat 44 pekerja yang jatuh sakit. [^1] Laporan SET menyebutkan bahwa para pekerja terus mengira bahwa mereka menderita asam urat atau rematik, sehingga menunda pengobatan medis. Li Shih-hsien mengatakan: "Saya selalu mengira itu karena saya terlalu lelah bekerja, saya tidak tahu ini adalah masalah (penyakit penyelam)." [^5]
 
-Di luar kasus hukum, Jalur Muzha sendiri berjalan tersandung. Pada Mei dan September 1993, Jalur Muzha mengalami dua kali kebakaran kendaraan selama masa uji coba: terjadi masalah integrasi sistem; saat satu pasang roda rem, pasangannya masih bergerak, menyebabkan pengereman macet dan ban menjadi terlalu panas hingga terbakar, membuat kepercayaan masyarakat terhadap MRT anjlok. Pada akhir Mei 1996, hanya dua bulan setelah Jalur Muzha dibuka, Matra menarik diri tanpa pemberitahuan karena perselisihan kontrak, bahkan melarang kontraktor menjual suku cadang kepada Taipei MRT, menyebabkan Jalur Muzha sempat mogok total. Wali Kota Taipei saat itu, Chen Shui-bian, berteriak: "Jika Matra tidak mau datang, kami yang akan membuatnya!"
+Antara tahun 1997 hingga 1999, sekitar 25 pekerja Jalur Xindian secara berturut-turut menerima uang perdamaian sebesar NT$700.000 per orang dari kontraktor. [^54] Pada tahun 1998, Xin-Ya Construction yang tergabung dalam konsorsium bersama Aoki Construction dari Jepang juga telah mencapai kesepakatan dengan delapan orang lainnya; asalkan diperiksa dan diidentifikasi sebagai penyakit akibat kerja, mereka akan diberikan jumlah yang sama yaitu NT$700.000. Namun, pembayaran ini tidak pernah terealisasi. [^6]
 
-> **📝 Catatan Kurator**
-> Saat Matra menarik diri, mereka membawa serta manual pemeliharaan dan kata sandi perangkat lunak yang penting. Taipei MRT terpaksa mengembangkan kemampuan operasional dan pemeliharaan sendiri tanpa dukungan pabrikan. "Kami yang akan membuatnya" bukan sekadar slogan.
+Rumah Sakit Tri-Service kemudian mengidentifikasi bahwa kedelapan orang tersebut menderita penyakit akibat kerja, dan berdasarkan hal itu mereka mengajukan gugatan. [^6] Dua puluh tahun setelah Jalur Xindian beroperasi, mereka secara berturut-turut mengajukan permohonan identifikasi melalui pemerintah daerah kepada Kementerian Tenaga Kerja. Pada tahun 2020, Kementerian Tenaga Kerja menetapkan bahwa tujuh di antaranya adalah penyakit akibat kerja, dan pada tahun 2022 menetapkan bahwa penyakit orang kedelapan disebabkan oleh pelaksanaan tugasnya. Pengadilan Distrik Taipei pada tahun 2021 memenangkan pihak lawan dengan alasan masa tuntutan telah kedaluwarsa. [^8] Pada Maret 2023, Pengadilan Tinggi mengubah putusan dan memerintahkan Xin-Ya untuk membayar NT$350.000 per orang, sementara setengah sisanya harus ditanggung oleh Aoki, namun perusahaan tersebut telah membatalkan pendaftarannya. Putusan juga menyatakan bahwa Biro MRT Taipei tidak memikul tanggung jawab renteng. [^6]
 
-Apakah pelajaran sebesar NT$1,64 miliar ini sepadan? Melihat ke belakang hari ini, Jalur Muzha (sekarang Jalur Wenhu) membuktikan satu hal penting: **orang Taiwan mampu membangun MRT.** Meskipun prosesnya tersandung-sandung, ia tetap berjalan, dan telah beroperasi selama 30 tahun.
+Kasus ini berlanjut hingga Mahkamah Agung, dan melalui mediasi yang berhasil, setiap orang mendapatkan NT$500.000, yang diberitakan pada 15 Desember 2023. Pekerja Chen Ting-an mengatakan: "Jika tidak cukup pun tidak ada pilihan lain, kami takut jika proses persidangan berlanjut kami akan kalah lagi, dan penyakit kami ini sudah tertunda selama lebih dari 20 tahun." [^7] Bulan berikutnya, Administrasi Keselamatan dan Kesehatan Kerja Kementerian Tenaga Kerja merilis siaran pers dengan menggunakan istilah "berakhir dengan damai". [^8]
 
-## Keajaiban Jalur Tamsui: Titik Awal Sejati Budaya MRT
+## Jaringan jalan senilai NT$441,7 miliar, dibagi rata antara pemerintah pusat dan daerah
 
-Pada tahun 1997, Jalur Tamsui mulai beroperasi, dan MRT Taipei benar-benar terbang.
+Jalur Xindian adalah bagian dari jaringan awal MRT Taipei. Eksekutif (Yuan) menyetujui rencana ini pada tahun 1986, dan setahun kemudian Biro MRT Pemerintah Kota Taipei didirikan. Untuk mengejar waktu, diputuskan agar setiap jalur mulai dibangun secara bersamaan. Perencanaan jaringan awal mencakup 86,8 km dengan 81 stasiun, dengan total anggaran khusus fase ketiga mencapai NT$441,7 miliar. Menurut perhitungan Biro Keuangan Kota Taipei saat itu, jumlah tersebut setara dengan sekitar dua setengah tahun total anggaran daerah Kota Taipei. Pemerintah pusat mensubsidi setengahnya, sementara sisanya ditanggung oleh Kota Taipei dan Provinsi Taiwan. [^9]
 
-Berbeda dengan teknologi Prancis Jalur Muzha, Jalur Tamsui dibangun dengan memanfaatkan jalur cabang Tamsui TRA lama, hak jalan yang sudah ada ditambah hasil pembelajaran insinyur Taiwan, akhirnya memungkinkan orang Taiwan merasakan "MRT kelas dunia" — gerbong ber-AC, papan informasi elektronik, kedatangan tepat waktu, desain aksesibel.
+Jalur pertama yang beroperasi adalah Jalur Wuzhou pada Maret 1996, diikuti oleh Jalur Tamsui pada tahun berikutnya. Pada 24 Desember 1998, Jalur Zhonghe dan bagian utara Jalur Xindian dibuka secara bersamaan. Bagian selatan Jalur Xindian mulai beroperasi pada 11 November 1999, sehingga seluruh jalur utama telah terbuka sepenuhnya. Pada 24 Desember tahun yang sama, segmen Longshan Temple hingga Ximen pada Jalur Banqiao serta segmen Ximen hingga Balai Kota pada Jalur Nangang dibuka pada hari yang sama. [^3][^9] Hingga tahun 2000, rute yang beroperasi mencapai sekitar 57 km dengan hampir 700.000 penumpang setiap harinya. [^9]
 
-Yang lebih penting, Jalur Tamsui membangun "peradaban MRT" khas Taiwan. Seluruh gerbong dilarang makan-minum, pelanggar dikenai denda maksimal NT$7.500; naik escalator wajib berdiri di kanan; dalam gerbong sunyi seperti perpustakaan. Aturan-aturan yang hari ini terlihat wajar, pada 1990-an merupakan eksperimen sosial revolusioner.
+Jalur Wuzhou juga membuat Kota Taipei harus membayar biaya besar yang baru dipastikan setelah pembangunan selesai. Perusahaan asal Prancis, Mattala, yang mengontrak sistem mekanikal dan elektrikal (M&E) menandatangani kontrak pada tahun 1988. Namun, keterlambatan subkontraktor pekerjaan sipil memperpanjang masa kerja Mattala, sehingga kedua belah pihak bersengketa dari arbitrase bisnis hingga ke pengadilan. Putusan hukum ditetapkan pada tahun 2005, dengan pokok utang ditambah bunga mencapai sekitar NT$1,64 miliar. [^10] Mengenai bagaimana Mattala menarik diri dan bagaimana MRT Taipei belajar melakukan pemeliharaan sendiri, telah ditulis dalam artikel tentang [Jalur Wenhu](/id/geography/wenhu-line).
 
-> **💡 Tahukah Anda**
-> Larangan makan-minum MRT Taipei adalah salah satu aturan metro paling ketat di dunia. Berdasarkan Pasal 50 Undang-Undang Mass Rapid Transit, makan-minum di area dilarang dikenai denda NT$1.500 hingga NT$7.500, batasnya ditarik di garis kuning di depan gerbang masuk stasiun. Tetapi justru keteguhan itulah yang membuat kebersihan gerbong MRT Taipei menjadi kesan paling mendalam bagi penumpang internasional.
+## MRT Taipei Mengangkut 2,1 Juta Orang per Hari, Masih Merugi Hanya dari Penjualan Tiket
 
-Keberhasilan Jalur Tamsui didasarkan pada data kunci: ia menghubungkan kawasan perumahan paling padat Taipei (Beitou, Shilin, Datong) dengan pusat kota, kebutuhan komuter sangat besar. Saat hanya ada Jalur Muzha, MRT Taipei hanya mengangkut 40.000 orang per hari, setelah Jalur Tamsui bergabung menjadi 85.000, dan baru setelah jaringan rute bertambah satu per satu, volume penumpang benar-benar tumbuh.
+Pada tahun 2025, rata-rata jumlah penumpang harian MRT Taipei adalah 2,102 juta orang, dengan total 770 juta orang dalam setahun. [^11] Pada tahun yang sama, bisnis transportasi utamanya mengalami kerugian sebesar NT$1,69 miliar. Bisnis tambahan seperti iklan, bisnis kontrak, serta investasi dan manajemen keuangan secara kolektif menyumbang NT$2,146 miliar, sehingga perusahaan akhirnya mencatat surplus sebesar NT$456 juta. Pada Mei 2026, pengiklan bahkan menggantungkan sampel gratis produk perawatan kulit di pegangan tangan gerbong kereta agar penumpang dapat langsung mengambilnya. [^12]
 
-**Keuntungan geografis + pembelajaran teknis + pembentukan budaya = Keajaiban Jalur Tamsui.** Rumus ini kemudian ditiru oleh tak terhitung kota, tetapi jarang yang berhasil mereplikasi keberhasilannya.
+![Peron stasiun Taipei MRT Taipower Building](/article-images/lifestyle/taipower-building-station-platform-2026.webp)
+_Peron stasiun Taipei MRT Taipower Building, difoto pada Juli 2026. Photo: [ZKang123 / Wikimedia Commons](https://commons.wikimedia.org/wiki/File:G08_Taipower_Building_Station_Platforms_20260725_133146.jpg), CC BY-SA 4.0_
 
-## Jaringan Persimpangan Jalur Bannan: Titik Balik Strategis Taipei MRT
+Volume penumpang tertinggi terjadi pada tahun 2019 sebelum pandemi; tahun itu pendapatan dari kotak tiket mencapai NT$16,74 miliar, sementara biaya operasional sekitar NT$18 miliar, sehingga bisnis utamanya tetap merugi. MRT Taipei mengandalkan bisnis tambahan untuk mencari keuntungan, dengan porsi terbesar adalah iklan di stasiun dan gerbong, yang pada tahun yang sama menghasilkan pendapatan iklan sekitar NT$2,5 miliar. [^13] Ketua Dewan Komisaris MRT Taipei, Tung Jui-pin, juga pernah menyatakan pada tahun 2017 bahwa selama dua puluh tahun pengoperasiannya, perusahaan hanya mampu mengubah kerugian menjadi surplus berkat iklan dan sewa area toko. [^16]
 
-Pada tahun 1999, Jalur Bannan dibuka, dan Taipei akhirnya memiliki kerangka kerja MRT "persilangan" pertama.
+Harga tiket tidak berubah selama tiga puluh tahun. Saat menjelaskan keputusan untuk tidak menaikkan harga pada tahun 2024, MRT Taipei menyajikan perbandingan: sejak mulai beroperasi, Indeks Harga Konsumen (IHK) telah naik 34%, sementara upah di sektor transportasi dan pergudangan naik sebesar 51,2%. Perusahaan saat itu memilih untuk memperkecil diskon bagi pelanggan tetap, yang semula berkisar antara 10% hingga 30% menjadi 5% hingga 15%, dengan perkiraan dampak terhadap 300.000 penumpang. [^14]
 
-Signifikansi strategis Jalur Bannan melampaui fungsi transportasi. Ia melintasi sumbu timur yang paling penting di Taipei—dari Banqiao, Ximen, Stasiun Taipei, Zhongxiao Fuxing hingga Nangang, menghubungkan pusat komersial, politik, dan transportasi. Yang lebih penting, ia mulai "mendefinisikan ulang" peta properti Taipei.
+Namun, biaya terus meningkat. Biaya listrik naik dari NT$1,837 miliar pada tahun 2021 menjadi NT$2,817 miliar pada tahun 2024. MRT Taipei juga harus membayar sewa kepada Pemerintah Kota Taipei setiap tahunnya; selama beberapa tahun pandemi ditambah tahun 2025, akumulasi sewa yang disetujui untuk dibayar secara tertunda oleh pemerintah kota mencapai NT$8,923 miliar, dan hingga akhir tahun 2024 masih ada NT$4,82 miliar yang belum dibayarkan. [^15] Untuk tiga puluh tahun ke depan, perusahaan juga harus menyisihkan dana penggantian sekitar NT$130 miliar [^14] untuk mengganti kendaraan dan peralatan mekanik serta elektrikal yang sudah tua. [^16]
 
-"Hunian MRT" menjadi kata kunci paling kuat dalam iklan perumahan; fokus pembangunan seluruh kota mulai bergeser ke sepanjang jalur MRT.
+Operasional kereta sendiri tergolong stabil; pada tahun 2024, MRT Taipei rata-rata menempuh 23 juta,9 kilometer gerbong, dan hanya terjadi satu keterlambatan selama lebih dari lima menit, dengan total lima kejadian dalam setahun—satu kejadian lebih sedikit dibanding tahun sebelumnya, yang merupakan pencapaian terbaik sejak mulai beroperasi. [^17] Pada Maret 2026, saat genap tiga puluh tahun pengoperasian, Hu Cheng-lun, Kepala Divisi Perencanaan Bisnis MRT Taipei, mengatakan kepada PTS: "Selama 30 tahun operasional, karena harga tiket tidak pernah disesuaikan, bisnis utama kami memang mengalami kerugian." [^18]
 
-Pada tahun 2008, total penumpang Taipei MRT melampaui 3 miliar perjalanan. MRT bukan lagi "hal baru," tetapi infrastruktur kehidupan bagi warga Taipei.
+## 1.700 Pekerja Thailand Tinggal di Asrama Gangshan
 
-Namun, data yang benar-benar mengejutkan ada di bagian selanjutnya.
+Saat Jalur Merah-Oranye Kaohsiung disetujui pada tahun 1995, awalnya proyek ini dikelola oleh Pemerintah Kota Kaohsiung, namun tiga tahun kemudian diubah menjadi skema BOT (Build-Operate-Transfer) dengan partisipasi swasta, di mana perusahaan swasta membangunnya dan mengoperasikannya untuk jangka waktu tertentu. [^19] Total biaya konstruksi saat selesai adalah NT$183,963 miliar; investasi pemerintah dan hal-hal yang menjadi tanggung jawab pemerintah berjumlah NT$153,159 miliar, sementara investasi swasta sebesar NT$30,804 miliar atau sekitar seperenam dari totalnya. [^20]
 
-## Paradoks Taipei MRT: Bahkan MRT Paling Sukses di Taiwan Masih Merugi
+Pada Minggu malam, 21 Agustus 2005, para pekerja Thailand di lokasi konstruksi MRT Kaohsiung melakukan protes di asrama Gangshan, dan dalam prosesnya terjadi aksi pembakaran. [^21][^22] Bangunan asrama lima lantai tersebut dihuni oleh 1.700 orang. Menurut laporan 《Taipei Times》, di asrama tersebut dilarang mengonsumsi alkohol, dilarang menggunakan ponsel, dan tidak boleh menonton program televisi Thailand; para pekerja bahkan harus menggunakan token untuk membeli barang di toko asrama. Pada malam kejadian, staf pengelola menghentikan seorang pekerja yang menggunakan ponsel, dan dilaporkan ia dipukul dengan tongkat kejut listrik. [^21] Para pekerja juga menyatakan bahwa perusahaan agen tenaga kerja, Huapan, menunggak upah lembur; setiap 100 jam lembur, mereka hanya dibayar untuk 46 jam. Dalam negosiasi keesokan harinya, Huapan menyetujui 14 dari 16 tuntutan yang diajukan. [^22]
 
-Taipei MRT adalah sistem dengan volume penumpang tertinggi dan salah satu dari sedikit sistem yang menghasilkan keuntungan di seluruh Taiwan; sebelum pandemi, sekitar 2 juta orang menggunakannya setiap hari. Namun, ada fakta yang kurang diketahui: **bisnis utama Taipei MRT adalah merugi.**
+Kementerian Tenaga Kerja kemudian meminta Pemerintah Kabupaten dan Kota Kaohsiung untuk melakukan investigasi. Dengan alasan kurangnya staf manajemen kehidupan pekerja asing oleh Pemerintah Kota Kaohsiung, perusahaan MRT Kaohsiung didenda NT$300.000. [^23] Pada tahun 2011, Control Yuan mengeluarkan keputusan koreksi terhadap Eksekutif Yuan, Komisi Teknik, Kementerian Tenaga Kerja, Kementerian Perhubungan, dan Pemerintah Kota Kaohsiung; menyatakan bahwa Pemerintah Kota Kaohsiung mendorong proyek tersebut dengan estimasi volume penumpang dan tingkat pembiayaan mandiri yang terlalu tinggi, serta menunjukkan bahwa keputusan Kementerian Tenaga Kerja pada tahun 2003 untuk melonggarkan aturan bagi operator BOT dalam mendatangkan pekerja asing bermasalah. [^19]
 
-Pada wawancara tahun 2022, CEO Taipei MRT, Huang Qingxin, menjelaskan sambil menelusuri laporan keuangan: pada tahun 2019, volume Taipei MRT mencapai puncaknya dengan pendapatan tiket sebesar NT$16.74 miliar, tetapi biaya operasionalnya mencapai NT$18 miliar, **mengalami kerugian operasional sebesar NT$1,26 miliar.**
+Seluruh jalur Merah-Oranye mulai beroperasi penuh pada September 2008, namun empat tahun kemudian perusahaan MRT Kaohsiung hampir tidak mampu bertahan. Dari modal NT$10 miliar miliknya, pada akhir tahun 2012 hanya tersisa NT$1,3 miliar, dengan kerugian sekitar NT$200 juta setiap bulan, dan diperkirakan nilai bersihnya akan menjadi nol pada Juli tahun berikutnya. Laporan dari Pusat Anggaran Legislatif menyatakan bahwa selain membayar bunga pinjaman jangka panjang, perusahaan juga harus menanggung penyusutan dan biaya royalti setiap bulannya. Pada tahun 2013, pemerintah kota dan MRT Kaohsiung melakukan revisi kontrak, di mana pemerintah mengambil alih aset mekanikal dan elektrikal senilai NT$26,377 miliar lebih awal, dengan estimasi total beban pemerintah kota mencapai NT$27,137 miliar. Pada tahun revisi kontrak tersebut, MRT Kaohsiung beralih menjadi mencatat keuntungan kecil. [^20]
 
-Lalu bagaimana Taipei MRT menghasilkan keuntungan? Jawabannya adalah **bisnis sampingan**. Pada tahun 2019, pendapatan iklan stasiun sekitar NT$2.5 miliar, dan sewa lokasi ATM serta telekomunikasi sekitar NT$0.5 miliar; melalui bisnis tambahan ini, Taipei MRT secara keseluruhan meraih keuntungan kecil sebesar NT$640 juta pada tahun 2018 dan NT$830 juta pada tahun 2019. Dengan kata lain, Taipei MRT ditopang oleh papan iklan di stasiun dan mesin ATM.
+Setelah pemerintah kota mengambil alih peralatan, jumlah penumpang perlahan-lahan meningkat. Pada tahun 2025, rata-rata volume penumpang harian MRT Kaohsiung mencapai 195.352 orang, melampaui rekor sebelum pandemi; perusahaan mengatribusikan hal ini pada konser musik dan tiket bulanan komuter TPASS. [^24] Pada Juni tahun yang sama, Biro Transportasi Kota Kaohsiung mengumumkan bahwa MRT Kaohsiung telah beralih dari rugi menjadi untung dengan surplus sekitar NT$70 juta, yang merupakan pertama kalinya setelah pandemi. [^25] Setelah jalur Light Rail melingkar penuh, volume penumpang harian meningkat dari sekitar 21.000 menjadi 39.200 orang, dan pada jam sibuk, stasiun-stasiun populer sudah mengalami kepadatan hingga penumpang sulit naik ke kereta. [^26]
 
-> **⚠️ Kebenaran yang Kontra-intuitif**
-> Menurut laporan _Xin Xinjiang_ (Berita Baru), hanya tujuh sistem kereta bawah tanah atau MRT di dunia—seperti Hong Kong, Tokyo, Singapura, dan Taipei—yang menghasilkan keuntungan. Keuntungan Taipei ini juga bergantung pada iklan dan sewa stasiun, bukan tiket.
+## Taoyuan telah melunasi pinjaman bank, Taichung masih menunggu penambahan modal dari pemerintah kota
 
-"Paradoks Taipei MRT" ini mengungkap kenyataan pahit: **jika bahkan Taipei MRT harus mengandalkan pendapatan iklan untuk bertahan hidup, maka MRT di kota-kota lain ditakdirkan untuk merugi.**
+Sebelum Taoyuan Airport MRT beroperasi pada tahun 2017, proyek ini telah mengalami kerugian sebesar NT$1,805 miliar akibat keterlambatan konstruksi. Setelah beroperasi hingga tahun 2019, perusahaan mencetak keuntungan sebesar NT$680 juta, namun saat pandemi melanda, pendapatan rata-rata per bulan berkurang sekitar NT$100 juta. Perusahaan mengumumkan pada Oktober 2022 bahwa akumulasi kerugian mencapai NT$3,488 miliar. [^27] Taoyuan Airport MRT pernah meminjam hampir NT$110 miliar dari bank untuk menjaga operasional, yang telah dilunasi pada April 2025; pada tahun yang sama, volume penumpang melampaui 46 juta orang dengan surplus mendekati NT$680 juta. [^28] Perusahaan juga menghentikan kebijakan diskon NT$10 untuk seluruh jalur yang telah berjalan selama lebih dari enam tahun pada Januari 2025, yang berarti mengurangi beban subsidi sekitar NT$180 juta per tahun. [^29]
 
-| Volume Tertinggi Tapi Merugi (Volume 2019)  | Tinjauan Tahun 2022 oleh _Xin Xinjiang_ |
-| :------------------------------------------ | :-------------------------------------- |
-| Taipei MRT: 2 juta penumpang/hari           | Kerugian operasional NT$1,26 miliar     |
-| Kaohsiung MRT: 180 ribu penumpang/hari      | Kerugian kumulatif NT$750 juta          |
-| Taoyuan Airport MRT: 40 ribu penumpang/hari | Kerugian kumulatif NT$2 miliar          |
-| Taichung MRT: 26 ribu penumpang/hari        | Kerugian tahun pertama NT$600 juta      |
+Taichung Metro resmi beroperasi pada April 2021, dan hingga saat ini hanya memiliki satu jalur, yaitu Jalur Hijau. Rencana yang diajukan oleh perusahaan Taichung Metro untuk tahun 2027 memperkirakan pendapatan sebesar NT$546 juta dengan pengeluaran sebesar NT$1,277 miliar, yang berarti untuk setiap satu unit mata uang yang dihasilkan, perusahaan harus mengeluarkan lebih dari dua unit. Volume penumpang harian pada tahun 2025 adalah sekitar 47.000 orang. Menurut Biro Transportasi, sangat sulit bagi satu jalur tunggal untuk mandiri secara finansial, sehingga pemerintah kota akan memberikan subsidi. [^30]
 
-## Pelajaran Kaohsiung: Eksperimen Sulit di Taiwan Selatan
+Taichung Metro menyatakan bahwa berdasarkan formula tarif, tarif dasar Jalur Hijau seharusnya adalah NT$10 per kilometer. Namun, dengan pertimbangan bahwa MRT adalah sarana transportasi yang dibutuhkan untuk kehidupan sehari-hari, pemerintah kota menetapkan harga tiket hanya sebesar NT$4, dan selisihnya ditanggung oleh perusahaan. Hingga akhir tahun 2025, akumulasi kerugian mencapai NT$3,57 miliar, dan pemerintah kota akan menambah modal sebesar NT$2 miliar dalam tiga tahun. Ketua Dewan Komisaris, Yen Pang-chieh, mengatakan bahwa perusahaan akan tetap mengalami kerugian setiap tahunnya, dan kebijakan keuangan harus diajukan pada tahun 2028 untuk memperjuangkan subsidi harga tiket. [^31]
 
-Pada tahun 2008, Jalur Merah-Jingga Kaohsiung dibuka, melahirkan kota MRT kedua di Taiwan. Namun, nasib Kaohsiung sangat berbeda dari Taipei.
+Light Rail di New Taipei menjelaskan risiko lain, yaitu jumlah penumpang yang diperkirakan sebelumnya tidak terealisasi. Target Danhai Light Rail adalah 44.000 orang per hari pada tahun 2021, namun pada kuartal pertama tahun 2025, angka aktualnya hanya 15.600 orang per hari. Ankeng Light Rail mencatat 5.230 orang per hari pada kuartal yang sama, dengan target 69.000 orang pada tahun 2041. [^32] Dana untuk pembangunan MRT di Kota New Taipei, selain dari anggaran publik, juga bersumber dari utang terlebih dahulu, dengan rencana pelunasan menggunakan pendapatan bersih operasional, pengembangan lahan, dan peningkatan pendapatan pajak. Berdasarkan pemeriksaan Kantor Audit, hingga akhir tahun 2025, total realisasi pendapatan tersebut hanya mencapai 24,86% dari angka yang diproyeksikan, di mana poin pengembangan lahan stasiun hanya mencapai 3,2%. [^33]
 
-Target volume desain Kaohsiung MRT adalah 500.000 penumpang per hari, tetapi kenyataannya sebelum pandemi hanya mencapai 180.000 orang—hanya 36% dari yang diharapkan. Alasannya bersifat struktural: kepadatan populasi di wilayah metropolitan Kaohsiung relatif rendah, tingkat kepemilikan sepeda motor sangat tinggi, dan sistem angkutan bus tidak memadai. Yang lebih penting, warga Kaohsiung sudah terbiasa mengendarai sepeda motor dari rumah ke tujuan; masalah "mil terakhir" sangat serius di Kaohsiung.
+## Balok Baja yang Seharusnya Diangkat pada Malam Hari, Justru Diangkat pada Siang Hari
 
-Perusahaan Kaohsiung MRT sempat menghadapi krisis bangkrut. Pada tahun 2013, pemerintah kota Kaohsiung terpaksa merevisi kontrak BOT dan mengambil alih aset mesin dan listrik lebih awal, menyerahkan beban aset yang tadinya ditanggung oleh perusahaan ke pemerintah kota. Ini sama dengan suntikan darah langsung dari pemerintah untuk menyelamatkan nyawa.
+Pada 10 April 2015, sebuah balok baja kotak (steel box girder) di lokasi konstruksi Jalur Hijau Taichung jatuh, menewaskan tiga pekerja dan seorang pengemudi wanita yang sedang melintas, serta melukai empat orang lainnya. Sesuai rencana, pekerjaan ini seharusnya dilakukan pada malam hari setelah penutupan jalur jalan. [^34]
 
-Namun, Kaohsiung tidak menyerah. Jalur Ringan (Light Rail) dibuka secara bertahap mulai tahun 2015 dan selesai seluruhnya pada tahun 2024. Dengan memperkuat kepadatan jaringan menggunakan biaya konstruksi yang lebih rendah (sekitar NT$1 miliar/km untuk Light Rail vs NT$5 miliar/km untuk MRT), dikombinasikan dengan sepeda YouBike, secara bertahap terbentuk model transportasi komposit "MRT + Light Rail + Sepeda."
+Putusan Pengadilan Distrik Taichung pada Agustus 2018 menyatakan bahwa balok baja melengkung tersebut, sesuai rencana, harus menggunakan penyangga sementara untuk mencegah terbalik dan juga harus dikerjakan pada malam hari. Personel terkait bertindak sembrono dengan tidak memasang penyangga dan tidak mengajukan perubahan rencana, melainkan hanya mengubah jadwal dari malam ke siang hari menggunakan selembar formulir pemberitahuan konstruksi. [^35] Pemerintah Kota Taichung merangkum isi putusan tersebut pada hari itu, yang menambahkan bagian akhir kejadian: di lokasi, derek (crane) digunakan sebagai pengganti penyangga, lalu tali pengangkat dilepaskan lebih awal, sehingga pusat gravitasi balok baja bergeser dan menyebabkan runtuh. [^36]
 
-Pengalaman Kaohsiung membuktikan: **MRT bukanlah obat mujarab; ia memerlukan transformasi kebijakan transportasi secara keseluruhan, perencanaan kota, dan kebiasaan hidup yang menyertainya.**
+Delapan orang dijatuhi hukuman antara delapan bulan hingga satu tahun enam bulan atas tuduhan kelalaian yang menyebabkan kematian dan pelanggaran lainnya. [^36] Seorang wakil insinyur dari unit konstruksi MRT Taipei dijatuhi hukuman delapan bulan, tujuh orang dari perusahaan konstruksi dan struktur baja mendapatkan hukuman percobaan, dua orang dinyatakan tidak bersalah, dan subkontraktor Perusahaan Jinyi didenda NT$200.000; seluruh kasus ini masih dapat diajukan banding. [^34] Pengadilan mempertimbangkan bahwa perusahaan struktur baja telah berdamai dengan keluarga korban dengan total kompensasi lebih dari NT$60 juta. [^35] Kontraktor Yuanyang menekankan dalam debat bahwa mereka tidak tahu ada operasi derek pada hari itu, namun istri dari operator derek yang tewas menuduh bahwa hal ini hanyalah upaya untuk lepas dari tanggung jawab. [^37]
 
-## Airport MRT dan Taoyuan: Ujian Ganda Gerbang Negara dan Komuter
+Insiden lain terjadi dua tahun setelah Jalur Hijau beroperasi. Pada 10 Mei 2023, lengan derek dari proyek pembangunan di samping rel jatuh ke atas jalur rel, dan kereta yang sedang melintas menabraknya, menyebabkan satu orang tewas dan belasan lainnya luka-luka. Perusahaan MRT Taichung menyatakan bahwa personel pendamping kereta hanya memiliki waktu 13 detik sejak menemukan kejanggalan setelah kereta mulai berjalan hingga terjadi tabrakan. [^38] Pada Februari 2025, Pengadilan Distrik Taichung memutuskan operator dan pemberi komando bersalah; satu orang dijatuhi hukuman satu tahun dua bulan dan satu orang lainnya satu tahun penjara, keduanya dengan masa percobaan tiga tahun, sementara penanggung jawab lokasi konstruksi tidak dituntut karena kurangnya bukti. [^39]
 
-Pada tahun 2017, Taoyuan Airport MRT dibuka, dan Taiwan akhirnya memiliki transportasi rel "kelas gerbang negara." Perjalanan dari Stasiun Taipei ke Bandara Taoyuan hanya 35 menit, menyelesaikan masalah "transportasi gerbang negara" yang telah dikritik selama bertahun-tahun.
+## Jalur MRT Bertambah Banyak, Namun Proporsi Penggunaan Bus dan MRT Tetap Hampir Sama
 
-Airport MRT menyediakan layanan "check-in awal" di Stasiun Taipei: wisatawan dapat melakukan _check-in_ dan menyerahkan bagasi terlebih dahulu di Stasiun Taipei, lalu naik MRT dengan ringan langsung ke bandara untuk keberangkatan.
+Kementerian Perhubungan mulai melakukan survei mengenai alat transportasi apa yang digunakan masyarakat untuk bepergian pada hari kerja sejak tahun 2009. Pada tahun tersebut, dari setiap seratus kali penggunaan moda transportasi oleh warga Taipei, 39,5 kali adalah transportasi umum; sedangkan pada tahun 2024, angkanya adalah 38,3 kali. Selama lima belas tahun ini, Taipei telah menambah jalur seperti Luzhou, Xinzhuang, Xinyi, dan Songshan. [^3] Taichung telah menambah satu jalur Green Line, di mana angkanya berubah dari 9,1 menjadi 9,0. Rata-rata nasional juga turun dari 16,3 menjadi 15,2. Tren ini tidak membentuk garis datar; angka untuk Taipei dan nasional sempat lebih tinggi pada era 2010-an, mengalami penurunan berturut-turut pada survei tahun 2020 dan 2022, lalu naik sedikit pada tahun 2024. [^40]
 
-Namun, Airport MRT juga mengungkap masalah lain: **risiko terlalu bergantung pada kelompok pelanggan tertentu.** Sebelum pandemi, penumpang yang menuju gerbang negara menyumbang 60% pendapatan Taoyuan Airport MRT. Setelah pandemi meletus, volume harian Airport MRT turun dari 70.000 menjadi 40.000, dengan kerugian kumulatif sekitar NT$2 miliar. CEO Taoyuan MRT, Zheng Defa, mengatakan: "Penutupan gerbang negara selama satu bulan akan mengurangi pendapatan setidaknya NT$100 juta."
+```tw-slope
+Selama lima belas tahun dibangun beberapa jalur MRT, proporsi transportasi umum di enam kota besar hanya meningkat di Kaohsiung (%)
+2009 | 2024
+Taipei | 39.5 | 38.3
+New Taipei | 29.0 | 29.0
+Taoyuan | 13.8 | 12.9
+*Kaohsiung | 9.1 | 10.2
+Taichung | 9.1 | 9.0
+Tainan | 6.5 | 4.9
+Sumber: Tabel 3 dari Biro Statistik Kementerian Perhubungan, 《Ringkasan Analisis Survei Kondisi Penggunaan Alat Transportasi Harian Masyarakat Tahun 113》
+```
 
-Yang lebih memalukan adalah banyaknya "stasiun hantu" di sepanjang jalur Airport MRT. Di Stasiun Hengshan, jumlah penumpang masuk dan keluar per hari hanya sekitar 300 orang pada paruh pertama tahun 2022; dalam setengah jam, tidak ada seorang pun yang naik atau turun dari tiga kereta yang lewat. Tempat tunggu bus di luar stasiun menunjukkan "perjalanan terakhir telah berlalu," sementara sekitarnya adalah lahan kosong yang ditumbuhi rumput liar.
-
-Pemandangan ini mengingatkan pada pertanyaan pahit: **Apakah kita sedang membangun MRT, atau sedang membangun museum nyamuk?**
-
-## Tragedi Taichung: Setelah Jatuhnya Balok Baja 209 Ton
-
-Kembali ke tragedi di awal artikel.
-
-Laporan investigasi kecelakaan jatuhnya balok baja Jalur Hijau MRT Taichung dibaca seperti buku teks bencana keselamatan kerja:
-
-- Penyangga hidrolik derek tidak dilapisi papan untuk mendistribusikan tekanan; permukaan aspal tidak mampu menahan beban sehingga ambles
-- Pusat gravitasi balok baja melengkung, "momen eksentrik" terlalu besar menyebabkan pemuntiran dan terguling
-- Lokasi konstruksi hanya menggunakan kerucut lalu lintas sebagai perlindungan, tanpa penutupan jalan
-- Seharusnya dikerjakan pada malam hari, tetapi dilakukan pada jam sibuk di siang hari
-- Adik dari mandor yang meninggal, Xie Guanghui, menyebutkan bahwa mereka pernah mengajukan permohonan penyangga, tetapi ditolak oleh kontraktor.
-
-Empat korban tewas: Su Jazhen (42 tahun), Xie Guanghui (57 tahun), Du Yao (60 tahun), dan Liang Xiaokai (26 tahun). Yang termuda, Liang Xiaokai, baru berusia 26 tahun, di usia puncak hidupnya.
-
-Konsekuensi hukum dari tragedi ini adalah: pada persidangan tingkat pertama tahun 2018, Wang Qisen, insinyur wakil dari Divisi Sipil Taipei MRT, dihukum 8 bulan; Chen Songyan dan Du Fangming dari Zhonggang Construction Company serta 7 orang lainnya dijatuhi hukuman 10 bulan hingga 1 tahun 6 bulan, semuanya diberikan masa percobaan (probation), sementara perusahaan Hanying Engineering dikenai denda NT$200.000. Salah satu alasan yang dipertimbangkan hakim adalah bahwa Zhonggang Construction telah mencapai penyelesaian dan membayar kompensasi kepada semua keluarga korban.
-
-**Setelah putusan tingkat pertama, 4 nyawa ditukar dengan masa percobaan dan denda NT$200.000.**
-
-Pada tanggal 25 April 2021, Jalur Hijau MRT Taichung akhirnya dibuka secara resmi. Pada tahun pertama operasional, volume penumpang harian sekitar 26.000 orang, padahal yang diperkirakan adalah 80.000.
+Di antara enam kota besar, hanya Kaohsiung yang lebih tinggi dibandingkan tahun 2009, dan tahun 2024 merupakan pertama kalinya dalam survei ini angka tersebut melampaui 10%. Pemerintah Kota Kaohsiung berpendapat bahwa pembangunan Light Rail melingkar telah mendorong perubahan ini. [^25] Namun, tabel ini mengukur seluruh transportasi umum; berkurangnya penumpang bus juga akan menarik angka tersebut turun, sehingga tidak dapat langsung diinterpretasikan bahwa MRT tidak berguna. Observasi mantan Menteri Perhubungan He Chen-dan pada tahun 2022 adalah bahwa situasi di wilayah Greater Taipei "hanyalah sebagian dari masyarakat yang sebelumnya naik bus beralih ke MRT". [^13]
 
 > **📝 Catatan Kurator**
-> Ketika kecelakaan balok baja Taichung terjadi, proyek konstruksi jalur melingkar di New Taipei sedang melakukan pengangkatan rangka baja serupa. Perbedaannya adalah, Jalur Melingkar secara ketat menerapkan "konstruksi malam + penutupan jalan." Teknologi yang sama, manajemen yang berbeda, menentukan hidup dan mati.
+> Dalam survei yang sama, terdapat tabel lain yang mengukur penggunaan sepeda motor dan mobil. Di Taipei, angkanya turun dari 43,3 menjadi 37,0, sementara secara nasional justru naik tipis dari 71,4 menjadi 72,0. Jika hanya melihat kolom transportasi umum, orang akan mengira tidak ada perubahan di Taipei selama lima belas tahun; namun jika kedua tabel tersebut digabungkan, barulah terlihat bahwa proporsi penggunaan sepeda motor dan mobil di Taipei telah menyusut. [^40]
 
-## Rahasia Tingkat Ketepatan Waktu: Revolusi Kualitas 13,92 Juta Kilometer
+Pemerintah pusat mulai mempromosikan tiket bulanan komuter TPASS sejak Juli 2023. Kementerian Perhubungan berpendapat bahwa bersamaan dengan pemulihan pascapandemi, hal ini membuat proporsi transportasi umum berhenti turun dan kembali naik pada tahun 2024, meningkat 0,9 poin persentase dibandingkan tahun 2022, meskipun belum kembali ke level tahun 2020. Pada tahun yang sama, proporsi penggunaan kendaraan pribadi juga mencapai angka tertinggi dalam sejarah survei; penjelasan dari Direktur Biro Statistik Chen Hui-hsin adalah bahwa masyarakat tidak terlalu menggunakan transportasi umum selama pandemi, sehingga mobil yang mereka beli saat itu "masih sangat baru". [^41] Tiket bulanan untuk wilayah Taipei, New Taipei, Taoyuan, dan Keelung membutuhkan anggaran sekitar NT$6 miliar per tahun, di mana lebih dari setengahnya bergantung pada subsidi pemerintah pusat. Karena anggaran umum pusat untuk awal tahun 2026 belum selesai ditinjau, Direktur Biro Transportasi Kota Taipei Hsieh Ming-hung mengatakan bahwa jika subsidi pusat tidak dapat dicairkan dengan lancar, anggaran yang ada saat ini paling banyak hanya bisa bertahan hingga bulan Mei atau Juni. [^42]
 
-Setelah melalui pelajaran berdarah ini, terjadi "revolusi kualitas" di kalangan MRT Taiwan yang kurang mendapat perhatian.
+## Bagian bawah tanah Jalur Biru Taichung masih dalam tahap desain, total anggaran naik NT$100 miliar
 
-Menurut laporan, hingga Agustus 2023, Taipei MRT telah mencapai rata-rata **13,92 juta kilometer** perjalanan baru mengalami penundaan lebih dari 5 menit. Seberapa menakjubkan angka ini?
+Pada 1 Desember 2026, Pemerintah Kota Taichung menyerahkan rencana revisi pertama untuk Jalur Biru kepada Kementerian Perhubungan. Total anggaran dinaikkan dari NT$161,514 miliar[^44] menjadi NT$261,497 miliar, dengan masa konstruksi yang diperpanjang selama 29 bulan.[^43] Saat studi kelayakan jalur ini disetujui pada Oktober 2018, estimasi biayanya adalah NT$98,149 miliar.[^55] Tidak hanya Taichung, anggaran untuk tiga jalur lainnya juga mengalami kenaikan.
 
-Bandingkan: pada tahun 2016, kereta bawah tanah Singapura mengalami penundaan semacam itu setiap 160 ribu kilometer; Hong Kong MRT adalah 520 ribu kilometer; Taipei MRT saat itu adalah 800 ribu kilometer. Pada tahun 2022, kereta bawah tanah Singapura meningkat menjadi 2,09 juta kilometer.
+| Jalur                  | Persetujuan Awal (miliar NT$) | Rencana Revisi (miliar NT$) | Kenaikan | Status Saat Ini                                                                         |
+| ---------------------- | ----------------------------- | --------------------------- | -------- | --------------------------------------------------------------------------------------- |
+| Jalur Biru Taichung    | 161,514                       | 261,497                     | 61.9%    | Rencana revisi sedang dalam proses peninjauan[^43]                                      |
+| Jalur Kuning Kaohsiung | 144,237                       | 236,858                     | 64.2%    | Disetujui oleh Eksekutif Yuan pada Oktober 2025[^45]                                    |
+| Jalur Hijau Taoyuan    | 98,264                        | 121,616                     | 23.8%    | Rencana revisi belum disetujui[^46]                                                     |
+| Wandan Tahap I         | 74,178                        | 84,801                      | 14.3%    | Rencana revisi sedang ditinjau pada November 2025, diperkirakan selesai akhir 2027[^47] |
 
-Tingkat ketepatan waktu di berbagai jalur Taipei MRT secara bertahun-tahun melebihi **99%**, menempati peringkat teratas di antara sistem transportasi massal global. "Budaya tepat waktu" ini mengubah persepsi waktu orang Taiwan—"kereta berikutnya tiba dalam 3 menit" berubah dari janji lisan menjadi fakta yang dapat dipercaya.
+Tiga jalur pertama tersebut secara total membutuhkan tambahan biaya sekitar NT$216 miliar. Saat menjelaskan alasan kenaikan harga, Biro Proyek MRT Kota Taichung menyebutkan adanya kekurangan pekerja migran, kurangnya kru kerja terowongan TBM (_tunnel boring machine_), dan meningkatnya risiko konstruksi. Upah mencakup sekitar 30% dari item proyek, dengan tarif tenaga teknis yang naik secara signifikan. Anggaran untuk beberapa item proyek utama meningkat antara 60% hingga 90%, sementara biaya mekanikal, elektrikal, dan kontrol lingkungan (MEP) melonjak lebih dari dua kali lipat.[^48] Sementara itu, Jalur Hijau Taoyuan terus menghadapi kendala situs arkeologi, pandemi, dan kenaikan harga material bangunan; rencana awal yang menargetkan pembukaan dua tahap pada tahun 2024 dan 2028 kini diundur menjadi tahun 2030 dan 2032.[^46]
 
-Bagaimana revolusi kualitas ini terjadi? Laporan _Asia News Agency_ pada tahun 2018 merangkum 5 faktor kunci:
+Fraksi Partai Progresif Demokratik (DPP) di Dewan Kota Taichung memiliki pandangan berbeda. Mereka berpendapat bahwa perubahan rute, lokasi depo, dan posisi stasiun oleh pemerintah kota telah menunda jadwal, yang kemudian menyebabkan lonjakan anggaran secara drastis.[^48] Di sisi lain, Kementerian Perhubungan menyatakan bahwa perubahan rute di bagian Shalu serta peralihan dari jalur bawah tanah ke jalur layang merupakan wewenang Pemerintah Kota Taichung. Sejak pengajuan perencanaan komprehensif oleh pemerintah kota hingga persetujuan Eksekutif Yuan, proses peninjauan memakan waktu sekitar dua tahun sepuluh bulan, dan tidak ada penundaan yang disebabkan oleh faktor manusia.[^43]
 
-1. **Rapat Teknis Mingguan**: Mengumpulkan lebih dari 7.000 SOP untuk setiap masalah
-2. **Latihan Simulasi Rutin**: Kapasitas tanggap darurat
-3. **Pemeliharaan Berkala yang Solid**: Peninjauan oleh manajemen untuk memastikan kualitas
-4. **Karyawan Lama**: Sebagian besar dari 5.700 karyawan Taipei MRT memiliki masa kerja sekitar 10 tahun, dua kali lipat dari staf SMRT Singapura
-5. **Pengakuan Publik**: Di bawah kualitas yang baik, masyarakat bersedia menggunakan MRT dengan sikap yang lebih beretika.
+Perdebatan juga menyasar tahap yang lebih awal, yaitu pada proses estimasi itu sendiri. Saat Pusat Anggaran Legislatif melakukan penelitian tentang proyek konstruksi publik dengan "nilai tambah lintas wilayah" pada tahun 2015, mereka telah memperingatkan bahwa menggunakan tingkat swadaya (seberapa banyak biaya konstruksi yang dapat dikembalikan oleh proyek itu sendiri) untuk menentukan prioritas dan besaran subsidi dapat memicu pemerintah daerah untuk melebih-lebihkan sumber pendapatan mereka.[^49] Li Yu-hsin, Direktur Pusat Transportasi Rel di National Cheng Kung University, dalam sebuah wawancara tahun 2022 menyatakan bahwa laporan studi kelayakan akan mencantumkan beberapa kondisi agar proyek tersebut terlihat layak, "namun dalam proses pembangunan dan pengoperasian infrastruktur transportasi, asumsi-asumsi dasar ini sering kali diabaikan, sehingga volume penumpang akhirnya dianggap sebagai angka yang dimanipulasi."[^13]
 
-> **✦** "Setiap kereta yang tiba tepat waktu secara diam-diam mengatakan: pulau ini serius dalam mengurus kehidupan publik."
+## Dari Dingpu ke Yingge, Jalur Sanying Masuk ke Dalam Jaringan Jalan
 
-## Lompatan Besar MRT Taiwan: Taruhan Gila Lebih dari NT$2 Triliun
+Pada 30 Juni 2026, jalur MRT Sanying New Taipei resmi beroperasi, membentang sepanjang 14,29 km dengan 12 stasiun, menghubungkan Dingpu di Tucheng dengan Sanxia dan Yingge. Anggaran yang telah direvisi adalah NT$55,491 miliar. [^50] Uji coba operasional gratis berlangsung hingga akhir Agustus, [^56] dengan akumulasi volume penumpang melebihi 1,7 juta orang. [^51] Dua bulan kemudian, jalur MRT Taipei Tamsui-Xinyi bertambah satu stasiun ke arah timur, di mana stasiun Guangci/Fengtiangong mulai beroperasi pada 30 Agustus. [^52]
 
-Taiwan saat ini berada di "Era MRT Besar."
+![Jembatan tiga lengkungan Jalur Sanying yang melintasi Sungai Dahan](/article-images/lifestyle/sanying-line-dahan-river-bridge-2026.webp)
+_Jembatan Sungai Dahan Jalur Sanying, difoto Juni 2026. Photo: [Sinsyuan / Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Sanying_Line_Dahan_River_Bridge_20260630.jpg), CC BY-SA 4.0_
 
-Menurut survei _Xin Xinjiang_ pada tahun 2022, total biaya untuk MRT yang sudah beroperasi dan sedang dibangun di seluruh Taiwan melebihi NT$1 triliun. Hingga 20+ jalur sedang dibangun dan dievaluasi, dengan rencana investasi tambahan sebesar NT$1,1 triliun, dengan panjang total sekitar 500 kilometer—setara dengan membangun Taipei MRT tiga kali lebih panjang.
-
-| Skala Investasi yang Mengejutkan                                                 | Realitas Operasional yang Kejam                                                |
-| :------------------------------------------------------------------------------- | :----------------------------------------------------------------------------- |
-| Lebih dari NT$2 triliun (yang sudah beroperasi + sedang dibangun dan dievaluasi) | Hanya Taipei secara keseluruhan yang sedikit untung, bisnis utama masih merugi |
-| 20+ jalur sedang dibangun dan dievaluasi                                         | Kaohsiung rugi NT$750 juta selama dua tahun pandemi                            |
-| MRT bawah tanah dengan volume tinggi sekitar NT$5 miliar per kilometer           | Taoyuan Airport MRT kerugian kumulatif sekitar NT$2 miliar                     |
-
-Dalam visi para walikota, "MRT dan Light Rail" adalah proyek paling populer. Seorang tokoh politik senior mengatakan: "Saat ini di mana-mana mereka berteriak membangun MRT dan Light Rail; itu hanya menambah poin dalam pemilihan suara, tidak akan mengurangi."
-
-Masalahnya: apakah jalur baru ini benar-benar dibutuhkan?
-
-Ambil contoh Light Rail Tanhai di New Taipei. Perkiraan volume saat itu adalah 44.000 orang per hari, tetapi pada tahun 2021, kenyataannya hanya 19.000 orang per hari, kurang dari setengahnya. Alasannya adalah perkembangan populasi kota baru Tanhai yang sangat jauh di bawah ekspektasi: perkiraan saat perencanaan tahun 1992 adalah 300.000 penduduk pada tahun 2014, tetapi area pengembangan menyusut dan diturunkan menjadi 130.000, padahal hanya dihuni sekitar 40.000 orang.
-
-> **⚠️ Peringatan Pakar**
-> Li Yuxin, direktur Pusat Transportasi Rel Universitas Keung, menegaskan bahwa pemerintah daerah sering kali memiliki mentalitas "membangun MRT," menyerahkan laporan kelayakan dan perencanaan komprehensif kepada perusahaan konsultan; konsultan tidak melanggar visi "pemilik proyek" dan akan mencantumkan kondisi yang "layak" meskipun ada situasi yang tidak mungkin, seperti mengembangkan zona industri atau mengurangi tempat parkir. "Tetapi selama proses konstruksi dan operasi transportasi, asumsi-asumsi ini diabaikan, sehingga volume penumpang dianggap sebagai rekayasa."
-
-## Perlawanan Kerajaan Sepeda Motor: Mengapa MRT Tidak Dapat Mengubah Kebiasaan Transportasi?
-
-Ada fenomena yang membingungkan: Taiwan menghabiskan NT$1 triliun untuk membangun MRT, tetapi jumlah mobil dan sepeda motor masih terus bertambah.
-
-Jaringan Taipei MRT sangat padat, tetapi tingkat penggunaan transportasi publik hanya meningkat dari 39,5% pada tahun 2009 menjadi 40,4% pada tahun 2020—hampir tidak ada perubahan. Mantan Menteri Transportasi He Chendan menganalisis: "Bahkan di Taipei Raya, itu hanyalah sebagian warga yang tadinya naik bus yang beralih ke MRT; tingkat penggunaan transportasi publik secara keseluruhan masih berkisar di 40%."
-
-Situasi Kaohsiung lebih parah. Setelah Kaohsiung MRT dibuka, tingkat penggunaan transportasi publik hanya meningkat dari 9,1% pada tahun 2009 menjadi 9,3% pada tahun 2016—masih di bawah rata-rata nasional saat itu sebesar 18%. Pada periode yang sama, jumlah mobil di Kaohsiung meningkat dari 790.000 menjadi 930.000, yaitu penambahan 140.000 unit.
-
-Tingkat penggunaan transportasi publik di Taichung dan Taoyuan juga secara konsisten di bawah rata-rata nasional.
-
-Apa alasannya? Zhong Huiyu, wakil direktur Pusat Transportasi Cerdas dan Inovasi Universitas Feng Chia, menyampaikannya dengan tegas: **"Inilah ketiadaan kebijakan manajemen kendaraan!"**
-
-Dia menunjukkan bahwa setelah Taipei dan Kaohsiung membangun MRT, mereka tidak meluncurkan tindakan manajemen kendaraan yang tepat. MRT menawarkan pilihan baru, tetapi pilihan lama masih terlalu nyaman.
-
-**Hanya membangun MRT tidak dapat mengubah kebiasaan transportasi. Dibutuhkan "wortel + tongkat": MRT adalah wortel, pengendalian kendaraan adalah tongkat.** Taipei pernah memperketat penundaan mobil dan pungutan parkir pinggir jalan, sehingga jumlah mobil memang berkurang, tetapi sebagian besar kota hanya memberikan wortel.
-
-## Takdir yang Merugi: Siapa yang Akan Membayar Tagihan Lebih dari NT$2 Triliun?
-
-Karena bahkan Taipei MRT harus mengandalkan iklan untuk menghasilkan keuntungan, maka MRT di kota-kota lain ditakdirkan untuk merugi; lalu siapa yang akan membayar uang ini?
-
-Jawabannya: seluruh rakyat.
-
-Jika MRT mengalami kerugian melebihi modalnya, pemerintah daerah akan menyuntikkan dana tambahan, sama dengan menanggungnya secara kolektif oleh masyarakat. Terutama Taoyuan Airport MRT, yang melintasi tiga kota—Taipei, New Taipei, dan Taoyuan; jika di masa depan memerlukan penambahan modal, hal itu harus disetujui oleh tiga dewan kota—ini melibatkan permainan politik yang rumit.
-
-Seorang tokoh dari industri MRT menunjukkan: "Ini menyangkut masalah politik. Jika partai mayoritas Dewan Taipei dan New Taipei berbeda dengan partai penguasa di Taoyuan, mereka mungkin enggan menambah modal untuk membantu Taoyuan MRT, dan saat itu Taoyuan MRT akan menghadapi krisis."
-
-Cheng Yongxiang, ketua Departemen Ilmu Manajemen Transportasi Universitas Keung, menyatakan secara blak-blakan: "Masalah mendasar adalah kurangnya manusia": perencanaan transportasi harus memasukkan rencana kota sejak awal; harus ada aktivitas ekonomi di sekitar MRT agar keramaian mencukupi, jika tidak, semua utang akan ditinggalkan untuk generasi mendatang.
-
-**Taiwan sedang bertaruh pada visi kota yang tidak pasti selama 30 tahun ke depan menggunakan pajak masa depan.**
-
-## Kubah Cahaya Pulau Kecil: MRT sebagai Ikon Budaya
-
-Namun, nilai MRT bukan hanya transportasi. Mereka juga menjadi koordinat budaya bagi sebuah kota.
-
-"Kubah Cahaya" di Stasiun Belle Island Kaohsiung, diciptakan oleh seniman Italia Narcissus Quagliata, disebut oleh Perusahaan Kaohsiung MRT sebagai karya seni kaca tunggal terbesar di dunia. Pada tahun 2012, situs web perjalanan Amerika BootsnAll memilih 15 stasiun kereta bawah tanah terindah di dunia, dan Stasiun Belle Island menempati peringkat kedua.
-
-Stasiun Tamsui Taipei adalah simbol wisata liburan; area sekitar Stasiun Zhongshan telah membentuk jalan buku dan ruang seni yang unik. Stasiun-stasiun MRT ini bukan hanya titik transit, tetapi juga simbol identitas kota.
-
-Dari sudut pandang lain, MRT Taiwan adalah studi kasus sukses dari "eksperimen peradaban." Ketertiban hening di dalam gerbong, penekanan pada larangan makan secara total, dan pembangunan budaya tepat waktu—semua ini menjadi etalase "kekuatan lunak Taiwan" di kancah internasional.
-
-> **💡 Perspektif Internasional**
-> Ketika kereta bawah tanah Singapura mengalami kemerosotan, mereka pernah meminta bantuan Taipei MRT; Taipei mengirimkan eksekutif tingkat wakil untuk pergi ke Singapura dan memberikan pengalaman pemeliharaan. Taipei MRT bertransisi dari "mahasiswa" pada tahun 1990-an menjadi "guru" bagi kota-kota lain di tahun 2010-an. Perubahan peran ini menandai kedewasaan Taiwan dalam bidang konstruksi publik.
-
-## Prospek: Jaringan yang Berkembang dan Tantangan Masa Depan
-
-Per 2026, sistem MRT Taiwan terus berkembang:
-
-1. **2026 Saluran Baru Dibuka**: Garis Sanying New Taipei (operasi uji coba mulai 30 Juni)
-2. **Dalam Pembangunan**: Garis Hijau Taoyuan (tahap pertama diperkirakan selesai 2026), Segmen Utara-Selatan Garis Lingkaran Taipei, Garis Wanda New Taipei, Garis Kuning Kaohsiung, Garis Biru Taichung (depo mulai dibangun Juni 2025)
-3. **Dalam Perencanaan**: MRT Keelung, LRT Hsinchu, MRT Tainan
+Tahap berikutnya kemungkinan adalah bagian utara Jalur Hijau Taoyuan yang dibuka lebih awal, mencakup tujuh stasiun dari Distrik Seni Budaya hingga Kengkou. Pemerintah kota menargetkan pengoperasian pada akhir tahun 2026, namun hingga pertengahan Desember belum ada pengumuman tanggal pastinya. [^53] Fase pertama Jalur Wanda Taipei diperkirakan selesai pada akhir tahun 2027, [^47] sementara Biro Proyek MRT Kota Taichung menyatakan pada Juni 2026 bahwa Jalur Biru ditargetkan selesai pada tahun 2034. [^48]
 
 ```tw-map
-MRT tiga metropolitan utara-tengah-selatan, berjalan bersama per jadwal 6 Agustus 2026
-Metropolitan Taipei: Taipei MRT, MRT Bandara, New Taipei MRT | rail | 121.5,25.05,10.6 | 2026-08-06 8 | rsys=trtc,tymc,ntm
-Kaohsiung: MRT dan LRT | rail | 120.3,22.64,11.2 | 2026-08-06 8 | rsys=krtc,klrt
-Taichung: Garis Hijau MRT | rail | 120.65,24.16,11.4 | 2026-08-06 8 | rsys=tmrt
+MRT di tiga kawasan metropolitan Utara, Tengah, dan Selatan berjalan bersamaan sesuai jadwal per 6 Agustus 2026
+Metropolitan Taipei: TRTC, Airport MRT, MRT New Taipei | rail | 121.5,25.05,10.6 | 2026-08-06 8 | rsys=trtc,tymc,ntm
+Kaohsiung: MRT dan Light Rail | rail | 120.3,22.64,11.2 | 2026-08-06 8 | rsys=krtc,klrt
+Taichung: Jalur Hijau MRT | rail | 120.65,24.16,11.4 | 2026-08-06 8 | rsys=tmrt
 Sumber: Mini Taiwan Pulse (Migu); Jadwal TDX Kementerian Perhubungan
 ```
 
-Satu tren menarik adalah: semakin banyak saluran baru yang mengadopsi sistem tanpa awak. Dari sistem VAL Garis Muzha ke operasi otomatis penuh Garis Lingkaran, Taiwan bergerak dari "mengimpor teknologi asing" menuju "kemampuan integrasi mandiri".
+Pada prasasti di luar Stasiun Taiwan Power Building, bagian kedua menyebutkan bahwa Asosiasi Pekerja yang Menderita Penyakit dan Korban Cedera Kerja bersama dengan Komite Aksi Legislasi Pekerja berjuang untuk hak-hak mereka. Pemerintah kota menyediakan subsidi medis dan mengoordinasikan kompensasi dari kontraktor "agar pekerja mendapatkan perawatan yang layak," serta menyatakan bahwa kesehatan dan tenaga yang dikorbankan para pekerja telah "mewujudkan pengoperasian Jalur Xindian." [^2] Prasasti tersebut didirikan pada tahun 1999. Kompensasi bagi delapan pekerja, termasuk Chen Ding-an, baru berhasil disepakati pada tahun 2023. [^7]
 
-Namun tantangan nyata terletak pada: ketika Taiwan memasuki masyarakat super-lansia, bagaimana sistem MRT merespons? Apakah fasilitas aksesibilitas bisa mengejar kebutuhan? Apakah mekanisme penyesuaian tarif wajar? Dan pertanyaan paling fundamental—dalam tren penurunan populasi, berapa lama ridership saluran-saluran ini bisa bertahan?
+**Bacaan Lanjutan**:
 
-> **📝 Catatan Kurator**
-> 30 tahun lalu, Taiwan bahkan tidak memiliki satu kilometer pun MRT. Hari ini, MRT sudah menjadi kartu nama paling meyakinkan peradaban urban Taiwan. Setiap gerbong yang tenang dan tertib, setiap peron yang bersih dan terang, bercerita tentang bagaimana pulau ini belajar "kehidupan publik".
->
-> Harganya adalah lebih dari NT$2 triliun dan beberapa nyawa. Apakah harganya sepadan? Pertanyaan ini tidak memiliki jawaban baku. Tapi setidaknya, kita dengan jujur menghadapi harga itu.
+- [Jalur Wenhu](/id/geography/wenhu-line) — Insiden kebakaran kereta Jalur Wuzhou, evakuasi Mattala, dan kemampuan pemeliharaan mandiri TRTC, semuanya dibahas dalam artikel ini
+- [MRT Taichung](/id/geography/taichung-metro) — Proses lengkap Jalur Hijau mulai dari kegagalan saat uji coba operasional, penghentian layanan, hingga beroperasi secara resmi
+- [Budaya Sepeda Motor di Taiwan](/id/lifestyle/taiwan-scooter-culture) — Proporsi transportasi umum yang rendah selama bertahun-tahun membuat sepeda motor menjadi pemain utama lainnya
+- [Sistem Bus di Taiwan](/id/lifestyle/taiwan-bus-system) — Sebagian penumpang MRT di wilayah Greater Taipei awalnya menggunakan bus, artikel ini membahas sisi transportasi bus
 
-Dari "biaya belajar" NT$1,64 miliar Prancis Matra, ke 4 korban jiwa jatuhnya balok baja Taichung, hingga sistem MRT yang dikenal tepat waktu hari ini—sejarah perkembangan MRT Taiwan adalah teori evolusi urban yang tertulis dengan darah dan uang.
+[^1]: [Mirror Media: Laporan Khusus Pekerja MRT yang Menderita Penyakit Penyelam](https://www.mirrormedia.mg/story/20161028pol002) — Wawancara khusus pada Oktober 2016 dengan pekerja yang sakit seperti Chen Shun-ming, mencatat perubahan metode kerja menjadi metode tekanan udara saat menghadapi rembesan air di Paket 221 pada tahun 1993, jam kerja masuk lubang yang terburu-buru, serta 44 pekerja yang jatuh sakit, dan menemaninya kembali ke Stasiun Taipei Financial Center untuk melihat monumen peringatan.
 
-Ini membuktikan satu hal: sebuah masyarakat bisa belajar dari kesalahan, bisa membangun sistem yang lebih baik dari harga yang pedih. Tapi prasyaratnya, kita harus dengan jujur menghadapi harga-harga itu, bukan melupakan mereka.
+[^2]: [Wikimedia Commons: Foto Monumen Pekerja Penyakit Penyelam Jalur MRT Xindian](https://commons.wikimedia.org/wiki/File:The_cenotaph_of_Taipei_Metro_Xindian_Line_decompression_sickness_workers_20090709.jpg) — Foto permukaan monumen yang diambil pada tahun 2009, di mana seluruh teks prasasti, tanda tangan Kantor Proyek Wilayah Selatan Biro Teknik MRT Pemerintah Kota Taipei, dan tanggal 11 November 1999 dapat dibaca dengan jelas.
 
-## Bacaan Lanjutan
+[^3]: [TVBS: Kronologi 30 Tahun Pengoperasian MRT Taipei](https://news.tvbs.com.tw/life/3161302) — Mencantumkan tanggal pengoperasian setiap jalur satu per satu, termasuk Jalur Wuzhou pada 28 Maret 1996, Jalur Tamsui pada tahun 1997, seluruh Jalur Xindian pada 11 November 1999, serta Jalur Luzhou, Xinzhuang, Xinyi, dan Songshan antara tahun 2010 hingga 2014. [Perusahaan MRT Taipei: Kronologi](https://www.metro.taipei/cp.aspx?n=b27e7bc8cbbcda61) mencatat tanggal pengoperasian bertahap untuk Jalur Zhonghe dan Jalur Xindian, serta ruas jalur Banqiao dan Nangang yang beroperasi pada akhir tahun 1999.
 
-- [Budaya Sepeda Motor Taiwan](/id/lifestyle/taiwan-scooter-culture) — Bagaimana pesaing terbesar MRT membentuk kehidupan kota
+[^4]: [Mirror Media: Mengapa Pekerja MRT Bisa Terkena Penyakit Penyelam Padahal Tidak Menyelam](https://www.mirrormedia.mg/story/20161027pol001) — Menjelaskan prinsip nitrogen yang larut ke dalam tubuh di bawah tekanan tinggi dan membentuk gelembung akibat dekompresi yang terlalu cepat, serta mencatat total 44 orang yang sakit di Jalur Xindian dan Jalur Ban-Nan.
 
-## Referensi
+[^5]: [Sanli News: 45 Pekerja MRT Menderita Penyakit Penyelam](https://www.setn.com/news/213327) — Laporan Januari 2017, menyebutkan nama pekerja Luo Yi-xiang, Li Shi-xian, dan Xu Sheng-qing yang mendeskripsikan kurangnya waktu dekompresi dan rasa sakit mereka; jumlah penderita yang dicatat dalam laporan adalah 45 orang.
 
-- [Laporan Tahunan Taipei MRT (2024)](https://www.metro.taipei/)
-- [Statistik Operasi Kaohsiung MRT](https://corp.krtc.com.tw/)
-- [Situs Pencarian Statistik Kementerian Transportasi: Volume Penumpang Bulanan Sistem MRT Publik](https://stat.motc.gov.tw/)
-- [Kecelakaan Jatuhnya Balok Baja Jalur Hijau Taichung - Wikipedia](https://zh.wikipedia.org/zh-tw/臺中捷運綠線鋼梁墜落事故)
-- [Penundaan Lebih dari 5 Menit Setelah 13,92 Juta Kilometer Dijalani - Situs Ulasan Kritis](https://www.thenewslens.com/article/193682)
-- [MRT Lubang Uang 1》Seluruh Taiwan Gila MRT, Menginvestasikan Lebih dari NT$2 Triliun untuk Membangun Tumpukan yang Merugi? - Xin Xinjiang](https://new7.storm.mg/article/4499383)
-- [Jalur Muzha MRT Menang Gugatan Matra, Kota Taipei Harus Membayar NT$1,64 Miliar - Grand Keturunan](https://www.epochtimes.com/b5/5/7/23/n995027.htm)
-- [Bagaimana Taipei MRT Menjadi "MRT Rakitan"? - Sosiologi Gang Kecil](https://twstreetcorner.org/)
-- [DPR: Rencana Pemindahan Aset Mesin dan Listrik Kaohsiung MRT](https://www.ly.gov.tw/Pages/Detail.aspx?nodeid=10077&pid=139625)
-- [Peraturan Larangan Makan di Sistem MRT Publik Taipei - Taiwan Power Company](https://www.metro.taipei/News_Content.aspx?n=566DA580861CEE77&sms=87415A8B9CE81B16&s=CBB430D2363C29FC)
-- [30 Tahun Operasi Taipei MRT: Kebakaran, Penarikan Teknisi Matra - TVBS](https://news.tvbs.com.tw/life/3161302)
-- [Insiden Kebakaran Kendaraan, Ban Meledak karena Benda Asing! Nasib Jalur Muzha Taichung Sebelum Dibuka - United Daily News Times](https://time.udn.com/udntime/story/122833/7899496)
-- [Tonggak Sejarah Volume Penumpang Taipei MRT dari Tahun ke Tahun - TVBS](https://news.tvbs.com.tw/life/1094779)
-- [Putusan Tingkat Pertama Kasus Jatuhnya Balok Baja Zhongjie - Cingo News Network](https://news.pts.org.tw/article/404511)
-- [Stasiun Belle Island - Wikipedia](https://zh.wikipedia.org/zh-tw/%E7%BE%8E%E9%BA%97%E5%B3%B6%E7%AB%99)
-- [Jalur San-ing New Taipei - Wikipedia](https://zh.wikipedia.org/zh-tw/%E6%96%B0%E5%8C%97%E6%8D%B7%E9%81%8B%E4%B8%89%E9%B6%AF%E7%B7%9A)
-- [Jalur Biru Taichung - Wikipedia](https://zh.wikipedia.org/zh-tw/%E8%87%BA%E4%B8%AD%E6%8D%B7%E9%81%8B%E8%97%8D%E7%B7%9A)
+[^6]: [Liberty Times: 8 Pekerja Jalur MRT Xindian Menggugat Penyakit Penyelam, Putusan Diubah Menjadi Vendor Wajib Memberikan Ganti Rugi](https://news.ltn.com.tw/news/society/breakingnews/4254103) — Laporan tanggal 28 Maret 2023 mengenai putusan pengadilan tinggi, merangkum dua kali kesepakatan pada tahun 1997 dan 1998 serta alasan putusan ganti rugi sebesar NT$350.000 pada tingkat banding.
+
+[^7]: [PTS News: 8 Pekerja MRT Taipei Menderita Penyakit Penyelam Mendapat Masing-masing NT$500.000 Melalui Mediasi](https://news.pts.org.tw/article/671717) — Laporan tanggal 15 Desember 2023 mengenai hasil mediasi Mahkamah Agung, memuat percakapan pekerja Chen Ding-an, Li Shi-xian, dan mediator Wang Cong-ming.
+
+[^8]: [Administrasi Keselamatan dan Kesehatan Kerja Kementerian Tenaga Kerja: Kasus Ganti Rugi 8 Pekerja yang Menderita Penyakit Penyelam pada Proyek MRT Taipei](https://www.osha.gov.tw/48110/48417/48423/161734/post) — Siaran pers tanggal 3 Januari 2024, menjelaskan pengajuan penilaian ahli oleh delapan orang pada tahun 2019 dan 2021, penerimaan pendapat ahli oleh pengadilan, serta persetujuan Perusahaan Xinya untuk membayar ganti rugi sebesar NT$500.000 per orang.
+
+[^9]: [Biro Perbendaharaan Pemerintah Kota Taipei: Buletin Statistik Kota No. 60](https://www-ws.gov.taipei/001/Upload/367/relfile/46908/7951021/f5bf9249-b76f-4aea-805f-0ddb4d8391d7.pdf) — Statistik resmi bulan Juni 2000, mencatat penetapan jaringan jalan awal dan tahun pendirian Biro MRT, jarak tempuh, jumlah stasiun, anggaran NT$441,7 miliar, rasio pembagian antara pemerintah pusat dan daerah, serta volume penumpang pada saat itu.
+
+[^10]: [ETtoday mengutip Liberty Times: Mattala Menang dalam Gugatan Jalur MRT Wuzhou, Kota Taipei Harus Membayar NT$1,64 Miliar](https://www.epochtimes.com/b5/5/7/23/n995027.htm) — Laporan Juli 2005, menjelaskan penandatanganan kontrak pada tahun 1988, keterlambatan pekerjaan sipil, keputusan arbitrase pada tahun 1993, serta estimasi total ganti rugi setelah ditambah bunga.
+
+[^11]: [Biro Perbendaharaan Pemerintah Kota Taipei: Laporan Statistik Kota No. 1374](https://www-ws.gov.taipei/001/Upload/367/relfile/46908/9572775/b4fa5fb9-57f2-43f2-89ea-e5384a06de83.pdf) — Diterbitkan pada 6 Mei 2026, mencantumkan jumlah penumpang dan pendapatan operasional MRT Taipei dari tahun 2021 hingga 2025, dengan rata-rata harian 2,102 juta orang pada tahun 2025.
+
+[^12]: [TVBS: Pertama Kalinya 'Pegangan Tangan Memberi Hadiah' di Gerbong MRT Taipei](https://news.tvbs.com.tw/life/3208192) — Laporan tanggal 19 Mei 2026 mengenai kontroversi iklan di dalam gerbong, mengutip statistik MRT Taipei untuk menjelaskan kerugian bisnis transportasi utama dan jumlah suntikan dana dari bisnis tambahan pada tahun 2025.
+
+[^13]: [The New News: Demam MRT di Seluruh Taiwan, Mengapa Investasi Lebih dari NT$2 Triliun Menghasilkan Banyak Proyek yang Merugi](https://new7.storm.mg/article/4499383) — Laporan investigasi September 2022, mewawancarai General Manager MRT Taipei Huang Qing-xin, mantan Menteri Transportasi He Chen-dan, Li Yu-xin dari NCU, dan lainnya, menyediakan data pendapatan dan pengeluaran serta pendapatan iklan MRT Taipei tahun 2019.
+
+[^14]: [Siaran Pers Perusahaan MRT Taipei: MRT Tidak Akan Menyesuaikan Harga Tiket](https://www.metro.taipei/News_Content.aspx?n=30CCEFD2A45592BF&sms=72544237BBE4C5F6&s=829A7697640A6CD2) — Diterbitkan pada 29 November 2024, menjelaskan keputusan dewan direksi untuk tidak menaikkan harga tiket dan menyesuaikan diskon pelanggan tetap, serta mencantumkan kenaikan harga barang, kenaikan gaji, dan beban dana penggantian.
+
+[^15]: [Siaran Pers Perusahaan MRT Taipei: Kerugian Bisnis Utama MRT Taipei Januari hingga April Tahun Ini Mencapai NT$259 Juta](https://www.metro.taipei/News_Content.aspx?n=30CCEFD2A45592BF&sms=72544237BBE4C5F6&s=6659A558D2DFDB93) — Diterbitkan pada 6 Juni 2025, mengungkapkan perubahan biaya listrik dari tahun 2021 hingga 2024, jumlah kumulatif penundaan pembayaran sewa, dan saldo yang masih harus dilunasi.
+
+[^16]: [Liberty Times: NT$1 triliun untuk membangun 5 jalur dan 117 stasiun MRT Taipei, bisnis transportasi utama masih merugi selama 20 tahun](https://news.ltn.com.tw/news/politics/breakingnews/2113994) — Laporan Juni 2017, Ketua Dewan Direksi MRT Taipei Dong Rui-bin menjelaskan bahwa dana restrukturisasi digunakan untuk penggantian kendaraan dan peralatan mekanik/elektrikal lama, serta mencapai keuntungan melalui iklan dan sewa area pertokoan.
+
+[^17]: [Kementerian Perhubungan: Almanak Transportasi Tahun 113, Gambaran Operasional Sistem MRT Wilayah Metropolitan Taipei](https://www.motc.gov.tw/ch/app/yearbook/doc?id=21&year=113&module=directory&detailNo=2&serno=13773&type=s) — Almanak resmi yang mencatat keandalan sistem MRT Taipei tahun 2024, jumlah keterlambatan di atas lima menit, jarak tempuh operasional, dan volume penumpang harian rata-rata.
+
+[^18]: [PTS News: Peringatan 30 Tahun Operasional Jalur Wuzhou MRT Pertama di Seluruh Negeri](https://news.pts.org.tw/article/801094) — Laporan 28 Maret 2026, Kepala Divisi Perencanaan Bisnis MRT Taipei Hu Zheng-lun membahas tentang harga tiket yang tidak disesuaikan dan kerugian bisnis utama, serta mendiskusikan biaya listrik dan biaya personel.
+
+[^19]: [Sing Tao: Control Yuan Menyetujui Kasus Koreksi MRT Kaohsiung](https://newtalk.tw/news/view/2011-06-14/15193) — Laporan 14 Juni 2011, merangkum isi koreksi dari Control Yuan terkait perubahan metode menjadi BOT, estimasi volume penumpang dan tingkat swasembada yang terlalu tinggi, serta pelonggaran penggunaan tenaga kerja asing.
+
+[^20]: [Legislatif Yuan: Revisi Kontrak Rencana Percepatan Pengalihan Aset Mekanik dan Elektrikal MRT Kaohsiung](https://www.ly.gov.tw/Pages/Detail.aspx?nodeid=10077&pid=139625) — Studi khusus Legislatif Yuan yang merinci pembagian biaya proyek total antara pemerintah dan swasta, nilai bersih MRT Kaohsiung, kerugian bulanan, proses revisi kontrak, dan jumlah beban yang ditanggung pemerintah kota.
+
+[^21]: [Taipei Times: Laporan Halaman Depan 23 Agustus 2005](https://www.taipeitimes.com/News/front/archives/2005/08/23/2003268802) — Laporan bahasa Inggris mengenai kronologi protes asrama Gangshan, mendeskripsikan skala asrama, larangan alkohol dan ponsel serta sistem token, serta tanggapan dari perusahaan Huapan.
+
+[^22]: [Taiwan International Association for Labor Rights mengutip China Post: Thai laborers riot in Kaohsiung](https://tiwa.org.tw/%E6%96%B0%E8%81%9E-thai-laborers-riot-in-kaohsiung/) — Laporan bahasa Inggris 23 Agustus 2005, mencatat 16 tuntutan yang diajukan pekerja, keluhan upah lembur, dan hasil negosiasi.
+
+[^23]: [Kementerian Tenaga Kerja: Siaran Pers 5 September 2005](https://www.mol.gov.tw/1607/1632/1640/14123/post) — Penjelasan dari Komite Tenaga Kerja saat itu mengenai pemeriksaan terhadap MRT Kaohsiung dan Huapan, serta mencatat alasan Pemerintah Kota Kaohsiung menjatuhkan denda sebesar NT$300.000 pada 29 Agustus.
+
+[^24]: [Commercial Times: Rata-rata Penumpang Harian MRT Kaohsiung Lampaui 195.000 Orang pada 2025, Mencetak Rekor Baru](https://www.ctee.com.tw/news/20260101700545-431401) — Laporan 1 Januari 2026, mengutip statistik perusahaan MRT Kaohsiung untuk membandingkan volume penumpang harian tahun 2025 dengan tahun 2019 serta menjelaskan alasan pertumbuhannya.
+
+[^25]: [CNA: Kota Kaohsiung Menyelesaikan Evaluasi Tahunan Transportasi Rel, MRT Pertama Kali Berubah dari Rugi Menjadi Untung Pasca-Pandemi](https://www.cna.com.tw/news/aloc/202506270258.aspx) — Laporan 27 Juni 2025, mencatat surplus MRT Kaohsiung sekitar NT$70 juta, serta pernyataan Biro Transportasi mengenai tingkat penggunaan transportasi umum yang menembus 10%.
+
+[^26]: [Da Yi Tao: Volume Penumpang Tahunan Light Rail Kaohsiung Tahun 2025 Melampaui 13,33 Juta, Mencetak Rekor Baru Lagi](https://www.epochtimes.com/b5/26/2/13/n14697510.htm) — Laporan 13 Februari 2026, membandingkan rata-rata volume penumpang harian sebelum dan sesudah penyelesaian jalur Chengyuan, serta mengutip pernyataan Biro MRT mengenai kepadatan pada jam sibuk.
+
+[^27]: [Pengumuman Perusahaan MRT Taoyuan: Penjelasan Keuangan Perusahaan dan Kebijakan Harga Tiket](https://www.tymetro.com.tw/tymetro-new/tw/_pages/news/show-1673-6.html) — Pengumuman 5 Oktober 2022, merinci kerugian sebelum operasional, surplus dari tahun 2017 hingga 2019, dan akumulasi kerugian pasca-pandemi.
+
+[^28]: [Juwen Tianxia: MRT Taoyuan Berubah dari Rugi Menjadi Untung, Volume Penumpang Mencetak Rekor Baru](https://www.bigmedia.com.tw/article/1795572005175) — Laporan 25 November 2026, mengutip pernyataan Walikota Taoyuan Chang Shan-cheng dan pemerintah kota, serta mencantumkan surplus tahun 2023 hingga 2026, pelunasan pinjaman, dan perubahan nilai bersih.
+
+[^29]: [CTS News: Akumulasi Kerugian MRT Taoyuan Mencapai NT$3,2 Miliar, Diskon Tiket NT$10 di Seluruh Jalur Dibatalkan](https://news.cts.com.tw/cts/life/202410/202410162389648.html) — Laporan 16 Oktober 2024, menjelaskan kapan diskon sepuluh dolar yang dimulai sejak Oktober 2018 akan dibatalkan, alasannya, dan estimasi pengurangan beban biaya.
+
+[^30]: [Liberty Times: MRT Taichung Rugi NT$40 untuk Setiap 1 Penumpang](https://news.ltn.com.tw/news/Taichung/breakingnews/5593789) — Laporan 2 Oktober 2026 mengenai interpelasi Anggota Dewan Kota Chen Yu-rong, mengutip pendapatan dan pengeluaran serta volume penumpang dalam rencana bisnis MRT Taichung tahun depan, disertai tanggapan dari Kepala Biro Transportasi dan perusahaan MRT Taichung.
+
+[^31]: [Liberty Times: Tahun depan kemungkinan akan kehilangan seluruh modal, Taichung Metro akan mengajukan kebijakan keuangan untuk memperjuangkan subsidi harga tiket](https://news.ltn.com.tw/news/Taichung/breakingnews/5531094) — Laporan tanggal 6 Agustus 2026, Ketua Dewan Direksi Yan Bang-jie menjelaskan rencana penambahan modal selama tiga tahun, jumlah modal, dan perencanaan subsidi untuk tahun 2028.
+
+[^32]: [Legislatif: Volume penumpang LRT belum mencapai target](https://www.ly.gov.tw/Pages/Detail.aspx?nodeid=56070&pid=253053) — Laporan evaluasi anggaran Legislatif yang mencantumkan target volume penumpang harian dan volume penumpang harian aktual untuk LRT Kaohsiung, Danhai, dan Ankeng dari tahun ke tahun, dengan data hingga Maret 2025.
+
+[^33]: [Kantor Audit Kota Baru New Taipei: Laporan Audit Penutupan Tahun Fiskal 114 Kota Baru New Taipei](https://www.bas.ntpc.gov.tw/uploaddowndoc?file=bas11%2F202608041538150.pdf&filedisplay=114%E5%B9%B4%E5%BA%A6%E6%96%B0%E5%8C%97%E5%B8%82%E7%B8%BD%E6%B1%BA%E7%AE%97%E6%9A%A8%E9%99%84%E5%B1%AC%E5%96%AE%E4%BD%8D%E6%B1%BA%E7%AE%97%E5%8F%8A%E7%B6%9C%E8%A8%88%E8%A1%A8%E5%AF%A9%E6%A0%B8%E5%A0%B1%E5%91%8A.pdf&flag=doc) — Laporan audit yang diterbitkan pada tahun 2026, mencatat tingkat realisasi pendapatan kumulatif sebesar 24,86% untuk proyek pembangunan rel Kota Baru New Taipei dan alasan mengapa pengembangannya tidak sesuai harapan.
+
+[^34]: [ETtoday: Kasus runtuhnya balok baja MRT Taichung yang menewaskan 4 orang, 8 orang dinyatakan bersalah](https://www.ettoday.net/news/20180828/1245729.htm) — Laporan tanggal 28 Agustus 2018, mencatat kategori identitas korban jiwa dan luka-luka, peraturan mengenai kewajiban penutupan jalur konstruksi pada malam hari, hukuman masing-masing terdakwa, dan kemungkinan untuk mengajukan banding.
+
+[^35]: [China Times: Runtuhnya balok baja Taichung Metro menewaskan 4 orang, 8 pejabat pemerintah dan pengusaha dijatuhi hukuman](https://www.chinatimes.com/realtimenews/20180828002265-260402) — Laporan tanggal 28 Agustus 2018, merangkum keputusan pengadilan mengenai penyangga, perubahan pekerjaan dari malam ke siang hari, tindakan yang terburu-buru, serta jumlah kompensasi perdamaian.
+
+[^36]: [Portal Keamanan Lalu Lintas 168 Kementerian Perhubungan: Respons Pemerintah Kota Taichung terhadap putusan pengadilan tingkat pertama kasus jatuhnya balok baja kotak MRT Jalur Hijau Taichung](https://168.motc.gov.tw/theme/news/post/1906121103928) — Siaran pers Pemerintah Kota Taichung tanggal 28 Agustus 2018, merangkum penyebab langsung runtuhnya balok baja kotak berdasarkan dakwaan dan putusan pengadilan, serta mencatat jenis pelanggaran dan rentang hukuman.
+
+[^37]: [TVBS: Insiden runtuhnya balok baja kotak Taichung Metro, hakim menjatuhkan hukuman bersalah kepada 8 orang](https://news.tvbs.com.tw/local/981946) — Laporan tanggal 28 Agustus 2018, mencatat ketidakpuasan istri dari vendor derek yang menjadi korban jiwa serta hukuman terberat.
+
+[^38]: [PTS News: Lengan derek jatuh menyebabkan kecelakaan Taichung Metro, proyek pembangunan Xingfu Fa membongkar tower crane](https://news.pts.org.tw/article/651199) — Laporan Agustus 2023 mengenai operasi pembongkaran tower crane, meninjau kembali kecelakaan pada 10 Mei, halaman tersebut mencantumkan dua statistik korban: satu tewas sepuluh luka-luka dan satu tewas tiga belas luka-luka.
+
+[^39]: [ICRT: Pekerja Kecelakaan Crane MRT Taichung Menerima Hukuman Penangguhan](https://www.icrt.com.tw/info_details.php?mlevel1=6&mlevel2=12&news_id=278316) — Laporan bahasa Inggris tanggal 25 Februari 2025, menjelaskan kronologi kereta menabrak lengan derek, masa hukuman dan penangguhan hukuman bagi dua pekerja, serta kemungkinan untuk mengajukan banding.
+
+[^40]: [Biro Statistik Kementerian Perhubungan: Ringkasan Analisis Survei Kondisi Penggunaan Kendaraan Harian Masyarakat Tahun 113](https://www.motc.gov.tw/ch/app/data/doc?id=56&module=survey&detailNo=1389089679046873088&serno=202506190000&type=s) — Diterbitkan pada Juni 2025, Tabel 3 mencantumkan pangsa pasar transportasi umum dari jumlah penggunaan kendaraan di seluruh negeri dan berbagai kota dari tahun 2009 hingga 2024.
+
+[^41]: [CNA: Pemulihan pasca-pandemi dan dorongan TPASS, pangsa pasar transportasi umum naik 0,9 poin persentase](https://www.cna.com.tw/news/ahel/202506200237.aspx) — Laporan tanggal 20 Juni 2025, Direktur Biro Statistik Kementerian Perhubungan Chen Hui-yin menjelaskan kenaikan proporsi transportasi umum dan rekor tertinggi proporsi kendaraan penumpang kecil.
+
+[^42]: [Mirror Media: Berapa lama TPASS dapat bertahan?](https://www.mirrormedia.mg/story/20260112edi008) — Laporan tanggal 11 Januari 2026, menjelaskan anggaran tahunan tiket bulanan wilayah Keelung-Taipei-New Taipei-Taoyuan, proporsi subsidi pemerintah pusat, dan jangka waktu yang dapat dicakup oleh dana yang ada di Kota Taipei.
+
+[^43]: [Commercial Times: Penundaan Jalur Biru Taichung Metro, total anggaran direncanakan bertambah hampir NT$100 miliar](https://www.ctee.com.tw/news/20261218700121-439901) — Laporan tanggal 18 Desember 2026, mencatat rencana revisi yang dilaporkan oleh Pemerintah Kota Taichung pada 1 Desember, peningkatan anggaran, jumlah bulan penundaan, waktu peninjauan perencanaan komprehensif, dan penjelasan dari Wakil Menteri Perhubungan Wu Sheng-yuan.
+
+[^44]: [Liberty Times: Beban dana pusat untuk Jalur Biru Taichung Metro meningkat NT$22,28 miliar](https://news.ltn.com.tw/news/life/breakingnews/4568169) — Laporan tanggal 31 Januari 2024 mengenai persetujuan perencanaan komprehensif Jalur Biru, membandingkan NT$98,149 miliar dari studi kelayakan dengan NT$161,514 miliar yang telah disetujui.
+
+[^45]: [Biro Teknik MRT Pemerintah Kota Kaohsiung: Penjelasan Perencanaan Jalur Perkotaan (Jalur Kuning)](https://mtbu.kcg.gov.tw/KaohsiungMetro/ApprovedRoutes/yellow/yellow02.html) — Halaman rute resmi, mencantumkan tanggal persetujuan perencanaan komprehensif tahun 2022 dan rencana revisi tanggal 21 Oktober 2025 serta total biaya konstruksi.
+
+[^46]: [PChome News: Kemajuan MRT Jalur Hijau Taoyuan Terhambat, Anggaran Diusulkan Bertambah NT$23,352 Juta](https://news.pchome.com.tw/society/tyenews/20260809/index-78624669504213343002.html) — Laporan tertanggal 9 Agustus 2026, mengutip laporan Kantor Audit Kota Taoyuan yang menjelaskan revisi anggaran, penyebab penundaan, dan kemajuan klarifikasi yang dikembalikan oleh Biro Perkeretaapian.
+
+[^47]: [Liberty Times: Rencana Revisi Tahap 1 Jalur Wandan Akhirnya Dicairkan Setelah Menunggu 2 Tahun](https://news.ltn.com.tw/news/Taipei/breakingnews/5257413) — Laporan tertanggal 25 November 2025, mencatat penyesuaian anggaran tahap pertama dari NT$74,178 juta menjadi NT$84,801 juta, serta ekspektasi penyelesaian pada akhir tahun 2027.
+
+[^48]: [CNA: MRT Jalur Biru Taichung Memerlukan Tambahan Anggaran Seratus Miliar](https://www.cna.com.tw/news/aloc/202606070142.aspx) — Laporan tertanggal 7 Juni 2026, menyandingkan kritik dari fraksi Partai Progresif Demokratik di Dewan Kota dengan penjelasan Biro Teknik MRT mengenai upah, pekerja migran, tim bor terowongan (TBM), dan target penyelesaian.
+
+[^49]: [Legislatif: Menggunakan Tinggi Rendahnya Tingkat Pembiayaan Mandiri sebagai Prioritas Persetujuan Proyek Dapat Menimbulkan Risiko Moral](https://www.ly.gov.tw/Pages/Detail.aspx?nodeid=10071&pid=139504) — Laporan penelitian Pusat Anggaran Legislatif tertanggal Agustus 2015, menganalisis insentif bagi pemerintah daerah untuk melebih-lebihkan sumber pendapatan mandiri di bawah sistem nilai tambah lintas wilayah.
+
+[^50]: [Biro Teknik MRT Pemerintah Kota New Taipei: Penjelasan Rute Jalur Sanying](https://www.dorts.ntpc.gov.tw/about/route/1MJjdJr7dAv6) — Halaman rute resmi, mencatat panjang 14,29 km, 12 stasiun, dimulainya konstruksi utama pada tahun 2016, pengoperasian pada 30 Juni 2026, dan revisi anggaran.
+
+[^51]: [TTV mengutip CNA: MRT Jalur Sanying Mulai Memberlakukan Tarif pada Bulan September](https://news.cts.com.tw/cna/local/202609/202609013073805.html) — Laporan tertanggal 1 September 2026, Perusahaan MRT New Taipei mengumumkan akumulasi volume penumpang selama uji coba operasional, lima stasiun terbesar, dan harga tiket.
+
+[^52]: [TTV News: Stasiun Guangci/Fengtian Gong Resmi Beroperasi](https://news.cts.com.tw/cts/general/202608/202608303073104.html) — Laporan tertanggal 30 Agustus 2026, mencatat situasi pada hari pembukaan stasiun baru di bagian perluasan timur Jalur Tamsui-Xinyi.
+
+[^53]: [The Reporter: MRT Terbaru di Taiwan Akan Segera Beroperasi](https://www.storm.mg/lifestyle/11190297) — Laporan tertanggal 17 Desember 2026, merangkum tujuh stasiun di bagian utara Jalur Hijau Taoyuan, target pengoperasian secara bertahap, dan mencatat bahwa tanggal operasional resmi belum diumumkan.
+
+[^54]: [Mirror Media: Apa yang Sebenarnya Diperjuangkan oleh Korban Kecelakaan Kerja MRT?](https://www.mirrormedia.mg/story/20161103pol006) — Laporan tertanggal November 2016, mencatat sekitar 25 pekerja Jalur Xindian antara tahun 1997 hingga 1999 menerima uang damai sebesar NT$700.000, 7 pekerja Jalur Banqiao menerima NT$1 juta, dan pada tahun 2016 masih ada 6 orang yang belum mendapatkan kompensasi.
+
+[^55]: [NOWnews: Penundaan Persetujuan MRT Jalur Biru Taichung, Cheng Wen-tsan Menanggapi](https://www.nownews.com/news/6356701) — Laporan tertanggal 31 Januari 2024, mencatat bahwa Eksekutif menyetujui laporan studi kelayakan Jalur Biru pada 3 Oktober 2018 dengan total anggaran NT$98,149 miliar.
+
+[^56]: [United Daily News: MRT Jalur Sanying Beroperasi pada 30 Juni, Gratis Selama 2 Bulan](https://udn.com/news/story/7323/9591381) — Laporan tertanggal 27 Juni 2026, menjelaskan bahwa pengguna kartu elektronik dapat naik secara gratis mulai dari hari pembukaan hingga 31 Agustus.
