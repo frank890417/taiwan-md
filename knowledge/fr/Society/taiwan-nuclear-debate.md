@@ -57,10 +57,11 @@ rationale:
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Society/台灣與核能的討論.md'
-sourceCommitSha: 'eb64cdb81f'
-sourceContentHash: 'sha256:147407ceb406fcdd'
-sourceBodyHash: 'sha256:7222edec6e1ea830'
-translatedAt: '2026-12-23T20:09:32.296549+00:00'
+sourceCommitSha: '129f9fe0f7'
+sourceContentHash: 'sha256:00cc010ae34e4cce'
+sourceBodyHash: 'sha256:81aa71e47509ba41'
+translatedAt: '2027-01-01T23:22:51.845950+00:00'
+patchedBy: 'ollama:gemma4:26b'
 ---
 
 Le 28 avril 2026, l'Autorité de sécurité nucléaire (ANS) s'est rendue pour la première fois au bureau du bourgmestre de Hengchun pour tenir une réunion d'information concernant le renouvellement de la licence de la centrale de Nuclear III. Lors de la séance de questions-réponses, Jiang Kuo-liang, président honoraire de l'Association pour le développement de la culture, de l'éducation et des zones rurales de Qiongyuan, a posé une question cruciale sur un seul bulletin de vote : pourquoi vouloir relancer la centrale alors que le référendum de l'année précédente sur la remise en service de Nuclear III n'avait pas atteint le seuil requis ? « Et la relance ne nécessite-t-elle pas une étude d'impact environnemental ? » Face à l'argument du référendum échoué, le vice-général manager de Taipower, Hsu Yung-hui, a répondu : « Un plan de remise en service n'est qu'un projet ». Il a comparé Nuclear III à un athlète déjà retraité, dont il s'agirait simplement de vérifier aujourd'hui l'aptitude à revenir sur le terrain. [^1]
@@ -229,24 +230,24 @@ Le 11 décembre, la Plateforme nationale d'action contre le nucléaire a exigé 
 
 Ce projet est toujours au Parlement ; le système de suivi des propositions indique, au 23 décembre, que l'état d'avancement est « inscrit à l'ordre du jour de la session plénière », sans aucune trace de transmission en commission pour examen. [^83] La version du groupe parlementaire du KMT propose de remplacer « foyer sans nucléaire » par « foyer zéro carbone », tandis que celle du TPP propose de promouvoir le développement de l'électricité bas carbone ; aucune des deux versions ne contient les trois conditions de relance. [^84][^85] Avant la publication après troisième lecture, le texte de l'article 23 reste identique à celui du jour du vote. Aucune des trois versions n'apporte non plus de réponse à l'autre question posée par les résidents de Hengchun : où les déchets nucléaires seront-ils finalement entreposés ?
 
-## Les 3 785 assemblages dans le bassin de combustible
+## Les 3 785 assemblages dans les piscines de combustible
 
-Le plan de redémarrage de Taipower indique que le bassin de combustible usé de l'unité 1 de la centrale nucléaire de Nuclear III contient 1 879 assemblages, et celui de l'unité 2 en contient 1 906. La capacité de conception de chaque bassin est de 2 160 assemblages ; les deux bassins « conservent un espace suffisant pour stocker les assemblages de combustible nucléaire usé produits lors de deux cycles complets avant la mise en service d'installations de stockage à sec ». Le site ne dispose pas encore d'installations de stockage à sec, le plan prévoyant de « planifier la construction d'installations de stockage à sec pour le combustible nucléaire usé au sein de la centrale de Nuclear III » afin d'y transférer le combustible usé qui a refroidi pendant de nombreuses années dans les bassins. [^21]
+Le plan de redémarrage de Taipower indique que la piscine de combustible usé de l'unité 1 de Nuclear III contient 1 879 assemblages, et celle de l'unité 2 en contient 1 906. La capacité de conception de chaque piscine est de 2 160 assemblages ; les deux piscines « conservent un espace suffisant pour stocker les assemblages de combustible nucléaire usé produits lors de deux cycles complets avant la mise en service d'installations de stockage à sec ». Le site ne dispose pas encore d'installations de stockage à sec ; le plan prévoit de « planifier la construction d'installations de stockage à sec pour le combustible nucléaire usé au sein de la centrale de Nuclear III » afin d'y transférer le combustible usé qui a refroidi pendant de nombreuses années dans les piscines. [^21]
 
-Lors de la réunion d'information d'avril, Lung Chang-wei a demandé à Taipower : « Si la centrale de Nuclear III continue de fonctionner, comment les déchets nucléaires seront-ils traités ? Resteront-ils indéfiniment à Hengchun ? » [^1] Le plan mentionne le stockage sur site. Quant au choix de l'emplacement du site de stockage final, le ministère de l'Économie a déclaré en janvier que la réglementation relative à la sélection des sites pour les déchets de haute activité n'avait pas encore de version concrète. [^41]
+Lors de la réunion d'information d'avril, Lung Chang-wei a demandé à Taipower : « Si la centrale de Nuclear III continue de fonctionner, comment les déchets nucléaires seront-ils traités ? Resteront-ils indéfiniment à Hengchun ? » [^1] Le plan mentionne le stockage sur site. Quant au choix de l'emplacement final du centre de stockage, le ministère de l'Économie a déclaré en janvier que la réglementation sur la sélection des sites pour les déchets de haute activité n'en est pas encore à une version concrète. [^41]
 
-![La plage de Nanwan à Hengchun, Pingtung, est bondée de baigneurs ; au pied des montagnes au loin se trouvent les deux bâtiments gris à dôme de la centrale de Nuclear III et des éoliennes](/article-images/society/maanshan-nuclear-plant-nan-wan-2006.webp)
+![La plage de Nanwan à Hengchun, Pingtung, est bondée de baigneurs ; au loin, au pied des montagnes, se trouvent les deux dômes gris de la centrale de Nuclear III et des éoliennes](/article-images/society/maanshan-nuclear-plant-nan-wan-2006.webp)
 _Nanwan, Hengchun, Pingtung : derrière la foule de baigneurs se trouvent les deux dômes de la centrale de Nuclear III. Photo : M. Weitzel, 2006, CC BY-SA 3.0 via Wikimedia Commons._
 
-Lors de cette même réunion d'information, Hsu Yung-hui a déclaré qu'une centrale nucléaire ne pouvait atteindre une sécurité de 100 % et s'est engagé à ce que Taipower explique à la société civile quel est le « risque résiduel » de Nuclear III une fois que tous les contrôles de sécurité autonomes auront été achevés. [^1] Une fois cette explication publiée, les aspects relatifs à la sécurité pourront être pris en charge par les procédures d'examen de l'Autorité de sécurité nucléaire (ANS). Quant à savoir si la société acceptera ces risques résiduels, quelle mesure utiliser, qui doit mesurer et quel seuil sera considéré comme acceptable, le projet n° 22 a fait l'objet d'un vote ; bien que les trois principes aient été intégrés au projet de loi, des réponses restent nécessaires.
+Lors de cette même réunion d'information, Hsu Yung-hui a déclaré qu'une centrale nucléaire ne pouvait atteindre une sécurité de 100 % et s'est engagé à ce que Taipower explique à la société civile le niveau de « risque résiduel » de Nuclear III une fois que toutes les inspections de sécurité autonomes seront terminées. [^1] Une fois cette explication publiée, les aspects liés à la sécurité pourront faire l'objet des procédures d'examen de l'Autorité de sécurité nucléaire (ANS). Si la société accepte ces risques résiduels, quelle mesure sera utilisée, par qui, et quel seuil sera considéré comme acceptable : le projet n° 22 a fait l'objet d'un vote, les trois principes ont été intégrés au projet de loi, mais des réponses restent nécessaires.
 
 **Lectures complémentaires :**
 
-- [Le système de référendum à Taïwan](/fr/politics/taiwan-referendum-system) — Les fluctuations entre le seuil de référendum et son couplage ou non avec les élections générales ; pourquoi le projet n° 22 est voté le même jour que les élections municipales « neuf-en-un ».
-- [Les déchets nucléaires de Lanyu](/fr/history/orchid-island-nuclear-waste) — Les déchets de faible activité envoyés sur la terre des Tao en 1982, et les quatre décennies qui ont suivi une promesse de démantèlement.
-- [Crise climatique et transition vers le zéro net à Taïwan](/fr/nature/taiwan-climate-change-net-zero-transition) — Les voies de décarbonation autres que le nucléaire et les limites physiques de l'électricité ; cet article traite spécifiquement de la manière dont la question du nucléaire a été tranchée.
-- [Résilience du réseau électrique](/fr/society/taiwan-grid-resilience) — La structure du réseau derrière les signaux de réserve électrique, et qui peut être rétabli en premier après une coupure.
-- [Élections municipales « neuf-en-un » de 2026](/fr/politics/2026-local-elections-taiwan/) — Le jour du vote pour le projet n° 22, neuf autres fonctions locales seront également élues le même jour.
+- [Le système de référendum à Taïwan](/fr/politics/taiwan-referendum-system) — Les fluctuations des seuils de référendum et de leur couplage avec les élections générales ; pourquoi le projet n° 22 est voté le même jour que les élections municipales « neuf-en-un ».
+- [Les déchets nucléaires de Lanyu](/fr/history/orchid-island-nuclear-waste) — Les déchets de faible activité envoyés sur la terre ancestrale des Tao en 1982, et quarante ans après une promesse de démantèlement.
+- [Crise climatique et transition vers le zéro net à Taïwan](/fr/nature/taiwan-climate-change-net-zero-transition) — Les voies de décarbonation autres que le nucléaire et les limites physiques de l'électricité ; cet article traite spécifiquement de la manière dont la question du nucléaire est tranchée.
+- [Résilience du réseau électrique](/fr/society/taiwan-grid-resilience) — La structure du réseau derrière les signaux d'alerte de réserve électrique, et qui peut être rétabli en premier après une coupure.
+- [Élections municipales « neuf-en-un » de 2026](/fr/politics/2026-local-elections-taiwan/) — Le jour du vote pour le projet n° 22, neuf autres fonctions publiques locales seront également élues.
 
 ## Données publiques
 

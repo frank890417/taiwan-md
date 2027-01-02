@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2027-01-02T08:49:00+08:00",
-    "zhCommitHead": "9dad06f686",
+    "lastUpdated": "2027-01-02T08:58:32+08:00",
+    "zhCommitHead": "8065ae0536",
     "totalZh": 1568,
     "activeLanguages": [
       "en",
@@ -45,8 +45,8 @@
       },
       "es": {
         "total_zh": 1568,
-        "fresh": 1041,
-        "stale": 286,
+        "fresh": 1042,
+        "stale": 285,
         "metadata_stale": 31,
         "missing": 210,
         "orphan": 0
@@ -19559,19 +19559,19 @@
         "es": {
           "path": "es/Economy/delta-electronics-taiwan-power-giant.md",
           "translatedFrom": "Economy/台灣企業：台達電子.md",
-          "sourceCommitSha": "b1a5fea0",
-          "sourceContentHash": "sha256:0c0aec93dc48d894",
-          "sourceBodyHash": "sha256:85c567c76ec730ad",
-          "translatedAt": "2026-10-04T05:18:00+08:00",
+          "sourceCommitSha": "16303b2ca8",
+          "sourceContentHash": "sha256:bcfbb8b3b2ae3c64",
+          "sourceBodyHash": "sha256:a85a4d4e46cd8c85",
+          "translatedAt": "2027-01-02T00:49:26.825820+00:00",
           "translationLastCommit": "70251a5b",
           "translationLastModified": "2026-12-25T03:48:27+08:00",
           "inferred": false,
-          "footnoteDefs": 21,
-          "bytes": 25505,
+          "footnoteDefs": 62,
+          "bytes": 54404,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "footnote-loss (62→21)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "fr": {
           "path": "fr/Economy/delta-electronics-taiwan-power-giant.md",
@@ -292811,8 +292811,8 @@
           "sourceContentHash": "sha256:2e9689eb7f1d9224",
           "sourceBodyHash": "sha256:2f93121cad145421",
           "translatedAt": "2027-01-01T22:59:14.178107+00:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "8065ae05",
+          "translationLastModified": "2027-01-02T08:49:01+08:00",
           "inferred": false,
           "footnoteDefs": 46,
           "bytes": 55479,
@@ -303819,8 +303819,8 @@
           "sourceContentHash": "sha256:b9c45774948fb8fd",
           "sourceBodyHash": "sha256:f3ea4fcafff26de7",
           "translatedAt": "2027-01-02T00:38:33.862200+00:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "8065ae05",
+          "translationLastModified": "2027-01-02T08:49:01+08:00",
           "inferred": false,
           "footnoteDefs": 48,
           "bytes": 52308,
