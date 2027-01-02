@@ -31,10 +31,11 @@ relatedDiary: ['2026-06-13-183725-深度研究-台灣國片']
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Art/台灣電影.md'
-sourceCommitSha: '1fd605b8a4'
-sourceContentHash: 'sha256:801c0bf77fbb44e8'
+sourceCommitSha: '6ca1aeab3c'
+sourceContentHash: 'sha256:c2dec27e636e8229'
 sourceBodyHash: 'sha256:d018fcf42d34d25c'
-translatedAt: '2026-12-05T11:50:42.738583+00:00'
+translatedAt: '2027-01-02T06:37:13.896683+00:00'
+patchedBy: 'ollama:gemma4:26b'
 ---
 
 # 타이완 국영영화: 스크린 옆 그 말하는 사람, 그리고 죽었다 살아난 영화사
@@ -295,14 +296,15 @@ _《반교》 4K 예고편. 백색테러를 게임으로, 다시 흥행 공포�
 
 ## 연관 읽기
 
-- [허우샤오셴](/ko/people/hou-hsiao-hsien): 베니스 황금사자상을 수상하고, 2·28 사건을 스크린에 옮긴 롱테이크의 거장
-- [양더창](/ko/people/yang-dechang): 두 작품이 Sight & Sound 영화사 백대 명작에 이름을 올린 도시 관찰자
-- [차이밍량](/ko/people/tsai-ming-liang): 베니스 황금사자상 수상자, 슬로 시네마를 루브르 박물관으로 이끈 감독
-- [이안](/ko/people/ang-lee): 타이완에서 할리우드로 나아가 두 차례 아카데미 감독상을 거머쥔 인물
-- [웨이더성](/ko/people/wei-te-sheng-taiwanese-epic-filmmaker): 다섯 가지 언어로 《해각칠호》를 찍어내며 대만 영화의 부활을 이끈 사람
-- [금마장](/ko/art/golden-horse-awards): 국어(Mandarin) 영화만을 수여하던 곳에서 국적을 불문하는 화어 영화제로 거듭나다. 이로 인해 타이완 영화가 자국 시상식에서 자주 고배를 마시는 상황이 벌어졌으나, 문턱을 다시 낮추지는 않았다
-- [보이지 않는 국가](/ko/art/invisible-nation): 커징원(葛靜文)의 다큐멘터리 속에서 발견하는 타이완의 또 다른 모습
-- [타이완적 감성: 한국인이 먼저 '좋아요'를 눌러줘야 우리 집이 아름답다고 말할 수 있는가?](/ko/culture/taiwanese-sensibility): 《비정성시》의 1989년 황금사자상 수상과 타이베이 박스오피스 흥행은 같은 해에 일어났다. 국제적 인정과 로컬의 공감이 반드시 이분법적인 선택의 문제는 아니다
+- [허우샤오셴](/ko/people/hou-hsiao-hsien): 베니스 황금사자상 수상자이자, 2·28 사건을 스크린에 옮긴 롱테이크의 거장
+- [양더창](/ko/people/yang-dechang): 두 작품이 《Sight & Sound》 선정 영화사 100대 명작에 이름을 올린 도시 관찰자
+- [츠아이밍량](/ko/people/tsai-ming-liang): 베니스 황금사자상 수상자, 느린 영화(slow cinema)를 루브르 박물관에 입성시킨 감독
+- [이안](/ko/people/ang-lee): 타이완에서 할리우드로 진출하여 두 차례 아카데미 감독상을 거머쥔 인물
+- [웨이더성](/ko/people/wei-te-sheng-taiwanese-epic-filmmaker): 5개 국어를 사용하여 《해각칠호》를 찍어내며 대만 영화의 부활을 이끈 사람
+- [금마장](/ko/art/golden-horse-awards): 국어(Mandarin) 영화만 받던 곳에서 국적을 불문하는 화어 영화제로 거듭나며, 타이완 영화가 자국 시상식에서 자주 고배를 마시게 되었으나 결코 문을 닫지는 않은 영화제
+- [마법 아줌마](/ko/art/grandma-and-her-ghosts): 1998년 제작된 타이완 수작업 애니메이션 장편, 금마장 최우수 애니메이션 부문이 없던 해에 제작되었으며 타이베이 영화제 올해의 영화로 선정됨
+- [보이지 않는 국가](/ko/art/invisible-nation): 커징원(葛靜文)의 다큐멘터리 속에서 비춰진 타이완의 또 다른 모습
+- [타이완의 감성: 한국인이 먼저 '좋아요'를 눌러줘야 우리 집이 아름답다고 말할 수 있는가?](/ko/culture/taiwanese-sensibility): 《비정성시》의 1989년 황금사자상 수상과 타이베이 박스오피스 흥행은 같은 해에 일어났으며, 국제적 인정과 로컬의 공감이 반드시 이분법적인 선택의 문제는 아니다
 
 [^1]: [영화 변사 - 위키백과](https://zh.wikipedia.org/wiki/%E9%9B%BB%E5%BD%B1%E8%BE%AF%E5%A3%AB) — 1930년 대만에는 일본인 변사 41명, 대만인 변사 19명 등 약 60명이 있었으며, 변사 업무를 하려면 주 경찰과 시험을 통과해 면허를 취득해야 했다.
 
