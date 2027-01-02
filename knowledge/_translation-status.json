@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2027-01-02T16:31:45+08:00",
-    "zhCommitHead": "859d9db528",
+    "lastUpdated": "2027-01-02T16:43:51+08:00",
+    "zhCommitHead": "c0340f3e06",
     "totalZh": 1568,
     "activeLanguages": [
       "en",
@@ -101,8 +101,8 @@
       },
       "ru": {
         "total_zh": 1568,
-        "fresh": 1046,
-        "stale": 290,
+        "fresh": 1047,
+        "stale": 289,
         "metadata_stale": 29,
         "missing": 203,
         "orphan": 0
@@ -68186,8 +68186,8 @@
           "sourceContentHash": "sha256:cd3356e665336847",
           "sourceBodyHash": "sha256:34ccac32a9623fe1",
           "translatedAt": "2027-01-02T06:50:31.772412+00:00",
-          "translationLastCommit": "8b9d8325",
-          "translationLastModified": "2026-12-19T03:36:58+08:00",
+          "translationLastCommit": "c0340f3e",
+          "translationLastModified": "2027-01-02T16:31:46+08:00",
           "inferred": false,
           "footnoteDefs": 56,
           "bytes": 55932,
@@ -308228,19 +308228,19 @@
         "ru": {
           "path": "ru/Culture/kaji-bag.md",
           "translatedFrom": "Culture/茄芷袋.md",
-          "sourceCommitSha": "4a95859b1",
-          "sourceContentHash": "sha256:ce021fd2a077ae57",
-          "sourceBodyHash": "sha256:ca35c2a9b4b8b4ff",
-          "translatedAt": "2026-09-12T11:18:17+08:00",
+          "sourceCommitSha": "e7deb3338a",
+          "sourceContentHash": "sha256:54af0b4ee04e98e5",
+          "sourceBodyHash": "sha256:f8bcb91156789872",
+          "translatedAt": "2027-01-02T08:32:42.781792+00:00",
           "translationLastCommit": "43ff263d",
           "translationLastModified": "2026-09-12T14:17:11+08:00",
           "inferred": false,
-          "footnoteDefs": 9,
-          "bytes": 30654,
+          "footnoteDefs": 32,
+          "bytes": 78806,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "footnote-loss (32→9)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "de": {
           "path": "de/Culture/kaji-bag.md",

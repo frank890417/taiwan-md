@@ -31,10 +31,11 @@ relatedDiary: ['2026-06-13-183725-深度研究-台灣國片']
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Art/台灣電影.md'
-sourceCommitSha: '1fd605b8a4'
-sourceContentHash: 'sha256:801c0bf77fbb44e8'
+sourceCommitSha: '6ca1aeab3c'
+sourceContentHash: 'sha256:c2dec27e636e8229'
 sourceBodyHash: 'sha256:d018fcf42d34d25c'
-translatedAt: '2026-12-05T09:52:50.167151+00:00'
+translatedAt: '2027-01-02T07:00:28.748153+00:00'
+patchedBy: 'ollama:gemma4:26b'
 ---
 
 # Taiwan: quem fala ao lado da tela e uma história de cinema que morre e ressurgi
@@ -289,16 +290,17 @@ Este artigo utiliza 4 imagens, todas armazenadas em cache em `public/article-ima
 - [Hou Hsiao-hsien em 1989, prêmio Leão de Ouro em Veneza](https://commons.wikimedia.org/wiki/File:1989_Venice_film_festival_Hou_Hsiao-hsien_winner_of_the_Gold_Lion.jpg) — Foto: Gorup de Besanez, CC BY-SA 4.0
 - [Lee Ang em 2009, Mostra de Veneza](https://commons.wikimedia.org/wiki/File:Ang_Lee_-_66%C3%A8me_Festival_de_Venise_%28Mostra%29.jpg) — Foto: nicolas genin, CC BY-SA 2.0
 
-## Leitura adicional
+## Leitura Complementar
 
-- [Hou Hsiao-hsien](/pt/people/hou-hsiao-hsien): vencedor do Leão de Ouro de Veneza, mestre do plano-sequência que levou o 228 às telas
-- [Yang De-chang](/pt/people/yang-dechang): observador urbano com duas obras no top 100 da _Sight & Sound_
-- [Tsai Ming-liang](/pt/people/tsai-ming-liang): vencedor do Leão de Ouro de Veneza, que levou o _slow cinema_ ao Louvre
-- [Ang Lee](/pt/people/ang-lee): de Taiwan a Hollywood, duas vezes vencedor do Oscar de Melhor Diretor
-- [Wei Te-sheng](/pt/people/wei-te-sheng-taiwanese-epic-filmmaker): quem filmou _Cape No. 7_ em cinco idiomas e reviveu o cinema nacional
-- [Golden Horse Awards](/art/金馬獎): de premiação só de filmes em mandarim a prêmio de cinema sinófono sem restrição de nacionalidade, filmes taiwaneses assim perdem em casa, mas a porta nunca se fechou de volta
-- [O País Invisível](/pt/art/invisible-nation): no documentário de Chloé Gendron, Taiwan visto de outra forma
-- [Sensibilidade Taiwanesa: precisamos que coreanos curtam primeiro para ousar dizer que nossas casas antigas são belas?](/pt/culture/taiwanese-sensibility): _A Cidade Triste_ teve Leão de Ouro de 1989 e bilheteria em Taipé no mesmo ano, reconhecimento internacional e ressonância local não precisam ser mutuamente exclusivos
+- [Hou Hsiao-hsien](/pt/people/hou-hsiao-hsien): O mestre do plano-sequência que conquistou o Leão de Ouro em Veneza e levou o Incidente 228 para as telas.
+- [Yang De-chang](/pt/people/yang-dechang): Observador urbano com duas obras incluídas na lista das 100 melhores da história no _Sight & Sound_.
+- [Tsai Ming-liang](/pt/people/tsai-ming-liang): Vencedor do Leão de Ouro em Veneza, cujos "filmes lentos" chegaram ao Louvre.
+- [Ang Lee](/pt/people/ang-lee): De Taiwan para Hollywood, vencedor de duas vezes o Oscar de Melhor Diretor.
+- [Wei Te-sheng](/pt/people/wei-te-sheng-taiwanese-epic-filmmaker): O homem que filmou 《Seaside Motel》 em cinco idiomas e ajudou a revitalizar o cinema nacional.
+- [Prêmio Golden Horse](/pt/art/golden-horse-awards): De um prêmio restrito a filmes em mandarim para uma premiação de cinema sinofone sem distinção de nacionalidade; por isso, os filmes taiwaneses frequentemente perdem "em casa", mas as portas nunca foram fechadas novamente.
+- [Magic Sister (魔法阿媽)](/pt/art/grandma-and-her-ghosts): Longa-metragem de animação desenhada à mão de Taiwan de 1998; no ano em que o prêmio de Melhor Animação do Golden Horse esteve ausente, o Festival de Cinema de Taipé a escolheu como o melhor filme do ano.
+- [The Unseen Nation (看不見的國家)](/pt/art/invisible-nation): Uma outra forma de ver Taiwan através do documentário de Ke Jing-wen.
+- [Sensibilidade taiwanesa: Precisamos que os coreanos curtam primeiro para termos coragem de dizer que nossa casa antiga é bonita?](/pt/culture/taiwanese-sensibility): O Leão de Ouro de 《Cidade Triste》 em 1989 e a bilheteria de Taipé ocorreram no mesmo ano; o reconhecimento internacional e a ressonância local não precisam ser uma escolha excludente.
 
 [^1]: [Filólogo no cinema - Wikipédia](https://zh.wikipedia.org/wiki/%E9%9B%BB%E5%BD%B1%E8%BE%AF%E5%A3%AB) — Em 1930, na Taiwan, havia cerca de 60 intérpretes japoneses (41) e taiwaneses (19), sendo necessário obter licença por meio de exame da polícia estadual.
 
