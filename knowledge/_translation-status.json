@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2027-01-02T13:20:00+08:00",
-    "zhCommitHead": "a576478a56",
+    "lastUpdated": "2027-01-02T13:22:52+08:00",
+    "zhCommitHead": "c5746db5af",
     "totalZh": 1568,
     "activeLanguages": [
       "en",
@@ -53,10 +53,10 @@
       },
       "fr": {
         "total_zh": 1568,
-        "fresh": 1037,
+        "fresh": 1038,
         "stale": 285,
         "metadata_stale": 34,
-        "missing": 212,
+        "missing": 211,
         "orphan": 0
       },
       "vi": {
@@ -26896,7 +26896,21 @@
           "reason": "same-commit"
         },
         "fr": {
-          "status": "missing"
+          "path": "fr/Economy/taiwan-motion-design-industry.md",
+          "translatedFrom": "Economy/台灣動態設計產業.md",
+          "sourceCommitSha": "12cbfcf79b",
+          "sourceContentHash": "sha256:b161d26590f8aeba",
+          "sourceBodyHash": "sha256:8dd332121d3d61e5",
+          "translatedAt": "2027-01-02T06:30:47+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 14,
+          "bytes": 16290,
+          "armorResidue": 0,
+          "hexEscape": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "vi": {
           "path": "vi/Economy/taiwan-motion-design-industry.md",
@@ -118694,8 +118708,8 @@
           "sourceContentHash": "sha256:293aae3ab854a6a2",
           "sourceBodyHash": "sha256:385fd99f00a5c40c",
           "translatedAt": "2027-01-02T04:34:01.373146+00:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "c5746db5",
+          "translationLastModified": "2027-01-02T13:20:00+08:00",
           "inferred": false,
           "footnoteDefs": 37,
           "bytes": 81787,
@@ -122275,8 +122289,8 @@
           "sourceContentHash": "sha256:6b1ac79288a716d5",
           "sourceBodyHash": "sha256:9a4cf950e5266c22",
           "translatedAt": "2027-01-02T05:09:13.827474+00:00",
-          "translationLastCommit": "cf315147",
-          "translationLastModified": "2026-12-28T12:31:35+08:00",
+          "translationLastCommit": "c5746db5",
+          "translationLastModified": "2027-01-02T13:20:00+08:00",
           "inferred": false,
           "footnoteDefs": 11,
           "bytes": 33138,
@@ -304013,8 +304027,8 @@
           "sourceContentHash": "sha256:b9c45774948fb8fd",
           "sourceBodyHash": "sha256:f3ea4fcafff26de7",
           "translatedAt": "2027-01-02T03:37:00.178256+00:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "c5746db5",
+          "translationLastModified": "2027-01-02T13:20:00+08:00",
           "inferred": false,
           "footnoteDefs": 48,
           "bytes": 91597,

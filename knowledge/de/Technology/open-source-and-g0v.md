@@ -1,31 +1,32 @@
 ---
 title: 'Open-Source-Community und g0v'
-description: 'Am 6. Februar 2020 gab die Regierung die Öffnung der Maskenbestandsdaten von 13.000 Vertragsapotheken in ganz Taiwan bekannt. Zwei Tage später ging die erste Maskenkarte online, und am Tag nach dem Launch gab es bereits über 100 Versionen. Die Geschichte beginnt im Oktober 2012, als Kao Chia-liang beim Ansehen eines von der Regierung für über 40 Millionen NT$ produzierten Werbefilms immer wütender wurde und das „o“ in gov.tw in eine „0“ änderte. Ohne Chef, ohne Budget, ohne Büro visualisierte g0v zunächst ein über 500 Seiten umfassendes Budgetbuch und lieferte dann während der 24 Tage der Sonnenblumen-Bewegung einen ununterbrochenen Livestream. Das Fazit dieses Experiments: Die Regierung zu forken bedeutet nicht, sie zu stürzen, sondern zu beweisen, dass es bessere Möglichkeiten gibt.'
+description: 'Am 2-Februar 2020 ging die Maskenkarte für Convenience Stores des Ingenieurs Wu Zhan-wei online; am 6. Februar wurde das Masken-Registrierungssystem eingeführt, zeitgleich mit der Maskenkarte für Apotheken, die später über 140 Versionen umfasste. Die Geschichte begann im Oktober 2012, als Kao Chia-liang sich zunehmend über ein vom Staat mit über NT$40 Millionen produzierte Werbevideo ärgerte und das „o“ in gov.tw durch eine „0“ ersetzte. g0v – ohne Chef, ohne Budget und ohne Büro – entwickelte sich von der Visualisierung eines über 500 Seiten umfassenden Haushaltsplans bis hin zu den ununterbrochenen Livestreams während der 24-tägigen Sunflower-Bewegung am 3. März. Das Fazit dieses Experiments lautet: Den Staat zu „forken“ bedeutet nicht, ihn umzustürzen, sondern aufzuzeigen, dass es bessere Möglichkeiten gibt.'
 date: 2026-03-23
 category: 'Technology'
 tags: ['Technologie', 'Open-Source-Community', 'g0v', 'Civic Tech']
 subcategory: '開源社群'
 author: 'Taiwan.md'
 featured: false
-lastVerified: 2026-03-23
+lastVerified: 2026-12-30
 lastHumanReview: true
 readingTime: 8
 translatedFrom: 'Technology/開源社群與g0v.md'
-sourceCommitSha: 'fbc4a394b2'
-sourceContentHash: 'sha256:49bc798dac7c0848'
-sourceBodyHash: 'sha256:3eab141a44932c8b'
-translatedAt: '2026-12-07T04:10:57.747932+00:00'
+sourceCommitSha: '1b8aee2ab6'
+sourceContentHash: 'sha256:f8a81f63a14fbffb'
+sourceBodyHash: 'sha256:0247040afa5d5a23'
+translatedAt: '2027-01-02T03:49:56.287706+00:00'
+patchedBy: 'ollama:gemma4:26b'
 ---
 
 # Open-Source-Community und g0v
 
-> **30-Sekunden-Überblick:** Im Jahr 2012 beschlossen eine Gruppe von Ingenieuren, die Regierung zu „forken“ – sie änderten gov.tw in g0v.tw um, um neu zu gestalten, wie eine Regierung aussehen sollte, nachdem der Staat viel Geld für einen inhaltsleeren Werbespot ausgegeben hatte. Acht Jahre später, beim Ausbruch der COVID-19-Pandemie, erstellten diese „Hobby“-Programmierer innerhalb von 72 Stunden eine Masken-Karte, die es allen Menschen in Taiwan ermöglichte, den Bestand in 13.000 Apotheken in Echtzeit abzufragen. Dies war kein Erfolg der Regierung, sondern ein Sieg der Bürger.
+> **30-Sekunden-Überblick:** Im Jahr 2012 beschloss eine Gruppe von Ingenieuren, die „Regierung zu forken“ – nachdem der Staat Unmengen an Geld für einen inhaltsleeren Werbespot ausgegeben hatte. Sie änderten gov.tw in g0v.tw und entwarfen neu, wie eine Regierung aussehen sollte. Acht Jahre später, beim Ausbruch der COVID-19-Pandemie, erstellten diese „Hobby“-Programmierer innerhalb von nur 72 Stunden eine Masken-Karte, die es allen Menschen in Taiwan ermöglichte, den Bestand an Masken in den lokalen Apotheken in Echtzeit abzufragen. Dies war kein politischer Erfolg der Regierung, sondern ein Sieg der Zivilgesellschaft.
 
-In einer Nacht im Oktober 2012 saß Kao Chia-liang vor seinem Computer und sah sich die Werbung für das „Wirtschaftliche Dynamik-Förderprogramm“ der Regierung an; je länger er zusah, desto wütender wurde er. Die Regierung hatte über 40 Millionen NT$ für Werbevideos ausgegeben, doch der Inhalt war so hohl, dass man sich fragte: Wäre es nicht sinnvoller gewesen, das Geld einfach direkt in den Abfluss zu werfen?
+In einer Nacht im Oktober 2012 saß Kao Chia-liang vor seinem Computer und sah sich die Werbung für das „Programm zur Steigerung der Wirtschaftsdynamik“ der Regierung an; je länger er zusah, desto wütender wurde er. Die Regierung hatte über NT$40 Millionen für den Werbefilm ausgegeben, doch der Inhalt war so hohl, dass man sich fragte: Wäre es nicht sinnvoller gewesen, das Geld einfach direkt in den Abfluss zu schütten?
 
 In jener Nacht traf er eine Entscheidung, die Taiwan verändern sollte: **Wenn die Regierung es nicht richtig macht, machen wir es selbst.**
 
-Er änderte das „o“ in der Regierungsdomain gov.tw in eine „0“, wodurch g0v.tw entstand[^1]. Dieses einfache Wortspiel symbolisierte ein völlig neues Konzept: **fork the government**. Genau wie bei Open-Source-Software: Wenn die Originalversion Probleme hat, erstellt man einen „Fork“ (einen Abzweig) und schreibt selbst eine bessere Version.
+Er änderte das „o“ in der Regierungs-Domain gov.tw zu einer „0“, wodurch g0v.tw entstand[^1]. Dieses einfache Wortspiel symbolisierte ein völlig neues Konzept: **fork the government**. Genau wie bei Open-Source-Software: Wenn die Originalversion Probleme hat, erstellt man einen „Fork“ (eine Abspaltung), um selbst eine bessere Version zu schreiben.
 
 ## Fork der Regierung: Ein bürgerschaftliches Experiment im digitalen Zeitalter
 
@@ -55,55 +56,59 @@ Am Abend des 18. März 2014 besetzten Studenten das Parlament (Legislativ Yuan).
 
 Noch wichtiger war, dass sie die Macht der „Transparenz“ bewiesen. Durch das Live-Streaming konnte jeder sehen, was im Parlamentssaal geschah; es wurde unmöglich für die Regierung, Fakten zu verdrehen. Dieses Modell des „Technologie-basierten Monitorings der Regierung“ wurde später im Ausland als mögliches Vorbild betrachtet; in Südkorea, Thailand, Japan und Deutschland entstanden ähnliche Civic-Tech-Communities[^3].
 
-## Die Masken-Karte: Ein Wunder in 72 Stunden
+## Die Masken-Karte: Ein Wunder innerhalb von 72 Stunden
 
-Anfang Februar 2020 brach die COVID-19-Pandemie in Taiwan aus. Die Regierung kündigte eine Masken-Registrierungspolitik an, bei der jeder Bürger pro Woche zwei Masken kaufen konnte. Das Problem war: Wo kann man sie kaufen? Welche Apotheke hat noch Vorrat?
+Anfang Februar 2020 brach die COVID-19-Pandemie in Taiwan aus. Die Regierung kündigte eine Masken-Registrierungspolitik an, nach der jede Person wöchentlich zwei Masken kaufen konnte. Das Problem war: Wo konnte man sie kaufen? Welche Apotheken hatten noch Vorräte?
 
-**Am 6. Februar** verkündete die digitale Kommissarin Audrey Tang (sie selbst ein Gründungsmitglied von g0v): Die Regierung wird die Bestandsdaten von 13.000 Vertragspotheken in ganz Taiwan öffnen, mit Aktualisierungen alle 30 Minuten[^4].
+Am **2. Februar** ging die von dem Ingenieur Wu Chan-wei erstellte Masken-Karte für Convenience Stores online[^9], die auf manuellen Meldungen der Internetnutzer über die Bestände basierte[^10].
 
-**Am 8. Februar** ging die erste Masken-Karte online.
-**Am 9. Februar** gab es bereits über 100 verschiedene Versionen der Masken-Karte.
+Am **3. Februar** trat Audrey Tang, Ministerin für digitale Angelegenheiten, an Wu Chan-wei heran und erklärte auf der g0v-Plattform, dass die Regierung Daten wie Karten der Krankenkassen-Apotheken, Maskenlieferungen und Lagerbestände freigeben werde. Sie hoffte, dass die Zivilgesellschaft bei der Entwicklung einer neuen Version der Masken-Karte helfen würde[^4].
 
-Dies war kein Projekt, das die Regierung an eine IT-Firma vergeben hatte, sondern das Ergebnis von „freiwilligen Überstunden“ taiwanesischer Programmierer. **Jeder wollte einen Beitrag zur Pandemiebekämpfung leisten, und das, was Programmierer tun konnten, war Code zu schreiben.**
+Am **6. Februar** um 10:00 Uhr morgens ging die Apotheken-Masken-Karte online; spätere Versionen umfassten über 140 verschiedene Varianten[^4].
+
+Dies war kein Projekt, das die Regierung an ein IT-Unternehmen vergeben hatte, sondern das Ergebnis von „freiwilligen Überstunden“ der Programmierer in ganz Taiwan. **Jeder wollte einen Beitrag zur Pandemiebekämpfung leisten, und das, was Programmierer tun konnten, war das Schreiben von Code.**
 
 Zu den beliebtesten Versionen gehörten:
 
-- **Taiwan Mask Map** von Howard Wu: Eine schlichte und klare Kartenoberfläche.
-- **Gibt es noch Masken? (還有口罩嗎)** vom Nutzer kiang: Integrierte Apothekenbewertungen und Öffnungszeiten.
-- **Wo kaufen? (口罩哪裡買)** von Finjon Kiang: Unterstützte Sprachabfragefunktionen.
+- **Taiwan Mask Map** von Howard Wu: Eine schlichte und übersichtliche Kartenoberfläche.
+- **Gibt es noch Masken? (還有口罩嗎)** vom Nutzer kiang: Integrierte Apothekenbewertungen und Geschäftsinformationen.
+- **Wo kann man Masken kaufen? (口罩哪裡買)** von Finjon Kiang: Unterstützte Sprachsuchfunktionen.
 
-Innerhalb von 72 Stunden verfügte Taiwan über das weltweit am besten ausgearbeitete System zur Abfrage von Maskenbeständen[^5]. **Während die Bürger in anderen Ländern noch in Schlangen standen, um Masken zu ergattern, konnten die Menschen in Taiwan bereits auf ihrem Handy prüfen, wie viele Masken die nächste Apotheke noch vorrätig hatte.**
+Innerhalb von 72 Stunden verfügte Taiwan über das weltweit am besten ausgestattete System zur Abfrage von Maskenbeständen[^5]. **Während die Bürger in anderen Ländern noch Schlange standen, um Masken zu ergattern, konnten die Menschen in Taiwan bereits auf ihrem Smartphone prüfen, wie viele Masken in der nächsten Apotheke noch übrig waren.**
 
 > **⚠️ Kontroverser Standpunkt**
-> Kritiker warfen der Regierung vor, „die Verantwortung an Freiwillige auszulagern“ und die Zivilgesellschaft kostenlos Systeme für den Staat bauen zu lassen. Die Antwort der g0v-Community war direkt: Wir werden nicht von der Regierung ausgenutzt; wir entscheiden uns aktiv dazu, unsere Expertise der Gesellschaft zurückzugeben. Zudem waren die Open-Source-Masken-Karten benutzerfreundlicher, innovativer und bedarfsgerechter als die Systeme, die die Regierung selbst entwickelt hätte.
+> Kritiker warfen der Regierung vor, „die Verantwortung an Freiwillige auszulagern“ und die Zivilgesellschaft kostenlos Systeme für den Staat entwickeln zu lassen. Die Antwort der g0v-Community war jedoch direkt: Wir werden nicht von der Regierung ausgenutzt; wir entscheiden uns aktiv dazu, unsere Fachkenntnisse der Gesellschaft zurückzugeben. Zudem waren die Open-Source-Masken-Karten benutzerfreundlicher, innovativer und bedarfsgerechter als die vom Staat selbst entwickelten Systeme.
 
 ## Die Magie der Open-Source-Kollaboration
 
-Das Betriebsmodell von g0v ist simpel: **Keine Chefs, keine Angestellten, kein Budget, kein Büro.** Es gibt nur eine Gruppe von Menschen, die bereit sind, soziale Probleme mit Technologie zu lösen, und eine Kultur der Open-Source-Zusammenarbeit.
+Das Funktionsmodell von g0v ist denkbar einfach: **Keine Chefs, keine Angestellten, kein Budget, keine Büros.** Es gibt lediglich eine Gruppe von Menschen, die bereit sind, gesellschaftliche Probleme mit Technologie zu lösen, und eine Kultur der Open-Source-Zusammenarbeit.
 
 ### Hackathon-Kultur
 
-Alle zwei Monate findet ein „Großer Hackathon“ statt, bei dem Teilnehmer vor Ort Ideen vorschlagen, Teams bilden und umsetzen. Der Ablauf ist:
+Alle zwei Monate findet ein „Da Song“ (großer Hackathon) statt, bei dem Teilnehmer vor Ort Vorschläge unterbreiten, Teams bilden und direkt mit der Umsetzung beginnen[^11]. Der Ablauf sieht wie folgt aus:
 
-1. **Drei-Minuten-Pitch**: Jeder kann auf die Bühne gehen und eine Idee vorstellen.
-2. **Freie Teambildung**: Interessierte können sich Projekten anschließen.
-3. **Live-Umsetzung**: Die Arbeit beginnt noch am selben Tag.
-4. **Ergebnispräsentation**: Am Nachmittag wird der Fortschritt des Tages geteilt.
+1. **Dreiminütige Pitches**: Jeder kann auf die Bühne steigen und eine Idee vorstellen.
+2. **Freie Teambildung**: Interessierte können sich den Projekten anschließen.
+3. **Direkte Umsetzung**: Die Arbeit am Projekt beginnt noch am selben Tag.
+4. **Ergebnispräsentation**: Am Nachmittag werden die Fortschritte des Tages geteilt.
 
-**Niemand wird abgelehnt, keine Idee wird verworfen.** Die einzige Bedingung: Das Projekt muss Open Source sein, damit andere daran weiterarbeiten können.
+**Niemand wird abgelehnt, keine Idee wird verworfen.** Die einzige Voraussetzung lautet: Das Projekt muss Open Source sein, damit andere daran weiterarbeiten und es verbessern können.
 
-### Kollaborations-Tools
+### Kollaborationswerkzeuge
 
-- **Slack-Kanäle**: Für tägliche Diskussionen und Informationsaustausch.
-- **GitHub**: Code-Management und Versionskontrolle[^6].
-- **HackMD**: Gemeinsame Dokumentation und Protokolle.
-- **Trello**: Projektmanagement und Fortschrittsverfolgung.
+- **Slack-Kanäle**: Für tägliche Diskussionen und den Informationsaustausch.
+- **GitHub**: Für das Code-Management und die Versionskontrolle[^6].
+- **HackMD**: Für kollaborative Dokumente und Sitzungsprotokolle.
+- **Trello**: Für das Projektmanagement und die Fortschrittskontrolle.
 
 ### Drei Kernprinzipien
 
 1. **Open Source**: Der Code, die Daten und die Dokumentation aller Projekte sind öffentlich zugänglich.
 2. **Dezentralisierung**: Es gibt keine Hierarchie; jeder kann ein Projekt initiieren.
-3. **Umsetzung zählt**: „Talk is cheap, show me the code“.
+3. **Umsetzung hat Vorrang**: „Talk is cheap, show me the code“.
+
+> **💡 Wussten Sie schon?**
+> In der g0v-Szene ist „Song“ die Abkürzung für Hackathon. Ein von der Jiu Song Gruppe organisierter, eintägiger großer Hackathon alle zwei Monate wird als „Da Song“ bezeichnet; nach Ende der Veranstaltung organisieren die Teilnehmer oft selbst kleinere „Xiao Song“ (kleine Hackathons), um die Projekte weiterzuführen[^11]. Für diejenigen, die zum ersten Mal teilnehmen möchten, aber nicht wissen, wo sie anfangen sollen, bietet die offizielle Website einen Leitfaden für Einsteiger[^1].
 
 ## Wichtige Projekte und gesellschaftliche Auswirkungen
 
@@ -200,21 +205,27 @@ Die Antwort wird gerade erst geschrieben, und jeder, der bereit ist, einen Beitr
 
 ## Referenzen
 
-[^1]: [g0v Zero Government offizielle Website](https://g0v.tw/) — Das Portal der g0v-Community, das Hackathons und die Arbeitsweise verschiedener Projekte vorstellt.
+[^1]: [Offizielle Website der g0v Zero-Hour Government](https://g0v.tw/) — Das Portal der g0v-Community, das Hackathons und die Arbeitsmodelle verschiedener Projekte vorstellt
 
-[^2]: [g0v hackfoldr Kollaborationsordner](https://beta.hackfoldr.org/) — Die von der g0v-Community langfristig genutzte Plattform für gemeinsame Dokumente und Datenkollaboration.
+[^2]: [g0v hackfoldr Kollaborationsordner](https://beta.hackfoldr.org/) — Eine von der g0v-Community langfristig genutzte Plattform für kollaborative Dokumente und Datenarbeit
 
-[^3]: [A Guide to Win Democracy Back: Civic Tech Project and Community Handbook (Friedrich Naumann Foundation, 2025-06-09)](https://www.freiheit.org/fr/node/49973) — Ein Handbuch der Friedrich Naumann Stiftung über die g0v-Community, das sie als eine der wichtigsten Kräfte der digitalen Demokratie in Taiwan beschreibt und als mögliches weltweites Vorbild bezeichnet; enthält Fallstudien aus Südkorea, Thailand, Japan und Deutschland.
+[^3]: [A Guide to Win Democracy Back: Civic Tech Project and Community Handbook (Friedrich Naumann Foundation, 09.06.2025)](https://www.freiheit.org/fr/node/49973) — Die deutsche Friedrich Naumann Stiftung stellt das von der g0v-Community mitverfasste Handbuch für Civic Tech vor. Darin wird g0v als eine der wichtigsten Kräfte der digitalen Demokratie in Taiwan bezeichnet und als potenzielles weltweites Vorbild hervorgehoben. Das Handbuch enthält Fallstudien aus Südkorea, Thailand, Japan und Deutschland
 
-[^4]: [How digital innovation can fight pandemics and strengthen democracy (Audrey Tang, TED2020)](https://www.ted.com/talks/audrey_tang_how_digital_innovation_can_fight_pandemics_and_strengthen_democracy) — Audrey Tang spricht bei TED darüber, wie Taiwan Anfang 2020 durch digitale Werkzeuge Lockdowns vermied, einschließlich der Masken-Karte.
+[^4]: [Manager: „Ich treffe keine Entscheidungen und erlasse keine Anweisungen!“ Audrey Tang: Wenn das Team progressiv und transparent ist, erscheint die beste Lösung von selbst](https://www.managertoday.com.tw/articles/view/62063) — Dokumentation des Entwicklungsprozesses der Masken-Karte vom 3. bis 6. Februar 2020 sowie der nachfolgenden Versionen
 
-[^5]: [Interview mit den Entwicklern der Masken-Karte](https://www.ithome.com.tw/news/136038) — Ein Interview von iThome mit den Entwicklern der Masken-Karte über ihren Einsatz im Pandemieprojekt.
+[^5]: [Interview mit den Entwicklern der Masken-Karte](https://www.ithome.com.tw/news/136038) — Ein Interview von iThome mit den Entwicklern der Masken-Karte, das den Prozess ihrer Beteiligung am Pandemie-Projekt dokumentiert
 
-[^6]: [g0v GitHub Organisation](https://github.com/g0v) — Die Code-Repositorys und Kollaborationsprotokolle der Open-Source-Projekte der g0v-Community.
+[^6]: [g0v GitHub-Organisation](https://github.com/g0v) — Code-Repositorys und Kollaborationsprotokolle der Open-Source-Projekte der g0v-Community
 
-[^7]: [vTaiwan digitale Demokratie-Plattform](https://vtaiwan.tw/) — Eine Plattform für Online-Politikdiskussionen und Konsensbildung, die in Zusammenarbeit mit der Regierung betrieben wird.
+[^7]: [vTaiwan Digitale Demokratie-Plattform](https://vtaiwan.tw/) — Eine Plattform für Online-Politikdiskussionen und Konsensbildung, die in Zusammenarbeit zwischen g0v und der Regierung betrieben wird
 
-[^8]: [Code for All internationales Netzwerk](https://codeforall.org/) — Die offizielle Website des Code for All Netzwerks, das globale Civic-Tech-Organisationen verbindet.
+[^8]: [Code for All Internationales Netzwerk](https://codeforall.org/) — Die offizielle Website des Code for All Netzwerks, das globale Civic-Tech-Organisationen verbindet
+
+[^9]: [The Storm Media: Bevor die Masken-Karte fertiggestellt war, gab es diese bewegende Geschichte](https://www.storm.mg/lifestyle/3159648) — Veröffentlicht am 30. Oktober 2020; beschreibt, wie Wu Zhan-wei am 2. Februar um 10:00 Uhr morgens die Masken-Karte der Convenience Stores auf seiner eigenen Website veröffentlichte
+
+[^10]: [TechNews: Hinter den Kulissen des ersten Tages der Masken-Registrierung](https://technews.tw/2020/02/08/behind-the-scenes-of-mask-real-name-system/) — Bericht vom 8. Februar 2020, der erklärt, dass die Version der Karte für Convenience Stores auf manuellen Meldungen von Internetnutzern basierte
+
+[^11]: [g0v Zero-Hour Government Hackathon (g0v Hackathon)](https://jothon.g0v.tw/) — Die Veranstaltungsseite der Hackathons; beschreibt, dass diese alle zwei Monate als eintägige Events stattfinden, mit dreiminütigen Pitches und fünfminütigen Ergebnispräsentationen, woraufhin die Teilnehmer „öffentlich kleine Hackathons organisieren“ (Open Call for Mini-Hackathons)
 
 ## Verwandte Themen
 
