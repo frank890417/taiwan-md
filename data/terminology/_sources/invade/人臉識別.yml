@@ -1,0 +1,14 @@
+word    : 人臉識別
+bopomofo: ㄖㄣˊ ㄌㄧㄢˇ ㄕˋ ㄅㄧㄝˊ
+
+category: TECHNOLOGY
+
+description: |
+  辨認身分時用臉部辨識，只找出畫面中是否有臉時用人臉偵測。
+
+examples:
+  - words      : [臉部辨識]
+    correct    : |
+      可使用{{臉部辨識}}解鎖手機。
+    incorrect  : |
+      可使用{{人臉識別}}解鎖手機。
