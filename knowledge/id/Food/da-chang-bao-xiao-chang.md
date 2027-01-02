@@ -19,10 +19,11 @@ lastHumanReview: false
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'Food/大腸包小腸.md'
-sourceCommitSha: '33cbec658d'
-sourceContentHash: 'sha256:3f97cae5733af4e2'
-sourceBodyHash: 'sha256:3e8a8c6a8e1706a0'
-translatedAt: '2026-12-09T01:30:34.748421+00:00'
+sourceCommitSha: '659be399d4'
+sourceContentHash: 'sha256:32d0959d55c15682'
+sourceBodyHash: 'sha256:ded58fd43537b74a'
+translatedAt: '2027-01-02T05:02:26.845106+00:00'
+patchedBy: 'ollama:gemma4:26b'
 ---
 
 # Dachang Bao Xiaochang: Sosis Beras Ketan Bukanlah Roti, Namun Menjadikan Sosis Sebagai Hot Dog Khas Taiwan
@@ -86,15 +87,15 @@ Baliknya, artikel pembuat berbahasa Inggris juga mencatat jalur buatan rumah lai
 
 Di data gizi lokal, Dinas Kesehatan Kabupaten Changhua (彰化縣衛生局) mencatat satu Dachang Bao Xiaochang toko Kecamatan Tianwei (田尾鄉), menandai satu porsi 130 gram, 362 kkal, dan mencantumkan karbohidrat, protein, lemak, serat pangan. Angka ini hanya mendeskripsikan sampel toko tunggal halaman itu, tidak bisa dijadikan jaminan gizi semua gerobak. Tapi ia mengingatkan kita, jajanan ini bukan hanya komponen "beras" atau "daging" saja, melainkan sekaligus mengandung makanan pokok, daging, lemak, dan sedikit bahan pelengkap sayur.[^10]
 
-## Cerita Asal Usul Harus Disisakan Ruang Kosong
+## Biarkan Ada Ruang Kosong dalam Cerita Asal-usulnya
 
-"Berasal dari orang Hakka Hualien, mulai populer 1990-an" adalah satu set narasi paling umum di artikel berbahasa Cina publik saat ini. Artikel Direktorat Jenderal Imigrasi dan Yayasan Melihat Taiwan keduanya mencatat demikian, yang kedua bahkan memasukkan camilan pekerja keluar kota, taruhan dadu, arang, dan pasar malam ke dalam satu cerita yang sama.[^1] [^6]
+"Berasal dari orang Hakka di Hualien dan mulai populer pada tahun 1990-an" adalah narasi yang paling umum ditemukan dalam artikel berbahasa Mandarin saat ini. Artikel dari Direktorat Jenderal Imigrasi Kementerian Dalam Negeri dan Yayasan Melihat Taiwan sama-sama menyebutkan Hualien dan tahun 1990-an, sementara versi orang Hakka hanya ditemukan dalam artikel Yayasan Melihat Taiwan tersebut. Artikel itu juga menyatukan elemen camilan untuk bekerja di luar rumah, perjudian dadu, api arang, dan pasar malam ke dalam satu cerita yang sama. [^1] [^6]
 
-Tapi "diulang banyak artikel" tidak sama dengan "sudah dibuktikan penelitian sejarah". Kedua data ini keduanya halaman pengenalan budaya atau cerita kuliner, bisa menjelaskan satu kenangan lokal yang beredar, tidak bisa sendirian menjawab gerobak pertama di mana, dinamai siapa, kapan resmi masuk pasar malam se-Taiwan. Penulisan lebih jujur, adalah menjadikan Hualien dan 1990-an sebagai kandidat titik awal narasi yang terlihat saat ini, bukan menuliskannya jadi akta kelahiran yang tidak bisa dipertanyakan.[^1] [^2]
+Namun, "diulang oleh banyak artikel" tidak sama dengan "telah dibuktikan oleh penelitian sejarah". Kedua sumber data ini termasuk dalam kategori pengenalan budaya atau halaman cerita kuliner; mereka dapat menjelaskan semacam memori lokal yang beredar, tetapi tidak dapat menjawab secara mandiri di mana kedai pertama berada, siapa yang memberinya nama, atau kapan jajanan ini secara resmi masuk ke pasar malam di seluruh Taiwan. Cara penulisan yang lebih jujur adalah dengan menganggap Hualien dan tahun 1990-an sebagai kandidat titik awal dari narasi yang ada saat ini, alih-alih menuliskannya sebagai akta kelahiran yang tidak terbantahkan. [^1] [^2]
 
-Penyisihan ini bukan melemahkan Dachang Bao Xiaochang, justru membuatnya lebih mirip makanan jalanan asli. Makanan pinggir jalan jarang punya presentasi pendirian yang menyimpan setiap perubahan. Biasanya muncul di satu gerobak dulu, lalu ditiru pedagang lain, ganti bahan, ganti nama, akhirnya dibawa pergi konsumen dengan satu kalimat mudah diingat. Sejarah Dachang Bao Xiaochang, mungkin bukan momen satu orang menaruh dua sosis bersama, melainkan proses satu bentuk perlahan diakui bersama pasar malam.
+Penyajian yang hati-hati ini bukan untuk melemahkan eksistensi Dachang Bao Xiaochang, melainkan justru membuatnya terasa lebih seperti makanan jalanan yang nyata. Jajanan kaki lima jarang sekali memiliki presentasi bisnis yang mencatat setiap perubahan yang terjadi padanya. Biasanya, ia muncul pertama kali di sebuah kedai, lalu ditiru oleh pedagang lain, diubah isiannya, diubah namanya, dan akhirnya dibawa pergi oleh konsumen melalui sebuah sebutan yang mudah diingat. Sejarah Dachang Bao Xiaochang mungkin bukanlah momen ketika seseorang menyatukan dua sosis, melainkan sebuah proses di mana bentuknya secara bertahap dikenali bersama oleh komunitas pasar malam.
 
-Tak temukan penemu tunggal, jangan isi kosong dengan imajinasi. Taruh narasi populer yang bisa diverifikasi, celah yang masih butuh penelitian, dan alasan kita mengingat nama ini, berdampingan di hadapan pembaca.
+Ketika penemu tunggal tidak dapat ditemukan, jangan mengisi kekosongan tersebut dengan imajinasi. Sajikanlah versi populer yang dapat dikonfirmasi, kekosongan yang masih menunggu penelitian, serta alasan mengapa kita mengingat nama ini, secara berdampingan di hadapan pembaca.
 
 ## Setelah Satu Gigit, Yang Tersisa Adalah Beras
 

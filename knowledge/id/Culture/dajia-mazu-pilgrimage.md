@@ -1,13 +1,13 @@
 ---
-title: 'Dajia Mazu Raojing: Pesta Agung Agama Bergerak Sejuta Umat dan Eksperimen Masyarakat Sipil'
-description: 'Setiap tahun bulan ketiga kalender bulanan, pesta Dajia Mazu Raojing Jinxiang yang melanda seluruh Taiwan, tidak hanya merupakan festival rakyat yang diakui Discovery sebagai salah satu dari tiga pesta agama terbesar di dunia, melainkan juga fenomena sosiologis kontemporer yang menganyam kekuasaan sejarah, memori etnik, dan jaringan saling bantu masyarakat sipil yang kuat.'
+title: 'Perarakan Mazu Dajia: Peristiwa Keagamaan Jutaan Orang dan Eksperimen Masyarakat Sipil'
+description: 'Perarakan ziarah Mazu Dajia yang menyapu seluruh Taiwan setiap bulan Maret kalender lunar bukan sekadar festival rakyat yang diakui Discovery sebagai salah satu dari tiga peristiwa keagamaan terbesar di dunia, melainkan sebuah fenomena sosiologis kontemporer yang menjalin kekuasaan sejarah, memori etnis, dan jaringan bantuan timbal balik masyarakat sipil yang kuat.'
 date: 2026-08-13
 category: 'Culture'
 tags:
   [
-    'Dajia Mazu',
-    'Raojing Jinxiang',
-    'Zhenlan Gong',
+    'Mazu Dajia',
+    'Perarakan Ziarah',
+    'Zhenlan Temple',
     'Kepercayaan Rakyat',
     'Masyarakat Sipil',
     'Budaya Taiwan',
@@ -20,76 +20,75 @@ lastHumanReview: false
 readingTime: 15
 curation: 'incubating'
 translatedFrom: 'Culture/大甲媽祖遶境.md'
-sourceCommitSha: '9d6f6678a'
-sourceContentHash: 'sha256:c6ff5ec261e11e72'
-sourceBodyHash: 'sha256:9ca9ab3653bc089e'
-translatedAt: '2026-09-15T02:46:22+08:00'
+sourceCommitSha: '9dd76a7e35'
+sourceContentHash: 'sha256:8725cba5827e48a2'
+sourceBodyHash: 'sha256:485529569dc2e21d'
+translatedAt: '2027-01-02T06:30:57+08:00'
+translatedBy: 'ollama:gemma4:26b'
 ---
 
-> **Ringkasan 30 Detik:** Setiap tahun bulan ketiga kalender bulanan, lebih dari sejuta umat beragama memegang dupa atau berpakaian ringan, mengikuti kereta dewa Mazu dari Zhenlan Gong (鎮瀾宮) di Dajia, Taichung, memulai ziarah berjalan kaki yang berat selama sembilan hari delapan malam, berjarak ratusan kilometer. Pesta ini yang diakui media internasional sebagai salah satu dari tiga pesta agama terbesar di dunia, "Dajia Mazu Raojing Jinxiang (大甲媽祖遶境進香)", telah melampaui kategori kepercayaan rakyat murni. Ini adalah sebuah eksperimen masyarakat sipil yang sempurna menampilkan kekuatan kohesi dan semangat saling bantu masyarakat grassroots Taiwan, yang menghubungkan ketua-ketua lokal (角頭) lintas kabupaten/kota di tengah Taiwan, melenyapkan perbedaan kelas, dan melalui budaya "Dianxin Dan (點心擔)" yang diberikan tanpa pamrih di sepanjang jalan.
+> **Ringkasan 30 Detik:** Setiap bulan Maret kalender lunar, jutaan umat beriman yang membawa dupa atau mengenakan pakaian santai mengikuti tandu suci Mazu dari Zhenlan Temple di Kota Dajia, Taichung, dalam perjalanan ziarah berjalan kaki sejauh ratusan kilometer selama sembilan hari delapan malam. "Perarakan Ziarah Mazu Dajia" ini, yang dijuluki oleh media internasional sebagai salah satu dari tiga peristiwa keagamaan terbesar di dunia, telah melampaui sekadar ranah kepercayaan rakyat. Ini adalah sebuah eksperimen masyarakat sipil yang menghubungkan berbagai distrik lintas kota di Taiwan tengah, menghapus perbedaan kelas, dan menunjukkan kohesi sosial serta semangat gotong royong masyarakat akar rumput Taiwan secara sempurna melalui budaya "Dianxin Dan" (pos camilan) yang memberikan bantuan cuma-cuma di sepanjang rute.
 
-Jika harus memilih satu upacara kolektif paling mengejutkan dan dengan daya mobilisasi terbesar di kalender tahunan Taiwan, "Gila Mazu (瘋媽祖)" bulan ketiga kalender bulanan pasti layak mendapatkannya[^3]. Ketika suara gong tembaga Zhenlan Gong Dajia berbunyi, jutaan umat beragama dan berbagai kelompok pertunjukan (陣頭) akan berkumpul menjadi deretan manusia tak berujung, memulai perjalanan ziarah berjalan kaki yang melintasi empat kabupaten/kota — Taichung, Changhua, Yunlin, dan Chiayi — dengan total jarak lebih dari 300 kilometer[^8]. Pesta agung yang dicatat oleh saluran internasional ternama _Discovery_ sebagai salah satu dari tiga pesta agama terbesar di dunia, tidak hanya memikul memori sejarah ratusan tahun, lebih telah berevolusi menjadi fenomena budaya dan sosial yang unik di masyarakat kontemporer[^4].
+Jika harus memilih satu ritual kolektif yang paling mengguncang dan memiliki energi mobilisasi terbesar dalam kalender tahunan Taiwan, fenomena "Kegilaan Mazu" pada bulan Maret kalender lunar tidak diragukan lagi adalah pemenangnya[^3]. Saat suara gong dari Zhenlan Temple di Dajia bergema, jutaan umat beriman dan berbagai kelompok parade akan berkumpul membentuk barisan manusia yang seolah tak berujung, memulai perjalanan ziarah berjalan kaki sepanjang lebih dari 300 kilometer yang melintasi empat kota/kabupaten: Taichung, Changhua, Yunlin, dan Chiayi[^8]. Perayaan yang dikategorikan oleh saluran media ternama dunia _Discovery_ sebagai salah satu dari tiga peristiwa keagamaan terbesar di dunia ini tidak hanya membawa memori sejarah selama ratusan tahun, tetapi juga telah berevolusi menjadi fenomena budaya dan sosial yang unik dalam masyarakat kontemporer[^4].
 
-Namun, jika hanya memandang Dajia Mazu Raojing sebagai sekadar ritual kepercayaan rakyat tradisional atau pesta迎神 (迎神) lokal, akan melewati nilai modernnya yang paling inti. Ziarah berat sembilan hari delapan malam ini, secara substansial adalah sebuah eksperimen masyarakat sipil skala besar yang mengakar kuat dalam kehidupan rakyat biasa Taiwan.
+Namun, jika hanya menganggap Perarakan Mazu Dajia sebagai takhayul agama tradisional atau festival lokal, maka Anda akan melewatkan nilai modernitas intinya. Perjalanan ziarah selama sembilan hari delapan malam ini pada hakikatnya adalah sebuah eksperimen masyarakat sipil skala besar yang berakar dalam kehidupan sehari-hari masyarakat Taiwan.
 
 ## Akar Sejarah dan Evolusi Jaringan Kekuatan Ilahi
 
-Sejarah Dajia Mazu Raojing Jinxiang dapat ditelusuri hingga era Yongzheng (雍正) dinasti Qing[^8]. Berdasarkan catatan sejarah dan penyusunan Peta Budaya Agama Taiwan Kementerian Dalam Negeri, sekitar tahun 1730 M (tahun ke-8 Yongzheng), orang Fujian Meizhou bernama Lin Yongxing (林永興) membawa api tempek Mazu yang dibawanya ke Taiwan Dajia Bao (大甲堡) bermukim, kemudian para umat lokal dan orang terhormat (士紳) secara bertahap mendirikan Zhenlan Gong yang api tempeknya sangat berlimpah[^8].
+Sejarah Perarakan Ziarah Mazu Dajia dapat ditelusuri kembali ke masa pemerintahan Kaisar Yongzheng dari Dinasti Qing[^8]. Berdasarkan catatan literatur dan pemetaan Budaya Keagamaan Taiwan oleh Kementerian Dalam Negeri, sekitar tahun 1730 (tahun kedelapan pemerintahan Yongzheng), seorang pria bernama Lin Yong-xing dari Meizhou, Fujian, membawa dupa Mazu yang ia sembah ke Dajiabao, Taiwan untuk menetap. Selanjutnya, umat setempat dan para cendekiawan secara bertahap membangun Zhenlan Temple yang memiliki pengaruh spiritual yang besar[^8].
 
-Dalam perkembangan sejarah awal, api tempek dan kedudukan Zhenlan Gong bukanlah puncak yang tidak tertandingi sejak awal. Penelitian para sarjana menunjukkan, awalnya Dajia Mazu begitu aktif mendorong kegiatan ziarah jauh dan raojing, sebagian alasan adalah dengan mencari penambahan kekuatan spiritual dan koneksi jalur ke luar (seperti Beigang Chaotian Gong (北港朝天宮) atau cikal bakal lainnya), untuk mengukuhkan posisinya dalam jaringan agama wilayah, serta memperluas kelekatan umat[^2]. Seiring berjalannya waktu, jalur raojing berevolusi dari lokasi-lokasi tertentu di masa lalu menjadi perjalanan sembilan hari delapan malam menuju Xingang Fengtian Gong (新港奉天宮) yang tetap hingga kini, setiap kuil dan setiap desa (庄頭) yang dilalui di sepanjang sumbu sejarah telah membangun aliansi politik, etnik, dan ekonomi yang rapat.
+Dalam perkembangan sejarah awal, status dan pengaruh Zhenlan Temple tidak langsung mendominasi sejak awal. Penelitian akademis menunjukkan bahwa alasan mengapa Mazu Dajia secara aktif mendorong kegiatan ziarah jarak jauh dan perarakan di masa lalu adalah untuk mencari dukungan kekuatan spiritual dari luar (seperti Chaotian Temple di Beigang atau kuil leluhur lainnya) serta menghubungkan rute-rute tersebut. Hal ini dilakukan guna memperkuat posisi mereka dalam jaringan keagamaan regional dan meningkatkan loyalitas umat[^2]. Seiring berjalannya waktu, rute perarakan berevolusi dari lokasi tertentu di masa lalu menjadi perjalanan sembilan hari delapan malam yang kini tetap menuju ke Fengtian Temple di Xingang. Setiap kuil dan setiap desa yang dilewati di sepanjang jalan telah membangun hubungan aliansi politik, etnis, dan ekonomi yang erat dalam garis waktu sejarah.
 
-## Dianxin Dan dan Ekonomi Tanpa Balas yang Berjalan
+## "Dianxin Dan" dan Ekonomi Sukarela yang Bergerak
 
-Bagi pengamat asing atau generasi muda yang pertama kali ikut Dajia Mazu Raojing, hal paling mengejutkan dan mustahil dipercaya sering bukan kemuliaan kereta dewa, melainkan budaya "gratis berkenalan (免費結緣)" yang tak terputus di sepanjang jalan[^3].
+Bagi pengamat asing atau generasi muda yang pertama kali mengikuti Perarakan Mazu Dajia, hal yang paling mengejutkan dan luar biasa sering kali bukanlah kemegahan tandu sucinya, melainkan budaya "berbagi berkah gratis" yang membentang tanpa henti di sepanjang jalan[^3].
 
-Di pinggir jalan panjang yang dilalui rombongan raojing, sering terlihat "Dianxin Dan (點心擂)" yang didirikan secara sukarela oleh warga lokal, perusahaan, hingga kelompok relawan. Mulai dari nasi goreng (油飯), bakcang (肉粽), bihun (米粉) yang baru digoreng, hingga sup kacang hijau (綠豆湯), buah-buahan, minuman isotonik yang menyegarkan, bahkan pos pijat gratis dan air cuci kaki, semua bekal ini sepenuhnya dibiayai sendiri oleh umat, diberikan tanpa pamrih kepada semua "Xiangding Jiao (香丁腳)" (peziarah) yang tidak saling kenal.
+Di pinggir jalan panjang yang dilewati rombongan perarakan, sering terlihat "Dianxin Dan" (pos camilan) yang didirikan secara sukarela oleh penduduk setempat, perusahaan, bahkan kelompok relawan. Mulai dari nasi minyak (_youfan_), bakcang (_rozong_), bihun, hingga sup kacang hijau yang menyegarkan, buah-buahan, minuman olahraga, bahkan pos pijat gratis dan air untuk mencuci kaki; semua pasokan ini disediakan dengan biaya sendiri oleh umat beriman untuk diberikan secara cuma-cuma kepada para peziarah (_xiangdingjiao_) yang tidak mereka kenal.
 
-Kedermawanan tanpa imbal ini tidak didasarkan pada perintah administrasi resmi manapun atau pertukaran komersial, melainkan bermula dari psikologi religious _huan yuan_ (還願) yang mendalam dan tradisi saling bantu. Umat sangat percaya "memberi lebih berkat daripada menerima", melalui pengabdian tenaga dan makanan untuk mengungkapkan rasa syukur kepada dewa, sekaligus menabung pahala untuk diri sendiri dan keluarga. Ekonomi tanpa balas yang bergerak ini, di masyarakat modern yang sangat terkena kapitalisme, terasa sangat aneh dan hangat, ia dalam beberapa hari saja menghancurkan rasa was-was antar manusia, mengubah seluruh jalur raojing menjadi sebuah utopia penuh saling bantu dan kepercayaan.
+Kedermawanan tanpa pamrih ini tidak didasarkan pada perintah administratif resmi atau pertukaran komersial, melainkan berasal dari psikologi religius untuk memenuhi nazar dan tradisi saling membantu. Umat beriman sangat percaya bahwa "memberi lebih diberkati daripada menerima". Dengan mempersembahkan tenaga kerja dan makanan, mereka mengekspresikan rasa syukur kepada dewa sekaligus mengumpulkan berkah bagi diri sendiri dan keluarga. Ekonomi sukarela yang bergerak ini tampak sangat unik dan hangat di tengah masyarakat modern yang sangat kapitalistik; dalam beberapa hari saja, hal ini mampu meruntuhkan kecurigaan antarmanusia dan mengubah seluruh rute perarakan menjadi sebuah utopia yang penuh dengan bantuan dan kepercayaan.
 
-## Pelarutan Kelas dan Cerminan Mini Masyarakat Demokrat Kontemporer
+## Penghapusan Kelas dan Mikrokosmos Masyarakat Demokratis Kontemporer
 
-Ciri sosiologis menarik lain dari Dajia Mazu Raojing, terletak pada pelarutan sementara kelas sosial sehari-hari.
+Fitur sosiologis menarik lainnya dari Perarakan Mazu Dajia adalah penghapusan sementara kelas sosial sehari-hari.
 
-Dalam barisan berjalan kaki ratusan kilometer panjang, pengusaha, elit politik-bisnis, profesor universitas, buruh pabrik, supir taksi, dan lansia pensiun, semuanya berganti pakaian ringan yang sama, di bawah terik matahari dan hujan badai yang sama melangkah. Di sini, tidak ada yang peduli dengan status sosialmu, kekayaan, atau pendidikan; satu-satunya yang menentukan apakah kau bisa bertahan hanyalah kaki dan ketabahanmu.
+Dalam barisan peziarah yang berjalan kaki ratusan kilometer, pengusaha, tokoh politik dan bisnis, profesor universitas, pekerja pabrik, sopir taksi, hingga lansia purnabakti, semuanya mengenakan pakaian santai yang sama, menantang terik matahari serta hujan dan angin yang sama. Di sini, tidak ada yang peduli dengan status sosial, kekayaan, atau tingkat pendidikan Anda; satu-satunya hal yang menentukan apakah Anda dapat bertahan adalah kaki dan keteguhan hati Anda.
 
-Pengalaman kolektif "tanpa kelas" ini menimbulkan rasa identitas dan kesadaran komunitas yang kuat. Banyak tokoh politik juga menganggap ikut raojing sebagai ritual politik penting untuk menunjukkan kesederhanaan dan dekat dengan rakyat, namun, betapun tokoh politik berkeliaran di tengahnya, yang benar-benar mengatur irama pesta agung ini, selalu adalah rakyat biasa yang diam-diam berjalan di kedua sisi barisan, menuliskan sejarah dengan kaki mereka.
+Pengalaman kolektif "tanpa kelas" ini menciptakan rasa identitas dan kesadaran komunitas yang kuat di antara para peserta. Banyak tokoh politik juga menganggap partisipasi dalam perarakan sebagai ritual politik penting untuk menunjukkan kedekatan dengan rakyat. Namun, tidak peduli bagaimana tokoh politik bergerak di dalamnya, yang benar-benar memegang kendali ritme perayaan ini selamanya adalah masyarakat akar rumput yang berjalan dalam diam di sisi barisan, menuliskan sejarah dengan langkah kaki mereka.
 
-## Gelombang Digital dan Reinkarnasi Modern Kepercayaan Rakyat Tradisional
+## Gelombang Digitalisasi dan Reinkarnasi Modern Tradisi Rakyat
 
-Masuk abad ke-21, Dajia Mazu Raojing juga menyambut transformasi teknologi dan digital yang drastis. Era yang hanya bisa mengandalkan mulut ke mulut atau buku catatan kertas untuk mengetahui posisi rombongan sudah berlalu, kini Dajia Mazu Raojing dijuluki "kegiatan agama dengan kandungan teknologi tertinggi di permukaan bumi".
+Memasuki abad ke-21, Perarakan Mazu Dajia juga mengalami transformasi teknologi dan digital yang drastis. Era di mana posisi rombongan hanya bisa diketahui melalui kabar mulut ke mulut atau buku panduan kertas telah berlalu. Kini, Perarakan Mazu Dajia dijuluki sebagai salah satu kegiatan keagamaan dengan "kandungan teknologi tertinggi di permukaan bumi".
 
-Umat tidak hanya bisa melalui aplikasi ponsel resmi "Zhenlan Gong" atau sistem penentuan posisi GPS, kapan saja memantau posisi tepat kereta dewa Mazu hingga tingkat meter,还能 (還能) di berbagai platform media sosial menonton siaran langsung internet 24 jam tidak berhenti. Perpaduan sempurna kepercayaan rakyat tradisional dengan teknologi tinggi modern ini, tidak hanya besar menurunkan ambang partisipasi generasi muda, juga menarik wisatawan domestik dan asing banyak untuk ikut serta jarak jauh melalui media digital, membudayakan budaya agama lokal Taiwan ke panggung internasional.
+Umat beriman tidak hanya dapat memantau lokasi terkini tandu suci Mazu kapan saja melalui aplikasi seluler "Dajia Mazu" atau sistem GPS, tetapi juga dapat menonton siaran langsung (live streaming) 24 jam tanpa henti di berbagai platform media sosial. Perpaduan sempurna antara tradisi rakyat dan teknologi tinggi modern ini tidak hanya menurunkan hambatan partisipasi bagi generasi muda, tetapi juga menarik banyak wisatawan domestik maupun mancanegara untuk berpartisipasi secara jarak jauh melalui perangkat digital, sehingga memungkinkan budaya keagamaan lokal Taiwan berhasil melangkah ke panggung internasional.
 
-## Penutup: Jejak Bergerak Semangat Taiwan
+## Kesimpulan: Jejak Mengalir dari Semangat Taiwan
 
-Hijrah besar sejuta orang setiap tahun bulan ketiga kalender bulanan ini, sudah lama melampaui ritual doa murni. Ia adalah fosil hidup memori sejarah Taiwan, adalah latihan demokrasi kompromi dan koneksi antar etnik dan masyarakat lokal, lebih lagi adalah panggung terbesar rakyat dasar menampilkan inklusif, dermawan, dan tangguh.
+Migrasi besar jutaan orang setiap bulan Maret kalender lunar ini telah lama melampaui sekadar ritual permohonan berkah. Ini adalah fosil hidup dari memori sejarah Taiwan, sebuah latihan demokrasi di mana kelompok etnis dan masyarakat lokal saling berkompromi dan terhubung, serta panggung terbesar bagi rakyat akar rumput untuk menunjukkan toleransi, kemurahan hati, dan ketangguhan.
 
-Ketika kereta dewa Mazu perlahan melintasi jalanan gang di tengah kerumunan ribuan orang, suara petasan yang memekakkan telinga dan teriakan "Jin o! Jin o! (進喔！進喔！)" yang tak putus, bukan hanya pemanggilan suci kepada dewa, lebih adalah orang-orang di pulau ini, sekali lagi berkumpul konsensus di tengah badai, terus melangkah maju, sebuah pengumuman kolektif.
+Saat tandu suci Mazu perlahan melewati jalan-jalan kota di tengah kepungan ribuan orang, suara petasan yang memekakkan telinga dan teriakan "Jin o! Jin o!" (Majulah! Majulah!) yang tak henti-hentinya bukan sekadar panggilan tulus kepada dewa, melainkan sebuah deklarasi kolektif dari orang-orang di pulau Taiwan ini—bahwa mereka berkali-kali membangun konsensus di tengah badai dan terus melangkah maju.
 
 ---
 
 ## Referensi
 
-[^1]: [Mazu, dan Keluarganya: Jejak Sejarah dan Kelahiran Baru Budaya Ziarah Sejuta Umat](https://www.twreporter.org/topics/mazu-pilgrimage) — Laporan mendalam The Reporter menganalisis evolusi sejarah dan makna sosial kontemporer kegiatan ziarah Dajia Mazu, Baishatun Mazu, dll.
+[^1]: [Mazu, dan Keluarga-keluarganya: Jejak Sejarah Ziarah Jutaan Orang dan Kebangkitan Budaya](https://www.twreporter.org/topics/mazu-pilgrimage) — Laporan mendalam dari _The Reporter_ yang menganalisis evolusi sejarah dan makna sosial kontemporer dari kegiatan ziarah seperti Mazu Dajia dan Mazu Baishatun.
 
-[^2]: [Hong Yingfa / Pertemuan Pribadi dan Publik: Perubahan Ritual Dajia Mazu Jinxiang](https://www.twreporter.org/a/opinion-dajia-mazu-pilgrimages-ritual-change) — Sarjana Hong Yingfa menganalisis detail perubahan sejarah ritual agama Dajia Mazu Jinxiang dan makna ruang jalur.
+[^2]: [Hung Ying-fa / Persilangan Individu dan Publik: Perubahan Ritual dalam Ziarah Mazu Dajia](https://www.twreporter.org/a/opinion-dajia-mazu-pilgrimages-ritual-change) — Akademisi Hung Ying-fa menganalisis secara rinci perubahan sejarah dalam ritual keagamaan dan signifikansi rute spasial ziarah Mazu Dajia.
 
-[^3]: [Mengikuti Dajia Mazu Berjalan Sekali, Merasakan Kesederhanaan Masyarakat yang Tersisa di Raojing](https://www.cw.com.tw/article/5089193) — Laporan mendalam Tianxia Magazine tentang budaya Dianxin Dan di lokasi Dajia Mazu Raojing dan rasa kemanusiaan grassroots Taiwan.
+[^3]: [Mengikuti Jejak Mazu Dajia, Mengalami Masyarakat Sederhana yang Tersisa dalam Perarakan](https://www.cw.com.tw/article/5089193) — Laporan mendalam _天下雜誌 (天下雜誌)_ mengenai budaya "Dianxin Dan" di lokasi perarakan Mazu Dajia dan keramahan masyarakat akar rumput Taiwan.
 
-[^4]: [Dajia Zhenlan Gong Mazu Raojing Jinxiang - Peta Budaya Agama Taiwan](https://taiwangods.moi.gov.tw/html/landscape/1_0011.aspx?i=39) — Peta Budaya Agama resmi Kementerian Dalam Negeri mencatat asal-usul, evolusi sejarah, dan nilai aset budaya Dajia Mazu Raojing.
+[^4]: [Perarakan Ziarah Mazu Zhenlan Temple Dajia - Peta Budaya Keagamaan Taiwan](https://taiwangods.moi.gov.tw/html/landscape/1_0011.aspx?i=39) — Peta budaya keagamaan resmi Kementerian Dalam Negeri yang mencatat asal-usul, sejarah perkembangan, dan nilai aset budaya Perarakan Mazu Dajia.
 
-[^5]: [Ekonomi Mazu Zhenlan Gong yang Kacau oleh Pandemi](https://newslab.pts.org.tw/news/222) — PTS News mengeksplorasi nilai ekonomi masif dan dampak sosial di balik ziarah berat sembilan hari delapan malam Dajia Mazu.
+[^5]: [Perarakan Mazu Dajia di Zhenlan Temple yang Terganggu Pandemi: "Ekonomi Mazu"](https://newslab.pts.org.tw/news/222) — _PTSN News_ mengeksplorasi nilai ekonomi besar dan dampak sosial yang didorong oleh perjalanan ziarah jutaan orang selama sembilan hari delapan malam di balik Perarakan Mazu Dajia.
 
-[^6]: [Situs Informasi Global Yayasan Dajia Zhenlan Gong](https://www.dajiamazu.org.tw/) — Situs resmi Dajia Zhenlan Gong menyediakan sejarah kepercayaan Mazu, perencanaan jalur raojing, dan informasi resmi kegiatan tahunan.
+[^6]: [Situs Web Global Yayasan Zhenlan Temple Dajia](https://www.dajiamazu.org.tw/) — Situs resmi Zhenlan Temple Dajia menyediakan informasi resmi mengenai sejarah kepercayaan Mazu, perencanaan rute perarakan, dan kegiatan tahunan.
 
-[^7]: [Gila Mazu: Gairah dan Filantropi Ziarah](https://www.taiwan-panorama.com/en/Articles/Details?Guid=723424aa-fc92-4323-bccc-1fb32408464d&CatId=10&postname=Mad%20About%20Mazu%3A-The%20Passion%20and%20Philanthropy%20of%20Pilgrimages) — Majalah Taiwan Panorama edisi Inggris melaporkan gairah, amal, dan semangat relawan Dajia Mazu Jinxiang.
+[^7]: [Mad About Mazu: The Passion and Philanthropy of Pilgrimages](https://www.taiwan-panorama.com/en/Articles/Details?Guid=723424aa-fc92-4323-bccc-1fb32408464d&CatId=10&postname=Mad%20About%20Mazu%3A-The%20Passion%20and%20Philanthropy%20of%20Pilgrimages) — Laporan khusus edisi bahasa Inggris _Taiwan Glory Magazine_ mengenai semangat, filantropi, dan dedikasi sukarelawan dalam ziarah Mazu Dajia.
 
-[^8]: [Ziarah Mazu dari Zhenlan Gong, Dajia - Peta Budaya Agama Taiwan Versi Inggris](https://taiwangods.moi.gov.tw/html/landscape_en/1_0011.aspx?i=39) — Referensi resmi bahasa Inggris Kementerian Dalam Negeri mencatat jejak sejarah pembangunan kuil dan ziarah Dajia Mazu sejak 1730.
+[^8]: [Mazu Pilgrimage from Zhenlan Temple, Dajia - Peta Budaya Keagamaan Taiwan Edisi Bahasa Inggris](https://taiwangods.moi.gov.tw/html/landscape_en/1_0011.aspx?i=39) — Data resmi bahasa Inggris dari Kementerian Dalam Negeri yang mencatat konteks sejarah pembangunan kuil dan ziarah Mazu Dajia sejak tahun 1730.
 
-[^9]: [Dajia Mazu Pilgrimage - Wikipedia](https://en.wikipedia.org/wiki/Dajia_Mazu_Pilgrimage) — Wikipedia mencatat detail skala, penilaian media internasional (saluran Discovery tercatat sebagai tiga pesta agama terbesar), dan alur kegiatan Dajia Mazu Raojing.
+[^9]: [Dajia Mazu Pilgrimage - Wikipedia](https://en.wikipedia.org/wiki/Dajia_Mazu_Pilgrimage) — Entri Wikipedia bahasa Inggris yang merangkum proses perarakan, tandu suci, dan pengaturan rombongan.
 
-[^10]: [Tiga Pesta Agama Terbesar di Dunia di Taiwan! Asal-usul dan Legenda Dajia Mazu Raojing](https://www.youtube.com/watch?v=2EDDzGOJLNI) — Khusus video menyusun lengkap jejak sejarah Dajia Mazu Raojing, keterkaitan Zhenlan Gong dan Chaotian Gong, serta dampak sosial.
+[^10]: [Tiga Peristiwa Keagamaan Terbesar di Dunia Ada di Taiwan! Asal-usul dan Legenda Perarakan Mazu Dajia](https://www.youtube.com/watch?v=2EDDzGOJLNI) — Laporan audiovisual yang merangkum konteks sejarah Perarakan Mazu Dajia, hubungan antara Zhenlan Temple dan Chaotian Temple, serta dampak sosialnya.
 
-[^11]: [【Podcast】Kisah Orang Taiwan dan Mazu: Kereta Dewa Dajia Mazu di Rumahnya, Abu Tempek Beigang Mazu Jadi Jaminan Tentara](https://www.twreporter.org/a/podcast-2023-04-26) — Podcast The Reporter wawancara pekerja sejarah budaya lokal dan jurnalis, membahas pelestarian kereta dewa Dajia Mazu dan memori kepercayaan keluarga.
-
-[^12]: [Observasi Sosiologis dan Transformasi Kontemporer Kegiatan Dajia Mazu Raojing Jinxiang](https://www.facebook.com/sinicaedu/posts/%E5%A6%82%E4%BD%95%E5%9C%A8%E9%98%B2%E7%96%AB%E8%88%87%E6%B0%91%E4%BF%97%E6%B4%BB%E5%8B%95%E4%B8%AD%E5%8F%96%E5%BE%97%E6%9C%80%E5%A4%A7%E5%85%AC%E7%B4%85%E6%95%B8-%E4%B9%9F%E8%A8%B1%E5%8F%AF%E4%BB%A5%E5%85%88%E4%BA%86%E8%A7%A3%E7%82%BA%E4%BD%95%E8%A6%81%E9%80%B2%E9%66%89%E7%82%BA%E4%BD%95%E8%A6%81%E7%B9%9E%。%82%/) — Sarjana Lembaga Penelitian Etnologi Akademi Sinica membahas ruang ritual, organisasi ketua lokal (角頭), dan konvensi sosial Dajia Mazu Jinxiang.
+[^11]: [【Podcast】Cerita Orang Taiwan dan Mazu: Tandu Suci Mazu Dajia Ada di Rumahnya, Abu Dupa Mazu Beigang Menjadi Tentara](https://www.twreporter.org/a/podcast-2023-04-26) — Wawancara Podcast _The Reporter_ dengan pekerja sejarah budaya lokal dan jurnalis, membahas pelestarian tandu suci Mazu Dajia dan memori kepercayaan keluarga.
