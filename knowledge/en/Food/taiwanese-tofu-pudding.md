@@ -23,27 +23,28 @@ rationale:
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'Food/豆花.md'
-sourceCommitSha: 'e974b4c9e'
-sourceContentHash: 'sha256:2fe5a6d2b2c5bb93'
-sourceBodyHash: 'sha256:b309cbb9088a34f0'
-translatedAt: '2026-09-09T21:26:51+08:00'
+sourceCommitSha: '9dd76a7e35'
+sourceContentHash: 'sha256:92c36a8d411dcc10'
+sourceBodyHash: 'sha256:7cad0871e7919ae5'
+translatedAt: '2027-01-02T10:06:51.881882+00:00'
+patchedBy: 'ollama:gemma4:26b'
 ---
 
-# Tofu Pudding: From Tricycle Hawking to a Bowl of Local Soybean Choices
+# Tofu Pudding: From Tricycle Hawking to a Bowl of Soybean Choices
 
-In 1965, Douhua Zhuang (豆花莊) began its business in Xinzhuang, relying initially on pushcarts hawking along the streets; it was only over twenty years later that it secured a fixed storefront in the Ningxia Night Market. [^1] In 2023, the Ministry of Agriculture and Food Affairs' Food and Agriculture Education Information Integration Platform published an article on tofu pudding gelation, updated in 2024, which breaks down how the coagulants in tofu pudding powder transform hot soy milk into a gel. [^2] This same food sits at two ends of a spectrum: one end is a street-side business where people chase after its sound every day, and the other is a material in classrooms where protein and ion reactions can be observed.
+In 1965, Douhua Zhuang began its business in Xinzhuang, initially relying on handcarts to hawk through the streets before eventually establishing a fixed storefront in Ningxia Night Market. [^1] In 2023, the Ministry of Agriculture and Food Affairs' Food and Agriculture Education Information Integration Platform published an article on the gel mechanism of tofu pudding, which was updated in 2024, breaking down how the coagulants in tofu pudding powder turn hot soy milk into a gel. [^2] The same food exists at two extremes: one end is a street business that people chase after hearing its call every day, and the other is a material used in classrooms to observe the reactions between proteins and ions.
 
-This contrast is precisely what makes tofu pudding worth writing about: it has never been merely "sweet tofu." In Taiwan, tofu pudding has been placed within the craftsmanship brought by immigrants, the hawking routes of tricycles, and the family memories of markets; it has also been placed within the choices of local youth returning home, domestic soybeans, and food-agriculture education. The whiter and softer the bowl appears, the more inflexible questions lie behind it: Who has the ability to rent a storefront? Which soybean can afford the cost? What texture counts as "hometown"?
+This contrast is precisely why tofu pudding is worth writing about: it has never been just "sweet tofu." In Taiwan, tofu pudding has been woven into the crafts brought by immigrants, the hawking routes of tricycles, and the family memories within traditional markets; it has also been integrated into the choices of local youth returning to their hometowns, domestic soybean cultivation, and food and agriculture education. A bowl that looks whiter and softer often hides many "un-soft" issues: who has the ability to rent a storefront, which variety of soybean is affordable, and which texture truly tastes like home.
 
-> **Curator's Note:** The history of tofu pudding does not begin with "invention," but with how a person carries a fragile food to the next street corner.
+> **Curator's Note:** The history of tofu pudding does not begin with an "invention," but rather with how one person carried a bowl of easily fragile food to the next street corner.
 
 ![Taiwanese tofu pudding and toppings](https://upload.wikimedia.org/wikipedia/commons/9/96/Taiwanese_Douhua.jpg)
 
-_Taiwanese tofu pudding. Photo: Chocola Lala / Wikimedia Commons, CC0 1.0. Image from [Archive Page](https://commons.wikimedia.org/wiki/File:Taiwanese_Douhua.jpg), using an external hotlink; images are not preserved in the repository._
+_Taiwanese tofu pudding. Photo: Chocola Lala / Wikimedia Commons, CC0 1.0. Image from [file page](https://commons.wikimedia.org/wiki/File:Taiwanese_Douhua.jpg); uses external hotlink and is not stored in the repository._
 
-![Sweet tofu pudding sold at a dessert shop](https://upload.wikimedia.org/wikipedia/commons/0/0d/Douhua_dessert.jpg)
+![Sweet tofu pudding sold in a dessert shop](https://upload.wikimedia.org/wikipedia/commons/0/0d/Douhua_dessert.jpg)
 
-_Sweet tofu pudding. Photo: Noramyn / Wikimedia Commons, CC BY-SA 4.0. Image from [Archive Page](https://commons.wikimedia.org/wiki/File:Douhua_dessert.jpg), using an external hotlink._
+_Sweet tofu pudding. Photo: Noramyn / Wikimedia Commons, CC BY-SA 4.0. Image from [file page](https://commons.wikimedia.org/wiki/File:Douhua_dessert.jpg); uses external hotlink._
 
 ## A Bowl of Dessert: Mobility Before Fixity
 
