@@ -104,6 +104,13 @@ echo ""
 # （沒人提交，主工作樹會因此落後；OBSERVER-QUEUE #144 預設 A）。
 SCHEDULED_SENSE=0
 [[ "${XPC_SERVICE_NAME:-}" == "md.taiwan.sense-fetch" ]] && SCHEDULED_SENSE=1
+# 這台 macOS 沒把 launchd 的 Label 放進 XPC_SERVICE_NAME（2027-01-02 08:17 照樣改寫），
+# 改認排程唯一的特徵：stdout 就是 plist 指定的那個 fetch.log。
+exec 3>&1
+STDOUT_ID="$(stat -f %d:%i <&3 2>/dev/null || true)"
+exec 3>&-
+LOG_ID="$(stat -f %d:%i "$CONFIG_DIR/cache/fetch.log" 2>/dev/null || true)"
+[[ -n "$LOG_ID" && "$STDOUT_ID" == "$LOG_ID" ]] && SCHEDULED_SENSE=1
 
 echo -e "${BLU}[3b]${RST} GA4 + SC daily history (365d)..."
 if [[ "$SCHEDULED_SENSE" == 1 ]]; then
