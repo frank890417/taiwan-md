@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2027-01-02T11:04:50+08:00",
-    "zhCommitHead": "caa2469724",
+    "lastUpdated": "2027-01-02T11:36:36+08:00",
+    "zhCommitHead": "44a80d3485",
     "totalZh": 1568,
     "activeLanguages": [
       "en",
@@ -77,10 +77,10 @@
       },
       "pt": {
         "total_zh": 1568,
-        "fresh": 1066,
+        "fresh": 1067,
         "stale": 269,
         "metadata_stale": 31,
-        "missing": 202,
+        "missing": 201,
         "orphan": 0
       },
       "hi": {
@@ -118597,7 +118597,21 @@
           "reason": "same-commit"
         },
         "pt": {
-          "status": "missing"
+          "path": "pt/Nature/taiwan-bald-cypress.md",
+          "translatedFrom": "Nature/台灣的落羽松.md",
+          "sourceCommitSha": "e7c1217028",
+          "sourceContentHash": "sha256:293aae3ab854a6a2",
+          "sourceBodyHash": "sha256:385fd99f00a5c40c",
+          "translatedAt": "2027-01-02T03:05:14.997998+00:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 37,
+          "bytes": 50165,
+          "armorResidue": 0,
+          "hexEscape": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "hi": {
           "path": "hi/Nature/taiwan-bald-cypress.md",
@@ -303902,8 +303916,8 @@
           "sourceContentHash": "sha256:b9c45774948fb8fd",
           "sourceBodyHash": "sha256:f3ea4fcafff26de7",
           "translatedAt": "2027-01-02T01:18:52.047564+00:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "44a80d34",
+          "translationLastModified": "2027-01-02T11:04:50+08:00",
           "inferred": false,
           "footnoteDefs": 48,
           "bytes": 56198,
