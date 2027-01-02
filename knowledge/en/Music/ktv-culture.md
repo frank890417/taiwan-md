@@ -2,6 +2,11 @@
 title: 'Taiwanese KTV Culture: From Holiday and Cashbox to the Evolution of Private Room Socializing'
 description: 'Taiwan''s unique private room socializing began when karaoke was introduced from Japan in the 1980s. Cashbox started on Linsen North Road in 1989, while Holiday KTV established the chain model with private rooms and hourly billing in 1993. By the late 1990s, there were over 200,000 private rooms across Taiwan, with annual revenues exceeding NT$50 billion; the credibility of song charts even surpassed record sales charts, influencing the production strategies of record companies. In 2019, the two industry giants announced a merger, and in 2020, the COVID-19 pandemic dealt a heavy blow to the industry, forcing operators to pivot toward hybrid and digital models. In Taiwan, KTV acts more like a "social buffer," as the need to use songs as an icebreaker will not be replaced by streaming platforms.'
 date: 2026-03-19
+image: '/article-images/music/ktv-holiday-taipei-xining-2009.webp'
+imageAlt: 'Exterior of the Holiday KTV Xining branch in Taipei, with an orange sign reading Holiday KTV'
+imageCredit: '玄史生 / Wikimedia Commons'
+imageLicense: 'CC BY-SA 3.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:Holiday_Taipei_Xining_Store_20090801.jpg'
 category: 'Music'
 tags:
   [
@@ -20,10 +25,10 @@ lastVerified: 2026-03-19
 lastHumanReview: true
 readingTime: 12
 translatedFrom: 'Music/台灣KTV文化.md'
-sourceCommitSha: '994ab45f81'
-sourceContentHash: 'sha256:ca4313d4abe8702e'
-sourceBodyHash: 'sha256:8fefb63f4d82855d'
-translatedAt: '2026-12-16T10:49:29.412630+00:00'
+sourceCommitSha: 'a851c2f0e7'
+sourceContentHash: 'sha256:f50734f17ccf3491'
+sourceBodyHash: 'sha256:11259cb164c197f4'
+translatedAt: '2027-01-01T16:20:01.000000+00:00'
 ---
 
 # Taiwan KTV Culture: From Holiday and Cashbox to the Era of Private Room Socializing
@@ -80,6 +85,9 @@ After 2000, the KTV market entered a consolidation phase. At its peak, Holiday o
 
 ### A Distinct Taiwanese Social Model
 
+![Entrance hall of a KTV in Taipei](/article-images/music/ktv-taipei-entrance-hall-2004.webp)
+_July 2004, the entrance hall of a KTV in Taipei. Photo: [vintagesound / Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Taipei%5FKTV-Eingangshalle.jpg), CC BY-SA 3.0_
+
 Private‑room KTV created a uniquely Taiwanese way of socializing, different from Western bar culture or Japanese izakaya. Singing became the core of gatherings.
 
 For friends, KTV is the go‑to venue for birthdays, graduation parties, and other celebrations, offering a safe, private space suitable for all ages and allowing the less‑talkative to join the group through song. In business contexts, KTV serves as an important venue for networking; the “shared fun” atmosphere helps build relationships, and post‑dinner KTV has become a standard extension of corporate meals, also showcasing personal charisma and social skills. For families, KTV extends the dinner gathering, accommodating three generations for shared entertainment and providing a common musical language for elders and youth.
@@ -131,6 +139,9 @@ With smartphone proliferation, KTV operators launched mobile apps. Mobile song s
 ## Pandemic Impact and Industry Transformation (2020‑Present)
 
 ### Devastating Effects of COVID‑19
+
+![Exterior of the Cashbox Sogo branch](/article-images/music/ktv-cashbox-sogo-2020.webp)
+_April 28, 2020, the Cashbox Sogo branch while still operating. Photo: [Cjackh / Wikimedia Commons](https://commons.wikimedia.org/wiki/File:%E9%8C%A2%E6%AB%83Sogo%E5%BA%97.jpg), CC BY-SA 4.0_
 
 The 2020 COVID‑19 pandemic dealt a severe blow to the KTV industry.[^5] Operational restrictions were immediate: repeated forced closures or strict hour limits, room capacity reduced from 10‑20 people to fewer than five, intensive disinfection and staff control raised costs, and varying local regulations complicated multi‑city management. Consumer behavior shifted: people reduced group entertainment, corporate gatherings nearly halted (business‑type KTV hit hardest), younger audiences turned to Netflix and game streaming, and family gatherings declined due to heightened health awareness. Financial pressure stemmed from fixed costs—rent, equipment depreciation, staff salaries—that could not be cut; reduced room numbers meant revenue could no longer cover expenses, prompting many operators to seek government relief or to terminate leases early and downsize.
 

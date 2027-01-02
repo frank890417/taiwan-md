@@ -2,6 +2,11 @@
 title: 'Cultura KTV en Taiwán: La evolución desde Holiday y Cashbox hasta la era de la socialización en salas privadas'
 description: 'La socialización en salas privadas es algo único de Taiwán. El karaoke fue introducido desde Japón en la década de 1980; Cashbox comenzó su trayectoria en 1989 en Linsen North Road, mientras que Holiday estableció el modelo de salas en cadena y cobro por tiempo en 1993. A finales de la década de 1990, había más de 200.000 salas privadas en todo el país con una facturación anual superior a los NT$50 mil millones; incluso la credibilidad de las listas de canciones populares superaba a las de ventas de discos, influyendo en las estrategias de producción de las discográficas. En 2019, los dos gigantes anunciaron su fusión y en 2020 la pandemia de COVID-19 golpeó duramente al sector, obligando a los operadores a girar hacia modelos híbridos y digitales. El KTV en Taiwán actúa más como un "amortiguador social", y la necesidad de romper el hielo a través de las canciones no será reemplazada por las plataformas de streaming.'
 date: 2026-03-19
+image: '/article-images/music/ktv-holiday-taipei-xining-2009.webp'
+imageAlt: 'Exterior del edificio de Holiday en Xining, Taipéi, con el letrero naranja de Holiday KTV'
+imageCredit: '玄史生 / Wikimedia Commons'
+imageLicense: 'CC BY-SA 3.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:Holiday_Taipei_Xining_Store_20090801.jpg'
 category: 'Music'
 tags:
   [
@@ -20,10 +25,10 @@ lastVerified: 2026-03-19
 lastHumanReview: true
 readingTime: 12
 translatedFrom: 'Music/台灣KTV文化.md'
-sourceCommitSha: '994ab45f81'
-sourceContentHash: 'sha256:ca4313d4abe8702e'
-sourceBodyHash: 'sha256:8fefb63f4d82855d'
-translatedAt: '2026-12-16T11:27:34.578917+00:00'
+sourceCommitSha: 'a851c2f0e7'
+sourceContentHash: 'sha256:f50734f17ccf3491'
+sourceBodyHash: 'sha256:11259cb164c197f4'
+translatedAt: '2027-01-01T16:20:01.000000+00:00'
 ---
 
 # La cultura del KTV en Taiwán: la evolución de la socialización en cabinas desde Holiday y Cashbox
@@ -80,6 +85,9 @@ A partir de la década de 2000, el mercado de KTV entró en un período de conso
 
 ### El modelo de socialización taiwanés
 
+![Vestíbulo de entrada de un KTV en Taipéi](/article-images/music/ktv-taipei-entrance-hall-2004.webp)
+_Julio de 2004, el vestíbulo de entrada de un KTV en Taipéi. Photo: [vintagesound / Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Taipei%5FKTV-Eingangshalle.jpg), CC BY-SA 3.0_
+
 Las cabinas de KTV crearon un modelo social único en Taiwán. A diferencia de la cultura de bares occidental o de los izakaya japoneses, los taiwaneses desarrollaron una cultura de reuniones centrada en "cantar".
 
 En el ámbito de las reuniones entre amigos, el KTV es el lugar preferido para celebrar cumpleaños y cenas de graduación, ofreciendo un espacio seguro y privado para reuniones, adecuado para entretenimiento compartido entre diferentes generaciones, y permitiendo que quienes no son buenos con las palabras se integren al grupo a través de la canción. En el ámbito de los negocios, el KTV se convirtió en un espacio importante de socialización corporativa: el ambiente de "diversión compartida" facilita la construcción de relaciones; la visita al KTV tras una cena se convirtió en una extensión estándar de los eventos corporativos, y también sirve como plataforma para mostrar carisma y habilidades sociales. En cuanto a las reuniones familiares, el KTV es una actividad extendida de las cenas familiares, una forma de entretenimiento que puede acomodar tres generaciones bajo un mismo techo, y permite que mayores y jóvenes encuentren un lenguaje musical común.
@@ -131,6 +139,9 @@ Tras la popularización de los teléfonos inteligentes, los operadores de KTV de
 ## Impacto de la pandemia y transformación industrial (2020-presente)
 
 ### El impacto devastador del COVID-19
+
+![Exterior de la sucursal de Cashbox en Sogo](/article-images/music/ktv-cashbox-sogo-2020.webp)
+_28 de abril de 2020, la sucursal de Cashbox en Sogo en funcionamiento. Photo: [Cjackh / Wikimedia Commons](https://commons.wikimedia.org/wiki/File:%E9%8C%A2%E6%AB%83Sogo%E5%BA%97.jpg), CC BY-SA 4.0_
 
 La pandemia de COVID-19 en 2020 causó un golpe severo a la industria del KTV.[^5] Las restricciones operativas fueron las más directas: múltiples cierres forzados o estrictas limitaciones de horario de funcionamiento; el número de personas por cabina se redujo de 10-20 a menos de 5; los estrictos protocolos de desinfección y control de personal incrementaron enormemente los costos, y las normativas de prevención epidemiológica inconsistentes entre condados dificultaron la gestión de locales en diferentes jurisdicciones. El comportamiento del consumidor también cambió: la población redujo el entretenimiento grupal; los eventos corporativos prácticamente se paralizaron (los KTV orientados a negocios fueron los más afectados); las generaciones jóvenes se desplazaron hacia entretenimiento en línea como Netflix y transmisiones de videojuegos, y las reuniones familiares también disminuyeron debido a la mayor conciencia sanitaria. La presión financiera provino de costos fijos incompresibles: alquiler, depreciación de equipos y salarios de empleados difíciles de reducir; tras la reducción del número de cabinas, los ingresos no podían cubrir los gastos originales; varios operadores solicitaron subsidios gubernamentales de alivio, y algunos optaron por rescindir anticipadamente sus contratos de alquiler para reducir la escala de sus operaciones.
 

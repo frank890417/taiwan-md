@@ -2,6 +2,11 @@
 title: '台湾のKTV文化：ハオルーディーとチェンカイから個室ソーシャルへの時代の変遷'
 description: '台湾独自の個室ソーシャル、カラオケは1980年代に日本から導入され、チェンカイ（錢櫃）が1989年に林森北路で創業し、ハオルーディー（好樂迪）が1993年にチェーン個室と時間制課金モデルを確立しました。1990年代末には全台湾の個室が20万室を超え、年間売上高は500億ニュー台湾ドルを超え、リクエストランキングの信頼性はレコード売上ランキングを上回り、レコード会社の制作戦略を左右しました。2019年に二大手が合併を発表し、2020年にはCOVID-19パンデミックが業界を直撃し、業者は複合型とデジタル化へ転換しました。台湾におけるKTVは「ソーシャル・バッファー」のような存在であり、歌を通じて会話を始めるニーズはストリーミングプラットフォームでは代替できません。'
 date: 2026-03-19
+image: '/article-images/music/ktv-holiday-taipei-xining-2009.webp'
+imageAlt: '台北・西寧にある好楽迪（ハオルーディー）のビル外観、オレンジ色の看板に Holiday KTV とある'
+imageCredit: '玄史生 / Wikimedia Commons'
+imageLicense: 'CC BY-SA 3.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:Holiday_Taipei_Xining_Store_20090801.jpg'
 category: 'Music'
 tags:
   [
@@ -20,10 +25,10 @@ lastVerified: 2026-03-19
 lastHumanReview: true
 readingTime: 12
 translatedFrom: 'Music/台灣KTV文化.md'
-sourceCommitSha: '994ab45f81'
-sourceContentHash: 'sha256:ca4313d4abe8702e'
-sourceBodyHash: 'sha256:8fefb63f4d82855d'
-translatedAt: '2026-12-16T09:13:11.397342+00:00'
+sourceCommitSha: 'a851c2f0e7'
+sourceContentHash: 'sha256:f50734f17ccf3491'
+sourceBodyHash: 'sha256:11259cb164c197f4'
+translatedAt: '2027-01-01T16:20:01.000000+00:00'
 ---
 
 # 台湾KTV文化：好楽迪・銭櫃から個室社交への時代変遷
@@ -80,6 +85,9 @@ KTV文化は台湾の社交パターンとポップミュージックの生態�
 
 ### 台湾式社交モデル
 
+![台北のKTVのエントランスホール](/article-images/music/ktv-taipei-entrance-hall-2004.webp)
+_2004年7月、台北のKTVのエントランスホール。Photo: [vintagesound / Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Taipei%5FKTV-Eingangshalle.jpg), CC BY-SA 3.0_
+
 KTV個室は台湾独自の社交モデルを生み出しました。西洋のバーや日本の居酒屋とは異なり、台湾人は「歌唱」を核とする集団文化を発展させました。
 
 友人同士の集まりの面では、KTVは誕生日パーティーや卒業祝いの第一の選択肢であり、安全でプライベートな集会空間を提供し、異なる年齢層が共に娯楽を楽しめる場となり、言葉が得意でない者も歌声を通じて輪に溶け込めるようにしました。ビジネス接待ではKTVは重要なビジネスソーシャルスペースとなり、「同楽」の雰囲気が関係構築を促進し、食事後のKTVはビジネス会食の標準的な延長コースとなり、個人の魅力と社交能力を披露するプラットフォームともなりました。家族の集まりの面では、KTVは家族食事の延長活動として、三世代が同居する娯楽形式に対応し、世代間の共通の音楽言語を見出せる場となりました。
@@ -131,6 +139,9 @@ KTV業者は絶えずサービス内容を革新しました。フードのア�
 ## パンデミックの衝撃と産業変革（2020年〜現在）
 
 ### COVID-19の壊滅的影響
+
+![銭櫃（チェンカイ）Sogo店の外観](/article-images/music/ktv-cashbox-sogo-2020.webp)
+_2020年4月28日、営業中の銭櫃Sogo店。Photo: [Cjackh / Wikimedia Commons](https://commons.wikimedia.org/wiki/File:%E9%8C%A2%E6%AB%83Sogo%E5%BA%97.jpg), CC BY-SA 4.0_
 
 2020年のCOVID-19パンデミックはKTV産業に甚大な打撃を与えました。[^5] 営業制限が最も直接的な影響です。複数回の営業停止や営業時間の厳格な制限が課され、個室の収容人数は従来の10〜20人から5人以下に縮小され、徹底した消毒と人員管理によりコストが大幅に増加し、一部の県市の防疫規範の違いにより跨県市店舗の管理が困難になりました。消費行動も変化しました。人々は集合娯楽を減らし、ビジネス接待はほぼ停止し（ビジネス向けKTVが最も大きな打撃を受けました）、若年層はNetflixやゲーム配信などのオンラインエンターテインメントに移行し、家族の集まりも防疫意識の高まりにより減少しました。財務的圧力は固定費の圧縮困難に起因します。賃料、設備減価償却、従業員給与は削減が難しく、個室数削減後の収益が元の支出を賄えず、複数の業者が政府の救済補助金を申請し、一部の業者は賃貸契約を早期に終了し店舗規模を縮小することを選びました。
 
