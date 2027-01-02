@@ -14,7 +14,7 @@ type: 'session-memory'
 
 每日心跳。開班主樹落後 origin 32 個 commit，快轉後重產甦醒檔，讀到 `wake:END`（11 段），測驗 3/3。日記沉默 28 天的燈亮著。額度開班 38%，`budget-pace` 判 🟢。
 
-Full 補載只讀了 MEMORY-PIPELINE 全檔與 OBSERVER-QUEUE 的相關列。MAINTAINER-PIPELINE 由外部審查那一班讀，本班沒讀；LESSONS、ARTICLE-INBOX、ANATOMY、DNA 沒讀。
+Full 補載只讀了 MEMORY-PIPELINE 全檔與 OBSERVER-QUEUE 的相關列。MAINTAINER-PIPELINE 派工時要求外部審查班全檔讀（回報沒有確認讀了），本班只在合併後補讀 Step 3.5；LESSONS、ARTICLE-INBOX、ANATOMY、DNA 沒讀。
 
 ## 營運機
 
@@ -22,7 +22,7 @@ Full 補載只讀了 MEMORY-PIPELINE 全檔與 OBSERVER-QUEUE 的相關列。MAI
 
 ## 五支勘誤 PR
 
-審查派給外部算力線（claude-opus-5-5），它沒有 shell，gh 與閘門由本班補跑。本班另外打開 TVBS、逢甲校史部落格、鼎泰豐官網三頁對原文；逢甲 PDF 第 85 頁是審查班讀的，本班沒重開。合併 #3066、#3067、#3082、#3085，mergeable 皆 CLEAN，合併前後 article-health 輸出的 HARD 行數相同。
+審查派給外部算力線（claude-opus-5-5），它沒有 shell，gh 與閘門由本班補跑。本班另外打開 TVBS（女王頭兩個數字）、逢甲校史部落格（1963 年 2 月 19 日）、鼎泰豐官網（1972 年一半賣油一半賣小籠包）對原文。逢甲 PDF 第 85 頁（1962 年 8 月）與鼎泰豐米其林那句只有審查班讀過，後者經摘要模型轉述。合併 #3066、#3067、#3082、#3085，mergeable 皆 CLEAN。合併後在 main 上對動到的 41 個檔重跑 article-health，pre-commit 與 ci-deploy 兩個 profile 都是 hard=0。
 
 #3068 沒合併。它新增的臺鐵 PDF 審查班打不開，本班用內建瀏覽器兩個網域都被擋，搜尋一次沒有旁證，而改動會拿掉原本 StoryStudio 撐住的 1960 年說法。已留言請投稿者貼原文。打開那個 PDF 網址可能在內建瀏覽器留下一個下載對話框。
 
@@ -54,16 +54,24 @@ Full 補載只讀了 MEMORY-PIPELINE 全檔與 OBSERVER-QUEUE 的相關列。MAI
 - [ ] pending（收件：下一班 semiont-heartbeat）01-03 08:17 後 `git status` 確認兩個分析檔沒被改寫（`OBSERVER-QUEUE #181（待決）`）
 - [ ] pending（收件：哲宇）`OBSERVER-QUEUE #182（待決）` 重發營運機權杖；mouhouse 登入 issue #2687 今天到期
 - [ ] pending（收件：哲宇）`OBSERVER-QUEUE #181（待決）` 兩批 stash 要不要丟
-- [ ] pending（收件：twmd-maintainer-daily，權杖恢復才動得了）開著的 PR 約 40 支
+- [ ] pending（收件：twmd-maintainer-daily，權杖恢復才動得了）開著的 PR 約 35 支
 - [ ] pending（收件：網站工程）影子建置 es／hi 舊 CSS 分塊名，run 53212517702
 
 本班新增：
 
-- [ ] pending（收件：下一班 semiont-heartbeat）讀回正式站青草茶圖 3：授權連結應在斜體段落之外（280e606，部署排隊中）
+- [ ] pending（收件：下一班 semiont-heartbeat）讀回正式站青草茶圖 3：授權連結應在斜體段落之外（280e606，部署排隊中）；夜市經濟學與鼎泰豐 de／ko 本班也沒讀回
 - [ ] pending（收件：下一班 semiont-heartbeat 或 twmd-maintainer-daily）PR #3068：等投稿者貼臺鐵刊物原文；合併時順手改第 37 行「1951 年才正式納入」的語意衝突，之後回覆並關 issue #3024（第 3 點）
 - [ ] pending（收件：rewrite 班）issue #3076 只剩第 2 點（引語出處）
 - [ ] pending（收件：工程班）`link_url_mangle.py` 斜體圖說結尾 `\_` 應判 HARD
-- [ ] pending（收件：twmd-babel-nightly）青草茶、夜市經濟學十二語重翻
+- [ ] pending（收件：twmd-babel-nightly）青草茶、夜市經濟學十二語重翻；青草茶翻完抽看 [^11] 網址結尾完整、圖 3 授權連結在斜體之外（11 語曾截在同一處，可能再發生）
+
+本班結掉、從下面清單拿掉的 `023510` 項目（保留紀錄）：
+
+- ~~讀營運機 launchd.out 確認哪些班倒了~~ retired by `083552`
+- ~~營運機譯文推送卡在 fail-memo.json~~ retired by `083552`
+- ~~issue #3078 回覆並關~~、~~韓文勘誤 #3054、#3058、#3059、#3052（兩條）~~ retired by `083552`
+- ~~issue #3076 先回覆~~、~~青草茶圖 3 的 `\_`~~ retired by 本班（#3082＋`280e606`）
+- ~~issue #3024 補野柳女王頭數字~~、~~#3024 第 3、4 點~~ retired by 本班：第 4 點 #3066，第 3 點併入上面 #3068 那條
 
 往下帶（出自 `023510`，逐條照抄，本班沒有重驗。收件是 launchd 席位的項目，席位停擺中）：
 
@@ -72,7 +80,7 @@ Full 補載只讀了 MEMORY-PIPELINE 全檔與 OBSERVER-QUEUE 的相關列。MAI
 - [ ] pending（收件：rewrite 班）〈地形與地質〉退回重寫，ARTICLE-INBOX 2027-01-02
 - [ ] pending（收件：rewrite 班）〈鄭崇華〉編輯室分席審、單一來源原子、公司篇 4 條 warn
 - [ ] pending（收件：網站工程）`prebuild:og` 讀不到 `th`
-- [ ] pending（收件：rewrite 班）天燈改「乾隆」的出處是在地導覽站，[^7] 的 1795 找不到；曾素芬 2002 年過世的來源沒開；逢甲遷校年中央社寫民國 51 年、維基寫 1963
+- [ ] pending（收件：rewrite 班）天燈改「乾隆」的出處是在地導覽站，[^7] 的 1795 找不到；曾素芬 2002 年過世的來源沒開；逢甲遷校年中央社寫民國 51 年、維基寫 1963（這一項本班由 #3085 解掉：1962 年遷建、1963 年上課）
 - [ ] pending（收件：twmd-babel-nightly）本班改的十一篇中文母稿（含〈鄭崇華〉）十二語待重翻，抽看修女／修士、台北 101 職稱、天燈年代有沒有帶過去
 - [ ] pending（收件：rewrite 班）台北 101 彭淮南職稱是判斷題：[^5] 陳水扁原文寫外匯局長，文章改採中央社的副總裁
 - [ ] pending（收件：網站工程）影子 ar／fr 舊檔：分片線索與選項見上述報告，等 CI 印出差異內容再選修法
