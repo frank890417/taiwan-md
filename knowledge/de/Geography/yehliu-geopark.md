@@ -1,6 +1,6 @@
 ---
 title: 'Yehliu: Am Teufelskap ein Wettlauf mit der Zeit — die Krönung und der Abschied der „Königin"'
-description: 'Ein Felsbruch krönte 1962 zufällig den Königinnenkopf von Yehliu, doch diese Landschaft von Weltrang schwindet mit rund 2 Zentimetern pro Jahr. Vom „Teufelskap" in den Augen spanischer Seefahrer bis zum von allen gehüteten Kulturwahrzeichen — Yehlius Geschichte ist mehr als ein geologisches Wunder: Sie zeigt, wie die Menschen auf dieser Insel lernen, zwischen dem Gesetz der Natur und der eigenen Anhänglichkeit loszulassen.'
+description: 'Ein Felsbruch krönte 1962 zufällig den Königinnenkopf von Yehliu, doch diese Landschaft von Weltrang verwittert weiter. Vom „Teufelskap" in den Augen spanischer Seefahrer bis zum von allen gehüteten Kulturwahrzeichen — Yehlius Geschichte ist mehr als ein geologisches Wunder: Sie zeigt, wie die Menschen auf dieser Insel lernen, zwischen dem Gesetz der Natur und der eigenen Anhänglichkeit loszulassen.'
 date: 2026-04-26
 category: 'Geography'
 tags: ['Yehliu', 'Königinnenkopf', 'Geopark', 'Wanli', 'Lin Tian-zhen']
@@ -13,14 +13,14 @@ readingTime: 8
 curation: 'incubating'
 curationReason: 'thin'
 translatedFrom: 'Geography/野柳.md'
-sourceCommitSha: '9b529b79'
-sourceContentHash: 'sha256:f3ff8d8975cb1b66'
-sourceBodyHash: 'sha256:e3274096a50d40af'
-translatedAt: '2026-09-14T05:11:28+08:00'
+sourceCommitSha: 'dcb7762876'
+sourceContentHash: 'sha256:23685788e2dee0ea'
+sourceBodyHash: 'sha256:c8a785e274c7ca1d'
+translatedAt: '2027-01-01T08:30:49+00:00'
 ---
 
 > **30-Sekunden-Überblick:**
-> Der Yehliu-Geopark ist mehr als ein Ausflugsziel im Norden Taiwans — er war einst das gefürchtete „Teufelskap" (Punto Diablos) in den Berichten spanischer Seefahrer. Der berühmteste „Königinnenkopf" (女王頭) ist keineswegs unveränderlich: Sein Halsumfang ist von 220 Zentimetern vor zwanzig Jahren auf heute unter 120 Zentimeter geschrumpft. Dieser Beitrag führt Sie in diese Landschaft, die „auf der Erde am meisten dem Mars gleicht", zeigt die menschliche Wärme des Fischers Lin Tian-zhen und geht der Frage nach, warum der Versuch, mit Nanotechnologie das „Altern aufzuhalten", letztlich doch dem Verfallsgesetz der Natur weichen muss.
+> Der Yehliu-Geopark ist mehr als ein Ausflugsziel im Norden Taiwans — er war einst das gefürchtete „Teufelskap" (Punto Diablos) in den Berichten spanischer Seefahrer. Der berühmteste „Königinnenkopf" (女王頭) ist keineswegs unveränderlich: Sein Halsumfang ist von etwa 220 Zentimetern im Jahr 1994 auf gemessene 116,59 Zentimeter im Oktober 2024 geschrumpft. Dieser Beitrag führt Sie in diese Landschaft, die „auf der Erde am meisten dem Mars gleicht", zeigt die menschliche Wärme des Fischers Lin Tian-zhen und geht der Frage nach, warum der Versuch, mit Nanotechnologie das „Altern aufzuhalten", letztlich doch dem Verfallsgesetz der Natur weichen muss.
 
 Am 18. März 1964 türmten sich am Strand von Yehliu in Wanli hohe Wellen auf, als ein Universitätsstudent, der dort zu Besuch war, unglücklich ins Meer stürzte. Der Fischer Lin Tian-zhen, der in der Nähe einen kleinen Imbiss betrieb, sprang ohne Rücksicht auf die eigene Sicherheit ins Wasser, um ihn zu retten — beide kamen dabei ums Leben. Diese Geschichte wurde später in ein Grundschullehrbuch aufgenommen, unter dem Titel „Der mutige Fischer" (義勇的漁夫), und wurde so zur gemeinsamen Erinnerung unzähliger Taiwaner.[^1]
 
@@ -40,7 +40,7 @@ Der strahlendste Star von Yehliu ist zweifellos der „Königinnenkopf". Doch nu
 
 Doch diese Krönungszeremonie war von Anfang an ein „Countdown". Der Hals des Königinnenkopfs besteht aus Sandstein, während der Kopf härtere kalkhaltige Konkretionen enthält — diese „differenzielle Erosion" hat seine Schönheit geformt, aber auch sein tragisches Schicksal besiegelt.
 
-„Sollte es im Großraum Taipeh-Neu-Taipeh zu einem Erdbeben der Stärke 3 oder mehr kommen, könnte der Königinnenkopf sofort seinen Hals verlieren!", warnte Yang Jing-qian, Geschäftsführer des Yehliu-Geoparks.[^5] Daten zeigen: Der Halsumfang des Königinnenkopfs betrug vor zwanzig Jahren noch 220 Zentimeter, schrumpfte 2006 auf 144 Zentimeter und lag 2023 bereits unter 118 Zentimetern.[^6] Experten schätzen, dass der Königinnenkopf ohne menschliches Eingreifen innerhalb von 10 bis 15 Jahren auf natürliche Weise abbrechen könnte, weil er das Gewicht des Kopfes nicht mehr tragen kann.
+„Sollte es im Großraum Taipeh-Neu-Taipeh zu einem Erdbeben der Stärke 3 oder mehr kommen, könnte der Königinnenkopf sofort seinen Hals verlieren!", warnte Yang Jing-qian, Geschäftsführer des Yehliu-Geoparks.[^5] Nach Messungen der Verwaltung des Nationalen Landschaftsschutzgebiets Nordküste und Guanyinshan betrug der Halsumfang des Königinnenkopfs 1994 etwa 220 Zentimeter und im Oktober 2024 116,59 Zentimeter.[^6]
 
 ### Der Kampf um „ewige Jugend" mit Nanotechnologie
 
@@ -76,7 +76,7 @@ Vielleicht wird die Königin eines Tages tatsächlich ihr Haupt senken und Absch
 
 [^5]: [Yehlius Königinnenkopf wehrt sich gegen die Halsbruch-Gefahr](https://www.taiwan-panorama.com/Articles/Details?Guid=4b275ff0-c4ff-4dc3-bb58-93c0e8ba0d18&CatId=7&postname=%E9%87%8E%E6%9F%B3%E5%A5%B3%E7%8E%8B%E9%A0%AD-%E5%8A%9B%E6%8A%97%E6%96%B7%E9%A0%B8%E5%8D%B1%E6%A9%9F) — Taiwan Panorama: Fachartikel des Taiwan-Panorama-Magazins
 
-[^6]: [Naturwunder Königinnenkopf in Gefahr des Halsbruchs](https://www.peopo.org/news/634394) — PeoPo Citizen News
+[^6]: [Der Halsumfang des Königinnenkopfs von Yehliu](https://news.tvbs.com.tw/life/4037068) — TVBS berichtet über die Halsumfangsmessungen der Verwaltung der Nordküste von 1994 und Oktober 2024.
 
 [^7]: [Die berühmte Sehenswürdigkeit „Königinnenkopf" im Yehliu-Geopark an der Nordküste Taiwans steht kurz vor dem Halsbruch](https://www.cy.gov.tw/News_Content.aspx?n=125&s=12857) — Kontrollyuan-Pressemitteilung: Rügebericht des Kontrollyuan
 
