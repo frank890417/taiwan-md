@@ -37,7 +37,7 @@ const icons = await storeArtwork();
 const manifest = {
   manifest_version: 3,
   name: '__MSG_extensionName__',
-  version: '1.0.1',
+  version: '1.0.2',
   description: '__MSG_extensionDescription__',
   default_locale: 'zh_TW',
   homepage_url: 'https://taiwan.md/terminology/extension/',
@@ -51,6 +51,10 @@ const manifest = {
       matches: ['http://*/*', 'https://*/*'],
       js: ['rules.js', 'engine.js', 'reader.js'],
       css: ['reader.css'],
+      // 留言區、嵌入貼文常放在內嵌框架裡；about:blank 與 srcdoc 框架沿用外層網址判斷。
+      all_frames: true,
+      match_about_blank: true,
+      match_origin_as_fallback: true,
     },
   ],
 };
