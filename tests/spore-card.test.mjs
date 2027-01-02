@@ -62,10 +62,10 @@ test('斷詞接回來一個字都不少；人名、數字與量詞不拆開', ()
     );
 });
 
-test('分隔符號留在圖上；比較長的那一半當大字', () => {
+test('分隔符號留在圖上；第一段主題當大字', () => {
   assert.deepEqual(titleParts('國安基金：停止護盤那天，股票往往還抱在手上'), {
     parts: ['國安基金：', '停止護盤那天，股票往往還抱在手上'],
-    hook: 1,
+    hook: 0,
   });
   assert.equal(
     titleParts('能預測風雨，預測不了命運：台灣與颱風的四百年').hook,
@@ -108,22 +108,19 @@ test('有照片就不放說明，沒照片一定放；v2 兩種都放', () => {
   assert.ok(!has(null, 'v4'));
 });
 
-test('不放說明時照片是主角，標題在停頓處換行', () => {
+test('不放說明時照片是主角，主題是大標', () => {
   const r = card(
     '龜山島：宜蘭人天天看著的家的方向，島上的人卻回不去的家',
     DESC,
     WIDE,
   );
-  assert.deepEqual(r.big.lines, [
-    '宜蘭人天天看著的家的方向，',
-    '島上的人卻回不去的家',
-  ]);
+  assert.deepEqual(r.big.lines, ['龜山島：']);
   assert.ok(r.photo >= 600, `照片只剩 ${r.photo}`);
   const side = card('蔣經國：把威權的門推開一條縫的人', DESC, {
     w: 900,
     h: 1200,
   });
-  assert.equal(side.big.lines.at(-1), '一條縫的人');
+  assert.equal(side.big.lines.at(-1), '蔣經國：');
 });
 
 test('版本編號：v2、2,4、all 都認得，打錯會說有哪些', () => {
