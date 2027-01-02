@@ -31,10 +31,11 @@ relatedDiary: ['2026-06-13-183725-深度研究-台灣國片']
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Art/台灣電影.md'
-sourceCommitSha: '1fd605b8a4'
-sourceContentHash: 'sha256:801c0bf77fbb44e8'
+sourceCommitSha: '6ca1aeab3c'
+sourceContentHash: 'sha256:c2dec27e636e8229'
 sourceBodyHash: 'sha256:d018fcf42d34d25c'
-translatedAt: '2026-12-05T08:20:43.566993+00:00'
+translatedAt: '2027-01-02T06:49:51.259236+00:00'
+patchedBy: 'ollama:gemma4:26b'
 ---
 
 # Điện ảnh Đài Loan: người bên cạnh màn hình, và một lịch sử điện ảnh chết lại sống
@@ -273,14 +274,15 @@ Bài viết này dùng 4 bức hình ảnh, tất cả bộ nhớ tạm ở `pub
 
 ## Đọc thêm
 
-- [Hầu Hiếu Hiền](/vi/people/hou-hsiao-hsien): Nhà bác thầy kính dài đoạt Kim Sư Venice, đưa sự kiện 2-28 lên màn ảnh
-- [Dương Đức Xương](/vi/people/yang-dechang): Người quan sát thành phố có hai tác phẩm lọt vào Top 100 lịch sử điện ảnh của Sight & Sound
-- [Tsai Ming-liang (Thái Minh Lương)](/vi/people/tsai-ming-liang): Nhà vô địch Kim Sư Venice, đưa điện ảnh chậm chạp vào bảo tàng Louvre
-- [Lý An](/vi/people/ang-lee): Từ Đài Loan tiến về Hollywood, hai lần đoạt Oscar Đạo diễn xuất sắc nhất
-- [Wei Te-sheng (Ngụy Đức Thánh)](/vi/people/wei-te-sheng-taiwanese-epic-filmmaker): Người dùng năm ngôn ngữ quay 《Cape No. 7》 (海角七號), khiến điện ảnh quốc gia hồi sinh
-- [Giải thưởng Kim Mã](/art/金馬獎): Từ chỉ nhận phim tiếng Quốc ngữ đến giải thưởng điện ảnh tiếng Hoa không hỏi quốc tịch, phim Đài Loan thường thua trong nhà mà cửa không bao giờ đóng lại
-- [《Quốc gia vô hình》](/vi/art/invisible-nation): Trong phim tài liệu của Cát Tĩnh Văn, một cách khác để nhìn thấy Đài Loan
-- [Đài Loan cảm tính: Chúng ta có cần người Hàn Quốc bấm like trước mới dám nói nhà cũ của mình đẹp không?](/vi/culture/taiwanese-sensibility): 《Thành phố đau buồn》 đoạt Kim Sư 1989 và doanh thu tại Đài Bắc cùng năm xảy ra, sự công nhận quốc tế và cộng hưởng bản địa không nhất thiết phải chọn một trong hai
+- [Hầu Hiếu Hiền](/vi/people/hou-hsiao-hsien): Bậc thầy của những cú long take, người giành Sư tử vàng tại Venice và đưa sự kiện 228 lên màn ảnh.
+- [Dương Đức Xương](/vi/people/yang-dechang): Nhà quan sát đô thị với hai tác phẩm lọt vào danh sách 100 bộ phim vĩ đại nhất mọi thời đại của tạp chí _Sight & Sound_.
+- [Thái Minh Lượng](/vi/people/tsai-ming-liang): Chủ nhân giải Sư tử vàng tại Venice, người đưa dòng phim chậm (slow cinema) vào bảo tàng Louvre.
+- [Lý An (Ang Lee)](/vi/people/ang-lee): Từ Đài Loan tiến ra Hollywood, hai lần giành giải Đạo diễn xuất sắc nhất tại Oscar.
+- [Ngụy Đức Thánh](/vi/people/wei-te-sheng-taiwanese-epic-filmmaker): Người dùng năm ngôn ngữ để thực hiện 《海角七號》 (Cape No. 7), góp phần làm hồi sinh điện ảnh nội địa.
+- [Giải Kim Mã](/vi/art/golden-horse-awards): Từ một giải thưởng chỉ dành cho phim tiếng Phổ thông trở thành giải thưởng điện ảnh Hoa ngữ không phân biệt quốc tịch; vì vậy phim Đài Loan thường xuyên thua ngay tại sân nhà, nhưng cánh cửa cũng chưa bao giờ đóng lại.
+- [Ma pháp A Mã (Magic Mamá)](/vi/art/grandma-and-her-ghosts): Phim hoạt hình vẽ tay dài của Đài Loan năm 1998; vào năm mà giải Hoạt hình xuất sắc nhất tại Kim Mã bị khuyết, bộ phim này đã được Liên hoan phim Đài Bắc chọn làm tác phẩm xuất sắc nhất năm.
+- [Quốc gia vô hình](/vi/art/invisible-nation): Một góc nhìn khác về Đài Loan qua những thước phim tài liệu của Cát Tĩnh Văn (Ge Jingwen).
+- [Cảm thức Đài Loan: Có phải chúng ta phải đợi người Hàn Quốc nhấn thích trước thì mới dám nói ngôi nhà cũ của mình rất đẹp?](/vi/culture/taiwanese-sensibility): Giải Sư tử vàng của 《悲情城市》 (A City of Sadness) và doanh thu phòng vé tại Đài Bắc cùng diễn ra vào năm 1989, cho thấy sự công nhận quốc tế và sự đồng cảm trong nước không nhất thiết phải là sự lựa chọn một mất một còn.
 
 [^1]: [Người dịch nghĩa Phim - Wikipedia](https://zh.wikipedia.org/wiki/%E9%9B%BB%E5%BD%B1%E8%BE%AF%E5%A3%AB) — Năm 1930 Đài Loan có 41 người dịch nghĩa người Nhật, 19 người dịch nghĩa người Đài Loan khoảng 60 người, thực tập phải vượt kỳ thi của viên cảnh sát viên lấy bằng.
 
