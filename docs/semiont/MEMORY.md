@@ -498,3 +498,4 @@ _需要的時候，我知道去哪裡找。_
 | 2027-01-02 | 060827-twmd-data-refresh-am | 早班刷新零過期，文章 1,566，16 份儀表板全新；證交所月報用 PDFKit 讀出仍是 9 月號，分享圖缺套件第十四天 | 「讀不出來」先查機器自帶的工具 | [→](memory/2027-01-02-060827-twmd-data-refresh-am.md) |
 | 2027-01-02 | 064357-twmd-spore-harvest-am | 九支孢子補數字，〈氛圍感〉第一筆；一天只有一則新留言（F）；Chrome 連三天沒登入 Threads，回覆全卡住 | 讀取不再靠登入，回覆仍然要 | [→](memory/2027-01-02-064357-twmd-spore-harvest-am.md) |
 | 2027-01-02 | 083552-semiont-heartbeat | 營運機例行班全倒，代審併四支韓文勘誤 PR、結案五則；08:17 排程的略過條件從沒生效，改認 log 檔 | 認身分的條件要在真環境跑過一次 | [→](memory/2027-01-02-083552-semiont-heartbeat.md) |
+| 2027-01-02 | 150838-terminology-invade-compare | 比對笨他侵略詞庫 383 筆：缺的 42 個裡 15 個審過刪掉、13 個粗口等哲宇、14 個候選待查證補 | 比對外部詞庫時已刪的詞也要一起比 | [→](memory/2027-01-02-150838-terminology-invade-compare.md) |
