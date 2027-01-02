@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2027-01-02T09:50:23+08:00",
-    "zhCommitHead": "9904fb7b04",
+    "lastUpdated": "2027-01-02T10:05:17+08:00",
+    "zhCommitHead": "d47028eb96",
     "totalZh": 1568,
     "activeLanguages": [
       "en",
@@ -101,10 +101,10 @@
       },
       "ru": {
         "total_zh": 1568,
-        "fresh": 1038,
+        "fresh": 1039,
         "stale": 293,
         "metadata_stale": 30,
-        "missing": 207,
+        "missing": 206,
         "orphan": 0
       },
       "de": {
@@ -79792,8 +79792,8 @@
           "sourceContentHash": "sha256:00cc010ae34e4cce",
           "sourceBodyHash": "sha256:81aa71e47509ba41",
           "translatedAt": "2027-01-02T00:16:11.095343+00:00",
-          "translationLastCommit": "cf315147",
-          "translationLastModified": "2026-12-28T12:31:35+08:00",
+          "translationLastCommit": "d47028eb",
+          "translationLastModified": "2027-01-02T09:50:24+08:00",
           "inferred": false,
           "footnoteDefs": 85,
           "bytes": 184171,
@@ -217984,7 +217984,21 @@
           "reason": "same-commit"
         },
         "ru": {
-          "status": "missing"
+          "path": "ru/Food/taiwan-strawberry-season.md",
+          "translatedFrom": "Food/台灣的草莓季.md",
+          "sourceCommitSha": "f0f0d9d462",
+          "sourceContentHash": "sha256:fa1ff7fef3f6bc04",
+          "sourceBodyHash": "sha256:53116de9cf8881a7",
+          "translatedAt": "2027-01-02T01:50:49.960202+00:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 40,
+          "bytes": 103307,
+          "armorResidue": 0,
+          "hexEscape": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "de": {
           "status": "missing"
