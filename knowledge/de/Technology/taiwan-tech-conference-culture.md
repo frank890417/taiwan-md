@@ -17,10 +17,10 @@ rationale:
   where_it_hedges: 'COSCUP 的起源、志工結構與三大支柱採官方 about 頁；SITCON 的學生自辦、13 年與參與數據採官方 about 頁；HITCON 的年度系列採官網的年份索引。三者都是主辦方自己的說法。'
   whos_pushing_back: '認為年會只是同溫層聚會的讀者；認為把志工文化浪漫化、忽略籌辦者過勞的讀者；以及認為這篇與〈台灣開源精神〉重複的讀者。'
 translatedFrom: 'Technology/台灣技術年會文化.md'
-sourceCommitSha: '28227ea92'
-sourceContentHash: 'sha256:24f22fed0c29496c'
-sourceBodyHash: 'sha256:88ad74b21e55b03b'
-translatedAt: '2026-10-25T01:38:07+08:00'
+sourceCommitSha: '4445a966'
+sourceContentHash: 'sha256:0e03deca6cd192af'
+sourceBodyHash: 'sha256:69351738a4e9e386'
+translatedAt: '2027-01-02T02:16:43.000000+00:00'
 ---
 
 # Taiwanische Technologie-Konferenzkultur: Die jährliche Migration von COSCUP bis HITCON
@@ -83,6 +83,7 @@ Für die gesamte Tech-Szene funktionieren diese Konferenzen eher wie ein regelm�
 
 **Weiterführende Links**:
 
+- [Taiwans große Technikkonferenzen](/technology/台灣各大技術Conference) — Wie acht Jahreskonferenzen entstanden, woher das Geld kommt und wie die Leitung den Staffelstab weitergibt
 - [Taiwans Open-Source-Geist](/de/technology/taiwan-open-source-spirit) — Vom g0v bis zu Linux-Kernel-Beitragenden: ein Gruppenporträt
 - [Open Culture Foundation](/de/technology/open-culture-foundation) — Die juristische Person, die Communities bei Finanzen und Recht unterstützt
 

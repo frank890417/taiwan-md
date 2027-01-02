@@ -25,10 +25,10 @@ rationale:
   where_it_hedges: 'COSCUP 的起源、志工結構與三大支柱採官方 about 頁；SITCON 的學生自辦、13 年與參與數據採官方 about 頁；HITCON 的年度系列採官網的年份索引。三者都是主辦方自己的說法。'
   whos_pushing_back: '認為年會只是同溫層聚會的讀者；認為把志工文化浪漫化、忽略籌辦者過勞的讀者；以及認為這篇與〈台灣開源精神〉重複的讀者。'
 translatedFrom: 'Technology/台灣技術年會文化.md'
-sourceCommitSha: '28227ea92'
-sourceContentHash: 'sha256:24f22fed0c29496c'
-sourceBodyHash: 'sha256:88ad74b21e55b03b'
-translatedAt: '2026-10-25T01:38:03+08:00'
+sourceCommitSha: '4445a966'
+sourceContentHash: 'sha256:0e03deca6cd192af'
+sourceBodyHash: 'sha256:69351738a4e9e386'
+translatedAt: '2027-01-02T02:16:43.000000+00:00'
 ---
 
 # Budaya Konferensi Teknologi Taiwan: Migrasi Tahunan dari COSCUP hingga HITCON
@@ -91,6 +91,7 @@ Bagi seluruh lingkaran teknologi, fungsi konferensi-konferensi ini lebih mirip s
 
 **Bacaan Lanjutan**:
 
+- [Konferensi Teknologi Besar Taiwan](/technology/台灣各大技術Conference) — Bagaimana delapan konferensi tahunan dimulai, dari mana uangnya, dan bagaimana ketua penyelenggara menyerahkan tongkat estafet
 - [Semangat Open Source Taiwan](/id/technology/taiwan-open-source-spirit) — Potret para kontributor dari g0v hingga kernel Linux
 - [Open Culture Foundation](/id/technology/open-culture-foundation) — Badan hukum yang menangani urusan keuangan dan hukum bagi komunitas
 

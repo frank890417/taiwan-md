@@ -18,10 +18,10 @@ rationale:
   where_it_hedges: 'COSCUP 的起源、志工結構與三大支柱採官方 about 頁；SITCON 的學生自辦、13 年與參與數據採官方 about 頁；HITCON 的年度系列採官網的年份索引。三者都是主辦方自己的說法。'
   whos_pushing_back: '認為年會只是同溫層聚會的讀者；認為把志工文化浪漫化、忽略籌辦者過勞的讀者；以及認為這篇與〈台灣開源精神〉重複的讀者。'
 translatedFrom: 'Technology/台灣技術年會文化.md'
-sourceCommitSha: '28227ea92'
-sourceContentHash: 'sha256:24f22fed0c29496c'
-sourceBodyHash: 'sha256:88ad74b21e55b03b'
-translatedAt: '2026-10-25T01:38:04+08:00'
+sourceCommitSha: '4445a966'
+sourceContentHash: 'sha256:0e03deca6cd192af'
+sourceBodyHash: 'sha256:69351738a4e9e386'
+translatedAt: '2027-01-02T02:16:43.000000+00:00'
 ---
 
 # ताइवान की तकनीकी सम्मेलनों की संस्कृति: COSCUP से HITCON तक का वार्षिक प्रवास
@@ -84,6 +84,7 @@ COSCUP का 'About' पेज इसे प्रणाली का हिस
 
 **आगे पढ़ें**:
 
+- [ताइवान के प्रमुख तकनीकी सम्मेलन](/technology/台灣各大技術Conference) — आठ वार्षिक सम्मेलनों की शुरुआत कैसे हुई, पैसा कहाँ से आता है, और मुख्य आयोजक कैसे कमान सौंपते हैं
 - [ताइवान की ओपन सोर्स भावना](/hi/technology/taiwan-open-source-spirit) — g0v से लेकर Linux kernel के योगदानकर्ताओं तक का सफर
 - [ओपन कल्चर फाउंडेशन](/hi/technology/open-culture-foundation) — समुदायों के लिए वित्तीय और कानूनी मामलों का प्रबंधन करने वाला निकाय
 
