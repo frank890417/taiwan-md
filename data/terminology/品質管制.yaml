@@ -7,10 +7,13 @@ display:
   taiwan: 品質管制
   china: 質量管理
 
-notes: ''
+notes: |
+  相關詞：品質／質量見 data/terminology/品質.yaml。台灣說品質管理、品質管制，中國官方搭配是質量管理、質量監督，例如《產品質量法》的產品質量監督管理。
 
 sources:
+  - https://dict.concised.moe.edu.tw/appendix.jsp?ID=54（教育部兩岸常用詞語對照表：台灣品管、大陸品質管制／質管）
+  - https://www.jendow.com.tw/wiki/%E4%B8%AD%E8%8F%AF%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9C%8B%E7%94%A2%E5%93%81%E8%B3%AA%E9%87%8F%E6%B3%95（中國《產品質量法》產品質量監督管理）
   - 'ThunderKO C2T / 《大陸用語檢索手冊》1997'
 
 added: '2026-03-30'
-updated: '2026-03-30'
+updated: '2027-01-02'
