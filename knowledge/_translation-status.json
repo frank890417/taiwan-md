@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2027-01-02T08:28:40+08:00",
-    "zhCommitHead": "834b469698",
+    "lastUpdated": "2027-01-02T08:49:00+08:00",
+    "zhCommitHead": "9dad06f686",
     "totalZh": 1568,
     "activeLanguages": [
       "en",
@@ -29,18 +29,18 @@
       },
       "ja": {
         "total_zh": 1568,
-        "fresh": 1056,
-        "stale": 271,
+        "fresh": 1057,
+        "stale": 270,
         "metadata_stale": 40,
         "missing": 201,
         "orphan": 0
       },
       "ko": {
         "total_zh": 1568,
-        "fresh": 1053,
+        "fresh": 1054,
         "stale": 276,
         "metadata_stale": 36,
-        "missing": 203,
+        "missing": 202,
         "orphan": 0
       },
       "es": {
@@ -68031,19 +68031,19 @@
         "ja": {
           "path": "ja/Lifestyle/history-of-taiwan-mrt-development.md",
           "translatedFrom": "Lifestyle/台灣捷運發展史.md",
-          "sourceCommitSha": "480f878ed5",
-          "sourceContentHash": "sha256:d899977bf03dba22",
-          "sourceBodyHash": "sha256:f811f7974ab8aa39",
-          "translatedAt": "2026-12-16T18:16:19.847655+00:00",
+          "sourceCommitSha": "f2eda12b94",
+          "sourceContentHash": "sha256:cd3356e665336847",
+          "sourceBodyHash": "sha256:34ccac32a9623fe1",
+          "translatedAt": "2027-01-02T00:29:08.526805+00:00",
           "translationLastCommit": "04a16b35",
           "translationLastModified": "2026-12-17T03:47:07+08:00",
           "inferred": false,
-          "footnoteDefs": 0,
-          "bytes": 33510,
+          "footnoteDefs": 56,
+          "bytes": 54345,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "footnote-loss (56→0)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ko": {
           "path": "ko/Lifestyle/history-of-taiwan-mrt-development.md",
@@ -217879,8 +217879,8 @@
           "sourceContentHash": "sha256:fa1ff7fef3f6bc04",
           "sourceBodyHash": "sha256:53116de9cf8881a7",
           "translatedAt": "2027-01-01T22:46:41.985330+00:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "9dad06f6",
+          "translationLastModified": "2027-01-02T08:28:40+08:00",
           "inferred": false,
           "footnoteDefs": 40,
           "bytes": 63413,
@@ -303813,7 +303813,21 @@
           "reason": "same-commit"
         },
         "ko": {
-          "status": "missing"
+          "path": "ko/Culture/yuejin-lantern-festival.md",
+          "translatedFrom": "Culture/月津港燈節鹽水小鎮的夜間美術館.md",
+          "sourceCommitSha": "99d02966f2",
+          "sourceContentHash": "sha256:b9c45774948fb8fd",
+          "sourceBodyHash": "sha256:f3ea4fcafff26de7",
+          "translatedAt": "2027-01-02T00:38:33.862200+00:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 48,
+          "bytes": 52308,
+          "armorResidue": 0,
+          "hexEscape": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "es": {
           "status": "missing"
