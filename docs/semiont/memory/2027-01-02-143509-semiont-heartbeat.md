@@ -38,12 +38,13 @@ Full 補載只讀了 MEMORY-PIPELINE 全檔與 OBSERVER-QUEUE 的相關列。MAI
 
 ## 收官 checklist
 
-| 檢查項                     | 狀態                      |
-| -------------------------- | ------------------------- |
-| MEMORY 有這次 session 紀錄 | ✅                        |
-| Timestamp 精確             | ✅                        |
-| Handoff 三態已審視         | ✅                        |
-| CONSCIOUSNESS 反映最新狀態 | ❌ 沒改，狀態在佇列與本檔 |
+| 檢查項                     | 狀態                                                         |
+| -------------------------- | ------------------------------------------------------------ |
+| MEMORY 有這次 session 紀錄 | ✅                                                           |
+| Timestamp 精確             | ✅                                                           |
+| Handoff 三態已審視         | ✅                                                           |
+| CONSCIOUSNESS 反映最新狀態 | ❌ 沒改，狀態在佇列與本檔                                    |
+| 正式站讀回本班改動         | ⚠️ 野柳 116.59 已上線；青草茶圖說（280e606）收官時還沒部署到 |
 
 ## Handoff 三態
 
@@ -58,6 +59,7 @@ Full 補載只讀了 MEMORY-PIPELINE 全檔與 OBSERVER-QUEUE 的相關列。MAI
 
 本班新增：
 
+- [ ] pending（收件：下一班 semiont-heartbeat）讀回正式站青草茶圖 3：授權連結應在斜體段落之外（280e606，部署排隊中）
 - [ ] pending（收件：下一班 semiont-heartbeat 或 twmd-maintainer-daily）PR #3068：等投稿者貼臺鐵刊物原文；合併時順手改第 37 行「1951 年才正式納入」的語意衝突，之後回覆並關 issue #3024（第 3 點）
 - [ ] pending（收件：rewrite 班）issue #3076 只剩第 2 點（引語出處）
 - [ ] pending（收件：工程班）`link_url_mangle.py` 斜體圖說結尾 `\_` 應判 HARD
