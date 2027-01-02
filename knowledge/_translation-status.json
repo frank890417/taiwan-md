@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2027-01-02T11:36:36+08:00",
-    "zhCommitHead": "44a80d3485",
+    "lastUpdated": "2027-01-02T12:02:54+08:00",
+    "zhCommitHead": "efdaf18281",
     "totalZh": 1568,
     "activeLanguages": [
       "en",
@@ -21,16 +21,16 @@
     "summary": {
       "en": {
         "total_zh": 1568,
-        "fresh": 1074,
-        "stale": 258,
+        "fresh": 1075,
+        "stale": 257,
         "metadata_stale": 31,
         "missing": 205,
         "orphan": 0
       },
       "ja": {
         "total_zh": 1568,
-        "fresh": 1058,
-        "stale": 269,
+        "fresh": 1059,
+        "stale": 268,
         "metadata_stale": 40,
         "missing": 201,
         "orphan": 0
@@ -101,16 +101,16 @@
       },
       "ru": {
         "total_zh": 1568,
-        "fresh": 1039,
+        "fresh": 1040,
         "stale": 293,
         "metadata_stale": 30,
-        "missing": 206,
+        "missing": 205,
         "orphan": 0
       },
       "de": {
         "total_zh": 1568,
-        "fresh": 1007,
-        "stale": 295,
+        "fresh": 1008,
+        "stale": 294,
         "metadata_stale": 59,
         "missing": 207,
         "orphan": 0
@@ -40785,19 +40785,19 @@
         "de": {
           "path": "de/Technology/open-source-and-g0v.md",
           "translatedFrom": "Technology/開源社群與g0v.md",
-          "sourceCommitSha": "fbc4a394b2",
-          "sourceContentHash": "sha256:49bc798dac7c0848",
-          "sourceBodyHash": "sha256:3eab141a44932c8b",
-          "translatedAt": "2026-12-07T04:10:57.747932+00:00",
+          "sourceCommitSha": "1b8aee2ab6",
+          "sourceContentHash": "sha256:f8a81f63a14fbffb",
+          "sourceBodyHash": "sha256:0247040afa5d5a23",
+          "translatedAt": "2027-01-02T03:49:56.287706+00:00",
           "translationLastCommit": "1b8aee2a",
           "translationLastModified": "2026-12-30T08:57:15+08:00",
           "inferred": false,
-          "footnoteDefs": 8,
-          "bytes": 19214,
+          "footnoteDefs": 11,
+          "bytes": 21622,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "footnote-loss (11→8)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "th": {
           "status": "missing"
@@ -106352,19 +106352,19 @@
         "en": {
           "path": "en/Society/typhoon-day.md",
           "translatedFrom": "Society/颱風假.md",
-          "sourceCommitSha": "33cbec658d",
-          "sourceContentHash": "sha256:a1f455d597d80f3d",
-          "sourceBodyHash": "sha256:8d3f66b5c4593a14",
-          "translatedAt": "2026-12-09T03:46:49.551018+00:00",
+          "sourceCommitSha": "2bee7a24b2",
+          "sourceContentHash": "sha256:e24d629cf777df93",
+          "sourceBodyHash": "sha256:5336490e6186898b",
+          "translatedAt": "2027-01-02T06:30:28+08:00",
           "translationLastCommit": "893d0422",
           "translationLastModified": "2026-12-09T11:47:02+08:00",
           "inferred": false,
-          "footnoteDefs": 20,
-          "bytes": 23457,
+          "footnoteDefs": 21,
+          "bytes": 24381,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "footnote-loss (21→20)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ja": {
           "path": "ja/Society/typhoon-day.md",
@@ -218016,8 +218016,8 @@
           "sourceContentHash": "sha256:fa1ff7fef3f6bc04",
           "sourceBodyHash": "sha256:53116de9cf8881a7",
           "translatedAt": "2027-01-02T01:50:49.960202+00:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "efdaf182",
+          "translationLastModified": "2027-01-02T11:36:36+08:00",
           "inferred": false,
           "footnoteDefs": 40,
           "bytes": 103307,
@@ -303947,7 +303947,21 @@
           "status": "missing"
         },
         "ru": {
-          "status": "missing"
+          "path": "ru/Culture/yuejin-lantern-festival.md",
+          "translatedFrom": "Culture/月津港燈節鹽水小鎮的夜間美術館.md",
+          "sourceCommitSha": "99d02966f2",
+          "sourceContentHash": "sha256:b9c45774948fb8fd",
+          "sourceBodyHash": "sha256:f3ea4fcafff26de7",
+          "translatedAt": "2027-01-02T03:37:00.178256+00:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 48,
+          "bytes": 91597,
+          "armorResidue": 0,
+          "hexEscape": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "de": {
           "status": "missing"
@@ -308005,19 +308019,19 @@
         "ja": {
           "path": "ja/Culture/kaji-bag.md",
           "translatedFrom": "Culture/茄芷袋.md",
-          "sourceCommitSha": "4a95859b1",
-          "sourceContentHash": "sha256:ce021fd2a077ae57",
-          "sourceBodyHash": "sha256:ca35c2a9b4b8b4ff",
-          "translatedAt": "2026-09-15T19:45:22+08:00",
+          "sourceCommitSha": "e7deb3338a",
+          "sourceContentHash": "sha256:54af0b4ee04e98e5",
+          "sourceBodyHash": "sha256:f8bcb91156789872",
+          "translatedAt": "2027-01-02T03:53:36.535239+00:00",
           "translationLastCommit": "f4892bab",
           "translationLastModified": "2026-09-19T11:51:58+08:00",
           "inferred": false,
-          "footnoteDefs": 9,
-          "bytes": 21490,
+          "footnoteDefs": 32,
+          "bytes": 51055,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "footnote-loss (32→9)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ko": {
           "path": "ko/Culture/kaji-bag.md",
