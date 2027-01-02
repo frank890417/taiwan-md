@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2027-01-02T19:07:28+08:00",
-    "zhCommitHead": "4d0c5fba82",
+    "lastUpdated": "2027-01-02T19:29:43+08:00",
+    "zhCommitHead": "fde57c02b3",
     "totalZh": 1568,
     "activeLanguages": [
       "en",
@@ -21,16 +21,16 @@
     "summary": {
       "en": {
         "total_zh": 1568,
-        "fresh": 1083,
-        "stale": 250,
+        "fresh": 1084,
+        "stale": 249,
         "metadata_stale": 30,
         "missing": 205,
         "orphan": 0
       },
       "ja": {
         "total_zh": 1568,
-        "fresh": 1066,
-        "stale": 262,
+        "fresh": 1067,
+        "stale": 261,
         "metadata_stale": 40,
         "missing": 200,
         "orphan": 0
@@ -45,8 +45,8 @@
       },
       "es": {
         "total_zh": 1568,
-        "fresh": 1052,
-        "stale": 277,
+        "fresh": 1053,
+        "stale": 276,
         "metadata_stale": 30,
         "missing": 209,
         "orphan": 0
@@ -109,8 +109,8 @@
       },
       "de": {
         "total_zh": 1568,
-        "fresh": 1017,
-        "stale": 285,
+        "fresh": 1018,
+        "stale": 284,
         "metadata_stale": 59,
         "missing": 207,
         "orphan": 0
@@ -74229,21 +74229,19 @@
         "en": {
           "path": "en/Lifestyle/taiwan-walking-green-man.md",
           "translatedFrom": "Lifestyle/小綠人.md",
-          "sourceCommitSha": "1955c074c9",
-          "sourceContentHash": "sha256:f214b9d9d05db4dc",
-          "sourceBodyHash": "sha256:ab70eee97a6c20a9",
-          "translatedAt": "2026-12-05T13:13:54.261622+00:00",
+          "sourceCommitSha": "f6a4893888",
+          "sourceContentHash": "sha256:3596da4c4f286539",
+          "sourceBodyHash": "sha256:21891805821f96eb",
+          "translatedAt": "2027-01-02T11:13:09.278279+00:00",
           "translationLastCommit": "98fb1349",
           "translationLastModified": "2026-12-05T21:21:43+08:00",
           "inferred": false,
           "footnoteDefs": 17,
-          "bytes": 25535,
+          "bytes": 25763,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+2 -2"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ja": {
           "path": "ja/Lifestyle/taiwan-walking-green-man.md",
@@ -74282,21 +74280,19 @@
         "es": {
           "path": "es/Lifestyle/taiwan-walking-green-man.md",
           "translatedFrom": "Lifestyle/小綠人.md",
-          "sourceCommitSha": "1955c074c9",
-          "sourceContentHash": "sha256:f214b9d9d05db4dc",
-          "sourceBodyHash": "sha256:ab70eee97a6c20a9",
-          "translatedAt": "2026-12-05T10:48:24.805741+00:00",
+          "sourceCommitSha": "f6a4893888",
+          "sourceContentHash": "sha256:3596da4c4f286539",
+          "sourceBodyHash": "sha256:21891805821f96eb",
+          "translatedAt": "2027-01-02T11:21:44.258216+00:00",
           "translationLastCommit": "6b8607b2",
           "translationLastModified": "2026-12-05T19:30:14+08:00",
           "inferred": false,
           "footnoteDefs": 17,
-          "bytes": 27492,
+          "bytes": 27882,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+2 -2"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "fr": {
           "path": "fr/Lifestyle/taiwan-walking-green-man.md",
@@ -76640,21 +76636,19 @@
         "de": {
           "path": "de/Society/taiwan-grid-resilience.md",
           "translatedFrom": "Society/電網韌性.md",
-          "sourceCommitSha": "8bbc79579",
-          "sourceContentHash": "sha256:52b4e137a0d1dffc",
-          "sourceBodyHash": "sha256:c1f8a1d7abba6456",
-          "translatedAt": "2026-11-03T04:50:51+08:00",
+          "sourceCommitSha": "b34d32e6f2",
+          "sourceContentHash": "sha256:23f0857124ec46cb",
+          "sourceBodyHash": "sha256:72b984e45939e00e",
+          "translatedAt": "2027-01-02T14:23:19+08:00",
           "translationLastCommit": "41a7fd98",
           "translationLastModified": "2026-12-12T14:49:27+08:00",
           "inferred": false,
           "footnoteDefs": 9,
-          "bytes": 34751,
+          "bytes": 34742,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -0"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "th": {
           "status": "missing"
@@ -103937,19 +103931,19 @@
         "ja": {
           "path": "ja/Society/taiwan-yuelao-matchmaker-map.md",
           "translatedFrom": "Society/台灣月老地圖.md",
-          "sourceCommitSha": "be13f045",
-          "sourceContentHash": "sha256:fa3e1618857c531a",
-          "sourceBodyHash": "sha256:b139705eca5e1f54",
-          "translatedAt": "2026-10-10T06:05:04.199092+00:00",
+          "sourceCommitSha": "e68fab6574",
+          "sourceContentHash": "sha256:2ed60a0fb314aaf3",
+          "sourceBodyHash": "sha256:d99298ab3b8a2bb9",
+          "translatedAt": "2027-01-02T14:20:38+08:00",
           "translationLastCommit": "2101a31b",
           "translationLastModified": "2026-11-19T01:20:34+08:00",
           "inferred": false,
-          "footnoteDefs": 20,
-          "bytes": 38466,
+          "footnoteDefs": 24,
+          "bytes": 38161,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "footnote-loss (24→20)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ko": {
           "path": "ko/Society/taiwan-yuelao-matchmaker-map.md",
@@ -106539,8 +106533,8 @@
           "sourceContentHash": "sha256:e24d629cf777df93",
           "sourceBodyHash": "sha256:5336490e6186898b",
           "translatedAt": "2027-01-02T14:22:14+08:00",
-          "translationLastCommit": "170ee817",
-          "translationLastModified": "2026-12-09T12:04:34+08:00",
+          "translationLastCommit": "fde57c02",
+          "translationLastModified": "2027-01-02T19:07:29+08:00",
           "inferred": false,
           "footnoteDefs": 21,
           "bytes": 25815,
@@ -154065,8 +154059,8 @@
           "sourceContentHash": "sha256:4a574a082cebf5f4",
           "sourceBodyHash": "sha256:4ffdf0aadf293922",
           "translatedAt": "2027-01-02T14:22:14+08:00",
-          "translationLastCommit": "1e037d1a",
-          "translationLastModified": "2026-12-31T08:57:11+08:00",
+          "translationLastCommit": "fde57c02",
+          "translationLastModified": "2027-01-02T19:07:29+08:00",
           "inferred": false,
           "footnoteDefs": 11,
           "bytes": 27397,
