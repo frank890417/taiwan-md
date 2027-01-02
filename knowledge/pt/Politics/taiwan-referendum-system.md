@@ -25,10 +25,11 @@ rationale:
   where_it_hedges: '歷次公投的票數與投票率採維基百科彙整表（該表逐案標明來源為中選會），2026 年第 22 案的成案經過採遠見與壹蘋新聞對中選會審議結果的報導，投票結果採中選會 12 月 4 日新聞稿，開票時間的估計是主委在記者會的預估，不是保證。'
   whos_pushing_back: '主張公投門檻應再降低、讓多數民意更容易成案的一方，以及主張公投容易被動員與假訊息帶走、門檻不該放太寬的一方。'
 translatedFrom: 'Politics/台灣公投制度.md'
-sourceCommitSha: '857b5cae79'
-sourceContentHash: 'sha256:544dab997033189a'
-sourceBodyHash: 'sha256:85d978c739b4b76a'
-translatedAt: '2026-12-16T04:41:03.350453+00:00'
+sourceCommitSha: '129f9fe0f7'
+sourceContentHash: 'sha256:6b1ac79288a716d5'
+sourceBodyHash: 'sha256:9a4cf950e5266c22'
+translatedAt: '2027-01-02T04:27:02.363470+00:00'
+patchedBy: 'ollama:gemma4:26b'
 ---
 
 # O sistema de referendo em Taiwan: escrito na Constituição desde 1947, mas levou 56 anos para ter uma lei
@@ -101,20 +102,20 @@ Assim, chegou o cenário de 2026: no dia das eleições locais, 28 de novembro, 
 
 Em 4 de dezembro, o comitê da CEC revisou os resultados da votação. O número de eleitores para a 22ª proposta era de 20.003.835 pessoas; houve 7.434.677 votos a favor e 4.557.768 votos contra. Os votos favoráveis foram superiores aos contrários, representando 37,17% do total de eleitores, superando o limite de um quarto (5.000.959 votos), e a CEC anunciou a aprovação. [^11]
 
-## Por que esta trajetória merece ser lembrada
+## Por que esta linha vale a pena ser lembrada
 
-Ao analisar cada debate, percebe-se que o sistema de referendo em Taiwan está constantemente equilibrando apenas três coisas.
+Ao analisar cada debate, o sistema de referendo de Taiwan está, na verdade, pesando repetidamente apenas três fatores.
 
-Em uma extremidade da balança está o quórum: o problema das seis propostas de 2004 e 2008 era um limite rigoroso demais, onde os votos eram mobilizados mas não passavam; após a mudança para o sistema de um quarto em 2017, o problema mudou de lado, onde baixa participação somada a uma alta proporção de votos favoráveis ainda pode resultar em reprovação, como visto na 21ª proposta de 2025. Na outra extremidade está a capacidade logística: o ano com dez propostas simultâneas levou a capacidade das seções eleitorais ao limite, resultando no desvinculo de 2019; após o desvinculo, o calor do debate sobre os referendos foi questionado, levando ao retorno em 2025. A terceira extremidade é "quem consegue fazer sua opinião chegar à urna", o que depende de as assinaturas serem em papel ou eletrônicas e se o voto não presencial é possível — e ambos os temas ainda aguardam leis de execução. [^6]
+Em uma extremidade da balança está o quórum: o problema das seis propostas em 2004 e 2008 foi que o quórum era rigoroso demais, então, embora a mobilização tenha gerado votos, elas não passaram; após a mudança para o sistema de um quarto em 2017, o problema mudou de lado, pois uma baixa participação aliada a uma alta proporção de votos favoráveis ainda pode resultar na não aprovação — a 21ª proposta de 2025 é justamente essa combinação. A outra extremidade é a capacidade logística eleitoral; um ano com dez propostas no mesmo dia levou a resistência das seções de votação ao limite, resultando no desmembramento (separação das datas) em 2019. Após o desmembramento, o interesse público nos referendos foi questionado, o que levou à decisão de vinculá-los novamente em 2025. O terceiro fator é "de quem é a opinião que consegue chegar ao voto", o que depende de se as assinaturas para coleta exigirão papel ou se o voto antecipado será permitido — e ambos os temas ainda aguardam leis que definam seus métodos de implementação. [^6]
 
-Essas três questões nunca são puramente técnicas; cada uma é recalculada no campo político. E as marcas deixadas pelo sistema são fáceis de identificar: em que ano houve reforma, qual artigo foi alterado, qual foi a participação e se o quórum era de um quarto ou metade. Organizar esses números por ano revela o processo de como esta ilha aprende a usar os direitos democráticos diretos enquanto ajusta seu próprio recipiente.
+Nenhum desses três fatores é um problema puramente técnico; cada um deles é recalculado constantemente no campo político. E as marcas deixadas pelo sistema são fáceis de identificar: em que ano a lei foi alterada, qual artigo foi modificado, qual foi a taxa de participação e se o quórum era de um quarto ou de metade. Organizar esses números por ano revela o processo de como esta ilha aprende a utilizar a democracia direta enquanto ajusta seu próprio recipiente.
 
-**Leitura complementar**:
+**Leitura adicional**:
 
-- [Sistema da CEC](/pt/politics/central-election-commission) — O órgão que percorre todo o caminho de uma proposta de referendo, desde a proposição e assinatura até a votação.
-- [Histórico dos limites de direito ao voto](/pt/politics/voting-rights-threshold-history) — A linha que define quem tem o direito de entrar em uma seção eleitoral também foi construída através de sucessivas reformas.
-- [Eleições locais de 2026](/pt/politics/2026-local-elections-taiwan/) — A outra metade do voto de 28 de novembro.
-- [Discussões sobre Taiwan e energia nuclear](/pt/society/taiwan-nuclear-debate) — O tema da 22ª proposta em si: a questão da usina nuclear é analisada etapa por etapa, e a condição de "consenso social" foi colocada na mesma cédula de votação do dia.
+- [Sistema da CEC](/pt/politics/central-election-commission) — O órgão que conduz o caminho das propostas de referendo, desde a submissão e coleta de assinaturas até a votação.
+- [Histórico do quórum de direito ao voto](/pt/politics/voting-rights-threshold-history) — A linha que define quem tem o direito de entrar em uma seção de votação também foi construída através de sucessivas reformas.
+- [Eleições Locais de 2026](/pt/politics/2026-local-elections-taiwan/) — A outra metade do sufrágio de 28 de novembro.
+- [Discussões sobre Taiwan e energia nuclear](/pt/society/taiwan-nuclear-debate) — O tema da 22ª proposta em si: a usina de Maanshan passa por diversas etapas de revisão, e a condição de "consenso social" foi incluída na votação do mesmo dia.
 
 ## Referências
 
