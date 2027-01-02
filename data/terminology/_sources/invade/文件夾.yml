@@ -1,0 +1,14 @@
+word    : 文件夾
+bopomofo: ㄨㄣˊ ㄐㄧㄢˋ ㄐㄧㄚˊ
+
+category: TECHNOLOGY
+
+description: |
+  限電腦介面的 folder。
+
+examples:
+  - words      : [資料夾]
+    correct    : |
+      請把照片移到同一個{{資料夾}}。
+    incorrect  : |
+      請把照片移到同一個{{文件夾}}。
