@@ -19,27 +19,20 @@ lastHumanReview: false
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'Culture/鹽水蜂炮.md'
-sourceCommitSha: 'e70aa70f00'
-sourceContentHash: 'sha256:2cedbbfcbfc952b5'
-sourceBodyHash: 'sha256:d7c1a96e25224b11'
-translatedAt: '2026-12-16T19:42:26.327582+00:00'
+sourceCommitSha: '7b3a1fbbb0'
+sourceContentHash: 'sha256:4cdac70013059ed5'
+sourceBodyHash: 'sha256:8abfc1f6218a0351'
+translatedAt: '2027-01-02T04:46:30.379719+00:00'
+patchedBy: 'ollama:gemma4:26b'
 ---
 
-[Image: Yanshui Beehive Fireworks unfolding toward the crowd in the night, with participants wearing protective gear visible in the foreground. Embedded in the Markdown file]
+> **30-Second Overview:** Yanshui Beehive Fireworks binds the worship of Guandi, the craftsmanship of "cannon cities," and Lantern Festival processions together on a single street. The widely recognized local belief regarding its origins in warding off plagues is only one layer; today's Beehive Fireworks must also navigate the traditions of cannon city construction, tourism, crowd safety, and air pollution. As such, it is neither mere fireworks nor an ancient ritual that can only be preserved unchanged.
 
-_Figure: Yanshui Beehive Fireworks scene. Image source: Tainan City Yanshui District Office Festival Activity Page, taken from official activity materials[^5]._
+In 1885, the crisis in local Yanshui legend was not a fireworks show, but the fear left behind by cholera and long-term epidemics. On June 27, 2008, the Yanshui Beehive Fireworks was registered as a folk custom by the Bureau of Cultural Heritage under the Ministry of Culture. Today, around the Lantern Festival, cannon cities are still pushed before divine palanquins on the streets of Yanshui, allowing thousands of skyrockets to be launched simultaneously. [^1] [^2]
 
-[Image: Safety promotion and protective configurations for Yanshui Beehive Fireworks structures. Embedded in the Markdown file]
+That scene is easily captured as a wash of orange-red: crowds wearing safety helmets, sedan chair bearers pushing divine palanquins into the flames, and beehive fireworks erupting from all directions of the wooden frames. However, what makes Yanshui Beehive Fireworks truly special is precisely that it is not "everyone coming to watch fireworks." For the people of Yanshui, the cannon city is an offering to Guandi (the God of War), the explosions are part of the ritual, and the streets serve as a space for the local community to reconvene.
 
-_Figure: Firework structures and protective configurations. Image source: Tainan City Yanshui District Office official festival promotional materials._
-
-> **30-Second Overview:** Yanshui Beehive Fireworks bind the worship of Guan Di, the craftsmanship of firework structures, and the Lantern Festival procession onto the same street. The widely accepted local origin story of dispelling plague is only one layer; today’s Beehive Fireworks must also confront the transmission of craftsmanship, commercialization, crowd safety, and air pollution. Thus, it is neither a simple fireworks display nor an ancient ritual that must be preserved in its original form.
-
-In 1885, the crisis in Yanshui local legend was not a fireworks show, but the fear left by cholera and long-term epidemics. On June 27, 2008, Yanshui Beehive Fireworks were registered as a folk tradition by the Cultural Heritage Bureau of the Ministry of Culture. Today, around the Lantern Festival, firework structures are still pushed before the divine sedan chairs, causing thousands of skyrockets to be launched simultaneously. [^1] [^2]
-
-That scene is easily captured as a blur of orange-red: people wearing helmets, sedan chair bearers pushing the divine sedan into the flames, and bee fireworks bursting from all directions of the wooden frames. But what makes Yanshui Beehive Fireworks truly special is precisely that it is not "come watch the fireworks." For Yanshui residents, the firework structure is an offering to Lord Guan (Guan Di), the explosions are part of the ritual, and the street is a place where the local society reassembles.
-
-> **The most counter-intuitive aspect of Yanshui Beehive Fireworks: Tourists see firepower, while residents guard the rules.**
+> **The most counterintuitive aspect of Yanshui Beehive Fireworks: what tourists see is firepower; what residents protect is tradition.**
 
 ## A Firework Structure Is Not a Fireworks Stand, But a Temporary Local Craft
 
@@ -81,21 +74,17 @@ Therefore, viewing position is not the only issue. Who can touch the firework ne
 
 Describing sedan chairbers merely as "brave people" misses a more important part: they are not proving to the audience that they are not afraid, but assuming a role between the divine sedan and the locality. That fully armored clothing is both protective gear and the appearance of ritual identity.
 
-## When Local Faith Becomes a Large-Scale Event, Who Is Responsible for Its Continuation?
+## When Local Beliefs Become Large-Scale Events, Who Is Responsible for Their Continuity?
 
-Yanshui Beehive Fireworks were promoted as a large-scale tourist activity around 2000, gaining wider visibility. The Cultural Heritage registration reasons emphasize its locality, periodic holding, and internalization into residents' lives. These two descriptions do not necessarily conflict, but they push the activity in different directions: tourism needs watchable climaxes, while local rituals need respected order. [^1]
+Around the year 2000, Yanshui Beehive Fireworks was promoted as a large-scale tourism event, thereby gaining broader visibility. The reasons for its registration as cultural heritage emphasize its locality, regularity, and internalization into the lives of residents. While these two descriptions are not necessarily in conflict, they push the event in different directions: tourism requires spectacular climaxes, whereas local rituals require a respected order. [^1]
 
-Public safety is therefore not an appendix added at the end of the article. Tainan City Government's guidance points require the Yanshui District Office to guide Wumiao (Temple of Guan Di) to apply for permits from competent authorities 30 days before the activity, in accordance with safety management regulations for large-scale gatherings. This means today's bee fireworks must simultaneously face gods, residents, tourists, fire departments, traffic, and administrative managers. [^4]
+Public safety is therefore not merely an afterthought added to the end of an article. The Tainan City Government's guidance guidelines require the Yanshui District Office to assist Wumiao Temple in applying for permits from the competent authorities 30 days before the event, in accordance with regulations for managing large-scale crowd gatherings. This means that today's Beehive Fireworks must simultaneously cater to deities, residents, tourists, fire services, traffic management, and administrative officials. [^4]
 
-Environmental costs cannot be obscured by orange flames. Research abstracts from National Yang Ming Chiao Tung University record that during specific bee fireworks periods, the 5-hour average concentration of total ground dust was 443.9 μg/m³, and particulate polycyclic aromatic hydrocarbons were 33.9 ng/m³. The total dust exposure for participants over 3.5 hours was 2865.9 μg/m³. These are specific time periods and samples from the study and should not be directly inferred as health outcomes for all years or all people, but they are sufficient to show that "excitement" is simultaneously exposure. [^6]
+The environmental cost cannot be obscured by the orange flames. An abstract from research at National Yang Ming Chiao Tung University recorded that during specific periods of the Beehive Fireworks, the average concentration of total suspended particulates in the ground environment over 5 hours was 443.9 μg/m³, and particulate polycyclic aromatic hydrocarbons were 33.9 ng/m³. The total dust exposure for participants over 3.5 hours was 2865.9 μg/m³. While these figures represent specific timeframes and samples from the study and should not be used to directly infer health outcomes for all years or all people, they are sufficient to illustrate that "excitement" is simultaneously "exposure." [^6]
 
-Another study from National Cheng Kung University analyzed the composition of air pollutants released by bee fireworks, pointing out that potassium ions, magnesium ions, and nitrate can serve as tracking components, and observed that suspended particulate matter concentrations during bee fireworks were approximately twice the normal level. Past monitoring reports from the Environmental Protection Administration also indicated that the hourly instantaneous values of suspended particulate matter during the peak of bee fireworks were far higher than the daily average background. [^7] [^8]
+Another study from National Cheng Kung University analyzed the composition of air pollutants released during the Beehive Fireworks, noting that potassium ions, magnesium ions, and nitrates can serve as tracer components, and observed that suspended particulate matter concentrations during the event were approximately twice the usual levels. Past monitoring reports from the Ministry of Environment also pointed out that the instantaneous hourly values of suspended particulates during peak firing periods were far higher than the daily average background levels. [^7] [^8]
 
-📝 Curator's Note: **Preserving folk traditions is not defending against risks, but enabling people to decide how to continue after knowing the cost.**
-
-[Image: Main firework structure of Yanshui Beehive Fireworks being launched at night. Embedded in the Markdown file]
-
-_Figure: Scene of the main firework structure being launched. Image source: Tainan City Government official Yanshui Beehive Fireworks activity materials._
+📝 Curator's Note: **Preserving folklore is not about defending risks, but about empowering people to decide how to carry it forward after knowing the costs.**
 
 ## What Yanshui People Want to Preserve May Be More Than Just That Night
 
