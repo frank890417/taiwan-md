@@ -1,0 +1,14 @@
+word    : 二維碼
+bopomofo: ㄦˋ ㄨㄟˊ ㄇㄚˇ
+
+category: TECHNOLOGY
+
+description: |
+  已知格式是 QR Code 時用 QR Code，泛指各種二維條碼時用二維條碼。
+
+examples:
+  - words      : [QR Code, 二維條碼]
+    correct    : |
+      請掃描畫面上的 {{QR Code}} 登入。
+    incorrect  : |
+      請掃描畫面上的{{二維碼}}登入。

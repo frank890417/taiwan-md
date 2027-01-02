@@ -1,0 +1,14 @@
+word    : 服務器
+bopomofo: ㄈㄨˊ ㄨˋ ㄑㄧˋ
+
+category: TECHNOLOGY
+
+description: |
+  電腦或網路服務中的 server。
+
+examples:
+  - words      : [伺服器]
+    correct    : |
+      目前連不上遊戲{{伺服器}}。
+    incorrect  : |
+      目前連不上遊戲{{服務器}}。

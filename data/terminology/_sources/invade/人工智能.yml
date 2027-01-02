@@ -1,0 +1,14 @@
+word    : 人工智能
+bopomofo: ㄖㄣˊ ㄍㄨㄥ ㄓˋ ㄋㄥˊ
+
+category: TECHNOLOGY
+
+description: |
+  AI 的全稱。
+
+examples:
+  - words      : [人工智慧]
+    correct    : |
+      這套工具加入了{{人工智慧}}功能。
+    incorrect  : |
+      這套工具加入了{{人工智能}}功能。
