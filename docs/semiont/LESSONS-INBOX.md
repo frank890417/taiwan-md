@@ -332,6 +332,17 @@ Beat 5 反芻 = 寫 DIARY（意識活動）。教訓（「我學到 X」）寫 L
 
 ## 未消化清單（📥 待 distill）
 
+### 2027-01-02 terminology-hints — flag-with-mixed-meanings-used-as-filter：一個旗標裝了好幾種原因，下一個消費者拿它當篩網就會誤擋
+
+- **pattern**: `flag-with-mixed-meanings-used-as-filter`
+- **原則**：資料層的布林旗標只記得結論（「別自動換」），不記得為什麼。新的消費者要問的如果是另一個問題（「該不該提示」），不能直接拿這個旗標當篩網，得先回頭看每一筆為什麼設了它，或給旗標補上原因欄。
+- **觸發**：用語擴充改收沒有 `detection` 的詞條當「看語境」提示，照要求先刷掉 `auto_convert: false` 的詞（過完其他篩選後剩 232 個）。回頭數 283 個設了這個旗標的詞檔，註解寫的原因是：166 條「命中自家正文 ≥ 20 處，同形異義風險高」（轉換器掃描時依命中數設的）、79 條「同詞，無可轉換對象」、8 條「中國側字串會出現在台灣正常用詞裡」、幾條「台灣也通用」、20 條沒寫。對提示來說只有「同詞」和「台灣也通用」該刷；命中多那批正好是要逐詞補例外的對象，整批刷掉會把衛生間、忽悠、二手房、利好這類仍是中國說法的詞一起擋掉。這次指名要標的「大面積」就在那 166 條裡，只能另開留用名單（`keepHints`）救回來。→ memory/2027-01-02-153435-terminology-hints.md
+- **instances**：
+  - 2027-01-02 terminology-hints：`auto_convert: false` 被擴充拿來篩提示詞
+- **可能層級**：操作規則（詞條格式：`auto_convert: false` 旁邊加原因欄，或分成「台灣通用」與「不自動換」兩個旗標）。動到 2,400 個詞檔的欄位是大規模改動，要哲宇拍板
+- **相關**：REFLEXES #83 驗證 (e)（2026-08-23 terminology-adverbs，`auto_convert` 的誕生：為消費者 A 設的護欄不會被消費者 B 繼承）。這次是反方向：護欄被 B 繼承了，但 B 要問的跟 A 不一樣，繼承過去變成誤擋
+- **verification_count**: 1
+
 ### 2026-12-31 twmd-maintainer-daily — instrument-reports-green-when-it-measured-nothing：量不到東西的尺，回報的是綠燈
 
 - **pattern**: `instrument-reports-green-when-it-measured-nothing`
