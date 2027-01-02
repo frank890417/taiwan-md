@@ -2,13 +2,27 @@
 import Layout from '../../../layouts/Layout.astro';
 import '../../../styles/terminology-extension.css';
 
-const title = '用語保存計畫瀏覽器擴充功能';
+const title = 'Taiwan.md 用語保存計畫 Chrome 擴充功能';
 const description =
-  '閱讀網頁時對照台灣用語，查看語境或切回原文。提供 Chrome、Edge 與 Firefox 的桌面試裝包。';
-const downloads = [
-  { name: 'Chrome', file: 'chromium.zip' },
-  { name: 'Edge', file: 'edge.zip' },
-  { name: 'Firefox', file: 'firefox.zip' },
+  '已在 Chrome 線上應用程式商店上架。讀網頁時標出中國用語，滑過看台灣說法與語境，需要時一鍵換成台灣用語，隨時切回原文。比對全在你的瀏覽器裡完成。';
+const storeUrl =
+  'https://chromewebstore.google.com/detail/taiwanmd-%E7%94%A8%E8%AA%9E%E4%BF%9D%E5%AD%98%E8%A8%88%E7%95%AB/lmehjfdckgmglcmdieeglnddamhmafcl';
+const repoUrl =
+  'https://github.com/frank890417/taiwan-md/tree/main/apps/terminology-extension';
+const issuesUrl = 'https://github.com/frank890417/taiwan-md/issues';
+// 目前商店版本的數字。版本更新時一起改（來源：商店 ZIP 裡的 manifest.json 與 rules.js）。
+const version = '1.0.1';
+const markedTerms = 42;
+const replaceableTerms = 21;
+const shot = (name: string) => `/images/terminology-extension/${name}.webp`;
+const toc = [
+  ['features', '能做什麼'],
+  ['install', '安裝'],
+  ['usage', '怎麼用'],
+  ['settings', '設定'],
+  ['privacy', '隱私'],
+  ['faq', '常見問題'],
+  ['feedback', '回報問題'],
 ];
 ---
 
@@ -17,81 +31,311 @@ const downloads = [
     <header class="extension-hero">
       <p><a href="/terminology/">Taiwan.md · 用語保存計畫</a></p>
       <h1>網頁上的台灣用語對照</h1>
-      <p>讀到熟悉的詞有另一種說法時，留在原頁就能看懂差在哪裡。</p>
-    </header>
-    <div class="extension-body">
-      <div class="extension-example">
-        <p>原句「請將備份存到<mark>服務器</mark>。」</p>
-        <p>
-          標示後可查「伺服器」的用法。你決定要保留原文，還是把這一頁換成台灣用語。
-        </p>
-      </div>
-
-      <h2>下載桌面試裝包</h2>
       <p>
-        以下是開發測試用 ZIP。Firefox 需要 140 以上，重開瀏覽器後要重新載入。
+        讀到「服務器」「視頻」時，原句不動，字底下多一條線。滑過去就看得到台灣怎麼說、差在哪裡。
       </p>
-      <div class="extension-downloads">
-        {
-          downloads.map(({ name, file }) => (
-            <a href={`/terminology/extension/download/${file}`} download>
-              {name} 試裝包
-            </a>
-          ))
-        }
+      <div class="extension-cta">
+        <a class="extension-install" href={storeUrl} rel="noopener"
+          >從 Chrome 線上應用程式商店安裝</a
+        >
+        <span class="extension-meta"
+          ><span>免費</span> · <span>桌面版 Chrome 105 以上</span> · <span
+            >目前版本 {version}</span
+          ></span
+        >
       </div>
+    </header>
+
+    <div class="extension-body">
+      <nav class="extension-toc" aria-label="本頁目錄">
+        {toc.map(([id, label]) => <a href={`#${id}`}>{label}</a>)}
+      </nav>
+
+      <h2 id="features">能做什麼</h2>
+      <ul>
+        <li>
+          <strong>在原句上標示</strong
+          >：遇到收錄的詞，在字下畫線，網頁原本的文字和排版都不動。
+        </li>
+        <li>
+          <strong>滑過看說明</strong>：顯示台灣常用的說法、一段語境說明，以及
+          Taiwan.md 詞條的連結，詞條頁附有出處。
+        </li>
+        <li>
+          <strong>一鍵換成台灣用語</strong
+          >：確定可以直接換的詞，從工具列一鍵換掉；需要看上下文的詞只提示，不會自動改。
+        </li>
+        <li>
+          <strong>隨時切回原文</strong
+          >：替換只影響你眼前這一頁的畫面，切回「原文」或重新整理就恢復。
+        </li>
+        <li>
+          <strong>只在你的電腦上比對</strong
+          >：詞庫跟著擴充功能安裝，不連線、不記錄你讀了什麼。
+        </li>
+      </ul>
+
+      <figure class="extension-shot">
+        <img
+          src={shot('mark')}
+          width="1400"
+          height="868"
+          loading="lazy"
+          alt="示範文章〈社區大學的數位課〉中，「服務器」「視頻」「軟件」「數據庫」底下有實線標示，「算法」「網絡」底下是虛線。"
+        />
+        <figcaption>
+          安裝後打開一般網頁就會自動標示。實線代表可以直接換，虛線代表要看語境。
+        </figcaption>
+      </figure>
+
+      <h2 id="install">安裝</h2>
       <ol>
         <li>
-          解開對應瀏覽器的 ZIP，確認資料夾內有 <code>manifest.json</code>。
+          用桌面版 Chrome 打開<a href={storeUrl} rel="noopener">商店頁面</a
+          >，按「加到 Chrome」。
         </li>
         <li>
-          Chrome 開 <code>chrome://extensions</code>，Edge 開 <code
-            >edge://extensions</code
-          >。啟用開發人員模式，選「載入未封裝項目」，再選剛解開的資料夾。
+          Chrome
+          會提醒這個擴充功能可以讀取和變更網站上的資料。這是為了在網頁文字上畫標示、替換字詞；比對在本機完成，內容不會送出（詳見<a
+            href="#privacy">隱私</a
+          >）。確認後按「新增擴充功能」。
         </li>
         <li>
-          Firefox 開 <code>about:debugging#/runtime/this-firefox</code
-          >，選「載入暫時附加元件」，再選 <code>manifest.json</code>。
+          按網址列右邊的拼圖圖示，把「Taiwan.md
+          用語保存計畫」釘選到工具列，之後切換模式比較方便。
         </li>
-        <li>
-          重新整理已開啟的一般網頁，從工具列的擴充功能選單開啟「Taiwan.md
-          用語保存計畫」。
-        </li>
+        <li>安裝前就開著的分頁要重新整理一次，標示才會出現。</li>
       </ol>
-
-      <h2>標示、替換與還原</h2>
       <p>
-        實線表示有可替換的說法。虛線表示需要看語境。滑過標示可看說明，按 Esc
-        關閉提示。工具列面板會列出這一頁出現的詞，用鍵盤也能打開詞條。
-      </p>
-      <p>
-        面板可切換「原文」、「標示」和「換成台灣用語」。如要對某個網站保留原文，勾選「這個網站永遠顯示原文」。停用擴充功能後重新整理，也會恢復原頁。
-      </p>
-      <p>
-        比對在瀏覽器內完成，套用於一般 HTTP 或 HTTPS
-        頁面的文字。表單、程式碼、引文、圖片、PDF 與內嵌框架會跳過。
+        Microsoft Edge
+        可以在「擴充功能」頁打開「允許來自其他商店的擴充功能」，再從同一個商店頁安裝。Brave
+        等其他 Chromium 瀏覽器通常也能裝。這些瀏覽器我們還沒逐一實測，遇到問題請<a
+          href="#feedback">回報</a
+        >。
       </p>
 
-      <h2>macOS 文字替代</h2>
+      <h2 id="usage">怎麼用</h2>
+      <h3>滑過標示看說明</h3>
       <p>
-        先看<a href="/terminology/extension/download/phrases.tsv" download
-          >詞組對照表</a
-        >。需要時可下載 <a
+        把滑鼠移到有底線的字上，會跳出一張小卡：上面寫原詞和台灣說法、一段語境說明，底下的「閱讀完整詞條」會開啟
+        Taiwan.md 的詞條頁。按 Esc 或把滑鼠移開就關掉。
+      </p>
+      <div class="extension-pair">
+        <figure class="extension-shot">
+          <img
+            src={shot('hover')}
+            width="1400"
+            height="868"
+            loading="lazy"
+            alt="滑鼠停在「視頻」上，小卡標示「可替換」，寫著視頻 → 影片與語境說明，下方有「閱讀完整詞條」連結。"
+          />
+          <figcaption>實線的詞：小卡標「可替換」。</figcaption>
+        </figure>
+        <figure class="extension-shot">
+          <img
+            src={shot('hint')}
+            width="1400"
+            height="868"
+            loading="lazy"
+            alt="滑鼠停在「算法」上，小卡標示「看語境」，寫著算法 → 演算法與說明。"
+          />
+          <figcaption>虛線的詞：小卡標「看語境」，只提示、不替換。</figcaption>
+        </figure>
+      </div>
+
+      <h3>工具列面板</h3>
+      <p>按工具列上的圖示打開面板，有三種顯示方式：</p>
+      <ul>
+        <li><strong>原文</strong>：拿掉這一頁所有標示和替換。</li>
+        <li><strong>標示</strong>：預設模式，只畫線、不改字。</li>
+        <li>
+          <strong>換成台灣用語</strong
+          >：把可以直接換的詞換掉，需要看語境的詞仍保留標示。
+        </li>
+      </ul>
+      <p>
+        面板上方會寫這一頁標了幾處、可以換幾處，下面列出這一頁出現的每個詞。詞多的時候清單可以捲動，點任何一個就開啟它的詞條頁；用鍵盤
+        Tab 移到連結、按 Enter 也可以。
+      </p>
+      <div class="extension-pair extension-pair--popup">
+        <figure class="extension-shot extension-shot--popup">
+          <img
+            src={shot('popup')}
+            width="680"
+            height="1078"
+            loading="lazy"
+            alt="工具列面板：上方有「原文」「標示」「換成台灣用語」三個按鈕，寫著標示 6 處、可替換 4 處，下面列出服務器 → 伺服器等詞，最下方有「這個網站永遠顯示原文」勾選框與「回報新詞」連結。"
+          />
+          <figcaption>工具列面板。</figcaption>
+        </figure>
+        <figure class="extension-shot">
+          <img
+            src={shot('replace')}
+            width="1400"
+            height="868"
+            loading="lazy"
+            alt="按下「換成台灣用語」後，示範文章裡的服務器、視頻、軟件、數據庫換成伺服器、影片、軟體、資料庫，算法與網絡保留虛線提示。"
+          />
+          <figcaption>
+            按「換成台灣用語」後：四個詞換掉，「算法」「網絡」留著提示。
+          </figcaption>
+        </figure>
+      </div>
+
+      <h2 id="settings">設定</h2>
+      <ul>
+        <li>
+          <strong>模式只管當頁</strong
+          >：在面板選的模式只用在目前這一頁，重新整理或換頁後回到「標示」。
+        </li>
+        <li>
+          <strong>某個網站永遠顯示原文</strong
+          >：在那個網站打開面板，勾選「這個網站永遠顯示原文」。擴充功能會記住這個網站的主機名稱（例如
+          <code>news.example.com</code
+          >），之後不再掃描這個網站的內文。子網域分開計算。取消勾選就恢復。
+        </li>
+        <li>
+          <strong>限制在哪些網站執行</strong>：在 <code
+            >chrome://extensions</code
+          >
+          找到本擴充功能，按「詳細資料」，可以把「網站存取權」改成只在你指定的網站，或點擊時才執行。
+        </li>
+        <li>
+          <strong>暫停或移除</strong
+          >：在同一頁關掉開關就暫停，按「移除」就解除安裝。關掉後重新整理，網頁就回到原樣。
+        </li>
+      </ul>
+
+      <h2 id="privacy">隱私：讀什麼、不送什麼</h2>
+      <ul>
+        <li>
+          <strong>讀什麼</strong>：只讀你正在看的一般網頁（HTTP 或
+          HTTPS）最上層的文字，在瀏覽器裡跟內建詞庫比對。表單、可編輯區、程式碼和引文會跳過。
+        </li>
+        <li>
+          <strong>存什麼</strong
+          >：只有你勾選「永遠顯示原文」的網站主機名稱，存在這個瀏覽器的本機擴充功能空間。
+        </li>
+        <li>
+          <strong>不送什麼</strong
+          >：頁面內容、瀏覽紀錄、完整網址、命中的詞、替換結果都不收集、不保留、不傳送。沒有帳號、沒有統計追蹤、沒有雲端詞庫，也不下載遠端程式。
+        </li>
+        <li>
+          <strong>你點連結時</strong
+          >：只有你自己點「閱讀完整詞條」或「回報新詞」才會打開
+          Taiwan.md，連結不附上你原本在看的網頁或選取的文字。
+        </li>
+        <li>
+          網頁本身的程式看得到畫面上的字被標示或替換。銀行、公司內部系統這類敏感網站，建議用上面的「網站存取權」把它排除。
+        </li>
+      </ul>
+      <p>
+        完整內容見<a href="/terminology/extension/privacy/"
+          >擴充功能隱私權政策</a
+        >。程式碼全部公開在 <a href={repoUrl}>GitHub</a>，可以自己檢查。
+      </p>
+
+      <h2 id="faq">常見問題</h2>
+      <div class="extension-faq">
+        <details>
+          <summary>為什麼有些詞沒有被標出來？</summary>
+          <p>
+            {version} 版會主動標示 {markedTerms} 個詞，其中 {replaceableTerms}
+            個可以直接替換。用語保存計畫收錄的詞遠比這多，但每個詞都要先寫好判斷規則和例外，盡量減少誤標，才會加進擴充功能。其餘的詞可以在<a
+              href="/terminology/">用語總覽</a
+            >查。另外，有些網站的文字是讀完頁面之後才陸續載入的，這部分目前可能漏標，我們正在修。
+          </p>
+        </details>
+        <details>
+          <summary>標錯了怎麼辦？</summary>
+          <p>
+            先在面板切回「原文」，再到<a href="#feedback">回報管道</a
+            >告訴我們是哪個網頁、哪個詞。專有名詞和斷詞特別容易判錯，例如「電視頻道」裡的「視頻」不會標，但其他少見的組合可能還有漏網的。
+          </p>
+        </details>
+        <details>
+          <summary>換成台灣用語會改到網站上的內容嗎？</summary>
+          <p>
+            不會。替換只改你這個分頁畫面上的字，網站本身、其他讀者看到的都不受影響。要複製或引用原文時，記得先切回「原文」。
+          </p>
+        </details>
+        <details>
+          <summary>手機或平板可以用嗎？</summary>
+          <p>
+            目前只有桌面版 Chrome。Mac 使用者可以改用下面的<a
+              href="#text-substitution">macOS 文字替代檔</a
+            >，打字時輸入 <code>tw服務器</code> 就會帶出「伺服器」，開了 iCloud 同步的
+            iPhone、iPad 也能一起用。
+          </p>
+        </details>
+        <details>
+          <summary>Firefox 和 Safari 呢？</summary>
+          <p>
+            Firefox 版還沒上架，Safari 版還沒有。想先試的人可以載<a
+              href="/terminology/extension/download/firefox.zip"
+              download>Firefox 開發測試包</a
+            >（需要 Firefox 140 以上，在 <code
+              >about:debugging#/runtime/this-firefox</code
+            > 選「載入暫時附加元件」，重開瀏覽器後要重新載入）。這個測試包的 {
+              version
+            }
+            版我們還沒實測，請當作預覽版。
+          </p>
+        </details>
+        <details>
+          <summary>會讓網頁變慢嗎？</summary>
+          <p>
+            標示用瀏覽器內建的畫線功能疊在原本的文字上，不在文章裡插入標籤，也不改動網頁自己的結構。如果某個網站明顯變慢或版面出錯，請勾選「這個網站永遠顯示原文」並回報給我們。
+          </p>
+        </details>
+        <details>
+          <summary>要錢嗎？誰做的？</summary>
+          <p>
+            免費，也沒有廣告。這是 Taiwan.md
+            用語保存計畫的一部分，程式碼以開源方式公開，詞庫內容採 CC BY-SA 4.0
+            授權。
+          </p>
+        </details>
+      </div>
+
+      <h2 id="feedback">回報問題</h2>
+      <ul>
+        <li>
+          <strong>誤標、漏標、想加的新詞</strong>：用 <a
+            href="/contribute/#form">Taiwan.md 回報表單</a
+          >，附上網頁網址和那個詞。擴充功能面板右下角的「回報新詞」也是連到這裡。
+        </li>
+        <li>
+          <strong>程式問題</strong>：有 GitHub 帳號的話，可以到 <a
+            href={issuesUrl}>GitHub Issues</a
+          > 開一則，寫上瀏覽器版本和重現步驟。
+        </li>
+        <li>
+          <strong>使用心得</strong>：歡迎在<a href={storeUrl} rel="noopener"
+            >商店頁面</a
+          >留評論。
+        </li>
+      </ul>
+
+      <h2 id="text-substitution">附錄：macOS 文字替代</h2>
+      <p>
+        不想裝擴充功能，或想在打字時就用台灣用語，可以先看<a
+          href="/terminology/extension/download/phrases.tsv"
+          download>詞組對照表</a
+        >，再下載 <a
           href="/terminology/extension/download/text-substitutions.plist"
           download>macOS 文字替代檔</a
-        >，依 <a
+        >，照 <a
           href="https://support.apple.com/zh-tw/guide/mac-help/mchl2a7bd795/mac"
           >Apple 的匯入說明</a
-        >操作。例如輸入 <code>tw服務器</code> 可帶出「伺服器」。
+        >拖進「文字替代」清單。捷徑都加了 <code>tw</code> 開頭，例如輸入
+        <code>tw服務器</code> 帶出「伺服器」，平常打字不會被誤改。
       </p>
 
-      <p>
+      <p class="extension-footer-links">
         <a href="/terminology/extension/privacy/">擴充功能隱私權政策</a>　·　<a
-          href="/contribute/#form">回報新詞或誤判</a
-        >　·　<a
-          href="https://github.com/frank890417/taiwan-md/tree/main/apps/terminology-extension"
-          >原始碼</a
-        >
+          href={repoUrl}>原始碼</a
+        >　·　<a href="/terminology/">用語總覽</a>
       </p>
     </div>
   </main>
