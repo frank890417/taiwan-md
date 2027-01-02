@@ -1,13 +1,13 @@
 ---
-title: 'Relief et géologie'
-description: "Frontière de collision des plaques tectoniques, Taïwan, cette île jeune d'environ 6 millions d'années, conserve des roches anciennes de plus de 200 millions d'années. La plaque de la mer des Philippines se déplace vers le nord-ouest de 8,2 cm par an, la chaîne centrale s'élève d'environ 5 à 8 mm par an, créant cinq grandes chaînes de montagnes, 36 failles actives et plus de 150 zones de sources thermales naturelles ; l'île entière enregistre environ 40 000 séismes par an, dont environ 1 000 sont ressentis. Du marbre de Taroko aux sources de boue de Guanziling, la géologie intense est à la fois source de catastrophes, mais aussi de recherche scientifique, de tourisme et de ressources géothermiques ; les Taïwanais ne peuvent qu'apprendre à cohabiter avec la Terre sur cette île qui ne cesse de grandir."
+title: 'Topographie et géologie'
+description: 'Taïwan se situe à la jonction des plaques eurasienne et philippine, créant une zone de collision orogénique entre deux directions de subduction opposées.'
 date: 2026-03-23
 category: 'Geography'
 tags:
   [
     'Géographie',
     'Géologie',
-    'Mouvement des plaques',
+    'Tectonique des plaques',
     'Orogénèse',
     'Séismes',
     'Sources thermales',
@@ -21,267 +21,224 @@ readingTime: 8
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Geography/地形與地質.md'
-sourceCommitSha: '4a44b19885'
-sourceContentHash: 'sha256:1c19912f3b7cdf1b'
-sourceBodyHash: 'sha256:ff4a4e3156ba7d86'
-translatedAt: '2026-12-16T06:08:56.172462+00:00'
+sourceCommitSha: '8888166d80'
+sourceContentHash: 'sha256:0cb39d3c42b2b43b'
+sourceBodyHash: 'sha256:52fdc177d6d1e143'
+translatedAt: '2027-01-02T06:30:47+08:00'
+translatedBy: 'ollama:gemma4:26b'
 ---
 
-> **Vue d'ensemble en 30 secondes :** Taïwan est l'une des chaînes de montagnes les plus jeunes du monde, et pourtant l'île conserve des roches vieilles de plus de 200 millions d'années.
-> La plaque des Philippines avance vers le nord-ouest à raison de 8,2 centimètres par an, conférant à Taïwan la vitesse de soulèvement orogénique la plus rapide du monde, la plus forte densité de sources thermales,
-> et quelque 40 000 séismes par an — sur ces 36 197 kilomètres carrés se concentre l'activité géologique la plus intense de la planète.
+> **Aperçu en 30 secondes :** Taïwan est l'une des zones de collision les plus jeunes au monde, tout en conservant des roches anciennes datant de plus de 200 millions d'années.
+> La plaque philippine se déplace vers le nord-ouest à environ 8,2 cm par an[^1], provoquant montagnes, séismes, failles actives et sources thermales.
+> Cette île de 36 197 km² est l'un des endroits où l'activité géologique est la plus intense sur Terre.
 
 # Topographie et géologie
 
-Le 3 avril 2024 à 7 h 58, un séisme de magnitude 7,2 a secoué le large de Hualien. Les tremblements n'ont pas seulement perturbé le quotidien des Taïwanais : ils ont rappelé que cette île est en permanence en train de se « forger ».
+Le 3 avril 2024 à 7h58, un puissant séisme de magnitude 7,2 sur l'échelle de Richter a frappé au large de Hualien, ébranlant le quotidien des Taïwanais et rappelant à tous que le « processus de création » de cette île n'est pas terminé.
 
-**Taïwan est l'une des chaînes de montagnes les plus jeunes du monde, et pourtant elle abrite des roches vieilles de plus de 200 millions d'années — dans cette île née il y a 6 millions d'années sommeillent des mémoires plus anciennes que les dinosaures.**
+**Bien que Taïwan soit l'une des zones de collision les plus jeunes au monde, elle conserve des roches anciennes datant de plus de 200 millions d'années — au sein de cette île vieille de 6 millions d'années se cachent des souvenirs plus anciens encore que les dinosaures.**
 
-> **📝 Note du curateur**
-> Par rapport aux 4,6 milliards d'années de la Terre, les 6 millions d'années de Taïwan en font assurément un nourrisson. Mais ce nourrisson est né avec un vieux « squelette » en héritage : ces roches vieilles de 200 millions d'années arrachées au bord de la plaque eurasienne. Ce décalage temporel est précisément ce qui rend la géologie taïwanaise si fascinante.
+> **📝 Note du commissaire**
+> Par rapport aux 4,6 milliards d'années de la Terre, Taïwan, avec ses 6 millions d'années, est véritablement un bébé. Mais ce bébé est né avec un « squelette » ancien — ces roches vieilles de 200 millions d'années arrachées à la bordure du continent eurasien. Ce décalage temporel est précisément ce qui rend la géologie de Taïwan si fascinante.
 
-## La zone de collision tectonique la plus violente du monde
+## Un site de collision tectonique parmi les plus intenses au monde
 
-### 8,2 centimètres de bouleversement
+### Le changement de 8,2 cm
 
-Taïwan se trouve sur la frontière convergente entre la plaque eurasienne et la plaque des Philippines. Cette dernière se déplace vers le nord-ouest à 8,2 centimètres par an — un chiffre qui peut paraître insignifiant, mais qui représente en géologie une vitesse « supersonique ».
+Taïwan est située à la limite convergente des plaques eurasienne et philippine. La plaque philippine se déplace vers le nord-ouest à une vitesse de 8,2 cm par an — un chiffre qui semble dérisoire, mais qui constitue en réalité une « vitesse ultra-rapide » à l'échelle géologique.
 
-Pour comprendre à quel point cette vitesse est remarquable : vos ongles poussent d'environ 3,6 centimètres par an, soit deux fois moins vite que le déplacement des plaques. Cumulé sur 6 millions d'années, cela représente un déplacement de 492 kilomètres — presque la distance entre Taipei et Kaohsiung.
+Pour mieux comprendre : la croissance de vos ongles est d'environ 3,6 cm par an. Cela signifie que les plaques se déplacent à plus du double de la vitesse de croissance de vos ongles.
 
-> **💡 Le saviez-vous ?**
-> D'après des mesures GPS de précision, la chaîne centrale de Taïwan s'élève de 5 à 8 millimètres par an, ce qui en fait l'une des zones de soulèvement orogénique les plus rapides du globe. Autrement dit, le sommet du Yushan aura « grandi » d'environ 50 centimètres au cours de votre vie.
+### Des modes de collision complexes
 
-### Un mode de collision complexe
+Cet « accident de la route au ralenti » qui dure depuis 6 millions d'années présente des caractéristiques différentes selon les régions de Taïwan :
 
-Cet « accident au ralenti » qui dure depuis 6 millions d'années présente des caractéristiques différentes selon les régions de Taïwan :
+- **Nord de Taïwan** : La plaque philippine subduit sous la plaque eurasienne vers le nord, formant la fosse des Ryūkyū et l'arc insulaire des Ryūkyū[^1].
+- **Sud de Taïwan** : La plaque eurasienne subduit sous la plaque philippine vers l'est, formant la fosse de Manille et l'arc de Luçon[^1].
+- **Île principale de Taïwan** : Les deux plaques entrent en collision frontale, formant une zone d'orogénèse par collision d'arc et de continent typique.
 
-- **Au nord de Hualien** : la plaque eurasienne plonge vers l'est sous la plaque des Philippines, formant la fosse des Ryukyu.
-- **Au sud de Hualien** : la plaque des Philippines plonge vers l'ouest sous la plaque eurasienne, à l'origine de la fosse de Manille.
-- **Sur l'île de Taïwan** : les deux grandes plaques entrent en collision frontale, formant une ceinture orogénique arc-continent typique.
+Les directions de subduction étant opposées aux deux extrémités nord et sud, avec une collision coincée au milieu, cette configuration est rare. Les géologues qualifient Taïwan de « laboratoire géologique naturel », car on peut y observer tous les processus classiques de la théorie de la tectonique des plaques.
 
-Ce mode de collision tridimensionnel complexe est extrêmement rare à l'échelle mondiale. Les géologues qualifient Taïwan de « laboratoire géologique naturel », car on peut y observer l'ensemble des processus classiques de la tectonique des plaques.
+## Un puzzle géologique entre temps et espace
 
-## Un puzzle géologique aux strates entremêlées
+### Âme ancienne, corps jeune
 
-### Une vieille âme dans un jeune corps
+La chronologie géologique de Taïwan s'étend sur une période immense, allant du Permien (environ 250 millions d'années) à l'Holocène (aujourd'hui). Les roches les plus anciennes se trouvent principalement sur le flanc est de la chaîne centrale (_Zhongyang Shanmai_), comprenant :
 
-L'histoire géologique de Taïwan couvre une période allant du Permien (il y a environ 250 millions d'années) jusqu'à l'Holocène (aujourd'hui). Les roches les plus anciennes se trouvent principalement sur le flanc est de la chaîne centrale ; on y recense notamment :
+**Le groupe de schistes de Nan'ao** :
 
-**Le groupe de schistes de Dananao :**
+- **Gneiss de Kainann'gang** : issu de la métamorphose de roches sédimentaires, composé de quartz et de mica à gros grains grossiers.
+- **Marbre de Taroko** : le calcaire métamorphique le plus célèbre de Taïwan, formant des paysages de canyons spectaculaires.
+- **Schiste de Changchun** : roche à foliation vert foncé, riche en chlorite et épidote.
 
-- **Le gneiss de Kainangang** : issu de la métamorphisation de roches sédimentaires, il présente de grands cristaux de quartz et de mica.
-- **Le marbre de Taroko** : le calcaire métamorphique le plus célèbre de Taïwan, à l'origine d'un paysage de gorges spectaculaires.
-- **Le schiste de Changchun** : roche feuilletée vert foncé, riche en chlorite et en épidote.
+> **⚠️ Point de débat**
+> L'âge exact des roches les plus anciennes de Taïwan fait encore l'objet de discussions au sein de la communauté scientifique. Certaines études suggèrent un retour au Paléozoïque, tandis que d'autres chercheurs doutent que le processus de métamorphose n'ait pas « réinitialisé » l'âge des roches, rendant leur datation réelle difficile à établir.
 
-> **⚠️ Points de débat**
-> L'âge exact des roches les plus anciennes de Taïwan fait encore l'objet de discussions scientifiques. Certaines recherches suggèrent une origine paléozoïque, mais d'autres chercheurs soutiennent que le métamorphisme pourrait avoir « remis le compteur à zéro », rendant difficile la détermination de l'âge réel.
+Ces roches anciennes ont traversé plusieurs cycles orogéniques :
 
-Ces roches anciennes ont traversé plusieurs phases d'orogénèse :
-
-- **Orogénèse de Nanao** (il y a environ 85 millions d'années) : formation du socle métamorphique initial.
-- **Orogénèse de Penglai** (de 6 millions d'années à aujourd'hui) : modelage du relief actuel de Taïwan.
+- **Orogénèse de Nan'ao** (il y a environ 85 millions d'années) : formation du socle métamorphique initial.
+- **Orogénèse de Penglai** (de 6 millions d'années jusqu'à aujourd'hui) : façonnage de la topographie actuelle de Taïwan.
 
 ### Des fossiles vivants de l'histoire géologique
 
-Les cinq grandes chaînes de montagnes de Taïwan se sont formées à des époques très différentes :
+Le temps de formation des cinq grandes chaînes de montagnes de Taïwan varie considérablement :
 
-| Chaîne de montagnes | Ère géologique           | Période de formation  | Lithologie principale             |
-| ------------------- | ------------------------ | --------------------- | --------------------------------- |
-| Chaîne centrale     | Paléozoïque – Mésozoïque | 250 M – 65 M d'années | Roches métamorphiques             |
-| Chaîne de Xueshan   | Paléogène                | 58 M – 25 M d'années  | Roches sédimentaires              |
-| Chaîne de Yushan    | Paléogène                | 58 M – 20 M d'années  | Ardoise, phyllite                 |
-| Chaîne de l'Alishan | Néogène                  | 25 M – 1,9 M d'années | Grès, schiste argileux            |
-| Chaîne côtière      | Néogène – Quaternaire    | 25 M – 2 M d'années   | Roches volcaniques, sédimentaires |
+| Chaîne de montagnes                   | Ère géologique           | Temps de formation         | Roche principale                  |
+| :------------------------------------ | :----------------------- | :------------------------- | :-------------------------------- |
+| Chaîne centrale (_Zhongyang Shanmai_) | Paléozoïque - Mésozoïque | 250 - 65 millions d'années | Roches métamorphiques             |
+| Montagnes de Xueshan                  | Paléogène                | 58 - 25 millions d'années  | Roches sédimentaires              |
+| Montagnes de Yushan                   | Paléogène                | 58 - 20 millions d'années  | Ardoise, schiste                  |
+| Montagnes d'Alishan                   | Néogène                  | 25 - 1,9 million d'années  | Grès, schiste argileux            |
+| Chaîne côtière (_Huian Shanmai_)      | Néogène - Quaternaire    | 25 - 2 millions d'années   | Roches volcaniques, sédimentaires |
 
-## Le quotidien d'un royaume sismique
+## Le quotidien dans le royaume des séismes
 
-### Des chiffres qui étonnent
+### Un phénomène permanent
 
-Le nombre de séismes enregistrés chaque année à Taïwan dépasse de loin ce que la plupart des gens imaginent. D'après les statistiques de l'Administration centrale de météorologie :
+Les séismes à Taïwan sont si fréquents que la plupart des gens ne les remarquent même plus. Des micro-séismes surviennent presque chaque jour, et les secousses perceptibles font partie intégrante de la vie ; depuis le grand séisme du 921 en 1999, la résistance parasismique des bâtiments et les exercices de prévention des catastrophes sont devenus des éléments familiers dans tout le pays.
 
-- **Nombre total de séismes** : environ 40 000 par an
-- **Séismes ressentis** : environ 1 000
-- **Séismes catastrophiques** : 102 depuis 1901
+### 36 failles actives
 
-Cela signifie qu'en moyenne, Taïwan subit environ 110 séismes par jour, soit un séisme ressenti toutes les 8,8 heures. Lors du seul grand séisme du 21-9-1999, on a enregistré 49 928 secousses sur l'ensemble de l'année.
-
-> **📝 Note du curateur**
-> Ces chiffres ne visent pas à alarmer, mais à illustrer un fait : les Taïwanais « cohabitent » quotidiennement avec les séismes. Leurs techniques de construction, leurs systèmes d'alerte précoce et même leur état d'esprit au jour le jour sont adaptés à cet environnement d'« équilibre dynamique ».
-
-### La réalité des 36 failles actives
-
-La dernière étude du Centre de recherche géologique et de gestion minière du ministère des Affaires économiques dénombre 36 failles actives à Taïwan, dont trois identifiées en 2021 :
+La carte des failles actives publiée par le Centre de recherche géologique et de gestion des mines du ministère de l'Économie répertorie 36 failles actives[^2], dont trois ont été ajoutées en 2021[^3] :
 
 - **Faille de Chuxiang** (comté de Nantou)
 - **Faille de Kouxiaoli** (ville de Tainan)
-- **Faille de Cheguaolin** (ville de Kaohsiung)
+- **Faille de Chegualin** (ville de Kaohsiung)
 
-Ces failles ne sont pas le symbole d'un « danger » : elles témoignent de la vitalité géologique de Taïwan. Elles agissent comme des « soupapes de décompression » de la croûte terrestre, libérant progressivement l'énergie accumulée par la compression des plaques.
+Les failles actives sont des zones susceptibles de se déplacer à nouveau et de provoquer des séismes ; il est conseillé aux résidents des environs de vérifier la position de leur domicile.
 
-## Les merveilles géothermiques d'un royaume de sources thermales
+## Les miracles géothermiques du royaume des sources thermales
 
-### Une densité de sources thermales impressionnante
+### Des sources partout sur l'île
 
-Taïwan compte plus de 150 zones de sources thermales naturelles, ce qui lui vaut l'une des densités de sources thermales les plus élevées du monde rapportée à sa superficie. À titre de comparaison :
+Les sources thermales de Taïwan sont réparties dans la zone volcanique du nord, la ceinture de piémont de l'ouest, la chaîne centrale et l'est ; leurs propriétés varient selon les couches rocheuses et la source de chaleur.
 
-- **Islande** : 3,3 millions de km², environ 250 zones de sources thermales
-- **Japon** : 378 000 km², environ 3 000 zones de sources thermales
-- **Taïwan** : 36 000 km², plus de 150 zones de sources thermales
+### Origines géologiques des quatre grands types d'eaux
 
-> **📊 Sources des données**
-> Les données sur la répartition des sources thermales à Taïwan proviennent de l'Administration du tourisme du ministère des Transports. Les comparaisons de superficie sont basées sur les statistiques officielles de chaque pays.
+La composition chimique des sources thermales de Taïwan est étroitement liée à sa structure géologique :
 
-### L'origine géologique des quatre grandes eaux thermales
+**Sources soufrées** (groupe volcanique de Datun) :
 
-La composition chimique des sources thermales taïwanaises est étroitement liée à la structure géologique :
+- Origine : gaz sulfure d'hydrogène produit par l'activité volcanique.
+- Exemples : Beitou, Yangmingshan.
+- Caractéristique : odeur de soufre.
 
-**Eaux sulfureuses** (groupe volcanique de Datun) :
+**Sources bicarbonatées** (zones de failles) :
 
-- Origine : sulfure d'hydrogène dégagé par l'activité volcanique
-- Sites représentatifs : Beitou, Yangmingshan
-- Caractéristiques : odeur de soufre, propriétés thérapeutiques pour les affections cutanées
+- Origine : remontée d'eaux souterraines le long des zones de fracture des failles, dissolvant les minéraux des roches.
+- Exemples : Wulai, Zhiben, Jiaoxi.
+- Caractéristique : la plupart sont claires et incolores.
 
-**Eaux bicarbonatées sodiques** (zones de failles) :
+**Sources chlorurées** (zones côtières) :
 
-- Origine : eaux souterraines remontant le long des zones de rupture des failles, chargeant les minéraux des roches
-- Sites représentatifs : Wulai, Zhiben, Jiaoxi
-- Caractéristiques : incolores et inodores, réputées pour leurs bienfaits sur la peau
+- Origine : eau de mer ancienne emprisonnée dans les strates géologiques et chauffée par la géothermie.
+- Exemples : Ruisui, Antong.
+- Caractéristique : teneur en sel.
 
-**Eaux chlorurées** (zones côtières) :
+**Sources de boue** (Guanziling) :
 
-- Origine : eaux de mer anciennes piégées dans les couches géologiques, chauffées par la géothermie
-- Sites représentatifs : Ruisui, Antong
-- Caractéristiques : teneur en sel, efficaces contre les douleurs nerveuses
+- Origine : mélange de couches de mudstone souterraines avec l'eau thermale.
+- Caractéristique : l'unique source de boue de Taïwan[^4].
 
-**Sources de boue thermale** (Guanziling) :
+## Explorer les séismes au cœur des failles
 
-- Origine : mélange de couches de mudstone souterraines avec les eaux thermales
-- Caractéristiques : l'un des trois seuls sites de ce type au monde, extrêmement rare
-
-## Sous les projecteurs de la recherche géologique internationale
-
-### Un « cas d'école » de la tectonique des plaques
-
-Les phénomènes géologiques de Taïwan fournissent à la communauté scientifique mondiale des matériaux de recherche inestimables :
-
-**Programme de forage profond de Taïwan :**
-
-- Profondeur : 9 000 mètres
-- Objectif : étude de la structure en profondeur de la collision des plaques
-- Collaboration : géologues américains, japonais et allemands
-
-**Réseau de surveillance GPS de précision :**
-
-- Nombre de stations : plus de 400
-- Précision : au millimètre
-- Résultat : constitution du réseau de surveillance de la déformation de la croûte terrestre le plus dense au monde
-
-### L'exportation de technologies de prévention des catastrophes
-
-Le développement taïwanais en matière d'alerte sismique et de technologies de prévention des catastrophes est devenu une référence internationale :
-
-**Système d'alerte précoce aux séismes :**
-
-- Temps de réaction : 3 à 10 secondes
-- Couverture : 100 % de l'île
-- Transferts technologiques : adopté par le Japon, les Philippines, le Mexique, entre autres
-
-**Techniques de cartographie des failles actives :**
-
-- Tranchées : étude des archives de paléoséismes
-- Déplacements géomorphologiques : analyse de l'activité des failles par imagerie aérienne
-- Partage technologique : aide à l'établissement de bases de données sur les failles dans les pays d'Asie du Sud-Est
-
-> **💡 Le saviez-vous ?**
-> Les technologies parasismiques développées après le séisme du 21 septembre 1999 ont été intégrées aux normes internationales de construction. De nombreux bâtiments importants dans le monde ont été conçus selon les « standards taïwanais ».
+Après le mouvement de la faille de Chelongpu en 1999, une équipe de recherche a lancé un programme de forage profond. Le puits A a atteint environ 2 000 mètres de profondeur à la fin de l'année 2004, permettant d'observer la zone de faille à environ 1 111 mètres de profondeur[^5]. Les traces des séismes sont ainsi extraites segment par segment pour être étudiées à la surface.
 
 ## Risques géologiques et adaptation humaine
 
-### La sagesse du vivre-avec
+### La sagesse de la coexistence avec les catastrophes
 
-Au fil de leur longue cohabitation avec les aléas géologiques, les Taïwanais ont développé une culture d'adaptation singulière :
+Au fil d'une longue cohabitation avec les risques géologiques, les Taïwanais ont développé une culture d'adaptation unique :
 
-**Sagesse de l'architecture traditionnelle :**
+**Sagesse architecturale traditionnelle** :
 
-- Ossature bois : bonne résistance sismique, capable d'absorber l'énergie des tremblements
-- Conception des fondations : fondations profondes et radiers adaptés aux sols meubles
-- Choix des sites d'habitat : évitement des zones de failles, des zones d'éboulement et des zones inondables
+- Structures en bois : excellente résistance sismique, capable d'absorber l'énergie des secousses.
+- Conception des fondations : fondations profondes ou radiers pour s'adapter aux sols meubles.
+- Choix des sites d'implantation : évitement des zones de failles, des terrains instables et des zones inondables.
 
-**Système moderne de prévention des catastrophes :**
+**Systèmes modernes de prévention** :
 
-- Organisation : structure à trois niveaux, du central au local
-- Alertes précoces : systèmes d'alerte aux séismes, aux pluies torrentielles et aux glissements de terrain
-- Éducation civique : formation à la prévention des catastrophes dès l'école primaire
+- Système de protection : organisation de la prévention en trois niveaux, du gouvernement central aux autorités locales.
+- Mécanismes d'alerte : systèmes d'alerte précoce pour les séismes, les pluies torrentielles et les coulées de boue.
+- Éducation citoyenne : éducation à la prévention des catastrophes dès l'école primaire.
 
 ### De la menace à la ressource
 
-Taïwan transforme progressivement ses caractéristiques géologiques, jadis vécues comme des « menaces », en véritables « ressources » :
+Taïwan transforme progressivement ses caractéristiques géologiques de « menaces » en « ressources » :
 
-**Géotourisme :**
+**Géotourisme** :
 
-- Géoparcs : sites comme Yehliu, Yushan et Taroko
-- Valeur pédagogique : une salle de classe en plein air idéale pour l'enseignement des sciences de la Terre
-- Retombées économiques : les recettes du géotourisme dépassent plusieurs milliards de NT$ par an
+- Parcs géologiques : sites tels que Yeliu, Yushan et Taroko.
+- Valeur éducative : les meilleures salles de classe en plein air pour l'enseignement des sciences de la Terre.
 
-**Développement de l'énergie géothermique :**
+**Développement de l'énergie géothermique** :
 
-- Potentiel de production : estimé à 1 000 MW
-- Projet pilote : centrale géothermique de Qingshui
-- Vision d'avenir : en faire une source importante d'énergie verte
+- Cas d'étude : centrale géothermique de Qingshui.
+- Vision future : devenir une source importante d'énergie verte.
 
-> **⚠️ Points de débat**
-> Malgré son potentiel, le développement géothermique se heurte à des défis techniques, environnementaux et liés aux droits des peuples autochtones. La question de l'équilibre entre exploitation et protection reste ouverte et mérite un débat de société continu.
+> **⚠️ Point de débat**
+> Bien que le développement de la géothermie présente un potentiel, il fait face à des défis techniques, environnementaux (études d'impact) et aux droits des populations autochtones. L'équilibre entre exploitation et protection nécessite un débat social continu.
 
-## L'évolution géologique à venir
+## Évolution géologique future
 
-### Taïwan continue de « grandir »
+### Taïwan est encore en train de « grandir »
 
-La collision des plaques se poursuit encore aujourd'hui, et l'évolution géologique de Taïwan est loin d'être terminée :
+La collision des plaques se poursuit, et l'évolution géologique de Taïwan est loin d'être achevée :
 
-**Évolution à court terme** (au cours du prochain siècle) :
+**Évolution à court terme (prochain siècle)** :
 
-- Soulèvement continu de la chaîne centrale
-- Accumulation continue de sédiments dans les plaines occidentales
-- Évolution continue du trait de côte oriental
+- Soulèvement continu de la chaîne centrale.
+- Accumulation continue dans la plaine de l'ouest.
+- Changements constants de la ligne de côte à l'est.
 
-**Évolution à long terme** (au cours du prochain million d'années) :
+**Évolution à long terme (prochains millions d'années)** :
 
-- L'arc de Luçon pourrait être entièrement intégré à Taïwan
-- Taïwan pourrait s'étendre vers l'est
-- De nouvelles activités volcaniques pourraient apparaître
+- L'arc de Luçon pourrait être totalement intégré à Taïwan.
+- Taïwan pourrait s'étendre vers l'est.
+- De nouvelles activités volcaniques pourraient apparaître.
 
-**L'impact du changement climatique :**
+**Impact du changement climatique** :
 
-- Des précipitations extrêmes accentuent l'érosion
-- La montée du niveau de la mer modifie le relief côtier
-- Les ressources en sources thermales pourraient être fragilisées
+- Les précipitations extrêmes accélèrent l'érosion.
+- La montée du niveau de la mer affecte la topographie côtière.
+- Les ressources thermales pourraient être impactées.
 
 ### Gestion durable des ressources géologiques
 
-Face à un environnement en mutation rapide, Taïwan réfléchit à la manière d'exploiter durablement ses ressources géologiques :
+Face à un environnement en mutation rapide, Taïwan réfléchit à l'utilisation durable de ses ressources géologiques :
 
-**Axes de recherche :**
+**Axes de recherche scientifique** :
 
-- Améliorer la précision des prévisions sismiques
-- Développer une énergie géothermique propre
-- Établir une évaluation des risques géologiques liés au changement climatique
+- Amélioration de la précision de la prédiction des séismes.
+- Développement d'énergies géothermiques propres.
+- Établissement d'évaluations des risques géologiques liés au changement climatique.
 
-**Coopération internationale :**
+**Coopération internationale** :
 
-- Participation au réseau de surveillance sismique circumpaciﬁque
-- Partage d'expériences et de technologies en prévention des catastrophes
-- Promotion de la conservation de la diversité géologique
+- Participation au réseau de surveillance sismique du Pacifique.
+- Partage d'expériences et de technologies en matière de prévention des catastrophes.
+- Promotion de la conservation de la diversité géologique.
 
-La topographie et la géologie de Taïwan sont le fruit de 6 millions d'années de création parmi les plus intenses de la nature. Chaque séisme, chaque source thermale, chaque sommet raconte l'épopée grandiose de la collision des plaques.
+La topographie et la géologie de Taïwan sont le résultat de la création la plus intense de la nature depuis 6 millions d'années. Chaque séisme, chaque source thermale et chaque sommet raconte l'épopée grandiose de la collision des plaques.
 
-Sur cette « île en mouvement », nous sommes à la fois témoins d'un miracle géologique et apprentis danseurs avec la Terre. Comprendre la terre que nous foulons n'est pas seulement un savoir scientifique : c'est la sagesse fondamentale qui permet aux Taïwanais de trouver leur place dans le monde.
+Sur cette « île mobile », nous sommes à la fois les témoins de miracles géologiques et des apprenants dansant avec la Terre. Comprendre le sol sous nos pieds est une tâche essentielle pour l'existence des Taïwanais.
 
 ---
 
 ## Références
 
-- [Centre de recherche géologique et de gestion minière (ministère des Affaires économiques)](https://www.gsmma.gov.tw/)
-- [Centre de surveillance sismique de l'Administration centrale de météorologie](https://scweb.cwa.gov.tw/)
-- [Géologie de Taïwan (Wikipédia)](https://zh.wikipedia.org/zh-tw/%E5%8F%B0%E7%81%A3%E5%9C%B0%E8%B3%AA)
-- [Carte de distribution des failles actives de Taïwan](https://fault.gsmma.gov.tw/)
-- [Ressources en sources thermales — Administration du tourisme](https://www.taiwan.net.tw/)
+[^1]: [Géologie de Taïwan (Wikipedia)](https://zh.wikipedia.org/zh-tw/%E8%87%BA%E7%81%A3%E5%9C%B0%E8%B3%AA) — Vitesse de déplacement de la plaque philippine et directions de subduction aux extrémités nord et sud de Taïwan.
+
+[^2]: [Failles actives (Centre de recherche géologique et de gestion des mines du ministère de l'Économie)](https://fault.gsmma.gov.tw/) — Carte des failles actives révisée en 2021, totalisant 36 failles.
+
+[^3]: [Failles actives de Taïwan (Wikipedia)](https://zh.wikipedia.org/zh-tw/%E8%87%BA%E7%81%A3%E6%B4%BB%E5%8B%95%E6%96%B7%E5%B1%A4) — Ajout en 2021 des trois failles de Chuxiang, Kouxiaoli et Chegualin.
+
+[^4]: [Sources thermales de Guanziling (Wikipedia)](https://zh.wikipedia.org/zh-tw/%E9%97%9C%E5%AD%90%E5%B6%BA%E6%BA%AB%E6%B3%89) — Eaux boueuses et noires, l'unique source de boue de Taïwan.
+
+[^5]: [Étude de forage profond de la faille de Chelongpu (Archives académiques de l'Université nationale de Taïwan)](https://scholars.lib.ntu.edu.tw/handle/123456789/37518) — Le puits A atteint environ 2 000 m, la zone de faille se situe vers 1 111 m.
+
+- [Centre de recherche géologique et de gestion des mines du ministère de l'Économie](https://www.gsmma.gov.tw/)
+- [Centre de rapports sismiques de l'Administration météorologique centrale](https://scweb.cwa.gov.tw/)
+- [Géologie de Taïwan (Wikipedia)](https://zh.wikipedia.org/zh-tw/%E5%8F%B0%E7%81%A3%E5%9C%B0%E8%B3%AA)
+- [Carte de la distribution des failles actives de Taïwan](https://fault.gsmma.gov.tw/)
+- [Ressources thermales de l'Administration du tourisme du ministère des Transports](https://www.taiwan.net.tw/)
