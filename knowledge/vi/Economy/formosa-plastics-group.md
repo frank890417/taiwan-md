@@ -1,6 +1,6 @@
 ---
-title: 'Doanh nghiệp Đài Loan: Tập đoàn Formosa (Thái Tô)'
-description: 'Được thành lập vào năm 1954 bởi "Thần kinh doanh Đài Loan" Vương Vĩnh Khánh, đây là tập đoàn công nghiệp hóa dầu lớn nhất Đài Loan. Khởi đầu từ một nhà máy nhựa PVC quy mô nhỏ, tập đoàn đã phát triển thành một đế chế công nghiệp bao gồm "Tứ bảo Thái Tô" gồm Formosa Plastics, Nan Ya Plastics, Formosa Chemicals & Fibre và Formosa Plastics Corporation. Với đội ngũ nhân viên hơn 100.000 người và tổng doanh thu hàng năm đạt khoảng 3 nghìn tỷ Tân Đài tệ, tập đoàn hoạt động đa lĩnh vực từ hóa dầu, nhựa, sợi cho đến vật liệu điện tử, đóng vai trò là động lực quan trọng trong quá trình công nghiệp hóa của Đài Loan.'
+title: 'Doanh nghiệp Đài Loan: Tập đoàn Formosa (Tập đoàn Thái Tô)'
+description: 'Được thành lập vào năm 1954 bởi "Thần kinh doanh Đài Loan" Vương Vĩnh Khánh (Wang Yung-ching), đây là tập đoàn công nghiệp hóa dầu lớn nhất Đài Loan, đóng vai trò quan trọng trong quá trình công nghiệp hóa của hòn đảo.'
 date: 2026-03-20
 category: 'Economy'
 tags:
@@ -21,153 +21,158 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Economy/台灣企業：台塑集團.md'
-sourceCommitSha: 'be13f045'
-sourceContentHash: 'sha256:00c7be1d98e156ab'
-sourceBodyHash: 'sha256:55c1707afcbd7a73'
-translatedAt: '2026-10-15T17:05:37.090836+00:00'
+sourceCommitSha: '4d6982c3b3'
+sourceContentHash: 'sha256:0e4cb067e8952d90'
+sourceBodyHash: 'sha256:0b94986cf887823c'
+translatedAt: '2027-01-02T06:30:52+08:00'
+translatedBy: 'ollama:gemma4:26b'
 ---
 
-> **Tổng quan 30 giây**
+> **Tổng quan trong 30 giây**
 >
-> Tập đoàn Formosa Plastics là tập đoàn hóa dầu lớn nhất của Đài Loan, được thành lập bởi "Thần quản lý Đài Loan" Vương Vĩnh Khiêm vào năm 1954. Tập đoàn bao gồm bốn công ty đại chúng Formosa ("Tứ bảo Formosa"): Formosa Plastics (台塑), Nan Ya Plastics (南亞), Taiwan Chemical & Fibre (台化) và Formosa Petrochemical (台塑化), với hơn 100.000 nhân viên và doanh thu hợp nhất khoảng 3 nghìn tỷ đồng Đài Loan mỗi năm. Từ một nhà máy PVC nhỏ, tập đoàn này phát triển thành một đế chế công nghiệp trải dài qua các lĩnh vực hóa dầu, nhựa, sợi tổng hợp, vật liệu điện tử — là người đẩy mạnh quan trọng trong quá trình công nghiệp hoá của Đài Loan.
+> Tập đoàn Formosa là tập đoàn công nghiệp hóa dầu lớn nhất Đài Loan, được thành lập vào năm 1954 bởi "Thần kinh doanh Đài Loan" Vương Vĩnh Khánh (Wang Yung-ching). Tập đoàn bao gồm bốn công ty niêm yết được gọi là "Tứ bảo Thái Tô" (gồm Formosa Plastics, Nan Ya Plastics, Formosa Chemicals & Fibre và Formosa Petrochemical), với đội ngũ nhân viên hơn 100.000 người. Doanh thu hợp nhất của bốn công ty này vào năm 2025 đạt khoảng 1,34 nghìn tỷ New Taiwan dollar. Khởi đầu từ một nhà máy sản xuất nhựa PVC quy mô nhỏ, tập đoàn đã phát triển thành một đế chế công nghiệp trải dài trên các lĩnh vực hóa dầu, nhựa, sợi và vật liệu điện tử, là động lực quan trọng thúc đẩy quá trình công nghiệp hóa của Đài Loan.
 
-## Tại sao điều này quan trọng
+## Tầm quan trọng
 
-Tầm quan trọng của Tập đoàn Formosa Plastics vượt xa con số doanh thu. Nó là biểu tượng quan trọng của sự chuyển đổi Đài Loan từ xã hội nông nghiệp sang xã hội công nghiệp, đồng thời là bộ phận cốt lõi của "Kỳ tích Đài Loan". Ở thời đại thiếu hụt vốn, công nghệ và nhân lực, Vương Vĩnh Khiêm đã xây dựng đế chế hóa dầu này dựa trên tinh thần "chăm chỉ và thận trọng".
+Tầm quan trọng của Tập đoàn Formosa vượt xa những con số về doanh thu. Đây là biểu tượng quan trọng cho sự chuyển đổi của Đài Loan từ một xã hội nông nghiệp sang xã hội công nghiệp, đồng thời là một thành phần thiết yếu tạo nên "Kỳ tích Đài Loan". Trong kỷ nguyên thiếu hụt vốn, kỹ thuật và nhân tài đó, Vương Vĩnh Khánh đã xây dựng nên đế chế hóa dầu này bằng tinh thần "cần cù và chất phác".
 
-Tập đoàn Formosa Plastics đã tạo ra "mô hình quản lý Formosa Plastics", ảnh hưởng đến toàn bộ ngành công nghiệp Đài Loan. Kiểm soát chi phí chi tiết, chiến lược tích hợp dọc, hệ thống đào tạo nhân tài — các triết lý quản lý của Formosa đã được vô số doanh nghiệp Đài Loan học tập và bắt chước.
+Tập đoàn Formosa đã tạo ra "Mô hình quản lý Thái Tô", gây ảnh hưởng sâu rộng đến toàn bộ ngành sản xuất tại Đài Loan. Triết lý quản lý của tập đoàn, từ kiểm soát chi phí tinh vi, chiến lược tích hợp dọc đến chế độ đào tạo nhân tài, đã được vô số doanh nghiệp Đài Loan học hỏi và mô phỏng.
 
-Trong thời đại hiện nay nói về ESG và chuyển đổi tới lưới carbon zero, cách Tập đoàn Formosa Plastics chuyển đổi từ ngành hóa dầu truyền thống sang công nghiệp xanh sẽ là chỉ số quan trọng cho sự chuyển đổi của ngành sản xuất Đài Loan.
+Trong thời đại chú trọng vào ESG và chuyển đổi Net Zero ngày nay, việc Tập đoàn Formosa chuyển đổi từ ngành hóa dầu truyền thống sang ngành công nghiệp xanh sẽ là chỉ số quan trọng cho quá trình chuyển đổi của ngành sản xuất Đài Loan.
 
 ## Tổng quan doanh nghiệp
 
-Formosa Plastics là tập đoàn doanh nghiệp được Vương Vĩnh Khiêm và anh trai Vương Vĩnh Tại thành lập chung năm 1954. Tập đoàn này có lĩnh vực cốt lõi là công nghiệp hóa dầu, phát triển thành chuỗi ngành sản xuất từ lọc dầu thô, nguyên liệu hóa dầu, chế biến nhựa, dệt sợi tổng hợp, tới vật liệu điện tử.
+Tập đoàn Formosa được thành lập vào năm 1954 bởi hai anh em Vương Vĩnh Khánh (Wang Yung-ching) và Vương Vĩnh Tại (Wang Yung-zai). Lấy công nghiệp hóa dầu làm cốt lõi, tập đoàn đã phát triển chuỗi cung ứng thượng - trung - hạ nguồn bao gồm lọc dầu, nguyên liệu hóa dầu, gia công nhựa, sợi dệt và vật liệu điện tử.
 
-Tập đoàn Formosa Plastics nổi tiếng nhất với "Tứ bảo Formosa": Formosa Plastics (台塑, mã 1301), Nan Ya Plastics (南亞, mã 1303), Taiwan Chemical & Fibre (台化, mã 1326), Formosa Petrochemical (台塑化, mã 6505). Bốn công ty đại chúng này tạo thành mô hình tích hợp dọc từ lọc dầu tới sản phẩm cuối cùng.
+Điều nổi tiếng nhất của Tập đoàn Formosa chính là "Tứ bảo Thái Tô": Formosa Plastics (Thái Tô, 1301), Nan Ya Plastics (Nam Á, 1303), Formosa Chemicals & Fibre (Thái Hóa, 1326) và Formosa Petrochemical (Thái Tô Hóa, 6505). Bốn công ty niêm yết này đã hiện thực hóa mô hình kinh doanh tích hợp dọc từ khâu lọc dầu đến các sản phẩm cuối cùng.
 
-Sức cạnh tranh lõi của tập đoàn nằm ở kinh tế quy mô và tích hợp dọc. Bằng cách kiểm soát toàn bộ chuỗi công nghiệp, Formosa Plastics có thể giảm chi phí, tăng hiệu suất, phản ứng nhanh chóng với những thay đổi thị trường. Mô hình kinh doanh "một luồng tất cả" này giúp Formosa duy trì lợi thế trong ngành hóa dầu cạnh tranh gay gắt.
+Năng lực cạnh tranh cốt lõi của tập đoàn nằm ở lợi thế quy mô và sự tích hợp dọc. Thông qua việc kiểm soát toàn bộ chuỗi ngành, Formosa có thể giảm chi phí, nâng cao hiệu quả và phản ứng nhanh chóng với những thay đổi của thị trường. Mô hình kinh doanh "trọn gói" này giúp Formosa duy trì ưu thế trong ngành hóa dầu đầy cạnh tranh.
 
-## Những sự kiện chủ chốt (dùng con số nói chuyện)
+## Các sự thật chính (Nói bằng con số)
 
-Con số quy mô của Tập đoàn Formosa Plastics phản ánh những thành quả của chiến lược tích hợp dọc qua nửa thế kỷ. 3 nghìn tỷ đồng doanh thu hợp nhất, 100.000 nhân viên, các cơ sở sản xuất trải dài bốn châu lục — những con số này đằng sau là một chuỗi công nghiệp khởi đầu từ bột PVC và kéo dài tới lọc dầu thô.
+Quy mô của Tập đoàn Formosa phản ánh thành quả của chiến lược tích hợp dọc suốt nửa thế kỷ qua. Doanh thu 1,34 nghìn tỷ NT$ của "Tứ bảo", 100.000 nhân viên và các căn cứ sản xuất trải dài khắp châu Á và Bắc Mỹ là minh chứng cho chuỗi ngành nghề phát triển từ bột PVC lên đến tận khâu lọc dầu thượng nguồn.
 
-Những biểu hiện khác nhau của Tứ bảo Formosa năm 2025 — Formosa Petrochemical và Nan Ya sinh lợi, Taiwan Chemical & Fibre và Formosa Plastics thua lỗ — cho thấy dao động giá một sản phẩm dẫn xuất dầu có thể tách rời tài chính toàn tập đoàn. Đó cũng là lý do trực tiếp của việc Formosa Plastics thúc đẩy "năm lĩnh vực chuyển đổi".
+Sự phân hóa trong kết quả kinh doanh năm 2025 của "Tứ bảo" — Formosa Petrochemical và Nan Ya có lãi, trong khi Formosa Chemicals & Fibre và Formosa Plastics thua lỗ — cho thấy sự biến động giá của một loại sản phẩm dầu mỏ đơn lẻ cũng có thể làm xáo trộn tài chính tổng thể của tập đoàn. Đây cũng là động lực trực tiếp thúc đẩy quá trình chuyển đổi của Formosa. Trong nửa đầu năm 2026, cả bốn công ty đã chuyển sang trạng thái có lãi với tổng lợi nhuận đạt 108,453 tỷ NT$[^10].
 
-Tổng giá trị thị trường bốn bảo kết hợp vượt 1,5 triệu tỷ đồng Đài Loan, chiếm hẳn xương sống của bộ phận năng lượng và vật liệu trong thị trường chứng khoán Đài Loan, những dao động giá của nó thường kéo theo chỉ số chứng khoán toàn thể.
+"Tứ bảo" đóng vai trò là xương sống của phân khúc năng lượng và vật liệu trên thị trường chứng khoán Đài Loan, sự biến động của chúng thường kéo theo xu hướng của toàn bộ chỉ số thị trường.
 
 **Quy mô tập đoàn**:
 
-- Doanh thu hợp nhất: khoảng 3 nghìn tỷ đồng Đài Loan (2025, Tứ bảo Formosa kết hợp)
-- Tổng số nhân viên: hơn 100.000 người (bao gồm các điểm đặt ở nước ngoài)
-- Cơ sở sản xuất: Đài Loan, Trung Quốc đại lục, Hoa Kỳ, Việt Nam v.v.
-- Tổng tài sản: hơn 2,5 triệu tỷ đồng Đài Loan
+- Doanh thu hợp nhất: Khoảng 1,34 nghìn tỷ NT$ (năm 2025, tổng cộng Tứ bảo)[^6]
+- Tổng số nhân viên: Hơn 100.000 người (bao gồm cả các chi nhánh nước ngoài)
+- Căn cứ sản xuất: Đài Loan, Trung Quốc đại lục, Hoa Kỳ, Việt Nam và các nơi khác
+- Tổng tài sản: Hơn 2,5 nghìn tỷ NT$
 
-**Biểu hiện Tứ bảo Formosa** (2025):
+**Hiệu quả của Tứ bảo Thái Tô** (năm 2025):
 
-- Formosa Petrochemical: doanh thu khoảng 1,5 triệu tỷ đồng Đài Loan, sinh lợi vượt trội bốn bảo
-- Nan Ya Plastics: doanh thu khoảng 650 tỷ đồng Đài Loan, sinh lợi tăng trưởng ngược chiều
-- Taiwan Chemical & Fibre: chịu ảnh hưởng từ chi phí nguyên liệu tăng, hoạt động chuyển từ lãi sang lỗ
-- Formosa Plastics: đối mặt với thách thức gánh nặng thua lỗ tăng gấp đôi
+- Formosa Petrochemical: Doanh thu khoảng 626,1 tỷ NT$, lợi nhuận đứng đầu Tứ bảo[^7]
+- Nan Ya: Doanh thu khoảng 259,9 tỷ NT$, lợi nhuận tăng trưởng[^7]
+- Formosa Chemicals & Fibre: Chuyển từ lãi sang lỗ do ảnh hưởng bởi tình trạng dư thừa năng lực sản xuất tại Trung Quốc đại lục[^7]
+- Formosa Plastics: Đối mặt với thách thức gánh nặng thua lỗ gia tăng
 
 **Vị thế ngành**:
 
-- Formosa Petrochemical là nhà máy lọc dầu dân doanh lớn nhất Đài Loan, sản lượng hóa dầu dẫn đầu Đài Loan
-- Nan Ya Plastics có sức cạnh tranh toàn cầu trong lĩnh vực vật liệu điện tử
-- Taiwan Chemical & Fibre là nhà sản xuất sợi hoá học lớn nhất Đài Loan
-- Tập đoàn toàn thể là doanh nghiệp tư nhân lớn nhất Đài Loan về quy mô doanh thu[^4]
+- Formosa Petrochemical là nhà máy lọc dầu tư nhân lớn nhất Đài Loan, công suất hóa dầu đứng đầu Đài Loan
+- Nan Ya có năng lực cạnh tranh toàn cầu trong lĩnh vực vật liệu điện tử
+- Formosa Chemicals & Fibre là nhà sản xuất sợi hóa học lớn nhất Đài Loan
+- Trong cuộc khảo sát các tập đoàn lớn của Trung Hoa Chếnh tín sở (Chung Hua Credit Information), Tập đoàn Formosa xếp thứ 6 về doanh thu năm 2025, đứng đầu là Hon Hai (Foxconn)[^4]
 
 **Chế độ thưởng cuối năm**:
 
-- Năm 2025 chi trả thưởng cuối năm cho nhân viên ba tháng tiền lương cơ bản[^3]
-- Tính toán thưởng dựa trên biểu hiện sinh lợi toàn tập đoàn
-- Thể hiện nền văn hoá doanh nghiệp của Formosa Plastics trọng tâm chia sẻ thành quả kinh doanh với nhân viên
+- Năm 2025, nhân viên được nhận thưởng cuối năm tương đương ba tháng lương cơ bản[^3]
+- Tiền thưởng dựa trên kết quả lợi nhuận tổng thể của tập đoàn
+- Thể hiện văn hóa doanh nghiệp coi trọng việc chia sẻ thành quả kinh doanh với nhân viên của Formosa
 
-## Lịch sử phát triển: Từ người học việc tiệm gạo tới đế chế doanh nghiệp
+## Lịch sử phát triển: Từ học việc tại tiệm gạo đến đế chế doanh nghiệp
 
 **Giai đoạn khởi nghiệp (1954-1970)**:
-Năm 1954, Vương Vĩnh Khiêm cùng anh trai Vương Vĩnh Tại và một số bạn đồng sáng lập chung thành lập "Công ty Sản xuất Nhựa Đài Loan" (ban đầu hoạt động dưới tên "Công ty Sản xuất Nhựa Phúc Mậu")[^1], sản xuất bột PVC (polyvinyl chloride). Một phần vốn khởi động liên quan tới các khoản vay hỗ trợ Mỹ, cấu trúc góp vốn từ các bên không được ghi rõ, không phải một vốn cơ bản đơn giản là 500.000 đồng Đài Loan. Đây là điểm bắt đầu của Tập đoàn Formosa Plastics, cũng là khởi sinh của ngành hóa dầu Đài Loan.
+Năm 1954, Vương Vĩnh Khánh cùng em trai Vương Vĩnh Tại và một số cộng sự sáng lập "Công ty TNHH Công nghiệp Nhựa Đài Loan" (ban đầu hoạt động dưới tên "Công ty Công nghiệp Nhựa Phúc Mậu")[^1], sản xuất bột PVC (Polyvinyl Chloride). Nguồn vốn ban đầu có liên quan đến các khoản vay viện trợ từ Hoa Kỳ; cấu trúc góp vốn của các bên được ghi chép khác nhau, không đơn thuần chỉ là 500.000 NT$ tiền mặt. Đây là điểm khởi đầu của Tập đoàn Formosa và cũng là sự khởi nguồn của ngành công nghiệp hóa dầu Đài Loan.
 
-Giai đoạn khởi nghiệp đối mặt với khó khăn vô số. PVC là sản phẩm hoàn toàn mới, mức độ chấp nhận thị trường thấp; công nghệ hoàn toàn phụ thuộc vào việc nhập khẩu từ Nhật Bản, chi phí học tập cao; vấn đề nghiêm trọng hơn là thị trường Đài Loan lúc đó quá nhỏ, sản lượng hàng năm của một nhà máy vượt quá nhu cầu của cả đất nước.
+Giai đoạn đầu gặp muôn vàn khó khăn. PVC là một sản phẩm hoàn toàn mới, mức độ chấp nhận thị trường thấp; kỹ thuật phụ thuộc hoàn toàn vào việc nhập khẩu từ Nhật Bản với chi phí học hỏi cao; nghiêm trọng hơn, thị trường Đài Loan lúc bấy giờ quá nhỏ, sản lượng của một nhà máy đã vượt quá nhu cầu của toàn đảo.
 
-Giải pháp của Vương Vĩnh Khiêm là "tích hợp dọc": vì bán bột PVC không có lợi nhuận, hãy tự mình chế biến thành sản phẩm nhựa. Năm 1958 thành lập Nan Ya Plastics, sản xuất da nhựa, áo mưa, dép v.v., khởi xướng mô hình kinh doanh "tự sản xuất tự bán".
+Giải pháp của Vương Vĩnh Khánh là "tích hợp dọc": Vì bán bột PVC không có lãi, ông quyết định tự gia công thành các sản phẩm nhựa. Năm 1958, Nan Ya Plastics được thành lập để sản xuất các vật dụng hàng ngày như da nhựa, áo mưa, dép lê, mở ra mô hình kinh doanh "tự sản tự tiêu".
 
 **Giai đoạn mở rộng (1970-1990)**:
-Những năm 1970 nền kinh tế Đài Loan cất cánh nhanh chóng, nhu cầu sản phẩm hóa dầu tăng trưởng nhanh. Formosa Plastics bắt lấy cơ hội, nhanh chóng mở rộng sản lượng. Năm 1973 thành lập Công ty Sợi Hoá học Đài Loan, tiến vào thị trường nguyên liệu dệt may. Những năm 1980 còn bước vào lĩnh vực vật liệu điện tử, cung cấp vật liệu quan trọng cho sự phát triển ngành công nghiệp công nghệ Đài Loan.
-
-Giai đoạn này Formosa Plastics xây dựng khu công nghiệp Mỹ Liêu nổi tiếng. Đối mặt với hạn chế diện tích, Vương Vĩnh Khiêm chọn cách lấp biển ở bên cửa huyện Mỹ Liêu, tỉnh Vân Lâm, xây dựng nhà máy hóa dầu tổng hợp quy mô lớn. Quyết định này lúc đó bị hoài nghi là "hành động điên rồ", nhưng sau này chứng tỏ là bước tiến chiến lược có nhìn xa.
+Thập niên 1970, kinh tế Đài Loan cất cánh, nhu cầu về các sản phẩm hóa dầu tăng trưởng nhanh chóng. Formosa đã nắm bắt cơ hội để mở rộng nhanh chóng năng lực sản xuất. Việc thành lập Formosa Chemicals & Fibre (Thái Hóa) từ sớm vào năm 1965 đã giúp tập đoàn có thêm mảng nguyên liệu dệt may[^11]. Đến thập niên 1980, tập đoàn tiến bước vào lĩnh vực vật liệu điện tử, cung cấp các vật liệu then chốt cho sự phát triển của ngành công nghệ Đài Loan.
 
 **Giai đoạn đỉnh cao (1990-2010)**:
-Năm 1992 Formosa Petrochemical thành lập, Formosa Plastics chính thức bước vào ngành lọc dầu, kiến trúc Tứ bảo Formosa chính thức hình thành. Mỹ Liêu Six Naphtha Cracker (Nhà máy tách khí nhẹ thứ sáu) năm 1998 chính thức vận hành[^5], cho phép Formosa Plastics sở hữu chuỗi công nghiệp hoàn chỉnh từ dầu thô tới sản phẩm cuối cùng.
+Năm 1992, Formosa Petrochemical được thành lập, đánh dấu việc Formosa chính thức bước chân vào ngành lọc dầu, và cấu trúc "Tứ bảo Thái Tô" chính thức hình thành. Đối mặt với hạn chế về đất đai, Vương Vĩnh Khánh đã chọn lấn biển tại vùng ven biển xã Mạch Liêu (Mailiao), huyện Vân Lâm: Dự án Lục Khinh (nhà máy cracking dầu nhẹ thứ sáu) khởi công vào tháng 7 năm 1994 và bắt đầu vận hành vào năm 1998[^12], giúp Formosa sở hữu chuỗi ngành nghề hoàn chỉnh từ dầu thô đến sản phẩm cuối cùng.
 
-Đây là giai đoạn vàng của Tập đoàn Formosa Plastics. Dựa trên lợi thế quy mô và tích hợp dọc, Formosa Plastics chiếm vị trí quan trọng trong ngành hóa dầu toàn cầu. Vương Vĩnh Khiêm vì vậy được tôn làm "Thần quản lý Đài Loan", mô hình quản lý Formosa trở thành trường hợp học thuyết cổ điển ở trường kinh tế.
+Đây là thời kỳ hoàng kim của Tập đoàn Formosa. Nhờ lợi thế quy mô và tích hợp dọc, Formosa chiếm giữ vị trí quan trọng trong ngành hóa dầu toàn cầu. Vương Vĩnh Khánh cũng nhờ đó được tôn vinh là "Thần kinh doanh Đài Loan", và mô hình quản lý Thái Tô đã trở thành một trường hợp điển hình (case study) tại các học viện kinh doanh.
 
-Tháng 10 năm 2008 Vương Vĩnh Khiêm từ trần, hưởng thọ 92 tuổi[^2]. Ông đã hiến dâng cả đời cho Formosa Plastics, cũng đã ghi sâu tinh thần Formosa vào nền văn hoá doanh nghiệp.
+Tháng 10 năm 2008, Vương Vĩnh Khánh qua đời ở tuổi 92[^2]. Ông đã cống hiến cả cuộc đời cho Formosa và khắc sâu tinh thần Thái Tô vào văn hóa doanh nghiệp.
 
-**Giai đoạn chuyển đổi (2010-cho tới nay)**:
-Sau khi Vương Vĩnh Khiêm qua đời, Tập đoàn Formosa Plastics bước vào thời kỳ hậu-Vương Vĩnh Khiêm, được lãnh đạo bởi "Nhóm quyết định chín người" tập thể. Đội ngũ lãnh đạo mới phải đối mặt thách thức về cách để ngành hóa dầu truyền thống tìm được hướng phát triển mới dưới bối cảnh ý thức bảo vệ môi trường nâng cao, yêu cầu chuyển đổi lưới carbon zero.
+**Giai đoạn chuyển đổi (2010-nay)**:
+Sau khi Vương Vĩnh Khánh qua đời, Tập đoàn Formosa bước vào kỷ nguyên hậu Vương Vĩnh Khánh, được lãnh đạo bởi một nhóm quyết sách tập thể (năm 2008 gồm 7 người, năm 2011 mở rộng lên 9 người), và được tái cơ cấu vào năm 2017[^11]. Vào tháng 8 năm 2025, Vương Văn Uyển (Wang Wen-yuan) bàn giao quyền lực, Chủ tịch Nan Ya Ngô Gia Chiêu (Wu Chia-chao) đảm nhiệm chức vụ Tổng giám đốc (President)[^8]. Đội ngũ lãnh đạo mới đang đối mặt với thách thức: làm thế nào để ngành hóa dầu truyền thống tìm thấy hướng phát triển mới trong bối cảnh ý thức về môi trường ngày càng cao và yêu cầu chuyển đổi Net Zero.
 
-Năm 2025 biểu hiện vận hành Tứ bảo Formosa khác nhau, Formosa Petrochemical và Nan Ya Plastics sinh lợi tăng trưởng ngược chiều, nhưng Taiwan Chemical & Fibre thua lỗ, Formosa Plastics thua lỗ mở rộng, cho thấy tập đoàn đang đối mặt áp lực điều chỉnh cấu trúc ngành. Tập đoàn công bố thúc đẩy "năm lĩnh vực chuyển đổi" bao gồm "carbon thấp, năng lượng, y tế, vật liệu pin, sản phẩm điện tử", hy vọng tìm được động lực tăng trưởng mới trong thời đại mới.
+Sự phân hóa trong kết quả kinh doanh của Tứ bảo năm 2025 — Formosa Petrochemical và Nan Ya tăng trưởng ngược dòng, nhưng Formosa Chemicals & Fibre và Formosa Plastics thua lỗ — cho thấy tập đoàn đang đối mặt với áp lực điều chỉnh cấu trúc ngành. Doanh nghiệp Formosa đang thúc đẩy chuyển đổi dựa trên năm trụ cột: sản phẩm, sự nghiệp, carbon thấp, năng lượng và kỹ thuật số[^9], với hy vọng tìm thấy động lực tăng trưởng trong kỷ nguyên mới.
 
-## Ảnh hưởng toàn cầu: Doanh nghiệp chuẩn mực ngành hóa dầu
+## Ảnh hưởng toàn cầu: Doanh nghiệp chuẩn mực của ngành hóa dầu
 
-**Mô hình tiêu chuẩn tích hợp chuỗi sản xuất**:
-Mô hình tích hợp dọc của Formosa Plastics được ngành hóa dầu toàn cầu coi là tiêu chuẩn. Từ nhập khẩu dầu thô tới bán sản phẩm cuối cùng, Formosa Plastics kiểm soát toàn bộ chuỗi giá trị, mô hình này tăng đáng kể hiệu suất và khả năng chống rủi ro.
+**Hình mẫu tích hợp chuỗi ngành**:
+Mô hình tích hợp dọc của Formosa được ngành hóa dầu toàn cầu coi là hình mẫu. Từ khâu nhập khẩu dầu thô đến bán sản phẩm cuối cùng, Formosa kiểm soát toàn bộ chuỗi giá trị, giúp nâng cao đáng kể hiệu quả và khả năng chống chịu rủi ro.
 
-Đặc biệt là khu công nghiệp Mỹ Liêu Six Naphtha Cracker, được xem là khu công nghiệp hóa dầu một trong những thành thục nhất toàn cầu. Trong khu công nghiệp này, dầu thô có thể được chế biến qua toàn bộ quy trình thành nhiều loại hóa chất và sản phẩm nhựa, chi phí hậu cần và thời gian đều giảm đáng kể.
+Đặc biệt, khu công nghiệp Lục Khinh tại Mạch Liêu được xem là một trong những khu công nghiệp hóa dầu trưởng thành nhất thế giới. Trong khu vực này, dầu thô có thể được chế biến trực tiếp thành nhiều loại hóa chất và sản phẩm nhựa khác nhau, giúp giảm thiểu đáng kể chi phí và thời gian logistics.
 
 **Người xuất khẩu triết lý quản lý**:
-Triết lý quản lý của Formosa Plastics ảnh hưởng toàn bộ ngành sản xuất Á châu. Tinh thần doanh nghiệp "chăm chỉ thận trọng, truy cơ cứu nguyên, chí ở chí thiện" cũng như hệ thống kiểm soát chi phí chi tiết được vô số doanh nghiệp học tập.
+Triết lý quản lý của Formosa đã ảnh hưởng đến toàn bộ ngành sản xuất châu Á. Tinh thần doanh nghiệp "cần cù chất phác, truy tìm tận gốc, đạt đến sự hoàn thiện" cùng chế độ kiểm soát chi phí tinh vi đã được vô số doanh nghiệp học tập.
 
-Khái niệm "hợp lý hoá quản lý" được Vương Vĩnh Khiêm đề xuất, nhấn mạnh dùng dữ liệu và hệ thống quản lý doanh nghiệp thay vì dựa vào kinh nghiệm cá nhân. Phương pháp quản lý khoa học này phát huy vai trò quan trọng trong nâng cao mức độ chung của ngành sản xuất Đài Loan.
+Khái niệm "Quản lý hợp lý hóa" do Vương Vĩnh Khánh đề xướng nhấn mạnh việc quản trị doanh nghiệp bằng dữ liệu và hệ thống thay vì dựa vào kinh nghiệm cá nhân. Phương pháp quản lý khoa học này đóng vai trò quan trọng trong việc nâng cao trình độ tổng thể của ngành sản xuất Đài Loan.
 
 **Người thúc đẩy phát triển kinh tế khu vực**:
-Đầu tư của Formosa Plastics thúc đẩy sự phát triển của cả tỉnh Vân Lâm. Mỹ Liêu từ một thị trấn nhỏ hẻo lánh ở biển, thoái biến thành trung tâm công nghiệp của tỉnh Vân Lâm. Tập đoàn còn đầu tư xây nhà máy ở Việt Nam, Hoa Kỳ v.v., tạo cơ hội việc làm địa phương, thúc đẩy phát triển kinh tế.
+Các khoản đầu tư của Formosa đã thúc đẩy sự phát triển của toàn huyện Vân Lâm. Mạch Liêu từ một thị trấn ven biển hẻo lánh đã lột xác thành trung tâm công nghiệp trọng điểm của huyện Vân Lâm. Tập đoàn cũng đầu tư xây dựng nhà máy tại Việt Nam, Hoa Kỳ và các nơi khác, tạo ra cơ hội việc làm và thúc đẩy kinh tế địa phương.
 
-Nhưng đồng thời, Formosa Plastics cũng phải đối mặt với tranh cãi về bảo vệ môi trường. Vấn đề ô nhiễm không khí ở khu công nghiệp Mỹ Liêu, cũng như ảnh hưởng tới ngành đánh cá địa phương, đều là những vấn đề trách nhiệm xã hội mà Formosa Plastics phải đương đầu.
+Tuy nhiên, đồng thời Formosa cũng phải đối mặt với những tranh cãi về môi trường. Vấn đề ô nhiễm không khí tại khu công nghiệp Mạch Liêu và tác động đến ngành ngư nghiệp địa phương là những trách nhiệm xã hội mà Formosa buộc phải đối diện.
 
-## Thách thức và triển vọng
+## Thách thức và Triển vọng
 
-**Áp lực chuyển đổi net-zero**:
-Xu hướng phát thải net-zero toàn cầu tạo ra áp lực lớn cho ngành hóa chất dầu. Tập đoàn Formosa Plastics phải đầu tư vào công nghệ sản xuất sạch, nâng cao hiệu suất năng lượng, thậm chí chuyển sang sản xuất hóa chất cơ sở sinh học. Những khoản đầu tư chuyển đổi này trong ngắn hạn sẽ ảnh hưởng đến lợi nhuận, nhưng về dài hạn là điều kiện tồn tại.
+**Áp lực chuyển đổi Net Zero**:
+Xu hướng phát thải ròng bằng không trên toàn cầu gây áp lực lớn lên ngành hóa dầu. Formosa phải đầu tư vào công nghệ sản xuất sạch, nâng cao hiệu suất năng lượng, thậm chí chuyển sang các hóa chất sinh học. Những khoản đầu tư chuyển đổi này sẽ ảnh hưởng đến lợi nhuận trong ngắn hạn nhưng là yếu tố sống còn về lâu dài.
 
 **Biến động chi phí nguyên liệu**:
-Ngành hóa chất dầu chịu ảnh hưởng sâu sắc bởi giá dầu nguyên, thiệt hại của Formosa Petrochemical năm 2025 liên quan đến việc chi phí nguyên liệu tăng lên. Formosa Plastics cần thông qua công cụ tài chính phòng ngừa rủi ro, hoặc điều chỉnh cấu trúc sản phẩm để giảm thiểu rủi ro.
+Ngành hóa dầu chịu ảnh hưởng sâu sắc bởi giá dầu thô. Formosa cần sử dụng các công cụ tài chính để phòng ngừa rủi ro hoặc điều chỉnh cấu trúc sản phẩm để giảm thiểu tác động.
 
-**Quy định môi trường ngày càng chặt chẽ**:
-Quy định môi trường của các nước ngày càng chặt chẽ, tiêu chuẩn phát thải đối với ngành hóa chất dầu được nâng cao hàng năm. Formosa Plastics phải đầu tư thiết bị bảo vệ môi trường, và phát triển sản phẩm cùng quy trình sản xuất thân thiện hơn với môi trường.
+**Quy định môi trường ngày càng nghiêm ngặt**:
+Các quy định về môi trường của các quốc gia đang trở nên khắt khe hơn, với tiêu chuẩn phát thải được nâng cao hàng năm. Formosa phải đầu tư vào thiết bị bảo vệ môi trường và phát triển các sản phẩm cũng như quy trình thân thiện với môi trường hơn.
 
-**Cạnh tranh thị trường gay gắt**:
-Cách mạng dầu mỏ đá tại Trung Đông và Mỹ mang lại các đối thủ cạnh tranh mới, ngành hóa chất dầu tại các thị trường mới nổi châu Á cũng phát triển nhanh chóng. Formosa Plastics phải nâng cao khả năng cạnh tranh, mới có thể duy trì lợi thế trong cuộc cạnh tranh khốc liệt.
+**Cạnh tranh thị trường gia tăng**:
+Việc Formosa Plastics và Formosa Chemicals & Fibre thua lỗ vào năm 2025 chủ yếu do sự dư thừa năng lực sản xuất của các doanh nghiệp Trung Quốc đại lục[^7]. Cuộc cách mạng dầu đá phiến tại Hoa Kỳ và Trung Đông cũng mang lại những đối thủ mới, trong khi ngành hóa dầu tại các thị trường mới nổi ở châu Á cũng phát triển nhanh chóng. Formosa phải nâng cao năng lực cạnh tranh để duy trì ưu thế.
 
 **Triển vọng tương lai**:
-Đối mặt với thách thức, Tập đoàn Formosa Plastics đưa ra chiến lược «ngũ đại chuyển đổi»:
+Báo cáo thường niên năm 2025 của doanh nghiệp Formosa đã liệt kê kế hoạch chuyển đổi dựa trên năm trụ cột: sản phẩm, sự nghiệp, carbon thấp, năng lượng và kỹ thuật số. Các dự án cụ thể bao gồm nhiên liệu hàng không bền vững (SAF), pin lưu trữ năng lượng, thủy điện nhỏ, cũng như việc chuyển đổi từ đốt than sang đốt khí tại Mạch Liêu[^9].
 
-1. **Chuyển đổi thấp carbon**: Phát triển công nghệ bắt carbon, sản xuất nhựa cơ sở sinh học, giảm phát thải carbon
-2. **Chuyển đổi năng lượng**: Đầu tư năng lượng tái tạo, phát triển công nghệ lưu trữ năng lượng
-3. **Y tế sức khỏe**: Ứng dụng chuyên môn hóa học tiến vào lĩnh vực vật liệu y tế
-4. **Vật liệu pin**: Cung cấp vật liệu then chốt cho cuộc cách mạng xe điện
-5. **Sản phẩm điện tử**: Mở rộng kinh doanh vật liệu bán dẫn và hóa chất điện tử
+Những hướng đi này cho thấy Formosa đang nỗ lực chuyển mình từ một "công ty hóa dầu" thành một "công ty khoa học vật liệu". Với nền tảng kỹ thuật hóa học và kinh nghiệm sản xuất sâu dày, Formosa có tiềm năng tìm thấy cơ hội tăng trưởng trong các lĩnh vực mới nổi.
 
-Các hướng chuyển đổi này cho thấy Formosa Plastics đang nỗ lực chuyển từ «công ty hóa chất dầu» thành «công ty khoa học vật liệu». Dựa trên nền tảng sâu厚 của kỹ thuật hóa học và kinh nghiệm sản xuất, Formosa Plastics có tiềm lực tìm thấy cơ hội tăng trưởng trong các lĩnh vực mới nổi.
+Formosa đang định nghĩa lại "trách nhiệm xã hội của doanh nghiệp hóa dầu". Từ việc theo đuổi tối đa hóa lợi nhuận sang việc đồng thời gánh vác trách nhiệm bảo vệ môi trường và xã hội, lộ trình chuyển đổi của Formosa sẽ là bài học tham khảo cho các ngành sản xuất truyền thống tại Đài Loan.
 
-Formosa Plastics đang định nghĩa lại «trách nhiệm xã hội của doanh nghiệp hóa chất dầu». Từ việc theo đuổi tối đa hóa lợi nhuận, đến đồng thời gánh vác trách nhiệm bảo vệ môi trường và trách nhiệm xã hội, lộ trình chuyển đổi của Formosa Plastics sẽ cung cấp trường hợp tham khảo cho ngành sản xuất truyền thống của Đài Loan.
-
-Câu chuyện của Tập đoàn Formosa Plastics là bản thu nhỏ của quá trình công nghiệp hóa Đài Loan. Nó chứng kiến Đài Loan từ nghèo đói đi tới giàu có, từ xã hội nông nghiệp chuyển sang xã hội công nghiệp. Trong kỷ nguyên mới, Formosa Plastics có thành công chuyển đổi hay không, sẽ quyết định khả năng cạnh tranh của ngành sản xuất truyền thống trong xu hướng phát triển bền vững. Đây không chỉ là thách thức của một doanh nghiệp, mà còn là chỉ số quan trọng của toàn bộ quá trình chuyển đổi sản nghiệp Đài Loan.
+Câu chuyện của Tập đoàn Formosa là hình ảnh thu nhỏ của quá trình công nghiệp hóa Đài Loan. Nó chứng kiến sự chuyển mình của Đài Loan từ nghèo khó sang thịnh vượng, từ xã hội nông nghiệp sang xã hội công nghiệp. Trong kỷ nguyên mới, việc Formosa có thể chuyển đổi thành công hay không sẽ quyết định năng lực cạnh tranh của ngành sản xuất truyền thống trong dòng chảy phát triển bền vững. Đây không chỉ là thách thức của một doanh nghiệp, mà còn là chỉ số quan trọng cho sự chuyển đổi của toàn bộ nền công nghiệp Đài Loan.
 
 ---
 
 **Đọc thêm**:
 
-- [Cơ chế giá xăng dầu Đài Loan và CPC](/vi/economy/taiwan-fuel-pricing-and-cpc) — Hoàn cảnh của CPC, đơn vị luyện dầu lớn thứ hai của Đài Loan bên cạnh Formosa Petrochemical: mỗi khi giá xăng tăng vọt đều bị yêu cầu đứng ở hàng đầu gánh vác, giá rẻ được chia đều theo lít cho mỗi người, ai dùng nhiều nhất không ai thống kê.
+- [Cơ chế giá dầu tại Đài Loan và CPC](/vi/economy/taiwan-fuel-pricing-and-cpc) — Về tình cảnh của CPC, một nhà vận hành lọc dầu khác của Đài Loan ngoài Formosa Petrochemical: Mỗi khi giá dầu tăng cao, họ luôn bị yêu cầu đứng ra gánh vác đầu tiên; khi giá rẻ, lượng dầu được chia đều cho mọi người theo lít, nhưng chưa ai thống kê xem ai là người sử dụng nhiều nhất.
 
 ## Tài liệu tham khảo
 
-[^1]: [StoryStudio — Câu chuyện khởi nghiệp của Formosa Plastics](https://storystudio.tw/) — Lịch sử thành lập Tập đoàn Formosa Plastics, bao gồm cấu trúc cổ đông ban đầu và bối cảnh vay viện trợ Mỹ; các bên ghi nhận vốn đóng góp không thống nhất, không đơn thuần là 500.000 NTD vốn tư nhân.
+[^1]: [StoryStudio — Câu chuyện khởi nghiệp của Thái Tô](https://storystudio.tw/) — Lịch sử thành lập Tập đoàn Formosa, bao gồm cấu trúc cổ đông ban đầu và bối cảnh vay viện trợ Hoa Kỳ; ghi chép về vốn góp của các bên khác nhau, không đơn thuần là 500.000 NT$ vốn tư nhân.
 
-[^2]: [Wikipedia — Vương Vĩnh Khánh](https://zh.wikipedia.org/wiki/王永慶) — Vương Vĩnh Khánh sinh ngày 15 tháng 1 năm 1917, qua đời ngày 15 tháng 10 năm 2008, hưởng thọ 92 tuổi (tuổi âm).
+[^2]: [Wikipedia — Vương Vĩnh Khánh](https://zh.wikipedia.org/wiki/王永慶) — Vương Vĩnh Khánh sinh ngày 18 tháng 1 năm 1917, mất ngày 15 tháng 10 năm 2008, hưởng thọ 92 tuổi (tuổi mụ).
 
-[^3]: [Công Thương Thời Báo ngày 13 tháng 1 năm 2026 — Bốn công ty con của Formosa Plastics phát thưởng Tết ba tháng](https://ctee.com.tw/) — Doanh nghiệp Formosa Plastics năm 2025 phát thưởng cuối năm cho nhân viên ba tháng lương cơ bản dựa trên hiệu quả kinh doanh, thể hiện văn hóa doanh nghiệp chia sẻ lợi nhuận của tập đoàn.
+[^3]: [Economic Daily News — Thưởng cuối năm của Tứ bảo Thái Tô duy trì mức tối thiểu ba tháng trong ba năm liên tiếp](https://money.udn.com/money/story/5612/9261128) — Doanh nghiệp Formosa công bố phương án thưởng cuối năm 2025 vào tháng 1 năm 2026, duy trì việc chi trả tối thiểu ba tháng lương cơ bản trong ba năm liên tiếp.
 
-[^4]: [Wikipedia — Tập đoàn Formosa Plastics](https://zh.wikipedia.org/wiki/台塑集團) — Tổng quy mô doanh thu hàng năm của Bốn công ty con của Formosa Plastics (Formosa Plastics, Nan Ya, Formosa Chemicals, Formosa Petrochemical) đứng đầu các doanh nghiệp tư nhân tại Đài Loan.
+[^4]: [NOWnews — Nghiên cứu các tập đoàn lớn tại Đài Loan phiên bản 2026 của Trung Hoa Chếnh tín sở](https://www.nownews.com/news/6899080) — Doanh thu năm 2025 xếp thứ nhất là Hon Hai, Formosa giảm từ vị trí thứ 4 xuống thứ 6.
 
-[^5]: [MoneyDJ — Giới thiệu doanh nghiệp Formosa Petrochemical](https://www.moneydj.com/) — Nhà máy phân giải dầu nhẹ đầu tiên của Cửu Khúc (Mailiao) đi vào vận hành năm 1998, Tập đoàn Formosa Plastics chính thức hoàn thành tích hợp dọc từ thượng nguồn đến hạ nguồn.
+[^6]: [Economic Daily News — Tứ bảo Thái Tô thua lỗ năm ngoái](https://money.udn.com/money/story/5612/9261128) — Tổng doanh thu của bốn công ty đạt 1,34 nghìn tỷ NT$, giảm 8,4% so với cùng kỳ.
+
+[^7]: [Mirror Media — Doanh thu hợp nhất năm 2025 của Tứ bảo Thái Tô](https://www.mirrormedia.mg/story/20260112fin007) — Formosa Chemicals & Fibre và Formosa Plastics thua lỗ do dư thừa năng lực sản xuất tại Trung Quốc đại lục; doanh thu Formosa Petrochemical đạt 626,1 tỷ NT$, Nan Ya đạt 259,9 tỷ NT$.
+
+[^8]: [Commercial Times — Vương Văn Uyển bàn giao quyền lực tại Tập đoàn Formosa, Chủ tịch Nan Ya Ngô Gia Chiêu đảm nhiệm chức Tổng giám đốc](https://www.ctee.com.tw/news/20250815701469-430503) — Lễ bàn giao Tổng giám đốc diễn ra vào ngày 15 tháng 8 năm 2025.
+
+[^9]: [Formosa Enterprise — Báo cáo thường niên 2025](https://www.fpg.com.tw/uploads/images/media-center/ebook-top/2026/2025%20TC%20annual.pdf) — Chuyển đổi trên năm trụ cột và các dự án chuyển đổi cụ thể.
+
+[^10]: [Liberty Times Finance — Tứ bảo Thái Tô lãi lớn trong nửa đầu năm](https://ec.ltn.com.tw/article/paper/1762095) — Tổng lợi nhuận của Tứ bảo trong nửa đầu năm 2026 đạt 108,453 tỷ NT$.
+
+[^11]: [Wikipedia — Tập đoàn Formosa](https://zh.wikipedia.org/zh-tw/台塑集團) — Thành lập Công ty Sợi hóa học Đài Loan vào năm 1965; nhóm quyết sách tăng từ 7 lên 9 người vào năm 2011, thành lập trung tâm quản lý vào năm 2017.
+
+[^12]: [Wikipedia — Lục Khinh](https://zh.wikipedia.org/zh-tw/六輕) — Chính thức khởi công vào tháng 7 năm 1994, bắt đầu vận hành vào năm 1998.
