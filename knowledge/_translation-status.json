@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2027-01-02T09:18:28+08:00",
-    "zhCommitHead": "dcb3e94ab5",
+    "lastUpdated": "2027-01-02T09:33:34+08:00",
+    "zhCommitHead": "d828935fc3",
     "totalZh": 1568,
     "activeLanguages": [
       "en",
@@ -77,10 +77,10 @@
       },
       "pt": {
         "total_zh": 1568,
-        "fresh": 1065,
+        "fresh": 1066,
         "stale": 269,
         "metadata_stale": 31,
-        "missing": 203,
+        "missing": 202,
         "orphan": 0
       },
       "hi": {
@@ -79493,8 +79493,8 @@
           "sourceContentHash": "sha256:b4f4125a005acc7f",
           "sourceBodyHash": "sha256:f41a2b4e05b739cb",
           "translatedAt": "2027-01-02T01:08:37.095525+00:00",
-          "translationLastCommit": "874fffe2",
-          "translationLastModified": "2026-12-24T22:20:35+08:00",
+          "translationLastCommit": "d828935f",
+          "translationLastModified": "2027-01-02T09:18:29+08:00",
           "inferred": false,
           "footnoteDefs": 30,
           "bytes": 50193,
@@ -275898,8 +275898,8 @@
           "sourceContentHash": "sha256:5e0d78d268be1197",
           "sourceBodyHash": "sha256:4860ab4c0ac55818",
           "translatedAt": "2027-01-01T23:33:47.650181+00:00",
-          "translationLastCommit": "d72e19d8",
-          "translationLastModified": "2026-11-19T01:19:26+08:00",
+          "translationLastCommit": "d828935f",
+          "translationLastModified": "2027-01-02T09:18:29+08:00",
           "inferred": false,
           "footnoteDefs": 40,
           "bytes": 48647,
@@ -303870,7 +303870,21 @@
           "reason": "same-commit"
         },
         "pt": {
-          "status": "missing"
+          "path": "pt/Culture/yuejin-lantern-festival.md",
+          "translatedFrom": "Culture/月津港燈節鹽水小鎮的夜間美術館.md",
+          "sourceCommitSha": "99d02966f2",
+          "sourceContentHash": "sha256:b9c45774948fb8fd",
+          "sourceBodyHash": "sha256:f3ea4fcafff26de7",
+          "translatedAt": "2027-01-02T01:18:52.047564+00:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 48,
+          "bytes": 56198,
+          "armorResidue": 0,
+          "hexEscape": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "hi": {
           "path": "hi/Culture/yuejin-lantern-festival.md",
