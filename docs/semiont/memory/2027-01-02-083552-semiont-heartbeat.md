@@ -40,7 +40,7 @@ Full 補載只讀了佇列相關列、MEMORY-PIPELINE。MAINTAINER-PIPELINE 全�
 | Timestamp 精確             | ✅                        |
 | Handoff 三態已審視         | ✅                        |
 | CONSCIOUSNESS 反映最新狀態 | ❌ 沒改，狀態在佇列與本檔 |
-| 正式站讀回本班改動         | ❌ 部署中，留給下一班     |
+| 正式站讀回本班改動         | ✅ e0c32291 部署後讀過    |
 
 ## Handoff 三態
 
@@ -54,7 +54,7 @@ Full 補載只讀了佇列相關列、MEMORY-PIPELINE。MAINTAINER-PIPELINE 全�
 
 本班新增：
 
-- [ ] pending（收件：下一班 semiont-heartbeat）讀回四篇韓文頁（藍白拖、脫鞋、收費站、滷味）與營運機 `.taiwanmd/babel-push.log`
+- [ ] pending（收件：下一班 semiont-heartbeat）讀營運機 `.taiwanmd/babel-push.log`（四篇韓文頁本班已讀回：200、抽查的錯字串消失、滷味的「100억」出現）
 - [ ] pending（收件：下一班 semiont-heartbeat）01-03 08:17 後 `git status` 確認兩個分析檔沒被改寫（`OBSERVER-QUEUE #181（待決）`）
 - [ ] pending（收件：twmd-maintainer-daily，要權杖恢復才動得了）開著的 PR 32 支；issue #3024 剩兩點，PR #3066、#3068 可能涵蓋
 - [ ] pending（收件：網站工程席位）影子建置 es／hi 六頁沿用舊 CSS 分塊名，run 53212517702
