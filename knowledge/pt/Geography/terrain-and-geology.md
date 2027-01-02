@@ -1,6 +1,6 @@
 ---
 title: 'Topografia e Geologia'
-description: 'Na linha de frente da colisão de placas, esta ilha jovem de Taiwan, com cerca de 6 milhões de anos, preserva rochas antigas de mais de 200 milhões de anos. A Placa do Mar das Filipinas move-se 8,2 cm para noroeste todos os anos, enquanto a Cordilheira Central sobe cerca de 5 a 8 milímetros anualmente, criando cinco grandes cadeias montanhosas, 36 falhas ativas e mais de 150 áreas de fontes termais naturais. Taiwan registra cerca de 40.000 terremotos por ano, dos quais aproximadamente 1.000 são sentidos pela população. Do mármore de Taroko às fontes termais de lama de Guanziling, a geologia intensa é tanto uma fonte de desastres quanto de pesquisa científica, turismo e recursos geotérmicos; os taiwaneses devem aprender a coexistir com um planeta em constante elevação.'
+description: 'Taiwan situa-se na junção das placas Euroasiática e do Mar das Filipinas, com direções de subducção opostas, resultando em orogênese por colisão. Esta ilha jovem preserva rochas de mais de 200 milhões de anos, possui 36 falhas ativas e termas distribuídas por todo o território.'
 date: 2026-03-23
 category: 'Geography'
 tags:
@@ -9,8 +9,8 @@ tags:
     'Geologia',
     'Movimento de placas',
     'Orogênese',
-    'Terremoto',
-    'Fontes termais',
+    'Terremotos',
+    'Termas',
   ]
 subcategory: '氣候與溫泉'
 author: 'Taiwan.md'
@@ -21,267 +21,224 @@ readingTime: 8
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Geography/地形與地質.md'
-sourceCommitSha: '4a44b19885'
-sourceContentHash: 'sha256:1c19912f3b7cdf1b'
-sourceBodyHash: 'sha256:ff4a4e3156ba7d86'
-translatedAt: '2026-12-16T06:00:37.176224+00:00'
+sourceCommitSha: '8888166d80'
+sourceContentHash: 'sha256:0cb39d3c42b2b43b'
+sourceBodyHash: 'sha256:52fdc177d6d1e143'
+translatedAt: '2027-01-02T06:31:02+08:00'
+translatedBy: 'ollama:gemma4:26b'
 ---
 
-> **Visão geral de 30 segundos:** Taiwan é uma das mais jovens cadeias orogênicas do mundo, mas preserva simultaneamente rochas antigas de mais de 200 milhões de anos.
-> A placa do Mar das Filipinas colide a 8,2 cm por ano, conferindo a Taiwan a velocidade orogênica mais rápida do planeta, a maior densidade de termas,
-> e cerca de 40 mil terremotos por ano — esta ilha de 36.197 km² é um microcosmo da atividade geológica mais intensa da Terra.
+> **Resumo em 30 segundos:** Taiwan é uma das zonas de orogênese mais jovens do mundo, mas preserva simultaneamente rochas antigas de mais de 200 milhões de anos.
+> A placa do Mar das Filipinas move-se para noroeste a cerca de 8,2 cm por ano[^1], e a zona de colisão gera montanhas, terremotos, falhas ativas e termas.
+> Esta ilha de 36.197 km² é um lugar de atividade geológica extremamente intensa na Terra.
 
-# Relevo e Geologia
+# Topografia e Geologia
 
-Às 7h58 da manhã de 3 de abril de 2024, um forte terremoto de magnitude 7,2 na escala Richter atingiu o mar ao largo de Hualien, abalando não apenas o cotidiano dos taiwaneses, mas também o "processo criativo" em andamento desta ilha.
+Às 07h58 da manhã de 3 de abril de 2024, um forte terremoto de magnitude 7,2 na escala Richter ocorreu na costa de Hualien, abalando o cotidiano dos taiwaneses e lembrando a todos: o "processo de criação" desta ilha ainda não terminou.
 
-**Taiwan é uma das mais jovens cadeias orogênicas do globo, mas guarda simultaneamente rochas antigas de mais de 200 milhões de anos — neste arquipélago de 6 milhões de anos, dormem memórias mais velhas que os dinossauros.**
+**Embora Taiwan seja uma das zonas de orogênese mais jovens do mundo, ela preserva simultaneamente rochas antigas de mais de 200 milhões de anos — dentro desta ilha de 6 milhões de anos, escondem-se memórias mais velhas que os próprios dinossauros.**
 
-> **📝 Nota do curador**
-> Em comparação aos 4,6 bilhões de anos da Terra, os 6 milhões de Taiwan são de fato uma infância. Mas este bebê nasceu herdando um "esqueleto" antigo — aquelas rochas de 200 milhões de anos arrancadas da borda do continente eurasiático. Esse deslocamento temporal é justamente o fascínio da geologia de Taiwan.
+> **📝 Nota do Curador**
+> Em relação aos 4,6 bilhões de anos da Terra, Taiwan, com seus 6 milhões de anos, é de fato um bebê. Mas este bebê nasceu herdando um "esqueleto" antigo — aquelas rochas de 200 milhões de anos arrancadas das bordas do continente euroasiático. Esse senso de deslocamento temporal é precisamente o que torna a geologia de Taiwan tão fascinante.
 
-## O palco global da mais intensa colisão de placas
+## Um dos locais de colisão de placas mais intensos do mundo
 
-### 8,2 cm de transformação gigante
+### A mudança de 8,2 cm
 
-Taiwan situa-se na fronteira convergente entre a placa Eurasiática e a placa do Mar das Filipinas, com esta última movendo-se na direção noroeste a 8,2 cm por ano — um número que parece minúsculo, mas que em termos geológicos é uma "velocidade supersônica".
+Taiwan está localizada no limite convergente entre a placa Euroasiática e a placa do Mar das Filipinas. A placa do Mar das Filipinas move-se para noroeste a uma velocidade de 8,2 cm por ano — este número pode parecer pequeno, mas, geologicamente falando, é uma "supervelocidade".
 
-Para dimensionar o espanto: suas unhas crescem cerca de 3,6 cm por ano; ou seja, a placa move-se mais que o dobro da velocidade do crescimento das unhas. Acumulados 6 milhões de anos, equivalem a 492 km — praticamente a distância entre Taipé e Kaohsiung.
+Para entender essa velocidade: o crescimento das suas unhas é de aproximadamente 3,6 cm por ano. Ou seja, as placas movem-se mais do que o dobro da velocidade de crescimento das suas unhas.
 
-> **💡 Você sabia?**
-> Segundo observações GPS de precisão, a Cordilheira Central eleva-se cerca de 5–8 mm por ano, estando entre as regiões de soerguimento orogênico mais rápidas do mundo. Isso significa que o pico principal do Yushan pode "crescer" cerca de 50 cm durante sua vida.
+### Padrões complexos de colisão
 
-### Padrão de colisão complexo
+Este "acidente de carro em câmera lenta" que dura 6 de milhões de anos apresenta características diferentes em várias regiões de Taiwan:
 
-Esta "colisão em câmera lenta" de 6 milhões de anos manifesta-se de forma distinta em diferentes partes de Taiwan:
+- **Norte de Taiwan**: A placa do Mar das Filipinas subduz sob a placa Euroasiática, formando a Fossa de Ryukyu e o Arco de Ryukyu[^1].
+- **Sul de Taiwan**: A placa Euroasiática subduz sob a placa do Mar das Filipinas, formando a Fossa de Manila e o Arco de Luzon[^1].
+- **Ilha principal de Taiwan**: As duas grandes placas colidem frontalmente, formando uma zona de orogênese por colisão de arco-continente típica.
 
-- **Norte de Hualien**: a placa Eurasiática submerge para leste sob a placa do Mar das Filipinas, formando a Fossa de Ryukyu
-- **Sul de Hualien**: a placa do Mar das Filipinas submerge para oeste sob a placa Eurasiática, criando a Fossa de Manila
-- **Ilha principal de Taiwan**: as duas grandes placas colidem frontalmente, formando uma típica faixa orogênica de colisão arco-continente
+As direções de subducção nas extremidades norte e sul são opostas, com a colisão ocorrendo no meio — uma combinação rara. Geólogos chamam Taiwan de "laboratório geológico natural", pois é possível observar aqui todos os processos clássicos da teoria da tectônica de placas.
 
-Esse padrão tridimensional complexo é extremamente raro no mundo. Geólogos chamam Taiwan de "laboratório geológico natural", pois aqui podem ser observados todos os processos clássicos da tectônica de placas.
-
-## O quebra-cabeça geológico onde tempo e espaço se entrelaçam
+## Um quebra-cabeça geológico de tempo e espaço
 
 ### Alma antiga, corpo jovem
 
-A geologia de Taiwan abrange desde o Permiano do Paleozoico (cerca de 250 milhões de anos atrás) até o Holoceno (presente). As rochas mais antigas concentram-se na ala leste da Cordilheira Central, incluindo:
+A cronologia geológica de Taiwan abrange um longo período, desde o Permiano do Paleozoico (cerca de 250 milhões de anos atrás) até o Holoceno (atualidade). As rochas mais antigas estão distribuídas principalmente no lado leste da Cordilheira Central, incluindo:
 
-**Grupo Xisto Dainan'ao**:
+**Grupo de Xistos de Nan'ao**:
 
-- **Gnaisse Kainankang**: metamorfoseado a partir de rochas sedimentares, com quartzo e mica de grãos grossos
-- **Mármore Taroko**: o mais famoso calcário metamórfico de Taiwan, criando espetaculares cânions
-- **Xisto Changchun**: rocha foliada verde-escura, rica em clorita e epidota
+- **Gnaisse de Kainann'gang**: Resultante do metamorfismo de rochas sedimentares, possui quartzo e mica de grãos grossos.
+- **Mármore de Taroko**: O calcário metamórfico mais famoso de Taiwan, que forma paisagens de desfiladeiros espetaculares.
+- **Xisto de Changchun**: Rocha foliada de cor verde profunda, rica em clorita e epidoto.
 
-> **⚠️ Ponto de controvérsia**
-> A idade exata das rochas mais antigas de Taiwan ainda divide a academia. Alguns estudos remontam ao Paleozoico, mas há quem questione se o metamorfismo não teria "resetado" a idade radiométrica, dificultando a datação real.
+> **⚠️ Ponto de debate**
+> Sobre a idade exata das rochas mais antigas de Taiwan, ainda existem opiniões divergentes na academia. Alguns estudos sugerem que podem remontar ao Paleozoico, mas alguns estudiosos questionam se o processo de metamorfismo pode ter "reiniciado" a idade das rochas, tornando difícil determinar a era real.
 
-Essas rochas antigas atravessaram múltiplos eventos orogênicos:
+Estas rochas antigas passaram por múltiplos eventos de orogênese:
 
-- **Orogenia Nanao** (cerca de 85 milhões de anos atrás): formou o embasamento metamórfico inicial
-- **Orogenia Penglai** (6 milhões de anos atrás até hoje): esculpiu o relevo atual de Taiwan
+- **Orogênese de Nann'ao** (cerca de 85 milhões de anos atrás): Formou a base inicial de rochas metamórficas.
+- **Orogênese de Penghlai** (de 6 milhões de anos atrás até o presente): Moldou a topografia atual de Taiwan.
 
-### Fósseis vivos da escala de tempo geológico
+### Fósseis vivos da cronologia geológica
 
-As cinco grandes cordilheiras de Taiwan formaram-se em épocas muito diferentes:
+O tempo de formação das cinco grandes cordilheiras de Taiwan varia drasticamente:
 
-| Cordilheira          | Era geológica        | Período de formação    | Litologia principal             |
-| -------------------- | -------------------- | ---------------------- | ------------------------------- |
-| Cordilheira Central  | Paleozoico-Mesozoico | 250–65 milhões de anos | Rochas metamórficas             |
-| Cordilheira Xueshan  | Paleogeno            | 58–25 milhões de anos  | Rochas sedimentares             |
-| Cordilheira Yushan   | Paleogeno            | 58–20 milhões de anos  | Ardósia, filito                 |
-| Cordilheira Alishan  | Neogeno              | 25–1,9 milhões de anos | Arenito, xisto                  |
-| Cordilheira Costeira | Neogeno-Quaternário  | 25–2 milhões de anos   | Rochas vulcânicas, sedimentares |
+| Cordilheira           | Era Geológica        | Tempo de Formação      | Litologia Principal             |
+| :-------------------- | :------------------- | :--------------------- | :------------------------------ |
+| Cordilheira Central   | Paleozoico-Mesozoico | 250–65 milhões de anos | Rochas metamórficas             |
+| Cordilheira Xueshan   | Paleogeno            | 58–25 milhões de anos  | Rochas sedimentares             |
+| Cordilheira Yushan    | Paleogeno            | 58–20 milhões de anos  | Ardósia, xisto                  |
+| Cordilheira Alishan   | Neogeno              | 25–1,9 milhão de anos  | Arenito, folhelho               |
+| Cordilheira de Anshan | Neogeno-Quaternário  | 25–2 milhões de anos   | Rochas vulcânicas, sedimentares |
 
-## O cotidiano do reino dos terremotos
+## O cotidiano no reino dos terremotos
 
-### Números surpreendentes
+### Acontece todos os dias
 
-A quantidade anual de terremotos em Taiwan supera a imaginação da maioria. Segundo a Administração Meteorológica Central:
+Em Taiwan, ocorrem tantos terremotos que a maioria das pessoas nem os percebe. Pequenos tremores acontecem quase diariamente, e sismos perceptíveis fazem parte da vida; após o grande terremoto de 921 em 1999, a resistência sísmica das construções e os exercícios de prevenção de desastres tornaram-se algo familiar em todo o país.
 
-- **Total de terremotos**: cerca de 40.000 por ano
-- **Terremotos sentidos**: cerca de 1.000
-- **Terremotos danosos**: 102 desde 1901
+### 36 falhas ativas
 
-Isso significa uma média de 110 terremotos por dia, um terremoto sentido a cada 8,8 horas. Só em 1999, ano do grande terremoto de 21 de setembro (921), registraram-se 49.928 eventos.
+O mapa de distribuição de falhas ativas publicado pelo Centro de Investigação Geológica e Gestão de Recursos Minerais do Ministério da Economia lista 36 falhas ativas[^2], das quais três foram adicionadas em 2021[^3]:
 
-> **📝 Nota do curador**
-> Esses números não servem para alarmar, mas para expor um fato: os taiwaneses convivem _diariamente_ com terremotos. Nossa engenharia sísmica, sistemas de alerta e até a mentalidade cotidiana já se adaptaram a esse "equilíbrio dinâmico".
+- **Falha de Chuxiang** (Condado de Nantou)
+- **Falha de Kouxiaoli** (Cidade de Tainan)
+- **Falha de Chegualin** (Cidade de Kaohsiung)
 
-### A verdade das 36 falhas ativas
-
-O Centro de Levantamento Geológico e Gestão Mineral do Ministério da Economia identificou 36 falhas ativas em Taiwan, incluindo três adicionadas em 2021:
-
-- **Falha Chuxiang** (Condado de Nantou)
-- **Falha Kouxiaoli** (Cidade de Tainan)
-- **Falha Chegualin** (Cidade de Kaohsiung)
-
-Essas falhas não são "símbolos de perigo", mas evidências da vitalidade geológica de Taiwan. Funcionam como "válvulas de alívio" da crosta, liberando moderadamente a energia do compressão entre placas.
+As falhas ativas são locais que podem se deslocar novamente e causar terremotos; quem vive por perto deve verificar sua localização com antecedência.
 
 ## O milagre geotérmico do reino das termas
 
-### Densidade espantosa de termas naturais
+### Termas espalhadas por toda parte
 
-Taiwan possui mais de 150 áreas termais naturais; em termos de densidade por área, figura entre as primeiras do mundo. Para comparação:
+As termas de Taiwan estão distribuídas nas zonas vulcânicas do norte, na zona de sopé das montanhas do oeste, na Cordilheira Central e no leste, com propriedades que variam conforme as camadas rochosas e a fonte de calor.
 
-- **Islândia**: 330.000 km², ~250 áreas termais
-- **Japão**: 378.000 km², ~3.000 áreas termais
-- **Taiwan**: 36.000 km², 150+ áreas termais
+### Causas geológicas dos quatro principais tipos de águas termais
 
-> **📊 Fonte dos dados**
-> Distribuição das termas de Taiwan segundo a Administração de Turismo do Ministério dos Transportes; comparação de áreas baseada em estatísticas oficiais de cada país.
+A composição química das termas em Taiwan está intimamente ligada à estrutura geológica:
 
-### As quatro grandes tipologias de águas e sua gênese geológica
+**Termas de Enxofre** (Grupo Vulcânico de Datun):
 
-A composição química das termas taiwanesas está intimamente ligada às estruturas geológicas:
+- Causa: Gás sulfídrico produzido pela atividade vulcânica.
+- Exemplos: Beitou, Yangmingshan.
+- Característica: Odor de enxofre.
 
-**Fontes sulfurosas** (Grupo Vulcânico Datun):
+**Termas de Bicarbonato de Sódio** (Zonas de falha):
 
-- Gênese: gás sulfídrico da atividade vulcânica
-- Representantes: Beitou, Yangmingshan
-- Características: odor de enxofre, eficácia em doenças de pele
+- Causa: Água subterrânea sobe através das zonas de fratura das falhas, dissolvendo minerais das rochas.
+- Exemplos: Wulai, Zhiben, Jiaoxi.
+- Característica: A maioria é límpida e incolor.
 
-**Fontes bicarbonatadas sódicas** (zonas de falha):
+**Termas de Cloreto** (Regiões costeiras):
 
-- Gênese: água subterrânea sobe por zonas de fratura de falhas, dissolvendo minerais das rochas
-- Representantes: Wulai, Zhiben, Jiaoxi
-- Características: incolores, inodoras, efeito embelezador na pele
+- Causa: Água do mar antiga aprisionada em camadas geológicas, aquecida pelo calor geotérmico.
+- Exemplos: Ruisui, Antong.
+- Característica: Contém salinidade.
 
-**Fontes cloretadas** (regiões costeiras):
+**Termas de Lama** (Guanziling):
 
-- Gênese: água do mar antiga aprisionada em camadas geológicas, aquecida pelo calor terrestre
-- Representantes: Ruishui, Antong
-- Características: contêm sais, eficazes contra nevralgias
+- Causa: Mistura de camadas de folhelho subterrâneas com água termal.
+- Característica: A única termal de lama em Taiwan[^4].
 
-**Termas de lama** (Guanziling):
+## Sondando as falhas para entender os terremotos
 
-- Gênese: mistura de água termal com camadas de argilito subterrâneo
-- Características: existem apenas três no mundo, extrema raridade
-
-## Holofote da pesquisa geológica internacional
-
-### "Caso de ensino" da tectônica de placas
-
-Os fenômenos geológicos de Taiwan fornecem material inestimável à ciência global:
-
-**Projeto de Perfuração Profunda de Taiwan**:
-
-- Profundidade: 9.000 metros
-- Objetivo: estudar a estrutura profunda da colisão de placas
-- Colaboração: geólogos dos EUA, Japão, Alemanha
-
-**Rede de observação GPS de precisão**:
-
-- Número de estações: mais de 400
-- Precisão: nível milimétrico
-- Resultado: rede de monitoramento de deformação crustal mais densa do mundo
-
-### Exportação de tecnologia de prevenção de desastres
-
-O desenvolvimento taiwanês em alerta sísmico e prevenção de desastres tornou-se referência internacional:
-
-**Sistema de alerta sísmico**:
-
-- Tempo de reação: 3–10 segundos
-- Cobertura: 100% da ilha
-- Exportação tecnológica: adotado por Japão, Filipinas, México, entre outros
-
-**Tecnologia de investigação de falhas ativas**:
-
-- Escavação de trincheiras: investigar registros paleossísmicos
-- Deslocamento geomorfológico: analisar atividade de falhas por aerofotogrametria
-- Compartilhamento técnico: auxiliar países do Sudeste Asiático a construir bancos de dados de falhas
-
-> **💡 Você sabia?**
-> Após o 921, a tecnologia taiwanesa de engenharia sismorresistente foi incorporada a normas internacionais de construção; muitos edifícios importantes em diversos países são projetados segundo o "padrão Taiwan".
+Após o deslocamento da falha de Chelongpu em 1999, uma equipe de pesquisa iniciou um projeto de perfuração profunda. O poço A atingiu cerca de 2.000 metros de profundidade no final de 2004, revelando a zona de falha a aproximadamente 1.111 metros de profundidade[^5]. Assim, os vestígios dos terremotos são trazidos para a superfície em seções para estudo.
 
 ## Desastres geológicos e adaptação humana
 
-### Sabedoria de conviver com o desastre
+### Sabedoria para coexistir com desastres
 
-Ao longo da convivência prolongada com riscos geológicos, os taiwaneses desenvolveram cultura de adaptação única:
+No processo de convivência prolongada com desastres geológicos, o povo de Taiwan desenvolveu uma cultura de adaptação única:
 
-**Sabedoria construtiva tradicional**:
+**Sabedoria na construção tradicional**:
 
-- Estruturas de madeira: boa resposta sísmica, absorvem energia do tremor
-- Projeto de fundações: fundações profundas, radier para solos moles
-- Escolha de sítios: evitar falhas, áreas de colapso, zonas de inundação
+- Estruturas de madeira: Boa resistência sísmica, capaz de absorver a energia do terremoto.
+- Design de fundações: Fundações profundas e radier para se adaptar a terrenos instáveis.
+- Seleção de assentamentos: Evitar zonas de falhas, áreas de deslizamento e zonas de inundação.
 
-**Sistema moderno de prevenção**:
+**Sistemas modernos de prevenção**:
 
-- Corpo de prevenção: organização de três níveis, do central ao local
-- Mecanismos de alerta: sistemas de aviso para terremotos, chuvas torrenciais, fluxos de detritos
-- Educação cívica: ensino de prevenção desde o ensino fundamental
+- Sistema de defesa: Organizações de prevenção de desastres em três níveis, do governo central ao local.
+- Mecanismos de alerta: Sistemas de alerta para terremotos, chuvas torrenciais e fluxos de detritos.
+- Educação cívica: Educação para prevenção de desastres desde o ensino primário.
 
-### Da ameaça ao recurso: a transformação
+### De ameaça a recurso
 
-Taiwan vem convertendo progressivamente suas características geológicas de "ameaça" em "recurso":
+Taiwan está gradualmente transformando suas características geológicas de "ameaças" em "recursos":
 
-**Geoturismo**:
+**Turismo geológico**:
 
-- Geoparques: Yehliu, Yushan, Taroko e outros
-- Valor educacional: melhores salas de aula ao ar livre para ciências da Terra
-- Benefício econômico: receita anual do geoturismo supera 10 bilhões de NTD
+- Parques geológicos: Pontos turísticos como Yeliu, Yushan e Taroko.
+- Valor educativo: As melhores salas de aula ao ar livre para o ensino de geociências.
 
 **Desenvolvimento de energia geotérmica**:
 
-- Potencial de geração: estimado em 1.000 MW
-- Caso demonstrativo: Usina Geotérmica de Qingshui
-- Visão futura: tornar-se fonte importante de energia verde
+- Caso demonstrativo: Usina termelétrica de Qing Shui.
+- Visão de futuro: Tornar-se uma fonte importante de energia verde.
 
-> **⚠️ Ponto de controvérsia**
-> Embora a energia geotérmica tenha potencial, enfrenta desafios técnicos, de avaliação de impacto ambiental e de direitos indígenas. O equilíbrio entre desenvolvimento e proteção exige debate social contínuo.
+> **⚠️ Ponto de debate**
+> Embora o desenvolvimento geotérmico tenha potencial, ele também enfrenta desafios técnicos, avaliações de impacto ambiental e direitos das populações indígenas. Como equilibrar o desenvolvimento e a preservação ainda requer discussão contínua da sociedade.
 
-## A evolução geológica do futuro
+## Evolução geológica futura
 
 ### Taiwan ainda está "crescendo"
 
-A colisão de placas prossegue; a evolução geológica de Taiwan está longe do fim:
+A colisão das placas continua até hoje; a evolução geológica de Taiwan está longe de terminar:
 
 **Evolução de curto prazo** (próximos 100 anos):
 
-- Soerguimento contínuo da Cordilheira Central
-- Acumulação contínua da planície ocidental
-- Mudança contínua da linha costeira leste
+- Elevação contínua da Cordilheira Central.
+- Deposição contínua na planície do oeste.
+- Mudanças contínuas na linha costeira do leste.
 
 **Evolução de longo prazo** (próximos milhões de anos):
 
-- O arco de Luzon pode ser totalmente acrescido a Taiwan
-- Taiwan pode expandir-se para leste
-- Nova atividade vulcânica pode surgir
+- O Arco de Luzon pode ser completamente incorporado a Taiwan.
+- Taiwan pode se expandir para o leste.
+- Nova atividade vulcânica pode surgir.
 
 **Impacto das mudanças climáticas**:
 
-- Chuvas extremas aceleram a erosão
-- Elevação do nível do mar afeta a geomorfologia costeira
-- Recursos termais podem ser afetados
+- Chuvas extremas aceleram a erosão.
+- A subida do nível do mar afeta a topografia costeira.
+- Os recursos termais podem sofrer impactos.
 
 ### Gestão sustentável de recursos geológicos
 
-Diante de um ambiente em rápida transformação, Taiwan reflete sobre como usar seus recursos geológicos de forma sustentável:
+Diante de um ambiente de rápida mudança, Taiwan está refletindo sobre como utilizar os recursos geológicos de forma sustentável:
 
-**Direções de pesquisa**:
+**Direções de pesquisa científica**:
 
-- Aumentar a precisão da previsão sísmica
-- Desenvolver energia geotérmica limpa
-- Estabelecer avaliação de risco geológico ligada às mudanças climáticas
+- Aumentar a precisão da previsão de terremotos.
+- Desenvolver energia geotérmica limpa.
+- Estabelecer avaliações de risco geológico para mudanças climáticas.
 
 **Cooperação internacional**:
 
-- Participar da rede de monitoramento sísmico do Pacífico
-- Compartilhar experiência e tecnologia de prevenção
-- Promover a conservação da geodiversidade
+- Participação na rede de monitoramento sísmico do Pacífico.
+- Compartilhamento de experiências e tecnologias de prevenção de desastres.
+- Promoção da conservação da diversidade geológica.
 
-O relevo e a geologia de Taiwan são o resultado da criação mais intensa da natureza nos últimos 6 milhões de anos. Cada terremoto, cada termo, cada pico narra a épica da colisão de placas.
+A topografia e a geologia de Taiwan são o resultado da criação mais intensa da natureza nos últimos 6 milhões de anos. Cada terremoto, cada fonte termal, cada pico de montanha narra a grandiosa epopeia da colisão de placas.
 
-Nesta "ilha em movimento", somos tanto testemunhas do milagre geológico quanto aprendizes dançando com a Terra. Compreender a terra sob nossos pés não é apenas conhecimento científico; é a sabedoria fundamental para os taiwaneses se firmarem e prosperarem.
+Nesta "ilha móvel", somos tanto testemunhas dos milagres geológicos quanto aprendizes que dançam com a Terra. Compreender a terra sob nossos pés é a lição fundamental para o povo de Taiwan estabelecer sua vida e seu futuro.
 
 ---
 
 ## Referências
 
-- [Centro de Levantamento Geológico e Gestão Mineral do Ministério da Economia](https://www.gsmma.gov.tw/)
-- [Centro de Relatórios Sísmicos da Administração Meteorológica Central](https://scweb.cwa.gov.tw/)
+[^1]: [Geologia de Taiwan (Wikipédia)](https://zh.wikipedia.org/zh-tw/%E8%87%BA%E7%81%A3%E5%9C%B0%E8%B3%AA) — Velocidade de movimento da placa do Mar das Filipinas e direções de subducção nas extremidades norte e sul de Taiwan.
+
+[^2]: [Falhas Ativas (Centro de Investigação Geológica e Gestão de Recursos Minerais do Ministério da Economia)](https://fault.gsmma.gov.tw/) — Mapa de distribuição de falhas ativas revisado em 2021, totalizando 36 falhas.
+
+[^3]: [Falhas Ativas de Taiwan (Wikipédia)](https://zh.wikipedia.org/zh-tw/%E8%87%BA%E7%81%A3%E6%B4%BB%E5%8B%95%E6%96%B7%E5%B1%A4) — Três novas falhas adicionadas em 2021: Chuxiang, Kouxiaoli e Chegualin.
+
+[^4]: [Termas de Guanziling (Wikipédia)](https://zh.wikipedia.org/zh-tw/%E9%97%9C%E5%AD%90%E5%B6%BA%E6%BA%AB%E6%B3%89) — Água termal escura e lodosa, a única termal de lama em Taiwan.
+
+[^5]: [Estudo de perfuração profunda na falha de Chelongpu (Acervo Acadêmico da Universidade Nacional de Taiwan)](https://scholars.lib.ntu.edu.tw/handle/123456789/37518) — O poço A tem cerca de 2.000 metros de profundidade, com a zona de falha por volta de 1.111 metros.
+
+- [Centro de Investigação Geológica e Gestão de Recursos Minerais do Ministério da Economia](https://www.gsmma.gov.tw/)
+- [Centro de Informações Sísmicas da Agência Central de Meteorologia](https://scweb.cwa.gov.tw/)
 - [Geologia de Taiwan (Wikipédia)](https://zh.wikipedia.org/zh-tw/%E5%8F%B0%E7%81%A3%E5%9C%B0%E8%B3%AA)
-- [Mapa de distribuição de falhas ativas de Taiwan](https://fault.gsmma.gov.tw/)
-- [Recursos termais da Administração de Turismo do Ministério dos Transportes](https://www.taiwan.net.tw/)
+- [Mapa de Distribuição de Falhas Ativas de Taiwan](https://fault.gsmma.gov.tw/)
+- [Recursos Termais do Departamento de Turismo do Ministério dos Transportes](https://www.taiwan.net.tw/)
