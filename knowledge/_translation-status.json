@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2027-01-02T13:22:52+08:00",
-    "zhCommitHead": "c5746db5af",
+    "lastUpdated": "2027-01-02T13:43:37+08:00",
+    "zhCommitHead": "daba3b6cce",
     "totalZh": 1568,
     "activeLanguages": [
       "en",
@@ -21,24 +21,24 @@
     "summary": {
       "en": {
         "total_zh": 1568,
-        "fresh": 1077,
-        "stale": 255,
+        "fresh": 1078,
+        "stale": 254,
         "metadata_stale": 31,
         "missing": 205,
         "orphan": 0
       },
       "ja": {
         "total_zh": 1568,
-        "fresh": 1061,
-        "stale": 267,
+        "fresh": 1062,
+        "stale": 266,
         "metadata_stale": 40,
         "missing": 200,
         "orphan": 0
       },
       "ko": {
         "total_zh": 1568,
-        "fresh": 1057,
-        "stale": 275,
+        "fresh": 1058,
+        "stale": 274,
         "metadata_stale": 36,
         "missing": 200,
         "orphan": 0
@@ -61,26 +61,26 @@
       },
       "vi": {
         "total_zh": 1568,
-        "fresh": 1056,
-        "stale": 278,
+        "fresh": 1057,
+        "stale": 277,
         "metadata_stale": 29,
         "missing": 205,
         "orphan": 0
       },
       "id": {
         "total_zh": 1568,
-        "fresh": 1057,
-        "stale": 273,
+        "fresh": 1058,
+        "stale": 272,
         "metadata_stale": 37,
         "missing": 201,
         "orphan": 0
       },
       "pt": {
         "total_zh": 1568,
-        "fresh": 1069,
+        "fresh": 1070,
         "stale": 268,
         "metadata_stale": 31,
-        "missing": 200,
+        "missing": 199,
         "orphan": 0
       },
       "hi": {
@@ -93,24 +93,24 @@
       },
       "ar": {
         "total_zh": 1568,
-        "fresh": 1018,
-        "stale": 312,
+        "fresh": 1019,
+        "stale": 311,
         "metadata_stale": 30,
         "missing": 208,
         "orphan": 0
       },
       "ru": {
         "total_zh": 1568,
-        "fresh": 1042,
+        "fresh": 1043,
         "stale": 292,
         "metadata_stale": 30,
-        "missing": 204,
+        "missing": 203,
         "orphan": 0
       },
       "de": {
         "total_zh": 1568,
-        "fresh": 1010,
-        "stale": 292,
+        "fresh": 1011,
+        "stale": 291,
         "metadata_stale": 59,
         "missing": 207,
         "orphan": 0
@@ -24051,7 +24051,21 @@
           "reason": "same-commit"
         },
         "ru": {
-          "status": "missing"
+          "path": "ru/Economy/taitra.md",
+          "translatedFrom": "Economy/外貿協會.md",
+          "sourceCommitSha": "0f09bfd362",
+          "sourceContentHash": "sha256:5945efbd925616b0",
+          "sourceBodyHash": "sha256:d6888eee7d990965",
+          "translatedAt": "2027-01-02T06:31:16+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 13,
+          "bytes": 28971,
+          "armorResidue": 0,
+          "hexEscape": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "de": {
           "path": "de/Economy/taitra.md",
@@ -26947,7 +26961,21 @@
           "reason": "same-commit"
         },
         "pt": {
-          "status": "missing"
+          "path": "pt/Economy/taiwan-motion-design-industry.md",
+          "translatedFrom": "Economy/台灣動態設計產業.md",
+          "sourceCommitSha": "12cbfcf79b",
+          "sourceContentHash": "sha256:b161d26590f8aeba",
+          "sourceBodyHash": "sha256:8dd332121d3d61e5",
+          "translatedAt": "2027-01-02T06:31:02+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 14,
+          "bytes": 15264,
+          "armorResidue": 0,
+          "hexEscape": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "hi": {
           "path": "hi/Economy/taiwan-motion-design-industry.md",
@@ -40843,8 +40871,8 @@
           "sourceContentHash": "sha256:f8a81f63a14fbffb",
           "sourceBodyHash": "sha256:0247040afa5d5a23",
           "translatedAt": "2027-01-02T03:49:56.287706+00:00",
-          "translationLastCommit": "1b8aee2a",
-          "translationLastModified": "2026-12-30T08:57:15+08:00",
+          "translationLastCommit": "daba3b6c",
+          "translationLastModified": "2027-01-02T13:22:52+08:00",
           "inferred": false,
           "footnoteDefs": 11,
           "bytes": 21622,
@@ -123893,21 +123921,19 @@
         "ar": {
           "path": "ar/Politics/2026-taipei-mayoral-election.md",
           "translatedFrom": "Politics/2026 台北市長選舉.md",
-          "sourceCommitSha": "585ff6641f",
-          "sourceContentHash": "sha256:5ee08ef5ece0c6f2",
-          "sourceBodyHash": "sha256:e251eb6f5210e07d",
-          "translatedAt": "2026-12-13T16:35:01.865188+00:00",
+          "sourceCommitSha": "129f9fe0f7",
+          "sourceContentHash": "sha256:ea49fb5a29bf42f8",
+          "sourceBodyHash": "sha256:5df47ca6d4d6b685",
+          "translatedAt": "2027-01-02T05:32:41.142545+00:00",
           "translationLastCommit": "cf315147",
           "translationLastModified": "2026-12-28T12:31:35+08:00",
           "inferred": false,
           "footnoteDefs": 7,
-          "bytes": 19339,
+          "bytes": 19624,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ru": {
           "path": "ru/Politics/2026-taipei-mayoral-election.md",
@@ -212017,21 +212043,19 @@
         "en": {
           "path": "en/Food/braised-pork-rice.md",
           "translatedFrom": "Food/台灣滷肉飯.md",
-          "sourceCommitSha": "7112a42174",
-          "sourceContentHash": "sha256:5a36fc731bb1c77f",
-          "sourceBodyHash": "sha256:f37c98b31389a204",
-          "translatedAt": "2026-12-23T20:50:42+08:00",
+          "sourceCommitSha": "f9f6747c33",
+          "sourceContentHash": "sha256:ceba9bde1a565ed7",
+          "sourceBodyHash": "sha256:7f2932d84c47c1d7",
+          "translatedAt": "2027-01-02T05:38:38.987838+00:00",
           "translationLastCommit": "a0b385d4",
           "translationLastModified": "2026-12-24T02:39:34+08:00",
           "inferred": false,
           "footnoteDefs": 6,
-          "bytes": 10762,
+          "bytes": 11128,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+4 -4"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ja": {
           "path": "ja/Food/braised-pork-rice.md",
@@ -217374,21 +217398,19 @@
         "vi": {
           "path": "vi/Food/ba-wan-meatball.md",
           "translatedFrom": "Food/肉圓.md",
-          "sourceCommitSha": "22286539e",
-          "sourceContentHash": "sha256:6de8df7e037bf580",
-          "sourceBodyHash": "sha256:4ab47a31d7ad3c5f",
-          "translatedAt": "2026-11-05T02:37:47.902099+00:00",
+          "sourceCommitSha": "23ab2d3260",
+          "sourceContentHash": "sha256:c33e7b84bd2d4723",
+          "sourceBodyHash": "sha256:aeea07068e806c76",
+          "translatedAt": "2027-01-02T06:30:52+08:00",
           "translationLastCommit": "9c42e01e",
           "translationLastModified": "2026-11-05T12:10:18+08:00",
           "inferred": false,
           "footnoteDefs": 9,
-          "bytes": 13115,
+          "bytes": 16318,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 2,
-          "diffSummary": "+22 -20"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "id": {
           "path": "id/Food/ba-wan-meatball.md",
@@ -274587,36 +274609,36 @@
         "ja": {
           "path": "ja/Geography/terrain-and-geology.md",
           "translatedFrom": "Geography/地形與地質.md",
-          "sourceCommitSha": "4a44b19885",
-          "sourceContentHash": "sha256:1c19912f3b7cdf1b",
-          "sourceBodyHash": "sha256:ff4a4e3156ba7d86",
-          "translatedAt": "2026-12-16T06:11:28.301430+00:00",
+          "sourceCommitSha": "8888166d80",
+          "sourceContentHash": "sha256:0cb39d3c42b2b43b",
+          "sourceBodyHash": "sha256:52fdc177d6d1e143",
+          "translatedAt": "2027-01-02T06:30:32+08:00",
           "translationLastCommit": "79d310dd",
           "translationLastModified": "2026-12-16T14:12:01+08:00",
           "inferred": false,
-          "footnoteDefs": 0,
-          "bytes": 15117,
+          "footnoteDefs": 5,
+          "bytes": 13640,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "footnote-loss (5→0)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ko": {
           "path": "ko/Geography/terrain-and-geology.md",
           "translatedFrom": "Geography/地形與地質.md",
-          "sourceCommitSha": "4a44b19885",
-          "sourceContentHash": "sha256:1c19912f3b7cdf1b",
-          "sourceBodyHash": "sha256:ff4a4e3156ba7d86",
-          "translatedAt": "2026-12-16T06:04:09.227054+00:00",
+          "sourceCommitSha": "8888166d80",
+          "sourceContentHash": "sha256:0cb39d3c42b2b43b",
+          "sourceBodyHash": "sha256:52fdc177d6d1e143",
+          "translatedAt": "2027-01-02T06:30:38+08:00",
           "translationLastCommit": "aa2d140a",
           "translationLastModified": "2026-12-16T14:24:20+08:00",
           "inferred": false,
-          "footnoteDefs": 0,
-          "bytes": 13758,
+          "footnoteDefs": 5,
+          "bytes": 12952,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "footnote-loss (5→0)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "es": {
           "path": "es/Geography/terrain-and-geology.md",
@@ -274757,19 +274779,19 @@
         "de": {
           "path": "de/Geography/terrain-and-geology.md",
           "translatedFrom": "Geography/地形與地質.md",
-          "sourceCommitSha": "4a44b19885",
-          "sourceContentHash": "sha256:1c19912f3b7cdf1b",
-          "sourceBodyHash": "sha256:ff4a4e3156ba7d86",
-          "translatedAt": "2026-12-16T13:09:56+08:00",
+          "sourceCommitSha": "8888166d80",
+          "sourceContentHash": "sha256:0cb39d3c42b2b43b",
+          "sourceBodyHash": "sha256:52fdc177d6d1e143",
+          "translatedAt": "2027-01-02T06:31:21+08:00",
           "translationLastCommit": "e1da0e51",
           "translationLastModified": "2026-12-16T13:44:50+08:00",
           "inferred": false,
-          "footnoteDefs": 0,
-          "bytes": 15006,
+          "footnoteDefs": 5,
+          "bytes": 13841,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "footnote-loss (5→0)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "th": {
           "status": "missing"
@@ -279802,8 +279824,8 @@
           "sourceContentHash": "sha256:4cdac70013059ed5",
           "sourceBodyHash": "sha256:8abfc1f6218a0351",
           "translatedAt": "2027-01-02T05:10:35.883746+00:00",
-          "translationLastCommit": "32f397c1",
-          "translationLastModified": "2026-12-17T03:39:20+08:00",
+          "translationLastCommit": "daba3b6c",
+          "translationLastModified": "2027-01-02T13:22:52+08:00",
           "inferred": false,
           "footnoteDefs": 9,
           "bytes": 17923,
@@ -293835,21 +293857,19 @@
         "id": {
           "path": "id/Culture/taiwan-iron-window-grilles.md",
           "translatedFrom": "Culture/鐵窗花.md",
-          "sourceCommitSha": "cc8c43d5f9",
-          "sourceContentHash": "sha256:aba76ea5609c1379",
-          "sourceBodyHash": "sha256:fc143e859b0c1c51",
-          "translatedAt": "2026-12-06T05:16:01.708591+00:00",
+          "sourceCommitSha": "77814eb531",
+          "sourceContentHash": "sha256:4beda9cef3c9ff8f",
+          "sourceBodyHash": "sha256:5c74ac1cc58c020e",
+          "translatedAt": "2027-01-02T05:27:30.957401+00:00",
           "translationLastCommit": "dfd422ba",
           "translationLastModified": "2026-12-06T14:54:04+08:00",
           "inferred": false,
-          "footnoteDefs": 11,
-          "bytes": 19458,
+          "footnoteDefs": 10,
+          "bytes": 21054,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+4 -6"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "pt": {
           "path": "pt/Culture/taiwan-iron-window-grilles.md",
@@ -294147,8 +294167,8 @@
           "sourceContentHash": "sha256:e89cc87ba212d827",
           "sourceBodyHash": "sha256:c7d5b512d0cbf8f2",
           "translatedAt": "2027-01-02T04:44:36.254515+00:00",
-          "translationLastCommit": "c84252bc",
-          "translationLastModified": "2026-12-09T10:48:41+08:00",
+          "translationLastCommit": "daba3b6c",
+          "translationLastModified": "2027-01-02T13:22:52+08:00",
           "inferred": false,
           "footnoteDefs": 2,
           "bytes": 17066,
