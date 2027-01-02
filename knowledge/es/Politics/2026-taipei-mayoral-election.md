@@ -25,10 +25,11 @@ rationale:
   where_it_hedges: '所有得票與投票率以中選會計票頁與中央社引述的北市選委會統計為準；2022 年 67.7%、2018 年 65.97%、2014 年 70.46% 為中央社報導的比較值；12 個行政區的得票率採風傳媒依中選會資料的整理，未自行計算；沈伯洋「民進黨史上第二高票」與文山、內湖、中山等區的比較採中央社選後分析。'
   whos_pushing_back: '認為地方選舉不該用全國政治框架解讀的讀者；認為投票率上升必然代表某一方動員成功的讀者；以及認為行政區得票率分析會掩蓋里級差異的讀者。'
 translatedFrom: 'Politics/2026 台北市長選舉.md'
-sourceCommitSha: '585ff6641f'
-sourceContentHash: 'sha256:5ee08ef5ece0c6f2'
-sourceBodyHash: 'sha256:e251eb6f5210e07d'
-translatedAt: '2026-12-13T12:20:08.967688+00:00'
+sourceCommitSha: '129f9fe0f7'
+sourceContentHash: 'sha256:ea49fb5a29bf42f8'
+sourceBodyHash: 'sha256:5df47ca6d4d6b685'
+translatedAt: '2027-01-02T04:56:47.468616+00:00'
+patchedBy: 'ollama:gemma4:26b'
 ---
 
 El 28 de noviembre de 2026, la participación en las elecciones a la alcaldía de Taipéi fue del 72,14 %.[^2]
@@ -98,18 +99,18 @@ En cuanto a la elección de concejales, 61 escaños: Kuomintang (KMT) 28, DPP 23
 
 ## Cómo interpretar este resultado
 
-La primera advertencia es que el porcentaje de votos y el número de escaños son dos cosas distintas. En la elección de la alcaldía solo hay un cargo; una diferencia entre el 53,74 % y el 45,69 % puede traducirse en una ventaja de 10 frente a 2 a nivel de distrito, pero a nivel de barrio (li), la diferencia entre ambos podría ser de apenas unas decenas de votos. [^3]
+La primera advertencia es que el porcentaje de votos y el número de escaños son dos cosas distintas. En la elección de la alcaldía solo hay un escaño; una diferencia entre el 53,74 % y el 45,69 % se traduce en un 10 a 2 a nivel de distrito, pero a nivel de barrio (li), la diferencia entre ambos podría ser de apenas unas decenas de votos. [^3]
 
 La segunda advertencia es el significado del «segundo voto más votado». El 45,69 % no superó el 45,91 % de Chen Shui-bian en 1998, pero ha vuelto a situar los votos del DPP en las elecciones a la alcaldía de Taipéi en ese mismo rango. [^4]
 
-La tercera advertencia es la participación. El 72,14 % es la más alta de las últimas cuatro elecciones; los datos actuales aún no pueden responder de qué tipo de votantes provienen estos votos adicionales ni si volverán a acudir a las urnas la próxima vez. [^2]
+La tercera advertencia es la participación electoral. El 72,14 % es la más alta de las últimas cuatro elecciones; los datos actuales aún no pueden responder qué tipo de votantes aportaron esos votos adicionales ni si volverán a acudir a las urnas la próxima vez. [^2]
 
 **Lecturas complementarias**:
 
-- [Chiang Wan-an](/es/people/chiang-wan-an) — El alcalde reelecto y su lista de gestión municipal durante cuatro años
-- [Shen Po-yang](/es/people/puma-shen) — Académico que investiga la guerra cognitiva de China; un 45,69 % en su primera elección local
-- [Corriente oceánica (Yangliu)](/es/politics/puma-shen-wave) — El fenómeno electoral de los partidarios de Shen Po-yang: de ser una burla a convertirse en una marca, y la brecha entre el ruido mediático y los votos
-- [Elecciones locales 2026](/es/politics/2026-local-elections-taiwan/) — El panorama completo de estas elecciones locales
+- [Chiang Wan-an](/es/people/chiang-wan-an) — El alcalde reelecto y su lista de gestión municipal durante estos cuatro años
+- [Shen Po-yang](/es/people/puma-shen) — Académico especializado en el estudio de la guerra cognitiva de China; un 45,69 % en su primera elección local
+- [Corriente oceánica (Yangliu)](/es/politics/puma-shen-wave) — El fenómeno electoral de los partidarios de Shen Po-yang: de ser una burla a convertirse en una marca, y la brecha entre el ruido mediático y los votos reales
+- [Elecciones locales de 2026](/es/politics/2026-local-elections-taiwan/) — El panorama completo de estas elecciones locales
 
 ## Referencias
 

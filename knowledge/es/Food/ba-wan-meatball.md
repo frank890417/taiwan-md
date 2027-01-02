@@ -1,15 +1,15 @@
 ---
-title: 'Ba-wan: del elixir salvavidas contra la inundación al arte de supervivencia de la huella de tres dedos'
-description: 'En 1898, una devastadora gran inundación de Wuxu dio origen al snack nacional taiwanés «ba-wan». Desde las bolas de harina salvavidas bajo la mano del erudito Fan Wanju del Altar de los Dioses de Beidou, hasta la frontera gustativa de «al vapor en el sur, frito en el norte», esto no es solo una deliciosa evolución, sino también la memoria de resiliencia de los taiwaneses sobreviviendo en la escasez.'
+title: 'Rouyuan: de el elixir que salvó vidas en una inundación a la artesanía de supervivencia de las tres marcas de dedos'
+description: 'El origen del rouyuan es objeto de debate: se dice que surgió tras la gran inundación de 1898 cuando Fan Wan-ju usó harina de batata para crear "bolas de harina" para el alivio de desastres; otras versiones mencionan fieles buscando ayuda divina o el intercambio de aperitivos en asociaciones de dioses. Las "tres marcas de pellizco" del rouyuan de Beidou provienen del gesto de recoger la masa con la mano, y su forma triangular y tamaño pequeño reflejan las condiciones de vida de antaño; hoy existe una división entre el norte (frito) y el sur (al vapor), con sabores que varían entre lo salado y lo dulce. Este snack ha recorrido un siglo convirtiéndose en un recuerdo compartido de los taiwaneses.'
 date: 2026-04-26
 category: 'Food'
 tags:
   [
-    'Ba-wan',
-    'Gastronomía de Changhua',
+    'rouyuan',
+    'gastronomía de Changhua',
     'Beidou',
-    'Snacks taiwaneses',
-    'Gran inundación de Wuxu',
+    'snacks de Taiwán',
+    'gran inundación de Wuxu',
   ]
 subcategory: '經典小吃'
 author: 'Taiwan.md Contributors'
@@ -20,84 +20,87 @@ readingTime: 12
 curation: 'incubating'
 curationReason: 'thin'
 translatedFrom: 'Food/肉圓.md'
-sourceCommitSha: '22286539e'
-sourceContentHash: 'sha256:6de8df7e037bf580'
-sourceBodyHash: 'sha256:4ab47a31d7ad3c5f'
-translatedAt: '2026-11-05T04:18:16.695056+00:00'
+sourceCommitSha: '23ab2d3260'
+sourceContentHash: 'sha256:c33e7b84bd2d4723'
+sourceBodyHash: 'sha256:aeea07068e806c76'
+translatedAt: '2027-01-02T06:30:42+08:00'
+translatedBy: 'ollama:gemma4:26b'
 ---
 
 > **Resumen en 30 segundos:**
-> El ba-wan no nació de la búsqueda callejera del sabor, sino como "suministro de emergencia" durante la Gran Inundación de Wuxu de 1898[^1]. Fan Wanju, escriba del templo de Beidou, siguiendo indicaciones divinas, molió harina de camote hasta formar bolas para alimentar a los damnificados; esas primeras "bolas de harina" sin relleno fueron el embrión del ba-wan[^4]. Su distintiva forma triangular y las "tres marcas de dedos" son huellas de supervivencia dejadas al amoldarse rápidamente en medio del desastre[^6]; mientras que las escuelas actuales de "vapor en el sur, fritura en el norte" esconden el código de supervivencia de las diferencias climáticas y de producción entre el norte y el sur de Taiwán[^3][^7].
+> Existen diversas versiones sobre el origen del rouyuan: la más difundida es que fue un "suministro de emergencia"[^1][^4] durante la gran inundación de Wuxu en 1898; el medio _Shi-li_ cita a los descendientes de la familia Fan, afirmando que Fan Wan-ju, al ver a fieles con hambre buscando ayuda divina, molió batatas para hacer pasteles vegetarianos y repartirlos[^6]; por su parte, la revista _Taiwan Guanghua_ relata que los habitantes de Beidou compartieron el aperitivo "bolas de harina" en sus asociaciones de dioses (_shenminghui_), lo cual evolucionó localmente hasta convertirse en el rouyuan actual[^2]. Las "tres marcas de pellizco" del rouyuan de Beidou provienen del gesto manual de recoger la masa desde un plato poco profundo, mientras que su forma triangular y tamaño reducido se deben a las precarias condiciones de vida de la época[^6]; actualmente existe una división entre el estilo "norte frito y sur al vapor", con una frontera entre Chiayi y Tainan que refleja los distintos climas, productos y gustos del centro y sur de Taiwán[^3][^7].
 
-En agosto de 1898, un aguacero catalogado posteriormente como la "Gran Inundación de Wuxu" azotó el centro de Taiwán. El río Zhuoshui reventó su dique en la oscuridad de la noche, y la calle de Beidou en Changhua quedó sumergida al instante[^1]. Al borde de las aguas negras, Fan Wanju, escriba del templo de Beidou (algunas fuentes mencionan el templo Dian'an), observó a los refugiados demacrados que acudían al templo en busca de refugio. Tomó la poca harina de camote que quedaba, la amasó hasta formar bolas y las cocinó para repartirlas[^4].
+La versión más extendida cuenta que en agosto de 1898, una tormenta torrencial conocida como la "gran inundación de Wuxu" azotó el centro de Taiwán. El río Zhuoshui se desbordó durante la noche y las calles de Beidou, en Changhua, se convirtieron instantáneamente en un océano[^1]. En medio de la oscuridad de las inundaciones, Fan Wan-ju (范萬居), un _wenbi-sheng_ (registrador de los dioses) del altar de Beidou (algunos dicen que el templo Dian'an), vio a los desposeídos con rostros demacrados que buscaban refugio en el templo. Tomó la harina de batata que le quedaba, formó bolas y las cocinó para repartirlas[^4].
 
-Esas "bolas de harina", ásperas y sin ningún relleno de carne, se convirtieron inesperadamente en el punto de partida del ba-wan taiwanés.
+Estas "bolas de harina" originales, sin relleno de carne y de textura rugosa, se consideran el punto de partida vital del rouyuan taiwanés.
 
-### De la masa salvavidas al bocadillo nacional
+Sin embargo, existen discrepancias entre los descendientes de la familia Fan y otros informes. _Shi-li_ cita a los descendientes de la familia Fan: durante la dinastía Qing, la familia custodiaba el altar de los Tres Reyes de Sanshan; al ver a fieles con hambre buscando ayuda divina, Fan Wan-ju molió batatas, las mezcló con agua en un cuenco para cocinar pasteles vegetarianos y los repartió, llamándolos en aquel entonces "bolas de harina" (_fenwan_)[^6]. Por otro lado, la revista _Taiwan Guanghua_ señala que los habitantes de Beidou, al pertenecer a organizaciones religiosas comunes, compartieron la receta de estas "bolas de harina" durante sus interacciones sociales, lo que tras un proceso de adaptación local dio lugar al rouyuan actual[^2].
 
-Aquella inundación destruyó 20 de 72 municipios, arrasó los campos de cultivo y convirtió el arroz blanco en un artículo de lujo[^4]. Según la tradición, Fan Wanju, guiado por una indicación divina, aprovechó el cultivo más barato, resistente y saciante de la época —el camote—, lo secó al sol y lo molió para hacer "pasteles vegetarianos" (素粿) con los que socorrer a los afectados[^1]. Para los damnificados de entonces, aquello no era gastronomía, sino la única esperanza de seguir vivos.
+### De bolas de harina de emergencia a snack nacional
 
-Cuando las aguas bajaron y la vida retomó su curso, el ba-wan inició su camino hacia la "refinación". En manos de la segunda generación, Fan Mayi, se comenzó a añadir relleno de cerdo y brotes de bambú a la masa para darle más aroma[^2]. Los primeros ba-wan no tenían la forma redondeada que conocemos hoy; se extraía la pasta directamente de un cuenco con la mano, se incrustaba el relleno y, por la urgencia de socorrer rápidamente, las yemas de los dedos dejaban marcadas las características "tres huellas digitales" en la superficie, un sello clásico que ha perdurado cien años en el ba-wan de Beidou[^6].
+En la versión de la inundación, el desastre destruyó 20 de los 72 municipios, arrasando con los campos y convirtiendo el arroz blanco en un lujo[^4]. Se cuenta que Fan Wan-ju, siguiendo instrucciones divinas, utilizó el cultivo más barato, duradero y saciante de la época —la batata— para secarla, molerla y crear "pasteles vegetarianos" para mitigar el desastre[^1]. Para los damnificados de entonces, esto no era un manjar, sino la única esperanza para seguir viviendo.
 
-📝 Nota del curador: el nacimiento del ba-wan es un instinto de supervivencia del pueblo taiwanés frente al desastre; cada marca de dedo graba la urgencia de entonces: rapidez y saciedad.
+Con la retirada de las aguas y la vuelta a la normalidad, el rouyuan comenzó su viaje hacia la "sofisticación". En manos de la segunda generación, Fan Ma-yi (范媽意), para poder incluir el relleno y añadir una textura masticable mediante la fritura, empezó a recoger la masa con la mano desde un plato poco profundo y a moldearla alrededor del relleno[^6]. _Shi-li_ señala que este gesto de recogida deja naturalmente las huellas de los dedos, convirtiéndose en las famosas "tres marcas de pellizco" (_san qia hen_) del rouyuan de Beidou, también llamadas "marcas de tres dedos" en este texto[^6].
 
-### El diálogo entre las tres marcas y la forma circular
+📝 Nota del curador: Aunque el origen del rouyuan es incierto, esas marcas manuales de pellizcos preservan la memoria de la vida en Beidou en sus años más difíciles.
 
-Si caminas por las calles de Beidou, notarás que el ba-wan de esta zona suele tener forma triangular o de lingote de oro, con un tamaño reducido. Esto conserva el gen de supervivencia de la elaboración manual rápida y económica de antaño. Sin embargo, cuando esta técnica llegó al centro de Changhua u otras regiones, la forma comenzó a cambiar.
+### El diálogo entre las tres marcas de dedos y la forma circular
 
-En busca de una estética visual más redondeada y de la conveniencia de la producción a gran escala, las tiendas posteriores empezaron a usar moldes en forma de cuenco, desarrollando ba-wan circulares de mayor tamaño y relleno abundante (con setas, vieiras e incluso huevos de codorniz)[^2]. Según estudios académicos, la "redondez" del ba-wan de Changhua también simboliza un giro estético hacia la prosperidad material de la posguerra[^8]. El triángulo es memoria del desastre; el círculo, una petición de plenitud en la vida.
+Si caminas por las calles de Beidou, notarás que los rouyuan aquí suelen ser triangulares o con forma de lingote (_yuanbao_), y de tamaño pequeño. Esto conserva el rastro del modelado manual temprano. _Shi-li_ indica que la forma triangular y la porción reducida estaban relacionadas con las difíciles condiciones de vida de aquel entonces[^6]. Sin embargo, cuando esta técnica llegó a la ciudad de Changhua y otras regiones, la forma empezó a cambiar.
 
-### La frontera gustativa con Changhua como eje: vapor al sur, fritura al norte
+En busca de una estética circular más armoniosa y para facilitar la producción masiva, los establecimientos posteriores comenzaron a usar moldes en forma de cuenco, desarrollando rouyuan circulares de mayor tamaño y con rellenos más ricos (añadiendo setas shiitake, vieiras e incluso huevos de codorniz)[^2]. Según investigaciones académicas, la "circularidad" del rouyuan de Changhua también simboliza un cambio estético tras la abundancia de suministros en la posguerra[^8]. Si el triángulo es la huella de la escasez, el círculo representa el deseo de una vida plena y completa.
 
-El ba-wan taiwanés tiene una frontera gustativa invisible que, a grandes rasgos, toma Changhua como línea divisoria, trazando un código geográfico de "fritura al norte, vapor al sur"[^3]:
+### Norte frito y sur al vapor: La frontera entre Chiayi y Tainan
 
-| Escuela                      | Región principal     | Proceso de elaboración                                         | Características de la masa             | Estilo del relleno                           |
-| :--------------------------- | :------------------- | :------------------------------------------------------------- | :------------------------------------- | :------------------------------------------- |
-| **Fritura / baño en aceite** | Al norte de Changhua | Baño en aceite a baja temperatura o fritura a alta temperatura | Más gruesa, elástica, con mordida      | Cerdo en trozos, abundante brote de bambú    |
-| **Vapor**                    | Al sur de Changhua   | Cocción al vapor sobre agua                                    | Más fina, suave, se deshace en la boca | Principalmente carne picada, salsa más dulce |
+Existe una frontera gustativa invisible en el rouyuan de Taiwán. El diario _Liberty Times_ señala que hacia el norte (como Taichung) o hacia el sur (como Yunlin, Chiayi), la mayoría siguen el sabor de Changhua; sin embargo, los que se consumen mayoritariamente al vapor son de Tainan, Kaohsiung y Pingtung, situándose la división aproximadamente entre Chiayi y Tainan[^3]:
 
-La formación de esta frontera está íntimamente ligada a la geografía productiva de Taiwán[^1]. Las regiones centro-norte producen abundantemente camote y cereales; una masa con alto porcentaje de harina de camote es ideal para la fritura, logrando una textura crujiente y elástica a la vez. El sur, en cambio, es el granero tradicional de arroz; una mayor proporción de pasta de arroz glutinoso (en molienda) realza mejor su aroma al vapor[^7]. En el clima húmedo y cálido del sur, el ba-wan al vapor resulta más ligero y refrescante que el frito[^3].
+| Estilo                   | Principales regiones                     | Técnica de preparación                         | Características de la masa            | Estilo del relleno                           |
+| :----------------------- | :--------------------------------------- | :--------------------------------------------- | :------------------------------------ | :------------------------------------------- |
+| **Norte (Frito/Aceite)** | Changhua, Taichung, Yunlin, Chiayi, etc. | Fritura a baja temperatura o fritura crujiente | Gruesa, elástica (_Q_), con textura   | Trozos de cerdo, abundante daditos de bambú  |
+| **Sur (Al vapor)**       | Tainan, Kaohsiung, Pingtung              | Cocción al vapor                               | Delgada, suave, se deshace en la boca | Principalmente carne picada, salsa más dulce |
 
-Además, en la zona de Hsinchu, debido a factores geográficos y étnicos, se desarrolló el "ba-wan de arroz rojo" (紅糟肉圓), con carne de cerdo marinada en levadura roja, masa más fina y generalmente vendido en pares, mostrando otra faceta refinada del bocadillo urbano[^1].
+La formación de esta frontera está estrechamente ligada a la geografía de los productos locales[^1]. El centro y norte de Taiwán producen abundantes batatas y granos diversos; una masa con alta proporción de harina de batata es ideal para freír, logrando una textura que combina lo crujiente con lo elástico. Por el contrario, el sur es el tradicional granero de arroz, donde la mayor proporción de harina de arroz permite que el vapor resalte mejor su aroma[^3]. En el clima cálido y húmedo del sur, el rouyuan al vapor resulta más ligero y menos pesado que el frito[^3].
 
-📝 Nota del curador: el llamado "sabor local" es, en realidad, la domesticación a largo plazo del estómago por el clima y la producción.
+Además, en la zona de Hsinchu, debido a sus características geográficas y étnicas, se ha desarrollado el "rouyuan de fermento rojo" (_hongzao_), marinado con vino de arroz rojo; su masa es más delgada y suelen venderse por pares, mostrando una estética urbana más refinada[^1].
 
-### La salsa blanca del alma: el equilibrio de la leche de arroz dulce
+📝 Nota del curador: Lo que llamamos "sabor local" es, en realidad, la domesticación a largo plazo de nuestro estómago por parte del clima y los productos de la tierra.
 
-A muchos les llama la atención la misteriosa salsa blanca la primera vez que prueban el ba-wan. Esta salsa blanca se elabora generalmente con harina de arroz glutinoso como base, cocida con agua y azúcar hasta obtener una fina leche de arroz dulce[^1]. Como el relleno del ba-wan suele marinarse con salsa de soja y cinco especias en polvo, y se cocina en aceite o se fríe, tiene una sensación grasa considerable; esta capa de leche de arroz dulce y suave neutraliza con precisión la salinidad y la pesadez, logrando un equilibrio de sabores perfecto.
+### La salsa blanca espiritual: El equilibrio de la masa de arroz dulce
 
-Algunas tiendas tradicionales añaden, según recetas familiares secretas, cacahuete en polvo, miso o regaliz en polvo a la salsa blanca, elevando las capas de sabor de un simple dulce-salado a una complejidad aromática más sofisticada[^1].
+Muchos, al probar el rouyuan por primera vez, se sienten atraídos por esa misteriosa salsa blanca. Esta salsa suele tener como base harina de arroz local, cocinada con agua y azúcar para crear una fina masa de arroz dulce[^1]. Dado que el relleno del rouyuan suele estar marinado con sabores intensos como salsa de soja y polvo de cinco especias, y al ser frito tiene un alto contenido graso, esta salsa dulce y templada neutraliza la salinidad y la grasa, logrando un equilibrio perfecto.
 
-### La filosofía de no desperdiciar en ese cuenco de "agua de fregar"
+Algunos establecimientos antiguos, siguiendo recetas familiares, añaden harina de cacahuete o regaliz a la salsa blanca, elevando el sabor de un simple dulce-salado a una complejidad aromática profunda[^1].
 
-En las regiones de Changhua y Nantou, existe un "ritual oculto" que solo los entendidos conocen al comer ba-wan: cuando terminas la masa y la mayor parte del relleno, en el fondo del cuenco queda un residuo concentrado de ajo machacado, salsa dulce de arroz y restos de carne. No apartes el cuenco de inmediato; toma la gran tetera de acero inoxidable que hay sobre la mesa y vierte caldo claro de huesos de res hirviendo[^1].
+### La filosofía del aprovechamiento: El "caldo para lavar platos"
 
-Este caldo, que parece "agua de fregar los platos", se conoce en la sociedad agrícola tradicional taiwanesa como "un ba-wan, dos comidas". No se trata solo de ahorrar dinero, sino de un espíritu de aprecio por lo que queda, heredado de las épocas de hambruna: respeto por cada gota de salsa y cada fragmento de carne. Cuando el caldo claro se fusiona con la salsa dulce de arroz residual, se transforma en una "sopa misteriosa" llena de matices, el vínculo más cálido entre la persona y la comida.
+En las zonas de Changhua y Nantou, existe un "ritual oculto" que solo los conocedores entienden: cuando terminas la masa y la mayor parte del relleno, en el fondo del cuenco queda una esencia concentrada de ajo, salsa de arroz dulce y restos de carne. En ese momento, no apartes el plato; toma la jarra de acero inoxidable de la mesa y vierte caldo caliente de hueso[^1].
 
-### Herencia y modernidad: la continuidad del alma local
+Este caldo, que parece "agua para lavar platos", se conoce en la sociedad agrícola tradicional de Taiwán como "el segundo bocado del círculo" (_yi yuan er chi_). No es solo por ahorrar dinero; conlleva el espíritu de aprovechamiento heredado de las épocas de carestía: el respeto por cada gota de salsa y cada trozo de carne. Cuando el caldo se mezcla con la salsa dulce restante, se convierte en una "sopa misteriosa" llena de matices; es el vínculo más cálido entre el ser humano y su alimento.
 
-Desde la venta ambulante con palanquín de la familia Fan (Ba-wan Sheng, Ba-wan Rui) hasta la proliferación actual de tiendas de ba-wan en toda la isla, e incluso su aparición como telón de fondo juvenil en la película _You Are the Apple of My Eye_[^2], el ba-wan ha pasado de ser una "píldora salvavidas" a un "recuerdo nacional".
+### Legado y modernidad: La continuidad del alma local
 
-En los últimos años, Pingtung ha organizado el "Festival Cultural del Ba-wan", destacando la estética local del ba-wan al vapor, sin grasa ni pesadez[^9]. Hoy, mientras disfrutamos de un ba-wan con masa elástica y relleno aromático en una sala con aire acondicionado, quizá nos cueste imaginar aquella inundación oscura de hace 120 años. Pero las inconfundibles tres marcas de dedos, el eco de ese caldo de "agua de fregar", nos recuerdan que el alma de los bocadillos taiwaneses suele estar arraigada en las penurias históricas y la resiliencia humana. No solo saboreamos un manjar, sino la sabiduría de supervivencia de esta isla que, aun en la adversidad, es capaz de hacer florecer la vida.
+Desde los vendedores ambulantes con sus palos de carga de la familia Fan (marcas _Rouyuan Sheng_ y _Rouyuan Rui_), hasta la proliferación actual de tiendas en toda Taiwán, e incluso su presencia como trasfondo juvenil en la película _You Are the Apple of My Eye_[^2], el rouyuan ha pasado de ser un "elixir salvador" legendario a convertirse en una "memoria nacional".
+
+En años recientes, Pingtung ha organizado el "Festival Cultural del Rouyuan", enfatizando la estética local del rouyuan al vapor, que es ligero y no grasiento[^9]. Hoy, mientras degustamos en una sala con aire acondicionado un rouyuan de masa elástica y relleno aromático, quizás nos cueste imaginar aquella oscura inundación de hace un siglo. Pero las marcas de los dedos, el eco de ese caldo final, nos recuerdan que el alma de la gastronomía de Taiwán está arraigada en las dificultades de la historia y la resiliencia humana. Lo que comemos no es solo delicia, sino la sabiduría de supervivencia de esta isla para seguir floreciendo incluso en la adversidad.
 
 ---
 
-**Fuentes:**
+**Referencias:**
 
-[^1]: [來好 LAI HAO](https://www.laihao.com.tw/blog/posts/-taiwan-bahwan-history-and-regional-varieties) — ¡El ba-wan nació como alimento para sobrevivir a una inundación! Cómo evolucionó en tres variedades regionales.
+[^1]: [LAI HAO](https://www.laihao.com.tw/blog/posts/-taiwan-bahwan-history-and-regional-varieties) — ¡El rouyuan era originalmente comida para sobrevivir a las inundaciones! Mira cómo evolucionó en tres estilos distintos.
 
-[^2]: [Taiwan Panorama](https://www.taiwan-panorama.com/tw/Articles/Details?Guid=2c206888-d5fd-4387-9d8d-4759d8f7d3db) — Distribución de sabores y texturas: historias de pueblo dentro del ba-wan.
+[^2]: [Taiwan Guanghua Magazine](https://www.taiwan-panorama.com/tw/Articles/Details?Guid=2c206888-d5fd-4387-9d8d-4759d8f7d3db) — División de paladares y texturas: historias de pueblo dentro del rouyuan.
 
-[^3]: [Liberty Times](https://food.ltn.com.tw/article/5240) — ¿El sabor del ba-wan también varía por región? ¿En qué se diferencian el ba-wan del centro y del sur?
+[^3]: [Liberty Times](https://food.ltn.com.tw/article/5240) — ¿Los sabores del rouyuan varían por región? ¿En qué se diferencian el centro y el sur?
 
-[^4]: [SET News — Lü Du Taiwán](https://www.youtube.com/watch?v=uTLGJKqZ7pk) — Revelando los orígenes del ba-wan de Beidou, Changhua: la "Gran Inundación de Wuxu" arrasó los campos y el ba-wan resolvió el hambre.
+[^4]: [Sanli News 【Lu Du Taiwan】](https://www.youtube.com/watch?v=uTLGJKqZ7pk) — ¡Revelando el origen del rouyuan de Beidou, Changhua! La gran inundación de Wuxu y cómo el rouyuan ayudó a combatir el hambre.
 
-[^5]: [Wikipedia](https://zh.wikipedia.org/zh-tw/%E8%82%89%E5%9C%93_(%E5%8F%B0%E7%81%A3) — Historia y clasificación del ba-wan (Taiwán).
+[^5]: [Wikipedia: Rouyuan (Taiwán)](https://zh.wikipedia.org/zh-tw/%E8%82%89%E5%9C%93_%28%E5%8F%B0%E7%81%A3%29) — Historia y clasificación del rouyuan en Taiwán.
 
-[^6]: [FoodNext 食力](https://www.foodnext.net/life/culture/paper/5098655128) — ¿Eres del bando crujiente o del suave? Por qué el ba-wan originario de Beidou se volvió triangular.
+[^6]: [FoodNext Shi-li](https://www.foodnext.net/life/culture/paper/5098655128) — ¿Eres del equipo crujiente o del suave? Por qué el rouyuan de Beidou se volvió triangular.
 
-[^7]: [PeoPo Citizen News](https://www.peopo.org/news/814322) — El ba-wan de Pingtung: sin fritura, sin pesadez, al vapor como cultura gastronómica local.
+[^7]: [PeoPo Citizen News](https://www.peopo.org/news/814322) — El rouyuan de Pingtung: sin frituras ni grasas, una cultura gastronatical al vapor.
 
-[^8]: [National Digital Library of Theses and Dissertations in Taiwan](https://ndltd.ncl.edu.tw/cgi-bin/gs32/gsweb.cgi/login?o=dnclcdr&s=id=%22109NKNU5038015%22.&searchmode=basic) — Estudio de los factores de refinamiento de los bocadillos taiwaneses a través del "ba-wan".
+[^8]: [Biblioteca Nacional: Sistema de Valorización de Tesis de Taiwán](https://ndltd.ncl.edu.tw/cgi-bin/gs32/gsweb.cgi/login?o=dnclcdr&s=id=%22109NKNU5038015%22.&searchmode=basic) — Investigación sobre los elementos de sofisticación de los snacks taiwaneses a través del "rouyuan".
 
-[^9]: [Hakka TV](https://www.hakkatv.org.tw/news-detail/1764412233110268) — Promoción del ba-wan al vapor en Pingtung: se celebra el Festival Cultural del Ba-wan.
+[^9]: [Hakka TV](https://www.hakkatv.org.tw/news-detail/1764412233110268) — Promoviendo el rouyuan al vapor de la ciudad de Pingtung; comienza el Festival Cultural del Rouyuan de Pingtung.

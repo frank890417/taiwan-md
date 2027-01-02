@@ -1,51 +1,52 @@
 ---
 title: 'Park Min-seo'
-description: 'La animadora de origen coreano que se unió a los Wing Stars de los TSG Hawks bajo el nombre de "Mingo". El equipo anunció su incorporación durante la conferencia de prensa de formación, y los informes mencionaron aspectos como la estructura del equipo y el entrenamiento en Corea, lo que demuestra que las jugadoras extranjeras no son solo una exposición individual, sino parte de un conjunto de procesos de escenario y entrenamiento. Sus declaraciones fueron descritas como una declaración de debut con gran confianza. Su importancia radica en integrar a las animadoras coreanas en la narrativa de los equipos del sur de Taiwán, sin copiar el modelo de popularidad del norte, sino reconstruyendo la confianza y el recuerdo del público hacia las jugadoras extranjeras en un entorno local diferente.'
+description: 'La animadora surcoreana Park Min-seo (Mingo) participó en el entrenamiento fundacional de las Wing Stars del Grupo Tsingshan en 2023, enseñando animaciones coreanas junto a An Ji-hyeon y Ryu Hyun-ju. El 15 de enero de 2024, Kuei-tien Cultural & Creative anunció su incorporación oficial como directora de actuaciones, mientras que An Ji-hyeon asumió el cargo de directora de animación. En la rueda de prensa, se reveló su dorsal número 90, formando parte del equipo de la nueva temporada junto a An Ji-hyeon y las 13 integrantes seleccionadas.'
 date: 2026-05-13
 category: 'People'
 tags:
   [
-    'Personajes populares',
+    'Personalidades populares',
     'Park Min-seo',
     'Mingo',
-    'Corea',
-    'Animadoras',
-    'TSG Hawks',
+    'Corea del Sur',
+    'animadoras',
+    'Tsingshan Eagles',
     'Wing Stars',
     'CPBL',
   ]
 subcategory: '流行人物'
 author: 'Taiwan.md Contributors'
 featured: false
-lastVerified: 2026-05-13
+lastVerified: 2026-12-27
 lastHumanReview: false
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'People/朴旻曙.md'
-sourceCommitSha: '1553701c77'
-sourceContentHash: 'sha256:9b7fc7c2dcfd2ba4'
-sourceBodyHash: 'sha256:88c017dc32e26447'
-translatedAt: '2026-12-16T12:05:17.864797+00:00'
+sourceCommitSha: '98b1dca84e'
+sourceContentHash: 'sha256:c32f2ca7992e342d'
+sourceBodyHash: 'sha256:5db5d35c343c8df5'
+translatedAt: '2027-01-02T06:30:42+08:00'
+translatedBy: 'ollama:gemma4:26b'
 ---
 
-> **Resumen en 30 segundos:** Los medios y los datos oficiales del club suelen presentar a esta integrante surcoreana como «Mingo / Park Min-seo». Debutó como parte de la estrategia de contratación de extranjeras tras la formación de las Wing Stars, el grupo de animadoras de los TSG Spiders, junto a figuras como An Ji-hyeon, conformando un despliegue de actuaciones de alto impacto para el equipo.
+> **Resumen en 30 segundos:** Park Min-seo (Mingo) participó en los entrenamientos antes de la formación oficial de las Wing Stars. El 15 de enero de 2024, Kuei-tien Cultural & Creative anunció su incorporación oficial al grupo de animadoras y la nombró directora de actuaciones. [^2][^4]
 
-Tras consolidar la marca de su grupo de animadoras, las Wing Stars, los TSG Spiders han transformado gradualmente el concepto de «jugadora extranjera» de un tema anecdótico a una estructura operativa. Según recopilaciones de medios como _ETtoday Sports Cloud_ durante la rueda de prensa de formación, el club anunció la incorporación de la surcoreana «Mongo» Park Min-seo; los informes también mencionaron medidas complementarias, como la estructura del equipo y entrenamientos en Corea del Sur, lo que demuestra que esto no es solo una exposición individual, sino un conjunto completo de procesos de escenario y entrenamiento. [Fuente: EBC New Media / ETtoday Sports Cloud][^1]
+## De entrenadora a integrante oficial
 
-Su propia presentación en eventos públicos también tiende hacia un «sentido de competición profesional». Las crónicas de la misma rueda de prensa citaron sus declaraciones, describiendo la atmósfera del evento como una declaración de debut con gran confianza, lo cual resulta notable dentro de la narrativa de marketing de las animadoras de la CPBL. [Fuente: EBC New Media / ETtoday Sports Cloud][^1]
+En 2023, el Grupo Tsingshan llevó a cabo la selección de las integrantes fundadoras de las Wing Stars. Durante la primera semana de entrenamiento, las aspirantes cursaron materias básicas como canto y expresión oral; a partir de la segunda semana, un equipo de instructores compuesto por [An Ji-hyeon](/es/people/ahn-ji-hyun/), Park Min-seo y Ryu Hyun-ju enseñó el estilo de animación coreano. En aquel momento, Park Min-seo ya participaba en los entrenamientos, pero no fue hasta el año siguiente cuando se incorporó oficialmente como miembro del equipo. [^1][^2]
 
-## Su posición en el sistema de los TSG Spiders
+## Distribución de funciones en la formación del equipo
 
-A diferencia del modelo de «solo buscar presencia en redes sociales», las Wing Stars vinculan la gestión de los estadios del club, la formación y el ritmo de sus apariciones públicas. En esta estructura, Park Min-seo ocupa una posición de extranjera que puede ser posicionada en escenarios de ruedas de prensa y que está sujeta a la amplificación mediática: no solo necesita actuar, sino también comprender las expectativas y el escrutinio de los aficionados taiwaneses hacia el «estilo de animación coreano».
+El 15 de enero de 2024, las Wing Stars celebraron una rueda de prensa para su presentación oficial, a la que también asistió el lanzador Chen Yu-hung de los Tsingshan Eagles de la [CPBL](/es/culture/chinese-professional-baseball-league/). Durante el evento, Kuei-tien Cultural & Creative anunció que Park Min-seo ocuparía el cargo de directora de actuaciones y An Ji-hyeon el de directora de animación. El dorsal anunciado por Park Min-seo es el número 90. La alineación para la nueva temporada está compuesta por las dos integrantes surcoreanas y las 13 personas seleccionadas en las pruebas. [^2][^4]
 
-Debido a que los nombres de las jugadoras extranjeras suelen presentar variantes de caracteres chinos o diferencias en la transliteración en los medios de comunicación, se recomienda a los lectores utilizar como referencia los manuscritos originales del club y de los informes principales al realizar comparaciones.
+El anuncio oficial de los Tsingshan Eagles la presenta como «Park Min-seo» (朴旻曙). En los informes de prensa de ese día también se puede encontrar la grafía «Park Min-seo» (朴珉曙); ambas formas se refieren a Mingo. [^2][^3][^4]
 
-## El significado de una personalidad popular
+## Referencias
 
-La importancia de Park Min-seo radica en que sitúa a la «animadora surcoreana» dentro de la narrativa de este equipo con sede en el sur de Taiwán, los TSG Spiders: no se trata de replicar el modelo de popularidad ya existente en los estadios del norte, sino de reconstruir la confianza y la memoria del público hacia las jugadoras extranjeras dentro de un entorno mediático y político de estadio distinto.
+[^1]: [Tsingshan Eagles, 〈¡Previa de la gran final para las animadoras Wing Stars del Grupo Tsingshan! Comienza la votación de la STAR más popular〉](https://www.tsghawks.com/%E5%8F%B0%E9%8B%BC%E9%9B%86%E5%9C%98wing-stars%E5%95%A6%E5%95%A6%E9%9A%8A%E6%9C%80%E7%B5%82%E6%B1%BA%E9%81%B8%E5%89%8D%E5%93%A8%E6%88%B0%EF%BC%81-%E4%BA%BA%E6%B0%A3star%E7%A5%A8%E9%81%B8%E9%96%8B/) — 21 de noviembre de 2023, registra la participación de Park Min-seo en el entrenamiento fundacional.
 
-## Referencias / Sources
+[^2]: [Tsingshan Eagles, 〈Se forman las Wing Stars, el cuarto equipo de animadoras de Tsingshan〉](https://www.tsghawks.com/%E5%8F%B0%E9%8B%BC%E7%AC%AC4%E9%9A%8Awing-stars%E5%95%A6%E5%95%A6%E9%9A%8A%E6%88%90%E8%BB%8D-%E9%9B%84%E9%B7%B9%E6%8A%95%E6%89%8B%E9%99%B3%E5%AE%87%E5%AE%8F%E7%8D%BB%E7%A5%9D%E8%A4%94/) — 15 de enero de 2024, registra la incorporación oficial de Park Min-seo, su cargo y su dorsal.
 
-[^1]: ETtoday Sports Cloud (EBC New Media), 〈La mejor extranjera de las animadoras de TSG se suma: Mingo lanza una promesa audaz: "Probaré que soy el nivel máximo"〉, informa sobre el contenido y las declaraciones de la rueda de prensa de las Wing Stars de los TSG Spiders, https://sports.ettoday.net/news/2664696
+[^3]: [FTV News, 〈¡Llegan las dos diosas del Hallyu! An Ji-hyeon + "refuerzos coreanos"亮相; las animadoras de Tsingshan se forman oficialmente〉](https://www.ftvnews.com.tw/news/detail/2024115A07M1) — 15 de enero de 2024, informa sobre la alineación oficial, utilizando tanto «Park Min-seo» (朴旻曙) como «Park Min-seo» (朴珉曙).
 
-Otras lecturas complementarias (perfil de personalidad, la entrada puede seguir actualizándose): Página de Wikipedia «Park Min-seo», https://zh.wikipedia.org/wiki/%E6%9C%B4%E6%97%BB%E6%9B%99
+[^4]: [ETtoday Sports, 〈Se suma un refuerzo estrella más para las animadoras de Tsingshan; Mingo declara con determinación: "Probaré que soy el nivel máximo"〉](https://sports.ettoday.net/news/2664696) — 15 de enero de 2024, especifica que An Ji-hyeon es la directora de animación, Mingo la directora de actuaciones y menciona a las 13 integrantes fundadoras; en el texto utiliza «Park Min-seo» (朴珉曙).
