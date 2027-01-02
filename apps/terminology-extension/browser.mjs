@@ -43,6 +43,59 @@ const cardsHtml = `<!doctype html><html lang="zh-Hant"><meta charset="utf-8"><ti
       `<div class="column"><a href="#${word}" class="ts-box"><div class="ts-content"><div class="ts-text is-bold">${word}</div><div class="ts-text is-secondary">${correct}</div></div></a></div>`,
   )
   .join('')}</div></body></html>`;
+// 動態網站會遇到的幾種情況：捲到底才載入、按了才載入、換網址不換頁、拿 hidden 切分頁、
+// 對話框把後面設成 aria-hidden、元件的 shadow root（開放、封閉、巢狀、晚定義），以及三種內嵌框架。
+const dynamicHtml = (
+  port,
+) => `<!doctype html><html lang="zh-Hant"><meta charset="utf-8"><title>動態載入</title>
+<style>body{font:18px/2 sans-serif;margin:0 20px}article{height:150px}iframe{width:280px;height:70px}</style>
+<body><h1>動態載入</h1>
+<nav><a id="nav" href="/dynamic/next">下一頁</a> <button id="more">載入更多</button> <button id="tab">切換分頁</button></nav>
+<div id="view"><p>第一頁</p></div><div id="more-box"></div>
+<div id="tab1"><p>分頁一的服務器</p></div><div id="tab2" hidden><p>分頁二的視頻</p></div>
+<div id="behind" aria-hidden="true"><p>對話框後面的軟件</p></div>
+<twmd-card id="open"><span>插槽裡的軟件</span></twmd-card>
+<twmd-card id="closed" mode="closed"></twmd-card>
+<twmd-outer id="outer"></twmd-outer>
+<late-card id="late"></late-card>
+<iframe id="same" src="/frame?same"></iframe><iframe id="cross" src="http://localhost:${port}/frame?cross"></iframe><iframe id="inline" srcdoc="<p>寫在框架裡的服務器</p>"></iframe>
+<main id="feed"></main><div id="sentinel">載入中</div>
+<script src="/dynamic.js"></script></body></html>`;
+const dynamicJs = `const $ = (s) => document.querySelector(s);
+const words = ['軟件', '視頻', '服務器'];
+let page = 0;
+// 捲到底才載入下一批，等一下才回來，像在等網路。
+new IntersectionObserver((entries) => {
+  if (!entries.some((e) => e.isIntersecting) || page >= 6) return;
+  setTimeout(() => {
+    for (let i = 0; i < 5; i++) {
+      const n = page * 5 + i;
+      $('#feed').insertAdjacentHTML('beforeend', '<article><h2>第 ' + n + ' 則</h2><p>用' + words[n % 3] + '整理筆記</p></article>');
+    }
+    page++;
+  }, 80);
+}).observe($('#sentinel'));
+$('#more').onclick = () => $('#more-box').insertAdjacentHTML('beforeend', '<p>點了才出現的服務器</p>');
+$('#tab').onclick = () => { $('#tab1').hidden = true; $('#tab2').hidden = false; };
+$('#nav').onclick = (e) => { e.preventDefault(); history.pushState({}, '', e.target.href); $('#view').innerHTML = '<p>換頁後的視頻</p>'; };
+window.hiddenLoad = () => $('#tab2').insertAdjacentHTML('beforeend', '<p>藏著時載入的軟件</p>');
+customElements.define('twmd-card', class extends HTMLElement {
+  constructor() {
+    super();
+    const root = this.attachShadow({ mode: this.getAttribute('mode') || 'open' });
+    root.innerHTML = '直接放在元件裡的服務器<p>元件裡的軟件</p><slot></slot>';
+    (window.cards ||= []).push(root);
+  }
+});
+customElements.define('twmd-outer', class extends HTMLElement {
+  constructor() { super(); this.attachShadow({ mode: 'open' }).innerHTML = '<p>外層元件</p><twmd-card></twmd-card>'; }
+});
+window.later = () => { for (const root of window.cards) root.append(Object.assign(document.createElement('p'), { textContent: '元件後來載入的視頻' })); };
+window.defineLate = () => customElements.define('late-card', class extends HTMLElement {
+  constructor() { super(); this.attachShadow({ mode: 'open' }).innerHTML = '<p>晚定義的元件裡的視頻</p>'; }
+});`;
+const frameHtml = (text) =>
+  `<!doctype html><html lang="zh-Hant"><meta charset="utf-8"><body><p>${text}</p></body></html>`;
 const server = createServer((req, res) => {
   res.setHeader('content-type', 'text/html; charset=utf-8');
   // 比照 GitHub 這類嚴格的網站，確認提示框與標示不靠頁面放行樣式。
@@ -50,7 +103,25 @@ const server = createServer((req, res) => {
     'content-security-policy',
     "default-src 'none'; style-src 'unsafe-hashes' 'sha256-none'; script-src 'none'",
   );
-  res.end(req.url === '/cards' ? cardsHtml : html);
+  const port = server.address().port;
+  if (req.url.startsWith('/dynamic.js')) {
+    res.setHeader('content-type', 'text/javascript; charset=utf-8');
+    res.end(dynamicJs);
+  } else if (req.url.startsWith('/dynamic')) {
+    res.setHeader(
+      'content-security-policy',
+      `default-src 'none'; style-src 'unsafe-inline'; script-src 'self'; frame-src 'self' http://localhost:${port}`,
+    );
+    res.end(dynamicHtml(port));
+  } else if (req.url.startsWith('/frame'))
+    res.end(
+      frameHtml(
+        req.url.endsWith('cross')
+          ? '別的網域框架裡的視頻'
+          : '同網域框架裡的軟件',
+      ),
+    );
+  else res.end(req.url === '/cards' ? cardsHtml : html);
 }).listen(0, '127.0.0.1');
 await new Promise((done) => server.once('listening', done));
 const base = `http://127.0.0.1:${server.address().port}/`;
@@ -314,6 +385,186 @@ try {
   if (process.env.CARDS_SHOT)
     await sheet.screenshot({ path: process.env.CARDS_SHOT });
   check('invade.tw 十二張卡的詞都標到，視頻可換，其餘看語境');
+
+  // 動態網站：每一句都要標到，而且只標一次。
+  const live = await context.newPage();
+  live.on('pageerror', (error) => errors.push(String(error)));
+  await live.goto(base + 'dynamic');
+  // 每句話被畫了幾次（含 shadow root 與封閉元件裡的字）。
+  const marked = (target = live) =>
+    target.evaluate(() => {
+      const count = {};
+      for (const [, set] of CSS.highlights)
+        for (const r of set) {
+          const text = r.startContainer.data;
+          count[text] = (count[text] ?? 0) + 1;
+        }
+      return count;
+    });
+  const until = (want, target = live) =>
+    target.waitForFunction((want) => {
+      const count = {};
+      for (const [, set] of CSS.highlights)
+        for (const r of set)
+          count[r.startContainer.data] =
+            (count[r.startContainer.data] ?? 0) + 1;
+      return Object.entries(want).every(
+        ([text, n]) => (count[text] ?? 0) === n,
+      );
+    }, want);
+  await until({
+    對話框後面的軟件: 1,
+    插槽裡的軟件: 1,
+    直接放在元件裡的服務器: 3,
+    元件裡的軟件: 3,
+    分頁一的服務器: 1,
+    分頁二的視頻: 0,
+  });
+  check(
+    '開放、封閉、巢狀元件裡的字都標到，aria-hidden 的內容照標，藏起來的分頁不標',
+  );
+
+  await live.evaluate(() => window.later());
+  await until({ 元件後來載入的視頻: 3 });
+  await live.evaluate(() => window.defineLate());
+  await until({ 晚定義的元件裡的視頻: 1 });
+  check('元件內部後來才加的字、晚一步才定義的元件都補標');
+
+  await live.evaluate(() => window.hiddenLoad());
+  await live.waitForTimeout(200);
+  assert.equal((await marked())['藏著時載入的軟件'], undefined);
+  await live.click('#tab');
+  await until({ 分頁一的服務器: 0, 分頁二的視頻: 1, 藏著時載入的軟件: 1 });
+  await live.click('#more');
+  await until({ 點了才出現的服務器: 1 });
+  await live.click('#nav');
+  await until({ 換頁後的視頻: 1 });
+  assert.ok(live.url().endsWith('/dynamic/next'));
+  check('切換分頁、按「載入更多」、換網址不換頁，新出現的字都標到');
+
+  for (let i = 0; i < 40; i++) {
+    const loaded = await live.locator('article').count();
+    if (loaded >= 30) break;
+    await live.mouse.wheel(0, 1500);
+    await live.waitForTimeout(150);
+  }
+  assert.equal(await live.locator('article').count(), 30);
+  await until({ 用軟件整理筆記: 10, 用視頻整理筆記: 10, 用服務器整理筆記: 10 });
+  check('捲到底才載入的 30 則都標到，每則只標一次');
+
+  const frames = Object.fromEntries(
+    live.frames().map((frame) => [frame.url(), frame]),
+  );
+  await until({ 同網域框架裡的軟件: 1 }, frames[base + 'frame?same']);
+  const crossUrl = Object.keys(frames).find((url) => url.endsWith('cross'));
+  assert.ok(new URL(crossUrl).hostname === 'localhost', crossUrl);
+  await until({ 別的網域框架裡的視頻: 1 }, frames[crossUrl]);
+  await until({ 寫在框架裡的服務器: 1 }, frames['about:srcdoc']);
+  check('同網域、別的網域、srcdoc 三種內嵌框架裡的字都標到');
+
+  await live.bringToFront();
+  // 先捲好再量位置：捲動事件晚一拍才到，會把剛打開的提示關掉。
+  await live.evaluate(() =>
+    document.querySelector('#open').scrollIntoView({ block: 'center' }),
+  );
+  await live.waitForTimeout(300);
+  const inside = await live.evaluate(() => {
+    const node = document
+      .querySelector('#open')
+      .shadowRoot.querySelector('p').firstChild;
+    const range = document.createRange();
+    range.setStart(node, node.data.indexOf('軟件'));
+    range.setEnd(node, node.data.indexOf('軟件') + 2);
+    const r = range.getBoundingClientRect();
+    return [r.left + r.width / 2, r.top + r.height / 2];
+  });
+  const liveCard = live.locator('html > div[style*="2147483647"]');
+  await live.mouse.move(...inside);
+  await liveCard.waitFor();
+  await live.keyboard.press('Escape');
+  check('滑過元件裡的字也會出現提示');
+
+  // 面板要把內嵌框架的字一起算進去。
+  // 擴充功能讀不到分頁網址：關掉字典卡那頁後，除了第一頁以外會回話的就是這頁。
+  await sheet.close();
+  // 面板的 tabs.query 前面已經換成固定回第一頁，這裡改從視窗清單找。
+  const liveTab = await popup.evaluate(async (skip) => {
+    const windows = await chrome.windows.getAll({ populate: true });
+    for (const { id } of windows.flatMap((w) => w.tabs))
+      if (id !== skip)
+        try {
+          await chrome.tabs.sendMessage(id, { type: 'twmd-reader' });
+          return id;
+        } catch {}
+  }, tabId);
+  await popup.addInitScript((id) => {
+    chrome.tabs.query = async () => [{ id }];
+  }, liveTab);
+  await popup.reload();
+  const everywhere = async () => {
+    let total = 0;
+    for (const frame of live.frames())
+      total += await frame.evaluate(() =>
+        [...CSS.highlights].reduce((sum, [, set]) => sum + set.size, 0),
+      );
+    return total;
+  };
+  const total = await everywhere();
+  const says = (text) =>
+    popup
+      .waitForFunction(
+        (text) => document.querySelector('#summary').textContent === text,
+        text,
+      )
+      .catch(async () => {
+        throw Error(
+          `面板應為「${text}」，實際「${await popup.locator('#summary').textContent()}」`,
+        );
+      });
+  await says(`標示 ${total} 處，可替換 ${total} 處`);
+  await popup.click('#original');
+  await says('本頁顯示原文');
+  await live.waitForTimeout(200);
+  assert.equal(await everywhere(), 0);
+  await popup.click('#mark');
+  await says(`標示 ${total} 處，可替換 ${total} 處`);
+  check(`面板加總最外層與內嵌框架共 ${total} 處，切回原文時框架一起還原`);
+
+  // 像動態牆一樣一邊加一邊丟掉看不到的舊貼文，標示不能越積越多，也不能卡住。
+  const scrolled = await live.evaluate(async () => {
+    const long = [];
+    new PerformanceObserver((list) => long.push(...list.getEntries())).observe({
+      type: 'longtask',
+      buffered: false,
+    });
+    const feed = document.querySelector('#feed');
+    feed.replaceChildren();
+    const start = performance.now();
+    for (let round = 0; round < 300; round++) {
+      for (let i = 0; i < 10; i++) {
+        const p = document.createElement('p');
+        p.textContent = '動態牆第 ' + (round * 10 + i) + ' 則的軟件';
+        feed.append(p);
+      }
+      while (feed.children.length > 60) feed.firstElementChild.remove();
+      await new Promise((r) => setTimeout(r, 16));
+    }
+    await new Promise((r) => setTimeout(r, 300));
+    let shown = 0;
+    for (const [, set] of CSS.highlights)
+      for (const r of set)
+        if (r.startContainer.data.startsWith('動態牆')) shown++;
+    return {
+      shown,
+      seconds: Math.round(performance.now() - start) / 1000,
+      longest: Math.round(Math.max(0, ...long.map((t) => t.duration))),
+    };
+  });
+  console.log('加入 3,000 則、同時丟掉 2,940 則', scrolled);
+  assert.equal(scrolled.shown, 60);
+  assert.ok(scrolled.longest < 50, JSON.stringify(scrolled));
+  assert.deepEqual(errors, []);
+  check('長時間捲動：丟掉的貼文標示跟著清掉，沒有超過 50ms 的卡頓');
 } finally {
   await context.close();
   server.close();

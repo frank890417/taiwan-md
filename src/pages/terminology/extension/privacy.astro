@@ -14,7 +14,7 @@ const description =
         <a href="/terminology/extension/">Taiwan.md · 用語保存計畫擴充功能</a>
       </p>
       <h1>擴充功能隱私權政策</h1>
-      <p>擴充功能 1.0.1 · <a href="#english" lang="en">English</a></p>
+      <p>擴充功能 1.0.1、1.0.2 · <a href="#english" lang="en">English</a></p>
     </header>
     <div class="extension-body">
       <h2>比對在你的瀏覽器內完成</h2>
@@ -25,7 +25,8 @@ const description =
       <h2>權限與用途</h2>
       <ul>
         <li>
-          <code>http://*/*</code> 與 <code>https://*/*</code> 讓擴充功能自動在一般網頁的最上層頁面標示與替換文字。擴充功能略過表單、可編輯區、程式碼與引文。工具列面板只對目前分頁切換顯示方式。
+          <code>http://*/*</code> 與 <code>https://*/*</code> 讓擴充功能自動在一般網頁標示與替換文字。1.0.1
+          只處理最上層頁面，1.0.2 起也處理頁面裡的內嵌框架，例如留言區或嵌入的貼文。擴充功能略過表單、可編輯區、程式碼與引文。工具列面板只對目前分頁切換顯示方式。
         </li>
         <li>
           <code>storage</code> 只用來將你手動停用的網站主機名稱寫進瀏覽器的本機擴充功能儲存空間（<code
@@ -57,8 +58,10 @@ const description =
         <ul>
           <li>
             <code>http://*/*</code> and <code>https://*/*</code> allow automatic highlighting
-            and replacement on top-level web pages. The extension skips forms, editable
-            areas, code and quotations. The toolbar panel controls the current tab.
+            and replacement on web pages. Version 1.0.1 works on the top-level page
+            only; from 1.0.2 it also covers frames embedded in the page, such as comment
+            sections or embedded posts. The extension skips forms, editable areas,
+            code and quotations. The toolbar panel controls the current tab.
           </li>
           <li>
             <code>storage</code> only saves hostnames you choose to pause in your

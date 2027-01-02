@@ -1,6 +1,21 @@
 (() => {
   const api = globalThis.browser ?? chrome;
-  const site = location.hostname;
+  const framed = window !== window.top;
+  // 內嵌框架跟著最外層的網站停用，不看框架自己的網域。
+  function topSite() {
+    const origins = location.ancestorOrigins;
+    for (const from of [
+      () => origins?.length && new URL(origins[origins.length - 1]).hostname,
+      () => window.top.location.hostname,
+      () => new URL(document.referrer).hostname,
+    ])
+      try {
+        const host = from();
+        if (host) return host;
+      } catch {}
+    return location.hostname;
+  }
+  const site = framed ? topSite() : location.hostname;
   const match = createMatcher(terminologyRules);
   // 只畫在文字上，不包標籤：頁面框架握著的文字節點一換掉，更新時就會出錯。
   const paint = Object.fromEntries(
@@ -12,9 +27,39 @@
   );
   // Text node -> { original, shown, hits: [{ start, end, rule, replace, range, layer }] }
   const records = new Map();
+  // aria-hidden 只對報讀軟體隱藏，畫面上照樣看得到；Threads 開登入框時會把整個捲動區設成 aria-hidden。
   const skip =
-    'head,script,style,textarea,input,select,button,code,pre,kbd,samp,blockquote,q,svg,math,noscript,[contenteditable]:not([contenteditable="false" i]),[role="textbox"],[hidden],[aria-hidden="true"],[translate="no"]';
+    'head,script,style,textarea,input,select,button,code,pre,kbd,samp,blockquote,q,svg,math,noscript,[contenteditable]:not([contenteditable="false" i]),[role="textbox"],[hidden],[translate="no"]';
+  // 上面這些屬性改了，底下的字要重看：分頁切換、YouTube 換頁都是拿 hidden 開關整塊內容。
+  const watched = ['contenteditable', 'role', 'hidden', 'translate'];
   const inline = 'a,b,i,em,strong,small,span,mark,u,s';
+  // 封閉的 shadow root 只有擴充功能拿得到：Chrome 用 chrome.dom，Firefox 用 openOrClosedShadowRoot。
+  const closedRoot = globalThis.chrome?.dom?.openOrClosedShadowRoot;
+  // YouTube 這類網站有上千個沒有 shadow root 的自訂元件，定義好了還沒有就記下來，重掃時不再問。
+  const bare = new WeakSet();
+  function shadowOf(el) {
+    if (el.shadowRoot) return el.shadowRoot;
+    if (!el.localName.includes('-') || bare.has(el)) return null;
+    let root = null;
+    try {
+      root = (closedRoot ? closedRoot(el) : el.openOrClosedShadowRoot) ?? null;
+    } catch {}
+    if (!root && el.matches(':defined')) bare.add(el);
+    return root;
+  }
+  function hostOf(node) {
+    const root = node.getRootNode();
+    return root.nodeType === Node.DOCUMENT_FRAGMENT_NODE ? root.host : null;
+  }
+  // closest() 停在 shadow root，往外接著看宿主，元件放在程式碼區或編輯區裡也要跳過。
+  function skipped(el) {
+    for (; el; el = hostOf(el)) if (el.closest(skip)) return true;
+    return false;
+  }
+  function within(outer, node) {
+    for (; node; node = hostOf(node)) if (outer.contains(node)) return true;
+    return false;
+  }
   let mode = 'original',
     off = false,
     card,
@@ -83,7 +128,18 @@
       ) + 'px';
   }
   function hitAt(x, y) {
-    for (const node of document.elementFromPoint(x, y)?.childNodes ?? []) {
+    // elementFromPoint 只回到元件外殼，要一層層問進 shadow root。
+    let el = document.elementFromPoint(x, y),
+      inner;
+    while (el && (inner = shadowOf(el))) {
+      const deeper = inner.elementFromPoint(x, y);
+      if (!deeper || deeper === el) break;
+      el = deeper;
+    }
+    for (const node of [
+      ...(el?.childNodes ?? []),
+      ...(inner?.childNodes ?? []),
+    ]) {
       const record = records.get(node);
       if (!record || node.data !== record.shown) continue;
       for (const hit of record.hits) {
@@ -125,7 +181,7 @@
     'scroll',
     (event) => {
       // Ignore carousels and tickers scrolling elsewhere on the page.
-      if (card && event.target.contains(current.range.startContainer)) hide();
+      if (card && within(event.target, current.range.startContainer)) hide();
     },
     { passive: true, capture: true },
   );
@@ -182,8 +238,8 @@
       mode === 'original' ||
       !node.isConnected ||
       !match.test(text) ||
-      !node.parentElement ||
-      node.parentElement.closest(skip)
+      document.designMode === 'on' ||
+      skipped(node.parentElement ?? hostOf(node))
     ) {
       if (record) release(node, record);
       return;
@@ -218,12 +274,65 @@
     }
     records.set(node, { original: text, shown, hits });
   }
+  const watch = {
+    subtree: true,
+    childList: true,
+    characterData: true,
+    attributeFilter: watched,
+  };
+  // 外面的監看看不到 shadow root 裡的變動，每個元件內部要各自監看。
+  let rooted = new WeakSet();
+  function enter(root) {
+    if (!rooted.has(root)) {
+      rooted.add(root);
+      observer.observe(root, watch);
+    }
+    walk(root);
+  }
+  // 元件定義之前沒有 shadow root，定義後才長出來，外面的網頁沒有任何變動可以監看，只能回頭再看幾次。
+  const waiting = new Map();
+  let waitTimer;
+  function expect(el) {
+    if (!waiting.has(el) && waiting.size < 2000) waiting.set(el, 20);
+    waitTimer ??= setTimeout(recheck, 500);
+  }
+  function recheck() {
+    waitTimer = null;
+    for (const [el, tries] of waiting) {
+      const defined = el.isConnected && el.matches(':defined');
+      const inner = defined && shadowOf(el);
+      if (defined || !el.isConnected || tries <= 1) waiting.delete(el);
+      else waiting.set(el, tries - 1);
+      if (inner) enter(inner);
+    }
+    observer.takeRecords();
+    if (waiting.size) waitTimer ??= setTimeout(recheck, 500);
+  }
   function walk(root) {
     if (root.nodeType === Node.TEXT_NODE) return scan(root);
-    if (root.nodeType !== Node.ELEMENT_NODE || root === card) return;
-    const walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT);
-    while (walker.nextNode()) scan(walker.currentNode);
+    if (root === card) return;
+    if (
+      root.nodeType !== Node.ELEMENT_NODE &&
+      root.nodeType !== Node.DOCUMENT_FRAGMENT_NODE
+    )
+      return;
+    const walker = document.createTreeWalker(
+      root,
+      NodeFilter.SHOW_ELEMENT | NodeFilter.SHOW_TEXT,
+    );
+    for (let node = root; node; node = walker.nextNode()) {
+      if (node.nodeType === Node.TEXT_NODE) scan(node);
+      else if (node.nodeType === Node.ELEMENT_NODE && node !== card) {
+        const inner = shadowOf(node);
+        if (inner) enter(inner);
+        else if (node.localName.includes('-') && !node.matches(':defined'))
+          expect(node);
+      }
+    }
   }
+  const above = (node) =>
+    node.parentNode ??
+    (node.nodeType === Node.DOCUMENT_FRAGMENT_NODE ? node.host : null);
   function flush() {
     clearTimeout(flushTimer);
     flushTimer = null;
@@ -233,8 +342,8 @@
       if (!node.isConnected) release(node, record);
     for (const root of roots) {
       // An ancestor in the same batch already covers this subtree.
-      let up = root.parentNode;
-      while (up && !roots.has(up)) up = up.parentNode;
+      let up = above(root);
+      while (up && !roots.has(up)) up = above(up);
       if (!up && root.isConnected) walk(root);
     }
     observer.takeRecords();
@@ -252,9 +361,12 @@
   });
   function setMode(next) {
     observer.disconnect();
+    rooted = new WeakSet();
     clearTimeout(flushTimer);
-    flushTimer = null;
+    clearTimeout(waitTimer);
+    flushTimer = waitTimer = null;
     dirty.clear();
+    waiting.clear();
     hide();
     mode = off ? 'original' : next;
     if (mode === 'original')
@@ -262,12 +374,8 @@
     else {
       walk(document.documentElement);
       // Watching the root survives sites that swap the whole body.
-      observer.observe(document.documentElement, {
-        subtree: true,
-        childList: true,
-        characterData: true,
-        attributeFilter: ['contenteditable'],
-      });
+      observer.observe(document.documentElement, watch);
+      observer.takeRecords();
     }
   }
   function terms() {
@@ -293,19 +401,27 @@
       if (off !== was) setMode('mark');
     }
   });
-  api.runtime.onMessage.addListener((msg, sender, reply) => {
-    if (msg.type !== 'twmd-reader') return;
-    if (['original', 'mark', 'replace'].includes(msg.mode)) setMode(msg.mode);
-    else if (flushTimer) flush();
+  function state() {
     const hits = [...records.values()].flatMap((record) => record.hits);
-    reply({
+    return {
       site,
       off,
       mode,
       count: hits.length,
       eligible: hits.filter((h) => h.replace).length,
       terms: terms(),
-    });
+    };
+  }
+  api.runtime.onMessage.addListener((msg, sender, reply) => {
+    if (msg.type !== 'twmd-reader') return;
+    if (['original', 'mark', 'replace'].includes(msg.mode)) setMode(msg.mode);
+    else if (flushTimer) flush();
+    // 面板只等最外層回話，內嵌框架有標到字再另外報給面板加總。
+    if (!framed) return void reply(state());
+    if (records.size)
+      api.runtime
+        .sendMessage({ ...state(), type: 'twmd-frame', seq: msg.seq })
+        .catch(() => {});
   });
   api.storage.local.get('pausedSites').then((values) => {
     off = values.pausedSites?.includes(site) ?? false;
