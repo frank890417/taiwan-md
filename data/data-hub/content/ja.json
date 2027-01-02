@@ -327,7 +327,7 @@
   "indicators/indicators/meat-per-capita/unit": "kg",
   "indicators/indicators/meat-per-capita/period": "2025年",
   "indicators/indicators/meat-per-capita/source/agency": "農業部統計処",
-  "indicators/indicators/meat-per-capita/insight": "前年比5.9%増で、白米（41.8kg）の2倍を超える。2024年（86.8kg）時点ですでに穀類全体（87.6kg）とほぼ同じ量だった。",
+  "indicators/indicators/meat-per-capita/insight": "2024年（86.5kg）から5.9%増え、穀類全体（84.3kg）を上回り、白米（41.8kg）の2倍を超えている。",
   "indicators/indicators/food-self-sufficiency/title": "食料自給率（カロリーベース）",
   "indicators/indicators/food-self-sufficiency/source/agency": "農業部統計処",
   "indicators/indicators/thsr-ridership/title": "高速鉄道の年間旅客数",
